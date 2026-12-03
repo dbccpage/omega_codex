@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.CoordinatesFromFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReindexedOpenFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.CoordinatesFromFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReindexedOpenFrameTransitions
 
 /-! # Frame Comparisons -/
 

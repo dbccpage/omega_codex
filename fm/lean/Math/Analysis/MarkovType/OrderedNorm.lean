@@ -1,4 +1,4 @@
-import analysis.markov_type.OrderedSequences
+import Analysis.MarkovType.OrderedSequences
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 
 open Set Filter Module

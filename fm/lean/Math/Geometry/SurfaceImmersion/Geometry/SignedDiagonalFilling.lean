@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CenteredPairModels
+import Geometry.SurfaceImmersion.Correction.CenteredPairModels
 
 namespace OAI
 

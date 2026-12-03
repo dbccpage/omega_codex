@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.EuclideanKernel
-import analysis.fourier.square_function.EuclideanSharp
+import Analysis.Fourier.SquareFunction.EuclideanKernel
+import Analysis.Fourier.SquareFunction.EuclideanSharp
 
 open OAI.Analysis.Fourier.Wave
 

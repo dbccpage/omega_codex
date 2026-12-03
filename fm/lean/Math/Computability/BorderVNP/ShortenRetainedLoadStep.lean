@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochQuotientRecords
-import computability.border_vnp.ShortenPreparedMidpoints
-import computability.border_vnp.ShortenRetainedLoad
+import Computability.BorderVNP.ShortenEpochQuotientRecords
+import Computability.BorderVNP.ShortenPreparedMidpoints
+import Computability.BorderVNP.ShortenRetainedLoad
 
 /-!
 # Retained records of a chosen shortening step

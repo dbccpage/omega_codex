@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.ClosedImmersionDescent
+import ArithmeticGeometry.Models.SpreadingOut.ClosedImmersionDescent
 
 /-! # Restricted Graph -/
 

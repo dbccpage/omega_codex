@@ -1,7 +1,7 @@
-import optimization.linear_programming.normal_subspace.Calls
-import optimization.linear_programming.recovery.InitialOrientationSize
-import optimization.linear_programming.recovery.InitialOrientationTable
-import optimization.linear_programming.recovery.GlobalCapacity
+import Optimization.LinearProgramming.NormalSubspace.Calls
+import Optimization.LinearProgramming.Recovery.InitialOrientationSize
+import Optimization.LinearProgramming.Recovery.InitialOrientationTable
+import Optimization.LinearProgramming.Recovery.GlobalCapacity
 
 /-! Invoke the fixed ordinary marked-subspace program on the two adjacent
 initial bases, and identify its returned flag with the rational LP alternative. -/

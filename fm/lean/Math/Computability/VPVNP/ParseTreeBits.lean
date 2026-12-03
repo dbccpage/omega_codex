@@ -1,7 +1,7 @@
-import computability.vpvnp.ParseEventBounds
-import computability.vpvnp.ParseIncidence
-import computability.vpvnp.ParseEventValidity
-import computability.vpvnp.ParseIncidenceCNF
+import Computability.VPVNP.ParseEventBounds
+import Computability.VPVNP.ParseIncidence
+import Computability.VPVNP.ParseEventValidity
+import Computability.VPVNP.ParseIncidenceCNF
 
 /-! # Parsimonious Boolean encoding of an ordered parse
 

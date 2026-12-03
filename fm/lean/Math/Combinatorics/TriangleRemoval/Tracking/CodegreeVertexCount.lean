@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.EarlyDensity
-import combinatorics.triangle_removal.tracking.CodegreeRelativeNoiseTail
+import Combinatorics.TriangleRemoval.Asymptotics.EarlyDensity
+import Combinatorics.TriangleRemoval.Tracking.CodegreeRelativeNoiseTail
 
 namespace OAI
 

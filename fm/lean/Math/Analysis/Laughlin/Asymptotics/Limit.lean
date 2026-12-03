@@ -1,6 +1,6 @@
 import Mathlib.Topology.Algebra.InfiniteSum.Real
-import analysis.laughlin.asymptotics.Basic
-import analysis.laughlin.asymptotics.Bound
+import Analysis.Laughlin.Asymptotics.Basic
+import Analysis.Laughlin.Asymptotics.Bound
 
 namespace OAI
 

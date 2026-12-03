@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.LipschitzNormedConvolution
+import Probability.SKGap.Matrix.LipschitzNormedConvolution
 
 namespace OAI
 

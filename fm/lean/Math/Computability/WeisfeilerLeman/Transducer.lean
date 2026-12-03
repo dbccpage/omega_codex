@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Diagonal
+import Computability.WeisfeilerLeman.Diagonal
 
 namespace OAI
 

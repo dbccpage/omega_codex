@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalBranchLaw
+import Analysis.HardSphere.Allocation.PhysicalBranchLaw
 
 namespace OAI
 

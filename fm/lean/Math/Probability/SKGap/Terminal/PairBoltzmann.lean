@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.TerminalMatrixTransfer
-import probability.sk_gap.terminal.PairCrossLower
+import Probability.SKGap.Terminal.TerminalMatrixTransfer
+import Probability.SKGap.Terminal.PairCrossLower
 
 namespace OAI
 

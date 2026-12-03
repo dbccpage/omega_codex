@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Pointwise
+import Analysis.PDE.Schauder.Calculus.Schauder.Pointwise
 
 /-! Constant real matrix congruences of the nondivergence operator. -/
 

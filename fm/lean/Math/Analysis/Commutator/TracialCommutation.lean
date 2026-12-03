@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TracialConjugation
+import Analysis.Commutator.TracialConjugation
 
 namespace OAI
 

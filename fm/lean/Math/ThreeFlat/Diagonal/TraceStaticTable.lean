@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceStaticRow
-import three_flat.diagonal.TraceCircuitPad
+import ThreeFlat.Diagonal.TraceStaticRow
+import ThreeFlat.Diagonal.TraceCircuitPad
 
 namespace OAI
 /-! # Replicating the same public gate table at every row of the RAM trace -/

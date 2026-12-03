@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.JointFiberRestriction
-import analysis.kadison_similarity.representation.ConullRepresentationExtension
+import Analysis.KadisonSimilarity.Representation.JointFiberRestriction
+import Analysis.KadisonSimilarity.Representation.ConullRepresentationExtension
 
 namespace OAI
 

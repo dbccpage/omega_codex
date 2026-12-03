@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.RateAlgebra
+import Analysis.Fourier.Restriction.RateAlgebra
 
 open _root_.MeasureTheory
 open scoped ENNReal

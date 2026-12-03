@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentDatedStageVenue
 
 namespace OAI
 /-! # Earlier native venue rows survive later dated writes -/

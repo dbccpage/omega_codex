@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CubeFloorGlobal
-import number_theory.dirichlet_l.detector.CentralExponent
+import NumberTheory.DirichletL.PrimeRows.CubeFloorGlobal
+import NumberTheory.DirichletL.Detector.CentralExponent
 
 namespace OAI
 

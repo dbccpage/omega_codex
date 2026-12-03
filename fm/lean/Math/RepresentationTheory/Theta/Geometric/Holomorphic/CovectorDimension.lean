@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.pure.CovectorComplexEquiv
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorComplexEquiv
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

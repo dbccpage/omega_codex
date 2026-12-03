@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.ExactFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.Additivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.ExactFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.Additivity
 
 /-! # Cohomology Kernel Cokernel Comparison -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayMap
-import probability.ballisticity.walk.UpperKernel
+import Probability.Ballisticity.Stationary.ArrayMap
+import Probability.Ballisticity.Walk.UpperKernel
 
 namespace OAI
 

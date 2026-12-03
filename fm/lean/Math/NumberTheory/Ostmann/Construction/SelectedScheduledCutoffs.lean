@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedProductFrequency
-import number_theory.ostmann.construction.SelectedInitialWindowRate
-import number_theory.ostmann.construction.SelectedProductSchedule
+import NumberTheory.Ostmann.Construction.SelectedProductFrequency
+import NumberTheory.Ostmann.Construction.SelectedInitialWindowRate
+import NumberTheory.Ostmann.Construction.SelectedProductSchedule
 
 namespace OAI
 

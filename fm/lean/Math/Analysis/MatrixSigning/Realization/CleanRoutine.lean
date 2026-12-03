@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedPortRunSpec
-import analysis.matrix_signing.machines.StackTransferSpecs
-import analysis.matrix_signing.encoding.FrameWireCodec
+import Analysis.MatrixSigning.Machines.FixedPortRunSpec
+import Analysis.MatrixSigning.Machines.StackTransferSpecs
+import Analysis.MatrixSigning.Encoding.FrameWireCodec
 
 namespace OAI
 

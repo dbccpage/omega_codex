@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PivotJacobianBound
-import combinatorics.progressions.sampling.PivotGridErrorTransfer
+import Combinatorics.Progressions.Estimates.PivotJacobianBound
+import Combinatorics.Progressions.Sampling.PivotGridErrorTransfer
 
 namespace OAI
 

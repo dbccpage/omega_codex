@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalDecodedPrefixOwnership
+import Computability.BorderVNP.DiagonalDecodedPrefixOwnership
 
 /-! # Issued physical inputs on every bare and supported native tuple -/
 

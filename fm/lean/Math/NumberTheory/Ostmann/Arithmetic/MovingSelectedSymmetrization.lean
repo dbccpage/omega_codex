@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSelectedDiagonalEnergy
-import number_theory.ostmann.arithmetic.MovingSelectedGoodCorrelation
-import number_theory.ostmann.arithmetic.MovingOriginalSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedDiagonalEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedGoodCorrelation
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalSymmetrization
 
 namespace OAI
 

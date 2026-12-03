@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockHeadWindows
-import computability.vpvnp.CompressorPublishedScoreRoom
+import Computability.VPVNP.CompressorBlockHeadWindows
+import Computability.VPVNP.CompressorPublishedScoreRoom
 
 /-! # Chronological DFS head publications on the allocated graph levels
 

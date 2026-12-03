@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.VariableEndpointKernel
-import analysis.lipschitz_hilbert.estimates.ShortL2Operator
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValue
+import Analysis.LipschitzHilbert.Fourier.VariableEndpointKernel
+import Analysis.LipschitzHilbert.Estimates.ShortL2Operator
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValue
 
 namespace OAI
 

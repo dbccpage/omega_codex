@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.Core
-import mathematical_physics.bfss.MassiveCoercivity
+import MathematicalPhysics.BFSS.Core
+import MathematicalPhysics.BFSS.MassiveCoercivity
 
 namespace OAI
 

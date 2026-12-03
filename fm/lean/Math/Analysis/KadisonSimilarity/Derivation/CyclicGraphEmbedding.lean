@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.IntertwinerPolar
-import analysis.kadison_similarity.derivation.RectangularDerivations
+import Analysis.KadisonSimilarity.Representation.IntertwinerPolar
+import Analysis.KadisonSimilarity.Derivation.RectangularDerivations
 
 namespace OAI
 

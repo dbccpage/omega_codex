@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.RootCollisions
-import number_theory.ostmann.preliminaries.SummandTails
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisions
+import NumberTheory.Ostmann.Preliminaries.SummandTails
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ImageFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ImageFunctions
 
 /-! # Nonvanishing Map Functions -/
 

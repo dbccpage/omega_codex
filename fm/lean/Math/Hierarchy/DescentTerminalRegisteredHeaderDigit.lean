@@ -1,5 +1,5 @@
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentPriorOperandTerminal
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentPriorOperandTerminal
 
 namespace OAI
 /-! # Reading a registered pointer digit at its physical host and group -/

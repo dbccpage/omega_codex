@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationBarrierBounds
+import Analysis.CoulombRadii.Propagation.PropagationBarrierBounds
 
 namespace OAI
 

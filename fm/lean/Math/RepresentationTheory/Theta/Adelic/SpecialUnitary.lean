@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.CompactOpen
-import representation_theory.theta.adelic.RestrictedSmoothness
-import representation_theory.weil.adelic_splitting.QuadraticTopology
+import RepresentationTheory.Theta.Adelic.CompactOpen
+import RepresentationTheory.Theta.Adelic.RestrictedSmoothness
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticTopology
 
 /-! # Special Unitary -/
 

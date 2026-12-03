@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.UniformCartanPublishedCharts
-import group_theory.polycyclic_recognition.geometry.CoarsePairHeight
+import GroupTheory.PolycyclicRecognition.Geometry.UniformCartanPublishedCharts
+import GroupTheory.PolycyclicRecognition.Geometry.CoarsePairHeight
 
 namespace OAI
 

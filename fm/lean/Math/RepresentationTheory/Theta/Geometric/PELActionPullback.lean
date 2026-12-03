@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.reference.LieSignature
+import RepresentationTheory.Theta.Geometric.Reference.LieSignature
 
 /-! # PEL Action Pullback -/
 

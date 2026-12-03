@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearScale
+import Geometry.PrescribedPotential.NonlinearScale
 
 namespace OAI
 

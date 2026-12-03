@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorMatrixUpdate
-import hierarchy.DescentGLPermutationRAM
+import Hierarchy.DescentExteriorMatrixUpdate
+import Hierarchy.DescentGLPermutationRAM
 
 namespace OAI
 /-! # Reading the selected physical GL rows into a unique matrix ordinal -/

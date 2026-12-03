@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ConstLp
-import geometry.weak_hessian.heat_flow.CheegerHeat
-import geometry.weak_hessian.heat_flow.ResolventEnergy
+import Geometry.WeakHessian.LocalBounds.ConstLp
+import Geometry.WeakHessian.HeatFlow.CheegerHeat
+import Geometry.WeakHessian.HeatFlow.ResolventEnergy
 
 namespace OAI
 

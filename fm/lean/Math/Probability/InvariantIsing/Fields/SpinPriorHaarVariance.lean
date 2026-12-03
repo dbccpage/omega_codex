@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinPriorHaarMean
+import Probability.InvariantIsing.Fields.SpinPriorHaarMean
 
 namespace OAI
 

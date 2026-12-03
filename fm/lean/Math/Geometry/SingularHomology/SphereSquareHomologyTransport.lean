@@ -1,9 +1,9 @@
-import dynamics.entropy_counterexample.SphereDoublingCharts
-import geometry.singular_homology.SkewProductHomology
-import dynamics.entropy_counterexample.RawSpectrumFactor
-import dynamics.entropy_counterexample.ClockModel
-import geometry.singular_homology.HomologyConjugacy
-import dynamics.entropy_counterexample.SpectralRadius
+import Dynamics.EntropyCounterexample.SphereDoublingCharts
+import Geometry.SingularHomology.SkewProductHomology
+import Dynamics.EntropyCounterexample.RawSpectrumFactor
+import Dynamics.EntropyCounterexample.ClockModel
+import Geometry.SingularHomology.HomologyConjugacy
+import Dynamics.EntropyCounterexample.SpectralRadius
 
 namespace OAI
 

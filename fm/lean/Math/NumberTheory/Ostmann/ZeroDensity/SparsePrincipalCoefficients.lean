@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparseMellinCoefficients
+import NumberTheory.Ostmann.Characters.SparseMellinCoefficients
 
 namespace OAI
 

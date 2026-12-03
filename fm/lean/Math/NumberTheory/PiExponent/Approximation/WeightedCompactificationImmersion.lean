@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.WeightedCompactification
-import number_theory.pi_exponent.polynomials.SurjectiveGradedMap
+import NumberTheory.PiExponent.Approximation.WeightedCompactification
+import NumberTheory.PiExponent.Polynomials.SurjectiveGradedMap
 
 namespace OAI
 

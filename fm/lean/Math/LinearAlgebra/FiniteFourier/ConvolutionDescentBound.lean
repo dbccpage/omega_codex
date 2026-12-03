@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionEnvelope
-import linear_algebra.finite_fourier.OpenConvolutionCompile
+import LinearAlgebra.FiniteFourier.ConvolutionEnvelope
+import LinearAlgebra.FiniteFourier.OpenConvolutionCompile
 
 /-! # From open integral reductions to the convolution upper bound
 

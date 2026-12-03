@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.derived.BoundedGeneration
+import Algebra.FinitisticAsymmetry.Derived.BoundedGeneration
 
 namespace OAI
 

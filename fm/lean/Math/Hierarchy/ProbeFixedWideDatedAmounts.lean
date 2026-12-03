@@ -1,11 +1,11 @@
-import hierarchy.ProbeFixedWideRoleExpressions
-import hierarchy.ProbeFixedWideCountedPrefix
-import hierarchy.ProbeFixedDatedRoleInput
-import hierarchy.TaggedWideDatedMask
-import hierarchy.ProbeFixedWideStockRun
-import hierarchy.ProbeFixedWideHistorySupported
-import hierarchy.ProtocolRAMBoughtCatalogueFlags
-import hierarchy.TaggedWireRolesAfterReplay
+import Hierarchy.ProbeFixedWideRoleExpressions
+import Hierarchy.ProbeFixedWideCountedPrefix
+import Hierarchy.ProbeFixedDatedRoleInput
+import Hierarchy.TaggedWideDatedMask
+import Hierarchy.ProbeFixedWideStockRun
+import Hierarchy.ProbeFixedWideHistorySupported
+import Hierarchy.ProtocolRAMBoughtCatalogueFlags
+import Hierarchy.TaggedWireRolesAfterReplay
 
 namespace OAI
 /-! # The literal signed role operands on the final counted-prefix memory -/

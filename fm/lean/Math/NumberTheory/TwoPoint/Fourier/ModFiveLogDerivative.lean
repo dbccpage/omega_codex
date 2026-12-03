@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveCenterBounds
+import NumberTheory.TwoPoint.Fourier.ModFiveCenterBounds
 import StrongPNT.Erdos970.PNT2_LogDerivative
 
 namespace OAI

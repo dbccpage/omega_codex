@@ -1,6 +1,6 @@
-import computability.integer_multiplication.ask.Deal
-import computability.integer_multiplication.Match
-import computability.integer_multiplication.strip.Breeze
+import Computability.IntegerMultiplication.Ask.Deal
+import Computability.IntegerMultiplication.Match
+import Computability.IntegerMultiplication.Strip.Breeze
 
 namespace OAI
 namespace Computability

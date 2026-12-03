@@ -1,4 +1,4 @@
-import computability.near_square_root.VisitedCells
+import Computability.NearSquareRoot.VisitedCells
 import Mathlib.Data.Finset.Prod
 
 /-! # Extending a machine to a common set of physical tapes

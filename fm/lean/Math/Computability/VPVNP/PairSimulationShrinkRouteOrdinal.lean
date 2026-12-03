@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationShrinkGatherSource
+import Computability.VPVNP.PairSimulationShrinkGatherSource
 
 /-!
 # The dense ordinal passed as state to a selected shrinking map

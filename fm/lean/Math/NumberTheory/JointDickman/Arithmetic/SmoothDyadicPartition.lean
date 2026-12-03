@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.TensorCutoff
+import NumberTheory.JointDickman.Probability.TensorCutoff
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

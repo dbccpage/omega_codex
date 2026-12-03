@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCharacterEuler
-import number_theory.two_point.halasz.HalaszPrimeMass
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterEuler
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeMass
 
 namespace OAI
 

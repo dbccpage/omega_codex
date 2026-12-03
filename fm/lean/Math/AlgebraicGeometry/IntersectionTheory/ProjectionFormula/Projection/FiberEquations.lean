@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PointFiberLinearForms
-import algebraic_geometry.intersection_theory.projection_formula.projection.FiniteProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PointFiberLinearForms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.FiniteProjective
 
 /-! # Fiber Equations -/
 

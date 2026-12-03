@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.FiniteOscillatoryMoment
-import geometry.isometric_immersion.pulses.PulseDerivativeBounds
+import Geometry.IsometricImmersion.Pulses.FiniteOscillatoryMoment
+import Geometry.IsometricImmersion.Pulses.PulseDerivativeBounds
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 namespace OAI

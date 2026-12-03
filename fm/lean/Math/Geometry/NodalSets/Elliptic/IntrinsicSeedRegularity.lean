@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SeedChartOperator
-import geometry.nodal_sets.charts.SeedCoordMetricRegularity
-import geometry.nodal_sets.elliptic.SeedCoordinateField
+import Geometry.NodalSets.Charts.SeedChartOperator
+import Geometry.NodalSets.Charts.SeedCoordMetricRegularity
+import Geometry.NodalSets.Elliptic.SeedCoordinateField
 
 namespace OAI
 

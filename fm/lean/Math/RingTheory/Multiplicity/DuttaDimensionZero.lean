@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ArtinianSupport
-import ring_theory.multiplicity.DuttaFrobeniusShift
+import RingTheory.Multiplicity.ArtinianSupport
+import RingTheory.Multiplicity.DuttaFrobeniusShift
 
 namespace OAI
 

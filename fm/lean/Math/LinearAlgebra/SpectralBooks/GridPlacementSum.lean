@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GridPlacement
-import linear_algebra.spectral_books.BookCubePrices
-import linear_algebra.spectral_books.TriangleWidth
+import LinearAlgebra.SpectralBooks.GridPlacement
+import LinearAlgebra.SpectralBooks.BookCubePrices
+import LinearAlgebra.SpectralBooks.TriangleWidth
 
 /-! # The three original diagonal prices of a family of grid labels -/
 

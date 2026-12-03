@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.NaturalLowSourceBound
+import NumberTheory.DirichletL.Energy.NaturalLowSourceBound
 
 namespace OAI
 

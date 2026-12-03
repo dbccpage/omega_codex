@@ -1,5 +1,5 @@
-import analysis.mahler.NormSquareJet
-import analysis.mahler.LogScalarJet
+import Analysis.Mahler.NormSquareJet
+import Analysis.Mahler.LogScalarJet
 import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 namespace OAI

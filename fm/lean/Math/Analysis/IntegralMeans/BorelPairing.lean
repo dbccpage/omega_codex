@@ -1,4 +1,4 @@
-import analysis.integral_means.RankPairing
+import Analysis.IntegralMeans.RankPairing
 
 namespace OAI
 

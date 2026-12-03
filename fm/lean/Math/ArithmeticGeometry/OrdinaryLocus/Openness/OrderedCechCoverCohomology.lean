@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.GlobalModel
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechBridge
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechHomotopyEquiv
+import AlgebraicGeometry.Quotients.FiniteDescent.GlobalModel
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechBridge
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechHomotopyEquiv
 
 /-! # Ordered Cech Cover Cohomology -/
 

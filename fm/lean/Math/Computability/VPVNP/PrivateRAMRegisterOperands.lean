@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMPrivateLogRun
-import computability.vpvnp.RAMUniform
+import Computability.VPVNP.RAMPrivateLogRun
+import Computability.VPVNP.RAMUniform
 
 /-!
 # Lowering public-word operands inside a native subroutine

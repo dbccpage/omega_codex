@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.PairBuilderNumeric
-import optimization.linear_programming.recovery.PairBuilderCall
-import optimization.linear_programming.ram.FrameFirstHeader
-import optimization.linear_programming.geometry.UniformGramTimeBound
+import Optimization.LinearProgramming.Recovery.PairBuilderNumeric
+import Optimization.LinearProgramming.Recovery.PairBuilderCall
+import Optimization.LinearProgramming.RAM.FrameFirstHeader
+import Optimization.LinearProgramming.Geometry.UniformGramTimeBound
 
 /-! A single finite even-bank window bounds all three freshly staged numerical calls. -/
 namespace OAI

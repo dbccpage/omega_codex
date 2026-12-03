@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.RawLabelPlacement
-import optimization.linear_programming.geometry.LabelHeader
+import Optimization.LinearProgramming.Geometry.RawLabelPlacement
+import Optimization.LinearProgramming.Geometry.LabelHeader
 
 /-! The ordinary unpadded entry executes tape placement and the relocatable header code. -/
 namespace OAI

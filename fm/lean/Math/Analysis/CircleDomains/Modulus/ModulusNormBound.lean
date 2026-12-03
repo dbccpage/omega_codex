@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.PublishedMeasureDuality
-import analysis.circle_domains.modulus.CostPerturbation
+import Analysis.CircleDomains.Probability.PublishedMeasureDuality
+import Analysis.CircleDomains.Modulus.CostPerturbation
 
 namespace OAI
 

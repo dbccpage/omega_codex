@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.ReferenceHistoryAdmission
-import number_theory.jacobsthal.sieve.UniformExponentialOccupation
+import NumberTheory.Jacobsthal.Paths.ReferenceHistoryAdmission
+import NumberTheory.Jacobsthal.Sieve.UniformExponentialOccupation
 
 namespace OAI
 

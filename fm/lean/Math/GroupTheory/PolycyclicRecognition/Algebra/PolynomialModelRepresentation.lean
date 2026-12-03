@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.PolynomialExponentialCoordinates
-import group_theory.polycyclic_recognition.geometry.PolynomialLieWordCoordinates
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateOrbit
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialExponentialCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialLieWordCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateOrbit
 
 namespace OAI
 

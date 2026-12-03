@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.Series
-import number_theory.dirichlet_l.prime_rows.FirstContinuation
-import number_theory.dirichlet_l.hecke.Origin
+import NumberTheory.DirichletL.PrimeRows.Series
+import NumberTheory.DirichletL.PrimeRows.FirstContinuation
+import NumberTheory.DirichletL.Hecke.Origin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.SectionMap
-import algebraic_geometry.hilbert_scheme.presentations.TensorFractionTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.SectionMap
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorFractionTorsion
 
 /-! # Tensor Irrelevant Torsion -/
 

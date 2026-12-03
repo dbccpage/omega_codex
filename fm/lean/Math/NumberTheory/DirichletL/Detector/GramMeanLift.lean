@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramMean
+import NumberTheory.DirichletL.Detector.GramMean
 
 namespace OAI
 

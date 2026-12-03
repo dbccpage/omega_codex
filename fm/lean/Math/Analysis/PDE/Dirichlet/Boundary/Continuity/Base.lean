@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.SmoothJet
-import analysis.pde.dirichlet.path.Solution
-import analysis.pde.dirichlet.boundary.continuity.Inverse
+import Analysis.PDE.Dirichlet.Periodic.SmoothJet
+import Analysis.PDE.Dirichlet.Path.Solution
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Inverse
 
 noncomputable section
 open Set Filter Module

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.PathSource
-import analysis.pde.dirichlet.fourth.BackgroundBound
+import Analysis.PDE.Dirichlet.Fourth.PathSource
+import Analysis.PDE.Dirichlet.Fourth.BackgroundBound
 
 noncomputable section
 open Set Module

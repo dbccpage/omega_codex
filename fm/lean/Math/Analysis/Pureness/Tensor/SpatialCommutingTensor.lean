@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.CommutingTensorClosure
-import analysis.pureness.comparison.SpatialTensorOperators
+import Analysis.Pureness.Tensor.CommutingTensorClosure
+import Analysis.Pureness.Comparison.SpatialTensorOperators
 
 namespace OAI
 noncomputable section

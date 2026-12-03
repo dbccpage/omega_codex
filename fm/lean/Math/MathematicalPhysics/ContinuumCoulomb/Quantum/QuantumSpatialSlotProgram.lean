@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrdinalProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrdinalSpatial
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedEndpointWalk
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrdinalProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrdinalSpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedEndpointWalk
 
 namespace OAI
 

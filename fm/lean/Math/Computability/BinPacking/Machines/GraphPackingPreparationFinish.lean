@@ -1,5 +1,5 @@
-import computability.bin_packing.inventory.PackingConstantPool
-import computability.bin_packing.machines.GraphPackingJobList
+import Computability.BinPacking.Inventory.PackingConstantPool
+import Computability.BinPacking.Machines.GraphPackingJobList
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.RepresentationDimension
+import Combinatorics.MatchingPSD.RepresentationDimension
 
 namespace OAI
 

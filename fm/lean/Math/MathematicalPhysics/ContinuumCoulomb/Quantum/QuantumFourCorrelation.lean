@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourCorrelationCertificate
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourSpinTransition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourCorrelationCertificate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourSpinTransition
 
 namespace OAI
 

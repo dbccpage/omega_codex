@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorHopPages
-import hierarchy.DescentTerminalCohortScale
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentExteriorHopPages
+import Hierarchy.DescentTerminalCohortScale
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # The total initialized memory of the exterior hop tables across all dates -/

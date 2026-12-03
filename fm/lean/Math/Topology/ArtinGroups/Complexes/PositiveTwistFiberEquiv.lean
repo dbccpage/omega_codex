@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.VertexMinimal
+import Topology.ArtinGroups.Quivers.VertexMinimal
 
 namespace OAI
 

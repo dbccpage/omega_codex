@@ -5,12 +5,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Algebra.Homology.Notation
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.FlasqueComparison
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.OpenInjectiveResolution
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.FlasqueExtendNat
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.CochainResolution
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Support.FlasqueComparison
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.OpenInjectiveResolution
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.FlasqueExtendNat
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.CochainResolution
 
 namespace OAI.AlgebraicTopology.Support.SingularFlasqueModel
 

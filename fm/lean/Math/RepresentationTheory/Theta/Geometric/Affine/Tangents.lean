@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.Numbers
-import algebraic_geometry.foundations.scheme.AffineComplexPoints
+import RepresentationTheory.Theta.Geometric.Dual.Numbers
+import AlgebraicGeometry.Foundations.Scheme.AffineComplexPoints
 
 /-! # Tangents -/
 

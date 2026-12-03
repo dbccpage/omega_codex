@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.VectorSpaceContraction
+import ArithmeticGeometry.OrdinaryLocus.Openness.VectorSpaceContraction
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 import Mathlib.Algebra.Category.ModuleCat.Limits
 

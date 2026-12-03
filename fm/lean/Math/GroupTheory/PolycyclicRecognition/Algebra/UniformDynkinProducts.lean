@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DynkinProductTails
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinProductTails
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

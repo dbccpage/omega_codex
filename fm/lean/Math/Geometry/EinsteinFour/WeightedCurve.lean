@@ -1,4 +1,4 @@
-import geometry.einstein_four.ModeAverageLimit
+import Geometry.EinsteinFour.ModeAverageLimit
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

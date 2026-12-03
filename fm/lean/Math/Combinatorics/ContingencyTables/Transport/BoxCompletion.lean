@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseTrialSemantics
+import Combinatorics.ContingencyTables.Dense.DenseTrialSemantics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Open
+import Analysis.DifferentialForms.Manifold.Open
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 
 /-! # Function Multiplication -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSpecTensorIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSpecTensorIso
 
 /-! # Algebra Spec Tensor Naturality -/
 

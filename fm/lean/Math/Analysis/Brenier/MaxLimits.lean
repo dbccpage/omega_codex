@@ -1,8 +1,8 @@
-import analysis.brenier.Argmax
-import analysis.brenier.ConvexOptimality
-import analysis.brenier.MapLimits
-import analysis.brenier.Potential
-import analysis.brenier.Uniform
+import Analysis.Brenier.Argmax
+import Analysis.Brenier.ConvexOptimality
+import Analysis.Brenier.MapLimits
+import Analysis.Brenier.Potential
+import Analysis.Brenier.Uniform
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCover
+import NumberTheory.PadicHodge.GeometricComparison.SmallCover
 import Mathlib.Algebra.Category.ModuleCat.Sheaf
 
 /-! # Large Module At -/

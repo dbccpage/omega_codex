@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionDilation
+import MeasureTheory.Falconer.Geometry.ProjectionDilation
 
 namespace OAI
 

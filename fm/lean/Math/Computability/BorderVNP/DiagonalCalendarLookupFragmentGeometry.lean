@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalCalendarRecordedEmissionInputs
-import computability.border_vnp.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarRecordedEmissionInputs
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
 
 /-! # The original gate dimensions at an attained lookup of the calendar -/
 

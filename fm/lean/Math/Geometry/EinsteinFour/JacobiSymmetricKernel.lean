@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiCyclicPowers
-import geometry.einstein_four.JacobiKernelAverage
+import Geometry.EinsteinFour.JacobiCyclicPowers
+import Geometry.EinsteinFour.JacobiKernelAverage
 
 namespace OAI
 

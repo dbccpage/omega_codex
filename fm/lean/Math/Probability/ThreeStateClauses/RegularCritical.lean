@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state_clauses.CompactLimits
-import probability.three_state_clauses.PositiveFixed
+import Probability.ThreeStateClauses.CompactLimits
+import Probability.ThreeStateClauses.PositiveFixed
 
 namespace OAI
 

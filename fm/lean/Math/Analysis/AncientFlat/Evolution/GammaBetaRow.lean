@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.BetaRow
-import analysis.ancient_flat.regularity.GammaCorrection
+import Analysis.AncientFlat.Evolution.BetaRow
+import Analysis.AncientFlat.Regularity.GammaCorrection
 
 namespace OAI
 noncomputable section

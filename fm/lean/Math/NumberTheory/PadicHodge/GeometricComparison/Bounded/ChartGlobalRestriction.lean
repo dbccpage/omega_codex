@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.ChartSectionFunctorIso
-import number_theory.padic_hodge.geometric_comparison.bounded.GlobalSectionRestriction
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.ChartSectionFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.GlobalSectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionRestriction
 
 /-! # Chart Global Restriction -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.DivisionParameters
-import algebraic_geometry.comparison.betti.DivisionQuotientUnit
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.WeierstrassPreparation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DivisionParameters
+import AlgebraicGeometry.Comparison.Betti.DivisionQuotientUnit
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.WeierstrassPreparation
 
 /-! # Joint Weierstrass Preparation -/
 

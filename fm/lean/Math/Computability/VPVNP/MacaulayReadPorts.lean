@@ -1,6 +1,6 @@
-import computability.vpvnp.MacaulayRowDispatch
-import computability.vpvnp.RankQueryGramRead
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.MacaulayRowDispatch
+import Computability.VPVNP.RankQueryGramRead
+import Computability.VPVNP.RoutineSpace
 
 /-! # Row and column ports of the physical Macaulay reader
 

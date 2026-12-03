@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.FlatIsomorphismLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.FlatIsomorphismLocus
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Finite Flat Isomorphism Locus -/

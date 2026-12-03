@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.BitState
-import optimization.linear_programming.lattice.QueryWire
-import optimization.linear_programming.oracle_spec.ArithmeticEncoding
-import optimization.linear_programming.oracle_spec.PolynomialFuel
+import Optimization.LinearProgramming.Lattice.BitState
+import Optimization.LinearProgramming.Lattice.QueryWire
+import Optimization.LinearProgramming.OracleSpec.ArithmeticEncoding
+import Optimization.LinearProgramming.OracleSpec.PolynomialFuel
 
 /-! Finite binary-stack instructions for the actual sign-oracle request, response,
 and the two size-dependent parameters of a rounding invocation. -/

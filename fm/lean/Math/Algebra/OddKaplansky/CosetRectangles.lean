@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.IdempotentFree
+import Algebra.OddKaplansky.IdempotentFree
 
 namespace OAI
 

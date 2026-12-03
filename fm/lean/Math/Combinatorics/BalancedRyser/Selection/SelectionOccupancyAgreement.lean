@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.FiniteHistoryInvariant
-import combinatorics.balanced_ryser.selection.SelectionOccupancyTrack
+import Combinatorics.BalancedRyser.Probability.FiniteHistoryInvariant
+import Combinatorics.BalancedRyser.Selection.SelectionOccupancyTrack
 
 namespace OAI
 

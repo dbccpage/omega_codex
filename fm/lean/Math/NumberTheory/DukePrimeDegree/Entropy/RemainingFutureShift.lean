@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RemainingProductDiagonal
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductDiagonal
 
 namespace OAI
 

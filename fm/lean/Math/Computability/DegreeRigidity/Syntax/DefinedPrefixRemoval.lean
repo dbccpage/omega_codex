@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.CohenPrefixOverwrite
-import computability.degree_rigidity.effective.UniformTableSimulation
-import computability.degree_rigidity.set_models.ModelDegreeUniverse
-import computability.degree_rigidity.constructibility.ConstructibleGroundReals
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixOverwrite
+import Computability.DegreeRigidity.Effective.UniformTableSimulation
+import Computability.DegreeRigidity.SetModels.ModelDegreeUniverse
+import Computability.DegreeRigidity.Constructibility.ConstructibleGroundReals
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProofField
-import hierarchy.DescentNamedCutArgumentWords
-import hierarchy.DescentOrdinarySignedActorHeaders
-import hierarchy.DescentRegisteredIncomingVenue
+import Hierarchy.ProofField
+import Hierarchy.DescentNamedCutArgumentWords
+import Hierarchy.DescentOrdinarySignedActorHeaders
+import Hierarchy.DescentRegisteredIncomingVenue
 
 namespace OAI
 /-! Registered operand returns from the accepted board and the retained predecessor on entry. -/

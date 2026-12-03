@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalRowExecution
+import Computability.VPVNP.PairTraversalRowExecution
 
 /-!
 # Publishing a descriptor header before the identifier scan

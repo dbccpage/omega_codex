@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryVolumeComparison
-import group_theory.polycyclic_recognition.geometry.BoundaryPublishedMetricAveraging
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryVolumeComparison
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryPublishedMetricAveraging
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.BKPathMeasurability
+import Probability.GammaPassage.BKPathMeasurability
 
 namespace OAI
 

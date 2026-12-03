@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.LeafDistances
-import combinatorics.k_median_recovery.branching.PopulationBridge
-import combinatorics.k_median_recovery.sampling.RationalSampling
+import Combinatorics.KMedianRecovery.Geometry.LeafDistances
+import Combinatorics.KMedianRecovery.Branching.PopulationBridge
+import Combinatorics.KMedianRecovery.Sampling.RationalSampling
 
 namespace OAI
 

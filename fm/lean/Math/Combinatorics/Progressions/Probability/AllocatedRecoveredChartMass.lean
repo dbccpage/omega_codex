@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.AllocatedRecoveredNormalizedTopChart
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
-import combinatorics.progressions.linear.SpatialFrameSlopeBudget
-import combinatorics.progressions.polynomial.NormalizedFrozenPolynomialMass
+import Combinatorics.Progressions.Geometry.AllocatedRecoveredNormalizedTopChart
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Linear.SpatialFrameSlopeBudget
+import Combinatorics.Progressions.Polynomial.NormalizedFrozenPolynomialMass
 
 namespace OAI
 

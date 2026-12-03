@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedNodeOrder
-import hierarchy.DescentNormalizationNames
+import Hierarchy.DescentIssuedNodeOrder
+import Hierarchy.DescentNormalizationNames
 
 namespace OAI
 /-! # The single source-ordered physical renaming of a measured ordinary stage -/

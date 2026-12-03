@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.CartierMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CartierIsoPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CharacterTorsionComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.CartierMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CartierIsoPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CharacterTorsionComparison
 
 /-! # Weil Pairing -/
 

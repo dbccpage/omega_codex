@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBlockEdges
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighbors
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBlockEdges
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighbors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialSubdivision
 
 namespace OAI
 

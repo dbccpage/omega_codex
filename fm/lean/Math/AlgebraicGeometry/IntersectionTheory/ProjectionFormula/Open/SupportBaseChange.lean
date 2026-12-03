@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.StalkSupport
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
-import algebraic_geometry.intersection_theory.projection_formula.flat.ParameterQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.StalkSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.ParameterQuotient
 
 /-! # Support Base Change -/
 

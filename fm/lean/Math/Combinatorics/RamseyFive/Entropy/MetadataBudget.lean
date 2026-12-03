@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.MetadataAlphabet
-import combinatorics.ramsey_five.decoding.MetadataScalars
+import Combinatorics.RamseyFive.Entropy.MetadataAlphabet
+import Combinatorics.RamseyFive.Decoding.MetadataScalars
 
 namespace OAI
 

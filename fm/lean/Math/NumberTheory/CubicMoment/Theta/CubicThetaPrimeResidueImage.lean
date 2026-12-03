@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCriticalFactors
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCriticalFactors
 
 namespace OAI
 

@@ -9,8 +9,8 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.reduction.OccurrenceGame
-import computability.perfect_completeness.reduction.Value
+import Computability.PerfectCompleteness.Reduction.OccurrenceGame
+import Computability.PerfectCompleteness.Reduction.Value
 
 namespace OAI
 

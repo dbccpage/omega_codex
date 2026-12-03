@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapEntryTable
+import Computability.VPVNP.PairSimulationMapEntryTable
 
 /-!
 # Initializing the grouped map's incident selector directory

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.NoCorner
-import analysis.biholder_transport.geodesics.IntegratedGauss
+import Analysis.BiholderTransport.Geodesics.NoCorner
+import Analysis.BiholderTransport.Geodesics.IntegratedGauss
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialMean
-import number_theory.cubic_moment.transform.MetaplecticInversePoleMean
-import number_theory.cubic_moment.transform.MetaplecticHarmonic
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialMean
+import NumberTheory.CubicMoment.Transform.MetaplecticInversePoleMean
+import NumberTheory.CubicMoment.Transform.MetaplecticHarmonic
 
 namespace OAI
 

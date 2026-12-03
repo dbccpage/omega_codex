@@ -1,4 +1,4 @@
-import probability.sat_computability.MeanSurvival
+import Probability.SATComputability.MeanSurvival
 
 namespace OAI
 

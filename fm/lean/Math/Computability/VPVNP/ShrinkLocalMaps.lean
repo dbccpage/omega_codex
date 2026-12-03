@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkRoles
-import computability.vpvnp.ShrinkConversion
-import computability.vpvnp.SlotDemandLocal
+import Computability.VPVNP.ShrinkRoles
+import Computability.VPVNP.ShrinkConversion
+import Computability.VPVNP.SlotDemandLocal
 
 /-!
 # Demand rows of the six maps at their packed sites

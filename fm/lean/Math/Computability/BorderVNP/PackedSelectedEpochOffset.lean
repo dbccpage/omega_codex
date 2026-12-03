@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSelectedScheduleRanges
-import computability.border_vnp.PackedHistoryNormalizedOuter
+import Computability.BorderVNP.PackedSelectedScheduleRanges
+import Computability.BorderVNP.PackedHistoryNormalizedOuter
 
 /-! # The level of each selected public node in its enclosing enriched epoch -/
 

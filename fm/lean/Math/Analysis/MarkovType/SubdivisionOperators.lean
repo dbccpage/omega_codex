@@ -1,5 +1,5 @@
-import analysis.markov_type.C00FiniteCoordinates
-import analysis.markov_type.SubdivisionProfileExpansion
+import Analysis.MarkovType.C00FiniteCoordinates
+import Analysis.MarkovType.SubdivisionProfileExpansion
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Tactic.NormNum
 import Mathlib.Algebra.BigOperators.Fin

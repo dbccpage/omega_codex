@@ -1,4 +1,4 @@
-import geometry.projection_bodies.ShadowSlices
+import Geometry.ProjectionBodies.ShadowSlices
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveEvaluatorGroup
+import Computability.VPVNP.LiveEvaluatorGroup
 
 /-!
 # Raw cell words on successful live evaluator calls

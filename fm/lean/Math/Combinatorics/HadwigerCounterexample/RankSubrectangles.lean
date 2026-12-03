@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.GramCharacterExpansion
+import Combinatorics.HadwigerCounterexample.GramCharacterExpansion
 
 namespace OAI
 

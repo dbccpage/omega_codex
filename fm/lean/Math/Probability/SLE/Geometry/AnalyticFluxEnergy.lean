@@ -1,6 +1,6 @@
-import probability.sle.geometry.InteriorFluxBound
-import probability.sle.geometry.AnalyticCircleSquare
-import probability.sle.geometry.ExteriorLaplacianTest
+import Probability.SLE.Geometry.InteriorFluxBound
+import Probability.SLE.Geometry.AnalyticCircleSquare
+import Probability.SLE.Geometry.ExteriorLaplacianTest
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.PulledMap
-import number_theory.padic_hodge.integral_comparison.bounded_frame.GeometricHomotopy
-import number_theory.padic_hodge.integral_comparison.constant_section.Homotopy
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.PulledMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.GeometricHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.Homotopy
 
 /-! # Pulled Homology -/
 

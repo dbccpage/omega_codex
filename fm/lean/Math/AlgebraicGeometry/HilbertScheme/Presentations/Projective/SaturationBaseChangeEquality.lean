@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.HomogeneousCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.HomogeneousCoordinateBaseChange
 
 /-! # Saturation Base Change Equality -/
 

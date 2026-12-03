@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RotationalTwistLift
-import group_theory.polycyclic_recognition.algebra.PullbackTangentCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.RotationalTwistLift
+import GroupTheory.PolycyclicRecognition.Algebra.PullbackTangentCoordinates
 
 namespace OAI
 

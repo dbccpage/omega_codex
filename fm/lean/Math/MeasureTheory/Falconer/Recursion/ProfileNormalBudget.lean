@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileNormalBound
+import MeasureTheory.Falconer.Recursion.ProfileNormalBound
 
 namespace OAI
 

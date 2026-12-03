@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.FixedChart
-import analysis.pde.elliptic.boundary.chart.Error
+import Analysis.PDE.Elliptic.Boundary.FixedChart
+import Analysis.PDE.Elliptic.Boundary.Chart.Error
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

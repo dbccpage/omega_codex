@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralInwardMass
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralInwardMass
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 

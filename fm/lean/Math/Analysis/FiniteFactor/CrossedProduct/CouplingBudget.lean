@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.PhaseCoverage
-import analysis.finite_factor.coupling.BadEvents
+import Analysis.FiniteFactor.CrossedProduct.PhaseCoverage
+import Analysis.FiniteFactor.Coupling.BadEvents
 
 namespace OAI
 

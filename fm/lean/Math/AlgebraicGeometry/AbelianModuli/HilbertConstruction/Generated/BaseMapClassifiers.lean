@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.ParameterBaseMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.ParameterBaseMaps
 
 /-! # Base Map Classifiers -/
 

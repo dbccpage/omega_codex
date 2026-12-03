@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceRadialTelescoping
+import Analysis.LipschitzHilbert.Trees.SourceRadialTelescoping
 
 namespace OAI
 

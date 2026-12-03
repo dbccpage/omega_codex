@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Fin
-import analysis.factor_generation.Coefficients
-import analysis.factor_generation.Convolution
-import analysis.factor_generation.Exponential
-import analysis.factor_generation.Words
+import Analysis.FactorGeneration.Coefficients
+import Analysis.FactorGeneration.Convolution
+import Analysis.FactorGeneration.Exponential
+import Analysis.FactorGeneration.Words
 
 namespace OAI
 

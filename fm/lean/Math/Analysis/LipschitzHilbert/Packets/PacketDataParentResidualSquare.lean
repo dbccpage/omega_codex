@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataParentResidualReference
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedSum
-import analysis.lipschitz_hilbert.trees.SourceSelectedResidualSquare
+import Analysis.LipschitzHilbert.Packets.PacketDataParentResidualReference
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedSum
+import Analysis.LipschitzHilbert.Trees.SourceSelectedResidualSquare
 
 namespace OAI
 

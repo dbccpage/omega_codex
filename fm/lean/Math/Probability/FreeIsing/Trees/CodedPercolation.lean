@@ -1,5 +1,5 @@
-import probability.free_ising.trees.EdgeIIDLaw
-import probability.free_ising.trees.PercolationFiniteness
+import Probability.FreeIsing.Trees.EdgeIIDLaw
+import Probability.FreeIsing.Trees.PercolationFiniteness
 
 namespace OAI
 

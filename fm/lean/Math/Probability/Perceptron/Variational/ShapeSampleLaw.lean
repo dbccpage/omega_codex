@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.Shape
+import Probability.Perceptron.Variational.Shape
 
 namespace OAI
 

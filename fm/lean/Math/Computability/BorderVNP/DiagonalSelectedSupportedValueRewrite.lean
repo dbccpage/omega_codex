@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedSupportedValues
+import Computability.BorderVNP.DiagonalSelectedSupportedValues
 import Mathlib.Tactic.Conv
 
 /-! # Rewriting the selected preparation without rebuilding its routed argument -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ScalarResidueInteriorCell
+import Combinatorics.Progressions.Lattices.ScalarResidueInteriorCell
 
 namespace OAI
 

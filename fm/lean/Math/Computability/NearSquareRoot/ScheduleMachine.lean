@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleRoundControl
+import Computability.NearSquareRoot.ScheduleRoundControl
 
 /-!
 # Fixed physical schedule around a restartable candidate executor

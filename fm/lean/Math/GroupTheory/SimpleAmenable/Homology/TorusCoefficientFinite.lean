@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.RingGroupHomology
-import group_theory.simple_amenable.random_fields.PeriodizationCovariance
+import GroupTheory.SimpleAmenable.Homology.RingGroupHomology
+import GroupTheory.SimpleAmenable.RandomFields.PeriodizationCovariance
 
 namespace OAI
 

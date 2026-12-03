@@ -1,5 +1,5 @@
-import hierarchy.DescentHubTetherImages
-import hierarchy.DescentMergedHub
+import Hierarchy.DescentHubTetherImages
+import Hierarchy.DescentMergedHub
 
 namespace OAI
 /-! # Exact hub capacity after merging a block of external stacks -/

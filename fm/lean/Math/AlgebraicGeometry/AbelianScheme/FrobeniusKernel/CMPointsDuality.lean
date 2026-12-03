@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedCartierAdapter
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedCartierAdapter
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
 
 /-! # CM Points Duality -/
 

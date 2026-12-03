@@ -1,10 +1,10 @@
-import computability.unique_games.machines.GraphIterationBoundsLemmas
-import computability.unique_games.pcp.LoopInitializationLemmas
-import computability.unique_games.pcp.RawInitialTablesLemmas
-import computability.unique_games.pcp.SourceGapLemmas
-import computability.unique_games.pcp.TableIteration
-import computability.unique_games.reduction.ActualSourceLemmas
-import computability.unique_games.reduction.IncidenceProbabilityLemmas
+import Computability.UniqueGames.Machines.GraphIterationBoundsLemmas
+import Computability.UniqueGames.PCP.LoopInitializationLemmas
+import Computability.UniqueGames.PCP.RawInitialTablesLemmas
+import Computability.UniqueGames.PCP.SourceGapLemmas
+import Computability.UniqueGames.PCP.TableIteration
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
+import Computability.UniqueGames.Reduction.IncidenceProbabilityLemmas
 
 namespace OAI
 

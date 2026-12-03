@@ -1,4 +1,4 @@
-import analysis.pureness.operators.BundledUniversalGNS
+import Analysis.Pureness.Operators.BundledUniversalGNS
 
 namespace OAI
 noncomputable section

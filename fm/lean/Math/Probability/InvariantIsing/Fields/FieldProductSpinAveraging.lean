@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.CanonicalSpinWeights
-import probability.invariant_ising.fields.FieldProjectionMean
+import Probability.InvariantIsing.Fields.CanonicalSpinWeights
+import Probability.InvariantIsing.Fields.FieldProjectionMean
 
 namespace OAI
 

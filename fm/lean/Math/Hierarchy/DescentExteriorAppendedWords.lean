@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMMemory
-import three_flat.diagonal.TraceBanks
-import three_flat.diagonal.TraceWordTests
+import Computability.VPVNP.RAMMemory
+import ThreeFlat.Diagonal.TraceBanks
+import ThreeFlat.Diagonal.TraceWordTests
 
 namespace OAI
 /-! # RAM input words and their Boolean pins on two consecutive ranges -/

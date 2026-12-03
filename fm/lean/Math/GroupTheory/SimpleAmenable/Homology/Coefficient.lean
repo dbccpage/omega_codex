@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.CoefficientFiltered
+import GroupTheory.SimpleAmenable.Simplicial.CoefficientFiltered
 
 namespace OAI
 

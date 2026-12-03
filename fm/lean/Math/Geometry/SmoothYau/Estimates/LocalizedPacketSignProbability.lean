@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.geometry.PacketAxisShift
-import geometry.smooth_yau.limits.CompactProfileUnitLipschitz
-import geometry.smooth_yau.sphere_metric.UnitCorrelationSymm
+import Geometry.SmoothYau.Geometry.PacketAxisShift
+import Geometry.SmoothYau.Limits.CompactProfileUnitLipschitz
+import Geometry.SmoothYau.SphereMetric.UnitCorrelationSymm
 
 namespace OAI
 

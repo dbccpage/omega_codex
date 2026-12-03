@@ -1,4 +1,4 @@
-import computability.mean_payoff.BatchDevices
+import Computability.MeanPayoff.BatchDevices
 
 namespace OAI
 

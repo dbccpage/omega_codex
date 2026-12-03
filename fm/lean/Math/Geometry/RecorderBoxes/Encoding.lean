@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.recorder_boxes.Affine
-import computability.solenoidal_recorder.Halting
+import Geometry.RecorderBoxes.Affine
+import Computability.SolenoidalRecorder.Halting
 
 namespace OAI
 

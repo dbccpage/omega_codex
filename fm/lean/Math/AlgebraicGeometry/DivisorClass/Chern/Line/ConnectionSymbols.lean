@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.KahlerCommutator
-import analysis.hodge_theory.decomposition.ComplexMetric
+import Analysis.HodgeTheory.Decomposition.KahlerCommutator
+import Analysis.HodgeTheory.Decomposition.ComplexMetric
 
 /-! # Connection Symbols -/
 

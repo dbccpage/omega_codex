@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.SmoothBaseFiniteNormalization
-import algebraic_geometry.formal_geometry.completion.SchemeFlatCompositionDescent
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothBaseFiniteNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.SchemeFlatCompositionDescent
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Etale Normalization -/

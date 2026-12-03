@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.Genericity
+import Computability.DirectedFeedback.Games.Genericity
 
 namespace OAI
 

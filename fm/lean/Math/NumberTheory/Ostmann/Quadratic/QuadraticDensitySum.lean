@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.TruncatedQuadraticCorrelation
+import NumberTheory.Ostmann.QuadraticCenter.TruncatedQuadraticCorrelation
 
 namespace OAI
 

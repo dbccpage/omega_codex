@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormFourierSeminorm
-import number_theory.cubic_moment.estimates.NormMellinMoments
+import NumberTheory.CubicMoment.Estimates.NormFourierSeminorm
+import NumberTheory.CubicMoment.Estimates.NormMellinMoments
 
 namespace OAI
 

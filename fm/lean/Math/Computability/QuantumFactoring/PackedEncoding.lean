@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PackedPrograms
+import Computability.QuantumFactoring.PackedPrograms
 
 namespace OAI
 

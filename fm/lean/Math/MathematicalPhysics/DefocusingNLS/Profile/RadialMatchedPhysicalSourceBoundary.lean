@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalSourceBoundary
-import mathematical_physics.defocusing_nls.profile.RadialMatchedGaugeCoefficients
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalSourceBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedGaugeCoefficients
 
 namespace OAI
 

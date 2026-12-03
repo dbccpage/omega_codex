@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.SheetGain
+import MathematicalPhysics.Boltzmann.Collision.SheetGain
 
 namespace OAI
 

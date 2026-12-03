@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.uniformization.EventualRelativeShrink
-import geometry.cannon.conformal.Distinct
+import Geometry.Cannon.Uniformization.EventualRelativeShrink
+import Geometry.Cannon.Conformal.Distinct
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import topology.euclidean.CountableBootstrap
-import topology.euclidean.BoxHomeomorph
-import algebraic_topology.duality.poincare.EuclideanChart
-import algebraic_topology.duality.poincare.Empty
-import algebraic_topology.duality.poincare.OpenUnion
-import algebraic_topology.duality.poincare.MayerVietoris
+import Topology.Euclidean.CountableBootstrap
+import Topology.Euclidean.BoxHomeomorph
+import AlgebraicTopology.Duality.Poincare.EuclideanChart
+import AlgebraicTopology.Duality.Poincare.Empty
+import AlgebraicTopology.Duality.Poincare.OpenUnion
+import AlgebraicTopology.Duality.Poincare.MayerVietoris
 
 /-! # Open Euclidean -/
 

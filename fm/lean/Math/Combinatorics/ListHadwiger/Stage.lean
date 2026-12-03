@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.HistoryBounds
+import Combinatorics.ListHadwiger.HistoryBounds
 
 namespace OAI
 

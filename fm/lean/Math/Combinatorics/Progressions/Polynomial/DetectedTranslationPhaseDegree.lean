@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.DetectedTranslationNormalizedLogBounds
-import combinatorics.progressions.geometry.TranslationLogCoordinateHomogeneous
-import combinatorics.progressions.geometry.TranslationLogCoordinateScaling
+import Combinatorics.Progressions.Estimates.DetectedTranslationNormalizedLogBounds
+import Combinatorics.Progressions.Geometry.TranslationLogCoordinateHomogeneous
+import Combinatorics.Progressions.Geometry.TranslationLogCoordinateScaling
 
 namespace OAI
 

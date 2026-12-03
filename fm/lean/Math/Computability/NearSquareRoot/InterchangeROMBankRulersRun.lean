@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMExpose
-import computability.near_square_root.BoundedBranch
-import computability.integer_multiplication.strip.Room
+import Computability.NearSquareRoot.InterchangeROMExpose
+import Computability.NearSquareRoot.BoundedBranch
+import Computability.IntegerMultiplication.Strip.Room
 
 /-! # Physical expansion of the two rulers needed for center-bank packing -/
 

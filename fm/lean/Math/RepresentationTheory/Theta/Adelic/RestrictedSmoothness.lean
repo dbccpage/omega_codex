@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.LocalGenerators
-import representation_theory.theta.adelic.TensorProjective
+import RepresentationTheory.Theta.Adelic.LocalGenerators
+import RepresentationTheory.Theta.Adelic.TensorProjective
 
 /-! # Restricted Smoothness -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstSecondCapacityDefect
+import NumberTheory.DirichletL.Moments.FirstSecondCapacityDefect
 
 namespace OAI
 

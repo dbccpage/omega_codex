@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCylinderCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCylinderCalculus
 
 namespace OAI
 

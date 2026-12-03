@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.KernelPrincipalFiberSliceLaw
-import combinatorics.progressions.sampling.ActualFixedSpatialSlicedForecastSourceLaw
+import Combinatorics.Progressions.Linear.KernelPrincipalFiberSliceLaw
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialSlicedForecastSourceLaw
 
 namespace OAI
 

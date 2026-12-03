@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.CovectorAction
-import analysis.differential_forms.manifold.Derivative
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.Derivative
 import Mathlib.Tactic.Module
 
 /-! # Dolbeault Projection -/

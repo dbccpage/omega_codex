@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.SecondDerivative
-import geometry.taming_compatibility.differential_forms.GreenNeg
+import Geometry.TamingCompatibility.Elliptic.SecondDerivative
+import Geometry.TamingCompatibility.DifferentialForms.GreenNeg
 
 namespace OAI
 

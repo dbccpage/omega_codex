@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.Layout
-import algorithms.subexponential_sat.subexp.ConstructivePacking
-import algorithms.subexponential_sat.subexp.AssignmentEnumeration
-import algorithms.subexponential_sat.subexp.ElementaryMatrix
-import algorithms.subexponential_sat.subexp.NaturalAssignment
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.Layout
+import Algorithms.SubexponentialSAT.Subexp.ConstructivePacking
+import Algorithms.SubexponentialSAT.Subexp.AssignmentEnumeration
+import Algorithms.SubexponentialSAT.Subexp.ElementaryMatrix
+import Algorithms.SubexponentialSAT.Subexp.NaturalAssignment
 
 namespace OAI.Algorithms
 

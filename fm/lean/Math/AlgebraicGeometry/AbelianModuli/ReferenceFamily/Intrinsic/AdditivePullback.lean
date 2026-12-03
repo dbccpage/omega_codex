@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.PoincareParameterPullbackPair
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassMorphism
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedPicardTangentBijection
-import algebraic_geometry.abelian_moduli.reference_family.StructurePullbackLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareParameterPullbackPair
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedPicardTangentBijection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructurePullbackLinear
 
 /-! # Additive Pullback -/
 

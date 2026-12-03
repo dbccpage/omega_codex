@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.LiftBlockIso
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.BlockSourceInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.LiftBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.BlockSourceInclusion
 
 /-! # Lift Block Inclusion -/
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.GridApproximation
-import number_theory.totient_asymptotic.ConcentrationTail
+import NumberTheory.TotientAsymptotic.GridApproximation
+import NumberTheory.TotientAsymptotic.ConcentrationTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.SelectedPatchObstructions
-import geometry.isometric_immersion.assembly.AssembledImmersionHeight
+import Geometry.IsometricImmersion.Assembly.SelectedPatchObstructions
+import Geometry.IsometricImmersion.Assembly.AssembledImmersionHeight
 
 namespace OAI
 

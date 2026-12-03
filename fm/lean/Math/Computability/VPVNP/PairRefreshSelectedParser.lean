@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedOccurrence
-import computability.vpvnp.PairRefreshSelectedSite
+import Computability.VPVNP.PairRefreshSelectedOccurrence
+import Computability.VPVNP.PairRefreshSelectedSite
 
 /-! # Native refresh parser on the complete selected branch
 

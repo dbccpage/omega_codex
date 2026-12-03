@@ -1,7 +1,7 @@
-import analysis.pureness.completion.CompletedRootRank
-import analysis.pureness.stabilization.RankFunctorial
-import analysis.pureness.stabilization.MatrixPositive
-import analysis.pureness.completion.SharedMatrixBridge
+import Analysis.Pureness.Completion.CompletedRootRank
+import Analysis.Pureness.Stabilization.RankFunctorial
+import Analysis.Pureness.Stabilization.MatrixPositive
+import Analysis.Pureness.Completion.SharedMatrixBridge
 
 namespace OAI
 open scoped CStarAlgebra

@@ -1,4 +1,4 @@
-import computability.vpvnp.HardnessWeights
+import Computability.VPVNP.HardnessWeights
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma

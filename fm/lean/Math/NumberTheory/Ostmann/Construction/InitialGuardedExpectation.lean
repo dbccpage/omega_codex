@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialConstituentPoisson
-import number_theory.ostmann.construction.FullAtomRangeSupport
+import NumberTheory.Ostmann.Construction.InitialConstituentPoisson
+import NumberTheory.Ostmann.Construction.FullAtomRangeSupport
 
 namespace OAI
 

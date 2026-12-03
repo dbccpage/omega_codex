@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlCollapseMachine
-import optimization.linear_programming.price_game.ControlScanMachine
-import optimization.linear_programming.price_game.ControlWire
-import optimization.linear_programming.oracle_spec.ArithmeticEncoding
+import Optimization.LinearProgramming.PriceGame.ControlCollapseMachine
+import Optimization.LinearProgramming.PriceGame.ControlScanMachine
+import Optimization.LinearProgramming.PriceGame.ControlWire
+import Optimization.LinearProgramming.OracleSpec.ArithmeticEncoding
 
 /-! A polynomial-time finite-stack implementation of the complete feedback scan:
 form numerical median prices, build the actual root requests on ties, and consume

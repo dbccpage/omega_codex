@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.Profiles
+import Analysis.PeriodicLattice.Profiles
 
 namespace OAI
 

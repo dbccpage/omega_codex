@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ListedDenseDraw
+import Combinatorics.ContingencyTables.Transport.ListedDenseDraw
 
 namespace OAI
 

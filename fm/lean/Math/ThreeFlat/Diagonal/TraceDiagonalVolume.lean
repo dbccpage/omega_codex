@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceVolumeArithmetic
-import three_flat.diagonal.TraceDiagonalBudget
-import three_flat.diagonal.TraceBitNetwork
+import ThreeFlat.Diagonal.TraceVolumeArithmetic
+import ThreeFlat.Diagonal.TraceDiagonalBudget
+import ThreeFlat.Diagonal.TraceBitNetwork
 
 namespace OAI
 /-! # A common native tick template within volume V -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledBenesRaw
+import Computability.NearSquareRoot.CRTControlledBenesRaw
 import Mathlib.Data.List.OfFn
 
 /-! # Correctness of recursive splitting on raw Beneš tables

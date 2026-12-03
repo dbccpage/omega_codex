@@ -1,4 +1,4 @@
-import analysis.mahler.PowerTransgression
+import Analysis.Mahler.PowerTransgression
 
 namespace OAI
 

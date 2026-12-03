@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.SmallReturns
+import NumberTheory.DukePrimeDegree.Dynamics.SmallReturns
 
 namespace OAI
 

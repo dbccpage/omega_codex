@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.HomologyPairingAntisymmetry
-import algebraic_geometry.abelian_moduli.reference_family.polarization.HomologyForm
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomologyPairingAntisymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.HomologyForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
 
 /-! # Exact Polarization Pairing -/
 

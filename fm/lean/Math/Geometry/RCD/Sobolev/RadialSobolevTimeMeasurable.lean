@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.RadialLocalSobolev
-import geometry.rcd.metric.SupportedL2Continuity
-import geometry.rcd.metric.InjectiveHilbertMeasurable
+import Geometry.RCD.Sobolev.RadialLocalSobolev
+import Geometry.RCD.Metric.SupportedL2Continuity
+import Geometry.RCD.Metric.InjectiveHilbertMeasurable
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 
 namespace OAI

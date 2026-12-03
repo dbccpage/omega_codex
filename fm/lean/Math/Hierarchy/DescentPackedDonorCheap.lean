@@ -1,6 +1,6 @@
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPackedDonorTables
-import hierarchy.DescentPackedPrivateAccumulatorCheap
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedDonorTables
+import Hierarchy.DescentPackedPrivateAccumulatorCheap
 
 namespace OAI
 /-! # The fixed donor table setup and its complete account use only cheap instructions -/

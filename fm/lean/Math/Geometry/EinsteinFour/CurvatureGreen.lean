@@ -1,4 +1,4 @@
-import geometry.einstein_four.OperatorGreen
+import Geometry.EinsteinFour.OperatorGreen
 
 namespace OAI
 

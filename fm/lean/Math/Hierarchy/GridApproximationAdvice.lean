@@ -1,6 +1,6 @@
-import hierarchy.Catalyst
-import three_flat.ram.PackWordBlock
-import three_flat.ram.PhysicalProcedure
+import Hierarchy.Catalyst
+import ThreeFlat.RAM.PackWordBlock
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # A finite binary advice tape for one catalyst approximation

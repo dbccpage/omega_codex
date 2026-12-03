@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CoherentHilbertLeading
-import algebraic_geometry.formal_geometry.completion.proper.DomainFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
+import AlgebraicGeometry.FormalGeometry.Completion.CoherentHilbertLeading
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.DomainFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
 
 /-! # Integral Projective Numerics -/
 

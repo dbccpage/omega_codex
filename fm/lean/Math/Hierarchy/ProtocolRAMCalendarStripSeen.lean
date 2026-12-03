@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCalendarStripArena
-import hierarchy.ProtocolRAMCalendarRemainders
-import hierarchy.ProtocolRAMCalendarFeedLifetime
-import hierarchy.ProtocolRAMCatalogueRows
+import Hierarchy.ProtocolRAMCalendarStripArena
+import Hierarchy.ProtocolRAMCalendarRemainders
+import Hierarchy.ProtocolRAMCalendarFeedLifetime
+import Hierarchy.ProtocolRAMCatalogueRows
 
 namespace OAI
 /-! # Observing every original site receipt after the real calendar has finished -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterSums
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterSums
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import Mathlib.Algebra.BigOperators.Module
 

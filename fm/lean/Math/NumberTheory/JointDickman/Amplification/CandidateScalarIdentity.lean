@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.probability.CandidateFairSplit
-import number_theory.joint_dickman.amplification.ArithmeticCandidateWeight
-import number_theory.joint_dickman.amplification.AmplificationWeightBound
-import number_theory.joint_dickman.arithmetic.PrimeProductGcdError
+import NumberTheory.JointDickman.Probability.CandidateFairSplit
+import NumberTheory.JointDickman.Amplification.ArithmeticCandidateWeight
+import NumberTheory.JointDickman.Amplification.AmplificationWeightBound
+import NumberTheory.JointDickman.Arithmetic.PrimeProductGcdError
 
 namespace OAI
 

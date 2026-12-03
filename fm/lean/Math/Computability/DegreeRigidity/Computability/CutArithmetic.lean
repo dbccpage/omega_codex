@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.CutAddition
-import computability.degree_rigidity.computability.ScalarCoding
-import computability.degree_rigidity.representation.Assembly
+import Computability.DegreeRigidity.Computability.CutAddition
+import Computability.DegreeRigidity.Computability.ScalarCoding
+import Computability.DegreeRigidity.Representation.Assembly
 
 namespace OAI
 

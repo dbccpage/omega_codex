@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticRegularGrowth
-import number_theory.cubic_moment.estimates.MellinCutoffBound
-import number_theory.cubic_moment.transform.MetaplecticWeightedContinuation
+import NumberTheory.CubicMoment.Transform.MetaplecticRegularGrowth
+import NumberTheory.CubicMoment.Estimates.MellinCutoffBound
+import NumberTheory.CubicMoment.Transform.MetaplecticWeightedContinuation
 
 namespace OAI
 

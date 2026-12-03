@@ -1,5 +1,5 @@
-import probability.sle.geometry.CanonicalRawTerminal
-import probability.sle.mass.RawMassPathLaw
+import Probability.SLE.Geometry.CanonicalRawTerminal
+import Probability.SLE.Mass.RawMassPathLaw
 
 namespace OAI
 

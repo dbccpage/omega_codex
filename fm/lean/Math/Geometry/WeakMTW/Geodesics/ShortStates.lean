@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.GlobalFlow
-import geometry.weak_mtw.geodesics.ShortChartAction
+import Geometry.WeakMTW.Geodesics.GlobalFlow
+import Geometry.WeakMTW.Geodesics.ShortChartAction
 
 namespace OAI
 

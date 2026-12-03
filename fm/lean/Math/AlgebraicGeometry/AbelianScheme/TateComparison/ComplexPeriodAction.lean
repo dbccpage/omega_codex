@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberProjectivity
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PELMarking
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PELMarking
 
 /-! # Complex Period Action -/
 

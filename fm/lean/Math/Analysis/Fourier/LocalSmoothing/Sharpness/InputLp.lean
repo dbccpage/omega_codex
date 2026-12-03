@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.sharpness.InputSup
-import analysis.fourier.local_smoothing.sharpness.InputL1
-import analysis.fourier.restriction.Interpolation
+import Analysis.Fourier.LocalSmoothing.Sharpness.InputSup
+import Analysis.Fourier.LocalSmoothing.Sharpness.InputL1
+import Analysis.Fourier.Restriction.Interpolation
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.OpenSheafification
-import number_theory.padic_hodge.geometric_comparison.OpenForms
-import number_theory.padic_hodge.geometric_comparison.SheafificationUnit
+import NumberTheory.PadicHodge.GeometricComparison.OpenSheafification
+import NumberTheory.PadicHodge.GeometricComparison.OpenForms
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationUnit
 
 /-! # Forms Open Unit -/
 

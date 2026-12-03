@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeBoxBoundary
+import NumberTheory.JointDickman.Arithmetic.PrimeBoxBoundary
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.StatesMass
+import Optimization.LinearProgramming.PriceGame.StatesMass
 import Mathlib.Data.Finset.Sigma
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Tactic

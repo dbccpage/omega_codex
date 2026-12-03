@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.GoodAdviceEventsLemmas
+import Computability.PerfectCompleteness.Foundations.GoodAdviceEventsLemmas
 
 namespace OAI
 

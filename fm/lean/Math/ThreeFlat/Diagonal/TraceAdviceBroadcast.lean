@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCircuit
-import three_flat.diagonal.TraceRowMasks
+import ThreeFlat.Diagonal.TraceCircuit
+import ThreeFlat.Diagonal.TraceRowMasks
 
 namespace OAI
 /-! # Distributing a short, input-dependent instruction table across the CPU rows

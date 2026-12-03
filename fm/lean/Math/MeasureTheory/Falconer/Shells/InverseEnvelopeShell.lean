@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.InverseScalarShell
-import measure_theory.falconer.angular.AngularEnvelope
+import MeasureTheory.Falconer.Shells.InverseScalarShell
+import MeasureTheory.Falconer.Angular.AngularEnvelope
 
 namespace OAI
 

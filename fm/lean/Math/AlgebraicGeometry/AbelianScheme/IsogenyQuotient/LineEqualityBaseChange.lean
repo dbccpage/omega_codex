@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.LineEqualityOpen
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.LineEqualityOpen
 
 /-! # Line Equality Base Change -/
 

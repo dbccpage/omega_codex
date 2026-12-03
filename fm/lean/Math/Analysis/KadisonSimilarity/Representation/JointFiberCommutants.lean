@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.JointCStarSource
-import analysis.kadison_similarity.tracial.MatrixVonNeumannRange
+import Analysis.KadisonSimilarity.Tracial.JointCStarSource
+import Analysis.KadisonSimilarity.Tracial.MatrixVonNeumannRange
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.open.DeformationClosureCycle
-import algebraic_geometry.divisors.line_bundles.open.DeformationSpecialFiber
-import algebraic_geometry.divisors.line_bundles.principal.CartierOpenPoint
+import AlgebraicGeometry.Divisors.LineBundles.Open.DeformationClosureCycle
+import AlgebraicGeometry.Divisors.LineBundles.Open.DeformationSpecialFiber
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierOpenPoint
 
 /-! # Global Cycle Specialization -/
 

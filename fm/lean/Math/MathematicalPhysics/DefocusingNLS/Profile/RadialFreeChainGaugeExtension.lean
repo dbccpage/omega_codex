@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeGaugeExtension
-import mathematical_physics.defocusing_nls.profile.RadialFreeChainGauge
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeChainDifference
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeGaugeExtension
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeChainGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeChainDifference
 
 namespace OAI
 

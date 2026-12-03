@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportDisjoint
-import computability.border_vnp.DiagonalTallyReportAllocation
-import computability.border_vnp.RoutingISACellBanks
+import Computability.BorderVNP.DiagonalTallyReportDisjoint
+import Computability.BorderVNP.DiagonalTallyReportAllocation
+import Computability.BorderVNP.RoutingISACellBanks
 
 /-! # Persistent report writes in the actual global-cell and post-task allocations -/
 

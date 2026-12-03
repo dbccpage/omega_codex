@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialPoissonBridge
-import number_theory.dirichlet_l.inversion.InitialProfile
-import number_theory.dirichlet_l.inversion.InitialArithmetic
+import NumberTheory.DirichletL.Inversion.InitialPoissonBridge
+import NumberTheory.DirichletL.Inversion.InitialProfile
+import NumberTheory.DirichletL.Inversion.InitialArithmetic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.CountableUncoveredTestEnds
+import Analysis.CircleDomains.Selection.CountableUncoveredTestEnds
 
 namespace OAI
 

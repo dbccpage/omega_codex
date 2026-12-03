@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeLiveSupport
-import number_theory.ostmann.arithmetic.MovingAmplitudeTerms
-import number_theory.ostmann.construction.SupportedAlphabetSum
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeLiveSupport
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeTerms
+import NumberTheory.Ostmann.Construction.SupportedAlphabetSum
 
 namespace OAI
 

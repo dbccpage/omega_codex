@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.ResolutionInjective
-import algebraic_geometry.divisor_class.chern.intrinsic.DescentCohomology
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.ResolutionInjective
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.DescentCohomology
 
 /-! # Degree One Boundary -/
 

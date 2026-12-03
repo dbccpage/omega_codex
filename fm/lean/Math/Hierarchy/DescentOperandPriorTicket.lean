@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandSignedSearch
-import hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentOperandSignedSearch
+import Hierarchy.DescentIssuedGoodHeaders
 
 namespace OAI
 /-! # Constructing the old signed-grain search key from the reached operand's four stored fields -/

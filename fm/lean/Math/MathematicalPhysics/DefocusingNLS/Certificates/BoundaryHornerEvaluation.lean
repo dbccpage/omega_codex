@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryEvenCoefficients
-import mathematical_physics.defocusing_nls.certificates.BoundaryPositiveEvaluation
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryEvenCoefficients
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryPositiveEvaluation
 
 namespace OAI
 

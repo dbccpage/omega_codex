@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarLocalization
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWellBottom
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarLocalization
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWellBottom
 
 namespace OAI
 

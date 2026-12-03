@@ -1,4 +1,4 @@
-import analysis.modular_recovery.FourierKernels
+import Analysis.ModularRecovery.FourierKernels
 
 namespace OAI
 

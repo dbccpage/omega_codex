@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.FullPairing
+import Algebra.GroupRing.FullPairing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalResidualCorrelation
+import Combinatorics.Progressions.Estimates.PhysicalResidualCorrelation
 
 namespace OAI
 

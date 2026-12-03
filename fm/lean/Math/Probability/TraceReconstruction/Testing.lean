@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.Restoration
+import Probability.TraceReconstruction.Restoration
 
 namespace OAI
 

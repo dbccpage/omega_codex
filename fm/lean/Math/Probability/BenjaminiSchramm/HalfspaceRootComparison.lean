@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.NormalizedCrossingRate
+import Probability.BenjaminiSchramm.NormalizedCrossingRate
 
 namespace OAI
 

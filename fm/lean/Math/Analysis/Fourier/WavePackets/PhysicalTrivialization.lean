@@ -1,5 +1,5 @@
-import analysis.pde.green.physical.Change
-import analysis.pde.concentration.physical.Lipschitz
+import Analysis.PDE.Green.Physical.Change
+import Analysis.PDE.Concentration.Physical.Lipschitz
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorCheckAllowance
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorRemaining
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorCheckAllowance
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorRemaining
 
 namespace OAI
 

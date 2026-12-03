@@ -1,5 +1,5 @@
-import analysis.ancient_flat.weighted.ExactYNorm
-import analysis.ancient_flat.weighted.WeightedEstimateCore
+import Analysis.AncientFlat.Weighted.ExactYNorm
+import Analysis.AncientFlat.Weighted.WeightedEstimateCore
 
 namespace OAI
 noncomputable section

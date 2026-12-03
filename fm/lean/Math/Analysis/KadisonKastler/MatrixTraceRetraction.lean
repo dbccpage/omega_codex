@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MinimalCyclicExpectation
-import analysis.factor_generation.Expectations
+import Analysis.KadisonKastler.MinimalCyclicExpectation
+import Analysis.FactorGeneration.Expectations
 
 namespace OAI
 

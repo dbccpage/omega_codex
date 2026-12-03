@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.ClosedFiberAffine
-import arithmetic_geometry.descent.cm_variety.QuotientFiberCharts
-import arithmetic_geometry.descent.cm_variety.AnalyticIntrinsicCharts
+import ArithmeticGeometry.Descent.CMVariety.ClosedFiberAffine
+import ArithmeticGeometry.Descent.CMVariety.QuotientFiberCharts
+import ArithmeticGeometry.Descent.CMVariety.AnalyticIntrinsicCharts
 
 /-! # Smooth Scheme Fiber Charts -/
 

@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.StableLength
+import GroupTheory.ArtinCAT0.StableLength
 
 namespace OAI
 

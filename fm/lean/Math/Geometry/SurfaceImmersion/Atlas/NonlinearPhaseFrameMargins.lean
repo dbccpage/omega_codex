@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialPhaseChartInverse
-import geometry.immersion.closed_surface.CoordinateMargins
-import geometry.surface_immersion.geometry.NormalDenominatorMargins
+import Geometry.SurfaceImmersion.Correction.PolynomialPhaseChartInverse
+import Geometry.Immersion.ClosedSurface.CoordinateMargins
+import Geometry.SurfaceImmersion.Geometry.NormalDenominatorMargins
 
 namespace OAI
 

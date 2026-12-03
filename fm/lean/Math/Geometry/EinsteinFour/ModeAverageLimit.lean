@@ -1,6 +1,6 @@
-import geometry.einstein_four.JacobiRiemann
-import geometry.einstein_four.SineAverage
-import geometry.einstein_four.ScalarDirichlet
+import Geometry.EinsteinFour.JacobiRiemann
+import Geometry.EinsteinFour.SineAverage
+import Geometry.EinsteinFour.ScalarDirichlet
 
 namespace OAI
 

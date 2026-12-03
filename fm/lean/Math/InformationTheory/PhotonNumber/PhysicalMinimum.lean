@@ -1,4 +1,4 @@
-import information_theory.photon_number.FiniteVariation
+import InformationTheory.PhotonNumber.FiniteVariation
 
 namespace OAI
 

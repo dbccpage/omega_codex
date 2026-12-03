@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.FiniteAtlas
-import algebraic_geometry.seshadri.projective.BertiniEquations
-import algebraic_geometry.seshadri.configurations.RationalPoint
+import AlgebraicGeometry.Seshadri.Projective.FiniteAtlas
+import AlgebraicGeometry.Seshadri.Projective.BertiniEquations
+import AlgebraicGeometry.Seshadri.Configurations.RationalPoint
 
 namespace OAI
 

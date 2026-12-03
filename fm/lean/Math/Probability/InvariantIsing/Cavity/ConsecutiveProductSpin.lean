@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.ConsecutiveProductPrior
-import probability.invariant_ising.cavity.RepeatedBlockSpinIdentity
+import Probability.InvariantIsing.Cavity.ConsecutiveProductPrior
+import Probability.InvariantIsing.Cavity.RepeatedBlockSpinIdentity
 
 namespace OAI
 

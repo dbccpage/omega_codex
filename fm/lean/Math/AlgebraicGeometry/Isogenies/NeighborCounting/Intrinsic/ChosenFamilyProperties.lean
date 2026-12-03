@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FamilyTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsAt
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FamilyTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsAt
 
 /-! # Chosen Family Properties -/
 

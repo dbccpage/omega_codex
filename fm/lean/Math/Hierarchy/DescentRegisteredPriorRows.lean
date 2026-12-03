@@ -1,5 +1,5 @@
-import hierarchy.DescentPriorPadWordTariff
-import hierarchy.DescentOrdinaryRoleHostPadPrice
+import Hierarchy.DescentPriorPadWordTariff
+import Hierarchy.DescentOrdinaryRoleHostPadPrice
 
 namespace OAI
 /-! # Paying the actual preceding row when a whole group fits in one operand word -/

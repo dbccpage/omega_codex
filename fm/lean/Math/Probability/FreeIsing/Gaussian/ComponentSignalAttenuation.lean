@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.ComponentInformation
-import probability.free_ising.gaussian.StatisticSideSignalLoss
-import probability.free_ising.posterior.Symmetry
+import Probability.FreeIsing.Conditioning.ComponentInformation
+import Probability.FreeIsing.Gaussian.StatisticSideSignalLoss
+import Probability.FreeIsing.Posterior.Symmetry
 
 namespace OAI
 

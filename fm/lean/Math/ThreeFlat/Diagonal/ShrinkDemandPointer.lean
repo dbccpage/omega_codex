@@ -1,6 +1,6 @@
-import three_flat.BitNetwork
-import three_flat.diagonal.HistogramBitAddresses
-import three_flat.diagonal.ShrinkOwnerKernel
+import ThreeFlat.BitNetwork
+import ThreeFlat.Diagonal.HistogramBitAddresses
+import ThreeFlat.Diagonal.ShrinkOwnerKernel
 
 namespace OAI
 /-! # Old source pointers for the AB and CD bits of all six parties -/

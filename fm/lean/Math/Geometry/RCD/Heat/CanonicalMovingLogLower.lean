@@ -1,9 +1,9 @@
-import geometry.rcd.heat.UniformHeatActionLower
-import geometry.rcd.sobolev.UniformMovingValues
-import geometry.rcd.heat.HeatActionSlices
-import geometry.rcd.metric.CanonicalUniformBallBridge
-import geometry.rcd.heat.ScaledLogBridge
-import geometry.rcd.sobolev.ShortStepActionError
+import Geometry.RCD.Heat.UniformHeatActionLower
+import Geometry.RCD.Sobolev.UniformMovingValues
+import Geometry.RCD.Heat.HeatActionSlices
+import Geometry.RCD.Metric.CanonicalUniformBallBridge
+import Geometry.RCD.Heat.ScaledLogBridge
+import Geometry.RCD.Sobolev.ShortStepActionError
 
 namespace OAI
 

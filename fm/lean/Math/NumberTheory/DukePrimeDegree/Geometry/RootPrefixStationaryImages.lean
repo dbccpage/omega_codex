@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixRestrictions
-import number_theory.duke_prime_degree.geometry.RootPrefixSupport
-import number_theory.duke_prime_degree.geometry.StationaryRestrictions
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixRestrictions
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixSupport
+import NumberTheory.DukePrimeDegree.Geometry.StationaryRestrictions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyScoreCore
-import hierarchy.DescentColonyWinningSlabs
+import Hierarchy.DescentColonyScoreCore
+import Hierarchy.DescentColonyWinningSlabs
 
 namespace OAI
 /-! # The semantic outgoing panels chosen by a fixed multiplier -/

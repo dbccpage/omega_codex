@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.UpperStoppedSuffix
-import number_theory.cubic_moment.estimates.UpperNoStopNegligible
+import NumberTheory.CubicMoment.Estimates.UpperStoppedSuffix
+import NumberTheory.CubicMoment.Estimates.UpperNoStopNegligible
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientRowReindex
-import combinatorics.progressions.probability.FiniteCountDensityError
+import Combinatorics.Progressions.Estimates.CoefficientRowReindex
+import Combinatorics.Progressions.Probability.FiniteCountDensityError
 
 namespace OAI
 

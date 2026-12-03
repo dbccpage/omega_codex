@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.AlgebraicSmoothPresheafProduct
-import number_theory.padic_hodge.integral_comparison.cech.PairingNaturality
-import number_theory.padic_hodge.integral_comparison.BicomplexPairingNaturality
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.TotalCup
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraicSmoothPresheafProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PairingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexPairingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.TotalCup
 
 /-! # Algebraic Smooth Cech Product -/
 

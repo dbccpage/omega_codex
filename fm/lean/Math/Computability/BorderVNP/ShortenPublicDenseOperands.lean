@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicDenseReceiptTransport
-import computability.border_vnp.PackedRoundSource
+import Computability.BorderVNP.ShortenPublicDenseReceiptTransport
+import Computability.BorderVNP.PackedRoundSource
 
 /-! # The selected numeric source operands on the previous physical child rows -/
 

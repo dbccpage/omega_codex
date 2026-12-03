@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.CandidatePairSum
-import number_theory.joint_dickman.amplification.ReverseRowEnvelope
-import number_theory.joint_dickman.amplification.IndependentRegularityLoss
+import NumberTheory.JointDickman.Amplification.CandidatePairSum
+import NumberTheory.JointDickman.Amplification.ReverseRowEnvelope
+import NumberTheory.JointDickman.Amplification.IndependentRegularityLoss
 
 namespace OAI
 

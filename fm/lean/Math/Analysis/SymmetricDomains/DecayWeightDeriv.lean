@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.BoundaryInjective
-import analysis.symmetric_domains.PolynomialSignSetFinite
+import Analysis.SymmetricDomains.BoundaryInjective
+import Analysis.SymmetricDomains.PolynomialSignSetFinite
 
 namespace OAI
 

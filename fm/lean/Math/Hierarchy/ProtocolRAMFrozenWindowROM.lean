@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMFrozenWindowRun
-import hierarchy.ProtocolRAMPackedROM
+import Hierarchy.ProtocolRAMFrozenWindowRun
+import Hierarchy.ProtocolRAMPackedROM
 
 namespace OAI
 /-! # The fixed public lookup words for an allocated format -/

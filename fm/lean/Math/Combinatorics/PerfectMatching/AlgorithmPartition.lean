@@ -1,5 +1,5 @@
-import combinatorics.perfect_matching.Partition
-import combinatorics.perfect_matching.Ascent
+import Combinatorics.PerfectMatching.Partition
+import Combinatorics.PerfectMatching.Ascent
 
 namespace OAI
 

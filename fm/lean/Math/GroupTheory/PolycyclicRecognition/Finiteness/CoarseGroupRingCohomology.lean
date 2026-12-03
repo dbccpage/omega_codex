@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.ControlledCochainHomotopy
-import group_theory.polycyclic_recognition.finiteness.ControlledGroupCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledCochainHomotopy
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledGroupCohomology
 
 namespace OAI
 

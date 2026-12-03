@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.measure.MeasurePositiveNegativeBalance
+import Geometry.WeakHessian.Measure.MeasurePositiveNegativeBalance
 
 namespace OAI
 

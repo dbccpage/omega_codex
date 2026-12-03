@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.NumericalGridRounding
-import mathematical_physics.continuum_coulomb.programs.UnitCoulombProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.NumericalGridRounding
+import MathematicalPhysics.ContinuumCoulomb.Programs.UnitCoulombProgram
 
 namespace OAI
 

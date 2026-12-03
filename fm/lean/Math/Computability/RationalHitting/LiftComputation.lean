@@ -1,4 +1,4 @@
-import computability.rational_hitting.TaylorComputation
+import Computability.RationalHitting.TaylorComputation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DistinctValueWeights
-import number_theory.ostmann.construction.RepeatedPrimeGroups
-import number_theory.ostmann.construction.RepeatedPriorBoundsUnion
+import NumberTheory.Ostmann.Construction.DistinctValueWeights
+import NumberTheory.Ostmann.Construction.RepeatedPrimeGroups
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsUnion
 
 namespace OAI
 

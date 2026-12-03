@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.TileStarIncidenceRealization
-import set_theory.partition_principle.geometry.GroundInitialExternalGroup
+import SetTheory.PartitionPrinciple.Definability.TileStarIncidenceRealization
+import SetTheory.PartitionPrinciple.Geometry.GroundInitialExternalGroup
 
 namespace OAI
 

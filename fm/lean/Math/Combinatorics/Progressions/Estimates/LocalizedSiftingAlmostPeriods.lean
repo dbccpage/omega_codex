@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.LocalizedCorrelationMoment
-import combinatorics.progressions.fourier.QuarticBohrProgression
-import combinatorics.progressions.fourier.RationalBohrWidth
-import combinatorics.progressions.geometry.DifferenceEventSupport
-import combinatorics.progressions.probability.SiftingDensityBudget
-import combinatorics.progressions.sampling.QuarticSamplingBudget
+import Combinatorics.Progressions.Estimates.LocalizedCorrelationMoment
+import Combinatorics.Progressions.Fourier.QuarticBohrProgression
+import Combinatorics.Progressions.Fourier.RationalBohrWidth
+import Combinatorics.Progressions.Geometry.DifferenceEventSupport
+import Combinatorics.Progressions.Probability.SiftingDensityBudget
+import Combinatorics.Progressions.Sampling.QuarticSamplingBudget
 
 namespace OAI
 

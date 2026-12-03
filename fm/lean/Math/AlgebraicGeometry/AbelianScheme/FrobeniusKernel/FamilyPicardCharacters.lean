@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterPicardSurjectivity
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterPicard
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterPicardSurjectivity
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterPicard
 
 /-! # Family Picard Characters -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.AverageMeanVariance
+import Probability.SKBarriers.Hierarchy.AverageMeanVariance
 
 namespace OAI
 

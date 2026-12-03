@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.StokesF
-import algebraic_topology.de_rham.comparison.CubicalPrism
-import algebraic_topology.de_rham.comparison.QuotientImage
+import AlgebraicTopology.DeRham.Comparison.StokesF
+import AlgebraicTopology.DeRham.Comparison.CubicalPrism
+import AlgebraicTopology.DeRham.Comparison.QuotientImage
 import Mathlib.LinearAlgebra.Finsupp.Supported
 
 /-! # Cubical Support -/

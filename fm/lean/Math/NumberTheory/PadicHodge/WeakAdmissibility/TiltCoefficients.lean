@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.ThetaQuotients
-import number_theory.padic_hodge.weak_admissibility.PrimitiveElements
+import NumberTheory.PadicHodge.WeakAdmissibility.ThetaQuotients
+import NumberTheory.PadicHodge.WeakAdmissibility.PrimitiveElements
 
 /-! # Tilt Coefficients -/
 

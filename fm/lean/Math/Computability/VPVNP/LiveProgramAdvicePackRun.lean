@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.LiveStageSegments
-import computability.vpvnp.LiveEvaluatorAdvicePackStage
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.LiveStageSegments
+import Computability.VPVNP.LiveEvaluatorAdvicePackStage
 
 /-!
 # The three advice pack sweeps in the outer live program

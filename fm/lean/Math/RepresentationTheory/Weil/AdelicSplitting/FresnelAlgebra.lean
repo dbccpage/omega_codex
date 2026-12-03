@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.Rational
+import RepresentationTheory.Weil.AdelicSplitting.Rational
 
 /-! # Fresnel Algebra -/
 

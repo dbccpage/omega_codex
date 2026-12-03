@@ -1,4 +1,4 @@
-import computability.vpvnp.NetworkKernel
+import Computability.VPVNP.NetworkKernel
 
 /-!
 # Relabelling a placed wire-network expansion

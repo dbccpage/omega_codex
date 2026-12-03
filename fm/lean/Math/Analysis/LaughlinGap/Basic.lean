@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin.EnergyNonnegative
+import Analysis.Laughlin.EnergyNonnegative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.PathVisitProbability
-import combinatorics.triangle_removal.process.PairRequired
+import Combinatorics.TriangleRemoval.Probability.PathVisitProbability
+import Combinatorics.TriangleRemoval.Process.PairRequired
 
 namespace OAI
 

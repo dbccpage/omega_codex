@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.LeafReturnCovariance
-import number_theory.duke_prime_degree.dynamics.ShearingTwoAnnuli
+import NumberTheory.DukePrimeDegree.Dynamics.LeafReturnCovariance
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingTwoAnnuli
 
 namespace OAI
 

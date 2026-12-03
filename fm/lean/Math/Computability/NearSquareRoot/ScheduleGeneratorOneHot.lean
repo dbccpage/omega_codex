@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorPresentation
+import Computability.NearSquareRoot.ScheduleGeneratorPresentation
 
 /-! # Uniform arithmetic for a one-hot alphabet block -/
 

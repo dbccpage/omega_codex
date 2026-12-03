@@ -1,4 +1,4 @@
-import geometry.hirsch.Padding
+import Geometry.Hirsch.Padding
 import Mathlib.Topology.Baire.CompleteMetrizable
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 

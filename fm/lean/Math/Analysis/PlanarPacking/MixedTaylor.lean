@@ -1,4 +1,4 @@
-import analysis.planar_packing.RationalEnvelopes
+import Analysis.PlanarPacking.RationalEnvelopes
 
 namespace OAI
 

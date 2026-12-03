@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedBookedMouth
-import hierarchy.DescentOrdinaryPageMarks
+import Hierarchy.DescentDatedBookedMouth
+import Hierarchy.DescentOrdinaryPageMarks
 
 namespace OAI
 /-! # All seven ordinary operand papers read the same stamped origin, including the newborn mouth -/

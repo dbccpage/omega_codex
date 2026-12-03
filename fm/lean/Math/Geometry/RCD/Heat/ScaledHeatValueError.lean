@@ -1,4 +1,4 @@
-import geometry.rcd.heat.KernelHeatLipschitzDisplacement
+import Geometry.RCD.Heat.KernelHeatLipschitzDisplacement
 
 namespace OAI
 

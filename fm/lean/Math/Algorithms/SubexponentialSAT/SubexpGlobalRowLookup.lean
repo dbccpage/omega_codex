@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpGlobalRowBranch
-import algorithms.subexponential_sat.subexp.GlobalBasisMetadata
-import algorithms.subexponential_sat.SubexpIncidenceSlotProgram
-import algorithms.subexponential_sat.WorkspaceCleanupProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpGlobalRowBranch
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisMetadata
+import Algorithms.SubexponentialSAT.SubexpIncidenceSlotProgram
+import Algorithms.SubexponentialSAT.WorkspaceCleanupProgram
 
 namespace OAI.Algorithms
 

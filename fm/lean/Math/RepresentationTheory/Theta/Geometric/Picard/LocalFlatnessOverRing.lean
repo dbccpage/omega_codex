@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.picard.ZeroSchemeLocalEquations
-import representation_theory.theta.geometric.affine.QuotientFlatness
-import representation_theory.theta.geometric.affine.QuotientSpecProjection
+import RepresentationTheory.Theta.Geometric.Picard.ZeroSchemeLocalEquations
+import RepresentationTheory.Theta.Geometric.Affine.QuotientFlatness
+import RepresentationTheory.Theta.Geometric.Affine.QuotientSpecProjection
 
 /-! # Local Flatness Over Ring -/
 

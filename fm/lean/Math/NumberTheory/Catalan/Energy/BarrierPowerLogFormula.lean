@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
-import number_theory.catalan.energy.BarrierFinitePotentialRat
+import NumberTheory.Catalan.Energy.BarrierFinitePotentialRat
 
 namespace OAI
 

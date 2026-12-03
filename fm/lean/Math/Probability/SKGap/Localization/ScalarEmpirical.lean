@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.NormalLogDensityCentered
+import Probability.SKGap.Matrix.NormalLogDensityCentered
 
 namespace OAI
 

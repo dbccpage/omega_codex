@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalSplitDecoder
-import computability.quantum_factoring.PhysicalMachine
-import computability.quantum_factoring.UniversalSplit
-import computability.quantum_factoring.NodeStateCircuit
+import Computability.QuantumFactoring.PhysicalSplitDecoder
+import Computability.QuantumFactoring.PhysicalMachine
+import Computability.QuantumFactoring.UniversalSplit
+import Computability.QuantumFactoring.NodeStateCircuit
 
 namespace OAI
 

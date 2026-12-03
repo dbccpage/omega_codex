@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnGeometry
-import hierarchy.TaggedWireCoreVisits
-import hierarchy.TaggedWireRowGraph
+import Hierarchy.ProtocolRAMTurnGeometry
+import Hierarchy.TaggedWireCoreVisits
+import Hierarchy.TaggedWireRowGraph
 
 namespace OAI
 /-! # The literal paid-edge words and unreversed visit dictionary of a mounted board -/

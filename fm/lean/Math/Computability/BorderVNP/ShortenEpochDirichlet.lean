@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.Analysis.Normed.Module.Connected
-import computability.border_vnp.ShortenEpochBisectors
-import computability.border_vnp.CoverLorentzPlaneTile
+import Computability.BorderVNP.ShortenEpochBisectors
+import Computability.BorderVNP.CoverLorentzPlaneTile
 
 /-!
 # Linear boundary-strip bound on the arithmetic host

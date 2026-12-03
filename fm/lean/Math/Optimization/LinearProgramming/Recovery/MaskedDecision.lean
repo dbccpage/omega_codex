@@ -1,9 +1,9 @@
-import optimization.linear_programming.recovery.MaskedPreparationCost
-import optimization.linear_programming.recovery.MaskedDecisionBody
-import optimization.linear_programming.recovery.MaskedPairBounds
-import optimization.linear_programming.recovery.PairAccess
-import optimization.linear_programming.ram.CallablePublicDecision
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.Recovery.MaskedPreparationCost
+import Optimization.LinearProgramming.Recovery.MaskedDecisionBody
+import Optimization.LinearProgramming.Recovery.MaskedPairBounds
+import Optimization.LinearProgramming.Recovery.PairAccess
+import Optimization.LinearProgramming.RAM.CallablePublicDecision
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! The public support-test entry is a finite ordinary program. Its original
 [h,n] tape is exactly h·n rational opposite-basis entries followed by the n flags. -/

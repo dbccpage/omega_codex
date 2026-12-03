@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.encoding.FormulaEncoding
+import Computability.MinUncut.Encoding.FormulaEncoding
 
 namespace OAI
 

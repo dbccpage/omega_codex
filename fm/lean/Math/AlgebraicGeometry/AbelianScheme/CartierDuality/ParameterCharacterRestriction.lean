@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterGroupPoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterGroupPoints
 
 /-! # Parameter Character Restriction -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.curvature.CMCFrameOperator
+import Geometry.CubicTorus.Curvature.CMCFrameOperator
 
 namespace OAI
 

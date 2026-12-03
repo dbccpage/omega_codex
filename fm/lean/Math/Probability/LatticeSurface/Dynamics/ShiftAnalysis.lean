@@ -1,9 +1,9 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ClusterShift
-import probability.lattice_surface.dynamics.JacobianIdentity
-import probability.lattice_surface.dynamics.LogDet
-import probability.lattice_surface.dynamics.MatrixJacobi
-import probability.lattice_surface.dynamics.ShiftData
+import Probability.LatticeSurface.Dynamics.ClusterShift
+import Probability.LatticeSurface.Dynamics.JacobianIdentity
+import Probability.LatticeSurface.Dynamics.LogDet
+import Probability.LatticeSurface.Dynamics.MatrixJacobi
+import Probability.LatticeSurface.Dynamics.ShiftData
 
 namespace OAI
 

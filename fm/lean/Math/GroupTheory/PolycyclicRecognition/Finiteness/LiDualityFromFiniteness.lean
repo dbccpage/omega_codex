@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.DualityEndgame
-import group_theory.polycyclic_recognition.finiteness.CoarsePoincareDuality
-import group_theory.polycyclic_recognition.finiteness.FiniteResolutionTruncation
+import GroupTheory.PolycyclicRecognition.Finiteness.DualityEndgame
+import GroupTheory.PolycyclicRecognition.Finiteness.CoarsePoincareDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteResolutionTruncation
 
 namespace OAI
 

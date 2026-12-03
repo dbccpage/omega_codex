@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarGeneralHeadBalance
+import Probability.SKFluctuations.ScalarGeneralHeadBalance
 
 namespace OAI
 

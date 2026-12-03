@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularActualImageGoodSets
-import geometry.rcd.coordinates.RegularImageMassEstimate
-import geometry.rcd.metric.CoarseFineSourceMass
-import geometry.rcd.metric.GoodSetInteriorPoint
+import Geometry.RCD.Coordinates.RegularActualImageGoodSets
+import Geometry.RCD.Coordinates.RegularImageMassEstimate
+import Geometry.RCD.Metric.CoarseFineSourceMass
+import Geometry.RCD.Metric.GoodSetInteriorPoint
 
 namespace OAI
 

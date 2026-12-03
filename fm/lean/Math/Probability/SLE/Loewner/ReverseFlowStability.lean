@@ -1,4 +1,4 @@
-import probability.sle.loewner.LoewnerInverseStability
+import Probability.SLE.Loewner.LoewnerInverseStability
 
 namespace OAI
 

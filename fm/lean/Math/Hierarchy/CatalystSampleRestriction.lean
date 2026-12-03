@@ -1,5 +1,5 @@
-import hierarchy.CatalystSliceSum
-import linear_algebra.spectral_books.Crossing
+import Hierarchy.CatalystSliceSum
+import LinearAlgebra.SpectralBooks.Crossing
 
 namespace OAI
 /-! # Sampling a single input by local restrictions -/

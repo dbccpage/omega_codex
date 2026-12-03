@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.MeasurableSlices
+import RingTheory.BassTrace.MeasurableSlices
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SampledSuccessfulVolume
-import group_theory.polycyclic_recognition.algebra.DifferenceAmplitudeWord
+import GroupTheory.PolycyclicRecognition.Analysis.SampledSuccessfulVolume
+import GroupTheory.PolycyclicRecognition.Algebra.DifferenceAmplitudeWord
 
 namespace OAI
 

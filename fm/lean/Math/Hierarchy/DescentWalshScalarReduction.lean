@@ -1,7 +1,7 @@
-import hierarchy.DescentWalshDyadicSums
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentWalshDyadicSums
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
 import Mathlib.Data.Nat.Bitwise
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.DescentCumulativeInputRows
-import hierarchy.DescentInstalledNames
-import hierarchy.DescentPaidTicketOrder
+import Hierarchy.DescentCumulativeInputRows
+import Hierarchy.DescentInstalledNames
+import Hierarchy.DescentPaidTicketOrder
 
 namespace OAI
 /-! # Physical direct-link tickets from the populated pairs of good bases -/

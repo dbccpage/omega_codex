@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageCompactIO
-import hierarchy.ProbeStageCompactControls
+import Hierarchy.ProbeStageCompactIO
+import Hierarchy.ProbeStageCompactControls
 
 namespace OAI
 /-! # The gather and scatter interfaces restore the complete counted memory -/

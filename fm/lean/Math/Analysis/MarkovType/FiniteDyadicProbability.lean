@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteIndependentCopies
-import analysis.markov_type.FiniteStoppingTime
+import Analysis.MarkovType.FiniteIndependentCopies
+import Analysis.MarkovType.FiniteStoppingTime
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Logic.Function.Basic

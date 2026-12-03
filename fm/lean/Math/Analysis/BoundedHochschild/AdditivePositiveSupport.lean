@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CompleteAdditivity
+import Analysis.BoundedHochschild.CompleteAdditivity
 
 namespace OAI
 

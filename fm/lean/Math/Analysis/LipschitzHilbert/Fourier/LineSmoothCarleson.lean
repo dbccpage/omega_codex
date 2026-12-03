@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.LineConvolutionFar
-import analysis.lipschitz_hilbert.estimates.GeometricScaleWeights
+import Analysis.LipschitzHilbert.Geometry.LineConvolutionFar
+import Analysis.LipschitzHilbert.Estimates.GeometricScaleWeights
 
 namespace OAI
 

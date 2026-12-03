@@ -1,5 +1,5 @@
-import geometry.rcd.metric.CompactFactorL2
-import geometry.rcd.heat.BoundedHeatSecondVariation
+import Geometry.RCD.Metric.CompactFactorL2
+import Geometry.RCD.Heat.BoundedHeatSecondVariation
 
 namespace OAI
 

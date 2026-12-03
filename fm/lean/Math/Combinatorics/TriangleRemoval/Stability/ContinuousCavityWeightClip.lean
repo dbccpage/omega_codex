@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.stability.CavityWeightLipschitz
+import Combinatorics.TriangleRemoval.Stability.CavityWeightLipschitz
 
 namespace OAI
 

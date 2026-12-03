@@ -1,5 +1,5 @@
-import hierarchy.DescentPaddedFlowChips
-import hierarchy.DescentIssuedHostRoster
+import Hierarchy.DescentPaddedFlowChips
+import Hierarchy.DescentIssuedHostRoster
 
 namespace OAI
 /-! # Sorting the live neighbors on the full public degree rectangle -/

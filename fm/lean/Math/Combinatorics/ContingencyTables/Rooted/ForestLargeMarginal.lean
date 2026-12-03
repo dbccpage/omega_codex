@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.ForestPenaltyApplication
-import combinatorics.contingency_tables.rooted.LargePairEnumeration
-import combinatorics.contingency_tables.transport.EqualityReindex
+import Combinatorics.ContingencyTables.Rooted.ForestPenaltyApplication
+import Combinatorics.ContingencyTables.Rooted.LargePairEnumeration
+import Combinatorics.ContingencyTables.Transport.EqualityReindex
 
 namespace OAI
 

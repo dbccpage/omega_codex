@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecordChecks
-import linear_algebra.spectral_books.port_graph.ReplacementOldMap
-import linear_algebra.spectral_books.port_graph.RootedMapRelabel
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordChecks
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
 
 /-! # The original map recovered from its extracted records
 

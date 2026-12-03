@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionOracleDraw
-import combinatorics.contingency_tables.transport.PowerOfTwoApproximation
+import Combinatorics.ContingencyTables.Counting.CompanionOracleDraw
+import Combinatorics.ContingencyTables.Transport.PowerOfTwoApproximation
 
 namespace OAI
 

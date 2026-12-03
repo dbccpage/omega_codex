@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeLocalEquations
-import representation_theory.theta.geometric.affine.QuotientFlatness
-import representation_theory.theta.geometric.affine.QuotientSpecProjection
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeLocalEquations
+import RepresentationTheory.Theta.Geometric.Affine.QuotientFlatness
+import RepresentationTheory.Theta.Geometric.Affine.QuotientSpecProjection
 
 /-! # Relative Local Flatness -/
 

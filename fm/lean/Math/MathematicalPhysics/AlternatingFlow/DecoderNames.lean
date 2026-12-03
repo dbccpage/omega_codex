@@ -1,5 +1,5 @@
-import mathematical_physics.alternating_flow.ProfileNames
-import mathematical_physics.alternating_flow.DecoderBounds
+import MathematicalPhysics.AlternatingFlow.ProfileNames
+import MathematicalPhysics.AlternatingFlow.DecoderBounds
 
 namespace OAI
 

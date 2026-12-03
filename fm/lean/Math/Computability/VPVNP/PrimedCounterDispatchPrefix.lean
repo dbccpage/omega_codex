@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedCounterProgram
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedCounterProgram
 
 /-!
 # Deterministic prefixes of scheduled calls

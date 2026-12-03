@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowEulerParameter
+import MathematicalPhysics.DefocusingNLS.Profile.SlowEulerParameter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorInitialize
-import computability.vpvnp.LiveHeaderRuns
+import Computability.VPVNP.LiveEvaluatorInitialize
+import Computability.VPVNP.LiveHeaderRuns
 
 /-!
 # Complete native scan of the evaluator's initial tape

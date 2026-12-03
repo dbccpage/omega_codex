@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.LocalAlgebra
+import Algebra.OddKaplansky.LocalAlgebra
 
 namespace OAI
 

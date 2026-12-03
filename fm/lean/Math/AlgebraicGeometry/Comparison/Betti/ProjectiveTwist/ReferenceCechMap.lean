@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.module.AnalytificationCechMap
-import algebraic_geometry.comparison.betti.AdditiveCechCoverCongr
-import algebraic_geometry.comparison.betti.projective.CechSectionTransport
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationCechMap
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechCoverCongr
+import AlgebraicGeometry.Comparison.Betti.Projective.CechSectionTransport
 
 /-! # Reference Cech Map -/
 

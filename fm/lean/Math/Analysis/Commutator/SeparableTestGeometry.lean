@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.DerivationKaplansky
-import analysis.commutator.MainMatrix
-import analysis.commutator.ReducingMatrix
-import analysis.commutator.SeparableReducingHull
+import Analysis.Commutator.DerivationKaplansky
+import Analysis.Commutator.MainMatrix
+import Analysis.Commutator.ReducingMatrix
+import Analysis.Commutator.SeparableReducingHull
 
 namespace OAI
 

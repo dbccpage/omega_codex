@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.LogData
+import Analysis.PDE.Dirichlet.LogData
 import Mathlib.Analysis.Calculus.MeanValue
 
 open Set

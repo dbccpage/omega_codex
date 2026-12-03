@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarActualJumps
-import combinatorics.uniform_k_server.StarCoarseBudgets
+import Combinatorics.UniformKServer.StarActualJumps
+import Combinatorics.UniformKServer.StarCoarseBudgets
 
 namespace OAI
 

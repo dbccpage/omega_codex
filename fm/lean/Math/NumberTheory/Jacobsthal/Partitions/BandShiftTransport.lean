@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.CostPrefixTransport
+import NumberTheory.Jacobsthal.Paths.CostPrefixTransport
 
 namespace OAI
 

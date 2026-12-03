@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCoverCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicComparisonSource
-import number_theory.padic_hodge.integral_comparison.truncated_model.Coordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCoverCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicComparisonSource
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Coordinates
 
 /-! # Morphism Geometric -/
 

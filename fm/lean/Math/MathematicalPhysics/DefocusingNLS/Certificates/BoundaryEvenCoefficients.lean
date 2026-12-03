@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryEnclosureDeterminant
-import mathematical_physics.defocusing_nls.certificates.BoundaryHornerTransform
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryEnclosureDeterminant
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryHornerTransform
 import Mathlib.Data.List.Forall2
 
 namespace OAI

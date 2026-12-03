@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointValueData
-import number_theory.padic_hodge.integral_comparison.truncated_model.SmoothPointValueData
-import number_theory.padic_hodge.integral_comparison.truncated_model.FinitePointValueData
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointValueData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SmoothPointValueData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FinitePointValueData
 
 /-! # Point Value Trace Coordinates -/
 

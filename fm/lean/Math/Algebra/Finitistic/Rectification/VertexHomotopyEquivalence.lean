@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.ThirdVertex
-import algebra.finitistic.rectification.VertexTotalProperties
+import Algebra.Finitistic.Rectification.ThirdVertex
+import Algebra.Finitistic.Rectification.VertexTotalProperties
 
 namespace OAI
 noncomputable section

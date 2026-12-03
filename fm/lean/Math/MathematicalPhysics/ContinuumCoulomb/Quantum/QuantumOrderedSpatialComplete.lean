@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedIncidence
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourSpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedIncidence
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourSpatial
 
 namespace OAI
 

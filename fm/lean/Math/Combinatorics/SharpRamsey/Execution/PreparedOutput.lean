@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.PopulationSublist
-import combinatorics.sharp_ramsey.exposure.PreparedMixture
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalOutput
+import Combinatorics.SharpRamsey.Windows.PopulationSublist
+import Combinatorics.SharpRamsey.Exposure.PreparedMixture
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalOutput
 
 namespace OAI
 

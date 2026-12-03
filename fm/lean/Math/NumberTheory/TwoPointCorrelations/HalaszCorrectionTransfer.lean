@@ -1,6 +1,6 @@
-import number_theory.two_point_correlations.HalaszHyperbolaRows
-import number_theory.two_point_correlations.HalaszPrimePowers
-import number_theory.two_point_correlations.MRTCorrectionSummability
+import NumberTheory.TwoPointCorrelations.HalaszHyperbolaRows
+import NumberTheory.TwoPointCorrelations.HalaszPrimePowers
+import NumberTheory.TwoPointCorrelations.MRTCorrectionSummability
 
 namespace OAI
 

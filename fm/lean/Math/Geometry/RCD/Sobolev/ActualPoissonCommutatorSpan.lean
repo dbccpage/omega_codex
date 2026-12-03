@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HessianSpanCommutator
-import geometry.rcd.sobolev.PoissonPairSpan
+import Geometry.RCD.Sobolev.HessianSpanCommutator
+import Geometry.RCD.Sobolev.PoissonPairSpan
 
 namespace OAI
 

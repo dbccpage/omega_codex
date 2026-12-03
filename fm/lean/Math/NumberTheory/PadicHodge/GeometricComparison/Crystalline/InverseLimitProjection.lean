@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.InverseLimitCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.InverseLimitCoordinates
 
 /-! # Inverse Limit Projection -/
 

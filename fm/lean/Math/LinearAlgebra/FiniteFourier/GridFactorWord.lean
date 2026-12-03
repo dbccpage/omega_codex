@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.GridFactor
-import linear_algebra.finite_fourier.ToeplitzAdditiveWord
-import linear_algebra.finite_fourier.TriangularToeplitzWord
+import LinearAlgebra.FiniteFourier.GridFactor
+import LinearAlgebra.FiniteFourier.ToeplitzAdditiveWord
+import LinearAlgebra.FiniteFourier.TriangularToeplitzWord
 
 /-! # Geometric-grid and triangular Toeplitz words with occupied workspace
 

@@ -5,8 +5,8 @@ import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 import Mathlib.Topology.Algebra.InfiniteSum.Order
-import analysis.factor_generation.GroupTrace
-import analysis.factor_generation.OperatorLimits
+import Analysis.FactorGeneration.GroupTrace
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

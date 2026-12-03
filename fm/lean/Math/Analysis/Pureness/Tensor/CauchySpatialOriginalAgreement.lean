@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.CauchySpatialExtension
+import Analysis.Pureness.Tensor.CauchySpatialExtension
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderCompactCalculus
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderCutoffBounds
-import mathematical_physics.navier_stokes.shear_flows.ClassicalUniqueness
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderCompactCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderCutoffBounds
+import MathematicalPhysics.NavierStokes.ShearFlows.ClassicalUniqueness
 
 namespace OAI
 

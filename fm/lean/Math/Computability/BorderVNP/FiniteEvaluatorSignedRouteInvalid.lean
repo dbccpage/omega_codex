@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSignedRouteReject
-import computability.border_vnp.FiniteEvaluatorSignedRouteSplit
+import Computability.BorderVNP.FiniteEvaluatorSignedRouteReject
+import Computability.BorderVNP.FiniteEvaluatorSignedRouteSplit
 
 /-! # Rejection of a malformed received row family by the finite field evaluator
 

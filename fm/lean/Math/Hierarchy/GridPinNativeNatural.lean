@@ -1,7 +1,7 @@
-import hierarchy.GridPinPublisherLayout
-import hierarchy.GridPinNativeLoops
-import hierarchy.FactorBucketInputs
-import hierarchy.GridPassageRAMState
+import Hierarchy.GridPinPublisherLayout
+import Hierarchy.GridPinNativeLoops
+import Hierarchy.FactorBucketInputs
+import Hierarchy.GridPassageRAMState
 
 namespace OAI
 /-! # Exact addresses and values of the native prefix and source-pin writes -/

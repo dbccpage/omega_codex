@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CompactAnalyticImage
-import representation_theory.theta.geometric.finite.HolomorphicImageInterior
+import RepresentationTheory.Theta.Geometric.CompactAnalyticImage
+import RepresentationTheory.Theta.Geometric.Finite.HolomorphicImageInterior
 
 /-! # Injective Holomorphic Open -/
 

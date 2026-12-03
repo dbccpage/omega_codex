@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.SubgroupResolution
-import group_theory.polycyclic_recognition.algebra.RestrictionEquivalence
+import GroupTheory.PolycyclicRecognition.Finiteness.SubgroupResolution
+import GroupTheory.PolycyclicRecognition.Algebra.RestrictionEquivalence
 
 namespace OAI
 

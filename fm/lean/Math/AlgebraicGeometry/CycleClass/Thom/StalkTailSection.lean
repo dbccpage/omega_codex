@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.finite.StalkSections
-import algebraic_geometry.cycle_class.thom.regular.SequenceTailChange
+import AlgebraicGeometry.CycleClass.Thom.Finite.StalkSections
+import AlgebraicGeometry.CycleClass.Thom.Regular.SequenceTailChange
 
 /-! # Stalk Tail Section -/
 

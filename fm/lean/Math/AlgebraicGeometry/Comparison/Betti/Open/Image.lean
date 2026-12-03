@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.TopologicalSheafPullback
+import AlgebraicGeometry.Comparison.Betti.TopologicalSheafPullback
 
 /-! # Image -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.PartitionEnergy
+import Analysis.RieszRectifiability.Kernel.PartitionEnergy
 
 namespace OAI
 

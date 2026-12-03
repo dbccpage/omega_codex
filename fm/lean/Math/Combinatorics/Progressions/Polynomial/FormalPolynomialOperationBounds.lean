@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FirstCoefficientDerivativeBounds
+import Combinatorics.Progressions.Estimates.FirstCoefficientDerivativeBounds
 
 namespace OAI
 

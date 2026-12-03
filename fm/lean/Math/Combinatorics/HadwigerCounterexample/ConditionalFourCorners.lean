@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.UnseenCrossingFactorization
-import combinatorics.hadwiger_counterexample.GramConditionedLaws
+import Combinatorics.HadwigerCounterexample.UnseenCrossingFactorization
+import Combinatorics.HadwigerCounterexample.GramConditionedLaws
 
 namespace OAI
 

@@ -1,12 +1,12 @@
-import probability.thorp_routing.adaptive.Main
-import probability.thorp_routing.casimir.Main
-import probability.thorp_routing.contact.Main
-import probability.thorp_routing.dense.Main
-import probability.thorp_routing.harmonic.Main
-import probability.thorp_routing.high_tail.Main
-import probability.thorp_routing.smoothing.Main
-import probability.thorp_routing.sparse_saving.Main
-import probability.thorp_routing.tail.Main
+import Probability.ThorpRouting.Adaptive.Main
+import Probability.ThorpRouting.Casimir.Main
+import Probability.ThorpRouting.Contact.Main
+import Probability.ThorpRouting.Dense.Main
+import Probability.ThorpRouting.Harmonic.Main
+import Probability.ThorpRouting.HighTail.Main
+import Probability.ThorpRouting.Smoothing.Main
+import Probability.ThorpRouting.SparseSaving.Main
+import Probability.ThorpRouting.Tail.Main
 
 namespace OAI
 

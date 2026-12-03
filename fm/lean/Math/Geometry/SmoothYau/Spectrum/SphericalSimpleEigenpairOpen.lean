@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ComplexMul
-import geometry.smooth_yau.estimates.ExistsAnnularSimplePinnedFamily
-import geometry.smooth_yau.smoothness.ChartTensorCoordLocal1
+import Geometry.SmoothYau.Estimates.ComplexMul
+import Geometry.SmoothYau.Estimates.ExistsAnnularSimplePinnedFamily
+import Geometry.SmoothYau.Smoothness.ChartTensorCoordLocal1
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSampledOldStamp
-import hierarchy.DescentDatedOriginalStampPage
+import Hierarchy.DescentDatedSampledOldStamp
+import Hierarchy.DescentDatedOriginalStampPage
 
 namespace OAI
 /-! # Reading the reached origin stamp at the padded physical host -/

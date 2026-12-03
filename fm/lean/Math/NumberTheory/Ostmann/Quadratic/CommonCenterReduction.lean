@@ -1,7 +1,7 @@
 import Mathlib.Data.Rat.Lemmas
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Tactic.LinearCombination
-import number_theory.ostmann.quadratic.CommonCenterCongruences
+import NumberTheory.Ostmann.Quadratic.CommonCenterCongruences
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Width
-import linear_algebra.spectral_books.GaussianAbsolute
+import LinearAlgebra.SpectralBooks.Width
+import LinearAlgebra.SpectralBooks.GaussianAbsolute
 
 /-! # Gaussian mean width of segments and triangles -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CayleyBallCover
-import group_theory.polycyclic_recognition.analysis.WordBallQuadraticForms
+import GroupTheory.PolycyclicRecognition.Analysis.CayleyBallCover
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallQuadraticForms
 
 namespace OAI
 

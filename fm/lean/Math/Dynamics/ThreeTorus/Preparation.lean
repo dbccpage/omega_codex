@@ -1,4 +1,4 @@
-import dynamics.three_torus.PacketCalculus
+import Dynamics.ThreeTorus.PacketCalculus
 
 namespace OAI
 

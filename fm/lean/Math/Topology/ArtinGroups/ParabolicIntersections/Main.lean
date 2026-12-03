@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.ConditionalMain
-import topology.artin_groups.parabolic_intersections.UnconditionalMain
-import topology.artin_groups.parabolic_intersections.DynamicsUnconditional
+import Topology.ArtinGroups.ParabolicIntersections.ConditionalMain
+import Topology.ArtinGroups.ParabolicIntersections.UnconditionalMain
+import Topology.ArtinGroups.ParabolicIntersections.DynamicsUnconditional
 
 /-!
 # All main results of paper 082-03

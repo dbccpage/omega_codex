@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.CircuitMachineTrace
+import Optimization.LinearProgramming.Compression.CircuitMachineTrace
 
 /-! A register invariant for the entire scalar RAM trace of an arithmetic expression. -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentBucketOrder
+import Computability.BorderVNP.FragmentBucketOrder
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.Fintype.BigOperators

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.SmoothToNormalization
-import algebraic_geometry.formal_geometry.completion.GraphUnramified
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothToNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.GraphUnramified
 
 /-! # Unramified Normalization -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OneCovectorProjectionNorm
-import algebraic_geometry.divisor_class.chern.OneCovectorCurvature
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorProjectionNorm
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorCurvature
 
 /-! # One Covector Anti Projection -/
 

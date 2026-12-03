@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.DiagonalFieldAction
+import Analysis.KadisonSimilarity.Representation.DiagonalFieldAction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISAOwnedPackets
-import computability.border_vnp.CubeISAOwnedSingletons
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISADeterministic
+import Computability.BorderVNP.CubeISAOwnedPackets
+import Computability.BorderVNP.CubeISAOwnedSingletons
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISADeterministic
 
 /-! # Native validity tests for packet and singleton row counters
 

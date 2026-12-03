@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.TorusTransport
-import mathematical_physics.boltzmann.approximation.MildCurveContinuity
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Approximation.MildCurveContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPerturbedTransfer
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarReverseTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPerturbedTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarReverseTransfer
 
 namespace OAI
 

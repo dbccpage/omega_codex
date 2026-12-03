@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Group.Units.Equiv
 import Mathlib.Data.ZMod.QuotientRing
-import combinatorics.progressions.estimates.ObservedMarginalTesting
-import combinatorics.progressions.geometry.CoordinateLeafCount
-import combinatorics.progressions.probability.CouplingOneSidedTruncation
+import Combinatorics.Progressions.Estimates.ObservedMarginalTesting
+import Combinatorics.Progressions.Geometry.CoordinateLeafCount
+import Combinatorics.Progressions.Probability.CouplingOneSidedTruncation
 
 namespace OAI
 

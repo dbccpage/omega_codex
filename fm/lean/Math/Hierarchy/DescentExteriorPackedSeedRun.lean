@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorPackedRoot
-import hierarchy.DescentExteriorPublished
+import Hierarchy.DescentExteriorPackedRoot
+import Hierarchy.DescentExteriorPublished
 
 namespace OAI
 /-! # The paid packed seed validator preserves the public and both guessed exterior flights -/

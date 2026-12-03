@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappingConeContractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappingConeContractions
 
 /-! # Section Koszul Step -/
 

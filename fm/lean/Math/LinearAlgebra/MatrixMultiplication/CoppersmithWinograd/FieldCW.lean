@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.FieldCoefficientExtraction
+import LinearAlgebra.MatrixMultiplication.Tensor.FieldCoefficientExtraction
 import Mathlib.Algebra.BigOperators.Option
 import Mathlib.Tactic.IntervalCases
 

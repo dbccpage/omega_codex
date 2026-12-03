@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSelectedTerms
-import computability.vpvnp.CompressorRecordsCursorCapacity
-import computability.vpvnp.CompressorRecordScores
+import Computability.VPVNP.CompressorSelectedTerms
+import Computability.VPVNP.CompressorRecordsCursorCapacity
+import Computability.VPVNP.CompressorRecordScores
 
 /-!
 # Descriptor arithmetic in the live cursor word format

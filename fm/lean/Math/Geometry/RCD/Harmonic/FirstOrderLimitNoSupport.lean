@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderMovingNoSupport
-import geometry.rcd.metric.LimitSupportTransfer
+import Geometry.RCD.Harmonic.FirstOrderMovingNoSupport
+import Geometry.RCD.Metric.LimitSupportTransfer
 
 namespace OAI
 

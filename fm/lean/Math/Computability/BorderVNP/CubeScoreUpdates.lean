@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeSparseRecords
+import Computability.BorderVNP.CubeSparseRecords
 import Mathlib.Data.Rat.BigOperators
 import Mathlib.Data.Rat.Cast.Lemmas
 

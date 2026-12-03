@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.SamplingTraceContinuity
-import analysis.circle_domains.sobolev.RefinedShrinkingRectanglePartition
+import Analysis.CircleDomains.Rigidity.SamplingTraceContinuity
+import Analysis.CircleDomains.Sobolev.RefinedShrinkingRectanglePartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateExposure
-import combinatorics.balanced_ryser.probability.FiniteFixedLaw
+import Combinatorics.BalancedRyser.Candidates.CandidateExposure
+import Combinatorics.BalancedRyser.Probability.FiniteFixedLaw
 
 namespace OAI
 

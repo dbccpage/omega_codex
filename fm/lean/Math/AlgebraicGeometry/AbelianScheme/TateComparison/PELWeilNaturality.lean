@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.WeilNaturality
-import algebraic_geometry.abelian_scheme.tate_comparison.PELPicardDualMaps
-import algebraic_geometry.abelian_scheme.tate_comparison.PELPerfectPairing
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralBilinearNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.WeilNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELPicardDualMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELPerfectPairing
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralBilinearNaturality
 
 /-! # PEL Weil Naturality -/
 

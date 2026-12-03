@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.FamilyC1
+import MathematicalPhysics.Transonic.Shooting.FamilyC1
 
 namespace OAI
 

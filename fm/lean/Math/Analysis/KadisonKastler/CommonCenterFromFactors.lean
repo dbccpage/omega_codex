@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CentralConjugacyAssembly
-import analysis.kadison_kastler.CommonRepresentationGap
-import analysis.kadison_kastler.CommonCenterReduction
+import Analysis.KadisonKastler.CentralConjugacyAssembly
+import Analysis.KadisonKastler.CommonRepresentationGap
+import Analysis.KadisonKastler.CommonCenterReduction
 
 namespace OAI
 

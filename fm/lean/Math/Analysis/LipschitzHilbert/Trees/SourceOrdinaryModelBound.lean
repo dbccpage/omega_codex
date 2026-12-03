@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.trees.SourceNormalizedRemovalStep
-import analysis.lipschitz_hilbert.trees.SourceFiniteSizeBound
-import analysis.lipschitz_hilbert.trees.SourceFiniteThresholdLevels
-import analysis.lipschitz_hilbert.trees.SourceZeroDensity
-import analysis.lipschitz_hilbert.estimates.FiniteRemovalIteration
+import Analysis.LipschitzHilbert.Trees.SourceNormalizedRemovalStep
+import Analysis.LipschitzHilbert.Trees.SourceFiniteSizeBound
+import Analysis.LipschitzHilbert.Trees.SourceFiniteThresholdLevels
+import Analysis.LipschitzHilbert.Trees.SourceZeroDensity
+import Analysis.LipschitzHilbert.Estimates.FiniteRemovalIteration
 
 namespace OAI
 

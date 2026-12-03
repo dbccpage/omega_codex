@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CollapsingJunctionChain
-import analysis.circle_domains.selection.SingleDustJunction
+import Analysis.CircleDomains.Selection.CollapsingJunctionChain
+import Analysis.CircleDomains.Selection.SingleDustJunction
 
 namespace OAI
 

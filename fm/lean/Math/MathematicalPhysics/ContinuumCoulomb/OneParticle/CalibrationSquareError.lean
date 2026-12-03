@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalSquareRoot
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalSquareRoot
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.NegativeMomentConvolution
+import Probability.BenjaminiSchramm.NegativeMomentConvolution
 
 namespace OAI
 

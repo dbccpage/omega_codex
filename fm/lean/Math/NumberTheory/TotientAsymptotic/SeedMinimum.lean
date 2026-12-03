@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SeedDivisibility
-import number_theory.totient_asymptotic.CofactorEnvelope
+import NumberTheory.TotientAsymptotic.SeedDivisibility
+import NumberTheory.TotientAsymptotic.CofactorEnvelope
 
 namespace OAI
 

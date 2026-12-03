@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.LocalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.LocalSections
 
 /-! # From Open Frames -/
 

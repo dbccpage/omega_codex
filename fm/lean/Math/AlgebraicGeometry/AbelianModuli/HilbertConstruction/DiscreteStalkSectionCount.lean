@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DisjointCoefficientSectionProduct
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.StalkExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DisjointCoefficientSectionProduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.StalkExactness
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Discrete Stalk Section Count -/

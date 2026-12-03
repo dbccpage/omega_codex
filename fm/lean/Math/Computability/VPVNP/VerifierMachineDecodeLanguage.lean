@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMachineDecodeRows
-import computability.vpvnp.VerifierMachineDecodeWire
+import Computability.VPVNP.VerifierMachineDecodeRows
+import Computability.VPVNP.VerifierMachineDecodeWire
 
 /-!
 # A dynamic program for reading the table

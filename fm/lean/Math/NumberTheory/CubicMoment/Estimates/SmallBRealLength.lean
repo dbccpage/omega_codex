@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CommonHeightCoefficient
+import NumberTheory.CubicMoment.Estimates.CommonHeightCoefficient
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.Relations
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.IntersectionAlgebraMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedChartIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.Relations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.IntersectionAlgebraMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedChartIntersections
 
 /-! # Relations Right -/
 

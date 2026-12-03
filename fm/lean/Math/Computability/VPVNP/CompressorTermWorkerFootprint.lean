@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorTermWorkerScan
-import computability.vpvnp.CompressorDemandFootprint
-import computability.vpvnp.CompressorPayloadFootprint
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.CompressorTermWorkerScan
+import Computability.VPVNP.CompressorDemandFootprint
+import Computability.VPVNP.CompressorPayloadFootprint
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
 
 /-!
 # External addresses accessed by a native term-worker pass

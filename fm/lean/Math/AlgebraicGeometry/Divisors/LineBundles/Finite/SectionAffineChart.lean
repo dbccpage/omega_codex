@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.RegularPrincipalSupport
-import algebraic_geometry.divisors.line_bundles.finite_affine.OpenChart
+import AlgebraicGeometry.Divisors.LineBundles.Finite.RegularPrincipalSupport
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.OpenChart
 
 /-! # Section Affine Chart -/
 

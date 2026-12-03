@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.ScaleFirstReduction
-import number_theory.cubic_moment.estimates.ScaleFirstRowCollection
-import number_theory.cubic_moment.angular.AngularSemiprimeNegligible
-import number_theory.cubic_moment.angular.AngularScaleFirstHighSum
+import NumberTheory.CubicMoment.Estimates.ScaleFirstReduction
+import NumberTheory.CubicMoment.Estimates.ScaleFirstRowCollection
+import NumberTheory.CubicMoment.Angular.AngularSemiprimeNegligible
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstHighSum
 
 namespace OAI
 

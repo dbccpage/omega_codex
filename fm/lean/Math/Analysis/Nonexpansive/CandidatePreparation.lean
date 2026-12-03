@@ -1,8 +1,8 @@
-import analysis.nonexpansive.CompactDetector
-import analysis.nonexpansive.CandidateThreshold
-import analysis.nonexpansive.TailMaps
-import analysis.nonexpansive.TreeFrontier
-import analysis.nonexpansive.PrefixPredictionOutputs
+import Analysis.Nonexpansive.CompactDetector
+import Analysis.Nonexpansive.CandidateThreshold
+import Analysis.Nonexpansive.TailMaps
+import Analysis.Nonexpansive.TreeFrontier
+import Analysis.Nonexpansive.PrefixPredictionOutputs
 
 namespace OAI
 

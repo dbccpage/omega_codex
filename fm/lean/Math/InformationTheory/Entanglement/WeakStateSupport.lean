@@ -1,4 +1,4 @@
-import information_theory.entanglement.WeakIntegralForm
+import InformationTheory.Entanglement.WeakIntegralForm
 
 namespace OAI
 

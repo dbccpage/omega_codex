@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CompactCrossingNormal
-import geometry.surface_immersion.primitive.CrossingInvariantScaling
+import Geometry.SurfaceImmersion.Primitive.CompactCrossingNormal
+import Geometry.SurfaceImmersion.Primitive.CrossingInvariantScaling
 
 namespace OAI
 

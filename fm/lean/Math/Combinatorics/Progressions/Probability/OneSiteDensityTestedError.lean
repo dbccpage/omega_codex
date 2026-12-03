@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ProductOneSiteProjectionCap
+import Combinatorics.Progressions.Linear.ProductOneSiteProjectionCap
 
 namespace OAI
 

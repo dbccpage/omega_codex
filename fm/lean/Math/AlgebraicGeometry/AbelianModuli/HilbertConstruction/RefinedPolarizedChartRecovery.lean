@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseSquareIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseSquareIsomorphism
 
 /-! # Refined Polarized Chart Recovery -/
 

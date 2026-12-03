@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRBasis
-import number_theory.arithmetic_groups.lattices.positive.TriangularMatrices
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRBasis
+import NumberTheory.ArithmeticGroups.Lattices.Positive.TriangularMatrices
 
 /-! # Operator QR Val -/
 

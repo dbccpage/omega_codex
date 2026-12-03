@@ -1,7 +1,7 @@
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeData42
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeSound41
-import analysis.mutually_unbiased.mixed_targets.ReductionSound42
-import analysis.mutually_unbiased.mixed_targets.ReductionSound43
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeData42
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeSound41
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionSound42
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionSound43
 
 namespace OAI
 

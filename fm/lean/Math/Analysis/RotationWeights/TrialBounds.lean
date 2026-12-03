@@ -1,4 +1,4 @@
-import analysis.rotation_weights.SamplingBounds
+import Analysis.RotationWeights.SamplingBounds
 
 namespace OAI
 

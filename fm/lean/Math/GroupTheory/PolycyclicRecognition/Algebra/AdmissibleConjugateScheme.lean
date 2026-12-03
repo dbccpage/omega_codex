@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ParameterizedAdmissibleWords
+import GroupTheory.PolycyclicRecognition.Algebra.ParameterizedAdmissibleWords
 
 namespace OAI
 

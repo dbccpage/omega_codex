@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationBranchDecoder
-import computability.vpvnp.CompressorOnlineTraceInverse
-import computability.vpvnp.CompressorOnlineOrdinalInversion
-import computability.vpvnp.CompressorTermWorkerFootprint
+import Computability.VPVNP.PairSimulationBranchDecoder
+import Computability.VPVNP.CompressorOnlineTraceInverse
+import Computability.VPVNP.CompressorOnlineOrdinalInversion
+import Computability.VPVNP.CompressorTermWorkerFootprint
 
 /-! # Inverting the term selector of a valid physical online row
 

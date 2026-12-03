@@ -1,4 +1,4 @@
-import probability.critical_percolation.entropy.Divergence
+import Probability.CriticalPercolation.Entropy.Divergence
 
 namespace OAI
 

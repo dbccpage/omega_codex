@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarSides
-import probability.invariant_ising.cavity.CavitySphereAverage
-import probability.invariant_ising.cavity.CavitySpinIsometry
+import Probability.InvariantIsing.Cavity.CavityHaarSides
+import Probability.InvariantIsing.Cavity.CavitySphereAverage
+import Probability.InvariantIsing.Cavity.CavitySpinIsometry
 
 namespace OAI
 

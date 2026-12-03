@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.positive.UnipotentExponentialEquiv
-import number_theory.arithmetic_groups.lattices.LocalModelInverseContinuity
+import NumberTheory.ArithmeticGroups.Lattices.Positive.UnipotentExponentialEquiv
+import NumberTheory.ArithmeticGroups.Lattices.LocalModelInverseContinuity
 
 /-! # Unipotent Log Local Continuity -/
 

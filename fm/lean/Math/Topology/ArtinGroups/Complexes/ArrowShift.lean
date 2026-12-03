@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.coxeter.BraidCoreFirstTarget
-import topology.artin_groups.complexes.TokenShift
+import Topology.ArtinGroups.Coxeter.BraidCoreFirstTarget
+import Topology.ArtinGroups.Complexes.TokenShift
 
 namespace OAI
 

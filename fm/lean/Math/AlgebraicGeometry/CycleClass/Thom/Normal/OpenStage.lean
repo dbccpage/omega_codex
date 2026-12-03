@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal.StageComparison
-import algebraic_geometry.cycle_class.thom.CompactOpenStage
+import AlgebraicGeometry.CycleClass.Thom.Normal.StageComparison
+import AlgebraicGeometry.CycleClass.Thom.CompactOpenStage
 
 /-! # Open Stage -/
 

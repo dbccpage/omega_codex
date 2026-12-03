@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.PrimedStackRAMLayout
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.PrimedStackRAMLayout
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Constant-probe instructions for the primed parser

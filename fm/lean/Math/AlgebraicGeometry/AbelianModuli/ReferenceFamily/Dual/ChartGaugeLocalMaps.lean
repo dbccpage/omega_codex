@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugePrimitive
-import algebraic_geometry.abelian_moduli.reference_family.dual.LiteralAffineCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugePrimitive
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.LiteralAffineCover
 
 /-! # Chart Gauge Local Maps -/
 

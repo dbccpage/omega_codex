@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.SmoothCechLocallyFinite
-import algebraic_topology.de_rham.comparison.RelativePartitionFormOperators
-import algebraic_topology.de_rham.comparison.RelativeSmoothPartition
+import AlgebraicTopology.DeRham.Comparison.SmoothCechLocallyFinite
+import AlgebraicTopology.DeRham.Comparison.RelativePartitionFormOperators
+import AlgebraicTopology.DeRham.Comparison.RelativeSmoothPartition
 
 /-! # Relative Smooth Cech -/
 

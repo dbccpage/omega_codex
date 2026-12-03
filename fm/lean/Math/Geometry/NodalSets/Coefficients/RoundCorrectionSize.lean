@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.CorrectionProductBounds
-import geometry.nodal_sets.coefficients.RoundSupportedCorrection
-import geometry.nodal_sets.elliptic.RoundQuotientBounds
+import Geometry.NodalSets.Coefficients.CorrectionProductBounds
+import Geometry.NodalSets.Coefficients.RoundSupportedCorrection
+import Geometry.NodalSets.Elliptic.RoundQuotientBounds
 
 namespace OAI
 

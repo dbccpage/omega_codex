@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.FreeMatrixConjugation
+import Analysis.KadisonSimilarity.FreeProduct.FreeMatrixConjugation
 
 namespace OAI
 

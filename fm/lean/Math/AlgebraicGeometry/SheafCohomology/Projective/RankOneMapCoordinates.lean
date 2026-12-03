@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.FrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.FrameSections
 
 /-! # Rank One Map Coordinates -/
 

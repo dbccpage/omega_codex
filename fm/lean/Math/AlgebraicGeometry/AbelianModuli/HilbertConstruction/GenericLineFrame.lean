@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Generic Line Frame -/
 

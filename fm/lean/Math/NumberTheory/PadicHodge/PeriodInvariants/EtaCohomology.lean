@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.EtaBoundaries
+import NumberTheory.PadicHodge.PeriodInvariants.EtaBoundaries
 
 /-! # Eta Cohomology -/
 

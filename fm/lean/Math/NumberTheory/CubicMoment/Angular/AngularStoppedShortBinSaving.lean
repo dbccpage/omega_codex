@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.decomposition.StoppedShortBinSaving
-import number_theory.cubic_moment.decomposition.StoppedBinMoment
-import number_theory.cubic_moment.decomposition.StoppedSmoothDiscard
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Decomposition.StoppedShortBinSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedBinMoment
+import NumberTheory.CubicMoment.Decomposition.StoppedSmoothDiscard
 
 namespace OAI
 

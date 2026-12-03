@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedTrace
+import Computability.BorderVNP.CubeISAOwnedTrace
 
 /-! # Chronological private words of the owned-row scanner
 

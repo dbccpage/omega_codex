@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ReesRootGLayerCohomology
+import RingTheory.Multiplicity.ReesRootGLayerCohomology
 
 namespace OAI
 

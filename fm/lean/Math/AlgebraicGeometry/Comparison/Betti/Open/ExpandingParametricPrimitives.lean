@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ExpandingParametricPrimitives
+import AlgebraicGeometry.Comparison.Betti.ExpandingParametricPrimitives
 
 /-! # Expanding Parametric Primitives -/
 

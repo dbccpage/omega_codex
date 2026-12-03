@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarInitialRegularization
+import MeasureTheory.Falconer.Estimates.ScalarInitialRegularization
 
 namespace OAI
 

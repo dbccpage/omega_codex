@@ -1,6 +1,6 @@
-import hierarchy.DescentPaidResetSources
-import hierarchy.DescentRecipeClosedReset
-import hierarchy.DescentNamedGeometry
+import Hierarchy.DescentPaidResetSources
+import Hierarchy.DescentRecipeClosedReset
+import Hierarchy.DescentNamedGeometry
 
 namespace OAI
 /-! # Funding reads on the three families of actual reset sites -/

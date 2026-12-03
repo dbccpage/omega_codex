@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.Martingale
-import probability.free_ising.martingales.InnovationMartingale
-import probability.free_ising.trees.PathSplit
+import Probability.FreeIsing.Brownian.Martingale
+import Probability.FreeIsing.Martingales.InnovationMartingale
+import Probability.FreeIsing.Trees.PathSplit
 
 namespace OAI
 

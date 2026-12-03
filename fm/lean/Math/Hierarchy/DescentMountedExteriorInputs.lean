@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorContent
-import hierarchy.DescentLowCountBook
-import hierarchy.DescentRoleMountSpan
+import Hierarchy.DescentExteriorContent
+import Hierarchy.DescentLowCountBook
+import Hierarchy.DescentRoleMountSpan
 
 namespace OAI
 /-! # The mounted role tables preserve the original exterior shelf and saved rotation words -/

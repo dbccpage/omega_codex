@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.PatternErrorNormalization
+import NumberTheory.Jacobsthal.Analysis.PatternErrorNormalization
 
 namespace OAI
 

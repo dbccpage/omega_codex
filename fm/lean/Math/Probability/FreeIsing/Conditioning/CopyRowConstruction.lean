@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.RowComparisonConstruction
-import probability.free_ising.conditioning.CopyIntegralTransport
+import Probability.FreeIsing.Brownian.RowComparisonConstruction
+import Probability.FreeIsing.Conditioning.CopyIntegralTransport
 
 namespace OAI
 

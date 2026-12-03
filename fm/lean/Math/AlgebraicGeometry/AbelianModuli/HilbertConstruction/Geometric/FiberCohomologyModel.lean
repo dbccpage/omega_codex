@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.TensorHomologyComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ResidueScalar
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.CohomologyRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.CechModelVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.TensorHomologyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ResidueScalar
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.CohomologyRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.CechModelVanishing
 
 /-! # Fiber Cohomology Model -/
 

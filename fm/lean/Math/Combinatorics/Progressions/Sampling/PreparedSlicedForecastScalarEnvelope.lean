@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedConcreteSlicedForecastModelLogs
+import Combinatorics.Progressions.Sampling.PreparedConcreteSlicedForecastModelLogs
 
 namespace OAI
 

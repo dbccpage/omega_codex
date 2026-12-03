@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SubcriticalLayerPrefactor
+import Probability.BenjaminiSchramm.SubcriticalLayerPrefactor
 
 namespace OAI
 

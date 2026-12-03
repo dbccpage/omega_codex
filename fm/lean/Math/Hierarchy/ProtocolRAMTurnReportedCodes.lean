@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnReportEvidence
-import hierarchy.TaggedWireTerminalOriginal
-import hierarchy.TaggedWireTerminalPorts
+import Hierarchy.ProtocolRAMTurnReportEvidence
+import Hierarchy.TaggedWireTerminalOriginal
+import Hierarchy.TaggedWireTerminalPorts
 
 namespace OAI
 /-! # The two exact labelled socket numbers written for each positive terminal role -/

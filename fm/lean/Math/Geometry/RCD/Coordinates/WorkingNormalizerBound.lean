@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FiniteNormalizerGrowth
-import geometry.rcd.metric.UniformVolumeRatio
+import Geometry.RCD.Coordinates.FiniteNormalizerGrowth
+import Geometry.RCD.Metric.UniformVolumeRatio
 
 namespace OAI
 

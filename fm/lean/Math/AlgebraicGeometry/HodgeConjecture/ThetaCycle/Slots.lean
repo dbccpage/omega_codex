@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SparseSpanning
-import representation_theory.theta.kernel.Calculus
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SparseSpanning
+import RepresentationTheory.Theta.Kernel.Calculus
 
 /-! # Slots -/
 

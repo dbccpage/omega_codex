@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.InfinitesimalTranslation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.InfinitesimalTranslation
 
 /-! # Translation Line Kernel Congruence -/
 

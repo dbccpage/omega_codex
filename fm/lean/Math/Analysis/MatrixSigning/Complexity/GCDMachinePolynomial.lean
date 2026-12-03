@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.GCDMachineRun
+import Analysis.MatrixSigning.Arithmetic.GCDMachineRun
 
 namespace OAI
 

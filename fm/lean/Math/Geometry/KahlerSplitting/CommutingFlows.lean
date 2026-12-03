@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.FlowVariation
+import Geometry.KahlerSplitting.FlowVariation
 
 namespace OAI
 

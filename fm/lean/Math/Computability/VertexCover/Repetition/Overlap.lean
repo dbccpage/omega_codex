@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.information.Conditionals
-import computability.vertex_cover.repetition.Variation
+import Computability.VertexCover.Information.Conditionals
+import Computability.VertexCover.Repetition.Variation
 
 namespace OAI
 

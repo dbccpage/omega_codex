@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrimePowerBinomialLinearization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrimePowerBinomialLinearization
 import Mathlib.Algebra.Group.Torsion
 
 /-! # Prime Order Congruence Inflation -/

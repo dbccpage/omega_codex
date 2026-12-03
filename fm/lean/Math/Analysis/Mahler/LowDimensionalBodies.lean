@@ -1,7 +1,7 @@
-import analysis.mahler.SourceRadiusFlux
-import analysis.mahler.SpecialSourceMass
-import analysis.mahler.HomogeneousTwoFlux
-import analysis.mahler.HomogeneousCircleIntegral
+import Analysis.Mahler.SourceRadiusFlux
+import Analysis.Mahler.SpecialSourceMass
+import Analysis.Mahler.HomogeneousTwoFlux
+import Analysis.Mahler.HomogeneousCircleIntegral
 
 namespace OAI
 

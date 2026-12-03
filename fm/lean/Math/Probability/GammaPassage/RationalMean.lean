@@ -1,4 +1,4 @@
-import probability.first_passage.Paths
+import Probability.FirstPassage.Paths
 import Mathlib.Data.Rat.Cast.CharZero
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum

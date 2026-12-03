@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangedComparisonIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangedComparisonIso
 
 /-! # Map Realization Iso -/
 

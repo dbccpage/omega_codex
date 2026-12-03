@@ -1,5 +1,5 @@
-import computability.vpvnp.FixedLabelReadback
-import computability.vpvnp.ParseOracleRun
+import Computability.VPVNP.FixedLabelReadback
+import Computability.VPVNP.ParseOracleRun
 
 /-!
 # The two counted scalar queries of Section 8.1

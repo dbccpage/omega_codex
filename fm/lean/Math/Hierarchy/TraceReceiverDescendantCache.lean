@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverDescendantExecution
-import hierarchy.TraceReceiverEntryFrame
-import hierarchy.TraceReceiverOwnerRegistered
-import hierarchy.TraceReceiverSelectedCache
+import Hierarchy.TraceReceiverDescendantExecution
+import Hierarchy.TraceReceiverEntryFrame
+import Hierarchy.TraceReceiverOwnerRegistered
+import Hierarchy.TraceReceiverSelectedCache
 
 namespace OAI
 /-! # The complete chronological compiler on the receiver's own selected archive -/

@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.LatticePacking
-import geometry.heilbronn_triangle.PrimitiveLine
-import geometry.heilbronn_triangle.SuccessiveVectors
-import geometry.heilbronn_triangle.SuccessiveEstimates
+import Geometry.HeilbronnTriangle.LatticePacking
+import Geometry.HeilbronnTriangle.PrimitiveLine
+import Geometry.HeilbronnTriangle.SuccessiveVectors
+import Geometry.HeilbronnTriangle.SuccessiveEstimates
 
 namespace OAI
 

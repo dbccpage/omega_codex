@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ExternalEvaluationDifferential
-import algebra.auslander_reiten.ext.ExternalComplexIso
-import algebra.auslander_reiten.tensor.ExternalTensorAugmentation
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationDifferential
+import Algebra.AuslanderReiten.Ext.ExternalComplexIso
+import Algebra.AuslanderReiten.Tensor.ExternalTensorAugmentation
 
 namespace OAI
 

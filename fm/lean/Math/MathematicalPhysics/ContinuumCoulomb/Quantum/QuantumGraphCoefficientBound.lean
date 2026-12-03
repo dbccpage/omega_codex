@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingCoefficientBound
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSelection
-import mathematical_physics.continuum_coulomb.quantum.QuantumMergeEdges
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingCoefficientBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSelection
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMergeEdges
 
 namespace OAI
 

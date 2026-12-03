@@ -1,4 +1,4 @@
-import combinatorics.crossing.PolynomialCoordinates
+import Combinatorics.Crossing.PolynomialCoordinates
 
 namespace OAI
 

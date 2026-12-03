@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.FiniteCharacterAnnihilator
-import representation_theory.theta.adelic.CharacterDualLattice
-import representation_theory.theta.adelic.ArchimedeanNontrivial
+import RepresentationTheory.Theta.Adelic.FiniteCharacterAnnihilator
+import RepresentationTheory.Theta.Adelic.CharacterDualLattice
+import RepresentationTheory.Theta.Adelic.ArchimedeanNontrivial
 
 /-! # Finite Character Nontrivial -/
 

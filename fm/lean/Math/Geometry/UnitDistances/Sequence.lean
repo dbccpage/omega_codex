@@ -1,4 +1,4 @@
-import geometry.unit_distances.Entropy
+import Geometry.UnitDistances.Entropy
 
 namespace OAI
 

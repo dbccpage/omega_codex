@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.KernelGeometry
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGeometry
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Kernel Group -/
 

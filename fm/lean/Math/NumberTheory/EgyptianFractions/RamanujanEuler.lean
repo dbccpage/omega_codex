@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.RamanujanProduct
+import NumberTheory.EgyptianFractions.RamanujanProduct
 
 namespace OAI
 noncomputable section

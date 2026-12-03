@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.DenseNeighborPruning
+import MeasureTheory.Falconer.Measures.DenseNeighborPruning
 
 namespace OAI
 

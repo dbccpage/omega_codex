@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationIntrinsicArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalGeometricLevel
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicLine
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationIntrinsicArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalGeometricLevel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicLine
 
 /-! # Concrete Approximation Level -/
 

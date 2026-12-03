@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallinePullback
-import number_theory.padic_hodge.period_invariants.ConstantRestrictionCoherence
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallinePullback
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantRestrictionCoherence
 
 /-! # Pullback Constants -/
 

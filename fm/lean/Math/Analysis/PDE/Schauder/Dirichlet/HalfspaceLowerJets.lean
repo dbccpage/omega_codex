@@ -1,4 +1,4 @@
-import analysis.pde.schauder.dirichlet.HalfspaceInterpolation
+import Analysis.PDE.Schauder.Dirichlet.HalfspaceInterpolation
 
 open Set Metric
 open scoped Topology

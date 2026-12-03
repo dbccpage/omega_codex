@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.SeededMaskedSelection
+import Analysis.CircleDomains.Rigidity.SeededMaskedSelection
 
 namespace OAI
 

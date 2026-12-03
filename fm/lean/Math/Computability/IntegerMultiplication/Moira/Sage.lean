@@ -1,4 +1,4 @@
-import computability.integer_multiplication.moira.Sheet
+import Computability.IntegerMultiplication.Moira.Sheet
 
 namespace OAI
 namespace Computability

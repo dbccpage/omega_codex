@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.Finite2
-import combinatorics.independent_sets.machines.MachineCopy
-import combinatorics.independent_sets.machines.MachineLookupDiscard
+import Combinatorics.IndependentSets.Expansion.Finite2
+import Combinatorics.IndependentSets.Machines.MachineCopy
+import Combinatorics.IndependentSets.Machines.MachineLookupDiscard
 
 namespace OAI
 

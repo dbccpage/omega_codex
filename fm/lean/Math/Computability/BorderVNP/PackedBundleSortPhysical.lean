@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBundleSort
+import Computability.BorderVNP.PackedBundleSort
 
 /-! # Reading whole bottom-bundle headers from the geometry evaluator's return
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPreflightOriginal
-import hierarchy.DescentTerminalScheduleScale
+import Hierarchy.DescentNamedPreflightOriginal
+import Hierarchy.DescentTerminalScheduleScale
 
 namespace OAI
 /-! # Uniform register calibration on the actual outer height schedule -/

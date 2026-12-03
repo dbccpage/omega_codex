@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.ActualHighDrift
+import Geometry.IsometricImmersion.Darboux.ActualHighDrift
 
 namespace OAI
 

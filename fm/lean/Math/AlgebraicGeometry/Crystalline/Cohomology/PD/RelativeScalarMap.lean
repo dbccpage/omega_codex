@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamSemilinearMap
-import number_theory.padic_hodge.period_invariants.SemilinearComplexRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamSemilinearMap
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexRestriction
 
 /-! # Relative Scalar Map -/
 

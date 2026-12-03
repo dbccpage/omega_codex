@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.EarlierLowerOrderIso
+import Topology.ArtinGroups.Harmonic.EarlierLowerOrderIso
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.TwoProjectionPieces
-import measure_theory.falconer.estimates.ProjectedPair
-import measure_theory.falconer.angular.DirectionDistance
+import MeasureTheory.Falconer.Geometry.TwoProjectionPieces
+import MeasureTheory.Falconer.Estimates.ProjectedPair
+import MeasureTheory.Falconer.Angular.DirectionDistance
 
 namespace OAI
 

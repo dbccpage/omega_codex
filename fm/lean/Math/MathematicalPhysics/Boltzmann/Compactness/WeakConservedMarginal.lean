@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.collision.CollisionWeakMarginals
-import mathematical_physics.boltzmann.compactness.StrongCompactPairTests
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.compactness.WeakL1ToWeakStar
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals
+import MathematicalPhysics.Boltzmann.Compactness.StrongCompactPairTests
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1ToWeakStar
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

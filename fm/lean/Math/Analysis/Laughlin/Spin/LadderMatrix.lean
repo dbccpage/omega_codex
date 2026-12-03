@@ -1,5 +1,5 @@
 import Mathlib.Data.Matrix.Mul
-import analysis.laughlin.spin.Highest2
+import Analysis.Laughlin.Spin.Highest2
 
 namespace OAI
 

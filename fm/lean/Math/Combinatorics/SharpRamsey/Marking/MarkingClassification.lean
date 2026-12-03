@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.MarkingTwoCaps
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalBands
+import Combinatorics.SharpRamsey.Marking.MarkingTwoCaps
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalBands
 
 namespace OAI
 

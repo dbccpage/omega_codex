@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifBinaryPacking
-import three_flat.routing.TrackPackedData
+import ThreeFlat.Diagonal.MotifBinaryPacking
+import ThreeFlat.Routing.TrackPackedData
 
 namespace OAI
 /-! # Stable compaction is literal binary concatenation of tile payloads

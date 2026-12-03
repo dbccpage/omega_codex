@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTBandCostSum
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandCostSum
 
 namespace OAI
 

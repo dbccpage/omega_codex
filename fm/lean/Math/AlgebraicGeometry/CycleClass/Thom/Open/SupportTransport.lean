@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.open.SupportedLift
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportedLift
 
 /-! # Support Transport -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedRelativeClassDetection
-import algebraic_geometry.formal_geometry.completion.product.LineNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedRelativeClassDetection
+import AlgebraicGeometry.FormalGeometry.Completion.Product.LineNormalization
 
 /-! # Normalized Relative Picard Injection -/
 

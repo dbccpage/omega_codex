@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDatedGraph
-import hierarchy.TaggedWireTerminalPorts
-import hierarchy.TaggedWirePhysicalTerm
+import Hierarchy.TaggedWideDatedGraph
+import Hierarchy.TaggedWireTerminalPorts
+import Hierarchy.TaggedWirePhysicalTerm
 
 namespace OAI
 /-! # Every occupied prefix row inherits its genuine final socket chord -/

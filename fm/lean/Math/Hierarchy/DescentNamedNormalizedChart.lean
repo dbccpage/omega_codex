@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedEpochChart
-import hierarchy.DescentNamedEpochs
-import hierarchy.DescentTerminalPairedOrders
+import Hierarchy.DescentNamedEpochChart
+import Hierarchy.DescentNamedEpochs
+import Hierarchy.DescentTerminalPairedOrders
 
 namespace OAI
 /-! # The canonical incoming selector tape uses the genuine named epochs' input order -/

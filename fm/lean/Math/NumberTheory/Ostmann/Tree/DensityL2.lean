@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.DensityDomination
-import number_theory.ostmann.tree.UnitSums
+import NumberTheory.Ostmann.Tree.DensityDomination
+import NumberTheory.Ostmann.Tree.UnitSums
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.AffineOpenLifts
-import algebraic_geometry.complex_points.analytic.LocalizationPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenLifts
+import AlgebraicGeometry.ComplexPoints.Analytic.LocalizationPointTopology
 
 /-! # Affine Overlap -/
 

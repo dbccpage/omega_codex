@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.StandardProjectiveChartOver
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ProductCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ChartProjections
-import algebraic_geometry.abelian_moduli.hilbert_construction.StandardProjectiveCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StandardProjectiveChartOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ProductCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ChartProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StandardProjectiveCharts
 
 /-! # Product Chart Cover -/
 

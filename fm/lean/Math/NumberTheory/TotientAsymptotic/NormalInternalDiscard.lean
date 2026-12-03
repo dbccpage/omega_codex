@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NormalRemainderLayer
-import number_theory.totient_asymptotic.NormalDiscardDecay
+import NumberTheory.TotientAsymptotic.NormalRemainderLayer
+import NumberTheory.TotientAsymptotic.NormalDiscardDecay
 
 namespace OAI
 

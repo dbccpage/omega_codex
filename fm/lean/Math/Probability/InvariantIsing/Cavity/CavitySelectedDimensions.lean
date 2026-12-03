@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityRationalAllSizes
-import probability.invariant_ising.cavity.CavityMultiplicityTransport
-import probability.invariant_ising.core.PositiveRationalApproximation
-import probability.invariant_ising.spectral.FiniteSpectralContinuity
+import Probability.InvariantIsing.Cavity.CavityRationalAllSizes
+import Probability.InvariantIsing.Cavity.CavityMultiplicityTransport
+import Probability.InvariantIsing.Core.PositiveRationalApproximation
+import Probability.InvariantIsing.Spectral.FiniteSpectralContinuity
 
 namespace OAI
 

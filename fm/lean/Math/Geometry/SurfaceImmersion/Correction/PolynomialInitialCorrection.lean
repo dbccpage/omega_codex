@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.InitialCorrectionStage
-import geometry.surface_immersion.geometry.InitializationPowers
+import Geometry.SurfaceImmersion.Correction.InitialCorrectionStage
+import Geometry.SurfaceImmersion.Geometry.InitializationPowers
 
 namespace OAI
 

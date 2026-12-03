@@ -1,4 +1,4 @@
-import probability.projection_moments.Caps
+import Probability.ProjectionMoments.Caps
 
 namespace OAI
 

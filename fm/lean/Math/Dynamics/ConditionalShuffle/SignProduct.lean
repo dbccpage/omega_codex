@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.PhysicalRate
+import Dynamics.ConditionalShuffle.PhysicalRate
 
 namespace OAI
 

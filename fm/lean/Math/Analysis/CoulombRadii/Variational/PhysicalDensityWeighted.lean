@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.variational.PhysicalBridge
-import analysis.coulomb_radii.field_analysis.PoissonInterior
+import Analysis.CoulombRadii.Variational.PhysicalBridge
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
 
 namespace OAI
 

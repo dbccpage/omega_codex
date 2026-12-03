@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAddressMirrorCompile
+import Computability.NearSquareRoot.InterchangeROMAddressMirrorCompile
 
 /-! # Emitting physical selected-field comparison programs
 

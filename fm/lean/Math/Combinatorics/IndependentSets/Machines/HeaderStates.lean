@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularLift
-import combinatorics.independent_sets.expansion.PreprocessingRegularLoopWords
-import combinatorics.independent_sets.machines.ComputeTime
+import Combinatorics.IndependentSets.Machines.MachineRegularLift
+import Combinatorics.IndependentSets.Expansion.PreprocessingRegularLoopWords
+import Combinatorics.IndependentSets.Machines.ComputeTime
 
 namespace OAI
 

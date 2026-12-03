@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.CompletedInverse
+import Combinatorics.Chromatic.Walls.CompletedInverse
 
 namespace OAI
 

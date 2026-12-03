@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.NormalRiesz
-import analysis.finite_factor.Model
+import Analysis.FiniteFactor.CrossedProduct.NormalRiesz
+import Analysis.FiniteFactor.Model
 import Mathlib.Analysis.CStarAlgebra.Basic
 
 namespace OAI

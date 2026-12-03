@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWireRoleIndices
 
 namespace OAI
 /-! # Comparison of two block numberings on live parallel rows -/

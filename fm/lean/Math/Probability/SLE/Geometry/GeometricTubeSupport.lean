@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitSupport
+import Probability.SLE.Loewner.SlitSupport
 import Mathlib.Topology.CompactOpen
 
 namespace OAI

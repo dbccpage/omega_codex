@@ -4,9 +4,9 @@ import Mathlib.Data.Finset.Max
 import Mathlib.Data.Finset.Prod
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Order.Interval.Set.Disjoint
-import computability.bin_packing.packing.FiniteHall
-import computability.bin_packing.packing.PackingScalar
-import computability.bin_packing.trees.CompletionGeometry
+import Computability.BinPacking.Packing.FiniteHall
+import Computability.BinPacking.Packing.PackingScalar
+import Computability.BinPacking.Trees.CompletionGeometry
 
 namespace OAI
 

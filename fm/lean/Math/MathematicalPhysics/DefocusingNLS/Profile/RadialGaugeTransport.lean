@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialGaugeLinearization
-import mathematical_physics.defocusing_nls.profile.RadialCartesianDeformation
-import mathematical_physics.defocusing_nls.profile.RadialExteriorVelocity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGaugeLinearization
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorVelocity
 
 namespace OAI
 

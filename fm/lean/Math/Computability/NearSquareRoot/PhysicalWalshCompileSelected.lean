@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileDispatchPlans
-import computability.near_square_root.PrecisionEffectiveTemplate
+import Computability.NearSquareRoot.PhysicalWalshCompileDispatchPlans
+import Computability.NearSquareRoot.PrecisionEffectiveTemplate
 
 /-! # A common effective selector for the physical and numerical Walsh kernels -/
 

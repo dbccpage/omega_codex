@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarStripTrees
-import hierarchy.ProtocolRAMStripNativeFits
-import hierarchy.ProtocolRAMOccurrenceBounds
+import Hierarchy.ProtocolRAMCalendarStripTrees
+import Hierarchy.ProtocolRAMStripNativeFits
+import Hierarchy.ProtocolRAMOccurrenceBounds
 
 namespace OAI
 /-! # Address bounds for the emitted direct, catalyst and broadcast edge operands -/

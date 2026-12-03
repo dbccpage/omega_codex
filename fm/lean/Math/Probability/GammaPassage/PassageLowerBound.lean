@@ -1,7 +1,7 @@
-import probability.gamma_passage.CheapLongTrails
-import probability.gamma_passage.LoopErasure
-import probability.gamma_passage.PathIntegrability
-import probability.first_passage.CoordinateTails
+import Probability.GammaPassage.CheapLongTrails
+import Probability.GammaPassage.LoopErasure
+import Probability.GammaPassage.PathIntegrability
+import Probability.FirstPassage.CoordinateTails
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

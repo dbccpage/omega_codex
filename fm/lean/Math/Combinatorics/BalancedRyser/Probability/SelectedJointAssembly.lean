@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.deletion.SelectedDeletion
-import combinatorics.balanced_ryser.incidence.CorePencil
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletion
+import Combinatorics.BalancedRyser.Incidence.CorePencil
 
 namespace OAI
 

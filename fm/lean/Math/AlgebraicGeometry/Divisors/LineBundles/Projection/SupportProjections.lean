@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.projection.SupportDimension
+import AlgebraicGeometry.Divisors.LineBundles.Projection.SupportDimension
 
 /-! # Support Projections -/
 

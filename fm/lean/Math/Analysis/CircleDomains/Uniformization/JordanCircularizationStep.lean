@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.PrincipalJordanCircleMap
-import analysis.circle_domains.uniformization.ConformalJordanCapImage
-import analysis.circle_domains.transfer.SourceAnchor
+import Analysis.CircleDomains.Uniformization.PrincipalJordanCircleMap
+import Analysis.CircleDomains.Uniformization.ConformalJordanCapImage
+import Analysis.CircleDomains.Transfer.SourceAnchor
 
 namespace OAI
 

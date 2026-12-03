@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.OneCocycleValues
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.OneCocycleValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechClasses
 import Mathlib.AlgebraicGeometry.Restrict
-import algebraic_geometry.abelian_moduli.reference_family.cech.Add
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Add
 
 /-! # Closed -/
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.InTail
+import Geometry.Convex.GeneralMahler.InTail
 
 namespace OAI
 /-! Diagonal balance, with separate estimates at the two ends of the coordinate box. -/

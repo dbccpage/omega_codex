@@ -1,9 +1,9 @@
-import hierarchy.DescentPhysicalOrdinaryReturn
-import hierarchy.DescentPublishedVenueInvoice
-import hierarchy.DescentOrdinaryMetadataWordTariff
-import hierarchy.DescentOrdinaryFinalWordTariff
-import hierarchy.DescentOrdinaryCountWordTariff
-import hierarchy.DescentOrdinaryTailFactors
+import Hierarchy.DescentPhysicalOrdinaryReturn
+import Hierarchy.DescentPublishedVenueInvoice
+import Hierarchy.DescentOrdinaryMetadataWordTariff
+import Hierarchy.DescentOrdinaryFinalWordTariff
+import Hierarchy.DescentOrdinaryCountWordTariff
+import Hierarchy.DescentOrdinaryTailFactors
 
 namespace OAI
 /-! # Actual ordinary return from funded geometry through the seven operand shelves and final count -/

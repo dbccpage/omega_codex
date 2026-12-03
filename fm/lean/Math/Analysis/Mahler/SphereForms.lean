@@ -1,4 +1,4 @@
-import analysis.mahler.HomogeneousDeformation
+import Analysis.Mahler.HomogeneousDeformation
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 
 namespace OAI

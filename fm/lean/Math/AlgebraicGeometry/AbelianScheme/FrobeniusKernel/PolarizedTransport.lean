@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Polarized
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Embedded
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Polarized
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Embedded
 
 /-! # Polarized Transport -/
 

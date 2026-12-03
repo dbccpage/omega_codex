@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalReportLedger
+import Computability.BorderVNP.CubePhysicalReportLedger
 
 /-! # Addressing a numbered power slot at its actual native report occurrence -/
 

@@ -1,6 +1,6 @@
-import three_flat.routing.SpillPacking
-import three_flat.routing.SpillSlots
-import three_flat.bit_network.PinMap
+import ThreeFlat.Routing.SpillPacking
+import ThreeFlat.Routing.SpillSlots
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Public bank pins as successive compaction stages -/

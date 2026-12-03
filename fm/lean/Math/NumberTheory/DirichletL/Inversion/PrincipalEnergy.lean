@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.MarkBounds
+import NumberTheory.DirichletL.Descent.MarkBounds
 
 namespace OAI
 

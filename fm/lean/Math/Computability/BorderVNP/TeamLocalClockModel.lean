@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamLocalClockPC
-import computability.border_vnp.TeamLocalClockLoop
-import computability.border_vnp.TeamTapeHandoff
+import Computability.BorderVNP.TeamLocalClockPC
+import Computability.BorderVNP.TeamLocalClockLoop
+import Computability.BorderVNP.TeamTapeHandoff
 
 /-!
 # Finite program-counter labels and full-word successor frames

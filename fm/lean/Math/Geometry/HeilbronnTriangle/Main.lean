@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.Definitions
-import geometry.heilbronn_triangle.Refutation
-import geometry.heilbronn_triangle.ActualWeightedFiberCount
+import Geometry.HeilbronnTriangle.Definitions
+import Geometry.HeilbronnTriangle.Refutation
+import Geometry.HeilbronnTriangle.ActualWeightedFiberCount
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedCatalystBirth
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProbeFixedStockWindow
-import hierarchy.ProtocolRAMCalendarStripChoices
-import hierarchy.ProtocolRAMCalendarAlphabetCap
-import hierarchy.ProtocolRAMCatalystArchiveMaster
+import Hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProbeFixedStockWindow
+import Hierarchy.ProtocolRAMCalendarStripChoices
+import Hierarchy.ProtocolRAMCalendarAlphabetCap
+import Hierarchy.ProtocolRAMCatalystArchiveMaster
 
 namespace OAI
 /-! # Real read addresses that determine the next private alphabet -/

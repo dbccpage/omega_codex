@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SymmetricPairingSplit
+import Analysis.RieszRectifiability.Kernel.SymmetricPairingSplit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kaplansky.BundlePolynomials
-import analysis.kaplansky.TestAlgebra
-import geometry.bundle_tests.Retained
-import geometry.complex_bundle.Orthonormal
+import Analysis.Kaplansky.BundlePolynomials
+import Analysis.Kaplansky.TestAlgebra
+import Geometry.BundleTests.Retained
+import Geometry.ComplexBundle.Orthonormal
 import Mathlib.LinearAlgebra.LinearIndependent.Basic
 
 namespace OAI

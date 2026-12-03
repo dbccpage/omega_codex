@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialHalfProjectionData
-import analysis.factor_generation.ProjectionLimits
+import Analysis.KadisonSimilarity.Tracial.TracialHalfProjectionData
+import Analysis.FactorGeneration.ProjectionLimits
 
 namespace OAI
 

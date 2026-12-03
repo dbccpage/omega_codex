@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ReparametrizedBoundaryPairing
-import analysis.circle_domains.topology.MeanBoundaryCollar
-import analysis.circle_domains.topology.CompactArcBoundary
+import Analysis.CircleDomains.Topology.ReparametrizedBoundaryPairing
+import Analysis.CircleDomains.Topology.MeanBoundaryCollar
+import Analysis.CircleDomains.Topology.CompactArcBoundary
 
 namespace OAI
 

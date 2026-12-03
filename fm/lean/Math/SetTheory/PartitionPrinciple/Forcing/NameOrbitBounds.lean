@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.FormulaSymmetry
-import set_theory.partition_principle.forcing.NameMixingRanks
+import SetTheory.PartitionPrinciple.Definability.FormulaSymmetry
+import SetTheory.PartitionPrinciple.Forcing.NameMixingRanks
 
 namespace OAI
 

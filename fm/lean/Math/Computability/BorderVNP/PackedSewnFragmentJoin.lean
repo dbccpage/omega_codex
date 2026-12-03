@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnFragmentProjection
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.PackedSewnFragmentProjection
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-! # Joining the physical retained-wire and exterior-port fragment lists -/
 

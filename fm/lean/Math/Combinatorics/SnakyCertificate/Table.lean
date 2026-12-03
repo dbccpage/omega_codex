@@ -1,10 +1,10 @@
-import combinatorics.snaky_certificate.Entries00
-import combinatorics.snaky_certificate.Entries01
-import combinatorics.snaky_certificate.Entries02
-import combinatorics.snaky_certificate.Entries03
-import combinatorics.snaky_certificate.Entries04
-import combinatorics.snaky_certificate.Entries05
-import combinatorics.snaky_certificate.Entries06
+import Combinatorics.SnakyCertificate.Entries00
+import Combinatorics.SnakyCertificate.Entries01
+import Combinatorics.SnakyCertificate.Entries02
+import Combinatorics.SnakyCertificate.Entries03
+import Combinatorics.SnakyCertificate.Entries04
+import Combinatorics.SnakyCertificate.Entries05
+import Combinatorics.SnakyCertificate.Entries06
 
 namespace OAI
 

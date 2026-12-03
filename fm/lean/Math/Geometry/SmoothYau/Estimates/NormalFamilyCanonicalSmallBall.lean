@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.limits.CompactProfileCanonicalSmallBall
-import geometry.smooth_yau.limits.ContinuousGradientIterated
-import geometry.smooth_yau.smoothness.AdmissibleCutoffWaveLocalizedDerivatives
+import Geometry.SmoothYau.Limits.CompactProfileCanonicalSmallBall
+import Geometry.SmoothYau.Limits.ContinuousGradientIterated
+import Geometry.SmoothYau.Smoothness.AdmissibleCutoffWaveLocalizedDerivatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HermitianDivergence
-import algebraic_geometry.complex_multiplication.hodge_comparison.HermitianVolumeDensity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HermitianDivergence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HermitianVolumeDensity
 
 /-! # Metric Coefficient Divergence -/
 

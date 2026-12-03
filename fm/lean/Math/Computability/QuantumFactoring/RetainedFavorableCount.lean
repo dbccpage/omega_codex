@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.VerifiedTreeBounds
-import computability.quantum_factoring.TableFavorableCount
-import computability.quantum_factoring.RetainedTable
+import Computability.QuantumFactoring.VerifiedTreeBounds
+import Computability.QuantumFactoring.TableFavorableCount
+import Computability.QuantumFactoring.RetainedTable
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import topology.artin_groups.parabolic_intersections.PointedCosetGeometry
+import Topology.ArtinGroups.ParabolicIntersections.PointedCosetGeometry
 import Mathlib
-import topology.artin_groups.harmonic.PositiveComponent
-import topology.artin_groups.harmonic.Coset
-import topology.artin_groups.harmonic.CosetProfile
+import Topology.ArtinGroups.Harmonic.PositiveComponent
+import Topology.ArtinGroups.Harmonic.Coset
+import Topology.ArtinGroups.Harmonic.CosetProfile
 
 namespace OAI
 

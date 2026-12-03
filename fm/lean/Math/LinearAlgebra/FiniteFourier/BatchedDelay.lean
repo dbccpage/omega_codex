@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.feedback.FeedbackTransfer
-import linear_algebra.finite_fourier.feedback.WalkCount
-import linear_algebra.finite_fourier.BatchedDictionary
+import LinearAlgebra.FiniteFourier.Feedback.FeedbackTransfer
+import LinearAlgebra.FiniteFourier.Feedback.WalkCount
+import LinearAlgebra.FiniteFourier.BatchedDictionary
 import Mathlib.LinearAlgebra.Vandermonde
 
 /-! # Delay dilation in a Vandermonde basis

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerGluing
-import algebraic_geometry.comparison.betti.open.SmoothNaturality
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerGluing
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothNaturality
 
 /-! # Kaehler Naturality -/
 

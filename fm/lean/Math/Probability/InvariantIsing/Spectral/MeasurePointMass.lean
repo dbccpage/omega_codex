@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.MeasureRBounds
-import probability.invariant_ising.haar.Rotation
+import Probability.InvariantIsing.Spectral.MeasureRBounds
+import Probability.InvariantIsing.Haar.Rotation
 
 namespace OAI
 

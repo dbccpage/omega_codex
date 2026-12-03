@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralClassicalPairing
-import mathematical_physics.defocusing_nls.spectrum.SpectralContinuousMultiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClassicalPairing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralContinuousMultiplier
 
 namespace OAI
 

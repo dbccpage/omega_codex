@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.CoerciveData
-import linear_algebra.moore.Concavity
+import Analysis.PDE.Dirichlet.CoerciveData
+import LinearAlgebra.Moore.Concavity
 
 open Filter Set
 open scoped Topology ComplexOrder

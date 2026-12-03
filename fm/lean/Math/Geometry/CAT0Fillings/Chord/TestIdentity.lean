@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.chord.Profile
-import geometry.cat0_fillings.chord.GroundProducts
+import Geometry.CAT0Fillings.Chord.Profile
+import Geometry.CAT0Fillings.Chord.GroundProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.Grading
-import algebraic_geometry.hilbert_scheme.presentations.graded.Exactness
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.Grading
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Exactness
 
 /-! # Graded Exactness -/
 

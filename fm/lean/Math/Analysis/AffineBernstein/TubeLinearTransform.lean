@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NewtonBasis
-import analysis.affine_bernstein.RadialAdjugateGL
+import Analysis.AffineBernstein.NewtonBasis
+import Analysis.AffineBernstein.RadialAdjugateGL
 
 namespace OAI
 

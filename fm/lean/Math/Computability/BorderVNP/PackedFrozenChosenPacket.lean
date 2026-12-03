@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenPreparedPacket
-import computability.border_vnp.PackedHistoryFrozenChosenPaths
-import computability.border_vnp.PackedSignedBundleOutput
+import Computability.BorderVNP.PackedFrozenPreparedPacket
+import Computability.BorderVNP.PackedHistoryFrozenChosenPaths
+import Computability.BorderVNP.PackedSignedBundleOutput
 
 /-! # Cell and bundle output at a genuine return of the chosen signed program -/
 

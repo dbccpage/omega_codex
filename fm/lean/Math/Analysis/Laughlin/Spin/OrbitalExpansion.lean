@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.Spectators
+import Analysis.Laughlin.Pair.Spectators
 
 namespace OAI
 

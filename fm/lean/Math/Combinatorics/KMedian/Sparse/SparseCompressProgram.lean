@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseAlgorithm
-import combinatorics.k_median.sparse.SparseListTrim
-import combinatorics.k_median.compression.CompressionBinaryProgram
+import Combinatorics.KMedian.Sparse.SparseAlgorithm
+import Combinatorics.KMedian.Sparse.SparseListTrim
+import Combinatorics.KMedian.Compression.CompressionBinaryProgram
 
 namespace OAI
 

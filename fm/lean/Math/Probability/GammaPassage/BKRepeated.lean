@@ -1,4 +1,4 @@
-import probability.gamma_passage.BKFamilies
+import Probability.GammaPassage.BKFamilies
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankFreshScalarBound
-import computability.border_vnp.ShortenDenseMeasurements
-import computability.border_vnp.ShortenEpochQuotientRecords
+import Computability.BorderVNP.PackedBankFreshScalarBound
+import Computability.BorderVNP.ShortenDenseMeasurements
+import Computability.BorderVNP.ShortenEpochQuotientRecords
 
 /-! # Local old-bin populations from the true output tile capacities
 

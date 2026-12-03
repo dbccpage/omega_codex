@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireElectedOutput
-import hierarchy.TaggedWireRepairStock
+import Hierarchy.TaggedWireElectedOutput
+import Hierarchy.TaggedWireRepairStock
 
 namespace OAI
 /-! # The ordinary and catalyst debits in the elected packet source -/

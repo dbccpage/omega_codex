@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PadicPowerSaturation
+import RepresentationTheory.Theta.Geometric.PadicPowerSaturation
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.Basis.Submodule
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTComparisonBridge
+import NumberTheory.TotientAsymptotic.PPTComparisonBridge
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

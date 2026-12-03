@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPeerTokenRead
+import Hierarchy.DescentTerminalPeerTokenRead
 
 namespace OAI
 /-! # The measured finite set of sender keys across both wings and all resident cells -/

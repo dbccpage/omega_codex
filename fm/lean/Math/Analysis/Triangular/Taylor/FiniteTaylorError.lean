@@ -1,6 +1,6 @@
-import analysis.triangular.construction.FiniteAssembly
-import analysis.triangular.construction.FinitePairBridge
-import analysis.triangular.construction.FiniteRemainder
+import Analysis.Triangular.Construction.FiniteAssembly
+import Analysis.Triangular.Construction.FinitePairBridge
+import Analysis.Triangular.Construction.FiniteRemainder
 
 namespace OAI
 

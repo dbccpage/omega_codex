@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ScalarSetupProgram
-import algorithms.subexponential_sat.CounterNormalizeProgram
-import algorithms.subexponential_sat.SubexpBlockAssembly
-import algorithms.subexponential_sat.SubexpSetupStorageCost
-import algorithms.subexponential_sat.RegisterResetProgram
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ScalarSetupProgram
+import Algorithms.SubexponentialSAT.CounterNormalizeProgram
+import Algorithms.SubexponentialSAT.SubexpBlockAssembly
+import Algorithms.SubexponentialSAT.SubexpSetupStorageCost
+import Algorithms.SubexponentialSAT.RegisterResetProgram
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

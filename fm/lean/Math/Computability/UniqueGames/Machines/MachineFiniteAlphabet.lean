@@ -1,7 +1,7 @@
 import Mathlib.Basic.Finite.Sigma
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineRepeat
-import computability.unique_games.Model
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineRepeat
+import Computability.UniqueGames.Model
 
 namespace OAI
 

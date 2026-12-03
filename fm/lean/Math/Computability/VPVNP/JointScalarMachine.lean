@@ -1,5 +1,5 @@
-import computability.vpvnp.JointScalarCount
-import computability.vpvnp.GrammarCoefficientBounds
+import Computability.VPVNP.JointScalarCount
+import Computability.VPVNP.GrammarCoefficientBounds
 
 /-!
 # Physical signed coefficient read for the joint integer system

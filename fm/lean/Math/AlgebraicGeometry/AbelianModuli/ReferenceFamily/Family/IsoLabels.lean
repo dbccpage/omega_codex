@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.Matrices
-import representation_theory.theta.geometric.intrinsic.IsoKernelComparison
-import representation_theory.theta.geometric.BaseChangeCancellation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.Matrices
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoKernelComparison
+import RepresentationTheory.Theta.Geometric.BaseChangeCancellation
 
 /-! # Iso Labels -/
 

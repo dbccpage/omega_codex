@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingParallelFrame
-import computability.border_vnp.ParseBatchVerifierMarkerSort
-import computability.border_vnp.ParseBatchVerifierCountEquations
+import Computability.BorderVNP.CrossingParallelFrame
+import Computability.BorderVNP.ParseBatchVerifierMarkerSort
+import Computability.BorderVNP.ParseBatchVerifierCountEquations
 
 /-!
 # Physical verification of the occurrence histogram

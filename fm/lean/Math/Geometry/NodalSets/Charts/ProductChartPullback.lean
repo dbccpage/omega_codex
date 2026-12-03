@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Basis.Prod
-import geometry.nodal_sets.charts.CircleChartFactor
+import Geometry.NodalSets.Charts.CircleChartFactor
 
 namespace OAI
 

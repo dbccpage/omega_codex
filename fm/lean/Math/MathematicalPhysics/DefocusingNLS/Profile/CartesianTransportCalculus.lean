@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.CartesianDirectionalCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianDirectionalCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedPhysicalLongIdealCap
+import Combinatorics.Progressions.Estimates.AllocatedPhysicalLongIdealCap
 
 namespace OAI
 

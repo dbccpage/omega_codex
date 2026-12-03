@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Choose.Vandermonde
-import number_theory.catalan.arithmetic.OddPrimeFilterDigits
+import NumberTheory.Catalan.Arithmetic.OddPrimeFilterDigits
 
 namespace OAI
 

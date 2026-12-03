@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Refinement
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBaseChangeNaturality
-import number_theory.padic_hodge.geometric_comparison.cech.PullbackProjection
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBaseChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.PullbackProjection
 
 /-! # Projected Cech LE -/
 

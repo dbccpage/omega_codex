@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TensorFiltration
-import combinatorics.chromatic.shuffle.CrossScalar
-import combinatorics.chromatic.walls.TensorFiltrationIdeals
-import combinatorics.chromatic.walls.LaurentPolynomialAction
+import Combinatorics.Chromatic.Shuffle.TensorFiltration
+import Combinatorics.Chromatic.Shuffle.CrossScalar
+import Combinatorics.Chromatic.Walls.TensorFiltrationIdeals
+import Combinatorics.Chromatic.Walls.LaurentPolynomialAction
 
 namespace OAI
 

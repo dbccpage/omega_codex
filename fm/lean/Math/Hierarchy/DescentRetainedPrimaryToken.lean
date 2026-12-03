@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedHomePrefix
-import hierarchy.DescentRetainedPrimitiveOrigin
-import hierarchy.DescentRetainedPacketMask
+import Hierarchy.DescentRetainedHomePrefix
+import Hierarchy.DescentRetainedPrimitiveOrigin
+import Hierarchy.DescentRetainedPacketMask
 
 namespace OAI
 /-! # The real preceding primitive of an inherited node at the physical primary -/

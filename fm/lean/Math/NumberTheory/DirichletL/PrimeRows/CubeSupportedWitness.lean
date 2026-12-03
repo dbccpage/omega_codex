@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.DetectorReady
-import number_theory.dirichlet_l.hecke.DetectorSupportedWitness
+import NumberTheory.DirichletL.PrimeRows.DetectorReady
+import NumberTheory.DirichletL.Hecke.DetectorSupportedWitness
 
 namespace OAI
 

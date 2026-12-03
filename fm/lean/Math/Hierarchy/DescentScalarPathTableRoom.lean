@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedTableDimensions
+import Hierarchy.DescentSignedTableDimensions
 
 namespace OAI
 /-! # The installed successor-neighbor book reserves an entry for every path -/

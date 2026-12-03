@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedParentValues
-import hierarchy.DescentOrdinaryMaterialRoute
+import Hierarchy.DescentDatedSignedParentValues
+import Hierarchy.DescentOrdinaryMaterialRoute
 
 namespace OAI
 /-! The actual two signed numerals under an equal natural capacity and a named

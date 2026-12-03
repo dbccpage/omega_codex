@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.uniform.PointedCenterRestriction
-import algebraic_geometry.resolution.blowups.global.ClosedCarrierBoundaryAtlas
-import algebraic_geometry.resolution.blowups.quotient.MixedBoundaryCenterLift
+import AlgebraicGeometry.Resolution.Blowups.Uniform.PointedCenterRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.ClosedCarrierBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Quotient.MixedBoundaryCenterLift
 
 /-! # Closed Carrier Pointed Lift -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFivePrimes
+import NumberTheory.TwoPointCorrelations.ModFivePrimes
 import Mathlib.NumberTheory.Chebyshev
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed

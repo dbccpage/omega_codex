@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PerturbedFreeOrderBounds
-import geometry.surface_immersion.correction.SupportedFreeLinearity
+import Geometry.SurfaceImmersion.Correction.PerturbedFreeOrderBounds
+import Geometry.SurfaceImmersion.Correction.SupportedFreeLinearity
 
 namespace OAI
 

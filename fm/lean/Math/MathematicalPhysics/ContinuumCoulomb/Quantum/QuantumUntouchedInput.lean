@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWireRelabel
-import mathematical_physics.continuum_coulomb.quantum.QuantumGateLocality
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWireRelabel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGateLocality
 
 namespace OAI
 

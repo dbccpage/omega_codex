@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketInitializeBridge
-import optimization.linear_programming.price_game.MarketAugmentMachineSolution
-import optimization.linear_programming.price_game.MarketFlowMachineCanonicalOutput
+import Optimization.LinearProgramming.PriceGame.MarketInitializeBridge
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineSolution
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineCanonicalOutput
 
 /-! Full signed rational price clearing on ordinary binary words, from the
 original input through LCM, augmentation and canonical zero-terminal readout. -/

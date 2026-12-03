@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedAttemptRows
-import hierarchy.TaggedWireReportedPath
+import Hierarchy.TaggedWireFundedAttemptRows
+import Hierarchy.TaggedWireReportedPath
 
 namespace OAI
 /-! # Assembly of the signed chronological row operators over all original tags -/

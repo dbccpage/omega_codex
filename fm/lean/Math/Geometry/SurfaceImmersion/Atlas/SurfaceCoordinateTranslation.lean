@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SurfaceScalarRepresentative
+import Geometry.SurfaceImmersion.Geometry.SurfaceScalarRepresentative
 
 namespace OAI
 

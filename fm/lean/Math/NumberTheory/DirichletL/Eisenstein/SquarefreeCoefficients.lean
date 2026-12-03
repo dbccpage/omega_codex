@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.PrimeGaussFactors
+import NumberTheory.DirichletL.Eisenstein.PrimeGaussFactors
 
 namespace OAI
 

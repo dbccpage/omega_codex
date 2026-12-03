@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PacketFourier
-import analysis.coulomb_ionization.thomas_fermi.ContractFunction
+import Analysis.CoulombIonization.Localization.PacketFourier
+import Analysis.CoulombIonization.ThomasFermi.ContractFunction
 
 namespace OAI
 

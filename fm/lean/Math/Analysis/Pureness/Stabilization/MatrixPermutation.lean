@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.MatrixPositive
+import Analysis.Pureness.Stabilization.MatrixPositive
 import Mathlib.Logic.Equiv.Fintype
 
 namespace OAI

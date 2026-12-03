@@ -1,6 +1,6 @@
-import geometry.conjugate_points.CompactMetric
-import geometry.conjugate_points.Continuation
-import geometry.conjugate_points.Returning
+import Geometry.ConjugatePoints.CompactMetric
+import Geometry.ConjugatePoints.Continuation
+import Geometry.ConjugatePoints.Returning
 
 namespace OAI
 

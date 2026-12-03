@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.PolynomialWeight
+import Analysis.Fourier.Restriction.PolynomialWeight
 
 open OAI.Analysis.Fourier.Wave
 

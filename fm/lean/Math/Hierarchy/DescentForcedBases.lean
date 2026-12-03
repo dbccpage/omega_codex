@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyCover
+import Hierarchy.DescentColonyCover
 
 namespace OAI
 /-! # The number of base splits a single initial overload can force -/

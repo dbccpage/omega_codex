@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSparseReportOrdinals
-import computability.border_vnp.FiniteEvaluatorCubeHostRetention
-import computability.border_vnp.CubeRoutePreparedEntry
+import Computability.BorderVNP.DiagonalSparseReportOrdinals
+import Computability.BorderVNP.FiniteEvaluatorCubeHostRetention
+import Computability.BorderVNP.CubeRoutePreparedEntry
 
 /-! # Original receiving owners on the actual native sparse emitter -/
 

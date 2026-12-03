@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DiskComponentBoundary
+import Analysis.CircleDomains.Topology.DiskComponentBoundary
 
 namespace OAI
 

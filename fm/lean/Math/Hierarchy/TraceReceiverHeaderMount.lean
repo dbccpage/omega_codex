@@ -1,7 +1,7 @@
-import hierarchy.GridStructuralHeader
-import hierarchy.TraceReceiverTemplateMount
-import three_flat.ram.TickMountedPins
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.GridStructuralHeader
+import Hierarchy.TraceReceiverTemplateMount
+import ThreeFlat.RAM.TickMountedPins
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Reading the authentic verifier template inside the selected receiver tape -/

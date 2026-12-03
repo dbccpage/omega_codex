@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalHistoryRows
-import computability.border_vnp.PackedTerminalRoutingFields
-import computability.border_vnp.PackedInheritedWorkWords
+import Computability.BorderVNP.PackedTerminalHistoryRows
+import Computability.BorderVNP.PackedTerminalRoutingFields
+import Computability.BorderVNP.PackedInheritedWorkWords
 
 /-! # Routing fields on the selected public profile of the enriched machine
 

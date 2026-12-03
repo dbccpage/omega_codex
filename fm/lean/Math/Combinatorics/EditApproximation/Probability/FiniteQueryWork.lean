@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalWarmupQuery
-import combinatorics.edit_approximation.geometry.RankedMemoWork
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmupQuery
+import Combinatorics.EditApproximation.Geometry.RankedMemoWork
 
 namespace OAI
 

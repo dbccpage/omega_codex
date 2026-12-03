@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Memory agreement across online descriptor calls

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.HomProducts
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Cech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.HomProducts
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Cech
 
 /-! # Arrow Tuples -/
 

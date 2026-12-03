@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.AlgebraicRoe
-import topology.coarse_assembly.PseudolocalAlgebra
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.AlgebraicRoe
+import Topology.CoarseAssembly.PseudolocalAlgebra
 
 namespace OAI
 

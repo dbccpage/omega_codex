@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.SupportedQuotientLatticeFaithful
+import Combinatorics.Progressions.Lattices.SupportedQuotientLatticeFaithful
 
 namespace OAI
 

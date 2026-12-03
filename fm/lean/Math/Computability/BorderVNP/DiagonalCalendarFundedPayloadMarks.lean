@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarSparsePlacementEvidence
-import computability.border_vnp.DiagonalCalendarSourceCellMarks
+import Computability.BorderVNP.DiagonalCalendarSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalCalendarSourceCellMarks
 
 /-! # Every issued report can read the marked factors of its true retained payload -/
 

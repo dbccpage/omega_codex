@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.CanonicalDescentFrames
-import algebraic_geometry.picard.poincare_bundle.GlobalPullbackFrame
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDescentFrames
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalPullbackFrame
 
 /-! # Descent Frame Ratio -/
 

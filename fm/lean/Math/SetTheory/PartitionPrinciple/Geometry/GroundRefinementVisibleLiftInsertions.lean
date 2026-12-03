@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundAbsentLiftRangeCollisions
-import set_theory.partition_principle.geometry.GroundRefinementRawTestMonotonicity
+import SetTheory.PartitionPrinciple.Geometry.GroundAbsentLiftRangeCollisions
+import SetTheory.PartitionPrinciple.Geometry.GroundRefinementRawTestMonotonicity
 
 namespace OAI
 

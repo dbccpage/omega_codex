@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.Nonseparation
+import Analysis.CircleDomains.Selection.Nonseparation
 
 namespace OAI
 

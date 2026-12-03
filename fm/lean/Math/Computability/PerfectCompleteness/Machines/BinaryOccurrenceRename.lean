@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.BinaryFormulaLemmas
+import Computability.PerfectCompleteness.Machines.BinaryFormulaLemmas
 
 namespace OAI
 

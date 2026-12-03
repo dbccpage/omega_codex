@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryPortCost
-import three_flat.diagonal.HistoryWork
+import ThreeFlat.Diagonal.HistoryPortCost
+import ThreeFlat.Diagonal.HistoryWork
 
 namespace OAI
 /-! # Additive per-ancestor charges for compiling selected cells -/

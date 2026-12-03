@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationExtraPreparation
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationExtraPreparation
 
 namespace OAI
 

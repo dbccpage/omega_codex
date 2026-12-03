@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.RationalConstraintCountBudget
-import combinatorics.progressions.estimates.NativeModelOrbit
+import Combinatorics.Progressions.Dynamics.RationalConstraintCountBudget
+import Combinatorics.Progressions.Estimates.NativeModelOrbit
 
 namespace OAI
 

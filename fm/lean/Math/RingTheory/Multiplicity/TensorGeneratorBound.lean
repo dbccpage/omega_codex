@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FiniteTensorBound
+import RingTheory.Multiplicity.FiniteTensorBound
 
 namespace OAI
 

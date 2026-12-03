@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedBirthFees
-import hierarchy.ProtocolRAMCatalystArchiveDates
-import hierarchy.ProtocolRAMCatalystPurchasedOrigin
+import Hierarchy.ProbeFixedBirthFees
+import Hierarchy.ProtocolRAMCatalystArchiveDates
+import Hierarchy.ProtocolRAMCatalystPurchasedOrigin
 
 namespace OAI
 /-! # Every negative catalyst word on the final invoice has a dated physical owner -/

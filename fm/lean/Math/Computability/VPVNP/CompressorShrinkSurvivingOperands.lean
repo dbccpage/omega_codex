@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkSelectedReadback
-import computability.vpvnp.CompressorShrinkAllocatedTables
-import computability.vpvnp.CompressorShrinkBundleAbsolute
+import Computability.VPVNP.CompressorShrinkSelectedReadback
+import Computability.VPVNP.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorShrinkBundleAbsolute
 
 /-! # Operands of the four surviving-role visits
 

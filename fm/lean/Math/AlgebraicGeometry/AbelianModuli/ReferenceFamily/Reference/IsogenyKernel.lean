@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualModel
-import algebraic_geometry.abelian_moduli.reference_family.reference.MarkedLevel
-import representation_theory.theta.geometric.IsogenyKernelLabels
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.MarkedLevel
+import RepresentationTheory.Theta.Geometric.IsogenyKernelLabels
 
 /-! # Isogeny Kernel -/
 

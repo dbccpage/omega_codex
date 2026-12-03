@@ -1,4 +1,4 @@
-import analysis.nodal_length.MassComparison
+import Analysis.NodalLength.MassComparison
 
 namespace OAI
 

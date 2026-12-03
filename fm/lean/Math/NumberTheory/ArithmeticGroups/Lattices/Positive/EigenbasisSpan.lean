@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.CommutingSymmetricWeights
-import number_theory.arithmetic_groups.lattices.InvolutionSpectralDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.CommutingSymmetricWeights
+import NumberTheory.ArithmeticGroups.Lattices.InvolutionSpectralDecomposition
 
 /-! # Eigenbasis Span -/
 

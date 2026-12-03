@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileXorSelect
-import computability.near_square_root.PhysicalWalshCompileXorRoute
-import computability.near_square_root.PhysicalWalshNodeSwapRouter
+import Computability.NearSquareRoot.PhysicalWalshCompileXorSelect
+import Computability.NearSquareRoot.PhysicalWalshCompileXorRoute
+import Computability.NearSquareRoot.PhysicalWalshNodeSwapRouter
 
 /-! # Physical correctness of the emitted five-pass Walsh column route -/
 

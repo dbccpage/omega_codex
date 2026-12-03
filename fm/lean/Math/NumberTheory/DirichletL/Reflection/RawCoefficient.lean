@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CrudeCoefficient
-import number_theory.dirichlet_l.reflection.RawTail
+import NumberTheory.DirichletL.Reflection.CrudeCoefficient
+import NumberTheory.DirichletL.Reflection.RawTail
 
 namespace OAI
 

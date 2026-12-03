@@ -1,8 +1,8 @@
-import category_theory.thomason.simplicial.BarycentricSupportInclusion
-import category_theory.thomason.simplicial.FaceSimplexLift
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.LastVertexWeakEquivalence
-import category_theory.thomason.simplicial.RealizationCellClosure
+import CategoryTheory.Thomason.Simplicial.BarycentricSupportInclusion
+import CategoryTheory.Thomason.Simplicial.FaceSimplexLift
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.LastVertexWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.RealizationCellClosure
 
 namespace OAI
 

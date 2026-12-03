@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPriorHeader
-import hierarchy.DescentSignedPrefix
-import hierarchy.DescentHaloPairRanks
+import Hierarchy.DescentDatedPriorHeader
+import Hierarchy.DescentSignedPrefix
+import Hierarchy.DescentHaloPairRanks
 
 namespace OAI
 /-! A single ordinary-stage issuance of raw and first-visit endpoints,

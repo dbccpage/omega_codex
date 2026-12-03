@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.RegularSectionCharts
-import arithmetic_geometry.descent.cm_variety.RelativeTensorPoints
+import ArithmeticGeometry.Descent.CMVariety.RegularSectionCharts
+import ArithmeticGeometry.Descent.CMVariety.RelativeTensorPoints
 
 /-! # Relative Product Maps -/
 

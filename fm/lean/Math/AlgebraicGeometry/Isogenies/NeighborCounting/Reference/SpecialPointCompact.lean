@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointChosenCriteria
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralSpecialCriteria
-import algebraic_geometry.isogenies.neighbor_counting.reference.SpecialPointIsogeny
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointChosenCriteria
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralSpecialCriteria
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.SpecialPointIsogeny
 
 /-! # Special Point Compact -/
 

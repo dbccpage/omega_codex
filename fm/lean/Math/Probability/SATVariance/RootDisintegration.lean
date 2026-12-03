@@ -1,4 +1,4 @@
-import probability.sat_variance.LifetimePotential
+import Probability.SATVariance.LifetimePotential
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularPairCircleIntegral
-import measure_theory.falconer.angular.AngularFarStationaryScale
+import MeasureTheory.Falconer.Angular.AngularPairCircleIntegral
+import MeasureTheory.Falconer.Angular.AngularFarStationaryScale
 
 namespace OAI
 

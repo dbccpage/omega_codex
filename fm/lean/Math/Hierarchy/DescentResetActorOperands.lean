@@ -1,5 +1,5 @@
-import hierarchy.DescentResetNewActorDirectory
-import hierarchy.DescentResetDenseOperand
+import Hierarchy.DescentResetNewActorDirectory
+import Hierarchy.DescentResetDenseOperand
 
 namespace OAI
 /-! # Packed sparse operands through the actual successor actor directory -/

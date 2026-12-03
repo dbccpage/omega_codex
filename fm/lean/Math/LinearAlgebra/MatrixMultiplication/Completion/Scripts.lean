@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.completion.RecursiveCompletion
+import LinearAlgebra.MatrixMultiplication.Completion.RecursiveCompletion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedNumberRates
-import hierarchy.DescentOperandWidth
+import Hierarchy.DescentSeedNumberRates
+import Hierarchy.DescentOperandWidth
 
 namespace OAI
 /-! # The installed operand width contains the dated donor and the full raw name -/

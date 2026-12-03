@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutationOrientedCompatibility
-import combinatorics.chromatic.quantum_torus.InfinityExpansionFaithful
-import combinatorics.chromatic.walls.MutationLaurentCompletion
-import combinatorics.chromatic.graded_algebra.LaurentRegradePure
+import Combinatorics.Chromatic.GradedAlgebra.MutationOrientedCompatibility
+import Combinatorics.Chromatic.QuantumTorus.InfinityExpansionFaithful
+import Combinatorics.Chromatic.Walls.MutationLaurentCompletion
+import Combinatorics.Chromatic.GradedAlgebra.LaurentRegradePure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.MonoidRingOrbitSpan
-import group_theory.polycyclic_recognition.algebra.OneSidedOrbitAscendingBase
+import GroupTheory.PolycyclicRecognition.Algebra.MonoidRingOrbitSpan
+import GroupTheory.PolycyclicRecognition.Algebra.OneSidedOrbitAscendingBase
 import Mathlib.RepresentationTheory.Basic
 
 namespace OAI

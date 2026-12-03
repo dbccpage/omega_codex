@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ComparablePositiveRebin
-import measure_theory.falconer.fourier.GoodSupportedKernelMajorant
+import MeasureTheory.Falconer.Estimates.ComparablePositiveRebin
+import MeasureTheory.Falconer.Fourier.GoodSupportedKernelMajorant
 
 namespace OAI
 

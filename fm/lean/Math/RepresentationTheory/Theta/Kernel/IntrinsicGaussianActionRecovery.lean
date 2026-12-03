@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicGaussianDisplacement
-import representation_theory.weil.adelic_splitting.Oscillator
+import RepresentationTheory.Theta.Kernel.IntrinsicGaussianDisplacement
+import RepresentationTheory.Weil.AdelicSplitting.Oscillator
 
 /-! # Intrinsic Gaussian Action Recovery -/
 

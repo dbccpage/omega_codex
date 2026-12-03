@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeLabelISAFramePass
+import Computability.BorderVNP.CubeLabelISAFramePass
 
 /-! # Separation of the incident-directory inputs from the bin cache
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierIntrinsicRepresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Cartier
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierIntrinsicRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Cartier
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafKernels
 
 /-! # Cartier Sheaf Kernels -/
 

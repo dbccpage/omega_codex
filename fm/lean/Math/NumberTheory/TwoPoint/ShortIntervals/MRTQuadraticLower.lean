@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterThermal
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterThermal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.KaplanskySelfAdjoint
+import Analysis.KadisonKastler.KaplanskySelfAdjoint
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
 import Mathlib.Analysis.Complex.Spectrum
 

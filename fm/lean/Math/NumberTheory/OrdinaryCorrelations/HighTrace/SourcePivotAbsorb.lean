@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SourcePivotFactor
-import number_theory.ordinary_correlations.high_trace.ExceptionalBudget
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourcePivotFactor
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExceptionalBudget
 
 namespace OAI
 

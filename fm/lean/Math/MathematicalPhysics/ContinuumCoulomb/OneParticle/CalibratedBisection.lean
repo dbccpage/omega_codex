@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedEvaluationComponents
-import mathematical_physics.continuum_coulomb.one_particle.CoulombTargetLipschitz
-import mathematical_physics.continuum_coulomb.programs.BisectionProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedEvaluationComponents
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombTargetLipschitz
+import MathematicalPhysics.ContinuumCoulomb.Programs.BisectionProgram
 
 namespace OAI
 

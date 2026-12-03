@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPreflightMaskRoom
-import hierarchy.DescentTerminalPublicSortBook
-import hierarchy.DescentTerminalPublicIdentity
-import hierarchy.DescentTerminalSiteControlBanks
+import Hierarchy.DescentTerminalPreflightMaskRoom
+import Hierarchy.DescentTerminalPublicSortBook
+import Hierarchy.DescentTerminalPublicIdentity
+import Hierarchy.DescentTerminalSiteControlBanks
 
 namespace OAI
 /-! # The complete earlier-address certificate for the genuinely paid terminal placement -/

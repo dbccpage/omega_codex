@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundRawStageRefinementTestActions
+import SetTheory.PartitionPrinciple.Forcing.GroundRawStageRefinementTestActions
 
 namespace OAI
 

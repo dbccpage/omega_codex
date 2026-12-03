@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsSharpScalar
+import NumberTheory.DirichletL.Detector.HighRowsSharpScalar
 
 namespace OAI
 

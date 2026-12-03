@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWindowTicket
-import hierarchy.DescentParallelIncidentPosition
+import Hierarchy.DescentResetWindowTicket
+import Hierarchy.DescentParallelIncidentPosition
 
 namespace OAI
 /-! # Counting the original chronological source ticket before the signed window scan -/

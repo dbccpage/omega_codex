@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SlopePartition
+import Analysis.LipschitzHilbert.Estimates.SlopePartition
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 namespace OAI

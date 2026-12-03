@@ -1,4 +1,4 @@
-import computability.vpvnp.BitSlotIndex
+import Computability.VPVNP.BitSlotIndex
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Tactic

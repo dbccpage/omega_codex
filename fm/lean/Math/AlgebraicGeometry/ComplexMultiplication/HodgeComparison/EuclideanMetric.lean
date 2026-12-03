@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.InverseMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.InverseMetric
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Euclidean Metric -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointRouteCore
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalJointRouteCore
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalNativeBootPinStart
 
 /-! # Measuring the profile and route of one actual supported signed prefix -/
 

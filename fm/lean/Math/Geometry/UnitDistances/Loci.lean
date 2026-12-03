@@ -1,4 +1,4 @@
-import geometry.unit_distances.Grid
+import Geometry.UnitDistances.Grid
 
 namespace OAI
 

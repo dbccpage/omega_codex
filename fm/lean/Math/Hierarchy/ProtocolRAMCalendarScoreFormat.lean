@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarMountedScores
-import hierarchy.ProtocolRAMCalendarStockAt
+import Hierarchy.ProtocolRAMCalendarMountedScores
+import Hierarchy.ProtocolRAMCalendarStockAt
 
 namespace OAI
 /-! # Installing the phase-wide price tables in the launched physical chart -/

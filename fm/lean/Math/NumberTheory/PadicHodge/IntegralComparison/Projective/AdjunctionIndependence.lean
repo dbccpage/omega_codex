@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.LocalAdjunction
-import number_theory.padic_hodge.integral_comparison.affine.AdjunctionIndependence
-import number_theory.padic_hodge.integral_comparison.projective.AmbientNormalization
-import number_theory.padic_hodge.integral_comparison.intrinsic.ClosedFormRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.LocalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.AdjunctionIndependence
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AmbientNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ClosedFormRestriction
 
 /-! # Adjunction Independence -/
 

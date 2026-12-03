@@ -1,5 +1,5 @@
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphTree
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphTree
 
 namespace OAI
 

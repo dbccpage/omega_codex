@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedRepairFits
-import hierarchy.ProbeFixedStockOperands
-import hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProbeFixedRepairFits
+import Hierarchy.ProbeFixedStockOperands
+import Hierarchy.ProbeFixedNativeStockRun
 
 namespace OAI
 /-! # A fitted native paid strip on every admitted dated ballot -/

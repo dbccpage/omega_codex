@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.RegularMomentTransport
+import Analysis.Conductivity.Branching.RegularMomentTransport
 
 namespace OAI
 

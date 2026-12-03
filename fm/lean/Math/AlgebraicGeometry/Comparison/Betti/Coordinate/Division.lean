@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.DivisionParameters
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DivisionParameters
 
 /-! # Division -/
 

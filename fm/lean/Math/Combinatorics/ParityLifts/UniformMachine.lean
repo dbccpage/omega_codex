@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformLeaf
+import Combinatorics.ParityLifts.UniformLeaf
 
 namespace OAI
 

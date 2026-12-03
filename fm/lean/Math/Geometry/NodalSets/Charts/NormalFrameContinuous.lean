@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.NormalFramePhase
+import Geometry.NodalSets.Charts.NormalFramePhase
 
 namespace OAI
 

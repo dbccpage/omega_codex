@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.LimitConformality
+import Analysis.CircleDomains.Uniformization.LimitConformality
 import Mathlib.Analysis.Complex.AbsMax
 import Mathlib.Analysis.Analytic.IsolatedZeros
 

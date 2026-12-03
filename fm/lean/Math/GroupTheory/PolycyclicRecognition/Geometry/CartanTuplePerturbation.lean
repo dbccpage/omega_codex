@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPerturbedBox
-import group_theory.polycyclic_recognition.analysis.HaarPrefixCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPerturbedBox
+import GroupTheory.PolycyclicRecognition.Analysis.HaarPrefixCoordinates
 
 namespace OAI
 

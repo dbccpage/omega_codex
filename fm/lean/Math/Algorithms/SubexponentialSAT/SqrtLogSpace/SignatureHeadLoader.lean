@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoaderCore
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeContract
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoaderCore
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeContract
 
 /-! The concrete head-loader is specialized to actual node bootstrap data.
 All physical entry contracts are discharged by the native cache producer. -/

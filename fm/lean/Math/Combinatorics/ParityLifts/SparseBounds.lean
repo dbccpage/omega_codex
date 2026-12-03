@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SparseTree
+import Combinatorics.ParityLifts.SparseTree
 
 namespace OAI
 

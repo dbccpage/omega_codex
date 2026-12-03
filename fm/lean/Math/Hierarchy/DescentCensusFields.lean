@@ -1,5 +1,5 @@
-import hierarchy.DescentMarkedCensus
-import hierarchy.DescentCensusScale
+import Hierarchy.DescentMarkedCensus
+import Hierarchy.DescentCensusScale
 
 namespace OAI
 /-! # Genuine old cable and site fields used by each census pass -/

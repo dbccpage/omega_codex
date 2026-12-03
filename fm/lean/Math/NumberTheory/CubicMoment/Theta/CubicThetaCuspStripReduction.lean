@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaTranslatedCuspStrip
-import number_theory.cubic_moment.theta.CubicThetaEisensteinCusp
-import number_theory.cubic_moment.theta.CubicThetaCompactHeight
+import NumberTheory.CubicMoment.Theta.CubicThetaTranslatedCuspStrip
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinCusp
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactHeight
 
 namespace OAI
 

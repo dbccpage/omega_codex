@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CharacterLaw
-import analysis.irrational_rotation.model.ScalarSampling
+import Analysis.IrrationalRotation.Model.CharacterLaw
+import Analysis.IrrationalRotation.Model.ScalarSampling
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 namespace OAI

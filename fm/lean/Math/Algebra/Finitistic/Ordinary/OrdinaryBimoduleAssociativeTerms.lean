@@ -1,7 +1,7 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleAssociativity
-import algebra.finitistic.ordinary.OrdinaryLeftTensorCongruence
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorTerms
-import algebra.finitistic.ordinary.OrdinaryMiddleTensorFunctors
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleAssociativity
+import Algebra.Finitistic.Ordinary.OrdinaryLeftTensorCongruence
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorTerms
+import Algebra.Finitistic.Ordinary.OrdinaryMiddleTensorFunctors
 
 namespace OAI
 noncomputable section

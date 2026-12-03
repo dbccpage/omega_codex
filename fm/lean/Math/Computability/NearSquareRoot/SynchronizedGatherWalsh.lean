@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBitAddress
-import computability.near_square_root.SynchronizedWalshLow
+import Computability.NearSquareRoot.SynchronizedBitAddress
+import Computability.NearSquareRoot.SynchronizedWalshLow
 
 /-! # The physical Walsh pass after gathering its selected positions -/
 

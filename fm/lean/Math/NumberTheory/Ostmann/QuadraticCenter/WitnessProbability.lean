@@ -1,5 +1,5 @@
 import Mathlib.Analysis.MeanInequalitiesPow
-import number_theory.ostmann.quadratic_center.PrimeProductPositive
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductPositive
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.product.ProductCocycleWindow
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
-import analysis.irrational_rotation.sampling.MixedRadixCircle
-import analysis.irrational_rotation.model.MixedRadixCircle
-import analysis.irrational_rotation.sampling.CircleCharacterDynamics
+import Analysis.IrrationalRotation.Product.ProductCocycleWindow
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Sampling.MixedRadixCircle
+import Analysis.IrrationalRotation.Model.MixedRadixCircle
+import Analysis.IrrationalRotation.Sampling.CircleCharacterDynamics
 
 namespace OAI
 

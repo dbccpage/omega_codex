@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.EmpiricalGramBound
-import probability.sk_gap.localization.CompactTube
+import Probability.SKGap.Localization.EmpiricalGramBound
+import Probability.SKGap.Localization.CompactTube
 
 namespace OAI
 

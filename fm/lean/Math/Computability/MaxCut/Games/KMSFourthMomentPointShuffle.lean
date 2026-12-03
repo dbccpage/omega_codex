@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSAnalyticHybridEnergyImageTransportCore
+import Computability.MaxCut.Games.KMSAnalyticHybridEnergyImageTransportCore
 
 namespace OAI
 

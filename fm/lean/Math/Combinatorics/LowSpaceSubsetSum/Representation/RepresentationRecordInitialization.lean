@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredRow
-import combinatorics.low_space_subset_sum.representation.RepresentationRecordSort
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredRow
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationRecordSort
 
 namespace OAI
 

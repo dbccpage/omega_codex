@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedScaledPenalty
-import combinatorics.contingency_tables.rooted.ForestAffineProgram
+import Combinatorics.ContingencyTables.Rooted.RootedScaledPenalty
+import Combinatorics.ContingencyTables.Rooted.ForestAffineProgram
 
 namespace OAI
 

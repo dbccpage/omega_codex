@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Poisson
+import Analysis.PDE.Schauder.Calculus.Schauder.Poisson
 
 /-! A normalized, genuine inverse of the Euclidean Laplacian on compact smooth data. -/
 

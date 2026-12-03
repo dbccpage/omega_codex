@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.TripleLadderIntertwining
-import analysis.laughlin.three_body.GramSlice
+import Analysis.Laughlin.Spin.TripleLadderIntertwining
+import Analysis.Laughlin.ThreeBody.GramSlice
 
 namespace OAI
 

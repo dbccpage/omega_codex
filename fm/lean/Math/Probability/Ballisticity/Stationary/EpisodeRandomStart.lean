@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.StageExponentialScales
-import probability.ballisticity.stationary.EpisodeAdapted
+import Probability.Ballisticity.Estimates.StageExponentialScales
+import Probability.Ballisticity.Stationary.EpisodeAdapted
 
 namespace OAI
 

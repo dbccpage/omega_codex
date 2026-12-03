@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.SobolevOrder
+import Geometry.Riemannian.HarmonicCore.SobolevOrder
 
 namespace OAI
 

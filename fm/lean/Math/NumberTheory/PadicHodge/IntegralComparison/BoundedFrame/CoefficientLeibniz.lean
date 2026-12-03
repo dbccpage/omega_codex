@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafProduct
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafProduct
 
 /-! # Coefficient Leibniz -/
 

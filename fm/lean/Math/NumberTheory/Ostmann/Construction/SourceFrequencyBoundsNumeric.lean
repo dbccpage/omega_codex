@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightScaleNumerics
-import number_theory.ostmann.construction.GiantWindowScale
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightScaleNumerics
+import NumberTheory.Ostmann.Construction.GiantWindowScale
 
 namespace OAI
 

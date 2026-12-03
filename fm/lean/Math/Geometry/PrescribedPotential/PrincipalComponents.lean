@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.ComplexHessian
-import geometry.prescribed_potential.MatrixHilbertCoordinates
-import geometry.prescribed_potential.MatrixWirtinger
-import geometry.prescribed_potential.ScalarPrincipalWirtinger
+import Geometry.PrescribedPotential.ComplexHessian
+import Geometry.PrescribedPotential.MatrixHilbertCoordinates
+import Geometry.PrescribedPotential.MatrixWirtinger
+import Geometry.PrescribedPotential.ScalarPrincipalWirtinger
 
 namespace OAI
 

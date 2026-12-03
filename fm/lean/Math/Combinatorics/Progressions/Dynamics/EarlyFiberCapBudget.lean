@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CanonicalConstantDensityBound
+import Combinatorics.Progressions.Probability.CanonicalConstantDensityBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.prime_template_program.PrimeRoutedBlocks
-import linear_algebra.finite_fourier.CircuitRingCombine
+import LinearAlgebra.FiniteFourier.PrimeTemplateProgram.PrimeRoutedBlocks
+import LinearAlgebra.FiniteFourier.CircuitRingCombine
 
 /-! # Sharing endpoint transforms in a free routing rectangle
 

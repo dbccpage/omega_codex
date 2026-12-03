@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.NormalDivisors
+import AlgebraicGeometry.NumericalDimension.NormalDivisors
 
 namespace OAI
 

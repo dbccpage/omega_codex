@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.DyadicEntrySize
-import optimization.linear_programming.lattice.ShortSelectorCore
-import optimization.linear_programming.lattice.QuerySize
-import optimization.linear_programming.lattice.LLLRational
+import Optimization.LinearProgramming.Lattice.DyadicEntrySize
+import Optimization.LinearProgramming.Lattice.ShortSelectorCore
+import Optimization.LinearProgramming.Lattice.QuerySize
+import Optimization.LinearProgramming.Lattice.LLLRational
 
 /-! Encoded sizes of the explicit rational graph-lattice inputs to LLL. -/
 

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.FilteredRow
+import Combinatorics.LowSpaceSubsetSum.Streams.FilteredRow
 import Mathlib.Data.List.Sort
 
 namespace OAI

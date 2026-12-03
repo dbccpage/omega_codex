@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.crossings.CrossingEstimate
-import probability.ballisticity.crossings.CrossingGap
-import probability.ballisticity.estimates.RapidDecay
+import Probability.Ballisticity.Crossings.CrossingEstimate
+import Probability.Ballisticity.Crossings.CrossingGap
+import Probability.Ballisticity.Estimates.RapidDecay
 
 namespace OAI
 

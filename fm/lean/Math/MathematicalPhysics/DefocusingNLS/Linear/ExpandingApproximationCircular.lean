@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingApproximationPower
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingApproximationPower
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuadraticTensorMap
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicTensorDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuadraticTensorMap
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicTensorDensity
 
 /-! # Quadratic Tensor Equiv -/
 

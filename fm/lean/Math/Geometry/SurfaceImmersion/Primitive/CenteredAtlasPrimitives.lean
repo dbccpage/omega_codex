@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CenteredConvexPhase
-import geometry.surface_immersion.primitive.CurvedAtlasPrimitives
+import Geometry.SurfaceImmersion.Atlas.CenteredConvexPhase
+import Geometry.SurfaceImmersion.Primitive.CurvedAtlasPrimitives
 
 namespace OAI
 

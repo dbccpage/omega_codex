@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.ReservoirCycles
+import Combinatorics.CycleDecomposition.ReservoirCycles
 
 namespace OAI
 

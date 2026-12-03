@@ -1,8 +1,8 @@
-import hierarchy.DescentResetStemGroupRanks
-import hierarchy.DescentPackedSumWords
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentGLScoreRAM
-import hierarchy.DescentSparseBinLookup
+import Hierarchy.DescentResetStemGroupRanks
+import Hierarchy.DescentPackedSumWords
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentGLScoreRAM
+import Hierarchy.DescentSparseBinLookup
 
 namespace OAI
 /-! # Packing an observed reset-group permutation once for the whole host array -/

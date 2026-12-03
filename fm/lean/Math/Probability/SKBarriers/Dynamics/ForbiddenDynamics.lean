@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.dynamics.ClockEndpoint
-import probability.sk_barriers.coverage.FiniteCoverageMixing
-import probability.sk_barriers.dynamics.GreedyEventual
+import Probability.SKBarriers.Dynamics.ClockEndpoint
+import Probability.SKBarriers.Coverage.FiniteCoverageMixing
+import Probability.SKBarriers.Dynamics.GreedyEventual
 
 namespace OAI
 

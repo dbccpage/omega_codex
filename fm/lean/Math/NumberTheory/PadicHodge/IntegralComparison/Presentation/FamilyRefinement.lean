@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresentationMap
-import number_theory.padic_hodge.integral_comparison.CoveringPresentationResolution
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresentationMap
+import NumberTheory.PadicHodge.IntegralComparison.CoveringPresentationResolution
 
 /-! # Family Refinement -/
 

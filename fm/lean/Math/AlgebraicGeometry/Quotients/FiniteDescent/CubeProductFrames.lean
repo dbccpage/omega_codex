@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductBase
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductBase
 
 /-! # Cube Product Frames -/
 

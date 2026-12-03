@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.SymmetricDual
-import representation_theory.foulkes_howe.FiniteDimension
+import RepresentationTheory.FoulkesHowe.SymmetricDual
+import RepresentationTheory.FoulkesHowe.FiniteDimension
 
 namespace OAI
 

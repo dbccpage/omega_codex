@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.FirstSeamFunction
+import Geometry.CubicTorus.Profiles.FirstSeamFunction
 
 namespace OAI
 

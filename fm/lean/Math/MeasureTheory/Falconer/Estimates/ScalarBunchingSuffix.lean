@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarGroupedTreeGain
+import MeasureTheory.Falconer.Estimates.ScalarGroupedTreeGain
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

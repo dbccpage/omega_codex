@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.InvariantSubspaceDeterminant
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantSubspaceDeterminant
 import Mathlib.LinearAlgebra.Quotient.Basic
 
 namespace OAI

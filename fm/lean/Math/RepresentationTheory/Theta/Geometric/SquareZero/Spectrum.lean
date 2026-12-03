@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.square_zero.LinearDetection
+import RepresentationTheory.Theta.Geometric.SquareZero.LinearDetection
 import Mathlib.AlgebraicGeometry.AffineScheme
 import Mathlib.RingTheory.Ideal.Prime
 

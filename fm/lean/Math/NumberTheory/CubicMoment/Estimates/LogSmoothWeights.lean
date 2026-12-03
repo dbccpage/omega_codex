@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallTwistSmoothMoment
+import NumberTheory.CubicMoment.Estimates.SmallTwistSmoothMoment
 
 namespace OAI
 

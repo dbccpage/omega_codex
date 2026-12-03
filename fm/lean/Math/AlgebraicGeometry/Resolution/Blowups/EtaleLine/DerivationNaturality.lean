@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.retracted.HypersurfaceCenters
-import algebraic_geometry.resolution.blowups.etale.ModuleDerivations
+import AlgebraicGeometry.Resolution.Blowups.Retracted.HypersurfaceCenters
+import AlgebraicGeometry.Resolution.Blowups.Etale.ModuleDerivations
 
 /-! # Derivation Naturality -/
 

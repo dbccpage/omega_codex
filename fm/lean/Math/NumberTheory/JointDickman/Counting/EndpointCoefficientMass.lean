@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.TwoFormHarmonic
-import number_theory.joint_dickman.counting.CoefficientDomination
+import NumberTheory.JointDickman.Arithmetic.TwoFormHarmonic
+import NumberTheory.JointDickman.Counting.CoefficientDomination
 
 namespace OAI
 

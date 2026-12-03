@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepNative
-import computability.integer_multiplication.staff.Nat
+import Computability.NearSquareRoot.SynchronizedPermutationSweepNative
+import Computability.IntegerMultiplication.Staff.Nat
 
 /-! # Bounded prepared switches on the original ungrouped physical array -/
 

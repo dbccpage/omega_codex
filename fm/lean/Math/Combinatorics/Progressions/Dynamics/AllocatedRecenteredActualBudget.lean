@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedCoverLogBounds
-import combinatorics.progressions.sampling.AllocatedReferenceIdealSampling
-import combinatorics.progressions.sampling.AllocatedUnifiedSamplingBudget
+import Combinatorics.Progressions.Estimates.AllocatedCoverLogBounds
+import Combinatorics.Progressions.Sampling.AllocatedReferenceIdealSampling
+import Combinatorics.Progressions.Sampling.AllocatedUnifiedSamplingBudget
 
 namespace OAI
 

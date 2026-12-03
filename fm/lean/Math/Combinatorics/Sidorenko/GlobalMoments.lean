@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Charts
+import Combinatorics.Sidorenko.Charts
 
 namespace OAI
 

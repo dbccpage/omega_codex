@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPackedPopulation
-import hierarchy.DescentTerminalMaskPage
+import Hierarchy.DescentTerminalPackedPopulation
+import Hierarchy.DescentTerminalMaskPage
 
 namespace OAI
 /-! # Terminal resident books at arbitrary occupied group/block slots of one host -/

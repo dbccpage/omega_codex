@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.TransverseCoordinateEnergy
-import geometry.rcd.sobolev.SobolevLevelChain
+import Geometry.RCD.Coordinates.TransverseCoordinateEnergy
+import Geometry.RCD.Sobolev.SobolevLevelChain
 
 namespace OAI
 

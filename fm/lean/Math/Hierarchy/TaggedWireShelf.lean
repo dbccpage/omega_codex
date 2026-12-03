@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSelectors
-import hierarchy.ProtocolRAMAdmission
+import Hierarchy.TaggedWireSelectors
+import Hierarchy.ProtocolRAMAdmission
 
 namespace OAI
 /-! # Native histogram fields on the immutable selector shelf -/

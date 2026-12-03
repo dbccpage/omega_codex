@@ -1,4 +1,4 @@
-import probability.radial_transition.SpatialProducts
+import Probability.RadialTransition.SpatialProducts
 
 namespace OAI
 

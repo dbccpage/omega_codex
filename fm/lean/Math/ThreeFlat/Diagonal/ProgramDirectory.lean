@@ -1,4 +1,4 @@
-import three_flat.diagonal.ProgramDirectoryData
+import ThreeFlat.Diagonal.ProgramDirectoryData
 
 namespace OAI
 /-! # Branch-independent raw histogram lengths of the actual binary program -/

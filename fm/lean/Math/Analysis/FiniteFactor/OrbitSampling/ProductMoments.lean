@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.PhaseSelfMoment
-import analysis.finite_factor.orbit_sampling.IdealProduct
+import Analysis.FiniteFactor.OrbitSampling.PhaseSelfMoment
+import Analysis.FiniteFactor.OrbitSampling.IdealProduct
 
 namespace OAI
 

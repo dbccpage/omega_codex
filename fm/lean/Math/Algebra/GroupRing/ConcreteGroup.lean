@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.CycleLists
-import algebra.group_ring.Path
+import Algebra.GroupRing.CycleLists
+import Algebra.GroupRing.Path
 
 namespace OAI
 

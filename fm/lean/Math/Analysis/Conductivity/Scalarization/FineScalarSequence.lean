@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.conductivity.scalarization.ApproxScalar
-import analysis.conductivity.geometry.RegularRegionCongrSubset
-import analysis.conductivity.scalarization.WeakDensityLp
-import analysis.conductivity.scalarization.UpdateFieldPair
-import analysis.conductivity.scalarization.DefectMeasure
-import analysis.conductivity.sobolev.WeakCompactHilbert
+import Analysis.Conductivity.Scalarization.ApproxScalar
+import Analysis.Conductivity.Geometry.RegularRegionCongrSubset
+import Analysis.Conductivity.Scalarization.WeakDensityLp
+import Analysis.Conductivity.Scalarization.UpdateFieldPair
+import Analysis.Conductivity.Scalarization.DefectMeasure
+import Analysis.Conductivity.Sobolev.WeakCompactHilbert
 
 namespace OAI
 

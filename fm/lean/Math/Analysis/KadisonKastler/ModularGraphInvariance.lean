@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TomitaRootDomain
-import analysis.kadison_kastler.ModularRootCommutation
+import Analysis.KadisonKastler.TomitaRootDomain
+import Analysis.KadisonKastler.ModularRootCommutation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldExternalFirstCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointCohomologyEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.NontrivialPoincarePointSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldExternalFirstCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointCohomologyEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NontrivialPoincarePointSections
 
 /-! # Nontrivial Poincare Point Cohomology -/
 

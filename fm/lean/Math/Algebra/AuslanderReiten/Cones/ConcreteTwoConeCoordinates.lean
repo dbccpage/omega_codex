@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.EvaluatedMiddleShift
-import algebra.auslander_reiten.cones.TwoConeKoszulCoordinates
+import Algebra.AuslanderReiten.Evaluation.EvaluatedMiddleShift
+import Algebra.AuslanderReiten.Cones.TwoConeKoszulCoordinates
 
 namespace OAI
 

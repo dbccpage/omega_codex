@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenInverseRanks
-import computability.border_vnp.DiagonalGuardedOwnerCongr
+import Computability.BorderVNP.PackedFrozenInverseRanks
+import Computability.BorderVNP.DiagonalGuardedOwnerCongr
 
 /-! # The reported private program on each genuine sparse cell -/
 

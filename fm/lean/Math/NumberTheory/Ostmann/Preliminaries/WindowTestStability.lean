@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.DensityStability
-import number_theory.ostmann.preliminaries.Sizes
-import number_theory.ostmann.preliminaries.WindowAverages
+import NumberTheory.Ostmann.Preliminaries.DensityStability
+import NumberTheory.Ostmann.Preliminaries.Sizes
+import NumberTheory.Ostmann.Preliminaries.WindowAverages
 
 namespace OAI
 

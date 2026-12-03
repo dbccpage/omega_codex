@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.BishopDiscRadialExpansion
+import Analysis.SymmetricDomains.BishopDiscRadialExpansion
 
 namespace OAI
 

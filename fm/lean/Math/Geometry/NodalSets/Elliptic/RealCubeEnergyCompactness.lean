@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealCountableScalarCompactness
-import geometry.nodal_sets.elliptic.RealCubeCellDistance
-import geometry.nodal_sets.elliptic.RealFiniteWeightedCauchy
+import Geometry.NodalSets.Elliptic.RealCountableScalarCompactness
+import Geometry.NodalSets.Elliptic.RealCubeCellDistance
+import Geometry.NodalSets.Elliptic.RealFiniteWeightedCauchy
 
 namespace OAI
 

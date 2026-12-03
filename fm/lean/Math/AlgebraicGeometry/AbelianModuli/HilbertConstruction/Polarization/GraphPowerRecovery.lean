@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.PolarizationGraphPowerRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosureFieldPullbackEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.PolarizedDualHomDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.PolarizationGraphPowerRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosureFieldPullbackEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.PolarizedDualHomDetection
 
 /-! # Graph Power Recovery -/
 

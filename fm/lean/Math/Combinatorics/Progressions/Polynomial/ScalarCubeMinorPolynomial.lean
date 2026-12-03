@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CoordinateDeterminant
-import combinatorics.progressions.sampling.ScalarCubeGridCoordinates
+import Combinatorics.Progressions.Geometry.CoordinateDeterminant
+import Combinatorics.Progressions.Sampling.ScalarCubeGridCoordinates
 
 namespace OAI
 

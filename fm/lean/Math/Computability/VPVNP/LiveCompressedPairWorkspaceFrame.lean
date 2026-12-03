@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorPrefixFrames
-import computability.vpvnp.LiveCompressedPairProtection
+import Computability.VPVNP.CompressorPrefixFrames
+import Computability.VPVNP.LiveCompressedPairProtection
 
 /-! # The compressed-pair tags and headers across reachable online calls -/
 

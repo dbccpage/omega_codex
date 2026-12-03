@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.Observation
+import Probability.FreeIsing.Brownian.Observation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.Quotient
-import number_theory.arithmetic_groups.Action
+import RepresentationTheory.Theta.Geometric.Period.Quotient
+import NumberTheory.ArithmeticGroups.Action
 
 /-! # Action -/
 

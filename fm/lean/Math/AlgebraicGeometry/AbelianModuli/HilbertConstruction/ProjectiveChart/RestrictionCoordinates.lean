@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.HomogeneousRestrictions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CanonicalChartSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.HomogeneousRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CanonicalChartSections
 
 /-! # Restriction Coordinates -/
 

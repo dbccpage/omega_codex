@@ -1,5 +1,5 @@
-import three_flat.ram.TickClearLink
-import three_flat.ram.HistoryInterpreterTail
+import ThreeFlat.RAM.TickClearLink
+import ThreeFlat.RAM.HistoryInterpreterTail
 
 namespace OAI
 /-! # Weighted history evaluation from an arbitrary caller register frame -/

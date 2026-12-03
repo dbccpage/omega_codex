@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundFlatCopyGraphs
+import SetTheory.PartitionPrinciple.Definability.GroundFlatCopyGraphs
 
 namespace OAI
 

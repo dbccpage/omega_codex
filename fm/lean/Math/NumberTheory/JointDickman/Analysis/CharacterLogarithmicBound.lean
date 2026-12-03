@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterMiddleSum
-import number_theory.joint_dickman.analysis.CharacterFrequencyScales
+import NumberTheory.JointDickman.Analysis.CharacterMiddleSum
+import NumberTheory.JointDickman.Analysis.CharacterFrequencyScales
 
 namespace OAI
 

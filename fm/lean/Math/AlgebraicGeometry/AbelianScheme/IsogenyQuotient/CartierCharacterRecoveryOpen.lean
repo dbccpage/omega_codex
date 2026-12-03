@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterEqualityOpen
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.ParameterCharacterRecovery
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CharZeroFieldParameters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.KilledGroupEtale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterEqualityOpen
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.ParameterCharacterRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CharZeroFieldParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.KilledGroupEtale
 
 /-! # Cartier Character Recovery Open -/
 

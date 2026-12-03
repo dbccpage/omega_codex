@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryTreeParameters
-import number_theory.ostmann.construction.CanonicalHistory
+import NumberTheory.Ostmann.Arithmetic.HistoryTreeParameters
+import NumberTheory.Ostmann.Construction.CanonicalHistory
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedReduction
-import number_theory.cubic_moment.theta.CubicThetaCentralRestrictedNoStopParameters
-import number_theory.cubic_moment.theta.CubicThetaCentralScaleFirstReduction
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralRestrictedNoStopParameters
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralScaleFirstReduction
 
 namespace OAI
 

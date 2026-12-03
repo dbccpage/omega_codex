@@ -1,4 +1,4 @@
-import model_theory.choiceless.Gaussian
+import ModelTheory.Choiceless.Gaussian
 
 namespace OAI
 

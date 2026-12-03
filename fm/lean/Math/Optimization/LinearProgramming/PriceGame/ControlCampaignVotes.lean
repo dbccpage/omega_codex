@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Campaign
+import Optimization.LinearProgramming.PriceGame.Campaign
 
 /-! # The outer price-game campaign as a streaming vote count
 

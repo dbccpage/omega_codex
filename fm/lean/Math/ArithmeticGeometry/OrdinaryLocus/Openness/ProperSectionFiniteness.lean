@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.AmpleEmbeddingPower
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveCohomologyFiniteness
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleEmbeddingPower
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveCohomologyFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 
 /-! # Proper Section Finiteness -/
 

@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarRawNull
-import geometry.relativity.cks.ConeSupport
+import Geometry.Relativity.CKS.CollarRawNull
+import Geometry.Relativity.CKS.ConeSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.nodal_length.Model
+import Analysis.NodalLength.Model
 
 namespace OAI
 

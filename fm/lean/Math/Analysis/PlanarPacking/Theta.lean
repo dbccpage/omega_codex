@@ -1,4 +1,4 @@
-import analysis.planar_packing.GaussianSeries
+import Analysis.PlanarPacking.GaussianSeries
 
 namespace OAI
 

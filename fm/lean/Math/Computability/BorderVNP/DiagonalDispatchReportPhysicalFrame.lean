@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalObservedDispatchReportRows
+import Computability.BorderVNP.DiagonalObservedDispatchReportRows
 
 /-! # Transport of the issued report reads to the processor's frame -/
 

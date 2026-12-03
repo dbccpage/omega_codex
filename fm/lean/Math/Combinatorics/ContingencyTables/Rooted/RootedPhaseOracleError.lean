@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseWords
-import combinatorics.contingency_tables.rooted.RootedMultiplierUpdate
-import combinatorics.contingency_tables.counting.CompanionPhaseOracleError
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseWords
+import Combinatorics.ContingencyTables.Rooted.RootedMultiplierUpdate
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseOracleError
 
 namespace OAI
 

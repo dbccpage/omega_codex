@@ -1,4 +1,4 @@
-import analysis.disk_maximal.BandBounds
+import Analysis.DiskMaximal.BandBounds
 
 namespace OAI
 

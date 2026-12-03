@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RescaledMajorIntegral
-import number_theory.joint_dickman.amplification.MajorArcErrorSum
+import NumberTheory.JointDickman.Amplification.RescaledMajorIntegral
+import NumberTheory.JointDickman.Amplification.MajorArcErrorSum
 
 namespace OAI
 

@@ -2,7 +2,7 @@ import Mathlib.Algebra.MonoidAlgebra.Basic
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import algebra.finitistic.selection.MatrixModel
+import Algebra.Finitistic.Selection.MatrixModel
 
 namespace OAI
 open scoped BigOperators

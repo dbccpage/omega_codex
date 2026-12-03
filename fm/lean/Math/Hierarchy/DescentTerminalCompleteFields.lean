@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCountWidthPair
-import hierarchy.DescentTerminalPrimitiveFrames
+import Hierarchy.DescentTerminalCountWidthPair
+import Hierarchy.DescentTerminalPrimitiveFrames
 
 namespace OAI
 /-! # Reading a complete numbered scalar record after the last private-count and width scans -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSpinDerivative
+import Probability.InvariantIsing.Fields.FieldSpinDerivative
 
 namespace OAI
 

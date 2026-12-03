@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixEntryKernel
-import algorithms.subexponential_sat.subexp.ScalarBinomial
-import algorithms.subexponential_sat.subexp.ElementaryMatrix
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixEntryKernel
+import Algorithms.SubexponentialSAT.Subexp.ScalarBinomial
+import Algorithms.SubexponentialSAT.Subexp.ElementaryMatrix
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Noetherian
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.IntegralFibers
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Noetherian
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.IntegralFibers
 
 /-! # Integral -/
 

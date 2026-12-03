@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialAngleCaps
-import measure_theory.falconer.recursion.TruncatedScalarPotential
+import MeasureTheory.Falconer.Radial.RadialAngleCaps
+import MeasureTheory.Falconer.Recursion.TruncatedScalarPotential
 
 namespace OAI
 

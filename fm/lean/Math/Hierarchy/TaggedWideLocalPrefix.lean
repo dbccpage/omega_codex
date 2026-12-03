@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterCommonScan
+import Hierarchy.TaggedShorterCommonScan
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredRangeRoom
-import hierarchy.DescentRegisteredHeaderArity
+import Hierarchy.DescentRegisteredRangeRoom
+import Hierarchy.DescentRegisteredHeaderArity
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed.Branch

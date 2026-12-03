@@ -1,6 +1,6 @@
-import computability.depth_three.CircuitLowerBound
-import computability.depth_three.CircuitDensity
-import computability.depth_three.AsymptoticBounds
+import Computability.DepthThree.CircuitLowerBound
+import Computability.DepthThree.CircuitDensity
+import Computability.DepthThree.AsymptoticBounds
 import Mathlib.Tactic.Convert
 
 namespace OAI

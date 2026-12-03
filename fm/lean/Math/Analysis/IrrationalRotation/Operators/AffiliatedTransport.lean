@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.AffiliatedTransport
+import Analysis.IrrationalRotation.Model.AffiliatedTransport
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 
 namespace OAI

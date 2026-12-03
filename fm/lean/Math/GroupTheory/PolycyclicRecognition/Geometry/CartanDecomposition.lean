@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularPrimary
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularPrimary
 import Mathlib.Algebra.Lie.CartanExists
 
 namespace OAI

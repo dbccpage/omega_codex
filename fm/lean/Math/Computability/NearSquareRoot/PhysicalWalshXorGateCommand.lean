@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorForestCommand
-import computability.near_square_root.PhysicalWalshXorStageWorld
+import Computability.NearSquareRoot.PhysicalWalshXorForestCommand
+import Computability.NearSquareRoot.PhysicalWalshXorStageWorld
 
 /-! # The named gate interpreter for a native Walsh XOR
 

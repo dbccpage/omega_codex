@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeSquare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeSquare
 
 /-! # Reduction Comparison Model -/
 

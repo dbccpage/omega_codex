@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitRationalRows
-import optimization.linear_programming.lattice.LLLBitNative
+import Optimization.LinearProgramming.Lattice.BitRationalRows
+import Optimization.LinearProgramming.Lattice.LLLBitNative
 
 /-! One polynomial-clocked finite bit program for arbitrary rational LLL input. -/
 

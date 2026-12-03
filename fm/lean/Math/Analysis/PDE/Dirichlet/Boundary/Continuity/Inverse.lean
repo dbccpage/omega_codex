@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.boundary.Invertibility
-import analysis.pde.dirichlet.PositiveLattice
-import analysis.pde.dirichlet.UnconditionalLinear
+import Analysis.PDE.Dirichlet.Rough.Boundary.Invertibility
+import Analysis.PDE.Dirichlet.PositiveLattice
+import Analysis.PDE.Dirichlet.UnconditionalLinear
 
 noncomputable section
 open Set Filter Module

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSymbolMembership
-import mathematical_physics.defocusing_nls.profile.CartesianDirectionalCalculus
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSymbolMembership
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianDirectionalCalculus
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

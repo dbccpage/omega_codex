@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.GraphFourPointKernel
+import MeasureTheory.Falconer.Fourier.GraphFourPointKernel
 
 namespace OAI
 

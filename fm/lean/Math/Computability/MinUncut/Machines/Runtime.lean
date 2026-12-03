@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.encoding.UniformEncoding
-import computability.min_uncut.estimates.PolynomialRecursor
+import Computability.MinUncut.Encoding.UniformEncoding
+import Computability.MinUncut.Estimates.PolynomialRecursor
 
 namespace OAI
 

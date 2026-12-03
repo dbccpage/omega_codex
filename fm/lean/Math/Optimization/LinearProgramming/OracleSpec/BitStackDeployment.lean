@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.BitStack
+import Optimization.LinearProgramming.OracleSpec.BitStack
 
 namespace OAI
 namespace Optimization

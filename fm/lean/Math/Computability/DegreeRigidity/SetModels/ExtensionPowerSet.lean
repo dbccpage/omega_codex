@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.IntersectionName
+import Computability.DegreeRigidity.SetModels.IntersectionName
 
 namespace OAI
 

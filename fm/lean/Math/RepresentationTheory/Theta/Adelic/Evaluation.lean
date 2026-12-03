@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FiniteSchwartz
-import representation_theory.theta.adelic.TensorProjective
+import RepresentationTheory.Theta.Adelic.FiniteSchwartz
+import RepresentationTheory.Theta.Adelic.TensorProjective
 
 /-! # Evaluation -/
 

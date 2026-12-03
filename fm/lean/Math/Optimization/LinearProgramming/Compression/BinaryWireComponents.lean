@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinaryPublicEmit
-import optimization.linear_programming.native_price.PacketBits
+import Optimization.LinearProgramming.Compression.BinaryPublicEmit
+import Optimization.LinearProgramming.NativePrice.PacketBits
 
 namespace OAI
 namespace Optimization

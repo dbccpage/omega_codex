@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressionBoundedBind
-import computability.vpvnp.CompressionProcedure
+import Computability.VPVNP.CompressionBoundedBind
+import Computability.VPVNP.CompressionProcedure
 
 /-!
 # Local history bounds of exact compressor procedures

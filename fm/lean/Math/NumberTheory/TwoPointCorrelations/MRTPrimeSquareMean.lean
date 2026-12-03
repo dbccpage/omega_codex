@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTDyadicMeanSquare
-import number_theory.two_point_correlations.MRTRamareIdentity
+import NumberTheory.TwoPointCorrelations.MRTDyadicMeanSquare
+import NumberTheory.TwoPointCorrelations.MRTRamareIdentity
 
 namespace OAI
 

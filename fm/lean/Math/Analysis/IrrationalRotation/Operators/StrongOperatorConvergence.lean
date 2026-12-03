@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.StrongFieldContinuity
+import Analysis.IrrationalRotation.Analysis.StrongFieldContinuity
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

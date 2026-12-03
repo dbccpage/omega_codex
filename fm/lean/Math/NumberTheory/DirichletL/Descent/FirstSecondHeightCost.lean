@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.FirstHeightBudget
-import number_theory.dirichlet_l.descent.FirstLabelCellStep
-import number_theory.dirichlet_l.descent.FirstLiveCountBudget
+import NumberTheory.DirichletL.Descent.FirstHeightBudget
+import NumberTheory.DirichletL.Descent.FirstLabelCellStep
+import NumberTheory.DirichletL.Descent.FirstLiveCountBudget
 
 namespace OAI
 

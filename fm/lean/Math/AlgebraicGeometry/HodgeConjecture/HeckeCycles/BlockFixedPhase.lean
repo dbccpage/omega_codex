@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.BlockFamilyMatrices
-import representation_theory.hecke.radial_dilation.FinitePhaseProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BlockFamilyMatrices
+import RepresentationTheory.Hecke.RadialDilation.FinitePhaseProjection
 
 /-! # Block Fixed Phase -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.AffineCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.PointIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.AffineCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.PointIdeal
 
 /-! # Field Polynomial -/
 

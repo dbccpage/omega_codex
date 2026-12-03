@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.UpperTailAggregation
-import number_theory.cubic_moment.estimates.UpperHeightSuffix
+import NumberTheory.CubicMoment.Estimates.UpperTailAggregation
+import NumberTheory.CubicMoment.Estimates.UpperHeightSuffix
 
 namespace OAI
 

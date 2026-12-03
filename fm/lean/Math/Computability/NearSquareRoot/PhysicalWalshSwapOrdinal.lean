@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledFlatNumber
-import computability.integer_multiplication.wave.Ordinal
-import computability.near_square_root.InterchangeBoundedRectangular
+import Computability.NearSquareRoot.CRTControlledFlatNumber
+import Computability.IntegerMultiplication.Wave.Ordinal
+import Computability.NearSquareRoot.InterchangeBoundedRectangular
 
 /-! # Ordinals of the two wings in a rectangular interchange
 

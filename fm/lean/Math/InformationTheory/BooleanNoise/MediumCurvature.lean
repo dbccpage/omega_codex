@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.EntropyBounds
-import information_theory.boolean_noise.CurvatureCertificates
+import InformationTheory.BooleanNoise.EntropyBounds
+import InformationTheory.BooleanNoise.CurvatureCertificates
 
 namespace OAI
 

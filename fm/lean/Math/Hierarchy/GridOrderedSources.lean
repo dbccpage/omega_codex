@@ -1,9 +1,9 @@
-import hierarchy.GridOrderedEdgeRAM
-import hierarchy.GridOrderedPinsRAM
-import hierarchy.GridPaddedCellImage
-import hierarchy.GridPassageSelected
-import hierarchy.GridOrderedPinOrigins
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.GridOrderedEdgeRAM
+import Hierarchy.GridOrderedPinsRAM
+import Hierarchy.GridPaddedCellImage
+import Hierarchy.GridPassageSelected
+import Hierarchy.GridOrderedPinOrigins
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Linking the two concrete source emitters to the padded native evaluator -/

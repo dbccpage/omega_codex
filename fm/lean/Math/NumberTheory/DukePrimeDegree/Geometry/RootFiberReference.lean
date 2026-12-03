@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RemainingRootProductBoxes
-import number_theory.duke_prime_degree.geometry.NextProductHolonomy
-import number_theory.duke_prime_degree.geometry.RemainingProductReorder
+import NumberTheory.DukePrimeDegree.Geometry.RemainingRootProductBoxes
+import NumberTheory.DukePrimeDegree.Geometry.NextProductHolonomy
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductReorder
 
 namespace OAI
 

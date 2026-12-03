@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.ConformalCollar
+import Analysis.Crouzeix.ConformalCollar
 
 namespace OAI
 

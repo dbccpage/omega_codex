@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularCellKernels
-import measure_theory.falconer.angular.AngularOccupiedPartition
+import MeasureTheory.Falconer.Angular.AngularCellKernels
+import MeasureTheory.Falconer.Angular.AngularOccupiedPartition
 
 namespace OAI
 

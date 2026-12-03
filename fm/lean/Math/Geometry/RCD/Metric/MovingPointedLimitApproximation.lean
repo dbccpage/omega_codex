@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MovingPointedLimitProper
-import geometry.rcd.coordinates.RegularTangents
+import Geometry.RCD.Metric.MovingPointedLimitProper
+import Geometry.RCD.Coordinates.RegularTangents
 
 namespace OAI
 

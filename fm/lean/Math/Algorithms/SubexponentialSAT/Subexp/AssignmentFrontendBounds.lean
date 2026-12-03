@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.AssignmentFrontendNumericBounds
-import algorithms.subexponential_sat.subexp.AssignmentFrontendProgram
-import algorithms.subexponential_sat.subexp.AssignmentPairFrontendBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.AssignmentFrontendNumericBounds
+import Algorithms.SubexponentialSAT.Subexp.AssignmentFrontendProgram
+import Algorithms.SubexponentialSAT.Subexp.AssignmentPairFrontendBounds
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedRelabel
-import computability.border_vnp.PackedCellAddressOutputs
+import Computability.BorderVNP.PackedInheritedRelabel
+import Computability.BorderVNP.PackedCellAddressOutputs
 
 /-! # Executable site-local incidence address columns
 

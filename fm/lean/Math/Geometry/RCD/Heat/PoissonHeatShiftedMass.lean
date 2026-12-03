@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.ConstantSourceBochnerLimit
-import geometry.rcd.sobolev.PoissonCutoffEnergyBound
-import geometry.rcd.heat.HeatBochnerCutoffLimit
-import geometry.rcd.heat.QuadraticHeatBochnerMass
+import Geometry.RCD.Sobolev.ConstantSourceBochnerLimit
+import Geometry.RCD.Sobolev.PoissonCutoffEnergyBound
+import Geometry.RCD.Heat.HeatBochnerCutoffLimit
+import Geometry.RCD.Heat.QuadraticHeatBochnerMass
 
 namespace OAI
 

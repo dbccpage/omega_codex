@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.parabolic.TiltedMean
+import Probability.SKSupport.Parabolic.TiltedMean
 
 namespace OAI
 

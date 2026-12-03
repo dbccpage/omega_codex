@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.LocalSupportConvergence
-import analysis.riesz_rectifiability.limits.BoundedBoxConvergence
+import Analysis.RieszRectifiability.Limits.LocalSupportConvergence
+import Analysis.RieszRectifiability.Limits.BoundedBoxConvergence
 
 namespace OAI
 

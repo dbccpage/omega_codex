@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.LayerMinimal
+import Combinatorics.Ramsey.CycleClique.Construction.LayerMinimal
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 import Mathlib.Combinatorics.SimpleGraph.Bipartite
 

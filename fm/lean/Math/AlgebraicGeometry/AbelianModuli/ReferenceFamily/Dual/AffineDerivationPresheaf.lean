@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CommonOpenDerivationExtension
-import algebraic_geometry.abelian_moduli.reference_family.dual.OpenMapLaws
-import algebraic_geometry.abelian_moduli.reference_family.EtaleHomDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CommonOpenDerivationExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.OpenMapLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleHomDerivation
 
 /-! # Affine Derivation Presheaf -/
 

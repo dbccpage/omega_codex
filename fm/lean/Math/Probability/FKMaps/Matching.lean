@@ -1,5 +1,5 @@
-import probability.fk_maps.GraphWedge
-import probability.fk_maps.WordMaps
+import Probability.FKMaps.GraphWedge
+import Probability.FKMaps.WordMaps
 
 namespace OAI
 

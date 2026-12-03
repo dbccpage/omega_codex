@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.Basic
+import NumberTheory.TwoPointCorrelations.Basic
 import Mathlib.Analysis.Normed.Module.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import three_flat.ram.TickExecutionInputs
-import three_flat.ram.TickGroupScanInputs
-import three_flat.ram.TickScanRanges
+import ThreeFlat.RAM.TickExecutionInputs
+import ThreeFlat.RAM.TickGroupScanInputs
+import ThreeFlat.RAM.TickScanRanges
 
 namespace OAI
 /-! # The physical group scan directly from the navigator's staged output -/

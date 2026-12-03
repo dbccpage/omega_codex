@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.BilinearPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.BilinearPullback
 
 /-! # Pullback Naturality -/
 

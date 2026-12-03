@@ -1,4 +1,4 @@
-import computability.bin_packing.packing.PhaseIteration
+import Computability.BinPacking.Packing.PhaseIteration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PolygonBoundaryList
-import geometry.hyperbolic_groups.NormalFaceFilling
+import Geometry.HyperbolicGroups.PolygonBoundaryList
+import Geometry.HyperbolicGroups.NormalFaceFilling
 
 namespace OAI
 

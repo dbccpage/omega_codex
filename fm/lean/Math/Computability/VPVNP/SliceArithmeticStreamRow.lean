@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticStreamBank
-import computability.vpvnp.SliceArithmeticStreamWord
+import Computability.VPVNP.SliceArithmeticStreamBank
+import Computability.VPVNP.SliceArithmeticStreamWord
 
 /-!
 # One streamed Horner row on bit stacks

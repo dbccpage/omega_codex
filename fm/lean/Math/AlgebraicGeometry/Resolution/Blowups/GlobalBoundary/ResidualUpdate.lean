@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.AdmissibleMonomialTransform
-import algebraic_geometry.resolution.blowups.global.CompanionTransform
-import algebraic_geometry.resolution.blowups.ResidualBoundaryMonomialUpdate
+import AlgebraicGeometry.Resolution.Blowups.Global.AdmissibleMonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.CompanionTransform
+import AlgebraicGeometry.Resolution.Blowups.ResidualBoundaryMonomialUpdate
 
 /-! # Residual Update -/
 

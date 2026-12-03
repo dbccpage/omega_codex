@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.TopWeightedPacket
-import analysis.lipschitz_hilbert.fourier.PolynomialLineFamily
+import Analysis.LipschitzHilbert.Packets.TopWeightedPacket
+import Analysis.LipschitzHilbert.Fourier.PolynomialLineFamily
 
 namespace OAI
 

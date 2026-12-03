@@ -1,4 +1,4 @@
-import computability.unique_games.machines.FinalCNFLoopLemmas
+import Computability.UniqueGames.Machines.FinalCNFLoopLemmas
 
 namespace OAI
 

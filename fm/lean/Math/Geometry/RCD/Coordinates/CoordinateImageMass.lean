@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularEuclideanHausdorff
-import geometry.rcd.coordinates.NormalizedHausdorffImage
+import Geometry.RCD.Coordinates.RegularEuclideanHausdorff
+import Geometry.RCD.Coordinates.NormalizedHausdorffImage
 
 namespace OAI
 

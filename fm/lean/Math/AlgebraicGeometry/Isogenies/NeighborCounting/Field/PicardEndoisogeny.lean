@@ -1,9 +1,9 @@
-import algebraic_geometry.isogenies.neighbor_counting.ReducedPicardSheafRepresentation
-import algebraic_geometry.isogenies.neighbor_counting.field.DualPicardKernel
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardKernelFiniteness
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.Hom
-import algebraic_geometry.abelian_scheme.cartier_duality.FppfEpimorphisms
+import AlgebraicGeometry.Isogenies.NeighborCounting.ReducedPicardSheafRepresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.DualPicardKernel
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardKernelFiniteness
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.Hom
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FppfEpimorphisms
 
 /-! # Picard Endoisogeny -/
 

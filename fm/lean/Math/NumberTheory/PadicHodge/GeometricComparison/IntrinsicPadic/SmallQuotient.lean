@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FirstThreeCrystalline
-import number_theory.padic_hodge.geometric_comparison.integral_cech.QuotientImage
-import number_theory.padic_hodge.geometric_comparison.integral_cech.Quotient
-import number_theory.padic_hodge.geometric_comparison.NaturalTotalIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FirstThreeCrystalline
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.QuotientImage
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.Quotient
+import NumberTheory.PadicHodge.GeometricComparison.NaturalTotalIso
 
 /-! # Small Quotient -/
 

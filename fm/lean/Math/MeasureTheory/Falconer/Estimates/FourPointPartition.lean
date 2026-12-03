@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RetainedPairs
-import measure_theory.falconer.graphs.NearGraph
+import MeasureTheory.Falconer.Estimates.RetainedPairs
+import MeasureTheory.Falconer.Graphs.NearGraph
 
 namespace OAI
 

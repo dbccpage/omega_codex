@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedFourIndex
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedFourIndex
 
 namespace OAI
 

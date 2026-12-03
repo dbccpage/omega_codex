@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldGaussianTransformLaw
+import Probability.InvariantIsing.Fields.FieldGaussianTransformLaw
 
 namespace OAI
 

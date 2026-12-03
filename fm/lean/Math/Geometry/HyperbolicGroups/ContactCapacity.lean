@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureContact
+import Geometry.HyperbolicGroups.PictureContact
 
 namespace OAI
 

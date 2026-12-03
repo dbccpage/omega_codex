@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperIdealKernel
-import combinatorics.contingency_tables.transport.FiniteDependentApproximation
+import Combinatorics.ContingencyTables.Sampling.FirstPaperIdealKernel
+import Combinatorics.ContingencyTables.Transport.FiniteDependentApproximation
 
 namespace OAI
 

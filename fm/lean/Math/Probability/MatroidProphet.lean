@@ -1,1 +1,1 @@
-import probability.matroid_prophet.Main
+import Probability.MatroidProphet.Main

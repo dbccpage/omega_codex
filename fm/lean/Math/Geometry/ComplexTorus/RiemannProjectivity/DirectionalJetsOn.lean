@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 import Mathlib.Analysis.Analytic.Order
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

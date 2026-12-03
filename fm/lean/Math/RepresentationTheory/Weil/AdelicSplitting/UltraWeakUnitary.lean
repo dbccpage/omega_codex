@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.UltraCayleyEnergy
-import representation_theory.weil.adelic_splitting.LocalSurjectivity
-import representation_theory.weil.unitary_splitting.UltraIntertwinerNormalization
+import RepresentationTheory.Weil.AdelicSplitting.UltraCayleyEnergy
+import RepresentationTheory.Weil.AdelicSplitting.LocalSurjectivity
+import RepresentationTheory.Weil.UnitarySplitting.UltraIntertwinerNormalization
 
 /-! # Ultra Weak Unitary -/
 

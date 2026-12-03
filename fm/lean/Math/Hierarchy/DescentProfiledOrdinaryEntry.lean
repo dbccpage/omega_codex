@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentRegisteredEntrySourceBounds
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentRegisteredEntrySourceBounds
 
 namespace OAI
 /-! Address purchase for the signed intake, W books and predecessor roles on every actual profiled cut. -/

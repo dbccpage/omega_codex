@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.CurvatureBounds
+import Analysis.VlasovMaxwell.Regularity.CurvatureBounds
 
 namespace OAI
 

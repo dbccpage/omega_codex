@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.NewtonSubmean
-import analysis.coulomb_radii.packets.KernelScale
+import Analysis.CoulombRadii.FieldAnalysis.NewtonSubmean
+import Analysis.CoulombRadii.Packets.KernelScale
 
 namespace OAI
 

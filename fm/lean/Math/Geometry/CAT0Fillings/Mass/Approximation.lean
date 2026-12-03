@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.mass.TestDensity
+import Geometry.CAT0Fillings.Mass.TestDensity
 
 namespace OAI
 

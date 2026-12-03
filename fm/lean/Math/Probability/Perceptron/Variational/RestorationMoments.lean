@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.IntegrableReplicaGibbs
-import probability.perceptron.cascade.ReweightedMomentLimit
+import Probability.Perceptron.Interpolation.IntegrableReplicaGibbs
+import Probability.Perceptron.Cascade.ReweightedMomentLimit
 
 namespace OAI
 

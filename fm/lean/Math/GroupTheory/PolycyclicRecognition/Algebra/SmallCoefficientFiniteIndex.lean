@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.SmallCoefficientRing
-import group_theory.polycyclic_recognition.algebra.FiniteIndexTraceRetract
-import group_theory.polycyclic_recognition.finiteness.IntegerProjectiveCoefficientDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.SmallCoefficientRing
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexTraceRetract
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerProjectiveCoefficientDimension
 import Mathlib.GroupTheory.Schreier
 
 namespace OAI

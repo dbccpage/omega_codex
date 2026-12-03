@@ -1,4 +1,4 @@
-import probability.lattice_passage.GeodesicTail
+import Probability.LatticePassage.GeodesicTail
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

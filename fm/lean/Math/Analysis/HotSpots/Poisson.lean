@@ -1,5 +1,5 @@
-import analysis.hot_spots.Trace
-import analysis.hot_spots.BoundaryKernel
+import Analysis.HotSpots.Trace
+import Analysis.HotSpots.BoundaryKernel
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import optimization.linear_programming.geometry.RawLabelCopy
-import optimization.linear_programming.geometry.RawLabelTape
-import optimization.linear_programming.ram.FrameFirstHeader
-import optimization.linear_programming.ram.CallableRawTapes
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Geometry.RawLabelCopy
+import Optimization.LinearProgramming.Geometry.RawLabelTape
+import Optimization.LinearProgramming.RAM.FrameFirstHeader
+import Optimization.LinearProgramming.RAM.CallableRawTapes
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! Retained geometry data for normal subspace input. The raw row-major scalar matrices
 are copied by genuine RAM instructions and are kept above every possible price packet. -/

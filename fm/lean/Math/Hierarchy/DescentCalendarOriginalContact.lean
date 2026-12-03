@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarContactMeta
-import hierarchy.DescentResetSenderFieldWidth
+import Hierarchy.DescentCalendarContactMeta
+import Hierarchy.DescentResetSenderFieldWidth
 
 namespace OAI
 /-! # Original reset sources and calendar widths for the contact mask -/

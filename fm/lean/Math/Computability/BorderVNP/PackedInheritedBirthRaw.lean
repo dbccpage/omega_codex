@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedProfileRoom
-import computability.border_vnp.PackedInheritedAddress
+import Computability.BorderVNP.PackedInheritedProfileRoom
+import Computability.BorderVNP.PackedInheritedAddress
 
 /-! # Intrinsic raw words shared by all new seed sites
 

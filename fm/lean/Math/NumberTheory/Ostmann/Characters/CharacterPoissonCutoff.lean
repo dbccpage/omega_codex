@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterPrimeFrequency
-import number_theory.ostmann.construction.InitialGapRate
+import NumberTheory.Ostmann.Characters.CharacterPrimeFrequency
+import NumberTheory.Ostmann.Construction.InitialGapRate
 
 namespace OAI
 

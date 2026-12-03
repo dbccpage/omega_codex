@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PositiveSobolevApproximation
-import analysis.circle_domains.sobolev.L2ProductConvergence
+import Analysis.CircleDomains.Sobolev.PositiveSobolevApproximation
+import Analysis.CircleDomains.Sobolev.L2ProductConvergence
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 namespace OAI

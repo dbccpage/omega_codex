@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.moments.AuxiliaryGram
-import analysis.mutually_unbiased.gram_functions.Basic
+import Analysis.MutuallyUnbiased.Moments.AuxiliaryGram
+import Analysis.MutuallyUnbiased.GramFunctions.Basic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.analysis.GraphCompleteness
-import computability.vertex_cover.analysis.BatchFunctionOwnLipschitz
-import computability.vertex_cover.analysis.SeparatorRoundingErrorAe
+import Computability.VertexCover.Analysis.GraphCompleteness
+import Computability.VertexCover.Analysis.BatchFunctionOwnLipschitz
+import Computability.VertexCover.Analysis.SeparatorRoundingErrorAe
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideNumberedDate
-import hierarchy.TaggedWireWideFeedOperator
-import hierarchy.ProbeFixedWideSpillRank
-import hierarchy.ProtocolRAMDateSpillSparseShape
+import Hierarchy.TaggedWideNumberedDate
+import Hierarchy.TaggedWireWideFeedOperator
+import Hierarchy.ProbeFixedWideSpillRank
+import Hierarchy.ProtocolRAMDateSpillSparseShape
 
 namespace OAI
 /-! # Original pre- and post-feed sheets split into retained and released wire widths. -/

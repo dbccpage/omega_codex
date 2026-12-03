@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.OutgoingPower
-import measure_theory.falconer_completion.measures.GaussianMomentFlow
-import measure_theory.falconer_completion.sphere.SphereCasimir
+import MeasureTheory.FalconerCompletion.Estimates.OutgoingPower
+import MeasureTheory.FalconerCompletion.Measures.GaussianMomentFlow
+import MeasureTheory.FalconerCompletion.Sphere.SphereCasimir
 
 namespace OAI
 

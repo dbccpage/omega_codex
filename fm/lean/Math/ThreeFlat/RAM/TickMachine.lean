@@ -1,4 +1,4 @@
-import three_flat.ram.TickActiveROM
+import ThreeFlat.RAM.TickActiveROM
 import Mathlib.Tactic.FinCases
 
 namespace OAI

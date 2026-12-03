@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.blowup.SubcenterMap
-import algebraic_geometry.resolution.blowups.coordinate.BlowupTransform
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.Blowup.SubcenterMap
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BlowupTransform
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Subcenter Derivation -/
 

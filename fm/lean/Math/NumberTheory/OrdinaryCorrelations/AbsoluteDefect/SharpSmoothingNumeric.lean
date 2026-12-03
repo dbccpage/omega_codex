@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.GaussianL1Numeric
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.GaussianL1Numeric
 
 namespace OAI
 

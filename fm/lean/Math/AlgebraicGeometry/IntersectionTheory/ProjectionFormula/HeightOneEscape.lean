@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.PrincipalPrimes
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.PrincipalPrimes
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! # Height One Escape -/

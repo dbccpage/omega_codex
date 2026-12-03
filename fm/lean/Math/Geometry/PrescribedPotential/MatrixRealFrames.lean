@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedNormalFrames
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_potential.MatrixHilbertCoordinates
+import Geometry.PrescribedPotential.BoundedNormalFrames
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedPotential.MatrixHilbertCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertTrace
+import InformationTheory.Entanglement.HilbertTrace
 
 namespace OAI
 

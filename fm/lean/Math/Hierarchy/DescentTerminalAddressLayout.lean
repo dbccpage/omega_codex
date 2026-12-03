@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalAddressBanks
-import hierarchy.DescentTerminalSuffixData
+import Hierarchy.DescentTerminalAddressBanks
+import Hierarchy.DescentTerminalSuffixData
 
 namespace OAI
 /-! # Literal layout of the terminal suffix at its shared RAM addresses -/

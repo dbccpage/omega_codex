@@ -1,4 +1,4 @@
-import probability.sle.loewner.LoewnerKernelContinuity
+import Probability.SLE.Loewner.LoewnerKernelContinuity
 
 namespace OAI
 

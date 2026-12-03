@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GroundPositionLaw
-import analysis.hard_sphere.geometry.SpatialScalarSquare
-import analysis.hard_sphere.geometry.MollifiedCloseJoint
+import Analysis.HardSphere.Geometry.GroundPositionLaw
+import Analysis.HardSphere.Geometry.SpatialScalarSquare
+import Analysis.HardSphere.Geometry.MollifiedCloseJoint
 
 namespace OAI
 

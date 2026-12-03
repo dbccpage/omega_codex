@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookFiber
-import linear_algebra.spectral_books.TrivialSlots
+import LinearAlgebra.SpectralBooks.BookFiber
+import LinearAlgebra.SpectralBooks.TrivialSlots
 
 /-! # Grouping a tensor inside its set of occupied sites -/
 

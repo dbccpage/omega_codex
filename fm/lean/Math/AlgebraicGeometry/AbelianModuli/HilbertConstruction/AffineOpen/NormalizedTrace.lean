@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RingHomNormalizedTrace
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RestrictionRingPushout
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RingHomNormalizedTrace
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RestrictionRingPushout
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 
 /-! # Normalized Trace -/
 

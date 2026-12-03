@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPrefixWidths
-import hierarchy.ProtocolRAMCalendarPrefixDebits
+import Hierarchy.ProtocolRAMCalendarPrefixWidths
+import Hierarchy.ProtocolRAMCalendarPrefixDebits
 
 namespace OAI
 /-! # All chronological paid-width and catalyst-debit pages from the same native archive -/

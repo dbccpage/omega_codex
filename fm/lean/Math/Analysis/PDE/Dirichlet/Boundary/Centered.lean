@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Translation
+import Analysis.PDE.Dirichlet.Translation
 
 open Set Filter Metric
 open scoped Topology ComplexOrder

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakBochnerSquare
-import geometry.rcd.coordinates.RegularBochnerSquare
+import Geometry.RCD.Sobolev.WeakBochnerSquare
+import Geometry.RCD.Coordinates.RegularBochnerSquare
 
 namespace OAI
 

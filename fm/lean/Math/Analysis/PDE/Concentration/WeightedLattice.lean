@@ -1,5 +1,5 @@
-import analysis.pde.concentration.EuclideanLattice
-import analysis.pde.green.localized.Flux
+import Analysis.PDE.Concentration.EuclideanLattice
+import Analysis.PDE.Green.Localized.Flux
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

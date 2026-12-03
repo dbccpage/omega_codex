@@ -1,4 +1,4 @@
-import combinatorics.sunflower.Control
+import Combinatorics.Sunflower.Control
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 
 /-! # Character matrices for a shared-label resource

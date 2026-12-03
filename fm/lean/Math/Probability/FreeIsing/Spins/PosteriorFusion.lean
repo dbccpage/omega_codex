@@ -1,6 +1,6 @@
-import probability.free_ising.gaussian.BinaryFusionMixture
-import probability.free_ising.spins.PosteriorCertification
-import probability.free_ising.spins.PosteriorLaw
+import Probability.FreeIsing.Gaussian.BinaryFusionMixture
+import Probability.FreeIsing.Spins.PosteriorCertification
+import Probability.FreeIsing.Spins.PosteriorLaw
 
 namespace OAI
 

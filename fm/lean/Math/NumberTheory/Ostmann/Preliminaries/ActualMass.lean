@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.ProjectedMass
-import number_theory.ostmann.preliminaries.ResidueSupports
+import NumberTheory.Ostmann.Preliminaries.ProjectedMass
+import NumberTheory.Ostmann.Preliminaries.ResidueSupports
 
 namespace OAI
 

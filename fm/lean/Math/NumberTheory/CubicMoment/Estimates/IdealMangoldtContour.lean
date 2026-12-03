@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealMangoldtMellin
-import number_theory.cubic_moment.estimates.FiniteMellinContour
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtMellin
+import NumberTheory.CubicMoment.Estimates.FiniteMellinContour
 
 namespace OAI
 

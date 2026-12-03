@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.CoordinateSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Gluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.CoordinateSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Gluing
 
 /-! # Section Coordinate Values -/
 

@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.ampleness.FinitePullbackAmple
-import number_theory.pi_exponent.ampleness.ProjectiveO1Ample
-import number_theory.pi_exponent.cohomology.CurveNormalizationCohomology
-import number_theory.pi_exponent.geometry.CurveDegreeAdditivity
-import number_theory.pi_exponent.geometry.CurveNormalizationNonaffine
-import number_theory.pi_exponent.geometry.ProjectiveFinitePencil
+import NumberTheory.PiExponent.Ampleness.FinitePullbackAmple
+import NumberTheory.PiExponent.Ampleness.ProjectiveO1Ample
+import NumberTheory.PiExponent.Cohomology.CurveNormalizationCohomology
+import NumberTheory.PiExponent.Geometry.CurveDegreeAdditivity
+import NumberTheory.PiExponent.Geometry.CurveNormalizationNonaffine
+import NumberTheory.PiExponent.Geometry.ProjectiveFinitePencil
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.SourceEndProjection
+import Analysis.CircleDomains.Transfer.SourceEndProjection
 
 namespace OAI
 

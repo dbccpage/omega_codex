@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.ActualKernelBudget
-import number_theory.ostmann.supply.SupplyRadiusBounds
-import number_theory.ostmann.supply.TruncationMargins
+import NumberTheory.Ostmann.Supply.ActualKernelBudget
+import NumberTheory.Ostmann.Supply.SupplyRadiusBounds
+import NumberTheory.Ostmann.Supply.TruncationMargins
 
 namespace OAI
 

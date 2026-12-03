@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.OInfinityCriterion
-import analysis.weak_infiniteness.UnitaryIntertwining
+import Analysis.WeakInfiniteness.OInfinityCriterion
+import Analysis.WeakInfiniteness.UnitaryIntertwining
 
 namespace OAI
 

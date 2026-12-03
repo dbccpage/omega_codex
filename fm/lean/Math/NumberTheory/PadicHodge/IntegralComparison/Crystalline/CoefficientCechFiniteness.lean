@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global.DeRhamCoefficientFiniteness
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamCechUnit
+import NumberTheory.PadicHodge.IntegralComparison.Global.DeRhamCoefficientFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamCechUnit
 
 /-! # Coefficient Cech Finiteness -/
 

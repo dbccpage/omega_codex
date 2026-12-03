@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.HighWeightDivisor
-import number_theory.ostmann.quadratic_center.HighWeightResidueCount
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightDivisor
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightResidueCount
 
 namespace OAI
 

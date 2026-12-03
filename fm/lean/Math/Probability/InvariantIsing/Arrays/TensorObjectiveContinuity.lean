@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorAmplitudeComparison
-import probability.invariant_ising.arrays.TensorPerturbationObjective
-import probability.invariant_ising.arrays.FullPerturbationCost
+import Probability.InvariantIsing.Arrays.TensorAmplitudeComparison
+import Probability.InvariantIsing.Arrays.TensorPerturbationObjective
+import Probability.InvariantIsing.Arrays.FullPerturbationCost
 
 namespace OAI
 

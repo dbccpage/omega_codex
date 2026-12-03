@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialCoordinatesTemplateState
-import number_theory.ostmann.construction.InitialEtaPhysical
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplateState
+import NumberTheory.Ostmann.Construction.InitialEtaPhysical
 
 namespace OAI
 

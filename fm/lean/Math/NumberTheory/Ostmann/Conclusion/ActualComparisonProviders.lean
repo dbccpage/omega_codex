@@ -1,8 +1,8 @@
-import number_theory.ostmann.conclusion.ActualComparisonSourceDefs
-import number_theory.ostmann.conclusion.SelectedPermutation
-import number_theory.ostmann.construction.DiagonalSingleEnergy
-import number_theory.ostmann.construction.SelectedDiagonalGoodNormalizerBasic
-import number_theory.ostmann.construction.SelectedDiagonalSplit
+import NumberTheory.Ostmann.Conclusion.ActualComparisonSourceDefs
+import NumberTheory.Ostmann.Conclusion.SelectedPermutation
+import NumberTheory.Ostmann.Construction.DiagonalSingleEnergy
+import NumberTheory.Ostmann.Construction.SelectedDiagonalGoodNormalizerBasic
+import NumberTheory.Ostmann.Construction.SelectedDiagonalSplit
 
 namespace OAI
 

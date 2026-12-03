@@ -1,11 +1,11 @@
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeData29
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeSound14
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeSound22
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeSound26
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeSound27
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeSound28
-import analysis.mutually_unbiased.mixed_targets.ReductionSound29
-import analysis.mutually_unbiased.mixed_targets.ReductionSound30
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeData29
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeSound14
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeSound22
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeSound26
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeSound27
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeSound28
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionSound29
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionSound30
 
 namespace OAI
 

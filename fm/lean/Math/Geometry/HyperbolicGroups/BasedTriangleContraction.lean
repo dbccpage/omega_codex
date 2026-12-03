@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.TriangleSquare
-import geometry.hyperbolic_groups.BasedSquareContraction
+import Geometry.HyperbolicGroups.TriangleSquare
+import Geometry.HyperbolicGroups.BasedSquareContraction
 
 namespace OAI
 

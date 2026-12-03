@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourSpatial
-import mathematical_physics.continuum_coulomb.quantum.QuantumBlockRational
-import mathematical_physics.continuum_coulomb.quantum.QuantumChosenSlots
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourSpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBlockRational
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumChosenSlots
 
 namespace OAI
 

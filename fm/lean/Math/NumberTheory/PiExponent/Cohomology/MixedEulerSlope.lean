@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleSlopeAlgebra
-import number_theory.pi_exponent.cohomology.MixedEulerTop
-import number_theory.pi_exponent.polynomials.MixedSlopePolynomial
+import NumberTheory.PiExponent.Ampleness.AmpleSlopeAlgebra
+import NumberTheory.PiExponent.Cohomology.MixedEulerTop
+import NumberTheory.PiExponent.Polynomials.MixedSlopePolynomial
 
 namespace OAI
 

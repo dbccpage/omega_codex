@@ -1,4 +1,4 @@
-import topology.eilenberg_ganea.Model
+import Topology.EilenbergGanea.Model
 import Mathlib.CategoryTheory.Abelian.Projective.Ext
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree

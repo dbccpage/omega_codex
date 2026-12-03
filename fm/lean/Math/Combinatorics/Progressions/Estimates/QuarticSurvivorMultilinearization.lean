@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.BigOperators
-import combinatorics.progressions.estimates.CubicAntisymmetricTransfer
-import combinatorics.progressions.estimates.MixedPermutationTensor
-import combinatorics.progressions.estimates.SecondDifferenceVectorEquivalence
+import Combinatorics.Progressions.Estimates.CubicAntisymmetricTransfer
+import Combinatorics.Progressions.Estimates.MixedPermutationTensor
+import Combinatorics.Progressions.Estimates.SecondDifferenceVectorEquivalence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
 
 /-! # Physical descriptor allocation on the original deployment -/
 

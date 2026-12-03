@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.SectionTensorModelCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberModelKernelRange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.SectionTensorModelCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberModelKernelRange
 
 /-! # Fiber Section Base Change -/
 

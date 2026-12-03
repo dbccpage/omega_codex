@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.GlobalBundleSmoothing
-import geometry.surface_immersion.correction.GlobalShiftedSmoothing
+import Geometry.SurfaceImmersion.Correction.GlobalBundleSmoothing
+import Geometry.SurfaceImmersion.Correction.GlobalShiftedSmoothing
 
 namespace OAI
 

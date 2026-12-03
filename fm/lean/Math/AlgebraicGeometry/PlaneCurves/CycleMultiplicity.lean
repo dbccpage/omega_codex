@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
-import algebraic_geometry.plane_curves.EffectiveCurves
-import algebraic_geometry.plane_curves.LineObstructions
+import AlgebraicGeometry.PlaneCurves.EffectiveCurves
+import AlgebraicGeometry.PlaneCurves.LineObstructions
 
 namespace OAI
 

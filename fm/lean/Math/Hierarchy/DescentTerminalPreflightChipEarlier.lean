@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPreflightChipInput
-import hierarchy.DescentTerminalRouteEarlier
+import Hierarchy.DescentTerminalPreflightChipInput
+import Hierarchy.DescentTerminalRouteEarlier
 
 namespace OAI
 /-! # Every earlier sparse-header, booked-route and scalar operand on the fixed chip -/

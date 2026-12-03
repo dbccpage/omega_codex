@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSourceRowContext
-import algorithms.subexponential_sat.SubexpMainProgram
-import algorithms.subexponential_sat.SubexpPreparedSetupBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSourceRowContext
+import Algorithms.SubexponentialSAT.SubexpMainProgram
+import Algorithms.SubexponentialSAT.SubexpPreparedSetupBounds
 
 namespace OAI.Algorithms
 

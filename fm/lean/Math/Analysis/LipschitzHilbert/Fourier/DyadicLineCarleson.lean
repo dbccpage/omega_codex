@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineBad
-import analysis.lipschitz_hilbert.estimates.BinCarleson
+import Analysis.LipschitzHilbert.Fourier.DyadicLineBad
+import Analysis.LipschitzHilbert.Estimates.BinCarleson
 
 namespace OAI
 

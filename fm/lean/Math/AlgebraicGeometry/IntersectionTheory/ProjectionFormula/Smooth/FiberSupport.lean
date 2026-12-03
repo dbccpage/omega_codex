@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkFiber
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeQuotient
 
 /-! # Fiber Support -/
 

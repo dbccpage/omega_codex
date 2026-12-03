@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_move.FilterEntropy
-import mathematical_physics.peps_move.OptimizerStability
+import MathematicalPhysics.PEPSMove.FilterEntropy
+import MathematicalPhysics.PEPSMove.OptimizerStability
 
 namespace OAI
 

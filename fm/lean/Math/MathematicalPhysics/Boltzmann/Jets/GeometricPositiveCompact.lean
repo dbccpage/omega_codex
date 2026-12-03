@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.BackgroundCappedLoss
-import mathematical_physics.boltzmann.branching.PerturbedFiniteBlock
+import MathematicalPhysics.Boltzmann.Branching.BackgroundCappedLoss
+import MathematicalPhysics.Boltzmann.Branching.PerturbedFiniteBlock
 
 namespace OAI
 

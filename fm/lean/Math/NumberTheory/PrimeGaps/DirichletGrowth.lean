@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.LogParameters
+import NumberTheory.PrimeGaps.LogParameters
 
 namespace OAI
 

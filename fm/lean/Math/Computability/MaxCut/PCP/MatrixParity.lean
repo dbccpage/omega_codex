@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.MatrixCharacters
+import Computability.MaxCut.Games.MatrixCharacters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedOldDirectory
-import computability.border_vnp.PackedBankPhysical
+import Computability.BorderVNP.PackedOldDirectory
+import Computability.BorderVNP.PackedBankPhysical
 
 /-! # Matched-size and guessed-histogram words for a physical combining round
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.DimensionTwo
-import combinatorics.ramsey_five.geometry.BaseCapturedLaw
+import Combinatorics.RamseyFive.Geometry.DimensionTwo
+import Combinatorics.RamseyFive.Geometry.BaseCapturedLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.CircleRationalGraphCaps
+import Analysis.IrrationalRotation.Rotation.CircleRationalGraphCaps
 
 namespace OAI
 

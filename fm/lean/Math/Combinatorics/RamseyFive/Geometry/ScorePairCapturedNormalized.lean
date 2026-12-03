@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.OutsideCard
-import combinatorics.ramsey_five.geometry.OutsidePairCard
-import combinatorics.ramsey_five.probability.NormalizedPairHigh
-import combinatorics.ramsey_five.probability.HighOrSmall
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.OutsideCard
+import Combinatorics.RamseyFive.Geometry.OutsidePairCard
+import Combinatorics.RamseyFive.Probability.NormalizedPairHigh
+import Combinatorics.RamseyFive.Probability.HighOrSmall
 
 namespace OAI
 

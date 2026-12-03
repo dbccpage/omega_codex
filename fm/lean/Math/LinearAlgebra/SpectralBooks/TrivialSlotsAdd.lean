@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.TrivialSlots
+import LinearAlgebra.SpectralBooks.TrivialSlots
 
 /-! # Direct sums with one-dimensional slots
 

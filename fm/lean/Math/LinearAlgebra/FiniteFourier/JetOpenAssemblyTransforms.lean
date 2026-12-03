@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.JetOpenAssembly
-import linear_algebra.finite_fourier.jet_assembly.JetOpenAssemblyCost
-import linear_algebra.finite_fourier.JetOpenAssemblyPacking
-import linear_algebra.finite_fourier.JetOpenAssemblyGather
-import linear_algebra.finite_fourier.ProtectedCircuit
-import linear_algebra.finite_fourier.IntegralOpenDescent
+import LinearAlgebra.FiniteFourier.JetOpenAssembly
+import LinearAlgebra.FiniteFourier.JetAssembly.JetOpenAssemblyCost
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyPacking
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyGather
+import LinearAlgebra.FiniteFourier.ProtectedCircuit
+import LinearAlgebra.FiniteFourier.IntegralOpenDescent
 
 /-! # From the multiplication transforms to a protected open list
 

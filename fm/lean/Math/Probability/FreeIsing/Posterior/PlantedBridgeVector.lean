@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.PlantedBridge
+import Probability.FreeIsing.Posterior.PlantedBridge
 
 namespace OAI
 

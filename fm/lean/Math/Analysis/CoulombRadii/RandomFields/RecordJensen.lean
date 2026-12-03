@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.localization.CutRefinement
-import analysis.coulomb_radii.form_domain.RecordReindex
+import Analysis.CoulombRadii.Localization.CutRefinement
+import Analysis.CoulombRadii.FormDomain.RecordReindex
 
 namespace OAI
 

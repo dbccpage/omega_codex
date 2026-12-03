@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedRefinedLongJetComparison
-import combinatorics.progressions.estimates.PrincipalRetainedIntegral
-import combinatorics.progressions.geometry.SpatialChoiceEnvelope
+import Combinatorics.Progressions.Estimates.AllocatedRefinedLongJetComparison
+import Combinatorics.Progressions.Estimates.PrincipalRetainedIntegral
+import Combinatorics.Progressions.Geometry.SpatialChoiceEnvelope
 
 namespace OAI
 

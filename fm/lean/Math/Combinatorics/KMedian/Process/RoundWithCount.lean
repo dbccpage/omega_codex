@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.StateInvariants
-import combinatorics.k_median.process.AveragedCount
+import Combinatorics.KMedian.Process.StateInvariants
+import Combinatorics.KMedian.Process.AveragedCount
 
 namespace OAI
 

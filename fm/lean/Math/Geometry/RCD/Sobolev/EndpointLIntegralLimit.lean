@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakEndpointWeights
+import Geometry.RCD.Sobolev.WeakEndpointWeights
 
 namespace OAI
 

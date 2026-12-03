@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.intrinsic.PolarizedComparisonLevel
-import representation_theory.theta.geometric.PresentedLevelComparison
-import representation_theory.theta.geometric.intrinsic.RationalExponential
-import representation_theory.theta.geometric.PolarizedCanonicalForm
-import representation_theory.theta.geometric.intrinsic.LevelTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.PolarizedComparisonLevel
+import RepresentationTheory.Theta.Geometric.PresentedLevelComparison
+import RepresentationTheory.Theta.Geometric.Intrinsic.RationalExponential
+import RepresentationTheory.Theta.Geometric.PolarizedCanonicalForm
+import RepresentationTheory.Theta.Geometric.Intrinsic.LevelTransport
 
 /-! # Comparison Marked Level -/
 

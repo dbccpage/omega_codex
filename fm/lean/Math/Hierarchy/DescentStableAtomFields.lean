@@ -1,9 +1,9 @@
-import hierarchy.DescentExposedRoleFields
-import hierarchy.DescentSliceFields
-import hierarchy.DescentBundleTerminal
-import hierarchy.DescentBundleQuotient
-import hierarchy.DescentBundleSelected
-import hierarchy.DescentQuotientAtomFields
+import Hierarchy.DescentExposedRoleFields
+import Hierarchy.DescentSliceFields
+import Hierarchy.DescentBundleTerminal
+import Hierarchy.DescentBundleQuotient
+import Hierarchy.DescentBundleSelected
+import Hierarchy.DescentQuotientAtomFields
 
 namespace OAI
 /-! # Which scalar-record fields are copied during an ordinary contraction -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.KernelCharacterSquares
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterLineNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.KernelCharacterSquares
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterLineNaturality
 
 /-! # Parameter Character Squares -/
 

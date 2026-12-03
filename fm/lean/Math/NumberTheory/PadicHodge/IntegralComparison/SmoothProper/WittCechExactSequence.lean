@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechTermKernel
-import number_theory.padic_hodge.integral_comparison.SurjectiveScalarComplexSequence
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechTermKernel
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveScalarComplexSequence
 
 /-! # Witt Cech Exact Sequence -/
 

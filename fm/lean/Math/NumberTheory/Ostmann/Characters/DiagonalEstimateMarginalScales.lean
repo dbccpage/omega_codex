@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateIntegerPriorSource
-import number_theory.ostmann.characters.DiagonalEstimateMarginalScalesBasic
-import number_theory.ostmann.characters.TemplateOneSidedNumericInputsAtoms
+import NumberTheory.Ostmann.Characters.DiagonalEstimateIntegerPriorSource
+import NumberTheory.Ostmann.Characters.DiagonalEstimateMarginalScalesBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedNumericInputsAtoms
 
 namespace OAI
 

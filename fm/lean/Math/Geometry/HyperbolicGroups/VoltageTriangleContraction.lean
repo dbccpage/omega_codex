@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.VoltageGraphHomotopy
-import geometry.hyperbolic_groups.VoltageTriangleHomotopy
-import geometry.hyperbolic_groups.VoltageEdgeCorrection
-import geometry.hyperbolic_groups.BasedTriangleContraction
-import geometry.hyperbolic_groups.PrismConcat
+import Geometry.HyperbolicGroups.VoltageGraphHomotopy
+import Geometry.HyperbolicGroups.VoltageTriangleHomotopy
+import Geometry.HyperbolicGroups.VoltageEdgeCorrection
+import Geometry.HyperbolicGroups.BasedTriangleContraction
+import Geometry.HyperbolicGroups.PrismConcat
 
 namespace OAI
 

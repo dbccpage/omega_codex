@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowCode
+import Computability.BorderVNP.CubeISALocalRowCode
 
 /-! # Control and register preservation of the native per-role declaration checks
 

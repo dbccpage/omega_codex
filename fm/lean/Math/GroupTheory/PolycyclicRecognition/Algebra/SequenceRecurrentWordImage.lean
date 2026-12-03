@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RecurrentWordImage
-import group_theory.polycyclic_recognition.algebra.SequenceSuccessfulParameterMass
-import group_theory.polycyclic_recognition.algebra.SequenceSuccessfulWordImage
+import GroupTheory.PolycyclicRecognition.Algebra.RecurrentWordImage
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSuccessfulParameterMass
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSuccessfulWordImage
 
 namespace OAI
 

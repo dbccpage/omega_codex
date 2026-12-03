@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkSmoothFactors
-import number_theory.ostmann.arithmetic.SmoothPrimeAllRoots
+import NumberTheory.Ostmann.Arithmetic.BulkSmoothFactors
+import NumberTheory.Ostmann.Arithmetic.SmoothPrimeAllRoots
 
 namespace OAI
 

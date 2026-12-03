@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.TerminalInputBounds
-import analysis.matrix_signing.matrices.PivotControllerLoop
+import Analysis.MatrixSigning.Machines.TerminalInputBounds
+import Analysis.MatrixSigning.Matrices.PivotControllerLoop
 
 namespace OAI
 

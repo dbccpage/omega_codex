@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativePeaks
-import topology.artin_groups.parabolic_intersections.RelativeUpperComparison
+import Topology.ArtinGroups.ParabolicIntersections.RelativePeaks
+import Topology.ArtinGroups.ParabolicIntersections.RelativeUpperComparison
 
 namespace OAI
 

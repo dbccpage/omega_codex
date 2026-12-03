@@ -1,4 +1,4 @@
-import analysis.character_criterion.Pauli
+import Analysis.CharacterCriterion.Pauli
 
 namespace OAI
 

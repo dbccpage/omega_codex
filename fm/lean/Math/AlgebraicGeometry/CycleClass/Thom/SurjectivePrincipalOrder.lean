@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.QuotientEquationScalarChange
-import algebraic_geometry.cycle_class.thom.SurjectiveLocalLength
-import algebraic_geometry.cycle_class.thom.LocalizedPrincipalOrder
+import AlgebraicGeometry.CycleClass.Thom.QuotientEquationScalarChange
+import AlgebraicGeometry.CycleClass.Thom.SurjectiveLocalLength
+import AlgebraicGeometry.CycleClass.Thom.LocalizedPrincipalOrder
 
 /-! # Surjective Principal Order -/
 

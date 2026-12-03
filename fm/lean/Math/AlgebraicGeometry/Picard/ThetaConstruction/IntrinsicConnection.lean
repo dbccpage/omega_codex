@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.TorusCurvature
-import algebraic_geometry.picard.theta_construction.ChernSmooth
-import analysis.differential_forms.manifold.LocalPullback
+import AlgebraicGeometry.Picard.ThetaConstruction.TorusCurvature
+import AlgebraicGeometry.Picard.ThetaConstruction.ChernSmooth
+import Analysis.DifferentialForms.Manifold.LocalPullback
 
 /-! # Intrinsic Connection -/
 

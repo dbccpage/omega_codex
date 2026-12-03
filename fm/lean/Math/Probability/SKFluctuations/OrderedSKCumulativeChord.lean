@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.RootedVariancePressure
+import Probability.SKFluctuations.RootedVariancePressure
 
 namespace OAI
 

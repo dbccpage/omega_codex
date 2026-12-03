@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Multiplier2
-import analysis.coulomb_ionization.fermionic.MultiplierError
+import Analysis.CoulombIonization.Fermionic.Multiplier2
+import Analysis.CoulombIonization.Fermionic.MultiplierError
 
 namespace OAI
 

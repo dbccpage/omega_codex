@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.affine.CechShortExact
+import NumberTheory.PadicHodge.GeometricComparison.Affine.CechShortExact
 import Mathlib.Algebra.Homology.HomologySequence
 
 /-! # Cech Cokernel -/

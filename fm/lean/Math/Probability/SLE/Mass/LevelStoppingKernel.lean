@@ -1,6 +1,6 @@
-import probability.sle.mass.LevelApproximationKernel
-import probability.sle.loewner.ActualRadiusStopsRegular
-import probability.sle.gauge.ExtendedExperimentStop
+import Probability.SLE.Mass.LevelApproximationKernel
+import Probability.SLE.Loewner.ActualRadiusStopsRegular
+import Probability.SLE.Gauge.ExtendedExperimentStop
 
 namespace OAI
 

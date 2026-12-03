@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TraceConductorPerfectOrder
+import RingTheory.Multiplicity.TraceConductorPerfectOrder
 
 namespace OAI
 

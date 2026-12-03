@@ -1,5 +1,5 @@
-import probability.sle.AngularLaws
-import probability.sle.NearRealContraction
+import Probability.SLE.AngularLaws
+import Probability.SLE.NearRealContraction
 
 namespace OAI
 

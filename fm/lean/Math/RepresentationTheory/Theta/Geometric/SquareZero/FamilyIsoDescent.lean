@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.square_zero.Pair
-import representation_theory.theta.geometric.BaseChangeLineDescent
+import RepresentationTheory.Theta.Geometric.SquareZero.Pair
+import RepresentationTheory.Theta.Geometric.BaseChangeLineDescent
 
 /-! # Family Iso Descent -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.IndexedLists
-import computability.min_uncut.estimates.FourthTest
-import computability.min_uncut.games.AdaptiveKernel
+import Computability.MinUncut.Estimates.IndexedLists
+import Computability.MinUncut.Estimates.FourthTest
+import Computability.MinUncut.Games.AdaptiveKernel
 
 namespace OAI
 

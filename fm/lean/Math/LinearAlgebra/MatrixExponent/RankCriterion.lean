@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.Bilinearize
-import linear_algebra.matrix_exponent.Flattening
-import linear_algebra.matrix_exponent.Growth
-import linear_algebra.matrix_exponent.Specialization
+import LinearAlgebra.MatrixExponent.Bilinearize
+import LinearAlgebra.MatrixExponent.Flattening
+import LinearAlgebra.MatrixExponent.Growth
+import LinearAlgebra.MatrixExponent.Specialization
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!

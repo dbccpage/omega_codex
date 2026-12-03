@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.PfaffianRecursion
+import Combinatorics.StripMass.PfaffianRecursion
 
 namespace OAI
 

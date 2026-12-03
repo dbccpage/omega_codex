@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPermutationRAM
-import hierarchy.DescentGLRowRAM
+import Hierarchy.DescentGLPermutationRAM
+import Hierarchy.DescentGLRowRAM
 
 namespace OAI
 /-! # Extending the physical span bitmap after one selected row -/

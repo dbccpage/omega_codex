@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentFlow
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentFlow
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

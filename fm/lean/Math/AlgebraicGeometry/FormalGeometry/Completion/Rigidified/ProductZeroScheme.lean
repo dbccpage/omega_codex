@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ZeroChartSheaf
-import algebraic_geometry.formal_geometry.completion.OverSubfunctor
-import algebraic_geometry.formal_geometry.completion.SubfunctorSchemeGluing
-import algebraic_geometry.formal_geometry.completion.RepresentedSubfunctor
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ZeroChartSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.OverSubfunctor
+import AlgebraicGeometry.FormalGeometry.Completion.SubfunctorSchemeGluing
+import AlgebraicGeometry.FormalGeometry.Completion.RepresentedSubfunctor
 
 /-! # Product Zero Scheme -/
 

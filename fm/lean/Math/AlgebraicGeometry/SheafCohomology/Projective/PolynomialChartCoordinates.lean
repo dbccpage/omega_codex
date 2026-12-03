@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroPolynomialChart
-import algebraic_geometry.sheaf_cohomology.projective.DegreeZeroPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroPolynomialChart
+import AlgebraicGeometry.SheafCohomology.Projective.DegreeZeroPolynomials
 
 /-! # Polynomial Chart Coordinates -/
 

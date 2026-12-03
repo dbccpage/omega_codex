@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ThreeCoupledCleanChartJets
+import Geometry.SmoothYau.Smoothness.ThreeCoupledCleanChartJets
 
 namespace OAI
 

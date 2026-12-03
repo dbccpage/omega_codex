@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackSchur
-import computability.vpvnp.DeterminantQueries
+import Computability.VPVNP.RankQueryStackSchur
+import Computability.VPVNP.DeterminantQueries
 
 /-!
 # Time and live stack depth for determinant coefficient queries

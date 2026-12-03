@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseStage
+import Hierarchy.ProtocolRAMPurchaseStage
 
 namespace OAI
 /-! # Native purchase-stage running time in terms of the finite local menu -/

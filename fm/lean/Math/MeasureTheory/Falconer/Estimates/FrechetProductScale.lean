@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FrechetCompositionScale
+import MeasureTheory.Falconer.Estimates.FrechetCompositionScale
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.modular_theory.CoreSeparation
+import Analysis.ModularTheory.CoreSeparation
 
 namespace OAI
 

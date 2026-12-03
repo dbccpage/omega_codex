@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.AmbientKernelFactors
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CMPointsBlockComparison
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FactorSquares
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsAt
+import AlgebraicGeometry.Isogenies.NeighborCounting.AmbientKernelFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CMPointsBlockComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FactorSquares
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsAt
 
 /-! # Block Factors -/
 

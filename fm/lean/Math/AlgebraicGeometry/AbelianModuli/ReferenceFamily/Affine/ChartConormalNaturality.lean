@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartCoefficientNaturality
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalCoefficientSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalCoefficientSquare
 
 /-! # Chart Conormal Naturality -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.EllipseGrid
-import probability.critical_percolation.graph_geometry.EllipseAngles
-import probability.critical_percolation.graph_geometry.EllipseLinear
+import Probability.CriticalPercolation.GraphGeometry.EllipseGrid
+import Probability.CriticalPercolation.GraphGeometry.EllipseAngles
+import Probability.CriticalPercolation.GraphGeometry.EllipseLinear
 
 namespace OAI
 

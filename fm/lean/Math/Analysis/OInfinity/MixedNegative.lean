@@ -1,6 +1,6 @@
-import analysis.o_infinity.ZeroUnitRows
-import analysis.o_infinity.CentralBufferImage
-import analysis.pure_infiniteness.ConnectedUltrapowerLift
+import Analysis.OInfinity.ZeroUnitRows
+import Analysis.OInfinity.CentralBufferImage
+import Analysis.PureInfiniteness.ConnectedUltrapowerLift
 
 namespace OAI
 

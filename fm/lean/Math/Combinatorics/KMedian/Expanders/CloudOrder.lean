@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.expanders.ExpanderIndex
-import combinatorics.k_median.machines.OrderedLists
-import combinatorics.k_median.pcp.GlobalRegularization
+import Combinatorics.KMedian.Expanders.ExpanderIndex
+import Combinatorics.KMedian.Machines.OrderedLists
+import Combinatorics.KMedian.PCP.GlobalRegularization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.ProductIdealSamplingKernel
+import Analysis.IrrationalRotation.Sampling.ProductIdealSamplingKernel
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

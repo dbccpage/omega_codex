@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorDemandOrdinal
-import three_flat.diagonal.CompressorPackingCounts
-import three_flat.diagonal.CompressorOrderIndex
+import ThreeFlat.Diagonal.CompressorDemandOrdinal
+import ThreeFlat.Diagonal.CompressorPackingCounts
+import ThreeFlat.Diagonal.CompressorOrderIndex
 
 namespace OAI
 /-! # Dense global source-major motif indices from a bounded low-word scan

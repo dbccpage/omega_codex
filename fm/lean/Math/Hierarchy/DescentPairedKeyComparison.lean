@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMCheapCode
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

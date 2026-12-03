@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.IntegerMatrixEvents
-import geometry.heilbronn_triangle.OrbitRowLattice
+import Geometry.HeilbronnTriangle.IntegerMatrixEvents
+import Geometry.HeilbronnTriangle.OrbitRowLattice
 
 namespace OAI
 

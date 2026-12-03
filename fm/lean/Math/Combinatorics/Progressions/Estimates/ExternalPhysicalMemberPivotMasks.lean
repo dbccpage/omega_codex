@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UniformFamilyMemberNet
-import combinatorics.progressions.linear.KernelProjectionPresentPivotIdeal
+import Combinatorics.Progressions.Estimates.UniformFamilyMemberNet
+import Combinatorics.Progressions.Linear.KernelProjectionPresentPivotIdeal
 
 namespace OAI
 

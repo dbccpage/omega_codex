@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoleInventory
-import hierarchy.ProtocolRAMCatalystChargedSlab
+import Hierarchy.TaggedWireRoleInventory
+import Hierarchy.ProtocolRAMCatalystChargedSlab
 
 namespace OAI
 /-! # Appending the signed directory to the finite original permutation tape -/

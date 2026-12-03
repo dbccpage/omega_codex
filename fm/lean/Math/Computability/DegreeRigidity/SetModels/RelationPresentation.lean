@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.AntichainDecoding
-import computability.degree_rigidity.computability.ArithmeticFinite
-import computability.degree_rigidity.ordinal_codes.IndexTuples
+import Computability.DegreeRigidity.Effective.AntichainDecoding
+import Computability.DegreeRigidity.Computability.ArithmeticFinite
+import Computability.DegreeRigidity.OrdinalCodes.IndexTuples
 
 namespace OAI
 

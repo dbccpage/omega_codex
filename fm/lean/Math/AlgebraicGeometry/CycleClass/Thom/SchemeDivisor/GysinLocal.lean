@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Gysin
-import algebraic_geometry.cycle_class.thom.scheme.PrimeParameter
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Gysin
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrimeParameter
 
 /-! # Gysin Local -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketFields
-import computability.border_vnp.CellDirectoryTyped
-import computability.quantum_factoring.BitStackListOps
+import Computability.BorderVNP.CellPacketFields
+import Computability.BorderVNP.CellDirectoryTyped
+import Computability.QuantumFactoring.BitStackListOps
 
 /-! # Encoded size of one isolated public wiring record
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsSelected
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridMixed
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridPrime
 
 namespace OAI
 

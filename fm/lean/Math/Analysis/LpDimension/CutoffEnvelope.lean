@@ -1,4 +1,4 @@
-import analysis.lp_dimension.RampSum
+import Analysis.LpDimension.RampSum
 
 namespace OAI
 

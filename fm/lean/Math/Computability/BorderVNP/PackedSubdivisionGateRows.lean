@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistorySubdivisionPointers
-import computability.border_vnp.PackedInheritedLayerInputs
-import computability.border_vnp.PackedSubdivisionSlices
+import Computability.BorderVNP.PackedHistorySubdivisionPointers
+import Computability.BorderVNP.PackedInheritedLayerInputs
+import Computability.BorderVNP.PackedSubdivisionSlices
 
 /-! # Static public slots for endpoint and relay records in the subdivision -/
 

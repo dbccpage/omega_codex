@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamRAM
-import computability.border_vnp.TeamOpcodeSelect
-import computability.vpvnp.RAMTapeISADispatch
+import Computability.BorderVNP.TeamRAM
+import Computability.BorderVNP.TeamOpcodeSelect
+import Computability.VPVNP.RAMTapeISADispatch
 
 /-! # The finite instruction table of the signed team RAM
 

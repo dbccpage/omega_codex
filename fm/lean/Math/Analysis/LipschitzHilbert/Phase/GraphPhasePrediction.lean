@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.GraphPhaseAverage
-import analysis.lipschitz_hilbert.trees.HierarchyNormalization
+import Analysis.LipschitzHilbert.Phase.GraphPhaseAverage
+import Analysis.LipschitzHilbert.Trees.HierarchyNormalization
 
 namespace OAI
 

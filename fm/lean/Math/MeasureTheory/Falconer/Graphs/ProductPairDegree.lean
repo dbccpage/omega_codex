@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProductPrefixCount
-import measure_theory.falconer.graphs.GraphFiberPacking
+import MeasureTheory.Falconer.Recursion.ProductPrefixCount
+import MeasureTheory.Falconer.Graphs.GraphFiberPacking
 
 namespace OAI
 

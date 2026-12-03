@@ -3,8 +3,8 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_geometry.cohomology.SupportedSingularModel
+import Algebra.Homology.Notation
+import AlgebraicGeometry.Cohomology.SupportedSingularModel
 
 /-! # Supported Singular Homology -/
 

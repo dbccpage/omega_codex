@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.SimplexWedgeIntegral
-import algebraic_topology.kunneth.ClosedManifoldWedge
+import AlgebraicTopology.Kunneth.SimplexWedgeIntegral
+import AlgebraicTopology.Kunneth.ClosedManifoldWedge
 
 /-! # Manifold Wedge Restriction -/
 

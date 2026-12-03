@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedPaddedOrigin
+import Hierarchy.DescentReachedPaddedOrigin
 
 namespace OAI
 /-! Vacant returned node slots clear every page of the ordinary W gather. -/

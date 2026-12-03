@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.FeedbackBorderReindex
-import linear_algebra.finite_fourier.InverseComplexity
+import LinearAlgebra.FiniteFourier.FeedbackBorderReindex
+import LinearAlgebra.FiniteFourier.InverseComplexity
 
 /-! # Forward and inverse Fourier transforms in geometric border -/
 

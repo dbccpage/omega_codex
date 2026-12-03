@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.EquationData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.EquationPoint
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.LiftRecovery
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PELSource
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.EquationData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.EquationPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.LiftRecovery
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PELSource
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseMap
 
 /-! # Equation Image -/
 

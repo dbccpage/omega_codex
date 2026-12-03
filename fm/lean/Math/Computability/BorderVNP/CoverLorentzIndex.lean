@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzLayers
+import Computability.BorderVNP.CoverLorentzLayers
 import Mathlib.GroupTheory.Index
 
 /-!

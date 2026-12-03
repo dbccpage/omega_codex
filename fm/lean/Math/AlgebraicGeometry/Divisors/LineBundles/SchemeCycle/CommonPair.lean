@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedCycleImageImmersion
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedImageCodimension
-import algebraic_geometry.cycle_class.thom.normal_pair.CommonNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedCycleImageImmersion
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedImageCodimension
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.CommonNeighborhood
 
 /-! # Common Pair -/
 

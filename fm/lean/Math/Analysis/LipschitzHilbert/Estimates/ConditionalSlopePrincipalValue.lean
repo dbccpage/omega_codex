@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.GlobalBandPrincipalValue
-import analysis.lipschitz_hilbert.fourier.PublishedBandReductionInput
+import Analysis.LipschitzHilbert.Fourier.GlobalBandPrincipalValue
+import Analysis.LipschitzHilbert.Fourier.PublishedBandReductionInput
 
 namespace OAI
 

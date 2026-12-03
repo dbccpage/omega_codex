@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.sqrt_log_space.NodeAppendSpace
-import algorithms.subexponential_sat.sqrt_log_space.ReconstructionNative
-import algorithms.subexponential_sat.sqrt_log.LeafProgramCountPrepare
-import algorithms.subexponential_sat.sqrt_log.LeafRingSetupProgramNative
-import algorithms.subexponential_sat.sqrt_log.LeafProgramConstantsModel
-import algorithms.subexponential_sat.sqrt_log.RingNodeProgramModel
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NodeAppendSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ReconstructionNative
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramCountPrepare
+import Algorithms.SubexponentialSAT.SqrtLog.LeafRingSetupProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramConstantsModel
+import Algorithms.SubexponentialSAT.SqrtLog.RingNodeProgramModel
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! The actual streamed-jet handoff, scratch preparation, and canonical count
 reconstruction. Readiness is derived from the produced ring masters. The target

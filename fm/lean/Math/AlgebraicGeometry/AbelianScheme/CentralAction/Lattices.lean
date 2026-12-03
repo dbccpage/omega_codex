@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.PEL
-import algebraic_geometry.abelian_scheme.central_action.ScalarTateLattice
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
+import AlgebraicGeometry.AbelianScheme.CentralAction.PEL
+import AlgebraicGeometry.AbelianScheme.CentralAction.ScalarTateLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
 
 /-! # Lattices -/
 

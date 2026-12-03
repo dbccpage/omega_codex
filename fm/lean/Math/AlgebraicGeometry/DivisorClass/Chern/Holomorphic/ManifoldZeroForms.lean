@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ManifoldCoordinates
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultCharts
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ManifoldCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultCharts
 
 /-! # Manifold Zero Forms -/
 

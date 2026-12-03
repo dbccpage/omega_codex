@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedReferenceBufferMass
-import combinatorics.progressions.probability.AllocatedSiteEnvelopeMass
+import Combinatorics.Progressions.Probability.AllocatedReferenceBufferMass
+import Combinatorics.Progressions.Probability.AllocatedSiteEnvelopeMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTRamareWeights
-import number_theory.two_point.short_intervals.MRTBoundaryMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTRamareWeights
+import NumberTheory.TwoPoint.ShortIntervals.MRTBoundaryMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelEndpointCross
-import computability.near_square_root.KernelPassFactors
-import linear_algebra.finite_fourier.PrimeRectangleEndpointFactor
+import Computability.NearSquareRoot.KernelEndpointCross
+import Computability.NearSquareRoot.KernelPassFactors
+import LinearAlgebra.FiniteFourier.PrimeRectangleEndpointFactor
 
 /-! # The normalized free-rectangle bridge
 

@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.FiniteMatrixFlatten
+import Analysis.Pureness.Cuntz.FiniteMatrixFlatten
 
 namespace OAI
 noncomputable section

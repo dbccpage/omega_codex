@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.transcript.protocol.OrderSpec
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.OrderSpec
 
 
 /-! # A record format that retains cross-class message order -/

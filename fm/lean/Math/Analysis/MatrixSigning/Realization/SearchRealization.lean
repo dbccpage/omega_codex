@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.SearchStep
-import analysis.matrix_signing.realization.RoundedStepRealization
-import analysis.matrix_signing.realization.RatFieldsRealization
+import Analysis.MatrixSigning.Optimization.SearchStep
+import Analysis.MatrixSigning.Realization.RoundedStepRealization
+import Analysis.MatrixSigning.Realization.RatFieldsRealization
 
 namespace OAI
 

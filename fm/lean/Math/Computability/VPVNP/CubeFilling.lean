@@ -1,4 +1,4 @@
-import computability.vpvnp.FlatRectangle
+import Computability.VPVNP.FlatRectangle
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Topology.UnitInterval
 import Mathlib.Data.Fin.Tuple.Basic

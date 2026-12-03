@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalSeedArchive
-import hierarchy.DescentPrimitiveAtNode
+import Hierarchy.DescentOriginalSeedArchive
+import Hierarchy.DescentPrimitiveAtNode
 
 namespace OAI
 /-! # The primitive dictionary attached to the original seed census -/

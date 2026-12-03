@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.SlaterOccupation
-import analysis.coulomb_ionization.fermionic.WeightedPairDensity
-import analysis.coulomb_ionization.variational.ComplexOccupation
+import Analysis.CoulombIonization.Fermionic.SlaterOccupation
+import Analysis.CoulombIonization.Fermionic.WeightedPairDensity
+import Analysis.CoulombIonization.Variational.ComplexOccupation
 
 namespace OAI
 

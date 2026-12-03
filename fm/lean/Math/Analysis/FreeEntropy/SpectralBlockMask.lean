@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixHilbertSchmidt
+import Analysis.FreeEntropy.MatrixHilbertSchmidt
 
 namespace OAI
 

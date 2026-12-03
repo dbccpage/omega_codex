@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.SeededMaskedSelection
-import analysis.circle_domains.selection.RankedTupleCompatibility
+import Analysis.CircleDomains.Rigidity.SeededMaskedSelection
+import Analysis.CircleDomains.Selection.RankedTupleCompatibility
 import Mathlib.Logic.Equiv.Nat
 
 namespace OAI

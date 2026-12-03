@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineBad
+import Analysis.LipschitzHilbert.Fourier.DyadicLineBad
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 

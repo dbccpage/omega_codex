@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.probability.BernsteinMGF
+import Combinatorics.EditApproximation.Probability.BernsteinMGF
 
 namespace OAI
 

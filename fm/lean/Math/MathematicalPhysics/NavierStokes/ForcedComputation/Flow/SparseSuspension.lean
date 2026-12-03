@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.SparsePulseCurves
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPerturbations
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SparsePulseCurves
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPerturbations
 
 namespace OAI
 

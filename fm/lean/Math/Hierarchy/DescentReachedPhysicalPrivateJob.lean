@@ -1,8 +1,8 @@
-import hierarchy.DescentReachedPhysicalPinJob
-import hierarchy.DescentReachedOriginTransport
-import hierarchy.DescentDatedReachedOriginSocket
-import hierarchy.DescentDatedSortedPathPadding
-import hierarchy.DescentSampledCarriedResolver
+import Hierarchy.DescentReachedPhysicalPinJob
+import Hierarchy.DescentReachedOriginTransport
+import Hierarchy.DescentDatedReachedOriginSocket
+import Hierarchy.DescentDatedSortedPathPadding
+import Hierarchy.DescentSampledCarriedResolver
 
 namespace OAI
 /-! Original private operands at the native sorted-donor resolver job. -/

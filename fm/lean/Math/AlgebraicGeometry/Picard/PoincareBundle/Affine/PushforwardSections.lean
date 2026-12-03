@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.TildePullback
+import AlgebraicGeometry.Picard.PoincareBundle.TildePullback
 
 /-! # Pushforward Sections -/
 

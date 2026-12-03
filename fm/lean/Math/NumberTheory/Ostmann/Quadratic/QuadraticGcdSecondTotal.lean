@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGcdSecondFrequency
-import number_theory.ostmann.quadratic.QuadraticFullCorrectionReindex
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdSecondFrequency
+import NumberTheory.Ostmann.Quadratic.QuadraticFullCorrectionReindex
 
 namespace OAI
 

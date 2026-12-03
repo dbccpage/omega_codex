@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.PaddingSound
-import combinatorics.k_median.amplification.RegularizationSound
+import Combinatorics.KMedian.Amplification.PaddingSound
+import Combinatorics.KMedian.Amplification.RegularizationSound
 
 namespace OAI
 

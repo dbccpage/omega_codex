@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Smoothing
+import Geometry.Convex.GeneralMahler.Smoothing
 
 namespace OAI
 /-! Integration-by-parts formula for the normal measure.

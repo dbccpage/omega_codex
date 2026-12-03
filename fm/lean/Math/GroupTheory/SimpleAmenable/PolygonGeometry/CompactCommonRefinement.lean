@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.CompactFineGrid
-import group_theory.simple_amenable.polygon_geometry.RefinedEndpointDecisions
+import GroupTheory.SimpleAmenable.PolygonGeometry.CompactFineGrid
+import GroupTheory.SimpleAmenable.PolygonGeometry.RefinedEndpointDecisions
 
 namespace OAI
 

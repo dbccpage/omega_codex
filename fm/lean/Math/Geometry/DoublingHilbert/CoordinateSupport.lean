@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.doubling_hilbert.Main
+import Geometry.DoublingHilbert.Main
 
 namespace OAI
 

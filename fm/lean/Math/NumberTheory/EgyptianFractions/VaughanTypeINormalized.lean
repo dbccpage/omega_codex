@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.VaughanRealTypeIHyperbolic
+import NumberTheory.EgyptianFractions.VaughanRealTypeIHyperbolic
 
 namespace OAI
 noncomputable section

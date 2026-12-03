@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.PlanEnergy
+import Geometry.WeakHessian.Transport.PlanEnergy
 
 namespace OAI
 

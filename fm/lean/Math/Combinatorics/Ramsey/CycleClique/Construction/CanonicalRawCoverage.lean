@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.RawCanonical
-import combinatorics.ramsey.cycle_clique.construction.OptimalPathSystem
+import Combinatorics.Ramsey.CycleClique.Construction.RawCanonical
+import Combinatorics.Ramsey.CycleClique.Construction.OptimalPathSystem
 
 namespace OAI
 

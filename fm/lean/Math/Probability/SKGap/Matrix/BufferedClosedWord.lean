@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.StartedMatrixEvent
-import probability.sk_gap.localization.DisorderRecipeEvent
+import Probability.SKGap.Matrix.StartedMatrixEvent
+import Probability.SKGap.Localization.DisorderRecipeEvent
 
 namespace OAI
 

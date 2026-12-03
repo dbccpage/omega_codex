@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.GramDirectionalError
-import geometry.rcd.coordinates.NormalizedLocalL2
+import Geometry.RCD.Harmonic.GramDirectionalError
+import Geometry.RCD.Coordinates.NormalizedLocalL2
 
 namespace OAI
 

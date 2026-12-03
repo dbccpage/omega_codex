@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramCacheWidth
-import algorithms.subexponential_sat.SubexpIntervalStartProgram
-import algorithms.subexponential_sat.SubexpIntervalStart
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramCacheWidth
+import Algorithms.SubexponentialSAT.SubexpIntervalStartProgram
+import Algorithms.SubexponentialSAT.SubexpIntervalStart
 
 namespace OAI.Algorithms
 

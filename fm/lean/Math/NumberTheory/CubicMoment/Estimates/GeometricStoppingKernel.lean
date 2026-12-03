@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppingCoefficientIdentity
+import NumberTheory.CubicMoment.Decomposition.StoppingCoefficientIdentity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBundleRows
-import hierarchy.DescentRestrictedPrivateCount
+import Hierarchy.DescentTerminalBundleRows
+import Hierarchy.DescentRestrictedPrivateCount
 
 namespace OAI
 /-! # Scalar public numbering preserves the genuine private-word count over all reached homes -/

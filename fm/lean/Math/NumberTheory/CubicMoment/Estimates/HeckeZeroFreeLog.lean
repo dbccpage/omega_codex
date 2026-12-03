@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeDiskGrowth
+import NumberTheory.CubicMoment.Estimates.HeckeDiskGrowth
 
 namespace OAI
 

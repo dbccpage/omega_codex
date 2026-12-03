@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevTranslationEquation
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevTranslationEquation
 
 namespace OAI
 

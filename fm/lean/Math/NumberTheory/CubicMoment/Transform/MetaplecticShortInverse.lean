@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.transform.MetaplecticLowPowers
-import number_theory.cubic_moment.transform.MetaplecticInverseScale
-import number_theory.cubic_moment.transform.MetaplecticPrimalFinite
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicMoment.Transform.MetaplecticLowPowers
+import NumberTheory.CubicMoment.Transform.MetaplecticInverseScale
+import NumberTheory.CubicMoment.Transform.MetaplecticPrimalFinite
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

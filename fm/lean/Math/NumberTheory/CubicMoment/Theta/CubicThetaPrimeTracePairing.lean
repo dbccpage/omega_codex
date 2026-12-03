@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeTraceEnergy
-import number_theory.cubic_moment.theta.CubicThetaPrimeEnergyValue
-import number_theory.cubic_moment.theta.CubicThetaContractionPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeTraceEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeEnergyValue
+import NumberTheory.CubicMoment.Theta.CubicThetaContractionPairing
 
 namespace OAI
 

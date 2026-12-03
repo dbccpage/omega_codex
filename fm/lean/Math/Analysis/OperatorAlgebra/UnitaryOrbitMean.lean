@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ComplexSymmetricMean
+import Analysis.OperatorAlgebra.ComplexSymmetricMean
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

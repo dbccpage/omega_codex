@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPaidBornPrefix
-import hierarchy.ProbeFixedWideBoughtViewPrefix
-import hierarchy.ProbeFixedWirePaidChronology
-import hierarchy.ProbeFixedTerminalMask
+import Hierarchy.ProbeFixedPaidBornPrefix
+import Hierarchy.ProbeFixedWideBoughtViewPrefix
+import Hierarchy.ProbeFixedWirePaidChronology
+import Hierarchy.ProbeFixedTerminalMask
 
 namespace OAI
 /-! # Both original endpoints of a positive paid wire are stable from birth -/

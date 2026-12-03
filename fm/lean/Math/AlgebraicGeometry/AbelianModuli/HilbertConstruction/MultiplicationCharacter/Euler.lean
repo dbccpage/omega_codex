@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.Homogeneity
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BundleEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.Homogeneity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BundleEuler
 
 /-! # Euler -/
 

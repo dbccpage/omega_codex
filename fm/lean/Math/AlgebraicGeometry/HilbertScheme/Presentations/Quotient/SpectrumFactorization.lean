@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.quotient.AffineParameterPoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.AffineParameterPoints
 
 /-! # Spectrum Factorization -/
 

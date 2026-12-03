@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinLpReconstruction
+import Analysis.LipschitzHilbert.Fourier.VerticalBinLpReconstruction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.GeometricCompact
-import geometry.taming_compatibility.heat_flow.VariationalResolvent
+import Geometry.TamingCompatibility.Functional.GeometricCompact
+import Geometry.TamingCompatibility.HeatFlow.VariationalResolvent
 
 namespace OAI
 

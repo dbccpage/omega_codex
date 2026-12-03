@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMOuterNative
+import Computability.NearSquareRoot.InterchangeROMOuterNative
 
 /-! # Physical sizes of the unbanked and grouped center packets -/
 

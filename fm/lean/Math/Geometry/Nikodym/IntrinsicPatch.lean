@@ -1,5 +1,5 @@
-import geometry.nikodym.IntrinsicChartLipschitz
-import geometry.nikodym.chart.SmallNeighborhood
+import Geometry.Nikodym.IntrinsicChartLipschitz
+import Geometry.Nikodym.Chart.SmallNeighborhood
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.LocalBeltramiChart

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.NormSeparableFixedPoint
-import analysis.commutator.OrbitStateHull
-import analysis.commutator.UnitaryDualAction
+import Analysis.Commutator.NormSeparableFixedPoint
+import Analysis.Commutator.OrbitStateHull
+import Analysis.Commutator.UnitaryDualAction
 
 namespace OAI
 

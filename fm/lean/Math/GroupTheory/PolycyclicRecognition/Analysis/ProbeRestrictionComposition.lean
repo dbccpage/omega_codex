@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ProbeImageBridge
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeImageBridge
 
 namespace OAI
 

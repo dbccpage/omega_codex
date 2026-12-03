@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityTiltedTail
+import Probability.InvariantIsing.Cavity.CavityTiltedTail
 
 namespace OAI
 

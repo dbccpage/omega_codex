@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentTerminalFrozenSize
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalFrozenSize
 
 namespace OAI
 /-! # Residual live fibres pay for real end-to-end ancestry replay -/

@@ -1,4 +1,4 @@
-import probability.critical_z3.PlanarBoundary
+import Probability.CriticalZ3.PlanarBoundary
 
 namespace OAI
 

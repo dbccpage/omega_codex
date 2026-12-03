@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorFrequency
+import NumberTheory.DirichletL.Hecke.DetectorFrequency
 
 namespace OAI
 

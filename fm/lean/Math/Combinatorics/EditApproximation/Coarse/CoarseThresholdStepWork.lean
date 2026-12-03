@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseThresholdStep
+import Combinatorics.EditApproximation.Coarse.CoarseThresholdStep
 
 namespace OAI
 

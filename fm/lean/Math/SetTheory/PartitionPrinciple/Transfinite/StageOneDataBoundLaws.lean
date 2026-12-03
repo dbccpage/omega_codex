@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.RowPositionBounds
+import SetTheory.PartitionPrinciple.Geometry.RowPositionBounds
 
 namespace OAI
 

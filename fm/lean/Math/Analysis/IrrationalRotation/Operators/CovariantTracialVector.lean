@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.model.OperatorProperties
-import analysis.irrational_rotation.analysis.FieldVectorState
-import analysis.irrational_rotation.operators.FieldTraceFaithfulness
-import analysis.irrational_rotation.analysis.FieldPositivity
-import analysis.irrational_rotation.operators.HilbertModelSize
-import analysis.irrational_rotation.analysis.FieldCovariance
+import Analysis.IrrationalRotation.Model.OperatorProperties
+import Analysis.IrrationalRotation.Analysis.FieldVectorState
+import Analysis.IrrationalRotation.Operators.FieldTraceFaithfulness
+import Analysis.IrrationalRotation.Analysis.FieldPositivity
+import Analysis.IrrationalRotation.Operators.HilbertModelSize
+import Analysis.IrrationalRotation.Analysis.FieldCovariance
 
 namespace OAI
 

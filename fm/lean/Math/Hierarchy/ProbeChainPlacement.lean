@@ -1,5 +1,5 @@
-import hierarchy.ProbeChainStrip
-import hierarchy.ProbeLiveActivation
+import Hierarchy.ProbeChainStrip
+import Hierarchy.ProbeLiveActivation
 
 namespace OAI
 /-! # Place each H-strip's finite-test wires at their actual stage sockets -/

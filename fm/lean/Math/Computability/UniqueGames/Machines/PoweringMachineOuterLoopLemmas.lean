@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.PoweringGlobalEnumerationLemmas
-import computability.unique_games.machines.PoweringMachineFinish
-import computability.unique_games.machines.PoweringMachineVertex
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.PoweringGlobalEnumerationLemmas
+import Computability.UniqueGames.Machines.PoweringMachineFinish
+import Computability.UniqueGames.Machines.PoweringMachineVertex
 
 namespace OAI
 

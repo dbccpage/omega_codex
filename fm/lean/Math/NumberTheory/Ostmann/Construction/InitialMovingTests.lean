@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialSpectatorFourier
-import number_theory.ostmann.construction.HalfPrimeInitialAmplitude
-import number_theory.ostmann.characters.NormalizedResidueFamily
+import NumberTheory.Ostmann.Construction.InitialSpectatorFourier
+import NumberTheory.Ostmann.Construction.HalfPrimeInitialAmplitude
+import NumberTheory.Ostmann.Characters.NormalizedResidueFamily
 
 namespace OAI
 

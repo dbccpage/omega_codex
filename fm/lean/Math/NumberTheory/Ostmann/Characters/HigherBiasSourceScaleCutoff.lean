@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceScale
-import number_theory.ostmann.preliminaries.CollisionScale
+import NumberTheory.Ostmann.Characters.HigherBiasSourceScale
+import NumberTheory.Ostmann.Preliminaries.CollisionScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.Descent
-import representation_theory.theta.geometric.AdelicEq
+import RepresentationTheory.Theta.Geometric.Descent
+import RepresentationTheory.Theta.Geometric.AdelicEq
 
 /-! # Branch Trace -/
 

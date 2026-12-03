@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinPlane
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinPlane
 
 namespace OAI
 

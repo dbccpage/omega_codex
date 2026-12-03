@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.weak_infiniteness.CyclicOrbit
-import analysis.weak_infiniteness.ElementaryComparison
-import analysis.weak_infiniteness.InnerSubalgebras
-import analysis.weak_infiniteness.IrreducibleOrbits
-import analysis.weak_infiniteness.LocalConnection
+import Analysis.WeakInfiniteness.CyclicOrbit
+import Analysis.WeakInfiniteness.ElementaryComparison
+import Analysis.WeakInfiniteness.InnerSubalgebras
+import Analysis.WeakInfiniteness.IrreducibleOrbits
+import Analysis.WeakInfiniteness.LocalConnection
 
 namespace OAI
 

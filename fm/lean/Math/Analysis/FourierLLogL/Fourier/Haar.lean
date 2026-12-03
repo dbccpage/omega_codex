@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Interval
+import Analysis.FourierLLogL.Fourier.Interval
 /-! # Delayed Haar shifts on real intervals -/
 
 open MeasureTheory Filter Set Function

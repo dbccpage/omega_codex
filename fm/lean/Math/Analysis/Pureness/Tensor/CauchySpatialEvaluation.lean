@@ -1,6 +1,6 @@
-import analysis.pureness.group_algebra.CauchyFreeGroupTensorQuotient
-import analysis.pureness.quasitrace.QuasitraceQuotientCFC
-import analysis.pureness.operators.BoundedProductStarHom
+import Analysis.Pureness.GroupAlgebra.CauchyFreeGroupTensorQuotient
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientCFC
+import Analysis.Pureness.Operators.BoundedProductStarHom
 
 namespace OAI
 noncomputable section

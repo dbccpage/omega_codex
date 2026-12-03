@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingFirstExtendedWindows
+import NumberTheory.Ostmann.Arithmetic.MovingFirstExtendedWindows
 
 namespace OAI
 

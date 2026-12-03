@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.CompressionBoundedTrial
-import combinatorics.low_space_subset_sum.representation.RepresentationStreamWork
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionBoundedTrial
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStreamWork
 
 namespace OAI
 

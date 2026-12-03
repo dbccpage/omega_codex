@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralSingularChernClass
-import algebraic_geometry.abelian_moduli.reference_family.ModuleForgetCocycleClasses
-import algebraic_topology.duality.poincare.IntegralHomologyCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralSingularChernClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ModuleForgetCocycleClasses
+import AlgebraicTopology.Duality.Poincare.IntegralHomologyCoefficients
 
 /-! # Chern Evaluation -/
 

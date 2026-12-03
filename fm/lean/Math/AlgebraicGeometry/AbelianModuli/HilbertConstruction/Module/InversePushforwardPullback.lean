@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.IsoImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.IsoImage
 
 /-! # Inverse Pushforward Pullback -/
 

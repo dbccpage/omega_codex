@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedQuoteDigits
+import Hierarchy.ProbeFixedQuoteDigits
 
 namespace OAI
 /-! # Mounted packet indices have the calibrated fixed physical rate and copy count -/

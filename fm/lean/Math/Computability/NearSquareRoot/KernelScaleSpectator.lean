@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionCartesian
+import Computability.NearSquareRoot.PrecisionCartesian
 
 /-! # Repeating selector tags across spectator addresses
 

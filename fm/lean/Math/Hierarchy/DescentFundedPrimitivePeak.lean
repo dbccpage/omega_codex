@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryPrimitiveRate
-import hierarchy.DescentDatedPrimitiveFunding
+import Hierarchy.DescentDatedOrdinaryPrimitiveRate
+import Hierarchy.DescentDatedPrimitiveFunding
 
 namespace OAI
 /-! The compilation height of the primitive date uses exactly the queried word widths already paid. -/

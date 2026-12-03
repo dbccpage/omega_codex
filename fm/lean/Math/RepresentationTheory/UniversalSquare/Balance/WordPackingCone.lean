@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.WordPackingPairs
-import representation_theory.universal_square.support.CountedGluing
-import representation_theory.universal_square.specht.YoungConverse
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.WordPackingPairs
+import RepresentationTheory.UniversalSquare.Support.CountedGluing
+import RepresentationTheory.UniversalSquare.Specht.YoungConverse
 
 namespace OAI
 

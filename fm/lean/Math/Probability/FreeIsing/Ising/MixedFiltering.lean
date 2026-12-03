@@ -1,7 +1,7 @@
-import probability.free_ising.gibbs.CovarianceL2Limit
-import probability.free_ising.ising.Innovation
-import probability.free_ising.posterior.MixedFilteringCrossLimit
-import probability.free_ising.posterior.PlantedArrayCrossEnergy
+import Probability.FreeIsing.Gibbs.CovarianceL2Limit
+import Probability.FreeIsing.Ising.Innovation
+import Probability.FreeIsing.Posterior.MixedFilteringCrossLimit
+import Probability.FreeIsing.Posterior.PlantedArrayCrossEnergy
 
 namespace OAI
 

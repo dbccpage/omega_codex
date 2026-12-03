@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.Definitions
+import Geometry.HeilbronnTriangle.Definitions
 
 namespace OAI
 

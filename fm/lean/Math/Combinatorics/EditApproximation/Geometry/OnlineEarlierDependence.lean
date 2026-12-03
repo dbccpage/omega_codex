@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalOnlineProgram
-import combinatorics.edit_approximation.queries.QueryEarlierInputs
+import Combinatorics.EditApproximation.Geometry.LocalOnlineProgram
+import Combinatorics.EditApproximation.Queries.QueryEarlierInputs
 
 namespace OAI
 

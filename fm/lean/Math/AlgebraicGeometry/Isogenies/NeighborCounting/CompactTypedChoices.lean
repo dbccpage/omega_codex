@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.HeckeExponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.HeckeExponents
 import Mathlib.Algebra.Group.Subgroup.Finite
 
 /-! # Compact Typed Choices -/

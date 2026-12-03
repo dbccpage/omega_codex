@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryNormalizedMachine
-import computability.border_vnp.PackedSiteDecay
-import computability.border_vnp.ShortenPublicPaddedWords
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.PackedSiteDecay
+import Computability.BorderVNP.ShortenPublicPaddedWords
 
 /-! # Normalized physical width along the actual named execution
 

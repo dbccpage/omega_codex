@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedPrefixBatch
+import Hierarchy.ProbeFixedPrefixBatch
 
 namespace OAI
 /-! # Input addresses of the actual batch updates and emitted link columns -/

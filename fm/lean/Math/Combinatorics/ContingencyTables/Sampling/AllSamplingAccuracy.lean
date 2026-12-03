@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.AllSamplingSemantics
-import combinatorics.contingency_tables.transport.ListedScheduledSampler
+import Combinatorics.ContingencyTables.Sampling.AllSamplingSemantics
+import Combinatorics.ContingencyTables.Transport.ListedScheduledSampler
 
 namespace OAI
 

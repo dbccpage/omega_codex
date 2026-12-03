@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AmplitudeWordCoordinates
-import group_theory.polycyclic_recognition.analysis.ConvergingPolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.AmplitudeWordCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.ConvergingPolynomialImage
 
 namespace OAI
 

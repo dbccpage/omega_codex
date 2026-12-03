@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonTapes
-import computability.near_square_root.BoundedProgramCompile
+import Computability.NearSquareRoot.CommonTapes
+import Computability.NearSquareRoot.BoundedProgramCompile
 
 /-! # A shared physical tape index set for register-bounded programs
 

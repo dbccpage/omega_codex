@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GradeBInternal
-import combinatorics.chromatic.graded_algebra.HomogeneousBasisFibre
-import combinatorics.chromatic.shuffle.PackExponentSorting
-import combinatorics.chromatic.walls.FiniteFibreFinsupp
+import Combinatorics.Chromatic.Shuffle.GradeBInternal
+import Combinatorics.Chromatic.GradedAlgebra.HomogeneousBasisFibre
+import Combinatorics.Chromatic.Shuffle.PackExponentSorting
+import Combinatorics.Chromatic.Walls.FiniteFibreFinsupp
 
 namespace OAI
 

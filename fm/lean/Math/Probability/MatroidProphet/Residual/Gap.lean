@@ -1,4 +1,4 @@
-import probability.matroid_prophet.residual.Deterministic
+import Probability.MatroidProphet.Residual.Deterministic
 
 namespace OAI
 

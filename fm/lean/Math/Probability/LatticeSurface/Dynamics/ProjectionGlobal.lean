@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ProjectionTransmission
-import probability.lattice_surface.skorokhod.SkorokhodGlobal
+import Probability.LatticeSurface.Dynamics.ProjectionTransmission
+import Probability.LatticeSurface.Skorokhod.SkorokhodGlobal
 
 namespace OAI
 

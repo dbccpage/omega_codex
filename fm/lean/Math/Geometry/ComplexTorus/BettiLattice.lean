@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.WeightOne
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
 import Mathlib.Algebra.Module.ZLattice.Basic
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Basic

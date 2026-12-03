@@ -1,5 +1,5 @@
-import probability.renewal.Tilt
-import probability.renewal.GaussianCore
+import Probability.Renewal.Tilt
+import Probability.Renewal.GaussianCore
 
 namespace OAI
 

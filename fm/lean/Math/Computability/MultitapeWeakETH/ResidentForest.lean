@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.HistoryVisitExact
-import computability.multitape_weak_eth.HistoryForest
+import Computability.MultitapeWeakETH.HistoryVisitExact
+import Computability.MultitapeWeakETH.HistoryForest
 
 /-! # The private words accepted on a complete chronological branch -/
 

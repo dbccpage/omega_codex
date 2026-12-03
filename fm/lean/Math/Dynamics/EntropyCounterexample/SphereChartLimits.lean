@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.SphereCharts
-import dynamics.entropy_counterexample.SphereMainUpdate
+import Dynamics.EntropyCounterexample.SphereCharts
+import Dynamics.EntropyCounterexample.SphereMainUpdate
 
 namespace OAI
 

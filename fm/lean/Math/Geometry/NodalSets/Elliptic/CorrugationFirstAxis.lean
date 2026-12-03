@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CorrugationMetricError
-import geometry.nodal_sets.elliptic.CorrugationPeriodicBounds
+import Geometry.NodalSets.Charts.CorrugationMetricError
+import Geometry.NodalSets.Elliptic.CorrugationPeriodicBounds
 
 namespace OAI
 

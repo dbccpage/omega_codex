@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ExponentialEntropyComparison
-import geometry.rcd.transport.RelativeEntropyDerivative
+import Geometry.RCD.Transport.ExponentialEntropyComparison
+import Geometry.RCD.Transport.RelativeEntropyDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.compress.Projection
-import analysis.fourier_l_log_l.compress.Select
+import Analysis.FourierLLogL.Compress.Projection
+import Analysis.FourierLLogL.Compress.Select
 
 open Set Function Filter
 open scoped BigOperators

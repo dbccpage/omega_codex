@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexReturns
-import computability.vpvnp.PairSimulationTerminalSiteRun
+import Computability.VPVNP.PairVertexReturns
+import Computability.VPVNP.PairSimulationTerminalSiteRun
 
 /-! # Installing the actual ordinal guard and persistent return in the vertex image -/
 

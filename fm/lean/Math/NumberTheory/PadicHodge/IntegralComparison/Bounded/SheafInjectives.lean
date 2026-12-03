@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.Subsite
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Subsite
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafInjectives
 
 /-! # Sheaf Injectives -/
 

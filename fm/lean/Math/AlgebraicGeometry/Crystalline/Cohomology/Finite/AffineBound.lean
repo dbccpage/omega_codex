@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.DegreeBound
-import algebraic_geometry.crystalline.cohomology.affine.RationalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.DegreeBound
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.RationalComparison
 
 /-! # Affine Bound -/
 

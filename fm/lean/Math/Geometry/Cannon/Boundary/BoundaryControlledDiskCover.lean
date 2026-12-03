@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.plane_topology.ControlledDiskCover
+import Geometry.Cannon.PlaneTopology.ControlledDiskCover
 
 namespace OAI
 

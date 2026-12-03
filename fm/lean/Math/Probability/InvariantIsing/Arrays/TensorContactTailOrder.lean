@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralContactTails
+import Probability.InvariantIsing.Spectral.SpectralContactTails
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.elimination.Solve
-import optimization.linear_programming.recovery.Presentation
+import Optimization.LinearProgramming.Elimination.Solve
+import Optimization.LinearProgramming.Recovery.Presentation
 
 /-! A finite-matrix bridge from a presentation `B(ker A)` to the independent complementary
 row bases used by the geometric label test. All basis columns are computed by linear solves.

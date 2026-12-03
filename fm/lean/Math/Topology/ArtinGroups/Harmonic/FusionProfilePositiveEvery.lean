@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.CoefficientTopDual
-import topology.artin_groups.harmonic.FusionOrbitMultiplicity
+import Topology.ArtinGroups.Complexes.CoefficientTopDual
+import Topology.ArtinGroups.Harmonic.FusionOrbitMultiplicity
 
 namespace OAI
 

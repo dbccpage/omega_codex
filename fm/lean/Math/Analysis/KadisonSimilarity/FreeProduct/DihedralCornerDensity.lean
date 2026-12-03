@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.DihedralCornerWords
-import analysis.kadison_similarity.free_product.EvenAlternatingWords
-import analysis.kadison_similarity.tracial.TracialCornerHilbert
+import Analysis.KadisonSimilarity.FreeProduct.DihedralCornerWords
+import Analysis.KadisonSimilarity.FreeProduct.EvenAlternatingWords
+import Analysis.KadisonSimilarity.Tracial.TracialCornerHilbert
 
 namespace OAI
 

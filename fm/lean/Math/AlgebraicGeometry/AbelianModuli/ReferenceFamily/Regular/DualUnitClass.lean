@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechClassification
-import algebraic_geometry.abelian_moduli.reference_family.cech.TermModules
-import algebraic_geometry.sheaf_cohomology.AffineH
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.TermModules
+import AlgebraicGeometry.SheafCohomology.AffineH
 
 /-! # Dual Unit Class -/
 

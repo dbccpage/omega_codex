@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOriginalReportedOwners
+import Computability.BorderVNP.DiagonalOriginalReportedOwners
 
 /-! # Reading a returned cell's owner on its sparse emission -/
 

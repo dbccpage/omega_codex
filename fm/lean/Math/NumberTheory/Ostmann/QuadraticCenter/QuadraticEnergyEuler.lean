@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.QuadraticEnergyArray
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyArray
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorTeamValue
-import computability.border_vnp.TeamContractionInstalled
+import Computability.BorderVNP.FiniteProcessorTeamValue
+import Computability.BorderVNP.TeamContractionInstalled
 
 /-! # Field-valued team simulation on its genuine physical site geometry
 

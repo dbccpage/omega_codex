@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ErgodicL2Averages
+import NumberTheory.DukePrimeDegree.Dynamics.ErgodicL2Averages
 
 namespace OAI
 

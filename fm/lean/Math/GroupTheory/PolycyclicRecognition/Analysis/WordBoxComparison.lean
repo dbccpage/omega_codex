@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RescaledGeneratorBounds
-import group_theory.polycyclic_recognition.analysis.SequenceSectionTileVolume
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledGeneratorBounds
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceSectionTileVolume
 
 namespace OAI
 

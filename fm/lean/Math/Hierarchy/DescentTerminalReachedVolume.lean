@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalReachedOrder
-import hierarchy.DescentTerminalGraphVolume
+import Hierarchy.DescentTerminalReachedOrder
+import Hierarchy.DescentTerminalGraphVolume
 
 namespace OAI
 /-! # The shared final-degree charge for the real terminal position and cable order -/

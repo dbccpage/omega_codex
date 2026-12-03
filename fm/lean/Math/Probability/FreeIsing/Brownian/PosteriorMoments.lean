@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.FieldMoments
-import probability.free_ising.posterior.ProgressiveIsingPosterior
+import Probability.FreeIsing.Posterior.FieldMoments
+import Probability.FreeIsing.Posterior.ProgressiveIsingPosterior
 
 namespace OAI
 

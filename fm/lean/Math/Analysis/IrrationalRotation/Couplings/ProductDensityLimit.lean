@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductDensity
-import analysis.irrational_rotation.sampling.OrthogonalPrefixLimit
+import Analysis.IrrationalRotation.Couplings.ProductDensity
+import Analysis.IrrationalRotation.Sampling.OrthogonalPrefixLimit
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import Mathlib.MeasureTheory.Measure.WithDensity

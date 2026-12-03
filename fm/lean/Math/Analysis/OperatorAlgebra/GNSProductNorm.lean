@@ -1,5 +1,5 @@
-import analysis.operator_algebra.GNSBundledOperators
-import analysis.operator_algebra.IsometricCornerNorm
+import Analysis.OperatorAlgebra.GNSBundledOperators
+import Analysis.OperatorAlgebra.IsometricCornerNorm
 
 namespace OAI
 

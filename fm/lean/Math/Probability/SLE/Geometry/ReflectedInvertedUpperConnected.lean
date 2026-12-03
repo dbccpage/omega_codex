@@ -1,4 +1,4 @@
-import probability.sle.geometry.InvertedArcComponents
+import Probability.SLE.Geometry.InvertedArcComponents
 
 namespace OAI
 

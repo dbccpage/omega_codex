@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ContinuousJacobi
-import number_theory.arithmetic_groups.lattices.ContinuousBracketChange
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousJacobi
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousBracketChange
 
 /-! # Continuous Bracket Constraints -/
 

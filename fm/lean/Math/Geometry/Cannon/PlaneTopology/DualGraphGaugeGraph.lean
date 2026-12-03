@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.DualGraph
-import geometry.cannon.planar_graphs.EdgeGraph
+import Geometry.Cannon.PlaneTopology.DualGraph
+import Geometry.Cannon.PlanarGraphs.EdgeGraph
 
 namespace OAI
 

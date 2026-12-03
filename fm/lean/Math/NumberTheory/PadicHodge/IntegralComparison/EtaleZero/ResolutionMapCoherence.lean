@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.ResolutionSections
-import number_theory.padic_hodge.integral_comparison.bounded_frame.ResolutionMapCoherence
-import number_theory.padic_hodge.integral_comparison.HomologyMapPrecomposition
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.ResolutionSections
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.ResolutionMapCoherence
+import NumberTheory.PadicHodge.IntegralComparison.HomologyMapPrecomposition
 
 /-! # Resolution Map Coherence -/
 

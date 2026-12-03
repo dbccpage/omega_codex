@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsBulk
-import number_theory.ostmann.construction.CoefficientSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsBulk
+import NumberTheory.Ostmann.Construction.CoefficientSupport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.Copies
-import probability.free_ising.ising.ObservationInnovation
-import probability.free_ising.posterior.CopyBounds
-import probability.free_ising.stochastic.ContinuousCopyBrownian
+import Probability.FreeIsing.Conditioning.Copies
+import Probability.FreeIsing.Ising.ObservationInnovation
+import Probability.FreeIsing.Posterior.CopyBounds
+import Probability.FreeIsing.Stochastic.ContinuousCopyBrownian
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DiagramFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DiagramFaithfulness
 
 /-! # Diagram Schemes -/
 

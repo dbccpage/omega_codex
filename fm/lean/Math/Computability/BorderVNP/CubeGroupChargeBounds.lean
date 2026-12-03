@@ -1,8 +1,8 @@
 import Mathlib.Data.Sym.Sym2.Order
-import computability.border_vnp.CubeGroupRawExact
-import computability.border_vnp.CubePhysicalGroupLoad
-import computability.border_vnp.CubePhysicalScheduleBudget
-import computability.border_vnp.CubeCableChoice
+import Computability.BorderVNP.CubeGroupRawExact
+import Computability.BorderVNP.CubePhysicalGroupLoad
+import Computability.BorderVNP.CubePhysicalScheduleBudget
+import Computability.BorderVNP.CubeCableChoice
 
 /-! # Total and per-group communication costs of the physical schedule
 

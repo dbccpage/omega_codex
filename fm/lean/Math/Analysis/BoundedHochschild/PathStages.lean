@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.FiniteConstraints
-import analysis.bounded_hochschild.WalkLabels
+import Analysis.BoundedHochschild.FiniteConstraints
+import Analysis.BoundedHochschild.WalkLabels
 
 namespace OAI
 

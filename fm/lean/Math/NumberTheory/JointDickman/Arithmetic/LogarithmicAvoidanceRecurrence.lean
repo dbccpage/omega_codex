@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.LogarithmicSimplexCutoff
+import NumberTheory.JointDickman.Arithmetic.LogarithmicSimplexCutoff
 
 namespace OAI
 

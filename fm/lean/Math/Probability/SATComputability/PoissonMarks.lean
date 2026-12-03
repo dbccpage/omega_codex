@@ -1,4 +1,4 @@
-import probability.diluted_spin.FinitePoissonSplit
+import Probability.DilutedSpin.FinitePoissonSplit
 
 namespace OAI
 

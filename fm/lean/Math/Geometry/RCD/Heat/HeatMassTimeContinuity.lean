@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatTimeContinuity
-import geometry.rcd.metric.LongAverageMassIntegral
+import Geometry.RCD.Heat.HeatTimeContinuity
+import Geometry.RCD.Metric.LongAverageMassIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.self_similar.DigitSumset
+import MeasureTheory.SelfSimilar.DigitSumset
 
 namespace OAI
 

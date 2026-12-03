@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ProductOccupiedVertices
-import measure_theory.falconer.estimates.ActualRegularizedClasses
+import MeasureTheory.Falconer.Estimates.ProductOccupiedVertices
+import MeasureTheory.Falconer.Estimates.ActualRegularizedClasses
 
 namespace OAI
 

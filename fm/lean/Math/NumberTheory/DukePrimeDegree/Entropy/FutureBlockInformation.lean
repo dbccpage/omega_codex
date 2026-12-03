@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RemainingFutureInformation
+import NumberTheory.DukePrimeDegree.Entropy.RemainingFutureInformation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.ActualWeightedFiberCount
+import Geometry.HeilbronnTriangle.ActualWeightedFiberCount
 
 namespace OAI
 

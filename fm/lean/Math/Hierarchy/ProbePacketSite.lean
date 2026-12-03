@@ -1,5 +1,5 @@
-import hierarchy.ProbeSiteHardware
-import hierarchy.ProbeHistogramNative
+import Hierarchy.ProbeSiteHardware
+import Hierarchy.ProbeHistogramNative
 
 namespace OAI
 /-! # Reuse the same finite signed packet entries on the actual site pins -/

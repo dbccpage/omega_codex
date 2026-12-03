@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.Branching
+import Combinatorics.BinaryEdit.Branching
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 
 namespace OAI

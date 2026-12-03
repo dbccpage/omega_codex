@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.BoundaryInjective
-import analysis.symmetric_domains.UniformSmallOperators
+import Analysis.SymmetricDomains.BoundaryInjective
+import Analysis.SymmetricDomains.UniformSmallOperators
 
 namespace OAI
 

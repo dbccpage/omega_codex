@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Primes
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Primes
 
 namespace OAI
 

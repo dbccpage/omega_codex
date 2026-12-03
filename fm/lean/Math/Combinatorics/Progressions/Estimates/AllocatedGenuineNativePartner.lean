@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedGenuineSpatialReindex
-import combinatorics.progressions.polynomial.CubeMixtureAllDegrees
+import Combinatorics.Progressions.Geometry.AllocatedGenuineSpatialReindex
+import Combinatorics.Progressions.Polynomial.CubeMixtureAllDegrees
 
 namespace OAI
 

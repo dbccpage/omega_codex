@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteLogCap
-import probability.invariant_ising.cavity.CavityStrictUniformPath
+import Probability.InvariantIsing.Cavity.CavityFiniteLogCap
+import Probability.InvariantIsing.Cavity.CavityStrictUniformPath
 
 namespace OAI
 

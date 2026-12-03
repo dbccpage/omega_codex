@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.WordRangeBounds
-import number_theory.ostmann.construction.WordRangeWeight
-import number_theory.ostmann.arithmetic.GlobalHistoryCoefficient
+import NumberTheory.Ostmann.Construction.WordRangeBounds
+import NumberTheory.Ostmann.Construction.WordRangeWeight
+import NumberTheory.Ostmann.Arithmetic.GlobalHistoryCoefficient
 
 namespace OAI
 

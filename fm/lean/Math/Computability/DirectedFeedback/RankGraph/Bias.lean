@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.Point
+import Computability.DirectedFeedback.RankGraph.Point
 
 namespace OAI
 

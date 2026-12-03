@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CoordinateMatrixEllipticity
-import geometry.nodal_sets.elliptic.IntrinsicRealCoordinates
+import Geometry.NodalSets.Elliptic.CoordinateMatrixEllipticity
+import Geometry.NodalSets.Elliptic.IntrinsicRealCoordinates
 
 namespace OAI
 

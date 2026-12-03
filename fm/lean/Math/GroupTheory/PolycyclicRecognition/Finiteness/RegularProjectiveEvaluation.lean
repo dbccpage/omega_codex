@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RegularFreeEvaluation
-import group_theory.polycyclic_recognition.algebra.RegularPairingNaturality
-import group_theory.polycyclic_recognition.finiteness.FiniteProjectivePresentations
+import GroupTheory.PolycyclicRecognition.Algebra.RegularFreeEvaluation
+import GroupTheory.PolycyclicRecognition.Algebra.RegularPairingNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteProjectivePresentations
 
 namespace OAI
 

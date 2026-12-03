@@ -1,5 +1,5 @@
-import three_flat.PortArcBound
-import linear_algebra.spectral_books.FinitePlaneCriterion
+import ThreeFlat.PortArcBound
+import LinearAlgebra.SpectralBooks.FinitePlaneCriterion
 
 namespace OAI
 /-! # Spectral prices and connectedness of a cloud's supply graph -/

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireHistorySockets
-import hierarchy.TaggedWidePrivateOrdinals
-import hierarchy.ProtocolRAMCatalogueAlignment
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.TaggedWireHistorySockets
+import Hierarchy.TaggedWidePrivateOrdinals
+import Hierarchy.ProtocolRAMCatalogueAlignment
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Original private and paid socket ordinals of every live native terminal word -/

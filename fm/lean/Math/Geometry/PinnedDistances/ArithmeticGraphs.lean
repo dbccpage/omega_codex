@@ -1,4 +1,4 @@
-import geometry.pinned_distances.IncomingFibers
+import Geometry.PinnedDistances.IncomingFibers
 
 namespace OAI
 

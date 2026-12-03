@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.rules.Transactions
+import GroupTheory.PeriodicGroups.Rules.Transactions
 
 namespace OAI
 

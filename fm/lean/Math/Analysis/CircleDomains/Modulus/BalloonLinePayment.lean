@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothCutoffLinePayment
+import Analysis.CircleDomains.Sobolev.SmoothCutoffLinePayment
 
 namespace OAI
 

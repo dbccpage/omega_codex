@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.WeightedPartitionNumeratorIncrement
+import Probability.IsingPerceptron.WeightedPartitionNumeratorIncrement
 
 namespace OAI
 

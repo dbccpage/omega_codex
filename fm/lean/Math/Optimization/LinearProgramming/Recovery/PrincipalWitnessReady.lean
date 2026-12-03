@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PrincipalMath
-import optimization.linear_programming.recovery.SlackRAM
+import Optimization.LinearProgramming.Recovery.PrincipalMath
+import Optimization.LinearProgramming.Recovery.SlackRAM
 
 /-! The final LP branch reads the retained input, the orientation flag, and the
 normalized witness directly from the caller's register banks. -/

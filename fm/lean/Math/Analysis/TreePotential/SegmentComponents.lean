@@ -1,4 +1,4 @@
-import analysis.tree_potential.HilbertCompletion
+import Analysis.TreePotential.HilbertCompletion
 
 namespace OAI
 

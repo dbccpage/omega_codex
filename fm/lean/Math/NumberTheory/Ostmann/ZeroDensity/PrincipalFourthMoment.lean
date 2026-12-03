@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterFourthBound
+import NumberTheory.Ostmann.Characters.CharacterFourthBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMDateSpillPrefixOrder
-import hierarchy.ProtocolRAMCatalogueMount
+import Hierarchy.ProtocolRAMDateSpillPrefixOrder
+import Hierarchy.ProtocolRAMCatalogueMount
 
 namespace OAI
 /-! # Exact paid destination prefixes of an original spill path -/

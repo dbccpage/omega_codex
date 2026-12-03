@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySelectedGiantDensityMassBasic
-import number_theory.ostmann.construction.InitialSourceChoice
-import number_theory.ostmann.construction.LogCellPrimePrior
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedGiantDensityMassBasic
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
+import NumberTheory.Ostmann.Construction.LogCellPrimePrior
 
 namespace OAI
 

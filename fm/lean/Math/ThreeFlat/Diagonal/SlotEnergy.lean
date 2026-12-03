@@ -1,4 +1,4 @@
-import computability.vpvnp.Compression
+import Computability.VPVNP.Compression
 import Mathlib.Order.Interval.Finset.Fin
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Tactic

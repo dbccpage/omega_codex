@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.RequestSize
+import Optimization.LinearProgramming.Compression.RequestSize
 
 /-! Coefficient sizes of every affine sign oracle call of an accepted request. -/
 namespace OAI

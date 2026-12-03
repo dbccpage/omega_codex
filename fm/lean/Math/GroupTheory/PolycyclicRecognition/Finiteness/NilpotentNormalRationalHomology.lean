@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.RationalRootCoreHomology
-import group_theory.polycyclic_recognition.finiteness.RationalCoefficientHomology
-import group_theory.polycyclic_recognition.finiteness.RationalNormalExtensionHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalRootCoreHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalCoefficientHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalNormalExtensionHomology
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexIndependence
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalFrame
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexIndependence
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalFrame
 
 namespace OAI
 

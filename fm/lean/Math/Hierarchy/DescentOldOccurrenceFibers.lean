@@ -1,4 +1,4 @@
-import hierarchy.DescentOldOccurrencePrefix
+import Hierarchy.DescentOldOccurrencePrefix
 
 namespace OAI
 /-! # Cardinalities of the real source/destination buckets before whole-item selection -/

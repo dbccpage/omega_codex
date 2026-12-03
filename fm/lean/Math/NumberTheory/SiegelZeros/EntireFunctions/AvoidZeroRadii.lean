@@ -13,10 +13,10 @@ import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith
 import Mathlib.Topology.Bases
 import Mathlib.Topology.DiscreteSubset
-import number_theory.siegel_zeros.characters.ConditionalPrimeBias
-import number_theory.siegel_zeros.determinants.NormalizedCompletion
-import number_theory.siegel_zeros.entire_functions.IndexedProduct
-import number_theory.siegel_zeros.entire_functions.ZeroShellBounds
+import NumberTheory.SiegelZeros.Characters.ConditionalPrimeBias
+import NumberTheory.SiegelZeros.Determinants.NormalizedCompletion
+import NumberTheory.SiegelZeros.EntireFunctions.IndexedProduct
+import NumberTheory.SiegelZeros.EntireFunctions.ZeroShellBounds
 
 namespace OAI
 

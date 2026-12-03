@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CharacterTorsionComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelTorsionComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafTorsionMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CharacterTorsionComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelTorsionComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafTorsionMaps
 
 /-! # Multiplication Kernel Sheaf Comparison -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentMotifClasses
-import hierarchy.DescentStarMerges
+import Hierarchy.DescentMotifClasses
+import Hierarchy.DescentStarMerges
 
 namespace OAI
 /-! # Physical thick-center or singleton keys of the actual motif quotient -/

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveCenters
-import number_theory.pi_exponent.geometry.WeightedCurveRigidity
+import NumberTheory.PiExponent.Geometry.CurveCenters
+import NumberTheory.PiExponent.Geometry.WeightedCurveRigidity
 
 namespace OAI
 

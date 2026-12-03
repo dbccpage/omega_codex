@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.FrameResidueDirections
-import number_theory.pi_exponent.jets.FrameTransverseMultiplicity
-import number_theory.pi_exponent.jets.PrimeTaylorCotangent
+import NumberTheory.PiExponent.Approximation.FrameResidueDirections
+import NumberTheory.PiExponent.Jets.FrameTransverseMultiplicity
+import NumberTheory.PiExponent.Jets.PrimeTaylorCotangent
 
 namespace OAI
 

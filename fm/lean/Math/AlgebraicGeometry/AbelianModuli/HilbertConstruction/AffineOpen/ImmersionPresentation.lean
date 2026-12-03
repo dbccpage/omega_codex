@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.OpenImmersionIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.OpenImmersionIsomorphism
 
 /-! # Immersion Presentation -/
 

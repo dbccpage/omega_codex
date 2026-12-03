@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.MeshMatrixSurface
+import MathematicalPhysics.Heisenberg.MeshMatrixSurface
 
 namespace OAI
 

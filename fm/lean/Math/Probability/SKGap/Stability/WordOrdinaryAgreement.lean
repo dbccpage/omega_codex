@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.WordStableAgreement
-import probability.sk_gap.matrix.MarkedWordIBP
+import Probability.SKGap.Stability.WordStableAgreement
+import Probability.SKGap.Matrix.MarkedWordIBP
 
 namespace OAI
 

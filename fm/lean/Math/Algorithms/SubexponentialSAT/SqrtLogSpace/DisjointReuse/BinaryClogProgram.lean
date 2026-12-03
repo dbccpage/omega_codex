@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.CounterPrograms
-import algorithms.subexponential_sat.BinaryArithmetic
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.StackRoutines
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.CounterForPrograms
+import Algorithms.SubexponentialSAT.CounterPrograms
+import Algorithms.SubexponentialSAT.BinaryArithmetic
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.StackRoutines
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.CounterForPrograms
 import Mathlib.Data.List.Induction
 
 /-! Actual floor and ceiling logarithm bit programs, without packing or schedule imports. -/

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationPreparedFields
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPreparedFields
 
 namespace OAI
 

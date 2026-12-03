@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.LocalizedRealLimit
+import Analysis.CircleDomains.Uniformization.LocalizedRealLimit
 
 namespace OAI
 

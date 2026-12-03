@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.SectionBase
-import algebraic_geometry.quotients.finite_descent.ProperFunctionsEq
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperFunctionsEq
 
 /-! # Ample Fiber Eq -/
 

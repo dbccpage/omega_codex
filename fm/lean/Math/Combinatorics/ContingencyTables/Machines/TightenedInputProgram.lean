@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.EndpointMatrixProgram
-import combinatorics.contingency_tables.transport.ComputedTableTightening
-import combinatorics.contingency_tables.machines.NetworkTableProgram
+import Combinatorics.ContingencyTables.Machines.EndpointMatrixProgram
+import Combinatorics.ContingencyTables.Transport.ComputedTableTightening
+import Combinatorics.ContingencyTables.Machines.NetworkTableProgram
 
 namespace OAI
 

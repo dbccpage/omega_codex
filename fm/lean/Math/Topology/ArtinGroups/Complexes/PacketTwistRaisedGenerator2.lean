@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.ClosedNeighborhood
+import Topology.ArtinGroups.Quivers.ClosedNeighborhood
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSpillAfterRoles
-import hierarchy.TaggedWidePageSweep
+import Hierarchy.TaggedWideSpillAfterRoles
+import Hierarchy.TaggedWidePageSweep
 
 namespace OAI
 /-! # The final spill-turn publisher preserves every preceding dated result -/

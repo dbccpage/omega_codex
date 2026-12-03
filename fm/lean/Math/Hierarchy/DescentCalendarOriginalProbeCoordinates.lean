@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarStemCoordinates
-import hierarchy.DescentPhysicalPeerProbe
-import hierarchy.DescentPhysicalResetSceneRead
+import Hierarchy.DescentCalendarStemCoordinates
+import Hierarchy.DescentPhysicalPeerProbe
+import Hierarchy.DescentPhysicalResetSceneRead
 
 namespace OAI
 /-! # Literal addresses and memories of the measured peer prefixes -/

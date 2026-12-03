@@ -1,4 +1,4 @@
-import analysis.steinitz.Chaining
+import Analysis.Steinitz.Chaining
 
 namespace OAI
 

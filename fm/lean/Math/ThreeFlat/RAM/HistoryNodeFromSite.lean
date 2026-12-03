@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryNodeValue
-import three_flat.diagonal.HistorySelectedChronology
+import ThreeFlat.RAM.HistoryNodeValue
+import ThreeFlat.Diagonal.HistorySelectedChronology
 
 namespace OAI
 /-! # The stored node value of a selected chronological site -/

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FockOneBodyIntegral
-import mathematical_physics.continuum_coulomb.many_body.WeightedNuclearForm
-import mathematical_physics.continuum_coulomb.one_particle.FullSpinTensorCoefficients
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockOneBodyIntegral
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.WeightedNuclearForm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.FullSpinTensorCoefficients
 
 namespace OAI
 

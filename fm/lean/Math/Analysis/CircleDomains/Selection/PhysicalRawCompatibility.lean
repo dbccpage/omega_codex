@@ -1,7 +1,7 @@
-import analysis.circle_domains.modulus.RawBarrierCompatibility
-import analysis.circle_domains.sobolev.PhysicalCoordinateCoarea
-import analysis.circle_domains.rigidity.ENNRealBoundaryTrace
-import analysis.circle_domains.selection.BandContraction
+import Analysis.CircleDomains.Modulus.RawBarrierCompatibility
+import Analysis.CircleDomains.Sobolev.PhysicalCoordinateCoarea
+import Analysis.CircleDomains.Rigidity.ENNRealBoundaryTrace
+import Analysis.CircleDomains.Selection.BandContraction
 
 namespace OAI
 

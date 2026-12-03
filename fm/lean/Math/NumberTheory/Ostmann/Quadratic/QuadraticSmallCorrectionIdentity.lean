@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic.QuadraticSmallFilteredReindex
-import number_theory.ostmann.quadratic.QuadraticSmallMomentMain
-import number_theory.ostmann.quadratic.QuadraticFullSmallHighGrowth
-import number_theory.ostmann.quadratic.QuadraticFullSmallMiddleGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallFilteredReindex
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallMomentMain
+import NumberTheory.Ostmann.Quadratic.QuadraticFullSmallHighGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticFullSmallMiddleGrowth
 
 namespace OAI
 

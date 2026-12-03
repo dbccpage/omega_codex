@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifOrderedValue
-import three_flat.diagonal.MotifCompactionOrder
+import ThreeFlat.Diagonal.MotifOrderedValue
+import ThreeFlat.Diagonal.MotifCompactionOrder
 
 namespace OAI
 /-! # Physical tile coefficients on the externally packed boundary words -/

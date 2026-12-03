@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.MatchedGraphQuotient
+import NumberTheory.Ostmann.Construction.MatchedGraphQuotient
 
 namespace OAI
 

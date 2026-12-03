@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedWeightSupport
-import number_theory.two_point.bounds.ActualPaddingProduct
+import NumberTheory.TwoPoint.Walks.ProhibitedWeightSupport
+import NumberTheory.TwoPoint.Bounds.ActualPaddingProduct
 
 namespace OAI
 

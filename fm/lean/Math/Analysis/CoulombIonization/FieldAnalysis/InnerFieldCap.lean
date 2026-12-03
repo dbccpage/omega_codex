@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.OuterFieldMaximum
-import analysis.coulomb_ionization.field_analysis.WeakHarmonicMean
-import analysis.coulomb_ionization.variational.Inner
-import analysis.coulomb_ionization.localization.PacketComparison
+import Analysis.CoulombIonization.FieldAnalysis.OuterFieldMaximum
+import Analysis.CoulombIonization.FieldAnalysis.WeakHarmonicMean
+import Analysis.CoulombIonization.Variational.Inner
+import Analysis.CoulombIonization.Localization.PacketComparison
 
 namespace OAI
 

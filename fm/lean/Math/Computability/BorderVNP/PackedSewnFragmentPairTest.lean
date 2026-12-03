@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnFragmentPairGate
+import Computability.BorderVNP.PackedSewnFragmentPairGate
 
 /-! # Compatibility test for two physical exterior fragments
 

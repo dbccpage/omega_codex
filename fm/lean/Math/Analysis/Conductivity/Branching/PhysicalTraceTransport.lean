@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.ChildH1Pullback
-import analysis.conductivity.variational.PhysicalTraceMean
+import Analysis.Conductivity.Sobolev.ChildH1Pullback
+import Analysis.Conductivity.Variational.PhysicalTraceMean
 
 namespace OAI
 

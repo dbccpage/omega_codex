@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.SwitchBanks
+import Computability.MultitapeWeakETH.SwitchBanks
 
 /-! # Reading the selected and discarded bits on a packed switch -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarFamilyLaw
-import combinatorics.edit_approximation.probability.FiniteArrayMarginal
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarFamilyLaw
+import Combinatorics.EditApproximation.Probability.FiniteArrayMarginal
 
 namespace OAI
 

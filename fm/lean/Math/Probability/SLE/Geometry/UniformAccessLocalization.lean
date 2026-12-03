@@ -1,4 +1,4 @@
-import probability.sle.gauge.EarlyPassageLocalization
+import Probability.SLE.Gauge.EarlyPassageLocalization
 
 namespace OAI
 

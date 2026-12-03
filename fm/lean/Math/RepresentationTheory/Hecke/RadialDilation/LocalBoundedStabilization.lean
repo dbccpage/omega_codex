@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.LocalCompactStabilization
+import RepresentationTheory.Hecke.RadialDilation.LocalCompactStabilization
 import Mathlib.NumberTheory.Padics.ProperSpace
 
 /-! # Local Bounded Stabilization -/

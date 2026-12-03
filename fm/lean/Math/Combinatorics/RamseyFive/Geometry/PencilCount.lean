@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.OwnQuery
-import combinatorics.ramsey_five.probability.EmptyTestsManySmall
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.OwnQuery
+import Combinatorics.RamseyFive.Probability.EmptyTestsManySmall
 
 namespace OAI
 

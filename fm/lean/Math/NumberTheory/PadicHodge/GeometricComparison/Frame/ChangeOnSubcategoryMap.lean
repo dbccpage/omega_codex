@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.RelativeRestriction
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Change
+import NumberTheory.PadicHodge.GeometricComparison.RelativeRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Change
 
 /-! # Change On Subcategory Map -/
 

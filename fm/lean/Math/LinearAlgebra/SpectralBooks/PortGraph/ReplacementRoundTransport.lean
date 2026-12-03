@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.ReplacementForwardTransport
-import linear_algebra.spectral_books.port_graph.ReplacementChoicePairingIso
-import linear_algebra.spectral_books.port_graph.ReplacementRoundForward
-import linear_algebra.spectral_books.port_graph.ReplacementAcceptedRep
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementForwardTransport
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePairingIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
 
 /-! # Isomorphism invariance of the actual chosen tree replacement -/
 

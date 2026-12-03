@@ -1,4 +1,4 @@
-import group_theory.boone_higman.Generators
+import GroupTheory.BooneHigman.Generators
 
 namespace OAI
 

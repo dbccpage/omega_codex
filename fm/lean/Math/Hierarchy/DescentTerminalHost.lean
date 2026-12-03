@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideHost
-import hierarchy.CollapseOracle
+import Hierarchy.TaggedWideHost
+import Hierarchy.CollapseOracle
 
 namespace OAI
 /-! # A single open host for a bank of homogeneous tagged calls -/

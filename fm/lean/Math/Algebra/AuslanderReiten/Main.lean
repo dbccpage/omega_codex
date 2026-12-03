@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.coordinates.ConcreteMainCriterion
-import algebra.auslander_reiten.fibers.ConcreteFiberProfile
-import algebra.auslander_reiten.coordinates.ConcreteParameters
-import algebra.auslander_reiten.base_change.MainScalarExtension
+import Algebra.AuslanderReiten.Coordinates.ConcreteMainCriterion
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberProfile
+import Algebra.AuslanderReiten.Coordinates.ConcreteParameters
+import Algebra.AuslanderReiten.BaseChange.MainScalarExtension
 
 namespace OAI
 

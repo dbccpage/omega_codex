@@ -1,6 +1,6 @@
-import analysis.mahler.ClosedWedgePowers
-import analysis.mahler.PairExteriorBridge
-import analysis.mahler.HomogeneousVariationCoefficient
+import Analysis.Mahler.ClosedWedgePowers
+import Analysis.Mahler.PairExteriorBridge
+import Analysis.Mahler.HomogeneousVariationCoefficient
 
 namespace OAI
 

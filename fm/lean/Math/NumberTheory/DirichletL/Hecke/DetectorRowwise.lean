@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorRowCount
+import NumberTheory.DirichletL.Hecke.DetectorRowCount
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

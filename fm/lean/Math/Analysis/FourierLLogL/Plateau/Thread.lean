@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.edges.Global
+import Analysis.FourierLLogL.Edges.Global
 /-! # A plateau without its restart markers -/
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

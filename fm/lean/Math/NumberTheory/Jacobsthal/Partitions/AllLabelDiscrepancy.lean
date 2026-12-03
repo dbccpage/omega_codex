@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.CoupledBoundaryBounds
+import NumberTheory.Jacobsthal.Estimates.CoupledBoundaryBounds
 
 namespace OAI
 

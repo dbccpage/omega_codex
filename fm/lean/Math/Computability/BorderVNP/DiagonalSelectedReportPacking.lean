@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCableOrderCast
-import computability.border_vnp.DiagonalSelectedReportSourceSlots
+import Computability.BorderVNP.PackedCableOrderCast
+import Computability.BorderVNP.DiagonalSelectedReportSourceSlots
 
 /-! # The original signed history fits in its rounded physical cable blocks -/
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseRootWork
+import Combinatorics.EditApproximation.Coarse.CoarseRootWork
 
 namespace OAI
 

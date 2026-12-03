@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionWindowRow
-import computability.near_square_root.CRTControlledReserveCutoff
-import computability.near_square_root.CRTControlledBudget
+import Computability.NearSquareRoot.CRTPositionWindowRow
+import Computability.NearSquareRoot.CRTControlledReserveCutoff
+import Computability.NearSquareRoot.CRTControlledBudget
 
 /-! # Volumes of row packets for a table-driven position permutation -/
 

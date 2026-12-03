@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalConeCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Cover
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairProducts
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalConeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Cover
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairProducts
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedReindex
 
 /-! # Global Refinement Maps -/
 

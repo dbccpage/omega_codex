@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SegmentMassSum
+import Analysis.LipschitzHilbert.Trees.SegmentMassSum
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.curvature.DecayWeight
-import geometry.weak_hessian.local_bounds.IdentifiedConservation
+import Geometry.WeakHessian.Curvature.DecayWeight
+import Geometry.WeakHessian.LocalBounds.IdentifiedConservation
 
 namespace OAI
 

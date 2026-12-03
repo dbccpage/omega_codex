@@ -1,4 +1,4 @@
-import geometry.einstein_four.ChartVolumeDensity
+import Geometry.EinsteinFour.ChartVolumeDensity
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

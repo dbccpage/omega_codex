@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleHidden
-import computability.vpvnp.PairShrinkHiddenTypedDecode
+import Computability.VPVNP.PairShrinkRoleHidden
+import Computability.VPVNP.PairShrinkHiddenTypedDecode
 
 /-!
 # The hidden-stage reader on the actual owned half-wires

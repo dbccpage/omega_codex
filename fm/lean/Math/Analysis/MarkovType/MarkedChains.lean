@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteChains
+import Analysis.MarkovType.FiniteChains
 
 namespace OAI
 

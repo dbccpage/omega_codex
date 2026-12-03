@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorArgumentDisjoint
+import Hierarchy.DescentRotorArgumentDisjoint
 
 namespace OAI
 /-! A public tap or a fallback tree input cannot select a private rotor input at the same argument. -/

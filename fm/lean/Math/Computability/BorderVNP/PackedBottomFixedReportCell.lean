@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomFixedUseTape
-import computability.border_vnp.DiagonalTallyReportBitsRead
+import Computability.BorderVNP.PackedBottomFixedUseTape
+import Computability.BorderVNP.DiagonalTallyReportBitsRead
 
 /-! # The native report cell's count block and canonical physical use suffix -/
 

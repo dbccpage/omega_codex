@@ -1,8 +1,8 @@
-import hierarchy.GridCompilerAdmission
-import hierarchy.GridControllerSimGeometry
-import hierarchy.GridSimulationAssign
-import hierarchy.GridPinCanonicalSpec
-import hierarchy.GridPinResourceFiber
+import Hierarchy.GridCompilerAdmission
+import Hierarchy.GridControllerSimGeometry
+import Hierarchy.GridSimulationAssign
+import Hierarchy.GridPinCanonicalSpec
+import Hierarchy.GridPinResourceFiber
 
 namespace OAI
 /-! # Actual classified cost rows feed the grid tick and literal writer -/

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorVelocity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorVelocity
 import Mathlib.Analysis.Calculus.Deriv.Star
 
 namespace OAI

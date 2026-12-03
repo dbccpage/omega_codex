@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitRoundCodes
-import optimization.linear_programming.oracle_spec.WordDialogueDeployment
-import optimization.linear_programming.lattice.BitRoundTrace
+import Optimization.LinearProgramming.Lattice.BitRoundCodes
+import Optimization.LinearProgramming.OracleSpec.WordDialogueDeployment
+import Optimization.LinearProgramming.Lattice.BitRoundTrace
 
 /-! Composition of single-probe executions with the repeated rounding controller and its
 fixed physical word dialogue. Every transition records its actual continuation tape. -/

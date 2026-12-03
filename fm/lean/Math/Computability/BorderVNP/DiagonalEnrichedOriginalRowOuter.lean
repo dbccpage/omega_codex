@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEnrichedCompilationRow
-import computability.border_vnp.PackedHistoryNormalizedProcessor
+import Computability.BorderVNP.DiagonalEnrichedCompilationRow
+import Computability.BorderVNP.PackedHistoryNormalizedProcessor
 
 /-! # Terminal row of an original port in the actual compiled outer machine
 

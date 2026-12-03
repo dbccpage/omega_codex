@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.open.ComparisonAt
-import algebraic_geometry.resolution.blowups.TerminalSourcePrefixComparison
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Open.ComparisonAt
+import AlgebraicGeometry.Resolution.Blowups.TerminalSourcePrefixComparison
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhood
 
 /-! # Compatibility Order Complement -/
 

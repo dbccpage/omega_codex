@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Padding
+import Computability.IntegerMultiplication.Code.Padding
 import Mathlib.Tactic
 
 /-! # Uniform row and column cursors for fenced products -/

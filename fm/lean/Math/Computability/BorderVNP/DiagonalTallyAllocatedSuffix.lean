@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPrivateCallSource
+import Computability.BorderVNP.DiagonalTallyPrivateCallSource
 
 /-! # Complete materializer input after appending the owned cube vertices -/
 

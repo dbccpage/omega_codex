@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationMetric
-import representation_theory.theta.geometric.torus.PolarizationCurvature
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationMetric
+import RepresentationTheory.Theta.Geometric.Torus.PolarizationCurvature
 
 /-! # Polarization Curvature -/
 

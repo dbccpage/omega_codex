@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryParticleReceipt
-import hierarchy.DescentRecipeTokenCorrespondence
+import Hierarchy.DescentOrdinaryParticleReceipt
+import Hierarchy.DescentRecipeTokenCorrespondence
 
 namespace OAI
 /-! # Local semantic meaning of the actual native placement and name-permutation receipt -/

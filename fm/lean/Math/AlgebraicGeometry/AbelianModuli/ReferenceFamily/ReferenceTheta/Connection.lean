@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Metric
-import representation_theory.theta.geometric.GaugeFirstJet
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Metric
+import RepresentationTheory.Theta.Geometric.GaugeFirstJet
 
 /-! # Connection -/
 

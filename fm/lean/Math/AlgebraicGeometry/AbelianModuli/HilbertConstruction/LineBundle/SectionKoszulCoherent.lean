@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionKoszulComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.LeftTensorCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroModuleCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionKoszulComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LeftTensorCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroModuleCoherence
 
 /-! # Section Koszul Coherent -/
 

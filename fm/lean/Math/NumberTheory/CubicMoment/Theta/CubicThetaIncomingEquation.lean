@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaIncomingRowEquation
-import number_theory.cubic_moment.theta.CubicThetaForcingSeries
-import number_theory.cubic_moment.theta.CubicThetaLocalOperator
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingRowEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalOperator
 
 namespace OAI
 

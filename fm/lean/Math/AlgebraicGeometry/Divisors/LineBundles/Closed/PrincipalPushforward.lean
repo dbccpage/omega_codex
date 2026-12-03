@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.closed.SupportImage
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportImage
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Principal Pushforward -/
 

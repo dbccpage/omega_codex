@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPostWindows
-import hierarchy.ProbeFixedDiagnosticOriginal
-import hierarchy.ProbeFixedReserveInputs
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.ProbeFixedPostWindows
+import Hierarchy.ProbeFixedDiagnosticOriginal
+import Hierarchy.ProbeFixedReserveInputs
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # Native postprocessing on the original fixed paper chart and public link directory -/

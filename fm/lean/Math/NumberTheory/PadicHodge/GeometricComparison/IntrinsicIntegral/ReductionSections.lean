@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionPresheaf
-import number_theory.padic_hodge.geometric_comparison.SurjectiveForm
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionPresheaf
+import NumberTheory.PadicHodge.GeometricComparison.SurjectiveForm
 
 /-! # Reduction Sections -/
 

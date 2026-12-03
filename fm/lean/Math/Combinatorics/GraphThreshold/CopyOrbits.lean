@@ -1,5 +1,5 @@
-import combinatorics.graph_threshold.Basic
-import combinatorics.graph_threshold.FiniteProbability
+import Combinatorics.GraphThreshold.Basic
+import Combinatorics.GraphThreshold.FiniteProbability
 import Mathlib.Algebra.Group.Action.Pointwise.Finset
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Tactic

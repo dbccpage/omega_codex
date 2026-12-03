@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.supported.SectionsExcision
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SectionsExcision
 
 /-! # Zero Complement -/
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CoarseTotientBounds
+import NumberTheory.TotientAsymptotic.CoarseTotientBounds
 
 namespace OAI
 

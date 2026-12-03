@@ -1,7 +1,7 @@
-import probability.spanning_forest.CanonicalBrownianReference
-import probability.spanning_forest.CanonicalPosteriorMartingale
-import probability.spanning_forest.InnovationProcessLaw
-import probability.spanning_forest.RawInnovationSampler
+import Probability.SpanningForest.CanonicalBrownianReference
+import Probability.SpanningForest.CanonicalPosteriorMartingale
+import Probability.SpanningForest.InnovationProcessLaw
+import Probability.SpanningForest.RawInnovationSampler
 
 namespace OAI
 

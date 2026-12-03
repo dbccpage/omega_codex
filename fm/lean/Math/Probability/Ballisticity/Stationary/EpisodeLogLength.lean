@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeGlobalRetention
-import probability.ballisticity.stationary.EpisodeLength
+import Probability.Ballisticity.Stationary.EpisodeGlobalRetention
+import Probability.Ballisticity.Stationary.EpisodeLength
 
 namespace OAI
 

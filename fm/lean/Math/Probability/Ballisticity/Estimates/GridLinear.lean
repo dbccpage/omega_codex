@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonWidthProcess
-import probability.ballisticity.estimates.TightIidDifferenceTranslations
-import probability.ballisticity.walk.PathPointMean
+import Probability.Ballisticity.Estimates.CommonWidthProcess
+import Probability.Ballisticity.Estimates.TightIidDifferenceTranslations
+import Probability.Ballisticity.Walk.PathPointMean
 
 namespace OAI
 

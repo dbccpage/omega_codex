@@ -1,4 +1,4 @@
-import probability.switch_chain.SwitchFoundations
+import Probability.SwitchChain.SwitchFoundations
 
 namespace OAI
 

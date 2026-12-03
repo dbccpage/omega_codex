@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.FiniteScalar
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.FiniteScalar
 
 namespace OAI
 

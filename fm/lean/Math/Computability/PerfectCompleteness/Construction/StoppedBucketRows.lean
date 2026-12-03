@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.SelectedArrayProjection
-import computability.perfect_completeness.sampling.WholeArrayBucketsLaw
+import Computability.PerfectCompleteness.Decoding.SelectedArrayProjection
+import Computability.PerfectCompleteness.Sampling.WholeArrayBucketsLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialDilationBoundaryBound
-import mathematical_physics.defocusing_nls.profile.RadialUniformVelocityBound
-import mathematical_physics.defocusing_nls.profile.RadialUniformExteriorPressure
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDilationBoundaryBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformVelocityBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformExteriorPressure
 
 namespace OAI
 

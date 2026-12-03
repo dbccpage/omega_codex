@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataPathRegularity
+import Analysis.LipschitzHilbert.Packets.PacketDataPathRegularity
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 
 namespace OAI

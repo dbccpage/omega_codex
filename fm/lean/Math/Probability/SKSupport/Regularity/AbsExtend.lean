@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.Control
+import Probability.SKSupport.Foundations.Control
 
 namespace OAI
 

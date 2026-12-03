@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.ChartedUniformFree
-import geometry.surface_immersion.correction.ChartedMeanFamily
-import geometry.surface_immersion.correction.CoordinateLinearizedCalculus
+import Geometry.SurfaceImmersion.Correction.ChartedUniformFree
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamily
+import Geometry.SurfaceImmersion.Correction.CoordinateLinearizedCalculus
 
 namespace OAI
 

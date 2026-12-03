@@ -1,5 +1,5 @@
-import analysis.factor_generation.FreeGroupMoments
-import analysis.factor_generation.LongWords
+import Analysis.FactorGeneration.FreeGroupMoments
+import Analysis.FactorGeneration.LongWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.InfinityFiniteLoop
+import Combinatorics.Chromatic.Walls.InfinityFiniteLoop
 
 namespace OAI
 

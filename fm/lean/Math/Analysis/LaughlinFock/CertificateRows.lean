@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.FiniteComparison
-import analysis.laughlin_fock.RationalThree
+import Analysis.LaughlinFock.FiniteComparison
+import Analysis.LaughlinFock.RationalThree
 
 namespace OAI
 

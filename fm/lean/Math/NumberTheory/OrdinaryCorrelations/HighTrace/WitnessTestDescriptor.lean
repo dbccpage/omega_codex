@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.WitnessTestShape
-import number_theory.ordinary_correlations.high_trace.OfRelabel
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessTestShape
+import NumberTheory.OrdinaryCorrelations.HighTrace.OfRelabel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.DyadicRadialPruning
-import measure_theory.falconer.incidence.RegularClassRadialIncidence
+import MeasureTheory.Falconer.Radial.DyadicRadialPruning
+import MeasureTheory.Falconer.Incidence.RegularClassRadialIncidence
 
 namespace OAI
 

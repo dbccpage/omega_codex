@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.DegreeReplacement
-import computability.vertex_cover.pcp.ExpanderFamily
+import Computability.VertexCover.PCP.DegreeReplacement
+import Computability.VertexCover.PCP.ExpanderFamily
 
 namespace OAI
 

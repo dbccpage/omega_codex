@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RetainedSmear
+import Analysis.CoulombIonization.FieldAnalysis.RetainedSmear
 
 namespace OAI
 

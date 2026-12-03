@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Subtrees
+import Analysis.SegmentLenses.Subtrees
 
 namespace OAI
 

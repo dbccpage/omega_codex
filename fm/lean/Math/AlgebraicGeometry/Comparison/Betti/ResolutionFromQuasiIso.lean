@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ResolutionExactImage
+import AlgebraicGeometry.Comparison.Betti.ResolutionExactImage
 
 /-! # Resolution From Quasi Iso -/
 

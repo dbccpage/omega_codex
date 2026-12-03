@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPacketEvidence
+import Computability.BorderVNP.DiagonalTallyPacketEvidence
 
 /-! # Producing the actual cube gadget IDs from the physical packet assignments -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.UnitaryEntries
-import representation_theory.theta.adelic.RationalSU
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.UnitaryEntries
+import RepresentationTheory.Theta.Adelic.RationalSU
 
 /-! # Unitary Det -/
 

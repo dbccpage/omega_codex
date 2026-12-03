@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizedIntrinsicRecoveryLeft
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.SaturatedMarkedRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TorsionStableRankLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizedIntrinsicRecoveryLeft
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.SaturatedMarkedRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TorsionStableRankLift
 
 /-! # Polarized Saturated Recovery -/
 

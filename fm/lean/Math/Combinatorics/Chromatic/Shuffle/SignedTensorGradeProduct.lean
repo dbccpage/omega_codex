@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalGradeAlgebra
-import combinatorics.chromatic.shuffle.DimensionColumnLeading
+import Combinatorics.Chromatic.Shuffle.UnitalGradeAlgebra
+import Combinatorics.Chromatic.Shuffle.DimensionColumnLeading
 
 namespace OAI
 

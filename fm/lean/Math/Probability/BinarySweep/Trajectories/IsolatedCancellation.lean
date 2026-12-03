@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.trajectories.EndpointEvents
-import probability.binary_sweep.finite_laws.OneCard
+import Probability.BinarySweep.Trajectories.EndpointEvents
+import Probability.BinarySweep.FiniteLaws.OneCard
 
 namespace OAI
 

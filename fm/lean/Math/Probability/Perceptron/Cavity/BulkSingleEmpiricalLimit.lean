@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkMarkedArray
-import probability.perceptron.cavity.BulkSingleLimit
+import Probability.Perceptron.Cavity.BulkMarkedArray
+import Probability.Perceptron.Cavity.BulkSingleLimit
 
 namespace OAI
 

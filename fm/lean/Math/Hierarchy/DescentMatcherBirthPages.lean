@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedSixBirthTables
-import hierarchy.DescentPackedSixBirths
+import Hierarchy.DescentPackedSixBirthTables
+import Hierarchy.DescentPackedSixBirths
 
 namespace OAI
 /-! # Exact two-page budget for the published six-birth matcher table -/

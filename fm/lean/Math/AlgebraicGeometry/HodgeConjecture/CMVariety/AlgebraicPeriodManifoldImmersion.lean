@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import geometry.complex_torus.riemann_projectivity.ManifoldProjective
-import algebraic_geometry.hodge_conjecture.cm_variety.SmoothModel
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import Geometry.ComplexTorus.RiemannProjectivity.ManifoldProjective
+import AlgebraicGeometry.HodgeConjecture.CMVariety.SmoothModel
 
 /-! # Algebraic Period Manifold Immersion -/
 

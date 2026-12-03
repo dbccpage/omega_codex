@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.EuclideanRadialMean
-import geometry.rcd.coordinates.GevreyConvolution
+import Geometry.RCD.Harmonic.EuclideanRadialMean
+import Geometry.RCD.Coordinates.GevreyConvolution
 
 namespace OAI
 

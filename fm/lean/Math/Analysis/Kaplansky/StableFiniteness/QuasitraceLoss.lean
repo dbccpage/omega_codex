@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.ReducedTensor
-import analysis.kaplansky.stable_finiteness.FaithfulRepresentation
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.ReducedTensor
+import Analysis.Kaplansky.StableFiniteness.FaithfulRepresentation
 
 namespace OAI
 

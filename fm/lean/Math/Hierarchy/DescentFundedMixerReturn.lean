@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedSetup
-import hierarchy.DescentFundedRosterInput
+import Hierarchy.DescentFundedSetup
+import Hierarchy.DescentFundedRosterInput
 
 namespace OAI
 /-! # Both computed trunk sources and the earlier printed root packets on one RAM -/

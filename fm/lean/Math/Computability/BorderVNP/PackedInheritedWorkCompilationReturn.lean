@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkReturn
-import computability.border_vnp.PackedHistoryNormalizedCompilation
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedInheritedWorkReturn
+import Computability.BorderVNP.PackedHistoryNormalizedCompilation
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # Returning the private program widths of the actual compiled site epoch -/
 

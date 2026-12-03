@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.GrowthInnerGradient
-import probability.log_concave.sampling.Directional
+import Probability.LogConcave.Analysis.GrowthInnerGradient
+import Probability.LogConcave.Sampling.Directional
 
 namespace OAI
 

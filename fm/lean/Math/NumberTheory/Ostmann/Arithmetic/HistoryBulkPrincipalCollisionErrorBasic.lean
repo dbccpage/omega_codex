@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionBirthday
-import number_theory.ostmann.arithmetic.HistoryPairVariableBSquareErrorSelectedSum
-import number_theory.ostmann.construction.OffDiagonalExpectations
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionBirthday
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBSquareErrorSelectedSum
+import NumberTheory.Ostmann.Construction.OffDiagonalExpectations
 
 namespace OAI
 

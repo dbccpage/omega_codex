@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteFiniteReduction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteFiniteReduction
 
 namespace OAI
 

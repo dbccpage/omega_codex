@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.OriginalCompletedEnergy
-import number_theory.dirichlet_l.reflection.CompletedRowsEnergyUniformDegree
+import NumberTheory.DirichletL.Reflection.OriginalCompletedEnergy
+import NumberTheory.DirichletL.Reflection.CompletedRowsEnergyUniformDegree
 
 namespace OAI
 

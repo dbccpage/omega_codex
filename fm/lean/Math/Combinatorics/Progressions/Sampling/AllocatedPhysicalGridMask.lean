@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedNormalizedConditionalHaar
+import Combinatorics.Progressions.Probability.AllocatedNormalizedConditionalHaar
 
 namespace OAI
 

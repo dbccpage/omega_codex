@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.TranslationTarget
-import computability.max_cut.encoding.TableKeysCompleteness
+import Computability.MaxCut.Games.TranslationTarget
+import Computability.MaxCut.Encoding.TableKeysCompleteness
 
 namespace OAI
 

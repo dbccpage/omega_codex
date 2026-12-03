@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.CoefficientModels
-import algebraic_geometry.pel_moduli.integral_model.group.FamilyDimension
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.CoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.FamilyDimension
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Embedded Abelian Varieties -/

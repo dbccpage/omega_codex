@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularLimitBallBounds
-import geometry.rcd.metric.InteriorBallMassIdentification
+import Geometry.RCD.Coordinates.RegularLimitBallBounds
+import Geometry.RCD.Metric.InteriorBallMassIdentification
 
 namespace OAI
 

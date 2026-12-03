@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.gluing.FreshTrial
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.graph_geometry.FiniteInduced
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Gluing.FreshTrial
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
 
 namespace OAI
 

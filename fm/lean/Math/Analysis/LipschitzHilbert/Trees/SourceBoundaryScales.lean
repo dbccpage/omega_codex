@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceShiftedScales
-import analysis.lipschitz_hilbert.trees.SourceBlockModulus
+import Analysis.LipschitzHilbert.Trees.SourceShiftedScales
+import Analysis.LipschitzHilbert.Trees.SourceBlockModulus
 
 namespace OAI
 

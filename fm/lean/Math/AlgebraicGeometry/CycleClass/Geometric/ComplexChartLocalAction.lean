@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.CenteredChartTransition
-import algebraic_geometry.cycle_class.geometric.LocalChartMaps
-import algebraic_geometry.cycle_class.geometric.LocalDerivativeHomology
+import AlgebraicGeometry.CycleClass.Geometric.CenteredChartTransition
+import AlgebraicGeometry.CycleClass.Geometric.LocalChartMaps
+import AlgebraicGeometry.CycleClass.Geometric.LocalDerivativeHomology
 
 /-! # Complex Chart Local Action -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.SmoothFamily
+import Probability.SKValue.Evolution.SmoothFamily
 
 namespace OAI
 

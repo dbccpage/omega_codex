@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.Equations
-import algebraic_geometry.resolution.blowups.OptionalBoundaryLabels
-import algebraic_geometry.resolution.blowups.mixed.CenterPartialLabels
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.Equations
+import AlgebraicGeometry.Resolution.Blowups.OptionalBoundaryLabels
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterPartialLabels
 
 /-! # Partial Label Transform -/
 

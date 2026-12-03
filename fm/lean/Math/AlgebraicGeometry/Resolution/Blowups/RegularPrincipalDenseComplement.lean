@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
-import algebraic_geometry.resolution.blowups.blowup.Localization
-import algebraic_geometry.resolution.blowups.affine.BlowupKernelSheaf
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Localization
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupKernelSheaf
 
 /-! # Regular Principal Dense Complement -/
 

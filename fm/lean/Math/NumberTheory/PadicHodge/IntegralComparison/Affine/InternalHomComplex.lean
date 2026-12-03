@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.InternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.InternalHom
 import Mathlib.CategoryTheory.Linear.Yoneda
 import Mathlib.Algebra.Homology.Additive
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FixedSplit
-import computability.quantum_factoring.HardCofactor
+import Computability.QuantumFactoring.FixedSplit
+import Computability.QuantumFactoring.HardCofactor
 
 namespace OAI
 

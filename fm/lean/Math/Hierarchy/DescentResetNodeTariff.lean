@@ -1,6 +1,6 @@
-import hierarchy.DescentResetNodeBooks
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentDateBillVolume
+import Hierarchy.DescentResetNodeBooks
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentDateBillVolume
 
 namespace OAI
 /-! # Charged reset node-book compilation over every paid field and block -/

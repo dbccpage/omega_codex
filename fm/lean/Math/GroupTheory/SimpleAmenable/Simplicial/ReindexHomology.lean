@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.RelabelCoefficients
-import group_theory.simple_amenable.homology.TranslationCoefficients
-import group_theory.simple_amenable.simplicial.TrajectoryReindexLabels
+import GroupTheory.SimpleAmenable.Homology.RelabelCoefficients
+import GroupTheory.SimpleAmenable.Homology.TranslationCoefficients
+import GroupTheory.SimpleAmenable.Simplicial.TrajectoryReindexLabels
 
 namespace OAI
 

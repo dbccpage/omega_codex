@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.SliceCoefficients
+import Combinatorics.SparsestCut.SliceCoefficients
 
 namespace OAI
 

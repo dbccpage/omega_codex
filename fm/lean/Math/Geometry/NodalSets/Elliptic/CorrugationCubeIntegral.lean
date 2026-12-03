@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Set
-import geometry.nodal_sets.elliptic.CorrugationCubeMeasure
+import Geometry.NodalSets.Elliptic.CorrugationCubeMeasure
 
 namespace OAI
 

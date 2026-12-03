@@ -1,5 +1,5 @@
 import Mathlib.Data.Fin.Tuple.Basic
-import combinatorics.progressions.polynomial.PreparedFiniteScheduleUniversalDegreeModel
+import Combinatorics.Progressions.Polynomial.PreparedFiniteScheduleUniversalDegreeModel
 
 namespace OAI
 

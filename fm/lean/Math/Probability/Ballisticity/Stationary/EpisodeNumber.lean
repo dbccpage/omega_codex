@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.entropy.EntropyVariational
-import probability.ballisticity.stationary.EpisodeAdapted
-import probability.ballisticity.stationary.EpisodeCountLedger
+import Probability.Ballisticity.Entropy.EntropyVariational
+import Probability.Ballisticity.Stationary.EpisodeAdapted
+import Probability.Ballisticity.Stationary.EpisodeCountLedger
 
 namespace OAI
 

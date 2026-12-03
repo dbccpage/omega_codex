@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitTransport
-import linear_algebra.matrix_multiplication.field_groups.Admissible
-import linear_algebra.matrix_multiplication.field_groups.AssignmentLoss
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitTransport
+import LinearAlgebra.MatrixMultiplication.FieldGroups.Admissible
+import LinearAlgebra.MatrixMultiplication.FieldGroups.AssignmentLoss
 
 namespace OAI
 

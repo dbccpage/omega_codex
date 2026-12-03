@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.RealQuadraticVariation
-import geometry.surface_immersion.correction.PolynomialDiagonalVariations
+import Geometry.SurfaceImmersion.Geometry.RealQuadraticVariation
+import Geometry.SurfaceImmersion.Correction.PolynomialDiagonalVariations
 
 namespace OAI
 

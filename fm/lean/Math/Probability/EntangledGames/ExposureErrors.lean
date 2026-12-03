@@ -1,4 +1,4 @@
-import probability.entangled_games.Refinement
+import Probability.EntangledGames.Refinement
 
 namespace OAI
 

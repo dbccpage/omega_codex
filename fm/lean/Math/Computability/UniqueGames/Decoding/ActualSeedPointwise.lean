@@ -1,4 +1,4 @@
-import computability.unique_games.decoding.ActualAdviceUpperLemmas
+import Computability.UniqueGames.Decoding.ActualAdviceUpperLemmas
 
 namespace OAI
 

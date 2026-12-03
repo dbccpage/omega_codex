@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.FiniteProjectionFrames
+import NumberTheory.DukePrimeDegree.Geometry.FiniteProjectionFrames
 
 namespace OAI
 

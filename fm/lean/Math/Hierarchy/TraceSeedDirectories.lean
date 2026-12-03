@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalBlockRecordBounds
-import three_flat.diagonal.NavigationArchiveDirectory
-import three_flat.diagonal.ProgramEdgeCount
+import ThreeFlat.Diagonal.PhysicalBlockRecordBounds
+import ThreeFlat.Diagonal.NavigationArchiveDirectory
+import ThreeFlat.Diagonal.ProgramEdgeCount
 
 namespace OAI
 /-! # The two public seed directory layouts at their physical addresses -/

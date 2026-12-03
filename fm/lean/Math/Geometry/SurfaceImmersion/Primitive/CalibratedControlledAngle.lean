@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CalibratedCollarData
-import geometry.surface_immersion.whitney.ControlledCollarLoop
+import Geometry.SurfaceImmersion.Whitney.CalibratedCollarData
+import Geometry.SurfaceImmersion.Whitney.ControlledCollarLoop
 
 namespace OAI
 

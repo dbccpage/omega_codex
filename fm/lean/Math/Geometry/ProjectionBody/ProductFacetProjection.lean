@@ -1,5 +1,5 @@
-import geometry.projection_body.ProductFacetGraphs
-import geometry.projection_body.GraphProjection
+import Geometry.ProjectionBody.ProductFacetGraphs
+import Geometry.ProjectionBody.GraphProjection
 
 namespace OAI
 

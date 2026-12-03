@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
-import combinatorics.ramsey.cycle_clique.ColouredPaths
-import combinatorics.ramsey.cycle_clique.Exceptional
-import combinatorics.ramsey.cycle_clique.Independence
+import Combinatorics.Ramsey.CycleClique.Basic
+import Combinatorics.Ramsey.CycleClique.ColouredPaths
+import Combinatorics.Ramsey.CycleClique.Exceptional
+import Combinatorics.Ramsey.CycleClique.Independence
 
 namespace OAI
 

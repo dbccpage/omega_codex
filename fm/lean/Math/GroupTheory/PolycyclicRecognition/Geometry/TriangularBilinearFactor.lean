@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.OrderedCentralWords
-import group_theory.polycyclic_recognition.analysis.IntegralBilinearRealization
+import GroupTheory.PolycyclicRecognition.Algebra.OrderedCentralWords
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralBilinearRealization
 
 namespace OAI
 

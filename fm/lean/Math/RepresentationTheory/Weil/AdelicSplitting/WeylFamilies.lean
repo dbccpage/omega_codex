@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.WeylCoefficientBruhat
-import representation_theory.weil.adelic_splitting.WeylVacuum
+import RepresentationTheory.Weil.AdelicSplitting.WeylCoefficientBruhat
+import RepresentationTheory.Weil.AdelicSplitting.WeylVacuum
 
 /-! # Weyl Families -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ColumnGradientValueBound
+import Geometry.RCD.Sobolev.ColumnGradientValueBound
 
 namespace OAI
 

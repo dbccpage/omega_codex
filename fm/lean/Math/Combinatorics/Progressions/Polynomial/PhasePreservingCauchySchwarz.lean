@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ShiftTestingGowers
+import Combinatorics.Progressions.Estimates.ShiftTestingGowers
 
 namespace OAI
 

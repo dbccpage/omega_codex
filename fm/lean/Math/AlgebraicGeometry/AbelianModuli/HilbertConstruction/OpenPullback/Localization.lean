@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresheafLocalizedRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.ModuleValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresheafLocalizedRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.ModuleValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionMap
 
 /-! # Localization -/
 

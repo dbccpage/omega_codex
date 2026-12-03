@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.L2ProbabilityPairing
-import geometry.rcd.heat.KernelHeatL2Representation
+import Geometry.RCD.Harmonic.L2ProbabilityPairing
+import Geometry.RCD.Heat.KernelHeatL2Representation
 
 namespace OAI
 

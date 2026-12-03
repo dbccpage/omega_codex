@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Projectors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ProjectorPurity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.CoefficientExtraction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceComparisonPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Projectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ProjectorPurity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.CoefficientExtraction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceComparisonPlace
 
 /-! # Arithmetic From Values -/
 

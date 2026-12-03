@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableNode
+import Computability.NearSquareRoot.CRTTableNode
 
 /-! # Identity tables on invalid CRT controls and padded target cells -/
 

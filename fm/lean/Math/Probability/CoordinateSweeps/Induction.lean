@@ -1,6 +1,6 @@
 import Mathlib
-import probability.coordinate_sweeps.Decomposition
-import representation_theory.signed_tensor.Resolution
+import Probability.CoordinateSweeps.Decomposition
+import RepresentationTheory.SignedTensor.Resolution
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ProjectedOneAdjoint
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointFrameCovector
-import algebraic_geometry.divisor_class.chern.projective.OneCoordinates
-import algebraic_geometry.divisor_class.chern.AntiTwoContractions
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ProjectedOneAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointFrameCovector
+import AlgebraicGeometry.DivisorClass.Chern.Projective.OneCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.AntiTwoContractions
 
 /-! # One Adjoint Coordinates -/
 

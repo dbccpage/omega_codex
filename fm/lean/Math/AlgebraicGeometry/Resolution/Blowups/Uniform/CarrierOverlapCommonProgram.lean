@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.uniform.CoefficientProgramPullback
-import algebraic_geometry.resolution.blowups.IntrinsicCarrierRestriction
-import algebraic_geometry.resolution.blowups.uniform.CarrierTangentDescent
-import algebraic_geometry.resolution.blowups.control_prefix.EtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CoefficientProgramPullback
+import AlgebraicGeometry.Resolution.Blowups.IntrinsicCarrierRestriction
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CarrierTangentDescent
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.EtalePullbackExistence
 
 /-! # Carrier Overlap Common Program -/
 

@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.InnerHomCompression
-import analysis.nuclearity.MatrixCPAmplification
-import analysis.weak_infiniteness.NonUnitalClosedRange
+import Analysis.PureInfiniteness.InnerHomCompression
+import Analysis.Nuclearity.MatrixCPAmplification
+import Analysis.WeakInfiniteness.NonUnitalClosedRange
 
 namespace OAI
 

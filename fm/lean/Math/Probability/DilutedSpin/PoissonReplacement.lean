@@ -1,7 +1,7 @@
-import probability.diluted_spin.InsertionPoissonAlgebra
-import probability.diluted_spin.PoissonCountThinning
-import probability.diluted_spin.ProductComparison
-import probability.diluted_spin.RootProductLaw
+import Probability.DilutedSpin.InsertionPoissonAlgebra
+import Probability.DilutedSpin.PoissonCountThinning
+import Probability.DilutedSpin.ProductComparison
+import Probability.DilutedSpin.RootProductLaw
 
 namespace OAI
 

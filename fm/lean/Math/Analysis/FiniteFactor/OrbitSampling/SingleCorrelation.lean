@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.PairMoments
-import analysis.finite_factor.sampling.MixedCorrelation
+import Analysis.FiniteFactor.OrbitSampling.PairMoments
+import Analysis.FiniteFactor.Sampling.MixedCorrelation
 
 namespace OAI
 

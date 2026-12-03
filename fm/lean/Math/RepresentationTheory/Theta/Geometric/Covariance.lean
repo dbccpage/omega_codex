@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.ProjectorCommutation
-import representation_theory.theta.geometric.ComponentCovariance
+import RepresentationTheory.Theta.Geometric.Reference.ProjectorCommutation
+import RepresentationTheory.Theta.Geometric.ComponentCovariance
 
 /-! # Covariance -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ActualAngularRecursionBound
+import MeasureTheory.Falconer.Angular.ActualAngularRecursionBound
 
 namespace OAI
 

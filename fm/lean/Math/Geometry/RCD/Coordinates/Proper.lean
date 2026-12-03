@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.PatchCover
-import analysis.rcd_heat.VolumeComparison
+import Geometry.RCD.Coordinates.PatchCover
+import Analysis.RCDHeat.VolumeComparison
 
 namespace OAI
 

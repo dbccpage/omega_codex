@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.LevelTransport
-import representation_theory.theta.geometric.intrinsic.EndomorphismTransport
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.LevelTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.EndomorphismTransport
 
 /-! # Level Transport -/
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourcePresentation
-import number_theory.dirichlet_l.moments.FirstMaskedFamily
-import number_theory.dirichlet_l.moments.SupportedZeroEnergy
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourcePresentation
+import NumberTheory.DirichletL.Moments.FirstMaskedFamily
+import NumberTheory.DirichletL.Moments.SupportedZeroEnergy
 
 namespace OAI
 

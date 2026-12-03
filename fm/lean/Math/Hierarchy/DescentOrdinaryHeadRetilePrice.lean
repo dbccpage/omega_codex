@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryHeadRetile
-import hierarchy.DescentOrdinaryRoleRetileRate
-import hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentOrdinaryHeadRetile
+import Hierarchy.DescentOrdinaryRoleRetileRate
+import Hierarchy.DescentTerminalPrimitiveSpace
 
 namespace OAI
 /-! The real earlier source expressions are gathered at their archived pitch before the

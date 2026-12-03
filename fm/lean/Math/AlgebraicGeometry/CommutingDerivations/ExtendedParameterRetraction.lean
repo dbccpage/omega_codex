@@ -1,5 +1,5 @@
-import algebraic_geometry.commuting_derivations.ParameterRetraction
-import algebraic_geometry.abhyankar_sathaye.Stabilization
+import AlgebraicGeometry.CommutingDerivations.ParameterRetraction
+import AlgebraicGeometry.AbhyankarSathaye.Stabilization
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 
 namespace OAI

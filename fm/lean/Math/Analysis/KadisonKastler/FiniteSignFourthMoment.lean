@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialCauchySchwarz
-import analysis.kadison_kastler.FinitePhases
+import Analysis.KadisonKastler.TracialCauchySchwarz
+import Analysis.KadisonKastler.FinitePhases
 import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.Logic.Equiv.Basic
 

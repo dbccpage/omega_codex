@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialWeightComparison
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightComparison
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 
 namespace OAI

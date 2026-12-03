@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.PhiStein
-import probability.sk_gap.localization.PrimaryDifferentiation
+import Probability.SKGap.Gaussian.PhiStein
+import Probability.SKGap.Localization.PrimaryDifferentiation
 
 namespace OAI
 

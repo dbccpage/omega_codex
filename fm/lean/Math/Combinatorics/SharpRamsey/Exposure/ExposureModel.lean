@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.HistoryLaw
-import combinatorics.sharp_ramsey.reciprocal.SourceReciprocalExposure
+import Combinatorics.SharpRamsey.Selection.HistoryLaw
+import Combinatorics.SharpRamsey.Reciprocal.SourceReciprocalExposure
 
 namespace OAI
 

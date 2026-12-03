@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Logic.Function.Iterate
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

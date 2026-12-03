@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRealKernel
-import number_theory.ostmann.arithmetic.RootIntegralRates
+import NumberTheory.Ostmann.Arithmetic.MovingRealKernel
+import NumberTheory.Ostmann.Arithmetic.RootIntegralRates
 
 namespace OAI
 

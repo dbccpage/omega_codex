@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.LaurentKernel
-import combinatorics.chromatic.shuffle.CrossKernelExplicit
-import combinatorics.chromatic.graded_algebra.LaurentRectangularKernel
+import Combinatorics.Chromatic.Shuffle.LaurentKernel
+import Combinatorics.Chromatic.Shuffle.CrossKernelExplicit
+import Combinatorics.Chromatic.GradedAlgebra.LaurentRectangularKernel
 
 namespace OAI
 

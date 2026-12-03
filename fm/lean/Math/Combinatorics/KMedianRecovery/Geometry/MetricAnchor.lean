@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.SortedDual
-import combinatorics.k_median_recovery.geometry.LocalFuel
-import combinatorics.k_median_recovery.machines.ProjectionMachine
+import Combinatorics.KMedianRecovery.Strictness.SortedDual
+import Combinatorics.KMedianRecovery.Geometry.LocalFuel
+import Combinatorics.KMedianRecovery.Machines.ProjectionMachine
 
 namespace OAI
 

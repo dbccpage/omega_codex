@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.Injectives
-import algebraic_geometry.seshadri.cohomology.AffineDenominators
+import AlgebraicGeometry.Seshadri.Cohomology.Injectives
+import AlgebraicGeometry.Seshadri.Cohomology.AffineDenominators
 
 namespace OAI
 

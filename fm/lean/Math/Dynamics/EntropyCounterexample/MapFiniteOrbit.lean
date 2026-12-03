@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.Map
+import Dynamics.EntropyCounterexample.Map
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorMergedValue
+import Computability.BorderVNP.FiniteEvaluatorMergedValue
 
 /-! # Field reports restore the original host tensor at its two routed endpoints -/
 

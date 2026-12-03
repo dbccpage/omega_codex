@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.Basic
+import InformationTheory.BooleanNoise.Basic
 import Mathlib.Analysis.Convex.Jensen
 import Mathlib.Tactic
 

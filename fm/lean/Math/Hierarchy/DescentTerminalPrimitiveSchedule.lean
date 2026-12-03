@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPrimitiveArenaKit
-import hierarchy.DescentTerminalPrimitiveNames
-import hierarchy.DescentTerminalPointerPair
-import hierarchy.DescentTerminalPrimitiveFrames
+import Hierarchy.DescentTerminalPrimitiveArenaKit
+import Hierarchy.DescentTerminalPrimitiveNames
+import Hierarchy.DescentTerminalPointerPair
+import Hierarchy.DescentTerminalPrimitiveFrames
 
 namespace OAI
 /-! # The complete terminal primitive procedure with its real numerical address plan -/

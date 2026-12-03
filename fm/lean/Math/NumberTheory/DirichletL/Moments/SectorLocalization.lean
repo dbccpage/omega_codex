@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.Tail
-import number_theory.dirichlet_l.moments.DescentLedger
+import NumberTheory.DirichletL.Moments.Tail
+import NumberTheory.DirichletL.Moments.DescentLedger
 
 namespace OAI
 

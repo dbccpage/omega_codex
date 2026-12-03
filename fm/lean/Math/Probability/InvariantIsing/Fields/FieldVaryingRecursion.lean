@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldGaussianContinuity
-import probability.invariant_ising.fields.FieldCapEstimate
-import probability.invariant_ising.fields.FieldScalarChain
+import Probability.InvariantIsing.Fields.FieldGaussianContinuity
+import Probability.InvariantIsing.Fields.FieldCapEstimate
+import Probability.InvariantIsing.Fields.FieldScalarChain
 
 namespace OAI
 

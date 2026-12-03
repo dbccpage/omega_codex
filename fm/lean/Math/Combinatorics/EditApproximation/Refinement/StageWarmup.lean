@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalInitial
-import combinatorics.edit_approximation.refinement.PhysicalRationalWarmup
-import combinatorics.edit_approximation.geometry.ActualRepresentatives
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalInitial
+import Combinatorics.EditApproximation.Refinement.PhysicalRationalWarmup
+import Combinatorics.EditApproximation.Geometry.ActualRepresentatives
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

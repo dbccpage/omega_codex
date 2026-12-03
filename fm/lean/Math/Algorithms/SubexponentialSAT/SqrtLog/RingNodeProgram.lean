@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldRowPreparation
-import algorithms.subexponential_sat.SubexpEnumerationProgram
-import algorithms.subexponential_sat.SubexpModulusConstruction
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldRowPreparation
+import Algorithms.SubexponentialSAT.SubexpEnumerationProgram
+import Algorithms.SubexponentialSAT.SubexpModulusConstruction
 
 namespace OAI.Algorithms
 

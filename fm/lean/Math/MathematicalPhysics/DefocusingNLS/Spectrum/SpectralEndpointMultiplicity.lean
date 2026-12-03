@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHomotopyCount
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHomotopyCount
 
 namespace OAI
 

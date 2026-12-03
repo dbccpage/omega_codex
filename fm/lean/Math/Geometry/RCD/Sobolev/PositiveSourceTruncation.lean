@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.DirichletContractions
+import Geometry.RCD.Sobolev.DirichletContractions
 
 namespace OAI
 

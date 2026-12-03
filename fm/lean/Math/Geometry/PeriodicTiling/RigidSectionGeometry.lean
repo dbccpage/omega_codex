@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.ResidueTransversal
-import geometry.periodic_tiling.SeparatedCenters
+import Geometry.PeriodicTiling.ResidueTransversal
+import Geometry.PeriodicTiling.SeparatedCenters
 import Mathlib.Tactic.NormNum
 
 namespace OAI

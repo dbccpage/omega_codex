@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.NormalizedLineOpenDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedFamilyPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.CoverComparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.NormalizedLineOpenDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedFamilyPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.CoverComparisons
 
 /-! # Rigidified Family Lines -/
 

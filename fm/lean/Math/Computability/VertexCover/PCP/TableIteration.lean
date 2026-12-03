@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.pcp.RoundTables
-import computability.vertex_cover.pcp.FinalTableFormula
-import computability.vertex_cover.pcp.RawInitialMachineBudget
-import computability.vertex_cover.encoding.MachineComposition
+import Computability.VertexCover.PCP.RoundTables
+import Computability.VertexCover.PCP.FinalTableFormula
+import Computability.VertexCover.PCP.RawInitialMachineBudget
+import Computability.VertexCover.Encoding.MachineComposition
 
 namespace OAI
 

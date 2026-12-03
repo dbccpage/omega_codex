@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequenceVanishing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequenceVanishing
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! # Sequence Dimension Vanishing -/

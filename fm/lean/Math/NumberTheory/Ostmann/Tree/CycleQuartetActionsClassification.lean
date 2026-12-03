@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.CycleQuartetActionsSelected
+import NumberTheory.Ostmann.Tree.CycleQuartetActionsSelected
 
 namespace OAI
 

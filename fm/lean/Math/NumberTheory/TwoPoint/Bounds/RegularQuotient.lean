@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.MaximalPairs
-import number_theory.two_point.walks.IncidenceForest
+import NumberTheory.TwoPoint.Bounds.MaximalPairs
+import NumberTheory.TwoPoint.Walks.IncidenceForest
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.UltrapowerExpectation
+import Analysis.KadisonKastler.UltrapowerExpectation
 
 namespace OAI
 

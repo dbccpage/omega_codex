@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.WeakWeylGaussian
-import representation_theory.weil.unitary_splitting.CayleyCompositionPhase
-import representation_theory.weil.unitary_splitting.StandardTransvections
+import RepresentationTheory.Weil.UnitarySplitting.WeakWeylGaussian
+import RepresentationTheory.Weil.UnitarySplitting.CayleyCompositionPhase
+import RepresentationTheory.Weil.UnitarySplitting.StandardTransvections
 
 /-! # Weak Cayley Coefficients -/
 

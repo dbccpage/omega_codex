@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ReplacementPolygon
+import RingTheory.DirectFiniteness.ReplacementPolygon
 
 namespace OAI
 

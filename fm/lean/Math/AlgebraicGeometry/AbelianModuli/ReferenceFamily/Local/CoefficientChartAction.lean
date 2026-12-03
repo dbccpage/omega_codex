@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.CoefficientLieNaturality
-import algebraic_geometry.pel_moduli.integral_model.relative.TangentOpenRestriction
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.CoefficientLieNaturality
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.TangentOpenRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalAction
 
 /-! # Coefficient Chart Action -/
 

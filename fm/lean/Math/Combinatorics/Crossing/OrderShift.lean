@@ -1,5 +1,5 @@
-import combinatorics.crossing.ChordOrientations
-import combinatorics.crossing.FiniteSeparation
+import Combinatorics.Crossing.ChordOrientations
+import Combinatorics.Crossing.FiniteSeparation
 
 namespace OAI
 

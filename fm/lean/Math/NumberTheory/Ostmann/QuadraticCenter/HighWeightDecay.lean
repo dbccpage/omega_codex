@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.HighWeightResidueMass
-import number_theory.ostmann.quadratic_center.RankinParameterBudget
-import number_theory.ostmann.characters.SquarefreeCoefficientBudget
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightResidueMass
+import NumberTheory.Ostmann.QuadraticCenter.RankinParameterBudget
+import NumberTheory.Ostmann.Characters.SquarefreeCoefficientBudget
 
 namespace OAI
 

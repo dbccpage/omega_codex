@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.AffineCover
-import algebraic_geometry.formal_geometry.completion.pro_etale.RestrictionSlice
-import algebraic_geometry.formal_geometry.completion.affine.FiniteSheafRepresentation
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.AffineCover
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.RestrictionSlice
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.FiniteSheafRepresentation
 
 /-! # Restricted Affine -/
 

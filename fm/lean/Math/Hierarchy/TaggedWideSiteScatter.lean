@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideRoleScatter
+import Hierarchy.TaggedWideRoleScatter
 
 namespace OAI
 /-! # Localizing the actual selected ballot and all its histogram counters -/

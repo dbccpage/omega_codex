@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantMonoidIsoParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LevelPullbackGeometry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantMonoidIsoParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LevelPullbackGeometry
 
 /-! # Level Parameters -/
 

@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.estimates.AsymptoticAssembly
-import number_theory.siegel_zeros.estimates.GenuineSequence
+import NumberTheory.SiegelZeros.Estimates.AsymptoticAssembly
+import NumberTheory.SiegelZeros.Estimates.GenuineSequence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FiniteFreeRank
-import algebraic_geometry.picard.homomorphisms.MvPolynomial
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteFreeRank
+import AlgebraicGeometry.Picard.Homomorphisms.MvPolynomial
 
 /-! # Mv Polynomial Rank -/
 

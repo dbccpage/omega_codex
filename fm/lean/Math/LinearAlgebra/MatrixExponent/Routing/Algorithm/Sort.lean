@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.BitonicMerge
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
+import LinearAlgebra.MatrixExponent.BitonicMerge
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
 import Mathlib.Tactic.Ring
-import linear_algebra.matrix_exponent.coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
 
 /-! # A RAM realization of Batcher's comparator network -/
 

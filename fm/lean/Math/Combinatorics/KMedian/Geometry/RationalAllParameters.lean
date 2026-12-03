@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationParameters
-import combinatorics.k_median.rounding.RationalRoundParameters
+import Combinatorics.KMedian.Preparation.PreparationParameters
+import Combinatorics.KMedian.Rounding.RationalRoundParameters
 
 namespace OAI
 

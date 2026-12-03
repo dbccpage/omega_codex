@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.AnalyzedLineMoments
+import Analysis.LipschitzHilbert.Packets.AnalyzedLineMoments
 
 namespace OAI
 

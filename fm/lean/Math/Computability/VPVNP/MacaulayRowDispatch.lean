@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryStackCodegen
-import computability.vpvnp.RankQueryTagRouter
-import computability.vpvnp.MacaulayRowIndex
+import Computability.VPVNP.RankQueryStackCodegen
+import Computability.VPVNP.RankQueryTagRouter
+import Computability.VPVNP.MacaulayRowIndex
 
 /-! # Native dispatch of an augmented Macaulay row
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveVirtualPairCursorBoundary
-import computability.vpvnp.CompressorDetailedResident
-import computability.vpvnp.CompressorScheduledExecution
+import Computability.VPVNP.LiveVirtualPairCursorBoundary
+import Computability.VPVNP.CompressorDetailedResident
+import Computability.VPVNP.CompressorScheduledExecution
 
 /-! # The selected virtual pair's descriptor execution and retained data
 

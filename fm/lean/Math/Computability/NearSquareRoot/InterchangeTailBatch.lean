@@ -1,5 +1,5 @@
-import computability.near_square_root.BoundedBranch
-import computability.integer_multiplication.code.Fold
+import Computability.NearSquareRoot.BoundedBranch
+import Computability.IntegerMultiplication.Code.Fold
 
 /-! # Batching successive full-stream recursive interchanges
 

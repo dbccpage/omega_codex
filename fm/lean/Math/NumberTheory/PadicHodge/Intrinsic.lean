@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.IntrinsicComparison
-import number_theory.padic_hodge.IntrinsicModel
-import number_theory.padic_hodge.IntrinsicDilation
-import representation_theory.hecke.SphericalActionModelInverse
+import NumberTheory.PadicHodge.IntrinsicComparison
+import NumberTheory.PadicHodge.IntrinsicModel
+import NumberTheory.PadicHodge.IntrinsicDilation
+import RepresentationTheory.Hecke.SphericalActionModelInverse
 
 /-! # Intrinsic -/
 

@@ -1,4 +1,4 @@
-import probability.classical_on.BlockOrbit
+import Probability.ClassicalON.BlockOrbit
 
 namespace OAI
 

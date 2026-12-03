@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.TiltedLabelLaw
+import Probability.IsingPerceptron.TiltedLabelLaw
 
 namespace OAI
 

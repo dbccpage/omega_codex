@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PointTopology
-import algebraic_geometry.abelian_moduli.reference_family.QuasiProjectiveComponents
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallCovering
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PointTopology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.QuasiProjectiveComponents
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallCovering
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Topology.Connected.Clopen

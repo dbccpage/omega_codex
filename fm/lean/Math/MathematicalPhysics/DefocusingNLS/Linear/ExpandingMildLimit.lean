@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFourierTestLimit
-import mathematical_physics.defocusing_nls.linear.ExpandingDualForcingBound
-import mathematical_physics.defocusing_nls.linear.HomogeneousDuhamelDuality
-import mathematical_physics.defocusing_nls.linear.HomogeneousFourierTestExt
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFourierTestLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDualForcingBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDuhamelDuality
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFourierTestExt
 
 namespace OAI
 

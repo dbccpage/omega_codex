@@ -1,5 +1,5 @@
-import computability.vpvnp.SpectralLocalizationCone
-import computability.vpvnp.SpectralLocalizationRing
+import Computability.VPVNP.SpectralLocalizationCone
+import Computability.VPVNP.SpectralLocalizationRing
 
 /-!
 # Clearing spectral comparison in the tensor semiring

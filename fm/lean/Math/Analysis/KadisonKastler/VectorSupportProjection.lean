@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixCentralProjection
+import Analysis.KadisonKastler.MatrixCentralProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.tensor_spectrum.TagWords
-import linear_algebra.tensor_spectrum.TagGrowth
+import LinearAlgebra.TensorSpectrum.TagWords
+import LinearAlgebra.TensorSpectrum.TagGrowth
 
 /-!
 # Optimizing the finite-fiber tag bound

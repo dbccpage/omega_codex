@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.DualBCHDifferential
+import Combinatorics.Progressions.Nilpotent.DualBCHDifferential
 
 namespace OAI
 

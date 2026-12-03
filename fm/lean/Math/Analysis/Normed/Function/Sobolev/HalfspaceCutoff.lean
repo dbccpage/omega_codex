@@ -1,4 +1,4 @@
-import analysis.pde.green.Cutoff
+import Analysis.PDE.Green.Cutoff
 import Mathlib.Analysis.Calculus.MeanValue
 
 open Set Filter _root_.MeasureTheory

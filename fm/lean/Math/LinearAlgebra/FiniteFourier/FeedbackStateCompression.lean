@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.FeedbackCompression
-import linear_algebra.finite_fourier.InvariantCompression
-import linear_algebra.finite_fourier.CircuitNilpotent
+import LinearAlgebra.FiniteFourier.FeedbackCompression
+import LinearAlgebra.FiniteFourier.InvariantCompression
+import LinearAlgebra.FiniteFourier.CircuitNilpotent
 
 /-! # State compression for binary feedback systems
 

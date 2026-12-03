@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Detour
+import GroupTheory.ArtinCAT0.Detour
 
 namespace OAI
 

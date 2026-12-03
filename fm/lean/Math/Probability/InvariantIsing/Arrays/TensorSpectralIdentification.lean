@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorPerturbedWardLimit
-import probability.invariant_ising.spectral.SpectralCanonicalIdentification
-import probability.invariant_ising.arrays.TensorArrayGeometry
+import Probability.InvariantIsing.Arrays.TensorPerturbedWardLimit
+import Probability.InvariantIsing.Spectral.SpectralCanonicalIdentification
+import Probability.InvariantIsing.Arrays.TensorArrayGeometry
 
 namespace OAI
 

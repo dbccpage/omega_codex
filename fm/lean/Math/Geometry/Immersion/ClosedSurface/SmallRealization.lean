@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.UniformMean
-import geometry.immersion.closed_surface.UniformIncrement
+import Geometry.Immersion.ClosedSurface.UniformMean
+import Geometry.Immersion.ClosedSurface.UniformIncrement
 
 namespace OAI
 

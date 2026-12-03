@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityStrictLevels
-import probability.ising_perceptron.ContactFaces
+import Probability.InvariantIsing.Cavity.CavityStrictLevels
+import Probability.IsingPerceptron.ContactFaces
 
 namespace OAI
 

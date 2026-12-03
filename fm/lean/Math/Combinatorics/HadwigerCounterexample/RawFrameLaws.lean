@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.AffineFrames
-import combinatorics.hadwiger_counterexample.MixedImageBounds
+import Combinatorics.HadwigerCounterexample.AffineFrames
+import Combinatorics.HadwigerCounterexample.MixedImageBounds
 
 namespace OAI
 

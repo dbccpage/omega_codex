@@ -1,7 +1,7 @@
-import algebra.finitistic.dimension.PDSquareZeroResidue
-import algebra.finitistic.dimension.PDResidueRing
-import algebra.finitistic.dimension.PDTor
-import algebra.finitistic.tensor.BalancedTensorMaps
+import Algebra.Finitistic.Dimension.PDSquareZeroResidue
+import Algebra.Finitistic.Dimension.PDResidueRing
+import Algebra.Finitistic.Dimension.PDTor
+import Algebra.Finitistic.Tensor.BalancedTensorMaps
 
 namespace OAI
 noncomputable section

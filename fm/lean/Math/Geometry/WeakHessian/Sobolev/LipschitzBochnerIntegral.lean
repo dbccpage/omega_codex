@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.SpatialHeat
-import geometry.weak_hessian.calculus.LipschitzPointLimit
+import Geometry.WeakHessian.HeatFlow.SpatialHeat
+import Geometry.WeakHessian.Calculus.LipschitzPointLimit
 
 namespace OAI
 

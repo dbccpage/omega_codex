@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRowPostfixBridge
-import algorithms.subexponential_sat.SubexpKernelControl
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRowPostfixBridge
+import Algorithms.SubexponentialSAT.SubexpKernelControl
 
 namespace OAI.Algorithms
 

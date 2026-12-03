@@ -1,4 +1,4 @@
-import geometry.relativity.cks.AngularDifferentiation
+import Geometry.Relativity.CKS.AngularDifferentiation
 
 namespace OAI
 

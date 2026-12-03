@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.BaseChange
 
 /-! # Grassmannian Projectivity -/
 

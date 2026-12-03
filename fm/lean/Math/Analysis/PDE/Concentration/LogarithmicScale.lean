@@ -1,4 +1,4 @@
-import analysis.pde.concentration.NormalizedPacket
+import Analysis.PDE.Concentration.NormalizedPacket
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

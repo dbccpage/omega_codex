@@ -1,4 +1,4 @@
-import computability.mean_payoff.Counters
+import Computability.MeanPayoff.Counters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeCatalystCashRead
-import hierarchy.ProtocolRAMCatalystArchiveChronology
+import Hierarchy.ProbeCatalystCashRead
+import Hierarchy.ProtocolRAMCatalystArchiveChronology
 
 namespace OAI
 /-! # Signed amounts at the literal rows of a priced commit -/

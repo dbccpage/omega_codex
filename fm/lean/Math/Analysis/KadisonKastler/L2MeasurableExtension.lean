@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.L2MeasurableRestriction
+import Analysis.KadisonKastler.L2MeasurableRestriction
 
 namespace OAI
 

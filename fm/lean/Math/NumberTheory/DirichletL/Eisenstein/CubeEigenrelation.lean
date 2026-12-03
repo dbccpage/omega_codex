@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CorrespondenceEnergy
+import NumberTheory.DirichletL.Eisenstein.CorrespondenceEnergy
 
 namespace OAI
 

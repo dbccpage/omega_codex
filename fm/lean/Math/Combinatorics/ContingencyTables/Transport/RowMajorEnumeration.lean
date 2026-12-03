@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallContextCoordinates
+import Combinatorics.ContingencyTables.Sampling.SmallContextCoordinates
 import Mathlib.Data.Prod.Lex
 import Mathlib.Data.Fintype.Sort
 

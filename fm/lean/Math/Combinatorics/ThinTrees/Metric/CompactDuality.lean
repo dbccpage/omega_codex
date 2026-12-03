@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.metric.ConicDuality
+import Combinatorics.ThinTrees.Metric.ConicDuality
 
 namespace OAI
 

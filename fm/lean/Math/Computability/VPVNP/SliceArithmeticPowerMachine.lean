@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticPowerPorts
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.SliceArithmeticPowerPorts
+import Computability.VPVNP.StructuredStackLoop
 
 /-!
 # Binary powering on a bit stack

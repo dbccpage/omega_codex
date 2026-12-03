@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshGrid
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.PhysicalWalshGrid
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Framing a physical packing pass, window sweep, and unpacking pass -/
 

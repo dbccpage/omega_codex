@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.HistoryGiantGuard
-import number_theory.ostmann.construction.JoinedFrame
-import number_theory.ostmann.construction.OffDiagonalCoprime
-import number_theory.ostmann.construction.RemainingSupport
+import NumberTheory.Ostmann.Construction.HistoryGiantGuard
+import NumberTheory.Ostmann.Construction.JoinedFrame
+import NumberTheory.Ostmann.Construction.OffDiagonalCoprime
+import NumberTheory.Ostmann.Construction.RemainingSupport
 
 namespace OAI
 

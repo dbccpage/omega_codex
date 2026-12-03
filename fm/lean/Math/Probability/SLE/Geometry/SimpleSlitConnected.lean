@@ -1,4 +1,4 @@
-import probability.sle.geometry.HalfPlaneExteriorConnected
+import Probability.SLE.Geometry.HalfPlaneExteriorConnected
 
 namespace OAI
 

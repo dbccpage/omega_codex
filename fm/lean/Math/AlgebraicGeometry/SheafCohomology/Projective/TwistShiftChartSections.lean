@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.DistinguishedChartCancellation
-import algebraic_geometry.sheaf_cohomology.projective.PositivePowerSectionAddition
-import algebraic_geometry.sheaf_cohomology.projective.RestrictedUnitTensorSection
-import algebraic_geometry.sheaf_cohomology.projective.TensorCancellationShiftSections
+import AlgebraicGeometry.SheafCohomology.Projective.DistinguishedChartCancellation
+import AlgebraicGeometry.SheafCohomology.Projective.PositivePowerSectionAddition
+import AlgebraicGeometry.SheafCohomology.Projective.RestrictedUnitTensorSection
+import AlgebraicGeometry.SheafCohomology.Projective.TensorCancellationShiftSections
 
 /-! # Twist Shift Chart Sections -/
 

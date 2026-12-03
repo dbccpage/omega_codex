@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealHilbertWeakLimit
-import geometry.nodal_sets.elliptic.RealInteriorDifferencePairingLemmas
+import Geometry.NodalSets.Elliptic.RealHilbertWeakLimit
+import Geometry.NodalSets.Elliptic.RealInteriorDifferencePairingLemmas
 
 namespace OAI
 

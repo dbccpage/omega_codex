@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.PredictionExactification
-import combinatorics.hadwiger_counterexample.UltrafilterRates
-import combinatorics.hadwiger_counterexample.RefinedPinImages
+import Combinatorics.HadwigerCounterexample.PredictionExactification
+import Combinatorics.HadwigerCounterexample.UltrafilterRates
+import Combinatorics.HadwigerCounterexample.RefinedPinImages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.LinePeriodPairing
-import representation_theory.theta.geometric.reference.ChernAdjoint
+import RepresentationTheory.Theta.Geometric.LinePeriodPairing
+import RepresentationTheory.Theta.Geometric.Reference.ChernAdjoint
 
 /-! # Poincare Detection -/
 

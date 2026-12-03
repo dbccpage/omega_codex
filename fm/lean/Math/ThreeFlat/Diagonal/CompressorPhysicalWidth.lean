@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorRetainedWidth
-import three_flat.diagonal.CompressorLiveGraph
-import three_flat.diagonal.ShrinkSubdivision
+import ThreeFlat.Diagonal.CompressorRetainedWidth
+import ThreeFlat.Diagonal.CompressorLiveGraph
+import ThreeFlat.Diagonal.ShrinkSubdivision
 
 namespace OAI
 /-! # The width selected by a source-major RAM key is the actual regularized arc width -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CharacterAverageFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CharacterAverageFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarBaseChange
 
 /-! # Character Average Pullback -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.SheafSectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.SheafSectionCoordinates
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-! # Flasque Cech Sheaf Terms -/

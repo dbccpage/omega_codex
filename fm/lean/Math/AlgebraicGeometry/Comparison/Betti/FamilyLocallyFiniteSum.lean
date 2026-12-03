@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.godement.SupportedExtension
+import AlgebraicGeometry.Comparison.Betti.Godement.SupportedExtension
 import Mathlib.Algebra.BigOperators.Finprod
 
 /-! # Family Locally Finite Sum -/

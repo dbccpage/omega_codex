@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageCompactIO
+import Hierarchy.ProbeStageCompactIO
 
 namespace OAI
 /-! # The fixed allocator body for a single ordinal -/

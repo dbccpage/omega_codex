@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.CornerRange
+import Analysis.InterpolatedFactors.CornerRange
 
 namespace OAI
 

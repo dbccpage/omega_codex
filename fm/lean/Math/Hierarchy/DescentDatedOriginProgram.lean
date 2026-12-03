@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOriginCodes
-import hierarchy.DescentDatedOperandDigits
-import hierarchy.DescentDonorParts
-import hierarchy.DescentDatedOperandLookup
+import Hierarchy.DescentDatedOriginCodes
+import Hierarchy.DescentDatedOperandDigits
+import Hierarchy.DescentDonorParts
+import Hierarchy.DescentDatedOperandLookup
 
 namespace OAI
 /-! # Numeric old-wire queries from the earlier three operand columns -/

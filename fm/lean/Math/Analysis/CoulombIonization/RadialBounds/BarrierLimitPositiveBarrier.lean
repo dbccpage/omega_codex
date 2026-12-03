@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.BarrierTowerBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierTowerBarrier
 
 namespace OAI
 

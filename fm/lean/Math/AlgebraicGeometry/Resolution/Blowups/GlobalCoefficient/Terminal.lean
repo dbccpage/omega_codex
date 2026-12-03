@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.Chart
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
-import algebraic_geometry.resolution.blowups.smooth.CoefficientTerminalBound
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Chart
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoefficientTerminalBound
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
 
 /-! # Terminal -/
 

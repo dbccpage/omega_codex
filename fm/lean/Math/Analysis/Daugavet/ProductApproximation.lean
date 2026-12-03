@@ -1,4 +1,4 @@
-import analysis.daugavet.ProductOperators
+import Analysis.Daugavet.ProductOperators
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeOwnedProduct
+import Computability.BorderVNP.DiagonalNativeOwnedProduct
 
 /-! # Evaluation with the actual typed cell translator
 

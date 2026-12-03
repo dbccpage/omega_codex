@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PrimitivePatchCurves
-import geometry.surface_immersion.atlas.RestrictedPhaseTransition
-import geometry.surface_immersion.primitive.PhaseCurveCrossings
+import Geometry.SurfaceImmersion.Primitive.PrimitivePatchCurves
+import Geometry.SurfaceImmersion.Atlas.RestrictedPhaseTransition
+import Geometry.SurfaceImmersion.Primitive.PhaseCurveCrossings
 
 namespace OAI
 

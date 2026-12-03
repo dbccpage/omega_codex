@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceDegree
-import number_theory.dirichlet_l.moments.SecondExceptionalEnergy
-import number_theory.dirichlet_l.moments.ExceptionalAllocationShell
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceDegree
+import NumberTheory.DirichletL.Moments.SecondExceptionalEnergy
+import NumberTheory.DirichletL.Moments.ExceptionalAllocationShell
 
 namespace OAI
 

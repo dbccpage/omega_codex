@@ -1,4 +1,4 @@
-import geometry.hirsch.StateCuts
+import Geometry.Hirsch.StateCuts
 
 noncomputable section
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.MappedMeanBands
+import Analysis.CircleDomains.Selection.MappedMeanBands
 
 namespace OAI
 

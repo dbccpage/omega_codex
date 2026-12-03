@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.Homogenization
-import algebraic_geometry.resolution.blowups.affine.KernelSums
-import algebraic_geometry.resolution.blowups.DifferentialUnitGluing
+import AlgebraicGeometry.Resolution.Blowups.Global.Homogenization
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelSums
+import AlgebraicGeometry.Resolution.Blowups.DifferentialUnitGluing
 
 /-! # Homogenization Restriction -/
 

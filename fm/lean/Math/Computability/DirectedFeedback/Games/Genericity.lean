@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.BlockOrientations
+import Computability.DirectedFeedback.Games.BlockOrientations
 
 namespace OAI
 

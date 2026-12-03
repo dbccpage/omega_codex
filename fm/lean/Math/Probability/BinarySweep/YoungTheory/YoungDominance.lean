@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungSpecht
+import Probability.BinarySweep.YoungTheory.YoungSpecht
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.FarSlabLineSum
+import Analysis.LipschitzHilbert.Geometry.FarSlabLineSum
 
 namespace OAI
 

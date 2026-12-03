@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.NormalSurfaceOrderSum
-import algebraic_geometry.intersection_theory.projection_formula.tor.EulerTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalSurfaceOrderSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.EulerTransport
 
 /-! # Surface Reciprocity -/
 

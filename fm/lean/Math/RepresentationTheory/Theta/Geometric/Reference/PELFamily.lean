@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.PolarizationConstruction
-import representation_theory.theta.geometric.reference.LieSignature
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualAction
+import RepresentationTheory.Theta.Geometric.Reference.PolarizationConstruction
+import RepresentationTheory.Theta.Geometric.Reference.LieSignature
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualAction
 
 /-! # PEL Family -/
 

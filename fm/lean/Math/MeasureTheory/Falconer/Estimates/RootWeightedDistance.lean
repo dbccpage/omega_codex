@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.RootPairSymbols
+import MeasureTheory.Falconer.Fourier.RootPairSymbols
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic

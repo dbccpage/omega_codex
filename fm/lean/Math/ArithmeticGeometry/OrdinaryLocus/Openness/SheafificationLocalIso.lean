@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleDual
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleDual
 
 /-! # Sheafification Local Iso -/
 

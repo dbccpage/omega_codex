@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafLeibniz
-import number_theory.padic_hodge.integral_comparison.presheaf.CohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafLeibniz
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CohomologyProduct
 
 /-! # Sheaf Cech Product -/
 

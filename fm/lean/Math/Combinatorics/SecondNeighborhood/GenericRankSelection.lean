@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.GenericRankGlobalMinors
-import combinatorics.second_neighborhood.GenericRankColumns
+import Combinatorics.SecondNeighborhood.GenericRankGlobalMinors
+import Combinatorics.SecondNeighborhood.GenericRankColumns
 
 namespace OAI
 

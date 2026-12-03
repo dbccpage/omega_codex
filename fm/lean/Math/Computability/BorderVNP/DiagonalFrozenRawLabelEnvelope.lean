@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedSewnWidth
-import computability.border_vnp.DiagonalSelectedRawWriterRoom
-import computability.border_vnp.PackedFrozenSeedInputs
-import computability.border_vnp.DiagonalEnrichedTape
+import Computability.BorderVNP.DiagonalSignedSewnWidth
+import Computability.BorderVNP.DiagonalSelectedRawWriterRoom
+import Computability.BorderVNP.PackedFrozenSeedInputs
+import Computability.BorderVNP.DiagonalEnrichedTape
 
 /-! # The chosen signed seed pays the native label scanner on its actual public history -/
 

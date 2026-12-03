@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalIncrement
-import combinatorics.ramsey.cycle_clique.construction.AssignedLabels
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalIncrement
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedLabels
 
 namespace OAI
 

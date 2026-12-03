@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedRoundValue
+import Computability.BorderVNP.PackedInheritedRoundValue
 
 /-! # Exact fibers of inherited sparse observations
 

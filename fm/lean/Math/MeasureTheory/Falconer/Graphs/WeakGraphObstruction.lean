@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.RegularGraphCosts
+import MeasureTheory.Falconer.Graphs.RegularGraphCosts
 
 namespace OAI
 

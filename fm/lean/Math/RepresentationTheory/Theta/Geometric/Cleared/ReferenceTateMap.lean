@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.TateFrame
-import representation_theory.theta.geometric.local.MatrixLattice
+import RepresentationTheory.Theta.Geometric.Reference.TateFrame
+import RepresentationTheory.Theta.Geometric.Local.MatrixLattice
 
 /-! # Reference Tate Map -/
 

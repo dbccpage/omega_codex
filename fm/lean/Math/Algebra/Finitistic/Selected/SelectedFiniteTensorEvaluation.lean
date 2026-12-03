@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.HomotopyEvaluation
+import Algebra.Finitistic.Localization.HomotopyEvaluation
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 

@@ -1,5 +1,5 @@
-import analysis.fourier.radial.PositivePower
-import analysis.fourier.bochner_riesz.Basic
+import Analysis.Fourier.Radial.PositivePower
+import Analysis.Fourier.BochnerRiesz.Basic
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSmoothedSquareSum
-import number_theory.ostmann.quadratic.QuadraticSmallKernelCharacter
+import NumberTheory.Ostmann.Quadratic.QuadraticSmoothedSquareSum
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelCharacter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.SubgroupModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.TestComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.BlockBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.SubgroupModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.TestComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.BlockBaseChangePoints
 
 /-! # Subgroup Choice -/
 

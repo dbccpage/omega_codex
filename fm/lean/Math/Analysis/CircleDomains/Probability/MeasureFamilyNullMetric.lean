@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MeasureFamilyNullUnions
-import analysis.circle_domains.probability.MeasureFamilyExceptional
+import Analysis.CircleDomains.Probability.MeasureFamilyNullUnions
+import Analysis.CircleDomains.Probability.MeasureFamilyExceptional
 
 namespace OAI
 

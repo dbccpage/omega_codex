@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.NegativeLine
-import algebraic_geometry.pel_moduli.cm_points.InvariantDifferential
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NegativeLine
+import AlgebraicGeometry.PELModuli.CMPoints.InvariantDifferential
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 
 /-! # Kernel Coordinates -/
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.projective.FormOnDomain
+import RepresentationTheory.Theta.Geometric.Projective.FormOnDomain
 
 /-! # Domain Precomposition -/
 

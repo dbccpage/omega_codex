@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSignedFrequency
+import NumberTheory.Ostmann.Quadratic.QuadraticSignedFrequency
 
 namespace OAI
 

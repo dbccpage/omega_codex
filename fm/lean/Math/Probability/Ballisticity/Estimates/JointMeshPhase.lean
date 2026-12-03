@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.PastPhaseExtension
-import probability.ballisticity.crossings.CutoffTimeAverages
+import Probability.Ballisticity.Estimates.PastPhaseExtension
+import Probability.Ballisticity.Crossings.CutoffTimeAverages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseWeights
+import Combinatorics.ContingencyTables.Dense.DenseWeights
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Topology.Order.Lattice
 import Mathlib.Topology.Algebra.Monoid

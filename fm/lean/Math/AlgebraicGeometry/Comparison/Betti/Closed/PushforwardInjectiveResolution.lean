@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.closed.AdditivePushforward
-import algebraic_geometry.comparison.betti.PushforwardInjectiveResolution
+import AlgebraicGeometry.Comparison.Betti.Closed.AdditivePushforward
+import AlgebraicGeometry.Comparison.Betti.PushforwardInjectiveResolution
 
 /-! # Pushforward Injective Resolution -/
 

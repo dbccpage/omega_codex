@@ -1,4 +1,4 @@
-import analysis.kls.sobolev.WeakDerivatives
+import Analysis.KLS.Sobolev.WeakDerivatives
 
 namespace OAI
 

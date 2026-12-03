@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameMaps
-import number_theory.padic_hodge.period_invariants.CrystallineBaseTwist
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameMaps
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineBaseTwist
 
 /-! # Twist Lifts -/
 

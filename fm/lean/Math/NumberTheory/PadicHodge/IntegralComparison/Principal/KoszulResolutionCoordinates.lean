@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidue
-import number_theory.padic_hodge.integral_comparison.principal.Resolution
-import number_theory.padic_hodge.integral_comparison.koszul_point.HomCoordinates
-import number_theory.padic_hodge.integral_comparison.affine.LocalDualInvariance
-import number_theory.padic_hodge.integral_comparison.principal_reference.Concentration
-import number_theory.padic_hodge.integral_comparison.functor.RefinementMap
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidue
+import NumberTheory.PadicHodge.IntegralComparison.Principal.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.HomCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalDualInvariance
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.Functor.RefinementMap
 
 /-! # Koszul Resolution Coordinates -/
 

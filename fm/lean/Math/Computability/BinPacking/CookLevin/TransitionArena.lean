@@ -1,6 +1,6 @@
-import computability.bin_packing.cook_levin.ForestStage
-import computability.bin_packing.cook_levin.TermMachine
-import computability.bin_packing.cook_levin.VerifierCircuit
+import Computability.BinPacking.CookLevin.ForestStage
+import Computability.BinPacking.CookLevin.TermMachine
+import Computability.BinPacking.CookLevin.VerifierCircuit
 
 namespace OAI
 

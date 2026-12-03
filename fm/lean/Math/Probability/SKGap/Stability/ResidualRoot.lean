@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.TapFieldE
-import probability.sk_gap.localization.SmoothSelection
+import Probability.SKGap.Stability.TapFieldE
+import Probability.SKGap.Localization.SmoothSelection
 
 namespace OAI
 

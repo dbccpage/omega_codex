@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.FlipStar
+import Probability.ParisiFinite.FlipStar
 
 namespace OAI
 

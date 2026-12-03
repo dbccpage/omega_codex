@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalBottomExtraction
-import computability.border_vnp.PackedGridOwnerBank
-import computability.border_vnp.DiagonalPhysicalAssignments
+import Computability.BorderVNP.CubePhysicalBottomExtraction
+import Computability.BorderVNP.PackedGridOwnerBank
+import Computability.BorderVNP.DiagonalPhysicalAssignments
 
 /-! # The true original parse-grid hidden choices in the native private bank -/
 

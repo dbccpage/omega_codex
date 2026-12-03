@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.HomQuasiIso
+import AlgebraicGeometry.Comparison.Betti.HomQuasiIso
 import Mathlib.Algebra.Homology.Factorizations.CM5a
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective

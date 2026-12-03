@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPreparedCandidate
-import computability.border_vnp.DiagonalPositiveCoreReadback
+import Computability.BorderVNP.DiagonalPreparedCandidate
+import Computability.BorderVNP.DiagonalPositiveCoreReadback
 
 /-! # Recovering the guarded original core from an entire positive execution -/
 

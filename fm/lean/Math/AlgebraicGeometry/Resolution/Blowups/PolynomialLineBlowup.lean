@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.SubcenterMap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.SubcenterMap
 import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-! # Polynomial Line Blowup -/

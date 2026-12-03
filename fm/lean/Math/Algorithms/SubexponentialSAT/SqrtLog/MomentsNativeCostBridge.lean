@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblyProgramUniformBounds
-import algorithms.subexponential_sat.sqrt_log.MomentsReadoutProgramBounds
-import algorithms.subexponential_sat.sqrt_log.MomentsNativeCostModel
-import algorithms.subexponential_sat.sqrt_log.SupportProgramGrowth
-import algorithms.subexponential_sat.sqrt_log.SquarefreeSupportCount
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyProgramUniformBounds
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsReadoutProgramBounds
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsNativeCostModel
+import Algorithms.SubexponentialSAT.SqrtLog.SupportProgramGrowth
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeSupportCount
 
 namespace OAI.Algorithms
 

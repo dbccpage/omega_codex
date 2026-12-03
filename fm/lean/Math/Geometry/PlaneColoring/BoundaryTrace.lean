@@ -1,5 +1,5 @@
-import geometry.plane_coloring.Rigidity
-import geometry.plane_coloring.States
+import Geometry.PlaneColoring.Rigidity
+import Geometry.PlaneColoring.States
 
 namespace OAI
 

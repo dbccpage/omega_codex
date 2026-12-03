@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SourceInputFirstSectorTailPair
-import number_theory.dirichlet_l.moments.FirstSectorLocalization
+import NumberTheory.DirichletL.Moments.SourceInputFirstSectorTailPair
+import NumberTheory.DirichletL.Moments.FirstSectorLocalization
 
 namespace OAI
 

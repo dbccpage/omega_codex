@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.laurent.ConeCoordinates
+import AlgebraicGeometry.Comparison.Betti.Laurent.ConeCoordinates
 import Mathlib.Analysis.Calculus.Deriv.ZPow
 
 /-! # Cone On -/

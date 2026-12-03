@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineInverseLimit
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechLinearNaturality
-import number_theory.padic_hodge.integral_comparison.crystalline.InverseTransitionCoordinates
-import number_theory.padic_hodge.integral_comparison.CompatibleSequenceEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineInverseLimit
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechLinearNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.InverseTransitionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.CompatibleSequenceEquivalence
 
 /-! # Cech Inverse Limit -/
 

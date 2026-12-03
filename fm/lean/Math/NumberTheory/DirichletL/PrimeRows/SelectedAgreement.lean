@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.SelectedUnramified
+import NumberTheory.DirichletL.PrimeRows.SelectedUnramified
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.ConditionalInfo
+import Probability.GaussianReplacement.ConditionalInfo
 
 namespace OAI
 

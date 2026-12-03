@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeOccurrences
-import number_theory.ostmann.arithmetic.JointSquareLiftExclusions
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeOccurrences
+import NumberTheory.Ostmann.Arithmetic.JointSquareLiftExclusions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.LocalFreeness
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.RestrictionCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.LocalFreeness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.RestrictionCompatibility
 
 /-! # Generator Naturality -/
 

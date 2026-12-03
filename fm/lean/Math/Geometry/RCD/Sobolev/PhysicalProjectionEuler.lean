@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.WeightedFramedProjection
-import geometry.rcd.sobolev.ProjectedEulerIdentity
+import Geometry.RCD.Coordinates.WeightedFramedProjection
+import Geometry.RCD.Sobolev.ProjectedEulerIdentity
 
 namespace OAI
 

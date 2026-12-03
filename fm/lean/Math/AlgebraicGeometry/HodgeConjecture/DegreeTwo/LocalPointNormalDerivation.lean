@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalDerivation
-import algebraic_geometry.hodge_conjecture.degree_two.PrincipalSmoothLocalization
-import algebraic_geometry.complex_points.analytic.SmoothAffineCharts
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalDerivation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PrincipalSmoothLocalization
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothAffineCharts
 
 /-! # Local Point Normal Derivation -/
 

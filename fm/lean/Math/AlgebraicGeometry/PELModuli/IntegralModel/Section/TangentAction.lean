@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.section.AffineLieNaturality
-import algebraic_geometry.pel_moduli.integral_model.relative.TangentOpenRestriction
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalAction
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.AffineLieNaturality
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.TangentOpenRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalAction
 
 /-! # Tangent Action -/
 

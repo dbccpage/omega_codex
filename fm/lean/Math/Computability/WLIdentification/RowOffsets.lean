@@ -1,4 +1,4 @@
-import computability.wl_identification.AffineTranslations
+import Computability.WLIdentification.AffineTranslations
 
 namespace OAI
 

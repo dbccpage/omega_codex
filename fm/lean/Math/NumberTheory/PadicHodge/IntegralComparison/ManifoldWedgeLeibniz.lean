@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.WedgeDerivativeTerms
-import number_theory.padic_hodge.integral_comparison.open.SmoothProducts
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.WedgeDerivativeTerms
+import NumberTheory.PadicHodge.IntegralComparison.Open.SmoothProducts
 
 /-! # Manifold Wedge Leibniz -/
 

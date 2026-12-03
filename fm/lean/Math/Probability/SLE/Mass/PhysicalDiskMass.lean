@@ -1,5 +1,5 @@
-import probability.sle.mass.DiskChartMass
-import probability.sle.geometry.PhysicalCellDisk
+import Probability.SLE.Mass.DiskChartMass
+import Probability.SLE.Geometry.PhysicalCellDisk
 
 namespace OAI
 

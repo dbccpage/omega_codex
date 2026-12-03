@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.UniformFiniteMean
+import Geometry.SurfaceImmersion.Correction.UniformFiniteMean
 
 namespace OAI
 

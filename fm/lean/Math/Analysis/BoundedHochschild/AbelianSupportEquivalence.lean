@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.AbelianCentralSupport
-import analysis.bounded_hochschild.FiniteProjectionEquivalence
+import Analysis.BoundedHochschild.AbelianCentralSupport
+import Analysis.BoundedHochschild.FiniteProjectionEquivalence
 
 namespace OAI
 

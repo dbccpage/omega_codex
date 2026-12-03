@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestFamily
-import optimization.linear_programming.compression.CommitOracle
+import Optimization.LinearProgramming.Compression.RequestFamily
+import Optimization.LinearProgramming.Compression.CommitOracle
 
 /-! Building request rows using the sign computations on the finite list of magnitudes.
 Only a reduced basis of the finite rational graph matrix is required from LLL. -/

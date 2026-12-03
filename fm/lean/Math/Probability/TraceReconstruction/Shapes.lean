@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.Anchors
+import Probability.TraceReconstruction.Anchors
 
 namespace OAI
 

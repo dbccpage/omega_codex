@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.LocalCoefficientPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProjectiveFamilyDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.LocalCoefficientPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProjectiveFamilyDescent
 
 /-! # Local Polynomial -/
 

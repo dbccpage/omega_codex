@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.BlockPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PairingFibers
-import algebraic_geometry.abelian_scheme.isogeny_quotient.KernelParameterBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.BlockPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PairingFibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.KernelParameterBaseChange
 
 /-! # Choice Kernel Base Change -/
 

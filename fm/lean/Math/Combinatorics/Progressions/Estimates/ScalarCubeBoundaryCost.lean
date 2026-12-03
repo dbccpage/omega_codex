@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BooleanMinorDimension
-import combinatorics.progressions.probability.ScalarCubeDomainDensity
+import Combinatorics.Progressions.Estimates.BooleanMinorDimension
+import Combinatorics.Progressions.Probability.ScalarCubeDomainDensity
 
 namespace OAI
 

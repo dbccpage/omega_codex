@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.TubeDensityVariation
-import analysis.affine_bernstein.ParametricInverseMetric
+import Analysis.AffineBernstein.TubeDensityVariation
+import Analysis.AffineBernstein.ParametricInverseMetric
 
 namespace OAI
 

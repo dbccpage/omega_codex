@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularLatticeProfile
+import NumberTheory.CubicMoment.Angular.AngularLatticeProfile
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

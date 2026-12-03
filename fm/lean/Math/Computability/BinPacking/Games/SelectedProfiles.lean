@@ -1,5 +1,5 @@
-import computability.bin_packing.games.ProfileCorrection
-import computability.bin_packing.games.QuestionMarginal
+import Computability.BinPacking.Games.ProfileCorrection
+import Computability.BinPacking.Games.QuestionMarginal
 
 namespace OAI
 

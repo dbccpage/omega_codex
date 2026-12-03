@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RefinedReturnEntropy
+import NumberTheory.DukePrimeDegree.Entropy.RefinedReturnEntropy
 import Mathlib.Dynamics.Ergodic.Conservative
 
 namespace OAI

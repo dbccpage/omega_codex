@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.NormalizedJetDerivatives
-import measure_theory.falconer.measures.AmbientMaskProductBudget
+import MeasureTheory.Falconer.Fourier.NormalizedJetDerivatives
+import MeasureTheory.Falconer.Measures.AmbientMaskProductBudget
 
 namespace OAI
 

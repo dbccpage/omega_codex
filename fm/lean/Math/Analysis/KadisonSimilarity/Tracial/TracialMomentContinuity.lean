@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.AlternatingMoments
+import Analysis.BoundedHochschild.AlternatingMoments
 
 namespace OAI
 

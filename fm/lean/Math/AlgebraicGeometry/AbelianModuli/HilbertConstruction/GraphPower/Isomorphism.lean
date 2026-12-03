@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.PreservesPolarization
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.CanonicalDualIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.PreservesPolarization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.CanonicalDualIsomorphisms
 
 /-! # Isomorphism -/
 

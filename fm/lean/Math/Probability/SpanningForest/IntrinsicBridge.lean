@@ -1,6 +1,6 @@
-import probability.spanning_forest.GraphBalls
-import probability.spanning_forest.InducedCode
-import probability.spanning_forest.IntrinsicExhaustion
+import Probability.SpanningForest.GraphBalls
+import Probability.SpanningForest.InducedCode
+import Probability.SpanningForest.IntrinsicExhaustion
 
 namespace OAI
 

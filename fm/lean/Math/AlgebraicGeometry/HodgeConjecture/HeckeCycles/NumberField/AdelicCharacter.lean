@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.FiniteCharacter
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArchimedeanTrace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.FiniteCharacter
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArchimedeanTrace
 
 /-! # Adelic Character -/
 

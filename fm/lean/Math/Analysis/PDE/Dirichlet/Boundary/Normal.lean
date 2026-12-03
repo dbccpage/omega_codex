@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.Gradient
+import Analysis.PDE.Dirichlet.Boundary.Gradient
 
 open Filter Set
 open scoped Topology

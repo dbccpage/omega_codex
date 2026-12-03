@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.RadialRestart
-import probability.sle_gauge.RadonKernels
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.RadialRestart
+import Probability.SLEGauge.RadonKernels
 
 namespace OAI
 

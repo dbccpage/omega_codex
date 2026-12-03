@@ -1,4 +1,4 @@
-import group_theory.kervaire.OuterRibbon
+import GroupTheory.Kervaire.OuterRibbon
 
 namespace OAI
 

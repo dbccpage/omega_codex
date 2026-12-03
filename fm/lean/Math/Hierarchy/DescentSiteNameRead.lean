@@ -1,7 +1,7 @@
-import hierarchy.DescentGroupNextDigit
-import hierarchy.DescentGroupSiteOrder
-import hierarchy.DescentNamedGeometry
-import hierarchy.DescentRosterOrder
+import Hierarchy.DescentGroupNextDigit
+import Hierarchy.DescentGroupSiteOrder
+import Hierarchy.DescentNamedGeometry
+import Hierarchy.DescentRosterOrder
 
 namespace OAI
 /-! # The named successor sites fit the dense host budget after host compaction -/

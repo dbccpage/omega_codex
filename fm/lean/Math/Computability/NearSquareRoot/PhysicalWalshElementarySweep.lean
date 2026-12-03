@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshElementaryOrdinal
-import computability.near_square_root.PhysicalWalshElementarySchedule
-import computability.near_square_root.PhysicalWalshNodeRouteIO
-import computability.near_square_root.PhysicalWalshSequence
-import computability.near_square_root.PhysicalWalshFrameScan
+import Computability.NearSquareRoot.PhysicalWalshElementaryOrdinal
+import Computability.NearSquareRoot.PhysicalWalshElementarySchedule
+import Computability.NearSquareRoot.PhysicalWalshNodeRouteIO
+import Computability.NearSquareRoot.PhysicalWalshSequence
+import Computability.NearSquareRoot.PhysicalWalshFrameScan
 
 /-! # Walking the bit-pair schedule on a single physical row
 

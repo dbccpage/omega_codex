@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularPairEndpoints
-import geometry.rcd.coordinates.RegularNearbyFrozen
-import geometry.rcd.coordinates.PairGeometry
-import geometry.rcd.coordinates.RegularPatchIteration
+import Geometry.RCD.Coordinates.RegularPairEndpoints
+import Geometry.RCD.Coordinates.RegularNearbyFrozen
+import Geometry.RCD.Coordinates.PairGeometry
+import Geometry.RCD.Coordinates.RegularPatchIteration
 
 namespace OAI
 

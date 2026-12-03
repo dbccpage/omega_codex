@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalFrozenSignedModels
-import computability.border_vnp.DiagonalSignedSewnGuards
-import computability.border_vnp.DiagonalNativeDemandCore
-import computability.border_vnp.DiagonalEnrichedGuardedHistory
-import computability.border_vnp.DiagonalSignedDemandPacket
+import Computability.BorderVNP.DiagonalFrozenSignedModels
+import Computability.BorderVNP.DiagonalSignedSewnGuards
+import Computability.BorderVNP.DiagonalNativeDemandCore
+import Computability.BorderVNP.DiagonalEnrichedGuardedHistory
+import Computability.BorderVNP.DiagonalSignedDemandPacket
 
 /-! # The concrete cell directory of the selected signed evaluator
 

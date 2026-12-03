@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.CalibratedContactProgram
-import mathematical_physics.continuum_coulomb.programs.SourcePositiveProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.CalibratedContactProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourcePositiveProgram
 
 namespace OAI
 

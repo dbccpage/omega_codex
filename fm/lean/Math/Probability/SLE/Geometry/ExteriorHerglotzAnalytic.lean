@@ -1,4 +1,4 @@
-import probability.sle.geometry.ExteriorHerglotzTransform
+import Probability.SLE.Geometry.ExteriorHerglotzTransform
 
 namespace OAI
 

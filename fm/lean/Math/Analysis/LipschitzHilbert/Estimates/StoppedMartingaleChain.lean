@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.StoppedMartingaleEnergy
+import Analysis.LipschitzHilbert.Estimates.StoppedMartingaleEnergy
 
 namespace OAI
 

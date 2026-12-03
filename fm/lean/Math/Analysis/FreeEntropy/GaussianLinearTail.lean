@@ -1,4 +1,4 @@
-import analysis.free_entropy.MicrostatesSelection
+import Analysis.FreeEntropy.MicrostatesSelection
 
 namespace OAI
 

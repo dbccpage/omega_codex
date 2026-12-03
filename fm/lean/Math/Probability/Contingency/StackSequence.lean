@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.BinaryAddition
+import Probability.Contingency.BinaryAddition
 
 namespace OAI
 

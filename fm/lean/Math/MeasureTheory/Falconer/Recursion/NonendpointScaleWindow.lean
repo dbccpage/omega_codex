@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.NonendpointTwoSidedScale
-import measure_theory.falconer.radial.FiniteRadialRefinement
-import measure_theory.falconer.radial.RadialScaleWindow
+import MeasureTheory.Falconer.Estimates.NonendpointTwoSidedScale
+import MeasureTheory.Falconer.Radial.FiniteRadialRefinement
+import MeasureTheory.Falconer.Radial.RadialScaleWindow
 
 namespace OAI
 

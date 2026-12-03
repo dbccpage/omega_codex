@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFullSymmetry
-import probability.invariant_ising.magnetic.RestrictedSpinSymmetry
+import Probability.InvariantIsing.Cavity.CavityFullSymmetry
+import Probability.InvariantIsing.Magnetic.RestrictedSpinSymmetry
 
 namespace OAI
 

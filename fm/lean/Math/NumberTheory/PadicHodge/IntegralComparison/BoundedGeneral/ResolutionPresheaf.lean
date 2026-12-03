@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_general.ResolutionExt
-import number_theory.padic_hodge.integral_comparison.sheaf.ExtTransportCoordinates
-import number_theory.padic_hodge.integral_comparison.sheaf.SectionCohomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.ResolutionExt
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.ExtTransportCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.SectionCohomologyCoordinates
 
 /-! # Resolution Presheaf -/
 

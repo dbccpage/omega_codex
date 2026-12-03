@@ -1,8 +1,8 @@
-import analysis.pde.concentration.packet.LocalEnergy
-import analysis.pde.concentration.lattice.Propagation
-import analysis.pde.concentration.physical.LatticeFaces
-import analysis.pde.concentration.lattice.EnergyCell
-import analysis.pde.green.physical.Propagation
+import Analysis.PDE.Concentration.Packet.LocalEnergy
+import Analysis.PDE.Concentration.Lattice.Propagation
+import Analysis.PDE.Concentration.Physical.LatticeFaces
+import Analysis.PDE.Concentration.Lattice.EnergyCell
+import Analysis.PDE.Green.Physical.Propagation
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

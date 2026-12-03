@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageVisit
+import Hierarchy.ProbeStageVisit
 
 namespace OAI
 /-! # A complete native subdivision level, from one parent matching to its child -/

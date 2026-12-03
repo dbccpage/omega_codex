@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.FactorGuess
-import computability.quantum_factoring.RetentionDenominators
-import computability.quantum_factoring.RationalRounding
-import computability.quantum_factoring.FilterExpressionSyntax
+import Computability.QuantumFactoring.FactorGuess
+import Computability.QuantumFactoring.RetentionDenominators
+import Computability.QuantumFactoring.RationalRounding
+import Computability.QuantumFactoring.FilterExpressionSyntax
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.FermionFrequency
-import mathematical_physics.bfss.FrequencyContraction
+import MathematicalPhysics.BFSS.FermionFrequency
+import MathematicalPhysics.BFSS.FrequencyContraction
 
 namespace OAI
 

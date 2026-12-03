@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.EffectiveProgression
+import NumberTheory.Jacobsthal.Estimates.EffectiveProgression
 
 namespace OAI
 

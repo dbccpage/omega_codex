@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticDualFinite
-import number_theory.cubic_gram.InnerExtension
+import NumberTheory.CubicMoment.Transform.MetaplecticDualFinite
+import NumberTheory.CubicGram.InnerExtension
 
 namespace OAI
 

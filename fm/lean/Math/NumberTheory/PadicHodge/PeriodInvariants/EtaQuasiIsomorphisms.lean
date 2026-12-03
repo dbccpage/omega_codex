@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.EtaCohomologyNaturality
-import number_theory.padic_hodge.period_invariants.EtaDegreeZero
-import number_theory.padic_hodge.period_invariants.ZeroDifferentialHomologyMaps
+import NumberTheory.PadicHodge.PeriodInvariants.EtaCohomologyNaturality
+import NumberTheory.PadicHodge.PeriodInvariants.EtaDegreeZero
+import NumberTheory.PadicHodge.PeriodInvariants.ZeroDifferentialHomologyMaps
 
 /-! # Eta Quasi Isomorphisms -/
 

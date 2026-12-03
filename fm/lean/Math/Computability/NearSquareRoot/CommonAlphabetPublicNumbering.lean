@@ -1,7 +1,7 @@
-import computability.near_square_root.CommonAlphabetNumbering
-import computability.near_square_root.CommonAlphabetExpand
-import computability.near_square_root.CommonAlphabetIO
-import computability.near_square_root.CommonAlphabetAlign
+import Computability.NearSquareRoot.CommonAlphabetNumbering
+import Computability.NearSquareRoot.CommonAlphabetExpand
+import Computability.NearSquareRoot.CommonAlphabetIO
+import Computability.NearSquareRoot.CommonAlphabetAlign
 
 /-! # Constructive row addresses for the public input and output adapters -/
 

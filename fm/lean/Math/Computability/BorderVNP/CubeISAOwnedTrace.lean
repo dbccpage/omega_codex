@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedScan
-import computability.border_vnp.DiagonalResidueRAMFrame
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.CubeISAOwnedScan
+import Computability.BorderVNP.DiagonalResidueRAMFrame
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Bounded positive executions with the exact chronological private bits
 

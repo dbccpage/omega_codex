@@ -1,8 +1,8 @@
-import geometry.isometric_immersion.obstructions.LocalAdmissibility
-import geometry.isometric_immersion.calculus.AffineCovariantHessian
-import geometry.isometric_immersion.curvature.AffineCurvature
-import geometry.isometric_immersion.coordinates.OrientedPatchSquares
-import geometry.isometric_immersion.obstructions.PatchAdmissibility
+import Geometry.IsometricImmersion.Obstructions.LocalAdmissibility
+import Geometry.IsometricImmersion.Calculus.AffineCovariantHessian
+import Geometry.IsometricImmersion.Curvature.AffineCurvature
+import Geometry.IsometricImmersion.Coordinates.OrientedPatchSquares
+import Geometry.IsometricImmersion.Obstructions.PatchAdmissibility
 
 namespace OAI
 

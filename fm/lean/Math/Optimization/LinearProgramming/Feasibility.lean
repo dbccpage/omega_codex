@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PrincipalProgram
-import optimization.linear_programming.normal_subspace.Unconditional
+import Optimization.LinearProgramming.Recovery.PrincipalProgram
+import Optimization.LinearProgramming.NormalSubspace.Unconditional
 
 /-! Theorem 1.1 of *A strongly polynomial algorithm for linear programming*. -/
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.GradedCech
-import number_theory.pi_exponent.cohomology.GradedH0
+import NumberTheory.PiExponent.Cohomology.GradedCech
+import NumberTheory.PiExponent.Cohomology.GradedH0
 
 namespace OAI
 

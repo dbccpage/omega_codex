@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.PairGibbs
+import Probability.InvariantIsing.Core.PairGibbs
 
 namespace OAI
 

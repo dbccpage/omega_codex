@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.CapHotSourceIntegrability
-import mathematical_physics.boltzmann.approximation.CapHotUndamped
-import mathematical_physics.boltzmann.approximation.CapColdBounds
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
-import mathematical_physics.boltzmann.jets.ColdCentralVanishing
+import MathematicalPhysics.Boltzmann.Approximation.CapHotSourceIntegrability
+import MathematicalPhysics.Boltzmann.Approximation.CapHotUndamped
+import MathematicalPhysics.Boltzmann.Approximation.CapColdBounds
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Jets.ColdCentralVanishing
 
 namespace OAI
 

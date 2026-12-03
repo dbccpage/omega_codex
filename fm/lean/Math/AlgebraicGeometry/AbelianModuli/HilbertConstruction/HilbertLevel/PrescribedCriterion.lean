@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.PrescribedUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.PrescribedUniqueness
 
 /-! # Prescribed Criterion -/
 

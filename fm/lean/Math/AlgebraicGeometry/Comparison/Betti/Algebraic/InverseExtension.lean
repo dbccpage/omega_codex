@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.AdjointIntegerExtension
-import algebraic_geometry.comparison.betti.ImageAdjointNaturality
-import algebraic_geometry.comparison.betti.algebraic.ExtensionNaturality
+import AlgebraicGeometry.Comparison.Betti.AdjointIntegerExtension
+import AlgebraicGeometry.Comparison.Betti.ImageAdjointNaturality
+import AlgebraicGeometry.Comparison.Betti.Algebraic.ExtensionNaturality
 
 /-! # Inverse Extension -/
 

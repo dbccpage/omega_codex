@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.PermErase
+import Geometry.HyperbolicGroups.PermErase
 
 namespace OAI
 

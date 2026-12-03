@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CechForget
-import algebraic_geometry.divisor_class.chern.cech.SheafBoundaries
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CechForget
+import AlgebraicGeometry.DivisorClass.Chern.Cech.SheafBoundaries
 
 /-! # Log Obstruction -/
 

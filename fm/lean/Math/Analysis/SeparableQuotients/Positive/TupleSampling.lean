@@ -1,4 +1,4 @@
-import analysis.separable_quotients.positive.FiniteSuppression
+import Analysis.SeparableQuotients.Positive.FiniteSuppression
 
 namespace OAI
 

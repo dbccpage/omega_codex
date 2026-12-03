@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import number_theory.jacobsthal.analysis.LiteralCompactRemoval
-import number_theory.jacobsthal.renewal.RetainedOccupationLimit
+import NumberTheory.Jacobsthal.Analysis.LiteralCompactRemoval
+import NumberTheory.Jacobsthal.Renewal.RetainedOccupationLimit
 
 namespace OAI
 

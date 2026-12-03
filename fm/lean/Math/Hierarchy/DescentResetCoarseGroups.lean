@@ -1,4 +1,4 @@
-import hierarchy.DescentCommonResetLinks
+import Hierarchy.DescentCommonResetLinks
 
 namespace OAI
 /-! # Each installed bank cable stays in the actual surviving coarse block -/

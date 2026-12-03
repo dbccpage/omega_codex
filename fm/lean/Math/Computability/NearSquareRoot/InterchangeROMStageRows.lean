@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageMoves
-import computability.near_square_root.InterchangeROMStageVerifyIndex
+import Computability.NearSquareRoot.InterchangeROMStageMoves
+import Computability.NearSquareRoot.InterchangeROMStageVerifyIndex
 
 /-! # Addressing the packed ground components of an interchange stage -/
 

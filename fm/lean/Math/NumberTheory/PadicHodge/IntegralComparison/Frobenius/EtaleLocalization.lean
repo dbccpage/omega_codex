@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.FormLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.FormLocalization
 
 /-! # Etale Localization -/
 

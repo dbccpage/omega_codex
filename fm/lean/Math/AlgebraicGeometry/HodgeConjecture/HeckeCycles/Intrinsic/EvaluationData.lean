@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ReductionSpecification
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Counts
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ReductionSpecification
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Counts
 
 /-! # Evaluation Data -/
 

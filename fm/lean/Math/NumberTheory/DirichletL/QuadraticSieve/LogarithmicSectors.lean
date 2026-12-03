@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.DualMiddleExpansion
-import number_theory.dirichlet_l.quadratic_sieve.MaskedPrincipalBounds
+import NumberTheory.DirichletL.QuadraticSieve.DualMiddleExpansion
+import NumberTheory.DirichletL.QuadraticSieve.MaskedPrincipalBounds
 
 namespace OAI
 

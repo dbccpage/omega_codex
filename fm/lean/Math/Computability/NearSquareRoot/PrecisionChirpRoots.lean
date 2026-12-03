@@ -1,6 +1,6 @@
-import computability.integer_multiplication.fourier.Phase
-import computability.near_square_root.SynchronizedChirpBound
-import computability.near_square_root.SynchronizedCirculant
+import Computability.IntegerMultiplication.Fourier.Phase
+import Computability.NearSquareRoot.SynchronizedChirpBound
+import Computability.NearSquareRoot.SynchronizedCirculant
 
 /-! # Integer root addresses of the two chirp coefficient tables
 

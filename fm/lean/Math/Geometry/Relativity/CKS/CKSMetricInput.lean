@@ -1,5 +1,5 @@
-import geometry.relativity.cks.MatrixThreeJets
-import geometry.relativity.cks.CollarAngularMetric
+import Geometry.Relativity.CKS.MatrixThreeJets
+import Geometry.Relativity.CKS.CollarAngularMetric
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.ScalarFormsChange
+import NumberTheory.PadicHodge.GeometricComparison.ScalarFormsChange
 
 /-! # Presheaf Scalar Change -/
 

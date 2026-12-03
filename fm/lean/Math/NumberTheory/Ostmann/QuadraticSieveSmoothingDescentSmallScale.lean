@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveSmallScaleBootstrap
-import number_theory.ostmann.QuadraticSieveWeightedSmoothingNorm
+import NumberTheory.Ostmann.QuadraticSieveSmallScaleBootstrap
+import NumberTheory.Ostmann.QuadraticSieveWeightedSmoothingNorm
 
 namespace OAI
 

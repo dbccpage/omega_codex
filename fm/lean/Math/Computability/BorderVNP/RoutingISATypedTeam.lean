@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISATypedBatchEntry
-import computability.border_vnp.RoutingISACompactPrepared
-import computability.border_vnp.RoutingISATypedDirectory
-import computability.border_vnp.CellPacketTypedInitializer
+import Computability.BorderVNP.RoutingISATypedBatchEntry
+import Computability.BorderVNP.RoutingISACompactPrepared
+import Computability.BorderVNP.RoutingISATypedDirectory
+import Computability.BorderVNP.CellPacketTypedInitializer
 
 /-!
 # Native signed value of the typed cell-preparation and dispatch stage

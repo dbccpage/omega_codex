@@ -1,4 +1,4 @@
-import probability.sle.gauge.PrescribedCandidateCover
+import Probability.SLE.Gauge.PrescribedCandidateCover
 
 namespace OAI
 

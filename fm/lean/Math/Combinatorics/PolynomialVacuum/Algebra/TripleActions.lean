@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.TensorActions
+import Combinatorics.PolynomialVacuum.Algebra.TensorActions
 
 namespace OAI
 

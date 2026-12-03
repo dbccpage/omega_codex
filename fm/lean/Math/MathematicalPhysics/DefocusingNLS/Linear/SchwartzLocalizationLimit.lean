@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPeriodizationLimit
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalWeakLimit
-import mathematical_physics.defocusing_nls.linear.ExpandingLocalConvergence
-import mathematical_physics.defocusing_nls.linear.WeakLinearCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPeriodizationLimit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalWeakLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLocalConvergence
+import MathematicalPhysics.DefocusingNLS.Linear.WeakLinearCoordinates
 
 namespace OAI
 

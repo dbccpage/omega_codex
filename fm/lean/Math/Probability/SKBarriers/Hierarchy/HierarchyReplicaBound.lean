@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.CovarianceRegular
-import probability.sk_barriers.hierarchy.HierarchyReplica
+import Probability.SKBarriers.Scalar.CovarianceRegular
+import Probability.SKBarriers.Hierarchy.HierarchyReplica
 
 namespace OAI
 

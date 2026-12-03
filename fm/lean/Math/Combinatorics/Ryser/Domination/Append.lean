@@ -1,4 +1,4 @@
-import combinatorics.ryser.domination.TraceDefinitions
+import Combinatorics.Ryser.Domination.TraceDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSpinEvaluation
-import probability.invariant_ising.fields.FieldDepthPair
+import Probability.InvariantIsing.Magnetic.RestrictedSpinEvaluation
+import Probability.InvariantIsing.Fields.FieldDepthPair
 
 namespace OAI
 

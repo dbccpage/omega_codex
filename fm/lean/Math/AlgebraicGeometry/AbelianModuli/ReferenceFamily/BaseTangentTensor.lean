@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.TangentDualScalarTowers
-import algebraic_geometry.abelian_moduli.reference_family.PointFiberTensorLifts
-import algebraic_geometry.abelian_moduli.reference_family.tensor.ScalarExtensionProduct
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorReductionEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentDualScalarTowers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointFiberTensorLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.ScalarExtensionProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorReductionEquiv
 
 /-! # Base Tangent Tensor -/
 

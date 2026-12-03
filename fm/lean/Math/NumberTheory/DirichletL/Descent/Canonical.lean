@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.Poisson
-import number_theory.dirichlet_l.descent.Completion
+import NumberTheory.DirichletL.Descent.Poisson
+import NumberTheory.DirichletL.Descent.Completion
 
 namespace OAI
 

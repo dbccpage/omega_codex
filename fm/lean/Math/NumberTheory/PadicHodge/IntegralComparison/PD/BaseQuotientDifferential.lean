@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.pd.FormsBaseQuotientSymbols
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsBaseQuotientSymbols
 
 /-! # Base Quotient Differential -/
 

@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.TreeTripod
-import topology.artin_groups.parabolic_intersections.TreeShortcutMetric
+import Topology.ArtinGroups.ParabolicIntersections.TreeTripod
+import Topology.ArtinGroups.ParabolicIntersections.TreeShortcutMetric
 import Mathlib.Tactic.Linarith
 import Mathlib.Basic.Real.Basic
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderProtocol
-import optimization.linear_programming.contraction.MachineExchange
-import optimization.linear_programming.oracle_spec.IndexOrder
+import Optimization.LinearProgramming.Geometry.BorderProtocol
+import Optimization.LinearProgramming.Contraction.MachineExchange
+import Optimization.LinearProgramming.OracleSpec.IndexOrder
 
 /-! Physical scalar entries and natural bounds of a complete sealed minor request. -/
 namespace OAI

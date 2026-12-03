@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundForcingHistoryOrders
-import set_theory.partition_principle.geometry.GroundRefinementVisibleLiftInsertions
+import SetTheory.PartitionPrinciple.Forcing.GroundForcingHistoryOrders
+import SetTheory.PartitionPrinciple.Geometry.GroundRefinementVisibleLiftInsertions
 
 namespace OAI
 

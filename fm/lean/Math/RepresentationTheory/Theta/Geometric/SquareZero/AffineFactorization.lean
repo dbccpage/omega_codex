@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.affine.TestMaps
-import representation_theory.theta.geometric.square_zero.Ideal
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import RepresentationTheory.Theta.Geometric.Affine.TestMaps
+import RepresentationTheory.Theta.Geometric.SquareZero.Ideal
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Affine Factorization -/
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.OccupationCompactRestriction
-import group_theory.polycyclic_recognition.geometry.FlowSampleDomination
-import group_theory.polycyclic_recognition.analysis.SampledProfileIncrements
-import group_theory.polycyclic_recognition.algebra.OccupationLimitSelection
+import GroupTheory.PolycyclicRecognition.Analysis.OccupationCompactRestriction
+import GroupTheory.PolycyclicRecognition.Geometry.FlowSampleDomination
+import GroupTheory.PolycyclicRecognition.Analysis.SampledProfileIncrements
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationLimitSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedFactorFields
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryInput
-import algorithms.subexponential_sat.sqrt_log.LeafScopeInputBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedFactorFields
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryInput
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeInputBounds
 
 /-! The authentic factor specification inherits its row and clause bounds
 from the actual physical formula, row-stream and width words. These are

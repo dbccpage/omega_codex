@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.unitary.Basic
+import RepresentationTheory.Unitary.Basic
 
 namespace OAI
 

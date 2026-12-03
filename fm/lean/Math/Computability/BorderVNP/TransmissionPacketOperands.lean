@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionJointPacket
+import Computability.BorderVNP.TransmissionJointPacket
 
 /-! # Constructing the actual 32-operand boot bank for the signed site -/
 

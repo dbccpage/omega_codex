@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.finite_type.SequentialLimit
-import group_theory.simple_overgroups.EnlargementCore
-import group_theory.simple_overgroups.TruncatedAction
+import GroupTheory.FiniteType.SequentialLimit
+import GroupTheory.SimpleOvergroups.EnlargementCore
+import GroupTheory.SimpleOvergroups.TruncatedAction
 
 namespace OAI
 

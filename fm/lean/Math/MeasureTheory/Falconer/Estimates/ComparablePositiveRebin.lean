@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.FourCellMeasureSplitting
-import measure_theory.falconer.angular.AngularFarSeparation
+import MeasureTheory.Falconer.Measures.FourCellMeasureSplitting
+import MeasureTheory.Falconer.Angular.AngularFarSeparation
 
 namespace OAI
 

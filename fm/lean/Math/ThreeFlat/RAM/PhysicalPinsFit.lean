@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsBounds
+import ThreeFlat.RAM.PhysicalPinsBounds
 
 namespace OAI
 namespace ThreeFlat.RAM.PhysicalPinsExpr

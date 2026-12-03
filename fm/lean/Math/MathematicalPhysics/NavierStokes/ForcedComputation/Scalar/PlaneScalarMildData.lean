@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildSource
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildSmooth
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCoefficientJets
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildSource
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCoefficientJets
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.metrics.SmoothMetricRestriction
-import geometry.isometric_immersion.comparison.ComparisonCoefficientDerivative
-import geometry.isometric_immersion.darboux.QSameStripMargins
+import Geometry.IsometricImmersion.Metrics.SmoothMetricRestriction
+import Geometry.IsometricImmersion.Comparison.ComparisonCoefficientDerivative
+import Geometry.IsometricImmersion.Darboux.QSameStripMargins
 
 namespace OAI
 

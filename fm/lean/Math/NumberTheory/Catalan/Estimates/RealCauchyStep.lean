@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import number_theory.catalan.analysis.RealPairedIntegral
+import NumberTheory.Catalan.Analysis.RealPairedIntegral
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer_completion.graphs.GraphChildrenHSplit
-import measure_theory.falconer_completion.graphs.GraphConstOneJet
-import measure_theory.falconer_completion.graphs.GraphFiniteHFBound
-import measure_theory.falconer_completion.recursion.BlockDepth
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.FalconerCompletion.Graphs.GraphChildrenHSplit
+import MeasureTheory.FalconerCompletion.Graphs.GraphConstOneJet
+import MeasureTheory.FalconerCompletion.Graphs.GraphFiniteHFBound
+import MeasureTheory.FalconerCompletion.Recursion.BlockDepth
 
 namespace OAI
 

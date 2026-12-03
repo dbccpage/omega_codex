@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.LinearAlgebra.Basis.SMul
 import Mathlib.LinearAlgebra.QuadraticForm.Basic
-import geometry.nodal_sets.charts.PositiveMetric
+import Geometry.NodalSets.Charts.PositiveMetric
 
 namespace OAI
 

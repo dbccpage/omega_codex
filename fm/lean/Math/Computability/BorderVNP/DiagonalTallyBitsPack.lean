@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyBitsLoop
-import computability.border_vnp.DiagonalTallyBitsWidth
+import Computability.BorderVNP.DiagonalTallyBitsLoop
+import Computability.BorderVNP.DiagonalTallyBitsWidth
 
 /-! # Exact native trace and output words of the broadcast decoder -/
 

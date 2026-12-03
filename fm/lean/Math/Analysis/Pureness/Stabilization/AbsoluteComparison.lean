@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.Perturbation
+import Analysis.Pureness.Stabilization.Perturbation
 
 namespace OAI
 noncomputable section

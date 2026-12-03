@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPreflightTariff
+import Hierarchy.DescentTerminalPreflightTariff
 
 namespace OAI
 /-! # Complete native terminal preprocessing invoice through the last header scatter -/

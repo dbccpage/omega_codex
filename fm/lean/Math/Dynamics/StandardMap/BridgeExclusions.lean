@@ -1,4 +1,4 @@
-import dynamics.standard_map.EndpointObservations
+import Dynamics.StandardMap.EndpointObservations
 
 namespace OAI
 

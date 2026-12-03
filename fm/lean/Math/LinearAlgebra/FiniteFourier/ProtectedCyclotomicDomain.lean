@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ProtectedRationals
+import LinearAlgebra.FiniteFourier.ProtectedRationals
 
 /-! # Cyclotomic domains over the protected rationals
 

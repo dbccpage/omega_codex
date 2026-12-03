@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaTotientEuler
-import number_theory.cubic_moment.estimates.IdealDivisorPower
+import NumberTheory.CubicMoment.Theta.CubicThetaTotientEuler
+import NumberTheory.CubicMoment.Estimates.IdealDivisorPower
 
 namespace OAI
 

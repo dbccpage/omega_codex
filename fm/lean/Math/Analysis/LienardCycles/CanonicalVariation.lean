@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ArchVariation
+import Analysis.LienardCycles.ArchVariation
 
 namespace OAI
 

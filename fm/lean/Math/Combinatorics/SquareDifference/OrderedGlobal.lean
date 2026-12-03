@@ -1,4 +1,4 @@
-import combinatorics.square_difference.OrderedBlock
+import Combinatorics.SquareDifference.OrderedBlock
 
 namespace OAI
 

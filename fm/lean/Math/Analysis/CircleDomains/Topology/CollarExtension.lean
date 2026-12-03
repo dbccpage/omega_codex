@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CutoffStaircase
+import Analysis.CircleDomains.Topology.CutoffStaircase
 
 namespace OAI
 

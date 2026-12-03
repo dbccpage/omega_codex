@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.MiddleWindows
+import NumberTheory.DirichletL.QuadraticSieve.MiddleWindows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.FiniteAuxiliaryAction
+import RepresentationTheory.Hecke.RadialDilation.FiniteAuxiliaryAction
 
 /-! # Canonical -/
 

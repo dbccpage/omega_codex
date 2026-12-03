@@ -1,4 +1,4 @@
-import analysis.finite_factor.FiniteProductAbsoluteContinuity
+import Analysis.FiniteFactor.FiniteProductAbsoluteContinuity
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 
 namespace OAI

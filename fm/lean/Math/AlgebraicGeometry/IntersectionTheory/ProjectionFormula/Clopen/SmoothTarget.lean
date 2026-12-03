@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Bilinear
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DivisorCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Bilinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DivisorCycle
 
 /-! # Smooth Target -/
 

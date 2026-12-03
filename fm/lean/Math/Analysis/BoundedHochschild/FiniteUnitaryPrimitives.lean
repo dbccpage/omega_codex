@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.AbelianPrimitives
+import Analysis.BoundedHochschild.AbelianPrimitives
 
 namespace OAI
 

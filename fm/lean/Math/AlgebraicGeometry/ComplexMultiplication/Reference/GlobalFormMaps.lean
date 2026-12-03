@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.GlobalForms
-import algebraic_geometry.complex_multiplication.reference.ClosedHolomorphicClasses
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.GlobalForms
+import AlgebraicGeometry.ComplexMultiplication.Reference.ClosedHolomorphicClasses
 
 /-! # Global Form Maps -/
 

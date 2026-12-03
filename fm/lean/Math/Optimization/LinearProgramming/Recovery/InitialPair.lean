@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.InitialPairTranspose
-import optimization.linear_programming.recovery.PublicInput
+import Optimization.LinearProgramming.Recovery.InitialPairTranspose
+import Optimization.LinearProgramming.Recovery.PublicInput
 
 /-! Normal public entry into the first row/complement computation. The input LP, slack
 tableau and its transpose occupy separate actual scalar tape windows. -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_resolution.Duality
-import number_theory.padic_hodge.integral_comparison.projective_resolution.Vanishing
-import number_theory.padic_hodge.integral_comparison.KernelTowerCechHomology
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.Duality
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.Vanishing
+import NumberTheory.PadicHodge.IntegralComparison.KernelTowerCechHomology
 
 /-! # Cohomology -/
 

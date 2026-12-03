@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.calculus.BilinearSchur
+import Probability.SKBarriers.Calculus.BilinearSchur
 
 namespace OAI
 

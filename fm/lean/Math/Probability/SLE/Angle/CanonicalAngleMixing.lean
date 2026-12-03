@@ -1,4 +1,4 @@
-import probability.sle.angle.ActualAngleSpectral
+import Probability.SLE.Angle.ActualAngleSpectral
 
 namespace OAI
 

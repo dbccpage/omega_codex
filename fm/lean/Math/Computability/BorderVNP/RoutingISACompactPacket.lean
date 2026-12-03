@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACompactPacketSeed
-import computability.border_vnp.RoutingISASparseCells
-import computability.border_vnp.CellDirectoryWire
+import Computability.BorderVNP.RoutingISACompactPacketSeed
+import Computability.BorderVNP.RoutingISASparseCells
+import Computability.BorderVNP.CellDirectoryWire
 
 /-!
 # Compiling a genuine typed sparse packet entirely inside its private call

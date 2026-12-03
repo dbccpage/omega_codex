@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 import Mathlib.Analysis.PSeries
 

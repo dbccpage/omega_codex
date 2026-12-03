@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.CentralError
-import number_theory.dirichlet_l.prime_rows.UniformJoins
-import number_theory.dirichlet_l.prime_rows.UniformTail
+import NumberTheory.DirichletL.PrimeRows.CentralError
+import NumberTheory.DirichletL.PrimeRows.UniformJoins
+import NumberTheory.DirichletL.PrimeRows.UniformTail
 
 namespace OAI
 

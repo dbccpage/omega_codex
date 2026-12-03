@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.CoshBound
+import Combinatorics.ProgressionColoring.CoshBound
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.Linarith

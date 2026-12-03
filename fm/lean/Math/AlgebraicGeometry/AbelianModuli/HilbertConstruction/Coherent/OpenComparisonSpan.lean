@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.ModulePullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Image
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.ModulePullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Image
 
 /-! # Open Comparison Span -/
 

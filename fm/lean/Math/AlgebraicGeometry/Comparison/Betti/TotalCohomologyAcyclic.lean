@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.finite.CoproductCohomology
-import algebraic_geometry.comparison.betti.TotalComplexFunctor
+import AlgebraicGeometry.Comparison.Betti.Finite.CoproductCohomology
+import AlgebraicGeometry.Comparison.Betti.TotalComplexFunctor
 import Mathlib.Algebra.Category.Grp.Colimits
 import Mathlib.Topology.Sheaves.Sheafify
-import algebraic_geometry.comparison.betti.finite.TotalDiagonal
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalDiagonal
 
 /-! # Total Cohomology Acyclic -/
 

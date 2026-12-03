@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.PrimePowerCharacterScaling
-import combinatorics.progressions.lattices.IntegerCokernelExponent
+import Combinatorics.Progressions.Fourier.PrimePowerCharacterScaling
+import Combinatorics.Progressions.Lattices.IntegerCokernelExponent
 
 namespace OAI
 

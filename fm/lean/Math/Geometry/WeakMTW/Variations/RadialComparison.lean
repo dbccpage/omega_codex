@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.RadialSplitAction
-import geometry.weak_mtw.variations.HessianLinear
+import Geometry.WeakMTW.Variations.RadialSplitAction
+import Geometry.WeakMTW.Variations.HessianLinear
 
 namespace OAI
 

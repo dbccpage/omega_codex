@@ -1,5 +1,5 @@
-import hierarchy.DescentResetVenueCoefficient
-import hierarchy.DescentResetSelectedRootRooms
+import Hierarchy.DescentResetVenueCoefficient
+import Hierarchy.DescentResetSelectedRootRooms
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.NativePitch

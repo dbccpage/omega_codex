@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalPublicOriginalFrame
-import hierarchy.DescentDatedOperandMovement
+import Hierarchy.DescentPhysicalPublicOriginalFrame
+import Hierarchy.DescentDatedOperandMovement
 
 namespace OAI
 /-! Preservation of every coordinate word up to the actual two operand placement scans. -/

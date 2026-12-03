@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisterInstructionRun
-import hierarchy.DescentRegisteredOrdinaryExecution
-import hierarchy.DescentActualDonorBounds
+import Hierarchy.DescentRegisterInstructionRun
+import Hierarchy.DescentRegisteredOrdinaryExecution
+import Hierarchy.DescentActualDonorBounds
 
 namespace OAI
 /-! # Protected execution of the registered ordinary date on arbitrary memory -/

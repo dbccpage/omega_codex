@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialCommonCutoff
+import NumberTheory.DirichletL.Inversion.InitialCommonCutoff
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.ProductSupportBand
-import number_theory.ordinary_correlations.absolute_defect.Collect
-import number_theory.ordinary_correlations.absolute_defect.DyadicCofactorMellinEqPolynomial
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ProductSupportBand
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Collect
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicCofactorMellinEqPolynomial
 
 namespace OAI
 

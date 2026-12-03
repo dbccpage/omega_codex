@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.BlockCopyProgram
-import algorithms.subexponential_sat.subexp.BlockSearch
-import algorithms.subexponential_sat.StackEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.BlockCopyProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockSearch
+import Algorithms.SubexponentialSAT.StackEncoding
 
 namespace OAI.Algorithms
 

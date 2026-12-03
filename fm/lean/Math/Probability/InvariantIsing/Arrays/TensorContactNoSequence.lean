@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorContactContradiction
-import probability.invariant_ising.arrays.TensorContactGG
+import Probability.InvariantIsing.Arrays.TensorContactContradiction
+import Probability.InvariantIsing.Arrays.TensorContactGG
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.E
-import number_theory.ordinary_correlations.absolute_defect.BinErrorWidth
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.E
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinErrorWidth
 
 namespace OAI
 

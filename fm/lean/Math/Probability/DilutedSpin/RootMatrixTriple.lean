@@ -1,5 +1,5 @@
-import probability.diluted_spin.HeterogeneousProjection
-import probability.diluted_spin.MatrixTriple
+import Probability.DilutedSpin.HeterogeneousProjection
+import Probability.DilutedSpin.MatrixTriple
 
 namespace OAI
 

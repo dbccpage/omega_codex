@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.InstrumentTV
+import Dynamics.ConditionalShuffle.InstrumentTV
 
 namespace OAI
 

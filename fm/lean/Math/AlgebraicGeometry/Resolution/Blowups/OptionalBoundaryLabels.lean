@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.Coordinates
+import AlgebraicGeometry.Resolution.Blowups.Boundary.Coordinates
 
 /-! # Optional Boundary Labels -/
 

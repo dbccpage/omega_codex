@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Albanese
-import algebraic_geometry.albanese.HodgeComparisonIs
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Albanese
+import AlgebraicGeometry.Albanese.HodgeComparisonIs
 
 /-! # Hecke Cycles -/
 

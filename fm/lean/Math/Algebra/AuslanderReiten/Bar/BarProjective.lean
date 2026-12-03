@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarBimodule
+import Algebra.AuslanderReiten.Bar.BarBimodule
 import Mathlib.Algebra.Module.Projective
 import Mathlib.RingTheory.Finiteness.Basic
 import Mathlib.RingTheory.TensorProduct.Finite

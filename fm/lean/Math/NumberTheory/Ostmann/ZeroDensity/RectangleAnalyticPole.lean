@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RieszPoleRectangle
+import NumberTheory.Ostmann.ZeroDensity.RieszPoleRectangle
 
 namespace OAI
 

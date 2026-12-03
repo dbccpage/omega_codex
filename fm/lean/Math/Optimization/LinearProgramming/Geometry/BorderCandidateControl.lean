@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.OracleSegments
-import optimization.linear_programming.geometry.BorderScatter
+import Optimization.LinearProgramming.Geometry.OracleSegments
+import Optimization.LinearProgramming.Geometry.BorderScatter
 
 /-! Fixed sign and reply control flow for each bordered-minor candidate. -/
 namespace OAI

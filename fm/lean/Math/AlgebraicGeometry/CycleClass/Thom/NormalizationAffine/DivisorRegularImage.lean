@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.PrimeRegular
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GraphImage
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.PrimeRegular
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GraphImage
 
 /-! # Divisor Regular Image -/
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalFiniteExhaustion
+import Computability.DegreeRigidity.SetModels.InternalFiniteExhaustion
 
 namespace OAI
 

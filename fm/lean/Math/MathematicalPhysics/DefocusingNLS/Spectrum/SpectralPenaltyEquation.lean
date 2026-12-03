@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicPenalty
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicPenalty
 
 namespace OAI
 

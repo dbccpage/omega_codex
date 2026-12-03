@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedWOrigin
-import hierarchy.DescentFundedOriginReturn
+import Hierarchy.DescentDatedWOrigin
+import Hierarchy.DescentFundedOriginReturn
 
 namespace OAI
 /-! # Charge the original W actor stamp and its six retained coordinate lookups -/

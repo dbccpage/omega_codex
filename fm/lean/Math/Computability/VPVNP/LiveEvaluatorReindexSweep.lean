@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorReindexImage
-import computability.vpvnp.LiveEvaluatorReindexNative
+import Computability.VPVNP.LiveEvaluatorReindexImage
+import Computability.VPVNP.LiveEvaluatorReindexNative
 
 /-!
 # Native permutation of all dense exponent bits

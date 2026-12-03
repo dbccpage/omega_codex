@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.CubeTranslationAverage
+import Analysis.CoulombIonization.FieldAnalysis.CubeTranslationAverage
 
 namespace OAI
 

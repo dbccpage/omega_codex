@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedAddressOrder
-import computability.near_square_root.BoxOrder
-import computability.near_square_root.BoxMaskedRecords
+import Computability.NearSquareRoot.SynchronizedAddressOrder
+import Computability.NearSquareRoot.BoxOrder
+import Computability.NearSquareRoot.BoxMaskedRecords
 
 /-! # Record streams for the padded tensor
 

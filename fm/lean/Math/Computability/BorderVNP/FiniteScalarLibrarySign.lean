@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteScalarLibraryCalls
-import computability.border_vnp.DiagonalNativeSiteMacro
+import Computability.BorderVNP.FiniteScalarLibraryCalls
+import Computability.BorderVNP.DiagonalNativeSiteMacro
 
 /-! # Exact signed path of the finite-field scalar opcode
 

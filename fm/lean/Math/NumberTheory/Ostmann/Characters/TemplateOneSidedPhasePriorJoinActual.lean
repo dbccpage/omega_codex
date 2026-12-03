@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinSample
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinSample
 
 namespace OAI
 

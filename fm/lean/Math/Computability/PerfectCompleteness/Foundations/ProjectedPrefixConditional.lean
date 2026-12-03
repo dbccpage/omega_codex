@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.ProjectedPrefixComparison
-import computability.perfect_completeness.sampling.CommonProductVariationLemmas
+import Computability.PerfectCompleteness.Foundations.ProjectedPrefixComparison
+import Computability.PerfectCompleteness.Sampling.CommonProductVariationLemmas
 
 namespace OAI
 

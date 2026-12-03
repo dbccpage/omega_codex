@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.RoutingIndependence
-import group_theory.simple_amenable.central_covers.CanonicalSlotStars
-import group_theory.simple_amenable.polygon_geometry.FrameCompatibility
-import group_theory.simple_amenable.polygon_geometry.TranslationRoutingHelpers
+import GroupTheory.SimpleAmenable.PolygonGeometry.RoutingIndependence
+import GroupTheory.SimpleAmenable.CentralCovers.CanonicalSlotStars
+import GroupTheory.SimpleAmenable.PolygonGeometry.FrameCompatibility
+import GroupTheory.SimpleAmenable.PolygonGeometry.TranslationRoutingHelpers
 
 namespace OAI
 

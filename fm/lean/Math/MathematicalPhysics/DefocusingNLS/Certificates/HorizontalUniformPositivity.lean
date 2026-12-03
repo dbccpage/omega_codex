@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HorizontalContinuity
+import MathematicalPhysics.DefocusingNLS.Certificates.HorizontalContinuity
 
 namespace OAI
 

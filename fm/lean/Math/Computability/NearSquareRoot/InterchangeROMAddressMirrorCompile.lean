@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressMirrorNative
-import computability.near_square_root.InterchangeROMAddressEffective
+import Computability.NearSquareRoot.InterchangeROMAddressMirrorNative
+import Computability.NearSquareRoot.InterchangeROMAddressEffective
 
 /-! # Effective specialization of a physical native field reversal -/
 

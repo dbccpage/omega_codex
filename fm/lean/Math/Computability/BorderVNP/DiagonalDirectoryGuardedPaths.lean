@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeCoreDirectory
+import Computability.BorderVNP.DiagonalNativeCoreDirectory
 
 /-! # Reconstruction inside an addressed private cell directory -/
 

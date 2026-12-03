@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RationalFlasqueComparison
-import algebraic_topology.cohomology.singular.SheafSections
-import algebraic_topology.cohomology.singular.LeftExactHomologyComposition
+import AlgebraicGeometry.CycleClass.Geometric.RationalFlasqueComparison
+import AlgebraicTopology.Cohomology.Singular.SheafSections
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomologyComposition
 
 /-! # Flasque Section Comparison -/
 

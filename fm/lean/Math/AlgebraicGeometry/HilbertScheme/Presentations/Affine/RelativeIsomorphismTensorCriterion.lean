@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.CartesianMorphismIsomorphismComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.CartesianMorphismIsomorphismComparison
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 import Mathlib.RingTheory.TensorProduct.Maps
 

@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.LabelDecomposition
+import Probability.FreeIsing.Estimates.LabelDecomposition
 
 namespace OAI
 

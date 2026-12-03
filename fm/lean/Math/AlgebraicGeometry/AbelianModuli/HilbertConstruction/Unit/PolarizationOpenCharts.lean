@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.PolarizationIntrinsic
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.PolarizationSubfunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubfunctorOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.PolarizationIntrinsic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.PolarizationSubfunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubfunctorOpen
 
 /-! # Polarization Open Charts -/
 

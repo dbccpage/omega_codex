@@ -1,9 +1,9 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientOrder
-import analysis.pureness.quasitrace.QuasitraceQuotientFinite
-import analysis.pureness.quasitrace.QuasitraceQuotientNormContinuity
-import analysis.pureness.quasitrace.QuasitraceQuotientBallComplete
-import analysis.pureness.states.FiniteQuasitraceCauchyValue
-import analysis.pureness.stabilization.RankFunctorial
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientOrder
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientFinite
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientNormContinuity
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientBallComplete
+import Analysis.Pureness.States.FiniteQuasitraceCauchyValue
+import Analysis.Pureness.Stabilization.RankFunctorial
 
 namespace OAI
 noncomputable section

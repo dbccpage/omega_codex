@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.closed.FourthRegularity
-import analysis.pde.dirichlet.path.ThirdLimit
-import analysis.pde.dirichlet.path.FourthLimit
+import Analysis.PDE.Dirichlet.Closed.FourthRegularity
+import Analysis.PDE.Dirichlet.Path.ThirdLimit
+import Analysis.PDE.Dirichlet.Path.FourthLimit
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction

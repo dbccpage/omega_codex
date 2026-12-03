@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.PositiveDiagonalFields
-import analysis.irrational_rotation.analysis.ScalarMultiplierFields
-import analysis.irrational_rotation.analysis.FieldCovariance
+import Analysis.IrrationalRotation.Rotation.PositiveDiagonalFields
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplierFields
+import Analysis.IrrationalRotation.Analysis.FieldCovariance
 
 namespace OAI
 

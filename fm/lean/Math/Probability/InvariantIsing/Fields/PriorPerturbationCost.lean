@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorMinimumEnvelope
-import probability.invariant_ising.arrays.TensorMinimumPressure
+import Probability.InvariantIsing.Fields.PriorMinimumEnvelope
+import Probability.InvariantIsing.Arrays.TensorMinimumPressure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FrozenBoundaryCoefficients
+import Geometry.SurfaceImmersion.Geometry.FrozenBoundaryCoefficients
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Angle
 
 namespace OAI

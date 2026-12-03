@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.dynamics.ClockEndpoint
-import probability.sk_barriers.dynamics.GreedyEventual
-import probability.sk_barriers.dynamics.BankNumerics
-import probability.sk_barriers.dynamics.BankDynamics
+import Probability.SKBarriers.Dynamics.ClockEndpoint
+import Probability.SKBarriers.Dynamics.GreedyEventual
+import Probability.SKBarriers.Dynamics.BankNumerics
+import Probability.SKBarriers.Dynamics.BankDynamics
 
 namespace OAI
 

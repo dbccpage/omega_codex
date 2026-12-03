@@ -1,4 +1,4 @@
-import number_theory.single_fold.EllipticGrowth
+import NumberTheory.SingleFold.EllipticGrowth
 
 namespace OAI
 

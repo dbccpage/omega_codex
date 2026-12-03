@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsPatchObservation
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchObservation
 import Mathlib.Data.Finset.Preimage
 
 /-! # Reconstructing the candidate tests on the named vertices of a port view -/

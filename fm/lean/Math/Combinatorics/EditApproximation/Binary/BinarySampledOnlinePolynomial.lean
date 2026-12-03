@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.BandActionPolynomial
-import combinatorics.edit_approximation.binary.BinarySampledOnlineWork
-import combinatorics.edit_approximation.binary.BinaryCoordinateActionWork
+import Combinatorics.EditApproximation.Geometry.BandActionPolynomial
+import Combinatorics.EditApproximation.Binary.BinarySampledOnlineWork
+import Combinatorics.EditApproximation.Binary.BinaryCoordinateActionWork
 
 namespace OAI
 

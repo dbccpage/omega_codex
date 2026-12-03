@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.CupBoundaries
-import number_theory.padic_hodge.integral_comparison.module.CochainClassNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.CupBoundaries
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClassNaturality
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-! # Module Complex -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialEtaCRT
-import number_theory.ostmann.construction.InitialEtaExpansion
-import number_theory.ostmann.construction.LevelZeroFrequencySupport
+import NumberTheory.Ostmann.Construction.InitialEtaCRT
+import NumberTheory.Ostmann.Construction.InitialEtaExpansion
+import NumberTheory.Ostmann.Construction.LevelZeroFrequencySupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.CircleOrdinaryCycle
-import algebraic_geometry.divisor_class.chern.CircleNormalMap
-import algebraic_geometry.divisor_class.chern.positive.WindingNormalization
+import AlgebraicGeometry.DivisorClass.Chern.CircleOrdinaryCycle
+import AlgebraicGeometry.DivisorClass.Chern.CircleNormalMap
+import AlgebraicGeometry.DivisorClass.Chern.Positive.WindingNormalization
 
 /-! # Circle Normal Filling -/
 

@@ -1,6 +1,6 @@
-import probability.switch_chain.Definitions
-import probability.switch_chain.SwitchFoundations
-import probability.switch_chain.TVFromL2
+import Probability.SwitchChain.Definitions
+import Probability.SwitchChain.SwitchFoundations
+import Probability.SwitchChain.TVFromL2
 
 namespace OAI
 

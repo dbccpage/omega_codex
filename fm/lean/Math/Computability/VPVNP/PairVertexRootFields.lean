@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVertexGeometryRun
-import computability.vpvnp.PairVertexSiteSegments
-import computability.vpvnp.PairSimulationTerminalRootGatherImage
-import computability.vpvnp.PairTerminalGatherGeometry
+import Computability.VPVNP.PairVertexGeometryRun
+import Computability.VPVNP.PairVertexSiteSegments
+import Computability.VPVNP.PairSimulationTerminalRootGatherImage
+import Computability.VPVNP.PairTerminalGatherGeometry
 
 /-!
 # Entering the root gather from the actual bootstrap and geometry stages

@@ -1,4 +1,4 @@
-import analysis.numerical_range.DualSeparation
+import Analysis.NumericalRange.DualSeparation
 
 namespace OAI
 

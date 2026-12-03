@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.FairOracle
-import computability.quantum_factoring.ParallelPreparation
-import computability.quantum_factoring.ExactnessFurther2
+import Computability.QuantumFactoring.FairOracle
+import Computability.QuantumFactoring.ParallelPreparation
+import Computability.QuantumFactoring.ExactnessFurther2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentMatchedSlabs
+import Hierarchy.DescentMatchedSlabs
 import Mathlib.Data.List.Nodup
 
 namespace OAI

@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.OriginalCoarsePackets
+import MeasureTheory.Falconer.Incidence.OriginalCoarsePackets
 
 namespace OAI
 

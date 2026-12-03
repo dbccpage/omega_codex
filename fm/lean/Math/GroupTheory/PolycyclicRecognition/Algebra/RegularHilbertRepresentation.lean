@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UnitaryLazyEnergy
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryLazyEnergy
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

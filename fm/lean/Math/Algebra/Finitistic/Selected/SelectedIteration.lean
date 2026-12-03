@@ -1,5 +1,5 @@
-import algebra.finitistic.selection.FiniteSelectionFamily
-import algebra.finitistic.iteration.ObjectwiseSplitting
+import Algebra.Finitistic.Selection.FiniteSelectionFamily
+import Algebra.Finitistic.Iteration.ObjectwiseSplitting
 
 namespace OAI
 noncomputable section

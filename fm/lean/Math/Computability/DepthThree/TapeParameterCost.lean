@@ -1,4 +1,4 @@
-import computability.depth_three.TapeParameterSearch
+import Computability.DepthThree.TapeParameterSearch
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaBaseScalarSign
-import number_theory.cubic_moment.theta.CubicThetaVerticalSeriesDerivative
+import NumberTheory.CubicMoment.Theta.CubicThetaBaseScalarSign
+import NumberTheory.CubicMoment.Theta.CubicThetaVerticalSeriesDerivative
 
 namespace OAI
 

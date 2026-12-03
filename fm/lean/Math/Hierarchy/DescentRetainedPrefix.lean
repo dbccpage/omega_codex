@@ -1,4 +1,4 @@
-import hierarchy.DescentAtomAllowance
+import Hierarchy.DescentAtomAllowance
 
 namespace OAI
 /-! # Paying a fixed price for all history records in each chronological prefix -/

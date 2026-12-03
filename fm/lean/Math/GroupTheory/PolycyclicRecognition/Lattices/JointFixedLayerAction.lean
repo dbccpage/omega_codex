@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.JointFixedActionFiltration
-import group_theory.polycyclic_recognition.algebra.InvariantLinearLayer
-import group_theory.polycyclic_recognition.algebra.GeneratedUnipotentAction
+import GroupTheory.PolycyclicRecognition.Lattices.JointFixedActionFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantLinearLayer
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratedUnipotentAction
 
 namespace OAI
 

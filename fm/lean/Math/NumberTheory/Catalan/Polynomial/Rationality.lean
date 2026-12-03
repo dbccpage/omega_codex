@@ -1,6 +1,6 @@
-import number_theory.catalan.determinants.RowMomentExpansion
-import number_theory.catalan.determinants.TwoAdicSmoothedMinor
-import number_theory.catalan.estimates.MomentEvaluation
+import NumberTheory.Catalan.Determinants.RowMomentExpansion
+import NumberTheory.Catalan.Determinants.TwoAdicSmoothedMinor
+import NumberTheory.Catalan.Estimates.MomentEvaluation
 
 namespace OAI
 

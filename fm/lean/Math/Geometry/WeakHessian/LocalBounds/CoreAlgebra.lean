@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactThickenedIndicator
-import geometry.weak_hessian.local_bounds.Smul
-import geometry.weak_hessian.sobolev.CompContDiff2
+import Geometry.WeakHessian.Calculus.CompactThickenedIndicator
+import Geometry.WeakHessian.LocalBounds.Smul
+import Geometry.WeakHessian.Sobolev.CompContDiff2
 
 namespace OAI
 

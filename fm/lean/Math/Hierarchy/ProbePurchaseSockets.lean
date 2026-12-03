@@ -1,4 +1,4 @@
-import hierarchy.ProbeDisjointStrips
+import Hierarchy.ProbeDisjointStrips
 
 namespace OAI
 /-! # Both physical sockets used by each actually acquired endpoint probe -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.DensityHeadCutoff
-import number_theory.ostmann.zero_density.DensityTailAssembly
-import number_theory.ostmann.zero_density.DensityDyadicPartition
+import NumberTheory.Ostmann.ZeroDensity.DensityHeadCutoff
+import NumberTheory.Ostmann.ZeroDensity.DensityTailAssembly
+import NumberTheory.Ostmann.ZeroDensity.DensityDyadicPartition
 
 namespace OAI
 

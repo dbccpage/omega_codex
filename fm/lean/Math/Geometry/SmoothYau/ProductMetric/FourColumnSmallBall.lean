@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.nodal_measure.GaussianPDFStandardOne
-import geometry.smooth_yau.smoothness.WaveJetMatrix
+import Geometry.SmoothYau.NodalMeasure.GaussianPDFStandardOne
+import Geometry.SmoothYau.Smoothness.WaveJetMatrix
 
 namespace OAI
 

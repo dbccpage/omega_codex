@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.GaussianCoefficientVariance
-import geometry.nodal_sets.waves.GaussianFactorBound
+import Geometry.NodalSets.Coefficients.GaussianCoefficientVariance
+import Geometry.NodalSets.Waves.GaussianFactorBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.Evaluation
-import algebraic_geometry.abelian_scheme.cartier_duality.GroupMap
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Evaluation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GroupMap
 
 /-! # Bidual Criterion Eq -/
 

@@ -1,4 +1,4 @@
-import analysis.nuclearity.PositiveConeNullIdeal
+import Analysis.Nuclearity.PositiveConeNullIdeal
 
 namespace OAI
 

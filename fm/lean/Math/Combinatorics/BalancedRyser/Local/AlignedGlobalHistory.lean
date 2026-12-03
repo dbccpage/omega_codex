@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedGlobalProduct
-import combinatorics.balanced_ryser.local.LocalPrescribedGeometry
+import Combinatorics.BalancedRyser.Local.AlignedGlobalProduct
+import Combinatorics.BalancedRyser.Local.LocalPrescribedGeometry
 
 namespace OAI
 

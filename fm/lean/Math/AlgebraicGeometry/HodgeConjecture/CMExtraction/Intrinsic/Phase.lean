@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalPhase
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalPhase
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteCoordinates
 
 /-! # Phase -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentDatedOperandBankSlots
-import hierarchy.DescentDatedOperandRecordedSide
-import hierarchy.DescentDatedOperandTagRead
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentDatedOperandBankSlots
+import Hierarchy.DescentDatedOperandRecordedSide
+import Hierarchy.DescentDatedOperandTagRead
 
 namespace OAI
 /-! Registering the exact packed source rows and public routes used by a tagged resolver job. -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.EquationLoci
-import algebraic_geometry.hilbert_scheme.presentations.HomFunctor
-import algebraic_geometry.pel_moduli.integral_model.section.Comparisons
+import AlgebraicGeometry.HilbertScheme.Presentations.EquationLoci
+import AlgebraicGeometry.HilbertScheme.Presentations.HomFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.Comparisons
 
 /-! # Hom Equations -/
 

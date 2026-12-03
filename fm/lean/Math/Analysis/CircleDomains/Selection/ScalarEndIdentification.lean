@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ScalarEndCaps
+import Analysis.CircleDomains.Selection.ScalarEndCaps
 
 namespace OAI
 

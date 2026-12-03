@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSelectedControlPrice
-import hierarchy.DescentScheduledVenuePrice
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetSelectedControlPrice
+import Hierarchy.DescentScheduledVenuePrice
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! Uniform calendar price of the issued control registers at the current pitch. -/

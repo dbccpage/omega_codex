@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ExactInjective
-import number_theory.padic_hodge.integral_comparison.bounded_general.ResolutionMap
+import NumberTheory.PadicHodge.GeometricComparison.ExactInjective
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.ResolutionMap
 
 /-! # Injective Pullback Coordinates -/
 

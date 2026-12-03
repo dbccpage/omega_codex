@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.HomogeneousPicardEvaluation
+import AlgebraicGeometry.PELModuli.IntegralModel.HomogeneousPicardEvaluation
 
 /-! # Homogeneous Family Powers -/
 

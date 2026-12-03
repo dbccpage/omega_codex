@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicResolutionDimensionShift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicResolutionDimensionShift
 
 /-! # Resolution Cycle Maps -/
 

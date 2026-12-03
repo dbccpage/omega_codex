@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenPublicDenseReceiptBackend
-import computability.border_vnp.ShortenPublicSelectedFront
-import computability.border_vnp.ShortenCompiledSourceTemplate
-import computability.border_vnp.ShortenPublicDenseOperands
+import Computability.BorderVNP.ShortenPublicDenseReceiptBackend
+import Computability.BorderVNP.ShortenPublicSelectedFront
+import Computability.BorderVNP.ShortenCompiledSourceTemplate
+import Computability.BorderVNP.ShortenPublicDenseOperands
 
 /-! # Physical old-cable operands of the same selected geometric successor -/
 

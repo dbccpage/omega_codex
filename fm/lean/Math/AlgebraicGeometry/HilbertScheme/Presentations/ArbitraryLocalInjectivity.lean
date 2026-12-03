@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.ParameterKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.ParameterKernel
 
 /-! # Arbitrary Local Injectivity -/
 

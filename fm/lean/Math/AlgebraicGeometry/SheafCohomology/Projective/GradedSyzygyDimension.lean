@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.HilbertSyzygyM
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedPolynomialModules
+import AlgebraicGeometry.SheafCohomology.Projective.HilbertSyzygyM
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedPolynomialModules
 
 /-! # Graded Syzygy Dimension -/
 

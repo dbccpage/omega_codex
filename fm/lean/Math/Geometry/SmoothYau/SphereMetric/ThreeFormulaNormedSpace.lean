@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.ThreeCoupledNormedSpace
+import Geometry.SmoothYau.Spectrum.ThreeCoupledNormedSpace
 
 namespace OAI
 

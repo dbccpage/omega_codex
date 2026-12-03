@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryKernels
-import computability.multitape_weak_eth.HistoryVisitChildren
-import computability.multitape_weak_eth.WitnessPushNames
+import Computability.MultitapeWeakETH.HistoryKernels
+import Computability.MultitapeWeakETH.HistoryVisitChildren
+import Computability.MultitapeWeakETH.WitnessPushNames
 
 /-! # The complete local visitor on a retained chronological row -/
 

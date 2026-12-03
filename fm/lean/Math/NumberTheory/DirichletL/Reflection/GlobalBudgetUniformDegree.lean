@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.GlobalBudget
-import number_theory.dirichlet_l.reflection.FullBudgetUniformDegree
+import NumberTheory.DirichletL.Reflection.GlobalBudget
+import NumberTheory.DirichletL.Reflection.FullBudgetUniformDegree
 
 namespace OAI
 

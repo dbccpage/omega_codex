@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.NonrawReindex
-import number_theory.two_point.bounds.DivisibilityPrefix
+import NumberTheory.TwoPoint.Bounds.NonrawReindex
+import NumberTheory.TwoPoint.Bounds.DivisibilityPrefix
 
 namespace OAI
 

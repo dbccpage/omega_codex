@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatedPhysicalTests
+import NumberTheory.Ostmann.Construction.RepeatedPhysicalTests
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSievePoissonLattice
+import NumberTheory.Ostmann.QuadraticSievePoissonLattice
 
 namespace OAI
 

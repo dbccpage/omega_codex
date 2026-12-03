@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.L2Intertwining
+import Analysis.KadisonKastler.L2Intertwining
 
 namespace OAI
 

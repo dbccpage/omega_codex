@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TotalOneQuasiIso
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
-import number_theory.padic_hodge.geometric_comparison.TotalMap
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalOneQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.TotalMap
 
 /-! # Total Map Functor -/
 

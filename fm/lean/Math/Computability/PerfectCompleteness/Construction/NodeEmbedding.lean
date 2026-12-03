@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Dimension.Finrank
-import computability.perfect_completeness.algebra.EvaluationMatrix
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.foundations.HierarchicalArrays
+import Computability.PerfectCompleteness.Algebra.EvaluationMatrix
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Foundations.HierarchicalArrays
 
 namespace OAI
 

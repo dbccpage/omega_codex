@@ -1,7 +1,7 @@
-import analysis.calculus.smooth_extension.periodic.extension.Regular
-import analysis.normed.function.holder.SmoothPeriodicExtensionJets
-import analysis.pde.weak.PeriodicDirichletSublevel
-import analysis.pde.dirichlet.path.LimitData
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Regular
+import Analysis.Normed.Function.Holder.SmoothPeriodicExtensionJets
+import Analysis.PDE.Weak.PeriodicDirichletSublevel
+import Analysis.PDE.Dirichlet.Path.LimitData
 
 /-! Upgrading the actual closed-domain path limit to a genuine global
 periodic C⁴ solution, once its one-sided C⁴ regularity has been proved. -/

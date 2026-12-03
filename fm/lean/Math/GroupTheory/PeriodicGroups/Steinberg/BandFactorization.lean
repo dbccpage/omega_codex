@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.steinberg.CoefficientQuotients
-import group_theory.periodic_groups.steinberg.BlockEmbeddings
+import GroupTheory.PeriodicGroups.Steinberg.CoefficientQuotients
+import GroupTheory.PeriodicGroups.Steinberg.BlockEmbeddings
 
 namespace OAI
 

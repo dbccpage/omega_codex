@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QSpatialRestriction
+import Geometry.IsometricImmersion.Darboux.QSpatialRestriction
 
 namespace OAI
 

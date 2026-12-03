@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkSurvivingFrames
-import computability.vpvnp.PairNodeChildSlots
+import Computability.VPVNP.PairShrinkSurvivingFrames
+import Computability.VPVNP.PairNodeChildSlots
 
 /-!
 # Reassembling a surviving wire in private memory

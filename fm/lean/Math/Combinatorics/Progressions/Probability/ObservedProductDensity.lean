@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ScalarDominatedSlack
+import Combinatorics.Progressions.Estimates.ScalarDominatedSlack
 
 namespace OAI
 

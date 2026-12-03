@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Measure.OpenPos
-import combinatorics.progressions.estimates.DependentPiProduct
-import combinatorics.progressions.geometry.MixedCoveredChart
-import combinatorics.progressions.geometry.RestrictedChartReindex
+import Combinatorics.Progressions.Estimates.DependentPiProduct
+import Combinatorics.Progressions.Geometry.MixedCoveredChart
+import Combinatorics.Progressions.Geometry.RestrictedChartReindex
 
 namespace OAI
 

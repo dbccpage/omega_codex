@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryOriginalDelivery
-import computability.border_vnp.CellTeamLiveDelivery
-import computability.border_vnp.CellPacketTypedInitializer
+import Computability.BorderVNP.CellPacketGeometryOriginalDelivery
+import Computability.BorderVNP.CellTeamLiveDelivery
+import Computability.BorderVNP.CellPacketTypedInitializer
 
 /-! # Paying for the actual opaque and report-bundle rows in the signed input clock -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.FundamentalTrace
-import algebraic_geometry.cycle_class.thom.immersion.TraceStage
-import algebraic_geometry.cycle_class.thom.proper_image.Projection
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.FundamentalTrace
+import AlgebraicGeometry.CycleClass.Thom.Immersion.TraceStage
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Projection
 
 /-! # Compact Trace -/
 

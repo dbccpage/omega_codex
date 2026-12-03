@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.ValueFeasible
+import Analysis.MatrixSigning.Potential.ValueFeasible
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.TreeConvex
+import Topology.ArtinGroups.ParabolicIntersections.TreeConvex
 
 namespace OAI
 

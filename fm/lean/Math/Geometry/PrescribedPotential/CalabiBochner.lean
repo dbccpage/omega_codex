@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiCovariant
-import geometry.prescribed_potential.CalabiPairCalculus
+import Geometry.PrescribedPotential.CalabiCovariant
+import Geometry.PrescribedPotential.CalabiPairCalculus
 
 namespace OAI
 

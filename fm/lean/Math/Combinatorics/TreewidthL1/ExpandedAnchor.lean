@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.Construction
+import Combinatorics.TreewidthL1.Construction
 
 namespace OAI
 

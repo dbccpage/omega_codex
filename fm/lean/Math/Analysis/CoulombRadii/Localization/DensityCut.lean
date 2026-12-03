@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PacketDensity
+import Analysis.CoulombRadii.Packets.PacketDensity
 
 namespace OAI
 

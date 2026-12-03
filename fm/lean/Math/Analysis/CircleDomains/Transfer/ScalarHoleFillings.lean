@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.RetainedScalarTails
-import analysis.circle_domains.modulus.TerminalLinePayment
+import Analysis.CircleDomains.Transfer.RetainedScalarTails
+import Analysis.CircleDomains.Modulus.TerminalLinePayment
 
 namespace OAI
 

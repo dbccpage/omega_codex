@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.CircleCoupling
+import Analysis.IrrationalRotation.Model.CircleCoupling
 import Mathlib.Probability.Independence.Conditional
 
 namespace OAI

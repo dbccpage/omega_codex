@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.machines.ExactTargetOnlineEncoding
-import computability.perfect_completeness.machines.SignedTupleBodyMachine
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Machines.ExactTargetOnlineEncoding
+import Computability.PerfectCompleteness.Machines.SignedTupleBodyMachine
 
 namespace OAI
 

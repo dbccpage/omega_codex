@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.DiagonalCommutatorCurve
-import number_theory.duke_prime_degree.dynamics.NormalizerOrbitReduction
+import NumberTheory.DukePrimeDegree.Geometry.DiagonalCommutatorCurve
+import NumberTheory.DukePrimeDegree.Dynamics.NormalizerOrbitReduction
 
 namespace OAI
 

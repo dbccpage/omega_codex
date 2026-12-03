@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteCubeQuadrature
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteCubeQuadrature
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

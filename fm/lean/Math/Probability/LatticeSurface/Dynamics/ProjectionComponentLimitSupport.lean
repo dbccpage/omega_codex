@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ProjectionComponentMesh
-import probability.lattice_surface.dynamics.ProjectionLimitSupport
+import Probability.LatticeSurface.Dynamics.ProjectionComponentMesh
+import Probability.LatticeSurface.Dynamics.ProjectionLimitSupport
 
 namespace OAI
 

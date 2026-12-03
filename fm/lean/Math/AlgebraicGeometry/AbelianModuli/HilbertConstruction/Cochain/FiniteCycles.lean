@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.HeadCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.FiniteExact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.HeadCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.FiniteExact
 
 /-! # Finite Cycles -/
 

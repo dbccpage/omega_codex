@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamRowClock
-import computability.border_vnp.CubeISAOwnedScatterRow
-import computability.border_vnp.CubeISAOwnedScatterSingleRow
+import Computability.BorderVNP.CubeTeamRowClock
+import Computability.BorderVNP.CubeISAOwnedScatterRow
+import Computability.BorderVNP.CubeISAOwnedScatterSingleRow
 
 /-! # Team clock for the actual native packet and singleton scatter loops -/
 

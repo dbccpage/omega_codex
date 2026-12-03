@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterZeroQuotientBound
-import number_theory.ostmann.zero_density.LogDerivativeContourDisk
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroQuotientBound
+import NumberTheory.Ostmann.ZeroDensity.LogDerivativeContourDisk
 
 namespace OAI
 

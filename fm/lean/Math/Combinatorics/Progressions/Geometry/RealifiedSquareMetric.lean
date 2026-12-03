@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BoundedRealifiedSquareOrbit
+import Combinatorics.Progressions.Estimates.BoundedRealifiedSquareOrbit
 
 namespace OAI
 

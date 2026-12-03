@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.WeightedSpectralSpace
+import Analysis.Conductivity.Sources.WeightedSpectralSpace
 
 namespace OAI
 

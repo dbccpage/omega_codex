@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.MatrixRepresentative
+import Geometry.QuadricBundles.MatrixRepresentative
 
 namespace OAI
 

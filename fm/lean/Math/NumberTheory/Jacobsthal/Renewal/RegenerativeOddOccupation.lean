@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.PairedBlockContraction
-import number_theory.jacobsthal.estimates.RegenerativeResolvent
-import number_theory.jacobsthal.probability.StateKernelInvariance
+import NumberTheory.Jacobsthal.Estimates.PairedBlockContraction
+import NumberTheory.Jacobsthal.Estimates.RegenerativeResolvent
+import NumberTheory.Jacobsthal.Probability.StateKernelInvariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ResolutionLifts
-import algebraic_geometry.divisor_class.chern.holomorphic.ConnectingResolution
-import algebraic_geometry.divisor_class.chern.cech.DegreeTwoSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ResolutionLifts
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ConnectingResolution
+import AlgebraicGeometry.DivisorClass.Chern.Cech.DegreeTwoSheaf
 
 /-! # Additive -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.CanonicalSamplerTuple
+import Combinatorics.Progressions.Sampling.CanonicalSamplerTuple
 
 namespace OAI
 

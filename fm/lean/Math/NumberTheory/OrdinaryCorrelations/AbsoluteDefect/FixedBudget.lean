@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.ErrorSampleConstant
-import number_theory.ordinary_correlations.absolute_defect.RationalPrimeBlockBudget
-import number_theory.ordinary_correlations.absolute_defect.BlockDiagonalBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ErrorSampleConstant
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RationalPrimeBlockBudget
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BlockDiagonalBound
 
 namespace OAI
 

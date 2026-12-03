@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverCommandHeader
-import hierarchy.TraceResourceMount
-import hierarchy.TraceReceiverMapsRun
+import Hierarchy.TraceReceiverCommandHeader
+import Hierarchy.TraceResourceMount
+import Hierarchy.TraceReceiverMapsRun
 
 namespace OAI
 /-! # Executing every terminal writer on the restored ordered root list -/

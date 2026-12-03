@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineCompleteCurve
+import Probability.SLE.Gauge.SerpentineCompleteCurve
 
 namespace OAI
 

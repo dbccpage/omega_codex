@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.TopResidue
+import Algebra.FrobeniusObstruction.TopResidue
 
 namespace OAI
 

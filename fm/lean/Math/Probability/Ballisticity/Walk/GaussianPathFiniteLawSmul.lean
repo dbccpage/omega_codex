@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.HeightPolygon
+import Probability.Ballisticity.Geometry.HeightPolygon
 
 namespace OAI
 

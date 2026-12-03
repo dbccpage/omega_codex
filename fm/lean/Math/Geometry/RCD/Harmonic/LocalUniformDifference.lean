@@ -1,6 +1,6 @@
-import geometry.rcd.metric.ContainingMassUniformL2
-import geometry.rcd.harmonic.PointedRadialDistance
-import geometry.rcd.harmonic.HarmonicModelCompactness
+import Geometry.RCD.Metric.ContainingMassUniformL2
+import Geometry.RCD.Harmonic.PointedRadialDistance
+import Geometry.RCD.Harmonic.HarmonicModelCompactness
 
 namespace OAI
 

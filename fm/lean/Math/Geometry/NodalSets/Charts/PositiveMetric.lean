@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Topology.Algebra.Module.FiniteDimension
-import geometry.nodal_sets.charts.ChartHessianLemmas
+import Geometry.NodalSets.Charts.ChartHessianLemmas
 
 namespace OAI
 

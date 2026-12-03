@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.coordinate.FrameCorrection
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.FrameCorrection
 import Mathlib.Algebra.MvPolynomial.Basic
 
 /-! # Coordinate Frame -/

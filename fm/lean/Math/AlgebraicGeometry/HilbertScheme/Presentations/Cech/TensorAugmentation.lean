@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.TensorBoundedComplex
-import algebraic_geometry.hilbert_scheme.presentations.EventualDegreeFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorBoundedComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualDegreeFlatness
 
 /-! # Tensor Augmentation -/
 

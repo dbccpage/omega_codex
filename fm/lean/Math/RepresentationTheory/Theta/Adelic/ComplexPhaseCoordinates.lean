@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.RealTensorCoordinates
-import representation_theory.theta.adelic.ComplexLinearExtension
+import RepresentationTheory.Theta.Adelic.RealTensorCoordinates
+import RepresentationTheory.Theta.Adelic.ComplexLinearExtension
 
 /-! # Complex Phase Coordinates -/
 

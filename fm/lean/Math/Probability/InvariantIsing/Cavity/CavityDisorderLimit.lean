@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityDisorderTestComparison
+import Probability.InvariantIsing.Cavity.CavityDisorderTestComparison
 
 namespace OAI
 

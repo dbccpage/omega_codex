@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.BlowupTransform
-import algebraic_geometry.resolution.blowups.DifferentialIdealTransform
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BlowupTransform
+import AlgebraicGeometry.Resolution.Blowups.DifferentialIdealTransform
 
 /-! # Hypersurface Coefficient Transform -/
 

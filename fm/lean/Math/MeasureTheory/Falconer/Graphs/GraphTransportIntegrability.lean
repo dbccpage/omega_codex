@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphGlobalDomain
-import measure_theory.falconer.graphs.GraphGlobalSupports
+import MeasureTheory.Falconer.Graphs.GraphGlobalDomain
+import MeasureTheory.Falconer.Graphs.GraphGlobalSupports
 
 namespace OAI
 

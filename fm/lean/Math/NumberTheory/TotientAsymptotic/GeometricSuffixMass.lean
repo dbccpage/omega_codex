@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.GeometricPrefixMass
-import number_theory.totient_asymptotic.PrimeSuffixMass
+import NumberTheory.TotientAsymptotic.GeometricPrefixMass
+import NumberTheory.TotientAsymptotic.PrimeSuffixMass
 
 namespace OAI
 

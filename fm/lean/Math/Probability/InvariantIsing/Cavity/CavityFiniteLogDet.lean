@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySchurDerivative
-import probability.invariant_ising.cavity.CavityFiniteRoot
-import probability.invariant_ising.cavity.CavityDeterminantDerivative
+import Probability.InvariantIsing.Cavity.CavitySchurDerivative
+import Probability.InvariantIsing.Cavity.CavityFiniteRoot
+import Probability.InvariantIsing.Cavity.CavityDeterminantDerivative
 
 namespace OAI
 

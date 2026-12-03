@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.XGrowth
-import number_theory.dirichlet_l.prime_rows.BufferedContour
-import number_theory.dirichlet_l.ContinuationShiftedGaussian
+import NumberTheory.DirichletL.PrimeRows.XGrowth
+import NumberTheory.DirichletL.PrimeRows.BufferedContour
+import NumberTheory.DirichletL.ContinuationShiftedGaussian
 
 namespace OAI
 

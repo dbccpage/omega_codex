@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingHarmonicProductFiber
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicProductFiber
 
 namespace OAI
 

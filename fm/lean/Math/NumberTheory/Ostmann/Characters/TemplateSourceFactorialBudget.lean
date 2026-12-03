@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.ExponentialBounds
-import number_theory.ostmann.characters.FactorialContradictionThreshold
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleBasic
+import NumberTheory.Ostmann.Characters.FactorialContradictionThreshold
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleBasic
 
 namespace OAI
 

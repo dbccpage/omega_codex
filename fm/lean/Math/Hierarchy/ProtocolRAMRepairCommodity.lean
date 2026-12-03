@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseInventory
-import hierarchy.ProtocolRAMRepairCommit
+import Hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProtocolRAMRepairCommit
 
 namespace OAI
 /-! # The same physical commodity index for signed-mark reading, repair, and pricing -/

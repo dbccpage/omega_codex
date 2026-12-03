@@ -1,5 +1,5 @@
-import geometry.einstein_four.ModeCompression
-import geometry.einstein_four.OrthogonalCompression
+import Geometry.EinsteinFour.ModeCompression
+import Geometry.EinsteinFour.OrthogonalCompression
 
 namespace OAI
 

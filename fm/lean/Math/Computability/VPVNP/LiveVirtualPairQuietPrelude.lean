@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveVirtualPairPreludeCharge
-import computability.vpvnp.PairTerminalQuietHandoff
-import computability.vpvnp.PairTerminalPreludeUnique
+import Computability.VPVNP.LiveVirtualPairPreludeCharge
+import Computability.VPVNP.PairTerminalQuietHandoff
+import Computability.VPVNP.PairTerminalPreludeUnique
 
 /-! # Native terminal entry from the selected finite-model descriptor -/
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalFiniteEnumeration
-import computability.degree_rigidity.set_models.CountableSetReal
-import computability.degree_rigidity.set_models.InternalFunctionOrbit
+import Computability.DegreeRigidity.SetModels.InternalFiniteEnumeration
+import Computability.DegreeRigidity.SetModels.CountableSetReal
+import Computability.DegreeRigidity.SetModels.InternalFunctionOrbit
 
 namespace OAI
 

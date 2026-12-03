@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.FiniteWeightedShell
+import MeasureTheory.Falconer.Shells.FiniteWeightedShell
 import Mathlib.Data.List.OfFn
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCellAddresses
-import computability.border_vnp.CellGuessBlock
+import Computability.BorderVNP.PackedCellAddresses
+import Computability.BorderVNP.CellGuessBlock
 
 /-! # Absolute addresses on the actual assignment stack
 

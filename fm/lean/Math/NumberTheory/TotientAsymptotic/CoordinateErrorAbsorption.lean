@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CoordinateDeviationExponent
+import NumberTheory.TotientAsymptotic.CoordinateDeviationExponent
 
 namespace OAI
 

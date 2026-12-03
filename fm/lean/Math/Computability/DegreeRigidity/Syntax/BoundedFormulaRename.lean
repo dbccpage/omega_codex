@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.FiniteTuple
+import Computability.DegreeRigidity.Effective.FiniteTuple
 
 namespace OAI
 

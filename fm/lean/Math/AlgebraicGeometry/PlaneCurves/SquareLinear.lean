@@ -9,7 +9,7 @@ import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.RingTheory.Ideal.Quotient.Basic
-import algebraic_geometry.plane_curves.Forms
+import AlgebraicGeometry.PlaneCurves.Forms
 
 namespace OAI
 

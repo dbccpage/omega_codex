@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalWidthRowLast
-import hierarchy.DescentTerminalHeaderScatter
-import hierarchy.DescentTerminalPrimitiveSpace
-import hierarchy.DescentStaticWordCheap
-import hierarchy.ProtocolRAMGeneratedWriteCheap
+import Hierarchy.DescentTerminalWidthRowLast
+import Hierarchy.DescentTerminalHeaderScatter
+import Hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
 
 namespace OAI
 /-! # Native storage and instruction counts for grouped terminal width rows -/

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TransitionEncodingEmission
+import Computability.QuantumFactoring.TransitionEncodingEmission
 
 namespace OAI
 

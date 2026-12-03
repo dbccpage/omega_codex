@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedVenueActorDirectory
-import hierarchy.DescentExteriorStaticHops
+import Hierarchy.DescentNamedVenueActorDirectory
+import Hierarchy.DescentExteriorStaticHops
 
 namespace OAI
 /-! # Forward rank words at the native reset census -/

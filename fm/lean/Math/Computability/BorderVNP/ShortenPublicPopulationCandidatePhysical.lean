@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPopulationCandidateRows
-import computability.border_vnp.ShortenPublicSegmentPhysical
+import Computability.BorderVNP.ShortenPublicPopulationCandidateRows
+import Computability.BorderVNP.ShortenPublicSegmentPhysical
 
 /-! # Reading a single pack's candidate input from the physical cable table
 

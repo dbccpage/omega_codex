@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryAtomFieldRAM
-import hierarchy.DescentOrdinaryActorInputs
-import hierarchy.DescentStableAtomFields
+import Hierarchy.DescentOrdinaryAtomFieldRAM
+import Hierarchy.DescentOrdinaryActorInputs
+import Hierarchy.DescentStableAtomFields
 
 namespace OAI
 /-! # The field in a real new actor's compact RAM book -/

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.CompositePullbackFrame
-import number_theory.pi_exponent.geometry.ProjectiveGlobalPolynomials
+import NumberTheory.PiExponent.Approximation.CompositePullbackFrame
+import NumberTheory.PiExponent.Geometry.ProjectiveGlobalPolynomials
 
 namespace OAI
 

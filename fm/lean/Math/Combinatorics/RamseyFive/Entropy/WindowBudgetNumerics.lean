@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.AllWindowCost
+import Combinatorics.RamseyFive.Entropy.AllWindowCost
 
 namespace OAI
 

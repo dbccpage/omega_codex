@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexNilradical
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexNilradical
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 
 namespace OAI

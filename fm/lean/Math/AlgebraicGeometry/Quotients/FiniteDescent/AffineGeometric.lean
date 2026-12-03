@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.AffineSectionIs
-import algebraic_geometry.quotients.finite_descent.AdjunctionSectionsLeft
-import algebraic_geometry.quotients.finite_descent.PullbackSectionTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSectionIs
+import AlgebraicGeometry.Quotients.FiniteDescent.AdjunctionSectionsLeft
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionTensor
 
 /-! # Affine Geometric -/
 

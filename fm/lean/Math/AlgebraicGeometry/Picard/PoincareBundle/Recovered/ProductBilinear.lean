@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.recovered.ProductObject
-import algebraic_geometry.picard.poincare_bundle.bilinear.RecoveryEquation
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.ProductObject
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.RecoveryEquation
 
 /-! # Product Bilinear -/
 

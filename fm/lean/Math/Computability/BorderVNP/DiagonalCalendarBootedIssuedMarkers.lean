@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarReachedPacket
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
-import computability.border_vnp.DiagonalBootedNativeReturn
+import Computability.BorderVNP.DiagonalCalendarReachedPacket
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalBootedNativeReturn
 
 /-! # The issued signed marker packet on the deployed boot's own geometry memory -/
 

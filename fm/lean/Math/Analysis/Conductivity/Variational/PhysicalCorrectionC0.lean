@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.PhysicalBoxCorrection
-import analysis.conductivity.geometry.CoordinateCorrectionC0
-import analysis.conductivity.flux.LocalTensorBounds
+import Analysis.Conductivity.Geometry.PhysicalBoxCorrection
+import Analysis.Conductivity.Geometry.CoordinateCorrectionC0
+import Analysis.Conductivity.Flux.LocalTensorBounds
 
 namespace OAI
 

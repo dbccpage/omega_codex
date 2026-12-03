@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.RelativePullback
-import algebraic_geometry.pel_moduli.integral_model.integral_added.PELId
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.RelativePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.PELId
 
 /-! # Family Fibers -/
 

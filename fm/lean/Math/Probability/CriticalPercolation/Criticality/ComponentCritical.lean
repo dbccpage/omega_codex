@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.VertexBall
-import probability.critical_percolation.criticality.OpenRay
-import probability.critical_percolation.graph_geometry.InducedCritical
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
+import Probability.CriticalPercolation.Criticality.OpenRay
+import Probability.CriticalPercolation.GraphGeometry.InducedCritical
 
 namespace OAI
 

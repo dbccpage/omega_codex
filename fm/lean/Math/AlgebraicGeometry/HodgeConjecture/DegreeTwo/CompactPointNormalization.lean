@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.EuclideanCompactCohomology
-import algebraic_topology.duality.poincare.RelativeRationalEvaluationComparison
+import AlgebraicTopology.Duality.Poincare.EuclideanCompactCohomology
+import AlgebraicTopology.Duality.Poincare.RelativeRationalEvaluationComparison
 
 /-! # Compact Point Normalization -/
 

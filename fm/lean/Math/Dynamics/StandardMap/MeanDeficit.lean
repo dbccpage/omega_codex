@@ -1,4 +1,4 @@
-import dynamics.standard_map.DoublingPointwise
+import Dynamics.StandardMap.DoublingPointwise
 
 namespace OAI
 

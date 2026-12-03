@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.NodeAppendSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NodeAppendSpace
 
 /-! Concrete unsigned tuple accumulation. The complete head product on852
 is normalized into the pair accumulator851. Physical caches are copied from

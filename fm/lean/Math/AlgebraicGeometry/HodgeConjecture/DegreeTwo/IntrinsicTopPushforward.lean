@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.Manifold
-import algebraic_topology.duality.poincare.ComplexManifoldTrace
+import AlgebraicTopology.Duality.Poincare.Manifold
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTrace
 
 /-! # Intrinsic Top Pushforward -/
 

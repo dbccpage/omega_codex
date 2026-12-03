@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PrincipalWeakDirections
-import analysis.circle_domains.sobolev.ComplexLocalSobolevTransport
+import Analysis.CircleDomains.Sobolev.PrincipalWeakDirections
+import Analysis.CircleDomains.Sobolev.ComplexLocalSobolevTransport
 
 namespace OAI
 

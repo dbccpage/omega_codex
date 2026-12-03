@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.CocycleSwitchNext
-import algebraic_geometry.picard.poincare_bundle.SwitchCoalgebra
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleSwitchNext
+import AlgebraicGeometry.Picard.PoincareBundle.SwitchCoalgebra
 
 /-! # Cocycle Coalgebra -/
 

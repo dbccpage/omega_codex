@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialVolumeWeak
-import mathematical_physics.defocusing_nls.spectrum.SpectralHilbertWeakSubsequence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialVolumeWeak
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHilbertWeakSubsequence
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 

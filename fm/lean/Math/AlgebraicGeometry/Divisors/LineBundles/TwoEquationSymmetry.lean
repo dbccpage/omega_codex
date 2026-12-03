@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.MultiplicationSequence
-import algebraic_geometry.divisors.line_bundles.EquationEulerEquiv
+import AlgebraicGeometry.Divisors.LineBundles.MultiplicationSequence
+import AlgebraicGeometry.Divisors.LineBundles.EquationEulerEquiv
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Two Equation Symmetry -/

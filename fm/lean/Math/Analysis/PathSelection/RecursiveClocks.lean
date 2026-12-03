@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.SectorPolynomials
+import Analysis.PathSelection.SectorPolynomials
 
 namespace OAI
 

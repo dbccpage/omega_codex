@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryOrderedRun
+import Computability.BorderVNP.CellPacketGeometryOrderedRun
 
 /-! # Public volume and cubic logarithmic factor of the true native geometry -/
 

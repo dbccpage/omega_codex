@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.Refinement
+import Probability.GaussianInformation.Dyadic.Refinement
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

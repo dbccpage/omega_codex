@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.TendstoRenyiGap
-import geometry.weak_hessian.calculus.RnDerivRestrictReference
+import Geometry.WeakHessian.Entropy.TendstoRenyiGap
+import Geometry.WeakHessian.Calculus.RnDerivRestrictReference
 
 namespace OAI
 

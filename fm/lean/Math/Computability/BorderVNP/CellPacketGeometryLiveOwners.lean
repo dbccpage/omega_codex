@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryLiveTemplate
-import computability.border_vnp.CellPacketGeometryReferences
+import Computability.BorderVNP.CellPacketGeometryLiveTemplate
+import Computability.BorderVNP.CellPacketGeometryReferences
 
 /-! # Fixed origin tags of the second sort's sparse chunk rows -/
 

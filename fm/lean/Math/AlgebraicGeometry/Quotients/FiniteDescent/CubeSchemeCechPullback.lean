@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeRelativeSectionsNaturality
-import algebraic_geometry.quotients.finite_descent.CubeOpenCechCocycles
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeRelativeSectionsNaturality
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeOpenCechCocycles
 
 /-! # Cube Scheme Cech Pullback -/
 

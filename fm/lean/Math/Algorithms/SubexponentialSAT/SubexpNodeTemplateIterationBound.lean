@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeBankBounds
-import algorithms.subexponential_sat.SubexpRawTemplateProgramBounds
-import algorithms.subexponential_sat.SubexpTemplateCostBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeBankBounds
+import Algorithms.SubexponentialSAT.SubexpRawTemplateProgramBounds
+import Algorithms.SubexponentialSAT.SubexpTemplateCostBounds
 
 namespace OAI.Algorithms
 

@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.TripleBarMaps
-import group_theory.simple_amenable.homology.LabelRelabel
-import group_theory.simple_amenable.configurations.LabelTranslation
-import group_theory.simple_amenable.configurations.LabelledStringEquiv
+import GroupTheory.SimpleAmenable.Simplicial.TripleBarMaps
+import GroupTheory.SimpleAmenable.Homology.LabelRelabel
+import GroupTheory.SimpleAmenable.Configurations.LabelTranslation
+import GroupTheory.SimpleAmenable.Configurations.LabelledStringEquiv
 
 namespace OAI
 

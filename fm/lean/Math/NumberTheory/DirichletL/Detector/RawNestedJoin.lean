@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RawRadialJoin
-import number_theory.dirichlet_l.detector.OuterIndex
+import NumberTheory.DirichletL.Detector.RawRadialJoin
+import NumberTheory.DirichletL.Detector.OuterIndex
 
 namespace OAI
 

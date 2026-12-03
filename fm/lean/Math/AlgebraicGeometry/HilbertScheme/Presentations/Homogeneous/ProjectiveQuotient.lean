@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.Quotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.Quotient
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

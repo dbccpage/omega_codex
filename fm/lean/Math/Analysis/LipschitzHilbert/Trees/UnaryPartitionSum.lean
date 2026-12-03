@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.UnarySegmentation
-import analysis.lipschitz_hilbert.trees.PathDrops
+import Analysis.LipschitzHilbert.Trees.UnarySegmentation
+import Analysis.LipschitzHilbert.Trees.PathDrops
 
 namespace OAI
 

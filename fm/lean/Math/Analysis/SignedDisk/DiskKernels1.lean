@@ -1,4 +1,4 @@
-import analysis.signed_disk.DiskGeometry2
+import Analysis.SignedDisk.DiskGeometry2
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceCoordinatesDecoded
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsFubini
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsPartition
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsUpdate
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceCoordinatesDecoded
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsFubini
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsPartition
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsUpdate
 
 namespace OAI
 

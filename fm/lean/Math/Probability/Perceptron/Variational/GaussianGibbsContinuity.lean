@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.interpolation.KernelReplicaGibbs
+import Probability.Perceptron.Interpolation.KernelReplicaGibbs
 
 namespace OAI
 

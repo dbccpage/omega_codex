@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.repetition.SelectedProfiles
-import computability.vertex_cover.repetition.SelectedCommonMarginal
+import Computability.VertexCover.Repetition.SelectedProfiles
+import Computability.VertexCover.Repetition.SelectedCommonMarginal
 
 namespace OAI
 

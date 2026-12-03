@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.PositiveSuffix
-import measure_theory.falconer.estimates.RegularClasses
+import MeasureTheory.Falconer.Shells.PositiveSuffix
+import MeasureTheory.Falconer.Estimates.RegularClasses
 
 namespace OAI
 

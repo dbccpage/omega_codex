@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSampleSpectator
+import NumberTheory.Ostmann.Arithmetic.MovingSampleSpectator
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.RealCoefficients
+import Analysis.SeparableQuotients.RealCoefficients
 
 namespace OAI
 

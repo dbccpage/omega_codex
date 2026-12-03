@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalResidueRAMTyped
-import computability.border_vnp.ResidueEntryVerifier
+import Computability.BorderVNP.DiagonalResidueRAMTyped
+import Computability.BorderVNP.ResidueEntryVerifier
 
 /-! # The actual finite-opcode processor for the §10.2 residue matrix entry -/
 

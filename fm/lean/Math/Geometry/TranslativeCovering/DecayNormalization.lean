@@ -1,4 +1,4 @@
-import geometry.translative_covering.CapCost
+import Geometry.TranslativeCovering.CapCost
 
 namespace OAI
 

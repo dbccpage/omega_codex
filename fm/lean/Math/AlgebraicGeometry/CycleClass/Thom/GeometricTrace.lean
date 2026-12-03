@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.GlobalTrace
-import algebraic_geometry.cycle_class.thom.CompactProperCup
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
+import AlgebraicGeometry.CycleClass.Thom.GlobalTrace
+import AlgebraicGeometry.CycleClass.Thom.CompactProperCup
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
 
 /-! # Geometric Trace -/
 

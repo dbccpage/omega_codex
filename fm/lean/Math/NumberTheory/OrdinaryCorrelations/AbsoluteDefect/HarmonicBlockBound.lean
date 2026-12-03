@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.WeightedPartialSumBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WeightedPartialSumBound
 
 namespace OAI
 

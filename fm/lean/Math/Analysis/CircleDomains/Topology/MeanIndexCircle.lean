@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.GeometricIndexPeriod
-import analysis.circle_domains.selection.LiftedMeanContinuity
+import Analysis.CircleDomains.Selection.GeometricIndexPeriod
+import Analysis.CircleDomains.Selection.LiftedMeanContinuity
 
 namespace OAI
 

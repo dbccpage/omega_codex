@@ -1,4 +1,4 @@
-import analysis.steinitz.Rearrangement
+import Analysis.Steinitz.Rearrangement
 
 namespace OAI
 

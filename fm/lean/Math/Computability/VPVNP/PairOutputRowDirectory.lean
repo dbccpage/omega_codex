@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexLevelBounds
+import Computability.VPVNP.PairVertexLevelBounds
 
 /-!
 # Decoding the output rows of a traversal

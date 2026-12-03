@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsRowRecipe
+import Computability.VPVNP.CompressorRecordsRowRecipe
 
 /-!
 # A native call with a bank of scattered stores

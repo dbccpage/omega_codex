@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.CompletedProduct
-import geometry.prescribed_potential.GlobalMetricEntries
-import geometry.prescribed_potential.RegularityCutoffs
-import geometry.prescribed_potential.RegularityJets
-import geometry.prescribed_potential.SobolevDetDifferential
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.CompletedProduct
+import Geometry.PrescribedPotential.GlobalMetricEntries
+import Geometry.PrescribedPotential.RegularityCutoffs
+import Geometry.PrescribedPotential.RegularityJets
+import Geometry.PrescribedPotential.SobolevDetDifferential
 
 namespace OAI
 

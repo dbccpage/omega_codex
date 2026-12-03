@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CanonicalExceptionalSamples
-import number_theory.joint_dickman.amplification.RamareIntegralBound
+import NumberTheory.JointDickman.Amplification.CanonicalExceptionalSamples
+import NumberTheory.JointDickman.Amplification.RamareIntegralBound
 
 namespace OAI
 

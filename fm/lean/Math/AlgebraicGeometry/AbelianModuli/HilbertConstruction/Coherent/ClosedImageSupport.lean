@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.SupportSplitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.AnnihilatorSubobjects
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.AdjunctionUnit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.SupportSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AnnihilatorSubobjects
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.AdjunctionUnit
 
 /-! # Closed Image Support -/
 

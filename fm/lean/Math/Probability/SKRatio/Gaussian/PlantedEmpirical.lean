@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.gaussian.GaussianEmpirical
-import probability.sk_ratio.matrices.PlantedGOE
-import probability.sk_ratio.matrices.GaussianSquareTails
-import probability.sk_ratio.variational.ScalarMoments
+import Probability.SKRatio.Gaussian.GaussianEmpirical
+import Probability.SKRatio.Matrices.PlantedGOE
+import Probability.SKRatio.Matrices.GaussianSquareTails
+import Probability.SKRatio.Variational.ScalarMoments
 
 namespace OAI
 

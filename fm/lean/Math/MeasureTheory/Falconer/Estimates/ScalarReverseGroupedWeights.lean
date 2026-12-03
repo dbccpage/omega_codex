@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarGroupReverseOverlap
-import measure_theory.falconer.estimates.ScalarReverseWeights
+import MeasureTheory.Falconer.Estimates.ScalarGroupReverseOverlap
+import MeasureTheory.Falconer.Estimates.ScalarReverseWeights
 
 namespace OAI
 

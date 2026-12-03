@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralProjectionMass
+import Probability.InvariantIsing.Spectral.SpectralProjectionMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeProgression
-import number_theory.ostmann.dirichlet.PrimeCountAbelDefinitions
+import NumberTheory.Ostmann.Arithmetic.PrimeProgression
+import NumberTheory.Ostmann.Dirichlet.PrimeCountAbelDefinitions
 
 namespace OAI
 

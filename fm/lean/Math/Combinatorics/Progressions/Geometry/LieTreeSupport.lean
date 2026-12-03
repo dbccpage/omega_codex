@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LieFiniteProduct
+import Combinatorics.Progressions.Estimates.LieFiniteProduct
 
 namespace OAI
 

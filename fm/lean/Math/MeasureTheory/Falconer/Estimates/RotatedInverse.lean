@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereInverse
-import measure_theory.falconer.angular.NorthRotation
+import MeasureTheory.Falconer.Angular.SphereInverse
+import MeasureTheory.Falconer.Angular.NorthRotation
 
 namespace OAI
 

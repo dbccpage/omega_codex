@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.measure.RadialCutoffLp
-import geometry.weak_hessian.local_bounds.GraphReuse
+import Geometry.WeakHessian.Measure.RadialCutoffLp
+import Geometry.WeakHessian.LocalBounds.GraphReuse
 
 namespace OAI
 

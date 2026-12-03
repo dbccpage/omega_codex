@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSparseReportOrdinals
-import computability.border_vnp.DiagonalNativeSelectorRoster
-import computability.border_vnp.RoutingISASparseReportSources
+import Computability.BorderVNP.DiagonalSparseReportOrdinals
+import Computability.BorderVNP.DiagonalNativeSelectorRoster
+import Computability.BorderVNP.RoutingISASparseReportSources
 
 /-! # Owners on the actual sparse emitter after the public greedy schedule -/
 

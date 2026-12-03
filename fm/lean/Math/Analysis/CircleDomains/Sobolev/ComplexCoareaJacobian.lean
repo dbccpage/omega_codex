@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ComplexCovectorEnergy
+import Analysis.CircleDomains.Sobolev.ComplexCovectorEnergy
 import Mathlib.LinearAlgebra.Complex.Determinant
 import Mathlib.Tactic.LinearCombination
 

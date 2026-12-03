@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.PresentationBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.LiftedRelationsFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.PresentationBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.LiftedRelationsFlatness
 
 /-! # Presentation Lifts -/
 

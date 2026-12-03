@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.CompactHilbertWSC
+import Analysis.LipschitzEquivalence.CompactHilbertWSC
 
 namespace OAI
 

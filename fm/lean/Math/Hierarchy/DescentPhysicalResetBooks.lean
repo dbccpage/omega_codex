@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalResetRankProgram
-import hierarchy.DescentResetNodeBooks
-import hierarchy.DescentPhysicalResetRoots
-import hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentPhysicalResetRankProgram
+import Hierarchy.DescentResetNodeBooks
+import Hierarchy.DescentPhysicalResetRoots
+import Hierarchy.DescentPreparedPrivateRoots
 
 namespace OAI
 /-! # Mounted private roots and the complete next-stage operand books -/

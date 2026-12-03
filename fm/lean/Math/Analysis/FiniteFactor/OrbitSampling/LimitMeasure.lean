@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.TriangleLaw
-import analysis.finite_factor.orbit_sampling.IdealRectangleLimit
+import Analysis.FiniteFactor.OrbitSampling.TriangleLaw
+import Analysis.FiniteFactor.OrbitSampling.IdealRectangleLimit
 
 namespace OAI
 

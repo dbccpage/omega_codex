@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseWidthWork
-import combinatorics.edit_approximation.geometry.DependencyPathEnvelope
+import Combinatorics.EditApproximation.Coarse.CoarseWidthWork
+import Combinatorics.EditApproximation.Geometry.DependencyPathEnvelope
 
 namespace OAI
 

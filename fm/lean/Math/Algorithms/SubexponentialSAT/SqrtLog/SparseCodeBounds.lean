@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SparseCodeParameters
-import algorithms.subexponential_sat.sqrt_log.SparseCodeBasic
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SparseCodeParameters
+import Algorithms.SubexponentialSAT.SqrtLog.SparseCodeBasic
 
 namespace OAI.Algorithms
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicExponentialSmooth
-import group_theory.polycyclic_recognition.geometry.SmoothExponentialHeight
-import group_theory.polycyclic_recognition.geometry.RepresentedExponentialLogSmooth
-import group_theory.polycyclic_recognition.geometry.HeightKernelCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicExponentialSmooth
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothExponentialHeight
+import GroupTheory.PolycyclicRecognition.Geometry.RepresentedExponentialLogSmooth
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelCoordinates
 
 namespace OAI
 

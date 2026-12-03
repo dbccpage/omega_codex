@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.HilbertBiprod
+import Analysis.Commutator.HilbertBiprod
 
 namespace OAI
 

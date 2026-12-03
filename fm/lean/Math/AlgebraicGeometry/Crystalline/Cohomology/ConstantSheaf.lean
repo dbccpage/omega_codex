@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.module.SheafUniverses
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafUniverses
 import Mathlib.Algebra.Homology.Functor
 import Mathlib.CategoryTheory.Sites.GlobalSections
 import Mathlib.CategoryTheory.Adjunction.Additive

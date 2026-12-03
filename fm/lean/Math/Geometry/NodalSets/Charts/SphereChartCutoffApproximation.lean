@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartCutoffWeak
-import geometry.nodal_sets.charts.SphereChartStrongApproximation
-import geometry.nodal_sets.elliptic.RealCompactL2MapLemmas
+import Geometry.NodalSets.Charts.SphereChartCutoffWeak
+import Geometry.NodalSets.Charts.SphereChartStrongApproximation
+import Geometry.NodalSets.Elliptic.RealCompactL2MapLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedPolynomialLayer
+import Combinatorics.Progressions.Polynomial.PreparedPolynomialLayer
 
 namespace OAI
 

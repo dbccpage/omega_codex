@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalBankPrimitive
-import hierarchy.DescentPrimitiveRootRotation
-import hierarchy.DescentRecordedPublicBoard
-import hierarchy.DescentReachedOriginalNumericFields
+import Hierarchy.DescentPhysicalBankPrimitive
+import Hierarchy.DescentPrimitiveRootRotation
+import Hierarchy.DescentRecordedPublicBoard
+import Hierarchy.DescentReachedOriginalNumericFields
 
 namespace OAI
 /-! # The selected primitive root at its occupied actor and original block -/

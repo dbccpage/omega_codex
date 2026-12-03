@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorRAMPrepare
-import computability.vpvnp.PrimedCounterCall
-import computability.vpvnp.PrimedInputRAMOnce
+import Computability.VPVNP.LiveEvaluatorRAMPrepare
+import Computability.VPVNP.PrimedCounterCall
+import Computability.VPVNP.PrimedInputRAMOnce
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.Ring
 

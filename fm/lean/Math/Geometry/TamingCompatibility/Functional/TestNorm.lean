@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.currents.PlaneMeasure
+import Geometry.TamingCompatibility.Currents.PlaneMeasure
 
 namespace OAI
 

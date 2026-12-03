@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.CycleMaps
-import algebraic_geometry.intersection_theory.projection_formula.component.Iff
-import algebraic_geometry.intersection_theory.projection_formula.divisor.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.CycleMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Iff
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.DivisorRestriction
 
 /-! # Principal -/
 

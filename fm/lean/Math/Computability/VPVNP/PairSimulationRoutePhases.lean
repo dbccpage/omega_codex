@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationRouteSteps
+import Computability.VPVNP.PairSimulationRouteSteps
 
 /-!
 # The triangular sorting-phase traversal

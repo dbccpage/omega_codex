@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticGroupPath
-import probability.invariant_ising.magnetic.MagneticPartitionSupport
+import Probability.InvariantIsing.Magnetic.MagneticGroupPath
+import Probability.InvariantIsing.Magnetic.MagneticPartitionSupport
 
 namespace OAI
 

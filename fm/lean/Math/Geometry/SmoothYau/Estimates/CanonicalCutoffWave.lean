@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ActualHessianForm
-import geometry.smooth_yau.geometry.GaussianLinearDistortion
-import geometry.smooth_yau.smoothness.SmoothFiniteWaveSum
+import Geometry.SmoothYau.Geometry.ActualHessianForm
+import Geometry.SmoothYau.Geometry.GaussianLinearDistortion
+import Geometry.SmoothYau.Smoothness.SmoothFiniteWaveSum
 
 namespace OAI
 

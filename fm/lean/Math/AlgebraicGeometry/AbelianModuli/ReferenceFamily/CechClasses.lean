@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.AnalytificationComplex
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.AnalytificationComplex
 
 /-! # Cech Classes -/
 

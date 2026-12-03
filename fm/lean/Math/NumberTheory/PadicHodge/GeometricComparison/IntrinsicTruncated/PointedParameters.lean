@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointedFrame
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ClosedPoint
-import number_theory.padic_hodge.integral_comparison.truncated_model.PointedParameters
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointedFrame
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ClosedPoint
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PointedParameters
 
 /-! # Pointed Parameters -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.SquarefreePolynomialQuotient
+import Combinatorics.Progressions.Polynomial.SquarefreePolynomialQuotient
 
 namespace OAI
 

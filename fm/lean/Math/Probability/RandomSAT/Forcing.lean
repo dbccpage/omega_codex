@@ -1,4 +1,4 @@
-import probability.random_sat.Binomial
+import Probability.RandomSAT.Binomial
 
 namespace OAI
 

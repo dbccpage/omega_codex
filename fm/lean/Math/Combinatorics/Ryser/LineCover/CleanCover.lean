@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.Process
-import combinatorics.ryser.line_cover.Overlap
+import Combinatorics.Ryser.LineCover.Process
+import Combinatorics.Ryser.LineCover.Overlap
 
 namespace OAI
 

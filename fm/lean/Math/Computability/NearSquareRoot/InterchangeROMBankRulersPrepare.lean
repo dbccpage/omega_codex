@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMExpose
-import computability.near_square_root.InterchangeBatchIndices
+import Computability.NearSquareRoot.InterchangeROMExpose
+import Computability.NearSquareRoot.InterchangeBatchIndices
 
 /-! # Preparing the compact dimensions of a center-stage bank -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.ChartDerivative
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.AffineDerivationChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.ChartDerivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.AffineDerivationChart
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 
 /-! # Intrinsic Affine Tangent -/

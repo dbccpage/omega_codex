@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.CountingKernelOuter
-import combinatorics.progressions.sampling.PositiveGridFamily
+import Combinatorics.Progressions.Linear.CountingKernelOuter
+import Combinatorics.Progressions.Sampling.PositiveGridFamily
 
 namespace OAI
 

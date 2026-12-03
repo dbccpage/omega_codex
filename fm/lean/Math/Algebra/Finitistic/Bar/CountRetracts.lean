@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.DerivedTensorBarSplitting
+import Algebra.Finitistic.Bar.DerivedTensorBarSplitting
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits HomologicalComplex TrivSqZeroExt

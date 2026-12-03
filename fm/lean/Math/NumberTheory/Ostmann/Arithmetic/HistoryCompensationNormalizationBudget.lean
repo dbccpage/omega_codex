@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationNormalizationBudgetPriors
-import number_theory.ostmann.arithmetic.HistoryCompensationNormalizationBudgetScales
-import number_theory.ostmann.arithmetic.HistoryCompensationPatternBudgetHistory
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationNormalizationBudgetPriors
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationNormalizationBudgetScales
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationPatternBudgetHistory
 
 namespace OAI
 

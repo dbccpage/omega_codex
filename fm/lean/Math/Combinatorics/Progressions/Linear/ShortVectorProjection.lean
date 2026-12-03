@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.DenseIntegerSpan
-import combinatorics.progressions.lattices.LatticeVoronoiPacking
+import Combinatorics.Progressions.Lattices.DenseIntegerSpan
+import Combinatorics.Progressions.Lattices.LatticeVoronoiPacking
 
 namespace OAI
 

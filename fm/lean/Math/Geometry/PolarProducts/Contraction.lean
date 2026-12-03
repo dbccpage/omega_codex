@@ -1,4 +1,4 @@
-import geometry.polar_products.Model
+import Geometry.PolarProducts.Model
 
 namespace OAI
 

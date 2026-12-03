@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasReadGerms
-import geometry.surface_immersion.atlas.MetricAtlasReference
+import Geometry.SurfaceImmersion.Atlas.AtlasReadGerms
+import Geometry.SurfaceImmersion.Atlas.MetricAtlasReference
 
 namespace OAI
 

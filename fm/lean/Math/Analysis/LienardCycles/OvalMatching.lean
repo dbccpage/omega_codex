@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ReturnMatching
+import Analysis.LienardCycles.ReturnMatching
 
 namespace OAI
 

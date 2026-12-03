@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialMovingWeight
+import NumberTheory.Ostmann.Construction.InitialMovingWeight
 
 namespace OAI
 

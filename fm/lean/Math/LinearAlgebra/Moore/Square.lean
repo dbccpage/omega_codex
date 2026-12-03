@@ -1,4 +1,4 @@
-import linear_algebra.moore.Monotone
+import LinearAlgebra.Moore.Monotone
 
 /-! The determinant-square identity on the positive quaternionic cone. -/
 

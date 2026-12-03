@@ -1,5 +1,5 @@
-import hierarchy.DescentEpochHistory
-import hierarchy.DescentNativeInput
+import Hierarchy.DescentEpochHistory
+import Hierarchy.DescentNativeInput
 
 namespace OAI
 /-! # The original public histogram and its true field weight on every surviving transcript -/

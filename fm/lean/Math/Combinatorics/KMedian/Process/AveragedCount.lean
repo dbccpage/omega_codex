@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalState
-import combinatorics.k_median.process.PhysicalCountLaw
+import Combinatorics.KMedian.Process.PhysicalState
+import Combinatorics.KMedian.Process.PhysicalCountLaw
 
 namespace OAI
 

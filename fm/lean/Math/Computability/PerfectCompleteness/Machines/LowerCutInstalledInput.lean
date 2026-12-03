@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.LowerCutNodeMatrix
-import computability.perfect_completeness.decoding.LowerCutPairBackground
-import computability.perfect_completeness.machines.LowerCutDecoderInput
+import Computability.PerfectCompleteness.Algebra.LowerCutNodeMatrix
+import Computability.PerfectCompleteness.Decoding.LowerCutPairBackground
+import Computability.PerfectCompleteness.Machines.LowerCutDecoderInput
 
 namespace OAI
 

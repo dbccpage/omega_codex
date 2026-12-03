@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Tail
+import Analysis.Fourier.WavePackets.Tail
 
 namespace OAI.Analysis.Fourier.WavePackets
 

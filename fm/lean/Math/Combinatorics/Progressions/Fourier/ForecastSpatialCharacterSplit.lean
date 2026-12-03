@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedModularRankCongruenceOutput
+import Combinatorics.Progressions.Linear.AllocatedModularRankCongruenceOutput
 
 namespace OAI
 

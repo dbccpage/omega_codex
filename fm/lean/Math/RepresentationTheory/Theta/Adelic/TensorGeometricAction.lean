@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.GeometricGroup
+import RepresentationTheory.Theta.Adelic.GeometricGroup
 
 /-! # Tensor Geometric Action -/
 

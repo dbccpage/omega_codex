@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.PostcomposeLifts
-import number_theory.padic_hodge.integral_comparison.bounded.PostcomposeSieves
-import number_theory.padic_hodge.integral_comparison.crystalline.Cocontinuous
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PostcomposeLifts
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PostcomposeSieves
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Cocontinuous
 
 /-! # Postcompose Topology -/
 

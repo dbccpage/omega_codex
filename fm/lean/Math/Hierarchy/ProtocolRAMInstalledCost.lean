@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarInstalled
+import Hierarchy.ProtocolRAMCalendarInstalled
 
 namespace OAI
 /-! # Whole-mesh resource bounds for the installed procedure -/

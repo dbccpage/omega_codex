@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.BimoduleTwoCone
-import algebra.auslander_reiten.tensor.ExternalTensorResolution
-import algebra.auslander_reiten.resolutions.ResolutionCokernel
+import Algebra.AuslanderReiten.Cones.BimoduleTwoCone
+import Algebra.AuslanderReiten.Tensor.ExternalTensorResolution
+import Algebra.AuslanderReiten.Resolutions.ResolutionCokernel
 
 namespace OAI
 

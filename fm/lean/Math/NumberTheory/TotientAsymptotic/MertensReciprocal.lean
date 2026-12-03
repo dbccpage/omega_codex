@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeIntervalMass
+import NumberTheory.TotientAsymptotic.PrimeIntervalMass
 import PrimeNumberTheoremAnd.IEANTN.Mertens
 
 namespace OAI

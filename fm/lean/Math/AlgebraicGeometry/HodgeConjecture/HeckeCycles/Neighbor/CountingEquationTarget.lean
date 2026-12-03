@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionPointProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluatedTargetPoint
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TargetEquationProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingTargetReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionPointProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluatedTargetPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TargetEquationProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingTargetReduction
 
 /-! # Counting Equation Target -/
 

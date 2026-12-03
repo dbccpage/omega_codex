@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialXZ
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighbors
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialCircuit
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialXZ
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighbors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialCircuit
 
 namespace OAI
 

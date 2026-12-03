@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.SphereCoefficientDistanceLaws
-import geometry.nodal_sets.elliptic.CompactContravariantComparison
+import Geometry.NodalSets.Coefficients.SphereCoefficientDistanceLaws
+import Geometry.NodalSets.Elliptic.CompactContravariantComparison
 
 namespace OAI
 

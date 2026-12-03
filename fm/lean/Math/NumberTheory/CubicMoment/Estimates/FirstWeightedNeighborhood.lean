@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FirstWeightedTuple
-import number_theory.cubic_moment.estimates.FirstTruncatedNeighborhood
-import number_theory.cubic_moment.estimates.NeighborhoodTailPower
+import NumberTheory.CubicMoment.Estimates.FirstWeightedTuple
+import NumberTheory.CubicMoment.Estimates.FirstTruncatedNeighborhood
+import NumberTheory.CubicMoment.Estimates.NeighborhoodTailPower
 
 namespace OAI
 

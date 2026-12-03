@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ProductBaseCoefficients
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientBaseChangeAssociativity
+import AlgebraicGeometry.HilbertScheme.Presentations.ProductBaseCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientBaseChangeAssociativity
 
 /-! # Product Coefficient Assembly -/
 

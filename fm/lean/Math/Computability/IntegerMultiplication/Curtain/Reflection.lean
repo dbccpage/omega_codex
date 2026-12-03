@@ -1,5 +1,5 @@
-import computability.integer_multiplication.curtain.Scanner
-import computability.integer_multiplication.curtain.Flux
+import Computability.IntegerMultiplication.Curtain.Scanner
+import Computability.IntegerMultiplication.Curtain.Flux
 
 namespace OAI
 namespace Computability

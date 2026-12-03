@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.DyadicPacking
-import measure_theory.falconer.measures.WeakLimit
+import MeasureTheory.Falconer.Geometry.DyadicPacking
+import MeasureTheory.Falconer.Measures.WeakLimit
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

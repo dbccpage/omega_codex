@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExtractedBirthPredicate
+import Computability.BorderVNP.DiagonalExtractedBirthPredicate
 
 /-! # The unique physical site staging for prescribed bottom and cube choices -/
 

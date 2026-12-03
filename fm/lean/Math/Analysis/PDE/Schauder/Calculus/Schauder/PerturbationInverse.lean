@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.Coefficient
-import analysis.pde.schauder.calculus.schauder.Neumann
-import analysis.pde.schauder.calculus.schauder.Decay
+import Analysis.PDE.Schauder.Calculus.Schauder.Coefficient
+import Analysis.PDE.Schauder.Calculus.Schauder.Neumann
+import Analysis.PDE.Schauder.Calculus.Schauder.Decay
 
 /-! Genuine whole-space solvability for small, compactly supported C^α coefficient perturbations. -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseChecks
+import Computability.BorderVNP.CellSparseChecks
 
 /-! # Statically literal repetition counts in a cell descriptor -/
 

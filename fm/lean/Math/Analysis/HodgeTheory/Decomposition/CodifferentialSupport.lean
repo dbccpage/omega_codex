@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.AdjointLocality
-import analysis.hodge_theory.decomposition.LocalCoefficientOperators
-import analysis.hodge_theory.decomposition.SupportedCoordinates
+import Analysis.HodgeTheory.Decomposition.AdjointLocality
+import Analysis.HodgeTheory.Decomposition.LocalCoefficientOperators
+import Analysis.HodgeTheory.Decomposition.SupportedCoordinates
 
 /-! # Codifferential Support -/
 

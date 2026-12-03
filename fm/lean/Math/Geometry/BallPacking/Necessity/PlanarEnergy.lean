@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.AffineEnergy
+import Geometry.BallPacking.Necessity.AffineEnergy
 
 namespace OAI
 

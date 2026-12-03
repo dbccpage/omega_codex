@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.Interpolation
+import Computability.DeterministicSum.Interpolation
 
 namespace OAI
 

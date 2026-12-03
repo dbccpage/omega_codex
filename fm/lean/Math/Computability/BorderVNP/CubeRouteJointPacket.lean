@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteProfileDataFrame
-import computability.border_vnp.CubeRouteProfileControls
+import Computability.BorderVNP.CubeRouteProfileDataFrame
+import Computability.BorderVNP.CubeRouteProfileControls
 
 /-! # One extended literal for signed geometry, routing, cube and tally
 

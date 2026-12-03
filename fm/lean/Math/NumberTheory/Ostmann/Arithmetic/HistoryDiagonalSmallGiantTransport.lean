@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallGiantTransportSourceDecoded
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallGiantTransportSourceMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallGiantTransportSourceDecoded
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallGiantTransportSourceMixed
 
 namespace OAI
 

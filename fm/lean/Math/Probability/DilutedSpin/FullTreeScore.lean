@@ -1,5 +1,5 @@
-import probability.diluted_spin.PairSquare
-import probability.diluted_spin.SelectedTree
+import Probability.DilutedSpin.PairSquare
+import Probability.DilutedSpin.SelectedTree
 
 namespace OAI
 

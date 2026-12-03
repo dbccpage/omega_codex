@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.taylor.TopChainExtraction
-import geometry.isometric_immersion.estimates.LargestBlockLinearization
-import geometry.isometric_immersion.immersions.HeightCoefficientRegularity
+import Geometry.IsometricImmersion.Taylor.TopChainExtraction
+import Geometry.IsometricImmersion.Estimates.LargestBlockLinearization
+import Geometry.IsometricImmersion.Immersions.HeightCoefficientRegularity
 
 namespace OAI
 

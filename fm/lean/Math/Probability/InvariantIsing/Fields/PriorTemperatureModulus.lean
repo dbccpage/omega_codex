@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorTensorMinimum
-import probability.invariant_ising.pressure.ThermalPressure
+import Probability.InvariantIsing.Fields.PriorTensorMinimum
+import Probability.InvariantIsing.Pressure.ThermalPressure
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.Hereditary
-import analysis.jiang_su.nonunital.NonUnitalHereditaryBridge
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.Hereditary
+import Analysis.JiangSu.Nonunital.NonUnitalHereditaryBridge
 
 namespace OAI
 

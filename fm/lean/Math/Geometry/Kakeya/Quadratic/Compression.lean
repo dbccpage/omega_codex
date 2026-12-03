@@ -1,4 +1,4 @@
-import geometry.kakeya.quadratic.Lift
+import Geometry.Kakeya.Quadratic.Lift
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Group.Quotient
 

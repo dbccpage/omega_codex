@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CubicFrozenLinearRows
-import combinatorics.progressions.estimates.CubicPrimitiveRows
-import combinatorics.progressions.estimates.NativeResidualCrossInduction
+import Combinatorics.Progressions.Estimates.CubicFrozenLinearRows
+import Combinatorics.Progressions.Estimates.CubicPrimitiveRows
+import Combinatorics.Progressions.Estimates.NativeResidualCrossInduction
 
 namespace OAI
 

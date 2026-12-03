@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.TwoGhost
-import probability.critical_percolation.product_measure.TailProduct
+import Probability.BenjaminiSchramm.TwoGhost
+import Probability.CriticalPercolation.ProductMeasure.TailProduct
 
 namespace OAI
 

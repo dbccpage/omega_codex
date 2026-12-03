@@ -1,4 +1,4 @@
-import analysis.separable_quotients.positive.SeparatedFamilies
+import Analysis.SeparableQuotients.Positive.SeparatedFamilies
 
 namespace OAI
 

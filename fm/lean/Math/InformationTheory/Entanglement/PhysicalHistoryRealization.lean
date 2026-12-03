@@ -1,5 +1,5 @@
-import information_theory.entanglement.PhysicalChronology
-import information_theory.entanglement.CausalRealization
+import InformationTheory.Entanglement.PhysicalChronology
+import InformationTheory.Entanglement.CausalRealization
 
 namespace OAI
 

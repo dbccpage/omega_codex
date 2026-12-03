@@ -1,5 +1,5 @@
-import probability.sle.gauge.ActualRibbonPrefixBound
-import probability.sle.gauge.RibbonExperimentAssembly
+import Probability.SLE.Gauge.ActualRibbonPrefixBound
+import Probability.SLE.Gauge.RibbonExperimentAssembly
 
 namespace OAI
 

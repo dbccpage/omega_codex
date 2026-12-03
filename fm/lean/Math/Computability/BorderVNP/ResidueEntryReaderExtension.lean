@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueEntryVerifier
-import computability.border_vnp.ResidueEntryBudgetFamily
+import Computability.BorderVNP.ResidueEntryVerifier
+import Computability.BorderVNP.ResidueEntryBudgetFamily
 
 /-! # Choosing a small interpolation field for the common binary entry reader
 

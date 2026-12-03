@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSourceReceivedRows
-import computability.border_vnp.DiagonalSignedReportEntry
+import Computability.BorderVNP.DiagonalSourceReceivedRows
+import Computability.BorderVNP.DiagonalSignedReportEntry
 
 /-! # Allocation of the original signed report rows in the installed cell banks -/
 

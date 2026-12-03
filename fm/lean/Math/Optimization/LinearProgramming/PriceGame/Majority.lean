@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Tactic
-import optimization.linear_programming.price_game.Model
+import Optimization.LinearProgramming.PriceGame.Model
 
 /-! Fixed-share weights and the final majority argument in Section 7. -/
 

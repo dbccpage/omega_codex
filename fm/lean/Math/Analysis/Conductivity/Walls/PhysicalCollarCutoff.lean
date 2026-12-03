@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.PhysicalCollarBand
-import analysis.conductivity.geometry.CollarLip
+import Analysis.Conductivity.Geometry.PhysicalCollarBand
+import Analysis.Conductivity.Geometry.CollarLip
 
 namespace OAI
 

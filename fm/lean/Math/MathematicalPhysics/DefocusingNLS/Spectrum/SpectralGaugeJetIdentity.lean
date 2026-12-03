@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeCoordinateEnergy
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGaugePair
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeCoordinateEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGaugePair
 
 namespace OAI
 

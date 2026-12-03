@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateGapBudgetScales
+import NumberTheory.Ostmann.Characters.DiagonalEstimateGapBudgetScales
 
 namespace OAI
 

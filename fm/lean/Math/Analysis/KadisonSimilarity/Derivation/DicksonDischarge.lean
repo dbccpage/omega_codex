@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.GrothendieckMatrix
+import Analysis.KadisonSimilarity.Derivation.GrothendieckMatrix
 
 namespace OAI
 

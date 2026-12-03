@@ -1,6 +1,6 @@
-import algebraic_topology.fundamental_class.AffineOrientation
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.de_rham.comparison.CubeNeighborhoodExtension
+import AlgebraicTopology.FundamentalClass.AffineOrientation
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.DeRham.Comparison.CubeNeighborhoodExtension
 
 /-! # Chart Integral -/
 

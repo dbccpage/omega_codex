@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.Propagator
-import analysis.fourier.local_smoothing.interpolation.LocalSmoothingLowFrequencyWeights
+import Analysis.Fourier.Dispersion.Propagator
+import Analysis.Fourier.LocalSmoothing.Interpolation.LocalSmoothingLowFrequencyWeights
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.GeodesicFlow
-import geometry.weak_mtw.coordinates.TangentCoordinates
+import Geometry.WeakMTW.Geodesics.GeodesicFlow
+import Geometry.WeakMTW.Coordinates.TangentCoordinates
 
 namespace OAI
 

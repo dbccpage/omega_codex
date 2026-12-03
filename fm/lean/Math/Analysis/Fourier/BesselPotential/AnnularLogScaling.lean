@@ -1,4 +1,4 @@
-import analysis.fourier.bessel_potential.AnnularLogSymbol
+import Analysis.Fourier.BesselPotential.AnnularLogSymbol
 
 open OAI.Analysis.Fourier.Wave
 

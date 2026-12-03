@@ -1,5 +1,5 @@
-import probability.sat_computability.PoissonBlockBound
-import probability.sat_computability.CandidateSurvival
+import Probability.SATComputability.PoissonBlockBound
+import Probability.SATComputability.CandidateSurvival
 
 namespace OAI
 

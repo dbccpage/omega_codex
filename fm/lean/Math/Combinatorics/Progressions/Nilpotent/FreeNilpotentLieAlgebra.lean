@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuotientInducedMark
+import Combinatorics.Progressions.Estimates.QuotientInducedMark
 
 namespace OAI
 

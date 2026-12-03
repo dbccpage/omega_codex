@@ -1,6 +1,6 @@
-import analysis.pde.schauder.boundary.jet.LiftScale
-import analysis.pde.schauder.boundary.jet.LiftBoundary
-import analysis.pde.schauder.boundary.jet.LiftContinuous
+import Analysis.PDE.Schauder.Boundary.Jet.LiftScale
+import Analysis.PDE.Schauder.Boundary.Jet.LiftBoundary
+import Analysis.PDE.Schauder.Boundary.Jet.LiftContinuous
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

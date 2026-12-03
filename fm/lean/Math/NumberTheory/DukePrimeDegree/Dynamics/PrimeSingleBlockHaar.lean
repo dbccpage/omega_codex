@@ -1,10 +1,10 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockOrbitExistence
-import number_theory.duke_prime_degree.dynamics.SingleBlockComponents
-import number_theory.duke_prime_degree.dynamics.SingleBlockLocalStabilizer
-import number_theory.duke_prime_degree.dynamics.BlockOrbitMass
-import number_theory.duke_prime_degree.dynamics.OrbitGenericity
-import number_theory.duke_prime_degree.dynamics.InvariantRootExistence
-import number_theory.duke_prime_degree.MainConditional
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockOrbitExistence
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockComponents
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockLocalStabilizer
+import NumberTheory.DukePrimeDegree.Dynamics.BlockOrbitMass
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitGenericity
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantRootExistence
+import NumberTheory.DukePrimeDegree.MainConditional
 
 namespace OAI
 

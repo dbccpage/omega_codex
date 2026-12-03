@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Registers with even addresses simulate the callee. Odd addresses preserve the
 caller's original data and saved results. Scaling the address *values* as well as their

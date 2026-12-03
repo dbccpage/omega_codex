@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryInputBounds
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryShadow
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryEntryShadow
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedSpec
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryInputBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryShadow
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryEntryShadow
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedSpec
 
 /-! The actual prepared selector boundary supplies the literal marked and
 history-only frontend, packing, arithmetic and high-counter initialization.

@@ -1,6 +1,6 @@
-import combinatorics.progressions.polynomial.EmbeddedMatrixDeterminantPolynomial
-import combinatorics.progressions.polynomial.PolynomialSublevelThresholdBudget
-import combinatorics.progressions.polynomial.ScalarCubeMinorPolynomial
+import Combinatorics.Progressions.Polynomial.EmbeddedMatrixDeterminantPolynomial
+import Combinatorics.Progressions.Polynomial.PolynomialSublevelThresholdBudget
+import Combinatorics.Progressions.Polynomial.ScalarCubeMinorPolynomial
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarProbeTemplates
-import group_theory.polycyclic_recognition.geometry.WeightSamplingSupport
-import group_theory.polycyclic_recognition.analysis.ConeSamplingTemplate
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarProbeTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.WeightSamplingSupport
+import GroupTheory.PolycyclicRecognition.Analysis.ConeSamplingTemplate
 
 namespace OAI
 

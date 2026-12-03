@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
-import algebraic_topology.de_rham.comparison.DoubleComplexSigns
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexSigns
 
 /-! # Rational Total Map -/
 

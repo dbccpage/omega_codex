@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.kernel.Connections
+import Probability.UnimodularPercolation.Kernel.Connections
 
 namespace OAI
 

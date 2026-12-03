@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorCalendarTransfers
-import computability.vpvnp.CompressorHistoryArenaBase
+import Computability.VPVNP.CompressorCalendarTransfers
+import Computability.VPVNP.CompressorHistoryArenaBase
 
 /-!
 # Starting the history arena and calendar across pair-linker calls

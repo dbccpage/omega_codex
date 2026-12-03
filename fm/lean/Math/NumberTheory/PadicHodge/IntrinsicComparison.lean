@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.IntrinsicSummands
-import number_theory.padic_hodge.IntrinsicOrdinary
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Crystalline
+import NumberTheory.PadicHodge.IntrinsicSummands
+import NumberTheory.PadicHodge.IntrinsicOrdinary
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Crystalline
 
 /-! # Intrinsic Comparison -/
 

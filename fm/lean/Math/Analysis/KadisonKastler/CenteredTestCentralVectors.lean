@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.ModularAlgebraicTestValues
-import analysis.kadison_kastler.CenteredTestShiftLimits
-import analysis.kadison_kastler.NormPreservingGraphShift
-import analysis.kadison_kastler.ModularRightScalar
-import analysis.kadison_kastler.ModularScalingDefect
+import Analysis.KadisonKastler.ModularAlgebraicTestValues
+import Analysis.KadisonKastler.CenteredTestShiftLimits
+import Analysis.KadisonKastler.NormPreservingGraphShift
+import Analysis.KadisonKastler.ModularRightScalar
+import Analysis.KadisonKastler.ModularScalingDefect
 
 namespace OAI
 

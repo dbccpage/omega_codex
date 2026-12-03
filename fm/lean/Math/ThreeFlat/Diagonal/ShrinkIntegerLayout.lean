@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkLayout
+import ThreeFlat.Diagonal.ShrinkLayout
 
 namespace OAI
 /-! # Choosing the less expensive layout with integer comparisons

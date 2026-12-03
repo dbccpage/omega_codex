@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordPreimages
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.CompressorRecordPreimages
+import Computability.VPVNP.RAMBuckets
 
 /-!
 # The preimage-list pass of the descriptor builder

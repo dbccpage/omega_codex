@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.PolarizationPairs
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.MultiplicationFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TorsionHomCancellation
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.UnaryTensorPower
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.PolarizationPairs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.MultiplicationFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TorsionHomCancellation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.UnaryTensorPower
 
 /-! # Graph Power Uniqueness -/
 

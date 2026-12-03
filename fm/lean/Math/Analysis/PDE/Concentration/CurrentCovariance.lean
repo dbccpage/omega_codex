@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Covariance
+import Analysis.PDE.Dirichlet.Covariance
 
 namespace OAI.Analysis.PDE.Concentration
 

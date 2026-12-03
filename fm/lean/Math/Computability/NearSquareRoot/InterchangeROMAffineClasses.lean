@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAffineMask
-import computability.near_square_root.InterchangeROMLagEquation
+import Computability.NearSquareRoot.InterchangeROMAffineMask
+import Computability.NearSquareRoot.InterchangeROMLagEquation
 import Mathlib.Data.List.Nodup
 
 /-! # Monotone classes of a rational affine address permutation

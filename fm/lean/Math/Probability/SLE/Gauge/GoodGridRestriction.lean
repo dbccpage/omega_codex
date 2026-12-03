@@ -1,4 +1,4 @@
-import probability.sle.gauge.PrescribedGridLower
+import Probability.SLE.Gauge.PrescribedGridLower
 
 namespace OAI
 

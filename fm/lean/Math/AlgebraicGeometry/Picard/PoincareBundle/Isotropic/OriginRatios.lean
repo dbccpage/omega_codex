@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.NeutralProductComparison
-import algebraic_geometry.picard.poincare_bundle.OriginTranslationRatio
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.NeutralProductComparison
+import AlgebraicGeometry.Picard.PoincareBundle.OriginTranslationRatio
 
 /-! # Origin Ratios -/
 

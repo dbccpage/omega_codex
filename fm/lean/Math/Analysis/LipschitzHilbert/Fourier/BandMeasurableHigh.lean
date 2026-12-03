@@ -1,12 +1,12 @@
-import analysis.lipschitz_hilbert.fourier.BandFiniteAmplitudeBound
-import analysis.lipschitz_hilbert.phase.DiagonalAmplitudeLimit
-import analysis.lipschitz_hilbert.fourier.BandAmplitudeError
-import analysis.lipschitz_hilbert.estimates.AmplitudeErrorDecay
-import analysis.lipschitz_hilbert.estimates.AmplitudeRetainedDecay
-import analysis.lipschitz_hilbert.phase.DiagonalAmplitudeReconstruction
-import analysis.lipschitz_hilbert.estimates.RetainedAmplitudeMatrix
-import analysis.lipschitz_hilbert.estimates.AmplitudeDisparity
-import analysis.lipschitz_hilbert.estimates.RestrictedStrongForm
+import Analysis.LipschitzHilbert.Fourier.BandFiniteAmplitudeBound
+import Analysis.LipschitzHilbert.Phase.DiagonalAmplitudeLimit
+import Analysis.LipschitzHilbert.Fourier.BandAmplitudeError
+import Analysis.LipschitzHilbert.Estimates.AmplitudeErrorDecay
+import Analysis.LipschitzHilbert.Estimates.AmplitudeRetainedDecay
+import Analysis.LipschitzHilbert.Phase.DiagonalAmplitudeReconstruction
+import Analysis.LipschitzHilbert.Estimates.RetainedAmplitudeMatrix
+import Analysis.LipschitzHilbert.Estimates.AmplitudeDisparity
+import Analysis.LipschitzHilbert.Estimates.RestrictedStrongForm
 
 namespace OAI
 

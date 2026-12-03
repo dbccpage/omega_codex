@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.EffectiveInterface
+import MathematicalPhysics.NavierStokes.ShearFlows.EffectiveInterface
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.QuadraticLocalGaussian
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.unitary_splitting.GaussianFormula
+import RepresentationTheory.Theta.Adelic.QuadraticLocalGaussian
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.UnitarySplitting.GaussianFormula
 
 /-! # Norm Weil Comparison -/
 

@@ -1,6 +1,6 @@
-import probability.free_ising.energy.RowEnergyConvergence
-import probability.free_ising.gibbs.CovarianceCriticalEnergy
-import probability.free_ising.gibbs.CovarianceRowCauchy
+import Probability.FreeIsing.Energy.RowEnergyConvergence
+import Probability.FreeIsing.Gibbs.CovarianceCriticalEnergy
+import Probability.FreeIsing.Gibbs.CovarianceRowCauchy
 
 namespace OAI
 

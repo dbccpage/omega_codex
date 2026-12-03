@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.InjectiveRestriction
-import number_theory.padic_hodge.integral_comparison.additive.IntegerSheaf
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientHomologyNaturality
-import number_theory.padic_hodge.integral_comparison.supported.CechLocalizedExtension
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.InjectiveRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Additive.IntegerSheaf
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientHomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechLocalizedExtension
 
 /-! # Injective Integer Coordinates -/
 

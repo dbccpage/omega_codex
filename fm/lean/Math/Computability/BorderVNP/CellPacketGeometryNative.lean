@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryArrays
+import Computability.BorderVNP.CellPacketGeometryArrays
 
 /-! # Physical geometry reconstruction for the typed packet source layout
 

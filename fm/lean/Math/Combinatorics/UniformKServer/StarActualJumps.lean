@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarOutputData
-import combinatorics.uniform_k_server.EpochSideBudget
-import combinatorics.uniform_k_server.AlphaFiniteLedger
-import combinatorics.uniform_k_server.SideFiniteLedger
+import Combinatorics.UniformKServer.StarOutputData
+import Combinatorics.UniformKServer.EpochSideBudget
+import Combinatorics.UniformKServer.AlphaFiniteLedger
+import Combinatorics.UniformKServer.SideFiniteLedger
 
 namespace OAI
 

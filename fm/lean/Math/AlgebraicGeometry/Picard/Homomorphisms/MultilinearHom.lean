@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.TensorHom
-import algebraic_geometry.picard.homomorphisms.TensorPowerSheaf
+import AlgebraicGeometry.Picard.Homomorphisms.TensorHom
+import AlgebraicGeometry.Picard.Homomorphisms.TensorPowerSheaf
 import Mathlib.LinearAlgebra.Multilinear.Curry
 
 /-! # Multilinear Hom -/

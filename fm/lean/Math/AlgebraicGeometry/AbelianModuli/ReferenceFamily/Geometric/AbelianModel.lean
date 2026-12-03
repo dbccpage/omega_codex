@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.GroupModel
-import algebraic_geometry.abelian_moduli.reference_family.geometric.Dimension
-import algebraic_geometry.abelian_moduli.reference_family.geometric.PolarizedProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.GroupModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.Dimension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.PolarizedProjectivity
 
 /-! # Abelian Model -/
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.PhysicalSingleton
-import probability.diluted_spin.ScheduledRootMultileaf
+import Probability.DilutedSpin.PhysicalSingleton
+import Probability.DilutedSpin.ScheduledRootMultileaf
 
 namespace OAI
 

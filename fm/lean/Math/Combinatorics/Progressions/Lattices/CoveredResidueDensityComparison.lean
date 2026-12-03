@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.PhysicalResidueOffsetShift
+import Combinatorics.Progressions.Lattices.PhysicalResidueOffsetShift
 
 namespace OAI
 

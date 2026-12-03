@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.ComposedLocalIso
-import algebraic_geometry.cycle_class.thom.relative.MapDegreeSupport
-import algebraic_geometry.cycle_class.thom.immersion.GlobalSourceOpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.ComposedLocalIso
+import AlgebraicGeometry.CycleClass.Thom.Relative.MapDegreeSupport
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GlobalSourceOpenNaturality
 
 /-! # Composed Restriction -/
 

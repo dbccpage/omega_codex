@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ScalarCartierLift
+import RingTheory.Multiplicity.ScalarCartierLift
 
 namespace OAI
 

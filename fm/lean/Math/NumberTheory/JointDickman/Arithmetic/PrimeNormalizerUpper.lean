@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeNormalizer
+import NumberTheory.JointDickman.Arithmetic.PrimeNormalizer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.UnboundedCaccioppoli
+import Geometry.RCD.Harmonic.UnboundedCaccioppoli
 
 namespace OAI
 

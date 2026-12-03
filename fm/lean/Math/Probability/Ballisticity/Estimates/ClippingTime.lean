@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.TubeHeightMono
-import probability.ballisticity.estimates.ScaledMaxMoment
+import Probability.Ballisticity.Geometry.TubeHeightMono
+import Probability.Ballisticity.Estimates.ScaledMaxMoment
 
 namespace OAI
 

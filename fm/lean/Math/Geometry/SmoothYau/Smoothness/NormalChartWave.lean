@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.BilinearCoordinateMatrixPosDef
+import Geometry.SmoothYau.Spectrum.BilinearCoordinateMatrixPosDef
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.logspace.EstimatorInterfaces
+import Computability.Logspace.EstimatorInterfaces
 
 namespace OAI
 

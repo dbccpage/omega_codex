@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterCallPaths
-import computability.vpvnp.PrimedCounterDispatchBounds
-import computability.vpvnp.PrimedCounterRenameRun
+import Computability.VPVNP.PrimedCounterCallPaths
+import Computability.VPVNP.PrimedCounterDispatchBounds
+import Computability.VPVNP.PrimedCounterRenameRun
 
 /-!
 # Executing the dispatched routine in the common table

@@ -1,4 +1,4 @@
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.DescriptorExpr
 
 namespace OAI
 /-! # Native addressing for owner and child positions in a shrinking step

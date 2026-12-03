@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PatchKernelDuality
-import analysis.coulomb_radii.random_fields.RecordedStatistic
+import Analysis.CoulombRadii.Packets.PatchKernelDuality
+import Analysis.CoulombRadii.RandomFields.RecordedStatistic
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Topology.MetricSpace.Lipschitz
-import combinatorics.progressions.dynamics.CandidateFrontSourceLossBudget
-import combinatorics.progressions.estimates.NormalizedCutoffs
-import combinatorics.progressions.sampling.NormalizedRealBoxHalfGrid
+import Combinatorics.Progressions.Dynamics.CandidateFrontSourceLossBudget
+import Combinatorics.Progressions.Estimates.NormalizedCutoffs
+import Combinatorics.Progressions.Sampling.NormalizedRealBoxHalfGrid
 
 namespace OAI
 

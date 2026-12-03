@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.DipoleChain
+import Geometry.HyperbolicGroups.DipoleChain
 
 namespace OAI
 

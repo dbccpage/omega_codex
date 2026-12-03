@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ConstantMaps
-import arithmetic_geometry.descent.cm_variety.CoefficientEndomorphismComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConstantMaps
+import ArithmeticGeometry.Descent.CMVariety.CoefficientEndomorphismComparison
 
 /-! # Iterated Maps -/
 

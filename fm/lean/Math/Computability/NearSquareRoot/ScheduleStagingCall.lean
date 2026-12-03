@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingPorts
-import computability.near_square_root.ScheduleChunkTask
+import Computability.NearSquareRoot.ScheduleStagingPorts
+import Computability.NearSquareRoot.ScheduleChunkTask
 
 /-!
 # A physical public digit computation on the staged tapes

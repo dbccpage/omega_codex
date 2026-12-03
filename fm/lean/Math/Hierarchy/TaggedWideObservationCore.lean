@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterControlUnique
+import Hierarchy.TaggedShorterControlUnique
 
 namespace OAI
 /-! # Observed terminal words of an arbitrary native control verifier -/

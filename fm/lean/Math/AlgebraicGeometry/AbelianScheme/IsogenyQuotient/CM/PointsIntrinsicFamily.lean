@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsProjectorSum
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntegralIntrinsicFamily
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsProjectorSum
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntegralIntrinsicFamily
 
 /-! # Points Intrinsic Family -/
 

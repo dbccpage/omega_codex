@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.FlatSupportedAssembly
-import algebra.finitistic.bar.BlockCoordinateGenerators
+import Algebra.Finitistic.Bar.FlatSupportedAssembly
+import Algebra.Finitistic.Bar.BlockCoordinateGenerators
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

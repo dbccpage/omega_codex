@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleZeroDegree
-import mathematical_physics.defocusing_nls.certificates.RectangleLogPrimitive
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleZeroDegree
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleLogPrimitive
 
 namespace OAI
 

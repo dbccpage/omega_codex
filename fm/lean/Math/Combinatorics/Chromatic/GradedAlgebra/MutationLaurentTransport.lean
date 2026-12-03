@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.CompletedCutAction
-import combinatorics.chromatic.walls.HalfspaceLaurentTransport
+import Combinatorics.Chromatic.Walls.CompletedCutAction
+import Combinatorics.Chromatic.Walls.HalfspaceLaurentTransport
 
 namespace OAI
 

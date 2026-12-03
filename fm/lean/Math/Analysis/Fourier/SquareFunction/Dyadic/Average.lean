@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.dyadic.Cover
+import Analysis.Fourier.SquareFunction.Dyadic.Cover
 
 /-! Actual averages, oscillations, and localized weak estimates for the dyadic
 sharp-function argument. -/

@@ -1,4 +1,4 @@
-import analysis.tree_potential.RealModuli
+import Analysis.TreePotential.RealModuli
 
 namespace OAI
 

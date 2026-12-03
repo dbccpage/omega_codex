@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.LinearCalculus
+import Analysis.PDE.Elliptic.LinearCalculus
 
 open InnerProductSpace
 noncomputable section

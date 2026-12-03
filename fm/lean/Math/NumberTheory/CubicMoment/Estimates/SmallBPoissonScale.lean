@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PoissonDyadicSum
+import NumberTheory.CubicMoment.Estimates.PoissonDyadicSum
 
 namespace OAI
 

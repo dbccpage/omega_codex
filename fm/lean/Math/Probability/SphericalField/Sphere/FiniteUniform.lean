@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.sphere.AmplitudeLimit
-import probability.spherical_field.sphere.ConvexUniform
+import Probability.SphericalField.Sphere.AmplitudeLimit
+import Probability.SphericalField.Sphere.ConvexUniform
 
 namespace OAI
 

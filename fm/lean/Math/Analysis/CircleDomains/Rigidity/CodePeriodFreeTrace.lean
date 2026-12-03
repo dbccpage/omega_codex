@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.CodeBranchFreeTrace
+import Analysis.CircleDomains.Rigidity.CodeBranchFreeTrace
 
 namespace OAI
 

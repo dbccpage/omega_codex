@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ChartCenterGain
+import Analysis.BiholderTransport.Coordinates.ChartCenterGain
 
 namespace OAI
 

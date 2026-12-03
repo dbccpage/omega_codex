@@ -1,4 +1,4 @@
-import analysis.steinitz.KernelConvexity
+import Analysis.Steinitz.KernelConvexity
 
 namespace OAI
 

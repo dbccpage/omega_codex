@@ -1,4 +1,4 @@
-import analysis.rotation_weights.FiniteSampling
+import Analysis.RotationWeights.FiniteSampling
 
 namespace OAI
 

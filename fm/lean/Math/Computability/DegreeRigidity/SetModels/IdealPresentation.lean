@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticPresentation
-import computability.degree_rigidity.set_models.IdealEnumeration
+import Computability.DegreeRigidity.Computability.ArithmeticPresentation
+import Computability.DegreeRigidity.SetModels.IdealEnumeration
 
 namespace OAI
 

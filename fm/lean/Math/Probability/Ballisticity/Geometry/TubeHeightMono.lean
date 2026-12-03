@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.CurvePolicyTubeMass
-import probability.ballisticity.estimates.CurveCenter
+import Probability.Ballisticity.Geometry.CurvePolicyTubeMass
+import Probability.Ballisticity.Estimates.CurveCenter
 
 namespace OAI
 

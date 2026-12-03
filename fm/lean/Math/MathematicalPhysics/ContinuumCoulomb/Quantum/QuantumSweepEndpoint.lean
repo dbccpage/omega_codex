@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumClockCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumClockCells
 
 namespace OAI
 

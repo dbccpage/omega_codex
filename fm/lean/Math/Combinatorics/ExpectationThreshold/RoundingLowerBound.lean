@@ -1,6 +1,6 @@
-import combinatorics.expectation_threshold.RoundingMasses
-import combinatorics.expectation_threshold.RoundingColorProducts
-import combinatorics.expectation_threshold.RoundingExpectation
+import Combinatorics.ExpectationThreshold.RoundingMasses
+import Combinatorics.ExpectationThreshold.RoundingColorProducts
+import Combinatorics.ExpectationThreshold.RoundingExpectation
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 

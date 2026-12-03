@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.clusters.DeleteBot
-import probability.critical_percolation.product_measure.DensityMulExpect
-import probability.critical_percolation.graph_geometry.Column
-import probability.critical_percolation.clusters.HitOthers
-import probability.critical_percolation.linear_groups.ClusterMatrix
+import Probability.CriticalPercolation.Clusters.DeleteBot
+import Probability.CriticalPercolation.ProductMeasure.DensityMulExpect
+import Probability.CriticalPercolation.GraphGeometry.Column
+import Probability.CriticalPercolation.Clusters.HitOthers
+import Probability.CriticalPercolation.LinearGroups.ClusterMatrix
 
 namespace OAI
 

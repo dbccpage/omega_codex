@@ -5,8 +5,8 @@ import Mathlib.Analysis.Complex.AbsMax
 import Mathlib.Analysis.Complex.Schwarz
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Tactic
-import number_theory.jacobsthal.analysis.LocalZeroLogDerivative
-import number_theory.ostmann.dirichlet.ZetaDerivativePreparation
+import NumberTheory.Jacobsthal.Analysis.LocalZeroLogDerivative
+import NumberTheory.Ostmann.Dirichlet.ZetaDerivativePreparation
 
 namespace OAI
 

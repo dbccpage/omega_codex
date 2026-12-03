@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalKernelMoment
-import analysis.lipschitz_hilbert.estimates.GeometricScaleWeights
+import Analysis.LipschitzHilbert.Fourier.VerticalKernelMoment
+import Analysis.LipschitzHilbert.Estimates.GeometricScaleWeights
 
 namespace OAI
 

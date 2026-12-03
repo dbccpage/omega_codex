@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PeriodicPrimitive
-import geometry.surface_immersion.correction.CovarianceCorrector
+import Geometry.SurfaceImmersion.Primitive.PeriodicPrimitive
+import Geometry.SurfaceImmersion.Correction.CovarianceCorrector
 
 namespace OAI
 

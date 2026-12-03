@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ColoredApex
-import geometry.hyperbolic_groups.SetoidRestrict
+import Geometry.HyperbolicGroups.ColoredApex
+import Geometry.HyperbolicGroups.SetoidRestrict
 
 namespace OAI
 

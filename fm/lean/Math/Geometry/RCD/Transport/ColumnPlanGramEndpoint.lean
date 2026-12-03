@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.GramQuadraticDefect
-import geometry.rcd.heat.ACDerivativeL2Endpoint
-import geometry.rcd.transport.CompressedSegmentIntegral
-import geometry.rcd.transport.TestPlanLocalProperty
+import Geometry.RCD.Harmonic.GramQuadraticDefect
+import Geometry.RCD.Heat.ACDerivativeL2Endpoint
+import Geometry.RCD.Transport.CompressedSegmentIntegral
+import Geometry.RCD.Transport.TestPlanLocalProperty
 
 namespace OAI
 

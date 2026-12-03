@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.construction.TailEndpointTests
-import number_theory.ostmann.preliminaries.TailCollisionCutoff
+import NumberTheory.Ostmann.Construction.TailEndpointTests
+import NumberTheory.Ostmann.Preliminaries.TailCollisionCutoff
 
 namespace OAI
 

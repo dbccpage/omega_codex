@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVTriangleRegion
+import Geometry.CubicTorus.Estimates.BVTriangleRegion
 
 namespace OAI
 

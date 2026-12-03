@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.RowSelectionProgramEntriesEmit
-import algorithms.subexponential_sat.subexp.MatrixProgramSupport
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.RowSelectionProgramEntriesEmit
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSupport
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

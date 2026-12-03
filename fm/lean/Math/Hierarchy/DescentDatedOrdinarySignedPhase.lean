@@ -1,13 +1,13 @@
-import hierarchy.DescentSignedLayout
-import hierarchy.DescentSignedPrefixReceipt
-import hierarchy.DescentOrdinaryCompactPeerROM
-import hierarchy.DescentOrdinarySocketPeer
-import hierarchy.DescentOrdinaryRankIssued
-import hierarchy.DescentOrdinarySourceReceipt
-import hierarchy.DescentOrdinaryRawControlsRAM
-import hierarchy.DescentOrdinarySignedNative
-import hierarchy.DescentOrdinarySignedInvoice
-import hierarchy.DescentSignedPrimitiveBanks
+import Hierarchy.DescentSignedLayout
+import Hierarchy.DescentSignedPrefixReceipt
+import Hierarchy.DescentOrdinaryCompactPeerROM
+import Hierarchy.DescentOrdinarySocketPeer
+import Hierarchy.DescentOrdinaryRankIssued
+import Hierarchy.DescentOrdinarySourceReceipt
+import Hierarchy.DescentOrdinaryRawControlsRAM
+import Hierarchy.DescentOrdinarySignedNative
+import Hierarchy.DescentOrdinarySignedInvoice
+import Hierarchy.DescentSignedPrimitiveBanks
 
 namespace OAI
 /-! Fixed append-only signed device. All address expressions are evaluated on

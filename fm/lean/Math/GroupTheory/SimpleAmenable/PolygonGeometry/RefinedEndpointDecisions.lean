@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.WindowRectangles
-import group_theory.simple_amenable.polygon_geometry.FiniteArrangementGerms
-import group_theory.simple_amenable.polygon_geometry.FiniteRefiningGrid
+import GroupTheory.SimpleAmenable.PolygonGeometry.WindowRectangles
+import GroupTheory.SimpleAmenable.PolygonGeometry.FiniteArrangementGerms
+import GroupTheory.SimpleAmenable.PolygonGeometry.FiniteRefiningGrid
 
 namespace OAI
 

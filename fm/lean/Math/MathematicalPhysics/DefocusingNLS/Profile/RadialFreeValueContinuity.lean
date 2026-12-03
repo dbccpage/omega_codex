@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFreeBoundaryAnalytic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFreeBoundaryAnalytic
 
 namespace OAI
 

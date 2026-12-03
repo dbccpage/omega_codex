@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerAffineResidues
+import Combinatorics.Progressions.Lattices.IntegerAffineResidues
 
 namespace OAI
 

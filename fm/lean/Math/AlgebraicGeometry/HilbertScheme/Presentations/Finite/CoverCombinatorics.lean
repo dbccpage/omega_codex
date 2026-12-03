@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CoverReindexing
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CoverReindexing
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Order.Fin.Basic
 

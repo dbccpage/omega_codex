@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedModelInterval
-import analysis.lipschitz_hilbert.packets.SourceBoundaryPacketRegroup
+import Analysis.LipschitzHilbert.Trees.SourceAssignedModelInterval
+import Analysis.LipschitzHilbert.Packets.SourceBoundaryPacketRegroup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.InterleavedCollarPieces
+import Analysis.CircleDomains.Topology.InterleavedCollarPieces
 
 namespace OAI
 

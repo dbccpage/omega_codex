@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.ProductPeriod
-import representation_theory.theta.geometric.CommonCubicalEmbedding
+import RepresentationTheory.Theta.Geometric.Intrinsic.ProductPeriod
+import RepresentationTheory.Theta.Geometric.CommonCubicalEmbedding
 
 /-! # Cubical Embedding -/
 

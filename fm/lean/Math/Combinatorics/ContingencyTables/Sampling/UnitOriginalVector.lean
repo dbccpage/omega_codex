@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.UnitTerminalSemantics
-import combinatorics.contingency_tables.sampling.OriginalBoxLaw
+import Combinatorics.ContingencyTables.Sampling.UnitTerminalSemantics
+import Combinatorics.ContingencyTables.Sampling.OriginalBoxLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.StableLiteralTerminal
-import probability.sk_gap.localization.LocalFixedRecipe
+import Probability.SKGap.Terminal.StableLiteralTerminal
+import Probability.SKGap.Localization.LocalFixedRecipe
 
 namespace OAI
 

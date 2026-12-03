@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # One source column and its weighted lookup for the issued six-field record -/

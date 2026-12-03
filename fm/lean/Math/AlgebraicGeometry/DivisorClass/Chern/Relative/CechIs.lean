@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.relative.CechSequence
-import algebraic_geometry.divisor_class.chern.SubspaceCechAugmentation
+import AlgebraicGeometry.DivisorClass.Chern.Relative.CechSequence
+import AlgebraicGeometry.DivisorClass.Chern.SubspaceCechAugmentation
 
 /-! # Cech Is -/
 

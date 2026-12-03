@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.contact.AssignmentSlots
+import Probability.ThorpRouting.Contact.AssignmentSlots
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.EarlyDelay
+import Topology.ArtinGroups.Harmonic.EarlyDelay
 
 namespace OAI
 

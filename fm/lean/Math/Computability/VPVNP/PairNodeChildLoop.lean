@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeChildSlots
-import computability.vpvnp.PairPendingArguments
+import Computability.VPVNP.PairNodeChildSlots
+import Computability.VPVNP.PairPendingArguments
 
 /-!
 # Native loop control for a placement-fiber argument scan

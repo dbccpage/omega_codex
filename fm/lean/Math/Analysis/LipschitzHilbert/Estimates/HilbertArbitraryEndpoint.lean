@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.HilbertSharpPairing
-import analysis.lipschitz_hilbert.estimates.TimeEndpointComparison
+import Analysis.LipschitzHilbert.Estimates.HilbertSharpPairing
+import Analysis.LipschitzHilbert.Estimates.TimeEndpointComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.OneCubePairLaw
-import combinatorics.progressions.probability.PreparedModularGeneralCenteredLaw
+import Combinatorics.Progressions.Probability.OneCubePairLaw
+import Combinatorics.Progressions.Probability.PreparedModularGeneralCenteredLaw
 
 namespace OAI
 

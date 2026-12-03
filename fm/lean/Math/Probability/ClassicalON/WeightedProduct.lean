@@ -1,4 +1,4 @@
-import probability.classical_on.ProductGrouping
+import Probability.ClassicalON.ProductGrouping
 
 namespace OAI
 

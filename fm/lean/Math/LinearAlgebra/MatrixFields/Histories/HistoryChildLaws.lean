@@ -1,8 +1,8 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.ShapeEncoding
-import linear_algebra.matrix_fields.entropy.ParametersHalfLaws
-import linear_algebra.matrix_fields.parameters.PopulationCounts
-import linear_algebra.matrix_fields.tensors.CWCompleteStatistics
+import LinearAlgebra.MatrixFields.Construction.ShapeEncoding
+import LinearAlgebra.MatrixFields.Entropy.ParametersHalfLaws
+import LinearAlgebra.MatrixFields.Parameters.PopulationCounts
+import LinearAlgebra.MatrixFields.Tensors.CWCompleteStatistics
 
 namespace OAI
 

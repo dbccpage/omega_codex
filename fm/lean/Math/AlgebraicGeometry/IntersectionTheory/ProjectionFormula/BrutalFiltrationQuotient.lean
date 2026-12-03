@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BrutalFiltration
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SplitSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SplitSequence
 import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
 
 /-! # Brutal Filtration Quotient -/

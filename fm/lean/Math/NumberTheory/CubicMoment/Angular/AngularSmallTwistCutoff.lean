@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularSmallTwistPower
+import NumberTheory.CubicMoment.Angular.AngularSmallTwistPower
 
 namespace OAI
 

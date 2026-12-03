@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.CurveAdvance
-import analysis.biholder_transport.regularity.LipschitzSubAeDeriv
+import Analysis.BiholderTransport.CostGeometry.CurveAdvance
+import Analysis.BiholderTransport.Regularity.LipschitzSubAeDeriv
 
 namespace OAI
 

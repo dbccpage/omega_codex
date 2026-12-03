@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.open.SupportTor
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportTor
 
 /-! # Component Intersection -/
 

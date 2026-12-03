@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.AppendRegister
-import computability.quantum_factoring.ControlledHadamard
-import computability.quantum_factoring.BitArithmetic
+import Computability.QuantumFactoring.AppendRegister
+import Computability.QuantumFactoring.ControlledHadamard
+import Computability.QuantumFactoring.BitArithmetic
 
 namespace OAI
 

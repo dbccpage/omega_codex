@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.HitFusionCaps
-import analysis.circle_domains.probability.FusionTrajectory
+import Analysis.CircleDomains.Probability.HitFusionCaps
+import Analysis.CircleDomains.Probability.FusionTrajectory
 
 namespace OAI
 

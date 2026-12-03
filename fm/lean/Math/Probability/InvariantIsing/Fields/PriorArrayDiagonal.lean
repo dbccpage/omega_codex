@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorArrayLaw
-import probability.invariant_ising.fields.PriorKernelDiagonal
+import Probability.InvariantIsing.Fields.PriorArrayLaw
+import Probability.InvariantIsing.Fields.PriorKernelDiagonal
 
 namespace OAI
 

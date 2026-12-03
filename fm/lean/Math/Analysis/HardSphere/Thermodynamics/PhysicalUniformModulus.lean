@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalAffinitySum
-import analysis.hard_sphere.thermodynamics.PhysicalParameters
-import analysis.hard_sphere.allocation.PhysicalGroundSupply
-import analysis.hard_sphere.thermodynamics.PhysicalNumeric
-import analysis.hard_sphere.geometry.PhysicalPathComparison
+import Analysis.HardSphere.Allocation.PhysicalAffinitySum
+import Analysis.HardSphere.Thermodynamics.PhysicalParameters
+import Analysis.HardSphere.Allocation.PhysicalGroundSupply
+import Analysis.HardSphere.Thermodynamics.PhysicalNumeric
+import Analysis.HardSphere.Geometry.PhysicalPathComparison
 
 namespace OAI
 

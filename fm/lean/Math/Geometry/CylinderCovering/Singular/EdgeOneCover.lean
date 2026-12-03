@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.singular.EdgeOneCoverDefinitions
-import geometry.cylinder_covering.singular.Endpoint
-import geometry.cylinder_covering.singular.EdgeOne
-import geometry.cylinder_covering.ruled.Similarity
+import Geometry.CylinderCovering.Singular.EdgeOneCoverDefinitions
+import Geometry.CylinderCovering.Singular.Endpoint
+import Geometry.CylinderCovering.Singular.EdgeOne
+import Geometry.CylinderCovering.Ruled.Similarity
 
 namespace OAI
 

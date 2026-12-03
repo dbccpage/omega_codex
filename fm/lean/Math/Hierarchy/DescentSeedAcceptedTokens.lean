@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedProposalExecution
-import hierarchy.DescentSeedProposalTokens
-import hierarchy.DescentSeedChoiceBits
+import Hierarchy.DescentSeedProposalExecution
+import Hierarchy.DescentSeedProposalTokens
+import Hierarchy.DescentSeedChoiceBits
 
 namespace OAI
 /-! # The decoded original choice and its primitive rows in the completed seed memory -/

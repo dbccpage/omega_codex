@@ -1,5 +1,5 @@
-import analysis.planar_packing.BasisIntervals
-import analysis.planar_packing.Nodes
+import Analysis.PlanarPacking.BasisIntervals
+import Analysis.PlanarPacking.Nodes
 
 namespace OAI
 

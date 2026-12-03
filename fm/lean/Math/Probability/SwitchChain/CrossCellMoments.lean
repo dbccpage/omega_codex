@@ -1,5 +1,5 @@
-import probability.switch_chain.CrossMatrix
-import probability.switch_chain.CrossCovariance
+import Probability.SwitchChain.CrossMatrix
+import Probability.SwitchChain.CrossCovariance
 
 namespace OAI
 

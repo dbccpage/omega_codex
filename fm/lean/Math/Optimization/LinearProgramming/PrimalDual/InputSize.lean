@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.Bits
-import optimization.linear_programming.primal_dual.Layout
+import Optimization.LinearProgramming.PrimalDual.Bits
+import Optimization.LinearProgramming.PrimalDual.Layout
 
 /-! The dimensional and binary-size cost of the second oracle input in Corollary 1.2. -/
 

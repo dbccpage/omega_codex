@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.GraphNormalExtensionDivergence
+import Geometry.CubicTorus.Regularity.GraphNormalExtensionDivergence
 
 namespace OAI
 

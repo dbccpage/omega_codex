@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarDensity
+import Probability.SKRatio.Variational.ScalarDensity
 
 namespace OAI
 

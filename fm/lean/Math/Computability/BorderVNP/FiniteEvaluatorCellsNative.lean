@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCells
-import computability.border_vnp.DiagonalNativeBudgetValue
-import computability.border_vnp.FiniteDiagonalUnitTraceSelected
+import Computability.BorderVNP.FiniteEvaluatorCells
+import Computability.BorderVNP.DiagonalNativeBudgetValue
+import Computability.BorderVNP.FiniteDiagonalUnitTraceSelected
 
 /-! # The bounded field path sum of a prepared cell evaluator
 

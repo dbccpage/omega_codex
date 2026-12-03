@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstLabelCellStepPhysicalGates
-import number_theory.dirichlet_l.descent.GlobalPriorityFixedChildStepUniform
+import NumberTheory.DirichletL.Descent.FirstLabelCellStepPhysicalGates
+import NumberTheory.DirichletL.Descent.GlobalPriorityFixedChildStepUniform
 
 namespace OAI
 

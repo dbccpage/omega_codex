@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.TraceReconstructionEq
-import algebraic_geometry.complex_multiplication.cm.TraceForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TraceReconstructionEq
+import AlgebraicGeometry.ComplexMultiplication.CM.TraceForm
 
 /-! # Reconstruction -/
 

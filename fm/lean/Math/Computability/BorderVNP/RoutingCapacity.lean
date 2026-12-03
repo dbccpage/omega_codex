@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingSchedule
-import computability.border_vnp.PackedPotential
+import Computability.BorderVNP.RoutingSchedule
+import Computability.BorderVNP.PackedPotential
 
 /-!
 # Capacity of a physical team link

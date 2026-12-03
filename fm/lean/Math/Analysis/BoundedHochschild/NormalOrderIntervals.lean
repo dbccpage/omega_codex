@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PositiveNormalParts
+import Analysis.BoundedHochschild.PositiveNormalParts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.Fermion
+import LinearAlgebra.SpectralBooks.Fermion.Fermion
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # Subexponential corrections to the fermionic state count

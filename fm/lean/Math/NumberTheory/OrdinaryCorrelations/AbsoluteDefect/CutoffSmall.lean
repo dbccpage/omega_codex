@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.LogSeriesCauchyDerivative
-import number_theory.ordinary_correlations.absolute_defect.RieszCoeffNorm
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogSeriesCauchyDerivative
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RieszCoeffNorm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.Groups
-import number_theory.quaternion.arithmetic.IntegralCompact
-import number_theory.quaternion.arithmetic.NondiscreteProjection
-import number_theory.quaternion.arithmetic.LocalClosure
+import NumberTheory.Quaternion.Arithmetic.Groups
+import NumberTheory.Quaternion.Arithmetic.IntegralCompact
+import NumberTheory.Quaternion.Arithmetic.NondiscreteProjection
+import NumberTheory.Quaternion.Arithmetic.LocalClosure
 
 /-! # Ambient -/
 

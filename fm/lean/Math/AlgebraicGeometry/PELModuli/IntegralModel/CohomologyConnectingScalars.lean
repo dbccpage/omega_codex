@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.AffineH
-import algebraic_geometry.sheaf_cohomology.Exact
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechBridge
+import AlgebraicGeometry.SheafCohomology.AffineH
+import AlgebraicGeometry.SheafCohomology.Exact
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechBridge
 
 /-! # Cohomology Connecting Scalars -/
 

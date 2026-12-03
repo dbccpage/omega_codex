@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.LocalLinear
-import analysis.pde.dirichlet.MatrixTransport
-import analysis.normed.function.holder.C2HolderIsometry
+import Analysis.PDE.Nonlinear.LocalLinear
+import Analysis.PDE.Dirichlet.MatrixTransport
+import Analysis.Normed.Function.Holder.C2HolderIsometry
 
 /-! Local Hölder jets and the linear bootstrap are invariant under coordinate isometries. -/
 

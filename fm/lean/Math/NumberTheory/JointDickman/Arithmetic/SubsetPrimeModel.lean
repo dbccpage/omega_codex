@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SignedChannelMass
-import number_theory.joint_dickman.probability.RemainderKernelEstimate
+import NumberTheory.JointDickman.Probability.SignedChannelMass
+import NumberTheory.JointDickman.Probability.RemainderKernelEstimate
 
 namespace OAI
 

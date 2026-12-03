@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryTotalMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryTotalMap
 
 /-! # Ordinary Global -/
 

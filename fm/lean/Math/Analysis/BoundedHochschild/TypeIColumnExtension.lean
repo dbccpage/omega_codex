@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.TypeIColumnArithmetic
-import analysis.bounded_hochschild.AbelianProjectionForms
+import Analysis.BoundedHochschild.TypeIColumnArithmetic
+import Analysis.BoundedHochschild.AbelianProjectionForms
 
 namespace OAI
 

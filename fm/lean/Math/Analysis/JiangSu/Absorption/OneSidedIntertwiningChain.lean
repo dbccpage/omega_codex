@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.NormUltrapowerUnitaryLift
-import analysis.jiang_su.c_star_algebras.IsometricHomLimit
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.NormUltrapowerUnitaryLift
+import Analysis.JiangSu.CStarAlgebras.IsometricHomLimit
 
 namespace OAI
 

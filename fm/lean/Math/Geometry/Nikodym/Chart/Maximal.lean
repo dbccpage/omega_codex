@@ -1,4 +1,4 @@
-import geometry.nikodym.chart.Average
+import Geometry.Nikodym.Chart.Average
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,7 +1,7 @@
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.Values16
-import analysis.mutually_unbiased.mixed_semantics.SoundPriority
-import analysis.mutually_unbiased.mixed_semantics.Zeros16
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.Values16
+import Analysis.MutuallyUnbiased.MixedSemantics.SoundPriority
+import Analysis.MutuallyUnbiased.MixedSemantics.Zeros16
 
 namespace OAI
 

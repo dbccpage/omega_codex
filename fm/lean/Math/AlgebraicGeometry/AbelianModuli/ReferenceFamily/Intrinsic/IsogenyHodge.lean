@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IsogenyPeriods
-import algebraic_geometry.abelian_moduli.reference_family.PeriodProjectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IsogenyPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodProjectionNaturality
 
 /-! # Isogeny Hodge -/
 

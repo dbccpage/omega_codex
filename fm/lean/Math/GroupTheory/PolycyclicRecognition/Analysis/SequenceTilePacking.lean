@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.FactorProductVolumeBound
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Analysis.FactorProductVolumeBound
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

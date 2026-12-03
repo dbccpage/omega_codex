@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenPublicPaddedCapacity
-import computability.border_vnp.ShortenEpochLocalRecords
-import computability.border_vnp.PackedResources
-import computability.border_vnp.ShortenPublicSegmentBudget
+import Computability.BorderVNP.ShortenPublicPaddedCapacity
+import Computability.BorderVNP.ShortenEpochLocalRecords
+import Computability.BorderVNP.PackedResources
+import Computability.BorderVNP.ShortenPublicSegmentBudget
 
 /-!
 # Public identifier and count widths for stable shortening rectangles

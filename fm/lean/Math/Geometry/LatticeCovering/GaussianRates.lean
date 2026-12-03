@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Desmoothing
+import Geometry.LatticeCovering.Desmoothing
 
 namespace OAI
 

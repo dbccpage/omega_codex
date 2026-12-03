@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughCutoffTruncation
+import NumberTheory.JointDickman.Arithmetic.RoughCutoffTruncation
 
 namespace OAI
 

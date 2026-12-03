@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeRouteAllDeclarations
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
-import computability.border_vnp.FiniteEvaluatorCubeBanksNative
-import computability.border_vnp.FiniteDiagonalCubeMeanOwner
+import Computability.BorderVNP.CubeRouteAllDeclarations
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksNative
+import Computability.BorderVNP.FiniteDiagonalCubeMeanOwner
 
 /-! # Advertised group ownership on the finite field network
 

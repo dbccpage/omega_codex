@@ -1,5 +1,5 @@
-import group_theory.boone_higman.BinaryCategory
-import group_theory.boone_higman.AdjacentPermutations
+import GroupTheory.BooneHigman.BinaryCategory
+import GroupTheory.BooneHigman.AdjacentPermutations
 
 namespace OAI
 

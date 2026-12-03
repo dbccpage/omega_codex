@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.StretchPriceUpper
+import LinearAlgebra.SpectralBooks.StretchPriceUpper
 
 /-! # Selecting a common product summand in the permutation stretch
 

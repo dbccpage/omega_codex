@@ -1,7 +1,7 @@
-import combinatorics.progression_coloring.AnchoredPatternDefinitions
-import combinatorics.progression_coloring.AdaptiveMeshBreakpoints
-import combinatorics.progression_coloring.LabelIncidences
-import combinatorics.progression_coloring.ComparisonOutputs
+import Combinatorics.ProgressionColoring.AnchoredPatternDefinitions
+import Combinatorics.ProgressionColoring.AdaptiveMeshBreakpoints
+import Combinatorics.ProgressionColoring.LabelIncidences
+import Combinatorics.ProgressionColoring.ComparisonOutputs
 
 namespace OAI
 

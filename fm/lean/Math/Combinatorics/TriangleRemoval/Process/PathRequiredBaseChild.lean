@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PathRequired
-import combinatorics.triangle_removal.queries.JointMarkedQuery
+import Combinatorics.TriangleRemoval.Process.PathRequired
+import Combinatorics.TriangleRemoval.Queries.JointMarkedQuery
 
 namespace OAI
 

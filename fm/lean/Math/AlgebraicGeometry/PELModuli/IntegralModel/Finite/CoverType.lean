@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.FunctionDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.FunctionDescent
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Noetherian

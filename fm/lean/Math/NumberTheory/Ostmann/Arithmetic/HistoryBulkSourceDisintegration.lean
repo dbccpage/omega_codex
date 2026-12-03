@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceDisintegrationMass
-import number_theory.ostmann.arithmetic.HistoryBulkSourceDisintegrationPermutation
-import number_theory.ostmann.arithmetic.HistoryBulkSourceDisintegrationSelectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceDisintegrationMass
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceDisintegrationPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceDisintegrationSelectedDefs
 
 namespace OAI
 

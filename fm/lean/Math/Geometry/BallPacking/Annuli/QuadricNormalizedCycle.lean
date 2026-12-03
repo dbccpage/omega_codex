@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.QuadricCylinderChart
+import Geometry.BallPacking.Annuli.QuadricCylinderChart
 
 namespace OAI
 

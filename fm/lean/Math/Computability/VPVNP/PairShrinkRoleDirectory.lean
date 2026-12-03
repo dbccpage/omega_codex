@@ -1,5 +1,5 @@
-import computability.vpvnp.PairOutputRowDirectory
-import computability.vpvnp.PairTraversalRoleDispatch
+import Computability.VPVNP.PairOutputRowDirectory
+import Computability.VPVNP.PairTraversalRoleDispatch
 
 /-!
 # Decoding a shrinking visit from the popped row address

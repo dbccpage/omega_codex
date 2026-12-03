@@ -1,5 +1,5 @@
-import probability.sle.loewner.FutureSlitDomain
-import probability.sle.loewner.InitialChartNormalization
+import Probability.SLE.Loewner.FutureSlitDomain
+import Probability.SLE.Loewner.InitialChartNormalization
 
 namespace OAI
 

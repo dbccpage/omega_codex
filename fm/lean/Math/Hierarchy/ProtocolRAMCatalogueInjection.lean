@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalogueAlignment
-import hierarchy.ProtocolRAMCataloguePruning
+import Hierarchy.ProtocolRAMCatalogueAlignment
+import Hierarchy.ProtocolRAMCataloguePruning
 
 namespace OAI
 /-! # Positive terminal rows retain their original injective catalogue ordinals -/

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSMomentConstants
+import Computability.MaxCut.Games.KMSMomentConstants
 
 namespace OAI
 

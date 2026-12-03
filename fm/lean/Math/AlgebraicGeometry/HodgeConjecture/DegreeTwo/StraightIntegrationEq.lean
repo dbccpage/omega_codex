@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PeriodEdges
-import algebraic_topology.de_rham.comparison.SmoothSimplexIntegration
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PeriodEdges
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexIntegration
 
 /-! # Straight Integration Eq -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.NetSmoothing
+import GroupTheory.PolycyclicRecognition.Geometry.NetSmoothing
 import Mathlib.SetTheory.Cardinal.Order
 
 namespace OAI

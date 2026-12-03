@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.GlobalDomainConnected
-import algebraic_geometry.formal_geometry.completion.IntegralIdempotents
-import algebraic_geometry.formal_geometry.completion.GlobalIdempotentExt
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalDomainConnected
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralIdempotents
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalIdempotentExt
 
 /-! # Clopen Idempotents -/
 

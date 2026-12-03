@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexLevelLocator
-import computability.vpvnp.PairSimulationTerminalSplice
+import Computability.VPVNP.PairVertexLevelLocator
+import Computability.VPVNP.PairSimulationTerminalSplice
 
 /-! # Read footprint of the traversal-level locator -/
 

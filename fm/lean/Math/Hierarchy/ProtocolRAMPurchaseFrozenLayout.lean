@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPurchaseShelfGeometry
-import hierarchy.ProtocolRAMPurchaseKey
-import hierarchy.ProtocolRAMPurchaseFrozenCount
-import hierarchy.ProtocolRAMPurchaseCapacity
+import Hierarchy.ProtocolRAMPurchaseShelfGeometry
+import Hierarchy.ProtocolRAMPurchaseKey
+import Hierarchy.ProtocolRAMPurchaseFrozenCount
+import Hierarchy.ProtocolRAMPurchaseCapacity
 
 namespace OAI
 /-! # Disjoint memory ranges for all signs at one common price snapshot -/

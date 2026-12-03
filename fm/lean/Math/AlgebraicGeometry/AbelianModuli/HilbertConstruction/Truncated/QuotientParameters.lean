@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientParameters
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
 
 /-! # Quotient Parameters -/

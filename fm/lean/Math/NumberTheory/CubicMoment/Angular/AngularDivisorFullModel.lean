@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularDivisorNoncubeTotal
-import number_theory.cubic_moment.angular.AngularHeightDivisorBounds
-import number_theory.cubic_moment.angular.AngularDivisorModelAsymptotic
-import number_theory.cubic_moment.estimates.CommonOuterLogSaving
+import NumberTheory.CubicMoment.Angular.AngularDivisorNoncubeTotal
+import NumberTheory.CubicMoment.Angular.AngularHeightDivisorBounds
+import NumberTheory.CubicMoment.Angular.AngularDivisorModelAsymptotic
+import NumberTheory.CubicMoment.Estimates.CommonOuterLogSaving
 
 namespace OAI
 

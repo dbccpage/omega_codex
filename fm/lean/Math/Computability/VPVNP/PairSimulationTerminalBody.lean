@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalLink
+import Computability.VPVNP.PairSimulationTerminalLink
 
 /-!
 # Exact finite-fuel semantics inside a terminal worker

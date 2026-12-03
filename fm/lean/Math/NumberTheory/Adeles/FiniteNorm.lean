@@ -1,4 +1,4 @@
-import number_theory.adeles.LocalIntegers
+import NumberTheory.Adeles.LocalIntegers
 
 /-! # Finite Norm -/
 

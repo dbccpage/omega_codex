@@ -1,6 +1,6 @@
-import probability.free_ising.critical.Comparison
-import probability.free_ising.trees.CoupledPathDrift
-import probability.free_ising.trees.Shells
+import Probability.FreeIsing.Critical.Comparison
+import Probability.FreeIsing.Trees.CoupledPathDrift
+import Probability.FreeIsing.Trees.Shells
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSections
 
 /-! # Multiplication Product -/
 

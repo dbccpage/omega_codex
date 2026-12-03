@@ -1,4 +1,4 @@
-import hierarchy.TaggedWirePaidRoleRead
+import Hierarchy.TaggedWirePaidRoleRead
 
 namespace OAI
 /-! # Both numerical halves of the physical endpoint role -/

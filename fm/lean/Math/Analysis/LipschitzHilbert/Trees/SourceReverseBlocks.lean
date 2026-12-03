@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ShiftedBlocks
-import analysis.lipschitz_hilbert.trees.SourceBlockLineGrid
-import analysis.lipschitz_hilbert.trees.SourceStoppedIntegral
+import Analysis.LipschitzHilbert.Estimates.ShiftedBlocks
+import Analysis.LipschitzHilbert.Trees.SourceBlockLineGrid
+import Analysis.LipschitzHilbert.Trees.SourceStoppedIntegral
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

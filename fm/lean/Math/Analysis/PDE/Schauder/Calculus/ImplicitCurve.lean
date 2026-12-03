@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.Implicit
+import Analysis.PDE.Dirichlet.Rough.Boundary.Implicit
 
 open Set Filter
 open scoped Topology ContDiff

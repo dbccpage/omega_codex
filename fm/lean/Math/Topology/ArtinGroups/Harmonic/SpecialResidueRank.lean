@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.ResidueZeroLowerIso
+import Topology.ArtinGroups.Harmonic.ResidueZeroLowerIso
 
 namespace OAI
 

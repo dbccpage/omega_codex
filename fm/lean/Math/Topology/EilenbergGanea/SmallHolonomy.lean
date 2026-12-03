@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.WordEquations
-import group_theory.right_angled_artin.ResidualFiniteness
+import Topology.EilenbergGanea.WordEquations
+import GroupTheory.RightAngledArtin.ResidualFiniteness
 import Mathlib.Topology.Compactness.Compact
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELWeilAdjointTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.PELWeilSelfDuality
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedPairing
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELWeilAdjointTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELWeilSelfDuality
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedPairing
 
 /-! # Geometric Weil Balance -/
 

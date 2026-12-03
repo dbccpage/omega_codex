@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalRouteGeometry
-import analysis.hard_sphere.allocation.PhysicalBranchLaw
-import analysis.hard_sphere.geometry.PhysicalGeometry
+import Analysis.HardSphere.Allocation.PhysicalRouteGeometry
+import Analysis.HardSphere.Allocation.PhysicalBranchLaw
+import Analysis.HardSphere.Geometry.PhysicalGeometry
 
 namespace OAI
 

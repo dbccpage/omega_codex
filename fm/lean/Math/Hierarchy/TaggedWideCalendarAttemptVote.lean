@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideCalendarAttemptAt
-import hierarchy.TaggedWideSelectedSignedWidths
-import hierarchy.TaggedWideSelectedSignedBounds
-import hierarchy.TaggedWideSelectedSignedEntry
-import hierarchy.TaggedWideSelectedSignedFields
-import hierarchy.TaggedWideSelectedSignedBits
+import Hierarchy.TaggedWideCalendarAttemptAt
+import Hierarchy.TaggedWideSelectedSignedWidths
+import Hierarchy.TaggedWideSelectedSignedBounds
+import Hierarchy.TaggedWideSelectedSignedEntry
+import Hierarchy.TaggedWideSelectedSignedFields
+import Hierarchy.TaggedWideSelectedSignedBits
 
 namespace OAI
 /-! # Measuring the real signed row on its two funded chronological apertures -/

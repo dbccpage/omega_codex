@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateReindex
-import number_theory.padic_hodge.integral_comparison.principal.OpenCover
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateReindex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OpenCover
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Etale Coordinates -/

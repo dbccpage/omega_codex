@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.FullLattice
-import number_theory.duke_prime_degree.arithmetic.Arithmetic
+import NumberTheory.DukePrimeDegree.Arithmetic.FullLattice
+import NumberTheory.DukePrimeDegree.Arithmetic.Arithmetic
 import Mathlib.GroupTheory.IndexNSmul
 import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 import Mathlib.Analysis.SpecialFunctions.Sqrt

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FreeActualCovariance
+import Analysis.Commutator.FreeActualCovariance
 
 namespace OAI
 

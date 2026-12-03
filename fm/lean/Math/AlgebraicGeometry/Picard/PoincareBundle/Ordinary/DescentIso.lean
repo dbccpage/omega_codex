@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
 
 /-! # Descent Iso -/
 

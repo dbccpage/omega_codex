@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.Faithfulness
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.Transport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.Faithfulness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.Transport
 
 /-! # Transport Faithfulness -/
 

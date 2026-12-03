@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.PressureMean
+import Probability.InvariantIsing.Pressure.PressureMean
 
 namespace OAI
 

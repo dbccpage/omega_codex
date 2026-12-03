@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.GreedyOutputExpected
-import combinatorics.k_median_recovery.recovery.Score
+import Combinatorics.KMedianRecovery.Recovery.GreedyOutputExpected
+import Combinatorics.KMedianRecovery.Recovery.Score
 
 namespace OAI
 

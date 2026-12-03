@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.trajectories.FallingMoment
+import Probability.BinarySweep.Trajectories.FallingMoment
 
 namespace OAI
 

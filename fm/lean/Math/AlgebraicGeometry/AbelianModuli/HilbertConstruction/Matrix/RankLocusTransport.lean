@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankKernelClassifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankKernelClassifier
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Rank Locus Transport -/

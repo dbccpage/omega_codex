@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Planarity
+import GroupTheory.Hyperbolic.Planarity
 
 namespace OAI
 

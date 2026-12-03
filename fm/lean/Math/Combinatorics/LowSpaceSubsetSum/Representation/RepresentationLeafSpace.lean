@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationScheduleQueries
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationScheduleQueries
 
 namespace OAI
 

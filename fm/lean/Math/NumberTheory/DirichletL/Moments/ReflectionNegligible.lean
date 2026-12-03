@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ReflectionTails
+import NumberTheory.DirichletL.Moments.ReflectionTails
 
 namespace OAI
 

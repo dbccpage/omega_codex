@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.LieWordDifference
-import group_theory.polycyclic_recognition.algebra.CollinearDynkin
-import group_theory.polycyclic_recognition.algebra.FilteredBijection
+import GroupTheory.PolycyclicRecognition.Geometry.LieWordDifference
+import GroupTheory.PolycyclicRecognition.Algebra.CollinearDynkin
+import GroupTheory.PolycyclicRecognition.Algebra.FilteredBijection
 
 namespace OAI
 

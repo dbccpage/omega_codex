@@ -1,5 +1,5 @@
-import geometry.nodal_sets.spectral.FiniteEigenframeCaptureLemmas
-import geometry.nodal_sets.spectral.SphereIndexedRayleigh
+import Geometry.NodalSets.Spectral.FiniteEigenframeCaptureLemmas
+import Geometry.NodalSets.Spectral.SphereIndexedRayleigh
 
 namespace OAI
 

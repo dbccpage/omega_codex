@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalBands
-import combinatorics.sharp_ramsey.trees.ChronologicalOrder
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalBands
+import Combinatorics.SharpRamsey.Trees.ChronologicalOrder
 
 namespace OAI
 

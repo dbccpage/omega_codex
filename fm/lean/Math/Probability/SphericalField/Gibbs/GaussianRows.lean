@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.MarkMeasure
+import Probability.SphericalField.Poisson.MarkMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.Chebyshev
-import number_theory.ostmann.preliminaries.TailStability
+import NumberTheory.Ostmann.Preliminaries.TailStability
 
 namespace OAI
 

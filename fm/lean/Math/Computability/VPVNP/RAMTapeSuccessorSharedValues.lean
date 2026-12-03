@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSuccessorValues
-import computability.vpvnp.RAMValidatorSuccessor
+import Computability.VPVNP.RAMTapeSuccessorValues
+import Computability.VPVNP.RAMValidatorSuccessor
 
 /-!
 # Successor registers on the shared bits of a RAM transcript

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealWeakJetPairings
-import geometry.nodal_sets.elliptic.RealWeakJetProducts
+import Geometry.NodalSets.Elliptic.RealWeakJetPairings
+import Geometry.NodalSets.Elliptic.RealWeakJetProducts
 
 namespace OAI
 

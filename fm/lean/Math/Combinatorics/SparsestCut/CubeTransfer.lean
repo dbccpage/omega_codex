@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.CubeGeometry
+import Combinatorics.SparsestCut.CubeGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.StructuredWeightScaling
-import number_theory.cubic_moment.estimates.CommonBalancedStructuredMoment
+import NumberTheory.CubicMoment.Estimates.StructuredWeightScaling
+import NumberTheory.CubicMoment.Estimates.CommonBalancedStructuredMoment
 
 namespace OAI
 

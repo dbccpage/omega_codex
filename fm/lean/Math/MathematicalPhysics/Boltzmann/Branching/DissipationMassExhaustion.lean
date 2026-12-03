@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.ClippedProductionLimit
-import mathematical_physics.boltzmann.collision.CollisionConservation
+import MathematicalPhysics.Boltzmann.Branching.ClippedProductionLimit
+import MathematicalPhysics.Boltzmann.Collision.CollisionConservation
 
 namespace OAI
 

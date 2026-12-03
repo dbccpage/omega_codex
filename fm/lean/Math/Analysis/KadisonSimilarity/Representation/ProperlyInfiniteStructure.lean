@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.representation.ConcretePredualDuality
-import analysis.kadison_similarity.representation.ProperlyInfiniteEstimate
-import analysis.kadison_similarity.derivation.DicksonDischarge
-import analysis.bounded_hochschild.ProperlyInfiniteIsometries
+import Analysis.KadisonSimilarity.Representation.ConcretePredualDuality
+import Analysis.KadisonSimilarity.Representation.ProperlyInfiniteEstimate
+import Analysis.KadisonSimilarity.Derivation.DicksonDischarge
+import Analysis.BoundedHochschild.ProperlyInfiniteIsometries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.AffineProfileGluing
-import group_theory.polycyclic_recognition.geometry.FlowNeighborhoods
+import GroupTheory.PolycyclicRecognition.Analysis.AffineProfileGluing
+import GroupTheory.PolycyclicRecognition.Geometry.FlowNeighborhoods
 import Mathlib.Topology.Algebra.Module.LocallyConvex
 
 namespace OAI

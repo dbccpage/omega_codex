@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.EigenlineCones
+import GroupTheory.PolycyclicRecognition.Algebra.EigenlineCones
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

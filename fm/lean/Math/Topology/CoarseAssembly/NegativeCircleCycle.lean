@@ -1,6 +1,6 @@
-import topology.coarse_assembly.EssentialCommutant
-import topology.coarse_assembly.ShiftIndex
-import topology.coarse_assembly.RawCycleIndex
+import Topology.CoarseAssembly.EssentialCommutant
+import Topology.CoarseAssembly.ShiftIndex
+import Topology.CoarseAssembly.RawCycleIndex
 
 namespace OAI
 

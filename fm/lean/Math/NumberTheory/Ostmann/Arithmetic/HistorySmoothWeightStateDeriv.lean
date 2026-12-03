@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightBinsDeriv
-import number_theory.ostmann.arithmetic.HistorySmoothWeightExprFourier
-import number_theory.ostmann.arithmetic.HistorySmoothWeightPeriod
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightBinsDeriv
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightExprFourier
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightPeriod
 
 namespace OAI
 

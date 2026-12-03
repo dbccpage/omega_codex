@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.CommonSmallProjections
-import measure_theory.falconer.estimates.RowRegularity
+import MeasureTheory.Falconer.Geometry.CommonSmallProjections
+import MeasureTheory.Falconer.Estimates.RowRegularity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorResidentInput
+import ThreeFlat.Diagonal.CompressorResidentInput
 
 namespace OAI
 /-! # Concrete successor write intervals and the recorded shrink-step input frame -/

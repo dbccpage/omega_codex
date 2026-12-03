@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.DetectorPlainStateDictionary
-import number_theory.dirichlet_l.moments.DetectorPlainCapacity
-import number_theory.dirichlet_l.energy.Bands
-import number_theory.dirichlet_l.hecke.DetectorRawBranches
+import NumberTheory.DirichletL.Moments.DetectorPlainStateDictionary
+import NumberTheory.DirichletL.Moments.DetectorPlainCapacity
+import NumberTheory.DirichletL.Energy.Bands
+import NumberTheory.DirichletL.Hecke.DetectorRawBranches
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.PoleLine
-import algebraic_geometry.quotients.finite_descent.PoleLine
-import algebraic_geometry.quotients.finite_descent.PoleIdealEq
-import algebraic_geometry.quotients.finite_descent.ModuleRestrictionIs
+import NumberTheory.PadicHodge.GeometricComparison.PoleLine
+import AlgebraicGeometry.Quotients.FiniteDescent.PoleLine
+import AlgebraicGeometry.Quotients.FiniteDescent.PoleIdealEq
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleRestrictionIs
 
 /-! # Pole Section Eq -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStencilSlots
-import hierarchy.DescentResetStencilTables
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentResetStencilSlots
+import Hierarchy.DescentResetStencilTables
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Physical literal columns for every finite reset stencil reader -/

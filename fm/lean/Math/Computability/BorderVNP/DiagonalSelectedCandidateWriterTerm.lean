@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedCandidateWriterLookup
+import Computability.BorderVNP.DiagonalSelectedCandidateWriterLookup
 
 /-! # Applying the selected writer lookup to a concrete physical site -/
 

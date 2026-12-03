@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineBundleIsoFrames
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineBundleIsoFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassKernel
 
 /-! # Pullback Difference -/
 

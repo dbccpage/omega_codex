@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.PoissonComparison
+import NumberTheory.DirichletL.QuadraticSieve.PoissonComparison
 
 namespace OAI
 

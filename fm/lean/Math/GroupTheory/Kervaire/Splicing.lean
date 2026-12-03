@@ -1,4 +1,4 @@
-import group_theory.kervaire.Circles
+import GroupTheory.Kervaire.Circles
 
 namespace OAI
 

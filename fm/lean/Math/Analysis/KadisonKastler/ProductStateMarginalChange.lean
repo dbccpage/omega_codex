@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CyclicStateCompression
+import Analysis.KadisonKastler.CyclicStateCompression
 
 namespace OAI
 

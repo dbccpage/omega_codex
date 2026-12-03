@@ -1,5 +1,5 @@
-import analysis.metric_entropy.FormContraction
-import analysis.metric_entropy.PartitionGraph
+import Analysis.MetricEntropy.FormContraction
+import Analysis.MetricEntropy.PartitionGraph
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

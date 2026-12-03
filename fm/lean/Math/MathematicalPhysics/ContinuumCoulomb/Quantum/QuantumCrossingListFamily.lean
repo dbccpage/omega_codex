@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingListBlock
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingListBlock
 
 namespace OAI
 

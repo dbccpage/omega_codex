@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarMean
+import Geometry.HyperbolicGroups.StarMean
 
 namespace OAI
 

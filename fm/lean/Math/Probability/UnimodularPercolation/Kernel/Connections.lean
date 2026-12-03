@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.kernel.Covariance
+import Probability.UnimodularPercolation.Kernel.Covariance
 
 namespace OAI
 

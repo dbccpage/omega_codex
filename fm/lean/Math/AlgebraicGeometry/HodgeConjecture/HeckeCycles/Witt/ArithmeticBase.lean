@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.LiftBase
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QadicModelMap
-import algebraic_geometry.pel_moduli.cm_points.Models
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.LiftBase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QadicModelMap
+import AlgebraicGeometry.PELModuli.CMPoints.Models
 import Mathlib.RingTheory.Localization.FractionRing
 
 /-! # Arithmetic Base -/

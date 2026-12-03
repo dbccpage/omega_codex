@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.PropertyOpenMaximality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.PropertyOpenMaximality
 
 /-! # Smooth Dimension Open -/
 

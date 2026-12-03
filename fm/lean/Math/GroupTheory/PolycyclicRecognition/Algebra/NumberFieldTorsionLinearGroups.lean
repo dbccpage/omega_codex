@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RationalTorsionLinearGroups
+import GroupTheory.PolycyclicRecognition.Algebra.RationalTorsionLinearGroups
 import Mathlib.LinearAlgebra.Dimension.Finite
 
 namespace OAI

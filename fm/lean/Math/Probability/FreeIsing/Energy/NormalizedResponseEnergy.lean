@@ -1,4 +1,4 @@
-import probability.free_ising.energy.NormalizedResponseLimit
+import Probability.FreeIsing.Energy.NormalizedResponseLimit
 
 namespace OAI
 

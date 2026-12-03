@@ -1,5 +1,5 @@
-import geometry.relativity.cks.BendingProfiles
-import geometry.relativity.cks.RadialPrimitive
+import Geometry.Relativity.CKS.BendingProfiles
+import Geometry.Relativity.CKS.RadialPrimitive
 
 namespace OAI
 

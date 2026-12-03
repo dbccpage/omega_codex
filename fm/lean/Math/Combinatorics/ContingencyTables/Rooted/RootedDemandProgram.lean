@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedForestCatalog
-import combinatorics.contingency_tables.rooted.RootedComponentCode
+import Combinatorics.ContingencyTables.Rooted.RootedForestCatalog
+import Combinatorics.ContingencyTables.Rooted.RootedComponentCode
 
 namespace OAI
 

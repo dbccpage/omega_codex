@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.MonoRecognition
-import algebraic_geometry.hilbert_scheme.presentations.SubfunctorRepresentations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.MonoRecognition
+import AlgebraicGeometry.HilbertScheme.Presentations.SubfunctorRepresentations
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
 
 /-! # Pullback Locus Recognition -/

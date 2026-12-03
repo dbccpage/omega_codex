@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualComparableDepthSum
-import measure_theory.falconer.angular.ActualFarStationaryReduction
+import MeasureTheory.Falconer.Estimates.ActualComparableDepthSum
+import MeasureTheory.Falconer.Angular.ActualFarStationaryReduction
 
 namespace OAI
 

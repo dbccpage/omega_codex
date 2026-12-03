@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomogenizedAffineChart
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Projective
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomogenizedAffineChart
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Projective
 
 /-! # Homogenized Projective Closure -/
 

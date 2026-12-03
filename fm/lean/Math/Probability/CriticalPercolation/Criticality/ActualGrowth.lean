@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.GrowthProcess
-import probability.critical_percolation.gluing.StoredPrediction
+import Probability.CriticalPercolation.Criticality.GrowthProcess
+import Probability.CriticalPercolation.Gluing.StoredPrediction
 
 namespace OAI
 

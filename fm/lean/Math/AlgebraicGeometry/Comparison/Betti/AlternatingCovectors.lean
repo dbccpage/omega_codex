@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.Wedge
+import AlgebraicGeometry.Comparison.Betti.Smooth.Wedge
 
 /-! # Alternating Covectors -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.FullH2
-import group_theory.simple_amenable.simplicial.TranslationCoinvariants
+import GroupTheory.SimpleAmenable.Homology.FullH2
+import GroupTheory.SimpleAmenable.Simplicial.TranslationCoinvariants
 
 namespace OAI
 

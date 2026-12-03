@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Topology
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Topology
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Functions Separation -/

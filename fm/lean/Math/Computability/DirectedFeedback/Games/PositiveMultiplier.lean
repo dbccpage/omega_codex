@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.analysis.MatrixEnergy
+import Computability.DirectedFeedback.Analysis.MatrixEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.PreparedFullChartNativeDetection
+import Combinatorics.Progressions.Geometry.PreparedFullChartNativeDetection
 
 namespace OAI
 

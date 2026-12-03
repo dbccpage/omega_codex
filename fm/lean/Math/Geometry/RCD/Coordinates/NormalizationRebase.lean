@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FiniteNormalizerGrowth
+import Geometry.RCD.Coordinates.FiniteNormalizerGrowth
 
 namespace OAI
 

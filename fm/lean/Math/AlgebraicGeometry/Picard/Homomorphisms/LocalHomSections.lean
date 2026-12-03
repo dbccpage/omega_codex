@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.GlobalHomSections
-import algebraic_geometry.picard.homomorphisms.InternalHomRestriction
+import AlgebraicGeometry.Picard.Homomorphisms.GlobalHomSections
+import AlgebraicGeometry.Picard.Homomorphisms.InternalHomRestriction
 
 /-! # Local Hom Sections -/
 

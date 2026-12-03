@@ -1,4 +1,4 @@
-import algebraic_geometry.commuting_derivations.LocalizationSetup
+import AlgebraicGeometry.CommutingDerivations.LocalizationSetup
 import Mathlib.Algebra.CharP.Algebra
 
 namespace OAI

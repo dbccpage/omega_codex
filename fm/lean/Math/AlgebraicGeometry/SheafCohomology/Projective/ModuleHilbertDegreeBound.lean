@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.IntegerHilbertDegreeBound
-import algebraic_geometry.sheaf_cohomology.projective.GradedCyclicFinrank
+import AlgebraicGeometry.SheafCohomology.Projective.IntegerHilbertDegreeBound
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCyclicFinrank
 
 /-! # Module Hilbert Degree Bound -/
 

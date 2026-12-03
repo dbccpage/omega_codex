@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexFrameData
+import Computability.VPVNP.PairVertexFrameData
 
 /-! # Preserving the common frame while running the cursor's private stack -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SourceTemplatePrefixData
+import NumberTheory.Ostmann.Characters.SourceTemplatePrefixData
 
 namespace OAI
 

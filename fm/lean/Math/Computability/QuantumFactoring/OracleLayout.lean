@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RegisterBasis
-import computability.quantum_factoring.BooleanOracle
+import Computability.QuantumFactoring.RegisterBasis
+import Computability.QuantumFactoring.BooleanOracle
 
 namespace OAI
 

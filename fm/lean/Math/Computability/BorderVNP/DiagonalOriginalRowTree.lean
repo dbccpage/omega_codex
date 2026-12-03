@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenAdaptiveFlatten
+import Computability.BorderVNP.ShortenAdaptiveFlatten
 
 /-! # Fixed numeric names of original ports in a physical row history
 

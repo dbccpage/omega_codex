@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Basic
+import Optimization.LinearProgramming.Compression.Basic
 import Mathlib.Algebra.GCDMonoid.FinsetLemmas
 import Mathlib.Data.Int.Interval
 import Mathlib.Data.Matrix.Mul

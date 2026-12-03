@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCrystallineEquiv
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallinePullbackCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCrystallineEquiv
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallinePullbackCoordinates
 
 /-! # Integral Crystalline Rational -/
 

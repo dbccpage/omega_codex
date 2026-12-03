@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedActorRaster
-import hierarchy.DescentReentryCommonBlocks
+import Hierarchy.DescentPackedActorRaster
+import Hierarchy.DescentReentryCommonBlocks
 
 namespace OAI
 /-! # Authentic reset-bank occupancy of trunks, rotor boards and exceptional trees -/

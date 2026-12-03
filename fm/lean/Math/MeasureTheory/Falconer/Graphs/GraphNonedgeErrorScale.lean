@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphNonedgeGradient
+import MeasureTheory.Falconer.Graphs.GraphNonedgeGradient
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.CStarQuotients
-import analysis.bounded_hochschild.TracialModulus
+import Analysis.BoundedHochschild.CStarQuotients
+import Analysis.BoundedHochschild.TracialModulus
 
 namespace OAI
 

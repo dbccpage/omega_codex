@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedOuterCompilerRows
-import computability.border_vnp.PackedHistorySignFree
+import Computability.BorderVNP.PackedOuterCompilerRows
+import Computability.BorderVNP.PackedHistorySignFree
 
 /-! # Positive weights of private assignments in the attained terminal cells
 

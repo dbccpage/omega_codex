@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.PotentialBounds
+import MathematicalPhysics.BFSS.PotentialBounds
 
 namespace OAI
 

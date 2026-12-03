@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedSplitContribution
+import Hierarchy.DescentPackedSplitContribution
 
 namespace OAI
 /-! # Local dictionaries for descending real split layers in the packed common host -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CoarseEquivalence
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseEquivalence
 import Mathlib.LinearAlgebra.Pi
 
 namespace OAI

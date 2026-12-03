@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryFixedDenominator
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryFixedDenominator
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

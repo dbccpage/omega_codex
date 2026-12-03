@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.CylinderAttraction
+import Dynamics.EntropyCounterexample.CylinderAttraction
 
 namespace OAI
 

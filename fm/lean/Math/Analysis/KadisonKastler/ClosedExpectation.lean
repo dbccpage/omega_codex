@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionNormalWords
+import Analysis.KadisonKastler.ProjectionNormalWords
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Tactic.LinearCombination
 

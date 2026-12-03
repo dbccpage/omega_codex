@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleRoucheInput
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleRoucheInput
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Algebra.Polynomial.Roots
 

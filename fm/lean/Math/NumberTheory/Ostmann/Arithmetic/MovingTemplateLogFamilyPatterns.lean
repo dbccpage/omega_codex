@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingTemplateExternalMultiplier
-import number_theory.ostmann.arithmetic.MovingMatchedExteriorWeight
-import number_theory.ostmann.arithmetic.MovingBulkPairedCutoffs
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateExternalMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingMatchedExteriorWeight
+import NumberTheory.Ostmann.Arithmetic.MovingBulkPairedCutoffs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeSkeleton
-import geometry.hyperbolic_groups.MacroCertificate
+import Geometry.HyperbolicGroups.ConeSkeleton
+import Geometry.HyperbolicGroups.MacroCertificate
 
 namespace OAI
 

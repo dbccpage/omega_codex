@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ShrinkHiddenPackets
-import computability.multitape_weak_eth.ShrinkHiddenCapacity
-import computability.multitape_weak_eth.HistoryChildren
+import Computability.MultitapeWeakETH.ShrinkHiddenPackets
+import Computability.MultitapeWeakETH.ShrinkHiddenCapacity
+import Computability.MultitapeWeakETH.HistoryChildren
 
 /-! # The ordered hidden-field parser on actual chronological shrinking occurrences -/
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.RetainedTubeSausage
+import Probability.SLE.Gauge.RetainedTubeSausage
 
 namespace OAI
 

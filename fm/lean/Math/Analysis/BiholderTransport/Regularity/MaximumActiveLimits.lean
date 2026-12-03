@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MaximumDiagonal
+import Analysis.BiholderTransport.Regularity.MaximumDiagonal
 
 namespace OAI
 

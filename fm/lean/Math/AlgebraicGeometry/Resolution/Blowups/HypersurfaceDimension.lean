@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NeighborhoodCoefficientOrder
-import algebraic_geometry.resolution.blowups.coordinate.Regularity
+import AlgebraicGeometry.Resolution.Blowups.NeighborhoodCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Regularity
 import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
 
 /-! # Hypersurface Dimension -/

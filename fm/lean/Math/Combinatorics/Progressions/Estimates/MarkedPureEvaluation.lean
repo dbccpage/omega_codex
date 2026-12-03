@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.NormalizedMarkedPhase
+import Combinatorics.Progressions.Polynomial.NormalizedMarkedPhase
 
 namespace OAI
 

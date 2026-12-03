@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PrincipalSplit
-import number_theory.dirichlet_l.detector.FiniteProductBounds
+import NumberTheory.DirichletL.Detector.PrincipalSplit
+import NumberTheory.DirichletL.Detector.FiniteProductBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_controlled.BaseChangeCharts
-import algebraic_geometry.resolution.blowups.ChosenGlobalReesCover
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.BaseChangeCharts
+import AlgebraicGeometry.Resolution.Blowups.ChosenGlobalReesCover
 
 /-! # Etale Blowup Cover -/
 

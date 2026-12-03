@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.DerivationHom
-import algebraic_geometry.resolution.blowups.LogarithmicFiltration
+import AlgebraicGeometry.Resolution.Blowups.Etale.DerivationHom
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicFiltration
 
 /-! # Explicit Logarithmic Derivation Pullback -/
 

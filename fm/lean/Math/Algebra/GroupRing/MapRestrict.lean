@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.BFSTree
+import Algebra.GroupRing.BFSTree
 
 namespace OAI
 

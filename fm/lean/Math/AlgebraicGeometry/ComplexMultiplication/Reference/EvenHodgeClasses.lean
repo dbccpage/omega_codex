@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.RationalHodgePurity
-import algebraic_geometry.complex_multiplication.reference.RationalCoefficientComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.RationalHodgePurity
+import AlgebraicGeometry.ComplexMultiplication.Reference.RationalCoefficientComparison
 
 /-! # Even Hodge Classes -/
 

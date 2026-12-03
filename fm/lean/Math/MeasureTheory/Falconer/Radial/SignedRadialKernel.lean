@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.SignedStationary
+import MeasureTheory.Falconer.Fourier.SignedStationary
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitBirdStep
-import optimization.linear_programming.lattice.BitMatrixWord
-import optimization.linear_programming.compression.Elimination
+import Optimization.LinearProgramming.Lattice.BitBirdStep
+import Optimization.LinearProgramming.Lattice.BitMatrixWord
+import Optimization.LinearProgramming.Compression.Elimination
 
 /-! ## Polynomial growth of the complete words traversed by the Bird determinant loop
 

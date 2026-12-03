@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorGreedySweep
-import three_flat.diagonal.CompressorOffsetTemplate
-import three_flat.diagonal.ShrinkCursorLayout
+import ThreeFlat.Diagonal.CompressorGreedySweep
+import ThreeFlat.Diagonal.CompressorOffsetTemplate
+import ThreeFlat.Diagonal.ShrinkCursorLayout
 
 namespace OAI
 /-! # Four old immutable column reads used by the in-place binary coloring and offset scans -/

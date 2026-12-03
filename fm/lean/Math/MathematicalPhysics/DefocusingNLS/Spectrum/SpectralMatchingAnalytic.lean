@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchingMatrix
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchingMatrix
 
 namespace OAI
 

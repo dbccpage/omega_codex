@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.FinalCupZeros
+import Combinatorics.PolynomialVacuum.Algebra.FinalCupZeros
 
 namespace OAI
 

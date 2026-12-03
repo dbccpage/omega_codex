@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.CompressionIntegral
-import analysis.rcd_heat.EntropyWassersteinGeodesic
+import Analysis.RCDHeat.CompressionIntegral
+import Analysis.RCDHeat.EntropyWassersteinGeodesic
 
 namespace OAI
 

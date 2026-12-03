@@ -1,5 +1,5 @@
-import probability.spanning_forest.AlgebraicCycleSpace
-import probability.spanning_forest.GraphCoordinateTruncation
+import Probability.SpanningForest.AlgebraicCycleSpace
+import Probability.SpanningForest.GraphCoordinateTruncation
 
 namespace OAI
 

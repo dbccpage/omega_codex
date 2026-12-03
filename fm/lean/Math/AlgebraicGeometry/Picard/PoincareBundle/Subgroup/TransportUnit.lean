@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.NormalizedTranslationUnit
+import AlgebraicGeometry.Picard.PoincareBundle.NormalizedTranslationUnit
 
 /-! # Transport Unit -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.SamplerCost
-import computability.min_uncut.search.RationalDenominatorArithmetic
+import Computability.MinUncut.Estimates.SamplerCost
+import Computability.MinUncut.Search.RationalDenominatorArithmetic
 
 namespace OAI
 

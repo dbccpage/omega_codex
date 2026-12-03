@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalRetainedSpace
+import Hierarchy.DescentOriginalRetainedSpace
 
-import hierarchy.DescentUniformRetainedControls
+import Hierarchy.DescentUniformRetainedControls
 
 namespace OAI
 /-! # Two target-dependent donor selections and their paid compact placements -/

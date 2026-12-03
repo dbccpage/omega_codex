@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitProbeCodes
-import optimization.linear_programming.lattice.BitProbe
+import Optimization.LinearProgramming.Lattice.BitProbeCodes
+import Optimization.LinearProgramming.Lattice.BitProbe
 
 /-! Finite stack operations for tagged requests, completed probes, and zero rows. -/
 namespace OAI

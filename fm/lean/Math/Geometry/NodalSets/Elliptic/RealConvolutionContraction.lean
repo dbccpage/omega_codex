@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCompactH1Approximation
-import geometry.nodal_sets.elliptic.RealCompactL2
+import Geometry.NodalSets.Elliptic.RealCompactH1Approximation
+import Geometry.NodalSets.Elliptic.RealCompactL2
 
 namespace OAI
 

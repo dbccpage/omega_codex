@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.StableShift
+import RingTheory.Tachikawa.StableShift
 
 namespace OAI
 

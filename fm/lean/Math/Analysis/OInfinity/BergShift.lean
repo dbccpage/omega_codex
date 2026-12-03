@@ -1,4 +1,4 @@
-import analysis.o_infinity.BergSeam
+import Analysis.OInfinity.BergSeam
 
 namespace OAI
 

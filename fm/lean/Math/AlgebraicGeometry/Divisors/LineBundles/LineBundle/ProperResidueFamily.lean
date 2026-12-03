@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueContribution
-import algebraic_geometry.divisors.line_bundles.ResidueBoundaryAddition
-import algebraic_geometry.divisors.line_bundles.global.NormalReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueContribution
+import AlgebraicGeometry.Divisors.LineBundles.ResidueBoundaryAddition
+import AlgebraicGeometry.Divisors.LineBundles.Global.NormalReciprocity
 
 /-! # Proper Residue Family -/
 

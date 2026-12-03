@@ -1,4 +1,4 @@
-import analysis.matrix_scaling.Minimizer
+import Analysis.MatrixScaling.Minimizer
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.Complex.RealDeriv

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.PopulationRates
+import LinearAlgebra.MatrixMultiplication.JointExtraction.PopulationRates
 
 namespace OAI
 

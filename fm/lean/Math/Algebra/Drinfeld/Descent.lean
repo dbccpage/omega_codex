@@ -1,4 +1,4 @@
-import algebra.drinfeld.Pentagon
+import Algebra.Drinfeld.Pentagon
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.charge.Model
-import analysis.laughlin.fock.Coordinates
+import Analysis.Laughlin.Charge.Model
+import Analysis.Laughlin.Fock.Coordinates
 
 namespace OAI
 

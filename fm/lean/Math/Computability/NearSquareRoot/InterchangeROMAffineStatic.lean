@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAffineLag
-import computability.near_square_root.InterchangeROMAddressEffective
+import Computability.NearSquareRoot.InterchangeROMAffineLag
+import Computability.NearSquareRoot.InterchangeROMAddressEffective
 
 /-! # Effective ROM generation of affine coefficients and carry classes -/
 

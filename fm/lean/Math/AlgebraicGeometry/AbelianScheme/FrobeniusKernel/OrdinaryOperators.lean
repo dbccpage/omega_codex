@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotient
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedY
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedZ
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotient
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedY
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedZ
 
 /-! # Ordinary Operators -/
 

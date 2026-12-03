@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaleTelescopes
+import Dynamics.StandardMap.ScaleTelescopes
 
 namespace OAI
 

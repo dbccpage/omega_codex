@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.queries.QueryLocalRefinement
-import combinatorics.edit_approximation.queries.QuerySelectorCost
-import combinatorics.edit_approximation.queries.QueryLocalFinishCost
-import combinatorics.edit_approximation.queries.QueryHistoryBufferCost
-import combinatorics.edit_approximation.queries.QuerySharedInputCost
-import combinatorics.edit_approximation.queries.QueryRefinementWorkBound
+import Combinatorics.EditApproximation.Queries.QueryLocalRefinement
+import Combinatorics.EditApproximation.Queries.QuerySelectorCost
+import Combinatorics.EditApproximation.Queries.QueryLocalFinishCost
+import Combinatorics.EditApproximation.Queries.QueryHistoryBufferCost
+import Combinatorics.EditApproximation.Queries.QuerySharedInputCost
+import Combinatorics.EditApproximation.Queries.QueryRefinementWorkBound
 
 namespace OAI
 

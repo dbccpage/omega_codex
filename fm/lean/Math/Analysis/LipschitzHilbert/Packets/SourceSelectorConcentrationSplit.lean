@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledCrossResidual
-import analysis.lipschitz_hilbert.trees.SourceResidualVariation
-import analysis.lipschitz_hilbert.estimates.VariationDifference
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCrossResidual
+import Analysis.LipschitzHilbert.Trees.SourceResidualVariation
+import Analysis.LipschitzHilbert.Estimates.VariationDifference
 
 namespace OAI
 

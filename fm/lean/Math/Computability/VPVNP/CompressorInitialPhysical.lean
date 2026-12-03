@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorInitialOnline
-import computability.vpvnp.CompressorInitialConverse
+import Computability.VPVNP.CompressorInitialOnline
+import Computability.VPVNP.CompressorInitialConverse
 
 /-!
 # The actual initial cursor prefix of the finite pair-ABI descriptor program

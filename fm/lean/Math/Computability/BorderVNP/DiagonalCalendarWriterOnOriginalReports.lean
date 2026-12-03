@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarOriginalFieldWriter
-import computability.border_vnp.DiagonalCalendarRegisteredSiteOperator
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarOriginalFieldWriter
+import Computability.BorderVNP.DiagonalCalendarRegisteredSiteOperator
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
 
 /-! # The issued writers of an original report family -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularFourSpatialIntegral
-import measure_theory.falconer.angular.AngularCellKernels
+import MeasureTheory.Falconer.Angular.AngularFourSpatialIntegral
+import MeasureTheory.Falconer.Angular.AngularCellKernels
 
 namespace OAI
 

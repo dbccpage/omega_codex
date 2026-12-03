@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.TrivialEtaleProduct
-import algebraic_geometry.isogenies.neighbor_counting.PulledMultiplicativeFactorInclusion
-import algebraic_geometry.isogenies.neighbor_counting.ActiveMultiplicativeTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.TrivialEtaleProduct
+import AlgebraicGeometry.Isogenies.NeighborCounting.PulledMultiplicativeFactorInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveMultiplicativeTransport
 
 /-! # Multiplicative Kernel -/
 

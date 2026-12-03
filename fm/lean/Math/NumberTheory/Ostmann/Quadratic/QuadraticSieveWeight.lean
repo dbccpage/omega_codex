@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
-import number_theory.ostmann.quadratic.QuadraticSieveFinite
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveFinite
 
 namespace OAI
 

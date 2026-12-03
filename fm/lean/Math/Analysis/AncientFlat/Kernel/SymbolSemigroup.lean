@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.MovingCoefficients
-import analysis.ancient_flat.evolution.SimilarityFamily
-import analysis.ancient_flat.evolution.LocalExtensionContinuity
+import Analysis.AncientFlat.Evolution.MovingCoefficients
+import Analysis.AncientFlat.Evolution.SimilarityFamily
+import Analysis.AncientFlat.Evolution.LocalExtensionContinuity
 
 namespace OAI
 noncomputable section

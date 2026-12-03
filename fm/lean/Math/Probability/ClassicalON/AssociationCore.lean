@@ -1,4 +1,4 @@
-import probability.classical_on.CoarseCodes
+import Probability.ClassicalON.CoarseCodes
 
 namespace OAI
 

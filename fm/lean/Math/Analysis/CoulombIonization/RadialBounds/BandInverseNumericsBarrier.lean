@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.InverseNumericalStatementsBarrier
+import Analysis.CoulombIonization.RadialBounds.InverseNumericalStatementsBarrier
 
 namespace OAI
 

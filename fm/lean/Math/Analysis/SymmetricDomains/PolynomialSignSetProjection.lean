@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.PolynomialSignSetSigns
+import Analysis.SymmetricDomains.PolynomialSignSetSigns
 
 namespace OAI
 

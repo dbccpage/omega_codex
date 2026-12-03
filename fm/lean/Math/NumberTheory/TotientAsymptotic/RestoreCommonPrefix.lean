@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CollisionPrefixFibers
-import number_theory.totient_asymptotic.ProjectedMass
-import number_theory.totient_asymptotic.ActualSuffixMass
+import NumberTheory.TotientAsymptotic.CollisionPrefixFibers
+import NumberTheory.TotientAsymptotic.ProjectedMass
+import NumberTheory.TotientAsymptotic.ActualSuffixMass
 
 namespace OAI
 

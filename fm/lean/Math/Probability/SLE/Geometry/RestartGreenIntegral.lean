@@ -1,5 +1,5 @@
-import probability.sle.geometry.RestartGreenCovariance
-import probability.sle.gauge.ConformalSausageTransfer
+import Probability.SLE.Geometry.RestartGreenCovariance
+import Probability.SLE.Gauge.ConformalSausageTransfer
 
 namespace OAI
 

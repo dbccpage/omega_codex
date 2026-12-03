@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAnalyticCorrection
-import mathematical_physics.defocusing_nls.spectrum.SpectralHolomorphicOutgoing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAnalyticCorrection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHolomorphicOutgoing
 
 namespace OAI
 

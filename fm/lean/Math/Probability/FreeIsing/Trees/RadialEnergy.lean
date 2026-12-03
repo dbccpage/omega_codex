@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.RadialSummability
+import Probability.FreeIsing.Estimates.RadialSummability
 
 namespace OAI
 

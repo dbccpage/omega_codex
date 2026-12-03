@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CenteredHeatActionRealization
-import geometry.rcd.heat.CanonicalKernelIdentification
+import Geometry.RCD.Heat.CenteredHeatActionRealization
+import Geometry.RCD.Heat.CanonicalKernelIdentification
 
 namespace OAI
 

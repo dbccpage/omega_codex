@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.ReferenceAngularCharts
-import mathematical_physics.boltzmann.branching.ReferenceCollisionGeometry
+import MathematicalPhysics.Boltzmann.Branching.ReferenceAngularCharts
+import MathematicalPhysics.Boltzmann.Branching.ReferenceCollisionGeometry
 import Mathlib.MeasureTheory.Measure.Sub
 import Mathlib.Probability.Kernel.Composition.Comp
 import Mathlib.Probability.Kernel.Composition.CompMap

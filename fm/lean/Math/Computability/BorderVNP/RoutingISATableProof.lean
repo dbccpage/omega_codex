@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISATableIntervalPass
-import computability.border_vnp.RoutingISATableAddressImage
-import computability.border_vnp.RoutingISATableEvents
-import computability.border_vnp.RoutingISAOffsetPass
+import Computability.BorderVNP.RoutingISATableIntervalPass
+import Computability.BorderVNP.RoutingISATableAddressImage
+import Computability.BorderVNP.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISAOffsetPass
 
 /-! # Execution and total cost of the fixed public routing schedule
 

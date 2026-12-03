@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.PhysicalSpatialAnalyticFactor
+import Combinatorics.Progressions.Geometry.PhysicalSpatialAnalyticFactor
 
 namespace OAI
 

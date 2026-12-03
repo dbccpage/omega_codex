@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedVenueOrdinals
+import Hierarchy.DescentPackedVenueOrdinals
 
 namespace OAI
 namespace Hierarchy.DescentHostDirectory.SiteDecode

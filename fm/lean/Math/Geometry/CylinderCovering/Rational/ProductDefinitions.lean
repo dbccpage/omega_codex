@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.ConstructionDefinitions
+import Geometry.CylinderCovering.Rational.ConstructionDefinitions
 
 namespace OAI
 

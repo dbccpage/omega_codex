@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.DuplicateSupportedLift
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechForgetNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DuplicateSupportedLift
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechForgetNaturality
 
 /-! # Supported Lift -/
 

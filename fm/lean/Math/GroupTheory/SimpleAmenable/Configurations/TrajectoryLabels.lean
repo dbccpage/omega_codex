@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonStrandReconstruction
+import GroupTheory.SimpleAmenable.Configurations.PolygonStrandReconstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowNearHeight
-import number_theory.cubic_moment.estimates.FarLogCellHeight
+import NumberTheory.CubicMoment.Estimates.LowNearHeight
+import NumberTheory.CubicMoment.Estimates.FarLogCellHeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.BracketWords
+import GroupTheory.PolycyclicRecognition.Algebra.BracketWords
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

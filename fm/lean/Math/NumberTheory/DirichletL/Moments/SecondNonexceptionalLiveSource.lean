@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondNonexceptionalCost
-import number_theory.dirichlet_l.moments.SecondNonexceptionalAggregate
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalCost
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalAggregate
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Purity
-import algebraic_geometry.cycle_class.thom.Degree
-import algebraic_geometry.cycle_class.thom.open.RestrictionTarget
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Purity
+import AlgebraicGeometry.CycleClass.Thom.Degree
+import AlgebraicGeometry.CycleClass.Thom.Open.RestrictionTarget
 
 /-! # Module -/
 

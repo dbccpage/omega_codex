@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.CoefficientUniformPerturbationSampling
-import combinatorics.progressions.sampling.SquareSamplingAccuracy
+import Combinatorics.Progressions.Sampling.CoefficientUniformPerturbationSampling
+import Combinatorics.Progressions.Sampling.SquareSamplingAccuracy
 
 namespace OAI
 

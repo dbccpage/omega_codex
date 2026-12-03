@@ -1,4 +1,4 @@
-import probability.posterior_replicas.measures.EqualBaseMeasures
+import Probability.PosteriorReplicas.Measures.EqualBaseMeasures
 
 namespace OAI
 

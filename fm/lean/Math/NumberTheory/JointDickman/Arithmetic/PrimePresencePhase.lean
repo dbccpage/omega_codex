@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeGeneratingMean
-import number_theory.joint_dickman.amplification.NearCofactorMean
+import NumberTheory.JointDickman.Arithmetic.PrimeGeneratingMean
+import NumberTheory.JointDickman.Amplification.NearCofactorMean
 
 namespace OAI
 

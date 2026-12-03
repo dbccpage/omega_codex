@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalMaskCounter
+import Hierarchy.DescentTerminalMaskCounter
 
 namespace OAI
 /-! # Literal seven-slot tariff of the final native mask and field multiplicity gate -/

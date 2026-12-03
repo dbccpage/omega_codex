@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLogShiftBound
+import NumberTheory.TwoPoint.Halasz.HalaszLogShiftBound
 import Mathlib.Algebra.BigOperators.Module
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseFanout
+import Computability.BorderVNP.ParseFanout
 import Mathlib.Logic.Equiv.Sum
 
 /-! # Degree and volume of the equality-chain network

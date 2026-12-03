@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.CellGroupExponentialCost
+import NumberTheory.Ostmann.Tree.CellGroupExponentialCost
 
 namespace OAI
 

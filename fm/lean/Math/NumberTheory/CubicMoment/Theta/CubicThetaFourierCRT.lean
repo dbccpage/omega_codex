@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRowFiniteFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaRowFiniteFourier
 
 namespace OAI
 

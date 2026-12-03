@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.MarkingActual
-import combinatorics.sharp_ramsey.marking.MarkingDeficit
+import Combinatorics.SharpRamsey.Marking.MarkingActual
+import Combinatorics.SharpRamsey.Marking.MarkingDeficit
 
 namespace OAI
 

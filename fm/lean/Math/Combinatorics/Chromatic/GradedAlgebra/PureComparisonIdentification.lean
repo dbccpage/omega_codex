@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.SimpleIncomingElement
-import combinatorics.chromatic.walls.CompletedPureComparison
-import combinatorics.chromatic.walls.CompletedBiUnit
+import Combinatorics.Chromatic.Walls.SimpleIncomingElement
+import Combinatorics.Chromatic.Walls.CompletedPureComparison
+import Combinatorics.Chromatic.Walls.CompletedBiUnit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.RootedSupportOrder
+import SetTheory.PartitionPrinciple.Geometry.RootedSupportOrder
 
 namespace OAI
 

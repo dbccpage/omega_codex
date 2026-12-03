@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianSquareTails
-import probability.sk_ratio.variational.CompactField
-import probability.sk_ratio.quantization.IntervalBins
+import Probability.SKRatio.Matrices.GaussianSquareTails
+import Probability.SKRatio.Variational.CompactField
+import Probability.SKRatio.Quantization.IntervalBins
 
 namespace OAI
 

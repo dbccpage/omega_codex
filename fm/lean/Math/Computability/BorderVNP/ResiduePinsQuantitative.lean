@@ -1,6 +1,6 @@
-import computability.border_vnp.ResiduePinsBranch
-import computability.border_vnp.BranchCurveBoxOrder
-import computability.border_vnp.ResidueApproximationParameter
+import Computability.BorderVNP.ResiduePinsBranch
+import Computability.BorderVNP.BranchCurveBoxOrder
+import Computability.BorderVNP.ResidueApproximationParameter
 
 /-! # Quantitative residue pins for a nonsingular arithmetic chart
 

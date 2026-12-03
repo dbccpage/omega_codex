@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ConsecutiveGauge
+import RepresentationTheory.Theta.Geometric.ConsecutiveGauge
 
 /-! # Gauge Derivative Holomorphic -/
 

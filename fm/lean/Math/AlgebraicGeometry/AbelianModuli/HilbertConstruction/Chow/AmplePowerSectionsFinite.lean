@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingSectionsFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.AmpleLine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingSectionsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.AmpleLine
 
 /-! # Ample Power Sections Finite -/
 

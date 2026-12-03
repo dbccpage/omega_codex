@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.RegularOuterShell
-import measure_theory.falconer.angular.CapNet
+import MeasureTheory.Falconer.Shells.RegularOuterShell
+import MeasureTheory.Falconer.Angular.CapNet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.CandidateExceptionalPrimes
-import number_theory.joint_dickman.arithmetic.RequiredPrimeProduct
+import NumberTheory.JointDickman.Arithmetic.CandidateExceptionalPrimes
+import NumberTheory.JointDickman.Arithmetic.RequiredPrimeProduct
 
 namespace OAI
 

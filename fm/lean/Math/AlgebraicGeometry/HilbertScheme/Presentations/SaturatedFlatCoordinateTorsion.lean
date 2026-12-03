@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.SaturatedCechAugmentation
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.SaturatedCechAugmentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
 import Mathlib.RingTheory.Flat.TorsionFree
 
 /-! # Saturated Flat Coordinate Torsion -/

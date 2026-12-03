@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.EntireAndDoubling
+import Analysis.AffineBernstein.EntireAndDoubling
 
 namespace OAI
 

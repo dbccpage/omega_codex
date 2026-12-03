@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Algebra.Lie.OfAssociative
 

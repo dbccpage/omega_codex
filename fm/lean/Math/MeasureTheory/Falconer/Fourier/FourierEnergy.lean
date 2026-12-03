@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.FourierLebesgue
-import measure_theory.falconer.fourier.MellinGaussian
+import MeasureTheory.Falconer.Fourier.FourierLebesgue
+import MeasureTheory.Falconer.Fourier.MellinGaussian
 
 namespace OAI
 

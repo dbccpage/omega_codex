@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockedExpressions
-import mathematical_physics.navier_stokes.shear_flows.EffectiveInterface
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockedExpressions
+import MathematicalPhysics.NavierStokes.ShearFlows.EffectiveInterface
 
 namespace OAI
 

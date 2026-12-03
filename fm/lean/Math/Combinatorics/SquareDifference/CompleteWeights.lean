@@ -1,4 +1,4 @@
-import combinatorics.square_difference.PrimaryKernel
+import Combinatorics.SquareDifference.PrimaryKernel
 
 namespace OAI
 

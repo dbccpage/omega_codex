@@ -1,5 +1,5 @@
-import hierarchy.DescentColonySplitRAM
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.DescentColonySplitRAM
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Executing all descending colony layers in disjoint word banks -/

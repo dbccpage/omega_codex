@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverSeedDimensions
-import hierarchy.PhysicalTraceContraction
-import three_flat.diagonal.TraceCursorWordLayout
-import three_flat.diagonal.TraceBitSourceOwner
-import three_flat.diagonal.TraceBucketInitial
+import Hierarchy.TraceReceiverSeedDimensions
+import Hierarchy.PhysicalTraceContraction
+import ThreeFlat.Diagonal.TraceCursorWordLayout
+import ThreeFlat.Diagonal.TraceBitSourceOwner
+import ThreeFlat.Diagonal.TraceBucketInitial
 
 namespace OAI
 /-! # The owned input words and actual seed trees for the complete native verifier

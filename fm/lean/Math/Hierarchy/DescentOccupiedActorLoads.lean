@@ -1,6 +1,6 @@
-import hierarchy.DescentRouterActorLoads
-import hierarchy.DescentRelabeledRotor
-import hierarchy.DescentActorMass
+import Hierarchy.DescentRouterActorLoads
+import Hierarchy.DescentRelabeledRotor
+import Hierarchy.DescentActorMass
 
 namespace OAI
 /-! # Whole occupied loads for actual paid base actors and fallback terminal actors -/

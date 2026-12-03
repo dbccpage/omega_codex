@@ -1,5 +1,5 @@
-import three_flat.routing.TypedWiring
-import three_flat.routing.StableCompactionPadding
+import ThreeFlat.Routing.TypedWiring
+import ThreeFlat.Routing.StableCompactionPadding
 import Mathlib.Data.Nat.Log
 
 namespace OAI

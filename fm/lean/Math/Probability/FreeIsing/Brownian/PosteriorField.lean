@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.Pullback
-import probability.free_ising.posterior.InfinitePosteriorField
-import probability.free_ising.posterior.PlantedSufficiencyVector
+import Probability.FreeIsing.Conditioning.Pullback
+import Probability.FreeIsing.Posterior.InfinitePosteriorField
+import Probability.FreeIsing.Posterior.PlantedSufficiencyVector
 
 namespace OAI
 

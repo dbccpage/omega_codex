@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPreparedSetupBounds
-import algorithms.subexponential_sat.CounterNormalizeProgram
-import algorithms.subexponential_sat.SubexpModulusMachine
-import algorithms.subexponential_sat.SubexpConstantPrograms
-import algorithms.subexponential_sat.SubexpQuarticMarshal
-import algorithms.subexponential_sat.SubexpPreparedQuartic
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPreparedSetupBounds
+import Algorithms.SubexponentialSAT.CounterNormalizeProgram
+import Algorithms.SubexponentialSAT.SubexpModulusMachine
+import Algorithms.SubexponentialSAT.SubexpConstantPrograms
+import Algorithms.SubexponentialSAT.SubexpQuarticMarshal
+import Algorithms.SubexponentialSAT.SubexpPreparedQuartic
 
 namespace OAI.Algorithms
 

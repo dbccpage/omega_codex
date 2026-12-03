@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignmentNormalization
-import combinatorics.balanced_ryser.probability.UniformConditionalProduct
+import Combinatorics.BalancedRyser.Local.AlignmentNormalization
+import Combinatorics.BalancedRyser.Probability.UniformConditionalProduct
 
 namespace OAI
 

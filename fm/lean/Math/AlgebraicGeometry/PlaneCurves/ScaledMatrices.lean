@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.ThetaMatrices
+import AlgebraicGeometry.PlaneCurves.ThetaMatrices
 
 namespace OAI
 

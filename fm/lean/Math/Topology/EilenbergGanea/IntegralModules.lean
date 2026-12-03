@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.Model
-import topology.eilenberg_ganea.PresentationAlignment
+import Topology.EilenbergGanea.Model
+import Topology.EilenbergGanea.PresentationAlignment
 import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 import Mathlib.RingTheory.Noetherian.Basic
 

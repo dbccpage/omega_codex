@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRegularSlots
+import NumberTheory.Ostmann.Arithmetic.MovingRegularSlots
 
 namespace OAI
 

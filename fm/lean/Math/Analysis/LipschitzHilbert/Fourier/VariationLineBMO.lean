@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.estimates.VariationMeanOscillation
-import analysis.lipschitz_hilbert.estimates.VariationContinuous
-import analysis.lipschitz_hilbert.estimates.ContinuousBMOMoments
-import analysis.lipschitz_hilbert.estimates.SquareMean
+import Analysis.LipschitzHilbert.Estimates.VariationMeanOscillation
+import Analysis.LipschitzHilbert.Estimates.VariationContinuous
+import Analysis.LipschitzHilbert.Estimates.ContinuousBMOMoments
+import Analysis.LipschitzHilbert.Estimates.SquareMean
 
 namespace OAI
 

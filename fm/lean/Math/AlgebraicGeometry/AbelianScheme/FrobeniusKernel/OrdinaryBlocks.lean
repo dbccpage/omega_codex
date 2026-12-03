@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleSubgroups
-import algebraic_geometry.abelian_scheme.frobenius_kernel.AnnihilatorSheaf
-import algebraic_geometry.abelian_scheme.cartier_duality.Characters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleSubgroups
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.AnnihilatorSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Characters
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 
 /-! # Ordinary Blocks -/

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleRationalGraphApproximants
-import analysis.irrational_rotation.operators.ProjectionFieldRepresentative
+import Analysis.IrrationalRotation.Rotation.CircleRationalGraphApproximants
+import Analysis.IrrationalRotation.Operators.ProjectionFieldRepresentative
 
 namespace OAI
 

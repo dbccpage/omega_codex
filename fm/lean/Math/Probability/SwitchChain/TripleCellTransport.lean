@@ -1,5 +1,5 @@
-import probability.switch_chain.TripleStateReindex
-import probability.switch_chain.TriplePairFiber
+import Probability.SwitchChain.TripleStateReindex
+import Probability.SwitchChain.TriplePairFiber
 
 namespace OAI
 

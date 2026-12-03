@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.GlobalMoments
+import Combinatorics.Sidorenko.GlobalMoments
 
 namespace OAI
 

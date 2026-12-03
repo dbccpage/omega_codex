@@ -1,5 +1,5 @@
-import hierarchy.DescentRoleScansNames
-import hierarchy.DescentOrdinaryMaterialScan
+import Hierarchy.DescentRoleScansNames
+import Hierarchy.DescentOrdinaryMaterialScan
 
 namespace OAI
 /-! The literal text and native clock of all fifteen material columns. -/

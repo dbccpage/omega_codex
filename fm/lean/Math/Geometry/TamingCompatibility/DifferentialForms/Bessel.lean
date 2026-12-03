@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.LocalInverse
+import Geometry.TamingCompatibility.Charts.LocalInverse
 
 namespace OAI
 

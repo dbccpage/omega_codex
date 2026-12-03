@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleEnergyMain
+import RepresentationTheory.VertexAlgebra.ModuleEnergyMain
 
 namespace OAI
 

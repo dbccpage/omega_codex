@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.nilpotent.SmoothRateDefinitions
-import geometry.cylinder_covering.nilpotent.Grid
-import geometry.cylinder_covering.physical.WeightLipschitz
-import geometry.cylinder_covering.convexity.UniformTaylor
+import Geometry.CylinderCovering.Nilpotent.SmoothRateDefinitions
+import Geometry.CylinderCovering.Nilpotent.Grid
+import Geometry.CylinderCovering.Physical.WeightLipschitz
+import Geometry.CylinderCovering.Convexity.UniformTaylor
 
 namespace OAI
 

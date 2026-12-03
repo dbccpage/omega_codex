@@ -1,12 +1,12 @@
-import number_theory.ordinary_correlations.high_trace.BetaZ
-import number_theory.ordinary_correlations.high_trace.PrimeSystem
-import number_theory.ordinary_correlations.high_trace.Epsilon
-import number_theory.ordinary_correlations.absolute_defect.OneBounded
-import number_theory.ordinary_correlations.absolute_defect.OrdinaryTwistWidthBasic
-import number_theory.ordinary_correlations.absolute_defect.Core
-import number_theory.ordinary_correlations.absolute_defect.CorePrime
-import number_theory.ordinary_correlations.elliott.OneAddSumLeProduct
-import number_theory.ordinary_correlations.elliott.WeightMeanOneLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.BetaZ
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.Epsilon
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OrdinaryTwistWidthBasic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Core
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CorePrime
+import NumberTheory.OrdinaryCorrelations.Elliott.OneAddSumLeProduct
+import NumberTheory.OrdinaryCorrelations.Elliott.WeightMeanOneLe
 
 namespace OAI
 

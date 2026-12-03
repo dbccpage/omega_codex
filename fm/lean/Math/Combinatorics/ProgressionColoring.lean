@@ -1,1 +1,1 @@
-import combinatorics.progression_coloring.Main
+import Combinatorics.ProgressionColoring.Main

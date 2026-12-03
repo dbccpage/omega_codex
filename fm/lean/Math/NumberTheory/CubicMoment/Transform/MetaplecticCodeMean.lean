@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticCodePartition
-import number_theory.cubic_moment.transform.MetaplecticFreeReflection
+import NumberTheory.CubicMoment.Transform.MetaplecticCodePartition
+import NumberTheory.CubicMoment.Transform.MetaplecticFreeReflection
 
 namespace OAI
 

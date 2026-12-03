@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.chart.Localization
-import analysis.pde.schauder.calculus.boundary.ScaledEquiv
+import Analysis.PDE.Dirichlet.Periodic.Chart.Localization
+import Analysis.PDE.Schauder.Calculus.Boundary.ScaledEquiv
 
 open Set Metric
 open scoped Topology

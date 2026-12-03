@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorLevelCounts
-import computability.vpvnp.CursorBranchBudget
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorLevelCounts
+import Computability.VPVNP.CursorBranchBudget
 
 /-!
 # Descriptor capacity on actual compressor branches

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.EtaleSectionIso
+import AlgebraicGeometry.FormalGeometry.Completion.EtaleSectionIso
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Etale Degree One -/

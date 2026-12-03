@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPrefixSparseReportClock
-import computability.border_vnp.DiagonalScheduledEmissionOwners
-import computability.border_vnp.DiagonalReturnedSparseReportClock
+import Computability.BorderVNP.DiagonalPrefixSparseReportClock
+import Computability.BorderVNP.DiagonalScheduledEmissionOwners
+import Computability.BorderVNP.DiagonalReturnedSparseReportClock
 
 /-! # A saved physical argument source on the particular attained public owner schedule -/
 

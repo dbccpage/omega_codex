@@ -1,5 +1,5 @@
-import hierarchy.DescentUniformRetainedControls
-import hierarchy.DescentDatedOperandSetupRate
+import Hierarchy.DescentUniformRetainedControls
+import Hierarchy.DescentDatedOperandSetupRate
 
 namespace OAI
 /-! # Uniform workspace for the native reset operand setup -/

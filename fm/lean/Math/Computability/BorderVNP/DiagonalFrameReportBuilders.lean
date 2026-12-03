@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalObservedFrameBuilders
+import Computability.BorderVNP.DiagonalObservedFrameBuilders
 
 /-! # Signed report builders on the selected physical preparation frame -/
 

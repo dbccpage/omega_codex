@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.NormCoordinate
-import analysis.matrix_signing.potential.ObjectiveVarsCLM
-import analysis.matrix_signing.potential.NormPsdScalar
+import Analysis.MatrixSigning.Potential.NormCoordinate
+import Analysis.MatrixSigning.Potential.ObjectiveVarsCLM
+import Analysis.MatrixSigning.Potential.NormPsdScalar
 
 namespace OAI
 

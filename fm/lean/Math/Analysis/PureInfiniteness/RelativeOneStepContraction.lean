@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.OneStepContraction
-import analysis.pure_infiniteness.RelativeOneStep
+import Analysis.PureInfiniteness.OneStepContraction
+import Analysis.PureInfiniteness.RelativeOneStep
 
 namespace OAI
 

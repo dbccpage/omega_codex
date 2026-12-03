@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleUniversal
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleUniversal
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-! # Data-head invariants of physical ROM scans -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.SourceGenerator
-import combinatorics.k_median.process.ActionDegrees
+import Combinatorics.KMedian.Process.SourceGenerator
+import Combinatorics.KMedian.Process.ActionDegrees
 
 namespace OAI
 

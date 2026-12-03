@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MultimodularInsertion
+import Analysis.BoundedHochschild.MultimodularInsertion
 
 namespace OAI
 

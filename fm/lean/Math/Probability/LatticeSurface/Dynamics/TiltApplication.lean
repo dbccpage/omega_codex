@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.convexity.BoundedLattice
-import probability.lattice_surface.dynamics.TiltConsequences
+import Probability.LatticeSurface.Convexity.BoundedLattice
+import Probability.LatticeSurface.Dynamics.TiltConsequences
 
 namespace OAI
 

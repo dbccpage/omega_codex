@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedCatalystPurchasedLocal
-import hierarchy.ProbeFixedPayloadPopulation
-import hierarchy.ProbePublicStageCount
-import hierarchy.ProbePurchasePopulation
-import hierarchy.ProbePurchasedBoardEquiv
+import Hierarchy.ProbeFixedCatalystPurchasedLocal
+import Hierarchy.ProbeFixedPayloadPopulation
+import Hierarchy.ProbePublicStageCount
+import Hierarchy.ProbePurchasePopulation
+import Hierarchy.ProbePurchasedBoardEquiv
 
 namespace OAI
 /-! # The support of the observed purchased failure test fits the original population -/

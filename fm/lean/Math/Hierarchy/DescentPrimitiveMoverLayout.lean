@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRetainedSetupRate
-import hierarchy.DescentDatedRetainedPlacementRate
+import Hierarchy.DescentDatedRetainedSetupRate
+import Hierarchy.DescentDatedRetainedPlacementRate
 
 namespace OAI
 /-! # Independent old-role transfer at the preceding primitive register width -/

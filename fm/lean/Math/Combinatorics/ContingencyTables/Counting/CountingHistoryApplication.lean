@@ -1,8 +1,8 @@
-import combinatorics.contingency_tables.counting.CountingActualPhase
-import combinatorics.contingency_tables.counting.CountingDirectSemantics
-import combinatorics.contingency_tables.counting.CompanionProjectedHistory
-import combinatorics.contingency_tables.counting.CountingPositiveWordLaw
-import combinatorics.contingency_tables.counting.ComputedCountingWords
+import Combinatorics.ContingencyTables.Counting.CountingActualPhase
+import Combinatorics.ContingencyTables.Counting.CountingDirectSemantics
+import Combinatorics.ContingencyTables.Counting.CompanionProjectedHistory
+import Combinatorics.ContingencyTables.Counting.CountingPositiveWordLaw
+import Combinatorics.ContingencyTables.Counting.ComputedCountingWords
 
 namespace OAI
 

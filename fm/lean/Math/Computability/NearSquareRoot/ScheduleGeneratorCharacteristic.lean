@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorCode
-import computability.near_square_root.InterchangeRecurrence
+import Computability.NearSquareRoot.ScheduleGeneratorCode
+import Computability.NearSquareRoot.InterchangeRecurrence
 
 /-! # Effective choice of a data characteristic with strict exponent slack -/
 

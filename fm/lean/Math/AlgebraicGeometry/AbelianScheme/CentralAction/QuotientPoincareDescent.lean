@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.ProductLineDescent
-import algebraic_geometry.abelian_scheme.central_action.QuotientPoincarePullback
-import algebraic_geometry.abelian_scheme.central_action.DualQuotientPolarization
+import AlgebraicGeometry.AbelianScheme.CentralAction.ProductLineDescent
+import AlgebraicGeometry.AbelianScheme.CentralAction.QuotientPoincarePullback
+import AlgebraicGeometry.AbelianScheme.CentralAction.DualQuotientPolarization
 
 /-! # Quotient Poincare Descent -/
 

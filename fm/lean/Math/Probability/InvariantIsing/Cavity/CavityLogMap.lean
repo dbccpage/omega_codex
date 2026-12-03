@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityTiltTransport
-import probability.invariant_ising.cavity.CavityBaseRestrictedLaw
-import probability.invariant_ising.cavity.CavityFiniteIncrement
+import Probability.InvariantIsing.Cavity.CavityTiltTransport
+import Probability.InvariantIsing.Cavity.CavityBaseRestrictedLaw
+import Probability.InvariantIsing.Cavity.CavityFiniteIncrement
 
 namespace OAI
 

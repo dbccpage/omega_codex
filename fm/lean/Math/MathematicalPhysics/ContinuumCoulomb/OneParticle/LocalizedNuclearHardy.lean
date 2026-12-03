@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.Model
-import mathematical_physics.continuum_coulomb.nuclei.NuclearRounding
-import analysis.coulomb_radii.field_analysis.Space
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Model
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearRounding
+import Analysis.CoulombRadii.FieldAnalysis.Space
 
 namespace OAI
 

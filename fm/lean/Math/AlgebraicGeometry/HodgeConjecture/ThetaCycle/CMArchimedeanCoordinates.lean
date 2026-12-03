@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealPlaces
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealQuadraticCoordinates
-import representation_theory.weil.adelic_splitting.Rational
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealPlaces
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealQuadraticCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.Rational
 
 /-! # CM Archimedean Coordinates -/
 

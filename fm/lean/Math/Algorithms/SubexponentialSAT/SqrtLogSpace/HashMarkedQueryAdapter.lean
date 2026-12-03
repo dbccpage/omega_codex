@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashMassAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassAdapter
 
 /-! Actual per-mark staging and return adapters. Each reference is copied and
 reversed into the frontend marker words. Each completed high-assignment count

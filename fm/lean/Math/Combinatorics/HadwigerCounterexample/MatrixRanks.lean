@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.LinearExtension
+import Combinatorics.HadwigerCounterexample.LinearExtension
 
 namespace OAI
 

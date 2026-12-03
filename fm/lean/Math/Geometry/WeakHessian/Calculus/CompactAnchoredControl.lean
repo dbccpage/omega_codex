@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.KineticAction
+import Geometry.WeakHessian.Transport.KineticAction
 
 namespace OAI
 

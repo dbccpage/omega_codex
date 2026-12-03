@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryVenuePrice
-import hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentOrdinaryVenuePrice
+import Hierarchy.DescentOrdinaryWordTariff
 
 namespace OAI
 /-! # The compact public peer, successor host and hub tables cost only common-host words -/

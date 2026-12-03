@@ -1,5 +1,5 @@
-import hierarchy.DescentMaterialIssuedDigit
-import hierarchy.DescentNamedSignedReturn
+import Hierarchy.DescentMaterialIssuedDigit
+import Hierarchy.DescentNamedSignedReturn
 
 namespace OAI
 /-! The three ROM and operand apertures at the true old and new packing pitches. -/

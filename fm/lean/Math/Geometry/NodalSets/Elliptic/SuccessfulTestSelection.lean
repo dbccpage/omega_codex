@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.FiniteCertificateWeight
+import Geometry.NodalSets.Elliptic.FiniteCertificateWeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.EqualIndexFrameFilling
-import geometry.surface_immersion.geometry.PlaneDefectInterpolation
+import Geometry.SurfaceImmersion.Whitney.EqualIndexFrameFilling
+import Geometry.SurfaceImmersion.Geometry.PlaneDefectInterpolation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeOuterAccount
+import Hierarchy.ProbeOuterAccount
 
 namespace OAI
 /-! # The signed potential after an integer stock cap -/

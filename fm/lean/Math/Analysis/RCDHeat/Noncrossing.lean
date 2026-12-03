@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.CrossingOptimal
-import analysis.rcd_heat.EntropySubsegment
+import Analysis.RCDHeat.CrossingOptimal
+import Analysis.RCDHeat.EntropySubsegment
 
 namespace OAI
 

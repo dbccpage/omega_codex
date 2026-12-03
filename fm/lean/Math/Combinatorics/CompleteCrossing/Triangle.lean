@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Interpolation
+import Combinatorics.CompleteCrossing.Interpolation
 import Mathlib.Data.Finset.Prod
 import Mathlib.Data.Set.Finite.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas

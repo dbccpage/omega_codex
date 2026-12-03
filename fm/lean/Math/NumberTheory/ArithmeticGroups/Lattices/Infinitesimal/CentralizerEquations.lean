@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.AdjointKernelCenter
-import number_theory.arithmetic_groups.lattices.AlgebraicLocusBaseChange
+import NumberTheory.ArithmeticGroups.Lattices.AdjointKernelCenter
+import NumberTheory.ArithmeticGroups.Lattices.AlgebraicLocusBaseChange
 
 /-! # Centralizer Equations -/
 

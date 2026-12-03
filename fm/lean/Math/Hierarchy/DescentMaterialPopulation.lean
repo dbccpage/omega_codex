@@ -1,4 +1,4 @@
-import hierarchy.DescentMaterialTariffNumbers
+import Hierarchy.DescentMaterialTariffNumbers
 import Mathlib.Algebra.Order.Floor.Div
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.MulChar.Lemmas
-import number_theory.siegel_zeros.structure.AffineAssembly
+import NumberTheory.SiegelZeros.Structure.AffineAssembly
 
 namespace OAI
 

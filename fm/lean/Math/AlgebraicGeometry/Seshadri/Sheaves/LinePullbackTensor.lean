@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorDivision
-import algebraic_geometry.seshadri.sheaves.ModuleLocal
-import algebraic_geometry.seshadri.sheaves.PullbackTensorRestrict
-import algebraic_geometry.seshadri.sheaves.TensorUnitPure
+import AlgebraicGeometry.Seshadri.Sheaves.TensorDivision
+import AlgebraicGeometry.Seshadri.Sheaves.ModuleLocal
+import AlgebraicGeometry.Seshadri.Sheaves.PullbackTensorRestrict
+import AlgebraicGeometry.Seshadri.Sheaves.TensorUnitPure
 
 namespace OAI
 

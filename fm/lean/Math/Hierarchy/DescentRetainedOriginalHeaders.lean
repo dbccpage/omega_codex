@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedRetainedHeaders
-import hierarchy.DescentReachedArgumentPointer
+import Hierarchy.DescentIssuedRetainedHeaders
+import Hierarchy.DescentReachedArgumentPointer
 
 namespace OAI
 /-! Four archived source fields on an actual retained operand and their transported values. -/

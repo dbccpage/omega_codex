@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterParameterChoice
+import NumberTheory.Ostmann.Characters.CharacterParameterChoice
 
 namespace OAI
 

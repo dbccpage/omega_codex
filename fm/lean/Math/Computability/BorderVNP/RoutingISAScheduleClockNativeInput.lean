@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAScheduleClockArgumentVisits
-import computability.border_vnp.RoutingISAScheduleClockMergeSource
-import computability.border_vnp.DiagonalNativeSparseProtection
-import computability.border_vnp.DiagonalNativeCellRoster
+import Computability.BorderVNP.RoutingISAScheduleClockArgumentVisits
+import Computability.BorderVNP.RoutingISAScheduleClockMergeSource
+import Computability.BorderVNP.DiagonalNativeSparseProtection
+import Computability.BorderVNP.DiagonalNativeCellRoster
 
 /-! # Registering physical source rows for the three native argument writers
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.PatternComparison
+import Probability.DilutedSpin.PatternComparison
 
 namespace OAI
 

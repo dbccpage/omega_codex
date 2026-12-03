@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeTeamScatterRowClock
-import computability.border_vnp.CubeISADeclaredRowTally
-import computability.border_vnp.CubeISAOwnedVertexRow
-import computability.border_vnp.CubeTeamRowDispatch
+import Computability.BorderVNP.CubeTeamScatterRowClock
+import Computability.BorderVNP.CubeISADeclaredRowTally
+import Computability.BorderVNP.CubeISAOwnedVertexRow
+import Computability.BorderVNP.CubeTeamRowDispatch
 
 /-! # Whole-team clock for scatter, declared-row tally and vertex emission
 

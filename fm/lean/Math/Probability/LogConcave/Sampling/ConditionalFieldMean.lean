@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.sampling.ConditionalMeanScalar
-import probability.log_concave.jet_estimates.DirLogLaplace
-import probability.log_concave.sampling.JointPosition
-import probability.log_concave.jet_estimates.MixedJetAdd
+import Probability.LogConcave.Sampling.ConditionalMeanScalar
+import Probability.LogConcave.JetEstimates.DirLogLaplace
+import Probability.LogConcave.Sampling.JointPosition
+import Probability.LogConcave.JetEstimates.MixedJetAdd
 
 namespace OAI
 

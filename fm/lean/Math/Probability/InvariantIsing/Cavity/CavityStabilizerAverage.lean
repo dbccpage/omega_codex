@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySpectralStabilizer
+import Probability.InvariantIsing.Cavity.CavitySpectralStabilizer
 
 namespace OAI
 

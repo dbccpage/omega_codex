@@ -1,8 +1,8 @@
-import geometry.heilbronn_triangle.IntegralPlaneLattice
-import geometry.heilbronn_triangle.PlaneCount
-import geometry.heilbronn_triangle.PlaneRadius
-import geometry.heilbronn_triangle.LatticeBox
-import geometry.heilbronn_triangle.ShortestIntegralVector
+import Geometry.HeilbronnTriangle.IntegralPlaneLattice
+import Geometry.HeilbronnTriangle.PlaneCount
+import Geometry.HeilbronnTriangle.PlaneRadius
+import Geometry.HeilbronnTriangle.LatticeBox
+import Geometry.HeilbronnTriangle.ShortestIntegralVector
 
 namespace OAI
 

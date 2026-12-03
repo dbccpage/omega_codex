@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.InjectiveCoefficientDuality
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveCoefficientDuality
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 

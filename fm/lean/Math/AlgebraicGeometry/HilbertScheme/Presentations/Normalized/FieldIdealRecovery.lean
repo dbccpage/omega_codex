@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.SingleDegreeIdealReconstruction
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Truncation
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.SingleDegreeIdealReconstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Truncation
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Field Ideal Recovery -/
 

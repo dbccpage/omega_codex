@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ReducedRelativeCoefficientBounds
+import Combinatorics.Progressions.Estimates.ReducedRelativeCoefficientBounds
 
 namespace OAI
 

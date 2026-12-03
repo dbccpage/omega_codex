@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverOwnerRead
-import hierarchy.GridPinReceiverPrefix
-import hierarchy.GridPinArenaRoom
+import Hierarchy.TraceReceiverOwnerRead
+import Hierarchy.GridPinReceiverPrefix
+import Hierarchy.GridPinArenaRoom
 
 namespace OAI
 /-! # Physical frames of the receiver's interval and chronological owner scans -/

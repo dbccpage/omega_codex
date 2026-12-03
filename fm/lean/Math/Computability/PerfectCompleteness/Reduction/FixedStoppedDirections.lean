@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.FixedStoppedDecoderContext
-import computability.perfect_completeness.sampling.CandidateCoupling
+import Computability.PerfectCompleteness.Decoding.FixedStoppedDecoderContext
+import Computability.PerfectCompleteness.Sampling.CandidateCoupling
 
 namespace OAI
 

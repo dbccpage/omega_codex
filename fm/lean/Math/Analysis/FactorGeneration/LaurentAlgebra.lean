@@ -5,7 +5,7 @@ import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Analysis.Normed.Operator.Bilinear
 import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 import Mathlib.Topology.Algebra.StarSubalgebra
-import analysis.factor_generation.Words
+import Analysis.FactorGeneration.Words
 
 namespace OAI
 

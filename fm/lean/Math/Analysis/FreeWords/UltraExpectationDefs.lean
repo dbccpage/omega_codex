@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.FactorBase
-import analysis.free_words.GNSQuotient
-import analysis.free_words.SpectralClip
+import Analysis.FreeWords.FactorBase
+import Analysis.FreeWords.GNSQuotient
+import Analysis.FreeWords.SpectralClip
 
 namespace OAI
 

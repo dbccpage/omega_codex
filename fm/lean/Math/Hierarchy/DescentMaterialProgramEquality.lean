@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedBeforeSignedMaterial
-import hierarchy.DescentDatedSignedInput
-import hierarchy.DescentDatedOrdinaryMark
+import Hierarchy.DescentDatedBeforeSignedMaterial
+import Hierarchy.DescentDatedSignedInput
+import Hierarchy.DescentDatedOrdinaryMark
 
 namespace OAI
 /-! # Equal instructions and exact clocks on a common ordinary signed program -/

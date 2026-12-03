@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ProductIntegerSignature
+import Combinatorics.ContingencyTables.Transport.ProductIntegerSignature
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

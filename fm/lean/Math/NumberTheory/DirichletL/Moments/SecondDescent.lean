@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ChildAssembly
-import number_theory.dirichlet_l.moments.PlainChildEnergy
+import NumberTheory.DirichletL.Moments.ChildAssembly
+import NumberTheory.DirichletL.Moments.PlainChildEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.ListedReservedDraw
-import combinatorics.contingency_tables.transport.TranslationDecisionSemantics
-import combinatorics.contingency_tables.machines.FirstSuccessProgram
+import Combinatorics.ContingencyTables.Transport.ListedReservedDraw
+import Combinatorics.ContingencyTables.Transport.TranslationDecisionSemantics
+import Combinatorics.ContingencyTables.Machines.FirstSuccessProgram
 
 namespace OAI
 

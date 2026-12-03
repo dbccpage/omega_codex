@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.AffineGraphRange
-import algebraic_geometry.divisors.line_bundles.finite_support.AffineGraphEmbedding
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.AffineGraphRange
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.AffineGraphEmbedding
 
 /-! # Affine Graph Closed -/
 

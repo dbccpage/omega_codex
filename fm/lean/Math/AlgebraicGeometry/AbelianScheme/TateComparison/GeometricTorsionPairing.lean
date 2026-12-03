@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.WeilPairing
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberPolarizationType
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.WeilPairing
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberPolarizationType
 
 /-! # Geometric Torsion Pairing -/
 

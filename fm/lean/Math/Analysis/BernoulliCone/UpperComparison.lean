@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ThresholdRecovery
+import Analysis.BernoulliCone.ThresholdRecovery
 
 namespace OAI
 

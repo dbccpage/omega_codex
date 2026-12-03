@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.ContDiff.RestrictScalars
-import geometry.nodal_sets.waves.SmoothWaveOperator
+import Geometry.NodalSets.Waves.SmoothWaveOperator
 
 namespace OAI
 

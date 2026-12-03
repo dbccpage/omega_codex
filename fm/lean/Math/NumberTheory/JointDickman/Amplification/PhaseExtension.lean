@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.PhaseExtension
+import NumberTheory.EgyptianFractions.PhaseExtension

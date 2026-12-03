@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicCohomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinarySectionMap
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomologyComposition
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicCohomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinarySectionMap
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomologyComposition
 
 /-! # Intrinsic -/
 

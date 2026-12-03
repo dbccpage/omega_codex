@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickDeterminant
+import LinearAlgebra.SpectralBooks.Fermion.WickDeterminant
 import Mathlib.Data.List.InsertIdx
 
 /-! # Full contractions of the two tagged field blocks -/

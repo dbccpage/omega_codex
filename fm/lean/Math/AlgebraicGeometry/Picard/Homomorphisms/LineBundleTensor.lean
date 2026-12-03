@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.homomorphisms.TensorPowerSheaf
-import algebraic_geometry.picard.homomorphisms.UnitTensorPower
-import algebraic_geometry.picard.homomorphisms.LineBundlePowerMap
-import algebraic_geometry.picard.homomorphisms.LineBundleEpi
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.TensorRestriction
+import AlgebraicGeometry.Picard.Homomorphisms.TensorPowerSheaf
+import AlgebraicGeometry.Picard.Homomorphisms.UnitTensorPower
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundlePowerMap
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleEpi
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.TensorRestriction
 
 /-! # Line Bundle Tensor -/
 

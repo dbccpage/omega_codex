@@ -1,4 +1,4 @@
-import topology.coarse_assembly.HilbertSum
+import Topology.CoarseAssembly.HilbertSum
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

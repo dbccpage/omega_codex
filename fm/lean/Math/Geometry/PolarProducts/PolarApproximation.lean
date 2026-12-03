@@ -1,4 +1,4 @@
-import geometry.polar_products.MomentumBounds
+import Geometry.PolarProducts.MomentumBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.CrossDiagram
+import Geometry.TranslativeCovering.CrossDiagram
 
 namespace OAI
 

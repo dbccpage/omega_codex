@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.CenteredExceptionalCount
+import NumberTheory.DirichletL.CenteredExceptionalCount
 
 namespace OAI
 

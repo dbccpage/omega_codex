@@ -1,5 +1,5 @@
-import algebraic_topology.fundamental_class.SimplexGeometry
-import algebraic_topology.fundamental_class.IntegrationOrientation
+import AlgebraicTopology.FundamentalClass.SimplexGeometry
+import AlgebraicTopology.FundamentalClass.IntegrationOrientation
 
 /-! # Simplex Support -/
 

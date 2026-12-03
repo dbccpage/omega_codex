@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReference
-import number_theory.ostmann.arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergyBasic
-import number_theory.ostmann.arithmetic.HistoryDiagonalCorrectedOriginalMeanZeroMass
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReference
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergyBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalCorrectedOriginalMeanZeroMass
 
 namespace OAI
 

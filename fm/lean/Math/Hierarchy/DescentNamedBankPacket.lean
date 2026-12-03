@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRelayPacket
-import hierarchy.DescentBankSavedPacket
+import Hierarchy.DescentNamedRelayPacket
+import Hierarchy.DescentBankSavedPacket
 
 namespace OAI
 /-! # The true saved packed fallback table at each installed bank site -/

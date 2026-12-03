@@ -1,4 +1,4 @@
-import computability.integer_multiplication.bureau.Radar
+import Computability.IntegerMultiplication.Bureau.Radar
 
 namespace OAI
 namespace Computability

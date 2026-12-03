@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.Euler
-import algebraic_geometry.sheaf_cohomology.projective.SectionsHilbertPolynomial
-import algebraic_geometry.formal_geometry.completion.EventualPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.Euler
+import AlgebraicGeometry.SheafCohomology.Projective.SectionsHilbertPolynomial
+import AlgebraicGeometry.FormalGeometry.Completion.EventualPolynomial
 
 /-! # Numerics -/
 

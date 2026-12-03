@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.classical.LocalSolution
-import analysis.pde.variational.PeriodicH1Equation
+import Analysis.PDE.Weak.Elliptic.Classical.LocalSolution
+import Analysis.PDE.Variational.PeriodicH1Equation
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

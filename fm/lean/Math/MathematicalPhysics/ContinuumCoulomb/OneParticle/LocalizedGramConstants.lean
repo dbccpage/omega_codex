@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedGram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedGram
 
 namespace OAI
 

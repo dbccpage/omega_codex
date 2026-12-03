@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.TransformedHessian
-import analysis.pde.dirichlet.C2HolderNonlinear
+import Analysis.PDE.Schauder.Calculus.TransformedHessian
+import Analysis.PDE.Dirichlet.C2HolderNonlinear
 
 noncomputable section
 open Set

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryAutoExtras
-import combinatorics.k_median.preparation.RepresentativeProgram
-import combinatorics.k_median.geometry.RationalUnitInput
+import Combinatorics.KMedian.Binary.BinaryAutoExtras
+import Combinatorics.KMedian.Preparation.RepresentativeProgram
+import Combinatorics.KMedian.Geometry.RationalUnitInput
 
 namespace OAI
 

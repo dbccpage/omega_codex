@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.AllDimensionalRegularizationCardinality
-import measure_theory.falconer.incidence.LeafMassBins
+import MeasureTheory.Falconer.Estimates.AllDimensionalRegularizationCardinality
+import MeasureTheory.Falconer.Incidence.LeafMassBins
 
 namespace OAI
 

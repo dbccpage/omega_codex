@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveCompressedPairBranchCharge
-import computability.vpvnp.PairTerminalQuietHandoff
+import Computability.VPVNP.LiveCompressedPairBranchCharge
+import Computability.VPVNP.PairTerminalQuietHandoff
 
 /-! # The same terminal branch on equal fixed instruction banks
 

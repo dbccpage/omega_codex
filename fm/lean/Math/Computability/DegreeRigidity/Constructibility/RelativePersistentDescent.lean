@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.WeakRealDescent
-import computability.degree_rigidity.constructibility.RelativeDegreeIdeal
+import Computability.DegreeRigidity.SetModels.WeakRealDescent
+import Computability.DegreeRigidity.Constructibility.RelativeDegreeIdeal
 
 namespace OAI
 

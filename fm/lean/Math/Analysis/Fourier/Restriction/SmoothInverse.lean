@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.AnnularKernel
+import Analysis.Fourier.BochnerRiesz.AnnularKernel
 
 open OAI.Analysis.Fourier.Wave
 

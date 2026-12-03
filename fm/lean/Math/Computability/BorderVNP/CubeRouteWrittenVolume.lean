@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeRouteWrittenRecords
-import computability.border_vnp.CubeGroupPhysicalRows
-import computability.border_vnp.CubeGroupWeightCheckedSchedule
-import computability.border_vnp.CubeGroupDirectoryVolume
+import Computability.BorderVNP.CubeRouteWrittenRecords
+import Computability.BorderVNP.CubeGroupPhysicalRows
+import Computability.BorderVNP.CubeGroupWeightCheckedSchedule
+import Computability.BorderVNP.CubeGroupDirectoryVolume
 
 /-! # Bounds for the physical routing table
 

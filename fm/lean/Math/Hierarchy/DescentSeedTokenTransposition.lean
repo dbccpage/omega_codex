@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedTokenLayout
+import Hierarchy.DescentSeedTokenLayout
 
 namespace OAI
 /-! # Native seed-token publication from zero-based census words in the original RAM -/

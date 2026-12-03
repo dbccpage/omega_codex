@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.analysis.IntegralDifferenceBound
-import number_theory.jacobsthal.analysis.VariableUpperIntegral
-import number_theory.jacobsthal.estimates.ReferenceWeightedQuadrature
+import NumberTheory.Jacobsthal.Analysis.IntegralDifferenceBound
+import NumberTheory.Jacobsthal.Analysis.VariableUpperIntegral
+import NumberTheory.Jacobsthal.Estimates.ReferenceWeightedQuadrature
 
 namespace OAI
 

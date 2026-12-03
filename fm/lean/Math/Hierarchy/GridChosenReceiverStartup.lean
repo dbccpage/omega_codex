@@ -1,6 +1,6 @@
-import hierarchy.GridChosenReceiver
-import hierarchy.GridChosenReceiverPrice
-import hierarchy.TraceReceiverCopyAdmission
+import Hierarchy.GridChosenReceiver
+import Hierarchy.GridChosenReceiverPrice
+import Hierarchy.TraceReceiverCopyAdmission
 
 namespace OAI
 /-! # Charging the actual receiving setup at the installed widths -/

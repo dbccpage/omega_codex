@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterBulkSeparation
+import NumberTheory.Ostmann.Characters.CharacterBulkSeparation
 
 namespace OAI
 

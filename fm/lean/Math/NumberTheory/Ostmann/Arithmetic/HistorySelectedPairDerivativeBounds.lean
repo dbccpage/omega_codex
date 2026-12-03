@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySelectedCancellationBound
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeBoundsCounts
-import number_theory.ostmann.construction.LevelZeroFrequencyReserve
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedCancellationBound
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeBoundsCounts
+import NumberTheory.Ostmann.Construction.LevelZeroFrequencyReserve
 
 namespace OAI
 

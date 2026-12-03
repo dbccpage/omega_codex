@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.SiteFlatteningOperations
-import linear_algebra.spectral_books.SiteFlatteningProduct
-import linear_algebra.spectral_books.TensorSemiring
-import linear_algebra.spectral_books.Spectrum
+import LinearAlgebra.SpectralBooks.SiteFlatteningOperations
+import LinearAlgebra.SpectralBooks.SiteFlatteningProduct
+import LinearAlgebra.SpectralBooks.TensorSemiring
+import LinearAlgebra.SpectralBooks.Spectrum
 
 /-! # Spectral points from proper bipartitions of the sites
 

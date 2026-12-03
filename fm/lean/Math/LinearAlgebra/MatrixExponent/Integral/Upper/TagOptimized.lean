@@ -1,4 +1,4 @@
-import linear_algebra.tensor_spectrum.TagOptimized
+import LinearAlgebra.TensorSpectrum.TagOptimized
 open OAI.LinearAlgebra.TensorSpectrum
 namespace OAI.LinearAlgebra.MatrixExponent.Integral
 theorem tag_optimized_of_fiber_bounds

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.FiniteSumDegree
-import number_theory.padic_hodge.integral_comparison.MultivariateTailIdentity
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.FiniteSumDegree
+import NumberTheory.PadicHodge.IntegralComparison.MultivariateTailIdentity
 
 /-! # Degree Uniqueness -/
 

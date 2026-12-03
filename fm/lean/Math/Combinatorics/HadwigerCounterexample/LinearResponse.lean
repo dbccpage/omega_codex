@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BaselineForms
+import Combinatorics.HadwigerCounterexample.BaselineForms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.CoordinateTransport
-import analysis.pde.dirichlet.AffineField
+import Analysis.PDE.Dirichlet.CoordinateTransport
+import Analysis.PDE.Dirichlet.AffineField
 
 /-! Recovery of the missing pure-normal third derivative from the actual
 elliptic equation. Every other third derivative is a derivative of a

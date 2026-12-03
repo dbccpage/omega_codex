@@ -1,4 +1,4 @@
-import representation_theory.saxl.HorizontalRemoval
+import RepresentationTheory.Saxl.HorizontalRemoval
 
 namespace OAI
 

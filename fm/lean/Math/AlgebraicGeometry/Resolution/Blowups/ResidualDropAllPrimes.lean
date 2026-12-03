@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ResidualControl
-import algebraic_geometry.resolution.blowups.PersistentLocusDescent
+import AlgebraicGeometry.Resolution.Blowups.ResidualControl
+import AlgebraicGeometry.Resolution.Blowups.PersistentLocusDescent
 
 /-! # Residual Drop All Primes -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RecursiveReductionBase
+import Analysis.CircleDomains.Selection.RecursiveReductionBase
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ProjectiveIntegration
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
-import analysis.differential_forms.manifold.ClosedPullback
+import AlgebraicTopology.DeRham.Comparison.ProjectiveIntegration
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
+import Analysis.DifferentialForms.Manifold.ClosedPullback
 
 /-! # Projective Maps -/
 

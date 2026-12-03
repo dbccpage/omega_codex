@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.ClosedForm
+import Geometry.KahlerSplitting.ClosedForm
 
 namespace OAI
 

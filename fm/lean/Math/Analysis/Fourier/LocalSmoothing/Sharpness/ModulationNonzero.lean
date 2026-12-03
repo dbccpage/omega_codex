@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.sharpness.ModulationData
-import analysis.fourier.local_smoothing.sharpness.AnnularPacket
+import Analysis.Fourier.LocalSmoothing.Sharpness.ModulationData
+import Analysis.Fourier.LocalSmoothing.Sharpness.AnnularPacket
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 
 open OAI.Analysis.Fourier.Wave

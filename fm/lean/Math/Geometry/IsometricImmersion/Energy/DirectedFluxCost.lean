@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.CapEllipticOverlap
+import Geometry.IsometricImmersion.Caps.CapEllipticOverlap
 
 namespace OAI
 

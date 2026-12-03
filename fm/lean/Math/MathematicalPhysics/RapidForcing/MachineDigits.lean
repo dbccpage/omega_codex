@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.Scales
+import MathematicalPhysics.RapidForcing.Scales
 
 namespace OAI
 

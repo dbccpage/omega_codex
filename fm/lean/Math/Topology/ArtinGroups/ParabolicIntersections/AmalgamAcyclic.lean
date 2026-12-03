@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.AmalgamReduced
+import Topology.ArtinGroups.ParabolicIntersections.AmalgamReduced
 
 namespace OAI
 

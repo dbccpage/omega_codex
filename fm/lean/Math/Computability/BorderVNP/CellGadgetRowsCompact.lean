@@ -1,7 +1,7 @@
-import computability.border_vnp.CellGadgetFinishCompact
-import computability.border_vnp.CellDirectoryRecords
-import computability.border_vnp.CellSparseCompiled
-import computability.border_vnp.CellSweepCompact
+import Computability.BorderVNP.CellGadgetFinishCompact
+import Computability.BorderVNP.CellDirectoryRecords
+import Computability.BorderVNP.CellSparseCompiled
+import Computability.BorderVNP.CellSweepCompact
 
 /-! # Static descriptor costs for the reported subtotals -/
 

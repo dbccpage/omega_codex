@@ -3,7 +3,7 @@ import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.GCongr
-import optimization.linear_programming.compression.RationalMinorSize
+import Optimization.LinearProgramming.Compression.RationalMinorSize
 
 /-! Bounds on the data stored while tabulating Bird's division-free determinant recurrence.
 A partial sum may use any subset of terms, so the bounds also apply before a sum is finished. -/

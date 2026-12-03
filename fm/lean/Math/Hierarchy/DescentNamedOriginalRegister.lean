@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRegisterBook
-import hierarchy.DescentNamedCalendarRootPacket
+import Hierarchy.DescentNamedRegisterBook
+import Hierarchy.DescentNamedCalendarRootPacket
 
 namespace OAI
 /-! # Chronological fresh gate registers from the actually measured reset -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticThresholdDiagonal
-import probability.invariant_ising.magnetic.MagneticBlockTrialLower
+import Probability.InvariantIsing.Magnetic.MagneticThresholdDiagonal
+import Probability.InvariantIsing.Magnetic.MagneticBlockTrialLower
 
 namespace OAI
 

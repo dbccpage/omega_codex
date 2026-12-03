@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativePhysicalHaarExpansion
+import Combinatorics.Progressions.Estimates.NativePhysicalHaarExpansion
 
 namespace OAI
 

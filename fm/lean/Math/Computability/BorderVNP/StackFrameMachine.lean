@@ -1,6 +1,6 @@
-import computability.bin_packing.cook_levin.BoundedExecution
-import computability.finite_compiler.Machines
-import computability.rational_hitting.Procedures
+import Computability.BinPacking.CookLevin.BoundedExecution
+import Computability.FiniteCompiler.Machines
+import Computability.RationalHitting.Procedures
 
 /-!
 # Finite-control execution of a binary stack program

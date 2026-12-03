@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.FiniteTensorIntertwiner
-import algebraic_geometry.crystalline.cohomology.koszul.Tensor
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteTensorIntertwiner
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.Tensor
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Equivariant Koszul -/

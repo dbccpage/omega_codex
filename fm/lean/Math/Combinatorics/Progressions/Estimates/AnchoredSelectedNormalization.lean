@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.AnchoredPolynomialDensityMass
-import combinatorics.progressions.probability.AnchoredMixtureBoxTail
+import Combinatorics.Progressions.Polynomial.AnchoredPolynomialDensityMass
+import Combinatorics.Progressions.Probability.AnchoredMixtureBoxTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.NonendpointOriginalMiddle
-import measure_theory.falconer.estimates.SourceClassMiddleData
+import MeasureTheory.Falconer.Estimates.NonendpointOriginalMiddle
+import MeasureTheory.Falconer.Estimates.SourceClassMiddleData
 
 namespace OAI
 

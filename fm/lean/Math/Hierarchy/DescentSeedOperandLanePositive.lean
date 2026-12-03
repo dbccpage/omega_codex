@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandWidth
-import hierarchy.DescentSeedEpochRoom
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentOperandWidth
+import Hierarchy.DescentSeedEpochRoom
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Positive physical operand pitch on the selected initial venue -/

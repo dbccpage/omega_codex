@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ScoreDegreeLowNormalized
+import Combinatorics.RamseyFive.Geometry.ScoreDegreeLowNormalized
 
 namespace OAI
 

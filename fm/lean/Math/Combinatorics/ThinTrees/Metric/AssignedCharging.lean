@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.metric.AssignedGeometry
-import combinatorics.thin_trees.rational_matrix.SchurHistory
+import Combinatorics.ThinTrees.Metric.AssignedGeometry
+import Combinatorics.ThinTrees.RationalMatrix.SchurHistory
 
 namespace OAI
 

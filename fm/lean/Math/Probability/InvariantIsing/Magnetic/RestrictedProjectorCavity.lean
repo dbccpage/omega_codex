@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityProjectorCavity
-import probability.invariant_ising.magnetic.RestrictedSpinPrior
-import probability.invariant_ising.cavity.CavityCompressionFactors
-import probability.invariant_ising.cavity.CavityCutoffTotalBound
+import Probability.InvariantIsing.Cavity.CavityProjectorCavity
+import Probability.InvariantIsing.Magnetic.RestrictedSpinPrior
+import Probability.InvariantIsing.Cavity.CavityCompressionFactors
+import Probability.InvariantIsing.Cavity.CavityCutoffTotalBound
 
 namespace OAI
 

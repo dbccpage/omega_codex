@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.SmallEffectivePrimeSplit
+import NumberTheory.Jacobsthal.Primes.SmallEffectivePrimeSplit
 
 namespace OAI
 

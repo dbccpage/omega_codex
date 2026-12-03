@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.ChartGarding
-import geometry.taming_compatibility.hodge.HodgeLocalCodifferential
+import Geometry.TamingCompatibility.Elliptic.ChartGarding
+import Geometry.TamingCompatibility.Hodge.HodgeLocalCodifferential
 
 namespace OAI
 

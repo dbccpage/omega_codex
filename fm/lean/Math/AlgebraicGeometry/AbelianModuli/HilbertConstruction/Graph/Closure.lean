@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntegralScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.OpenSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntegralScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.OpenSection
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! # Closure -/

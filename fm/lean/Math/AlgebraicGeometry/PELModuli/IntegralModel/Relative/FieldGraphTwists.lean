@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.FieldGraphEmbeddings
-import algebraic_geometry.pel_moduli.integral_model.projective.CoefficientFrames
-import algebraic_geometry.pel_moduli.integral_model.SegreSectionPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FieldGraphEmbeddings
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.CoefficientFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.SegreSectionPowers
 
 /-! # Field Graph Twists -/
 

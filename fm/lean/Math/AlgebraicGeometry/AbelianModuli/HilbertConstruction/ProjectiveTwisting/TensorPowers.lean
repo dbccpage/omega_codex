@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.FrameRecognition
-import algebraic_geometry.abelian_moduli.hilbert_construction.FirstPowerFrameRealization
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Bundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Maps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.FrameRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FirstPowerFrameRealization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Bundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Maps
 
 /-! # Tensor Powers -/
 

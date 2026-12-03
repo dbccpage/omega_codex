@@ -1,5 +1,5 @@
-import hierarchy.TaggedGapScale
-import hierarchy.TaggedWidthSlices
+import Hierarchy.TaggedGapScale
+import Hierarchy.TaggedWidthSlices
 
 namespace OAI
 /-! # Gap and size budgets for products of shared-tag slices -/

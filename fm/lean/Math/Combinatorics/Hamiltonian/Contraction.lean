@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Forest
+import Combinatorics.Hamiltonian.Forest
 
 namespace OAI
 

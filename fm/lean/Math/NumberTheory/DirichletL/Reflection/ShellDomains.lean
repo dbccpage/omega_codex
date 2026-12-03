@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.ShellSource
+import NumberTheory.DirichletL.Reflection.ShellSource
 
 namespace OAI
 

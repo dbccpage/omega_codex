@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarBoot
-import hierarchy.ProtocolRAMCalendarMarketFrame
+import Hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProtocolRAMCalendarMarketFrame
 
 namespace OAI
 /-! # Reopening the booted arrays at a later chronological purchase -/

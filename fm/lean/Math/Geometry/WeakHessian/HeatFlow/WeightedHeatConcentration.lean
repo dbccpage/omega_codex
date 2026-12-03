@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.transport.SmoothedPlanSupport
-import geometry.weak_hessian.entropy.EntropyDensityBounds
-import geometry.weak_hessian.heat_flow.WeightedHeatLaw
-import geometry.weak_hessian.transport.CouplingConcentration
+import Geometry.WeakHessian.Transport.SmoothedPlanSupport
+import Geometry.WeakHessian.Entropy.EntropyDensityBounds
+import Geometry.WeakHessian.HeatFlow.WeightedHeatLaw
+import Geometry.WeakHessian.Transport.CouplingConcentration
 
 namespace OAI
 

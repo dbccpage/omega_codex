@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedReference
-import analysis.lipschitz_hilbert.packets.PacketDataMaskedValue
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedReference
+import Analysis.LipschitzHilbert.Packets.PacketDataMaskedValue
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentHubSeedHistory
-import hierarchy.DescentNativeInput
+import Hierarchy.DescentHubSeedHistory
+import Hierarchy.DescentNativeInput
 
 namespace OAI
 /-! # One immutable recipe dictionary for every original stack and census choice -/

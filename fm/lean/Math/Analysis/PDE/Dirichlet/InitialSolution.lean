@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.InitialDensity
-import analysis.pde.dirichlet.path.Solution
+import Analysis.PDE.Dirichlet.InitialDensity
+import Analysis.PDE.Dirichlet.Path.Solution
 
 open Set Module
 open scoped ComplexOrder

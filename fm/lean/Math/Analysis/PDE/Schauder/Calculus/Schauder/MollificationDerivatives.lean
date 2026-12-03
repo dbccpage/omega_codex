@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Mollification
+import Analysis.PDE.Schauder.Calculus.Schauder.Mollification
 
 /-! Actual derivative commutation and convergence for the positive mollifiers. -/
 

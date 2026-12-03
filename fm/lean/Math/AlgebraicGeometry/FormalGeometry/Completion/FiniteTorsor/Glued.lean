@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.GluingData
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.GluingData
 
 /-! # Glued -/
 

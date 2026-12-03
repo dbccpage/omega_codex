@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.Main
-import analysis.fourier.cone.Extension
+import Analysis.Fourier.LocalSmoothing.Main
+import Analysis.Fourier.Cone.Extension
 
 /-! # Cone extension throughout the strict mixed range -/
 

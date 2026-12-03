@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.ProductNormalize
-import analysis.hard_sphere.geometry.FrozenChecks
+import Analysis.HardSphere.Conditioning.ProductNormalize
+import Analysis.HardSphere.Geometry.FrozenChecks
 
 namespace OAI
 

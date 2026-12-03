@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.SheafificationRestriction
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSheafResolution
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafCech
+import AlgebraicGeometry.Crystalline.Cohomology.SheafificationRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafCech
 
 /-! # Intrinsic Generators -/
 

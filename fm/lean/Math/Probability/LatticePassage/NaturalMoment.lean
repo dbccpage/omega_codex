@@ -1,4 +1,4 @@
-import probability.lattice_passage.LocalizationMean
+import Probability.LatticePassage.LocalizationMean
 
 namespace OAI
 

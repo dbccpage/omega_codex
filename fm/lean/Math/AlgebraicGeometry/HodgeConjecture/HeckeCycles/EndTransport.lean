@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.Endomorphisms
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Polynomial
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphisms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Polynomial
 
 /-! # End Transport -/
 

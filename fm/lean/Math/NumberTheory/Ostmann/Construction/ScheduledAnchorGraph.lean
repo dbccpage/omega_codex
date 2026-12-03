@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GraphCopySchedule
-import number_theory.ostmann.construction.FinalGraphIdentification
+import NumberTheory.Ostmann.Construction.GraphCopySchedule
+import NumberTheory.Ostmann.Construction.FinalGraphIdentification
 
 namespace OAI
 

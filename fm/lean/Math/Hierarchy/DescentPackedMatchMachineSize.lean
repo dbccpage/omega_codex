@@ -1,7 +1,7 @@
-import hierarchy.DescentMatcherRateNumbers
-import hierarchy.DescentPackedMatchInstalled
-import hierarchy.DescentPackedMatchPrepareROM
-import hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentMatcherRateNumbers
+import Hierarchy.DescentPackedMatchInstalled
+import Hierarchy.DescentPackedMatchPrepareROM
+import Hierarchy.DescentPackedMatchPrepareIssued
 
 namespace OAI
 /-! # Program labels, registers and slots for the complete packed matcher -/

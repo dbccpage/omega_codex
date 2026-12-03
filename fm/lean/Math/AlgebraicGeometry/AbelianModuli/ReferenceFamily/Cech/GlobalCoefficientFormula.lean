@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.GlobalModuleCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.cech.ExtensionCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.GlobalModuleCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ExtensionCoordinates
 
 /-! # Global Coefficient Formula -/
 

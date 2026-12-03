@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.SimplexFillings
-import algebraic_geometry.cycle_class.geometric.SubdivisionNaturality
-import algebraic_geometry.cycle_class.geometric.SubdivisionBoundary
+import AlgebraicGeometry.CycleClass.Geometric.SimplexFillings
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionNaturality
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionBoundary
 import Mathlib.Algebra.Homology.Functor
 import Mathlib.Algebra.Homology.Homotopy
 

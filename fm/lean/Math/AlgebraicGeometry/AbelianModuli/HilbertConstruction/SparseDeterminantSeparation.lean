@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparsePositiveWeightBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSumPositiveMaximum
-import algebraic_geometry.abelian_moduli.hilbert_construction.LabeledDeterminantPolynomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparsePositiveWeightBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSumPositiveMaximum
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LabeledDeterminantPolynomials
 
 /-! # Sparse Determinant Separation -/
 

@@ -3,7 +3,7 @@ Portions of this file have been adapted from an external source.
 The source copyright header and license information are preserved below.
 -/
 
-import analysis.brenier.DensityCDF
+import Analysis.Brenier.DensityCDF
 
 namespace OAI
 

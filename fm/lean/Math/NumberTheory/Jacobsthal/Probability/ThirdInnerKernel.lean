@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SecondLossIntegration
+import NumberTheory.Jacobsthal.Estimates.SecondLossIntegration
 
 namespace OAI
 

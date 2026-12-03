@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestPenaltyBound
-import combinatorics.contingency_tables.transport.PairedLabels
+import Combinatorics.ContingencyTables.Rooted.ForestPenaltyBound
+import Combinatorics.ContingencyTables.Transport.PairedLabels
 
 namespace OAI
 

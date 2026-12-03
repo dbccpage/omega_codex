@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.PullbackModule
-import algebraic_geometry.intersection_theory.projection_formula.tor.TorRestriction
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.PullbackModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.TorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
 
 /-! # Pullback Euler -/
 

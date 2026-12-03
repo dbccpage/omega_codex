@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SigmaTransitiveWitness
+import Computability.DegreeRigidity.Syntax.SigmaTransitiveWitness
 
 namespace OAI
 

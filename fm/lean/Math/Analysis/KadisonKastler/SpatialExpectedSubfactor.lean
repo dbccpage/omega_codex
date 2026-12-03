@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialScalarBicentralizer
-import analysis.kadison_kastler.ExpectedFromOneBicentralizer
+import Analysis.KadisonKastler.SpatialScalarBicentralizer
+import Analysis.KadisonKastler.ExpectedFromOneBicentralizer
 
 namespace OAI
 

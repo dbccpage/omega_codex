@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeckScoreMath
+import Computability.BorderVNP.PackedDeckScoreMath
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Algebra.Group.PUnit

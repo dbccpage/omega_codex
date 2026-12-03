@@ -1,7 +1,7 @@
-import optimization.linear_programming.elimination.UniformMaskTable
-import optimization.linear_programming.compression.UniformDetFrame
-import optimization.linear_programming.compression.DetRamBits
-import optimization.linear_programming.primal_dual.Bits
+import Optimization.LinearProgramming.Elimination.UniformMaskTable
+import Optimization.LinearProgramming.Compression.UniformDetFrame
+import Optimization.LinearProgramming.Compression.DetRamBits
+import Optimization.LinearProgramming.PrimalDual.Bits
 
 /-! A single fixed RAM program for deciding independence from an explicit live mask.
 The same code and two work tables serve all inputs and dimensions, including zero. -/

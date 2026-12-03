@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionBit
+import Computability.BorderVNP.TransmissionBit
 
 /-! # Cost and register invariants for straight transmission paths -/
 

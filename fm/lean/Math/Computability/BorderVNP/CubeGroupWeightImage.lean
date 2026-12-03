@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGroupWeightLayout
+import Computability.BorderVNP.CubeGroupWeightLayout
 
 /-! # Exact memory image of the sparse histogram updates -/
 

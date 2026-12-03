@@ -1,5 +1,5 @@
-import analysis.matrix_scaling.Expansion
-import geometry.complex_bundle.Hom
+import Analysis.MatrixScaling.Expansion
+import Geometry.ComplexBundle.Hom
 
 namespace OAI
 

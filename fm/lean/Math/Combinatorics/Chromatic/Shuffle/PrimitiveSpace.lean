@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SymbolDetection
-import combinatorics.chromatic.shuffle.VariableMean
+import Combinatorics.Chromatic.Shuffle.SymbolDetection
+import Combinatorics.Chromatic.Shuffle.VariableMean
 
 namespace OAI
 

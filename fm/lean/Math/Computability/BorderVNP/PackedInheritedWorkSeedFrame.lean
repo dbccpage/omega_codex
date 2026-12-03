@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkBottomPrep
-import computability.border_vnp.PackedGroupedPortFrame
-import computability.border_vnp.PackedInheritedWorkWrapped
+import Computability.BorderVNP.PackedInheritedWorkBottomPrep
+import Computability.BorderVNP.PackedGroupedPortFrame
+import Computability.BorderVNP.PackedInheritedWorkWrapped
 
 /-! # The joint work, extent and geometry circuit at the grouped seed -/
 

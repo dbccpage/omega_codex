@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.compactness.UniformAverageCompactness
-import mathematical_physics.boltzmann.collision.FourierCompactness
-import mathematical_physics.boltzmann.collision.VelocityAverageRepresentatives
-import mathematical_physics.boltzmann.branching.SpacetimeAverageLimit
+import MathematicalPhysics.Boltzmann.Compactness.UniformAverageCompactness
+import MathematicalPhysics.Boltzmann.Collision.FourierCompactness
+import MathematicalPhysics.Boltzmann.Collision.VelocityAverageRepresentatives
+import MathematicalPhysics.Boltzmann.Branching.SpacetimeAverageLimit
 
 namespace OAI
 

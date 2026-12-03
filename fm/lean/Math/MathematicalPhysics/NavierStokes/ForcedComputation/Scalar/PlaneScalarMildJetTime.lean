@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildTimeEquation
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetTimeDerivative
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildTimeEquation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetTimeDerivative
 
 namespace OAI
 

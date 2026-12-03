@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GeometricDyadicPartition
-import number_theory.joint_dickman.amplification.FiniteTripleExtension
+import NumberTheory.JointDickman.Amplification.GeometricDyadicPartition
+import NumberTheory.JointDickman.Amplification.FiniteTripleExtension
 
 namespace OAI
 

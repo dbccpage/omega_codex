@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.RingExchange
+import GroupTheory.FiniteType.RingExchange
 
 namespace OAI
 

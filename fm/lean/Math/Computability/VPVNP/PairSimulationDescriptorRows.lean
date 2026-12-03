@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationDFS
-import computability.vpvnp.CompressorRecordPreimageScan
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PairSimulationDFS
+import Computability.VPVNP.CompressorRecordPreimageScan
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Converting preimage identifiers to child descriptor addresses

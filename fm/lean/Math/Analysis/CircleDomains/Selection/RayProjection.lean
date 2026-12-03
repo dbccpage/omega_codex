@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TranslatedSideNesting
+import Analysis.CircleDomains.Selection.TranslatedSideNesting
 
 namespace OAI
 

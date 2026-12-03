@@ -1,4 +1,4 @@
-import number_theory.prime_packets.CharacterPairs
+import NumberTheory.PrimePackets.CharacterPairs
 
 namespace OAI
 

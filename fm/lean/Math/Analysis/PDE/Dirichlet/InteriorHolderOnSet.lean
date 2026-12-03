@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.uniform.Interior
+import Analysis.PDE.Dirichlet.Uniform.Interior
 import Mathlib.Analysis.Calculus.MeanValue
 
 open Set Metric InnerProductSpace

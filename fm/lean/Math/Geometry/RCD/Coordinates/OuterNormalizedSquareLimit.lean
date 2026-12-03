@@ -1,6 +1,6 @@
-import geometry.rcd.metric.InnerBallValueMoments
-import geometry.rcd.metric.MeasuredAnnularMass
-import geometry.rcd.coordinates.Proper
+import Geometry.RCD.Metric.InnerBallValueMoments
+import Geometry.RCD.Metric.MeasuredAnnularMass
+import Geometry.RCD.Coordinates.Proper
 
 namespace OAI
 

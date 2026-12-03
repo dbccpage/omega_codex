@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.FiniteGeneratorNoJordan
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteGeneratorNoJordan
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 namespace OAI

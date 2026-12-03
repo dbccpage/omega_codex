@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.Projection
-import combinatorics.sharp_ramsey.marking.MultiplicityClass
+import Combinatorics.SharpRamsey.Geometry.Projection
+import Combinatorics.SharpRamsey.Marking.MultiplicityClass
 
 namespace OAI
 

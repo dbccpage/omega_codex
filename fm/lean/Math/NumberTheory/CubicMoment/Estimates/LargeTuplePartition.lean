@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.DistinguishedPrimeTuples
-import number_theory.cubic_moment.estimates.SmoothTuplePartition
-import number_theory.cubic_moment.estimates.SmoothPartitionCount
+import NumberTheory.CubicMoment.Decomposition.DistinguishedPrimeTuples
+import NumberTheory.CubicMoment.Estimates.SmoothTuplePartition
+import NumberTheory.CubicMoment.Estimates.SmoothPartitionCount
 
 namespace OAI
 

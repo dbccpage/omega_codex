@@ -1,4 +1,4 @@
-import analysis.separable_quotients.Parameters
+import Analysis.SeparableQuotients.Parameters
 
 namespace OAI
 

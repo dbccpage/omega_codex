@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PlaneHalfFaces
-import algebraic_geometry.divisor_class.chern.OrthantWeightedBoundary
+import AlgebraicGeometry.DivisorClass.Chern.PlaneHalfFaces
+import AlgebraicGeometry.DivisorClass.Chern.OrthantWeightedBoundary
 
 /-! # Plane Half Fillings -/
 

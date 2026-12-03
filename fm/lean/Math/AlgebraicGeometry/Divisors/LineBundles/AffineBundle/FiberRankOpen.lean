@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.FiberRank
-import algebraic_geometry.divisors.line_bundles.affine_source.RankCommonOpen
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.FiberRank
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.RankCommonOpen
 
 /-! # Fiber Rank Open -/
 

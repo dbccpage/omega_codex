@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.CompletedExpansion
+import NumberTheory.DirichletL.GaussSum.CompletedExpansion
 
 namespace OAI
 

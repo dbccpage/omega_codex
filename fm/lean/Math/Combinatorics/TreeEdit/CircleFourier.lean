@@ -1,5 +1,5 @@
-import combinatorics.tree_edit.RandomCircle
-import combinatorics.tree_edit.FiniteFourier
+import Combinatorics.TreeEdit.RandomCircle
+import Combinatorics.TreeEdit.FiniteFourier
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedJobCalendar
-import hierarchy.DescentNamedResetAtlas
-import hierarchy.DescentPhysicalResetDate
+import Hierarchy.DescentFundedJobCalendar
+import Hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentPhysicalResetDate
 
 namespace OAI
 /-! # The funded rows in the actual named reset date -/

@@ -1,4 +1,4 @@
-import probability.entangled_games.StrategyBridge
+import Probability.EntangledGames.StrategyBridge
 
 namespace OAI
 

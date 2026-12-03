@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalMachineMass
-import computability.quantum_factoring.TreeHistoryAccess
-import computability.quantum_factoring.RetrospectiveNode
-import computability.quantum_factoring.SplitHistoryAccess
-import computability.quantum_factoring.RetainedSplitPass
+import Computability.QuantumFactoring.PhysicalMachineMass
+import Computability.QuantumFactoring.TreeHistoryAccess
+import Computability.QuantumFactoring.RetrospectiveNode
+import Computability.QuantumFactoring.SplitHistoryAccess
+import Computability.QuantumFactoring.RetainedSplitPass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteProperMap
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCap
-import algebraic_topology.duality.poincare.IntegralCapCoefficients
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteProperMap
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCap
+import AlgebraicTopology.Duality.Poincare.IntegralCapCoefficients
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-! # Locally Finite Coefficients -/

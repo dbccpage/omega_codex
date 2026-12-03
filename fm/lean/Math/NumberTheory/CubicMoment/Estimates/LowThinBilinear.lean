@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowThinCell
-import number_theory.cubic_moment.estimates.HeightSquareRoot
+import NumberTheory.CubicMoment.Estimates.LowThinCell
+import NumberTheory.CubicMoment.Estimates.HeightSquareRoot
 
 namespace OAI
 

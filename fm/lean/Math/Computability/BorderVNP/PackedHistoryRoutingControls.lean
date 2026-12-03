@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryRoutingImage
-import computability.border_vnp.PackedRoutingControls
+import Computability.BorderVNP.PackedHistoryRoutingImage
+import Computability.BorderVNP.PackedRoutingControls
 
 /-! # The profile evaluator publishes the real routing image and secondary controls
 

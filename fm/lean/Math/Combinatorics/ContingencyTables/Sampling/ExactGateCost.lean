@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ExactGatePrefix
+import Combinatorics.ContingencyTables.Sampling.ExactGatePrefix
 
 namespace OAI
 

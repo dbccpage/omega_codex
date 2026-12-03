@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import category_theory.concrete_category.Notation
-import algebra.homology.LinearDualNaturality
+import CategoryTheory.ConcreteCategory.Notation
+import Algebra.Homology.LinearDualNaturality
 import Mathlib.Algebra.Algebra.Rat
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits

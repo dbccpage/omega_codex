@@ -1,4 +1,4 @@
-import group_theory.right_angled_artin.ResidualFiniteness
+import GroupTheory.RightAngledArtin.ResidualFiniteness
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

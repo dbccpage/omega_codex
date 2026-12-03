@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.FamilyQuotient
-import mathematical_physics.transonic.shooting.SourceFamilyJets
+import MathematicalPhysics.Transonic.Shooting.FamilyQuotient
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyJets
 
 namespace OAI
 

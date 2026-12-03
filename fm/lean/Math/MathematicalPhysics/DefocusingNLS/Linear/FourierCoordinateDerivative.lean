@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.GaussianRealization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianRealization
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap

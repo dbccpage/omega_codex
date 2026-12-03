@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneMovingMass
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingConcentrationFamily
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneMovingMass
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingConcentrationFamily
 
 namespace OAI
 

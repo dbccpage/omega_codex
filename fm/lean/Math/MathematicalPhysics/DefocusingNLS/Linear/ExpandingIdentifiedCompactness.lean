@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileCompactness
-import mathematical_physics.defocusing_nls.linear.ExpandingWeakLimitPath
-import mathematical_physics.defocusing_nls.linear.ExpandingWeakInitialBound
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileLimitEquation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileCompactness
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeakLimitPath
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeakInitialBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileLimitEquation
 
 namespace OAI
 

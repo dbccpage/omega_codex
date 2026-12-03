@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorTemperatureModulus
-import probability.invariant_ising.arrays.TensorObjectiveContinuity
+import Probability.InvariantIsing.Arrays.TensorTemperatureModulus
+import Probability.InvariantIsing.Arrays.TensorObjectiveContinuity
 
 namespace OAI
 

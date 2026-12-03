@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleAssociator
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleAssociator
 
 /-! # Picard Eq -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SmallChainImage
-import algebraic_geometry.cycle_class.geometric.SubdivisionBoundary
+import AlgebraicGeometry.CycleClass.Geometric.SmallChainImage
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionBoundary
 import Mathlib.Algebra.Module.Submodule.Equiv
 
 /-! # Small Subdivision -/

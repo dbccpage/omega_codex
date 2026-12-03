@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.MappedWeightCurves
-import number_theory.quaternion.arithmetic.ProductCurveDerivative
-import number_theory.quaternion.arithmetic.GaloisTraceMatrix
+import NumberTheory.Quaternion.Arithmetic.MappedWeightCurves
+import NumberTheory.Quaternion.Arithmetic.ProductCurveDerivative
+import NumberTheory.Quaternion.Arithmetic.GaloisTraceMatrix
 
 /-! # Local Galois Norm Curve -/
 

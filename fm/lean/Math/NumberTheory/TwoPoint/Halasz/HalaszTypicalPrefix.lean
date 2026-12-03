@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszTypicalScale
-import number_theory.two_point.halasz.HalaszCenteredPrefix
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalScale
+import NumberTheory.TwoPoint.Halasz.HalaszCenteredPrefix
 
 namespace OAI
 

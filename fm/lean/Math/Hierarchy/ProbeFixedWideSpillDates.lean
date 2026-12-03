@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideSpillDates
-import hierarchy.ProbeFixedWideDated
-import hierarchy.ProbeFixedWideSpillRank
-import hierarchy.ProbeFixedWideSpillMiddle
+import Hierarchy.TaggedWideSpillDates
+import Hierarchy.ProbeFixedWideDated
+import Hierarchy.ProbeFixedWideSpillRank
+import Hierarchy.ProbeFixedWideSpillMiddle
 
 namespace OAI
 /-! # The true dated spill and preclip inventories under one fixed native program -/

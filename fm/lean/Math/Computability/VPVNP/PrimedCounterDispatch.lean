@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterDispatchRun
-import computability.vpvnp.PrimedCounterDispatchSite
+import Computability.VPVNP.PrimedCounterDispatchRun
+import Computability.VPVNP.PrimedCounterDispatchSite
 
 /-!
 # The common dispatch on every item of a primed pair

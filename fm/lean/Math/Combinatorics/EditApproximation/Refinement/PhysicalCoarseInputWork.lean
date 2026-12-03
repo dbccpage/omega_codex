@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyMemoCoarse
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyMemoCoarse
 
 namespace OAI
 

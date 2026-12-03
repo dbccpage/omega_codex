@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeProductLocalLaw
-import number_theory.joint_dickman.arithmetic.PrimeNormalizerUpper
+import NumberTheory.JointDickman.Arithmetic.PrimeProductLocalLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeNormalizerUpper
 
 namespace OAI
 

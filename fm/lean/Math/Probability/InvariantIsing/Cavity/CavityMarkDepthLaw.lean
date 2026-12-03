@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityInnovationPrefix
-import probability.ising_perceptron.SamplingIndependent
+import Probability.InvariantIsing.Cavity.CavityInnovationPrefix
+import Probability.IsingPerceptron.SamplingIndependent
 
 namespace OAI
 

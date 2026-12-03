@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.SignedCommutant
+import Probability.BinarySweep.TensorBounds.SignedCommutant
 
 namespace OAI
 

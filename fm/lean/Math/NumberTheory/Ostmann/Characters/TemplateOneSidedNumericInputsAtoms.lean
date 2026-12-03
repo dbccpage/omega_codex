@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.OneSidedScaleGapAsymptotics
-import number_theory.ostmann.characters.TemplateOneSidedPrior
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapAsymptotics
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPrior
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPaidSliceWork
-import hierarchy.ProtocolRAMCalendarPaidSlices
-import hierarchy.TaggedWidePaidRun
+import Hierarchy.ProtocolRAMPaidSliceWork
+import Hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.TaggedWidePaidRun
 
 namespace OAI
 /-! # Billing every native paid-width clause in the actual calendar -/

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyOracle
-import optimization.linear_programming.lattice.Bisection
+import Optimization.LinearProgramming.Compression.ProxyOracle
+import Optimization.LinearProgramming.Lattice.Bisection
 
 /-! The affine and homogeneous forms of the computed proxy vector used by both
 realized numerical machines and the canonical lattice-word service. -/

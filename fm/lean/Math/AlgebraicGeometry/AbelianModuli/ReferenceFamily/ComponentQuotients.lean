@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.Definitions
-import algebraic_geometry.abelian_moduli.reference_family.Components
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Definitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Components
 
 /-! # Component Quotients -/
 

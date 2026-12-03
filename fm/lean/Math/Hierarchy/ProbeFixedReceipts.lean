@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedPostedBills
+import Hierarchy.ProbeFixedPostedBills
 
 namespace OAI
 /-! # The signed receipt printed by each event of the fixed protocol -/

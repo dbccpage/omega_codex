@@ -1,7 +1,7 @@
-import analysis.fourier.square_function.Plancherel
-import analysis.fourier.wave.Compatibility
-import analysis.fourier.Estimates
-import analysis.fourier.wave.AngularTransform
+import Analysis.Fourier.SquareFunction.Plancherel
+import Analysis.Fourier.Wave.Compatibility
+import Analysis.Fourier.Estimates
+import Analysis.Fourier.Wave.AngularTransform
 
 open OAI.Analysis.Fourier.Wave
 

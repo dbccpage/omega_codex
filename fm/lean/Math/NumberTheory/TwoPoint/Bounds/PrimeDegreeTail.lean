@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PositivePrimeTilt
-import number_theory.two_point.bounds.ActualPaddingResidues
-import number_theory.two_point.bounds.ResidueRestriction
+import NumberTheory.TwoPoint.Bounds.PositivePrimeTilt
+import NumberTheory.TwoPoint.Bounds.ActualPaddingResidues
+import NumberTheory.TwoPoint.Bounds.ResidueRestriction
 
 namespace OAI
 

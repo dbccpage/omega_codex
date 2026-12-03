@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalChipValidity
-import hierarchy.DescentTerminalChipPins
-import hierarchy.DescentTerminalRestrictedScalar
+import Hierarchy.DescentTerminalChipValidity
+import Hierarchy.DescentTerminalChipPins
+import Hierarchy.DescentTerminalRestrictedScalar
 
 namespace OAI
 /-! # Authentic branch content for the fixed five-scan terminal host -/

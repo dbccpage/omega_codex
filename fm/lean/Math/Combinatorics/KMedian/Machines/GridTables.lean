@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.OrderedLists
-import combinatorics.k_median.machines.TableBuilders
+import Combinatorics.KMedian.Machines.OrderedLists
+import Combinatorics.KMedian.Machines.TableBuilders
 
 namespace OAI
 

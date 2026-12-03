@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.DerivativeComplexLinearity
-import analysis.hodge_theory.decomposition.ComplexOperatorLift
-import analysis.hodge_theory.decomposition.GradientCoefficient
+import Analysis.HodgeTheory.Decomposition.DerivativeComplexLinearity
+import Analysis.HodgeTheory.Decomposition.ComplexOperatorLift
+import Analysis.HodgeTheory.Decomposition.GradientCoefficient
 
 /-! # Coefficient Hodge -/
 

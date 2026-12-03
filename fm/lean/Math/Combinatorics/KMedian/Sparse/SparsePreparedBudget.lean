@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseOuterMoments
-import combinatorics.k_median.sparse.SparsePreparedLaw
+import Combinatorics.KMedian.Sparse.SparseOuterMoments
+import Combinatorics.KMedian.Sparse.SparsePreparedLaw
 
 namespace OAI
 

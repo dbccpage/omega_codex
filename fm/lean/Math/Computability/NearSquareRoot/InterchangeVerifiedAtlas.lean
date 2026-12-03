@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeAtlasVerifier
+import Computability.NearSquareRoot.InterchangeAtlasVerifier
 
 /-! # Native rectangle layouts and routing programs read from a passing certificate -/
 

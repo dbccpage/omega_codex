@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.ReciprocalIteratedDerivativeBound
+import Geometry.SmoothYau.Spectrum.ReciprocalIteratedDerivativeBound
 
 namespace OAI
 

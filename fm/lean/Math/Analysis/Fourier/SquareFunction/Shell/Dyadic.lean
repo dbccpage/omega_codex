@@ -1,7 +1,7 @@
-import analysis.fourier.square_function.shell.Combining
-import analysis.fourier.square_function.CountableSquare
-import analysis.fourier.square_function.PowerWindow
-import analysis.fourier.wave_packets.ShellHilbertDecay
+import Analysis.Fourier.SquareFunction.Shell.Combining
+import Analysis.Fourier.SquareFunction.CountableSquare
+import Analysis.Fourier.SquareFunction.PowerWindow
+import Analysis.Fourier.WavePackets.ShellHilbertDecay
 
 open OAI.Analysis.Fourier.Wave
 

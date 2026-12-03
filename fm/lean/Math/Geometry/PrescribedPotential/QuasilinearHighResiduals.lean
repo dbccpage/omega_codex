@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.HigherJetComposition
-import geometry.prescribed_potential.QuasilinearLowResiduals
+import Geometry.PrescribedPotential.HigherJetComposition
+import Geometry.PrescribedPotential.QuasilinearLowResiduals
 
 namespace OAI
 

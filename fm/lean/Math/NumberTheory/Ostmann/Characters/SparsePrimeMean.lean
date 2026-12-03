@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.SparsePrimeIdentity
-import number_theory.ostmann.zero_density.SparsePrincipalMean
-import number_theory.ostmann.characters.SparseExpandedMean
-import number_theory.ostmann.construction.PrimePowerDecayRate
+import NumberTheory.Ostmann.Characters.SparsePrimeIdentity
+import NumberTheory.Ostmann.ZeroDensity.SparsePrincipalMean
+import NumberTheory.Ostmann.Characters.SparseExpandedMean
+import NumberTheory.Ostmann.Construction.PrimePowerDecayRate
 
 namespace OAI
 

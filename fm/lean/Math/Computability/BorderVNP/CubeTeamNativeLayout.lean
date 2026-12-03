@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamNativeMinimum
-import computability.border_vnp.CubeTeamNativeModel
+import Computability.BorderVNP.CubeTeamNativeMinimum
+import Computability.BorderVNP.CubeTeamNativeModel
 
 /-! # Memory intervals of the sparse group assignment pass -/
 

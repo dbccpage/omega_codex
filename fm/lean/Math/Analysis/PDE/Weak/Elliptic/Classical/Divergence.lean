@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.classical.Gradient
+import Analysis.PDE.Weak.Elliptic.Classical.Gradient
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 noncomputable section

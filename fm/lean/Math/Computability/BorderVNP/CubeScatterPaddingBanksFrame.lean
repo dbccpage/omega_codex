@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingBanksRow
-import computability.border_vnp.CubeISADeclaredRowTally
+import Computability.BorderVNP.CubeScatterPaddingBanksRow
+import Computability.BorderVNP.CubeISADeclaredRowTally
 
 /-! # Preserving scattered words through the vertex directory and row tally -/
 

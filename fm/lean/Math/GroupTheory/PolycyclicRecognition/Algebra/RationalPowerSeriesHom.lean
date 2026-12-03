@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentPowerSeriesEvaluation
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPowerSeriesEvaluation
 
 namespace OAI
 

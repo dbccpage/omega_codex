@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.SpatialJets
-import analysis.vlasov_maxwell.population.HomogeneousCancellation
+import Analysis.VlasovMaxwell.Regularity.SpatialJets
+import Analysis.VlasovMaxwell.Population.HomogeneousCancellation
 
 namespace OAI
 

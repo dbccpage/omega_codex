@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkBundlePackets
-import computability.vpvnp.CompressorShrinkBundleOperandSupport
-import computability.vpvnp.CompressorShrinkGreedyHeaderValues
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorSourceGroups
+import Computability.VPVNP.CompressorShrinkBundlePackets
+import Computability.VPVNP.CompressorShrinkBundleOperandSupport
+import Computability.VPVNP.CompressorShrinkGreedyHeaderValues
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorSourceGroups
 
 /-!
 # Preparing the eleven dense shrinking visits in the repeated block

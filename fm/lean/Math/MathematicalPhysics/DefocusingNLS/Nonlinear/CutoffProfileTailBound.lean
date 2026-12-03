@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileTailAssembly
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileTailAssembly
 import Mathlib.Algebra.Order.Field.GeomSum
 
 namespace OAI

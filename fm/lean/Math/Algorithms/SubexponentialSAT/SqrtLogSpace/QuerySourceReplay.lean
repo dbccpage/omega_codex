@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
-import algorithms.subexponential_sat.sqrt_log.LeafProgramIncidence
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableProgram
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramIncidence
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableProgram
 
 /-! Actual source-emitter reads and writes exclude the two collector tapes.
 The exclusion includes staging, restoration, arithmetic calls and cleanup. -/

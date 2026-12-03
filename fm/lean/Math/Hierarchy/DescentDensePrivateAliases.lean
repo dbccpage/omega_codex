@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPrivateAliases
-import hierarchy.DescentTerminalBirthOrdinal
+import Hierarchy.DescentPackedPrivateAliases
+import Hierarchy.DescentTerminalBirthOrdinal
 
 namespace OAI
 /-! # The dense restricted private number emitted by a packed local scalar book -/

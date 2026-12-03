@@ -1,8 +1,8 @@
-import geometry.nodal_sets.charts.IntrinsicPackedGlobalSphereStage
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.charts.SupportedFiniteAtlasBounds
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientNeighborhood
-import geometry.nodal_sets.hausdorff.EnvelopeNodalGain
+import Geometry.NodalSets.Charts.IntrinsicPackedGlobalSphereStage
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Charts.SupportedFiniteAtlasBounds
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientNeighborhood
+import Geometry.NodalSets.Hausdorff.EnvelopeNodalGain
 
 namespace OAI
 

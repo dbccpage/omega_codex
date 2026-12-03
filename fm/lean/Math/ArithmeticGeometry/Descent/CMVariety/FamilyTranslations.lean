@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.FamilyEndomorphismCharts
+import ArithmeticGeometry.Descent.CMVariety.FamilyEndomorphismCharts
 
 /-! # Family Translations -/
 

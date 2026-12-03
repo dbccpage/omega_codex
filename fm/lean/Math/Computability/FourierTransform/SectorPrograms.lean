@@ -1,4 +1,4 @@
-import computability.fourier_transform.PackingPrograms
+import Computability.FourierTransform.PackingPrograms
 
 namespace OAI
 

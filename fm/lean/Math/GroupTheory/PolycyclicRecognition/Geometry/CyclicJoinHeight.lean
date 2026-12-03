@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.IntegerQuotientStructure
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerQuotientStructure
 import Mathlib.Algebra.Group.Subgroup.Pointwise
 
 namespace OAI

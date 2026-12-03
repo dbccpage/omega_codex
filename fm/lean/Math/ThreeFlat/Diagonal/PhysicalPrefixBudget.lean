@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.List
-import three_flat.diagonal.PhysicalRepeatEnergy
+import ThreeFlat.Diagonal.PhysicalRepeatEnergy
 
 namespace OAI
 /-! # Uniform bounds at intermediate states inside each contracting physical block -/

@@ -1,5 +1,5 @@
-import probability.sle.loewner.ReflectedForwardContinuity
-import probability.sle.loewner.SlitBoundaryTip
+import Probability.SLE.Loewner.ReflectedForwardContinuity
+import Probability.SLE.Loewner.SlitBoundaryTip
 
 namespace OAI
 

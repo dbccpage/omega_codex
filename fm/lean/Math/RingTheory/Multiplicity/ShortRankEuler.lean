@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ComplexTheorem
-import ring_theory.multiplicity.FrobeniusHomologyGrowth
+import RingTheory.Multiplicity.ComplexTheorem
+import RingTheory.Multiplicity.FrobeniusHomologyGrowth
 
 namespace OAI
 

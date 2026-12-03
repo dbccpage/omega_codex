@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.RelativeDiagonal
-import algebraic_geometry.intersection_theory.projection_formula.UnramifiedDiagonalIdeal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.RelativeDiagonal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.UnramifiedDiagonalIdeal
 import Mathlib.Data.List.FinRange
 
 /-! # Diagonal Sequence -/

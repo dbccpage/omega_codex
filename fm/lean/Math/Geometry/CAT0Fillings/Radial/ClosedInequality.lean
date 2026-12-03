@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.fillings.Attainment
-import geometry.cat0_fillings.minimizers.SpatialVariation
-import geometry.cat0_fillings.sobolev.Completion
-import geometry.cat0_fillings.calculus.Atlas
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Fillings.Attainment
+import Geometry.CAT0Fillings.Minimizers.SpatialVariation
+import Geometry.CAT0Fillings.Sobolev.Completion
+import Geometry.CAT0Fillings.Calculus.Atlas
 
 namespace OAI
 

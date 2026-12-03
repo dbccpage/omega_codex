@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.HalfspaceCoefficients
-import analysis.calculus.finite_extension.halfspace.extension.Map
+import Analysis.Calculus.SmoothExtension.HalfspaceCoefficients
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Map
 import Mathlib.Analysis.Calculus.SmoothSeries
 
 /-! The countable reflection operator and summable bounds for every jet. -/

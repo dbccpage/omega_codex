@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.DoubleLocusArc
+import Geometry.SurfaceImmersion.Whitney.DoubleLocusArc
 
 namespace OAI
 

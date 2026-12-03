@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.GiantWindowScale
-import number_theory.ostmann.construction.GoodLogCellBalance
-import number_theory.ostmann.construction.LogCellPrimePrior
+import NumberTheory.Ostmann.Construction.GiantWindowScale
+import NumberTheory.Ostmann.Construction.GoodLogCellBalance
+import NumberTheory.Ostmann.Construction.LogCellPrimePrior
 
 namespace OAI
 

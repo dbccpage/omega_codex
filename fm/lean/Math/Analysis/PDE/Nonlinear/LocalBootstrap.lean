@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.JetExtension
-import analysis.pde.nonlinear.Bootstrap
+import Analysis.PDE.Nonlinear.JetExtension
+import Analysis.PDE.Nonlinear.Bootstrap
 
 /-! Interior C³ regularity of the actual Moore equation from local C²,α data. -/
 

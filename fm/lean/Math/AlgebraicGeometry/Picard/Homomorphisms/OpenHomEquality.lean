@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.PullbackHomGluing
-import algebraic_geometry.picard.homomorphisms.ModuleHomTransport
+import AlgebraicGeometry.Picard.Homomorphisms.PullbackHomGluing
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomTransport
 
 /-! # Open Hom Equality -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorSparseTaskReadback
-import computability.border_vnp.FiniteEvaluatorSparseReports
-import computability.border_vnp.RoutingISAScheduleClockMergeSource
-import computability.border_vnp.DiagonalNativeSparseOriginals
+import Computability.BorderVNP.FiniteEvaluatorSparseTaskReadback
+import Computability.BorderVNP.FiniteEvaluatorSparseReports
+import Computability.BorderVNP.RoutingISAScheduleClockMergeSource
+import Computability.BorderVNP.DiagonalNativeSparseOriginals
 
 /-! # Field-cell preparation on the actual patched and compressed RAM
 

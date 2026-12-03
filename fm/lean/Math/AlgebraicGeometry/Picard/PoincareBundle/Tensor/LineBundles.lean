@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.LinePullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LinePullback
 
 /-! # Line Bundles -/
 

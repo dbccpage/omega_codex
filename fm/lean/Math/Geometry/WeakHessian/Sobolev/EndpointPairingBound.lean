@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.MapEvalReal
+import Geometry.WeakHessian.Transport.MapEvalReal
 
 namespace OAI
 

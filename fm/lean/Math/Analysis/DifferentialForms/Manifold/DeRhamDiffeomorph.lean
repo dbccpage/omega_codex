@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.ClosedPullback
+import Analysis.DifferentialForms.Manifold.ClosedPullback
 import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-! # De Rham Diffeomorph -/

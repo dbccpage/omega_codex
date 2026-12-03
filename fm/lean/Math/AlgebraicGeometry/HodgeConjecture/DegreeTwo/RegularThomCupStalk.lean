@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupShiftSections
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupHomology
-import algebraic_geometry.hodge_conjecture.degree_two.LocalStalkQuasiIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupShiftSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupHomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalStalkQuasiIso
 
 /-! # Regular Thom Cup Stalk -/
 

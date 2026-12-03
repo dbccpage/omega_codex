@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.ClosedSquare
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.HilbertAdjoint
-import algebraic_geometry.divisor_class.chern.JointClosedGraphEnergy
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.ClosedSquare
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.HilbertAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.JointClosedGraphEnergy
 
 /-! # One Energy -/
 

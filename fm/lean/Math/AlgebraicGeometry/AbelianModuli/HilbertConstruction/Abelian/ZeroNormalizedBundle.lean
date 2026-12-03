@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.NormalizationNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.PointSectionNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.NormalizationNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.PointSectionNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Zero Normalized Bundle -/
 

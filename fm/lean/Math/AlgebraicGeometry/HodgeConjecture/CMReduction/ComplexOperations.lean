@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Cup
-import algebraic_geometry.hodge_conjecture.cm_reduction.ScalarExtension
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCup
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Cup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ScalarExtension
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCup
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 
 /-! # Complex Operations -/
 

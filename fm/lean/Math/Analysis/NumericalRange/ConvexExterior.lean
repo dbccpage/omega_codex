@@ -1,4 +1,4 @@
-import analysis.numerical_range.AnalyticCharts
+import Analysis.NumericalRange.AnalyticCharts
 
 namespace OAI
 

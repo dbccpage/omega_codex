@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPhysicalBits
-import computability.near_square_root.CoprimeBox
+import Computability.NearSquareRoot.SynchronizedPhysicalBits
+import Computability.NearSquareRoot.CoprimeBox
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-! # Sparse width of a synchronized physical Walsh mask

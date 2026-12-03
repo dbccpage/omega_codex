@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.HomologyFunctorCoherence
-import algebraic_geometry.complex_multiplication.SectionCohomologySheafNaturality
+import AlgebraicGeometry.ComplexMultiplication.HomologyFunctorCoherence
+import AlgebraicGeometry.ComplexMultiplication.SectionCohomologySheafNaturality
 import Mathlib.CategoryTheory.Limits.Constructions.EpiMono
 
 /-! # CM Canonical Section Cycles -/

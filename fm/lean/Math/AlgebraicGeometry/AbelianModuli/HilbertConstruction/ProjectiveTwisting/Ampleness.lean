@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TensorPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
-import algebraic_geometry.hilbert_scheme.presentations.projective.Properness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Properness
 
 /-! # Ampleness -/
 

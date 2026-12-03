@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFTupleSplit
-import algorithms.subexponential_sat.ExecSelectedFamilyProgram
-import algorithms.subexponential_sat.TupleGuardProgram
-import algorithms.subexponential_sat.FirstClauseCoreProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFTupleSplit
+import Algorithms.SubexponentialSAT.ExecSelectedFamilyProgram
+import Algorithms.SubexponentialSAT.TupleGuardProgram
+import Algorithms.SubexponentialSAT.FirstClauseCoreProgram
 
 namespace OAI.Algorithms
 

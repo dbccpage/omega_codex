@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitState
+import Optimization.LinearProgramming.Lattice.BitState
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic
 

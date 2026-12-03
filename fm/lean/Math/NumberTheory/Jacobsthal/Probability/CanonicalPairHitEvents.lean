@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.CanonicalWordPrefix
+import NumberTheory.Jacobsthal.Paths.CanonicalWordPrefix
 
 namespace OAI
 

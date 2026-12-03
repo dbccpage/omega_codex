@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.FiniteGraphCutProgram
+import Combinatorics.ContingencyTables.Machines.FiniteGraphCutProgram
 
 namespace OAI
 

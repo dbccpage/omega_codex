@@ -1,7 +1,7 @@
-import algebra.homology.Notation
-import algebraic_geometry.cohomology.SupportedSingularHomology
-import algebraic_geometry.cycle.LocalLocalHomology
-import algebraic_topology.support.SingularSectionCohomology
+import Algebra.Homology.Notation
+import AlgebraicGeometry.Cohomology.SupportedSingularHomology
+import AlgebraicGeometry.Cycle.LocalLocalHomology
+import AlgebraicTopology.Support.SingularSectionCohomology
 
 /-! # Transport Cohomology Sheaf -/
 

@@ -1,5 +1,5 @@
-import combinatorics.ryser.domination.Extension
-import combinatorics.ryser.domination.Seed
+import Combinatorics.Ryser.Domination.Extension
+import Combinatorics.Ryser.Domination.Seed
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.LocalValueNormality
-import number_theory.totient_asymptotic.LocalSquareDecay
-import number_theory.totient_asymptotic.LocalSquareNormality
-import number_theory.totient_asymptotic.CollisionLogBudget
+import NumberTheory.TotientAsymptotic.LocalValueNormality
+import NumberTheory.TotientAsymptotic.LocalSquareDecay
+import NumberTheory.TotientAsymptotic.LocalSquareNormality
+import NumberTheory.TotientAsymptotic.CollisionLogBudget
 
 namespace OAI
 

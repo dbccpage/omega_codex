@@ -1,4 +1,4 @@
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-!
 # Boolean comparators for the batched parse table

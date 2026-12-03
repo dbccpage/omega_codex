@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.SlabPartition
+import RingTheory.DirectFiniteness.SlabPartition
 
 namespace OAI
 

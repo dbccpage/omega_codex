@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.PicardPullbackId
-import algebraic_geometry.quotients.finite_descent.LineTrivializationOf
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPullbackId
+import AlgebraicGeometry.Quotients.FiniteDescent.LineTrivializationOf
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Cube Picard Value -/

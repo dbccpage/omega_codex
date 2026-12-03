@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileLaneTools
-import computability.near_square_root.KernelEffectiveTranspose
+import Computability.NearSquareRoot.PhysicalWalshCompileLaneTools
+import Computability.NearSquareRoot.KernelEffectiveTranspose
 
 /-! # Effective compilation of the child bank split and merge operations -/
 

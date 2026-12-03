@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.Character
+import Probability.SKGap.Localization.Character
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.FreeWordTreeDistance
+import Analysis.Pureness.GroupAlgebra.FreeWordTreeDistance
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 

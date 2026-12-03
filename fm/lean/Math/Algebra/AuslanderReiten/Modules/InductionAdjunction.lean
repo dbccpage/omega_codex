@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.InductionBimodule
-import algebra.auslander_reiten.tensor.BalancedTensorUnit
+import Algebra.AuslanderReiten.Modules.InductionBimodule
+import Algebra.AuslanderReiten.Tensor.BalancedTensorUnit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALengthScan
-import computability.border_vnp.RoutingISATableClear
+import Computability.BorderVNP.CubeISALengthScan
+import Computability.BorderVNP.RoutingISATableClear
 
 /-! # Clearing and comparing an incident declaration row
 

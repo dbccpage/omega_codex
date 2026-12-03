@@ -1,4 +1,4 @@
-import analysis.henon_emden.ShortComponents
+import Analysis.HenonEmden.ShortComponents
 
 namespace OAI
 

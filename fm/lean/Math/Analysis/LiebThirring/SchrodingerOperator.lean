@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FormCongruence
+import Analysis.LiebThirring.FormCongruence
 
 namespace OAI
 

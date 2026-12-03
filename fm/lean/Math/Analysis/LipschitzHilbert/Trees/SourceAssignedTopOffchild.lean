@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorOffchild
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopEnvelope
+import Analysis.LipschitzHilbert.Packets.SourceSelectorOffchild
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopEnvelope
 
 namespace OAI
 

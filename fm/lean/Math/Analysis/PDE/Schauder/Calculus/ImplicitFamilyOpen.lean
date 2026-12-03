@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.ImplicitFamily
+import Analysis.PDE.Schauder.Calculus.ImplicitFamily
 
 open Set Filter
 open scoped Topology ContDiff

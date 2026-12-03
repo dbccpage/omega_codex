@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.DepthBlock
+import Probability.Perceptron.Variational.DepthBlock
 
 namespace OAI
 

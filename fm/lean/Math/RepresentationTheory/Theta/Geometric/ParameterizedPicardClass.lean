@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.picard.PicardPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import RepresentationTheory.Theta.Geometric.Picard.PicardPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 
 /-! # Parameterized Picard Class -/
 

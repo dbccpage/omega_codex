@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.CosecantKernel
+import NumberTheory.Ostmann.Preliminaries.CosecantKernel
 
 namespace OAI
 

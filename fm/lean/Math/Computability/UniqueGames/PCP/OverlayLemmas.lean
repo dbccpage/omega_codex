@@ -2,11 +2,11 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.Nodup
 import Mathlib.Tactic.FieldSimp
-import computability.unique_games.pcp.ExpanderTables
-import computability.unique_games.pcp.ExpandersLemmas
-import computability.unique_games.pcp.GraphTables
-import computability.unique_games.pcp.InitialGraphLemmas
-import computability.unique_games.pcp.ZigzagGraphsLemmas
+import Computability.UniqueGames.PCP.ExpanderTables
+import Computability.UniqueGames.PCP.ExpandersLemmas
+import Computability.UniqueGames.PCP.GraphTables
+import Computability.UniqueGames.PCP.InitialGraphLemmas
+import Computability.UniqueGames.PCP.ZigzagGraphsLemmas
 
 namespace OAI
 

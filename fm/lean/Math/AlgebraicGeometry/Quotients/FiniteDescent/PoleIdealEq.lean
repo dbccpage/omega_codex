@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.InverseIdealEq
-import algebraic_geometry.quotients.finite_descent.DenominatorIdealEq
+import AlgebraicGeometry.Quotients.FiniteDescent.InverseIdealEq
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorIdealEq
 
 /-! # Pole Ideal Eq -/
 

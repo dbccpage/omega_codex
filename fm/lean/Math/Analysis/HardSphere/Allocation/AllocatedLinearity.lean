@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalCellUniform
-import analysis.hard_sphere.allocation.PhysicalReferenceRaw
+import Analysis.HardSphere.Allocation.PhysicalCellUniform
+import Analysis.HardSphere.Allocation.PhysicalReferenceRaw
 
 namespace OAI
 

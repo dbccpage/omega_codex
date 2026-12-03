@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonStepPatch
+import Probability.SLE.Gauge.RibbonStepPatch
 
 namespace OAI
 

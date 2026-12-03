@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DomainReduced
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DomainReduced
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 

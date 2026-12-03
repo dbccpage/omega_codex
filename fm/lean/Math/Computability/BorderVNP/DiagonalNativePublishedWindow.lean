@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalNativeRouteWindow
-import computability.border_vnp.PackedRoutingPublishedRun
-import computability.border_vnp.RoutingISAScheduleClockPhases
-import computability.border_vnp.RoutingISAScheduleClockRuns
-import computability.border_vnp.GeometryAdviceFrame
+import Computability.BorderVNP.DiagonalNativeRouteWindow
+import Computability.BorderVNP.PackedRoutingPublishedRun
+import Computability.BorderVNP.RoutingISAScheduleClockPhases
+import Computability.BorderVNP.RoutingISAScheduleClockRuns
+import Computability.BorderVNP.GeometryAdviceFrame
 
 /-! # The real geometric profile and demand-directory clock before routing -/
 

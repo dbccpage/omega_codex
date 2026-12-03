@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.processes.IndependentHistory
+import Probability.BinarySweep.Processes.IndependentHistory
 
 namespace OAI
 

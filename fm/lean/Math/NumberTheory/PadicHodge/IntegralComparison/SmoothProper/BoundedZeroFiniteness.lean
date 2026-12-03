@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineCechFiniteness
-import number_theory.padic_hodge.integral_comparison.bounded.CechPresheafCoordinates
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechCohomology
-import number_theory.padic_hodge.integral_comparison.bounded.WittCohomologyFinite
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineCechFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CechPresheafCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.WittCohomologyFinite
 
 /-! # Bounded Zero Finiteness -/
 

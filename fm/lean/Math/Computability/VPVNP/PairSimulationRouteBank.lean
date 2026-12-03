@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationRouteSchedule
+import Computability.VPVNP.PairSimulationRouteSchedule
 
 /-!
 # Fixed instruction bank for the complete cursor routing scan

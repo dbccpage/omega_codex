@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.CollarReverseBound
+import Analysis.Conductivity.Geometry.CollarReverseBound
 
 namespace OAI
 

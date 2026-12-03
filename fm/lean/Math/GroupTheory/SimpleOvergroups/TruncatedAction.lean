@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_overgroups.TruncatedMatrix
+import GroupTheory.SimpleOvergroups.TruncatedMatrix
 
 namespace OAI
 

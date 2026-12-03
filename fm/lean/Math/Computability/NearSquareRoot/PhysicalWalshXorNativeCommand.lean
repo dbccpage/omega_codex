@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshXorCanonical
-import computability.near_square_root.PhysicalWalshXorNativeStage
-import computability.near_square_root.PhysicalWalshXorGateCommand
+import Computability.NearSquareRoot.PhysicalWalshXorCanonical
+import Computability.NearSquareRoot.PhysicalWalshXorNativeStage
+import Computability.NearSquareRoot.PhysicalWalshXorGateCommand
 
 /-! # Canonical opcode dispatch through the complete native XOR forest
 

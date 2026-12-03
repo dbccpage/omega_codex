@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ActualSecondMeasure
+import NumberTheory.DirichletL.Descent.ActualSecondMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteConditionalProduct
+import NumberTheory.JointDickman.Amplification.FiniteConditionalProduct
 
 namespace OAI
 

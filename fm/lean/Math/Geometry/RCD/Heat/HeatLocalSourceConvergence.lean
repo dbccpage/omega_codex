@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatLaplacianContraction
+import Geometry.RCD.Heat.HeatLaplacianContraction
 
 namespace OAI
 

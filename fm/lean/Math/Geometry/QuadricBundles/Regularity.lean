@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Charts
+import Geometry.QuadricBundles.Charts
 
 namespace OAI
 

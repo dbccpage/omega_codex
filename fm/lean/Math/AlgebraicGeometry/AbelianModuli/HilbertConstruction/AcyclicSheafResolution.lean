@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TopologicalSheafCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CohomologyExact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TopologicalSheafCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CohomologyExact
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 
 /-! # Acyclic Sheaf Resolution -/

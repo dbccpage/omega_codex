@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelHeatTimeMonotone
-import geometry.rcd.metric.CompactFactorNonnegativeData
+import Geometry.RCD.Heat.KernelHeatTimeMonotone
+import Geometry.RCD.Metric.CompactFactorNonnegativeData
 
 namespace OAI
 

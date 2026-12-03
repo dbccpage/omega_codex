@@ -1,4 +1,4 @@
-import hierarchy.DescentResetHeaderOrder
+import Hierarchy.DescentResetHeaderOrder
 
 namespace OAI
 /-! # At most four source classes at a post-reset receiver -/

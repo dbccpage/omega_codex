@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.EuclideanMollifier
+import MeasureTheory.Falconer.Geometry.EuclideanMollifier
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyReplicaSecond
-import probability.sk_barriers.replicas.ReplicaEdgeIdentity
+import Probability.SKBarriers.Hierarchy.HierarchyReplicaSecond
+import Probability.SKBarriers.Replicas.ReplicaEdgeIdentity
 
 namespace OAI
 

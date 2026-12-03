@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.TopTrace
-import algebraic_geometry.hodge_conjecture.Connected
-import algebraic_geometry.hodge_conjecture.Projection
-import algebraic_geometry.hodge_conjecture.CanonicalCoefficients
+import AlgebraicGeometry.HodgeConjecture.TopTrace
+import AlgebraicGeometry.HodgeConjecture.Connected
+import AlgebraicGeometry.HodgeConjecture.Projection
+import AlgebraicGeometry.HodgeConjecture.CanonicalCoefficients
 
 /-! # Surface Scalar -/
 

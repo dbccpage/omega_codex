@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ListBarHomogeneous
+import GroupTheory.PolycyclicRecognition.Algebra.ListBarHomogeneous
 import Mathlib.Data.List.OfFn
 import Mathlib.Algebra.Module.Submodule.Equiv
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChangeLabels
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.ParameterFunctoriality
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.PointSectionNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChangeLabels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.ParameterFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.PointSectionNaturality
 
 /-! # Family Label Sections -/
 

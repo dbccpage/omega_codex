@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.UnpolarizedComparisons
-import algebraic_geometry.isogenies.neighbor_counting.PoincareDescent
-import algebraic_geometry.isogenies.neighbor_counting.Dual
+import ArithmeticGeometry.Descent.CMVariety.UnpolarizedComparisons
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.Dual
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Canonical Dual Comparisons -/

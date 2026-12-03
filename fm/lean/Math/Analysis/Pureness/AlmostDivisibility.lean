@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.NuclearAlmostDivisibility
+import Analysis.Pureness.Divisibility.NuclearAlmostDivisibility
 
 namespace OAI
 noncomputable section

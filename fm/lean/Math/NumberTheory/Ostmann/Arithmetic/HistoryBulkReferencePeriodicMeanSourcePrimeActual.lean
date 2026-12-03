@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferencePeriodicMeanSourcePrime
-import number_theory.ostmann.arithmetic.HistoryBulkReferencePeriodicMeanSourceScalar
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferencePeriodicMeanSourcePrime
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferencePeriodicMeanSourceScalar
 
 namespace OAI
 

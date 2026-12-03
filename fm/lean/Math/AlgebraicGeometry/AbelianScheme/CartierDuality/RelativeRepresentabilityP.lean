@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RelativeGluing
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RelativeGluing
 import Mathlib.AlgebraicGeometry.Sites.Representability
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 

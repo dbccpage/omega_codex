@@ -1,4 +1,4 @@
-import probability.fk_maps.SpineMoments
+import Probability.FKMaps.SpineMoments
 
 namespace OAI
 

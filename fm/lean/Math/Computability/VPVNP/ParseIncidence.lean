@@ -1,4 +1,4 @@
-import computability.vpvnp.ParseEventValidity
+import Computability.VPVNP.ParseEventValidity
 import Mathlib.Data.Finset.Lattice.Fold
 
 /-! # Reconstructing ordered parses from their incidence tables

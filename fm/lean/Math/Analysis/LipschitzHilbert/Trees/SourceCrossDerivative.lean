@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.estimates.SelectedCoefficientDerivative
-import analysis.lipschitz_hilbert.estimates.TopPolynomialDecay
-import analysis.lipschitz_hilbert.trees.SourceLatticeRawData
-import analysis.lipschitz_hilbert.trees.SourceLatticePolarization
-import analysis.lipschitz_hilbert.estimates.SelectedTopInterval
+import Analysis.LipschitzHilbert.Estimates.SelectedCoefficientDerivative
+import Analysis.LipschitzHilbert.Estimates.TopPolynomialDecay
+import Analysis.LipschitzHilbert.Trees.SourceLatticeRawData
+import Analysis.LipschitzHilbert.Trees.SourceLatticePolarization
+import Analysis.LipschitzHilbert.Estimates.SelectedTopInterval
 
 namespace OAI
 

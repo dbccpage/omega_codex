@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualOpenFactorization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualOpenFactorization
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-! # Iso Reduced -/

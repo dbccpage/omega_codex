@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementPartition
-import linear_algebra.spectral_books.port_graph.RootedMap
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementPartition
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMap
 
 /-!
 # Connectivity and size of a patch replacement

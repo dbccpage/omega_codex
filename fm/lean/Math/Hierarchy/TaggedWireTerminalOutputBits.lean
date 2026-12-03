@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTerminalScale
-import hierarchy.TaggedWireEndMux
+import Hierarchy.TaggedWireTerminalScale
+import Hierarchy.TaggedWireEndMux
 
 namespace OAI
 /-! # The terminal slab reads actual private and switched words at their original ordinals -/

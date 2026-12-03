@@ -1,4 +1,4 @@
-import analysis.trace_cone.StrongDensity
+import Analysis.TraceCone.StrongDensity
 
 namespace OAI
 

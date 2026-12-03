@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.TimeReversal
+import Analysis.Fourier.BochnerRiesz.TimeReversal
 
 open OAI.Analysis.Fourier.Wave
 

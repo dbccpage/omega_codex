@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseDFS
+import Hierarchy.ProtocolRAMPurchaseDFS
 import Mathlib.Data.Fin.Embedding
 
 namespace OAI

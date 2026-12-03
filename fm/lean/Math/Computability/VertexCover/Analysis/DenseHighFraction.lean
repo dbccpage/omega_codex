@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.FiniteMeanUnionBound
-import computability.vertex_cover.reduction.GridBudget
+import Computability.VertexCover.Reduction.FiniteMeanUnionBound
+import Computability.VertexCover.Reduction.GridBudget
 
 namespace OAI
 

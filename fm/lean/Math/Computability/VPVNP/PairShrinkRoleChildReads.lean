@@ -1,9 +1,9 @@
-import computability.vpvnp.PairShrinkRoleBankChild
-import computability.vpvnp.PairSimulationTerminalSplice
-import computability.vpvnp.PairVertexLevelBounds
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorRecordsShrinkFrame
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.PairShrinkRoleBankChild
+import Computability.VPVNP.PairSimulationTerminalSplice
+import Computability.VPVNP.PairVertexLevelBounds
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorRecordsShrinkFrame
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-!
 # External reads of the native child decoder

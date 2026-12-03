@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedRootPrice
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPreparedRootPrice
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! Both data-dependent branches at every root have a fixed native schedule and text size. -/

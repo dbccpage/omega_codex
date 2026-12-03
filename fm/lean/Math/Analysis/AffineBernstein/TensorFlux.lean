@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.SphereAlgebra
-import analysis.affine_bernstein.SphereTensorCalculus
+import Analysis.AffineBernstein.SphereAlgebra
+import Analysis.AffineBernstein.SphereTensorCalculus
 
 namespace OAI
 

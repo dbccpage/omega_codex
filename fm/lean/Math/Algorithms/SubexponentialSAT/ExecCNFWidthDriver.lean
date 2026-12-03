@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFWidthSearchSaved
-import algorithms.subexponential_sat.ExecCNFWidthInvariant
-import algorithms.subexponential_sat.ExecSunflowerCallbackBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFWidthSearchSaved
+import Algorithms.SubexponentialSAT.ExecCNFWidthInvariant
+import Algorithms.SubexponentialSAT.ExecSunflowerCallbackBounds
 
 namespace OAI.Algorithms
 

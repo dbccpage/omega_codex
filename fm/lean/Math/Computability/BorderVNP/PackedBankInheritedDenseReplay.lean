@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedDenseCharges
-import computability.border_vnp.ShortenEpochRoundDenseReplay
+import Computability.BorderVNP.PackedBankInheritedDenseCharges
+import Computability.BorderVNP.ShortenEpochRoundDenseReplay
 
 /-! # Cumulative bank records on normalized physical histories
 

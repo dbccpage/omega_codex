@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SmoothNonprincipalDecay
+import NumberTheory.Ostmann.ZeroDensity.SmoothNonprincipalDecay
 
 namespace OAI
 

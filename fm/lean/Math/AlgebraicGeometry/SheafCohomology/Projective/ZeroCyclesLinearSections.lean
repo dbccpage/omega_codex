@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroCycleCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.BaseGlobalRestriction
-import algebraic_geometry.sheaf_cohomology.projective.ModuleProductElements
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroCycleCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.BaseGlobalRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleProductElements
 
 /-! # Zero Cycles Linear Sections -/
 

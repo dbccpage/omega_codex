@@ -1,4 +1,4 @@
-import analysis.pde.variational.Tests
+import Analysis.PDE.Variational.Tests
 
 open Set _root_.MeasureTheory
 open scoped ContDiff InnerProductSpace

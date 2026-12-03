@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledMatcherCharge
-import hierarchy.DescentProfiledOrdinaryCharges
+import Hierarchy.DescentProfiledMatcherCharge
+import Hierarchy.DescentProfiledOrdinaryCharges
 
 namespace OAI
 /-! # The measured matcher summand in the original offer's exact price decomposition -/

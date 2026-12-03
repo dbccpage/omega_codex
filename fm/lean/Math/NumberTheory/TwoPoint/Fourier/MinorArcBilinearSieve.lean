@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcBilinearWindow
-import number_theory.two_point.fourier.MinorArcSieveSaving
+import NumberTheory.TwoPoint.Fourier.MinorArcBilinearWindow
+import NumberTheory.TwoPoint.Fourier.MinorArcSieveSaving
 
 namespace OAI
 

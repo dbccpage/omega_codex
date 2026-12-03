@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialZeroPhaseExpansion
-import geometry.surface_immersion.correction.PolynomialMeanSupport
+import Geometry.SurfaceImmersion.Correction.PolynomialZeroPhaseExpansion
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanSupport
 
 namespace OAI
 

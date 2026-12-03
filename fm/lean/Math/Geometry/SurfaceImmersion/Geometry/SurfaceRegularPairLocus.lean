@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SurfacePairLocalRegularization
-import geometry.surface_immersion.geometry.CriticalSetClosed
+import Geometry.SurfaceImmersion.Whitney.SurfacePairLocalRegularization
+import Geometry.SurfaceImmersion.Geometry.CriticalSetClosed
 
 namespace OAI
 

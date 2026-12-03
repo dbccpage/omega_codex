@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.NormalAffineApproximation
-import algebraic_geometry.intersection_theory.projection_formula.projective.AffineNeighborhood
-import algebraic_geometry.intersection_theory.projection_formula.NormalCurveCharts
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalAffineApproximation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.AffineNeighborhood
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalCurveCharts
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 
 /-! # Approximation -/
 

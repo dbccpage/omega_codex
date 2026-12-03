@@ -1,5 +1,5 @@
-import combinatorics.sunflower.RuleDevices
-import combinatorics.sunflower.Transfer
+import Combinatorics.Sunflower.RuleDevices
+import Combinatorics.Sunflower.Transfer
 
 /-! # The fixed-base Erdős–Rado sunflower theorem -/
 

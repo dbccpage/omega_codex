@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.Convexity
+import Combinatorics.HoneycombCorridor.Convexity
 
 namespace OAI
 

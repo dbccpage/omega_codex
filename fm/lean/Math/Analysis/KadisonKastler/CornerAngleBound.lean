@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SymmetricVectorAngle
-import analysis.kadison_kastler.ProjectionNormDecomposition
+import Analysis.KadisonKastler.SymmetricVectorAngle
+import Analysis.KadisonKastler.ProjectionNormDecomposition
 
 namespace OAI
 

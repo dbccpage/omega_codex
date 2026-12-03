@@ -1,6 +1,6 @@
-import analysis.quantum.dimension_ten.Mod131Result
-import analysis.quantum.dimension_ten.Mod139Model
-import analysis.quantum.dimension_ten.Mod41Result
+import Analysis.Quantum.DimensionTen.Mod131Result
+import Analysis.Quantum.DimensionTen.Mod139Model
+import Analysis.Quantum.DimensionTen.Mod41Result
 
 namespace OAI
 

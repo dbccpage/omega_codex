@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookCAT0
-import linear_algebra.spectral_books.FacetIntegral
+import LinearAlgebra.SpectralBooks.BookCAT0
+import LinearAlgebra.SpectralBooks.FacetIntegral
 
 /-! # Cross distances in the doubled Euclidean cubes
 

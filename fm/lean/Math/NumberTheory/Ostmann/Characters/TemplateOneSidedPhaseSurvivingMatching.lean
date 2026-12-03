@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseSurvivingAction
-import number_theory.ostmann.characters.TemplateOneSidedPhaseSurvivingVariables
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseSurvivingAction
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseSurvivingVariables
 
 namespace OAI
 

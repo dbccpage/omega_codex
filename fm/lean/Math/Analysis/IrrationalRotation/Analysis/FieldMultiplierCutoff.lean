@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.SpectralCutoff
-import analysis.irrational_rotation.analysis.FieldMultiplierAdjoint
+import Analysis.IrrationalRotation.Model.SpectralCutoff
+import Analysis.IrrationalRotation.Analysis.FieldMultiplierAdjoint
 import Mathlib.Analysis.Normed.Group.Tannery
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

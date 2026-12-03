@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.FrameCompactBounds
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_potential.HolomorphicDirection
-import geometry.prescribed_potential.ScalarFrameCalculus
-import geometry.prescribed_potential.ScalarProductLaplacian
+import Geometry.PrescribedPotential.FrameCompactBounds
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedPotential.HolomorphicDirection
+import Geometry.PrescribedPotential.ScalarFrameCalculus
+import Geometry.PrescribedPotential.ScalarProductLaplacian
 
 namespace OAI
 

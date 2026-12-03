@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.PolynomialRemovableLocal
+import Analysis.SymmetricDomains.PolynomialRemovableLocal
 
 namespace OAI
 

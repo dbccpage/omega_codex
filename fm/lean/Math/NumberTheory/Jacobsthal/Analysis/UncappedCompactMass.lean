@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.PositiveGapMajorant
+import NumberTheory.Jacobsthal.Estimates.PositiveGapMajorant
 
 namespace OAI
 

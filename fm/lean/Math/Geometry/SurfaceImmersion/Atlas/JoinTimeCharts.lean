@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CompactTimeChart
-import geometry.surface_immersion.geometry.TimeBlendDomain
-import geometry.surface_immersion.geometry.PositiveTimeOverlap
+import Geometry.SurfaceImmersion.Atlas.CompactTimeChart
+import Geometry.SurfaceImmersion.Geometry.TimeBlendDomain
+import Geometry.SurfaceImmersion.Geometry.PositiveTimeOverlap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.BoundedUnipotentTilting
-import representation_theory.restricted_tilting.FiniteSubgroupLift
-import representation_theory.restricted_tilting.TensorCoordinates
+import RepresentationTheory.RestrictedTilting.BoundedUnipotentTilting
+import RepresentationTheory.RestrictedTilting.FiniteSubgroupLift
+import RepresentationTheory.RestrictedTilting.TensorCoordinates
 
 namespace OAI
 

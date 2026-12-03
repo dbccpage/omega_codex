@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.TagGeometry
-import analysis.finite_factor.coupling.Order
+import Analysis.FiniteFactor.CrossedProduct.TagGeometry
+import Analysis.FiniteFactor.Coupling.Order
 
 namespace OAI
 

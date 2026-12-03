@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTBadWitness
-import number_theory.totient_asymptotic.PPTSeedNormality
+import NumberTheory.TotientAsymptotic.PPTBadWitness
+import NumberTheory.TotientAsymptotic.PPTSeedNormality
 
 namespace OAI
 

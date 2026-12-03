@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.SymplecticSwap
+import RepresentationTheory.Hecke.RadialDilation.SymplecticSwap
 
 /-! # Function Sum Map -/
 

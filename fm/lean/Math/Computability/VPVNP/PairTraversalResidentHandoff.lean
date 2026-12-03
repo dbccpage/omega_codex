@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTerminalPrefixLinked
-import computability.vpvnp.PairTerminalPrefixBudget
-import computability.vpvnp.PairTerminalSelectedHeaders
-import computability.vpvnp.CompressorSelectedDirectoryHistory
+import Computability.VPVNP.PairTerminalPrefixLinked
+import Computability.VPVNP.PairTerminalPrefixBudget
+import Computability.VPVNP.PairTerminalSelectedHeaders
+import Computability.VPVNP.CompressorSelectedDirectoryHistory
 
 /-!
 # Traversal operands at the prefix-to-row boundary

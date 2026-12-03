@@ -1,4 +1,4 @@
-import probability.gamma_passage.CheapPathCounting
+import Probability.GammaPassage.CheapPathCounting
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum

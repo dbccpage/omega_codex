@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReducedCorrespondenceSquares
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReducedCorrespondenceSquares
 
 /-! # Reduced Branch Maps -/
 

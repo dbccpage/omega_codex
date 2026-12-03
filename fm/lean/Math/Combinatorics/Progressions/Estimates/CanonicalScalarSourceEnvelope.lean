@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ScalarCubePrimitiveBudget
-import combinatorics.progressions.lattices.IntegerPMFNormalizedSource
-import combinatorics.progressions.probability.PrincipalCoefficientLaw
+import Combinatorics.Progressions.Dynamics.ScalarCubePrimitiveBudget
+import Combinatorics.Progressions.Lattices.IntegerPMFNormalizedSource
+import Combinatorics.Progressions.Probability.PrincipalCoefficientLaw
 
 namespace OAI
 

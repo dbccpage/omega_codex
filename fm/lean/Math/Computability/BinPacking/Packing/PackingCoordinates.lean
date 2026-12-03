@@ -1,5 +1,5 @@
-import computability.bin_packing.packing.PackingSelections
-import computability.bin_packing.trees.TestGeometry
+import Computability.BinPacking.Packing.PackingSelections
+import Computability.BinPacking.Trees.TestGeometry
 
 namespace OAI
 

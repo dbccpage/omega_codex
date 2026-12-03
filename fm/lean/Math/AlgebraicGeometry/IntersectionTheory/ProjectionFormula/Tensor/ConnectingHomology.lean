@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.CocycleHomology
-import algebraic_geometry.intersection_theory.projection_formula.SplitSequenceCochain
-import algebraic_geometry.intersection_theory.projection_formula.tensor.CochainShift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CocycleHomology
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SplitSequenceCochain
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.CochainShift
 import Mathlib.Algebra.Homology.HomotopyCategory.Triangulated
 
 /-! # Connecting Homology -/

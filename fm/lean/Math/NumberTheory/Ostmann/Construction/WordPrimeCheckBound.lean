@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.WordPrimeBounds
-import number_theory.ostmann.arithmetic.ReconstructedCoprimalityBound
-import number_theory.ostmann.construction.GroupedScheduleCoefficient
+import NumberTheory.Ostmann.Construction.WordPrimeBounds
+import NumberTheory.Ostmann.Arithmetic.ReconstructedCoprimalityBound
+import NumberTheory.Ostmann.Construction.GroupedScheduleCoefficient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.CorrectionProducts
-import hierarchy.GridSum
+import Hierarchy.CorrectionProducts
+import Hierarchy.GridSum
 
 namespace OAI
 /-! # Ordinary error of an independent product at a common frame

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.LocalFixedRealExclusion
+import Analysis.CircleDomains.Selection.LocalFixedRealExclusion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldFiniteDomain
+import Probability.InvariantIsing.Fields.FieldFiniteDomain
 
 namespace OAI
 

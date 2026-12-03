@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.WeightedCoefficientVariation
-import geometry.surface_immersion.correction.WeightedJetExpressions
+import Geometry.SurfaceImmersion.Atlas.WeightedCoefficientVariation
+import Geometry.SurfaceImmersion.Correction.WeightedJetExpressions
 
 namespace OAI
 

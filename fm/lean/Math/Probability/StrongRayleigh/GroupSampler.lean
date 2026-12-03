@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.GroupInnovationInverse
-import probability.strong_rayleigh.CanonicalInnovationSampler
+import Probability.StrongRayleigh.GroupInnovationInverse
+import Probability.StrongRayleigh.CanonicalInnovationSampler
 
 namespace OAI
 

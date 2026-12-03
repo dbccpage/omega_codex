@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalShrinkPublished
-import three_flat.diagonal.ShrinkDemandCD
+import ThreeFlat.Diagonal.PhysicalShrinkPublished
+import ThreeFlat.Diagonal.ShrinkDemandCD
 
 namespace OAI
 /-! # Reopening both physical graphs for a selected shrink party -/

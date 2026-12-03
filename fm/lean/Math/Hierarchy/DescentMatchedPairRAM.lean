@@ -1,4 +1,4 @@
-import hierarchy.DescentWholeItemsRAM
+import Hierarchy.DescentWholeItemsRAM
 
 namespace OAI
 /-! # Writing compact nine-word replacement records for a matched whole item -/

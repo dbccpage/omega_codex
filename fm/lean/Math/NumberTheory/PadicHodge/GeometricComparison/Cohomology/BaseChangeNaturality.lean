@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.CohomologyBaseChange
-import number_theory.padic_hodge.geometric_comparison.TensorDualExt
-import number_theory.padic_hodge.geometric_comparison.EvaluationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.CohomologyBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.TensorDualExt
+import NumberTheory.PadicHodge.GeometricComparison.EvaluationNaturality
 
 /-! # Base Change Naturality -/
 

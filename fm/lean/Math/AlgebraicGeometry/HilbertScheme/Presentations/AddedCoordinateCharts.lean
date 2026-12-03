@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.AddedCoordinateFinsets
-import algebraic_geometry.hilbert_scheme.presentations.VariableCharts
-import algebraic_geometry.hilbert_scheme.presentations.IteratedLocalizedDegrees
-import algebraic_geometry.hilbert_scheme.presentations.EventualDegreeFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedCoordinateFinsets
+import AlgebraicGeometry.HilbertScheme.Presentations.VariableCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedLocalizedDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualDegreeFlatness
 
 /-! # Added Coordinate Charts -/
 

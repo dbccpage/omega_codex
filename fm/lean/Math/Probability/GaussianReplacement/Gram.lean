@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.MixedGeometry
+import Probability.GaussianReplacement.MixedGeometry
 
 namespace OAI
 

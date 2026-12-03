@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.PreprocessingStageMaps
-import computability.max_cut.machines.MachineClone100Table
+import Computability.MaxCut.PCP.PreprocessingStageMaps
+import Computability.MaxCut.Machines.MachineClone100Table
 
 namespace OAI
 

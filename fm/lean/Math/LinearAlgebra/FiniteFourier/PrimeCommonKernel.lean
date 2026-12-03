@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeQueryTuple
+import LinearAlgebra.FiniteFourier.PrimeQueryTuple
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # The ordinary prime query in common coordinates

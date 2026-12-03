@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.WeightPrimitive
+import Geometry.IsometricImmersion.Energy.WeightPrimitive
 import Mathlib.Analysis.ODE.ExistUnique
 import Mathlib.Analysis.Calculus.MeanValue
 

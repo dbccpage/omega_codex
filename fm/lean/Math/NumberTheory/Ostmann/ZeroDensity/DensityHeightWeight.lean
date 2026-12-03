@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Normed
-import number_theory.ostmann.zero_density.DensityDyadicShells
-import number_theory.ostmann.zero_density.DensityKernelPacking
+import NumberTheory.Ostmann.ZeroDensity.DensityDyadicShells
+import NumberTheory.Ostmann.ZeroDensity.DensityKernelPacking
 
 namespace OAI
 

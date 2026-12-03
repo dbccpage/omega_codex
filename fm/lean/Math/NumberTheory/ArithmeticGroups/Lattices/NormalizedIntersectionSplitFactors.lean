@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OrthogonalSiegelBruhatReduction
-import number_theory.arithmetic_groups.lattices.IntrinsicConjugatedUnipotentBound
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalSiegelBruhatReduction
+import NumberTheory.ArithmeticGroups.Lattices.IntrinsicConjugatedUnipotentBound
 
 /-! # Normalized Intersection Split Factors -/
 

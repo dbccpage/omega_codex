@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.smooth.ReferenceCongruence
-import number_theory.padic_hodge.geometric_comparison.FilteredComplexAdapter
-import algebraic_geometry.betti.ProjectivePresentationCohomology
+import AlgebraicGeometry.Comparison.Betti.Smooth.ReferenceCongruence
+import NumberTheory.PadicHodge.GeometricComparison.FilteredComplexAdapter
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
 
 /-! # Target -/
 

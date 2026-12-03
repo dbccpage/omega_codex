@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstMixedNormalizationActual
-import number_theory.dirichlet_l.moments.FirstMixedCommonRadius
+import NumberTheory.DirichletL.Moments.FirstMixedNormalizationActual
+import NumberTheory.DirichletL.Moments.FirstMixedCommonRadius
 
 namespace OAI
 

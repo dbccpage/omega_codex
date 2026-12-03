@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorTemplateGraph
-import three_flat.diagonal.CompressorSixColumns
+import ThreeFlat.Diagonal.CompressorTemplateGraph
+import ThreeFlat.Diagonal.CompressorSixColumns
 
 namespace OAI
 /-! # The row selected at an absolute successor graph address -/

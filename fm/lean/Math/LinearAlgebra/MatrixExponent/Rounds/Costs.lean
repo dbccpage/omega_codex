@@ -1,14 +1,14 @@
-import linear_algebra.matrix_exponent.rounds.Bins
-import linear_algebra.matrix_exponent.packing.Projection
-import linear_algebra.matrix_exponent.packing.FieldLift
-import linear_algebra.matrix_exponent.packing.Suffix
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.diagram.Pad
-import linear_algebra.matrix_exponent.rounds.Local
-import linear_algebra.matrix_exponent.rounds.Scale
-import linear_algebra.matrix_exponent.rounds.Downstream
-import linear_algebra.matrix_exponent.diagram.Present
-import linear_algebra.matrix_exponent.shaving.Design
+import LinearAlgebra.MatrixExponent.Rounds.Bins
+import LinearAlgebra.MatrixExponent.Packing.Projection
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
+import LinearAlgebra.MatrixExponent.Packing.Suffix
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Diagram.Pad
+import LinearAlgebra.MatrixExponent.Rounds.Local
+import LinearAlgebra.MatrixExponent.Rounds.Scale
+import LinearAlgebra.MatrixExponent.Rounds.Downstream
+import LinearAlgebra.MatrixExponent.Diagram.Present
+import LinearAlgebra.MatrixExponent.Shaving.Design
 
 /-!
 # Packing the occurrences into sphere cells

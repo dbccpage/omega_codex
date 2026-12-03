@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.IdealThetaFlow
+import NumberTheory.PrimePackets.IdealThetaFlow
 
 namespace OAI
 

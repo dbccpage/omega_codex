@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.StrongLusin
+import Analysis.IrrationalRotation.Analysis.StrongLusin
 
 namespace OAI
 

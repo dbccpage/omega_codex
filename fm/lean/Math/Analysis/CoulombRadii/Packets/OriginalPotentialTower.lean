@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ConditionalMatching
+import Analysis.CoulombRadii.RandomFields.ConditionalMatching
 
 namespace OAI
 

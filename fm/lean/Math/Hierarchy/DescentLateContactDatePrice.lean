@@ -1,5 +1,5 @@
-import hierarchy.DescentLateContactVolume
-import hierarchy.DescentResetSelectedPrimitivePrice
+import Hierarchy.DescentLateContactVolume
+import Hierarchy.DescentResetSelectedPrimitivePrice
 
 namespace OAI
 /-! # Uniform bit cost of the late contact fields at the selected physical reset date -/

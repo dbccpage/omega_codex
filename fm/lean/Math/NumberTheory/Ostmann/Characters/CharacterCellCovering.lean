@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterPrimeCells
-import number_theory.ostmann.characters.CharacterSelectionBudget
+import NumberTheory.Ostmann.Characters.CharacterPrimeCells
+import NumberTheory.Ostmann.Characters.CharacterSelectionBudget
 
 namespace OAI
 

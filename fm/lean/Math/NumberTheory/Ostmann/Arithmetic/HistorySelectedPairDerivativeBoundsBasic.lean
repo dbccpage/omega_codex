@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedBasic
-import number_theory.ostmann.arithmetic.HistorySmoothWeightExponential
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightExponential
 
 namespace OAI
 

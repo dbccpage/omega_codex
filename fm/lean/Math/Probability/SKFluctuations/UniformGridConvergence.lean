@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.Graft
+import Probability.SKFluctuations.Graft
 
 namespace OAI
 

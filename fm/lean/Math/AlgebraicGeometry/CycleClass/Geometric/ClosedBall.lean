@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.ClosedBallRadial
-import algebraic_geometry.cycle_class.geometric.ComplexLocalTopHomology
-import algebraic_geometry.cycle_class.geometric.ComplexLocalVanishing
-import algebraic_geometry.cycle_class.geometric.LocalHomology
-import algebraic_geometry.cycle_class.geometric.RelativeHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.ClosedBallRadial
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalTopHomology
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalVanishing
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomotopy
 
 /-! # Closed Ball -/
 

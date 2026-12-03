@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.TM2Composition
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.TM2Composition
 
 namespace OAI
 

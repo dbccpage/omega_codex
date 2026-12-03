@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.triangular.TriangularCrossHom
-import algebra.auslander_reiten.hom_complex.FullHomMap
-import algebra.auslander_reiten.cones.ConeComparison
+import Algebra.AuslanderReiten.Triangular.TriangularCrossHom
+import Algebra.AuslanderReiten.HomComplex.FullHomMap
+import Algebra.AuslanderReiten.Cones.ConeComparison
 
 namespace OAI
 

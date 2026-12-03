@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.PairTail04
-import combinatorics.sum_product.alignment.SquareInduction01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.PairTail04
+import Combinatorics.SumProduct.Alignment.SquareInduction01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.BicommutantStrongNet
+import RepresentationTheory.VertexAlgebra.BicommutantStrongNet
 
 namespace OAI
 

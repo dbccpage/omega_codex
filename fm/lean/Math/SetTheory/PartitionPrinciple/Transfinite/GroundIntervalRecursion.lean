@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.NaturalStepFormulas
-import set_theory.partition_principle.geometry.FiniteIntervalExtension
-import set_theory.partition_principle.geometry.IntervalTraceValidity
+import SetTheory.PartitionPrinciple.Definability.NaturalStepFormulas
+import SetTheory.PartitionPrinciple.Geometry.FiniteIntervalExtension
+import SetTheory.PartitionPrinciple.Geometry.IntervalTraceValidity
 
 namespace OAI
 

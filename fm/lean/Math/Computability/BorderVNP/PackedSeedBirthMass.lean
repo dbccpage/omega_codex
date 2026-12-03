@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankPublicNodes
-import computability.border_vnp.PackedBottomBoxCharges
-import computability.border_vnp.CellPacketInputSize
+import Computability.BorderVNP.PackedBankPublicNodes
+import Computability.BorderVNP.PackedBottomBoxCharges
+import Computability.BorderVNP.CellPacketInputSize
 
 /-!
 # Charging a complete private birth box and its public names separately

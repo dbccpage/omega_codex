@@ -1,4 +1,4 @@
-import computability.matching_count.ScaledAlgorithm
+import Computability.MatchingCount.ScaledAlgorithm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialPackets
+import Optimization.LinearProgramming.PriceGame.ControlTrialPackets
 
 /-! Packing a successful local computation preserves its returned packet, including
 prices, cached integer scores, and the order of all recorded public probes. -/

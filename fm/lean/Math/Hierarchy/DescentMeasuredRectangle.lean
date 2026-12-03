@@ -1,4 +1,4 @@
-import hierarchy.DescentMeasuredWeights
+import Hierarchy.DescentMeasuredWeights
 
 namespace OAI
 /-! # Fixed input rectangles for a sparse, history-dependent set of estimator rows -/

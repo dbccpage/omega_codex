@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Basic
-import number_theory.ostmann.construction.ScheduleWordSlots
-import number_theory.ostmann.construction.FinalReassignments
-import number_theory.ostmann.construction.ScheduledRolePrior
+import NumberTheory.Ostmann.Construction.ScheduleWordSlots
+import NumberTheory.Ostmann.Construction.FinalReassignments
+import NumberTheory.Ostmann.Construction.ScheduledRolePrior
 
 namespace OAI
 

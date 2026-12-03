@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.CechProduct
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafComplexProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.CechProduct
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafComplexProduct
 
 /-! # Sheaf Product -/
 

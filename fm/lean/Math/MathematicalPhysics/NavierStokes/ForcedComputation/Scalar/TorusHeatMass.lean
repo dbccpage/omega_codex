@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PeriodicHeatMass
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatPositiveSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PeriodicHeatMass
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatPositiveSmooth
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

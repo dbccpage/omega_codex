@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoleProgramCore
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.TaggedWireRoleProgramCore
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Ordered old and new role tables from the native four-column passes -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.RandomPressureBound
+import Probability.InvariantIsing.Pressure.RandomPressureBound
 
 namespace OAI
 

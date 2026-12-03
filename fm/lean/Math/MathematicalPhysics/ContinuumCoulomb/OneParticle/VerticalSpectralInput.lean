@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.VerticalEnergy
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalEnergy
 
 namespace OAI
 

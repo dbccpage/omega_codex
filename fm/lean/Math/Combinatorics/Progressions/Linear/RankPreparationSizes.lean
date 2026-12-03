@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.IntegralSlowSlice
-import combinatorics.progressions.estimates.RelativePatchAmplification
-import combinatorics.progressions.geometry.CoordinateCopySum
-import combinatorics.progressions.linear.RankPreparationPotential
+import Combinatorics.Progressions.Estimates.IntegralSlowSlice
+import Combinatorics.Progressions.Estimates.RelativePatchAmplification
+import Combinatorics.Progressions.Geometry.CoordinateCopySum
+import Combinatorics.Progressions.Linear.RankPreparationPotential
 
 namespace OAI
 

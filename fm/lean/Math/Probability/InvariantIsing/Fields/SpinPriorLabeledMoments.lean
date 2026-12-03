@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorGaussianLaw
-import probability.invariant_ising.fields.PriorFieldLogNormalizer
+import Probability.InvariantIsing.Arrays.NSpinTensorGaussianLaw
+import Probability.InvariantIsing.Fields.PriorFieldLogNormalizer
 
 namespace OAI
 

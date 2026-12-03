@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CompressedPlanUnique
+import Geometry.RCD.Transport.CompressedPlanUnique
 
 namespace OAI
 

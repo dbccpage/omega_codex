@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedProfileOnCPU
-import hierarchy.DescentRegisteredIncomingVenue
-import hierarchy.DescentNamedObservedSeats
-import hierarchy.DescentObservedWordRoom
-import hierarchy.DescentRegisteredOrdinaryExecution
+import Hierarchy.DescentNamedProfileOnCPU
+import Hierarchy.DescentRegisteredIncomingVenue
+import Hierarchy.DescentNamedObservedSeats
+import Hierarchy.DescentObservedWordRoom
+import Hierarchy.DescentRegisteredOrdinaryExecution
 
 namespace OAI
 /-! # Reading an original packed ballot with the reached registered matcher -/

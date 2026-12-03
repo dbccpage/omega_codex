@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.DominantOpenGroupPoints
+import AlgebraicGeometry.FormalGeometry.Completion.DominantOpenGroupPoints
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Dominant Open Group Iso -/

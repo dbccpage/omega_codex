@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.ConvexChartContraction
-import analysis.riesz_rectifiability.restart.ActiveRegionLimitCharts
+import Analysis.RieszRectifiability.Surfaces.ConvexChartContraction
+import Analysis.RieszRectifiability.Restart.ActiveRegionLimitCharts
 
 namespace OAI
 

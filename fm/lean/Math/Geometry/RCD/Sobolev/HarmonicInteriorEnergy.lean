@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicGradientInput
+import Geometry.RCD.Sobolev.HarmonicGradientInput
 
 namespace OAI
 

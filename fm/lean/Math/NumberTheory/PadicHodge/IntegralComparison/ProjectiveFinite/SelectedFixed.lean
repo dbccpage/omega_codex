@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueDataAnnihilation
-import number_theory.padic_hodge.integral_comparison.principal.FiniteEtaleResidueFixed
-import number_theory.padic_hodge.integral_comparison.finite_etale.SectionUnit
-import number_theory.padic_hodge.integral_comparison.finite.SectionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueDataAnnihilation
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FiniteEtaleResidueFixed
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.Finite.SectionEvaluation
 
 /-! # Selected Fixed -/
 

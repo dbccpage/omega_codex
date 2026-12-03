@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.DistinctCoefficientBounds
+import NumberTheory.Ostmann.QuadraticCenter.DistinctCoefficientBounds
 
 namespace OAI
 

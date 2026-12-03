@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.FavorableBlock
-import number_theory.ostmann.construction.GiantWeightedError
-import number_theory.ostmann.construction.GiantWindowScale
-import number_theory.ostmann.construction.PrimeLogBlockMass
+import NumberTheory.Ostmann.Construction.FavorableBlock
+import NumberTheory.Ostmann.Construction.GiantWeightedError
+import NumberTheory.Ostmann.Construction.GiantWindowScale
+import NumberTheory.Ostmann.Construction.PrimeLogBlockMass
 
 namespace OAI
 

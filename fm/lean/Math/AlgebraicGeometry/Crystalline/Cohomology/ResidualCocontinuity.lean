@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.ResidualCover
-import algebraic_geometry.crystalline.cohomology.pd.ThickeningTopology
+import AlgebraicGeometry.Crystalline.Cohomology.ResidualCover
+import AlgebraicGeometry.Crystalline.Cohomology.PD.ThickeningTopology
 import Mathlib.CategoryTheory.Sites.CoverLifting
 
 /-! # Residual Cocontinuity -/

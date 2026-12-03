@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateMaskRanks
-import hierarchy.DescentPhysicalMixedCapture
+import Hierarchy.DescentPrivateMaskRanks
+import Hierarchy.DescentPhysicalMixedCapture
 
 namespace OAI
 /-! # Register values of the private reset mask from its priced physical operands -/

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ObservationCone
-import analysis.vlasov_maxwell.retarded.PhysicalElectricKernel
-import analysis.vlasov_maxwell.continuation.PrefixClamp
+import Analysis.VlasovMaxwell.Retarded.ObservationCone
+import Analysis.VlasovMaxwell.Retarded.PhysicalElectricKernel
+import Analysis.VlasovMaxwell.Continuation.PrefixClamp
 
 namespace OAI
 

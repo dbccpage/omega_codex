@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafFieldSources
+import Computability.VPVNP.PairSimulationLeafFieldSources
 
 /-!
 # Private RAM instructions that stage one scalar leaf field

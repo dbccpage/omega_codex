@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.SurjectiveLocus
-import algebraic_geometry.pel_moduli.integral_model.coefficient.SmoothModels
+import AlgebraicGeometry.PELModuli.IntegralModel.SurjectiveLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.SmoothModels
 
 /-! # Open Surjectivity Spread -/
 

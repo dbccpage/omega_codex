@@ -1,4 +1,4 @@
-import geometry.hirsch.CutLoss
+import Geometry.Hirsch.CutLoss
 
 noncomputable section
 

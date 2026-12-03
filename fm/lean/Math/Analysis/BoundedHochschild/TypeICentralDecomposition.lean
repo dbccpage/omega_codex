@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.TypeICentralSupport
-import analysis.bounded_hochschild.FiniteCentralDecomposition
+import Analysis.BoundedHochschild.TypeICentralSupport
+import Analysis.BoundedHochschild.FiniteCentralDecomposition
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkTopTurns
-import geometry.hyperbolic_groups.RelativeSlots
-import geometry.hyperbolic_groups.RelativeMacroPolygon
+import Geometry.HyperbolicGroups.WalkTopTurns
+import Geometry.HyperbolicGroups.RelativeSlots
+import Geometry.HyperbolicGroups.RelativeMacroPolygon
 
 namespace OAI
 

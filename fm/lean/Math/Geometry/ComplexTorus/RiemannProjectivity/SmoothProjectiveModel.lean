@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.ClosureChartIff
-import geometry.complex_torus.riemann_projectivity.ClosureChartF
-import geometry.complex_torus.riemann_projectivity.ProjectiveModel
+import Geometry.ComplexTorus.RiemannProjectivity.ClosureChartIff
+import Geometry.ComplexTorus.RiemannProjectivity.ClosureChartF
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectiveModel
 
 /-! # Smooth Projective Model -/
 

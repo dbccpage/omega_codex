@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.FiveGainPullback
+import MathematicalPhysics.Boltzmann.Branching.FiveGainPullback
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereModel
-import measure_theory.falconer.graphs.FiberPairing
+import MeasureTheory.Falconer.Angular.SphereModel
+import MeasureTheory.Falconer.Graphs.FiberPairing
 
 namespace OAI
 

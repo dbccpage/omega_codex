@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.AngularStopping
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
-import analysis.lipschitz_hilbert.estimates.SelectedTopInterval
+import Analysis.LipschitzHilbert.Phase.AngularStopping
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Estimates.SelectedTopInterval
 
 namespace OAI
 

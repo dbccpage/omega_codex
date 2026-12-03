@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedColumnSum
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPackedColumnSum
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Publishing a reset load word from original history and signed incidence columns -/

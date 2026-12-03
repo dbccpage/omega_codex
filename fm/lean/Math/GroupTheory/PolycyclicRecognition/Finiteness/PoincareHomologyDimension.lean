@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.PoincareTopHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.PoincareTopHomology
 
 namespace OAI
 

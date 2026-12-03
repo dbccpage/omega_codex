@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicCoordinates
-import number_theory.padic_hodge.integral_comparison.witt.CoefficientCoordinates
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.CoefficientCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Morphism Intrinsic Homology -/
 

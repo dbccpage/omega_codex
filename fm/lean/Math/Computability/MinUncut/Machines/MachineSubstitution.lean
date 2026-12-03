@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineCompare
+import Computability.MinUncut.Machines.MachineCompare
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedPanelPublicCapacity
-import hierarchy.DescentRegisteredRetainedSlot
-import hierarchy.DescentNamedOperandWordRoom
-import hierarchy.DescentIssuedResetShape
-import hierarchy.DescentNamedRangePanelPrimary
-import hierarchy.DescentRegisteredSevenSpans
+import Hierarchy.DescentNamedPanelPublicCapacity
+import Hierarchy.DescentRegisteredRetainedSlot
+import Hierarchy.DescentNamedOperandWordRoom
+import Hierarchy.DescentIssuedResetShape
+import Hierarchy.DescentNamedRangePanelPrimary
+import Hierarchy.DescentRegisteredSevenSpans
 
 namespace OAI
 /-! The three range fields at every reached, retained register position. -/

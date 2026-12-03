@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.EntireGlobalDet
-import analysis.affine_bernstein.BoundedHarmonic
+import Analysis.AffineBernstein.EntireGlobalDet
+import Analysis.AffineBernstein.BoundedHarmonic
 
 namespace OAI
 

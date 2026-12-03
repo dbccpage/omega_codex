@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WordPeriodBudget
-import number_theory.ostmann.arithmetic.RangedExpandedWordPairBound
+import NumberTheory.Ostmann.Construction.WordPeriodBudget
+import NumberTheory.Ostmann.Arithmetic.RangedExpandedWordPairBound
 
 namespace OAI
 

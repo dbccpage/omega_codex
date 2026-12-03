@@ -1,6 +1,6 @@
-import analysis.pureness.states.FiniteFamilyCompletion
-import analysis.pureness.cuntz.FiniteMatrixCornerNaturality
-import analysis.pureness.states.FiniteFamilyBaseCarrier
+import Analysis.Pureness.States.FiniteFamilyCompletion
+import Analysis.Pureness.Cuntz.FiniteMatrixCornerNaturality
+import Analysis.Pureness.States.FiniteFamilyBaseCarrier
 
 namespace OAI
 noncomputable section

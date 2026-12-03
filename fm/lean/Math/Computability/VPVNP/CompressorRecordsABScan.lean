@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsABWidths
+import Computability.VPVNP.CompressorRecordsABWidths
 
 /-!
 # The complete rectangular AB-piece scan

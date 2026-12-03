@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockFlattenSchedule
+import Probability.SKFluctuations.ClockFlattenSchedule
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.AdmissibleTables
+import Combinatorics.MatchingPSD.AdmissibleTables
 
 namespace OAI
 

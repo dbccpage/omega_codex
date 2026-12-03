@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedSiteOrdinals
-import hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentSeedSiteOrdinals
+import Hierarchy.DescentSharedCableSerial
 
 namespace OAI
 /-! Copying a trivalent graph preserves the local serial of every original leg. -/

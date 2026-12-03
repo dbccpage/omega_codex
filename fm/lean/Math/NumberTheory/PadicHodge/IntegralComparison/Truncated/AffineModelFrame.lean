@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.truncated.SmoothFrame
-import algebraic_geometry.crystalline.cohomology.base_affine.ReductionRing
-import number_theory.padic_hodge.geometric_comparison.smooth.IntegralFirstThreeSections
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
-import number_theory.padic_hodge.integral_comparison.bounded_open.Equivalence
-import number_theory.padic_hodge.integral_comparison.crystalline.OpenPresentation
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SmoothFrame
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.ReductionRing
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.IntegralFirstThreeSections
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Equivalence
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.OpenPresentation
 
 /-! # Affine Model Frame -/
 

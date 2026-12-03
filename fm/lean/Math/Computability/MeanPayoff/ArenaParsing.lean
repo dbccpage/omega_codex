@@ -1,4 +1,4 @@
-import computability.mean_payoff.ParserCosts
+import Computability.MeanPayoff.ParserCosts
 
 namespace OAI
 

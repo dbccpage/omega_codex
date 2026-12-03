@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.ModFiveUnsmoothing
-import number_theory.two_point_correlations.ModFiveSmoothedDecay
+import NumberTheory.TwoPointCorrelations.ModFiveUnsmoothing
+import NumberTheory.TwoPointCorrelations.ModFiveSmoothedDecay
 
 namespace OAI
 

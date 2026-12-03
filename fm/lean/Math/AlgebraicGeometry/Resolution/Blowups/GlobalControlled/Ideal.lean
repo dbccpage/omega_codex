@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ColonRestriction
-import algebraic_geometry.resolution.blowups.blowup.Iteration
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ColonRestriction
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Iteration
 
 /-! # Ideal -/
 

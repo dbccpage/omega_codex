@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordRejection
-import combinatorics.low_space_subset_sum.search.StoppedSamplerLaw
+import Combinatorics.LowSpaceSubsetSum.Word.WordRejection
+import Combinatorics.LowSpaceSubsetSum.Search.StoppedSamplerLaw
 
 namespace OAI
 

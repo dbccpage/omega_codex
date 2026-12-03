@@ -1,4 +1,4 @@
-import probability.diluted_spin.PhysicalOverlapLimit
+import Probability.DilutedSpin.PhysicalOverlapLimit
 
 namespace OAI
 

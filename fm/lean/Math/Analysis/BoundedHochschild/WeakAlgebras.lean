@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.WeakSubspaces
+import Analysis.BoundedHochschild.WeakSubspaces
 
 namespace OAI
 

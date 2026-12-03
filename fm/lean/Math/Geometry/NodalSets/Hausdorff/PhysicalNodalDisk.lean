@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CoordinateTransverseDisk
+import Geometry.NodalSets.Elliptic.CoordinateTransverseDisk
 
 namespace OAI
 

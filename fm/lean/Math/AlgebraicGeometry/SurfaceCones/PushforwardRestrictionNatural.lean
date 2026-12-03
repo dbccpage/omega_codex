@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CMPuncture
+import AlgebraicGeometry.SurfaceCones.CMPuncture
 
 namespace OAI
 

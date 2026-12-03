@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCrossMoment
+import NumberTheory.TwoPoint.Halasz.HalaszCrossMoment
 
 namespace OAI
 

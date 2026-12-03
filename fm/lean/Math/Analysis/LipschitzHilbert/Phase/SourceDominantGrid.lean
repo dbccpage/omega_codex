@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.SourceDominantValues
-import analysis.lipschitz_hilbert.phase.SourcePhaseParameters
-import analysis.lipschitz_hilbert.packets.SourceSupportedGrid
+import Analysis.LipschitzHilbert.Phase.SourceDominantValues
+import Analysis.LipschitzHilbert.Phase.SourcePhaseParameters
+import Analysis.LipschitzHilbert.Packets.SourceSupportedGrid
 
 namespace OAI
 

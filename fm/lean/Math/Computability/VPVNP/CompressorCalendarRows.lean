@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsCursorCapacity
-import computability.vpvnp.RAMParameters
+import Computability.VPVNP.CompressorRecordsCursorCapacity
+import Computability.VPVNP.RAMParameters
 
 /-!
 # Computing the online descriptor calendar's row count

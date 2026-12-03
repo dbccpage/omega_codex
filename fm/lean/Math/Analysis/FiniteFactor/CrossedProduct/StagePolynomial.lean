@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.StageOperator
-import analysis.finite_factor.Contradiction
+import Analysis.FiniteFactor.CrossedProduct.StageOperator
+import Analysis.FiniteFactor.Contradiction
 
 namespace OAI
 

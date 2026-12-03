@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
-import algebraic_geometry.pel_moduli.integral_model.ProductDimensions
-import algebraic_topology.cohomology.singular.FiniteCoproduct
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
+import AlgebraicGeometry.PELModuli.IntegralModel.ProductDimensions
+import AlgebraicTopology.Cohomology.Singular.FiniteCoproduct
 
 /-! # Component Betti -/
 

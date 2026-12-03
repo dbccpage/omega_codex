@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedRankClosure
+import Analysis.Pureness.Completion.CompletedRankClosure
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 
 namespace OAI

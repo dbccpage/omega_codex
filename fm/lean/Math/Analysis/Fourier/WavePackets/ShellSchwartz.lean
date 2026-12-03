@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.ShellDerivatives
+import Analysis.Fourier.WavePackets.ShellDerivatives
 
 namespace OAI.Analysis.Fourier.WavePackets
 

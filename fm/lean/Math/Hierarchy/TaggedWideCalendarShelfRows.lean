@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideFundedReceiptCuts
-import hierarchy.TaggedWireTerminalOutputSite
-import hierarchy.TaggedWideFundedShelfFinish
-import hierarchy.ProbeFixedFundedShelfContents
-import hierarchy.TaggedWideCalendarFrame
+import Hierarchy.TaggedWideFundedReceiptCuts
+import Hierarchy.TaggedWireTerminalOutputSite
+import Hierarchy.TaggedWideFundedShelfFinish
+import Hierarchy.ProbeFixedFundedShelfContents
+import Hierarchy.TaggedWideCalendarFrame
 
 namespace OAI
 /-! # The selected installed compactor uses its original fixed shelf sockets -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.IntegralFamily
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralFamily
 
 /-! # Complex Generic Naturality -/
 

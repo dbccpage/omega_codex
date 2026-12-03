@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.Basic
-import analysis.differential_forms.manifold.ExteriorDerivativeSmooth
-import analysis.differential_forms.manifold.ComplexLinearity
+import Analysis.DifferentialForms.Manifold.Basic
+import Analysis.DifferentialForms.Manifold.ExteriorDerivativeSmooth
+import Analysis.DifferentialForms.Manifold.ComplexLinearity
 
 /-! # Exterior Derivative -/
 

@@ -1,6 +1,6 @@
-import analysis.fourier.radial.sphere.Asymptotic
-import analysis.fourier.radial.sphere.Fourier
-import analysis.fourier.radial.Decay
+import Analysis.Fourier.Radial.Sphere.Asymptotic
+import Analysis.Fourier.Radial.Sphere.Fourier
+import Analysis.Fourier.Radial.Decay
 
 open OAI.Analysis.Fourier.Wave
 

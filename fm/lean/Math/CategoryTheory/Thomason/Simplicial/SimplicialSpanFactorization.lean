@@ -1,9 +1,9 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.chains.NormalizedTuples
-import category_theory.thomason.gray.CylinderAssembly
-import category_theory.thomason.simplicial.RealizedSimplexWeakEquivalences
-import category_theory.thomason.strict.StrictIsomorphisms
-import category_theory.thomason.transfer.WeakFactorizationRecognition
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Chains.NormalizedTuples
+import CategoryTheory.Thomason.Gray.CylinderAssembly
+import CategoryTheory.Thomason.Simplicial.RealizedSimplexWeakEquivalences
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Transfer.WeakFactorizationRecognition
 import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic
 import Mathlib.AlgebraicTopology.SimplicialSet.Monomorphisms
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic

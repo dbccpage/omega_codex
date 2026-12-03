@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSlotBuild
+import Computability.VPVNP.CompressorSlotBuild
 
 /-!
 # Uniqueness of reports from the deterministic slot workers

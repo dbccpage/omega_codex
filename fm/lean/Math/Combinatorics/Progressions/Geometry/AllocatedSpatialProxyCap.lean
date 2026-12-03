@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedReferenceWindowTest
-import combinatorics.progressions.probability.AllocatedNarrowSpatialLaw
+import Combinatorics.Progressions.Estimates.AllocatedReferenceWindowTest
+import Combinatorics.Progressions.Probability.AllocatedNarrowSpatialLaw
 
 namespace OAI
 

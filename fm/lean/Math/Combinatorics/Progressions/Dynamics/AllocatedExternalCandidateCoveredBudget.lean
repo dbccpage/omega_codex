@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedExternalCandidateFreezingScoreBudget
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidateFreezingScoreBudget
 
 namespace OAI
 

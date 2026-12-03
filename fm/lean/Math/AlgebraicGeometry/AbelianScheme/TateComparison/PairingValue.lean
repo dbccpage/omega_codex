@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.WeilValues
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizationWeilNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.WeilValues
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizationWeilNaturality
 
 /-! # Pairing Value -/
 

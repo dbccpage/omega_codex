@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Lie.BaseChange
 import Mathlib.LinearAlgebra.TensorProduct.Basis
-import combinatorics.progressions.estimates.MultidegreeDilationPair
-import combinatorics.progressions.estimates.RealSubquotientEquiv
+import Combinatorics.Progressions.Estimates.MultidegreeDilationPair
+import Combinatorics.Progressions.Estimates.RealSubquotientEquiv
 
 namespace OAI
 

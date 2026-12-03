@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.DoubleChartUnits
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.DoubleChartUnits
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
 
 /-! # Overlap Section Units -/

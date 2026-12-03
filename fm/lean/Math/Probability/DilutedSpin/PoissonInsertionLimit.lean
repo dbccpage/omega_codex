@@ -1,5 +1,5 @@
-import probability.diluted_spin.AveragedEnergyRoot
-import probability.diluted_spin.FullRootCounts
+import Probability.DilutedSpin.AveragedEnergyRoot
+import Probability.DilutedSpin.FullRootCounts
 
 namespace OAI
 

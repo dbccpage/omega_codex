@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingRetainedProbability
-import number_theory.two_point.bounds.PaddingIntegerBins
+import NumberTheory.TwoPoint.Bounds.PaddingRetainedProbability
+import NumberTheory.TwoPoint.Bounds.PaddingIntegerBins
 import Mathlib.Data.Int.Interval
 
 namespace OAI

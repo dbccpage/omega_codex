@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ProductOpens
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ProductOpens
 
 /-! # Functions Base Change -/
 

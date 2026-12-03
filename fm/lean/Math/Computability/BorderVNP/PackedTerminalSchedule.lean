@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalSelection
-import computability.border_vnp.ShortenDenseExecution
+import Computability.BorderVNP.PackedTerminalSelection
+import Computability.BorderVNP.ShortenDenseExecution
 
 /-!
 # Executable terminal rounding on a calibrated dense epoch

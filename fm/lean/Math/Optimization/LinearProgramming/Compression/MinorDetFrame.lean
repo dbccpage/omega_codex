@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.UniformFootprint
-import optimization.linear_programming.compression.MinorDetRAM
+import Optimization.LinearProgramming.RAM.UniformFootprint
+import Optimization.LinearProgramming.Compression.MinorDetRAM
 
 namespace OAI
 namespace Optimization

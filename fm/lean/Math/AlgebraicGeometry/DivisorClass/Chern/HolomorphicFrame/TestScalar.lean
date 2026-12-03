@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartFrameTests
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartFrameTests
 
 /-! # Test Scalar -/
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.FixedOccupation
+import Probability.ContinuumTransition.FixedOccupation
 
 namespace OAI
 

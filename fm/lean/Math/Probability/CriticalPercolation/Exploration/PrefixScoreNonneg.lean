@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.SearchMarkedContactBound
-import probability.critical_percolation.exploration.ClusterUsers
+import Probability.CriticalPercolation.Exploration.SearchMarkedContactBound
+import Probability.CriticalPercolation.Exploration.ClusterUsers
 
 namespace OAI
 

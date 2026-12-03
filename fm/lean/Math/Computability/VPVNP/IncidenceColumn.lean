@@ -1,4 +1,4 @@
-import computability.vpvnp.IncidenceControl
+import Computability.VPVNP.IncidenceControl
 
 /-!
 # Reading a column of the exact-one incidence matrix

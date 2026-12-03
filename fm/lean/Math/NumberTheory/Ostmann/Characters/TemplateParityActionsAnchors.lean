@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateParityActionsPermutation
+import NumberTheory.Ostmann.Characters.TemplateParityActionsPermutation
 
 namespace OAI
 

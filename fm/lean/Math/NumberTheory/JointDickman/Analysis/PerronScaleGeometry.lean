@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ZetaRectangleLog
-import number_theory.joint_dickman.analysis.ZetaPerronScale
+import NumberTheory.JointDickman.Analysis.ZetaRectangleLog
+import NumberTheory.JointDickman.Analysis.ZetaPerronScale
 
 namespace OAI
 

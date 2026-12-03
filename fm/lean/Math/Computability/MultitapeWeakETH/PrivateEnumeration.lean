@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.PrivateCandidate
-import computability.multitape_weak_eth.LocalDegrees
+import Computability.MultitapeWeakETH.PrivateCandidate
+import Computability.MultitapeWeakETH.LocalDegrees
 
 /-! # Exact local coefficient labels from a single fixed sparse-formula program -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.ExpandingArrayGate
-import mathematical_physics.navier_stokes.velocity_detection.UniformDerivativesNormSumLeSparse
+import MathematicalPhysics.NavierStokes.VelocityDetection.ExpandingArrayGate
+import MathematicalPhysics.NavierStokes.VelocityDetection.UniformDerivativesNormSumLeSparse
 
 namespace OAI
 

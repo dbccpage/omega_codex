@@ -1,10 +1,10 @@
-import optimization.linear_programming.price_game.ControlAssemblyLoops
-import optimization.linear_programming.price_game.ControlScoreQuantize
-import optimization.linear_programming.price_game.ControlListMedian
-import optimization.linear_programming.price_game.ControlRatListSum
-import optimization.linear_programming.price_game.ControlScalarMachine
-import optimization.linear_programming.price_game.LearningPackedTestMachine
-import optimization.linear_programming.oracle_spec.BitStack
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyLoops
+import Optimization.LinearProgramming.PriceGame.ControlScoreQuantize
+import Optimization.LinearProgramming.PriceGame.ControlListMedian
+import Optimization.LinearProgramming.PriceGame.ControlRatListSum
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.LearningPackedTestMachine
+import Optimization.LinearProgramming.OracleSpec.BitStack
 
 /-! Binary-stack program for assembling a completed frame. The physical iteration counts
 come from the expert array and the first final mapped row. The probe count occurs only

@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.Definitions
-import algebraic_geometry.seshadri.cohomology.SurfaceH0Finite
-import algebraic_geometry.seshadri.divisors.SectionCoefficientOrder
-import algebraic_geometry.seshadri.lattice.NodePolygon
-import algebraic_geometry.seshadri.interpolation.ActualInterpolation
+import AlgebraicGeometry.Seshadri.Definitions
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceH0Finite
+import AlgebraicGeometry.Seshadri.Divisors.SectionCoefficientOrder
+import AlgebraicGeometry.Seshadri.Lattice.NodePolygon
+import AlgebraicGeometry.Seshadri.Interpolation.ActualInterpolation
 
 namespace OAI
 

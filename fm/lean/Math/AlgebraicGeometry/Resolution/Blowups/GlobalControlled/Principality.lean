@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.PrincipalControlledTransform
-import algebraic_geometry.resolution.blowups.global.ExceptionalPrincipality
-import algebraic_geometry.resolution.blowups.global_blowup.MapGluing
+import AlgebraicGeometry.Resolution.Blowups.PrincipalControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.ExceptionalPrincipality
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapGluing
 
 /-! # Principality -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanNeighborProfileAffinity
-import group_theory.polycyclic_recognition.geometry.CartanNeighborSuffixRate
-import group_theory.polycyclic_recognition.geometry.CartanBoxScaling
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborProfileAffinity
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborSuffixRate
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxScaling
 
 namespace OAI
 

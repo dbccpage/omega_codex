@@ -1,4 +1,4 @@
-import computability.fourier_transform.IntervalEffects
+import Computability.FourierTransform.IntervalEffects
 
 namespace OAI
 /-! Word primitives across equal disjoint intervals. Uniform shear realizations. -/

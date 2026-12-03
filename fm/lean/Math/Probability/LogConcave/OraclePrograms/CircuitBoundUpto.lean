@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.WireStep
+import Probability.LogConcave.JetEstimates.WireStep
 
 namespace OAI
 

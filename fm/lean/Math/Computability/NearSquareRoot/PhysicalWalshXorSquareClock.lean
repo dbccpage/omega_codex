@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshFrontClock
+import Computability.NearSquareRoot.PhysicalWalshFrontClock
 
 /-! # The square-log cutoff in the selected-width XOR clock
 

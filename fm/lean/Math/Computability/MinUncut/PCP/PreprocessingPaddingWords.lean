@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingInternalRows
-import computability.min_uncut.machines.MachineDummyRows
+import Computability.MinUncut.PCP.PreprocessingInternalRows
+import Computability.MinUncut.Machines.MachineDummyRows
 
 namespace OAI
 

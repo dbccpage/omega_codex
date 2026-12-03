@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.LocalGermEquivRepresentatives
-import algebraic_geometry.comparison.betti.LocalHolomorphicComposition
-import algebraic_geometry.comparison.betti.finite.NormalSlice
+import AlgebraicGeometry.Comparison.Betti.LocalGermEquivRepresentatives
+import AlgebraicGeometry.Comparison.Betti.LocalHolomorphicComposition
+import AlgebraicGeometry.Comparison.Betti.Finite.NormalSlice
 
 /-! # Adapted Holomorphic Germ Slice -/
 

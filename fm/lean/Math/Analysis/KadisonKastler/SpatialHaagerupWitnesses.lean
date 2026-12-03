@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularHaagerupWitnesses
-import analysis.kadison_kastler.SpatialModularCoisometries
+import Analysis.KadisonKastler.ModularHaagerupWitnesses
+import Analysis.KadisonKastler.SpatialModularCoisometries
 
 namespace OAI
 

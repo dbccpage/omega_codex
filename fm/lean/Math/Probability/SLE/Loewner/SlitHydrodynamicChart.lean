@@ -1,4 +1,4 @@
-import probability.sle.geometry.ExteriorLaurent
+import Probability.SLE.Geometry.ExteriorLaurent
 
 namespace OAI
 

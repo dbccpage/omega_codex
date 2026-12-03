@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedDecodeSupported
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorBasic
-import number_theory.ostmann.arithmetic.HistorySignedXiTransportBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeSupported
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedXiTransportBasic
 
 namespace OAI
 

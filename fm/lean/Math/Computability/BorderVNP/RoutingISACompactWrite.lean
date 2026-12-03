@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACompactWriteLoop
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.RoutingISACompactWriteLoop
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-!
 # Native compact descriptor writer

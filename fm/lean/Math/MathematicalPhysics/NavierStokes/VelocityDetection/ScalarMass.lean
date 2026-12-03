@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.SpatialIntegration
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialIntegration
 
 namespace OAI
 

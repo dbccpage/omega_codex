@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderProtocol
-import optimization.linear_programming.contraction.MachineExchange
-import optimization.linear_programming.geometry.CanonicalMinorQuery
+import Optimization.LinearProgramming.Geometry.BorderProtocol
+import Optimization.LinearProgramming.Contraction.MachineExchange
+import Optimization.LinearProgramming.Geometry.CanonicalMinorQuery
 
 /-! Correspondence between the signed-prefix caller, the canonical minor-service API, and
 the scalar words actually transmitted by an arithmetic oracle instruction. -/

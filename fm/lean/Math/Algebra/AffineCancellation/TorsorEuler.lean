@@ -1,6 +1,6 @@
-import algebra.affine_cancellation.ReplicaLift
-import algebra.affine_cancellation.LaurentEuler
-import algebra.affine_cancellation.Intertwining
+import Algebra.AffineCancellation.ReplicaLift
+import Algebra.AffineCancellation.LaurentEuler
+import Algebra.AffineCancellation.Intertwining
 
 namespace OAI
 

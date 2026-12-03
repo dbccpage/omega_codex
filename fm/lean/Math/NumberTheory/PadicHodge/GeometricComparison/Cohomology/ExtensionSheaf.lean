@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionOf
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionOf
 
 /-! # Extension Sheaf -/
 

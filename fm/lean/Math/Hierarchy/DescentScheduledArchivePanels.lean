@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedOperandPanels
-import hierarchy.DescentScheduledVenueOld
-import hierarchy.DescentScheduledResetRankOperands
-import hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentNamedOperandPanels
+import Hierarchy.DescentScheduledVenueOld
+import Hierarchy.DescentScheduledResetRankOperands
+import Hierarchy.DescentRegisteredGeometry
 
 namespace OAI
 /-! # The packed operand assay and its registered predecessor on one reset -/

@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.SelectedPartitionPressure
-import probability.invariant_ising.spectral.CompactPartitionContinuity
-import probability.invariant_ising.spectral.SpectralApproximationSqueeze
+import Probability.InvariantIsing.Spectral.SelectedPartitionPressure
+import Probability.InvariantIsing.Spectral.CompactPartitionContinuity
+import Probability.InvariantIsing.Spectral.SpectralApproximationSqueeze
 
 namespace OAI
 

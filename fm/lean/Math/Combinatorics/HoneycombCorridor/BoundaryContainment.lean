@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.PolygonGeometry
-import combinatorics.honeycomb_corridor.BoundaryCharge
-import combinatorics.honeycomb_corridor.CollisionPhase
+import Combinatorics.HoneycombCorridor.PolygonGeometry
+import Combinatorics.HoneycombCorridor.BoundaryCharge
+import Combinatorics.HoneycombCorridor.CollisionPhase
 
 namespace OAI
 

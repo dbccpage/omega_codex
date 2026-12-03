@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalSliceMachine
-import hierarchy.DescentResetRetainedCalendarWidths
-import hierarchy.DescentPreflightHostUnits
-import hierarchy.DescentPrivateGateScale
-import hierarchy.DescentTerminalScheduleScale
+import Hierarchy.DescentTerminalSliceMachine
+import Hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentPreflightHostUnits
+import Hierarchy.DescentPrivateGateScale
+import Hierarchy.DescentTerminalScheduleScale
 
 namespace OAI
 /-! # Six original archive normalization passes on the calibrated open terminal host -/

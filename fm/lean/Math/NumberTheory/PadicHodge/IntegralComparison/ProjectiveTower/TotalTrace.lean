@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.SerreNaturality
-import number_theory.padic_hodge.integral_comparison.projective_tower.UnitTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.SerreNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.UnitTrace
 
 /-! # Total Trace -/
 

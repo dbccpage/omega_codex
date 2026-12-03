@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMDateSpillTurns
-import hierarchy.ProtocolRAMDateSpillOffsets
-import hierarchy.ProtocolRAMDateSpillPage
-import hierarchy.TaggedWidePrograms
+import Hierarchy.ProtocolRAMDateSpillTurns
+import Hierarchy.ProtocolRAMDateSpillOffsets
+import Hierarchy.ProtocolRAMDateSpillPage
+import Hierarchy.TaggedWidePrograms
 
 namespace OAI
 /-! # The placed native five-word turn board for a single calendar date -/

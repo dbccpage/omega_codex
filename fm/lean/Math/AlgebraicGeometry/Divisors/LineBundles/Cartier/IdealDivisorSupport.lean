@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.cartier.IdealDivisor
-import algebraic_geometry.divisors.line_bundles.scheme.IdealAway
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealAway
 
 /-! # Ideal Divisor Support -/
 

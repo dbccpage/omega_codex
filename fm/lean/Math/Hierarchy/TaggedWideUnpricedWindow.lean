@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFrozenSlots
-import hierarchy.TaggedWideFrozenSeries
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.TaggedWideFrozenSlots
+import Hierarchy.TaggedWideFrozenSeries
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Executing a frozen window from its original injective socket directory -/

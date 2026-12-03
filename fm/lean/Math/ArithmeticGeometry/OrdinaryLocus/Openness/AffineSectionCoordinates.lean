@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PrincipalCech
+import ArithmeticGeometry.OrdinaryLocus.Openness.PrincipalCech
 import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-! # Affine Section Coordinates -/

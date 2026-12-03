@@ -1,6 +1,6 @@
-import geometry.nikodym.ScaledStripLp
-import geometry.nikodym.DilationIntegral
-import geometry.nikodym.DyadicTube
+import Geometry.Nikodym.ScaledStripLp
+import Geometry.Nikodym.DilationIntegral
+import Geometry.Nikodym.DyadicTube
 
 open OAI.Analysis.Fourier.Wave
 

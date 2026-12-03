@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.boone_higman.Basic
-import group_theory.simple_overgroups.FamilyTables
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.SimpleOvergroups.FamilyTables
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplatePrimeCore
-import number_theory.ostmann.characters.PermutedAdditiveCancellation
+import NumberTheory.Ostmann.Arithmetic.MovingTemplatePrimeCore
+import NumberTheory.Ostmann.Characters.PermutedAdditiveCancellation
 
 namespace OAI
 

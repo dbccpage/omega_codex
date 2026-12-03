@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.BoundaryFactorUniqueness
-import algebraic_geometry.resolution.blowups.etale.BoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryFactorUniqueness
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryModel
 
 /-! # Local Component Factors -/
 

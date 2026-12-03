@@ -1,10 +1,10 @@
-import hierarchy.DescentNamedPublicSocketConfig
-import hierarchy.DescentRelayOperandRelabel
-import hierarchy.DescentRelaySocketObserved
-import hierarchy.DescentCalendarRealStemAux
-import hierarchy.DescentIssuedPublicTreeFields
-import hierarchy.DescentNamedTreeWordRoom
-import hierarchy.DescentResetPeerJointAuxValues
+import Hierarchy.DescentNamedPublicSocketConfig
+import Hierarchy.DescentRelayOperandRelabel
+import Hierarchy.DescentRelaySocketObserved
+import Hierarchy.DescentCalendarRealStemAux
+import Hierarchy.DescentIssuedPublicTreeFields
+import Hierarchy.DescentNamedTreeWordRoom
+import Hierarchy.DescentResetPeerJointAuxValues
 
 namespace OAI
 /-! # The two original donor coordinates and the old self correction on a named row -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteOrbitAverage
-import group_theory.polycyclic_recognition.algebra.InvariantL2Representative
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteOrbitAverage
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantL2Representative
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.Topology.Sequences
 

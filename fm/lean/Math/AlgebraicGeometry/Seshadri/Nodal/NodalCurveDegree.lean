@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.LocalSectionDegree
-import algebraic_geometry.seshadri.nodal.NodalGlobalBound
-import algebraic_geometry.seshadri.intersection.QuotientIntersection
+import AlgebraicGeometry.Seshadri.Intersection.LocalSectionDegree
+import AlgebraicGeometry.Seshadri.Nodal.NodalGlobalBound
+import AlgebraicGeometry.Seshadri.Intersection.QuotientIntersection
 
 namespace OAI
 

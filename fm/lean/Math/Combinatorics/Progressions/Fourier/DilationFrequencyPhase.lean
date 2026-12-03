@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeDilationObservable
+import Combinatorics.Progressions.Estimates.NativeDilationObservable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.EmbeddedTransportComposition
-import representation_theory.theta.geometric.normalized.SubmoduleTransport
+import RepresentationTheory.Theta.Geometric.EmbeddedTransportComposition
+import RepresentationTheory.Theta.Geometric.Normalized.SubmoduleTransport
 
 /-! # Embedded Normalized Transport -/
 

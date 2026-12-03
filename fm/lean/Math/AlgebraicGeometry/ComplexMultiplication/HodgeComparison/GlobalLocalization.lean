@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartEstimate
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartEstimate
 import Mathlib.Analysis.Normed.Operator.Extend
 
 /-! # Global Localization -/

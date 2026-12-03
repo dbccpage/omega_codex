@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.FormalEtale
-import algebraic_geometry.seshadri.analytic.FormalSeries
+import AlgebraicGeometry.Seshadri.Jets.FormalEtale
+import AlgebraicGeometry.Seshadri.Analytic.FormalSeries
 
 namespace OAI
 

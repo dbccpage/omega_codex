@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeBQuestBranch
+import Computability.NearSquareRoot.InterchangeBQuestBranch
 
 /-! # Dispatch on an address width encoded on the input tape -/
 

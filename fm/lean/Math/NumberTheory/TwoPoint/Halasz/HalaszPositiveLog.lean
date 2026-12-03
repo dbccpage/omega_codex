@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszUnitCorrection
+import NumberTheory.TwoPoint.Halasz.HalaszUnitCorrection
 import Mathlib.Data.Nat.Factorization.PrimePow
 import Mathlib.Data.Nat.Prime.Int
 

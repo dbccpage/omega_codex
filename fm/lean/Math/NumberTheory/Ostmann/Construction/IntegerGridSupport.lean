@@ -1,5 +1,5 @@
 import Mathlib.Order.Interval.Set.Union
-import number_theory.ostmann.construction.IntegerCellPriors
+import NumberTheory.Ostmann.Construction.IntegerCellPriors
 
 namespace OAI
 

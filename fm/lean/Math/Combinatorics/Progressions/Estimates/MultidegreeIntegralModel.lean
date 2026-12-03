@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.MultidegreeBasisConstruction
-import combinatorics.progressions.nilpotent.FreeDegreeRankNilmanifold
+import Combinatorics.Progressions.Linear.MultidegreeBasisConstruction
+import Combinatorics.Progressions.Nilpotent.FreeDegreeRankNilmanifold
 
 namespace OAI
 

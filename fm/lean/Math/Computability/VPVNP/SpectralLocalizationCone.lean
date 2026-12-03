@@ -1,4 +1,4 @@
-import computability.vpvnp.SpectralLocalizationRational
+import Computability.VPVNP.SpectralLocalizationRational
 import Mathlib.Geometry.Convex.Cone.Pointed
 import Mathlib.Tactic
 

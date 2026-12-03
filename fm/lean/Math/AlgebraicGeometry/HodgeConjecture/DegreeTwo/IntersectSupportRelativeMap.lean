@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportInclusion
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedThomRelative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportInclusion
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedThomRelative
 
 /-! # Intersect Support Relative Map -/
 

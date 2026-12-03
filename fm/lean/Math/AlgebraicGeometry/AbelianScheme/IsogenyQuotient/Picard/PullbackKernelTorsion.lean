@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.FlatPicardKernelPower
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.KernelLocalClasses
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnbundledPicardPullbackHom
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.FlatPicardKernelPower
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.KernelLocalClasses
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnbundledPicardPullbackHom
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
 
 /-! # Pullback Kernel Torsion -/
 

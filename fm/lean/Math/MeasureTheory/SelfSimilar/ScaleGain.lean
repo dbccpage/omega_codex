@@ -1,4 +1,4 @@
-import measure_theory.self_similar.WindowCount
+import MeasureTheory.SelfSimilar.WindowCount
 
 namespace OAI
 

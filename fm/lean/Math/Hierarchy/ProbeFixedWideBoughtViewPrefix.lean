@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMBoughtChosenFrame
-import hierarchy.ProbeFixedPriorPaidCore
-import hierarchy.ProbeFixedWideStockRun
-import hierarchy.ProbeFixedWideSignedHeader
-import hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProtocolRAMBoughtChosenFrame
+import Hierarchy.ProbeFixedPriorPaidCore
+import Hierarchy.ProbeFixedWideStockRun
+import Hierarchy.ProbeFixedWideSignedHeader
+import Hierarchy.ProbeFixedCatalystBirth
 
 namespace OAI
 /-! # Elapsed original bought edges have their checkout geometry throughout the remaining calendar -/

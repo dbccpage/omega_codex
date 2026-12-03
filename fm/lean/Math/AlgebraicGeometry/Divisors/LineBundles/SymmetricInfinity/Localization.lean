@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Naturality
-import algebraic_geometry.divisors.line_bundles.augmented.ModuleLocalization
-import algebraic_geometry.divisors.line_bundles.cartier.IdealPullbackIso
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Bundle
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Base
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Naturality
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ModuleLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealPullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Bundle
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Base
 
 /-! # Localization -/
 

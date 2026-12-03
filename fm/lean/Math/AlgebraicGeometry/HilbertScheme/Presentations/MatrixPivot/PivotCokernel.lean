@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Cokernel
-import algebraic_geometry.hilbert_scheme.presentations.normalized.ColumnCokernel
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Cokernel
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.ColumnCokernel
 
 /-! # Pivot Cokernel -/
 

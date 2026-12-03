@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeActualLineComparison
-import number_theory.ostmann.zero_density.FinitePriorDensity
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeActualLineComparison
+import NumberTheory.Ostmann.ZeroDensity.FinitePriorDensity
 
 namespace OAI
 

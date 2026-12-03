@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.LayerFirstMoments
-import probability.benjamini_schramm.IntegerLayerFirstVisit
+import Probability.BenjaminiSchramm.LayerFirstMoments
+import Probability.BenjaminiSchramm.IntegerLayerFirstVisit
 
 namespace OAI
 

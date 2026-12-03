@@ -1,5 +1,5 @@
-import hierarchy.DescentGrainCalendar
-import hierarchy.DescentRetainedArgumentLimit
+import Hierarchy.DescentGrainCalendar
+import Hierarchy.DescentRetainedArgumentLimit
 
 namespace OAI
 /-! # The original three input blocks fit the retained argument capacity -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.PrimeBlockFourier
+import NumberTheory.Ostmann.Preliminaries.PrimeBlockFourier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SourceDirectionLabelCount
+import Analysis.LipschitzHilbert.Geometry.SourceDirectionLabelCount
 
 namespace OAI
 

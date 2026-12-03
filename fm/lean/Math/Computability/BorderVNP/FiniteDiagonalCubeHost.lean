@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalDeclaredPaths
-import computability.border_vnp.CubePhysicalPadding
-import computability.border_vnp.ParseBatchScalarExtension
+import Computability.BorderVNP.CubePhysicalDeclaredPaths
+import Computability.BorderVNP.CubePhysicalPadding
+import Computability.BorderVNP.ParseBatchScalarExtension
 
 /-! # The ordinary field sum after packet substitution in a placed cell network
 

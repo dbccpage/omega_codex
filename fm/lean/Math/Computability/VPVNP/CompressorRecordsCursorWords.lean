@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsCursorRAM
-import computability.vpvnp.CompressorRecordsCursorCoordinates
+import Computability.VPVNP.CompressorRecordsCursorRAM
+import Computability.VPVNP.CompressorRecordsCursorCoordinates
 
 /-!
 # Exact binary arithmetic of a level-zero descriptor visit

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedCycleGysin
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.ParameterClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedCycleGysin
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.ParameterClass
 
 /-! # Gysin Local -/
 

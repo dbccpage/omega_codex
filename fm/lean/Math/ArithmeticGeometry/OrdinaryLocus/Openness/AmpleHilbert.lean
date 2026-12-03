@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.AmpleEmbeddingPower
-import arithmetic_geometry.ordinary_locus.openness.PolarizedHilbert
-import arithmetic_geometry.ordinary_locus.openness.GlobalSectionDimension
-import algebraic_geometry.quotients.finite_descent.FieldPoint
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleEmbeddingPower
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolarizedHilbert
+import ArithmeticGeometry.OrdinaryLocus.Openness.GlobalSectionDimension
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldPoint
 
 /-! # Ample Hilbert -/
 

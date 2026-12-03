@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.TensorCommutant
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import representation_theory.hecke.radial_dilation.LocalLiftChoice
-import representation_theory.weil.local.NonarchimedeanTestSpace
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.LocalLiftChoice
+import RepresentationTheory.Weil.Local.NonarchimedeanTestSpace
 
 /-! # Finite Local Operators -/
 

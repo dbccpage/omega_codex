@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialBundledFiniteBound
-import analysis.operator_algebra.GNSProductNorm
+import Analysis.OperatorAlgebra.TracialBundledFiniteBound
+import Analysis.OperatorAlgebra.GNSProductNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointSpecializationFormula
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FrobeniusComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointSpecializationFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FrobeniusComparison
 
 /-! # Point Evaluation -/
 

@@ -1,4 +1,4 @@
-import probability.directional_walk.AxisBridges
+import Probability.DirectionalWalk.AxisBridges
 
 namespace OAI
 

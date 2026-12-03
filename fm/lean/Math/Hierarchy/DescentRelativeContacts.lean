@@ -1,5 +1,5 @@
-import hierarchy.DescentResetIntervalAddress
-import hierarchy.DescentContactCodes
+import Hierarchy.DescentResetIntervalAddress
+import Hierarchy.DescentContactCodes
 
 namespace OAI
 /-! # The full fallback contact roster in a coarse block's own coordinates -/

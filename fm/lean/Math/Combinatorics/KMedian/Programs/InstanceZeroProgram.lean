@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.ZeroCostBranch
-import combinatorics.k_median.programs.MaskBestProgram
-import combinatorics.k_median.programs.InstanceDataProgram
+import Combinatorics.KMedian.Optimization.ZeroCostBranch
+import Combinatorics.KMedian.Programs.MaskBestProgram
+import Combinatorics.KMedian.Programs.InstanceDataProgram
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleBands
+import RepresentationTheory.VertexAlgebra.ModuleBands
 
 namespace OAI
 

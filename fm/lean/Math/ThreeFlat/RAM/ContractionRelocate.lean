@@ -1,5 +1,5 @@
-import three_flat.ram.NativeRelocate
-import three_flat.ram.ContractionMachine
+import ThreeFlat.RAM.NativeRelocate
+import ThreeFlat.RAM.ContractionMachine
 
 namespace OAI
 /-! # Relocating contraction code inside a larger RAM -/

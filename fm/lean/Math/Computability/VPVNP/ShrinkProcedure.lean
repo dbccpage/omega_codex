@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressionProcedure
-import computability.vpvnp.CompressionTemplates
-import computability.vpvnp.ShrinkStatePass
+import Computability.VPVNP.CompressionProcedure
+import Computability.VPVNP.CompressionTemplates
+import Computability.VPVNP.ShrinkStatePass
 
 /-!
 # Running a shrinking template at one scheduled degree

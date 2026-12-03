@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.WeakMixed
-import analysis.fourier.restriction.MixedPowers
+import Analysis.Fourier.Restriction.WeakMixed
+import Analysis.Fourier.Restriction.MixedPowers
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.TargetCutoffTrajectory
-import probability.sle.LoewnerReflection
+import Probability.SLE.Loewner.TargetCutoffTrajectory
+import Probability.SLE.LoewnerReflection
 
 namespace OAI
 

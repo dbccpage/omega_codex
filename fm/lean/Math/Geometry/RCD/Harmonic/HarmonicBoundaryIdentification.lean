@@ -1,5 +1,5 @@
-import geometry.rcd.metric.EuclideanBoundaryLayerLimit
-import geometry.rcd.harmonic.HarmonicBoundaryUniqueness
+import Geometry.RCD.Metric.EuclideanBoundaryLayerLimit
+import Geometry.RCD.Harmonic.HarmonicBoundaryUniqueness
 
 namespace OAI
 

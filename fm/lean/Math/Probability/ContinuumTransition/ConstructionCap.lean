@@ -1,4 +1,4 @@
-import probability.continuum_transition.TripleState
+import Probability.ContinuumTransition.TripleState
 
 namespace OAI
 

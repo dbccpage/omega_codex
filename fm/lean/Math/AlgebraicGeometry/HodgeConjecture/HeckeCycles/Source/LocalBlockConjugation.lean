@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.LocalBlocks
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.MatrixContinuity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.ProjectionTopology
-import representation_theory.hecke.radial_dilation.FiniteConjugation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.LocalBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.MatrixContinuity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.ProjectionTopology
+import RepresentationTheory.Hecke.RadialDilation.FiniteConjugation
 
 /-! # Local Block Conjugation -/
 

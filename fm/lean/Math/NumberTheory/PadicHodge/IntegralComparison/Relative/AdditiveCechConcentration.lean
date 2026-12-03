@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.Concentration
-import number_theory.padic_hodge.integral_comparison.relative_cech.CoefficientTotal
-import number_theory.padic_hodge.integral_comparison.principal.SingleAdditiveSections
-import number_theory.padic_hodge.integral_comparison.relative_cech.SupportedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SingleAdditiveSections
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.SupportedCoordinates
 
 /-! # Additive Cech Concentration -/
 

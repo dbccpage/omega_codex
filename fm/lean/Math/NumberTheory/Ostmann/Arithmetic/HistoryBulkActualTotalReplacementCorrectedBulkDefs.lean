@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualIntegralReplacementCorrectedDefsBasic
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualIntegralReplacementCorrectedDefsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedDefs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentHistoryPrivateLedger
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentHistoryPrivateLedger
 
 namespace OAI
 /-! # Private cable widths in the very archive supplying the physical scalar ordinals -/

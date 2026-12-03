@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterChoice
-import hierarchy.TaggedWidthProfile
+import Hierarchy.TaggedShorterChoice
+import Hierarchy.TaggedWidthProfile
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 

@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarMetricRealization
-import geometry.relativity.cks.CollarMetricComparison
+import Geometry.Relativity.CKS.CollarMetricRealization
+import Geometry.Relativity.CKS.CollarMetricComparison
 
 namespace OAI
 

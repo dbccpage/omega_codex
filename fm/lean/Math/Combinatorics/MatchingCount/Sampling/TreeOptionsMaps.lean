@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeOptionsFinite
+import Combinatorics.MatchingCount.Sampling.TreeOptionsFinite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyPacketEmit
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.DiagonalTallyPacketEmit
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Native array stores for the count and use operand directories -/
 

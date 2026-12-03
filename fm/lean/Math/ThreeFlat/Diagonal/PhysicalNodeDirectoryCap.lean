@@ -1,6 +1,6 @@
-import three_flat.diagonal.ProgramDirectory
-import three_flat.diagonal.NavigationArchiveFields
-import three_flat.diagonal.NavigationStageBounds
+import ThreeFlat.Diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.NavigationArchiveFields
+import ThreeFlat.Diagonal.NavigationStageBounds
 
 namespace OAI
 /-! # Uniform physical loop limits for the repeated stage directory -/

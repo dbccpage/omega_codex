@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.ReductionCore
+import Combinatorics.SecondNeighborhood.ReductionCore
 import Mathlib.Data.Finset.Prod
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.gaussian_regression.Gram
+import Probability.GaussianRegression.Gram
 
 namespace OAI
 

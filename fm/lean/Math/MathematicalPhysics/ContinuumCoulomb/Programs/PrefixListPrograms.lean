@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.PrefixPrograms
-import computability.quantum_factoring.BitStackListWords
-import computability.quantum_factoring.NativeAIGAddWrapper
+import MathematicalPhysics.ContinuumCoulomb.Programs.PrefixPrograms
+import Computability.QuantumFactoring.BitStackListWords
+import Computability.QuantumFactoring.NativeAIGAddWrapper
 
 namespace OAI
 

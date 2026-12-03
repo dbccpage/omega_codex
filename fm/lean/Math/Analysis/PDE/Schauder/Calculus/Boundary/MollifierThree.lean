@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.MollifierEstimates
+import Analysis.PDE.Schauder.Calculus.Boundary.MollifierEstimates
 
 /-! The smoothing estimates in the nested Fréchet-derivative convention. -/
 

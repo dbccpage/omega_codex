@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkGatherRegisters
-import computability.vpvnp.PairShrinkVertexImage
+import Computability.VPVNP.PairSimulationShrinkGatherRegisters
+import Computability.VPVNP.PairShrinkVertexImage
 
 /-!
 # Live operands across the selected shrinking-row dispatch

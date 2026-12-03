@@ -1,6 +1,6 @@
-import analysis.separable_quotients.positive.RowEvaluation
-import analysis.separable_quotients.positive.ContinuumMeasure
-import analysis.separable_quotients.positive.RealAdjoint
+import Analysis.SeparableQuotients.Positive.RowEvaluation
+import Analysis.SeparableQuotients.Positive.ContinuumMeasure
+import Analysis.SeparableQuotients.Positive.RealAdjoint
 
 namespace OAI
 

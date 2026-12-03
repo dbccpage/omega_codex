@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IdealCoefficientTests
-import algebraic_geometry.hilbert_scheme.presentations.projective.CoefficientContainment
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IdealCoefficientTests
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.CoefficientContainment
 
 /-! # Affine Source Coefficients -/
 

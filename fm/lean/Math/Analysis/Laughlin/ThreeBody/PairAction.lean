@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.Hamiltonian
-import analysis.laughlin.three_body.Contraction
+import Analysis.Laughlin.Fock.Hamiltonian
+import Analysis.Laughlin.ThreeBody.Contraction
 
 namespace OAI
 

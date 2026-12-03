@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.DyadicShifts
+import Combinatorics.FiniteCircle.DyadicShifts
 
 namespace OAI
 

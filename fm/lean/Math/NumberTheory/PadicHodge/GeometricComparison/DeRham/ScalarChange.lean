@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.SheafScalarChange
-import number_theory.padic_hodge.geometric_comparison.SemilinearDerivedQ
-import number_theory.padic_hodge.geometric_comparison.DerivedEquivalenceIs
+import NumberTheory.PadicHodge.GeometricComparison.SheafScalarChange
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearDerivedQ
+import NumberTheory.PadicHodge.GeometricComparison.DerivedEquivalenceIs
 
 /-! # Scalar Change -/
 

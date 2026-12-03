@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.UniformWeightMultiplier
+import NumberTheory.CubicMoment.Estimates.UniformWeightMultiplier
 
 namespace OAI
 

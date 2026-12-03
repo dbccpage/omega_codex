@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticPowerProgram
-import algorithms.subexponential_sat.SubexpConvolutionControl
-import algorithms.subexponential_sat.SubexpActualRing
-import algorithms.subexponential_sat.SubexpResidueInverse
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticPowerProgram
+import Algorithms.SubexponentialSAT.SubexpConvolutionControl
+import Algorithms.SubexponentialSAT.SubexpActualRing
+import Algorithms.SubexponentialSAT.SubexpResidueInverse
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

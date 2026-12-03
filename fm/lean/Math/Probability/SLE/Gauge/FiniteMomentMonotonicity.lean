@@ -1,4 +1,4 @@
-import probability.sle.geometry.CenteredDiskCoefficient
+import Probability.SLE.Geometry.CenteredDiskCoefficient
 
 namespace OAI
 

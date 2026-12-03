@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.LocalizedCompact
-import geometry.prescribed_potential.ParametrixAtlas
+import Geometry.PrescribedPotential.LocalizedCompact
+import Geometry.PrescribedPotential.ParametrixAtlas
 
 namespace OAI
 

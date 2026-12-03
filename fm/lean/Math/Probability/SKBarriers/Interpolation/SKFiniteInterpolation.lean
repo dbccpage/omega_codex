@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.BlockAdaptivePath
-import probability.sk_barriers.interpolation.SKAdaptiveContinuity
-import probability.sk_barriers.interpolation.AdaptiveIntegral
+import Probability.SKBarriers.Hierarchy.BlockAdaptivePath
+import Probability.SKBarriers.Interpolation.SKAdaptiveContinuity
+import Probability.SKBarriers.Interpolation.AdaptiveIntegral
 
 namespace OAI
 

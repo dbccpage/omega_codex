@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableMatrixPrimitives
-import analysis.tracial_cohomology.HilbertFactorization
+import Analysis.BoundedHochschild.CountableMatrixPrimitives
+import Analysis.TracialCohomology.HilbertFactorization
 
 namespace OAI
 

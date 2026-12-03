@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.UnitaryStateTransition
+import Analysis.KadisonKastler.UnitaryStateTransition
 
 namespace OAI
 

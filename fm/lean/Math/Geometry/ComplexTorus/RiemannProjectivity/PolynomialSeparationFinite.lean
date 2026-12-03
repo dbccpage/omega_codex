@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeEq
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeEq
 import Mathlib.Analysis.Analytic.Polynomial
 
 /-! # Polynomial Separation Finite -/

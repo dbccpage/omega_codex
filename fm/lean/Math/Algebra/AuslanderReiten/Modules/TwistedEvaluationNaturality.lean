@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.modules.TwistedModuleEvaluation
+import Algebra.AuslanderReiten.Modules.TwistedModuleEvaluation
 
 namespace OAI
 

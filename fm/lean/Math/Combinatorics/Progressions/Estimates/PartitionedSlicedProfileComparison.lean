@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.PartitionedAffineLogEnvelope
+import Combinatorics.Progressions.Lattices.PartitionedAffineLogEnvelope
 
 namespace OAI
 

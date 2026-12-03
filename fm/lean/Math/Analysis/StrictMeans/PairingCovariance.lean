@@ -1,4 +1,4 @@
-import analysis.strict_means.PairingCoverage
+import Analysis.StrictMeans.PairingCoverage
 
 namespace OAI
 

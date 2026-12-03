@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.ZContour
-import number_theory.dirichlet_l.prime_rows.ZGrowth
+import NumberTheory.DirichletL.PrimeRows.ZContour
+import NumberTheory.DirichletL.PrimeRows.ZGrowth
 
 namespace OAI
 

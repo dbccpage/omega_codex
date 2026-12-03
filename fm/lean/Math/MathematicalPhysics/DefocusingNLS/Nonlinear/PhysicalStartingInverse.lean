@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalReferenceModulation
-import mathematical_physics.defocusing_nls.linear.SobolevSymmetryFlow
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalReferenceModulation
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevSymmetryFlow
 
 namespace OAI
 

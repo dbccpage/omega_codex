@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.SectionCompletenessOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.SectionCompletenessOpen
 
 /-! # Section Fiber Criterion -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkTangentError
+import Probability.Perceptron.Cavity.BulkTangentError
 
 namespace OAI
 

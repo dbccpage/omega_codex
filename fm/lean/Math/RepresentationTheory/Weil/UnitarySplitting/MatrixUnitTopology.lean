@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.HermitianNormForms
+import RepresentationTheory.Weil.UnitarySplitting.HermitianNormForms
 import Mathlib.Topology.Instances.Matrix
 
 /-! # Matrix Unit Topology -/

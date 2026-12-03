@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.NeighboringFitErrors
+import Analysis.RieszRectifiability.Foundations.NeighboringFitErrors
 
 namespace OAI
 

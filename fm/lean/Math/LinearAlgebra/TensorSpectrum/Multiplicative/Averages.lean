@@ -1,5 +1,5 @@
-import linear_algebra.tensor_spectrum.multiplicative.Projective
-import linear_algebra.tensor_spectrum.multiplicative.Growth
+import LinearAlgebra.TensorSpectrum.Multiplicative.Projective
+import LinearAlgebra.TensorSpectrum.Multiplicative.Growth
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

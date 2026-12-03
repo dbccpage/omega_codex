@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.FieldUnboundedMultiplier
+import Analysis.IrrationalRotation.Analysis.FieldUnboundedMultiplier
 
 namespace OAI
 

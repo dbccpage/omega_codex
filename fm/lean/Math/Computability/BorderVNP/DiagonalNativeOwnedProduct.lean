@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeExpansionValue
+import Computability.BorderVNP.DiagonalNativeExpansionValue
 
 /-! # The full native evaluation sum in terms of owned sparse cells
 

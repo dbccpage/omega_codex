@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszWindowIntegral
+import NumberTheory.TwoPointCorrelations.HalaszWindowIntegral
 
 namespace OAI
 

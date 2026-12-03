@@ -1,3 +1,3 @@
-import number_theory.ostmann.arithmetic.PrimeMixedLineFamiliesRepeated
+import NumberTheory.Ostmann.Arithmetic.PrimeMixedLineFamiliesRepeated
 
 

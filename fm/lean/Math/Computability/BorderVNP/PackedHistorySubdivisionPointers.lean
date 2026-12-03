@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryRouteRows
+import Computability.BorderVNP.PackedHistoryRouteRows
 
 /-! # Stable cable, width, and pointer words for a subdivided public row -/
 

@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.Entropy
+import Dynamics.MultipleMixing.Entropy
 
 namespace OAI
 

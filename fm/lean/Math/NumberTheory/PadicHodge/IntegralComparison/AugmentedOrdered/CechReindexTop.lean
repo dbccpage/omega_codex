@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindex
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindex
 
 /-! # Cech Reindex Top -/
 

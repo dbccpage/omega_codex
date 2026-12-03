@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.MarkedLevel
-import number_theory.arithmetic_groups.Diagonal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.MarkedLevel
+import NumberTheory.ArithmeticGroups.Diagonal
 
 /-! # Fixed Basis -/
 

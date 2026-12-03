@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.IteratedModuleLocalization
-import algebraic_geometry.hilbert_scheme.presentations.localized.GradedAction
-import algebraic_geometry.hilbert_scheme.presentations.graded.Exactness
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedModuleLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.GradedAction
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Exactness
 
 /-! # Iterated Localized Degrees -/
 

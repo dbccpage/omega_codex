@@ -1,4 +1,4 @@
-import group_theory.kervaire.Traversal
+import GroupTheory.Kervaire.Traversal
 
 namespace OAI
 

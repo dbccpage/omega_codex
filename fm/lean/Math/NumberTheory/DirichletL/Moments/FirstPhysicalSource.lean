@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstChildBound
-import number_theory.dirichlet_l.moments.FirstSectorTransform
-import number_theory.dirichlet_l.moments.FirstChildProfile
+import NumberTheory.DirichletL.Moments.FirstChildBound
+import NumberTheory.DirichletL.Moments.FirstSectorTransform
+import NumberTheory.DirichletL.Moments.FirstChildProfile
 
 namespace OAI
 

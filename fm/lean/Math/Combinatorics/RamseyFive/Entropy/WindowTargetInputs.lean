@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.WindowReciprocalScores
-import combinatorics.ramsey_five.entropy.ConditionPullback
+import Combinatorics.RamseyFive.Marking.WindowReciprocalScores
+import Combinatorics.RamseyFive.Entropy.ConditionPullback
 
 namespace OAI
 

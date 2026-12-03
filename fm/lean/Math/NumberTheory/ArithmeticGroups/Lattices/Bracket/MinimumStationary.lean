@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.OrbitMinimum
-import number_theory.arithmetic_groups.lattices.ContinuousOperatorExponentialDeterminant
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.OrbitMinimum
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousOperatorExponentialDeterminant
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine.OpenPrincipalIdealRestriction
-import algebraic_geometry.divisors.line_bundles.scheme.IdealOpenGenerator
-import algebraic_geometry.divisors.line_bundles.scheme.ModuleBasisIso
+import AlgebraicGeometry.Divisors.LineBundles.Affine.OpenPrincipalIdealRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealOpenGenerator
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ModuleBasisIso
 
 /-! # Open Principal Ideal Module -/
 

@@ -1,6 +1,6 @@
-import probability.free_ising.trees.BroadcastConeLocality
-import probability.free_ising.trees.FreeIsingBranchFamily
-import probability.free_ising.trees.Shells
+import Probability.FreeIsing.Trees.BroadcastConeLocality
+import Probability.FreeIsing.Trees.FreeIsingBranchFamily
+import Probability.FreeIsing.Trees.Shells
 
 namespace OAI
 

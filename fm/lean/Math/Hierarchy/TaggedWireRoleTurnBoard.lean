@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireRoleRoomShape
-import hierarchy.TaggedWireTurnBoardNative
-import hierarchy.TaggedWireOriginalSocketExpr
+import Hierarchy.TaggedWireRoleRoomShape
+import Hierarchy.TaggedWireTurnBoardNative
+import Hierarchy.TaggedWireOriginalSocketExpr
 
 namespace OAI
 /-! # The fixed eleven-column terminal turn board -/

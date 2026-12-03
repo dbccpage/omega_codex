@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceTransverseTreeMaximal
-import analysis.lipschitz_hilbert.packets.SourceLabeledPacketRestriction
+import Analysis.LipschitzHilbert.Geometry.SourceTransverseTreeMaximal
+import Analysis.LipschitzHilbert.Packets.SourceLabeledPacketRestriction
 
 namespace OAI
 

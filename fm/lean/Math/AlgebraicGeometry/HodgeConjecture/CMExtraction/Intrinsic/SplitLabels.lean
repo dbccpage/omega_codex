@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.GaloisDiscrete
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GaloisDiscrete
 
 /-! # Split Labels -/
 

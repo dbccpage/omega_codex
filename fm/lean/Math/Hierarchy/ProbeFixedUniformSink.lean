@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWidePrefixProgram
-import hierarchy.ProtocolRAMCalendarBill
-import hierarchy.ProtocolRAMBoughtCatalogueCost
-import hierarchy.ProtocolRAMCatalogueRowBounds
-import hierarchy.ProtocolRAMCatalystArchiveGrowth
+import Hierarchy.ProbeFixedWidePrefixProgram
+import Hierarchy.ProtocolRAMCalendarBill
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMCatalystArchiveGrowth
 
 namespace OAI
 /-! # Uniform text and clock for the final directed-link reporter -/

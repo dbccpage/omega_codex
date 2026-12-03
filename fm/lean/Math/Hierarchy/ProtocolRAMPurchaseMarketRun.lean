@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseMarketStep
-import hierarchy.ProtocolRAMPurchaseFlagPack
+import Hierarchy.ProtocolRAMPurchaseMarketStep
+import Hierarchy.ProtocolRAMPurchaseFlagPack
 
 namespace OAI
 /-! # Native sweep and joint decision table for one frozen purchase phase -/

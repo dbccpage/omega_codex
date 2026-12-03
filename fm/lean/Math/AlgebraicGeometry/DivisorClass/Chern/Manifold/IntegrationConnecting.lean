@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.manifold.SmoothZeroResolution
-import algebraic_geometry.divisor_class.chern.manifold.DeRhamSecondQuotient
-import algebraic_geometry.divisor_class.chern.sheaf.AugmentedResolution
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.SmoothZeroResolution
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DeRhamSecondQuotient
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.AugmentedResolution
 
 /-! # Integration Connecting -/
 

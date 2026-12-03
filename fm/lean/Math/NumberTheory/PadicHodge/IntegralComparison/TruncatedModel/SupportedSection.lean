@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedRows
-import number_theory.padic_hodge.integral_comparison.affine_principal.SupportCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedRows
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.SupportCover
 
 /-! # Supported Section -/
 

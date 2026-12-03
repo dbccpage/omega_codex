@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.EffectivePresentation
-import computability.degree_rigidity.effective.CodingBounds
+import Computability.DegreeRigidity.Effective.EffectivePresentation
+import Computability.DegreeRigidity.Effective.CodingBounds
 
 namespace OAI
 

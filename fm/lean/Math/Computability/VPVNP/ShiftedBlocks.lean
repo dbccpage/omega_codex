@@ -1,5 +1,5 @@
-import computability.vpvnp.VacuumPairing
-import computability.vpvnp.ShiftedBlockCuts
+import Computability.VPVNP.VacuumPairing
+import Computability.VPVNP.ShiftedBlockCuts
 
 /-!
 # Assembly of the shifted crossing blocks

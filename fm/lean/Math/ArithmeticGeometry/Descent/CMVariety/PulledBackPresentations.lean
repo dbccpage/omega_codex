@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.StandardModuli
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeCoherence
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeCoherence
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Pulled Back Presentations -/
 

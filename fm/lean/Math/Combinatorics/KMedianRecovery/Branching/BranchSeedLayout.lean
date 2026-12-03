@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.BisectionMachine
-import combinatorics.k_median_recovery.branching.FavorableReady
+import Combinatorics.KMedianRecovery.Machines.BisectionMachine
+import Combinatorics.KMedianRecovery.Branching.FavorableReady
 
 namespace OAI
 

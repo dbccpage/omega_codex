@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarFeedRead
-import hierarchy.ProtocolRAMCalendarHardware
+import Hierarchy.ProtocolRAMCalendarFeedRead
+import Hierarchy.ProtocolRAMCalendarHardware
 
 namespace OAI
 /-! # Uniform instruction counts for chronological guards and feeds -/

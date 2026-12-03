@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CyclicRelativeChang
-import combinatorics.progressions.sampling.LocalSamplingBudget
+import Combinatorics.Progressions.Estimates.CyclicRelativeChang
+import Combinatorics.Progressions.Sampling.LocalSamplingBudget
 
 namespace OAI
 

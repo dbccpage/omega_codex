@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.IntegerRationalSum
+import NumberTheory.JointDickman.Amplification.IntegerRationalSum
 
 namespace OAI
 

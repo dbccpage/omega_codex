@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.QuotientSectionCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientSectionCoordinates
 import Mathlib.Topology.Constructions.SumProd
 
 namespace OAI

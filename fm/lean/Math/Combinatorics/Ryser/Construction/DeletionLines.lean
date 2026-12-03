@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.PlacedLines
-import combinatorics.ryser.construction.DirectionSets
-import combinatorics.ryser.construction.GadgetDefinitions
+import Combinatorics.Ryser.Construction.PlacedLines
+import Combinatorics.Ryser.Construction.DirectionSets
+import Combinatorics.Ryser.Construction.GadgetDefinitions
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

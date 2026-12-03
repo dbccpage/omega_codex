@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.NetArcGraphSet
-import geometry.cannon.planar_graphs.Plane
+import Geometry.Cannon.PlaneTopology.NetArcGraphSet
+import Geometry.Cannon.PlanarGraphs.Plane
 
 namespace OAI
 

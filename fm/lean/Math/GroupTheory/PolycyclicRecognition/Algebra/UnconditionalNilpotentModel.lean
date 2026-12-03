@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UnconditionalNilpotentCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.UnconditionalNilpotentCoordinates
 
 namespace OAI
 

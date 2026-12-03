@@ -1,7 +1,7 @@
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! Convert the whole finite role roster of every old block to the consuming port pitch. -/

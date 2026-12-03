@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NormalizedEmbeddingCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NormalizedEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Base Map Coverage -/
 

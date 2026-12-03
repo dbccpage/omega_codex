@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.HorizonPolicy
-import combinatorics.uniform_k_server.OffsetBridge
+import Combinatorics.UniformKServer.HorizonPolicy
+import Combinatorics.UniformKServer.OffsetBridge
 
 namespace OAI
 

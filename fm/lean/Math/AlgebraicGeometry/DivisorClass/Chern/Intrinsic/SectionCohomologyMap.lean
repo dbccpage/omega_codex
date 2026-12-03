@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.ResolutionInjective
-import algebraic_geometry.divisor_class.chern.sheaf.AugmentedResolution
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.ResolutionInjective
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.AugmentedResolution
 
 /-! # Section Cohomology Map -/
 

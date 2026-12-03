@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LeftDerivativeIntegral
+import Geometry.RCD.Sobolev.LeftDerivativeIntegral
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

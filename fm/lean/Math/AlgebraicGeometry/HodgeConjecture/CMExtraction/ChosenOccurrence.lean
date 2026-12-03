@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Occurrence
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoefficientOccurrence
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CentralFinite
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Base
-import algebraic_geometry.hodge_conjecture.cm_extraction.CharacterRefinement
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Occurrence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoefficientOccurrence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CentralFinite
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Base
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CharacterRefinement
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 
 /-! # Chosen Occurrence -/
 

@@ -1,6 +1,6 @@
-import probability.sle.loewner.SlitChartStripEnergy
-import probability.sle.geometry.ShrinkingStripEnergy
-import probability.sle.loewner.InverseBoundaryArc
+import Probability.SLE.Loewner.SlitChartStripEnergy
+import Probability.SLE.Geometry.ShrinkingStripEnergy
+import Probability.SLE.Loewner.InverseBoundaryArc
 
 namespace OAI
 

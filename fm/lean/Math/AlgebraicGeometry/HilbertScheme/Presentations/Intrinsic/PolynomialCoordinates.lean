@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialAmbient
 
 /-! # Polynomial Coordinates -/
 

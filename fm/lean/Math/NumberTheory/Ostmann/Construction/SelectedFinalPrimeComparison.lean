@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedFinalPairDecay
-import number_theory.ostmann.construction.SelectedFinalEnergyComparison
+import NumberTheory.Ostmann.Construction.SelectedFinalPairDecay
+import NumberTheory.Ostmann.Construction.SelectedFinalEnergyComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.NonpRegrade
-import combinatorics.chromatic.graded_algebra.RationalLaurentScalars
-import combinatorics.chromatic.walls.RationalReadExt
+import Combinatorics.Chromatic.GradedAlgebra.NonpRegrade
+import Combinatorics.Chromatic.GradedAlgebra.RationalLaurentScalars
+import Combinatorics.Chromatic.Walls.RationalReadExt
 
 namespace OAI
 

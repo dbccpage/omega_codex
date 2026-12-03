@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.FieldExpressions
+import MathematicalPhysics.RapidForcing.FieldExpressions
 
 namespace OAI
 

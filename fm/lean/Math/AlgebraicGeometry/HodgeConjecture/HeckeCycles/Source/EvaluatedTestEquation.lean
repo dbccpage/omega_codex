@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TestEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluatedSourceEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationGenericTest
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Proper
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TestEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluatedSourceEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationGenericTest
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Proper
 
 /-! # Evaluated Test Equation -/
 

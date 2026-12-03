@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorFamilies
-import combinatorics.matching_psd.TypeProbabilities
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorFamilies
+import Combinatorics.MatchingPSD.TypeProbabilities
 
 namespace OAI
 

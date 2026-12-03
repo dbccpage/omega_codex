@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.RankOneMinors
+import Geometry.HeilbronnTriangle.RankOneMinors
 
 namespace OAI
 

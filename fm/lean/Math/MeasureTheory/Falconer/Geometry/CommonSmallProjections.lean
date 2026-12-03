@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.CommonRegularFamily
-import measure_theory.falconer.geometry.ProjectionCells
+import MeasureTheory.Falconer.Estimates.CommonRegularFamily
+import MeasureTheory.Falconer.Geometry.ProjectionCells
 
 namespace OAI
 

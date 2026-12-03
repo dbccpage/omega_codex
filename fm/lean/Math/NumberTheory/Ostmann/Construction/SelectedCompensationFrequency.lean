@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedCompensationPrior
-import number_theory.ostmann.arithmetic.MovingProductRounding
+import NumberTheory.Ostmann.Construction.SelectedCompensationPrior
+import NumberTheory.Ostmann.Arithmetic.MovingProductRounding
 
 namespace OAI
 

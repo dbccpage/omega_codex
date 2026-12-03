@@ -1,7 +1,7 @@
-import three_flat.diagonal.NavigationArchive
-import three_flat.ram.HeaderScanLayout
-import three_flat.diagonal.CompressorHalfFits
-import three_flat.diagonal.SlotImageViews
+import ThreeFlat.Diagonal.NavigationArchive
+import ThreeFlat.RAM.HeaderScanLayout
+import ThreeFlat.Diagonal.CompressorHalfFits
+import ThreeFlat.Diagonal.SlotImageViews
 
 namespace OAI
 /-! # Stored source, side, width and prefix in the initial cursor metadata -/

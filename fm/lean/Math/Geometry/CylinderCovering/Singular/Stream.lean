@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.singular.StreamDefinitions
+import Geometry.CylinderCovering.Singular.StreamDefinitions
 
 namespace OAI
 

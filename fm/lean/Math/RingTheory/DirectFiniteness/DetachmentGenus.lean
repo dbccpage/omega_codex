@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.RibbonDetachment
+import RingTheory.DirectFiniteness.RibbonDetachment
 
 namespace OAI
 

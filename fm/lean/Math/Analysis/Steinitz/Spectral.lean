@@ -1,4 +1,4 @@
-import analysis.steinitz.MatrixEnergy
+import Analysis.Steinitz.MatrixEnergy
 
 namespace OAI
 

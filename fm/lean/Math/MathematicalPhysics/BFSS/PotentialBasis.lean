@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.CliffordSymbols
-import mathematical_physics.bfss.MassIdentity
+import MathematicalPhysics.BFSS.CliffordSymbols
+import MathematicalPhysics.BFSS.MassIdentity
 
 namespace OAI
 

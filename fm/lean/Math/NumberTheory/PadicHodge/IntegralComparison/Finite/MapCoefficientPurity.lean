@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientPurity
-import number_theory.padic_hodge.integral_comparison.finite.MapPureTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientPurity
+import NumberTheory.PadicHodge.IntegralComparison.Finite.MapPureTrace
 
 /-! # Map Coefficient Purity -/
 

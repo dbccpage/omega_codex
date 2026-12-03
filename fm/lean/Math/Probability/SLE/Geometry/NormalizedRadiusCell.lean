@@ -1,7 +1,7 @@
-import probability.sle.geometry.NormalizedCellAllTimes
-import probability.sle.geometry.NormalizedCanonicalRestart
-import probability.sle.geometry.NormalizedRadiusRestart
-import probability.sle.loewner.RawDiskRadiusLaw
+import Probability.SLE.Geometry.NormalizedCellAllTimes
+import Probability.SLE.Geometry.NormalizedCanonicalRestart
+import Probability.SLE.Geometry.NormalizedRadiusRestart
+import Probability.SLE.Loewner.RawDiskRadiusLaw
 
 namespace OAI
 

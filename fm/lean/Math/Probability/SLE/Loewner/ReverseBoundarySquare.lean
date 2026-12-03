@@ -1,4 +1,4 @@
-import probability.sle.geometry.EndpointDerivativeBound
+import Probability.SLE.Geometry.EndpointDerivativeBound
 
 namespace OAI
 

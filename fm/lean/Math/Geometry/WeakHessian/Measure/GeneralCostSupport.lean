@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.calculus.NoncompactOptimal
-import geometry.weak_hessian.local_bounds.QuadraticVariational
-import geometry.weak_hessian.calculus.QuadraticCompactness
+import Geometry.WeakHessian.Calculus.NoncompactOptimal
+import Geometry.WeakHessian.LocalBounds.QuadraticVariational
+import Geometry.WeakHessian.Calculus.QuadraticCompactness
 
 namespace OAI
 

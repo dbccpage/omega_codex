@@ -1,4 +1,4 @@
-import analysis.ancient_flat.kernel.SymbolCore
+import Analysis.AncientFlat.Kernel.SymbolCore
 
 namespace OAI
 noncomputable section

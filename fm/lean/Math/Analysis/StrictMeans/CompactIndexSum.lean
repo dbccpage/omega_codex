@@ -1,4 +1,4 @@
-import analysis.strict_means.RegularLevels
+import Analysis.StrictMeans.RegularLevels
 
 namespace OAI
 

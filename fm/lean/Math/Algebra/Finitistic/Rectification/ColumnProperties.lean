@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.InducedDiagram
+import Algebra.Finitistic.Rectification.InducedDiagram
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.Algebra.Homology.HomologicalComplexBiprod

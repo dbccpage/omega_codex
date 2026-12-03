@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideStageWidthRun
-import hierarchy.TaggedWidePrivateOrdinals
+import Hierarchy.TaggedWideStageWidthRun
+import Hierarchy.TaggedWidePrivateOrdinals
 
 namespace OAI
 /-! # The actual shared width table for the positive-scale compactors -/

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationTerminalEnter
-import computability.vpvnp.PairSimulationTerminalBody
-import computability.vpvnp.LiveStageLinkPaths
+import Computability.VPVNP.PairSimulationTerminalEnter
+import Computability.VPVNP.PairSimulationTerminalBody
+import Computability.VPVNP.LiveStageLinkPaths
 
 /-!
 # Observable terminal calls and their resource charges

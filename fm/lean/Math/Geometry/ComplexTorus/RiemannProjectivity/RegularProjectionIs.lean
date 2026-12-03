@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.GenericProjectionOn
+import Geometry.ComplexTorus.RiemannProjectivity.GenericProjectionOn
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.LinearAlgebra.Basis.VectorSpace

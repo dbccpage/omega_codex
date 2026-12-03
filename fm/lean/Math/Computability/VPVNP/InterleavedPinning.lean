@@ -1,4 +1,4 @@
-import computability.vpvnp.HardnessQuery
+import Computability.VPVNP.HardnessQuery
 import Mathlib.Data.List.FinRange
 
 /-!

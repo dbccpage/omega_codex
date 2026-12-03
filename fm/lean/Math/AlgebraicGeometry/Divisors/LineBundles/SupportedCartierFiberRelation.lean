@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiberRelation
-import algebraic_geometry.divisors.line_bundles.finite.ClosedFiberClass
-import algebraic_geometry.divisors.line_bundles.cartier.ZeroEquation
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiberRelation
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ClosedFiberClass
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.ZeroEquation
 
 /-! # Supported Cartier Fiber Relation -/
 

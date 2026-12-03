@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Homology.DerivedCategory.SmallShiftedHom
-import algebraic_geometry.abelian_moduli.hilbert_construction.ProjectiveBasic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveBasic
 import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
 
 /-! # Projective Comparison -/

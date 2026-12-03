@@ -1,5 +1,5 @@
-import combinatorics.perfect_matching.Model
-import combinatorics.perfect_matching.Simplex
+import Combinatorics.PerfectMatching.Model
+import Combinatorics.PerfectMatching.Simplex
 
 namespace OAI
 

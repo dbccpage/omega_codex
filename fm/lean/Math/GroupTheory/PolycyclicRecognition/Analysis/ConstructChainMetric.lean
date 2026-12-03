@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.InvariantMetrization
-import group_theory.polycyclic_recognition.geometry.WeightedMetricChains
+import GroupTheory.PolycyclicRecognition.Analysis.InvariantMetrization
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedMetricChains
 
 namespace OAI
 

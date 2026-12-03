@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_blowup.SpecifiedMap
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.SpecifiedMap
 
 /-! # Map Composition -/
 

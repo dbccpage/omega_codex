@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.coordinates.ActualFiniteShearedCutBounds
+import Geometry.IsometricImmersion.Coordinates.ActualFiniteShearedCutBounds
 
 namespace OAI
 

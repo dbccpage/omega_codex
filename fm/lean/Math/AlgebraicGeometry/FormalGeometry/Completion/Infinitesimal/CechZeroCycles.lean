@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.CechComplex
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.CechComplex
 
 /-! # Cech Zero Cycles -/
 

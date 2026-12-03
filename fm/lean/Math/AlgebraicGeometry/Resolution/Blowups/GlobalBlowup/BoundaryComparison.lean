@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_blowup.SpecifiedMap
-import algebraic_geometry.resolution.blowups.global.AdmissibleMonomialTransform
-import algebraic_geometry.resolution.blowups.ClosedCarrierCenters
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.SpecifiedMap
+import AlgebraicGeometry.Resolution.Blowups.Global.AdmissibleMonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.ClosedCarrierCenters
 
 /-! # Boundary Comparison -/
 

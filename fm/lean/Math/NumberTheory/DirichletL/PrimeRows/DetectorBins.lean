@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.DetectorZeros
+import NumberTheory.DirichletL.PrimeRows.DetectorZeros
 
 namespace OAI
 

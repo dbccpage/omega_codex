@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.ZariskiAdjunction
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionGlobal
-import number_theory.padic_hodge.integral_comparison.ZariskiCechSections
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ZariskiAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.ZariskiCechSections
 
 /-! # Cech Resolution -/
 

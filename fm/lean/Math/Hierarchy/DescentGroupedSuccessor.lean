@@ -1,5 +1,5 @@
-import hierarchy.DescentGroupStage
-import hierarchy.DescentOrdinarySuccessor
+import Hierarchy.DescentGroupStage
+import Hierarchy.DescentOrdinarySuccessor
 
 namespace OAI
 /-! # Preservation of grouped ordinary and saturated placement through a complete selected update -/

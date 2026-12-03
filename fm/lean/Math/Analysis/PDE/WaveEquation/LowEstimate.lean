@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.WaveDataLowTime
-import analysis.fourier.local_smoothing.interpolation.LocalSmoothingLowFrequencyCore
-import analysis.fourier.square_function.Minkowski
+import Analysis.Fourier.WavePackets.WaveDataLowTime
+import Analysis.Fourier.LocalSmoothing.Interpolation.LocalSmoothingLowFrequencyCore
+import Analysis.Fourier.SquareFunction.Minkowski
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.LogarithmicTorsionRigidity
+import ArithmeticGeometry.Descent.CMVariety.LogarithmicTorsionRigidity
 import Mathlib.LinearAlgebra.Basis.Defs
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 

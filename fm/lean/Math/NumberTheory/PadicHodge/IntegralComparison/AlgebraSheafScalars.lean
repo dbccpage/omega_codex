@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.AlgebraPresheafScalars
-import algebraic_geometry.crystalline.cohomology.AlgebraicForms
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraPresheafScalars
+import AlgebraicGeometry.Crystalline.Cohomology.AlgebraicForms
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-! # Algebra Sheaf Scalars -/

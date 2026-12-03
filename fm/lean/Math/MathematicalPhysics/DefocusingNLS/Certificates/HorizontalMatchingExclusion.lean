@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.HorizontalConeIdentity
-import mathematical_physics.defocusing_nls.certificates.HorizontalHomogeneity
+import MathematicalPhysics.DefocusingNLS.Certificates.HorizontalConeIdentity
+import MathematicalPhysics.DefocusingNLS.Certificates.HorizontalHomogeneity
 
 namespace OAI
 

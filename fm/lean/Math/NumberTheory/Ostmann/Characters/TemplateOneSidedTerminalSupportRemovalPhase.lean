@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalPhaseNorm
-import number_theory.ostmann.characters.TemplateOneSidedTerminalIntegerPriorProperties
-import number_theory.ostmann.characters.TemplateOneSidedTerminalSupportRemovalDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalPhaseNorm
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalIntegerPriorProperties
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalSupportRemovalDefs
 
 namespace OAI
 

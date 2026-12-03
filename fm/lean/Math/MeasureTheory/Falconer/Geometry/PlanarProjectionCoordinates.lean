@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphBallCover
+import MeasureTheory.Falconer.Graphs.GraphBallCover
 
 namespace OAI
 

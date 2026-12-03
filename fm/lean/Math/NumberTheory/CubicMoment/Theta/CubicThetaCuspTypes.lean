@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimaryBottom
-import number_theory.cubic_moment.theta.CubicThetaLowerCuspPositive
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryBottom
+import NumberTheory.CubicMoment.Theta.CubicThetaLowerCuspPositive
 
 namespace OAI
 

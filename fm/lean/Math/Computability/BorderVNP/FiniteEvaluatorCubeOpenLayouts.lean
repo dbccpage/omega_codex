@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenSuffix
-import computability.border_vnp.RoutingISASignedTaskArena
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenSuffix
+import Computability.BorderVNP.RoutingISASignedTaskArena
 
 /-! # Signed addresses of the two directory writers after the host scatter -/
 

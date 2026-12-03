@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.Ultrapowers
+import Analysis.BoundedHochschild.Ultrapowers
 
 namespace OAI
 

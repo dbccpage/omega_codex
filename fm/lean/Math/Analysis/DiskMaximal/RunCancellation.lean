@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Runs
+import Analysis.DiskMaximal.Runs
 
 namespace OAI
 

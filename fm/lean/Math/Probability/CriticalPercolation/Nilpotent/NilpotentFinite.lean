@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.LowerCentralFinite
+import Probability.CriticalPercolation.Nilpotent.LowerCentralFinite
 
 namespace OAI
 

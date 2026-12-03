@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FiniteSemisimpleCocycleReduction
-import group_theory.polycyclic_recognition.lattices.ExtensionFixedCocycleSection
-import group_theory.polycyclic_recognition.algebra.SubgroupExtensionSection
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteSemisimpleCocycleReduction
+import GroupTheory.PolycyclicRecognition.Lattices.ExtensionFixedCocycleSection
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupExtensionSection
 
 namespace OAI
 

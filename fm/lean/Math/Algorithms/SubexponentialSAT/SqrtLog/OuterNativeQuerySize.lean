@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterNativeQueryRuntime
-import algorithms.subexponential_sat.sqrt_log.LeafOuterNativeLocalBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeQueryRuntime
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterNativeLocalBounds
 
 namespace OAI.Algorithms
 

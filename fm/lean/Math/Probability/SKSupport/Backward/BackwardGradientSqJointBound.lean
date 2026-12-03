@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.backward.BackwardJointBound
+import Probability.SKSupport.Backward.BackwardJointBound
 
 namespace OAI
 

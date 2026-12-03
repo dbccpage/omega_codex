@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpUnaryFamilyCallback
-import algorithms.subexponential_sat.ExecLiteralDedupProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpUnaryFamilyCallback
+import Algorithms.SubexponentialSAT.ExecLiteralDedupProgram
 
 namespace OAI.Algorithms
 

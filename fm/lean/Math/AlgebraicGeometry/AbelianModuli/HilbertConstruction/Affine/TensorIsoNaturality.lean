@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorOverIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorOverIso
 
 /-! # Tensor Iso Naturality -/
 

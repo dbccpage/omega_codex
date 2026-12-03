@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionFamilySpaces
+import Analysis.KadisonKastler.ProjectionFamilySpaces
 
 namespace OAI
 

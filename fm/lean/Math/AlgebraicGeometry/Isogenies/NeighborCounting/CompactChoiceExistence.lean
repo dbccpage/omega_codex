@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.CompactTypedChoices
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactTypedChoices
 import Mathlib.Algebra.Group.ULift
 
 /-! # Compact Choice Existence -/

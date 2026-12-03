@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.FreeSpace
+import Analysis.LipschitzEquivalence.FreeSpace
 
 namespace OAI
 

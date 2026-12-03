@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.Pairing
+import RingTheory.DirectFiniteness.Pairing
 
 namespace OAI
 

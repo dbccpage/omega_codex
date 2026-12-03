@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeMoebiusExtraction
-import number_theory.cubic_moment.estimates.LongPrimeCutoff
+import NumberTheory.CubicMoment.Estimates.PrimeMoebiusExtraction
+import NumberTheory.CubicMoment.Estimates.LongPrimeCutoff
 
 namespace OAI
 

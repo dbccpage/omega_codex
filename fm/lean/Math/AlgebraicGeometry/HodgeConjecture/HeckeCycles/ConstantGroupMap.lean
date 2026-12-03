@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantMapMultiplication
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantPointEmbedding
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantMapMultiplication
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantPointEmbedding
 
 /-! # Constant Group Map -/
 

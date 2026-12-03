@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.approximation.CapUniformFiniteHorizon
+import MathematicalPhysics.Boltzmann.Approximation.CapUniformFiniteHorizon
 
 namespace OAI
 

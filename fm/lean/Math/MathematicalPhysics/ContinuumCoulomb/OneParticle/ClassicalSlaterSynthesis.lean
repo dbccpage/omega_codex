@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ClassicalSlater
-import mathematical_physics.continuum_coulomb.many_body.SlaterOccupation
-import analysis.coulomb_radii.field_analysis.TsumFixed
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ClassicalSlater
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SlaterOccupation
+import Analysis.CoulombRadii.FieldAnalysis.TsumFixed
 
 namespace OAI
 

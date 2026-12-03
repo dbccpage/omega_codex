@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.BoundedRegularGramEnergy
-import geometry.rcd.heat.BoundedHeatFullSource
-import geometry.rcd.heat.BoundedHeatSobolevData
-import geometry.rcd.heat.HeatGeneratorAmplitude
-import geometry.rcd.sobolev.BochnerMeasureFromSource
+import Geometry.RCD.Coordinates.BoundedRegularGramEnergy
+import Geometry.RCD.Heat.BoundedHeatFullSource
+import Geometry.RCD.Heat.BoundedHeatSobolevData
+import Geometry.RCD.Heat.HeatGeneratorAmplitude
+import Geometry.RCD.Sobolev.BochnerMeasureFromSource
 
 namespace OAI
 

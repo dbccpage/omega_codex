@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.duality.FamilyConstruction
-import linear_algebra.matrix_multiplication.duality.WitnessRealization
-import linear_algebra.matrix_multiplication.duality.WitnessRates
+import LinearAlgebra.MatrixMultiplication.Duality.FamilyConstruction
+import LinearAlgebra.MatrixMultiplication.Duality.WitnessRealization
+import LinearAlgebra.MatrixMultiplication.Duality.WitnessRates
 
 namespace OAI
 

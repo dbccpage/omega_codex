@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePacketMiddle
-import hierarchy.TaggedWidePacketMenuFit
-import hierarchy.ProbeFixedWidePacketRates
+import Hierarchy.ProbeFixedWidePacketMiddle
+import Hierarchy.TaggedWidePacketMenuFit
+import Hierarchy.ProbeFixedWidePacketRates
 
 namespace OAI
 /-! # Bank residency and original per-field work of the signed middle reads -/

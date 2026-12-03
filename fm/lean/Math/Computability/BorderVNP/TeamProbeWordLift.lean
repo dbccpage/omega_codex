@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticCallClear
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.SliceArithmeticCallClear
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Appending a high zero bit to a physical RAM operand
 

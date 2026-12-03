@@ -1,4 +1,4 @@
-import dynamics.standard_map.EntropyEndpoint
+import Dynamics.StandardMap.EntropyEndpoint
 
 namespace OAI
 

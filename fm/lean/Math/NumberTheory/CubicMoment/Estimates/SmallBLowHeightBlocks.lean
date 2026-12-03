@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBCoreHybrid
-import number_theory.cubic_moment.estimates.BoundedSquarefreeMean
+import NumberTheory.CubicMoment.Estimates.SmallBCoreHybrid
+import NumberTheory.CubicMoment.Estimates.BoundedSquarefreeMean
 
 namespace OAI
 

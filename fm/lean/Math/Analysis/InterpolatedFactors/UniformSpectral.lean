@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Haar
+import Analysis.InterpolatedFactors.Haar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.trace_reconstruction.Induction
-import probability.trace_reconstruction.Testing
+import Probability.TraceReconstruction.Induction
+import Probability.TraceReconstruction.Testing
 
 namespace OAI
 

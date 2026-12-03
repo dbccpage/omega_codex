@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.AffineSpaceChart
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineSpaceRankChart
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.AffineSpaceChart
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineSpaceRankChart
 
 /-! # Affine Space Rank Chart -/
 

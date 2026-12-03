@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingPublished
-import computability.border_vnp.RoutingISACubeArena
+import Computability.BorderVNP.CubeScatterPaddingPublished
+import Computability.BorderVNP.RoutingISACubeArena
 
 /-! # Padding guard allocations in the complete cube routing arena -/
 

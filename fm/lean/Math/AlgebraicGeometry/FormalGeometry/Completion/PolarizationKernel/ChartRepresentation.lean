@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.KernelSheaf
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Functor
-import algebraic_geometry.formal_geometry.completion.SubfunctorChart
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.KernelSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Functor
+import AlgebraicGeometry.FormalGeometry.Completion.SubfunctorChart
 
 /-! # Chart Representation -/
 

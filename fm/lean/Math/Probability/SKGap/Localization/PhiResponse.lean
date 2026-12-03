@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.PhiAlgebra
+import Probability.SKGap.Localization.PhiAlgebra
 
 namespace OAI
 

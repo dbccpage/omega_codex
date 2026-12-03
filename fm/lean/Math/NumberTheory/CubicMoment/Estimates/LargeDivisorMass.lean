@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorOuterMass
-import number_theory.cubic_moment.estimates.PrimeSliceEnergySum
+import NumberTheory.CubicMoment.Estimates.DivisorOuterMass
+import NumberTheory.CubicMoment.Estimates.PrimeSliceEnergySum
 
 namespace OAI
 

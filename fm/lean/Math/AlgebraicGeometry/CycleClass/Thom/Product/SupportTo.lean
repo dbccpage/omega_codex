@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.scheme.ProductDimension
-import algebraic_geometry.cycle_class.thom.product.SupportScheme
-import algebraic_geometry.foundations.scheme.SupportDimension
-import algebraic_geometry.cycle_class.geometric.SmoothStratum
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProductDimension
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportScheme
+import AlgebraicGeometry.Foundations.Scheme.SupportDimension
+import AlgebraicGeometry.CycleClass.Geometric.SmoothStratum
 
 /-! # Support To -/
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeKernel
+import Dynamics.StandardMap.BridgeKernel
 
 namespace OAI
 

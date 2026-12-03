@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.PhysicalExponents
-import number_theory.dirichlet_l.descent.ChildCutoff
+import NumberTheory.DirichletL.Descent.PhysicalExponents
+import NumberTheory.DirichletL.Descent.ChildCutoff
 
 namespace OAI
 

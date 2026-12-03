@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticTwoScaleCost
-import number_theory.ostmann.quadratic.QuadraticSmallKernelEnvelope
+import NumberTheory.Ostmann.Quadratic.QuadraticTwoScaleCost
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelEnvelope
 
 namespace OAI
 

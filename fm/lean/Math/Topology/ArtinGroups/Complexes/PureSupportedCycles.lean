@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.UnitTestVector
-import topology.artin_groups.quivers.TokenTestVector
-import topology.artin_groups.diagrams.TransposeConjugateEquiv
+import Topology.ArtinGroups.Quivers.UnitTestVector
+import Topology.ArtinGroups.Quivers.TokenTestVector
+import Topology.ArtinGroups.Diagrams.TransposeConjugateEquiv
 
 namespace OAI
 

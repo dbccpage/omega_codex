@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveRowInflationDilation
+import NumberTheory.Ostmann.QuadraticSieveRowInflationDilation
 
 namespace OAI
 

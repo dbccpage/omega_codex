@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.IntersectionSymmetry
-import algebraic_geometry.picard.poincare_bundle.IntersectionFramePullbacks
-import algebraic_geometry.picard.poincare_bundle.SymmetryTransportedFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.IntersectionSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.IntersectionFramePullbacks
+import AlgebraicGeometry.Picard.PoincareBundle.SymmetryTransportedFrames
 
 /-! # Intersection Frame Exchange -/
 

@@ -1,4 +1,4 @@
-import probability.matroid_prophet.maximum.Basic
+import Probability.MatroidProphet.Maximum.Basic
 
 namespace OAI
 

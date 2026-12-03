@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.RawThomasFermiEnergy
-import analysis.coulomb_radii.field_analysis.AtomicStability
-import analysis.coulomb_radii.variational.PhysicalBridge
-import analysis.coulomb_radii.form_domain.ParticleGradientNorm
+import Analysis.CoulombRadii.FieldAnalysis.RawThomasFermiEnergy
+import Analysis.CoulombRadii.FieldAnalysis.AtomicStability
+import Analysis.CoulombRadii.Variational.PhysicalBridge
+import Analysis.CoulombRadii.FormDomain.ParticleGradientNorm
 
 namespace OAI
 

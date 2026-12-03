@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteBallInvariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteSplitPersistence
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallInvariantDescent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteBallInvariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteSplitPersistence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallInvariantDescent
 
 /-! # Concrete Principal Persistence -/
 

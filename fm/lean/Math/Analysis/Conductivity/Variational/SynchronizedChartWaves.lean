@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.conductivity.variational.DerivativeEquiv
-import analysis.conductivity.variational.CrossingHxx
-import analysis.conductivity.variational.GradientColumns
-import analysis.conductivity.flux.ChartTwoFluxLocalized
-import analysis.conductivity.variational.UniformNormBound
+import Analysis.Conductivity.Variational.DerivativeEquiv
+import Analysis.Conductivity.Variational.CrossingHxx
+import Analysis.Conductivity.Variational.GradientColumns
+import Analysis.Conductivity.Flux.ChartTwoFluxLocalized
+import Analysis.Conductivity.Variational.UniformNormBound
 
 namespace OAI
 

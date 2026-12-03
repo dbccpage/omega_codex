@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.schauder.Drift
+import Analysis.PDE.Elliptic.Boundary.Schauder.Drift
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

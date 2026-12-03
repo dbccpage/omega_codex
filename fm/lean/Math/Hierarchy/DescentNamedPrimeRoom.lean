@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedIngressCode
-import hierarchy.DescentResetCanvasInputBanks
-import hierarchy.DescentMeasuredResetArena
+import Hierarchy.DescentNamedIngressCode
+import Hierarchy.DescentResetCanvasInputBanks
+import Hierarchy.DescentMeasuredResetArena
 
 namespace OAI
 /-! The fixed Walsh input addresses and estimator bounds at a public reset date. -/

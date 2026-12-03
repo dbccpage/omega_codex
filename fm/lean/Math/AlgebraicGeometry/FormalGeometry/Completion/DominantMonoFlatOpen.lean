@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.DominantMonoArtinianStalk
-import algebraic_geometry.formal_geometry.completion.ArtinianGenericStalk
-import algebraic_geometry.formal_geometry.completion.MonoOpenSection
+import AlgebraicGeometry.FormalGeometry.Completion.DominantMonoArtinianStalk
+import AlgebraicGeometry.FormalGeometry.Completion.ArtinianGenericStalk
+import AlgebraicGeometry.FormalGeometry.Completion.MonoOpenSection
 
 /-! # Dominant Mono Flat Open -/
 

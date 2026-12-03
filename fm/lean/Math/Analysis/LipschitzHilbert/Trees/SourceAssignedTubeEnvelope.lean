@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedLinearEnvelope
-import analysis.lipschitz_hilbert.phase.SourcePhaseNorm
+import Analysis.LipschitzHilbert.Trees.SourceAssignedLinearEnvelope
+import Analysis.LipschitzHilbert.Phase.SourcePhaseNorm
 
 namespace OAI
 

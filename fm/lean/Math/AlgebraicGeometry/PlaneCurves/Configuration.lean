@@ -6,7 +6,7 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.LinearAlgebra.Projectivization.Basic
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import algebraic_geometry.plane_curves.AffineMultiplicity
+import AlgebraicGeometry.PlaneCurves.AffineMultiplicity
 
 namespace OAI
 

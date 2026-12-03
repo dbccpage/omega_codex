@@ -1,8 +1,8 @@
-import information_theory.entanglement.InformationalComplete
-import analysis.quantum.ppt_square.ChannelModel
-import analysis.quantum.ppt_square.TraceCompletion
-import analysis.quantum.ppt_square.Compression
-import analysis.quantum.ppt_square.ChannelCompletion
+import InformationTheory.Entanglement.InformationalComplete
+import Analysis.Quantum.PPTSquare.ChannelModel
+import Analysis.Quantum.PPTSquare.TraceCompletion
+import Analysis.Quantum.PPTSquare.Compression
+import Analysis.Quantum.PPTSquare.ChannelCompletion
 
 namespace OAI
 

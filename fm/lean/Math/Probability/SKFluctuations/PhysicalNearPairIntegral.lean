@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalFarPair
+import Probability.SKFluctuations.PhysicalFarPair
 
 namespace OAI
 

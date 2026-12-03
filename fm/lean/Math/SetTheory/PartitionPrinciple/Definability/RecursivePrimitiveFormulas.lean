@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.RecursiveLiftAgreement
+import SetTheory.PartitionPrinciple.Transfinite.RecursiveLiftAgreement
 
 namespace OAI
 

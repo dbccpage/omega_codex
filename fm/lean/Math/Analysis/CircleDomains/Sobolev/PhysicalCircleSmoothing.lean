@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.ContinuousMeanIndexWitness
-import analysis.circle_domains.sobolev.SliceDensityLp
-import analysis.circle_domains.sobolev.CircleSmoothingBands
+import Analysis.CircleDomains.Selection.ContinuousMeanIndexWitness
+import Analysis.CircleDomains.Sobolev.SliceDensityLp
+import Analysis.CircleDomains.Sobolev.CircleSmoothingBands
 
 namespace OAI
 

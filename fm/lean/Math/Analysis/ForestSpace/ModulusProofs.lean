@@ -1,5 +1,5 @@
-import analysis.forest_space.Moduli
-import analysis.forest_space.Projections
+import Analysis.ForestSpace.Moduli
+import Analysis.ForestSpace.Projections
 
 namespace OAI
 

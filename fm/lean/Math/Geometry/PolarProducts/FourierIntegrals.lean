@@ -1,4 +1,4 @@
-import geometry.polar_products.GradientLinking
+import Geometry.PolarProducts.GradientLinking
 
 namespace OAI
 

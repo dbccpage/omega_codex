@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.LocalBranchMeasure
-import analysis.coulomb_transport.SmoothPushforward
+import Analysis.CoulombTransport.LocalBranchMeasure
+import Analysis.CoulombTransport.SmoothPushforward
 
 namespace OAI
 

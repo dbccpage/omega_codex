@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.PoweringMachineOuterLoop
+import Computability.DirectedFeedback.Machines.PoweringMachineOuterLoop
 
 namespace OAI
 

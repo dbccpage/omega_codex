@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.PrimeMass
+import NumberTheory.GaussianMoat.PrimeMass
 
 namespace OAI
 

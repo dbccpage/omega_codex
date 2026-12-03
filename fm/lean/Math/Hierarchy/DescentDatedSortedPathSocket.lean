@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSourcePathDirectory
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentDatedSourcePathDirectory
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Translate the dense W donor ordinal to the first physical four-walk -/

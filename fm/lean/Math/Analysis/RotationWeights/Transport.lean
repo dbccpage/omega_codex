@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Polar
+import Analysis.RotationWeights.Polar
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedFamilyPullback
-import algebraic_geometry.picard.poincare_bundle.geometric.PullHom
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedFamilyPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
 
 /-! # Rigidified Heterogeneous Pullback -/
 

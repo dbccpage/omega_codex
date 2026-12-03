@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.RankinLabels
+import NumberTheory.DirichletL.Moments.RankinLabels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentGroupPeerOrder
 
 namespace OAI
 /-! The preceding published host directory is reciprocal on its entire padded address space. -/

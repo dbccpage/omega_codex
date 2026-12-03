@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.CohomologyTransition
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransport
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CohomologyTransition
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransport
 
 /-! # Resolution -/
 

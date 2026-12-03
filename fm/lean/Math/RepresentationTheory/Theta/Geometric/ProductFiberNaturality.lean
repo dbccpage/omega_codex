@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ProductFiberMaps
+import RepresentationTheory.Theta.Geometric.ProductFiberMaps
 
 /-! # Product Fiber Naturality -/
 

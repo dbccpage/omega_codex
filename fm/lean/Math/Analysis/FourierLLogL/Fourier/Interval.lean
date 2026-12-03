@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Coordinates
+import Analysis.FourierLLogL.Fourier.Coordinates
 
 open MeasureTheory Filter Set Function
 open scoped ENNReal BigOperators Topology Real

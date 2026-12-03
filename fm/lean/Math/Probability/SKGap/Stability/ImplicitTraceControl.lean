@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.stability.StableFields
-import probability.sk_gap.localization.RecipeError
-import probability.sk_gap.stability.ImplicitNode
+import Probability.SKGap.Stability.StableFields
+import Probability.SKGap.Localization.RecipeError
+import Probability.SKGap.Stability.ImplicitNode
 
 namespace OAI
 

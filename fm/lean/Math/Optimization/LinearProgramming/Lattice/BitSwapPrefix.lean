@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitNativeFold
+import Optimization.LinearProgramming.Lattice.BitNativeFold
 
 /-! Readback from the two exchanged coefficient prefixes, including the explicit
 pivot write made by the native swap implementation. -/

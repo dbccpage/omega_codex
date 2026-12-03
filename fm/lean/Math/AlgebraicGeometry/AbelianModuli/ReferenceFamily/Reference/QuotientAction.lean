@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.Quotient
-import number_theory.arithmetic_groups.Action
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Quotient
+import NumberTheory.ArithmeticGroups.Action
 
 /-! # Quotient Action -/
 

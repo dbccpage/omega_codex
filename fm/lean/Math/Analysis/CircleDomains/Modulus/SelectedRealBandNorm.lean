@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SelectedMixedSmallness
-import analysis.circle_domains.modulus.BandBudgetNorm
+import Analysis.CircleDomains.Selection.SelectedMixedSmallness
+import Analysis.CircleDomains.Modulus.BandBudgetNorm
 
 namespace OAI
 

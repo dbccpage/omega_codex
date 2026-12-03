@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.CornerScalar
-import topology.artin_groups.quivers.LengthCases
-import topology.artin_groups.quivers.TokenTestVector
+import Topology.ArtinGroups.Quivers.CornerScalar
+import Topology.ArtinGroups.Quivers.LengthCases
+import Topology.ArtinGroups.Quivers.TokenTestVector
 
 namespace OAI
 

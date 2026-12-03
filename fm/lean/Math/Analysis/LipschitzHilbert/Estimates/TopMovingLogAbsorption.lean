@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopLogAbsorption
+import Analysis.LipschitzHilbert.Estimates.TopLogAbsorption
 
 namespace OAI
 

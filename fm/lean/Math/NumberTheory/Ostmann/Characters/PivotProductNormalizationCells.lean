@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PivotProductNormalization
+import NumberTheory.Ostmann.Characters.PivotProductNormalization
 
 namespace OAI
 

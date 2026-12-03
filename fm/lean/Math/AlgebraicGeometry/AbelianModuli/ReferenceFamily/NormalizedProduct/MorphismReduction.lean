@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.EndomorphismReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.EndomorphismReduction
 
 /-! # Morphism Reduction -/
 

@@ -1,4 +1,4 @@
-import analysis.kls.Model
+import Analysis.KLS.Model
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.Tactic
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalShapeData
-import hierarchy.DescentTerminalExteriorFlags
-import hierarchy.DescentTerminalPublicWordRAM
-import hierarchy.DescentTerminalRawJoin
-import hierarchy.DescentTerminalHeaderAny
+import Hierarchy.DescentTerminalShapeData
+import Hierarchy.DescentTerminalExteriorFlags
+import Hierarchy.DescentTerminalPublicWordRAM
+import Hierarchy.DescentTerminalRawJoin
+import Hierarchy.DescentTerminalHeaderAny
 
 namespace OAI
 /-! # One common terminal program up through authentic width-prefix publication -/

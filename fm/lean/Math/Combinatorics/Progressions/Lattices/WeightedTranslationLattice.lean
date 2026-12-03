@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.WeightedTranslationIntegralCoordinates
-import combinatorics.progressions.polynomial.PolynomialTranslationIntegralAction
+import Combinatorics.Progressions.Geometry.WeightedTranslationIntegralCoordinates
+import Combinatorics.Progressions.Polynomial.PolynomialTranslationIntegralAction
 
 namespace OAI
 

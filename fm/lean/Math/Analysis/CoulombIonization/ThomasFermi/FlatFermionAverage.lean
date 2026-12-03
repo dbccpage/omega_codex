@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RetainedMeasurable
-import analysis.coulomb_ionization.field_analysis.FiniteMean
+import Analysis.CoulombIonization.FieldAnalysis.RetainedMeasurable
+import Analysis.CoulombIonization.FieldAnalysis.FiniteMean
 
 namespace OAI
 

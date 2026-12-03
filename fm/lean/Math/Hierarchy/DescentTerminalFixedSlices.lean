@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalWingPitch
-import hierarchy.DescentTerminalSliceDated
-import hierarchy.DescentTerminalSliceSpace
-import hierarchy.DescentDatedSliceShelfRate
-import hierarchy.DescentNamedSliceOpenInvoice
+import Hierarchy.DescentTerminalWingPitch
+import Hierarchy.DescentTerminalSliceDated
+import Hierarchy.DescentTerminalSliceSpace
+import Hierarchy.DescentDatedSliceShelfRate
+import Hierarchy.DescentNamedSliceOpenInvoice
 
 namespace OAI
 /-! # One terminal role normalization phase on the paid reset calendar -/

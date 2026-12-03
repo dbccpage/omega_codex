@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AnchoredReferenceDomination
-import combinatorics.progressions.lattices.SelectedResidueCenterMix
-import combinatorics.progressions.linear.FiniteCenteredKernel
+import Combinatorics.Progressions.Estimates.AnchoredReferenceDomination
+import Combinatorics.Progressions.Lattices.SelectedResidueCenterMix
+import Combinatorics.Progressions.Linear.FiniteCenteredKernel
 
 namespace OAI
 

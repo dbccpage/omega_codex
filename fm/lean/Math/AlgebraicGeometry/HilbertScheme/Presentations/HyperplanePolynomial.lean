@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.linear.FormFunction
-import algebraic_geometry.hilbert_scheme.presentations.HyperplaneDegreeEquivalence
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Truncation
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.FormFunction
+import AlgebraicGeometry.HilbertScheme.Presentations.HyperplaneDegreeEquivalence
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Truncation
 
 /-! # Hyperplane Polynomial -/
 

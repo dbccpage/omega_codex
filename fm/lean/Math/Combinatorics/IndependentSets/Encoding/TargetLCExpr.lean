@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.TargetLC
-import combinatorics.independent_sets.reduction.TargetRead
+import Combinatorics.IndependentSets.PCP.TargetLC
+import Combinatorics.IndependentSets.Reduction.TargetRead
 
 namespace OAI
 

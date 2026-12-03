@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorBlockHeaderRun
-import computability.vpvnp.PairSimulationNodeFieldSpace
-import computability.vpvnp.CompressorShrinkSelectedPlan
-import computability.vpvnp.CompressorFormulaFootprint
-import computability.vpvnp.PairTraversalRoles
-import computability.vpvnp.CompressorRefreshStageFrame
+import Computability.VPVNP.CompressorBlockHeaderRun
+import Computability.VPVNP.PairSimulationNodeFieldSpace
+import Computability.VPVNP.CompressorShrinkSelectedPlan
+import Computability.VPVNP.CompressorFormulaFootprint
+import Computability.VPVNP.PairTraversalRoles
+import Computability.VPVNP.CompressorRefreshStageFrame
 
 /-!
 # Publishing the DFS descriptor and prefix of a compressor substep

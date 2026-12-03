@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.OrderedCechZeroGluing
-import algebraic_geometry.quotients.finite_descent.CochainZero
-import algebraic_geometry.quotients.finite_descent.CechModelBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechZeroGluing
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainZero
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelBaseChange
 
 /-! # Cech Model Sections -/
 

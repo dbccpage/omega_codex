@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondDeletedAllModes
+import NumberTheory.DirichletL.Descent.SecondDeletedAllModes
 
 namespace OAI
 

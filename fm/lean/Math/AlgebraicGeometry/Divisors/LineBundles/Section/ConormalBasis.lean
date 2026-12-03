@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.smooth.SectionCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.SectionCoordinates
 import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 
 /-! # Conormal Basis -/

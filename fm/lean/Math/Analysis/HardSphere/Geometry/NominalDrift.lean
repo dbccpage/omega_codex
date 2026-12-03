@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.TorusBall
-import analysis.hard_sphere.geometry.RadiusPotential
+import Analysis.HardSphere.Geometry.TorusBall
+import Analysis.HardSphere.Geometry.RadiusPotential
 
 namespace OAI
 

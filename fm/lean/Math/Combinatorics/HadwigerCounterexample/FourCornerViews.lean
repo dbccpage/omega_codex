@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RectangleRegularity
+import Combinatorics.HadwigerCounterexample.RectangleRegularity
 
 namespace OAI
 

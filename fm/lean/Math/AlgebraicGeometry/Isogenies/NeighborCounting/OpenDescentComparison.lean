@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.LocalDescentGluing
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CompatibleBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.LocalDescentGluing
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CompatibleBaseChange
 
 /-! # Open Descent Comparison -/
 

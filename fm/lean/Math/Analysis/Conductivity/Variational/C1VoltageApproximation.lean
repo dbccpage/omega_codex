@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.scalarization.ConcreteFluxScalarization
+import Analysis.Conductivity.Scalarization.ConcreteFluxScalarization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.numerics.ScalarAllocation
+import Combinatorics.EditApproximation.Numerics.ScalarAllocation
 
 namespace OAI
 

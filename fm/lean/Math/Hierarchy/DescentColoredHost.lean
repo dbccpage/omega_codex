@@ -1,6 +1,6 @@
-import hierarchy.DescentPackLabels
-import hierarchy.DescentStarCables
-import hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentPackLabels
+import Hierarchy.DescentStarCables
+import Hierarchy.DescentPhysicalOrder
 
 namespace OAI
 /-! # A common geometric host for the actual colored whole-item contractions -/

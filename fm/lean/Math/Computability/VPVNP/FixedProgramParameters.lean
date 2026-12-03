@@ -1,5 +1,5 @@
-import computability.vpvnp.FixedProgramTailOrder
-import computability.vpvnp.LiveLocalCountConditions
+import Computability.VPVNP.FixedProgramTailOrder
+import Computability.VPVNP.LiveLocalCountConditions
 
 /-!
 # Choosing the finite program's powers from a reader bound

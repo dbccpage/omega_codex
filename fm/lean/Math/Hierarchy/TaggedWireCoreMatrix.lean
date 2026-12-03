@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireCoreLayout
-import hierarchy.TaggedWireInstalledRows
-import hierarchy.TaggedWireSettledMatrix
-import hierarchy.TaggedWireInitialStock
+import Hierarchy.TaggedWireCoreLayout
+import Hierarchy.TaggedWireInstalledRows
+import Hierarchy.TaggedWireSettledMatrix
+import Hierarchy.TaggedWireInitialStock
 
 namespace OAI
 /-! # The terminal equality matrices on the core board's real named walks -/

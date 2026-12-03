@@ -1,4 +1,4 @@
-import geometry.unit_distances.Powers
+import Geometry.UnitDistances.Powers
 
 namespace OAI
 

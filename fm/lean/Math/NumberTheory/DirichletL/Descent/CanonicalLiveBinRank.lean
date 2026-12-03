@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalRankCapChildren
-import number_theory.dirichlet_l.descent.CanonicalLongGeometry
+import NumberTheory.DirichletL.Descent.CanonicalRankCapChildren
+import NumberTheory.DirichletL.Descent.CanonicalLongGeometry
 
 namespace OAI
 

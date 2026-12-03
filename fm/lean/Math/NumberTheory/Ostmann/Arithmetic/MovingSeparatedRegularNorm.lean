@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RegularMultiplierNorm
-import number_theory.ostmann.arithmetic.MovingSeparatedNorm
+import NumberTheory.Ostmann.Construction.RegularMultiplierNorm
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedNorm
 
 namespace OAI
 

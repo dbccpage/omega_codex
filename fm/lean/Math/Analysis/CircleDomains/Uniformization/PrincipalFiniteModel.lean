@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.modulus.PrincipalNormalization
-import analysis.circle_domains.uniformization.SmoothMetricUniformization
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Modulus.PrincipalNormalization
+import Analysis.CircleDomains.Uniformization.SmoothMetricUniformization
 
 namespace OAI
 

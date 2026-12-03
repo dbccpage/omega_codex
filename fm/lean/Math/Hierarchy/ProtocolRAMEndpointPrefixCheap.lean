@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMEndpointPrefix
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Admissible native opcodes of both stages of the exclusive prefix sum -/

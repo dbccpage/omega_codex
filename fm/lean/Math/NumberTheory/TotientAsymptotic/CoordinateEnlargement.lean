@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CoordinateCenters
-import number_theory.totient_asymptotic.EnlargementTail
+import NumberTheory.TotientAsymptotic.CoordinateCenters
+import NumberTheory.TotientAsymptotic.EnlargementTail
 
 namespace OAI
 

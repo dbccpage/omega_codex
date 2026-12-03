@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Normed.Group.AddCircle
-import combinatorics.progressions.estimates.LipschitzExtensionAlongMap
-import combinatorics.progressions.fourier.IntegerPeriodicTorusLift
-import combinatorics.progressions.geometry.DenseRealBoxCell
-import combinatorics.progressions.linear.ProperCyclicKernelBasis
+import Combinatorics.Progressions.Estimates.LipschitzExtensionAlongMap
+import Combinatorics.Progressions.Fourier.IntegerPeriodicTorusLift
+import Combinatorics.Progressions.Geometry.DenseRealBoxCell
+import Combinatorics.Progressions.Linear.ProperCyclicKernelBasis
 
 namespace OAI
 

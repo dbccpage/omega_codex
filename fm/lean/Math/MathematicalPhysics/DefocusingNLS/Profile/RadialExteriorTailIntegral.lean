@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorPropagator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorPropagator
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Integral.ExpDecay
 import Mathlib.Topology.ContinuousMap.Bounded.Normed

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledSupport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELPadic
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PhaseCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledSupport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PhaseCoordinates
 
 /-! # Active Finite Matrix -/
 

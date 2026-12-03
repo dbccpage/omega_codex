@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualAmbientFEquation
-import analysis.affine_bernstein.RoundSliceContractions
+import Analysis.AffineBernstein.ActualAmbientFEquation
+import Analysis.AffineBernstein.RoundSliceContractions
 
 namespace OAI
 

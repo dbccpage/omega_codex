@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.IndependentAngles
-import analysis.irrational_rotation.analysis.BlockReciprocalSum
-import analysis.irrational_rotation.analysis.ConsecutiveBlocks
+import Analysis.IrrationalRotation.Product.IndependentAngles
+import Analysis.IrrationalRotation.Analysis.BlockReciprocalSum
+import Analysis.IrrationalRotation.Analysis.ConsecutiveBlocks
 
 namespace OAI
 

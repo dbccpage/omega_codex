@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.Selection
-import analysis.finite_factor.crossed_product.PhaseDecay
+import Analysis.FiniteFactor.Sampling.Selection
+import Analysis.FiniteFactor.CrossedProduct.PhaseDecay
 
 namespace OAI
 

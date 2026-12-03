@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleRoutingReturn
-import computability.border_vnp.PackedFrozenLayerCost
+import Computability.BorderVNP.PackedBundleRoutingReturn
+import Computability.BorderVNP.PackedFrozenLayerCost
 
 /-! # Cubic gate bound for the physical original-report header banks -/
 

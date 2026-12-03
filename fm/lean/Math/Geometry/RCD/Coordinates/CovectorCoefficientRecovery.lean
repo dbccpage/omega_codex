@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.AffineOperatorBound
-import geometry.rcd.coordinates.CovectorCommutator
+import Geometry.RCD.Harmonic.AffineOperatorBound
+import Geometry.RCD.Coordinates.CovectorCommutator
 
 namespace OAI
 

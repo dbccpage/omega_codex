@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedSlicedIdealDensity
+import Combinatorics.Progressions.Probability.AllocatedSlicedIdealDensity
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedWideSpillBallotIssued
-import hierarchy.ProbeSparseBallotPrior
-import hierarchy.ProbeSparsePrintedRows
-import hierarchy.ProbeFixedWideSparseBallot
-import hierarchy.ProbeFixedWideForestAperture
-import hierarchy.TaggedWidePageSweep
+import Hierarchy.ProbeFixedWideSpillBallotIssued
+import Hierarchy.ProbeSparseBallotPrior
+import Hierarchy.ProbeSparsePrintedRows
+import Hierarchy.ProbeFixedWideSparseBallot
+import Hierarchy.ProbeFixedWideForestAperture
+import Hierarchy.TaggedWidePageSweep
 
 namespace OAI
 /-! # Issuing the first physical ballot on every genuine attempted calendar date -/

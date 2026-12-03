@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ArithmeticKernelPeriod
+import NumberTheory.JointDickman.Probability.ArithmeticKernelPeriod
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandZeroCandidate
-import hierarchy.DescentTerminalResetOperandRead
-import hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentOperandZeroCandidate
+import Hierarchy.DescentTerminalResetOperandRead
+import Hierarchy.DescentRetainedRangeDigits
 
 namespace OAI
 /-! # The three retained range words pass the signed candidate lookup -/

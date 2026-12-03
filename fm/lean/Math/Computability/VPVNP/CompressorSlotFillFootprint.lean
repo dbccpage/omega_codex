@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotState
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.CompressorSlotState
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # Probe addresses in the shrinking slot array passes

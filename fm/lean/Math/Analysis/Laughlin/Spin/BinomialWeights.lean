@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.GeneralSpinAction
-import analysis.laughlin.spin.LadderMatrix
+import Analysis.Laughlin.Spin.GeneralSpinAction
+import Analysis.Laughlin.Spin.LadderMatrix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdmissibleRange
-import computability.border_vnp.TransmissionJointGeometry
+import Computability.BorderVNP.DiagonalAdmissibleRange
+import Computability.BorderVNP.TransmissionJointGeometry
 
 /-! # Geometry, packet stream and tail estimates on the same processor range -/
 

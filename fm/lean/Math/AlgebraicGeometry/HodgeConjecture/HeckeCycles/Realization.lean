@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparisonAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ComparisonAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Specialized
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparisonAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ComparisonAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Specialized
 
 /-! # Realization -/
 

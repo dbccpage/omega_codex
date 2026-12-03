@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRawFields
-import hierarchy.DescentRawFieldBudget
+import Hierarchy.DescentOrdinaryRawFields
+import Hierarchy.DescentRawFieldBudget
 
 namespace OAI
 /-! # The five resident native columns of the chosen physical marked world -/

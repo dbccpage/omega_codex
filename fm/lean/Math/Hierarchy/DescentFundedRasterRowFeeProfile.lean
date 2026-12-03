@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedRasterRowFee
-import hierarchy.DescentNamedArgumentVolume
-import hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentFundedRasterRowFee
+import Hierarchy.DescentNamedArgumentVolume
+import Hierarchy.DescentProfiledOrdinaryOffer
 
 namespace OAI
 /-! # The clipped-raster invoice on an attained chronological offer -/

@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.MonomialMultilinear
+import RepresentationTheory.FoulkesHowe.MonomialMultilinear
 
 namespace OAI
 

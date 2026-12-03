@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCatalystArchiveMasterAll
+import Hierarchy.ProtocolRAMCatalystArchiveMasterAll
 
 namespace OAI
 /-! # Original paid quotient/parity banks below the signed archive remain raw -/

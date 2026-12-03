@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.AdditiveComplexExtension
-import algebraic_geometry.comparison.betti.sheaf.CechResolution
+import AlgebraicGeometry.Comparison.Betti.Algebraic.AdditiveComplexExtension
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechResolution
 
 /-! # Cech Resolution -/
 

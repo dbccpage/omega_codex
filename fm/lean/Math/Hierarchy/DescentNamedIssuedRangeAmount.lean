@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredRangeAmount
-import hierarchy.DescentResetSpanDigits
-import hierarchy.DescentNamedIssuedOrdinal
-import hierarchy.DescentOrdinalReadAmount
+import Hierarchy.DescentRegisteredRangeAmount
+import Hierarchy.DescentResetSpanDigits
+import Hierarchy.DescentNamedIssuedOrdinal
+import Hierarchy.DescentOrdinalReadAmount
 
 namespace OAI
 /-! Same-snapshot query and field values for every certified choice of the seven reset operands. -/

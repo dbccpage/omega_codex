@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.ValuePolynomial
-import combinatorics.independent_sets.machines.Restrict
+import Combinatorics.IndependentSets.Machines.ValuePolynomial
+import Combinatorics.IndependentSets.Machines.Restrict
 
 namespace OAI
 

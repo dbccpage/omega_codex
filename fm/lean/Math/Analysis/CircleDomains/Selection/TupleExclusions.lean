@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.SparseTags
+import Analysis.CircleDomains.Selection.SparseTags
 
 namespace OAI
 

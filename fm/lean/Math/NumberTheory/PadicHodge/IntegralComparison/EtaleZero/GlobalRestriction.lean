@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.GeometricSections
-import number_theory.padic_hodge.integral_comparison.etale_zero.ResolutionMapCoherence
-import number_theory.padic_hodge.integral_comparison.bounded.ResolutionCongr
-import number_theory.padic_hodge.integral_comparison.functor.TwoStage
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.GeometricSections
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.ResolutionMapCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ResolutionCongr
+import NumberTheory.PadicHodge.IntegralComparison.Functor.TwoStage
 
 /-! # Global Restriction -/
 

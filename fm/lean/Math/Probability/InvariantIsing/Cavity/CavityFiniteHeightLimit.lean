@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFiniteHeightContinuity
+import Probability.InvariantIsing.Cavity.CavityFiniteHeightContinuity
 
 namespace OAI
 

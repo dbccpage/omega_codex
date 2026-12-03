@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.sphere.private.Preparation
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
 import Mathlib.Algebra.BigOperators.Group.List.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Data.Finset.Sort

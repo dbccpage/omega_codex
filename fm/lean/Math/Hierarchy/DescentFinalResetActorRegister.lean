@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredFinalEvent
-import hierarchy.DescentRecordedPostedPlanes
+import Hierarchy.DescentRegisteredFinalEvent
+import Hierarchy.DescentRecordedPostedPlanes
 
 namespace OAI
 /-! # Last-reset registers and the actor bits on the same dated store -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.DensityWeakPairing
-import analysis.riesz_rectifiability.kernel.DensityRieszTransforms
+import Analysis.RieszRectifiability.Limits.DensityWeakPairing
+import Analysis.RieszRectifiability.Kernel.DensityRieszTransforms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.InjectionSampling
+import Combinatorics.Ryser.LineCover.InjectionSampling
 import Mathlib.Data.Fintype.CardEmbedding
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Sum

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.NodeTimeColumns
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopeQueryInventory
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.NodeTimeColumns
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopeQueryInventory
 
 namespace OAI.Algorithms
 

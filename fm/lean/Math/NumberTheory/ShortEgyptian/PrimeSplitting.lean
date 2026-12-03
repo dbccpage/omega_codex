@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.TruncatedDivisors
+import NumberTheory.ShortEgyptian.TruncatedDivisors
 
 namespace OAI
 

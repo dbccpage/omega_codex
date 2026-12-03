@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.GreenIdentity
+import NumberTheory.DirichletL.Eisenstein.GreenIdentity
 
 namespace OAI
 

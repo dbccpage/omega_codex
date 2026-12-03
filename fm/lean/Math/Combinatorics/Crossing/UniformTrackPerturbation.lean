@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedTrackStability
-import combinatorics.crossing.PolygonalWalks
+import Combinatorics.Crossing.TruncatedTrackStability
+import Combinatorics.Crossing.PolygonalWalks
 
 namespace OAI
 

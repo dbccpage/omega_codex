@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.finite.CharacterRange
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CharacterRange
 
 /-! # Character Kernel -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.CutoffHolder
-import analysis.pde.schauder.calculus.schauder.Linear
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.Linear
 
 /-! Affine changes of variables for genuine derivatives and Hölder data. -/
 

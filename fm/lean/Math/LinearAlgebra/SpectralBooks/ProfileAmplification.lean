@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.CrossingShortening
-import linear_algebra.spectral_books.ProfileSelectorCost
-import linear_algebra.spectral_books.ProfileNetworkProduct
+import LinearAlgebra.SpectralBooks.CrossingShortening
+import LinearAlgebra.SpectralBooks.ProfileSelectorCost
+import LinearAlgebra.SpectralBooks.ProfileNetworkProduct
 
 /-!
 # Amplifying a fixed-format sum of crossing networks

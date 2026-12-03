@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFluxLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralContinuousMultiplier
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFluxLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralContinuousMultiplier
 
 namespace OAI
 

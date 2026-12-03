@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeckEnergyRun
+import Computability.BorderVNP.PackedDeckEnergyRun
 
 /-! # Recovering the normalized bin arrays and motion means in equation (6.2) -/
 

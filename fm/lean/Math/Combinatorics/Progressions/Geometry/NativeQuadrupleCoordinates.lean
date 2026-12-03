@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.NativeCorrelationQuadrupleBudget
+import Combinatorics.Progressions.Dynamics.NativeCorrelationQuadrupleBudget
 
 namespace OAI
 

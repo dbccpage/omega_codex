@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SymbolicCost
-import algorithms.subexponential_sat.Counting
-import algorithms.subexponential_sat.SubexpSymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SymbolicCost
+import Algorithms.SubexponentialSAT.Counting
+import Algorithms.SubexponentialSAT.SubexpSymbolicCost
 
 namespace OAI.Algorithms
 

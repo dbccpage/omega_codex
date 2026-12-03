@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularMetricLimitMeasure
+import Geometry.RCD.Coordinates.RegularMetricLimitMeasure
 import Mathlib.MeasureTheory.Measure.Restrict
 
 namespace OAI

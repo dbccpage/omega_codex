@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.VaryingBoundedMultiplier
+import MathematicalPhysics.Boltzmann.Branching.VaryingBoundedMultiplier
 import Mathlib.MeasureTheory.Function.UniformIntegrable
 import Mathlib.MeasureTheory.Integral.Prod
 

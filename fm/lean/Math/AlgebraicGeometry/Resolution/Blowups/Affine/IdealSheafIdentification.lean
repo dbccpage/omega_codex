@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.open.IdealSheafBaseChange
-import algebraic_geometry.resolution.blowups.affine.QuotientBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Open.IdealSheafBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Affine.QuotientBaseChange
 
 /-! # Ideal Sheaf Identification -/
 

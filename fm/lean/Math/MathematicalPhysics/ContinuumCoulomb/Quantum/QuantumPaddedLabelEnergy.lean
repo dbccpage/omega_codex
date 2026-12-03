@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelEnergy
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLabelTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLabelTable
 
 namespace OAI
 

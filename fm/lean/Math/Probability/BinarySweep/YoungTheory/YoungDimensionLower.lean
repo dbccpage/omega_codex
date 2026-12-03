@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.DiagonalDimension
+import Probability.BinarySweep.GridBounds.DiagonalDimension
 
 namespace OAI
 

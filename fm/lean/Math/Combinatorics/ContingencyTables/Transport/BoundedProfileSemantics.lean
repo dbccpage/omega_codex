@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BoundedProfileWalk
-import combinatorics.contingency_tables.transport.ListedBooleanStep
+import Combinatorics.ContingencyTables.Transport.BoundedProfileWalk
+import Combinatorics.ContingencyTables.Transport.ListedBooleanStep
 
 namespace OAI
 

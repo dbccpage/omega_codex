@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectiveChart
-import algebraic_geometry.foundations.scheme.HomogeneousEvalMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.HomogeneousEvalMap
 
 /-! # Polynomial Chart -/
 

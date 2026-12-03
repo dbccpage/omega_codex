@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FlatHilbertPolynomialLocus
-import algebraic_geometry.pel_moduli.integral_model.FlatFiberPolynomialSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatHilbertPolynomialLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatFiberPolynomialSpecialization
 
 /-! # Flat Hilbert Polynomial Partition -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.SupportedRelativeComparison
-import algebraic_topology.cohomology.singular.SheafSections
+import AlgebraicTopology.Cohomology.Singular.SupportedRelativeComparison
+import AlgebraicTopology.Cohomology.Singular.SheafSections
 
 /-! # Relative Supported Naturality -/
 

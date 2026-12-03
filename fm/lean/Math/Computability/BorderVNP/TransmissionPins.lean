@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAHeader
+import Computability.BorderVNP.RoutingISAHeader
 
 /-!
 # Preparing the live and substituted indices in §11

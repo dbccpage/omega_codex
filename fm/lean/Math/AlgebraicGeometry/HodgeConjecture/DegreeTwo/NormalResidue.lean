@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.WindingResidue
-import algebraic_geometry.hodge_conjecture.degree_two.WindingPullback
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.WindingResidue
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.WindingPullback
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
 
 /-! # Normal Residue -/
 

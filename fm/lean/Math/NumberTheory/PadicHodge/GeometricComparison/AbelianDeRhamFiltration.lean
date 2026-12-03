@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.FiltrationPullback
-import number_theory.padic_hodge.geometric_comparison.de_rham.FiltrationBounds
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.FiltrationPullback
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.FiltrationBounds
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
 
 /-! # Abelian De Rham Filtration -/
 

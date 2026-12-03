@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedWOriginPrice
-import hierarchy.DescentDatedMouthBounds
-import hierarchy.DescentDatedOperandNativePreparation
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentDatedWOriginPrice
+import Hierarchy.DescentDatedMouthBounds
+import Hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! Price the stamped origin and newborn mouth on the registered date at its actual W address. -/

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarFieldLapse
+import Geometry.Relativity.CKS.CollarFieldLapse
 
 namespace OAI
 

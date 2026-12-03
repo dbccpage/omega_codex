@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.AmpleEmbedding
-import algebraic_geometry.seshadri.projective.PullbackProjective
-import algebraic_geometry.seshadri.nodal.NodalDegree
+import AlgebraicGeometry.Seshadri.Projective.AmpleEmbedding
+import AlgebraicGeometry.Seshadri.Projective.PullbackProjective
+import AlgebraicGeometry.Seshadri.Nodal.NodalDegree
 
 namespace OAI
 

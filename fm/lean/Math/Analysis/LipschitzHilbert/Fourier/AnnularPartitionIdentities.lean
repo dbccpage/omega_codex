@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.AnnularPositiveCutoff
+import Analysis.LipschitzHilbert.Fourier.AnnularPositiveCutoff
 
 namespace OAI
 

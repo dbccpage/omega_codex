@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateNamedEmissionOwners
+import Computability.BorderVNP.DiagonalCandidateNamedEmissionOwners
 
 /-! # The source owner measured at the selected group of a returned cell -/
 

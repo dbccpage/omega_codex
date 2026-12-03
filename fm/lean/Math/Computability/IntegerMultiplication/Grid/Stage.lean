@@ -1,5 +1,5 @@
-import computability.integer_multiplication.grid.Faith
-import computability.integer_multiplication.hook.Test
+import Computability.IntegerMultiplication.Grid.Faith
+import Computability.IntegerMultiplication.Hook.Test
 
 namespace OAI
 namespace Computability

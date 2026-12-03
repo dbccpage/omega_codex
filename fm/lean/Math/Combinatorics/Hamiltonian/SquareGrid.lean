@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Traces
+import Combinatorics.Hamiltonian.Traces
 
 namespace OAI
 

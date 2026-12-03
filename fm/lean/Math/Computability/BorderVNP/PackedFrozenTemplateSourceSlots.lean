@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenChosenBootCells
-import computability.border_vnp.PackedFrozenRoutingNames
-import computability.border_vnp.PackedFrozenEnrichedPacketGeometry
-import computability.border_vnp.CellPacketGeometrySignedSourceDestination
+import Computability.BorderVNP.PackedFrozenChosenBootCells
+import Computability.BorderVNP.PackedFrozenRoutingNames
+import Computability.BorderVNP.PackedFrozenEnrichedPacketGeometry
+import Computability.BorderVNP.CellPacketGeometrySignedSourceDestination
 
 /-! # Original source addresses read by the attained signed template on the frozen history -/
 

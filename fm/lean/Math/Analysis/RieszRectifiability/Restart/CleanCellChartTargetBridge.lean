@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.SelectedRestartAreaLoss
-import analysis.riesz_rectifiability.restart.ActiveCellFinitePieceMassFraction
+import Analysis.RieszRectifiability.Restart.SelectedRestartAreaLoss
+import Analysis.RieszRectifiability.Restart.ActiveCellFinitePieceMassFraction
 
 namespace OAI
 

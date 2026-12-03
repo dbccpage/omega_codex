@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.Pair
-import analysis.matrix_signing.potential.NegativeWeight
-import analysis.matrix_signing.potential.Interaction
+import Analysis.MatrixSigning.Potential.Pair
+import Analysis.MatrixSigning.Potential.NegativeWeight
+import Analysis.MatrixSigning.Potential.Interaction
 
 namespace OAI
 

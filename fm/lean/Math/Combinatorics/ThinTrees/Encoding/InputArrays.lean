@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.encoding.BinaryReduction
+import Combinatorics.ThinTrees.Encoding.BinaryReduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.KernelPopulationCollision
-import number_theory.ostmann.quadratic.QuadraticSplitRoot
+import NumberTheory.Ostmann.Quadratic.KernelPopulationCollision
+import NumberTheory.Ostmann.Quadratic.QuadraticSplitRoot
 
 namespace OAI
 

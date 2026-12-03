@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GraphEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.PointEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GraphEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.PointEquivalence
 
 /-! # Embedding Classifier -/
 

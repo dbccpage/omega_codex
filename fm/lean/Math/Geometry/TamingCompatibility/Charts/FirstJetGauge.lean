@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricOperatorInner
-import geometry.taming_compatibility.differential_forms.SymbolMap
+import Geometry.TamingCompatibility.DifferentialForms.MetricOperatorInner
+import Geometry.TamingCompatibility.DifferentialForms.SymbolMap
 
 namespace OAI
 

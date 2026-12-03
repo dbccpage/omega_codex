@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsReady
-import computability.border_vnp.CellSparseExteriorSupplementalCost
-import computability.border_vnp.CellSparseExteriorTeamCost
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsReady
+import Computability.BorderVNP.CellSparseExteriorSupplementalCost
+import Computability.BorderVNP.CellSparseExteriorTeamCost
 
 /-! # The prepared finite field evaluator on actual compressed cell arguments -/
 

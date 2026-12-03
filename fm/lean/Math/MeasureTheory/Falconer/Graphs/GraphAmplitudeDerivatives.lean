@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphWeightDerivatives
+import MeasureTheory.Falconer.Graphs.GraphWeightDerivatives
 
 namespace OAI
 

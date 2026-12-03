@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalMomentOrder
+import Probability.SKFluctuations.PhysicalMomentOrder
 
 namespace OAI
 

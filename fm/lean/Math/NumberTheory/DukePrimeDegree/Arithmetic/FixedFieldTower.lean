@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.SubfieldOrders
+import NumberTheory.DukePrimeDegree.Arithmetic.SubfieldOrders
 
 namespace OAI
 

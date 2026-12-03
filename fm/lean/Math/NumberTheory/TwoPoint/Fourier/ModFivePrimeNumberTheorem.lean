@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.ModFivePsiDecay
-import number_theory.two_point.fourier.ModFiveZetaPsi
-import number_theory.two_point.fourier.ModFiveInputExtension
+import NumberTheory.TwoPoint.Fourier.ModFivePsiDecay
+import NumberTheory.TwoPoint.Fourier.ModFiveZetaPsi
+import NumberTheory.TwoPoint.Fourier.ModFiveInputExtension
 
 namespace OAI
 

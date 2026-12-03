@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianOrthogonal
-import measure_theory.falconer.angular.AngularTubes
+import MeasureTheory.Falconer.Slicing.GaussianOrthogonal
+import MeasureTheory.Falconer.Angular.AngularTubes
 import Mathlib.Analysis.Normed.Module.Normalize
 
 namespace OAI

@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CentralPeriods
-import algebraic_geometry.abelian_moduli.reference_family.family.CountableTransportCover
-import representation_theory.theta.geometric.CountableKernelCharts
-import representation_theory.theta.geometric.intrinsic.IsoKernelComparison
-import representation_theory.theta.geometric.BaseChangeCancellation
-import representation_theory.theta.geometric.FixedFamilyBaseCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CentralPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CountableTransportCover
+import RepresentationTheory.Theta.Geometric.CountableKernelCharts
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoKernelComparison
+import RepresentationTheory.Theta.Geometric.BaseChangeCancellation
+import RepresentationTheory.Theta.Geometric.FixedFamilyBaseCoordinates
 import Mathlib.LinearAlgebra.Countable
 
 /-! # Marked Kernel Images -/

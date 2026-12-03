@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalSourceReindexOptionBasic
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageCorrectedSelectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalSourceReindexOptionBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageCorrectedSelectedDefs
 
 namespace OAI
 

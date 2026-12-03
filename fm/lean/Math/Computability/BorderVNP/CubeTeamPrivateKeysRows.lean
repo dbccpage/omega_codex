@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamPrivateKeysPacket
+import Computability.BorderVNP.CubeTeamPrivateKeysPacket
 
 /-! # Ordered private keys of each actual grouping-symbol view -/
 

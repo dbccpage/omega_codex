@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.module.BasisPresheafHom
-import algebraic_geometry.divisors.line_bundles.scheme.ModuleBasisIso
+import AlgebraicGeometry.Divisors.LineBundles.Module.BasisPresheafHom
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ModuleBasisIso
 
 /-! # Module Hom Of Basis -/
 

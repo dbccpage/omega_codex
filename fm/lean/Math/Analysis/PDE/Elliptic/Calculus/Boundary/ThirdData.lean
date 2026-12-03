@@ -1,7 +1,7 @@
-import analysis.pde.elliptic.calculus.boundary.Solution
-import analysis.pde.elliptic.calculus.boundary.LowerJets
-import analysis.pde.elliptic.calculus.boundary.GlobalElliptic
-import analysis.pde.elliptic.boundary.third.NormSchauder
+import Analysis.PDE.Elliptic.Calculus.Boundary.Solution
+import Analysis.PDE.Elliptic.Calculus.Boundary.LowerJets
+import Analysis.PDE.Elliptic.Calculus.Boundary.GlobalElliptic
+import Analysis.PDE.Elliptic.Boundary.Third.NormSchauder
 
 noncomputable section
 open Set Filter Metric InnerProductSpace

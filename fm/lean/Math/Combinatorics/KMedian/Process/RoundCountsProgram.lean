@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.CountsMaskProgram
-import combinatorics.k_median.rounding.GridDataProgram
+import Combinatorics.KMedian.Process.CountsMaskProgram
+import Combinatorics.KMedian.Rounding.GridDataProgram
 
 namespace OAI
 

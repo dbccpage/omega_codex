@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.BookRaw
-import linear_algebra.spectral_books.RawLogPrice
-import linear_algebra.spectral_books.site_price_eval.StretchWordPrice
-import linear_algebra.spectral_books.PriceOrdinary
+import LinearAlgebra.SpectralBooks.BookRaw
+import LinearAlgebra.SpectralBooks.RawLogPrice
+import LinearAlgebra.SpectralBooks.SitePriceEval.StretchWordPrice
+import LinearAlgebra.SpectralBooks.PriceOrdinary
 
 /-!
 # Spectral prices on the common site and its two private site families

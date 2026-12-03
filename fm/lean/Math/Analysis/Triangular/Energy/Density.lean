@@ -1,4 +1,4 @@
-import analysis.triangular.energy.Cutoff
+import Analysis.Triangular.Energy.Cutoff
 
 namespace OAI
 

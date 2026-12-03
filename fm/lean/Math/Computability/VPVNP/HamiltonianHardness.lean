@@ -1,8 +1,8 @@
-import computability.vpvnp.HCWeighted
-import computability.vpvnp.ExactOneFamily
-import computability.vpvnp.HamiltonianMembership
-import computability.vpvnp.CompletePolynomials
-import computability.vpvnp.CompleteFieldDescent
+import Computability.VPVNP.HCWeighted
+import Computability.VPVNP.ExactOneFamily
+import Computability.VPVNP.HamiltonianMembership
+import Computability.VPVNP.CompletePolynomials
+import Computability.VPVNP.CompleteFieldDescent
 
 /-!
 # Hamiltonian-cycle completeness and the transfer in Corollary 1.2

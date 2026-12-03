@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SourceLargePairBound
+import NumberTheory.Jacobsthal.Estimates.SourceLargePairBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsGeometricPointLift
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsGeometricPointLift
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
 
 /-! # Points Geometric Point Data -/
 

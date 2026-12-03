@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.LinearAlgebra.Basis.Defs
-import combinatorics.progressions.nilpotent.LieBCHContinuity
+import Combinatorics.Progressions.Nilpotent.LieBCHContinuity
 
 namespace OAI
 

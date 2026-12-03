@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.WordParameters
-import dynamics.smooth_obstruction.WordLaw
+import Dynamics.SmoothObstruction.WordParameters
+import Dynamics.SmoothObstruction.WordLaw
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorCurrentGraph
-import computability.vpvnp.CompressorRefreshPlacementPacket
-import computability.vpvnp.CompressorScheduledGreedyRates
-import computability.vpvnp.CompressorWindowPackets
+import Computability.VPVNP.CompressorCurrentGraph
+import Computability.VPVNP.CompressorRefreshPlacementPacket
+import Computability.VPVNP.CompressorScheduledGreedyRates
+import Computability.VPVNP.CompressorWindowPackets
 
 /-!
 # The three live refresh header publications

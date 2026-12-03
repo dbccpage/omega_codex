@@ -1,6 +1,6 @@
 import Mathlib.Data.List.Basic
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
-import computability.unique_games.reduction.SourceIncidenceLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.Reduction.SourceIncidenceLemmas
 
 namespace OAI
 

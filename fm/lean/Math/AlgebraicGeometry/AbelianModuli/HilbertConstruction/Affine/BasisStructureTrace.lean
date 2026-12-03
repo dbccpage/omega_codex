@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.NormalizedTrace
-import algebraic_geometry.abelian_moduli.hilbert_construction.RestrictedGlobalUnit
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BasisIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.NormalizedTrace
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RestrictedGlobalUnit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BasisIsomorphisms
 
 /-! # Basis Structure Trace -/
 

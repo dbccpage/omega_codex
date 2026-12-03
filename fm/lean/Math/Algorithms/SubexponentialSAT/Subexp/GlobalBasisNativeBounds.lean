@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalBasisStructuralBounds
-import algorithms.subexponential_sat.subexp.GlobalBasisProgramExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisStructuralBounds
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisProgramExecution
 
 namespace OAI.Algorithms
 

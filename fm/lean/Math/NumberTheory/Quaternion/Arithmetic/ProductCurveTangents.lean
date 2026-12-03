@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.CurveTangentRestriction
+import NumberTheory.Quaternion.Arithmetic.CurveTangentRestriction
 import Mathlib.Topology.Constructions
 
 /-! # Product Curve Tangents -/

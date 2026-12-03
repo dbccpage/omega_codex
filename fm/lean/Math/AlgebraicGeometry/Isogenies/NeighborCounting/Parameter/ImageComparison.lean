@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.ParameterBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Base
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.ParameterBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Base
 
 /-! # Image Comparison -/
 

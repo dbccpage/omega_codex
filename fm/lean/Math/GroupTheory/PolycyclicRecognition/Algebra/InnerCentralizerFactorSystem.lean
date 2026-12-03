@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.InnerCentralizerMembership
-import group_theory.polycyclic_recognition.algebra.SemisimpleMovingAction
-import group_theory.polycyclic_recognition.algebra.NonabelianFactorSystem
+import GroupTheory.PolycyclicRecognition.Algebra.InnerCentralizerMembership
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleMovingAction
+import GroupTheory.PolycyclicRecognition.Algebra.NonabelianFactorSystem
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.AmbientDeletionSurvivors
-import combinatorics.ryser.construction.CoordinateCompatibility
-import combinatorics.ryser.construction.GadgetGood
+import Combinatorics.Ryser.Construction.AmbientDeletionSurvivors
+import Combinatorics.Ryser.Construction.CoordinateCompatibility
+import Combinatorics.Ryser.Construction.GadgetGood
 
 namespace OAI
 

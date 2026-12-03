@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineFlatOpen
-import arithmetic_geometry.ordinary_locus.openness.AffineFiberFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineFlatOpen
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineFiberFlatness
 
 /-! # Scheme Generic Flatness -/
 

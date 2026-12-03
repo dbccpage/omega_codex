@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeJobsMoment
-import algorithms.subexponential_sat.SubexpNodeStoreTransitions
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeJobsMoment
+import Algorithms.SubexponentialSAT.SubexpNodeStoreTransitions
 
 namespace OAI.Algorithms
 

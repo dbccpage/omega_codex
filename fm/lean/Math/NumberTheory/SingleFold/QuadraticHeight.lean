@@ -1,4 +1,4 @@
-import number_theory.single_fold.EllipticHeight
+import NumberTheory.SingleFold.EllipticHeight
 
 namespace OAI
 

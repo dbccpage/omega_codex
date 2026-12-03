@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ResidueIdealCharacters
-import number_theory.cubic_moment.estimates.HeckeSmoothApproximation
+import NumberTheory.CubicMoment.Estimates.ResidueIdealCharacters
+import NumberTheory.CubicMoment.Estimates.HeckeSmoothApproximation
 
 namespace OAI
 

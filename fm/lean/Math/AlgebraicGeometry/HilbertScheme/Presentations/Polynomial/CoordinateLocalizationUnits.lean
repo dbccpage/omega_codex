@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.PrimeLocalizationUnits
+import AlgebraicGeometry.HilbertScheme.Presentations.PrimeLocalizationUnits
 import Mathlib.Algebra.MvPolynomial.Division
 import Mathlib.Algebra.MvPolynomial.Nilpotent
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.integral.ProductPointRanges
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExcision
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductPointRanges
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExcision
 
 /-! # Product Regular Open -/
 

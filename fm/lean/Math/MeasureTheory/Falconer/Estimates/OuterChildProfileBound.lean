@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.OuterRecursiveTransport
+import MeasureTheory.Falconer.Recursion.OuterRecursiveTransport
 
 namespace OAI
 

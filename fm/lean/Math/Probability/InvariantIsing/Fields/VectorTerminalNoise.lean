@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.VectorTerminalCascade
-import probability.invariant_ising.fields.CascadeSeedReplicaLaw
-import probability.invariant_ising.fields.CascadeKeepUpdate
-import probability.ising_perceptron.NoiseGibbsRegular
+import Probability.InvariantIsing.Fields.VectorTerminalCascade
+import Probability.InvariantIsing.Fields.CascadeSeedReplicaLaw
+import Probability.InvariantIsing.Fields.CascadeKeepUpdate
+import Probability.IsingPerceptron.NoiseGibbsRegular
 
 namespace OAI
 

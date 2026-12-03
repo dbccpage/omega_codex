@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CanonicalAmplification
-import analysis.kadison_kastler.AmplificationGap
+import Analysis.KadisonKastler.CanonicalAmplification
+import Analysis.KadisonKastler.AmplificationGap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Probability.Kernel.Composition.CompProd
-import number_theory.jacobsthal.analysis.WeightIntegrals
-import number_theory.jacobsthal.sieve.CompactExponentialMoments
+import NumberTheory.Jacobsthal.Analysis.WeightIntegrals
+import NumberTheory.Jacobsthal.Sieve.CompactExponentialMoments
 
 namespace OAI
 

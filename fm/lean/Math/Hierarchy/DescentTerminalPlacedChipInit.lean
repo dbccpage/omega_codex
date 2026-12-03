@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPlacedHistogram
-import hierarchy.DescentTerminalPlacedChip
-import hierarchy.DescentTerminalBoot
+import Hierarchy.DescentTerminalPlacedHistogram
+import Hierarchy.DescentTerminalPlacedChip
+import Hierarchy.DescentTerminalBoot
 
 namespace OAI
 /-! # Admission from the original incoming history at its two physical address bands -/

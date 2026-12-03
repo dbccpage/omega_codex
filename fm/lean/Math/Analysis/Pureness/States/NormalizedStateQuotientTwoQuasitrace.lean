@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.FiniteQuotientMatrixExtension
-import analysis.pureness.states.NormalizedStateAWStar
+import Analysis.Pureness.GroupAlgebra.FiniteQuotientMatrixExtension
+import Analysis.Pureness.States.NormalizedStateAWStar
 
 namespace OAI
 noncomputable section

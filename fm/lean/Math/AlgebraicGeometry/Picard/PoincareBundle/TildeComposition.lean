@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.PushforwardSections
-import algebraic_geometry.picard.poincare_bundle.TildeMate
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.PushforwardSections
+import AlgebraicGeometry.Picard.PoincareBundle.TildeMate
 
 /-! # Tilde Composition -/
 

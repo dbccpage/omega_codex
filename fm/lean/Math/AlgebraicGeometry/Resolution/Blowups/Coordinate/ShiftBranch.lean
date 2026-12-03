@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.HomogenizationComparison
-import algebraic_geometry.resolution.blowups.UnramifiedCongruenceNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Etale.HomogenizationComparison
+import AlgebraicGeometry.Resolution.Blowups.UnramifiedCongruenceNeighborhood
 
 /-! # Shift Branch -/
 

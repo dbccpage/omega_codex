@@ -1,7 +1,7 @@
-import analysis.nuclearity.CompletedConjugation
-import analysis.nuclearity.UnitizedConeMembership
-import analysis.pure_infiniteness.ApproximateUnitConjugation
-import analysis.nuclearity.NuclearConeNullspace
+import Analysis.Nuclearity.CompletedConjugation
+import Analysis.Nuclearity.UnitizedConeMembership
+import Analysis.PureInfiniteness.ApproximateUnitConjugation
+import Analysis.Nuclearity.NuclearConeNullspace
 
 namespace OAI
 

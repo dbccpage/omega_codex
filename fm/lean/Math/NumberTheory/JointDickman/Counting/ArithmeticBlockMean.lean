@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.FiniteCountingMean
-import number_theory.joint_dickman.counting.ArithmeticBlockPrefix
+import NumberTheory.JointDickman.Counting.FiniteCountingMean
+import NumberTheory.JointDickman.Counting.ArithmeticBlockPrefix
 
 namespace OAI
 

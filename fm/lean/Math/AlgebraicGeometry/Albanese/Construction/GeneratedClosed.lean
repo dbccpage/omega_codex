@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.SubgroupScheme
-import algebraic_geometry.albanese.construction.GroupLifts
+import AlgebraicGeometry.Albanese.Construction.SubgroupScheme
+import AlgebraicGeometry.Albanese.Construction.GroupLifts
 
 /-! # Generated Closed -/
 

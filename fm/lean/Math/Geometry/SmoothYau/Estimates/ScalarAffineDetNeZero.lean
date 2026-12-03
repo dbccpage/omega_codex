@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.LocalDiffeomorphismDetNeZero
-import geometry.smooth_yau.smoothness.CutoffPullbackLinear
+import Geometry.SmoothYau.DifferentialEq.LocalDiffeomorphismDetNeZero
+import Geometry.SmoothYau.Smoothness.CutoffPullbackLinear
 
 namespace OAI
 

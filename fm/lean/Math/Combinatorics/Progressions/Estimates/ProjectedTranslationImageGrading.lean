@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ProjectedPotentialGroupIdentity
+import Combinatorics.Progressions.Dynamics.ProjectedPotentialGroupIdentity
 
 namespace OAI
 

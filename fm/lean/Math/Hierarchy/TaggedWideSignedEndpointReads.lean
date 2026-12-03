@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDateApertures
-import hierarchy.TaggedWideCompiledControlRead
-import hierarchy.TaggedWideControlFields
+import Hierarchy.TaggedWideDateApertures
+import Hierarchy.TaggedWideCompiledControlRead
+import Hierarchy.TaggedWideControlFields
 
 namespace OAI
 /-! # Original funded role pages at a signed packet endpoint -/

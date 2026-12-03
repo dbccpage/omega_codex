@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceWeightedAddition
-import analysis.pureness.operators.WeightedScalarOptimization
+import Analysis.Pureness.Quasitrace.QuasitraceWeightedAddition
+import Analysis.Pureness.Operators.WeightedScalarOptimization
 
 namespace OAI
 noncomputable section

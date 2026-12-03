@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLogProbability
-import probability.invariant_ising.cavity.CavityCoefficientProbability
+import Probability.InvariantIsing.Cavity.CavityLogProbability
+import Probability.InvariantIsing.Cavity.CavityCoefficientProbability
 
 namespace OAI
 

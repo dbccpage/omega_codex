@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDatedAddresses
-import hierarchy.TaggedWirePacketNeighborSlots
-import hierarchy.TaggedWideRoleMetadata
+import Hierarchy.TaggedWideDatedAddresses
+import Hierarchy.TaggedWirePacketNeighborSlots
+import Hierarchy.TaggedWideRoleMetadata
 
 namespace OAI
 /-! # Native neighbor selection from the actual chronological width and opposite-role scatter pages -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedActorHeaders
-import hierarchy.DescentPreparedPrivateRoots
-import hierarchy.DescentRecordedIssuedStencil
+import Hierarchy.DescentRecordedActorHeaders
+import Hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentRecordedIssuedStencil
 
 namespace OAI
 /-! Feed the actual published stencil and retained old geometry through the prepared root pages

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FamilyPoincareCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FamilyPoincareCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Isomorphisms
 
 /-! # Dual Isomorphisms -/
 

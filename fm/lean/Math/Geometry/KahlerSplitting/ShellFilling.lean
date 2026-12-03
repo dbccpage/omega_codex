@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.MixedShell
+import Geometry.KahlerSplitting.MixedShell
 
 namespace OAI
 

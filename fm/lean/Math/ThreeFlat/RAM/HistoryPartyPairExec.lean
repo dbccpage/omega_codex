@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryPartyPair
-import three_flat.diagonal.HistoryPartyTrees
+import ThreeFlat.RAM.HistoryPartyPair
+import ThreeFlat.Diagonal.HistoryPartyTrees
 
 namespace OAI
 /-! # Execution of the two batch and pair-join stages of a physical party -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.ReflectionFractions
-import algebraic_geometry.abelian_moduli.reference_family.global.LevelFractions
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionDeterminant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ReflectionFractions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.LevelFractions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionDeterminant
 
 /-! # Reflection Congruence -/
 

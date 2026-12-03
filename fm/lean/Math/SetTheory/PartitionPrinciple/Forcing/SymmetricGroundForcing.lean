@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.NameSupportFormulas
+import SetTheory.PartitionPrinciple.Definability.NameSupportFormulas
 
 namespace OAI
 

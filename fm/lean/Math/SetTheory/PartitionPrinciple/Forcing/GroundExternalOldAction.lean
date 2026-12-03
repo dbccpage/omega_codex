@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundExternalLocalHeightSelection
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalLocalHeightSelection
 
 namespace OAI
 

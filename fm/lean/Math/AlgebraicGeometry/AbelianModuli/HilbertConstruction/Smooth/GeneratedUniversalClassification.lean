@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.RelativeFamilyRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.UniversalBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.RelativeFamilyRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.UniversalBaseChange
 
 /-! # Generated Universal Classification -/
 

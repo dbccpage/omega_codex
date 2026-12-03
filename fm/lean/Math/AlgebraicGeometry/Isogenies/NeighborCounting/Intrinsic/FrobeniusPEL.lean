@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.QuotientTargets
-import algebraic_geometry.isogenies.neighbor_counting.ActionFamilyComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.KernelBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricMarking
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.QuotientTargets
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionFamilyComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.KernelBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricMarking
 
 /-! # Frobenius PEL -/
 

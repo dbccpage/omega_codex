@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTransitionBilinear
-import number_theory.cubic_moment.estimates.SemiprimePrimeEstimate
+import NumberTheory.CubicMoment.Estimates.PrimeTransitionBilinear
+import NumberTheory.CubicMoment.Estimates.SemiprimePrimeEstimate
 
 namespace OAI
 

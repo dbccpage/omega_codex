@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.GlobalPartition
+import Geometry.Immersion.ClosedSurface.GlobalPartition
 
 namespace OAI
 

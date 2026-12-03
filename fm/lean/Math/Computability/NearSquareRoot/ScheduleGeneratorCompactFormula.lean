@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorStackFormula
+import Computability.NearSquareRoot.ScheduleGeneratorStackFormula
 
 /-! # Numeric transitions for the public output compactor -/
 

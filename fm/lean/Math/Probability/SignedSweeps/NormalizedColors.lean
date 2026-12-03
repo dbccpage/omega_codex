@@ -1,5 +1,5 @@
-import probability.signed_sweeps.WordEntropy
-import probability.signed_sweeps.SignedPairDimension
+import Probability.SignedSweeps.WordEntropy
+import Probability.SignedSweeps.SignedPairDimension
 
 namespace OAI
 

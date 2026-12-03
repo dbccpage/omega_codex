@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.AvoidingBoundaryRays
+import Topology.ArtinGroups.ParabolicIntersections.AvoidingBoundaryRays
 
 namespace OAI
 

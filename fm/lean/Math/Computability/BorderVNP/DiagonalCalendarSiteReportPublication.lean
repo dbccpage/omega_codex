@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarNumberedPrivateFields
-import computability.border_vnp.DiagonalCalendarNativePublicationPlacement
+import Computability.BorderVNP.DiagonalCalendarNumberedPrivateFields
+import Computability.BorderVNP.DiagonalCalendarNativePublicationPlacement
 
 /-! # The selected frame's report publication from its attained geometry and placement -/
 

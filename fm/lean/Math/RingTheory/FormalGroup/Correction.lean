@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.formal_group.PrimeTorsion
-import group_theory.group_cohomology.CyclicResidue
+import RingTheory.FormalGroup.PrimeTorsion
+import GroupTheory.GroupCohomology.CyclicResidue
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.SieveScale
+import NumberTheory.Jacobsthal.Sieve.SieveScale
 
 namespace OAI
 

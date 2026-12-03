@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.global.CenterDeformationIso
-import algebraic_geometry.divisors.line_bundles.graph.DeformationTopology
-import algebraic_geometry.divisors.line_bundles.affine_line.SectionBetti
+import AlgebraicGeometry.Divisors.LineBundles.Global.CenterDeformationIso
+import AlgebraicGeometry.Divisors.LineBundles.Graph.DeformationTopology
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.SectionBetti
 
 /-! # Center Family Betti -/
 

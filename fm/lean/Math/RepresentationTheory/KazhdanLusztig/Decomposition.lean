@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.SheafMorphisms
+import RepresentationTheory.KazhdanLusztig.SheafMorphisms
 
 namespace OAI
 

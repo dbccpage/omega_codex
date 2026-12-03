@@ -1,5 +1,5 @@
-import computability.border_vnp.CellEmitBoxCounts
-import computability.border_vnp.CellFactorEmit
+import Computability.BorderVNP.CellEmitBoxCounts
+import Computability.BorderVNP.CellFactorEmit
 
 /-! # Native construction of repeated-site scan templates -/
 

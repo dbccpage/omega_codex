@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingCandidateModel
+import NumberTheory.JointDickman.Counting.CountingCandidateModel
 
 namespace OAI
 

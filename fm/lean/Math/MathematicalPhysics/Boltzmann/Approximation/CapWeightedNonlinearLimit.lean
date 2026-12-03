@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.ProductKineticCutoff
-import mathematical_physics.boltzmann.branching.WeightedJetStability
-import mathematical_physics.boltzmann.compactness.LocalMomentIntegrability
-import mathematical_physics.boltzmann.compactness.PairPatchIdentity
+import MathematicalPhysics.Boltzmann.Branching.ProductKineticCutoff
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetStability
+import MathematicalPhysics.Boltzmann.Compactness.LocalMomentIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.PairPatchIdentity
 
 namespace OAI
 

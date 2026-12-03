@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.lower_bounds.LinearHistory
+import Probability.LogConcave.LowerBounds.LinearHistory
 
 namespace OAI
 

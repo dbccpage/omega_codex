@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.NormalizedTwistUniformAmbientBudget
-import combinatorics.progressions.sampling.ForecastLawNativeRawJointMean
+import Combinatorics.Progressions.Dynamics.NormalizedTwistUniformAmbientBudget
+import Combinatorics.Progressions.Sampling.ForecastLawNativeRawJointMean
 
 namespace OAI
 

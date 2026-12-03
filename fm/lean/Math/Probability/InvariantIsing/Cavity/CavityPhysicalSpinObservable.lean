@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpinObservable
-import probability.invariant_ising.cavity.CavityRotationArray
+import Probability.InvariantIsing.Cavity.CavitySpinObservable
+import Probability.InvariantIsing.Cavity.CavityRotationArray
 
 namespace OAI
 

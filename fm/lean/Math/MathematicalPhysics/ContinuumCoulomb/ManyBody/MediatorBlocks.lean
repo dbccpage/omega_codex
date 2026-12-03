@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.SpinMatrixNorm
-import mathematical_physics.continuum_coulomb.many_body.FockBlocks
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SpinMatrixNorm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockBlocks
 
 namespace OAI
 

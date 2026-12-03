@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszOriginalNoSmall
-import number_theory.two_point.short_intervals.MRTCommonFinalBand
+import NumberTheory.TwoPoint.Halasz.HalaszOriginalNoSmall
+import NumberTheory.TwoPoint.ShortIntervals.MRTCommonFinalBand
 
 namespace OAI
 

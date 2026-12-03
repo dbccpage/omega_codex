@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlternatingConeSums
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.DimensionBalance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlternatingConeSums
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.DimensionBalance
 
 /-! # Complex Euler Formula -/
 

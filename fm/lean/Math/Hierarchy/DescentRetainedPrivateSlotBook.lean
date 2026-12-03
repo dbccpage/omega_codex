@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedResetPinPointer
-import hierarchy.DescentResetDonorSlotSources
+import Hierarchy.DescentRetainedResetPinPointer
+import Hierarchy.DescentResetDonorSlotSources
 
 namespace OAI
 /-! Private words and occupied operand slots in a primary and its original donors. -/

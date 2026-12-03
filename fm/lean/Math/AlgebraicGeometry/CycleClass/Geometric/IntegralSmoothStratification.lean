@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.SmoothStratification
-import algebraic_geometry.cycle_class.geometric.DimensionCycles
-import algebraic_geometry.foundations.scheme.OpenFunctionField
+import AlgebraicGeometry.CycleClass.Geometric.SmoothStratification
+import AlgebraicGeometry.CycleClass.Geometric.DimensionCycles
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
 
 /-! # Integral Smooth Stratification -/
 

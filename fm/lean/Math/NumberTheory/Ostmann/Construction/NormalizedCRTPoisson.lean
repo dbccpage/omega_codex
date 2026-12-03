@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.CRTDFT
-import number_theory.ostmann.construction.ZModPoisson
-import number_theory.ostmann.supply.Fourier
+import NumberTheory.Ostmann.Construction.CRTDFT
+import NumberTheory.Ostmann.Construction.ZModPoisson
+import NumberTheory.Ostmann.Supply.Fourier
 
 namespace OAI
 

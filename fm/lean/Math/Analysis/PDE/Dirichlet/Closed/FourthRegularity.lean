@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.closed.HigherRegularity
+import Analysis.PDE.Dirichlet.Closed.HigherRegularity
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

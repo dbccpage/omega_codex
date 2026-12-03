@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SpatialMatrixAmplification
+import Analysis.KadisonKastler.SpatialMatrixAmplification
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.protocol.Focus
-import linear_algebra.matrix_exponent.routing.control.Rig
-import linear_algebra.matrix_exponent.protocol.ReplayRel
-import linear_algebra.matrix_exponent.routing.control.Install
-import linear_algebra.matrix_exponent.protocol.Alignment
-import linear_algebra.matrix_exponent.protocol.Replay
+import LinearAlgebra.MatrixExponent.Protocol.Focus
+import LinearAlgebra.MatrixExponent.Routing.Control.Rig
+import LinearAlgebra.MatrixExponent.Protocol.ReplayRel
+import LinearAlgebra.MatrixExponent.Routing.Control.Install
+import LinearAlgebra.MatrixExponent.Protocol.Alignment
+import LinearAlgebra.MatrixExponent.Protocol.Replay
 
 /-!
 # Identifying incident charts by finite tokens

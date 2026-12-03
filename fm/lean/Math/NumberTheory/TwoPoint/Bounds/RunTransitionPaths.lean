@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.QuotientRunPaths
+import NumberTheory.TwoPoint.Bounds.QuotientRunPaths
 
 namespace OAI
 

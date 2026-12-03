@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularUpperStoppedSuffix
-import number_theory.cubic_moment.angular.AngularUpperNoStopNegligible
+import NumberTheory.CubicMoment.Angular.AngularUpperStoppedSuffix
+import NumberTheory.CubicMoment.Angular.AngularUpperNoStopNegligible
 
 namespace OAI
 

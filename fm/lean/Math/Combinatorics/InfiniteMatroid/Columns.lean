@@ -1,6 +1,6 @@
-import combinatorics.infinite_matroid.Cardinality
-import combinatorics.infinite_matroid.FiniteCounting
-import combinatorics.infinite_matroid.BlockDensity
+import Combinatorics.InfiniteMatroid.Cardinality
+import Combinatorics.InfiniteMatroid.FiniteCounting
+import Combinatorics.InfiniteMatroid.BlockDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.cube_shuffle.Basic
-import representation_theory.finite_unitary.Averaging
+import Probability.CubeShuffle.Basic
+import RepresentationTheory.FiniteUnitary.Averaging
 
 namespace OAI
 

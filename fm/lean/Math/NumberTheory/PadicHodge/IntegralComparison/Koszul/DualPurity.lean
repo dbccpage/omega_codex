@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.DualFunctor
-import number_theory.padic_hodge.integral_comparison.ShortExactConeKernel
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DualFunctor
+import NumberTheory.PadicHodge.IntegralComparison.ShortExactConeKernel
 import Mathlib.Algebra.Homology.SingleHomology
 
 /-! # Dual Purity -/

@@ -1,4 +1,4 @@
-import probability.sat_computability.ArithmeticSyntax
+import Probability.SATComputability.ArithmeticSyntax
 
 namespace OAI
 

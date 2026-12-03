@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityGaussianRankGram
-import probability.invariant_ising.cavity.CavityConditionedFrame
-import probability.invariant_ising.cavity.CavityHaarSides
+import Probability.InvariantIsing.Cavity.CavityGaussianRankGram
+import Probability.InvariantIsing.Cavity.CavityConditionedFrame
+import Probability.InvariantIsing.Cavity.CavityHaarSides
 
 namespace OAI
 

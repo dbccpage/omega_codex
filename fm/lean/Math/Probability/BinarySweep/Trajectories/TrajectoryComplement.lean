@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.trajectories.Trajectory
-import probability.binary_sweep.conditional.PlacementBlocks
+import Probability.BinarySweep.Trajectories.Trajectory
+import Probability.BinarySweep.Conditional.PlacementBlocks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Product
-import geometry.taming_compatibility.elliptic.NeumannSeries
+import Geometry.TamingCompatibility.DifferentialForms.Product
+import Geometry.TamingCompatibility.Elliptic.NeumannSeries
 
 namespace OAI
 

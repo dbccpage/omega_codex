@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.RegularOpen
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.NormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.RegularOpen
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.NormalRestriction
 
 /-! # Regular Open Thom -/
 

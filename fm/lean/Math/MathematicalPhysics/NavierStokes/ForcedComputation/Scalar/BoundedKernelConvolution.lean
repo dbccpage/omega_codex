@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJets
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJets
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

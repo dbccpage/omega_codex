@@ -1,6 +1,6 @@
-import three_flat.BitNetwork
-import three_flat.routing.Lookup
-import computability.quantum_factoring.BitEncoding
+import ThreeFlat.BitNetwork
+import ThreeFlat.Routing.Lookup
+import Computability.QuantumFactoring.BitEncoding
 
 namespace OAI
 /-! # Pin layout for the binary tagged-permutation tensor -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrescribedRecoveryEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrescribedClosedFamilyCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.CartesianEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrescribedRecoveryEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrescribedClosedFamilyCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.CartesianEquality
 
 /-! # Prescribed Closed Family Recovery -/
 

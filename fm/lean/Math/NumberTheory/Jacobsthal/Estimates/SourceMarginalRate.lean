@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.harmonic.BudgetPolynomialBound
-import number_theory.jacobsthal.partitions.HorizonMeshSmallness
-import number_theory.jacobsthal.primes.PrimeMarginalInduction
+import NumberTheory.Jacobsthal.Harmonic.BudgetPolynomialBound
+import NumberTheory.Jacobsthal.Partitions.HorizonMeshSmallness
+import NumberTheory.Jacobsthal.Primes.PrimeMarginalInduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.continuation.ParameterizedImplicit
+import Geometry.BallPacking.Continuation.ParameterizedImplicit
 
 namespace OAI
 

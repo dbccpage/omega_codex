@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ActiveModeledBoundaryFiber
-import algebraic_geometry.resolution.blowups.RefinedNormalOpen
-import algebraic_geometry.resolution.blowups.boundary_model.Smooth
-import algebraic_geometry.resolution.blowups.affine.OpenDimension
+import AlgebraicGeometry.Resolution.Blowups.ActiveModeledBoundaryFiber
+import AlgebraicGeometry.Resolution.Blowups.RefinedNormalOpen
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Smooth
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenDimension
 
 /-! # Coefficient Open Chart -/
 

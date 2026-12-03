@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.CubeGradient
-import analysis.coulomb_radii.field_analysis.SpinConfigurationIntegral
+import Analysis.CoulombRadii.FormDomain.CubeGradient
+import Analysis.CoulombRadii.FieldAnalysis.SpinConfigurationIntegral
 
 namespace OAI
 

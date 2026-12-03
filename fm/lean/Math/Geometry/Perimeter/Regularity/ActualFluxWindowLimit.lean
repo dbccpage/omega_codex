@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.PerimeterMomentLimit
-import geometry.perimeter.regularity.NormalWindowTest
+import Geometry.Perimeter.Regularity.PerimeterMomentLimit
+import Geometry.Perimeter.Regularity.NormalWindowTest
 
 namespace OAI
 

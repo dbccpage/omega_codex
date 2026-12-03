@@ -1,5 +1,5 @@
-import computability.depth_three.TapeStoreRepresentation
-import computability.depth_three.TapeMultiply
+import Computability.DepthThree.TapeStoreRepresentation
+import Computability.DepthThree.TapeMultiply
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

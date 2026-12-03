@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.AdaptiveProjectionBounds
+import Combinatorics.HadwigerCounterexample.AdaptiveProjectionBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceBounds
-import analysis.lipschitz_hilbert.packets.VariationPacketL1
-import analysis.lipschitz_hilbert.packets.LinePacketReplacement
+import Analysis.LipschitzHilbert.Trees.SourceReferenceBounds
+import Analysis.LipschitzHilbert.Packets.VariationPacketL1
+import Analysis.LipschitzHilbert.Packets.LinePacketReplacement
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.projective.MorphismComponents
-import algebraic_geometry.divisors.line_bundles.section.OpenRelativeDimension
-import algebraic_geometry.betti.SmoothDimension
-import algebraic_geometry.foundations.scheme.TranscendenceDimension
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MorphismComponents
+import AlgebraicGeometry.Divisors.LineBundles.Section.OpenRelativeDimension
+import AlgebraicGeometry.Betti.SmoothDimension
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDimension
 
 /-! # Target Component -/
 

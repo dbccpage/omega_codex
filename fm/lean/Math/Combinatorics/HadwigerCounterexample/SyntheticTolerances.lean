@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.GramArrayConcentration
+import Combinatorics.HadwigerCounterexample.GramArrayConcentration
 
 namespace OAI
 

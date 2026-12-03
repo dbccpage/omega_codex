@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiODEPositivity
-import geometry.einstein_four.JacobiDirichletLimit
+import Geometry.EinsteinFour.JacobiODEPositivity
+import Geometry.EinsteinFour.JacobiDirichletLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RegularArcGraph
-import computability.vpvnp.SlotGraph
+import Computability.VPVNP.RegularArcGraph
+import Computability.VPVNP.SlotGraph
 
 /-!
 # Numbering the arcs of a regular expander

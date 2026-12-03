@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierEnergyIntegrable
-import number_theory.cubic_moment.theta.CubicThetaEnergyPoleValue
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierEnergyIntegrable
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyPoleValue
 
 namespace OAI
 

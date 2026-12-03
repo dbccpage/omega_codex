@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiSmoothDual
+import Geometry.RCD.Transport.RenyiSmoothDual
 
 namespace OAI
 

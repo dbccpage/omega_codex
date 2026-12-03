@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.ProjectiveManifoldFinite
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCoordinatesM
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SegreAt
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectiveManifoldFinite
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCoordinatesM
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SegreAt
 
 /-! # Holomorphic Graph At -/
 

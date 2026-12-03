@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamContractionNative
-import computability.border_vnp.TeamContractionPaths
-import computability.border_vnp.TeamSiteProcessor
+import Computability.BorderVNP.TeamContractionNative
+import Computability.BorderVNP.TeamContractionPaths
+import Computability.BorderVNP.TeamSiteProcessor
 
 /-! # Signed contraction of the actual compiled team processor
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianControlledRows
-import measure_theory.falconer.slicing.GaussianIncidenceAverage
+import MeasureTheory.Falconer.Slicing.GaussianControlledRows
+import MeasureTheory.Falconer.Slicing.GaussianIncidenceAverage
 
 namespace OAI
 

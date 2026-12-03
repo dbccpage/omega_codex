@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.FanCoordinates
-import geometry.weak_mtw.geodesics.EnergyFirstVariation
+import Geometry.WeakMTW.Coordinates.FanCoordinates
+import Geometry.WeakMTW.Geodesics.EnergyFirstVariation
 
 namespace OAI
 

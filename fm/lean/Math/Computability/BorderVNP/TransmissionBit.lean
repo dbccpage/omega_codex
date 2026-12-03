@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionISA
-import computability.border_vnp.DiagonalResidueRAMSteps
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.TransmissionISA
+import Computability.BorderVNP.DiagonalResidueRAMSteps
+import Computability.BorderVNP.RoutingISANatural
 
 /-! # Actual word reads and writes for each transmission bit -/
 

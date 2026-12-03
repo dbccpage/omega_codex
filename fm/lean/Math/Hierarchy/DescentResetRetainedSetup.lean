@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRetainedMixer
-import hierarchy.DescentResetRetainedDecoder
-import hierarchy.DescentResetNodeBooks
+import Hierarchy.DescentResetRetainedMixer
+import Hierarchy.DescentResetRetainedDecoder
+import Hierarchy.DescentResetNodeBooks
 
 namespace OAI
 /-! # One fixed native reset program for immutable argument words and local private names -/

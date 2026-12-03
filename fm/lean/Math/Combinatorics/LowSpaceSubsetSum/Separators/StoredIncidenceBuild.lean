@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredPrefixFilter
-import combinatorics.low_space_subset_sum.separators.SeparatorStoredMasks
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredPrefixFilter
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorStoredMasks
 
 namespace OAI
 

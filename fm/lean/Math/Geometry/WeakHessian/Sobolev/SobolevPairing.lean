@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.GlobalCheegerEnergyReal
-import geometry.weak_hessian.calculus.NormLpSqIntegral
-import geometry.weak_hessian.calculus.FormLimits
+import Geometry.WeakHessian.Sobolev.GlobalCheegerEnergyReal
+import Geometry.WeakHessian.Calculus.NormLpSqIntegral
+import Geometry.WeakHessian.Calculus.FormLimits
 
 namespace OAI
 

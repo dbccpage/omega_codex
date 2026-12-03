@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.SupportedCompiler
-import combinatorics.matching_count.machines.BoolPostCompiler
+import Combinatorics.MatchingCount.Machines.SupportedCompiler
+import Combinatorics.MatchingCount.Machines.BoolPostCompiler
 
 namespace OAI
 

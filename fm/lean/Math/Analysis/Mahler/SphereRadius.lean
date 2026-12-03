@@ -1,5 +1,5 @@
-import analysis.mahler.HemisphereJacobian
-import analysis.mahler.PunctureCutoff
+import Analysis.Mahler.HemisphereJacobian
+import Analysis.Mahler.PunctureCutoff
 
 namespace OAI
 

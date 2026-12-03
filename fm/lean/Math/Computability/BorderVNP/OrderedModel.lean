@@ -1,4 +1,4 @@
-import computability.border_vnp.Model
+import Computability.BorderVNP.Model
 import Mathlib.Algebra.FreeMonoid.Basic
 import Mathlib.Algebra.MonoidAlgebra.Basic
 import Mathlib.GroupTheory.Perm.Sign

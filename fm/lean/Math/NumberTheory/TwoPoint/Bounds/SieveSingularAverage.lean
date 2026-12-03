@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.SievePrimeSubsets
-import number_theory.two_point.bounds.SieveSingularLocal
-import number_theory.two_point.bounds.SieveDivisorAverage
+import NumberTheory.TwoPoint.Bounds.SievePrimeSubsets
+import NumberTheory.TwoPoint.Bounds.SieveSingularLocal
+import NumberTheory.TwoPoint.Bounds.SieveDivisorAverage
 
 namespace OAI
 

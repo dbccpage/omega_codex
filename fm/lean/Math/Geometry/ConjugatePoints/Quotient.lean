@@ -1,4 +1,4 @@
-import geometry.conjugate_points.Basic
+import Geometry.ConjugatePoints.Basic
 
 namespace OAI
 

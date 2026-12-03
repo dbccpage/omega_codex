@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.complex_multiplication.cm.ImaginaryElement
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.ComplexMultiplication.CM.ImaginaryElement
 
 /-! # Rational Negative Line -/
 

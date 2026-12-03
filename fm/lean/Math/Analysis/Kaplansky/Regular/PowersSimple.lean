@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.PowersAveraging
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.PowersAveraging
 
 namespace OAI
 

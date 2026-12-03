@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.FlexibleAngularRoot
-import measure_theory.falconer.estimates.TwoPolicyEnergy
+import MeasureTheory.Falconer.Angular.FlexibleAngularRoot
+import MeasureTheory.Falconer.Estimates.TwoPolicyEnergy
 
 namespace OAI
 

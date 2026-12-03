@@ -1,7 +1,7 @@
-import computability.border_vnp.FragmentRows
-import computability.border_vnp.RoutingISASignedReaderArena
-import computability.border_vnp.FiniteEvaluatorCubeHostDest
-import computability.border_vnp.RoutingISACubeArenaPreserveGroups
+import Computability.BorderVNP.FragmentRows
+import Computability.BorderVNP.RoutingISASignedReaderArena
+import Computability.BorderVNP.FiniteEvaluatorCubeHostDest
+import Computability.BorderVNP.RoutingISACubeArenaPreserveGroups
 
 /-! # The sparse fragment emitter in the signed cell and cube allocation
 

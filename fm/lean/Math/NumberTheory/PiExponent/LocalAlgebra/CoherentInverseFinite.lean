@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CoherentProjectiveFinite
-import number_theory.pi_exponent.geometry.LineBundleInverse
+import NumberTheory.PiExponent.Geometry.CoherentProjectiveFinite
+import NumberTheory.PiExponent.Geometry.LineBundleInverse
 
 namespace OAI
 

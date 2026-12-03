@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalChronologicalIssue
-import hierarchy.DescentTerminalPositionGather
-import hierarchy.DescentTerminalVertexFields
+import Hierarchy.DescentTerminalChronologicalIssue
+import Hierarchy.DescentTerminalPositionGather
+import Hierarchy.DescentTerminalVertexFields
 
 namespace OAI
 /-! # Reading chronological leaf codes from booked position rows -/

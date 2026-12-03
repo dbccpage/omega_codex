@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveLogDerivative
+import NumberTheory.TwoPointCorrelations.ModFiveLogDerivative
 
 namespace OAI
 

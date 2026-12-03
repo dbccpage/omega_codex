@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.gaussian.DensityJump
+import Probability.SKValue.Gaussian.DensityJump
 
 namespace OAI
 

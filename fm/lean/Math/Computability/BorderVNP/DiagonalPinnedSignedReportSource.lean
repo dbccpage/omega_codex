@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedProfileReportRows
-import computability.border_vnp.DiagonalRoutedReceivingOwner
+import Computability.BorderVNP.DiagonalSignedProfileReportRows
+import Computability.BorderVNP.DiagonalRoutedReceivingOwner
 
 /-! # Physical selected-row source agreement on the actual pinned signed route -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFresnelCoefficient
+import NumberTheory.Ostmann.Quadratic.QuadraticFresnelCoefficient
 
 namespace OAI
 

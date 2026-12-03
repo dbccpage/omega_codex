@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalSmoothCech
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalTotalMap
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalSmoothCech
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalTotalMap
 
 /-! # Rational Smooth Cech Augmentation -/
 

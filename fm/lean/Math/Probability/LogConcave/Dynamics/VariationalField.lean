@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.dynamics.Truncated
+import Probability.LogConcave.Dynamics.Truncated
 
 namespace OAI
 

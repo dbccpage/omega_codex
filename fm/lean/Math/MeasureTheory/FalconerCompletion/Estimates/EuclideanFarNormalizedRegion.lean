@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.EuclideanFarKernelRegionPartition
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanFarKernelRegionPartition
 
 namespace OAI
 

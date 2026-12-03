@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TensorDevelopment
+import Analysis.Commutator.TensorDevelopment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevMaximum
-import analysis.conductivity.sobolev.SobolevSmoothTests
+import Analysis.Conductivity.Sobolev.SobolevMaximum
+import Analysis.Conductivity.Sobolev.SobolevSmoothTests
 
 namespace OAI
 

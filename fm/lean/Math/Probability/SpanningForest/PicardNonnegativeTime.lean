@@ -1,5 +1,5 @@
-import probability.spanning_forest.PicardSolution
-import probability.spanning_forest.PicardUniqueness
+import Probability.SpanningForest.PicardSolution
+import Probability.SpanningForest.PicardUniqueness
 
 namespace OAI
 

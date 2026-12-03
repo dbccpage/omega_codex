@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.MultiplicationInfiniteCover
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicationInfiniteCover
 
 /-! # Infinite Multiplication Overlap -/
 

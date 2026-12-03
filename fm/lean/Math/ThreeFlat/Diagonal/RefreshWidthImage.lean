@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshWidthNative
-import three_flat.diagonal.RefreshImageScan
+import ThreeFlat.Diagonal.RefreshWidthNative
+import ThreeFlat.Diagonal.RefreshImageScan
 
 namespace OAI
 /-! # The source-major width array equals the actual histogram successor -/

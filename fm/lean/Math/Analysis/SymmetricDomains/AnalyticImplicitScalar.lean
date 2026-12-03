@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.PolynomialIntegralCoordinates
+import Analysis.SymmetricDomains.PolynomialIntegralCoordinates
 
 namespace OAI
 

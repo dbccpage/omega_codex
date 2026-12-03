@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedReceiptCuts
-import hierarchy.TaggedWideParentSiteFrame
+import Hierarchy.TaggedWideFundedReceiptCuts
+import Hierarchy.TaggedWideParentSiteFrame
 
 namespace OAI
 /-! # The private widths and decoded plane of the paid calendar frame -/

@@ -1,5 +1,5 @@
-import probability.sat_computability.EffectiveTrialValues
-import probability.sat_computability.UpperCertificates
+import Probability.SATComputability.EffectiveTrialValues
+import Probability.SATComputability.UpperCertificates
 
 namespace OAI
 

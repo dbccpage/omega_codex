@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.partitions.ActualBoxFourSum
-import number_theory.jacobsthal.primes.BoundedEdgeHighPrimes
-import number_theory.jacobsthal.primes.PaperMissingPrimeWindow
-import number_theory.jacobsthal.probability.PaperSubsetTagEvent
+import NumberTheory.Jacobsthal.Partitions.ActualBoxFourSum
+import NumberTheory.Jacobsthal.Primes.BoundedEdgeHighPrimes
+import NumberTheory.Jacobsthal.Primes.PaperMissingPrimeWindow
+import NumberTheory.Jacobsthal.Probability.PaperSubsetTagEvent
 
 namespace OAI
 

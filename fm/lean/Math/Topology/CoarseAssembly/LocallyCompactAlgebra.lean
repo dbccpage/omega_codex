@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RoeLocalCompactness
+import Topology.CoarseAssembly.RoeLocalCompactness
 import Mathlib.Analysis.CStarAlgebra.Basic
 
 namespace OAI

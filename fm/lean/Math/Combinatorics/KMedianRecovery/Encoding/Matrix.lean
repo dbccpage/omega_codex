@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.FacePoint
-import combinatorics.k_median_recovery.recovery.CommonDen
+import Combinatorics.KMedianRecovery.Recovery.FacePoint
+import Combinatorics.KMedianRecovery.Recovery.CommonDen
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Estimates
+import Analysis.PDE.Dirichlet.Estimates
 
 open Filter Set
 open scoped Topology

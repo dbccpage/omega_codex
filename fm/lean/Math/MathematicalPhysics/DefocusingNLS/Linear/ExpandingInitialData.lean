@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalTrajectory
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalTrajectory
 
 namespace OAI
 

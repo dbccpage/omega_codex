@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.ReflectedCircleImages
-import analysis.circle_domains.topology.HomeomorphRoundDiskImage
+import Analysis.CircleDomains.Reflection.ReflectedCircleImages
+import Analysis.CircleDomains.Topology.HomeomorphRoundDiskImage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.FreeParameters
+import RingTheory.BassTrace.FreeParameters
 
 namespace OAI
 

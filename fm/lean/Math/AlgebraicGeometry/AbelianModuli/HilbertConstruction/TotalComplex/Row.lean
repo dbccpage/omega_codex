@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.CycleNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.HorizontalEdge
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.CycleNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.HorizontalEdge
 
 /-! # Row -/
 

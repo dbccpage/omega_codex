@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.TimePaste
-import analysis.ancient_flat.evolution.TraceFour
+import Analysis.AncientFlat.Evolution.TimePaste
+import Analysis.AncientFlat.Evolution.TraceFour
 
 namespace OAI
 noncomputable section

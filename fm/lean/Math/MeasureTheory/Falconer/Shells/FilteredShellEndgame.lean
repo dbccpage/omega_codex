@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FilteredLimit
-import measure_theory.falconer.shells.MonotoneShellCriterion
+import MeasureTheory.Falconer.Estimates.FilteredLimit
+import MeasureTheory.Falconer.Shells.MonotoneShellCriterion
 
 namespace OAI
 

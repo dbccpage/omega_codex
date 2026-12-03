@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalExternalSewNormalized
-import computability.border_vnp.DiagonalExternalSewFactoryRetention
-import computability.border_vnp.DiagonalExternalSewEpoch
-import computability.border_vnp.DiagonalSpecializedDenseSiteEpoch
-import computability.border_vnp.PackedDenseFactory
+import Computability.BorderVNP.DiagonalExternalSewNormalized
+import Computability.BorderVNP.DiagonalExternalSewFactoryRetention
+import Computability.BorderVNP.DiagonalExternalSewEpoch
+import Computability.BorderVNP.DiagonalSpecializedDenseSiteEpoch
+import Computability.BorderVNP.PackedDenseFactory
 
 /-! # Site ancestry on the actual dense site schedule and every outer branch -/
 

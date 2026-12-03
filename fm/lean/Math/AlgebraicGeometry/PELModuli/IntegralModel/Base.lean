@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Open
-import arithmetic_geometry.models.IntegerBase
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Open
+import ArithmeticGeometry.Models.IntegerBase
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.Basic.Complex.Basic
 

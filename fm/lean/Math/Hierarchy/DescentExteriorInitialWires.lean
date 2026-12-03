@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorContent
-import hierarchy.DescentExteriorPublicPins
+import Hierarchy.DescentExteriorContent
+import Hierarchy.DescentExteriorPublicPins
 
 namespace OAI
 /-! # The exact constant, external, and shared witness pins of the exterior memory image -/

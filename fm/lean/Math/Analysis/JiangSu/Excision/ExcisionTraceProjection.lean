@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.matrix_algebras.FamilyProjectionLiftTraces
-import analysis.jiang_su.excision.PureStateSmallExcision
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.MatrixAlgebras.FamilyProjectionLiftTraces
+import Analysis.JiangSu.Excision.PureStateSmallExcision
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.SphericalMeanLimitBarrier
-import analysis.coulomb_ionization.field_analysis.WeakHarmonicRegularityBarrier
+import Analysis.CoulombIonization.RadialBounds.SphericalMeanLimitBarrier
+import Analysis.CoulombIonization.FieldAnalysis.WeakHarmonicRegularityBarrier
 
 namespace OAI
 

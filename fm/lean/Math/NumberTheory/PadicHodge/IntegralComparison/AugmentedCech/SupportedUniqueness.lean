@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.supported.LiftUniqueness
-import number_theory.padic_hodge.integral_comparison.TotalKernelHomRows
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechForget
+import NumberTheory.PadicHodge.IntegralComparison.Supported.LiftUniqueness
+import NumberTheory.PadicHodge.IntegralComparison.TotalKernelHomRows
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechForget
 
 /-! # Supported Uniqueness -/
 

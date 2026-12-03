@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FullPrimeNormRange
+import NumberTheory.CubicMoment.Estimates.FullPrimeNormRange
 
 namespace OAI
 

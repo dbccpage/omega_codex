@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.LayerFrontierGeometry
-import probability.unimodular_percolation.clusters.KernelMoments
+import Probability.BenjaminiSchramm.LayerFrontierGeometry
+import Probability.UnimodularPercolation.Clusters.KernelMoments
 
 namespace OAI
 

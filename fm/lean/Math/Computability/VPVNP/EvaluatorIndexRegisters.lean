@@ -1,8 +1,8 @@
-import computability.vpvnp.EvaluatorMatrixStep
-import computability.vpvnp.EvaluatorSafetyTransfer
-import computability.vpvnp.EvaluatorRadixDivision
-import computability.vpvnp.SliceArithmeticCallClear
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.EvaluatorMatrixStep
+import Computability.VPVNP.EvaluatorSafetyTransfer
+import Computability.VPVNP.EvaluatorRadixDivision
+import Computability.VPVNP.SliceArithmeticCallClear
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # The basis index registers of the evaluator

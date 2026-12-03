@@ -1,4 +1,4 @@
-import analysis.pde.concentration.packet.Comparison
+import Analysis.PDE.Concentration.Packet.Comparison
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

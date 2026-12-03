@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ExecutionLeafBounded
-import algorithms.subexponential_sat.sqrt_log.ExecutionLeaf
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionLeafBounded
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionLeaf
 
 namespace OAI.Algorithms
 

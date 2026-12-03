@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.RingSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.RingSectionBasis
 
 /-! # Sections -/
 

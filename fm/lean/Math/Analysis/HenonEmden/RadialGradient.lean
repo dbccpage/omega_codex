@@ -1,4 +1,4 @@
-import analysis.henon_emden.RadialKernel
+import Analysis.HenonEmden.RadialKernel
 
 namespace OAI
 

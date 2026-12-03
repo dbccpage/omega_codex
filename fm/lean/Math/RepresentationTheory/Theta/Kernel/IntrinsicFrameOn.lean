@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicPositionProjection
-import representation_theory.theta.kernel.IntrinsicCompactFrameComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicPositionProjection
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactFrameComparison
 
 /-! # Intrinsic Frame On -/
 

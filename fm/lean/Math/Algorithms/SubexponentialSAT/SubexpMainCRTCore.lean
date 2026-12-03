@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCRTPreparation
-import algorithms.subexponential_sat.SubexpProcedureCompose
-import algorithms.subexponential_sat.SubexpMainDecode
-import algorithms.subexponential_sat.SubexpPreparedSetupBounds
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCRTPreparation
+import Algorithms.SubexponentialSAT.SubexpProcedureCompose
+import Algorithms.SubexponentialSAT.SubexpMainDecode
+import Algorithms.SubexponentialSAT.SubexpPreparedSetupBounds
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

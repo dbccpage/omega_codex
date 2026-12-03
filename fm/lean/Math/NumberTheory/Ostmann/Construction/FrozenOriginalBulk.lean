@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FrozenNonbulkPrior
-import number_theory.ostmann.construction.OriginalBulkExpectation
-import number_theory.ostmann.arithmetic.BulkLogContinuity
+import NumberTheory.Ostmann.Construction.FrozenNonbulkPrior
+import NumberTheory.Ostmann.Construction.OriginalBulkExpectation
+import NumberTheory.Ostmann.Arithmetic.BulkLogContinuity
 
 namespace OAI
 

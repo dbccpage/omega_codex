@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.CechNormalization
-import ring_theory.multiplicity.ReesExceptionalSquare
-import ring_theory.multiplicity.ReesUlrichCech
+import RingTheory.Multiplicity.CechNormalization
+import RingTheory.Multiplicity.ReesExceptionalSquare
+import RingTheory.Multiplicity.ReesUlrichCech
 
 namespace OAI
 

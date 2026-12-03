@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.assembly.prepare.Sheet
-import linear_algebra.matrix_exponent.assembly.prepare.Parcel
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Sheet
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
 
 /-! # Recovering occupied rows and their ranks -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LocalBoostedAlmostPeriods
+import Combinatorics.Progressions.Estimates.LocalBoostedAlmostPeriods
 
 namespace OAI
 

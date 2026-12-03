@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PlanarPacketFamily
-import analysis.lipschitz_hilbert.fourier.SchwartzDilation
-import analysis.lipschitz_hilbert.estimates.HorizontalDilation
+import Analysis.LipschitzHilbert.Packets.PlanarPacketFamily
+import Analysis.LipschitzHilbert.Fourier.SchwartzDilation
+import Analysis.LipschitzHilbert.Estimates.HorizontalDilation
 
 namespace OAI
 

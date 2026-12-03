@@ -1,6 +1,6 @@
-import combinatorics.ryser.line_cover.Definitions
-import combinatorics.ryser.line_cover.DeletionDefinitions
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.LineCover.Definitions
+import Combinatorics.Ryser.LineCover.DeletionDefinitions
+import Combinatorics.Ryser.Probability.Product
 
 namespace OAI
 

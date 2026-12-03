@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.BaseComplex
-import number_theory.padic_hodge.integral_comparison.smooth_witt.WittFrame
-import number_theory.padic_hodge.integral_comparison.relative_frame.ComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseComplex
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.WittFrame
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.ComplexMap
 
 /-! # Frame Complex -/
 

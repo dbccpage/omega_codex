@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientPadic
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicTensorDensity
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoefficientVectorCoordinates
-import representation_theory.hecke.radial_dilation.SplitScalarCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicTensorDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoefficientVectorCoordinates
+import RepresentationTheory.Hecke.RadialDilation.SplitScalarCoordinates
 
 /-! # Split Coordinates -/
 

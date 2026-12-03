@@ -1,9 +1,9 @@
 import Mathlib.LinearAlgebra.Basis.VectorSpace
-import combinatorics.progressions.dynamics.SparseGeneratorBudget
-import combinatorics.progressions.estimates.BoundedQuotientFunctional
-import combinatorics.progressions.estimates.StepDropTerminalContainment
-import combinatorics.progressions.geometry.SubmoduleQuotientCoordinates
-import combinatorics.progressions.polynomial.FreeDegreeRankAdaptedBounds
+import Combinatorics.Progressions.Dynamics.SparseGeneratorBudget
+import Combinatorics.Progressions.Estimates.BoundedQuotientFunctional
+import Combinatorics.Progressions.Estimates.StepDropTerminalContainment
+import Combinatorics.Progressions.Geometry.SubmoduleQuotientCoordinates
+import Combinatorics.Progressions.Polynomial.FreeDegreeRankAdaptedBounds
 
 namespace OAI
 

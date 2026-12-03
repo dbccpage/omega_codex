@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.RowMerge
+import Combinatorics.LowSpaceSubsetSum.Streams.RowMerge
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Multiset.AddSub
 

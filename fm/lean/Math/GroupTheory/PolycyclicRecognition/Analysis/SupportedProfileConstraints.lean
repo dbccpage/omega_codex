@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.OccupationWeakLimit
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationWeakLimit
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductOrbitMarginals
-import analysis.irrational_rotation.analysis.RealDensityLp
+import Analysis.IrrationalRotation.Product.ProductOrbitMarginals
+import Analysis.IrrationalRotation.Analysis.RealDensityLp
 
 namespace OAI
 

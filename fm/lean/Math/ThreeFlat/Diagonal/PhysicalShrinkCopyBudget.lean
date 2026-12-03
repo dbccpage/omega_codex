@@ -1,9 +1,9 @@
-import three_flat.diagonal.PhysicalShrinkCopies
-import three_flat.diagonal.PhysicalStateWidth
-import three_flat.diagonal.BlockEnergyPotential
-import three_flat.diagonal.PhysicalStageShrink
-import three_flat.diagonal.CompressorScanCost
-import three_flat.diagonal.CompressorDemandOrdinal
+import ThreeFlat.Diagonal.PhysicalShrinkCopies
+import ThreeFlat.Diagonal.PhysicalStateWidth
+import ThreeFlat.Diagonal.BlockEnergyPotential
+import ThreeFlat.Diagonal.PhysicalStageShrink
+import ThreeFlat.Diagonal.CompressorScanCost
+import ThreeFlat.Diagonal.CompressorDemandOrdinal
 
 namespace OAI
 /-! # Total and local work of the selected motif scores in a binary shrink -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.CertificateRows
-import analysis.laughlin_fock.IntegerCoupling
+import Analysis.LaughlinFock.CertificateRows
+import Analysis.LaughlinFock.IntegerCoupling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodSquares
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodSquares
 
 /-! # Real Period Coe -/
 

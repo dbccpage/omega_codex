@@ -1,6 +1,6 @@
-import probability.free_ising.trees.PathCylinders
-import probability.free_ising.trees.RootedBroadcast
-import probability.free_ising.trees.Shells
+import Probability.FreeIsing.Trees.PathCylinders
+import Probability.FreeIsing.Trees.RootedBroadcast
+import Probability.FreeIsing.Trees.Shells
 
 namespace OAI
 

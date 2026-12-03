@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphDerivativeBounds
+import MeasureTheory.Falconer.Graphs.GraphDerivativeBounds
 
 namespace OAI
 

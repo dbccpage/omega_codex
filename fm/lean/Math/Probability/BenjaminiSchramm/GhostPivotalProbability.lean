@@ -1,7 +1,7 @@
-import probability.benjamini_schramm.GhostPivotalGeometry
-import probability.benjamini_schramm.GhostPivotalBound
-import probability.benjamini_schramm.PivotalExposure
-import probability.benjamini_schramm.PhaseInput
+import Probability.BenjaminiSchramm.GhostPivotalGeometry
+import Probability.BenjaminiSchramm.GhostPivotalBound
+import Probability.BenjaminiSchramm.PivotalExposure
+import Probability.BenjaminiSchramm.PhaseInput
 
 namespace OAI
 

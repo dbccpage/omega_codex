@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.RAMWork
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.RAMWork
 
 /-!
 # Native RAM ranks for ordered incidence slots

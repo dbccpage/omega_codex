@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.ClosedFamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.ClosedFamilyBaseChange
 
 /-! # Classifier Naturality -/
 

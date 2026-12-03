@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.UpperUnipotentBlockRetraction
-import number_theory.arithmetic_groups.lattices.weight.BlockDiagonalCommutation
-import number_theory.arithmetic_groups.lattices.split.ExponentialMatrixChamber
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnipotentBlockRetraction
+import NumberTheory.ArithmeticGroups.Lattices.Weight.BlockDiagonalCommutation
+import NumberTheory.ArithmeticGroups.Lattices.Split.ExponentialMatrixChamber
 
 /-! # Zero Weight Block Centralizer -/
 

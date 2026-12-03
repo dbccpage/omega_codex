@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ComplexPolarDifferential
-import analysis.circle_domains.sobolev.PolarAnnulusIntegral
-import analysis.circle_domains.topology.RoundCircleParametrization
+import Analysis.CircleDomains.Sobolev.ComplexPolarDifferential
+import Analysis.CircleDomains.Sobolev.PolarAnnulusIntegral
+import Analysis.CircleDomains.Topology.RoundCircleParametrization
 
 namespace OAI
 

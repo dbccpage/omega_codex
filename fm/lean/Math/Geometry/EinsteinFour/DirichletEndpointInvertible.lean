@@ -1,4 +1,4 @@
-import geometry.einstein_four.DirichletVectorSequence
+import Geometry.EinsteinFour.DirichletVectorSequence
 
 namespace OAI
 

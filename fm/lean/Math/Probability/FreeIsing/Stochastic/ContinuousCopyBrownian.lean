@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.ContinuousNoiseSplit
+import Probability.FreeIsing.Gaussian.ContinuousNoiseSplit
 
 namespace OAI
 

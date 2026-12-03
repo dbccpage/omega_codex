@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.Conditional
-import analysis.bounded_hochschild.OperatorTransport
+import Analysis.BoundedHochschild.Conditional
+import Analysis.BoundedHochschild.OperatorTransport
 
 namespace OAI
 

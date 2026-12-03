@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.CylinderAssociativity
+import CategoryTheory.Thomason.CylinderAssociativity
 
 namespace OAI
 

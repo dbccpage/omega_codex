@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PathPattern
-import combinatorics.triangle_removal.embeddings.PathBirthIndex
-import combinatorics.triangle_removal.process.RootClosers
+import Combinatorics.TriangleRemoval.Process.PathPattern
+import Combinatorics.TriangleRemoval.Embeddings.PathBirthIndex
+import Combinatorics.TriangleRemoval.Process.RootClosers
 
 namespace OAI
 

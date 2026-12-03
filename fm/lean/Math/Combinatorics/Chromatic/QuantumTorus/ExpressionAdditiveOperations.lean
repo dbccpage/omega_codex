@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularAnchorProjection
-import combinatorics.chromatic.quantum_torus.OrdinaryExpressionNaturality
+import Combinatorics.Chromatic.Walls.TriangularAnchorProjection
+import Combinatorics.Chromatic.QuantumTorus.OrdinaryExpressionNaturality
 
 namespace OAI
 

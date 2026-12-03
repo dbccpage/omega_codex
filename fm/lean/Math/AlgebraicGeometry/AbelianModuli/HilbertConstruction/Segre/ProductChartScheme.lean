@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ChartProductAlgebra
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProductChartCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ProductProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ChartProductAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProductChartCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ProductProjections
 
 /-! # Product Chart Scheme -/
 

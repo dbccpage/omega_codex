@@ -1,5 +1,5 @@
-import probability.diluted_spin.MeasurableProjector
-import probability.diluted_spin.PrefixProjection
+import Probability.DilutedSpin.MeasurableProjector
+import Probability.DilutedSpin.PrefixProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.KanTowers
+import CategoryTheory.Thomason.KanTowers
 
 namespace OAI
 

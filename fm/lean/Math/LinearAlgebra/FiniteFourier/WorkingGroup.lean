@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.WorkingLengths
-import linear_algebra.finite_fourier.WorkingCapacity
+import LinearAlgebra.FiniteFourier.WorkingLengths
+import LinearAlgebra.FiniteFourier.WorkingCapacity
 
 /-! # A common extension for the Fourier transforms within one group of axes -/
 

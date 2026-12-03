@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.frame.NormalizationNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.NormalizationNaturality
 
 /-! # Constant Family Frame Rigidity -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.IntegralTransport
-import probability.free_ising.conditioning.Copies
+import Probability.FreeIsing.Brownian.IntegralTransport
+import Probability.FreeIsing.Conditioning.Copies
 
 namespace OAI
 

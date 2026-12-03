@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetSteps
-import computability.border_vnp.CellPrefixLexical
+import Computability.BorderVNP.CellGadgetSteps
+import Computability.BorderVNP.CellPrefixLexical
 
 /-! # Lexical index bounds for repeated one-copy factors -/
 

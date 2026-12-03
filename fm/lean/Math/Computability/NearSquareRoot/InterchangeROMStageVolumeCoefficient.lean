@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageCompute
-import computability.near_square_root.InterchangeROMStageTableEffective
+import Computability.NearSquareRoot.InterchangeROMStageCompute
+import Computability.NearSquareRoot.InterchangeROMStageTableEffective
 
 /-! # Computable bounds over the finite rectangle stage
 

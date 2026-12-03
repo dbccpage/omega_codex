@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.necessity.CompactContinuation
-import geometry.ball_packing.necessity.DensityMaps
+import Geometry.BallPacking.Necessity.CompactContinuation
+import Geometry.BallPacking.Necessity.DensityMaps
 
 namespace OAI
 

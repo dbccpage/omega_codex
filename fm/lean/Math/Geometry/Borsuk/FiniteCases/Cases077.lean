@@ -1,19 +1,19 @@
 import Mathlib
-import geometry.borsuk.finite_cases.Cases003
-import geometry.borsuk.finite_cases.Cases012
-import geometry.borsuk.finite_cases.Cases020
-import geometry.borsuk.finite_cases.Cases023
-import geometry.borsuk.finite_cases.Cases025
-import geometry.borsuk.finite_cases.Cases026
-import geometry.borsuk.finite_cases.Cases043
-import geometry.borsuk.finite_cases.Cases058
-import geometry.borsuk.finite_cases.Cases059
-import geometry.borsuk.finite_cases.Cases062
-import geometry.borsuk.finite_cases.Cases064
-import geometry.borsuk.finite_cases.Cases066
-import geometry.borsuk.finite_cases.Cases074
-import geometry.borsuk.finite_cases.Cases075
-import geometry.borsuk.finite_cases.Cases076
+import Geometry.Borsuk.FiniteCases.Cases003
+import Geometry.Borsuk.FiniteCases.Cases012
+import Geometry.Borsuk.FiniteCases.Cases020
+import Geometry.Borsuk.FiniteCases.Cases023
+import Geometry.Borsuk.FiniteCases.Cases025
+import Geometry.Borsuk.FiniteCases.Cases026
+import Geometry.Borsuk.FiniteCases.Cases043
+import Geometry.Borsuk.FiniteCases.Cases058
+import Geometry.Borsuk.FiniteCases.Cases059
+import Geometry.Borsuk.FiniteCases.Cases062
+import Geometry.Borsuk.FiniteCases.Cases064
+import Geometry.Borsuk.FiniteCases.Cases066
+import Geometry.Borsuk.FiniteCases.Cases074
+import Geometry.Borsuk.FiniteCases.Cases075
+import Geometry.Borsuk.FiniteCases.Cases076
 
 namespace OAI
 

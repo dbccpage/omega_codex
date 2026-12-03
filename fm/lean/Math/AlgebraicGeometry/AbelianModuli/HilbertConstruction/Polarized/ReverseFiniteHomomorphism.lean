@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.ReverseHomomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.MultiplicationFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FiniteSourceCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.ReverseHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.MultiplicationFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FiniteSourceCover
 
 /-! # Reverse Finite Homomorphism -/
 

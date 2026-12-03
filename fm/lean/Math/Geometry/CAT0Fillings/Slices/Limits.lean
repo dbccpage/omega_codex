@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.Superlevels
-import geometry.cat0_fillings.currents.WeakMeasures
+import Geometry.CAT0Fillings.Slicing.Superlevels
+import Geometry.CAT0Fillings.Currents.WeakMeasures
 
 namespace OAI
 

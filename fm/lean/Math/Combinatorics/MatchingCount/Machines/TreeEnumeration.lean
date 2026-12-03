@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.TreeGeometry
-import combinatorics.matching_count.machines.TreeLabelCorrect
+import Combinatorics.MatchingCount.Graphs.TreeGeometry
+import Combinatorics.MatchingCount.Machines.TreeLabelCorrect
 
 namespace OAI
 

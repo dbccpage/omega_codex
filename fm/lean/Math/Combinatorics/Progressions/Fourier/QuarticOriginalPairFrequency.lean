@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticPairComparison
+import Combinatorics.Progressions.Estimates.QuarticPairComparison
 
 namespace OAI
 

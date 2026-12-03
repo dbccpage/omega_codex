@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.FiniteLinearity
-import geometry.nodal_sets.waves.LocalCompactWaves
+import Geometry.NodalSets.Elliptic.FiniteLinearity
+import Geometry.NodalSets.Waves.LocalCompactWaves
 
 namespace OAI
 

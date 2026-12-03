@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedSpokeDirections
-import combinatorics.crossing.TangentTrackIdentity
+import Combinatorics.Crossing.TruncatedSpokeDirections
+import Combinatorics.Crossing.TangentTrackIdentity
 
 namespace OAI
 

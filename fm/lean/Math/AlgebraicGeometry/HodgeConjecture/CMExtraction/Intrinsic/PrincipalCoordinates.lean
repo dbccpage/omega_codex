@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FilledLattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.LocalCongruence
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PrincipalBasis
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrincipalCoordinateGluing
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FilledLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.LocalCongruence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PrincipalBasis
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrincipalCoordinateGluing
 
 /-! # Principal Coordinates -/
 

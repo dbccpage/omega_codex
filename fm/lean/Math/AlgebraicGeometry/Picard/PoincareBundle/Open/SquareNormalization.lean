@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.open.SquareBaseChange
-import algebraic_geometry.picard.poincare_bundle.cech.MateNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Open.SquareBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.MateNormalization
 
 /-! # Square Normalization -/
 

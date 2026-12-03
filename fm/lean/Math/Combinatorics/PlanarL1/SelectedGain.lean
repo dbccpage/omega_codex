@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.SecondaryGain
+import Combinatorics.PlanarL1.SecondaryGain
 
 namespace OAI
 

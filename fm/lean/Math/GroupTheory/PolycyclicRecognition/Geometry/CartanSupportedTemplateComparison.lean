@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanCellProfileComparison
-import group_theory.polycyclic_recognition.geometry.CartanComparisonSchemes
-import group_theory.polycyclic_recognition.geometry.CartanTemplateSupports
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellProfileComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanComparisonSchemes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTemplateSupports
 
 namespace OAI
 

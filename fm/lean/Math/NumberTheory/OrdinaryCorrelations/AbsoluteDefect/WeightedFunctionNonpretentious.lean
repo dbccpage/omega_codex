@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.MovingParameters
-import number_theory.ordinary_correlations.absolute_defect.BilinearPart
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MovingParameters
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BilinearPart
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ClosedGermExtension
+import Analysis.BernoulliCone.ClosedGermExtension
 
 namespace OAI
 

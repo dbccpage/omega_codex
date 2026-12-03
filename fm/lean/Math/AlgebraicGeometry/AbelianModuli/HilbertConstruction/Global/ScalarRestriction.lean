@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarBaseChange
 
 /-! # Scalar Restriction -/
 

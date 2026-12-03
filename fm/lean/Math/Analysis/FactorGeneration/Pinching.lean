@@ -1,4 +1,4 @@
-import analysis.factor_generation.CornerTrace
+import Analysis.FactorGeneration.CornerTrace
 
 namespace OAI
 

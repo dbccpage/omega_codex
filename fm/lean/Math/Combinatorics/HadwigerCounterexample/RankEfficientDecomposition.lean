@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.DerivativeCompression
+import Combinatorics.HadwigerCounterexample.DerivativeCompression
 
 namespace OAI
 

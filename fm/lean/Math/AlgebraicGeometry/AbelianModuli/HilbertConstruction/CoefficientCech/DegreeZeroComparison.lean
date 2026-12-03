@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.DegreeZeroIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.DegreeZeroIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsFunctor
 
 /-! # Degree Zero Comparison -/
 

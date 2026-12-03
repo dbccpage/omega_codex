@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexImage
-import computability.vpvnp.PairPendingArguments
+import Computability.VPVNP.PairVertexImage
+import Computability.VPVNP.PairPendingArguments
 
 /-! # Executing the private geometry, role-dispatch and counter rows -/
 

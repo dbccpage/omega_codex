@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingForwardRows
+import NumberTheory.JointDickman.Counting.CountingForwardRows
 
 namespace OAI
 

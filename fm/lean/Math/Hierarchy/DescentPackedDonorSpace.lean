@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPrivateSpace
-import hierarchy.DescentPackedRegroup
+import Hierarchy.DescentPackedPrivateSpace
+import Hierarchy.DescentPackedRegroup
 
 namespace OAI
 /-! # Shared donor output and private-account source in one disjoint word arena -/

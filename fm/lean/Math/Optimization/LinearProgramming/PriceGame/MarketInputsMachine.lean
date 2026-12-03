@@ -1,6 +1,6 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import computability.quantum_factoring.BitStackListFold
-import optimization.linear_programming.price_game.MarketDenominator
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Computability.QuantumFactoring.BitStackListFold
+import Optimization.LinearProgramming.PriceGame.MarketDenominator
 
 /-! # Binary-stack procedures for clearing the market's denominators -/
 

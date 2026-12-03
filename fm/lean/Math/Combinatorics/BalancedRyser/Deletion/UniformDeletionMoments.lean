@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.UniformDeletionSurvival
-import combinatorics.balanced_ryser.incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Deletion.UniformDeletionSurvival
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.KilledObservable
-import analysis.hard_sphere.path_bounds.VisitPacking
+import Analysis.HardSphere.Geometry.KilledObservable
+import Analysis.HardSphere.PathBounds.VisitPacking
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.SubsetMixture
-import combinatorics.ramsey_five.marking.ReverseMiss
+import Combinatorics.RamseyFive.Entropy.SubsetMixture
+import Combinatorics.RamseyFive.Marking.ReverseMiss
 
 namespace OAI
 

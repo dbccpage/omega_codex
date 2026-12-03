@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.RealCollapseReconstruction
-import computability.degree_rigidity.set_models.WeakNameAvoidance
+import Computability.DegreeRigidity.Representation.RealCollapseReconstruction
+import Computability.DegreeRigidity.SetModels.WeakNameAvoidance
 
 namespace OAI
 

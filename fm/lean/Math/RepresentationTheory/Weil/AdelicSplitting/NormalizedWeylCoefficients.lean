@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.WeakCayleyCoefficients
-import representation_theory.weil.unitary_splitting.CayleyCompositionPhase
-import representation_theory.weil.adelic_splitting.WeylCoefficientTransport
+import RepresentationTheory.Weil.AdelicSplitting.WeakCayleyCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.CayleyCompositionPhase
+import RepresentationTheory.Weil.AdelicSplitting.WeylCoefficientTransport
 
 /-! # Normalized Weyl Coefficients -/
 

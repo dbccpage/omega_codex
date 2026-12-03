@@ -1,4 +1,4 @@
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! The shared output venue charges its current and successor row pitches at their own densities. -/

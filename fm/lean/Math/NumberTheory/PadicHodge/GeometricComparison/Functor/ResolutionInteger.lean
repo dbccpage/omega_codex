@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionTotal
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionTotal
 import Mathlib.Algebra.Homology.Embedding.Extend
 
 /-! # Resolution Integer -/

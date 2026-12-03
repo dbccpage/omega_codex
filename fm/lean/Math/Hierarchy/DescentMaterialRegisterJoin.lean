@@ -1,8 +1,8 @@
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentRawCablePanel
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentRawCablePanel
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! Physically concatenate two packed earlier registers, retaining all written words on either side. -/

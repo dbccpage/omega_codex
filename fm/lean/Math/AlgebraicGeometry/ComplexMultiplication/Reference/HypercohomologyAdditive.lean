@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.HypercohomologyPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.HypercohomologyPullback
 
 /-! # Hypercohomology Additive -/
 

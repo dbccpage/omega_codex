@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.LocalBertiniSection
-import algebraic_geometry.seshadri.projective.QuarticReindex
+import AlgebraicGeometry.Seshadri.Projective.LocalBertiniSection
+import AlgebraicGeometry.Seshadri.Projective.QuarticReindex
 
 namespace OAI
 

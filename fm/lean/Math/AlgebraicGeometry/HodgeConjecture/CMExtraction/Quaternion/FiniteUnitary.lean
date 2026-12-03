@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.LocalUnitary
-import number_theory.quaternion.arithmetic.FiniteAdelicComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.LocalUnitary
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicComparison
 
 /-! # Finite Unitary -/
 

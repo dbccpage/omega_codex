@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkABSliceCalendar
-import computability.vpvnp.CompressorShrinkABSliceReads
-import computability.vpvnp.CompressorSourceObservableFrame
+import Computability.VPVNP.CompressorShrinkABSliceCalendar
+import Computability.VPVNP.CompressorShrinkABSliceReads
+import Computability.VPVNP.CompressorSourceObservableFrame
 
 /-!
 # Progress and footprints of the executed AB calendar

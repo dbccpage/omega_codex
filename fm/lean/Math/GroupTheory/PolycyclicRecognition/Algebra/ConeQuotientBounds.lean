@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanControlledAction
-import group_theory.polycyclic_recognition.algebra.ConeQuotientAutomorphism
-import group_theory.polycyclic_recognition.analysis.ChainProducts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanControlledAction
+import GroupTheory.PolycyclicRecognition.Algebra.ConeQuotientAutomorphism
+import GroupTheory.PolycyclicRecognition.Analysis.ChainProducts
 
 namespace OAI
 

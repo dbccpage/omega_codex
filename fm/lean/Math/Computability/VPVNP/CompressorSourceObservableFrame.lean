@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSourceWalk
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorSourceWalk
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Recovering a write footprint from native replay and an external frame

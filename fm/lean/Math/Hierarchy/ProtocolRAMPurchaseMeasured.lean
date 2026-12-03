@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseShelfRecords
-import hierarchy.ProtocolRAMPurchaseSignedDispatch
-import hierarchy.ProbeAdvisedPurchase
+import Hierarchy.ProtocolRAMPurchaseShelfRecords
+import Hierarchy.ProtocolRAMPurchaseSignedDispatch
+import Hierarchy.ProbeAdvisedPurchase
 
 namespace OAI
 /-! # Readback of the actual stage's native greedy purchase flags

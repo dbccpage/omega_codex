@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.MixedTwistedEuler
-import number_theory.cubic_moment.estimates.MixedPrimitiveFamily
-import number_theory.cubic_moment.estimates.PrimitiveSmoothBound
+import NumberTheory.CubicMoment.Estimates.MixedTwistedEuler
+import NumberTheory.CubicMoment.Estimates.MixedPrimitiveFamily
+import NumberTheory.CubicMoment.Estimates.PrimitiveSmoothBound
 
 namespace OAI
 

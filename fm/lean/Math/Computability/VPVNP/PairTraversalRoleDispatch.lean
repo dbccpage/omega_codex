@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalRoleExecution
-import computability.vpvnp.PairNodeDispatch
+import Computability.VPVNP.PairTraversalRoleExecution
+import Computability.VPVNP.PairNodeDispatch
 
 /-!
 # The native dispatch opcode reads the selected pass's role

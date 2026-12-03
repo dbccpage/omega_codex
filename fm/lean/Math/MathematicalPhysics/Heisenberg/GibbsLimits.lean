@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.BoundedStrip
+import MathematicalPhysics.Heisenberg.BoundedStrip
 
 namespace OAI
 

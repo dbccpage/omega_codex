@@ -1,7 +1,7 @@
-import algebraic_geometry.character_varieties.frames.MarkedFrames
-import algebraic_geometry.character_varieties.frames.FrameTransport
-import algebraic_geometry.character_varieties.frames.PortCoordinates
-import algebraic_geometry.character_varieties.foundation.BandCut
+import AlgebraicGeometry.CharacterVarieties.Frames.MarkedFrames
+import AlgebraicGeometry.CharacterVarieties.Frames.FrameTransport
+import AlgebraicGeometry.CharacterVarieties.Frames.PortCoordinates
+import AlgebraicGeometry.CharacterVarieties.Foundation.BandCut
 
 namespace OAI
 

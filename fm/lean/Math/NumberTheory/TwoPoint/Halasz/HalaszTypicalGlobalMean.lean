@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszTypicalShortMeanSharp
-import number_theory.two_point.halasz.HalaszTypicalGlobal
-import number_theory.two_point.halasz.HalaszDyadicScale
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalShortMeanSharp
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalGlobal
+import NumberTheory.TwoPoint.Halasz.HalaszDyadicScale
 
 namespace OAI
 

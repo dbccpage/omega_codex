@@ -1,5 +1,5 @@
-import computability.vpvnp.DegreeRefresh
-import computability.vpvnp.DegreeRefreshTopology
+import Computability.VPVNP.DegreeRefresh
+import Computability.VPVNP.DegreeRefreshTopology
 
 /-!
 # Widths on the refreshed slots

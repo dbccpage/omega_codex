@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.square_zero.LinearIsomorphisms
+import RepresentationTheory.Theta.Geometric.SquareZero.LinearIsomorphisms
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Square Zero Algebra Comparison -/

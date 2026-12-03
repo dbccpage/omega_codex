@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 
 /-! # Picard -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideRoleScans
-import hierarchy.TaggedWideNamedWidths
+import Hierarchy.TaggedWideRoleScans
+import Hierarchy.TaggedWideNamedWidths
 
 namespace OAI
 

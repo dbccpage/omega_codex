@@ -1,5 +1,5 @@
-import probability.first_passage.BKBinaryRanks
-import probability.first_passage.BKExponentialQuantiles
+import Probability.FirstPassage.BKBinaryRanks
+import Probability.FirstPassage.BKExponentialQuantiles
 
 namespace OAI
 

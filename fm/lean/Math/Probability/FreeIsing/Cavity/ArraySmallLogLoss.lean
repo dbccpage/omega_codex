@@ -1,5 +1,5 @@
-import probability.free_ising.cavity.Array
-import probability.free_ising.estimates.CoupledSmallLogLoss
+import Probability.FreeIsing.Cavity.Array
+import Probability.FreeIsing.Estimates.CoupledSmallLogLoss
 
 namespace OAI
 

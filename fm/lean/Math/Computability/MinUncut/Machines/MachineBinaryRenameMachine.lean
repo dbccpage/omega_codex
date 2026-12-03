@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineBinaryLiteralMachine
-import computability.min_uncut.machines.MachineBinaryParsing
+import Computability.MinUncut.Machines.MachineBinaryLiteralMachine
+import Computability.MinUncut.Machines.MachineBinaryParsing
 
 namespace OAI
 

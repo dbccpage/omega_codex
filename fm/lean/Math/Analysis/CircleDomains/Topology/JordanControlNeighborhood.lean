@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.AnchoredJordanLimits
+import Analysis.CircleDomains.Topology.AnchoredJordanLimits
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

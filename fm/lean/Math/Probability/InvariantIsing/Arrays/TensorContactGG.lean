@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorContactMinimum
-import probability.invariant_ising.arrays.TensorLimitExistence
+import Probability.InvariantIsing.Arrays.TensorContactMinimum
+import Probability.InvariantIsing.Arrays.TensorLimitExistence
 
 namespace OAI
 

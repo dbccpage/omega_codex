@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.WeightedTranslationBufferedCoordinates
+import Combinatorics.Progressions.Geometry.WeightedTranslationBufferedCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.CommonLinearSource
-import number_theory.dirichlet_l.moments.CommonHeightEnvelope
-import number_theory.dirichlet_l.moments.SecondMaskedWindow
+import NumberTheory.DirichletL.Moments.CommonLinearSource
+import NumberTheory.DirichletL.Moments.CommonHeightEnvelope
+import NumberTheory.DirichletL.Moments.SecondMaskedWindow
 
 namespace OAI
 

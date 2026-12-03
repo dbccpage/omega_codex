@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.SliceMeasurability
-import analysis.circle_domains.sobolev.IntegralLineAbsoluteContinuity
+import Analysis.CircleDomains.Probability.SliceMeasurability
+import Analysis.CircleDomains.Sobolev.IntegralLineAbsoluteContinuity
 
 namespace OAI
 

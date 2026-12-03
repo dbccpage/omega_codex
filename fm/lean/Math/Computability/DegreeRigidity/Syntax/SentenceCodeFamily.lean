@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SentenceCode
-import computability.degree_rigidity.syntax.FiniteSatisfactionCertificate
+import Computability.DegreeRigidity.Syntax.SentenceCode
+import Computability.DegreeRigidity.Syntax.FiniteSatisfactionCertificate
 
 namespace OAI
 

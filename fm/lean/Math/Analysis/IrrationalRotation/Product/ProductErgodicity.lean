@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.ProductCharacters
-import analysis.irrational_rotation.product.IndependentRotation
-import analysis.irrational_rotation.sampling.ErgodicCharacterCriterion
+import Analysis.IrrationalRotation.Sampling.ProductCharacters
+import Analysis.IrrationalRotation.Product.IndependentRotation
+import Analysis.IrrationalRotation.Sampling.ErgodicCharacterCriterion
 import Mathlib.Probability.ProductMeasure
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

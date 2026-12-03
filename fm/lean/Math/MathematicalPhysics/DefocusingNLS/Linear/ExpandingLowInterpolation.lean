@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingLowPhysicalEnergy
-import mathematical_physics.defocusing_nls.certificates.LowWeightInterpolation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLowPhysicalEnergy
+import MathematicalPhysics.DefocusingNLS.Certificates.LowWeightInterpolation
 
 namespace OAI
 

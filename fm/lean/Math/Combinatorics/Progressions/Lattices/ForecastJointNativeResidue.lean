@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.ForecastSpatialCharacterSplit
+import Combinatorics.Progressions.Fourier.ForecastSpatialCharacterSplit
 
 namespace OAI
 

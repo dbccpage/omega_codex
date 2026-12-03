@@ -1,6 +1,6 @@
-import analysis.fourier_l_log_l.fourier.Translate
-import analysis.fourier_l_log_l.fourier.Kernel
-import analysis.fourier_l_log_l.fourier.Affine
+import Analysis.FourierLLogL.Fourier.Translate
+import Analysis.FourierLLogL.Fourier.Kernel
+import Analysis.FourierLLogL.Fourier.Affine
 
 open MeasureTheory Filter Set Function
 open scoped ENNReal BigOperators Topology Real

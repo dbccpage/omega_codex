@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGateCode
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGateCode
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyProgram
 
 namespace OAI
 

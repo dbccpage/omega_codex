@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireExpansion
-import hierarchy.TaggedWireRoutes
-import hierarchy.ProtocolRAMRepairHistogram
+import Hierarchy.TaggedWireExpansion
+import Hierarchy.TaggedWireRoutes
+import Hierarchy.ProtocolRAMRepairHistogram
 
 namespace OAI
 /-! # A native repair pass as a simultaneous ordinary-sum tensor transition -/

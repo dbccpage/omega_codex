@@ -1,1 +1,1 @@
-import number_theory.prime_gaps.SiegelBounds
+import NumberTheory.PrimeGaps.SiegelBounds

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.SurfaceQuadraticEuler
+import AlgebraicGeometry.Seshadri.Intersection.SurfaceQuadraticEuler
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.TransverseBarrierLocalization
+import Geometry.RCD.Harmonic.TransverseBarrierLocalization
 
 namespace OAI
 

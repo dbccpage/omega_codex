@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RelatedVectorFieldBracket
+import GroupTheory.PolycyclicRecognition.Algebra.RelatedVectorFieldBracket
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 
 namespace OAI

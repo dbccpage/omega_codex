@@ -1,7 +1,7 @@
-import hierarchy.DescentPostedActorEvent
-import hierarchy.DescentPostedPaidActors
-import hierarchy.DescentPostedPeerRows
-import hierarchy.DescentPostedSignedRows
+import Hierarchy.DescentPostedActorEvent
+import Hierarchy.DescentPostedPaidActors
+import Hierarchy.DescentPostedPeerRows
+import Hierarchy.DescentPostedSignedRows
 
 namespace OAI
 /-! # A captured neighbor roster and reached ranked windows issue the next physical venue -/

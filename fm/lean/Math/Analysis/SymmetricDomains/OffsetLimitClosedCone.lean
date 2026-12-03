@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.EventualOffsetBall
+import Analysis.SymmetricDomains.EventualOffsetBall
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBaseEigenspaces
-import probability.invariant_ising.haar.MatrixRotation
+import Probability.InvariantIsing.Cavity.CavityBaseEigenspaces
+import Probability.InvariantIsing.Haar.MatrixRotation
 
 namespace OAI
 

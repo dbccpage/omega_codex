@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.DualGraphGaugeGraph
-import geometry.cannon.planar_graphs.EdgesConfinedCore
+import Geometry.Cannon.PlaneTopology.DualGraphGaugeGraph
+import Geometry.Cannon.PlanarGraphs.EdgesConfinedCore
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.ScalarRoots
+import Analysis.PathSelection.ScalarRoots
 
 namespace OAI
 

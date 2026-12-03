@@ -1,5 +1,5 @@
-import probability.sle.geometry.HyperbolicGuideCompactness
-import probability.sle.geometry.GuideTipCollapse
+import Probability.SLE.Geometry.HyperbolicGuideCompactness
+import Probability.SLE.Geometry.GuideTipCollapse
 
 namespace OAI
 

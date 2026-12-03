@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetSceneInputs
-import hierarchy.DescentPhysicalTrunkCensus
+import Hierarchy.DescentPhysicalResetSceneInputs
+import Hierarchy.DescentPhysicalTrunkCensus
 
 namespace OAI
 /-! # The dated trunk census reads the attained actor directory and published palette -/

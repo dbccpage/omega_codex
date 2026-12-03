@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.ScalarCenter
-import analysis.finite_factor.crossed_product.MultiplicationAdjoint
-import analysis.finite_factor.crossed_product.SmallPartitionSets
+import Analysis.FiniteFactor.CrossedProduct.ScalarCenter
+import Analysis.FiniteFactor.CrossedProduct.MultiplicationAdjoint
+import Analysis.FiniteFactor.CrossedProduct.SmallPartitionSets
 
 namespace OAI
 

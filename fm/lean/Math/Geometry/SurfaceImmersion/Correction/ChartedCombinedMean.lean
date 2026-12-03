@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.ChartedPolynomialMean
-import geometry.surface_immersion.correction.ChartedMetricMeanDifference
-import geometry.surface_immersion.geometry.SupportedQuadraticFamily
-import geometry.immersion.closed_surface.FreeAmplitude
+import Geometry.SurfaceImmersion.Correction.ChartedPolynomialMean
+import Geometry.SurfaceImmersion.Correction.ChartedMetricMeanDifference
+import Geometry.SurfaceImmersion.Geometry.SupportedQuadraticFamily
+import Geometry.Immersion.ClosedSurface.FreeAmplitude
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.littlewood.DependentMoments
+import Analysis.Littlewood.DependentMoments
 
 namespace OAI
 

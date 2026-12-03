@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.MonoidUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyOperationData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.MonoidUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyOperationData
 
 /-! # Family Group Uniqueness -/
 

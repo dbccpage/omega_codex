@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.DolbeaultPrime
-import algebraic_topology.de_rham.comparison.BidegreeIndependence
+import AlgebraicGeometry.DivisorClass.Chern.Open.DolbeaultPrime
+import AlgebraicTopology.DeRham.Comparison.BidegreeIndependence
 
 /-! # Dolbeault Squared -/
 

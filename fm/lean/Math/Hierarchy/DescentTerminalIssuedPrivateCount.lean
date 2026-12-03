@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalPrivateRowsVolume
-import hierarchy.DescentTerminalPrivateReferences
-import hierarchy.DescentTerminalPointerFrame
-import hierarchy.DescentTerminalRoleChannel
+import Hierarchy.DescentTerminalPrivateRowsVolume
+import Hierarchy.DescentTerminalPrivateReferences
+import Hierarchy.DescentTerminalPointerFrame
+import Hierarchy.DescentTerminalRoleChannel
 
-import hierarchy.DescentTerminalPrivateCountRun
+import Hierarchy.DescentTerminalPrivateCountRun
 
 namespace OAI
 /-! # The private-count writer on the terminal primitive shelves -/

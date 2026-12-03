@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.RegularPairedArcProjection
-import geometry.surface_immersion.whitney.OrderedArcEndpointUnique
-import geometry.surface_immersion.primitive.RegularCurveLoopRemoval
+import Geometry.SurfaceImmersion.Whitney.RegularPairedArcProjection
+import Geometry.SurfaceImmersion.Whitney.OrderedArcEndpointUnique
+import Geometry.SurfaceImmersion.Primitive.RegularCurveLoopRemoval
 
 namespace OAI
 

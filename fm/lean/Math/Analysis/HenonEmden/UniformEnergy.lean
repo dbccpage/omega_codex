@@ -1,4 +1,4 @@
-import analysis.henon_emden.RelativeLocalization
+import Analysis.HenonEmden.RelativeLocalization
 
 namespace OAI
 

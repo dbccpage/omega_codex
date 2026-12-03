@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.complex.PELBaseAction
-import algebraic_geometry.abelian_scheme.tate_comparison.Cohomology
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldPointTransport
+import RepresentationTheory.Theta.Geometric.Complex.PELBaseAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.Cohomology
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldPointTransport
 
 /-! # PEL Classification -/
 

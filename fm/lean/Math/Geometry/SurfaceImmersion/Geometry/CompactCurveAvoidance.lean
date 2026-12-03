@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PureRayAvoidance
+import Geometry.SurfaceImmersion.Geometry.PureRayAvoidance
 
 namespace OAI
 

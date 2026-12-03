@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.VolumePreservingOperatorUnits
-import number_theory.arithmetic_groups.lattices.OrthogonalFilteredProjection
+import NumberTheory.ArithmeticGroups.Lattices.VolumePreservingOperatorUnits
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalFilteredProjection
 
 /-! # Operator Cartan Involution -/
 

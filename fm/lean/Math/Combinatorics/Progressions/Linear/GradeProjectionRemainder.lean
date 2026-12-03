@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CurrentLayerSplitting
-import combinatorics.progressions.estimates.SymbolAbsorptionBounds
+import Combinatorics.Progressions.Estimates.CurrentLayerSplitting
+import Combinatorics.Progressions.Estimates.SymbolAbsorptionBounds
 
 namespace OAI
 

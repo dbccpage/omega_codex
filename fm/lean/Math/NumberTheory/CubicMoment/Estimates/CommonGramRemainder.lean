@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CommonVarianceDecomposition
+import NumberTheory.CubicMoment.Estimates.CommonVarianceDecomposition
 
 namespace OAI
 

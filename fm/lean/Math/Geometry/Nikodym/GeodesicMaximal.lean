@@ -1,5 +1,5 @@
-import geometry.nikodym.ManifoldMaximal
-import geometry.nikodym.GeodesicLength
+import Geometry.Nikodym.ManifoldMaximal
+import Geometry.Nikodym.GeodesicLength
 
 open OAI.Analysis.Fourier.Wave
 

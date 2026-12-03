@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.Coefficient
-import number_theory.ostmann.construction.Reversal
+import NumberTheory.Ostmann.Construction.Coefficient
+import NumberTheory.Ostmann.Construction.Reversal
 
 namespace OAI
 

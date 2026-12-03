@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarCuspQuotient
-import number_theory.cubic_moment.theta.CubicThetaCuspDisjointness
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarCuspQuotient
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspDisjointness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FrequencyKernelTranslations
+import Analysis.LipschitzHilbert.Fourier.FrequencyKernelTranslations
 
 namespace OAI
 

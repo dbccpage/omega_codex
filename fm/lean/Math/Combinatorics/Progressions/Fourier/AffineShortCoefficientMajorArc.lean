@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.PolynomialWeightedCubeMajorArc
+import Combinatorics.Progressions.Fourier.PolynomialWeightedCubeMajorArc
 
 namespace OAI
 

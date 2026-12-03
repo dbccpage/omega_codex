@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDTor
+import Algebra.Finitistic.Dimension.PDTor
 import Mathlib.RingTheory.Jacobson.Ideal
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_topology.fundamental_class.LocalSimplex
-import algebraic_topology.fundamental_class.RealSupport
-import algebraic_geometry.cycle_class.geometric.CompactManifoldFundamental
-import algebraic_topology.duality.poincare.IntegralHomologyCoefficients
+import AlgebraicTopology.FundamentalClass.LocalSimplex
+import AlgebraicTopology.FundamentalClass.RealSupport
+import AlgebraicGeometry.CycleClass.Geometric.CompactManifoldFundamental
+import AlgebraicTopology.Duality.Poincare.IntegralHomologyCoefficients
 import Mathlib.Topology.LocallyConstant.Basic
 import Mathlib.Topology.Compactness.LocallyCompact
 

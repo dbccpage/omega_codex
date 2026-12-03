@@ -1,4 +1,4 @@
-import analysis.strict_means.SmoothSublevelEuler
+import Analysis.StrictMeans.SmoothSublevelEuler
 
 namespace OAI
 

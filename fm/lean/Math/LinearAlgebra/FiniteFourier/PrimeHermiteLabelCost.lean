@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeHermiteCost
-import linear_algebra.finite_fourier.PrimeHermiteLabel
-import linear_algebra.finite_fourier.PrimeHermiteBatch
+import LinearAlgebra.FiniteFourier.PrimeHermiteCost
+import LinearAlgebra.FiniteFourier.PrimeHermiteLabel
+import LinearAlgebra.FiniteFourier.PrimeHermiteBatch
 
 /-! # Cost of all independent outputs of a labeled query pencil -/
 

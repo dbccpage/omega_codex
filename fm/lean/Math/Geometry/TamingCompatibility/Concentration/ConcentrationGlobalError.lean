@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationPatchQ
-import geometry.taming_compatibility.charts.ManifoldScalarCalculus
+import Geometry.TamingCompatibility.Concentration.ConcentrationPatchQ
+import Geometry.TamingCompatibility.Charts.ManifoldScalarCalculus
 
 namespace OAI
 

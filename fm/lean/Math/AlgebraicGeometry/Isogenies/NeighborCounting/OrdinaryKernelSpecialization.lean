@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryCoordinateLinear
-import algebraic_geometry.isogenies.neighbor_counting.QuotientGraphs
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Multiplicative
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteTorsion
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryCoordinateLinear
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientGraphs
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Multiplicative
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteTorsion
 
 /-! # Ordinary Kernel Specialization -/
 

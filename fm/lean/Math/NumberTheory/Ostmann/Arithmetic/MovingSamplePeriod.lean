@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPeriodBound
-import number_theory.ostmann.arithmetic.MovingSampleSizes
+import NumberTheory.Ostmann.Arithmetic.MovingPeriodBound
+import NumberTheory.Ostmann.Arithmetic.MovingSampleSizes
 
 namespace OAI
 

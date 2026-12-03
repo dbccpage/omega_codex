@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedDriftFixedPoint
-import geometry.weak_hessian.heat_flow.LaplacianResolventUnique
+import Geometry.WeakHessian.LocalBounds.BoundedDriftFixedPoint
+import Geometry.WeakHessian.HeatFlow.LaplacianResolventUnique
 
 namespace OAI
 

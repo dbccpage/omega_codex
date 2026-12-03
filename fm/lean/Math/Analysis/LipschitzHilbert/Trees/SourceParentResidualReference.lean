@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualEnvelopes
-import analysis.lipschitz_hilbert.trees.SourceReferencePhysicalIdentity
+import Analysis.LipschitzHilbert.Trees.SourceResidualEnvelopes
+import Analysis.LipschitzHilbert.Trees.SourceReferencePhysicalIdentity
 
 namespace OAI
 

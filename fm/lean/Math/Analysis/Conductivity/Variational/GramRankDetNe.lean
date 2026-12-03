@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CrossingHxx
+import Analysis.Conductivity.Variational.CrossingHxx
 
 namespace OAI
 

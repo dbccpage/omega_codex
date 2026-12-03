@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryRefreshBatch
-import three_flat.ram.HistoryStageBoundedResources
-import three_flat.diagonal.HistoryPortFootprint
+import ThreeFlat.RAM.HistoryRefreshBatch
+import ThreeFlat.RAM.HistoryStageBoundedResources
+import ThreeFlat.Diagonal.HistoryPortFootprint
 
 namespace OAI
 /-! # Fixed rates for motif joins and physical block pages -/

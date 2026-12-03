@@ -1,5 +1,5 @@
-import combinatorics.tree_edit.PrimeSupply
-import combinatorics.tree_edit.FiniteTree
+import Combinatorics.TreeEdit.PrimeSupply
+import Combinatorics.TreeEdit.FiniteTree
 
 namespace OAI
 

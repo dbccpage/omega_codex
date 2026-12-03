@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalSingleScale
-import analysis.lipschitz_hilbert.trees.SourceResidualBlockBudget
-import analysis.lipschitz_hilbert.trees.SourceResidualMask
-import analysis.lipschitz_hilbert.trees.SourceBoundaryScales
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalSingleScale
+import Analysis.LipschitzHilbert.Trees.SourceResidualBlockBudget
+import Analysis.LipschitzHilbert.Trees.SourceResidualMask
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryScales
 
 namespace OAI
 

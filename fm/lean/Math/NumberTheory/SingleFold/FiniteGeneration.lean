@@ -1,4 +1,4 @@
-import number_theory.single_fold.QuadraticHeight
+import NumberTheory.SingleFold.QuadraticHeight
 
 namespace OAI
 

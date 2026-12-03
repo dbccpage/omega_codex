@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStageLift
-import computability.near_square_root.InterchangeStageTransport
+import Computability.NearSquareRoot.InterchangeStageLift
+import Computability.NearSquareRoot.InterchangeStageTransport
 
 /-!
 # Specializing address changes supported on selected physical fields

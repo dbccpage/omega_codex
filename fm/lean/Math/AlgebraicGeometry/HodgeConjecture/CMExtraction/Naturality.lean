@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Mem
-import algebraic_topology.kunneth.PresentationPullbackPurity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Mem
+import AlgebraicTopology.Kunneth.PresentationPullbackPurity
 
 /-! # Naturality -/
 

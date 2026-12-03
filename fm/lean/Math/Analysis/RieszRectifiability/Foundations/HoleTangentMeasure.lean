@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.BlowupMeasure
-import analysis.riesz_rectifiability.limits.GlobalLowerMeasureLimit
-import analysis.riesz_rectifiability.foundations.EmptyBallHalfspace
+import Analysis.RieszRectifiability.Foundations.BlowupMeasure
+import Analysis.RieszRectifiability.Limits.GlobalLowerMeasureLimit
+import Analysis.RieszRectifiability.Foundations.EmptyBallHalfspace
 
 namespace OAI
 

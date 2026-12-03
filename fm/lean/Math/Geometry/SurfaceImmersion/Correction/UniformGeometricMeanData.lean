@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.ChartedMeanProfile
-import geometry.surface_immersion.correction.CompactMeanBudgets
-import geometry.surface_immersion.atlas.PhaseChartBounds
+import Geometry.SurfaceImmersion.Correction.ChartedMeanProfile
+import Geometry.SurfaceImmersion.Correction.CompactMeanBudgets
+import Geometry.SurfaceImmersion.Atlas.PhaseChartBounds
 
 namespace OAI
 

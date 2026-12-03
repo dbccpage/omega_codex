@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.row_completion.FixedCuspBranches
+import NumberTheory.DirichletL.RowCompletion.FixedCuspBranches
 
 namespace OAI
 

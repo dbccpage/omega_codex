@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.TailAbsorption
+import NumberTheory.DirichletL.Reflection.TailAbsorption
 
 namespace OAI
 

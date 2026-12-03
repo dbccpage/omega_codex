@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.tagged.SortBack
-import linear_algebra.matrix_exponent.assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Tagged.SortBack
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
 import Mathlib.Order.Interval.Finset.Fin
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.Hold
-import linear_algebra.matrix_exponent.assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Hold
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
 
 /-! # Contracting two copies of a channel test with a station weight -/
 

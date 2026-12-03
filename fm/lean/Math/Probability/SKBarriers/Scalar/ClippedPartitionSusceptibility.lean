@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.SuffixPartitionSusceptibility
-import probability.sk_barriers.hierarchy.HierarchyAtomCoordinates
+import Probability.SKBarriers.Scalar.SuffixPartitionSusceptibility
+import Probability.SKBarriers.Hierarchy.HierarchyAtomCoordinates
 
 namespace OAI
 

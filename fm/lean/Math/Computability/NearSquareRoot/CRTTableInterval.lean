@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableCoefficients
+import Computability.NearSquareRoot.CRTTableCoefficients
 
 /-! # CRT coefficients within a consecutive block
 

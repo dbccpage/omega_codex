@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDyadicImprovementBound
-import number_theory.ostmann.QuadraticSieveDyadicImprovementCover
+import NumberTheory.Ostmann.QuadraticSieveDyadicImprovementBound
+import NumberTheory.Ostmann.QuadraticSieveDyadicImprovementCover
 
 namespace OAI
 

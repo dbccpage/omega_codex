@@ -1,8 +1,8 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.PhysicalModular
-import mathematical_physics.peps_subvolume.LocalBlocks
-import mathematical_physics.peps_subvolume.Pinning
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.PhysicalModular
+import MathematicalPhysics.PEPSSubvolume.LocalBlocks
+import MathematicalPhysics.PEPSSubvolume.Pinning
 
 namespace OAI
 

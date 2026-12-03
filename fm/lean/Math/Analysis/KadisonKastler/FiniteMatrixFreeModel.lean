@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.FiniteBaseFreeHaar
-import analysis.kadison_kastler.FiniteMatrixPolar
-import analysis.kadison_kastler.VaryingUnitaryLifts
-import analysis.kadison_kastler.FreeHaarMap
+import Analysis.KadisonKastler.FiniteBaseFreeHaar
+import Analysis.KadisonKastler.FiniteMatrixPolar
+import Analysis.KadisonKastler.VaryingUnitaryLifts
+import Analysis.KadisonKastler.FreeHaarMap
 
 namespace OAI
 

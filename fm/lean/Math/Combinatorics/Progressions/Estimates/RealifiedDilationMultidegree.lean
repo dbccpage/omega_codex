@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PolarizedCoefficientPermutation
-import combinatorics.progressions.geometry.RealifiedPairCoordinates
+import Combinatorics.Progressions.Estimates.PolarizedCoefficientPermutation
+import Combinatorics.Progressions.Geometry.RealifiedPairCoordinates
 
 namespace OAI
 

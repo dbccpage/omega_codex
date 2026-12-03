@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPruneFlag
+import Hierarchy.ProtocolRAMPruneFlag
 
 namespace OAI
 /-! # Pruning when only the positive-width endpoints are stored in the layer directory -/

@@ -1,8 +1,8 @@
-import geometry.complex_torus.riemann_projectivity.PointwiseRegular
-import geometry.complex_torus.riemann_projectivity.SeparatingLinearCoordinates
-import geometry.complex_torus.riemann_projectivity.RegularCoordinate
-import algebraic_geometry.complex_points.analytic.JacobianRegularity
-import algebraic_geometry.foundations.scheme.LocalizationComplexPoints
+import Geometry.ComplexTorus.RiemannProjectivity.PointwiseRegular
+import Geometry.ComplexTorus.RiemannProjectivity.SeparatingLinearCoordinates
+import Geometry.ComplexTorus.RiemannProjectivity.RegularCoordinate
+import AlgebraicGeometry.ComplexPoints.Analytic.JacobianRegularity
+import AlgebraicGeometry.Foundations.Scheme.LocalizationComplexPoints
 import Mathlib.RingTheory.Algebraic.Integral
 
 /-! # Jacobian Localization At -/

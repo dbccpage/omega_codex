@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkGreedyPlannerSupport
-import computability.vpvnp.CompressorShrinkBundleWalk
+import Computability.VPVNP.CompressorShrinkGreedyPlannerSupport
+import Computability.VPVNP.CompressorShrinkBundleWalk
 
 /-! # Header reads of the dense shrinking visits
 

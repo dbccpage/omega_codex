@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.FiniteAbelianMerge
-import analysis.nuclearity.UnitizedCoefficientOneStep
+import Analysis.PureInfiniteness.FiniteAbelianMerge
+import Analysis.Nuclearity.UnitizedCoefficientOneStep
 
 namespace OAI
 

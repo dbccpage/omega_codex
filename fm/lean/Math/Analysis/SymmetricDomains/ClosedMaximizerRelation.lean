@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.WeightedSquaredChartLimit
+import Analysis.SymmetricDomains.WeightedSquaredChartLimit
 
 namespace OAI
 

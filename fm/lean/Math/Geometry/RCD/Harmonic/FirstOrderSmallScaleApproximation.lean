@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.FirstOrderSubsequenceApproximation
+import Geometry.RCD.Harmonic.FirstOrderSubsequenceApproximation
 
 namespace OAI
 

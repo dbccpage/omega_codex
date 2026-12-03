@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LocalPairChainWitness
-import analysis.circle_domains.sobolev.BarrierL2Error
+import Analysis.CircleDomains.Sobolev.LocalPairChainWitness
+import Analysis.CircleDomains.Sobolev.BarrierL2Error
 import Mathlib.Analysis.InnerProductSpace.Dual
 
 namespace OAI

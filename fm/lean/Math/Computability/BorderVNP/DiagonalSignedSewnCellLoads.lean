@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalExternalSewSeedBounds
-import computability.border_vnp.PackedHistoryNormalizedGridBirth
-import computability.border_vnp.DiagonalJointSeedStorage
-import computability.border_vnp.DiagonalExternalSewScale
+import Computability.BorderVNP.DiagonalExternalSewSeedBounds
+import Computability.BorderVNP.PackedHistoryNormalizedGridBirth
+import Computability.BorderVNP.DiagonalJointSeedStorage
+import Computability.BorderVNP.DiagonalExternalSewScale
 
 /-! # The two per-cell record thresholds on the selected signed seed history -/
 

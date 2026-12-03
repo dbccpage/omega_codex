@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.PrivateProjectionSurvival
-import computability.vertex_cover.reduction.BatchesTripleSum
+import Computability.VertexCover.Reduction.PrivateProjectionSurvival
+import Computability.VertexCover.Reduction.BatchesTripleSum
 
 namespace OAI
 

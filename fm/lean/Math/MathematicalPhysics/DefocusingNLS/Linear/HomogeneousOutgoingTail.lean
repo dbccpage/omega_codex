@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedOutgoing
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingBounds
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedOutgoing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingBounds
 
 namespace OAI
 

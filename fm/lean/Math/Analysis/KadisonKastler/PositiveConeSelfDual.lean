@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PositiveConeDualProjection
+import Analysis.KadisonKastler.PositiveConeDualProjection
 
 namespace OAI
 

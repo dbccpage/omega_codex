@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.BlockDivisibility
-import algebraic_geometry.abelian_scheme.cartier_duality.FiniteGroupRankIso
+import AlgebraicGeometry.PELModuli.CMPoints.BlockDivisibility
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FiniteGroupRankIso
 
 /-! # Block Height Rank -/
 

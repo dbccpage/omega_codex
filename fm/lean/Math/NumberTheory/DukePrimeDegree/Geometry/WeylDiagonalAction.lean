@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.WeylEntropy
+import NumberTheory.DukePrimeDegree.Entropy.WeylEntropy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorPhase
-import computability.near_square_root.ScheduleGeneratorPhaseLists
-import computability.near_square_root.ScheduleGeneratorOneHot
+import Computability.NearSquareRoot.ScheduleGeneratorPhase
+import Computability.NearSquareRoot.ScheduleGeneratorPhaseLists
+import Computability.NearSquareRoot.ScheduleGeneratorOneHot
 
 /-! # Computable read-block transition of the fixed-width controller -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicResolutionSymbol
-import analysis.lipschitz_hilbert.fourier.LineFrequencyProjection
+import Analysis.LipschitzHilbert.Fourier.DyadicResolutionSymbol
+import Analysis.LipschitzHilbert.Fourier.LineFrequencyProjection
 
 namespace OAI
 

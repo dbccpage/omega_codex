@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.RelativeClassifyingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.RelativeClassifyingMap
 
 /-! # Relative Universality -/
 

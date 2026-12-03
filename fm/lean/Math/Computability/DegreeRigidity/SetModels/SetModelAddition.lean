@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelRecursion
+import Computability.DegreeRigidity.SetModels.SetModelRecursion
 
 namespace OAI
 

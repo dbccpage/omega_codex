@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.IndependentSetHardness
+import LinearAlgebra.SpectralBooks.IndependentSetHardness
 
 /-! # Hard families obtained by projections of directed Hamiltonian cycles -/
 

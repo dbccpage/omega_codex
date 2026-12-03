@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.MatchedSurfaceCellPlanes
-import analysis.riesz_rectifiability.projections.ProjectionRegionAreaContraction
-import analysis.riesz_rectifiability.projections.ProjectionRegionThresholds
+import Analysis.RieszRectifiability.Surfaces.MatchedSurfaceCellPlanes
+import Analysis.RieszRectifiability.Projections.ProjectionRegionAreaContraction
+import Analysis.RieszRectifiability.Projections.ProjectionRegionThresholds
 
 namespace OAI
 

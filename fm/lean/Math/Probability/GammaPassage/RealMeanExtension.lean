@@ -1,4 +1,4 @@
-import probability.gamma_passage.RationalMean
+import Probability.GammaPassage.RationalMean
 import Mathlib.Topology.Instances.Rat
 import Mathlib.Topology.UniformSpace.UniformEmbedding
 import Mathlib.Topology.MetricSpace.Lipschitz

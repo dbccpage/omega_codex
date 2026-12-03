@@ -1,4 +1,4 @@
-import analysis.planar_packing.TableMomentsBase
+import Analysis.PlanarPacking.TableMomentsBase
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.QuaternionActiveImage
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.AdelicClosure
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.QuaternionApproximation
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.PositiveClosure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.QuaternionActiveImage
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.AdelicClosure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.QuaternionApproximation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.PositiveClosure
 
 /-! # Adelic Binary Closure -/
 

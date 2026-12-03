@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ComplexNumericalEdges
-import number_theory.two_point.bounds.PrefixDeletionBridge
-import number_theory.two_point.walks.RetainedEligibility
+import NumberTheory.TwoPoint.Bounds.ComplexNumericalEdges
+import NumberTheory.TwoPoint.Bounds.PrefixDeletionBridge
+import NumberTheory.TwoPoint.Walks.RetainedEligibility
 
 namespace OAI
 

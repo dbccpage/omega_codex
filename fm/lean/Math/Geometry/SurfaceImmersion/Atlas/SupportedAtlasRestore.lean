@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
-import geometry.surface_immersion.geometry.VectorPlaneRestore
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
+import Geometry.SurfaceImmersion.Geometry.VectorPlaneRestore
 
 namespace OAI
 

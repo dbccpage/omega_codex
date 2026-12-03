@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TransverseJetConvexity
+import Geometry.SurfaceImmersion.Geometry.TransverseJetConvexity
 
 namespace OAI
 

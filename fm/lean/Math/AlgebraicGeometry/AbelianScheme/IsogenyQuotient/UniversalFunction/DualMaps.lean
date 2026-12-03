@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.GroupRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualMaps
 
 /-! # Dual Maps -/
 

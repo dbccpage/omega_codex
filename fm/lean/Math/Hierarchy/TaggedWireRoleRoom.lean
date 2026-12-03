@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireRoleRoomNative
-import hierarchy.TaggedWireOriginalRows
-import hierarchy.TaggedWireVirtualOperands
+import Hierarchy.TaggedWireRoleRoomNative
+import Hierarchy.TaggedWireOriginalRows
+import Hierarchy.TaggedWireVirtualOperands
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowBelowRank
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowSurjective
-import algebraic_geometry.divisors.line_bundles.PointClassOffGrade
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowBelowRank
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowSurjective
+import AlgebraicGeometry.Divisors.LineBundles.PointClassOffGrade
 
 /-! # Graded Point Preimage -/
 

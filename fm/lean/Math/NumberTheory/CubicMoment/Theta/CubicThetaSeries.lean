@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicWhittakerBounds
-import number_theory.cubic_moment.estimates.SchwartzLattice
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerBounds
+import NumberTheory.CubicMoment.Estimates.SchwartzLattice
 
 namespace OAI
 

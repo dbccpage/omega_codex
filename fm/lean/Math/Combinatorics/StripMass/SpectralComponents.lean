@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.PolynomialDegrees
-import combinatorics.strip_mass.PfaffianEvaluation
+import Combinatorics.StripMass.PolynomialDegrees
+import Combinatorics.StripMass.PfaffianEvaluation
 
 namespace OAI
 

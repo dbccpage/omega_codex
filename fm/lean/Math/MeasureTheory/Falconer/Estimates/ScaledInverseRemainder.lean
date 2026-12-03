@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScaledWeightedInverse
+import MeasureTheory.Falconer.Estimates.ScaledWeightedInverse
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

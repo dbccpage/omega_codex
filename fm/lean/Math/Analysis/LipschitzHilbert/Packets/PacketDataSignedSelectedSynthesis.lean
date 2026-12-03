@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.PacketDataSignedSelectedFarBound
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedConstants
+import Analysis.LipschitzHilbert.Geometry.PacketDataSignedSelectedFarBound
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedConstants
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.ClosedWalkPattern
+import Combinatorics.TriangleRemoval.Spectral.ClosedWalkPattern
 
 namespace OAI
 

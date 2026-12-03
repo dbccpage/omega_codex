@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.PresheafTrace
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.PresheafTrace
 import Mathlib.Algebra.Category.Grp.ForgetCorepresentable
 
 /-! # Presheaf Trace Elements -/

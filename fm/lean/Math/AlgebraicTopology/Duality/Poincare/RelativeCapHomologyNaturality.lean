@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.SupportRelativeCapHomology
-import algebraic_topology.duality.poincare.SupportRelativeCapNaturality
+import AlgebraicTopology.Duality.Poincare.SupportRelativeCapHomology
+import AlgebraicTopology.Duality.Poincare.SupportRelativeCapNaturality
 
 /-! # Relative Cap Homology Naturality -/
 

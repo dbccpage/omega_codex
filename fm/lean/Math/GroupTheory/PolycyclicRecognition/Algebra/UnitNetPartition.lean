@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UniformUnitNetBound
-import group_theory.polycyclic_recognition.algebra.FiniteCutoffPartition
+import GroupTheory.PolycyclicRecognition.Algebra.UniformUnitNetBound
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteCutoffPartition
 import Mathlib.Algebra.BigOperators.Finsupp.Basic
 
 namespace OAI

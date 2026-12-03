@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentBucketLoop
-import computability.border_vnp.FragmentBucketOrder
+import Computability.BorderVNP.FragmentBucketLoop
+import Computability.BorderVNP.FragmentBucketOrder
 
 /-! # The fixed ordinary word-RAM scatter of one sparse interval triple -/
 

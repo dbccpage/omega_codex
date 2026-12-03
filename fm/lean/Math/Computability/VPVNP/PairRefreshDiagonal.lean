@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapConsistency
-import computability.vpvnp.PairSimulationPrivateFields
-import computability.vpvnp.DegreeRefreshMotif
+import Computability.VPVNP.PairSimulationMapConsistency
+import Computability.VPVNP.PairSimulationPrivateFields
+import Computability.VPVNP.DegreeRefreshMotif
 
 /-!
 # Testing the two diagonal ties in a refresh kernel

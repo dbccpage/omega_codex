@@ -1,5 +1,5 @@
-import probability.lattice_passage.MeanTimeConstant
-import probability.lattice_passage.LatticeMetric
+import Probability.LatticePassage.MeanTimeConstant
+import Probability.LatticePassage.LatticeMetric
 
 namespace OAI
 

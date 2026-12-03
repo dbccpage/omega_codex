@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.LieCharacters
-import algebraic_geometry.pel_moduli.integral_model.SchemeCharacterLiePredicate
-import algebraic_geometry.pel_moduli.integral_model.LieRankPullbackComposition
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.LieCharacters
+import AlgebraicGeometry.PELModuli.IntegralModel.SchemeCharacterLiePredicate
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRankPullbackComposition
 
 /-! # Lie Character Comparison -/
 

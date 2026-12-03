@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.intersection.NormalPair
+import AlgebraicGeometry.CycleClass.Thom.Intersection.NormalPair
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Normal Dimension -/

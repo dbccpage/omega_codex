@@ -1,5 +1,5 @@
-import number_theory.ostmann.hybrid_sieve.SamplingLog
-import number_theory.ostmann.zero_density.CoefficientEnergy
+import NumberTheory.Ostmann.HybridSieve.SamplingLog
+import NumberTheory.Ostmann.ZeroDensity.CoefficientEnergy
 
 namespace OAI
 

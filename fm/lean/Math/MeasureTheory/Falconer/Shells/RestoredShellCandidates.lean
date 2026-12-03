@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.RetainedPairMasks
-import measure_theory.falconer.estimates.ActualClassFamilies
+import MeasureTheory.Falconer.Recursion.RetainedPairMasks
+import MeasureTheory.Falconer.Estimates.ActualClassFamilies
 
 namespace OAI
 

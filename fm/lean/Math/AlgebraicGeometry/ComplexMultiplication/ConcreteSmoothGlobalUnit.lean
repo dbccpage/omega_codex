@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.SmoothIntegrationGlobalValues
-import algebraic_topology.cohomology.singular.ManifoldSmoothSections
+import AlgebraicGeometry.ComplexMultiplication.SmoothIntegrationGlobalValues
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSections
 
 /-! # Concrete Smooth Global Unit -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_level.StructureSquare
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.StructureSquare
 
 /-! # Sheafification Structure -/
 

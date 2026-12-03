@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionCutoff
-import number_theory.totient_asymptotic.TailCutScale
+import NumberTheory.TotientAsymptotic.CollisionCutoff
+import NumberTheory.TotientAsymptotic.TailCutScale
 
 namespace OAI
 

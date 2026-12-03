@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.CompensatedSquareLimit
-import probability.free_ising.estimates.NonnegativeSeriesL1
-import probability.free_ising.martingales.PredictableL2Completion
-import probability.free_ising.stochastic.StoppedBrownianArraySquare
+import Probability.FreeIsing.Estimates.CompensatedSquareLimit
+import Probability.FreeIsing.Estimates.NonnegativeSeriesL1
+import Probability.FreeIsing.Martingales.PredictableL2Completion
+import Probability.FreeIsing.Stochastic.StoppedBrownianArraySquare
 
 namespace OAI
 

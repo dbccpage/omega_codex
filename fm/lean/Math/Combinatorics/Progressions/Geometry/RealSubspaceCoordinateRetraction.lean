@@ -1,9 +1,9 @@
 import Mathlib.Data.Matrix.Mul
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.TensorProduct.Basis
-import combinatorics.progressions.linear.QuotientActionMatrix
-import combinatorics.progressions.linear.RationalTaggedSpanProjection
-import combinatorics.progressions.polynomial.SubspacePolynomialCoordinates
+import Combinatorics.Progressions.Linear.QuotientActionMatrix
+import Combinatorics.Progressions.Linear.RationalTaggedSpanProjection
+import Combinatorics.Progressions.Polynomial.SubspacePolynomialCoordinates
 
 namespace OAI
 

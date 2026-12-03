@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedDecodeExpression
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeExpression
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.EnergyLocalizationPair
-import analysis.hodge_theory.decomposition.SmoothChartForcing
-import analysis.hodge_theory.decomposition.WeakEquation
+import Analysis.HodgeTheory.Decomposition.EnergyLocalizationPair
+import Analysis.HodgeTheory.Decomposition.SmoothChartForcing
+import Analysis.HodgeTheory.Decomposition.WeakEquation
 
 /-! # Weak Equation Localization -/
 

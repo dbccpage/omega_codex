@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileNodeTrace
-import computability.near_square_root.PhysicalWalshNodeRouterRate
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeTrace
+import Computability.NearSquareRoot.PhysicalWalshNodeRouterRate
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Time and workspace of the emitted program for a selected Walsh piece -/
 

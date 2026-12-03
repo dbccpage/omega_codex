@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductIdealSamplingLimit
-import analysis.irrational_rotation.product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Sampling.ProductIdealSamplingLimit
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
 
 namespace OAI
 

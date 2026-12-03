@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.independent.LocalizedKernels
+import NumberTheory.PadicHodge.IntegralComparison.Independent.LocalizedKernels
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 
 /-! # Kernel Localization Transport -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionBoxes
-import number_theory.ostmann.arithmetic.LogCellPartitionPrimes
-import number_theory.ostmann.arithmetic.PrimeCellJointReplacementPrior
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionBoxes
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionPrimes
+import NumberTheory.Ostmann.Arithmetic.PrimeCellJointReplacementPrior
 
 namespace OAI
 

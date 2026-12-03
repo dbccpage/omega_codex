@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumComponents
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumComponents
 
 /-! # Kernel Sum Complex Transition -/
 

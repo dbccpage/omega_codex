@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstRowCollection
-import number_theory.cubic_moment.estimates.SemiprimeNegligible
+import NumberTheory.CubicMoment.Estimates.ScaleFirstRowCollection
+import NumberTheory.CubicMoment.Estimates.SemiprimeNegligible
 
 namespace OAI
 

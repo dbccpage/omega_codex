@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.gauss_sum.BranchScaling
-import number_theory.dirichlet_l.cubic_sieve.RadialWindows
+import NumberTheory.DirichletL.GaussSum.BranchScaling
+import NumberTheory.DirichletL.CubicSieve.RadialWindows
 
 namespace OAI
 

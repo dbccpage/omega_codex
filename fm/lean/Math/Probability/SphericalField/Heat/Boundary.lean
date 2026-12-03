@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.MovingParameters
+import Probability.SphericalField.Heat.MovingParameters
 
 namespace OAI
 

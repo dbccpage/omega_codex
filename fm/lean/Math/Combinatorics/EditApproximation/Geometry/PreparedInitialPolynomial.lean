@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.binary.BinaryInitialGridWork
-import combinatorics.edit_approximation.binary.BinarySeedMedianWork
-import combinatorics.edit_approximation.binary.BinaryWarmupAverage
-import combinatorics.edit_approximation.probability.FiniteBitPolynomial
-import combinatorics.edit_approximation.binary.BinaryPowerStorage
-import combinatorics.edit_approximation.binary.BinaryCachedShellWork
+import Combinatorics.EditApproximation.Binary.BinaryInitialGridWork
+import Combinatorics.EditApproximation.Binary.BinarySeedMedianWork
+import Combinatorics.EditApproximation.Binary.BinaryWarmupAverage
+import Combinatorics.EditApproximation.Probability.FiniteBitPolynomial
+import Combinatorics.EditApproximation.Binary.BinaryPowerStorage
+import Combinatorics.EditApproximation.Binary.BinaryCachedShellWork
 
 namespace OAI
 

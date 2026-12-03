@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginRank
-import hierarchy.DescentResetTrunkOperandPrefix
+import Hierarchy.DescentResetOriginRank
+import Hierarchy.DescentResetTrunkOperandPrefix
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

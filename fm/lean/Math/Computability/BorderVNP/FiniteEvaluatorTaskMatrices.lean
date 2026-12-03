@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorTaskCubeChoices
+import Computability.BorderVNP.FiniteEvaluatorTaskCubeChoices
 
 /-! # Real preparatory report tapes indexed by finite scalar matrices
 

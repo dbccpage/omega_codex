@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ActualHessianForm
+import Geometry.SmoothYau.Geometry.ActualHessianForm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStarsStage
-import computability.near_square_root.InterchangeROMOuterHeader
-import computability.near_square_root.InterchangeROMFrontNode
+import Computability.NearSquareRoot.InterchangeROMStarsStage
+import Computability.NearSquareRoot.InterchangeROMOuterHeader
+import Computability.NearSquareRoot.InterchangeROMFrontNode
 
 /-! # Local work of the native outer interchange stage
 

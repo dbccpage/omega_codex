@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.OpenModuleMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.MapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.OpenModuleMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.MapGluing
 import Mathlib.CategoryTheory.Sites.IsSheafFor
 
 /-! # Hom Open Cover -/

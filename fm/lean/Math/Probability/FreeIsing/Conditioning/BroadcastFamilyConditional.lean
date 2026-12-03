@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.FamilyConditionalPullback
-import probability.free_ising.trees.BroadcastBranchFamily
+import Probability.FreeIsing.Conditioning.FamilyConditionalPullback
+import Probability.FreeIsing.Trees.BroadcastBranchFamily
 
 namespace OAI
 

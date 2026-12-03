@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorInclusion
-import algebraic_geometry.seshadri.divisors.SectionCoefficientOrder
+import AlgebraicGeometry.Seshadri.Sheaves.TensorInclusion
+import AlgebraicGeometry.Seshadri.Divisors.SectionCoefficientOrder
 
 namespace OAI
 

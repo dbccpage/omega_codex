@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.BlockSearchProgram
-import algorithms.subexponential_sat.subexp.BlockZeroProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockZeroProgram
 
 namespace OAI.Algorithms
 

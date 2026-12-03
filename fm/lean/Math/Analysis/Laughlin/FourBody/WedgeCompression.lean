@@ -1,7 +1,7 @@
-import analysis.laughlin.four_body.PhysicalCertificate
-import analysis.laughlin.four_body.Symmetry
-import analysis.laughlin.operators.MatrixPhysicalCompression
-import analysis.laughlin.operators.RealComplexMatrixPositive
+import Analysis.Laughlin.FourBody.PhysicalCertificate
+import Analysis.Laughlin.FourBody.Symmetry
+import Analysis.Laughlin.Operators.MatrixPhysicalCompression
+import Analysis.Laughlin.Operators.RealComplexMatrixPositive
 
 namespace OAI
 

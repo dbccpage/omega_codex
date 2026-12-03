@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
 
 /-! # Points Projector Sum -/
 

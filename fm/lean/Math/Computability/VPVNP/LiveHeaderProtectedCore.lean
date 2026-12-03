@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderUnique
+import Computability.VPVNP.LiveHeaderUnique
 
 /-! # Memory frames under arbitrary instruction caps and public cursor guards -/
 

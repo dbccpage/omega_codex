@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.TensorPullbackSpec
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.RestrictionMaps
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullbackSpec
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.RestrictionMaps
 
 /-! # Tensor Pullback Open -/
 

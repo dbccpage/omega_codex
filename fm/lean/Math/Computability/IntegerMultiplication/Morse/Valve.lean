@@ -1,4 +1,4 @@
-import computability.integer_multiplication.halo.Minor
+import Computability.IntegerMultiplication.Halo.Minor
 
 namespace OAI
 namespace Computability

@@ -3,7 +3,7 @@ import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Algebra.Order.Round
 import Mathlib.Logic.Function.Basic
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-import combinatorics.progressions.polynomial.MajorWeightedDegreeTools
+import Combinatorics.Progressions.Polynomial.MajorWeightedDegreeTools
 
 namespace OAI
 

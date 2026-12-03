@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.BoundedFamily
-import analysis.fourier.restriction.Interpolation
+import Analysis.Fourier.BochnerRiesz.BoundedFamily
+import Analysis.Fourier.Restriction.Interpolation
 
 open OAI.Analysis.Fourier.Wave
 

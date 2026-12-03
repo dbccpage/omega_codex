@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.StageCLaw
-import linear_algebra.matrix_fields.parameters.JointPopulation
+import LinearAlgebra.MatrixFields.Entropy.StageCLaw
+import LinearAlgebra.MatrixFields.Parameters.JointPopulation
 
 namespace OAI
 

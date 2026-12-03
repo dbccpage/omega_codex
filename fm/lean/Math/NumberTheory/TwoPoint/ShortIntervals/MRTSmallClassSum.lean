@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTLogClassBounds
+import NumberTheory.TwoPoint.ShortIntervals.MRTLogClassBounds
 
 namespace OAI
 

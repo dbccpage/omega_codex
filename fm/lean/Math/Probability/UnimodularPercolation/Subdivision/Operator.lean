@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.subdivision.Coupling
+import Probability.UnimodularPercolation.Subdivision.Coupling
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.LightPoint
-import analysis.matrix_signing.potential.EuclideanForget
-import analysis.matrix_signing.potential.EnsembleForcesNegative
+import Analysis.MatrixSigning.Potential.LightPoint
+import Analysis.MatrixSigning.Potential.EuclideanForget
+import Analysis.MatrixSigning.Potential.EnsembleForcesNegative
 
 namespace OAI
 

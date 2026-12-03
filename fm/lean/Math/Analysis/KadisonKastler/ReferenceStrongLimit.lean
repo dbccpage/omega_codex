@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StrongReferenceTests
-import analysis.kadison_kastler.ContractiveWeakLimit
+import Analysis.KadisonKastler.StrongReferenceTests
+import Analysis.KadisonKastler.ContractiveWeakLimit
 
 namespace OAI
 

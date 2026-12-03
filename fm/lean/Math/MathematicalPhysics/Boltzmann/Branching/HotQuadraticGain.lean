@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.GainNonnegative
-import mathematical_physics.boltzmann.branching.HotGainReduction
-import mathematical_physics.boltzmann.branching.PowerDiskMixture
+import MathematicalPhysics.Boltzmann.Branching.GainNonnegative
+import MathematicalPhysics.Boltzmann.Branching.HotGainReduction
+import MathematicalPhysics.Boltzmann.Branching.PowerDiskMixture
 import Mathlib.Analysis.PSeries
 
 namespace OAI

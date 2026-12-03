@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentUnweighted
+import NumberTheory.Ostmann.Construction.ConstituentUnweighted
 
 namespace OAI
 

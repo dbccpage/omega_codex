@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.RealSplit
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.QuaternionSubgroup
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMArchimedeanCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.RealSplit
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.QuaternionSubgroup
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMArchimedeanCoordinates
 
 /-! # Quaternion Real Place -/
 

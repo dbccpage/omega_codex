@@ -1,4 +1,4 @@
-import dynamics.standard_map.TerminalCap
+import Dynamics.StandardMap.TerminalCap
 
 namespace OAI
 

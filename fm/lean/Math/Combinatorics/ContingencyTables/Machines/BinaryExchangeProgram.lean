@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallCellCatalogProgram
-import combinatorics.contingency_tables.sampling.ProfileExchangeCandidates
+import Combinatorics.ContingencyTables.Sampling.SmallCellCatalogProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileExchangeCandidates
 
 namespace OAI
 

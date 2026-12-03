@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.EtaConcreteHomology
+import NumberTheory.PadicHodge.PeriodInvariants.EtaConcreteHomology
 
 /-! # Eta Degree Zero -/
 

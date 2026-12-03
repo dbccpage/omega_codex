@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ConditionalMoments
+import MathematicalPhysics.Heisenberg.ConditionalMoments
 
 namespace OAI
 

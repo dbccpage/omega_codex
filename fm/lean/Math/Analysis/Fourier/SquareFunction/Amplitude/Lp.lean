@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.amplitude.Continuity
-import analysis.fourier.square_function.Minkowski
+import Analysis.Fourier.SquareFunction.Amplitude.Continuity
+import Analysis.Fourier.SquareFunction.Minkowski
 
 open OAI.Analysis.Fourier.Wave
 

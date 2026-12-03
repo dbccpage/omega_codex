@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SelectCommonTriple
+import MeasureTheory.Falconer.Estimates.SelectCommonTriple
 
 namespace OAI
 

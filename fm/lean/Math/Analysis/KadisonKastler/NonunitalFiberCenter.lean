@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FixedFiberFactors
-import analysis.kadison_kastler.UnitizedCommonFields
+import Analysis.KadisonKastler.FixedFiberFactors
+import Analysis.KadisonKastler.UnitizedCommonFields
 
 namespace OAI
 

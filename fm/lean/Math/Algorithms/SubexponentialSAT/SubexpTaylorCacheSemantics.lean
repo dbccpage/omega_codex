@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpTaylorFrames
-import algorithms.subexponential_sat.SubexpTaylorSemantics
-import algorithms.subexponential_sat.SubexpTaylorCode
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpTaylorFrames
+import Algorithms.SubexponentialSAT.SubexpTaylorSemantics
+import Algorithms.SubexponentialSAT.SubexpTaylorCode
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstAnnularMajorant
-import number_theory.dirichlet_l.moments.GaussNormalization
+import NumberTheory.DirichletL.Moments.FirstAnnularMajorant
+import NumberTheory.DirichletL.Moments.GaussNormalization
 
 namespace OAI
 

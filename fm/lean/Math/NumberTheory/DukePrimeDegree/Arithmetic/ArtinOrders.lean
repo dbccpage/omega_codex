@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.StarkCharacters
-import number_theory.prime_packets.IdealThetaXi
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkCharacters
+import NumberTheory.PrimePackets.IdealThetaXi
 
 namespace OAI
 

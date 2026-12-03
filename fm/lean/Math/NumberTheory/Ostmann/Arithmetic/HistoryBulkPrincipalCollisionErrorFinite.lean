@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalCollisionErrorBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalCollisionErrorBasic
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.ampleness.LocalHomogeneousDegrees
-import number_theory.pi_exponent.local_algebra.IsolatedIntersectionSteps
-import number_theory.pi_exponent.local_algebra.LocalPrefixCutDimension
-import number_theory.pi_exponent.local_algebra.RegularCutHistory
-import number_theory.pi_exponent.local_algebra.RegularPrefixLocalization
+import NumberTheory.PiExponent.Ampleness.LocalHomogeneousDegrees
+import NumberTheory.PiExponent.LocalAlgebra.IsolatedIntersectionSteps
+import NumberTheory.PiExponent.LocalAlgebra.LocalPrefixCutDimension
+import NumberTheory.PiExponent.LocalAlgebra.RegularCutHistory
+import NumberTheory.PiExponent.LocalAlgebra.RegularPrefixLocalization
 
 namespace OAI
 

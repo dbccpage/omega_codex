@@ -1,4 +1,4 @@
-import probability.radial_transition.CoreLocalLower
+import Probability.RadialTransition.CoreLocalLower
 
 namespace OAI
 

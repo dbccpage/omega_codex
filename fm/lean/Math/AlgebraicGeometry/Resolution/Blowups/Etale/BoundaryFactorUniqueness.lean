@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.LocalCoordinatePrime
-import algebraic_geometry.resolution.blowups.boundary.FactorUniqueness
-import algebraic_geometry.resolution.blowups.etale.TransverseHypersurfaceCoordinates
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.LocalCoordinatePrime
+import AlgebraicGeometry.Resolution.Blowups.Boundary.FactorUniqueness
+import AlgebraicGeometry.Resolution.Blowups.Etale.TransverseHypersurfaceCoordinates
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
 
 /-! # Boundary Factor Uniqueness -/
 

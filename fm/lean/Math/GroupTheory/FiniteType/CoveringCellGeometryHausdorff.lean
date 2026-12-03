@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.CWCellularSkelInclHomologyIsIso
-import group_theory.finite_type.CoveringCellGeometry
+import GroupTheory.FiniteType.CWCellularSkelInclHomologyIsIso
+import GroupTheory.FiniteType.CoveringCellGeometry
 
 namespace OAI
 

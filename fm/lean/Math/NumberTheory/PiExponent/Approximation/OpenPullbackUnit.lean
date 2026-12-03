@@ -1,2 +1,2 @@
-import number_theory.pi_exponent.approximation.SectionPullback
-import number_theory.pi_exponent.approximation.TensorOpenBaseChange
+import NumberTheory.PiExponent.Approximation.SectionPullback
+import NumberTheory.PiExponent.Approximation.TensorOpenBaseChange

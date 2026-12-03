@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.SmoothFamilies
-import geometry.nearby_lagrangian.CotangentForms
-import geometry.nearby_lagrangian.SmoothCore
+import Geometry.NearbyLagrangian.SmoothFamilies
+import Geometry.NearbyLagrangian.CotangentForms
+import Geometry.NearbyLagrangian.SmoothCore
 
 namespace OAI
 

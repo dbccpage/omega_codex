@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorOrderIndex
-import three_flat.diagonal.CompressorNativeRank
+import ThreeFlat.Diagonal.CompressorOrderIndex
+import ThreeFlat.Diagonal.CompressorNativeRank
 
 namespace OAI
 /-! # Native selection returns precisely the locally sorted slot -/

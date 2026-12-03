@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketSupplementalBatchMemory
-import computability.border_vnp.RoutingISARegisterFrame
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.CellPacketSupplementalBatchMemory
+import Computability.BorderVNP.RoutingISARegisterFrame
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # The native supplemental record prepass over the team's owned task rows -/
 

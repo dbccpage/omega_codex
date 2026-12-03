@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.CircleTruncationEvent
-import analysis.irrational_rotation.rotation.CircleCurrentBlockEvent
-import analysis.irrational_rotation.rotation.CircleFutureEndpointLoss
-import analysis.irrational_rotation.sampling.CircleDigitMarginalLaws
-import analysis.irrational_rotation.sampling.CircleDigitEndpointLoss
+import Analysis.IrrationalRotation.Model.CircleTruncationEvent
+import Analysis.IrrationalRotation.Rotation.CircleCurrentBlockEvent
+import Analysis.IrrationalRotation.Rotation.CircleFutureEndpointLoss
+import Analysis.IrrationalRotation.Sampling.CircleDigitMarginalLaws
+import Analysis.IrrationalRotation.Sampling.CircleDigitEndpointLoss
 
 namespace OAI
 

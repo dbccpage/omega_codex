@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.NumberTheory.Divisors
-import number_theory.ostmann.arithmetic.FrequencyLCM
+import NumberTheory.Ostmann.Arithmetic.FrequencyLCM
 
 namespace OAI
 

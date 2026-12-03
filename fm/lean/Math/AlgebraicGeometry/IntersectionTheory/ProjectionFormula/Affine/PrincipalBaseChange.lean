@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.ParameterQuotient
-import algebraic_geometry.intersection_theory.projection_formula.affine.SupportStalk
-import algebraic_geometry.intersection_theory.projection_formula.SemilinearLength
-import algebraic_geometry.intersection_theory.projection_formula.EveryStalkOrder
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.ParameterQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilinearLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.EveryStalkOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
 
 /-! # Principal Base Change -/
 

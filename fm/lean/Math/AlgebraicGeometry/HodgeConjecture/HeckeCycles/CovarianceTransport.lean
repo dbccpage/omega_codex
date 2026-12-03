@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SurjectiveRepresentationDescent
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SurjectiveRepresentationDescent
 
 /-! # Covariance Transport -/
 

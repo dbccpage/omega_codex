@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.EpiCompact
-import number_theory.padic_hodge.geometric_comparison.IntegerGenerator
-import number_theory.padic_hodge.geometric_comparison.rational.CoefficientExactness
+import NumberTheory.PadicHodge.GeometricComparison.EpiCompact
+import NumberTheory.PadicHodge.GeometricComparison.IntegerGenerator
+import NumberTheory.PadicHodge.GeometricComparison.Rational.CoefficientExactness
 
 /-! # Kernel -/
 

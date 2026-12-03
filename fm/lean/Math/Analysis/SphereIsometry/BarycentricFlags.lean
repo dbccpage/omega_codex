@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.FiniteComplex
+import Analysis.SphereIsometry.FiniteComplex
 import Mathlib.Data.Finset.Max
 import Mathlib.Order.Interval.Finset.Nat
 import Lean.Elab.Tactic.Omega

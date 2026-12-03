@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.parameter.KernelProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.AnnihilatorComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.KernelProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.AnnihilatorComparison
 
 /-! # Subgroup Comparisons -/
 

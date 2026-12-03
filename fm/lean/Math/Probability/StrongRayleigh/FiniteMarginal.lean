@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.MarginalBase
+import Probability.StrongRayleigh.MarginalBase
 
 namespace OAI
 

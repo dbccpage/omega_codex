@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSitePostLink
-import computability.vpvnp.RAMTapeSiteEntryCPS
+import Computability.VPVNP.RAMTapeSitePostLink
+import Computability.VPVNP.RAMTapeSiteEntryCPS
 
 /-! # The sorter frame at entry for every generated choice stream -/
 

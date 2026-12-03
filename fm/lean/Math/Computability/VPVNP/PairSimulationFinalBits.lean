@@ -1,9 +1,9 @@
-import computability.vpvnp.NetworkKernel
-import computability.vpvnp.PrimedInputRAMChoices
-import computability.vpvnp.PrimedInputRAMHeaders
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMRecords
-import computability.vpvnp.RAMUniform
+import Computability.VPVNP.NetworkKernel
+import Computability.VPVNP.PrimedInputRAMChoices
+import Computability.VPVNP.PrimedInputRAMHeaders
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMRecords
+import Computability.VPVNP.RAMUniform
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.ZMod.Defs
 

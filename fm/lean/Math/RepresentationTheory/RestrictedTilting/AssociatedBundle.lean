@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.AssociatedProjective
-import representation_theory.restricted_tilting.AssociatedPlaneJet
-import representation_theory.restricted_tilting.PlaneFibre
+import RepresentationTheory.RestrictedTilting.AssociatedProjective
+import RepresentationTheory.RestrictedTilting.AssociatedPlaneJet
+import RepresentationTheory.RestrictedTilting.PlaneFibre
 
 namespace OAI
 

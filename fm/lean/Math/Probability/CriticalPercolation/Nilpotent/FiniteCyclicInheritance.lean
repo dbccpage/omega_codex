@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.FiniteCyclicConstruction
-import probability.critical_percolation.criticality.SubgroupFiniteIndexExtension
-import probability.critical_percolation.nilpotent.CyclicSubgroupIndex
+import Probability.CriticalPercolation.Nilpotent.FiniteCyclicConstruction
+import Probability.CriticalPercolation.Criticality.SubgroupFiniteIndexExtension
+import Probability.CriticalPercolation.Nilpotent.CyclicSubgroupIndex
 
 namespace OAI
 

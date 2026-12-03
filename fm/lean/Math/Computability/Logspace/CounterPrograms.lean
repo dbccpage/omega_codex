@@ -1,4 +1,4 @@
-import computability.logspace.TransitionTables
+import Computability.Logspace.TransitionTables
 
 namespace OAI
 

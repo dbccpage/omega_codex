@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.PhaseHits
+import Analysis.VlasovMaxwell.Flow.PhaseHits
 
 namespace OAI
 

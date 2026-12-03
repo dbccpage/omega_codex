@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.descent.FirstDyadicRetainedBudget
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveParents
-import number_theory.dirichlet_l.descent.FirstLiveCountBudget
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveAggregate
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveEnergy
+import NumberTheory.DirichletL.Descent.FirstDyadicRetainedBudget
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveParents
+import NumberTheory.DirichletL.Descent.FirstLiveCountBudget
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveAggregate
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveEnergy
 
 namespace OAI
 

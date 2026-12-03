@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.MismatchSlices
+import MathematicalPhysics.Boltzmann.Branching.MismatchSlices
 
 namespace OAI
 

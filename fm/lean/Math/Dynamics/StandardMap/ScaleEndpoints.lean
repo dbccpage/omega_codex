@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaleAction
+import Dynamics.StandardMap.ScaleAction
 
 namespace OAI
 

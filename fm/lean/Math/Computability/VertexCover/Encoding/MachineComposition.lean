@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.encoding.MachineEmbedding
+import Computability.VertexCover.Encoding.MachineEmbedding
 
 namespace OAI
 

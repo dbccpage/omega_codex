@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.CountableUnionDimension
-import group_theory.polycyclic_recognition.geometry.NilpotentRootExhaustion
-import group_theory.polycyclic_recognition.finiteness.DimensionFromRegularCohomology
-import group_theory.polycyclic_recognition.finiteness.FiniteIndexFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.CountableUnionDimension
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentRootExhaustion
+import GroupTheory.PolycyclicRecognition.Finiteness.DimensionFromRegularCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteIndexFiniteness
 
 namespace OAI
 

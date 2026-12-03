@@ -1,4 +1,4 @@
-import computability.depth_three.RestrictionProbability
+import Computability.DepthThree.RestrictionProbability
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Tactic.Linarith

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PhysicalSupportedCubes
-import combinatorics.progressions.lattices.PhysicalSpatialResidueSupport
+import Combinatorics.Progressions.Geometry.PhysicalSupportedCubes
+import Combinatorics.Progressions.Lattices.PhysicalSpatialResidueSupport
 
 namespace OAI
 

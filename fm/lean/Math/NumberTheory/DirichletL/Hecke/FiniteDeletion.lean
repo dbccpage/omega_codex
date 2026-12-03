@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.Reciprocal
-import number_theory.dirichlet_l.hecke.IdealOperations
-import number_theory.dirichlet_l.EulerFactors
+import NumberTheory.DirichletL.Hecke.Reciprocal
+import NumberTheory.DirichletL.Hecke.IdealOperations
+import NumberTheory.DirichletL.EulerFactors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SecondFormComponents
-import geometry.surface_immersion.primitive.CrossingInvariantThreshold
+import Geometry.SurfaceImmersion.Geometry.SecondFormComponents
+import Geometry.SurfaceImmersion.Primitive.CrossingInvariantThreshold
 
 namespace OAI
 

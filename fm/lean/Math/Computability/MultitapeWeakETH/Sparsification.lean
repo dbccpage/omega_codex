@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSCompletedTree
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSCompletedTree
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-! # Variable-count sparsification estimates for Middle, Theorem 3.2

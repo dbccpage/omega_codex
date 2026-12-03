@@ -1,4 +1,4 @@
-import probability.classical_on.BlockLocal
+import Probability.ClassicalON.BlockLocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.FramedDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.SquareGluing
+import RepresentationTheory.Theta.Geometric.FramedDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.SquareGluing
 
 /-! # Axis Frame Descent -/
 

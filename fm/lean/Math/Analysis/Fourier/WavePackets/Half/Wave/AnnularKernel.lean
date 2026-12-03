@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.half.wave.ChartSum
+import Analysis.Fourier.WavePackets.Half.Wave.ChartSum
 
 open OAI.Analysis.Fourier.Wave
 

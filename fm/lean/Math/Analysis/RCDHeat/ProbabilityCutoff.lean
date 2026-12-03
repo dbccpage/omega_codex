@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.HeatMetricSpeed
-import analysis.rcd_heat.NormalizedCutoff
+import Analysis.RCDHeat.HeatMetricSpeed
+import Analysis.RCDHeat.NormalizedCutoff
 
 namespace OAI
 

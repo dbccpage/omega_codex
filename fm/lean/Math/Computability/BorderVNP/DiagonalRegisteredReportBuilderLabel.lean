@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupBuilders
+import Computability.BorderVNP.DiagonalSelectedLookupBuilders
 
 /-! # Registering the physically observed sites using the selected packet label -/
 

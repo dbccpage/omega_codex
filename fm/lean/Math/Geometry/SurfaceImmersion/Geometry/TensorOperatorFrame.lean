@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.AtlasPrimitiveOperator
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveOperator
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.siegel_zeros.determinants.IntegralGaussReduction
-import number_theory.siegel_zeros.local_algebra.ResidueField
-import number_theory.siegel_zeros.structure.SignedDiscriminant
+import NumberTheory.SiegelZeros.Determinants.IntegralGaussReduction
+import NumberTheory.SiegelZeros.LocalAlgebra.ResidueField
+import NumberTheory.SiegelZeros.Structure.SignedDiscriminant
 
 namespace OAI
 

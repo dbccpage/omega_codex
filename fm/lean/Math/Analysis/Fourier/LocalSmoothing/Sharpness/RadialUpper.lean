@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.sharpness.RadialProfileFormula
-import analysis.fourier.radial.sphere.Decay
+import Analysis.Fourier.LocalSmoothing.Sharpness.RadialProfileFormula
+import Analysis.Fourier.Radial.Sphere.Decay
 
 open OAI.Analysis.Fourier.Wave
 

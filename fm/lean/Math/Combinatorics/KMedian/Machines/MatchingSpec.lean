@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.RegularPrograms
-import combinatorics.k_median.expanders.CloudEmbedding
-import combinatorics.k_median.machines.MatchingLaws
+import Combinatorics.KMedian.Amplification.RegularPrograms
+import Combinatorics.KMedian.Expanders.CloudEmbedding
+import Combinatorics.KMedian.Machines.MatchingLaws
 
 namespace OAI
 

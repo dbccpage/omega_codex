@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanControlledAction
-import group_theory.polycyclic_recognition.algebra.RescaledBasisChange
+import GroupTheory.PolycyclicRecognition.Geometry.CartanControlledAction
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledBasisChange
 
 namespace OAI
 

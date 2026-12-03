@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.SortedPositiveWeights
-import combinatorics.progressions.linear.CommonKernelRangeEquiv
-import combinatorics.progressions.linear.SquareBasisGeometry
+import Combinatorics.Progressions.Estimates.SortedPositiveWeights
+import Combinatorics.Progressions.Linear.CommonKernelRangeEquiv
+import Combinatorics.Progressions.Linear.SquareBasisGeometry
 
 namespace OAI
 

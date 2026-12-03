@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSampledRecursion
-import number_theory.ostmann.arithmetic.MovingSupportedWeight
+import NumberTheory.Ostmann.Arithmetic.MovingSampledRecursion
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedWeight
 
 namespace OAI
 

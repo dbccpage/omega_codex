@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.TwoRootCandidates
-import measure_theory.falconer.estimates.ActualClassMass
-import measure_theory.falconer.estimates.OuterRootEquation21
+import MeasureTheory.Falconer.Shells.TwoRootCandidates
+import MeasureTheory.Falconer.Estimates.ActualClassMass
+import MeasureTheory.Falconer.Estimates.OuterRootEquation21
 
 namespace OAI
 

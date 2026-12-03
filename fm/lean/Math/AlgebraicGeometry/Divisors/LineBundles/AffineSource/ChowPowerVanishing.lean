@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.PowerPushforwardVanishing
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceChowPointClass
-import algebraic_geometry.divisors.line_bundles.DimensionChowReindex
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PowerPushforwardVanishing
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChowReindex
 
 /-! # Chow Power Vanishing -/
 

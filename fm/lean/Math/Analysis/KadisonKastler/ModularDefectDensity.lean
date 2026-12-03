@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularRightAction
-import analysis.kadison_kastler.ScalingCoisometryEstimates
+import Analysis.KadisonKastler.ModularRightAction
+import Analysis.KadisonKastler.ScalingCoisometryEstimates
 import Mathlib.Topology.MetricSpace.Equicontinuity
 
 namespace OAI

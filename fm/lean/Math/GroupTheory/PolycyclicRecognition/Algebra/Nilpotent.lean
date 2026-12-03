@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.Solvable
-import probability.critical_percolation.nilpotent.NilpotentSubgroupFG
+import GroupTheory.PolycyclicRecognition.Algebra.Solvable
+import Probability.CriticalPercolation.Nilpotent.NilpotentSubgroupFG
 import Mathlib.GroupTheory.Schreier
 
 namespace OAI

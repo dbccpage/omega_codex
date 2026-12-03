@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteFactorAmplification
-import analysis.kadison_kastler.SquareCompleteBound
+import Analysis.KadisonKastler.FiniteFactorAmplification
+import Analysis.KadisonKastler.SquareCompleteBound
 
 namespace OAI
 

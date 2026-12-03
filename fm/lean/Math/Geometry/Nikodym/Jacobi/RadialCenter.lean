@@ -1,5 +1,5 @@
-import geometry.nikodym.jacobi.ExponentialFormula
-import geometry.nikodym.jacobi.RadialMap
+import Geometry.Nikodym.Jacobi.ExponentialFormula
+import Geometry.Nikodym.Jacobi.RadialMap
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

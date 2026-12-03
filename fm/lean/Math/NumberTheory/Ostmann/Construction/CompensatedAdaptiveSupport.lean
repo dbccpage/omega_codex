@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.CompensatedAdaptiveCoefficients
-import number_theory.ostmann.construction.AdaptivePivotSupport
-import number_theory.ostmann.arithmetic.SequentialActualSupport
+import NumberTheory.Ostmann.Construction.CompensatedAdaptiveCoefficients
+import NumberTheory.Ostmann.Construction.AdaptivePivotSupport
+import NumberTheory.Ostmann.Arithmetic.SequentialActualSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.OptimalDualSaturation
-import geometry.rcd.transport.CompactCouplingAmbientCost
+import Geometry.RCD.Transport.OptimalDualSaturation
+import Geometry.RCD.Transport.CompactCouplingAmbientCost
 
 namespace OAI
 

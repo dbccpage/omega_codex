@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGridJets
-import number_theory.cubic_moment.theta.CubicThetaLocalBudget
+import NumberTheory.CubicMoment.Theta.CubicThetaGridJets
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.SectionHyperplanePullback
-import algebraic_geometry.pel_moduli.integral_model.AmpleTensor
-import algebraic_geometry.picard.homomorphisms.SchemePullback
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.SectionHyperplanePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleTensor
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
 
 /-! # Projective Hyperplane Powers -/
 

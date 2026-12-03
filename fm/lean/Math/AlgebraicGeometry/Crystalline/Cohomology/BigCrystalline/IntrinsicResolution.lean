@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameResolution
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Resolution
-import algebraic_geometry.crystalline.cohomology.koszul.FunctorMap
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameResolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.FunctorMap
 
 /-! # Intrinsic Resolution -/
 

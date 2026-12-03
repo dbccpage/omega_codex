@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.BulkPermutation
-import number_theory.ostmann.conclusion.MaskedPermutation
-import number_theory.ostmann.conclusion.PriorSymmetrization
+import NumberTheory.Ostmann.Conclusion.BulkPermutation
+import NumberTheory.Ostmann.Conclusion.MaskedPermutation
+import NumberTheory.Ostmann.Conclusion.PriorSymmetrization
 
 namespace OAI
 

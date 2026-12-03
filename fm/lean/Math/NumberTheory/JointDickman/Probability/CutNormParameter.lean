@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CutNormTriangle
+import NumberTheory.JointDickman.Probability.CutNormTriangle
 
 namespace OAI
 

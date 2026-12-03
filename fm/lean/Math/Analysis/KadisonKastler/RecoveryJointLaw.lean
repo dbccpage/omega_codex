@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FreeJointLaw
-import analysis.kadison_kastler.RecoveryContraction
-import analysis.kadison_kastler.HaarPolynomial
+import Analysis.KadisonKastler.FreeJointLaw
+import Analysis.KadisonKastler.RecoveryContraction
+import Analysis.KadisonKastler.HaarPolynomial
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 
 namespace OAI

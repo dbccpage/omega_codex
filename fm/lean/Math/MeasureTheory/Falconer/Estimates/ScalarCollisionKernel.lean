@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.ScalarAffineFibers
-import measure_theory.falconer.geometry.ProjectionEnergy
+import MeasureTheory.Falconer.Radial.ScalarAffineFibers
+import MeasureTheory.Falconer.Geometry.ProjectionEnergy
 
 namespace OAI
 

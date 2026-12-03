@@ -1,4 +1,4 @@
-import representation_theory.weil.local.GeneralGaussianMagnitude
+import RepresentationTheory.Weil.Local.GeneralGaussianMagnitude
 
 /-! # Gaussian Square Classes -/
 

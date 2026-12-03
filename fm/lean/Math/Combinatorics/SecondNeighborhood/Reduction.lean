@@ -1,6 +1,6 @@
-import combinatorics.second_neighborhood.MinimalCounterexample
-import combinatorics.second_neighborhood.SubsetDeficit
-import combinatorics.second_neighborhood.TransitiveBlowup
+import Combinatorics.SecondNeighborhood.MinimalCounterexample
+import Combinatorics.SecondNeighborhood.SubsetDeficit
+import Combinatorics.SecondNeighborhood.TransitiveBlowup
 
 namespace OAI
 

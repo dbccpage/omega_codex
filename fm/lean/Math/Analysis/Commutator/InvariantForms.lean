@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.SchurWeylDevelopment
+import Analysis.Commutator.SchurWeylDevelopment
 
 namespace OAI
 

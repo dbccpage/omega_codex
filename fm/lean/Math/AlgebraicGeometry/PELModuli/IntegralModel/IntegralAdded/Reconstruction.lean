@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.PELId
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.PELId
 
 /-! # Reconstruction -/
 

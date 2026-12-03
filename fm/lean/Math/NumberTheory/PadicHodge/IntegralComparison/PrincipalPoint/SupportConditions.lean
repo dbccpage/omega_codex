@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.SupportConditions
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterSource
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.SupportConditions
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterSource
 
 /-! # Support Conditions -/
 

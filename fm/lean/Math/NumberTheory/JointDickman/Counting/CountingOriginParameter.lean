@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RampedCandidate
+import NumberTheory.JointDickman.Amplification.RampedCandidate
 
 namespace OAI
 

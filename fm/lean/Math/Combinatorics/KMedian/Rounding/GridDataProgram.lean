@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.CopyNearestProgram
-import combinatorics.k_median.programs.HistorySelectionProgram
+import Combinatorics.KMedian.Process.CopyNearestProgram
+import Combinatorics.KMedian.Programs.HistorySelectionProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryCoordinateSpecialKernels
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Quotients
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GroupPullbackComposition
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryCoordinateSpecialKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Quotients
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GroupPullbackComposition
 
 /-! # Coordinate Special Kernels -/
 

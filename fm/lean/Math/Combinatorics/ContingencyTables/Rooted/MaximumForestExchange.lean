@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.MaximumForest
+import Combinatorics.ContingencyTables.Rooted.MaximumForest
 
 namespace OAI
 

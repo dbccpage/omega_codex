@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSelectedTransform
-import number_theory.cubic_moment.theta.CubicThetaGaussMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaSelectedTransform
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussMellin
 
 namespace OAI
 

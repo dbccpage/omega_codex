@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ResolvedBranchMeasure
+import Geometry.RCD.Transport.ResolvedBranchMeasure
 
 namespace OAI
 

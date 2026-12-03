@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavitySpectralHaarLimit
-import probability.invariant_ising.cavity.CavityHaarMarkedLaw
-import probability.invariant_ising.cavity.CavityBlockMarkedLaw
-import probability.invariant_ising.cavity.CavityHaarCascadeMatch
+import Probability.InvariantIsing.Cavity.CavitySpectralHaarLimit
+import Probability.InvariantIsing.Cavity.CavityHaarMarkedLaw
+import Probability.InvariantIsing.Cavity.CavityBlockMarkedLaw
+import Probability.InvariantIsing.Cavity.CavityHaarCascadeMatch
 
 namespace OAI
 

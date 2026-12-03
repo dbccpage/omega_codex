@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneCoordinateSection
-import algebraic_geometry.sheaf_cohomology.projective.FrameSectionComparison
-import algebraic_geometry.sheaf_cohomology.projective.DualFrameRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneCoordinateSection
+import AlgebraicGeometry.SheafCohomology.Projective.FrameSectionComparison
+import AlgebraicGeometry.SheafCohomology.Projective.DualFrameRestriction
 
 /-! # Hyperplane Local Section -/
 

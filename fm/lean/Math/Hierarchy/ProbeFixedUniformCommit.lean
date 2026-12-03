@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedPaidOperandWork
-import hierarchy.ProbeFixedUniformBatch
-import hierarchy.ProbeFixedUniformMarket
-import hierarchy.ProtocolRAMCommitPacketWork
-import hierarchy.ProtocolRAMPricedCommitResources
+import Hierarchy.ProbeFixedPaidOperandWork
+import Hierarchy.ProbeFixedUniformBatch
+import Hierarchy.ProbeFixedUniformMarket
+import Hierarchy.ProtocolRAMCommitPacketWork
+import Hierarchy.ProtocolRAMPricedCommitResources
 
 namespace OAI
 /-! # Uniform text and per-height clock of the priced stock commit -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.FrameComparison
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalSection
-import algebraic_geometry.divisors.line_bundles.RationalBoundary
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FrameComparison
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalSection
+import AlgebraicGeometry.Divisors.LineBundles.RationalBoundary
 
 /-! # Coordinate Restriction -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.PlaneChart
+import Analysis.TriangularHilbert.PlaneChart
 
 namespace OAI
 

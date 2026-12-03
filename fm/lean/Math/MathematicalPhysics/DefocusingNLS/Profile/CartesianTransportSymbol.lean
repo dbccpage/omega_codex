@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousProfileDerivative
-import mathematical_physics.defocusing_nls.profile.CartesianTransportCalculus
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousProfileDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianTransportCalculus
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ActualWeightedG
-import analysis.affine_bernstein.JointTubeMetrics
-import analysis.affine_bernstein.TubeCompactIntegral
+import Analysis.AffineBernstein.ActualWeightedG
+import Analysis.AffineBernstein.JointTubeMetrics
+import Analysis.AffineBernstein.TubeCompactIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CoefficientNaturalCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.CoefficientNaturalCohomology
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
 
 namespace OAI

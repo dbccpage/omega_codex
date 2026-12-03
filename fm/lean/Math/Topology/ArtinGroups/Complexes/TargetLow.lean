@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.HomDimensionZeroCycles
-import topology.artin_groups.complexes.LowerTruncation
+import Topology.ArtinGroups.Complexes.HomDimensionZeroCycles
+import Topology.ArtinGroups.Complexes.LowerTruncation
 
 namespace OAI
 

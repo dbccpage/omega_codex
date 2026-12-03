@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.PureMatrices
-import analysis.quantum.dimension_ten.TensorKraus
+import Analysis.Quantum.DimensionTen.PureMatrices
+import Analysis.Quantum.DimensionTen.TensorKraus
 
 namespace OAI
 

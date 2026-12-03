@@ -1,6 +1,6 @@
-import computability.border_vnp.CellTypedDirectorySize
-import computability.border_vnp.CellTypedBlockSize
-import computability.border_vnp.CellBoxResolutionMeter
+import Computability.BorderVNP.CellTypedDirectorySize
+import Computability.BorderVNP.CellTypedBlockSize
+import Computability.BorderVNP.CellBoxResolutionMeter
 
 /-! # Static bound for source and resolved box words
 

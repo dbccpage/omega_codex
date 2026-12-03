@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Shared word lookup for packed stack slices

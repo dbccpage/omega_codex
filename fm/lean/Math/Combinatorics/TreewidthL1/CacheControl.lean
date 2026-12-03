@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.YoungestCrossing
+import Combinatorics.TreewidthL1.YoungestCrossing
 
 namespace OAI
 

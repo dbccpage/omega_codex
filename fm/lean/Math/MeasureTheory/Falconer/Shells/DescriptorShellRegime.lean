@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DescriptorInverseRegime
-import measure_theory.falconer.radial.RadialShellMeasure
+import MeasureTheory.Falconer.Estimates.DescriptorInverseRegime
+import MeasureTheory.Falconer.Radial.RadialShellMeasure
 
 namespace OAI
 

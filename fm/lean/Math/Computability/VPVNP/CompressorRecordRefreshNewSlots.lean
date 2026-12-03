@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRefreshDirectory
-import computability.vpvnp.CompressorRecordRefreshTerms
+import Computability.VPVNP.CompressorRecordRefreshDirectory
+import Computability.VPVNP.CompressorRecordRefreshTerms
 
 /-!
 # Native writes of the refreshed endpoint and width tables

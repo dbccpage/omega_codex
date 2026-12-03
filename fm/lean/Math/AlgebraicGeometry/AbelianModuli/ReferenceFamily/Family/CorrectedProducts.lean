@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenProductNaturality
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.DerivationPresheaf
-import algebraic_geometry.abelian_moduli.reference_family.GaugedAlgebraSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenProductNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.DerivationPresheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GaugedAlgebraSquare
 
 /-! # Corrected Products -/
 

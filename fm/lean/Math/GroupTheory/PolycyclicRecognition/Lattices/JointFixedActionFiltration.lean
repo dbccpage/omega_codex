@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.JointFixedReductionData
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraFiltration
+import GroupTheory.PolycyclicRecognition.Lattices.JointFixedReductionData
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraFiltration
 
 namespace OAI
 

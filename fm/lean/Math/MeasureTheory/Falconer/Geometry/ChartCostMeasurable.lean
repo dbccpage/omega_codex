@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianChartPairAverage
-import measure_theory.falconer.slicing.GaussianChartTripleAverage
+import MeasureTheory.Falconer.Slicing.GaussianChartPairAverage
+import MeasureTheory.Falconer.Slicing.GaussianChartTripleAverage
 
 namespace OAI
 

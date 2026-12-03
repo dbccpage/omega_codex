@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.PrimeProductHeight
-import number_theory.cubic_moment.estimates.PrimeDetectorCutoff
+import NumberTheory.CubicMoment.Decomposition.PrimeProductHeight
+import NumberTheory.CubicMoment.Estimates.PrimeDetectorCutoff
 
 namespace OAI
 

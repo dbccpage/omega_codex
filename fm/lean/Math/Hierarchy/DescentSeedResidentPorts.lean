@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentSeedNativeStartup
-import hierarchy.DescentSeedRosterAccess
-import hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentSeedNativeStartup
+import Hierarchy.DescentSeedRosterAccess
+import Hierarchy.DescentDatedOperandHeader
 
 namespace OAI
 /-! # The actual address arguments of the first ordinary matcher -/

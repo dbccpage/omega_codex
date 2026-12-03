@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphEquationSupport
-import algebraic_geometry.cycle_class.thom.affine.GraphSectionEquation
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphEquationSupport
+import AlgebraicGeometry.CycleClass.Thom.Affine.GraphSectionEquation
 
 /-! # Intrinsic Graph Section -/
 

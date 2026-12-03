@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceMarkedIntegral
-import analysis.lipschitz_hilbert.trees.SourceNodeMeasurable
+import Analysis.LipschitzHilbert.Trees.SourceMarkedIntegral
+import Analysis.LipschitzHilbert.Trees.SourceNodeMeasurable
 
 namespace OAI
 

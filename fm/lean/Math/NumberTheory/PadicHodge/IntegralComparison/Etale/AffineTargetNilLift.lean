@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.AffineSchemeNilLift
-import number_theory.padic_hodge.integral_comparison.NilpotentOpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Etale.AffineSchemeNilLift
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentOpenRestriction
 import Mathlib.AlgebraicGeometry.Gluing
 
 /-! # Affine Target Nil Lift -/

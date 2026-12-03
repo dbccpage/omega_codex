@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticCandidateWeight
-import number_theory.joint_dickman.amplification.GraphTripleSupport
+import NumberTheory.JointDickman.Amplification.ArithmeticCandidateWeight
+import NumberTheory.JointDickman.Amplification.GraphTripleSupport
 
 namespace OAI
 

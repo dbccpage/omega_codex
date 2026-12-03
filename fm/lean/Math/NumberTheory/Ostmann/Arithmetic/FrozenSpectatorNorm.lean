@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.FrozenSpectatorAverage
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorAverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HarmonicSeminormBound
-import geometry.taming_compatibility.hodge.HodgeAntiRHSBound
+import Geometry.TamingCompatibility.Hodge.HarmonicSeminormBound
+import Geometry.TamingCompatibility.Hodge.HodgeAntiRHSBound
 
 namespace OAI
 

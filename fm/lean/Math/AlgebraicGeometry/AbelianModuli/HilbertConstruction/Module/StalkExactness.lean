@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnderlyingAdditiveSheafExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnderlyingAdditiveSheafExactness
 import Mathlib.Algebra.Category.ModuleCat.Stalk
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Topology.Sheaves.Skyscraper

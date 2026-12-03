@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.CleanRoutine
-import analysis.matrix_signing.arithmetic.FloorRationalMachine
+import Analysis.MatrixSigning.Realization.CleanRoutine
+import Analysis.MatrixSigning.Arithmetic.FloorRationalMachine
 
 namespace OAI
 

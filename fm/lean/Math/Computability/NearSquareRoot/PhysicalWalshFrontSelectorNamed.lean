@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshFrontSelector
-import computability.near_square_root.PhysicalWalshCompileChildLiteral
-import computability.near_square_root.PhysicalWalshCompileScan
-import computability.near_square_root.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.PhysicalWalshFrontSelector
+import Computability.NearSquareRoot.PhysicalWalshCompileChildLiteral
+import Computability.NearSquareRoot.PhysicalWalshCompileScan
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
 
 /-! # Generating the native XOR selector across arities and reserve degrees -/
 

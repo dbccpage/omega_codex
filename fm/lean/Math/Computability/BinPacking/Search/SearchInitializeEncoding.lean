@@ -1,9 +1,9 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.Logic.Function.Iterate
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.machines.MachineBoundedIteration
-import computability.bin_packing.machines.MachineKeepDecisionTyped
-import computability.bin_packing.packing.PackingGapDefinitions
+import Computability.BinPacking.Machines.MachineBoundedIteration
+import Computability.BinPacking.Machines.MachineKeepDecisionTyped
+import Computability.BinPacking.Packing.PackingGapDefinitions
 
 namespace OAI
 

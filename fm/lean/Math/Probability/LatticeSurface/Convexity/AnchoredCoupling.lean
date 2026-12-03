@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.convexity.BoundedCoupling
+import Probability.LatticeSurface.Convexity.BoundedCoupling
 
 namespace OAI
 

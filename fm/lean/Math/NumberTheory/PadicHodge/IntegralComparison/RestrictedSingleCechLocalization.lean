@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.Localization
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientCohomology
-import number_theory.padic_hodge.integral_comparison.functor.SingleCoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.supported.CechLinear
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.Localization
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechLinear
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Restricted Single Cech Localization -/

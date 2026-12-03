@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.GlobalPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.SectionPullbackTotal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.CoordinatePullback
-import number_theory.padic_hodge.geometric_comparison.de_rham.SheafPullbackAdjoint
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.GlobalPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.SectionPullbackTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.CoordinatePullback
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.SheafPullbackAdjoint
 
 /-! # Section Pullback Bicomplex -/
 

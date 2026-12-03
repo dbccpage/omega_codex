@@ -1,10 +1,10 @@
-import hierarchy.DescentDatedSignedArea
-import hierarchy.DescentProjectedResetShelves
-import hierarchy.DescentSignedGLRun
-import hierarchy.DescentSignedRetile
-import hierarchy.DescentDatedStencilRate
-import hierarchy.DescentDatedResetWindows
-import hierarchy.DescentDatedRootShelf
+import Hierarchy.DescentDatedSignedArea
+import Hierarchy.DescentProjectedResetShelves
+import Hierarchy.DescentSignedGLRun
+import Hierarchy.DescentSignedRetile
+import Hierarchy.DescentDatedStencilRate
+import Hierarchy.DescentDatedResetWindows
+import Hierarchy.DescentDatedRootShelf
 
 namespace OAI
 /-! # Contiguous weighted stencil, separate signed-port transport, and all physically issued roots -/

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.SieveTriangleKernelErrorAt
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SieveTriangleKernelErrorAt
 
 namespace OAI
 

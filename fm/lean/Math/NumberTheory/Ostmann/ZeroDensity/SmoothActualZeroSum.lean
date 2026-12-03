@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterZeroPartialSums
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroPartialSums
 
 namespace OAI
 

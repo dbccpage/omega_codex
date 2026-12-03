@@ -1,9 +1,9 @@
-import hierarchy.GridReceiverPrefixClock
-import hierarchy.GridReceiverLayoutScale
-import hierarchy.GridPinReceiverPrefix
-import hierarchy.TraceReceiverPreparation
-import hierarchy.TraceReceiverOwnerMount
-import hierarchy.TraceReceiverMaskLoop
+import Hierarchy.GridReceiverPrefixClock
+import Hierarchy.GridReceiverLayoutScale
+import Hierarchy.GridPinReceiverPrefix
+import Hierarchy.TraceReceiverPreparation
+import Hierarchy.TraceReceiverOwnerMount
+import Hierarchy.TraceReceiverMaskLoop
 
 namespace OAI
 /-! # Startup cost of the receiving grid's complete native trace setup -/

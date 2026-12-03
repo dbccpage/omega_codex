@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingHeadProgramPrepareCount
-import algorithms.subexponential_sat.subexp.BasisTransposePlanProgram
-import algorithms.subexponential_sat.ArrayUpdatePrograms
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingHeadProgramPrepareCount
+import Algorithms.SubexponentialSAT.Subexp.BasisTransposePlanProgram
+import Algorithms.SubexponentialSAT.ArrayUpdatePrograms
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

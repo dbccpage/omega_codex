@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.ProfileTaylorBound
-import mathematical_physics.defocusing_nls.profile.ProfileCentralEnclosures
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileTaylorBound
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileCentralEnclosures
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.AlternatingNullHomotopy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.AlternatingNullHomotopy
 import Mathlib.Algebra.Homology.Homotopy
 
 /-! # Coefficient Cech Homotopy Equivalence -/

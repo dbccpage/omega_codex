@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.PhaseMeasure
+import RepresentationTheory.Weil.AdelicSplitting.PhaseMeasure
 
 /-! # Cayley Conjugation -/
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.OrthogonalCoordinates
+import Topology.CoarseAssembly.OrthogonalCoordinates
 
 namespace OAI
 

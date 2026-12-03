@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredResetSample
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentScheduledResetFromPorts
-import hierarchy.DescentDatePortArchivePitchRoom
+import Hierarchy.DescentRegisteredResetSample
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentScheduledResetFromPorts
+import Hierarchy.DescentDatePortArchivePitchRoom
 
 namespace OAI
 /-! Recover the tariff inputs from the authentic chronology, including the

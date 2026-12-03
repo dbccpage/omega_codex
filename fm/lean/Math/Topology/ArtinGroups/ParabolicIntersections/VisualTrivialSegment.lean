@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.VisualTreeProperties
-import topology.artin_groups.parabolic_intersections.TreeMinimalNormal
-import topology.artin_groups.parabolic_intersections.ParabolicMinimal
-import topology.artin_groups.parabolic_intersections.ParabolicCore
+import Topology.ArtinGroups.ParabolicIntersections.VisualTreeProperties
+import Topology.ArtinGroups.ParabolicIntersections.TreeMinimalNormal
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicMinimal
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicCore
 
 namespace OAI
 

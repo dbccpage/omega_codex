@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SignWireField
-import optimization.linear_programming.native_price.RatRAM
+import Optimization.LinearProgramming.Compression.SignWireField
+import Optimization.LinearProgramming.NativePrice.RatRAM
 
 /-! Read the two canonical integer components of a rational directly from its
 flat bit packet. They occupy the input cells of the canonical word publisher. -/

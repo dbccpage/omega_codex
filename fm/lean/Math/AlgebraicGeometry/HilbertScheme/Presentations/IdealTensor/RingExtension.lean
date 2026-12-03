@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.FlatCoefficientExtension
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.MultiplicationRange
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.FlatCoefficientExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.MultiplicationRange
 
 /-! # Ring Extension -/
 

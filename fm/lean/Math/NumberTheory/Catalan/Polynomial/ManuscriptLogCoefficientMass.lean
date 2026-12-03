@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Ring
-import number_theory.catalan.energy.BarrierTailPairRational
+import NumberTheory.Catalan.Energy.BarrierTailPairRational
 
 namespace OAI
 

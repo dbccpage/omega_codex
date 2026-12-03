@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.UnconditionalMain
+import Topology.ArtinGroups.ParabolicIntersections.UnconditionalMain
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.FiniteCircleGreen
-import analysis.circle_domains.sobolev.CircleDifferentialClosed
-import analysis.circle_domains.sobolev.ComplexWedgeIntegral
-import analysis.circle_domains.topology.CircleChainRule
-import analysis.circle_domains.sobolev.SmoothRealLift
+import Analysis.CircleDomains.Topology.FiniteCircleGreen
+import Analysis.CircleDomains.Sobolev.CircleDifferentialClosed
+import Analysis.CircleDomains.Sobolev.ComplexWedgeIntegral
+import Analysis.CircleDomains.Topology.CircleChainRule
+import Analysis.CircleDomains.Sobolev.SmoothRealLift
 
 namespace OAI
 

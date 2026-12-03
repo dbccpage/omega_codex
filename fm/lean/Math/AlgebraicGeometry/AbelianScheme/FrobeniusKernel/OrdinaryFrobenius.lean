@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Block
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenOrdinaryKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SplitOrdinary
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Block
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenOrdinaryKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SplitOrdinary
 
 /-! # Ordinary Frobenius -/
 

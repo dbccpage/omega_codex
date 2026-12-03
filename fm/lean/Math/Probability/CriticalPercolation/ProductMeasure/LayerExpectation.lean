@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.product_measure.TailProduct
-import probability.critical_percolation.criticality.TwoPoint
-import probability.critical_percolation.criticality.LayerCounting
-import probability.critical_percolation.exploration.LayerExposure
+import Probability.CriticalPercolation.ProductMeasure.TailProduct
+import Probability.CriticalPercolation.Criticality.TwoPoint
+import Probability.CriticalPercolation.Criticality.LayerCounting
+import Probability.CriticalPercolation.Exploration.LayerExposure
 
 namespace OAI
 

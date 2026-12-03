@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductGaugeFourier
-import analysis.irrational_rotation.analysis.StrongFourierRecovery
+import Analysis.IrrationalRotation.Product.ProductGaugeFourier
+import Analysis.IrrationalRotation.Analysis.StrongFourierRecovery
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.first_passage.WitnessBorelCantelli
+import Probability.FirstPassage.WitnessBorelCantelli
 
 namespace OAI
 

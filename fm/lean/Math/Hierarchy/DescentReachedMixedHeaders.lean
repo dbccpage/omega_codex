@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarEnteredCandidateHeaders
-import hierarchy.DescentPhysicalRankSheetIntake
+import Hierarchy.DescentCalendarEnteredCandidateHeaders
+import Hierarchy.DescentPhysicalRankSheetIntake
 
 namespace OAI
 /-! # The measured contact and private sectors in the signed rank chart -/

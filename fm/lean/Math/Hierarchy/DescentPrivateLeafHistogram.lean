@@ -1,5 +1,5 @@
-import hierarchy.DescentOldOccurrenceHistogram
-import hierarchy.DescentTreePrefixIntervals
+import Hierarchy.DescentOldOccurrenceHistogram
+import Hierarchy.DescentTreePrefixIntervals
 
 namespace OAI
 /-! # One sparse arrival histogram serves all exceptional roots and their entire binary trees -/

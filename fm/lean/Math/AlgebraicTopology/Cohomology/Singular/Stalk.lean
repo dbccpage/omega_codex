@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.SingularPresheaf
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory

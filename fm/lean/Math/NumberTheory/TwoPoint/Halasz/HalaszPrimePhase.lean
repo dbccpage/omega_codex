@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPrimeTheta
-import number_theory.two_point.bounds.CosineLogIntegral
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeTheta
+import NumberTheory.TwoPoint.Bounds.CosineLogIntegral
 
 namespace OAI
 

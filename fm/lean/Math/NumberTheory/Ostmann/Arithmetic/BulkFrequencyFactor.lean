@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkFrequencyResidues
-import number_theory.ostmann.arithmetic.MovingSeparatedProduct
+import NumberTheory.Ostmann.Arithmetic.BulkFrequencyResidues
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedProduct
 
 namespace OAI
 

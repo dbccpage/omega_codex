@@ -1,6 +1,6 @@
-import hierarchy.DescentResetLaneIssue
-import hierarchy.DescentCensusStraightLine
-import hierarchy.DescentMeasuredHeaderScan
+import Hierarchy.DescentResetLaneIssue
+import Hierarchy.DescentCensusStraightLine
+import Hierarchy.DescentMeasuredHeaderScan
 
 namespace OAI
 /-! # A native scan emits the block field directly from the measured layer count and the running row -/

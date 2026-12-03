@@ -1,4 +1,4 @@
-import analysis.nodal_length.GradientCones
+import Analysis.NodalLength.GradientCones
 
 namespace OAI
 

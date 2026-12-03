@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeSeedPathUse
-import computability.border_vnp.DiagonalNativeSeedBirthSuffix
-import computability.border_vnp.DiagonalPassingSeedSource
+import Computability.BorderVNP.DiagonalNativeSeedPathUse
+import Computability.BorderVNP.DiagonalNativeSeedBirthSuffix
+import Computability.BorderVNP.DiagonalPassingSeedSource
 
 /-! # Chronological operand values of the compiled, exterior-sewn verifier
 

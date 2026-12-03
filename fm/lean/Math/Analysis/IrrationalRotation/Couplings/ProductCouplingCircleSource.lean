@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.couplings.ProductCouplingCircle
-import analysis.irrational_rotation.couplings.BlockProductCoupling
-import analysis.irrational_rotation.analysis.L2UniformAbsoluteContinuity
-import analysis.irrational_rotation.analysis.RealDensityLp
-import analysis.irrational_rotation.sampling.ProductSamplingAbsoluteContinuity
+import Analysis.IrrationalRotation.Couplings.ProductCouplingCircle
+import Analysis.IrrationalRotation.Couplings.BlockProductCoupling
+import Analysis.IrrationalRotation.Analysis.L2UniformAbsoluteContinuity
+import Analysis.IrrationalRotation.Analysis.RealDensityLp
+import Analysis.IrrationalRotation.Sampling.ProductSamplingAbsoluteContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldPointTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.Branches
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldPointTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.Branches
 
 /-! # Correspondence Point Base Change -/
 

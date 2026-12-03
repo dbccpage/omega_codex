@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverGridWindow
-import hierarchy.TraceReceiverTaskReads
+import Hierarchy.TraceReceiverGridWindow
+import Hierarchy.TraceReceiverTaskReads
 
 namespace OAI
 /-! # Bounds for preparing selected-root tables in the actual receiver banks -/

@@ -1,7 +1,7 @@
-import probability.spanning_forest.IIDBlocks
-import probability.spanning_forest.UniformSampler
-import probability.spanning_forest.EdgeAllocationMeasurable
-import probability.spanning_forest.CanonicalIID
+import Probability.SpanningForest.IIDBlocks
+import Probability.SpanningForest.UniformSampler
+import Probability.SpanningForest.EdgeAllocationMeasurable
+import Probability.SpanningForest.CanonicalIID
 
 namespace OAI
 

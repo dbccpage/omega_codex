@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.SurfacePositiveSquare
-import algebraic_geometry.seshadri.nodal.NodalNumericalDegree
-import algebraic_geometry.seshadri.divisors.MaximalCartierIso
-import algebraic_geometry.seshadri.nodal.NodalAssociated
+import AlgebraicGeometry.Seshadri.Intersection.SurfacePositiveSquare
+import AlgebraicGeometry.Seshadri.Nodal.NodalNumericalDegree
+import AlgebraicGeometry.Seshadri.Divisors.MaximalCartierIso
+import AlgebraicGeometry.Seshadri.Nodal.NodalAssociated
 
 namespace OAI
 

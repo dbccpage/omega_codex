@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.NonquadraticZeroFree
-import number_theory.ostmann.zero_density.SupplyPrimeScales
+import NumberTheory.Jacobsthal.Estimates.NonquadraticZeroFree
+import NumberTheory.Ostmann.ZeroDensity.SupplyPrimeScales
 
 namespace OAI
 

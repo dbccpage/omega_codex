@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.MixedDerivativeProjection
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormProjection
-import analysis.differential_forms.manifold.ManifoldSheaf
+import AlgebraicGeometry.DivisorClass.Chern.MixedDerivativeProjection
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormProjection
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
 
 /-! # Global Mixed Derivative -/
 

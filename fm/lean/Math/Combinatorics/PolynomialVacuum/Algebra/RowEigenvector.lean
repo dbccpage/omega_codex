@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.TraceClosing
+import Combinatorics.PolynomialVacuum.Algebra.TraceClosing
 
 namespace OAI
 

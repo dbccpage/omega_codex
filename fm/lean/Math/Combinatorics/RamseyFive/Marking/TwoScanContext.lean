@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.MarkingClasses
-import combinatorics.ramsey_five.entropy.ClassExtraction
+import Combinatorics.RamseyFive.Marking.MarkingClasses
+import Combinatorics.RamseyFive.Entropy.ClassExtraction
 
 namespace OAI
 

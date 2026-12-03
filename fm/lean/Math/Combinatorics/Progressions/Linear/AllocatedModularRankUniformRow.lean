@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ModularDesignatedCoefficientMarkov
+import Combinatorics.Progressions.Estimates.ModularDesignatedCoefficientMarkov
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 import Mathlib.MeasureTheory.Function.UniformIntegrable
 
 namespace OAI

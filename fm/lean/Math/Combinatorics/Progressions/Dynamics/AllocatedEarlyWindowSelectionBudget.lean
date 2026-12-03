@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedProbabilityWindowMesh
+import Combinatorics.Progressions.Probability.AllocatedProbabilityWindowMesh
 
 namespace OAI
 

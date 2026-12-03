@@ -1,6 +1,6 @@
-import hierarchy.GridPassageRAMDecode
-import hierarchy.GridPassageRAMMask
-import hierarchy.GridPassageRAMPadIndex
+import Hierarchy.GridPassageRAMDecode
+import Hierarchy.GridPassageRAMMask
+import Hierarchy.GridPassageRAMPadIndex
 
 namespace OAI
 /-! # Physical mark correction at a padded rank -/

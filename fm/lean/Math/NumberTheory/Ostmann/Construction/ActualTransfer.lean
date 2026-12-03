@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ActualOffDiagonal
+import NumberTheory.Ostmann.Construction.ActualOffDiagonal
 
 namespace OAI
 

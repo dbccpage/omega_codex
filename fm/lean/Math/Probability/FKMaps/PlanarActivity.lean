@@ -1,4 +1,4 @@
-import probability.fk_maps.MapEncoding
+import Probability.FKMaps.MapEncoding
 
 namespace OAI
 

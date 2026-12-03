@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.NameSupport
+import Computability.DegreeRigidity.SetModels.NameSupport
 
 namespace OAI
 

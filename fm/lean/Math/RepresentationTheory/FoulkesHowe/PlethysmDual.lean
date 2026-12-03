@@ -1,6 +1,6 @@
-import representation_theory.foulkes_howe.Naturality
-import representation_theory.foulkes_howe.FiniteDimension
-import representation_theory.foulkes_howe.DualEmbedding
+import RepresentationTheory.FoulkesHowe.Naturality
+import RepresentationTheory.FoulkesHowe.FiniteDimension
+import RepresentationTheory.FoulkesHowe.DualEmbedding
 
 namespace OAI
 

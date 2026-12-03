@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProofFibers
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProofFibers
 
 namespace OAI
 

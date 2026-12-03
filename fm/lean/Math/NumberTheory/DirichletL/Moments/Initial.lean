@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Bridge
+import NumberTheory.DirichletL.Moments.Bridge
 
 namespace OAI
 

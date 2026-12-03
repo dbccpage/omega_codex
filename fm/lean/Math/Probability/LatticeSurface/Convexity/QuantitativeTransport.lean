@@ -1,7 +1,7 @@
 import Mathlib
-import probability.lattice_surface.convexity.FacetQuantile
-import probability.lattice_surface.convexity.InteriorQuantile
-import probability.lattice_surface.convexity.QuantileCentroid
+import Probability.LatticeSurface.Convexity.FacetQuantile
+import Probability.LatticeSurface.Convexity.InteriorQuantile
+import Probability.LatticeSurface.Convexity.QuantileCentroid
 
 namespace OAI
 

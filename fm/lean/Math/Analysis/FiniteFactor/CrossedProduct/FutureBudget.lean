@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.Tail
-import analysis.finite_factor.crossed_product.PhaseDecay
+import Analysis.FiniteFactor.OrbitSampling.Tail
+import Analysis.FiniteFactor.CrossedProduct.PhaseDecay
 
 namespace OAI
 

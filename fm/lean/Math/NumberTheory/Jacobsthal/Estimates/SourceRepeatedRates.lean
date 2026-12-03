@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.RepeatedPairProbability
+import NumberTheory.Jacobsthal.Probability.RepeatedPairProbability
 
 namespace OAI
 

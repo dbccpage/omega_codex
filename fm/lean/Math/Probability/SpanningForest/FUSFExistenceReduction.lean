@@ -1,5 +1,5 @@
-import probability.spanning_forest.FiniteUSTLimit
-import probability.spanning_forest.GraphEncoding
+import Probability.SpanningForest.FiniteUSTLimit
+import Probability.SpanningForest.GraphEncoding
 
 namespace OAI
 

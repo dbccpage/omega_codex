@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkDispatch
-import computability.near_square_root.ScheduleSchoolSegments
+import Computability.NearSquareRoot.ScheduleChunkDispatch
+import Computability.NearSquareRoot.ScheduleSchoolSegments
 
 /-!
 # The physical control flow of a bounded chunk attempt

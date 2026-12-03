@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianGramNormBound
-import probability.invariant_ising.gaussian.GaussianSingularSquareUI
+import Probability.InvariantIsing.Gaussian.GaussianGramNormBound
+import Probability.InvariantIsing.Gaussian.GaussianSingularSquareUI
 
 namespace OAI
 

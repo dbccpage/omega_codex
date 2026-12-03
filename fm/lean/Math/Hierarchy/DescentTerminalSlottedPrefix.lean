@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSuffixFits
-import hierarchy.DescentTerminalCompiledAdmission
-import hierarchy.DescentTerminalPacketSlotRAM
+import Hierarchy.DescentTerminalSuffixFits
+import Hierarchy.DescentTerminalCompiledAdmission
+import Hierarchy.DescentTerminalPacketSlotRAM
 
 namespace OAI
 /-! # Stable original and relative ordinals in the compiled terminal prefix -/

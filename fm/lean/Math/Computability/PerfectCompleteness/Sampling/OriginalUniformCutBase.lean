@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.OriginalWholeCut
-import computability.perfect_completeness.sampling.BucketUniformLemmas
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Foundations.OriginalWholeCut
+import Computability.PerfectCompleteness.Sampling.BucketUniformLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
 
 namespace OAI
 

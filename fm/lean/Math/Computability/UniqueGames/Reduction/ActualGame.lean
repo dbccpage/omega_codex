@@ -1,11 +1,11 @@
 import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.Algebra.Module.LinearMap.End
-import computability.unique_games.reduction.ActualCanonicalLemmas
-import computability.unique_games.reduction.ActualSourceLemmas
-import computability.unique_games.reduction.EncodingLemmas
-import computability.unique_games.reduction.ExplicitLemmas
-import computability.unique_games.reduction.GapSemanticsLemmas
-import computability.unique_games.reduction.NoiseEnumerationLemmas
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
+import Computability.UniqueGames.Reduction.EncodingLemmas
+import Computability.UniqueGames.Reduction.ExplicitLemmas
+import Computability.UniqueGames.Reduction.GapSemanticsLemmas
+import Computability.UniqueGames.Reduction.NoiseEnumerationLemmas
 
 namespace OAI
 

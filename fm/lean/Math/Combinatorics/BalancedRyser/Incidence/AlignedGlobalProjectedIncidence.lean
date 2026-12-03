@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.AlignedGlobalCurrentTuple
-import combinatorics.balanced_ryser.local.AlignedHistoryKernel
-import combinatorics.balanced_ryser.local.AlignedProjectedMean
+import Combinatorics.BalancedRyser.Local.AlignedGlobalCurrentTuple
+import Combinatorics.BalancedRyser.Local.AlignedHistoryKernel
+import Combinatorics.BalancedRyser.Local.AlignedProjectedMean
 
 namespace OAI
 

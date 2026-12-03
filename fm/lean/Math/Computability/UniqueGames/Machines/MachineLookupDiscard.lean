@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineLookupCore
+import Computability.UniqueGames.Machines.MachineLookupCore
 
 namespace OAI
 

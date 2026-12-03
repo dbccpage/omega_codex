@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.PlantedInformation
-import probability.free_ising.energy.ComponentCovariance
+import Probability.FreeIsing.Conditioning.PlantedInformation
+import Probability.FreeIsing.Energy.ComponentCovariance
 
 namespace OAI
 

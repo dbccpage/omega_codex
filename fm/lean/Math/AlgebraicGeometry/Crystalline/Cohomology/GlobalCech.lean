@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.CechSections
-import algebraic_geometry.crystalline.cohomology.GlobalExtSections
-import algebraic_geometry.crystalline.cohomology.affine.RationalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.CechSections
+import AlgebraicGeometry.Crystalline.Cohomology.GlobalExtSections
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.RationalComparison
 
 /-! # Global Cech -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ChargingTransfer
+import Optimization.LinearProgramming.PriceGame.ChargingTransfer
 
 /-! Transport a child's induction charge to the parent's complete expert list.
 Every transition scores the same global experts even though its selected pivot

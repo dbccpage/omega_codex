@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.ConstructionModelBounds
-import combinatorics.progression_coloring.Asymptotics
-import combinatorics.progression_coloring.ConstructionDichotomyDenominator
+import Combinatorics.ProgressionColoring.ConstructionModelBounds
+import Combinatorics.ProgressionColoring.Asymptotics
+import Combinatorics.ProgressionColoring.ConstructionDichotomyDenominator
 
 namespace OAI
 

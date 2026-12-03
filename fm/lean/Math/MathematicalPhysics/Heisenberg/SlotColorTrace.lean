@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.BoundaryPartition
+import MathematicalPhysics.Heisenberg.BoundaryPartition
 
 namespace OAI
 

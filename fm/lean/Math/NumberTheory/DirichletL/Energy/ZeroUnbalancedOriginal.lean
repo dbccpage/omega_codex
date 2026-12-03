@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ZeroUnbalancedOriginalPower
-import number_theory.dirichlet_l.energy.ZeroUnbalancedOriginalGates
+import NumberTheory.DirichletL.Energy.ZeroUnbalancedOriginalPower
+import NumberTheory.DirichletL.Energy.ZeroUnbalancedOriginalGates
 
 namespace OAI
 

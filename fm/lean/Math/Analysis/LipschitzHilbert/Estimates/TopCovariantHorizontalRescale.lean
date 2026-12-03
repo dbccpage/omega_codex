@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopRawHorizontalRescale
-import analysis.lipschitz_hilbert.estimates.TopCovariantData
+import Analysis.LipschitzHilbert.Estimates.TopRawHorizontalRescale
+import Analysis.LipschitzHilbert.Estimates.TopCovariantData
 
 namespace OAI
 

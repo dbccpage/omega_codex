@@ -1,10 +1,10 @@
-import hierarchy.DescentNamedRelayPacket
-import hierarchy.DescentNamedTreeValues
-import hierarchy.DescentNamedPanelPublicCapacity
-import hierarchy.DescentNamedPublicActor
-import hierarchy.DescentCapturedRelayRows
-import hierarchy.DescentRelayRowPresence
-import hierarchy.DescentCapCalendarPositive
+import Hierarchy.DescentNamedRelayPacket
+import Hierarchy.DescentNamedTreeValues
+import Hierarchy.DescentNamedPanelPublicCapacity
+import Hierarchy.DescentNamedPublicActor
+import Hierarchy.DescentCapturedRelayRows
+import Hierarchy.DescentRelayRowPresence
+import Hierarchy.DescentCapCalendarPositive
 
 namespace OAI
 /-! # Named original incoming relay sockets at the captured public RAM row -/

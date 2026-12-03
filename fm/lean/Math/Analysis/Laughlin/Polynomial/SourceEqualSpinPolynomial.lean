@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Eval.Coeff
-import analysis.laughlin.polynomial.OscillatorPolynomial
-import analysis.laughlin.polynomial.SourceIntegerPolynomial
+import Analysis.Laughlin.Polynomial.OscillatorPolynomial
+import Analysis.Laughlin.Polynomial.SourceIntegerPolynomial
 
 namespace OAI
 

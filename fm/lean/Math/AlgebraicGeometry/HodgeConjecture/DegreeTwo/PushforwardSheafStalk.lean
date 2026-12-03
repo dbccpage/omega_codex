@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SingularSheafPullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingularSheafPullback
 
 /-! # Pushforward Sheaf Stalk -/
 

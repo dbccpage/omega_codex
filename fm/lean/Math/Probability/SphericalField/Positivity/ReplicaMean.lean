@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.positivity.Patterns
+import Probability.SphericalField.Positivity.Patterns
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.CarrierCenterBaseChange
-import algebraic_geometry.resolution.blowups.CarrierBlowupEtaleSquare
+import AlgebraicGeometry.Resolution.Blowups.CarrierCenterBaseChange
+import AlgebraicGeometry.Resolution.Blowups.CarrierBlowupEtaleSquare
 
 /-! # Carrier Blowup Pullback Data -/
 

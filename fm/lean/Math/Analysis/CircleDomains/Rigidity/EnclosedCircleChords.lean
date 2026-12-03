@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.AxialSwapDisks
-import analysis.circle_domains.selection.CrossingChords
+import Analysis.CircleDomains.Rigidity.AxialSwapDisks
+import Analysis.CircleDomains.Selection.CrossingChords
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationTerminalCall
-import computability.vpvnp.CompressorSourceTransport
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.PairSimulationTerminalCall
+import Computability.VPVNP.CompressorSourceTransport
+import Computability.VPVNP.PrimedScheduleRAM
 
 /-!
 # Splicing ordinary worker stages into the terminal table

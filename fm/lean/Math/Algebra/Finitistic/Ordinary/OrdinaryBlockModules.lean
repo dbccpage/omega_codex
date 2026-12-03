@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBlockBimodule
-import algebra.finitistic.ordinary.OrdinaryAssociativeTensorModules
+import Algebra.Finitistic.Ordinary.OrdinaryBlockBimodule
+import Algebra.Finitistic.Ordinary.OrdinaryAssociativeTensorModules
 
 namespace OAI
 noncomputable section

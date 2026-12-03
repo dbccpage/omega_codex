@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.Average
+import Analysis.PDE.Nonlinear.Average
 
 /-! Segment-averaged smooth coefficients act on bounded Hölder fields uniformly. -/
 

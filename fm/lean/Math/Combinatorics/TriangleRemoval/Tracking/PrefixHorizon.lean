@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.OneAddLogRpow
+import Combinatorics.TriangleRemoval.Asymptotics.OneAddLogRpow
 
 namespace OAI
 

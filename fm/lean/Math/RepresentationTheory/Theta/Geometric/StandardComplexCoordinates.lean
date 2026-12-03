@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingMatrixTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingMatrixTransport
 
 /-! # Standard Complex Coordinates -/
 

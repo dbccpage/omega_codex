@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.DerivativeLipschitzPartition
+import Analysis.CircleDomains.Sobolev.DerivativeLipschitzPartition
 import Mathlib.MeasureTheory.Measure.Hausdorff
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPrescribedGenerator
-import mathematical_physics.defocusing_nls.profile.RadialMatchedEnergyObservation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPrescribedGenerator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedEnergyObservation
 
 namespace OAI
 

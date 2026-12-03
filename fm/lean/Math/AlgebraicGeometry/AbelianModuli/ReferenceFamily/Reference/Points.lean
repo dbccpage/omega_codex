@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.FinePELPointClassification
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELObject
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FinePELPointClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELObject
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
 
 /-! # Points -/
 

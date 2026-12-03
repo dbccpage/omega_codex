@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorSparseTaskMatrices
-import computability.border_vnp.FiniteEvaluatorPreparedTeam
-import computability.border_vnp.FiniteEvaluatorMergedSparseScore
+import Computability.BorderVNP.FiniteEvaluatorSparseTaskMatrices
+import Computability.BorderVNP.FiniteEvaluatorPreparedTeam
+import Computability.BorderVNP.FiniteEvaluatorMergedSparseScore
 
 /-! # Physical operands after every real sparse field-report preparation
 

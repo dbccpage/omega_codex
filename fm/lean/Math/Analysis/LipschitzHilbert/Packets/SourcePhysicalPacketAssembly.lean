@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketRegroup
-import analysis.lipschitz_hilbert.packets.SourceLabeledPacketRestriction
+import Analysis.LipschitzHilbert.Packets.SourcePacketRegroup
+import Analysis.LipschitzHilbert.Packets.SourceLabeledPacketRestriction
 
 namespace OAI
 

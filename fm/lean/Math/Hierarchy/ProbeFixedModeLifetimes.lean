@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProtocolRAMCalendarLifetimes
-import hierarchy.ProtocolRAMCalendarTailPositions
-import hierarchy.ProtocolRAMPurchaseMarketBelow
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProtocolRAMCalendarLifetimes
+import Hierarchy.ProtocolRAMCalendarTailPositions
+import Hierarchy.ProtocolRAMPurchaseMarketBelow
 
 namespace OAI
 /-! # Lifetimes of the native mode words during every replay and phase -/

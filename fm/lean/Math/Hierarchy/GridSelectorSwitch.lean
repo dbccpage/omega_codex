@@ -1,5 +1,5 @@
-import three_flat.ram.TickProcedureContracts
-import three_flat.ram.TickFuel
+import ThreeFlat.RAM.TickProcedureContracts
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # Native selector branch to the idle or compression controller -/

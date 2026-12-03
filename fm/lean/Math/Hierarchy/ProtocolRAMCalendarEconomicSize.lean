@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarEconomicHeader
-import hierarchy.ProtocolRAMCalendarStripTreeBudget
+import Hierarchy.ProtocolRAMCalendarEconomicHeader
+import Hierarchy.ProtocolRAMCalendarStripTreeBudget
 
 namespace OAI
 /-! # Total space for the complete fixed public header and private chronological arena -/

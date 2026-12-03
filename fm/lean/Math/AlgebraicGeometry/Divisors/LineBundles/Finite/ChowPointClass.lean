@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.ChowPushforward
-import algebraic_geometry.divisors.line_bundles.point.CycleChow
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleChow
 
 /-! # Chow Point Class -/
 

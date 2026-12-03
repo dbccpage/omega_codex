@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.StartingMeasures
-import measure_theory.falconer.slicing.SliceNormalization
+import MeasureTheory.Falconer.Measures.StartingMeasures
+import MeasureTheory.Falconer.Slicing.SliceNormalization
 
 namespace OAI
 

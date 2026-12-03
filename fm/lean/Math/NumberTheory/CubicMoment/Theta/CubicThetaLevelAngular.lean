@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCirclePlane
-import number_theory.cubic_moment.theta.CubicThetaCircleInversion
-import number_theory.cubic_moment.theta.CubicThetaLevelPlane
+import NumberTheory.CubicMoment.Theta.CubicThetaCirclePlane
+import NumberTheory.CubicMoment.Theta.CubicThetaCircleInversion
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelPlane
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Degree
+import Combinatorics.Chromatic.Shuffle.Degree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.TensorCharacters
+import NumberTheory.Ostmann.Tree.TensorCharacters
 
 namespace OAI
 

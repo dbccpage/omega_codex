@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalFundedReadback
-import hierarchy.DescentCompleteBootReel
-import hierarchy.DescentDatedSeedCheapBoot
-import hierarchy.DescentNamedPostEarlyPreflight
+import Hierarchy.DescentTerminalFundedReadback
+import Hierarchy.DescentCompleteBootReel
+import Hierarchy.DescentDatedSeedCheapBoot
+import Hierarchy.DescentNamedPostEarlyPreflight
 
 namespace OAI
 /-! # The funded dated machine and its true observations at the last native preflight -/

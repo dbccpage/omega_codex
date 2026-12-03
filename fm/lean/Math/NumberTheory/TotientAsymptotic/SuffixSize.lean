@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ResidualCutoff
+import NumberTheory.TotientAsymptotic.ResidualCutoff
 
 namespace OAI
 

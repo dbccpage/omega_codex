@@ -1,8 +1,8 @@
-import combinatorics.sensitivity.InitialPredicates
-import combinatorics.sensitivity.TowerProfiles
-import combinatorics.sensitivity.QuantitativeProfiles
-import combinatorics.sensitivity.Or
-import combinatorics.sensitivity.Reindex
+import Combinatorics.Sensitivity.InitialPredicates
+import Combinatorics.Sensitivity.TowerProfiles
+import Combinatorics.Sensitivity.QuantitativeProfiles
+import Combinatorics.Sensitivity.Or
+import Combinatorics.Sensitivity.Reindex
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.HeatScalar
-import analysis.hard_sphere.orbitals.StrongContractionLimitDense
+import Analysis.HardSphere.Geometry.HeatScalar
+import Analysis.HardSphere.Orbitals.StrongContractionLimitDense
 
 namespace OAI
 

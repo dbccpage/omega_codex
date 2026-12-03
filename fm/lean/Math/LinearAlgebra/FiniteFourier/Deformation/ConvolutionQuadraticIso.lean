@@ -1,5 +1,5 @@
 import Mathlib.Algebra.QuadraticAlgebra.AlgHom
-import linear_algebra.finite_fourier.deformation.ConvolutionJetRoots
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionJetRoots
 import Mathlib.RingTheory.Nilpotent.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring

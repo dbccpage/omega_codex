@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceSourceDigits
-import three_flat.diagonal.TraceUniformLayout
-import three_flat.ram.ContractionMemory
+import ThreeFlat.Diagonal.TraceSourceDigits
+import ThreeFlat.Diagonal.TraceUniformLayout
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Arithmetic owner rows agree with the trace's physical wire layout -/

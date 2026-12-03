@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.DenseDerivativeLabels
+import GroupTheory.PolycyclicRecognition.Geometry.DenseDerivativeLabels
 
 namespace OAI
 

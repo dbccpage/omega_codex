@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalLocalSelectedReportIntervals
+import Computability.BorderVNP.DiagonalLocalSelectedReportIntervals
 
 /-! # Source-side report widths and intervals for the actual replay bank -/
 

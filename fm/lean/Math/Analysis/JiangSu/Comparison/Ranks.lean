@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.CuntzRankMonotone
-import analysis.jiang_su.c_star_algebras.CutoffRank
-import analysis.jiang_su.comparison.CompactComparison
-import analysis.jiang_su.trace_cone.CuntzIdentities
-import analysis.jiang_su.comparison.CuntzBasic
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.CuntzRankMonotone
+import Analysis.JiangSu.CStarAlgebras.CutoffRank
+import Analysis.JiangSu.Comparison.CompactComparison
+import Analysis.JiangSu.TraceCone.CuntzIdentities
+import Analysis.JiangSu.Comparison.CuntzBasic
 
 namespace OAI
 

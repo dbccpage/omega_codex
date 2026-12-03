@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.AsymptoticSchedule
-import algorithms.subexponential_sat.SubexpSetupPhaseArithmetic
-import algorithms.subexponential_sat.SubexpSetupPhaseTable
-import algorithms.subexponential_sat.SubexpSetupControl
-import algorithms.subexponential_sat.SubexpSetupInvariant
-import algorithms.subexponential_sat.SubexpSetupProcedure
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticSchedule
+import Algorithms.SubexponentialSAT.SubexpSetupPhaseArithmetic
+import Algorithms.SubexponentialSAT.SubexpSetupPhaseTable
+import Algorithms.SubexponentialSAT.SubexpSetupControl
+import Algorithms.SubexponentialSAT.SubexpSetupInvariant
+import Algorithms.SubexponentialSAT.SubexpSetupProcedure
 
 namespace OAI.Algorithms
 

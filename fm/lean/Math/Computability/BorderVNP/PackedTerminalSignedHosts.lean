@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewEnrichedLayout
-import computability.border_vnp.PackedTerminalGroupedHosts
+import Computability.BorderVNP.DiagonalExternalSewEnrichedLayout
+import Computability.BorderVNP.PackedTerminalGroupedHosts
 
 /-! # Signed exterior block hosts on the actual native history -/
 

@@ -1,4 +1,4 @@
-import probability.gaussian_regression.Sphere
+import Probability.GaussianRegression.Sphere
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedAllSeeds
-import hierarchy.DescentPackedColonyFrame
+import Hierarchy.DescentPackedAllSeeds
+import Hierarchy.DescentPackedColonyFrame
 
 namespace OAI
 /-! # Shared read-only tables and consecutive write arenas for ordinary trials -/

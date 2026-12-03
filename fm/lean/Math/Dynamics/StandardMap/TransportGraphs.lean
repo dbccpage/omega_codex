@@ -1,4 +1,4 @@
-import dynamics.standard_map.MiddleCount
+import Dynamics.StandardMap.MiddleCount
 
 namespace OAI
 

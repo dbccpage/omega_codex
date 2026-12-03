@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.ArrayGeometry
-import probability.perceptron.variational.TangentConsistency
+import Probability.Perceptron.Interpolation.ArrayGeometry
+import Probability.Perceptron.Variational.TangentConsistency
 
 namespace OAI
 

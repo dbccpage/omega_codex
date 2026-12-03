@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentPrivateShapeNumbers
 
 namespace OAI
 /-! # Signed census precision and capacity from the public calendar -/

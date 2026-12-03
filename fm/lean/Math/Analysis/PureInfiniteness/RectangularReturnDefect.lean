@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.RectangularAlgebra
+import Analysis.PureInfiniteness.RectangularAlgebra
 
 namespace OAI
 

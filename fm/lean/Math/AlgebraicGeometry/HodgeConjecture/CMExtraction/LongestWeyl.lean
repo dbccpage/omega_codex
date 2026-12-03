@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Contragredient
-import algebraic_geometry.hodge_conjecture.cm_extraction.Borel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Contragredient
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Borel
 
 /-! # Longest Weyl -/
 

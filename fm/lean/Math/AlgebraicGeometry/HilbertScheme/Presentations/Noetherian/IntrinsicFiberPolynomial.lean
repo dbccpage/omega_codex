@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.NoetherianFieldPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.affine.CoefficientPolynomialCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.NoetherianFieldPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.CoefficientPolynomialCriterion
 
 /-! # Intrinsic Fiber Polynomial -/
 

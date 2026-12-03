@@ -1,4 +1,4 @@
-import analysis.markov_type.LatticeCubes
+import Analysis.MarkovType.LatticeCubes
 import Mathlib.Tactic.Abel
 
 namespace OAI

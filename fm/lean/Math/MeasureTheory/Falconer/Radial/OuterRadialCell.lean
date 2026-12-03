@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.OuterRadialWidths
-import measure_theory.falconer.incidence.RadialZoomFiniteBalls
-import measure_theory.falconer.radial.RadialZoomPruning
+import MeasureTheory.Falconer.Radial.OuterRadialWidths
+import MeasureTheory.Falconer.Incidence.RadialZoomFiniteBalls
+import MeasureTheory.Falconer.Radial.RadialZoomPruning
 
 namespace OAI
 

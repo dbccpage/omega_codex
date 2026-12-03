@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterRestart
+import Computability.NearSquareRoot.ScheduleInterpreterRestart
 
 /-!
 # A clocked and restartable physical attempt

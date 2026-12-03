@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.Construction
+import MathematicalPhysics.AlternatingFlow.Construction
 
 namespace OAI
 

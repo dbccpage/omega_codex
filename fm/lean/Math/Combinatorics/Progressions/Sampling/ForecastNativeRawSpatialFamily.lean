@@ -1,6 +1,6 @@
-import combinatorics.progressions.sampling.AllocatedOriginalForecastSpatialIntegral
-import combinatorics.progressions.sampling.ForecastActualPhysicalSourceContinuous
-import combinatorics.progressions.sampling.ForecastOriginalDensityRegularity
+import Combinatorics.Progressions.Sampling.AllocatedOriginalForecastSpatialIntegral
+import Combinatorics.Progressions.Sampling.ForecastActualPhysicalSourceContinuous
+import Combinatorics.Progressions.Sampling.ForecastOriginalDensityRegularity
 
 namespace OAI
 

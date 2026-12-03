@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.functor.RefinementMap
-import number_theory.padic_hodge.integral_comparison.relative.AdditiveCechGlobalConcentration
+import NumberTheory.PadicHodge.IntegralComparison.Functor.RefinementMap
+import NumberTheory.PadicHodge.IntegralComparison.Relative.AdditiveCechGlobalConcentration
 
 /-! # Refinement Transfer -/
 

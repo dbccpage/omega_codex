@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleBarResolution
-import algebra.finitistic.tensor.BalancedProjectiveLeft
+import Algebra.Finitistic.Bimodule.BimoduleBarResolution
+import Algebra.Finitistic.Tensor.BalancedProjectiveLeft
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.Geometry
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
 
 /-! # Separation -/
 

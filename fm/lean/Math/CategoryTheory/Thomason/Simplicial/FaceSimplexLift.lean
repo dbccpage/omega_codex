@@ -1,4 +1,4 @@
-import category_theory.thomason.SubdivisionMaps
+import CategoryTheory.Thomason.SubdivisionMaps
 import Mathlib.AlgebraicTopology.SimplexCategory.SemiSimplexCategory
 import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 import Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular

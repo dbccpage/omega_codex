@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.API
+import AlgebraicGeometry.SheafCohomology.API
 
 /-! # Presheaf Filtered Colimit General -/
 

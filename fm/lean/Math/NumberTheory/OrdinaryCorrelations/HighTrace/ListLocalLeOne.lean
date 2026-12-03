@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.AbsPrimeMeanLe
-import number_theory.ordinary_correlations.high_trace.ListSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.AbsPrimeMeanLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.ListSupport
 
 namespace OAI
 

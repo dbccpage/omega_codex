@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Tactic.NormNum
-import analysis.mutually_unbiased.moments.EqualityPatterns
+import Analysis.MutuallyUnbiased.Moments.EqualityPatterns
 
 namespace OAI
 

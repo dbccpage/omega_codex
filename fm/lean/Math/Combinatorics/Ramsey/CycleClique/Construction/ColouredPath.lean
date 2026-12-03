@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.PathRotation
+import Combinatorics.Ramsey.CycleClique.Construction.PathRotation
 import Mathlib.Combinatorics.SimpleGraph.Bipartite
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.Chow
-import algebraic_geometry.cycle_class.thom.PrincipalDescent
+import AlgebraicGeometry.Divisors.LineBundles.Chow
+import AlgebraicGeometry.CycleClass.Thom.PrincipalDescent
 
 /-! # Geometric Class Descent -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFundedPreclipWidth
-import hierarchy.TaggedWideBranchRoleHeight
-import hierarchy.ProbeFixedWideSpillFieldRoom
+import Hierarchy.TaggedWireFundedPreclipWidth
+import Hierarchy.TaggedWideBranchRoleHeight
+import Hierarchy.ProbeFixedWideSpillFieldRoom
 
 namespace OAI
 /-! # Row and chord bounds on the funded date's original preclip page -/

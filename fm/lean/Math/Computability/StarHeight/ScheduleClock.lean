@@ -1,4 +1,4 @@
-import computability.star_height.ClockResidues
+import Computability.StarHeight.ClockResidues
 
 namespace OAI
 

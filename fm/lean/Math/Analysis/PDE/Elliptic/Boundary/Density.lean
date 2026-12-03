@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.chart.Hessian
-import analysis.pde.dirichlet.Continuity
+import Analysis.PDE.Elliptic.Boundary.Chart.Hessian
+import Analysis.PDE.Dirichlet.Continuity
 
 /-! The equation extends to the flat boundary by continuity.  Its prescribed
 log density has a genuine Lipschitz bound in chart coordinates. -/

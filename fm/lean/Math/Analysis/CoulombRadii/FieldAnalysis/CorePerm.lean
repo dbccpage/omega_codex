@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.Add
-import analysis.coulomb_radii.form_domain.CoreSliceRegular
+import Analysis.CoulombRadii.FormDomain.Add
+import Analysis.CoulombRadii.FormDomain.CoreSliceRegular
 
 namespace OAI
 

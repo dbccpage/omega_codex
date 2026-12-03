@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.Poincare
-import algebraic_geometry.hodge_conjecture.CoefficientCups
+import AlgebraicGeometry.HodgeConjecture.Poincare
+import AlgebraicGeometry.HodgeConjecture.CoefficientCups
 
 /-! # Projection -/
 

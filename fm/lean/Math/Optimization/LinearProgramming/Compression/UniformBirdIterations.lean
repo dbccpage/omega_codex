@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.UniformBirdStage
+import Optimization.LinearProgramming.Compression.UniformBirdStage
 
 /-! Alternate two disjoint working matrices while keeping the original operand accessible. -/
 

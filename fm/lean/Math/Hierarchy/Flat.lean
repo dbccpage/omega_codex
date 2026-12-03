@@ -1,5 +1,5 @@
-import hierarchy.FlatPrices
-import linear_algebra.spectral_books.EveryField
+import Hierarchy.FlatPrices
+import LinearAlgebra.SpectralBooks.EveryField
 
 namespace OAI
 /-! # Euclidean spectral flats of a fixed dimension

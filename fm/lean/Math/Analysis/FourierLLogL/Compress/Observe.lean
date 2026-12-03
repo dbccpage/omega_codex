@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Context
+import Analysis.FourierLLogL.Compress.Context
 /-! # The block observation -/
 
 open Set Function Filter

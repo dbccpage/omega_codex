@@ -1,5 +1,5 @@
-import computability.depth_three.TapeSearchBody
-import computability.depth_three.LanguageSearchTests
+import Computability.DepthThree.TapeSearchBody
+import Computability.DepthThree.LanguageSearchTests
 
 namespace OAI
 

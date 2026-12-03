@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.CenteredGaussProgram
-import mathematical_physics.continuum_coulomb.nuclei.NuclearCoordinateOutput
+import MathematicalPhysics.ContinuumCoulomb.Programs.CenteredGaussProgram
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearCoordinateOutput
 
 namespace OAI
 

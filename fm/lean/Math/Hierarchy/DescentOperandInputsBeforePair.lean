@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetDateOperands
-import hierarchy.DescentOperandSourcesBeforePacket
+import Hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentOperandSourcesBeforePacket
 
 namespace OAI
 /-! # The dated reset up to the first operand-packet gather -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAScheduleClock
-import computability.border_vnp.FragmentBucketProgram
-import computability.border_vnp.FragmentRowsBucketInput
+import Computability.BorderVNP.RoutingISAScheduleClock
+import Computability.BorderVNP.FragmentBucketProgram
+import Computability.BorderVNP.FragmentRowsBucketInput
 
 /-! # The physical sparse exterior directory clock
 

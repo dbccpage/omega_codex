@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularPositiveCone
+import Analysis.KadisonKastler.ModularPositiveCone
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.moore.rank.mixed.Continuity
-import analysis.pde.energy.rank.energy.Upper
+import LinearAlgebra.Moore.Rank.Mixed.Continuity
+import Analysis.PDE.Energy.Rank.Energy.Upper
 
 noncomputable section
 namespace OAI.Analysis.PDE.Energy

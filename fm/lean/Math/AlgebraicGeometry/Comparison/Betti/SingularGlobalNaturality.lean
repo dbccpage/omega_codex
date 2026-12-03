@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.TopologicalSheafPullback
-import algebraic_geometry.comparison.betti.SingularPresheafPullback
+import AlgebraicGeometry.Comparison.Betti.TopologicalSheafPullback
+import AlgebraicGeometry.Comparison.Betti.SingularPresheafPullback
 
 /-! # Singular Global Naturality -/
 

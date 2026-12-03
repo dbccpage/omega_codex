@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedResetVenue
-import hierarchy.DescentVenueQuantityAny
-import hierarchy.DescentStageVenueAny
+import Hierarchy.DescentDatedResetVenue
+import Hierarchy.DescentVenueQuantityAny
+import Hierarchy.DescentStageVenueAny
 
 namespace OAI
 /-! # A total reset return from the published sparse census to the next venue -/

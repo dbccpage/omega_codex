@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeIndicatorCollection
-import number_theory.cubic_moment.estimates.ResidueProducts
-import number_theory.cubic_moment.estimates.PrimaryConvolutionEnergy
+import NumberTheory.CubicMoment.Estimates.PrimeIndicatorCollection
+import NumberTheory.CubicMoment.Estimates.ResidueProducts
+import NumberTheory.CubicMoment.Estimates.PrimaryConvolutionEnergy
 
 namespace OAI
 

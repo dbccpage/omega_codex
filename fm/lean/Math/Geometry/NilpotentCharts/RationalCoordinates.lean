@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nilpotent_charts.AxesDerivatives
-import geometry.nilpotent_charts.Coordinates
-import geometry.nilpotent_charts.TriangularBasis
+import Geometry.NilpotentCharts.AxesDerivatives
+import Geometry.NilpotentCharts.Coordinates
+import Geometry.NilpotentCharts.TriangularBasis
 
 namespace OAI
 

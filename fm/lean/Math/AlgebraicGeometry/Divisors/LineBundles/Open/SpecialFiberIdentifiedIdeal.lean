@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.DeformationSpecialFiber
-import algebraic_geometry.divisors.line_bundles.open.GlobalCycleSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Open.DeformationSpecialFiber
+import AlgebraicGeometry.Divisors.LineBundles.Open.GlobalCycleSpecialization
 
 /-! # Special Fiber Identified Ideal -/
 

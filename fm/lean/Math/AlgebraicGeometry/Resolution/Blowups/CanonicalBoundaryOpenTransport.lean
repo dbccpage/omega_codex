@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.OpenTransport
-import algebraic_geometry.resolution.blowups.CanonicalBoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenTransport
+import AlgebraicGeometry.Resolution.Blowups.CanonicalBoundaryTransform
 
 /-! # Canonical Boundary Open Transport -/
 

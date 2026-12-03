@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiPriorReplacementBasic
-import number_theory.ostmann.arithmetic.HistorySignedResiduesBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiPriorReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesBounds
 
 namespace OAI
 

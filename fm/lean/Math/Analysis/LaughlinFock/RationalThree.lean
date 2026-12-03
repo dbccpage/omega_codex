@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.RationalCoupling
-import analysis.laughlin_fock.RelativeTransfer
+import Analysis.LaughlinFock.RationalCoupling
+import Analysis.LaughlinFock.RelativeTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineExpanderFamilyTapes
-import computability.unique_games.machines.MachineExpanderTableProgramLemmas
+import Computability.UniqueGames.Machines.MachineExpanderFamilyTapes
+import Computability.UniqueGames.Machines.MachineExpanderTableProgramLemmas
 
 namespace OAI
 

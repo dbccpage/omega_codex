@@ -1,4 +1,4 @@
-import analysis.factor_generation.Subfactors
+import Analysis.FactorGeneration.Subfactors
 
 namespace OAI
 

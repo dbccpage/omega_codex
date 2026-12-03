@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeInputFields
-import computability.vpvnp.RAMTapeInputRoutines
-import computability.vpvnp.RAMSiteInput
+import Computability.VPVNP.RAMTapeInputFields
+import Computability.VPVNP.RAMTapeInputRoutines
+import Computability.VPVNP.RAMSiteInput
 
 /-!
 # Uniform finite-stack parsing of the physical site tape

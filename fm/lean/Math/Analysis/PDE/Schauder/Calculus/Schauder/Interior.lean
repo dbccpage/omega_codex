@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.EllipticLocal
-import analysis.pde.dirichlet.ComparisonLocal
+import Analysis.PDE.Schauder.Calculus.Schauder.EllipticLocal
+import Analysis.PDE.Dirichlet.ComparisonLocal
 
 /-! The elliptic Hölder bootstrap needs C² regularity only on the open PDE domain. -/
 

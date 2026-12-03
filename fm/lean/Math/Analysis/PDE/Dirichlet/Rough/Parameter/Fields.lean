@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.parameter.GeometricFamilies
-import analysis.pde.schauder.calculus.parameter.JetFields
-import analysis.pde.schauder.calculus.deformation.Fields
+import Analysis.PDE.Dirichlet.Rough.Parameter.GeometricFamilies
+import Analysis.PDE.Schauder.Calculus.Parameter.JetFields
+import Analysis.PDE.Schauder.Calculus.Deformation.Fields
 
 noncomputable section
 open Set Module

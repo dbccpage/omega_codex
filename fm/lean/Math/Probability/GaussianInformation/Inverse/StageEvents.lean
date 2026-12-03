@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.inverse.DyadicBins
+import Probability.GaussianInformation.Inverse.DyadicBins
 
 namespace OAI
 open MeasureTheory Metric

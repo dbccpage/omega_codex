@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.NormalizedContractions
-import analysis.kadison_similarity.tracial.CofinalMatrixTowers
+import Analysis.KadisonSimilarity.Representation.NormalizedContractions
+import Analysis.KadisonSimilarity.Tracial.CofinalMatrixTowers
 
 namespace OAI
 

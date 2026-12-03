@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.CellRadiusComparison
-import probability.ballisticity.estimates.StageParameters
+import Probability.Ballisticity.Estimates.CellRadiusComparison
+import Probability.Ballisticity.Estimates.StageParameters
 
 namespace OAI
 

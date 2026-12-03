@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surfaces.QuadricCurveManifold
+import Geometry.BallPacking.Surfaces.QuadricCurveManifold
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkJobExterior
-import computability.vpvnp.PairSimulationShrinkRowAction
+import Computability.VPVNP.PairShrinkJobExterior
+import Computability.VPVNP.PairSimulationShrinkRowAction
 
 /-! # Exterior scratch of a complete shrinking resident occurrence -/
 

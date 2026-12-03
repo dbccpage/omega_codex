@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.ResidueTotal
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.ResidueTotal
 
 /-! # Quotient Coefficient Presheaf -/
 

@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.pcp.AmplificationIteration
-import computability.unique_games.pcp.FinalTableFormula
-import computability.unique_games.pcp.RawInitialTablesLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.PCP.AmplificationIteration
+import Computability.UniqueGames.PCP.FinalTableFormula
+import Computability.UniqueGames.PCP.RawInitialTablesLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatElements
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatElements
 
 /-! # Complex Up Nat Cycles -/
 

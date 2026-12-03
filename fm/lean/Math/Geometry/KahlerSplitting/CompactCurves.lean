@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.SmallArea
+import Geometry.KahlerSplitting.SmallArea
 
 namespace OAI
 

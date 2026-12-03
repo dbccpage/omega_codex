@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideReportedWidth
-import hierarchy.ProbeFixedFundedBudget
-import hierarchy.TaggedWidePaidOrdinalWidth
+import Hierarchy.ProbeFixedWideReportedWidth
+import Hierarchy.ProbeFixedFundedBudget
+import Hierarchy.TaggedWidePaidOrdinalWidth
 
 namespace OAI
 /-! # The emitted original catalogue widths equal the funded profiles on the calendar tape -/

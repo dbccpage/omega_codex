@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalEnergyLocalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartForcing
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalSmoothRegularity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalEnergyLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartForcing
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalSmoothRegularity
 
 /-! # Global Interior Smooth -/
 

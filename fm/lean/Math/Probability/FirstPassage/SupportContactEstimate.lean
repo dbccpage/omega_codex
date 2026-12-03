@@ -1,4 +1,4 @@
-import probability.first_passage.PlaneGeometry
+import Probability.FirstPassage.PlaneGeometry
 
 namespace OAI
 

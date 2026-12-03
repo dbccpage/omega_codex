@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.HarmonicMoment
-import number_theory.egyptian_fractions.DivisorPrefixCounting
+import NumberTheory.EgyptianFractions.HarmonicMoment
+import NumberTheory.EgyptianFractions.DivisorPrefixCounting
 
 namespace OAI
 noncomputable section

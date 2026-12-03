@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.ConcreteSingularGlobalRestriction
-import algebraic_geometry.complex_multiplication.reference.GlobalIntegrationClasses
-import algebraic_geometry.complex_multiplication.reference.SingularSmoothRestriction
+import AlgebraicGeometry.ComplexMultiplication.ConcreteSingularGlobalRestriction
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalIntegrationClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularSmoothRestriction
 
 /-! # Ordinary Smooth Global Units -/
 

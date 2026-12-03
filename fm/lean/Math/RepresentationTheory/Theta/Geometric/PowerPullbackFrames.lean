@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.PowerOpenFrameRestriction
-import representation_theory.theta.geometric.pullback.OpenFrameRestriction
-import representation_theory.theta.geometric.OpenSectionPullback
+import RepresentationTheory.Theta.Geometric.PowerOpenFrameRestriction
+import RepresentationTheory.Theta.Geometric.Pullback.OpenFrameRestriction
+import RepresentationTheory.Theta.Geometric.OpenSectionPullback
 
 /-! # Power Pullback Frames -/
 

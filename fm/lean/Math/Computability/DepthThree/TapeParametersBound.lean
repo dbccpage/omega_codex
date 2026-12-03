@@ -1,5 +1,5 @@
-import computability.depth_three.TapeParameters
-import computability.depth_three.TapeParameterCost
+import Computability.DepthThree.TapeParameters
+import Computability.DepthThree.TapeParameterCost
 
 namespace OAI
 

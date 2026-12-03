@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorHilbert
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorHilbert
 
 namespace OAI
 

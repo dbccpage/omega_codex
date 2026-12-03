@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRelativeNode
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRelativeNode
 
 namespace OAI
 

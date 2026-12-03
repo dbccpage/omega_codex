@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.OrthogonalOperatorMatrices
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalOperatorMatrices
 import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-! # Signed Permutation Matrices -/

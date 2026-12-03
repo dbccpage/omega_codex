@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.ReplacementChoices
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoices
 
 /-! # Term choices on isomorphism classes of certified maps -/
 

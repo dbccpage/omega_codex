@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarNaturality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.AxisFrames
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberSectionIsoTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarNaturality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.AxisFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberSectionIsoTransport
 
 /-! # Torsion Pullback Frame -/
 

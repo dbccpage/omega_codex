@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductPoints
-import algebraic_geometry.pel_moduli.integral_model.Components
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
 
 /-! # Total Albanese Map -/
 

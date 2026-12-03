@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ExactCollarRemainderBounds
-import geometry.surface_immersion.whitney.PerturbedCollarJets
+import Geometry.SurfaceImmersion.Whitney.ExactCollarRemainderBounds
+import Geometry.SurfaceImmersion.Whitney.PerturbedCollarJets
 
 namespace OAI
 

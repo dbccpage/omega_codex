@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleFromCover
-import number_theory.pi_exponent.approximation.FrameSubopens
-import number_theory.pi_exponent.approximation.MixedFrameExtension
+import NumberTheory.PiExponent.Ampleness.AmpleFromCover
+import NumberTheory.PiExponent.Approximation.FrameSubopens
+import NumberTheory.PiExponent.Approximation.MixedFrameExtension
 
 namespace OAI
 

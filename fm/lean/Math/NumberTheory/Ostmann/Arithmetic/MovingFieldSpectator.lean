@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingFieldGiant
-import number_theory.ostmann.arithmetic.MovingModularSpectator
-import number_theory.ostmann.arithmetic.MovingSampleSpectator
+import NumberTheory.Ostmann.Arithmetic.MovingFieldGiant
+import NumberTheory.Ostmann.Arithmetic.MovingModularSpectator
+import NumberTheory.Ostmann.Arithmetic.MovingSampleSpectator
 
 namespace OAI
 

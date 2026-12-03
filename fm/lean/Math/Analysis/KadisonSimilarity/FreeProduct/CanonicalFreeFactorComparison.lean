@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.free_product.CanonicalFreeCornerCore
-import analysis.kadison_similarity.free_product.FreeFactorCenter
-import analysis.kadison_similarity.representation.NormalOrthogonalUnitaries
-import analysis.kadison_similarity.free_product.GeneratedWordDensity
+import Analysis.KadisonSimilarity.FreeProduct.CanonicalFreeCornerCore
+import Analysis.KadisonSimilarity.FreeProduct.FreeFactorCenter
+import Analysis.KadisonSimilarity.Representation.NormalOrthogonalUnitaries
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedWordDensity
 
 namespace OAI
 

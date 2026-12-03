@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISABroadcastCompareBit
-import computability.border_vnp.RoutingISACheckLoop
+import Computability.BorderVNP.RoutingISABroadcastCompareBit
+import Computability.BorderVNP.RoutingISACheckLoop
 
 /-! # Native comparisons of the entire incident broadcast prefix
 

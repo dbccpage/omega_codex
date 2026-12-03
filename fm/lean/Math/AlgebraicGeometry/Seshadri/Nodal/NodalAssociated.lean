@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.lattice.NodePolygon
+import AlgebraicGeometry.Seshadri.Lattice.NodePolygon
 
 namespace OAI
 

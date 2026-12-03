@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ExponentialMomentBudget
-import analysis.commutator.PartialWordPerturbation
+import Analysis.Commutator.ExponentialMomentBudget
+import Analysis.Commutator.PartialWordPerturbation
 
 namespace OAI
 

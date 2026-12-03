@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.SpectralProductGrid
-import analysis.pure_infiniteness.SpectralGridCFC
+import Analysis.PureInfiniteness.SpectralProductGrid
+import Analysis.PureInfiniteness.SpectralGridCFC
 
 namespace OAI
 

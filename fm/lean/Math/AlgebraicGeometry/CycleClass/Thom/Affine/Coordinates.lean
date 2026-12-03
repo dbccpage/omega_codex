@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ProjectiveCoordinates
-import algebraic_geometry.foundations.scheme.ProjectivePointSurjective
+import AlgebraicGeometry.CycleClass.Thom.ProjectiveCoordinates
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointSurjective
 
 /-! # Coordinates -/
 

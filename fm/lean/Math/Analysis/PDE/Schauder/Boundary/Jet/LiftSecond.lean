@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.jet.LiftTaylor
-import analysis.pde.schauder.boundary.jet.LiftHolder
+import Analysis.PDE.Schauder.Boundary.Jet.LiftTaylor
+import Analysis.PDE.Schauder.Boundary.Jet.LiftHolder
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 
 noncomputable section

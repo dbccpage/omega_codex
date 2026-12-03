@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.ComponentProducts
-import number_theory.padic_hodge.integral_comparison.TotalProductSigns
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.ComponentProducts
+import NumberTheory.PadicHodge.IntegralComparison.TotalProductSigns
 
 /-! # Total Leibniz -/
 

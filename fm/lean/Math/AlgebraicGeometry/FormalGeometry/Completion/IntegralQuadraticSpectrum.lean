@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.QuadraticQuotientSimilitude
-import algebraic_geometry.formal_geometry.completion.RationalSimilitudeSpectrum
+import AlgebraicGeometry.FormalGeometry.Completion.QuadraticQuotientSimilitude
+import AlgebraicGeometry.FormalGeometry.Completion.RationalSimilitudeSpectrum
 import Mathlib.RingTheory.TensorProduct.Finite
 
 /-! # Integral Quadratic Spectrum -/

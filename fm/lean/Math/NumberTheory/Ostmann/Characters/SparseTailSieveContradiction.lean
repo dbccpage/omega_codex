@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.EnumeratedTailSieveEnergy
-import number_theory.ostmann.supply.TailSparsePairSum
-import number_theory.ostmann.characters.SparseNumericalContradiction
+import NumberTheory.Ostmann.Supply.EnumeratedTailSieveEnergy
+import NumberTheory.Ostmann.Supply.TailSparsePairSum
+import NumberTheory.Ostmann.Characters.SparseNumericalContradiction
 
 namespace OAI
 

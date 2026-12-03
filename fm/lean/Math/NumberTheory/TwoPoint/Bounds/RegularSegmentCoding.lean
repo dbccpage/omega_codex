@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QuotientPathNumbering
-import number_theory.two_point.walks.ColumnChunkBudgets
+import NumberTheory.TwoPoint.Bounds.QuotientPathNumbering
+import NumberTheory.TwoPoint.Walks.ColumnChunkBudgets
 
 namespace OAI
 

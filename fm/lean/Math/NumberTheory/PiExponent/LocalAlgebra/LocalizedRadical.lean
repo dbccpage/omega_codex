@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.LocalizedComponent
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedComponent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.NormalizedMetricUniformization
-import analysis.circle_domains.sobolev.SphereCircleEnergy
+import Analysis.CircleDomains.Modulus.NormalizedMetricUniformization
+import Analysis.CircleDomains.Sobolev.SphereCircleEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.component.ChoiceBoundIdeal
-import algebraic_geometry.resolution.blowups.global_component.Homogenization
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBoundIdeal
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Homogenization
 
 /-! # Homogenized Coefficient Choices -/
 

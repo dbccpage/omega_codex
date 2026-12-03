@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.ShiftKernelSum
+import Combinatorics.SharpRamsey.Entropy.ShiftKernelSum
 
 namespace OAI
 

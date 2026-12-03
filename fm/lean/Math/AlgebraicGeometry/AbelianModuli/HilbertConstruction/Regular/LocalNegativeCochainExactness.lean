@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.LocalCochainAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.ComplexExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.LocalCochainAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.ComplexExtension
 
 /-! # Local Negative Cochain Exactness -/
 

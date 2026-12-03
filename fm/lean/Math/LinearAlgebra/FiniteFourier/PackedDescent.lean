@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.ConvolutionDescentBound
-import linear_algebra.finite_fourier.ConvolutionPackingCost
-import linear_algebra.finite_fourier.open_convolution.OpenDescentLists
-import linear_algebra.finite_fourier.ProtectedCircuit
+import LinearAlgebra.FiniteFourier.ConvolutionDescentBound
+import LinearAlgebra.FiniteFourier.ConvolutionPackingCost
+import LinearAlgebra.FiniteFourier.OpenConvolution.OpenDescentLists
+import LinearAlgebra.FiniteFourier.ProtectedCircuit
 
 /-! # Size of the three denominator-protected reductions
 

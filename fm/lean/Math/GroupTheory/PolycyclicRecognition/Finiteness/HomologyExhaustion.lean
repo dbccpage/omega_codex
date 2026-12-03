@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.BarChainExhaustion
-import group_theory.polycyclic_recognition.finiteness.FiniteDimensionHomology
-import group_theory.polycyclic_recognition.algebra.NilpotentExhaustionDimension
+import GroupTheory.PolycyclicRecognition.Analysis.BarChainExhaustion
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteDimensionHomology
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentExhaustionDimension
 
 namespace OAI
 

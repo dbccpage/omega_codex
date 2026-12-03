@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.ZeroCyclesLinearSections
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechFunctor
+import AlgebraicGeometry.SheafCohomology.Projective.ZeroCyclesLinearSections
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechFunctor
 
 /-! # Augmentation -/
 

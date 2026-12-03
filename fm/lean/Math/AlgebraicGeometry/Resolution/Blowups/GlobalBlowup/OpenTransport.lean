@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.OpenMap
-import algebraic_geometry.resolution.blowups.global.OrderLocusPreservation
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenMap
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderLocusPreservation
 
 /-! # Open Transport -/
 

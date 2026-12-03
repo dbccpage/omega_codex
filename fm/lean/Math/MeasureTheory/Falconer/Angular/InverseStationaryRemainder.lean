@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.InverseStationaryCutoff
+import MeasureTheory.Falconer.Angular.InverseStationaryCutoff
 
 namespace OAI
 

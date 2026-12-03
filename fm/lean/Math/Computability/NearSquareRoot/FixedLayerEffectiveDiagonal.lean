@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedLayerEffectiveDispatch
+import Computability.NearSquareRoot.FixedLayerEffectiveDispatch
 
 /-! # One physical diagonal row command for all candidate parameters -/
 

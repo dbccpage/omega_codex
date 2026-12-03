@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.QuotientComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyScalars
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroCycles
-import algebraic_geometry.abelian_moduli.hilbert_construction.SupportedRegularModuleVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.QuotientComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SupportedRegularModuleVanishing
 
 /-! # Cohomology Regularity -/
 

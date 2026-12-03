@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.ElementaryCP
-import analysis.weak_infiniteness.NuclearColumnApproximation
+import Analysis.WeakInfiniteness.ElementaryCP
+import Analysis.WeakInfiniteness.NuclearColumnApproximation
 
 namespace OAI
 

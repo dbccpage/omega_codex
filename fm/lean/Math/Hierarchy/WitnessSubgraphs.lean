@@ -1,6 +1,6 @@
-import hierarchy.GraphProjection
-import hierarchy.BinaryTree
-import hierarchy.PathWitness
+import Hierarchy.GraphProjection
+import Hierarchy.BinaryTree
+import Hierarchy.PathWitness
 
 namespace OAI
 /-! # Fixed paths and binary trees as subgraphs of the growing witnesses -/

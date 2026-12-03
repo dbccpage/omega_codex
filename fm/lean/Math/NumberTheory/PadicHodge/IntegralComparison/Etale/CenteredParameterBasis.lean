@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateSectionKernel
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateTransport
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateSectionKernel
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateTransport
 
 /-! # Centered Parameter Basis -/
 

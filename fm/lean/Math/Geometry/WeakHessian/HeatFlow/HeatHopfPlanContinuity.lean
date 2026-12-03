@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeat
-import geometry.weak_hessian.entropy.EntropyContact
+import Geometry.WeakHessian.HeatFlow.CheegerHeat
+import Geometry.WeakHessian.Entropy.EntropyContact
 
 namespace OAI
 

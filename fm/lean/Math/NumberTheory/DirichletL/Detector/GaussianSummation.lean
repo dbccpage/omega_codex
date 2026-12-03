@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GaussianSeminorm
+import NumberTheory.DirichletL.Detector.GaussianSeminorm
 
 namespace OAI
 

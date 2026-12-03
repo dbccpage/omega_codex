@@ -1,6 +1,6 @@
-import hierarchy.DescentResetUniform
-import hierarchy.DescentResetChosenBill
-import hierarchy.DescentMeasuredEpoch
+import Hierarchy.DescentResetUniform
+import Hierarchy.DescentResetChosenBill
+import Hierarchy.DescentMeasuredEpoch
 
 namespace OAI
 /-! # The measured epoch closes on the true dyadic rotor and fallback circuits -/

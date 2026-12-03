@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.gluing.FreshTrial
+import Probability.CriticalPercolation.Gluing.FreshTrial
 
 namespace OAI
 

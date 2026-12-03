@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentPackedProfileRepack
-import hierarchy.DescentPackedProfileInstall
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentPackedProfileRepack
+import Hierarchy.DescentPackedProfileInstall
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Installing the retained ordinary profile at the actual matcher's raw input bank -/

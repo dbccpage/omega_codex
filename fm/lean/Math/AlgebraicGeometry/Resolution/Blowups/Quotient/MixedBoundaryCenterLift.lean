@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.quotient.ModeledBoundaryCenterLift
-import algebraic_geometry.resolution.blowups.PrincipalOpenFactorization
-import algebraic_geometry.resolution.blowups.quotient.PrincipalOpenLift
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.boundary_model.EquationCongruence
-import algebraic_geometry.resolution.blowups.quotient.BoundaryCenterOpenSquare
+import AlgebraicGeometry.Resolution.Blowups.Quotient.ModeledBoundaryCenterLift
+import AlgebraicGeometry.Resolution.Blowups.PrincipalOpenFactorization
+import AlgebraicGeometry.Resolution.Blowups.Quotient.PrincipalOpenLift
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.EquationCongruence
+import AlgebraicGeometry.Resolution.Blowups.Quotient.BoundaryCenterOpenSquare
 
 /-! # Mixed Boundary Center Lift -/
 

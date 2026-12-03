@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.UpperSieveInput
+import NumberTheory.JointDickman.Arithmetic.UpperSieveInput
 import Mathlib.Data.Nat.Choose.Sum
 
 namespace OAI

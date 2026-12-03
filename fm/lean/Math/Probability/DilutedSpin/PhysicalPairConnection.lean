@@ -1,6 +1,6 @@
-import probability.diluted_spin.ExternalTaylor
-import probability.diluted_spin.FullTreeScore
-import probability.diluted_spin.ZeroShape
+import Probability.DilutedSpin.ExternalTaylor
+import Probability.DilutedSpin.FullTreeScore
+import Probability.DilutedSpin.ZeroShape
 
 namespace OAI
 

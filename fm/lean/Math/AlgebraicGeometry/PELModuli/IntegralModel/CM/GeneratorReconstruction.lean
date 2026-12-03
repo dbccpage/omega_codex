@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.PrimitivePolynomialDenominators
+import AlgebraicGeometry.PELModuli.IntegralModel.PrimitivePolynomialDenominators
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 
 /-! # Generator Reconstruction -/

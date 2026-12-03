@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMaskedCohorts
-import hierarchy.DescentTerminalResidentRank
+import Hierarchy.DescentTerminalMaskedCohorts
+import Hierarchy.DescentTerminalResidentRank
 
 namespace OAI
 /-! # The actual terminal graph's local scalar ordinal in the measured sparse population -/

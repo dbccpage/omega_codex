@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FinitePoissonRadial
-import number_theory.cubic_gram.MellinDecay
+import NumberTheory.CubicMoment.Estimates.FinitePoissonRadial
+import NumberTheory.CubicGram.MellinDecay
 
 namespace OAI
 

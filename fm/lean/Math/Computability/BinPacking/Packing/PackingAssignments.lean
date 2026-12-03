@@ -1,5 +1,5 @@
-import computability.bin_packing.arithmetic.BinaryToTallyMachine
-import computability.bin_packing.machines.PackingCountedProgram
+import Computability.BinPacking.Arithmetic.BinaryToTallyMachine
+import Computability.BinPacking.Machines.PackingCountedProgram
 
 namespace OAI
 

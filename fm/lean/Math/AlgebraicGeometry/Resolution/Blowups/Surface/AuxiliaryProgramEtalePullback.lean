@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.LogProgramEtalePullback
-import algebraic_geometry.resolution.blowups.surface.AuxiliaryProgram
+import AlgebraicGeometry.Resolution.Blowups.Surface.LogProgramEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Surface.AuxiliaryProgram
 
 /-! # Auxiliary Program Etale Pullback -/
 

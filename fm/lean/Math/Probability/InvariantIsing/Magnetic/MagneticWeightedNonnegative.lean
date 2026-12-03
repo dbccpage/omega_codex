@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticWeightedClosed
-import probability.invariant_ising.magnetic.MagneticWeightedInitial
-import probability.invariant_ising.magnetic.MagneticParabolicComparison
+import Probability.InvariantIsing.Magnetic.MagneticWeightedClosed
+import Probability.InvariantIsing.Magnetic.MagneticWeightedInitial
+import Probability.InvariantIsing.Magnetic.MagneticParabolicComparison
 
 namespace OAI
 

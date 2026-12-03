@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedMode
-import mathematical_physics.defocusing_nls.profile.RadialMatchingData
-import mathematical_physics.defocusing_nls.spectrum.SpectralColumnRank
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalRank
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchingData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralColumnRank
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalRank
 
 namespace OAI
 

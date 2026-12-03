@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.RecursiveDistricts
+import Combinatorics.ListHadwiger.RecursiveDistricts
 
 namespace OAI
 

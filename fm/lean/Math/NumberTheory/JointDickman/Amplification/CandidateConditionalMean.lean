@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CandidateRowMajorant
+import NumberTheory.JointDickman.Amplification.CandidateRowMajorant
 
 namespace OAI
 

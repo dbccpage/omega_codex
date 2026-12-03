@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.CoordinateMain
-import geometry.isometric_immersion.LocalDomains
+import Geometry.IsometricImmersion.CoordinateMain
+import Geometry.IsometricImmersion.LocalDomains
 
 namespace OAI
 

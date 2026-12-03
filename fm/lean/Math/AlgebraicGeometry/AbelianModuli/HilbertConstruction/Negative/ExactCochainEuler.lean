@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.CochainEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.QuotientFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.CochainEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.QuotientFiniteType
 
 /-! # Exact Cochain Euler -/
 

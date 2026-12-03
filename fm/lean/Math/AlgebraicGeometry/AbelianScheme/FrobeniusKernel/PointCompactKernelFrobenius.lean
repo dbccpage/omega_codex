@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointCompact
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointActiveData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CompactSubgroupBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointCompact
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointActiveData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CompactSubgroupBaseChange
 
 /-! # Point Compact Kernel Frobenius -/
 

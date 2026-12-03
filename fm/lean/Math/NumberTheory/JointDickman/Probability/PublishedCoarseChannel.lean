@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.PublishedRampProfile
-import number_theory.joint_dickman.amplification.ReindexedCells
-import number_theory.joint_dickman.arithmetic.PrimeChannelMarginal
+import NumberTheory.JointDickman.Amplification.PublishedRampProfile
+import NumberTheory.JointDickman.Amplification.ReindexedCells
+import NumberTheory.JointDickman.Arithmetic.PrimeChannelMarginal
 
 namespace OAI
 

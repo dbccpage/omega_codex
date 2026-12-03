@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzFourierPolynomial
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzFourierPolynomial
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

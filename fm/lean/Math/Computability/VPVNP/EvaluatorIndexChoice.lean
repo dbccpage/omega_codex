@@ -1,5 +1,5 @@
-import computability.vpvnp.StructuredStackTotal
-import computability.vpvnp.RAMTapeWord
+import Computability.VPVNP.StructuredStackTotal
+import Computability.VPVNP.RAMTapeWord
 import Mathlib.Tactic.DeriveFintype
 
 /-!

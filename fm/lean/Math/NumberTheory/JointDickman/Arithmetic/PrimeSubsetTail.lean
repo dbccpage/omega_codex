@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeProductTail
+import NumberTheory.JointDickman.Arithmetic.PrimeProductTail
 
 namespace OAI
 

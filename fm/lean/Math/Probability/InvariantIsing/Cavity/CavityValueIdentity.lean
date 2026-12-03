@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityValuePrimitive
-import probability.invariant_ising.cavity.CavityNormalizerIntegral
+import Probability.InvariantIsing.Cavity.CavityValuePrimitive
+import Probability.InvariantIsing.Cavity.CavityNormalizerIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafBoxSeparation
+import NumberTheory.DukePrimeDegree.Geometry.LeafBoxSeparation
 
 namespace OAI
 

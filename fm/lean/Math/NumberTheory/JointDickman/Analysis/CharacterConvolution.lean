@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterInputs
-import number_theory.joint_dickman.arithmetic.RoughSelbergDelange
+import NumberTheory.JointDickman.Analysis.CharacterInputs
+import NumberTheory.JointDickman.Arithmetic.RoughSelbergDelange
 
 namespace OAI
 

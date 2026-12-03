@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.CountableLocalFamily
-import analysis.circle_domains.topology.QuotientCollarJordan
-import analysis.circle_domains.modulus.WeightedCollarNeighborhoods
+import Analysis.CircleDomains.Selection.CountableLocalFamily
+import Analysis.CircleDomains.Topology.QuotientCollarJordan
+import Analysis.CircleDomains.Modulus.WeightedCollarNeighborhoods
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.FormGeneratorSymmetric
-import geometry.weak_hessian.heat_flow.CheegerScaledResolventNonneg
+import Geometry.WeakHessian.HeatFlow.FormGeneratorSymmetric
+import Geometry.WeakHessian.HeatFlow.CheegerScaledResolventNonneg
 
 namespace OAI
 

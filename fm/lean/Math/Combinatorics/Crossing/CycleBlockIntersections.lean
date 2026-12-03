@@ -1,6 +1,6 @@
-import combinatorics.crossing.DartCyclePaths
-import combinatorics.crossing.DartPairIntersections
-import combinatorics.crossing.VertexChordIntersections
+import Combinatorics.Crossing.DartCyclePaths
+import Combinatorics.Crossing.DartPairIntersections
+import Combinatorics.Crossing.VertexChordIntersections
 
 namespace OAI
 

@@ -14,19 +14,19 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebra.foundations.FieldToComplex
-import algebraic_geometry.hodge.HolomorphicDeRhamAdd
-import linear_algebra.foundations.HodgeStructureOf
-import algebra.homology.MapExtend
-import algebra.homology.StupidTruncation
+import Algebra.Homology.Notation
+import Algebra.Foundations.FieldToComplex
+import AlgebraicGeometry.Hodge.HolomorphicDeRhamAdd
+import LinearAlgebra.Foundations.HodgeStructureOf
+import Algebra.Homology.MapExtend
+import Algebra.Homology.StupidTruncation
 import Mathlib.Algebra.Homology.DerivedCategory.Basic
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Algebra.Module.MinimalAxioms
 import Mathlib.CategoryTheory.Localization.SmallShiftedHom
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 import Mathlib.Data.Int.Cast.Lemmas
-import category_theory.concrete_category.Notation
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Filtration -/
 

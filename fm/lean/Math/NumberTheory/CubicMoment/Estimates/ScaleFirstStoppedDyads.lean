@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStopping
-import number_theory.cubic_moment.decomposition.StoppedMatrixDyads
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStopping
+import NumberTheory.CubicMoment.Decomposition.StoppedMatrixDyads
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.MatrixInterpolation
+import Combinatorics.MatchingPSD.MatrixInterpolation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.lattice.FiberMap
-import analysis.pde.concentration.lattice.FluxPullback
+import Analysis.PDE.Concentration.Lattice.FiberMap
+import Analysis.PDE.Concentration.Lattice.FluxPullback
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

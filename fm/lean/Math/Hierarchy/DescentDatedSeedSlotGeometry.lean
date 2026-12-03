@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSeedOriginalCoordinates
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentSeedRegisterPorts
-import hierarchy.DescentOriginalPaddedNodes
-import hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentDatedSeedOriginalCoordinates
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentSeedRegisterPorts
+import Hierarchy.DescentOriginalPaddedNodes
+import Hierarchy.DescentSeedSiteGeometry
 
 namespace OAI
 /-! # The original copy and vertex at each allocated date-zero host slot -/

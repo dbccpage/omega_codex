@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.MarketAugmentMachineRun
-import optimization.linear_programming.price_game.MarketAugmentMachineBridge
-import optimization.linear_programming.price_game.MarketSolverBounds
-import optimization.linear_programming.price_game.MarketAugmentReal
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineRun
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineBridge
+import Optimization.LinearProgramming.PriceGame.MarketSolverBounds
+import Optimization.LinearProgramming.PriceGame.MarketAugmentReal
 
 /-! End-to-end refinement of the uniform binary transshipment program. -/
 

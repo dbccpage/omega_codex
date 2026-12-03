@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.FiniteCoupling
+import Analysis.LaughlinFock.FiniteCoupling
 
 namespace OAI
 

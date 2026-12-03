@@ -1,5 +1,5 @@
-import geometry.rcd.heat.FinitePrefixEnvelope
-import geometry.rcd.heat.SlowHeatGrowth
+import Geometry.RCD.Heat.FinitePrefixEnvelope
+import Geometry.RCD.Heat.SlowHeatGrowth
 
 namespace OAI
 

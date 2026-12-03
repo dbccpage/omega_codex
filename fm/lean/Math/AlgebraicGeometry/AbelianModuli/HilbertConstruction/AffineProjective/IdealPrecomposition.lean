@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.IdealGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.IdealGluing
 
 /-! # Ideal Precomposition -/
 

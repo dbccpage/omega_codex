@@ -1,4 +1,4 @@
-import computability.fourier_circuit.PositiveReach
+import Computability.FourierCircuit.PositiveReach
 
 namespace OAI
 

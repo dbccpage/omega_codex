@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledEffectiveTemplate
-import computability.near_square_root.InterchangeROMBinaryInterface
+import Computability.NearSquareRoot.CRTControlledEffectiveTemplate
+import Computability.NearSquareRoot.InterchangeROMBinaryInterface
 
 /-! # A fixed rectangle-header prelude for arbitrary data streams
 

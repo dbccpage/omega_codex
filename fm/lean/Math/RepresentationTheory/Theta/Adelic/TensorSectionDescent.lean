@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.TensorOrbitSetoid
-import representation_theory.theta.adelic.DataTheta
-import representation_theory.theta.adelic.QuotientSection
+import RepresentationTheory.Theta.Adelic.TensorOrbitSetoid
+import RepresentationTheory.Theta.Adelic.DataTheta
+import RepresentationTheory.Theta.Adelic.QuotientSection
 
 /-! # Tensor Section Descent -/
 

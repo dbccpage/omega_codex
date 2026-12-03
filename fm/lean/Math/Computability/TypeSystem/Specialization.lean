@@ -1,4 +1,4 @@
-import computability.type_system.Relational
+import Computability.TypeSystem.Relational
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.MapCycles
+import Probability.FKMaps.MapCycles
 
 namespace OAI
 

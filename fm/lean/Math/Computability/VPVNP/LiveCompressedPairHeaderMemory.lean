@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairStartupFootprint
-import computability.vpvnp.LiveCompressedPairReindex
-import computability.vpvnp.LiveCompressedPairStartupInputs
+import Computability.VPVNP.LiveCompressedPairStartupFootprint
+import Computability.VPVNP.LiveCompressedPairReindex
+import Computability.VPVNP.LiveCompressedPairStartupInputs
 
 /-!
 # Header readback after an actual compressed pair

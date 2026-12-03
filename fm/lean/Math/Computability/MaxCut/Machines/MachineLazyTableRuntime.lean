@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineLazyTable
+import Computability.MaxCut.Machines.MachineLazyTable
 
 namespace OAI
 

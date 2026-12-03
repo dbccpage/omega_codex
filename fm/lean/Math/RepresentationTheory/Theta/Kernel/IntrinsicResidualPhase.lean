@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicCotangentAction
+import RepresentationTheory.Theta.Kernel.IntrinsicCotangentAction
 
 /-! # Intrinsic Residual Phase -/
 

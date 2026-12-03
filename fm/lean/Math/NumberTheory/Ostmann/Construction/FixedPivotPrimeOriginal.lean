@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FixedPivotCoefficientPair
-import number_theory.ostmann.construction.FixedPivotUnitPair
-import number_theory.ostmann.construction.PrimeOriginalPair
+import NumberTheory.Ostmann.Construction.FixedPivotCoefficientPair
+import NumberTheory.Ostmann.Construction.FixedPivotUnitPair
+import NumberTheory.Ostmann.Construction.PrimeOriginalPair
 
 namespace OAI
 

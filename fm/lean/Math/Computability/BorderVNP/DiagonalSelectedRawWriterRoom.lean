@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCubeHistogramRoom
-import computability.border_vnp.DiagonalCubePublicationRoom
-import computability.border_vnp.DiagonalExternalFreeGroups
-import computability.border_vnp.DiagonalSelectedPlacementWords
-import computability.border_vnp.DiagonalCubeDeclarationRoom
-import computability.border_vnp.CubeTeamOwnedReplaySetup
+import Computability.BorderVNP.DiagonalCubeHistogramRoom
+import Computability.BorderVNP.DiagonalCubePublicationRoom
+import Computability.BorderVNP.DiagonalExternalFreeGroups
+import Computability.BorderVNP.DiagonalSelectedPlacementWords
+import Computability.BorderVNP.DiagonalCubeDeclarationRoom
+import Computability.BorderVNP.CubeTeamOwnedReplaySetup
 
 /-! # Unchecked-declaration arithmetic on the actual selected signed cube arena -/
 

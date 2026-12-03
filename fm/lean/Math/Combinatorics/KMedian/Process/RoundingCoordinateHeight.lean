@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.RationalOperationHeight
-import combinatorics.k_median.rounding.SignedGridInvariant
+import Combinatorics.KMedian.Compression.RationalOperationHeight
+import Combinatorics.KMedian.Rounding.SignedGridInvariant
 
 namespace OAI
 

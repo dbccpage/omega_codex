@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshResident
+import Hierarchy.DescentPackedWalshResident
 
 namespace OAI
 /-! # The estimator depth calendar confines its writes on every memory image -/

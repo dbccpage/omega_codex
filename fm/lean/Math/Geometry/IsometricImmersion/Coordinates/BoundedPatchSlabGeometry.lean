@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.BoundedClassCapRadius
-import geometry.isometric_immersion.metrics.MetricPatchOpen
+import Geometry.IsometricImmersion.Caps.BoundedClassCapRadius
+import Geometry.IsometricImmersion.Metrics.MetricPatchOpen
 
 namespace OAI
 

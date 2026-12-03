@@ -1,4 +1,4 @@
-import analysis.allen_cahn.HessianControl
+import Analysis.AllenCahn.HessianControl
 
 namespace OAI
 

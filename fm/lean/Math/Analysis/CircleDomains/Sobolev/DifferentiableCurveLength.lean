@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ApproximateCurveDistances
-import analysis.circle_domains.topology.CurveHausdorffLower
+import Analysis.CircleDomains.Topology.ApproximateCurveDistances
+import Analysis.CircleDomains.Topology.CurveHausdorffLower
 
 namespace OAI
 

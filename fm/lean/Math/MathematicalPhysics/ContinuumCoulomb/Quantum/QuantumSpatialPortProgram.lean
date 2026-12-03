@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortSchedulePacking
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRoutePreservation
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedPortRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortSchedulePacking
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRoutePreservation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedPortRealization
 
 namespace OAI
 

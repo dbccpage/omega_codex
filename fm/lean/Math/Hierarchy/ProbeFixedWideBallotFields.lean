@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideBallotWords
-import hierarchy.ProbeSignedWantedRelease
-import hierarchy.ProbeFixedPrintedRole
-import hierarchy.ProbeFixedPacketAtom
+import Hierarchy.TaggedWideBallotWords
+import Hierarchy.ProbeSignedWantedRelease
+import Hierarchy.ProbeFixedPrintedRole
+import Hierarchy.ProbeFixedPacketAtom
 
 namespace OAI
 /-! # Dated ballot fields from the two actual signed strip catalogues -/

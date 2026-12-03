@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.AdjointCoefficients
-import analysis.hodge_theory.decomposition.LocalAdjointForm
+import Analysis.HodgeTheory.Decomposition.AdjointCoefficients
+import Analysis.HodgeTheory.Decomposition.LocalAdjointForm
 
 /-! # Local Coefficient Operators -/
 

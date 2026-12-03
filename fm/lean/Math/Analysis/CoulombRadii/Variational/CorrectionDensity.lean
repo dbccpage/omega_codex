@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.ScaledProfile
-import analysis.coulomb_radii.packets.CoulombKernel
+import Analysis.CoulombRadii.ThomasFermi.ScaledProfile
+import Analysis.CoulombRadii.Packets.CoulombKernel
 
 namespace OAI
 

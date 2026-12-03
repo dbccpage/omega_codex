@@ -1,5 +1,5 @@
-import analysis.mahler.ReferenceSphere
-import analysis.mahler.WedgeCalculus
+import Analysis.Mahler.ReferenceSphere
+import Analysis.Mahler.WedgeCalculus
 
 namespace OAI
 

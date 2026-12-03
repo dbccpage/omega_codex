@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMBankCarve
-import computability.near_square_root.InterchangeROMBankCompose
-import computability.near_square_root.ScheduleRegisterLoomAligned
+import Computability.NearSquareRoot.InterchangeROMBankCarve
+import Computability.NearSquareRoot.InterchangeROMBankCompose
+import Computability.NearSquareRoot.ScheduleRegisterLoomAligned
 
 /-! # Opening a bank of flat center rows
 

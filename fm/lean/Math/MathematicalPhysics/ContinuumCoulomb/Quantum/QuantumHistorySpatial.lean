@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedOutputSpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedOutputSpatial
 
 namespace OAI
 

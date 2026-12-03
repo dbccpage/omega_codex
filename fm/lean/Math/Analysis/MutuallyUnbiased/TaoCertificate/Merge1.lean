@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.tao_certificate.Merge0
+import Analysis.MutuallyUnbiased.TaoCertificate.Merge0
 
 namespace OAI
 

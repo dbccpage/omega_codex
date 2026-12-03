@@ -1,12 +1,12 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.perfect_completeness.foundations.DualQuotientRowsLemmas
-import computability.unique_games.foundations.Conditioning
-import computability.unique_games.foundations.MixtureLemmas
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.PerfectCompleteness.Foundations.DualQuotientRowsLemmas
+import Computability.UniqueGames.Foundations.Conditioning
+import Computability.UniqueGames.Foundations.MixtureLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeBoundedVariablePatchExpansion
-import combinatorics.progressions.nilpotent.PositivePolynomialFactorNiltests
+import Combinatorics.Progressions.Estimates.NativeBoundedVariablePatchExpansion
+import Combinatorics.Progressions.Nilpotent.PositivePolynomialFactorNiltests
 
 namespace OAI
 

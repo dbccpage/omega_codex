@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealSubspaceIntersectionCorrections
-import combinatorics.progressions.geometry.SparseCoordinateCorrections
+import Combinatorics.Progressions.Estimates.RealSubspaceIntersectionCorrections
+import Combinatorics.Progressions.Geometry.SparseCoordinateCorrections
 
 namespace OAI
 

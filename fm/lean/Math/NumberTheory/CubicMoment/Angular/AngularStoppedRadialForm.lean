@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.decomposition.StoppedRadialForm
-import number_theory.cubic_moment.angular.AngularStoppedNormMellin
-import number_theory.cubic_moment.decomposition.StoppedNormMellin
-import number_theory.cubic_moment.estimates.FullPrimeMellin
-import number_theory.cubic_moment.estimates.NormCoprimeMellin
+import NumberTheory.CubicMoment.Decomposition.StoppedRadialForm
+import NumberTheory.CubicMoment.Angular.AngularStoppedNormMellin
+import NumberTheory.CubicMoment.Decomposition.StoppedNormMellin
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellin
+import NumberTheory.CubicMoment.Estimates.NormCoprimeMellin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierMode
-import number_theory.cubic_moment.theta.CubicThetaRadialEnergyNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierMode
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialEnergyNorm
 import Mathlib.Analysis.Fourier.AddCircleMulti
 
 namespace OAI

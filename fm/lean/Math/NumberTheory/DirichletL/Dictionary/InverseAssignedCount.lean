@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SourceMass
+import NumberTheory.DirichletL.Moments.SourceMass
 
 namespace OAI
 

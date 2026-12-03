@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.ParameterAuxiliaryBand
+import NumberTheory.Ostmann.QuadraticCenter.ParameterAuxiliaryBand
 
 namespace OAI
 

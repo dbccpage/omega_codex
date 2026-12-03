@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMNativeGlobalTests
-import hierarchy.ProtocolRAMStripTableTypes
-import hierarchy.ProtocolRAMCalendarScoreCut
-import hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.ProtocolRAMNativeGlobalTests
+import Hierarchy.ProtocolRAMStripTableTypes
+import Hierarchy.ProtocolRAMCalendarScoreCut
+import Hierarchy.ProtocolRAMRepairCommodity
 
 namespace OAI
 /-! # Native potential and payload sums over the physical inventory -/

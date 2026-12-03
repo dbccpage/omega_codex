@@ -1,4 +1,4 @@
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

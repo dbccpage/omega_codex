@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicGaussianCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicArchimedeanLift
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicGaussianCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicArchimedeanLift
 
 /-! # Intrinsic Real Gaussian Action -/
 

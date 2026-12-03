@@ -1,12 +1,12 @@
-import mathematical_physics.transonic.certificates.Cover0
-import mathematical_physics.transonic.certificates.Cover1
-import mathematical_physics.transonic.certificates.Cover2
-import mathematical_physics.transonic.certificates.Cover3
-import mathematical_physics.transonic.certificates.Cover4
-import mathematical_physics.transonic.certificates.Cover5
-import mathematical_physics.transonic.certificates.Cover6
-import mathematical_physics.transonic.certificates.Cover7
-import mathematical_physics.transonic.shooting.ExteriorGermEntry
+import MathematicalPhysics.Transonic.Certificates.Cover0
+import MathematicalPhysics.Transonic.Certificates.Cover1
+import MathematicalPhysics.Transonic.Certificates.Cover2
+import MathematicalPhysics.Transonic.Certificates.Cover3
+import MathematicalPhysics.Transonic.Certificates.Cover4
+import MathematicalPhysics.Transonic.Certificates.Cover5
+import MathematicalPhysics.Transonic.Certificates.Cover6
+import MathematicalPhysics.Transonic.Certificates.Cover7
+import MathematicalPhysics.Transonic.Shooting.ExteriorGermEntry
 
 namespace OAI
 

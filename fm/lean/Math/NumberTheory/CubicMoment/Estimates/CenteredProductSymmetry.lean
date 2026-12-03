@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CenteredProductMellin
+import NumberTheory.CubicMoment.Estimates.CenteredProductMellin
 
 namespace OAI
 

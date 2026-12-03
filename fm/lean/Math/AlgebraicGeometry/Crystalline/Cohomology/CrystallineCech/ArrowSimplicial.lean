@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.ArrowTuples
-import algebraic_geometry.crystalline.cohomology.FiberTuple
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.ArrowTuples
+import AlgebraicGeometry.Crystalline.Cohomology.FiberTuple
 
 /-! # Arrow Simplicial -/
 

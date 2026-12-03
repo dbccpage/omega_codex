@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.relative.CartierBaseChange
-import algebraic_geometry.divisors.line_bundles.cartier.IdealPullbackIso
-import algebraic_geometry.divisors.line_bundles.integral.CartierChowIntersection
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowIso
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
-import algebraic_geometry.divisors.line_bundles.affine_source.ChartsPullback
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealPullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.Integral.CartierChowIntersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowIso
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChartsPullback
 
 /-! # Cartier Fiber Point -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SieveCRT
-import number_theory.joint_dickman.probability.TwoSplitLaw
+import NumberTheory.JointDickman.Arithmetic.SieveCRT
+import NumberTheory.JointDickman.Probability.TwoSplitLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.ProfiledPolynomialSmallIncrement
-import geometry.surface_immersion.correction.UniformPolynomialAtlasMeanData
-import geometry.surface_immersion.atlas.UniformNearbyAtlasSmallIncrement
+import Geometry.SurfaceImmersion.Correction.ProfiledPolynomialSmallIncrement
+import Geometry.SurfaceImmersion.Correction.UniformPolynomialAtlasMeanData
+import Geometry.SurfaceImmersion.Atlas.UniformNearbyAtlasSmallIncrement
 
 namespace OAI
 

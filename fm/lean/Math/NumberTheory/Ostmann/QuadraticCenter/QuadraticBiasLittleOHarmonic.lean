@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeBandHarmonicTransfer
-import number_theory.ostmann.quadratic_center.QuadraticBiasLittleO
+import NumberTheory.Ostmann.Arithmetic.PrimeBandHarmonicTransfer
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticBiasLittleO
 
 namespace OAI
 

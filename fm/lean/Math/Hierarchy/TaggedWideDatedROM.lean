@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import hierarchy.TaggedWideDatedLayout
-import hierarchy.TaggedWideSiteNumber
+import Hierarchy.TaggedWideDatedLayout
+import Hierarchy.TaggedWideSiteNumber
 
 namespace OAI
 /-! # Public memory image for every role, candidate and coordinate page -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointKernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.geometric.SourceAction
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointKernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.SourceAction
 
 /-! # Point Chosen Criteria -/
 

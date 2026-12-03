@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.module.SheafLocalExactness
+import NumberTheory.PadicHodge.GeometricComparison.Module.SheafLocalExactness
 import Mathlib.Topology.Sheaves.Sheafify
 import Mathlib.CategoryTheory.Sites.Abelian
-import number_theory.padic_hodge.integral_comparison.module.SheafLinear
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Presheaf
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafLinear
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Presheaf
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-! # Presheaf Local -/

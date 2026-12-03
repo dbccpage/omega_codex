@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.CompactBoxDivergence
+import Analysis.Conductivity.Flux.CompactBoxDivergence
 
 namespace OAI
 

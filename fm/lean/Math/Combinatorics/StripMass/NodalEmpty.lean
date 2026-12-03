@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ResidualParityCoefficients
+import Combinatorics.StripMass.ResidualParityCoefficients
 
 namespace OAI
 

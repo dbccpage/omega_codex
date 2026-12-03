@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceSelectedWord
-import number_theory.ostmann.characters.HigherBiasSourceShellSelection
+import NumberTheory.Ostmann.Characters.HigherBiasSourceSelectedWord
+import NumberTheory.Ostmann.Characters.HigherBiasSourceShellSelection
 
 namespace OAI
 

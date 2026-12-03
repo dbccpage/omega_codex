@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.FullCircleStationaryPower
-import measure_theory.falconer.angular.RotatedCircleIntegral
-import measure_theory.falconer.angular.ActualStationaryExpansion
+import MeasureTheory.Falconer.Angular.FullCircleStationaryPower
+import MeasureTheory.Falconer.Angular.RotatedCircleIntegral
+import MeasureTheory.Falconer.Angular.ActualStationaryExpansion
 
 namespace OAI
 

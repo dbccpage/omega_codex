@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateSourceParity
-import number_theory.ostmann.characters.TemplateTerminalGramCardAbsorption
-import number_theory.ostmann.characters.TemplateTerminalRootCard
+import NumberTheory.Ostmann.Characters.TemplateSourceParity
+import NumberTheory.Ostmann.Characters.TemplateTerminalGramCardAbsorption
+import NumberTheory.Ostmann.Characters.TemplateTerminalRootCard
 
 namespace OAI
 

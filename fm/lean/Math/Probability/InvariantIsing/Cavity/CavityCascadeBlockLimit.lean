@@ -1,4 +1,4 @@
-import probability.ising_perceptron.CascadeFreshMoments
+import Probability.IsingPerceptron.CascadeFreshMoments
 
 namespace OAI
 

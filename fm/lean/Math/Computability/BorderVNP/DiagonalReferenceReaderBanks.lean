@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedReferenceFrame
-import computability.border_vnp.DiagonalNativeReaderOwned
-import computability.border_vnp.DiagonalSourceOwnedReceipt
+import Computability.BorderVNP.DiagonalSignedReferenceFrame
+import Computability.BorderVNP.DiagonalNativeReaderOwned
+import Computability.BorderVNP.DiagonalSourceOwnedReceipt
 
 /-! # Boot and tally fields on the selected reference-writer frame -/
 

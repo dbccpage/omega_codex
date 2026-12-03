@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.SymplecticThetaCompletion
+import AlgebraicGeometry.ComplexMultiplication.SymplecticThetaCompletion
 
 /-! # Intrinsic Jacobi Block Action -/
 

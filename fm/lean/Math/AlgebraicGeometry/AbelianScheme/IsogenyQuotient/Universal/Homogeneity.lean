@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.LineValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.HomogeneousPicardDescent
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.LineValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.HomogeneousPicardDescent
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
 
 /-! # Homogeneity -/
 

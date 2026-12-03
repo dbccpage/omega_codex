@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.harmonic.LazyWalkHilbert
+import Probability.CriticalPercolation.Harmonic.LazyWalkHilbert
 
 namespace OAI
 

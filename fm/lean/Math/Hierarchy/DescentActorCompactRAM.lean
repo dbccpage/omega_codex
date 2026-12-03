@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGeneratedWriteCheap
-import hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Inverting the physical dense prefix of a sparse actor directory -/

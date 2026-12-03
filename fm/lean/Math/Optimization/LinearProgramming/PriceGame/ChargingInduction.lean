@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ChargingProbe
+import Optimization.LinearProgramming.PriceGame.ChargingProbe
 
 /-! # Charging under induction on the height of the trial tree
 

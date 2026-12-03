@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.FiberOverCycle
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedSupportedLift
+import AlgebraicGeometry.Divisors.LineBundles.Principal.FiberOverCycle
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedSupportedLift
 
 /-! # Fiber Supported Cycle -/
 

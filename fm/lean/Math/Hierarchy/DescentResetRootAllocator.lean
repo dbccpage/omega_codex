@@ -1,6 +1,6 @@
-import hierarchy.DescentRootArena
-import hierarchy.DescentResetWindowJobs
-import hierarchy.DescentResetCatalog
+import Hierarchy.DescentRootArena
+import Hierarchy.DescentResetWindowJobs
+import Hierarchy.DescentResetCatalog
 
 namespace OAI
 /-! # A fixed workspace for every private-root publisher -/

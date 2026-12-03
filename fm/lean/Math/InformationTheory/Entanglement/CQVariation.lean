@@ -1,5 +1,5 @@
-import information_theory.entanglement.TraceMatrixSpace
-import information_theory.entanglement.MatrixMeasureChannel
+import InformationTheory.Entanglement.TraceMatrixSpace
+import InformationTheory.Entanglement.MatrixMeasureChannel
 
 namespace OAI
 

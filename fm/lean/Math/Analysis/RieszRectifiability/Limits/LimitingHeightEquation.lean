@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.HeightPairingRegions
+import Analysis.RieszRectifiability.Kernel.HeightPairingRegions
 
 namespace OAI
 

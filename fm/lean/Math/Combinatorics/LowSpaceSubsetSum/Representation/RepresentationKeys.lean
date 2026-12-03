@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.CountedWeights
-import combinatorics.low_space_subset_sum.representation.RepresentationWeightedReader
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedWeights
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationWeightedReader
 
 namespace OAI
 

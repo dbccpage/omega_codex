@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteFamilyNuclearTrace
-import analysis.pureness.cuntz.MatrixTraceCorrespondence
+import Analysis.Pureness.States.FiniteFamilyNuclearTrace
+import Analysis.Pureness.Cuntz.MatrixTraceCorrespondence
 
 namespace OAI
 noncomputable section

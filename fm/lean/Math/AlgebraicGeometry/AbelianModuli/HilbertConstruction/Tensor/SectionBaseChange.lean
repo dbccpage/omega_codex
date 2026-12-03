@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorBaseChange
 
 /-! # Section Base Change -/
 

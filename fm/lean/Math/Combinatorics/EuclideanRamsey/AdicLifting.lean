@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.StencilConvolution
+import Combinatorics.EuclideanRamsey.StencilConvolution
 
 namespace OAI
 

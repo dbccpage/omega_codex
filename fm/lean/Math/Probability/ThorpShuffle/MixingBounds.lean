@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.FiniteLaw
+import Probability.ThorpShuffle.FiniteLaw
 
 namespace OAI
 

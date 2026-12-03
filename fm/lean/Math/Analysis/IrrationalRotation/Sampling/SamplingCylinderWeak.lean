@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ProductSampling
+import Analysis.IrrationalRotation.Model.ProductSampling
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.Topology.Instances.Real.Lemmas
 

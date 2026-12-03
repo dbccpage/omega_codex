@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPublicDepth
-import hierarchy.DescentResetDirectory
-import hierarchy.DescentFineTerminals
+import Hierarchy.DescentResetPublicDepth
+import Hierarchy.DescentResetDirectory
+import Hierarchy.DescentFineTerminals
 
 namespace OAI
 /-! # Actual selected-bank relay depth from the original network incidences -/

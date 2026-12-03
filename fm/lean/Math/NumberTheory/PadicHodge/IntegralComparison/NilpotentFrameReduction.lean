@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.NilpotentFrameTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.FrameRecognition
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Powers
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.FrameRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Powers
 
 /-! # Nilpotent Frame Reduction -/
 

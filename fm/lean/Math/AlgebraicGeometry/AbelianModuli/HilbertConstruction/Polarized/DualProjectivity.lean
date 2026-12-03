@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.ReverseFiniteHomomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.NoetherianAffineProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.ReverseFiniteHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.NoetherianAffineProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 
 /-! # Dual Projectivity -/
 

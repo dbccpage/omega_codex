@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.LayerSynchronization
-import linear_algebra.finite_fourier.RadixFourier
+import LinearAlgebra.FiniteFourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.RadixFourier
 
 /-! # Layer words for radix-power Fourier transforms
 

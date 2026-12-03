@@ -1,5 +1,5 @@
-import analysis.kaplansky.Words
-import geometry.complex_bundle.LineStage
+import Analysis.Kaplansky.Words
+import Geometry.ComplexBundle.LineStage
 
 namespace OAI
 

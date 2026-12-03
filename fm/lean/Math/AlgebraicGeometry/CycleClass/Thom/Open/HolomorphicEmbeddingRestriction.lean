@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.HolomorphicHomeomorph
-import algebraic_geometry.cycle_class.thom.GraphOpenImmersion
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.CycleClass.Thom.HolomorphicHomeomorph
+import AlgebraicGeometry.CycleClass.Thom.GraphOpenImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Holomorphic Embedding Restriction -/
 

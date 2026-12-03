@@ -1,5 +1,5 @@
-import hierarchy.FormulaPartitionKernel
-import hierarchy.ABPFirstCutCoeffProduct
+import Hierarchy.FormulaPartitionKernel
+import Hierarchy.ABPFirstCutCoeffProduct
 
 namespace OAI
 /-! # Heavy-child transitions for sums and products of formulas -/

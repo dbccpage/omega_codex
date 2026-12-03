@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.RecursiveSuffixCoefficient
-import algebra.finitistic.bar.LeadingBarSuffix
+import Algebra.Finitistic.Bar.RecursiveSuffixCoefficient
+import Algebra.Finitistic.Bar.LeadingBarSuffix
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

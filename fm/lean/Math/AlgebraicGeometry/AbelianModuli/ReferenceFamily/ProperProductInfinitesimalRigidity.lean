@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupProductLiftRigidity
-import algebraic_geometry.abelian_moduli.reference_family.constructed.IdentityConormal
-import algebraic_geometry.abelian_moduli.reference_family.affine.IntrinsicCoefficientPoint
-import representation_theory.theta.geometric.dual.BaseChangeReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupProductLiftRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.IdentityConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.IntrinsicCoefficientPoint
+import RepresentationTheory.Theta.Geometric.Dual.BaseChangeReduction
 
 /-! # Proper Product Infinitesimal Rigidity -/
 

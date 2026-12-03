@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripPublicROM
-import hierarchy.ProtocolRAMCalendarOccurrenceHistory
+import Hierarchy.ProtocolRAMCalendarStripPublicROM
+import Hierarchy.ProtocolRAMCalendarOccurrenceHistory
 
 namespace OAI
 /-! # The padded paid strip calendar makes no histogram updates at an actual purchase -/

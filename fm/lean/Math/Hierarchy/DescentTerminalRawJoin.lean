@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalChipReadback
-import hierarchy.DescentTerminalScalarInput
+import Hierarchy.DescentTerminalChipReadback
+import Hierarchy.DescentTerminalScalarInput
 
 namespace OAI
 /-! # Materializing the full fixed-size raw-input bank from the shared pay bits and public word output -/

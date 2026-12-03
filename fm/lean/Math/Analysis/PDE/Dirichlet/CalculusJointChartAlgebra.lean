@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.ChainRule
+import Analysis.PDE.Elliptic.Boundary.ChainRule
 
 noncomputable section
 open Set Filter

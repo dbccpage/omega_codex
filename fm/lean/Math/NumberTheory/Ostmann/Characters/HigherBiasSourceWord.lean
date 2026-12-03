@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceWordAbsorption
-import number_theory.ostmann.characters.HigherBiasSourceWordStatistic
+import NumberTheory.Ostmann.Characters.HigherBiasSourceWordAbsorption
+import NumberTheory.Ostmann.Characters.HigherBiasSourceWordStatistic
 
 namespace OAI
 

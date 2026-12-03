@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PaddingPairSampling
+import NumberTheory.TwoPoint.Bounds.PaddingPairSampling
 
 namespace OAI
 

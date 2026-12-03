@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.MetricSquareRegularity
-import geometry.taming_compatibility.charts.InverseCutoff
-import geometry.taming_compatibility.functional.WeakNormal
+import Geometry.TamingCompatibility.Elliptic.MetricSquareRegularity
+import Geometry.TamingCompatibility.Charts.InverseCutoff
+import Geometry.TamingCompatibility.Functional.WeakNormal
 
 namespace OAI
 

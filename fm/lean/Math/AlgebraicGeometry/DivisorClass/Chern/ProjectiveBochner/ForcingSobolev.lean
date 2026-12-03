@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.LowerCoefficient
-import algebraic_geometry.divisor_class.chern.SobolevLpLinear
-import analysis.hodge_theory.decomposition.VectorStrongGradient
+import AlgebraicGeometry.DivisorClass.Chern.Projective.LowerCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.SobolevLpLinear
+import Analysis.HodgeTheory.Decomposition.VectorStrongGradient
 
 /-! # Forcing Sobolev -/
 

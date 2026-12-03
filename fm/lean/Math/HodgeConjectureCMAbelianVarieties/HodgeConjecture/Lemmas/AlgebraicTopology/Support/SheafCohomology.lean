@@ -5,7 +5,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.sheaf.Constant
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicTopology.Sheaf.Constant
 import Mathlib.Topology.Sheaves.Functors
 
 namespace OAI.AlgebraicTopology.Support.SheafCohomology

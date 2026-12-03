@@ -1,4 +1,4 @@
-import combinatorics.crossing.CircleConnectors
+import Combinatorics.Crossing.CircleConnectors
 
 namespace OAI
 

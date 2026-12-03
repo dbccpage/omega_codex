@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingProfileSize
-import computability.border_vnp.PackedWordCircuit
+import Computability.BorderVNP.CrossingProfileSize
+import Computability.BorderVNP.PackedWordCircuit
 import Mathlib.Algebra.BigOperators.Fin
 
 /-! # Checking a public profile by its counts

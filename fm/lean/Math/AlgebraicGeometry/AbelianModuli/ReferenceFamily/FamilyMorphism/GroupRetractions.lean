@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.ProductCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenGroupRetractions
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualMapReductionSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.ProductCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenGroupRetractions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualMapReductionSquare
 
 /-! # Group Retractions -/
 

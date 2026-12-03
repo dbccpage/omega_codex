@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.OpenOverCoherence
+import AlgebraicGeometry.SheafCohomology.Projective.OpenOverCoherence
 
 /-! # Open Restriction Composition -/
 

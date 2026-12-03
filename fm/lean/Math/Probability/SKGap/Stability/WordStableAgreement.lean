@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.PathAgreement
-import probability.sk_gap.matrix.Word
+import Probability.SKGap.Brownian.PathAgreement
+import Probability.SKGap.Matrix.Word
 
 namespace OAI
 

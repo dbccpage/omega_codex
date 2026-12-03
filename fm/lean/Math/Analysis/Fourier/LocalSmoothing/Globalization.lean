@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.DyadicAssembly
-import analysis.fourier.local_smoothing.DyadicEstimates
+import Analysis.Fourier.LocalSmoothing.DyadicAssembly
+import Analysis.Fourier.LocalSmoothing.DyadicEstimates
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderEnergyEstimates
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneEnergyLimit
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderEnergyEstimates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneEnergyLimit
 
 namespace OAI
 

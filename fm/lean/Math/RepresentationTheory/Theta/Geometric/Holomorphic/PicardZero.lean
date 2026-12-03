@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Connecting
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Connecting
 
 /-! # Picard Zero -/
 

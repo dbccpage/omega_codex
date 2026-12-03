@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.RegularityProduct
+import Analysis.PDE.Weak.Elliptic.RegularityProduct
 
 noncomputable section
 open Set _root_.MeasureTheory InnerProductSpace

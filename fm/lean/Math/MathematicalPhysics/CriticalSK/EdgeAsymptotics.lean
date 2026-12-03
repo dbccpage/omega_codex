@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.GOESpectrum
+import MathematicalPhysics.CriticalSK.GOESpectrum
 
 namespace OAI
 

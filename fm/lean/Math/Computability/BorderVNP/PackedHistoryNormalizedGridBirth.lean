@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNormalizedGrid
-import computability.border_vnp.PackedSeedBaseCaps
+import Computability.BorderVNP.PackedHistoryNormalizedGrid
+import Computability.BorderVNP.PackedSeedBaseCaps
 
 /-! # The wired verifier's physical birth records at the compiled grid boundary -/
 

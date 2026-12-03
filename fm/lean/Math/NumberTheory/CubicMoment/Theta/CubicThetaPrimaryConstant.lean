@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimaryFourierTwist
-import number_theory.cubic_moment.estimates.CubicNumeratorNoncube
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryFourierTwist
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorNoncube
 
 namespace OAI
 

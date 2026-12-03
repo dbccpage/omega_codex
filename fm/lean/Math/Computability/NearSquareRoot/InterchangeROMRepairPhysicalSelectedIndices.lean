@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrectionLeaf
-import computability.near_square_root.ScheduleGeneratorFunction
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrectionLeaf
+import Computability.NearSquareRoot.ScheduleGeneratorFunction
 
 /-! The recorded order of the two sign-correction blocks. -/
 

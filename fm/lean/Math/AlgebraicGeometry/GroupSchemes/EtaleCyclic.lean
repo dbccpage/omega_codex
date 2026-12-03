@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.EtaleTower
+import AlgebraicGeometry.GroupSchemes.EtaleTower
 
 /-! # Etale Cyclic -/
 

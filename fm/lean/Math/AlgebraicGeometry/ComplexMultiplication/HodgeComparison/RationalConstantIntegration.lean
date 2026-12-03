@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectivePhaseDefect
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalSmoothCochains
-import algebraic_topology.de_rham.comparison.ManifoldOpenIntegration
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectivePhaseDefect
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalSmoothCochains
+import AlgebraicTopology.DeRham.Comparison.ManifoldOpenIntegration
 
 /-! # Rational Constant Integration -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.CircuitReindex
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 

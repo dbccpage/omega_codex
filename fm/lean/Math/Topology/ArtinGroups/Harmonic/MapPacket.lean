@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.ArtinAction
-import topology.artin_groups.harmonic.ProbePacket
-import topology.artin_groups.functors.HomDimensionFlexible
+import Topology.ArtinGroups.Harmonic.ArtinAction
+import Topology.ArtinGroups.Harmonic.ProbePacket
+import Topology.ArtinGroups.Functors.HomDimensionFlexible
 
 namespace OAI
 

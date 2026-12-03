@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularPacketCoefficient
-import analysis.kadison_kastler.ShortFrequencyScalar
-import analysis.kadison_kastler.VectorStateWitness
+import Analysis.KadisonKastler.ModularPacketCoefficient
+import Analysis.KadisonKastler.ShortFrequencyScalar
+import Analysis.KadisonKastler.VectorStateWitness
 
 namespace OAI
 

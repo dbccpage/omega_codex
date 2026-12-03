@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nuclearity.NuclearWeightedBlocks
-import analysis.jiang_su.comparison.PrecisePackingRound
-import analysis.jiang_su.matrix_algebras.MatrixPackingCornerRound
-import analysis.jiang_su.matrix_algebras.MatrixProjectionGenerators
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nuclearity.NuclearWeightedBlocks
+import Analysis.JiangSu.Comparison.PrecisePackingRound
+import Analysis.JiangSu.MatrixAlgebras.MatrixPackingCornerRound
+import Analysis.JiangSu.MatrixAlgebras.MatrixProjectionGenerators
 
 namespace OAI
 

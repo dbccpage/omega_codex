@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyFinScan
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentColonyFinScan
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Native leaf-key recovery and exact census on the installed split banks -/

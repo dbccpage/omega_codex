@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockClock
-import computability.vpvnp.CompressorWorkspaceCore
-import computability.vpvnp.LiveCompressedPairOnlineRates
+import Computability.VPVNP.CompressorBlockClock
+import Computability.VPVNP.CompressorWorkspaceCore
+import Computability.VPVNP.LiveCompressedPairOnlineRates
 
 /-! # The literal block clock on chronological source reports -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.ResidualProduct
-import geometry.nodal_sets.elliptic.CutoffAnnulus
+import Geometry.NodalSets.Coefficients.ResidualProduct
+import Geometry.NodalSets.Elliptic.CutoffAnnulus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceScalarBounds
+import NumberTheory.DirichletL.Energy.ReferenceScalarBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ProjectionRadialRows
-import geometry.rcd.coordinates.RadialFitRestriction
+import Geometry.RCD.Harmonic.ProjectionRadialRows
+import Geometry.RCD.Coordinates.RadialFitRestriction
 
 namespace OAI
 

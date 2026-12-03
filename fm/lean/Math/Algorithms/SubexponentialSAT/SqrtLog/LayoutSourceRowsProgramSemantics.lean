@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutOwnerFiberProgram
-import algorithms.subexponential_sat.sqrt_log.LayoutPullback
-import algorithms.subexponential_sat.Truncation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutOwnerFiberProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutPullback
+import Algorithms.SubexponentialSAT.Truncation
 
 namespace OAI.Algorithms
 

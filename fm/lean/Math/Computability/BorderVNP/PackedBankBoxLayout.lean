@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingCellBoxStaging
-import computability.border_vnp.CrossingProfiles
-import computability.border_vnp.CrossingDescent
+import Computability.BorderVNP.CrossingCellBoxStaging
+import Computability.BorderVNP.CrossingProfiles
+import Computability.BorderVNP.CrossingDescent
 
 /-! # Consecutive incident cable words at a paid-term site
 

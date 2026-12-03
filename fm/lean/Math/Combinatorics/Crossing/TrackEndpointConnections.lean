@@ -1,4 +1,4 @@
-import combinatorics.crossing.TruncatedSpokeCoordinates
+import Combinatorics.Crossing.TruncatedSpokeCoordinates
 
 namespace OAI
 

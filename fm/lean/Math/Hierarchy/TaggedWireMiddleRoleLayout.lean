@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarMiddle
-import hierarchy.TaggedWideNamedWidths
+import Hierarchy.TaggedWideCalendarMiddle
+import Hierarchy.TaggedWideNamedWidths
 
 namespace OAI
 /-! # Preserve the actual corrected-sheet role and digit while transporting its width -/

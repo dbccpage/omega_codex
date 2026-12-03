@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.LabelCounts
+import Combinatorics.ProgressionColoring.LabelCounts
 
 namespace OAI
 

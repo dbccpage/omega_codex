@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.ReverseParameters
-import combinatorics.ramsey_five.decoding.FreshPublicValidation
-import combinatorics.ramsey_five.geometry.ScoredMessage
+import Combinatorics.RamseyFive.Decoding.ReverseParameters
+import Combinatorics.RamseyFive.Decoding.FreshPublicValidation
+import Combinatorics.RamseyFive.Geometry.ScoredMessage
 
 namespace OAI
 

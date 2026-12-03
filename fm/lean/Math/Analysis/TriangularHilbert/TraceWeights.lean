@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SignedTraceOrder
+import Analysis.TriangularHilbert.SignedTraceOrder
 
 namespace OAI
 

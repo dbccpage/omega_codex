@@ -1,4 +1,4 @@
-import analysis.free_entropy.CumulantBound
+import Analysis.FreeEntropy.CumulantBound
 
 namespace OAI
 

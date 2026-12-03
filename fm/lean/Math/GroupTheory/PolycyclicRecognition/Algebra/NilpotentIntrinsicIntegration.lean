@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicDerivationFlow
-import group_theory.polycyclic_recognition.geometry.SemidirectIntegration
-import group_theory.polycyclic_recognition.algebra.IntegrationToUnipotentModel
-import group_theory.polycyclic_recognition.algebra.UnconditionalNilpotentCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicDerivationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectIntegration
+import GroupTheory.PolycyclicRecognition.Algebra.IntegrationToUnipotentModel
+import GroupTheory.PolycyclicRecognition.Algebra.UnconditionalNilpotentCoordinates
 
 namespace OAI
 

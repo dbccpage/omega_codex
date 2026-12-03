@@ -1,5 +1,5 @@
-import probability.spanning_forest.AllPairFactorAssembly
-import probability.spanning_forest.FactorAssembly
+import Probability.SpanningForest.AllPairFactorAssembly
+import Probability.SpanningForest.FactorAssembly
 
 namespace OAI
 

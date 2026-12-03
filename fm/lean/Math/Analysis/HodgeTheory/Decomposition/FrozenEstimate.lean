@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.FrozenEnergy
-import analysis.hodge_theory.decomposition.FourierMoment
+import Analysis.HodgeTheory.Decomposition.FrozenEnergy
+import Analysis.HodgeTheory.Decomposition.FourierMoment
 
 /-! # Frozen Estimate -/
 

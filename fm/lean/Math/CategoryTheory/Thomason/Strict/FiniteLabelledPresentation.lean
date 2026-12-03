@@ -1,6 +1,6 @@
-import category_theory.thomason.gray.SimplexCylinderGeneration
-import category_theory.thomason.simplicial.TerminalConeUniversal
-import category_theory.thomason.strict.StrictTerminalConeFunctor
+import CategoryTheory.Thomason.Gray.SimplexCylinderGeneration
+import CategoryTheory.Thomason.Simplicial.TerminalConeUniversal
+import CategoryTheory.Thomason.Strict.StrictTerminalConeFunctor
 
 namespace OAI
 

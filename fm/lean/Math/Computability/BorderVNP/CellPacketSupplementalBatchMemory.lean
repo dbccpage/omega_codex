@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketSupplementalMemory
+import Computability.BorderVNP.CellPacketSupplementalMemory
 
 /-! # Memory used by the supplemental record prepass over owned cells -/
 

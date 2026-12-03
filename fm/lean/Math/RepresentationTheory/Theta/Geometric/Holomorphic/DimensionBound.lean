@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.CountableHolomorphicImage
+import AlgebraicGeometry.PELModuli.CMPoints.CountableHolomorphicImage
 
 /-! # Dimension Bound -/
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.NodesUniqueness
-import combinatorics.polynomial_vacuum.algebra.PrescriptionCovariance
+import Combinatorics.PolynomialVacuum.Algebra.NodesUniqueness
+import Combinatorics.PolynomialVacuum.Algebra.PrescriptionCovariance
 
 namespace OAI
 

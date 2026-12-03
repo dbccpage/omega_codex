@@ -1,7 +1,7 @@
-import mathematical_physics.transonic.shooting.SourceFamilyJets
-import mathematical_physics.transonic.shooting.ClampedFamily
-import mathematical_physics.transonic.shooting.ShootingField
-import mathematical_physics.transonic.shooting.RegularGlobalControl
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyJets
+import MathematicalPhysics.Transonic.Shooting.ClampedFamily
+import MathematicalPhysics.Transonic.Shooting.ShootingField
+import MathematicalPhysics.Transonic.Shooting.RegularGlobalControl
 
 namespace OAI
 

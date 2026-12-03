@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedNativeReset
-import hierarchy.DescentCanonicalTrajectory
+import Hierarchy.DescentIssuedNativeReset
+import Hierarchy.DescentCanonicalTrajectory
 
 namespace OAI
 /-! # One native vertex order, measured depth array and first-index basis for each issued reset -/

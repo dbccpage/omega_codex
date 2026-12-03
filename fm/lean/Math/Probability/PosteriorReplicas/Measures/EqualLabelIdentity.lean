@@ -1,5 +1,5 @@
-import probability.posterior_replicas.measures.EqualRightMeasure
-import probability.posterior_replicas.measures.TiltNormalization
+import Probability.PosteriorReplicas.Measures.EqualRightMeasure
+import Probability.PosteriorReplicas.Measures.TiltNormalization
 
 namespace OAI
 

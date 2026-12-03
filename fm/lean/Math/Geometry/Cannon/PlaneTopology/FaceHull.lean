@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.plane_topology.PairComponentClosure
-import geometry.cannon.plane_topology.FacialStar
-import geometry.cannon.plane_topology.GraphEdgeValueCompatible
-import geometry.cannon.topology.Retraction
+import Geometry.Cannon.PlaneTopology.PairComponentClosure
+import Geometry.Cannon.PlaneTopology.FacialStar
+import Geometry.Cannon.PlaneTopology.GraphEdgeValueCompatible
+import Geometry.Cannon.Topology.Retraction
 
 namespace OAI
 

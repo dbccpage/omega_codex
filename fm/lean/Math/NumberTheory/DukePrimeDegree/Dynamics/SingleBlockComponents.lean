@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.CanonicalSubgroupComponents
-import number_theory.duke_prime_degree.dynamics.SingleBlockProjection
-import number_theory.duke_prime_degree.dynamics.FiniteDiagonalVelocity
+import NumberTheory.DukePrimeDegree.Dynamics.CanonicalSubgroupComponents
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockProjection
+import NumberTheory.DukePrimeDegree.Dynamics.FiniteDiagonalVelocity
 
 namespace OAI
 

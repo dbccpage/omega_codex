@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.positive.FormDescent
-import number_theory.arithmetic_groups.lattices.InvariantFormDerivative
-import number_theory.arithmetic_groups.lattices.infinitesimal.TangentExtension
+import NumberTheory.ArithmeticGroups.Lattices.Positive.FormDescent
+import NumberTheory.ArithmeticGroups.Lattices.InvariantFormDerivative
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.TangentExtension
 
 /-! # Rational Form -/
 

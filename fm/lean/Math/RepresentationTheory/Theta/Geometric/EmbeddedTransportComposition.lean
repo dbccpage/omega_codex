@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
 
 /-! # Embedded Transport Composition -/
 

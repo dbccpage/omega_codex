@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.OrderChainsExactInOfDirected
+import GroupTheory.FiniteType.OrderChainsExactInOfDirected
 
 namespace OAI
 

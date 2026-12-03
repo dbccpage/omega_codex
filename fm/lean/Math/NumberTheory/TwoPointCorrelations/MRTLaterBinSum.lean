@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTBinPrefactor
+import NumberTheory.TwoPointCorrelations.MRTBinPrefactor
 
 namespace OAI
 

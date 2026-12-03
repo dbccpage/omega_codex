@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EvenGraphTorsionBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GeometricConfiguration
-import algebraic_geometry.abelian_moduli.hilbert_construction.AuxiliaryLevelFrameBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EvenGraphTorsionBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GeometricConfiguration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AuxiliaryLevelFrameBounds
 
 /-! # Graph Torsion Section Detection -/
 

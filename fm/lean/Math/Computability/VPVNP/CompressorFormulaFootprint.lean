@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorFormulaRow
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.CompressorFormulaRow
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-!
 # External addresses accessed by a compiled formula row

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.CeilingBandUniform
-import probability.benjamini_schramm.FractionalHolder
+import Probability.BenjaminiSchramm.CeilingBandUniform
+import Probability.BenjaminiSchramm.FractionalHolder
 
 namespace OAI
 

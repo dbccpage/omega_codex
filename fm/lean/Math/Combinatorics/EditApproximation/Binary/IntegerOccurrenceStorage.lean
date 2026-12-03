@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.OccurrenceStorage
-import combinatorics.edit_approximation.binary.IntegerOccurrenceIndex
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.OccurrenceStorage
+import Combinatorics.EditApproximation.Binary.IntegerOccurrenceIndex
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

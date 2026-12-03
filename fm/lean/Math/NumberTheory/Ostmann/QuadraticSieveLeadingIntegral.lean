@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Totient
-import number_theory.ostmann.QuadraticSieveComplementError
-import number_theory.ostmann.QuadraticSieveDualSquareLattice
+import NumberTheory.Ostmann.QuadraticSieveComplementError
+import NumberTheory.Ostmann.QuadraticSieveDualSquareLattice
 
 namespace OAI
 

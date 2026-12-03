@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.WeakCauchy
+import Analysis.LipschitzEquivalence.WeakCauchy
 
 namespace OAI
 

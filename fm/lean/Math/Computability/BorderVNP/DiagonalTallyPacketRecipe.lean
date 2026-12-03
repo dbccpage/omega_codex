@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPacketBank
+import Computability.BorderVNP.DiagonalTallyPacketBank
 
 /-! # Fixed per-selector and per-vertex packet address recipes -/
 

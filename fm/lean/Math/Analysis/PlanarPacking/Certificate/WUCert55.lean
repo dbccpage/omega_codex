@@ -1,5 +1,5 @@
-import analysis.planar_packing.certificate.WCertificates
-import analysis.planar_packing.certificate.UMoments55
+import Analysis.PlanarPacking.Certificate.WCertificates
+import Analysis.PlanarPacking.Certificate.UMoments55
 
 namespace OAI
 

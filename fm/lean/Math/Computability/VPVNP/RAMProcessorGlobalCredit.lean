@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorCreditPorts
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.RAMTapeWordSimple
+import Computability.VPVNP.RAMProcessorCreditPorts
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapeWordSimple
 
 /-!
 # Initializing the processor's remaining global allowance

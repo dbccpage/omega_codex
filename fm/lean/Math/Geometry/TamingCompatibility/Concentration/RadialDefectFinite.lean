@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.UnitTransverseIntegrable
+import Geometry.TamingCompatibility.DifferentialForms.UnitTransverseIntegrable
 
 namespace OAI
 

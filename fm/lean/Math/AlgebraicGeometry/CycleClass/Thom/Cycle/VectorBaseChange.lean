@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.cycle.Vector
-import algebraic_geometry.cycle_class.thom.BaseVectorNormal
-import algebraic_geometry.cycle_class.thom.section.BaseRestriction
+import AlgebraicGeometry.CycleClass.Thom.Cycle.Vector
+import AlgebraicGeometry.CycleClass.Thom.BaseVectorNormal
+import AlgebraicGeometry.CycleClass.Thom.Section.BaseRestriction
 
 /-! # Vector Base Change -/
 

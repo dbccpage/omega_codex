@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.MixedDerivatives
+import Analysis.LienardCycles.MixedDerivatives
 
 namespace OAI
 

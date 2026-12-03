@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotients
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TotalParameters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotients
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TotalParameters
 
 /-! # Source Parameter Relabel -/
 

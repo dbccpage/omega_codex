@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.AffineTangentLifts
-import algebraic_geometry.abelian_moduli.reference_family.open.TopSectionNaturality
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoordinateSectionMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.Transitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.AffineTangentLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.TopSectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoordinateSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.Transitions
 
 /-! # Frame Coordinate Units -/
 

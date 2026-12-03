@@ -1,4 +1,4 @@
-import analysis.free_entropy.ModelFlowLimit
+import Analysis.FreeEntropy.ModelFlowLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedStockConservation
-import hierarchy.TaggedWireFixedGoodsChange
+import Hierarchy.ProbeFixedStockConservation
+import Hierarchy.TaggedWireFixedGoodsChange
 
 namespace OAI
 /-! # Conservation of the dated physical goods total at a selected attempt -/

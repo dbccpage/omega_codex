@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.DecomposableNorm
+import Analysis.Commutator.DecomposableNorm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_gap.FourBound
-import analysis.laughlin_gap.GlobalBoundCore
-import analysis.laughlin_gap.ThreeComparison
+import Analysis.LaughlinGap.FourBound
+import Analysis.LaughlinGap.GlobalBoundCore
+import Analysis.LaughlinGap.ThreeComparison
 
 namespace OAI
 

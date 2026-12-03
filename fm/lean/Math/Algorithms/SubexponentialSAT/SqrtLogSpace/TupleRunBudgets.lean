@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleRun
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorBudgets
 
 /-! The same compact endpoint cap supports the actual tuple controller and
 its visitor. Transient scanner/reload work is bounded separately; none of it

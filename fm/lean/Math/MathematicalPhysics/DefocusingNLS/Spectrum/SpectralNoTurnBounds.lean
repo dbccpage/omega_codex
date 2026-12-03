@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnGeometry
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleNormPositive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnGeometry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleNormPositive
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

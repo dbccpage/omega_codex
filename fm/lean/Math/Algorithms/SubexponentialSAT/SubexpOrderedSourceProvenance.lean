@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.RawTemplateRefinement
-import algorithms.subexponential_sat.SubexpTemplateSourceFamily
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.RawTemplateRefinement
+import Algorithms.SubexponentialSAT.SubexpTemplateSourceFamily
 
 namespace OAI.Algorithms
 

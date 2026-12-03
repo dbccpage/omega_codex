@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireTurnShelf
-import hierarchy.TaggedWireWordTurns
-import hierarchy.TaggedWireChordRouter
+import Hierarchy.TaggedWireTurnShelf
+import Hierarchy.TaggedWireWordTurns
+import Hierarchy.TaggedWireChordRouter
 
 namespace OAI
 /-! # Native populated turn slots give the terminal equality matrix -/

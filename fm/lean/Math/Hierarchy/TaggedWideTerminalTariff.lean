@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProtocolRAMCatalystTerminalUpper
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProtocolRAMCatalystTerminalUpper
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # The actual terminal pages occupy a fixed number of words per original input row -/

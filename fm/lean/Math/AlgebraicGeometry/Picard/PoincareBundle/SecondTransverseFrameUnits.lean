@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.TransverseFrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseFrameUnits
 
 /-! # Second Transverse Frame Units -/
 

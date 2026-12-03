@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteAtomicOutputs
-import mathematical_physics.continuum_coulomb.programs.SourceBranchProgram
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteAtomicOutputs
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourceBranchProgram
 
 namespace OAI
 

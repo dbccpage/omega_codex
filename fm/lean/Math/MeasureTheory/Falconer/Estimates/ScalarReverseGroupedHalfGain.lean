@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarReverseGroupedGain
+import MeasureTheory.Falconer.Estimates.ScalarReverseGroupedGain
 
 namespace OAI
 

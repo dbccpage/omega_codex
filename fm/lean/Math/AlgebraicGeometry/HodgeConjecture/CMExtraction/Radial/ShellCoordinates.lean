@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Hecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Hecke
 
 /-! # Shell Coordinates -/
 

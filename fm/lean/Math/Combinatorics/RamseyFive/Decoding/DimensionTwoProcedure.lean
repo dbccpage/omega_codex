@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.probability.DimensionTwoIntegrals
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Probability.DimensionTwoIntegrals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.bin_packing.pcp.RawInitialMachineCleanup
-import computability.bin_packing.pcp.RawInitialMachineRows
+import Computability.BinPacking.PCP.RawInitialMachineCleanup
+import Computability.BinPacking.PCP.RawInitialMachineRows
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.ObservationPathEstimate
-import probability.sk_gap.localization.OperatorQuenched
+import Probability.SKGap.Brownian.ObservationPathEstimate
+import Probability.SKGap.Localization.OperatorQuenched
 
 namespace OAI
 

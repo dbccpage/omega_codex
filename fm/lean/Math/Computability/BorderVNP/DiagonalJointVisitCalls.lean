@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalJointSparseWindow
 
 /-! # The private-call state at the end of an actual joint preparation -/
 

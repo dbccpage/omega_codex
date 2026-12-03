@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionFlatReturnProgram
+import Combinatorics.ContingencyTables.Counting.CompanionFlatReturnProgram
 
 namespace OAI
 

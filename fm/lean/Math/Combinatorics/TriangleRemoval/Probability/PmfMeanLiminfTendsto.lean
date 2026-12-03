@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.FiniteMean
+import Combinatorics.TriangleRemoval.Probability.FiniteMean
 
 namespace OAI
 

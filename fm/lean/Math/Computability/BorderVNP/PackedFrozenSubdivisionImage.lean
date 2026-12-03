@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSubdivisionTape
-import computability.border_vnp.PackedSubdivisionPrivatePrograms
-import computability.border_vnp.PackedFrozenTapeSections
+import Computability.BorderVNP.PackedFrozenSubdivisionTape
+import Computability.BorderVNP.PackedSubdivisionPrivatePrograms
+import Computability.BorderVNP.PackedFrozenTapeSections
 
 /-! # Full private row history through physical subdivision
 

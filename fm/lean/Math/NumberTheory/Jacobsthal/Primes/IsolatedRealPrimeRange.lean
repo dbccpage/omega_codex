@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.CrossingBandGeometry
+import NumberTheory.Jacobsthal.Partitions.CrossingBandGeometry
 
 namespace OAI
 

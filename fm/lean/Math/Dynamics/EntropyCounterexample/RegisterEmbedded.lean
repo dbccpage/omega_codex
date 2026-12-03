@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.RegisterLinearity
+import Dynamics.EntropyCounterexample.RegisterLinearity
 
 namespace OAI
 

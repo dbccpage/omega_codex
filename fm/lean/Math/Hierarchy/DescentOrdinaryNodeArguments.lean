@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryNodeOrder
+import Hierarchy.DescentOrdinaryNodeOrder
 
 namespace OAI
 /-! # Operand and bit-reference readback at actual ordinary scalar nodes -/

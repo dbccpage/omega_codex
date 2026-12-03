@@ -1,5 +1,5 @@
-import computability.integer_multiplication.loom.Priority
-import computability.integer_multiplication.staff.Nat
+import Computability.IntegerMultiplication.Loom.Priority
+import Computability.IntegerMultiplication.Staff.Nat
 import Mathlib.Data.Nat.Log
 
 /-!

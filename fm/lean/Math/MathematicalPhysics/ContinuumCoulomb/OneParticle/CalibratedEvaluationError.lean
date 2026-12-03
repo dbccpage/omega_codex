@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedEvaluationBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedEvaluationBudget
 
 namespace OAI
 

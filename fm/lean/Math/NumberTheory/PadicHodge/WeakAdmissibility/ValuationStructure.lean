@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.MaximalUnramified
-import number_theory.padic_hodge.weak_admissibility.DcrisCoefficients
+import NumberTheory.PadicHodge.WeakAdmissibility.MaximalUnramified
+import NumberTheory.PadicHodge.WeakAdmissibility.DcrisCoefficients
 
 /-! # Valuation Structure -/
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedGridStripSum
-import probability.sle.gauge.PrescribedMissedExpectation
+import Probability.SLE.Gauge.PrescribedGridStripSum
+import Probability.SLE.Gauge.PrescribedMissedExpectation
 
 namespace OAI
 

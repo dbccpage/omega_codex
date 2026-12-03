@@ -1,4 +1,4 @@
-import analysis.strict_means.PairingCovariance
+import Analysis.StrictMeans.PairingCovariance
 
 namespace OAI
 

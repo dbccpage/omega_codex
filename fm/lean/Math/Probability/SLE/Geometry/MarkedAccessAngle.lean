@@ -1,8 +1,8 @@
-import probability.sle.geometry.ActualMarkedStraightening
-import probability.sle.mass.MarkedTubeHarmonicMeasure
-import probability.sle.geometry.MarkedSurvivingBall
-import probability.sle.geometry.MarkedWindowEarly
-import probability.sle.geometry.NormalizedLoewnerCharts
+import Probability.SLE.Geometry.ActualMarkedStraightening
+import Probability.SLE.Mass.MarkedTubeHarmonicMeasure
+import Probability.SLE.Geometry.MarkedSurvivingBall
+import Probability.SLE.Geometry.MarkedWindowEarly
+import Probability.SLE.Geometry.NormalizedLoewnerCharts
 
 namespace OAI
 

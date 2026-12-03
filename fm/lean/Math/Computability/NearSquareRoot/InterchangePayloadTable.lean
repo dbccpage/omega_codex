@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeTable
+import Computability.NearSquareRoot.InterchangeTable
 
 /-!
 # Aligned finite tables on arrays with contiguous payloads

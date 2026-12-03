@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.UnitValueDetection
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafEvaluation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.UnitValueDetection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafEvaluation
 
 /-! # Weil Unit Detection -/
 

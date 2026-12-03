@@ -1,4 +1,4 @@
-import computability.vpvnp.Barycenter
+import Computability.VPVNP.Barycenter
 import Mathlib.Topology.UnitInterval
 
 /-! # Fractional points of CAT(0) segments

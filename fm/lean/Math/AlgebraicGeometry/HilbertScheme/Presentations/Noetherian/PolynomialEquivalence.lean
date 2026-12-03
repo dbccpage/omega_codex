@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.Classification
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.Classification
 
 /-! # Polynomial Equivalence -/
 

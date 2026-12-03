@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.SmoothPositivePart
+import Analysis.AffineBernstein.SmoothPositivePart
 
 namespace OAI
 

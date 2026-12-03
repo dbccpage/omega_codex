@@ -1,4 +1,4 @@
-import computability.min_uncut.search.RawRationalArithmetic
+import Computability.MinUncut.Search.RawRationalArithmetic
 
 /-! # Signed rational operands of the address-machine opcodes
 

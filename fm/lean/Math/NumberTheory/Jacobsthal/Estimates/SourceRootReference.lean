@@ -1,8 +1,8 @@
-import number_theory.jacobsthal.analysis.ScalarMassContinuity
-import number_theory.jacobsthal.analysis.SourceReferenceLimit
-import number_theory.jacobsthal.analysis.ThirdMovingIntegrals
-import number_theory.jacobsthal.probability.OrderedWindowKernel
-import number_theory.jacobsthal.sieve.ExponentialTailBound
+import NumberTheory.Jacobsthal.Analysis.ScalarMassContinuity
+import NumberTheory.Jacobsthal.Analysis.SourceReferenceLimit
+import NumberTheory.Jacobsthal.Analysis.ThirdMovingIntegrals
+import NumberTheory.Jacobsthal.Probability.OrderedWindowKernel
+import NumberTheory.Jacobsthal.Sieve.ExponentialTailBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.EvaluationNaturality
-import algebraic_geometry.formal_geometry.completion.product.QuotientRelation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.EvaluationNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.Product.QuotientRelation
 
 /-! # Naturality -/
 

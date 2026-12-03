@@ -1,4 +1,4 @@
-import analysis.strict_means.BoxSlope
+import Analysis.StrictMeans.BoxSlope
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.branching.HotQuadraticGain
-import mathematical_physics.boltzmann.collision.AxialJointAnalytic
-import mathematical_physics.boltzmann.collision.CollisionMeasure
-import mathematical_physics.boltzmann.collision.GaussianEstimates
-import mathematical_physics.boltzmann.jets.JetBarrierKinetic
-import mathematical_physics.boltzmann.jets.JetBarriers
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Branching.HotQuadraticGain
+import MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic
+import MathematicalPhysics.Boltzmann.Collision.CollisionMeasure
+import MathematicalPhysics.Boltzmann.Collision.GaussianEstimates
+import MathematicalPhysics.Boltzmann.Jets.JetBarrierKinetic
+import MathematicalPhysics.Boltzmann.Jets.JetBarriers
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.ram.TickClockWords
-import three_flat.ram.TickGenerateTable
-import three_flat.ram.LiteralTable
+import ThreeFlat.RAM.TickClockWords
+import ThreeFlat.RAM.TickGenerateTable
+import ThreeFlat.RAM.LiteralTable
 
 namespace OAI
 /-! # Hydrating the current group, chunk and processor ordinal from the cached identifiers -/

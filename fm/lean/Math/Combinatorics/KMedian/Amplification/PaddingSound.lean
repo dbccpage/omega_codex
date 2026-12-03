@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.TestSum
-import combinatorics.k_median.expanders.GraphExtend
+import Combinatorics.KMedian.Amplification.TestSum
+import Combinatorics.KMedian.Expanders.GraphExtend
 
 namespace OAI
 

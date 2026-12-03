@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.AffineContainmentSpectrumTests
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentParameterRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.AffineContainmentSpectrumTests
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentParameterRepresentation
 
 /-! # Affine Containment Representation -/
 

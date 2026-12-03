@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyFuelQueries
-import optimization.linear_programming.compression.RequestNative
-import optimization.linear_programming.compression.ProxyCost
+import Optimization.LinearProgramming.Compression.ProxyFuelQueries
+import Optimization.LinearProgramming.Compression.RequestNative
+import Optimization.LinearProgramming.Compression.ProxyCost
 
 /-! Bounds on the actual comparisons issued by native LLL-based rounding and residual search. -/
 

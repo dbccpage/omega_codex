@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Components
-import number_theory.padic_hodge.integral_comparison.cech.ComponentSquares
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Components
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComponentSquares
 
 /-! # Total Map -/
 

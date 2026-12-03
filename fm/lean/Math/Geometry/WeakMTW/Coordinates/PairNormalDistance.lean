@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.UniformNormal
+import Geometry.WeakMTW.Geodesics.UniformNormal
 
 namespace OAI
 

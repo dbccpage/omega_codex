@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Sum
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.ZigzagGraphsLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.ZigzagGraphsLemmas
 
 namespace OAI
 

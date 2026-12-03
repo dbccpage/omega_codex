@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ConstantFamilyMaps
-import arithmetic_geometry.descent.cm_variety.CoefficientEndomorphismComparison
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConstantFamilyMaps
+import ArithmeticGeometry.Descent.CMVariety.CoefficientEndomorphismComparison
 
 /-! # Iterated Family Maps -/
 

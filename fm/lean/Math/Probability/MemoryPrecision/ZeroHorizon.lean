@@ -1,6 +1,6 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.RealStream
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.RealStream
 
 namespace OAI
 

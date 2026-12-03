@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshNodeGuard
-import computability.near_square_root.PhysicalWalshNodeHeader
-import computability.near_square_root.PhysicalWalshDriver
-import computability.near_square_root.PhysicalWalshCharges
+import Computability.NearSquareRoot.PhysicalWalshNodeGuard
+import Computability.NearSquareRoot.PhysicalWalshNodeHeader
+import Computability.NearSquareRoot.PhysicalWalshDriver
+import Computability.NearSquareRoot.PhysicalWalshCharges
 
 /-! # A concrete recursive invocation on a flat stream of grid records
 

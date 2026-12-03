@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.RelativeFormsFunctor
-import number_theory.padic_hodge.geometric_comparison.forms.Localization
+import NumberTheory.PadicHodge.GeometricComparison.RelativeFormsFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Forms.Localization
 
 /-! # Relative Forms Localization -/
 

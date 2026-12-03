@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.RestrictedWeights
+import NumberTheory.PrimeGaps.RestrictedWeights
 
 namespace OAI
 

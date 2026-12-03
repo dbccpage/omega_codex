@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.GaussianWaveJet
+import Geometry.NodalSets.Waves.GaussianWaveJet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitUniformInverseBound
-import probability.sle.loewner.InverseDirichletEnergy
+import Probability.SLE.Loewner.SlitUniformInverseBound
+import Probability.SLE.Loewner.InverseDirichletEnergy
 
 namespace OAI
 

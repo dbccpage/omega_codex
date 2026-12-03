@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.LogPartitionDeviationProbability
-import probability.sk_gap.terminal.SingleSpinPlantedLaw
+import Probability.SKGap.Localization.LogPartitionDeviationProbability
+import Probability.SKGap.Terminal.SingleSpinPlantedLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.proper.ProductConstancy
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ProductConstancy
 
 /-! # Product Axis -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenTapeProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRouteLattice
-import mathematical_physics.continuum_coulomb.quantum.QuantumListMergeMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenTapeProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRouteLattice
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListMergeMatrix
 
 namespace OAI
 

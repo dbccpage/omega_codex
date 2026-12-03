@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.InternalHom
-import number_theory.padic_hodge.integral_comparison.projective.NegativeResolution
-import algebraic_geometry.sheaf_cohomology.projective.OpenFrames
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.InternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativeResolution
+import AlgebraicGeometry.SheafCohomology.Projective.OpenFrames
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 

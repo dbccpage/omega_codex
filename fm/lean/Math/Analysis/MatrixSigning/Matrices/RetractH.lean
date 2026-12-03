@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.JordanCLM
+import Analysis.MatrixSigning.Matrices.JordanCLM
 
 namespace OAI
 

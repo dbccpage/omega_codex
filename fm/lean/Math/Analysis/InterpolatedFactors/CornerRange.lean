@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.PairedAbsorption
+import Analysis.InterpolatedFactors.PairedAbsorption
 
 namespace OAI
 

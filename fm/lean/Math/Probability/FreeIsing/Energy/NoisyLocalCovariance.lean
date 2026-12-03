@@ -1,7 +1,7 @@
-import probability.free_ising.gaussian.NoiseAverageL2
-import probability.free_ising.posterior.PlantedStationarity
-import probability.free_ising.spectral.FreeLawSpectral
-import probability.free_ising.spectral.LocalOrthogonality
+import Probability.FreeIsing.Gaussian.NoiseAverageL2
+import Probability.FreeIsing.Posterior.PlantedStationarity
+import Probability.FreeIsing.Spectral.FreeLawSpectral
+import Probability.FreeIsing.Spectral.LocalOrthogonality
 
 namespace OAI
 

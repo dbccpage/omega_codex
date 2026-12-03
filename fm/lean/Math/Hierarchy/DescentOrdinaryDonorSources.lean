@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryDonorRankDirectory
-import hierarchy.DescentOrdinarySignedParents
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentOrdinaryDonorRankDirectory
+import Hierarchy.DescentOrdinarySignedParents
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! Reassemble the original eleven donor digits from issued endpoint

@@ -1,4 +1,4 @@
-import number_theory.power_free.HomogeneousLifts
+import NumberTheory.PowerFree.HomogeneousLifts
 
 namespace OAI
 

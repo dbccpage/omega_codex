@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.AllShiftedPrimePairs
-import number_theory.totient_asymptotic.SieveCutoff
+import NumberTheory.TotientAsymptotic.AllShiftedPrimePairs
+import NumberTheory.TotientAsymptotic.SieveCutoff
 
 namespace OAI
 

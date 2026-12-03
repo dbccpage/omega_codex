@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingLocalization
+import Geometry.SurfaceImmersion.Correction.SmoothingLocalization
 
 namespace OAI
 

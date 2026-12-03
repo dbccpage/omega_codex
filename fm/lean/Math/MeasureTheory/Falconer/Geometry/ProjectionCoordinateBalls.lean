@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.PlanarProjectionCoordinates
+import MeasureTheory.Falconer.Geometry.PlanarProjectionCoordinates
 
 namespace OAI
 

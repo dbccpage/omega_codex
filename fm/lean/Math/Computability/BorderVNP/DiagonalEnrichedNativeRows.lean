@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalNumberedPlacement
-import computability.border_vnp.DiagonalNumberedEnrichedTape
+import Computability.BorderVNP.CubePhysicalNumberedPlacement
+import Computability.BorderVNP.DiagonalNumberedEnrichedTape
 
 /-! # True native subtotal columns of each fully assigned enriched history -/
 

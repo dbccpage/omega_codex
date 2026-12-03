@@ -3,7 +3,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.pi_exponent.analysis.DimensionLimits
+import NumberTheory.PiExponent.Analysis.DimensionLimits
 
 namespace OAI
 

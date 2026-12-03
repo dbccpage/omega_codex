@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingNormalizedSymmetrizedEnergy
-import number_theory.ostmann.arithmetic.MovingMaskedBulkAction
-import number_theory.ostmann.characters.MixedBulkSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingNormalizedSymmetrizedEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingMaskedBulkAction
+import NumberTheory.Ostmann.Characters.MixedBulkSymmetrization
 
 namespace OAI
 

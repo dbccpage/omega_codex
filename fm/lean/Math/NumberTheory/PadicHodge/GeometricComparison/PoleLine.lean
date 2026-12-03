@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.DenominatorNeighborhoodLe
-import algebraic_geometry.quotients.finite_descent.DenominatorLine
-import algebraic_geometry.quotients.finite_descent.FractionalIdealFrame
-import algebraic_geometry.quotients.finite_descent.InverseIdealEq
+import NumberTheory.PadicHodge.GeometricComparison.DenominatorNeighborhoodLe
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorLine
+import AlgebraicGeometry.Quotients.FiniteDescent.FractionalIdealFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.InverseIdealEq
 
 /-! # Pole Line -/
 

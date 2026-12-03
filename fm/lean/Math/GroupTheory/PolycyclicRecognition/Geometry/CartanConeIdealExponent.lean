@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ConeAdaptedMaximalBasis
-import group_theory.polycyclic_recognition.geometry.CartanBoxExponents
-import group_theory.polycyclic_recognition.algebra.TemplateSymmetries
+import GroupTheory.PolycyclicRecognition.Algebra.ConeAdaptedMaximalBasis
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxExponents
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateSymmetries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FieldSimp
-import analysis.laughlin.asymptotics.Bound
+import Analysis.Laughlin.Asymptotics.Bound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrefixWeight
+import NumberTheory.TotientAsymptotic.PrefixWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DispersionPoisson
+import NumberTheory.CubicMoment.Estimates.DispersionPoisson
 
 namespace OAI
 

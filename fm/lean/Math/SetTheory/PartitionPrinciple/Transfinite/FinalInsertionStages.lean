@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.FinalProfilePersistence
-import set_theory.partition_principle.geometry.MainInsertion
+import SetTheory.PartitionPrinciple.Geometry.FinalProfilePersistence
+import SetTheory.PartitionPrinciple.Geometry.MainInsertion
 
 namespace OAI
 

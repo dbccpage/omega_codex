@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.TrivialTensorChains
-import group_theory.polycyclic_recognition.algebra.RankOneCharacter
+import GroupTheory.PolycyclicRecognition.Analysis.TrivialTensorChains
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneCharacter
 
 namespace OAI
 

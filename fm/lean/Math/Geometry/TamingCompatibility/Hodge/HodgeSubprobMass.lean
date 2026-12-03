@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeMixing
-import geometry.taming_compatibility.functional.QuadraticShellLimit
-import geometry.taming_compatibility.hodge.HodgeQuantitative
+import Geometry.TamingCompatibility.Hodge.HodgeMixing
+import Geometry.TamingCompatibility.Functional.QuadraticShellLimit
+import Geometry.TamingCompatibility.Hodge.HodgeQuantitative
 
 namespace OAI
 

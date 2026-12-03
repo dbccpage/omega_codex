@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_sections.FieldRetraction
-import algebraic_geometry.cartier_sections.ValuationBounds
+import AlgebraicGeometry.CartierSections.FieldRetraction
+import AlgebraicGeometry.CartierSections.ValuationBounds
 
 namespace OAI
 

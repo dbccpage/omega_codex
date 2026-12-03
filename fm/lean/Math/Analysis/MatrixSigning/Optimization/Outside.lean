@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Signing
-import analysis.matrix_signing.matrices.MatrixRealSmul
+import Analysis.MatrixSigning.Optimization.Signing
+import Analysis.MatrixSigning.Matrices.MatrixRealSmul
 
 namespace OAI
 

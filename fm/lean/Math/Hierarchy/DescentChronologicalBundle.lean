@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentBundleSchedule
-import hierarchy.DescentBundleReentry
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentBundleSchedule
+import Hierarchy.DescentBundleReentry
 
 namespace OAI
 /-! # Whole-word operand descriptors on the same recipes as the issued node order -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericDualComparison
-import algebraic_geometry.pel_moduli.integral_model.OverCartesianFamilyIso
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Finiteness
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericDualComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.OverCartesianFamilyIso
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Finiteness
 
 /-! # Generic Dual Diagram -/
 

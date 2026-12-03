@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.poincare_bundle.cech.OverlapInvariant
-import algebraic_geometry.picard.poincare_bundle.cech.AdjunctionInvariant
-import algebraic_geometry.picard.poincare_bundle.cech.InvariantCongr
-import algebraic_geometry.picard.poincare_bundle.geometric.OverlapImage
-import algebraic_geometry.picard.poincare_bundle.geometric.OverlapGluing
-import algebraic_geometry.picard.poincare_bundle.IsoDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.OverlapInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.AdjunctionInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.InvariantCongr
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.OverlapImage
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.OverlapGluing
+import AlgebraicGeometry.Picard.PoincareBundle.IsoDescent
 
 /-! # Overlap Invariant -/
 

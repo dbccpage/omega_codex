@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.OrderedTimes
+import Probability.Ballisticity.Estimates.OrderedTimes
 
 namespace OAI
 

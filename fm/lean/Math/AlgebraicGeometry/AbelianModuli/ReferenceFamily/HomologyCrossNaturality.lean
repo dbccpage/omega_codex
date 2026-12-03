@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.HomologyTensorNaturality
-import algebraic_geometry.abelian_moduli.reference_family.HomologyCrossPairing
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossSupport
-import algebraic_topology.kunneth.Add
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomologyTensorNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomologyCrossPairing
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossSupport
+import AlgebraicTopology.Kunneth.Add
 
 /-! # Homology Cross Naturality -/
 

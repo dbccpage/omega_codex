@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportChoices
+import Computability.BorderVNP.DiagonalTallyReportChoices
 
 /-! # Exhausting every native path of the sparse cell report preparation -/
 

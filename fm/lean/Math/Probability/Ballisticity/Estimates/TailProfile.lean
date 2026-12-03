@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.ProfileGrowth2
+import Probability.Ballisticity.Walk.ProfileGrowth2
 
 namespace OAI
 

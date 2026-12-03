@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.FramePullbackComposition
-import algebraic_geometry.picard.poincare_bundle.affine.Classification
+import AlgebraicGeometry.HilbertScheme.Presentations.FramePullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Classification
 
 /-! # Frame At Point -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.GroupBranchLaws
-import linear_algebra.matrix_fields.entropy.JointAmbientEntropy
+import LinearAlgebra.MatrixFields.Entropy.GroupBranchLaws
+import LinearAlgebra.MatrixFields.Entropy.JointAmbientEntropy
 
 namespace OAI
 

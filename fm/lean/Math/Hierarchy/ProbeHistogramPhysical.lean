@@ -1,5 +1,5 @@
-import hierarchy.ProbeBatchReplacement
-import hierarchy.ProbeTreeBroadcast
+import Hierarchy.ProbeBatchReplacement
+import Hierarchy.ProbeTreeBroadcast
 
 namespace OAI
 /-! # Ordinary field coefficients for installed histogram branches -/

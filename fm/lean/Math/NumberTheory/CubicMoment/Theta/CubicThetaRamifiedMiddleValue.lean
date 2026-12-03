@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedLowRow
-import number_theory.cubic_moment.theta.CubicThetaGaussParity
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedLowRow
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussParity
 
 namespace OAI
 

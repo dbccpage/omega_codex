@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.LocalNormalization
-import analysis.laughlin.four_body.TransferConjugation
-import analysis.laughlin.operators.WeightedOccupationNorm
+import Analysis.Laughlin.FourBody.LocalNormalization
+import Analysis.Laughlin.FourBody.TransferConjugation
+import Analysis.Laughlin.Operators.WeightedOccupationNorm
 
 namespace OAI
 

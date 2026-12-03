@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.SourceInvariantAffineCover
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.CoefficientSpecialization
-import algebraic_geometry.pel_moduli.integral_model.CoverUnitBaseChange
-import algebraic_geometry.pel_moduli.integral_model.InvariantAffineCoverIso
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SourceInvariantAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.CoefficientSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.CoverUnitBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.InvariantAffineCoverIso
 
 /-! # Invariant Affine Cover Specialization -/
 

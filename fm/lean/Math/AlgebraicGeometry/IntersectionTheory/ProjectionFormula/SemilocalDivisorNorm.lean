@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BranchOrder
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BranchOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalNorm
 
 /-! # Semilocal Divisor Norm -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialRightHaar
-import group_theory.polycyclic_recognition.algebra.NormalizedGroupLaws
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarInput
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRightHaar
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedGroupLaws
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarInput
 
 namespace OAI
 

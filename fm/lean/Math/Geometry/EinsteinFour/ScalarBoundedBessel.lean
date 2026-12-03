@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarContinuousLift
+import Geometry.EinsteinFour.ScalarContinuousLift
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Analysis.Complex.OperatorNorm
 

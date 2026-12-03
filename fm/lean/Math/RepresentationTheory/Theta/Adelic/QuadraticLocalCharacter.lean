@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticLocalField
-import representation_theory.weil.unitary_splitting.Characters
+import RepresentationTheory.Theta.Adelic.QuadraticLocalField
+import RepresentationTheory.Weil.UnitarySplitting.Characters
 
 /-! # Quadratic Local Character -/
 

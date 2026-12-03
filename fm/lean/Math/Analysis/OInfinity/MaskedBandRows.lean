@@ -1,4 +1,4 @@
-import analysis.o_infinity.BandProducts
+import Analysis.OInfinity.BandProducts
 
 namespace OAI
 

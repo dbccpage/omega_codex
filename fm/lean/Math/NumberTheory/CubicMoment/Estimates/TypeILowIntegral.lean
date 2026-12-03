@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeILowHeightTwist
-import number_theory.cubic_moment.estimates.LowHeightIntegral
+import NumberTheory.CubicMoment.Estimates.TypeILowHeightTwist
+import NumberTheory.CubicMoment.Estimates.LowHeightIntegral
 
 namespace OAI
 

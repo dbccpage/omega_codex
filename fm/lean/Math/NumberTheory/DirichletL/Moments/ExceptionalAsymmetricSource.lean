@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ExceptionalMaskedSource
+import NumberTheory.DirichletL.Moments.ExceptionalMaskedSource
 
 namespace OAI
 

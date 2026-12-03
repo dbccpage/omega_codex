@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.ProbabilityUpper
+import Probability.BenjaminiSchramm.ProbabilityUpper
 
 namespace OAI
 

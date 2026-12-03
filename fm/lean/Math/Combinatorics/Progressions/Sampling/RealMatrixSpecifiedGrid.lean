@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RationalMatrixSeparation
+import Combinatorics.Progressions.Linear.RationalMatrixSeparation
 
 namespace OAI
 

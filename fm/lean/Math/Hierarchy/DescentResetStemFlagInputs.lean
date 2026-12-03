@@ -1,6 +1,6 @@
-import hierarchy.DescentResetFieldAssembler
-import hierarchy.DescentOperandPairBook
-import hierarchy.DescentPackedSumWords
+import Hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentOperandPairBook
+import Hierarchy.DescentPackedSumWords
 
 namespace OAI
 /-! # Reading the stem occupancy and the first coarse block from packed RAM -/

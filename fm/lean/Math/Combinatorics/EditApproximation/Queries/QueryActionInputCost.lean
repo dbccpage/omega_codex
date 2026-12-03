@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryActionInputs
-import combinatorics.edit_approximation.queries.QueryCodeBounds
-import combinatorics.edit_approximation.queries.QueryHistoryBounds
+import Combinatorics.EditApproximation.Queries.QueryActionInputs
+import Combinatorics.EditApproximation.Queries.QueryCodeBounds
+import Combinatorics.EditApproximation.Queries.QueryHistoryBounds
 
 namespace OAI
 

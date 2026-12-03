@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.OuterPair
-import algebraic_geometry.cycle_class.thom.scheme.OpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.OuterPair
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenImmersion
 
 /-! # Image Immersion -/
 

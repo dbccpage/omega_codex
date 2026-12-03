@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidResidentCount
-import hierarchy.DescentFallbackMeasuredPresence
+import Hierarchy.DescentPaidResidentCount
+import Hierarchy.DescentFallbackMeasuredPresence
 
 namespace OAI
 /-! # The measured short reset stencil selects funded particles within one coarse group -/

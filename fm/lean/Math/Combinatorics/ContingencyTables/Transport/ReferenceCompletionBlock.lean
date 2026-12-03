@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalResidualMargins
-import combinatorics.contingency_tables.transport.TableReindex
+import Combinatorics.ContingencyTables.Sampling.PhysicalResidualMargins
+import Combinatorics.ContingencyTables.Transport.TableReindex
 import Mathlib.Logic.Equiv.Option
 
 namespace OAI

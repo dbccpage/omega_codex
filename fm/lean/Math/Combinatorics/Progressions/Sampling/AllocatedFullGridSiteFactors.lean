@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFullAmbientSiteFactor
-import combinatorics.progressions.estimates.AllocatedNaturalFullSiteScale
+import Combinatorics.Progressions.Estimates.AllocatedFullAmbientSiteFactor
+import Combinatorics.Progressions.Estimates.AllocatedNaturalFullSiteScale
 
 namespace OAI
 

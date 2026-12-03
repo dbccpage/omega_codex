@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.EvaluationNaturality
-import algebraic_geometry.formal_geometry.completion.product.QuotientRelation
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.EvaluationNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.Product.QuotientRelation
 
 /-! # Quotient Transport -/
 

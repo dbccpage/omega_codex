@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.IntrinsicHeightData
-import analysis.riesz_rectifiability.kernel.LocalHeightData
+import Analysis.RieszRectifiability.Kernel.IntrinsicHeightData
+import Analysis.RieszRectifiability.Kernel.LocalHeightData
 
 namespace OAI
 

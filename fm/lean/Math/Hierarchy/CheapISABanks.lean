@@ -1,5 +1,5 @@
-import hierarchy.CheapISAWord
-import computability.vpvnp.RAMMemory
+import Hierarchy.CheapISAWord
+import Computability.VPVNP.RAMMemory
 import Mathlib.Data.ZMod.Defs
 
 namespace OAI

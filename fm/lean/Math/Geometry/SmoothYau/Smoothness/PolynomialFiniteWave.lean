@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.TransportCorrection
-import geometry.smooth_yau.geometry.WaveDerivSum
+import Geometry.SmoothYau.Estimates.TransportCorrection
+import Geometry.SmoothYau.Geometry.WaveDerivSum
 
 namespace OAI
 

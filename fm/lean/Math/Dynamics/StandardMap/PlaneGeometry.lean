@@ -1,4 +1,4 @@
-import dynamics.standard_map.LocalScarcity
+import Dynamics.StandardMap.LocalScarcity
 
 namespace OAI
 

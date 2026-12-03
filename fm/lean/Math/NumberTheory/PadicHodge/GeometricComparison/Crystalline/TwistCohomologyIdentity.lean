@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.TwistSheafIdentity
-import number_theory.padic_hodge.geometric_comparison.crystalline.TwistEvaluation
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafInjectives
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.TwistSheafIdentity
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.TwistEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafInjectives
 
 /-! # Twist Cohomology Identity -/
 

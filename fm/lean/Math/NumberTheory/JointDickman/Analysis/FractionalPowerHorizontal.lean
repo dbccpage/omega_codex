@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.FractionalPowerBoundary
+import NumberTheory.JointDickman.Analysis.FractionalPowerBoundary
 import Mathlib.Analysis.SpecialFunctions.Pow.Integral
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic

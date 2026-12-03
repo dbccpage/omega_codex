@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumClockTransition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumClockTransition
 
 namespace OAI
 

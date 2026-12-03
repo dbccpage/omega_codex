@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FullCopyHilbertSum
+import Analysis.KadisonKastler.FullCopyHilbertSum
 
 namespace OAI
 

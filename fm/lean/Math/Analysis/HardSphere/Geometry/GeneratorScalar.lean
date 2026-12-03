@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.RegularizationWeight
+import Analysis.HardSphere.Cutoffs.RegularizationWeight
 
 namespace OAI
 

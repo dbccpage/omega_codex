@@ -1,5 +1,5 @@
-import geometry.einstein_four.Moments
-import geometry.einstein_four.MomentObstruction
+import Geometry.EinsteinFour.Moments
+import Geometry.EinsteinFour.MomentObstruction
 
 namespace OAI
 

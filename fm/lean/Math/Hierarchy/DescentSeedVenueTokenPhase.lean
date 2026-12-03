@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedLoaderExecution
-import hierarchy.DescentSeedVenueAfterCount
+import Hierarchy.DescentSeedLoaderExecution
+import Hierarchy.DescentSeedVenueAfterCount
 
 namespace OAI
 /-! # The single seed initialization after validating the original selector shelf -/

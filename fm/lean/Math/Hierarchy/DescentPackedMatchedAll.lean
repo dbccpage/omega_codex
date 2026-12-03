@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedMatchedGather
-import hierarchy.ProbeStageColumnScan
-import hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentPackedMatchedGather
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentPackedMaskedData
 
 namespace OAI
 /-! # All dyadic source leaves in one key-major packed matching descriptor bank -/

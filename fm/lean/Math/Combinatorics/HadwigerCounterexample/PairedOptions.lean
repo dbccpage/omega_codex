@@ -1,7 +1,7 @@
-import combinatorics.hadwiger_counterexample.FiniteTableEnumeration
-import combinatorics.hadwiger_counterexample.InitialPartitionExistence
-import combinatorics.hadwiger_counterexample.HistogramBounds
-import combinatorics.hadwiger_counterexample.KeyTestCorrespondence
+import Combinatorics.HadwigerCounterexample.FiniteTableEnumeration
+import Combinatorics.HadwigerCounterexample.InitialPartitionExistence
+import Combinatorics.HadwigerCounterexample.HistogramBounds
+import Combinatorics.HadwigerCounterexample.KeyTestCorrespondence
 
 namespace OAI
 

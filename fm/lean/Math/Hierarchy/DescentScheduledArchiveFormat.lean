@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledPaddedReceipt
-import hierarchy.DescentDatedArchiveWidths
+import Hierarchy.DescentScheduledPaddedReceipt
+import Hierarchy.DescentDatedArchiveWidths
 
 namespace OAI
 /-! # The retained-operand reader uses the normalized physical register schema -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.CardFilterContainment
-import combinatorics.ramsey_five.decoding.Best
-import combinatorics.ramsey_five.entropy.IndexMul
+import Combinatorics.RamseyFive.Geometry.CardFilterContainment
+import Combinatorics.RamseyFive.Decoding.Best
+import Combinatorics.RamseyFive.Entropy.IndexMul
 
 namespace OAI
 

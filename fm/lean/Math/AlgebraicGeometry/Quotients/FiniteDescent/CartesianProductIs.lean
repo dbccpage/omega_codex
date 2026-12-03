@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProductFunctionsIs
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductFunctionsIs
 
 /-! # Cartesian Product Is -/
 

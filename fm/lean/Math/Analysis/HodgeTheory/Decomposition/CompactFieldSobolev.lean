@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.SobolevPostcomposition
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferential
+import Analysis.HodgeTheory.Decomposition.SobolevPostcomposition
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferential
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Compact Field Sobolev -/

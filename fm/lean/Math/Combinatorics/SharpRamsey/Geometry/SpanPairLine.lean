@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.Weight
-import combinatorics.sharp_ramsey.geometry.VectorMap
+import Combinatorics.SharpRamsey.Geometry.Weight
+import Combinatorics.SharpRamsey.Geometry.VectorMap
 
 namespace OAI
 

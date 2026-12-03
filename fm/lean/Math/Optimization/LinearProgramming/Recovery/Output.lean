@@ -1,5 +1,5 @@
-import optimization.linear_programming.Specification
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.Specification
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Decode the outer physical branch, reading the advertised vector from the
 public scalar tape. The sparse multiplier additionally carries its normalization. -/

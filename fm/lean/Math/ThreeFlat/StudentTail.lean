@@ -1,5 +1,5 @@
-import three_flat.StudentDerivative
-import linear_algebra.spectral_books.StudentQuantile
+import ThreeFlat.StudentDerivative
+import LinearAlgebra.SpectralBooks.StudentQuantile
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
 
 namespace OAI

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningScaleLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningRadius
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleFrequencyJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningScaleLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningRadius
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleFrequencyJet
 
 namespace OAI
 

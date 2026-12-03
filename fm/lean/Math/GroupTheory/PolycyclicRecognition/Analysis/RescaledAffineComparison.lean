@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.DeterministicProbabilityComparison
-import group_theory.polycyclic_recognition.analysis.FiniteAffineSelection
+import GroupTheory.PolycyclicRecognition.Analysis.DeterministicProbabilityComparison
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteAffineSelection
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

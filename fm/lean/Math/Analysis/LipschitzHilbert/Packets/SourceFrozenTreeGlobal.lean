@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourceFrozenWhitneyLocal
+import Analysis.LipschitzHilbert.Packets.SourceFrozenWhitneyLocal
 
 namespace OAI
 

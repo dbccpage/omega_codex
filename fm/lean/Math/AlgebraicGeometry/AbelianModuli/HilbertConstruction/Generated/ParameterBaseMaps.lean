@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ParameterBaseMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.ClassifierProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.MonoRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ParameterBaseMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.ClassifierProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.MonoRecognition
 
 /-! # Parameter Base Maps -/
 

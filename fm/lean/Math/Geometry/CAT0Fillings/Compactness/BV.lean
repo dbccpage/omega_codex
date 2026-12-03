@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.bv.JointPoincare
-import geometry.cat0_fillings.compactness.Translation
+import Geometry.CAT0Fillings.BV.JointPoincare
+import Geometry.CAT0Fillings.Compactness.Translation
 
 namespace OAI
 

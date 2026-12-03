@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramShiftSemantics
-import algorithms.subexponential_sat.sqrt_log.LeafBranchProgramCount
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeSemanticsCountSource
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramShiftSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.LeafBranchProgramCount
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeSemanticsCountSource
 
 namespace OAI.Algorithms
 

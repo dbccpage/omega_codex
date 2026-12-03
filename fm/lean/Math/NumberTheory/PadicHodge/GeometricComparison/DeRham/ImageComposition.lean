@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.Int
-import algebraic_geometry.comparison.betti.AdjunctionComposition
-import algebraic_geometry.comparison.betti.AdjunctionComplexUniqueness
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Int
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComposition
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComplexUniqueness
 
 /-! # Image Composition -/
 

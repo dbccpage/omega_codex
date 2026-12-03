@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CompactCouplingSlack
+import Geometry.RCD.Transport.CompactCouplingSlack
 
 namespace OAI
 

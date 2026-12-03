@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.PoweredSideFinite
-import algebraic_geometry.abelian_scheme.central_action.AlbaneseExt
+import AlgebraicGeometry.AbelianScheme.CentralAction.PoweredSideFinite
+import AlgebraicGeometry.AbelianScheme.CentralAction.AlbaneseExt
 
 /-! # Albanese Finite -/
 

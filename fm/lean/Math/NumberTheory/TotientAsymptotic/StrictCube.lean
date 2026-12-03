@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CubeBoundary
+import NumberTheory.TotientAsymptotic.CubeBoundary
 
 namespace OAI
 

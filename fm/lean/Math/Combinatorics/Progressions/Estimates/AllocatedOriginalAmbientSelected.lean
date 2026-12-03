@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AmbientSiteExpansionBudget
-import combinatorics.progressions.estimates.AllocatedOriginalAmbientSelectedAt
-import combinatorics.progressions.estimates.AllocatedOriginalSelected
+import Combinatorics.Progressions.Dynamics.AmbientSiteExpansionBudget
+import Combinatorics.Progressions.Estimates.AllocatedOriginalAmbientSelectedAt
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSelected
 
 namespace OAI
 

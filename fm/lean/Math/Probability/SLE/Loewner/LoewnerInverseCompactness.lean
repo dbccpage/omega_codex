@@ -1,5 +1,5 @@
-import probability.sle.loewner.LoewnerInverseStability
-import probability.sle.geometry.HolomorphicFamilyCompactness
+import Probability.SLE.Loewner.LoewnerInverseStability
+import Probability.SLE.Geometry.HolomorphicFamilyCompactness
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.CentralPinching
-import analysis.commutator.CommutatorPerturbation
-import analysis.commutator.ProjectionCommutant
-import analysis.commutator.WeakOperatorAlgebra
-import analysis.commutator.WeakOperatorLimit
+import Analysis.Commutator.CentralPinching
+import Analysis.Commutator.CommutatorPerturbation
+import Analysis.Commutator.ProjectionCommutant
+import Analysis.Commutator.WeakOperatorAlgebra
+import Analysis.Commutator.WeakOperatorLimit
 
 namespace OAI
 

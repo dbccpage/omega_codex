@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingModelEnvelope
-import number_theory.joint_dickman.counting.DistanceLagSum
-import number_theory.joint_dickman.amplification.SingularSeriesApproximation
+import NumberTheory.JointDickman.Counting.CountingModelEnvelope
+import NumberTheory.JointDickman.Counting.DistanceLagSum
+import NumberTheory.JointDickman.Amplification.SingularSeriesApproximation
 
 namespace OAI
 

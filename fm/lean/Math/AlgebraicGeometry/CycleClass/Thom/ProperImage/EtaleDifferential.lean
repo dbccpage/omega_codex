@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.SmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothClosedImmersion
 import Mathlib.RingTheory.RingHom.Unramified
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.RingTheory.RingHom.Etale

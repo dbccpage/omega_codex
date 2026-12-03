@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.PoleCutoffs
-import measure_theory.falconer.fourier.ChartJetOperators
-import measure_theory.falconer.angular.CapCoordinates
+import MeasureTheory.Falconer.Fourier.PoleCutoffs
+import MeasureTheory.Falconer.Fourier.ChartJetOperators
+import MeasureTheory.Falconer.Angular.CapCoordinates
 
 namespace OAI
 

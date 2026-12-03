@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.Analytic
+import Analysis.IrrationalRotation.Model.Analytic
 import Mathlib.Probability.ProductMeasure
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Analysis.InnerProductSpace.l2Space

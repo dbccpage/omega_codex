@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticScaleContinuity
-import number_theory.ostmann.quadratic.QuadraticCommonCutoff
+import NumberTheory.Ostmann.Quadratic.QuadraticScaleContinuity
+import NumberTheory.Ostmann.Quadratic.QuadraticCommonCutoff
 
 namespace OAI
 

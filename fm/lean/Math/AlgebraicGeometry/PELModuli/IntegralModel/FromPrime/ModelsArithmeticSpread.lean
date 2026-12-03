@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.SmoothProjectiveFineSpread
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.PELComplexComparison
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ArithmeticReducedFineExistence
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsReducedFineProjectivity
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothProjectiveFineSpread
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.PELComplexComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ArithmeticReducedFineExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsReducedFineProjectivity
 
 /-! # Models Arithmetic Spread -/
 

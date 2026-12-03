@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.DescriptorFiberBad
-import measure_theory.falconer.angular.SphereCapCenters
-import measure_theory.falconer.estimates.Availability
-import measure_theory.falconer.radial.RadialSphereBounds
+import MeasureTheory.Falconer.Estimates.DescriptorFiberBad
+import MeasureTheory.Falconer.Angular.SphereCapCenters
+import MeasureTheory.Falconer.Estimates.Availability
+import MeasureTheory.Falconer.Radial.RadialSphereBounds
 
 namespace OAI
 

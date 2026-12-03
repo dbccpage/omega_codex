@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SparseBilinearPowers
+import NumberTheory.CubicMoment.Estimates.SparseBilinearPowers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentPrivateNativeDate
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPrivateNativeDate
 
 namespace OAI
 /-! # Chronological execution of the private history counter on the issued path -/

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.BicommutantOrbit
-import analysis.commutator.FreeBlockTensor3
-import analysis.commutator.FreeMoments
+import Analysis.Commutator.BicommutantOrbit
+import Analysis.Commutator.FreeBlockTensor3
+import Analysis.Commutator.FreeMoments
 
 namespace OAI
 

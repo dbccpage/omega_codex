@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.pressure.EnrichedConcentration
-import probability.perceptron.pressure.EnrichedPatternMean
-import probability.perceptron.variational.MeasurableVariance
+import Probability.Perceptron.Pressure.EnrichedConcentration
+import Probability.Perceptron.Pressure.EnrichedPatternMean
+import Probability.Perceptron.Variational.MeasurableVariance
 
 namespace OAI
 

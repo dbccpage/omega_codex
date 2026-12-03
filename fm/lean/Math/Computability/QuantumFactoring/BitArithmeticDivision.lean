@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BitArithmetic
-import computability.quantum_factoring.AIGDivisionBounds
+import Computability.QuantumFactoring.BitArithmetic
+import Computability.QuantumFactoring.AIGDivisionBounds
 
 namespace OAI
 

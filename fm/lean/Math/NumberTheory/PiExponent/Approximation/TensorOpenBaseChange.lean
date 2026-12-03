@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.OpenBaseChange
-import number_theory.pi_exponent.approximation.PushforwardTensor
+import NumberTheory.PiExponent.Approximation.OpenBaseChange
+import NumberTheory.PiExponent.Approximation.PushforwardTensor
 
 namespace OAI
 

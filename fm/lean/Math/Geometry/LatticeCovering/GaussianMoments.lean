@@ -1,4 +1,4 @@
-import geometry.lattice_covering.MeanHoles
+import Geometry.LatticeCovering.MeanHoles
 
 namespace OAI
 

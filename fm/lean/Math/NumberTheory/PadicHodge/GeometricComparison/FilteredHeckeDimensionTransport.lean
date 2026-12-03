@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeSummandTransport
+import NumberTheory.PadicHodge.GeometricComparison.HeckeSummandTransport
 import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-! # Filtered Hecke Dimension Transport -/

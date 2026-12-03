@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.ModelLinearity
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.ModelLinearity
 
 /-! # Triple Extension -/
 

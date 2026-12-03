@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalHeaderPlacement
-import hierarchy.DescentStageDateResources
-import hierarchy.DescentWideSeedTokenInput
+import Hierarchy.DescentOriginalHeaderPlacement
+import Hierarchy.DescentStageDateResources
+import Hierarchy.DescentWideSeedTokenInput
 
 namespace OAI
 /-! # The physical seed and date operands of the original funded host -/

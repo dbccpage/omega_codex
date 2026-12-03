@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.product.Map
-import algebraic_geometry.picard.poincare_bundle.product.ParameterRecovery
-import algebraic_geometry.picard.poincare_bundle.TensorCongruence
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Map
+import AlgebraicGeometry.Picard.PoincareBundle.Product.ParameterRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.TensorCongruence
 
 /-! # Horizontal Classes -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.GoodPairScores
-import combinatorics.ramsey_five.marking.ReciprocalGoodReference
+import Combinatorics.RamseyFive.Entropy.GoodPairScores
+import Combinatorics.RamseyFive.Marking.ReciprocalGoodReference
 
 namespace OAI
 

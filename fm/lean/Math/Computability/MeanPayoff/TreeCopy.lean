@@ -1,4 +1,4 @@
-import computability.mean_payoff.FiniteTrees
+import Computability.MeanPayoff.FiniteTrees
 
 namespace OAI
 

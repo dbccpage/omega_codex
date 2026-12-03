@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.MatrixLargeMinors
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RangeCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.MatrixLargeMinors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RangeCriterion
 
 /-! # Rank Lower Open -/
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.SimilarityCovariance
-import analysis.ancient_flat.evolution.DilationContinuity
+import Analysis.AncientFlat.Evolution.SimilarityCovariance
+import Analysis.AncientFlat.Evolution.DilationContinuity
 
 namespace OAI
 noncomputable section

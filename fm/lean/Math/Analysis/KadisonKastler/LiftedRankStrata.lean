@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.RankStratumStandardBorel
-import analysis.kadison_kastler.L2CoordinateEquiv
-import analysis.kadison_kastler.BlockCoordinateTransport
-import analysis.kadison_kastler.PublishedCentralDecomposition
-import analysis.kadison_kastler.HilbertSpaceLift
+import Analysis.KadisonKastler.RankStratumStandardBorel
+import Analysis.KadisonKastler.L2CoordinateEquiv
+import Analysis.KadisonKastler.BlockCoordinateTransport
+import Analysis.KadisonKastler.PublishedCentralDecomposition
+import Analysis.KadisonKastler.HilbertSpaceLift
 
 namespace OAI
 

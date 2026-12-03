@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularContour
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularContour
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.space_simulation.register.Arithmetic
+import Computability.SpaceSimulation.Register.Arithmetic
 
 namespace OAI
 

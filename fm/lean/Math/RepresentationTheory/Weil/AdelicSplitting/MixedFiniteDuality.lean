@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.FiniteAnnihilator
-import representation_theory.weil.adelic_splitting.ArchimedeanPositionPairing
-import representation_theory.weil.adelic_splitting.ArchimedeanDualLattice
-import representation_theory.weil.adelic_splitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.FiniteAnnihilator
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanPositionPairing
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanDualLattice
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
 
 /-! # Mixed Finite Duality -/
 

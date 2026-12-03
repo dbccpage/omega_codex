@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationArchive
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.RefreshCursorLayout
+import ThreeFlat.Diagonal.NavigationArchive
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.RefreshCursorLayout
 
 namespace OAI
 /-! # Mounted graph and width files for a chronological stage -/

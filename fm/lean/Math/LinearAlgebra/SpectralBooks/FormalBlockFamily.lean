@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalLinearExpr
-import linear_algebra.spectral_books.FormalSubstitute
+import LinearAlgebra.SpectralBooks.FormalLinearExpr
+import LinearAlgebra.SpectralBooks.FormalSubstitute
 
 /-! # Polynomial output of recursive block program families -/
 

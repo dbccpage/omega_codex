@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceBallCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.PureTopCoefficient
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceBallCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PureTopCoefficient
 
 /-! # Ball Top Form Invariance -/
 

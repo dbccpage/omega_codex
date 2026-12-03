@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.NilpotentDerivationExp
-import number_theory.arithmetic_groups.lattices.JordanScaling
-import number_theory.arithmetic_groups.lattices.SemisimpleMatrixDiagonalization
+import NumberTheory.Quaternion.Arithmetic.NilpotentDerivationExp
+import NumberTheory.ArithmeticGroups.Lattices.JordanScaling
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleMatrixDiagonalization
 
 /-! # Semisimple Perturbation -/
 

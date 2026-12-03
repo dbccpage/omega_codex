@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.ChildLocalizedJet
+import Analysis.Conductivity.Branching.ChildLocalizedJet
 
 namespace OAI
 

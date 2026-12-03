@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceNodeRatio
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeMeasurable
-import analysis.lipschitz_hilbert.trees.SourceMassStopping
+import Analysis.LipschitzHilbert.Trees.SourceNodeRatio
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeMeasurable
+import Analysis.LipschitzHilbert.Trees.SourceMassStopping
 
 namespace OAI
 

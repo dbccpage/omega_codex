@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.ReplicaPairLaw
+import Probability.InvariantIsing.Arrays.ReplicaPairLaw
 
 namespace OAI
 

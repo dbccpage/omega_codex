@@ -1,12 +1,12 @@
 import Mathlib
-import computability.quantum_factoring.BitArithmetic
-import computability.quantum_factoring.RawListRange
-import computability.quantum_factoring.NativeAIGMulWrapper
-import computability.quantum_factoring.NativeAIGMod
-import computability.quantum_factoring.NativeAIGInputs
-import computability.quantum_factoring.EmissionFurther2
-import computability.quantum_factoring.NativeAIGDivWrapper
-import computability.quantum_factoring.NativeAIGModWrapper
+import Computability.QuantumFactoring.BitArithmetic
+import Computability.QuantumFactoring.RawListRange
+import Computability.QuantumFactoring.NativeAIGMulWrapper
+import Computability.QuantumFactoring.NativeAIGMod
+import Computability.QuantumFactoring.NativeAIGInputs
+import Computability.QuantumFactoring.EmissionFurther2
+import Computability.QuantumFactoring.NativeAIGDivWrapper
+import Computability.QuantumFactoring.NativeAIGModWrapper
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszSmoothSeries
-import number_theory.two_point.short_intervals.MRTSmoothDistance
+import NumberTheory.TwoPoint.Halasz.HalaszSmoothSeries
+import NumberTheory.TwoPoint.ShortIntervals.MRTSmoothDistance
 
 namespace OAI
 

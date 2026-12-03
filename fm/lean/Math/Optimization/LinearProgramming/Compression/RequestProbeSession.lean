@@ -1,6 +1,6 @@
-import optimization.linear_programming.oracle_spec.PriceEncoding
-import optimization.linear_programming.compression.RequestProbeDialogue
-import optimization.linear_programming.lattice.BitProbeWidthEncoding
+import Optimization.LinearProgramming.OracleSpec.PriceEncoding
+import Optimization.LinearProgramming.Compression.RequestProbeDialogue
+import Optimization.LinearProgramming.Lattice.BitProbeWidthEncoding
 
 /-! Quantitative deployment of the graph residual dialogue. Every row write,
 sign request, reply and stored continuation is present on a finite bit tape. -/

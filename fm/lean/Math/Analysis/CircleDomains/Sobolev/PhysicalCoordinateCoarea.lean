@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.PhysicalRealCoordinate
-import analysis.circle_domains.sobolev.PlanarDifferentialEnergy
-import analysis.circle_domains.sobolev.SphericalWeightedCoarea
-import analysis.circle_domains.sobolev.FiniteSphericalArea
+import Analysis.CircleDomains.Selection.PhysicalRealCoordinate
+import Analysis.CircleDomains.Sobolev.PlanarDifferentialEnergy
+import Analysis.CircleDomains.Sobolev.SphericalWeightedCoarea
+import Analysis.CircleDomains.Sobolev.FiniteSphericalArea
 
 namespace OAI
 

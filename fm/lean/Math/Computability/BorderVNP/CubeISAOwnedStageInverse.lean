@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedDoubleStage
-import computability.border_vnp.CubeISAOwnedSingleRowInverse
+import Computability.BorderVNP.CubeISAOwnedDoubleStage
+import Computability.BorderVNP.CubeISAOwnedSingleRowInverse
 
 /-! # Converse and trace uniqueness for the complete oriented singleton stages -/
 

@@ -1,6 +1,6 @@
-import probability.sle.geometry.DiskQuarterDistortion
-import probability.sle.angle.TargetDiskMass
-import probability.sle.mass.CompactImageMassBounds
+import Probability.SLE.Geometry.DiskQuarterDistortion
+import Probability.SLE.Angle.TargetDiskMass
+import Probability.SLE.Mass.CompactImageMassBounds
 
 namespace OAI
 

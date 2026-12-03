@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SmallProxyCachePack
-import optimization.linear_programming.compression.MinorProxyCacheLayout
+import Optimization.LinearProgramming.Compression.SmallProxyCachePack
+import Optimization.LinearProgramming.Compression.MinorProxyCacheLayout
 
 /-! A query repeatedly reads the same cache. The staging arrays must avoid the
 row, cached magnitudes, scale, grid, and the address array of symbolic flags. -/

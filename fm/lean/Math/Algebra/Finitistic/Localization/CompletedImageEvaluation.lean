@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.CompletedDerivedEvaluation
+import Algebra.Finitistic.Localization.CompletedDerivedEvaluation
 
 namespace OAI
 noncomputable section

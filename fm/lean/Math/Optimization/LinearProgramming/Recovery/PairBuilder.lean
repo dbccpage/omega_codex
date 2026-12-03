@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.PairBuilderPublish
+import Optimization.LinearProgramming.Recovery.PairBuilderPublish
 
 /-! A genuine three-call packed-basis ROM for an arbitrary row-constraint table.
 The same routine serves the initial LP and every support-deletion test. -/

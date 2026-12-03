@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationTerminalPartialFrames
-import computability.vpvnp.PairSimulationTerminalDeterministic
-import computability.vpvnp.LiveTerminalReachableFrame
+import Computability.VPVNP.PairSimulationTerminalPartialFrames
+import Computability.VPVNP.PairSimulationTerminalDeterministic
+import Computability.VPVNP.LiveTerminalReachableFrame
 
 /-!
 # Protecting a live word on every reached call of the terminal program

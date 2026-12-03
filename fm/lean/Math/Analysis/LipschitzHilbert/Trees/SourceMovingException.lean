@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.CountingDiscard
+import Analysis.LipschitzHilbert.Estimates.CountingDiscard
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

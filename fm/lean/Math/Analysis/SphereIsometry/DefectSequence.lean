@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.Basic
-import analysis.sphere_isometry.UltraRealLimit
+import Analysis.SphereIsometry.Basic
+import Analysis.SphereIsometry.UltraRealLimit
 import Mathlib.Topology.Order.IsLUB
 
 namespace OAI

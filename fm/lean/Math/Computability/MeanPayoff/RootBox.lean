@@ -1,4 +1,4 @@
-import computability.mean_payoff.Potential
+import Computability.MeanPayoff.Potential
 
 namespace OAI
 

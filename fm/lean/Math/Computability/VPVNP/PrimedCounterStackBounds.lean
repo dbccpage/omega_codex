@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterTraces
+import Computability.VPVNP.PrimedCounterTraces
 
 /-!
 # Scratch capacity during the preorder traversal

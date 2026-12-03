@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.MixtureMoment
+import Analysis.HardSphere.Comparison.MixtureMoment
 
 namespace OAI
 

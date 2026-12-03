@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.GlobalTransferRecovery
-import number_theory.padic_hodge.integral_comparison.PointComplementGlobalCover
+import NumberTheory.PadicHodge.IntegralComparison.Principal.GlobalTransferRecovery
+import NumberTheory.PadicHodge.IntegralComparison.PointComplementGlobalCover
 
 /-! # Cover Transfer -/
 

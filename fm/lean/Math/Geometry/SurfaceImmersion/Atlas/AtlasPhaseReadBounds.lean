@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.VectorReadBounds
-import geometry.surface_immersion.geometry.CompactSectionBounds
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Geometry.CompactSectionBounds
 
 namespace OAI
 

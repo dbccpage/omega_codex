@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.LogCellFinitePartition
-import number_theory.ostmann.construction.PrimeSources
+import NumberTheory.Ostmann.Construction.LogCellFinitePartition
+import NumberTheory.Ostmann.Construction.PrimeSources
 
 namespace OAI
 

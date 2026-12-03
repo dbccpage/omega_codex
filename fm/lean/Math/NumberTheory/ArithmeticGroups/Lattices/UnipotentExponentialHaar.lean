@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.positive.TranslationDerivative
-import number_theory.arithmetic_groups.lattices.UnitJacobianPreservesMeasure
-import number_theory.arithmetic_groups.lattices.HaarFromHomeomorphicCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Positive.TranslationDerivative
+import NumberTheory.ArithmeticGroups.Lattices.UnitJacobianPreservesMeasure
+import NumberTheory.ArithmeticGroups.Lattices.HaarFromHomeomorphicCoordinates
 
 /-! # Unipotent Exponential Haar -/
 

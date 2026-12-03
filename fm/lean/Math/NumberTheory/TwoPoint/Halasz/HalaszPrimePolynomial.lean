@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszWindowIntegral
-import number_theory.two_point.halasz.HalaszSmoothSeries
+import NumberTheory.TwoPoint.Halasz.HalaszWindowIntegral
+import NumberTheory.TwoPoint.Halasz.HalaszSmoothSeries
 
 namespace OAI
 

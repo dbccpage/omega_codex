@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPartialPaths
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPartialPaths
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathProgram
 
 namespace OAI
 

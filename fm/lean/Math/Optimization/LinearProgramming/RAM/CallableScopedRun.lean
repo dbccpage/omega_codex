@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableScopedSteps
+import Optimization.LinearProgramming.RAM.CallableScopedSteps
 
 /-! Relocatable calls in a finite window. Neither startup literals in the caller nor native
 return program counters contribute to these memory caps. -/

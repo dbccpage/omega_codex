@@ -1,6 +1,6 @@
-import algebra.depth_five.WordWeightParameters
-import algebra.depth_five.WordSum
-import algebra.depth_five.RunLayerWeights
+import Algebra.DepthFive.WordWeightParameters
+import Algebra.DepthFive.WordSum
+import Algebra.DepthFive.RunLayerWeights
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DivisorLowAllFrequency
-import number_theory.cubic_moment.estimates.ArithmeticMellinKernel
-import number_theory.cubic_moment.estimates.SignedMellinTail
+import NumberTheory.CubicMoment.Estimates.DivisorLowAllFrequency
+import NumberTheory.CubicMoment.Estimates.ArithmeticMellinKernel
+import NumberTheory.CubicMoment.Estimates.SignedMellinTail
 
 namespace OAI
 

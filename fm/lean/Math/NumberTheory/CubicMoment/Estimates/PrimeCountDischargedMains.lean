@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.MeanValueDischargedMains
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProof
+import NumberTheory.CubicMoment.Estimates.MeanValueDischargedMains
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProof
 
 namespace OAI
 

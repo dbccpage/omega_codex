@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SmoothDimensionCharts
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothDimensionCharts
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-! # Fiber Dimension Charts -/

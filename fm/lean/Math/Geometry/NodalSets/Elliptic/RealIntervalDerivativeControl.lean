@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealIntegralSquare
-import geometry.nodal_sets.elliptic.RealIntervalL2Embedding
+import Geometry.NodalSets.Elliptic.RealIntegralSquare
+import Geometry.NodalSets.Elliptic.RealIntervalL2Embedding
 
 namespace OAI
 

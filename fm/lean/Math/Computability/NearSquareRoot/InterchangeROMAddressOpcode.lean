@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressGather
-import computability.near_square_root.InterchangeROMAddressAffineWidth
-import computability.near_square_root.InterchangeOpcodeTypes
+import Computability.NearSquareRoot.InterchangeROMAddressGather
+import Computability.NearSquareRoot.InterchangeROMAddressAffineWidth
+import Computability.NearSquareRoot.InterchangeOpcodeTypes
 
 /-! # Dispatch for each operation in a numerical movement program -/
 

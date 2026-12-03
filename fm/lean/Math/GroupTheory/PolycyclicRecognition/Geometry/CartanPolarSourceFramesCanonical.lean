@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarSourceFrames
-import group_theory.polycyclic_recognition.geometry.CartanSourceDilationUniqueness
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarSourceFrames
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSourceDilationUniqueness
 
 namespace OAI
 

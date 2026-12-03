@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.GraphEmbedding
+import Analysis.LipschitzEquivalence.GraphEmbedding
 
 namespace OAI
 

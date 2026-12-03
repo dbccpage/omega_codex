@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.Integrality
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import algebraic_geometry.formal_geometry.completion.IntegralSplitMap
+import NumberTheory.PadicHodge.GeometricComparison.Integrality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralSplitMap
 
 /-! # Global Functions -/
 

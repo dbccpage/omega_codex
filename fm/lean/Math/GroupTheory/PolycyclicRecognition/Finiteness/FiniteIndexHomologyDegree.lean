@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SubgroupShapiroReturn
-import group_theory.polycyclic_recognition.finiteness.FiniteIndexTopHomology
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupShapiroReturn
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteIndexTopHomology
 
 namespace OAI
 

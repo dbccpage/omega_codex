@@ -1,5 +1,5 @@
-import analysis.nonexpansive.SeparableInvariant
-import analysis.nonexpansive.WeakCompactness
+import Analysis.Nonexpansive.SeparableInvariant
+import Analysis.Nonexpansive.WeakCompactness
 import Mathlib.Order.Zorn
 
 namespace OAI

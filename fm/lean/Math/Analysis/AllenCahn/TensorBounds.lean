@@ -1,4 +1,4 @@
-import analysis.allen_cahn.TensorCalculus
+import Analysis.AllenCahn.TensorCalculus
 
 namespace OAI
 

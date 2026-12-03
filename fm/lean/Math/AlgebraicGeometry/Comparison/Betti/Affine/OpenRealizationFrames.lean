@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.OpenChartFormNaturality
-import algebraic_geometry.comparison.betti.affine.SymbolLocalFrames
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenChartFormNaturality
+import AlgebraicGeometry.Comparison.Betti.Affine.SymbolLocalFrames
 
 /-! # Open Realization Frames -/
 

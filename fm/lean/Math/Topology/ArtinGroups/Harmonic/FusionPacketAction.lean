@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionPacketOrbit
-import topology.artin_groups.harmonic.FusionQuiverSimpleEdge
-import topology.artin_groups.complexes.PacketPermAction
+import Topology.ArtinGroups.Harmonic.FusionPacketOrbit
+import Topology.ArtinGroups.Harmonic.FusionQuiverSimpleEdge
+import Topology.ArtinGroups.Complexes.PacketPermAction
 
 namespace OAI
 

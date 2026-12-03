@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RetainedComplexEdges
-import number_theory.two_point.bounds.SymmetricEdgeTesting
+import NumberTheory.TwoPoint.Walks.RetainedComplexEdges
+import NumberTheory.TwoPoint.Bounds.SymmetricEdgeTesting
 
 namespace OAI
 

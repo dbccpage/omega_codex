@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.SupportCellRoot
-import analysis.riesz_rectifiability.foundations.NoncollapsingRegionRepresentatives
-import analysis.riesz_rectifiability.flatness.ContractedAffinePatch
+import Analysis.RieszRectifiability.Nets.SupportCellRoot
+import Analysis.RieszRectifiability.Foundations.NoncollapsingRegionRepresentatives
+import Analysis.RieszRectifiability.Flatness.ContractedAffinePatch
 
 namespace OAI
 

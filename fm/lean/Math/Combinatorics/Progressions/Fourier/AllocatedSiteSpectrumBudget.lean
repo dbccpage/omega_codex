@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AllocatedIdealCoverErrorBudget
-import combinatorics.progressions.dynamics.UniformRetainedComplexityBudget
-import combinatorics.progressions.estimates.PositiveRetainedDenominatorLog
+import Combinatorics.Progressions.Dynamics.AllocatedIdealCoverErrorBudget
+import Combinatorics.Progressions.Dynamics.UniformRetainedComplexityBudget
+import Combinatorics.Progressions.Estimates.PositiveRetainedDenominatorLog
 
 namespace OAI
 

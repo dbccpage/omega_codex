@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryFlatPrivateSites
-import computability.border_vnp.PackedSubdivisionPrivatePrograms
-import computability.border_vnp.DiagonalExternalSewEnrichedOuter
-import computability.border_vnp.DiagonalOriginalRowExecution
+import Computability.BorderVNP.PackedHistoryFlatPrivateSites
+import Computability.BorderVNP.PackedSubdivisionPrivatePrograms
+import Computability.BorderVNP.DiagonalExternalSewEnrichedOuter
+import Computability.BorderVNP.DiagonalOriginalRowExecution
 
 /-! # Retained private work on every attained enriched outer history
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PublishedInputs
+import Analysis.LipschitzHilbert.Estimates.PublishedInputs
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

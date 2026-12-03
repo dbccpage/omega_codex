@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorNumericHeads
-import hierarchy.DescentPackedActorHeads
-import hierarchy.DescentPackedMatchedGather
-import hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentDonorNumericHeads
+import Hierarchy.DescentPackedActorHeads
+import Hierarchy.DescentPackedMatchedGather
+import Hierarchy.DescentPackedMatchedAll
 
 namespace OAI
 /-! # Native gather of own and neighboring resolved actor registers -/

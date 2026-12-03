@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningAiryState
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleFrequencyJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningAiryState
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleFrequencyJet
 
 namespace OAI
 

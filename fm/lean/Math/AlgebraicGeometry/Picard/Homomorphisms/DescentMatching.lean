@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.ModuleHomTransport
-import algebraic_geometry.picard.homomorphisms.ModuleHomBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomTransport
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomBaseChange
 
 /-! # Descent Matching -/
 

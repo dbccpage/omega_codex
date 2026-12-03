@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.SeparationOrder
+import MeasureTheory.Falconer.Geometry.SeparationOrder
 
 namespace OAI
 

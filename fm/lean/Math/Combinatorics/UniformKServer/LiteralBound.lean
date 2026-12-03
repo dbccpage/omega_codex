@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.LiteralVector
-import combinatorics.uniform_k_server.LiteralInput
+import Combinatorics.UniformKServer.LiteralVector
+import Combinatorics.UniformKServer.LiteralInput
 
 namespace OAI
 

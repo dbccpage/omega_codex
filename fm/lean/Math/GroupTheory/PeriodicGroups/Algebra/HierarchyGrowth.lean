@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.algebra.WordAlgebra
+import GroupTheory.PeriodicGroups.Algebra.WordAlgebra
 
 namespace OAI
 

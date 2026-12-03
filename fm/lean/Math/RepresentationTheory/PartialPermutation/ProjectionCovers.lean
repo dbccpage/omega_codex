@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.SmallKernels
+import RepresentationTheory.PartialPermutation.SmallKernels
 
 namespace OAI
 

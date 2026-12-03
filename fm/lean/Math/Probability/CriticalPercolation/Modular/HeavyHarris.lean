@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.MonotoneIndicatorUpper
-import probability.critical_percolation.modular.ModularClusterMass
+import Probability.CriticalPercolation.ProductMeasure.MonotoneIndicatorUpper
+import Probability.CriticalPercolation.Modular.ModularClusterMass
 
 namespace OAI
 

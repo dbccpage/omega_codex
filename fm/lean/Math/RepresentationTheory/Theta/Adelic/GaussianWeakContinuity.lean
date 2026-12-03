@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealGaussianCoefficient
-import representation_theory.weil.local.UnitaryInner
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealGaussianCoefficient
+import RepresentationTheory.Weil.Local.UnitaryInner
 
 /-! # Gaussian Weak Continuity -/
 

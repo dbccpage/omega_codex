@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.elliott.Cesaro
-import number_theory.ordinary_correlations.elliott.PrimeDefect
+import NumberTheory.OrdinaryCorrelations.Elliott.Cesaro
+import NumberTheory.OrdinaryCorrelations.Elliott.PrimeDefect
 
 namespace OAI
 

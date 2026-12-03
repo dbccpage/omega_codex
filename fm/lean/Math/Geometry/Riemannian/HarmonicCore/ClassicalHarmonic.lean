@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.MetricLaplacian
-import geometry.riemannian.harmonic_core.SmoothBootstrap
+import Geometry.Riemannian.HarmonicCore.MetricLaplacian
+import Geometry.Riemannian.HarmonicCore.SmoothBootstrap
 
 namespace OAI
 

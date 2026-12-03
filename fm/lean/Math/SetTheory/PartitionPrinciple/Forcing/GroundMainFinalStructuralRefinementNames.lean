@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMainFinalStructuralDecidingAntichains
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStructuralDecidingAntichains
 
 namespace OAI
 

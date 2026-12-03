@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SievedDispersion
-import number_theory.cubic_moment.estimates.SquarefreeModelMass
+import NumberTheory.CubicMoment.Estimates.SievedDispersion
+import NumberTheory.CubicMoment.Estimates.SquarefreeModelMass
 
 namespace OAI
 

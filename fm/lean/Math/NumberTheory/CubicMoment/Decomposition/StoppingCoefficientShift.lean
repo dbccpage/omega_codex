@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedRowBinShift
-import number_theory.cubic_moment.decomposition.StoppingSelectedScale
-import number_theory.cubic_moment.estimates.SparseStoppingLabels
+import NumberTheory.CubicMoment.Decomposition.StoppedRowBinShift
+import NumberTheory.CubicMoment.Decomposition.StoppingSelectedScale
+import NumberTheory.CubicMoment.Estimates.SparseStoppingLabels
 
 namespace OAI
 

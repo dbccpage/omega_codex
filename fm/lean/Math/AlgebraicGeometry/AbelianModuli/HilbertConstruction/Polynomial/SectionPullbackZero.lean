@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.PolynomialChartPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackSectionZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.PolynomialChartPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackSectionZero
 
 /-! # Section Pullback Zero -/
 

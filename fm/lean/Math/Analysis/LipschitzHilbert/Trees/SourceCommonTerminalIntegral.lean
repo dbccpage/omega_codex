@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePathCountInvariant
+import Analysis.LipschitzHilbert.Trees.SourcePathCountInvariant
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

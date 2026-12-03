@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.planar.PlanarUniform
-import combinatorics.sharp_ramsey.validation.ValidationExtend
-import combinatorics.sharp_ramsey.geometry.ProjectiveTransport
+import Combinatorics.SharpRamsey.Planar.PlanarUniform
+import Combinatorics.SharpRamsey.Validation.ValidationExtend
+import Combinatorics.SharpRamsey.Geometry.ProjectiveTransport
 
 namespace OAI
 

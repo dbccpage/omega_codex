@@ -1,6 +1,6 @@
-import computability.vpvnp.LivePreparedPairCounters
-import computability.vpvnp.LiveVirtualPairReadback
-import computability.vpvnp.PairRAMCounterReadback
+import Computability.VPVNP.LivePreparedPairCounters
+import Computability.VPVNP.LiveVirtualPairReadback
+import Computability.VPVNP.PairRAMCounterReadback
 
 /-! # Reading the canonical compressed-pair increments in the live counter array
 

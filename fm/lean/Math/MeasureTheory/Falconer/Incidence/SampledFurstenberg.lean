@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PointSamples
+import MeasureTheory.Falconer.Estimates.PointSamples
 
 namespace OAI
 

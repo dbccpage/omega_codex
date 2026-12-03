@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.ShrinkMapRecord
+import Computability.MultitapeWeakETH.ShrinkMapRecord
 
 /-! # Old demand addresses for child packets indexed by site ordinal -/
 

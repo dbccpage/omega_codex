@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.WitnessMu
+import Combinatorics.TriangleRemoval.Process.WitnessMu
 
 namespace OAI
 

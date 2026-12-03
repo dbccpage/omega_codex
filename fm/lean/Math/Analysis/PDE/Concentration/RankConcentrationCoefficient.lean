@@ -1,4 +1,4 @@
-import analysis.pde.concentration.BallDeterminant
+import Analysis.PDE.Concentration.BallDeterminant
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DemodulatedVertical
-import analysis.lipschitz_hilbert.estimates.NeighborhoodExceptional
+import Analysis.LipschitzHilbert.Fourier.DemodulatedVertical
+import Analysis.LipschitzHilbert.Estimates.NeighborhoodExceptional
 
 namespace OAI
 

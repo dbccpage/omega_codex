@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
-import geometry.immersion.closed_surface.PhaseMean
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
+import Geometry.Immersion.ClosedSurface.PhaseMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.RationalCupUnit
-import number_theory.padic_hodge.integral_comparison.balanced.WittUnitNaturality
-import number_theory.padic_hodge.integral_comparison.balanced.ReferenceCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.RationalCupUnit
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.WittUnitNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.ReferenceCupNaturality
 
 /-! # Reference Unit Naturality -/
 

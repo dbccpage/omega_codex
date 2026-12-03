@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ProjectiveCoordinates
-import number_theory.pi_exponent.geometry.ProjectivePullbackFrames
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinates
+import NumberTheory.PiExponent.Geometry.ProjectivePullbackFrames
 
 namespace OAI
 

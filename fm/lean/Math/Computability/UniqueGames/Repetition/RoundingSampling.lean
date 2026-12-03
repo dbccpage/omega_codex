@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecificLimits.Basic
-import computability.unique_games.games.SelectedCommonMarginalLemmas
+import Computability.UniqueGames.Games.SelectedCommonMarginalLemmas
 
 namespace OAI
 

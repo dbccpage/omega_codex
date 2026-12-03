@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WeightedWordCoefficient
+import NumberTheory.TwoPoint.Walks.WeightedWordCoefficient
 
 namespace OAI
 

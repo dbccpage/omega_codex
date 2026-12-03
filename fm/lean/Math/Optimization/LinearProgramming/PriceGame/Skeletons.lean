@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Experts
+import Optimization.LinearProgramming.PriceGame.Experts
 import Mathlib.Tactic
 import Mathlib.Data.List.FinRange
 

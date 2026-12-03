@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitCosetRelativePositions
-import algebraic_geometry.abelian_scheme.tate_comparison.ScalarCosetExponents
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePositionUniqueness
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitCosetRelativePositions
+import AlgebraicGeometry.AbelianScheme.TateComparison.ScalarCosetExponents
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePositionUniqueness
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
 
 /-! # Integral Type Uniqueness -/
 

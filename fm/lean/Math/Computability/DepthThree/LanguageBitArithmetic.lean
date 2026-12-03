@@ -1,4 +1,4 @@
-import computability.depth_three.LanguageBitConvolution
+import Computability.DepthThree.LanguageBitConvolution
 import Mathlib.Algebra.Polynomial.Div
 import Lean.Elab.Tactic.Omega
 

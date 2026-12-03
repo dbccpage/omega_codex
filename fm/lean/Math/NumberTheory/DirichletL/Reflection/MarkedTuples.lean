@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.ActualSelected
-import number_theory.dirichlet_l.reflection.OriginalWeights
-import number_theory.dirichlet_l.reflection.WholePair
+import NumberTheory.DirichletL.Reflection.ActualSelected
+import NumberTheory.DirichletL.Reflection.OriginalWeights
+import NumberTheory.DirichletL.Reflection.WholePair
 
 namespace OAI
 

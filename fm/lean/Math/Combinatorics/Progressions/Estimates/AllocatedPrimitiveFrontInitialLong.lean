@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidatePrimitiveFrontDescentData
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidatePrimitiveFrontDescentData
 
 namespace OAI
 

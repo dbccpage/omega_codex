@@ -1,5 +1,5 @@
-import probability.sat_computability.ArithmeticConstructors
-import mathematical_physics.rapid_forcing.BoundsPrograms
+import Probability.SATComputability.ArithmeticConstructors
+import MathematicalPhysics.RapidForcing.BoundsPrograms
 
 namespace OAI
 

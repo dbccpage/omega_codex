@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresentedGroupGraphBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresentedGroupGraphBounds
 
 /-! # Bound Presentation Transport -/
 

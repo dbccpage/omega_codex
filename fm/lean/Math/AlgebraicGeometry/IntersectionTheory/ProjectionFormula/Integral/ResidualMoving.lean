@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.SupportCycles
-import algebraic_geometry.intersection_theory.projection_formula.integral.ConeResidualStep
-import algebraic_geometry.intersection_theory.projection_formula.cone.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.SupportCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.ConeResidualStep
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.ChowMoving
 
 /-! # Residual Moving -/
 

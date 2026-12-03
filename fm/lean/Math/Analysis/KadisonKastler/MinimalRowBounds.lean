@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MinimalRowDynamics
-import analysis.kadison_kastler.WeakMapBounds
+import Analysis.KadisonKastler.MinimalRowDynamics
+import Analysis.KadisonKastler.WeakMapBounds
 
 namespace OAI
 

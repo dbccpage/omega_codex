@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProductOrbitCongruence
-import combinatorics.progressions.estimates.UniformControlledNativeExternalNetsOfRecovery
+import Combinatorics.Progressions.Estimates.ProductOrbitCongruence
+import Combinatorics.Progressions.Estimates.UniformControlledNativeExternalNetsOfRecovery
 
 namespace OAI
 

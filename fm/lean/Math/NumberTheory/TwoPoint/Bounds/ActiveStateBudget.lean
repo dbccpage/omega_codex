@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActiveStateExpansion
+import NumberTheory.TwoPoint.Bounds.ActiveStateExpansion
 
 namespace OAI
 

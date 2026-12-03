@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.ground_state.TreeGuerra
-import probability.sk_value.ground_state.BranchLaw
+import Probability.SKValue.GroundState.TreeGuerra
+import Probability.SKValue.GroundState.BranchLaw
 
 namespace OAI
 

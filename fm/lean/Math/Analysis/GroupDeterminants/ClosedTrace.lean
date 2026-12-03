@@ -1,4 +1,4 @@
-import analysis.group_determinants.TraceLog
+import Analysis.GroupDeterminants.TraceLog
 
 namespace OAI
 

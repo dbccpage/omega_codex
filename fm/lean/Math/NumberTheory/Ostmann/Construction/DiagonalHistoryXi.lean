@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ActualHistoryPairXi
-import number_theory.ostmann.construction.DiagonalHistoryExpansion
+import NumberTheory.Ostmann.Construction.ActualHistoryPairXi
+import NumberTheory.Ostmann.Construction.DiagonalHistoryExpansion
 
 namespace OAI
 

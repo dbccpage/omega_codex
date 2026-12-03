@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairVariableBSquareErrorSelectedBudget
-import number_theory.ostmann.arithmetic.HistoryPairVariableBSquareErrorSelectedWeighted
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBSquareErrorSelectedBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBSquareErrorSelectedWeighted
 
 namespace OAI
 

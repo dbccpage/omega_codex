@@ -1,4 +1,4 @@
-import geometry.projection_bodies.SeminormBounds
+import Geometry.ProjectionBodies.SeminormBounds
 
 namespace OAI
 

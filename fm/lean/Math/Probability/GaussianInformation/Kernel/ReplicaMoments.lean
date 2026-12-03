@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.GramVolume
+import Probability.GaussianInformation.Kernel.GramVolume
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

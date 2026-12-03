@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.convexity.FinitePlaneHausdorff
+import Geometry.CylinderCovering.Convexity.FinitePlaneHausdorff
 
 namespace OAI
 

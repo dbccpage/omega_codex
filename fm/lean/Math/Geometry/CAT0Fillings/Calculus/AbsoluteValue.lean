@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.minimizers.CriticalEnergy
-import geometry.cat0_fillings.calculus.ClosedLevel
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Minimizers.CriticalEnergy
+import Geometry.CAT0Fillings.Calculus.ClosedLevel
 
 namespace OAI
 

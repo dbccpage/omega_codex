@@ -1,7 +1,7 @@
-import analysis.fourier.square_function.EuclideanKernel
-import analysis.fourier.square_function.SharpEnvelope
-import analysis.fourier.bochner_riesz.AnnularKernel
-import analysis.fourier.bochner_riesz.SmoothFactor
+import Analysis.Fourier.SquareFunction.EuclideanKernel
+import Analysis.Fourier.SquareFunction.SharpEnvelope
+import Analysis.Fourier.BochnerRiesz.AnnularKernel
+import Analysis.Fourier.BochnerRiesz.SmoothFactor
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantDerivative
-import algebraic_geometry.divisor_class.chern.holomorphic.OneFormProjection
-import algebraic_geometry.divisor_class.chern.holomorphic_line.DolbeaultZero
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantDerivative
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OneFormProjection
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.DolbeaultZero
 
 /-! # Covariant Dolbeault Compatibility -/
 

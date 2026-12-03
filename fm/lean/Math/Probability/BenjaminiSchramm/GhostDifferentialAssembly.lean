@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostPivotalBoundary
-import probability.benjamini_schramm.RootGhostSums
+import Probability.BenjaminiSchramm.GhostPivotalBoundary
+import Probability.BenjaminiSchramm.RootGhostSums
 
 namespace OAI
 

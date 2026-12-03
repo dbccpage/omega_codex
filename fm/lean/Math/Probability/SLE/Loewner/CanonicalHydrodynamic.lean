@@ -1,7 +1,7 @@
-import probability.sle.loewner.CanonicalInverseNonzero
-import probability.sle.loewner.CanonicalSurvival
-import probability.sle.loewner.TargetForwardAnalytic
-import probability.sle.gauge.DenseInfinityCriterion
+import Probability.SLE.Loewner.CanonicalInverseNonzero
+import Probability.SLE.Loewner.CanonicalSurvival
+import Probability.SLE.Loewner.TargetForwardAnalytic
+import Probability.SLE.Gauge.DenseInfinityCriterion
 
 namespace OAI
 

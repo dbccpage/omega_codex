@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_polynomial.PolynomialFrobeniusEvaluation
-import algebraic_geometry.crystalline.cohomology.big.AffineFrobenius
-import algebraic_geometry.crystalline.cohomology.LiftedPolynomial
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.PolynomialFrobeniusEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.Big.AffineFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedPolynomial
 
 /-! # Frobenius Identification -/
 

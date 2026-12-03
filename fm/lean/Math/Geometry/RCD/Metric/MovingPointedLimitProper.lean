@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MovingPointedNets
+import Geometry.RCD.Metric.MovingPointedNets
 
 namespace OAI
 

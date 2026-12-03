@@ -1,6 +1,6 @@
-import hierarchy.GridPassageRAMHistory
-import hierarchy.GridPassageRAMIndex
-import hierarchy.GridPassageRAMInit
+import Hierarchy.GridPassageRAMHistory
+import Hierarchy.GridPassageRAMIndex
+import Hierarchy.GridPassageRAMInit
 
 namespace OAI
 /-! # Native first-passage scan on the input rails and the chosen-slot table -/

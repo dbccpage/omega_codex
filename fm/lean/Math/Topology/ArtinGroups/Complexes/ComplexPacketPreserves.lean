@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModel
-import topology.artin_groups.complexes.BasedComplexComplex
+import Topology.ArtinGroups.Complexes.MinimalModel
+import Topology.ArtinGroups.Complexes.BasedComplexComplex
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.GeneratingDegreeExpansion
-import number_theory.joint_dickman.arithmetic.OrderedPrimeTupleLimit
-import number_theory.joint_dickman.arithmetic.LogarithmicAvoidanceDickman
+import NumberTheory.JointDickman.Amplification.GeneratingDegreeExpansion
+import NumberTheory.JointDickman.Arithmetic.OrderedPrimeTupleLimit
+import NumberTheory.JointDickman.Arithmetic.LogarithmicAvoidanceDickman
 
 namespace OAI
 

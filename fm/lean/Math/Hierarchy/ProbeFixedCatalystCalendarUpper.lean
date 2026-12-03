@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMCatalystCalendarUpper
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMCatalystCalendarUpper
 
 namespace OAI
 /-! # Actual fixed chart retains upper physical private input cells -/

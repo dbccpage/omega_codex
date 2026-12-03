@@ -1,4 +1,4 @@
-import algebra.finitistic.selected.SelectedBarComparison
+import Algebra.Finitistic.Selected.SelectedBarComparison
 
 namespace OAI
 noncomputable section

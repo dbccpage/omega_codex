@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PullbackSectionCompatibility
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackSectionCompatibility
 import Mathlib.AlgebraicGeometry.Restrict
 
 /-! # Section Restriction -/

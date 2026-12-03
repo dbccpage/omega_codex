@@ -1,4 +1,4 @@
-import number_theory.single_fold.CounterCompilation
+import NumberTheory.SingleFold.CounterCompilation
 
 namespace OAI
 

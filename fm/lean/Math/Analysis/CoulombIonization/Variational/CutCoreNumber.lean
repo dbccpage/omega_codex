@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SpatialErrorWeight
-import analysis.coulomb_ionization.form_domain.CoreSliceMassIntegrable
-import analysis.coulomb_ionization.variational.SumPairsHalf
+import Analysis.CoulombIonization.Variational.SpatialErrorWeight
+import Analysis.CoulombIonization.FormDomain.CoreSliceMassIntegrable
+import Analysis.CoulombIonization.Variational.SumPairsHalf
 
 namespace OAI
 

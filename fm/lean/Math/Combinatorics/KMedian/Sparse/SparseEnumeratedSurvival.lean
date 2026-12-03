@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSurvival
-import combinatorics.k_median.sparse.SparseEnumeratedBatch
+import Combinatorics.KMedian.Sparse.SparseSurvival
+import Combinatorics.KMedian.Sparse.SparseEnumeratedBatch
 
 namespace OAI
 

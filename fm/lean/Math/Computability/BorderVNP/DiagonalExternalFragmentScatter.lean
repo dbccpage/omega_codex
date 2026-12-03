@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentPadding
-import computability.border_vnp.CubeHostScatterReadback
+import Computability.BorderVNP.DiagonalExternalFragmentPadding
+import Computability.BorderVNP.CubeHostScatterReadback
 
 /-! # Host-cable scattering preserves the grouped literal and pin memory
 

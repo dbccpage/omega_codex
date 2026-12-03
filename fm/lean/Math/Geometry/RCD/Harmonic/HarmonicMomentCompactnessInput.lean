@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.EuclideanHarmonicModel
-import geometry.rcd.metric.MeasuredApproximation
+import Geometry.RCD.Harmonic.EuclideanHarmonicModel
+import Geometry.RCD.Metric.MeasuredApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.open.KernelPair
-import algebraic_geometry.picard.poincare_bundle.ordinary.OpenInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Open.KernelPair
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.OpenInvariant
 
 /-! # Kernel Pair Restriction -/
 

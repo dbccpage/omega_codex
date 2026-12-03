@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.CharacterSpan
+import AlgebraicGeometry.Picard.Homomorphisms.CharacterSpan
 import Mathlib.Algebra.Module.ZMod
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.RingTheory.HopfAlgebra.GroupLike

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.TensorSectionFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.SectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.TensorSectionFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.SectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.Powers
 
 /-! # Section Nonvanishing -/
 

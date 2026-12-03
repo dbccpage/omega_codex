@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Lookup
-import analysis.matrix_signing.realization.MatrixStructureRealization
+import Analysis.MatrixSigning.Optimization.Lookup
+import Analysis.MatrixSigning.Realization.MatrixStructureRealization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.boolean_functions.FiniteMoments
+import Combinatorics.BooleanFunctions.FiniteMoments
 
 namespace OAI
 

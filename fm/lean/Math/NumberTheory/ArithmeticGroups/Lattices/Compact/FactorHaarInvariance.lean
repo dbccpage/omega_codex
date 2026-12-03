@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.compact.InvariantNeighborhood
-import number_theory.arithmetic_groups.lattices.InverseHaarTranslations
+import NumberTheory.ArithmeticGroups.Lattices.Compact.InvariantNeighborhood
+import NumberTheory.ArithmeticGroups.Lattices.InverseHaarTranslations
 
 /-! # Factor Haar Invariance -/
 

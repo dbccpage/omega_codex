@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionPlainMixedEstimate
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionPlainPrimeEstimate
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionPlainMixedEstimate
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionPlainPrimeEstimate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.FiniteProductL2
+import Geometry.IsometricImmersion.Energy.FiniteProductL2
 import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
 
 namespace OAI

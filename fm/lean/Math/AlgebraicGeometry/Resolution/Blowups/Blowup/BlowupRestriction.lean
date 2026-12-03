@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.Functor
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Functor
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Blowup Restriction -/

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.ZeroExpression
-import number_theory.ordinary_correlations.high_trace.ExtFields
+import NumberTheory.OrdinaryCorrelations.HighTrace.ZeroExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExtFields
 
 namespace OAI
 

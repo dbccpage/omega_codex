@@ -1,6 +1,6 @@
-import geometry.einstein_four.GeodesicGeometry04
-import geometry.einstein_four.ScalarRegularity06
-import geometry.einstein_four.WeylEstimates03
+import Geometry.EinsteinFour.GeodesicGeometry04
+import Geometry.EinsteinFour.ScalarRegularity06
+import Geometry.EinsteinFour.WeylEstimates03
 
 namespace OAI
 

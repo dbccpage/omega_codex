@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Normalization
-import analysis.pde.schauder.calculus.schauder.Absorption
+import Analysis.PDE.Schauder.Calculus.Schauder.Normalization
+import Analysis.PDE.Schauder.Calculus.Schauder.Absorption
 
 /-! Freezing at an arbitrary positive definite real matrix, rather than only the identity. -/
 

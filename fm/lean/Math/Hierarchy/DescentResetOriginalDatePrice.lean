@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalControlPrice
-import hierarchy.DescentResetClippedDatePrice
-import hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentOriginalControlPrice
+import Hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetReceivedVolume
 
 namespace OAI
 /-! The original-numbering traffic, including the global matrix-coordinate book, on the dated word scale. -/

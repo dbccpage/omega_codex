@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SimilitudeDualLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.SimilitudeDualLattice
 
 /-! # Bilinear Dual Transport -/
 

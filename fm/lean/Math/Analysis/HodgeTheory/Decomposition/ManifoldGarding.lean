@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.LocalGarding
-import analysis.hodge_theory.decomposition.SupportedSchwartz
-import analysis.hodge_theory.decomposition.CoordinateLp
+import Analysis.HodgeTheory.Decomposition.LocalGarding
+import Analysis.HodgeTheory.Decomposition.SupportedSchwartz
+import Analysis.HodgeTheory.Decomposition.CoordinateLp
 
 /-! # Manifold Garding -/
 

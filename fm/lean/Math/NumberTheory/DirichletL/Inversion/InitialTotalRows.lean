@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialInputRadial
+import NumberTheory.DirichletL.Inversion.InitialInputRadial
 
 namespace OAI
 

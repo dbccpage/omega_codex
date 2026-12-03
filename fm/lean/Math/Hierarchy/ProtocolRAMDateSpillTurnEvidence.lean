@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMDateSpillKeyRead
-import hierarchy.ProtocolRAMDateSpillTurns
-import hierarchy.ProtocolRAMPaidTurnCoordinates
+import Hierarchy.ProtocolRAMDateSpillKeyRead
+import Hierarchy.ProtocolRAMDateSpillTurns
+import Hierarchy.ProtocolRAMPaidTurnCoordinates
 
 namespace OAI
 /-! # Physical occurrence, ordinal and seat on dated commodity visits -/

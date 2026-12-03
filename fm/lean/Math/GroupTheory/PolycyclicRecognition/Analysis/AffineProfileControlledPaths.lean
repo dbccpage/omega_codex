@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.FiniteSupportChainPaths
-import group_theory.polycyclic_recognition.geometry.ProfileChainHeightBounds
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteSupportChainPaths
+import GroupTheory.PolycyclicRecognition.Geometry.ProfileChainHeightBounds
 
 namespace OAI
 

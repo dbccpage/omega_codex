@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Total
+import Combinatorics.IndependentSets.Reduction.Total
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticTestApproximation
+import Computability.DegreeRigidity.Computability.ArithmeticTestApproximation
 import Mathlib.SetTheory.Descriptive.Tree
 import Mathlib.Order.WellFounded
 

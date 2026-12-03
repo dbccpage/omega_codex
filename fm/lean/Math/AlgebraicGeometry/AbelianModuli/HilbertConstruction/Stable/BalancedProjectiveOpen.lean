@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedFrameIndex
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.DeterminantProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameChartCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.ProjectiveOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedFrameIndex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.DeterminantProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameChartCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.ProjectiveOpen
 
 /-! # Balanced Projective Open -/
 

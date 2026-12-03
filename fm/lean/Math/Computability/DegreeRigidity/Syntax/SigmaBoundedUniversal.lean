@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SigmaDomainCollection
+import Computability.DegreeRigidity.Syntax.SigmaDomainCollection
 
 namespace OAI
 

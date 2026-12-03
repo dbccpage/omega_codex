@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Completion
+import Analysis.C0Absorption.Completion
 
 namespace OAI
 

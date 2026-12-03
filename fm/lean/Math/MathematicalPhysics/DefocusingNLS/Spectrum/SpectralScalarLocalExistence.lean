@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarFiniteExistence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarFiniteExistence
 import Mathlib.Topology.Order.ProjIcc
 
 namespace OAI

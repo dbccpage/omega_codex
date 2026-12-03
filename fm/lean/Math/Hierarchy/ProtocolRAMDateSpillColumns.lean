@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnLiveRead
-import hierarchy.ProtocolRAMRowText
+import Hierarchy.ProtocolRAMTurnLiveRead
+import Hierarchy.ProtocolRAMRowText
 
 namespace OAI
 /-! # Field-major native scans over a chronological word table -/

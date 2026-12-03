@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorLoopContract
-import algorithms.subexponential_sat.sqrt_log.LeafProgramAssignmentSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorLoopContract
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramAssignmentSemantics
 
 namespace OAI.Algorithms
 

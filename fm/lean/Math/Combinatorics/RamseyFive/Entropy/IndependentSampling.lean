@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.RevealDomains
-import combinatorics.ramsey_five.entropy.EventWeight
-import combinatorics.ramsey_five.geometry.OrientedTreeDomains
-import combinatorics.ramsey_five.geometry.OrderedTargetRetention
+import Combinatorics.RamseyFive.Entropy.RevealDomains
+import Combinatorics.RamseyFive.Entropy.EventWeight
+import Combinatorics.RamseyFive.Geometry.OrientedTreeDomains
+import Combinatorics.RamseyFive.Geometry.OrderedTargetRetention
 
 namespace OAI
 

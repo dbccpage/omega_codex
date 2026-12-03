@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairCover
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionRelation
-import algebraic_geometry.pel_moduli.integral_model.family.QuotientEndomorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.QuotientEndomorphism
 
 /-! # Pair Action Map -/
 

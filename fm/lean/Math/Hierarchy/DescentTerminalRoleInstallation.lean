@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRoleTableMount
-import hierarchy.DescentRoleMountSpan
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalRoleTableMount
+import Hierarchy.DescentRoleMountSpan
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! The charged native role and arity dictionaries as the first terminal replay phase. -/

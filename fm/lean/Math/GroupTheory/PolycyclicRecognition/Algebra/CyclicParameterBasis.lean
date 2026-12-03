@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialProductParameters
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialProductParameters
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnActiveChart
-import hierarchy.ProtocolRAMHalfRole
+import Hierarchy.ProtocolRAMTurnActiveChart
+import Hierarchy.ProtocolRAMHalfRole
 
 namespace OAI
 /-! # Reading the actual old directed sites, width, and even-tagged role ordinals -/

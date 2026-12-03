@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BoundedResolution
-import algebraic_geometry.intersection_theory.projection_formula.finite.Projectives
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BoundedResolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Projectives
 import Mathlib.RingTheory.LocalRing.Module
 
 /-! # Bounded Resolution -/

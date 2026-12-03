@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.CountedReplay
-import combinatorics.low_space_subset_sum.streams.JoinOne
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedReplay
+import Combinatorics.LowSpaceSubsetSum.Streams.JoinOne
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFilteredDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFilteredDerivatives
 
 namespace OAI
 

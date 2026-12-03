@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.RegularNormPointwise
-import number_theory.ostmann.construction.ActualRows
-import number_theory.ostmann.construction.FavorableGiant
+import NumberTheory.Ostmann.Conclusion.RegularNormPointwise
+import NumberTheory.Ostmann.Construction.ActualRows
+import NumberTheory.Ostmann.Construction.FavorableGiant
 
 namespace OAI
 

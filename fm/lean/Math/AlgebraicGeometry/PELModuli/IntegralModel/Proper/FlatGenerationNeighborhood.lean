@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.FiberSectionLifts
-import algebraic_geometry.pel_moduli.integral_model.section.SpanGeneration
-import algebraic_geometry.pel_moduli.integral_model.section.GenerationNeighborhood
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.FiberSectionLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.SpanGeneration
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.GenerationNeighborhood
 
 /-! # Flat Generation Neighborhood -/
 

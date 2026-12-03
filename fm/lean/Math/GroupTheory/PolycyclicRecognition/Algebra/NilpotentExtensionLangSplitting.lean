@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentExtensionLattice
-import group_theory.polycyclic_recognition.algebra.FactorExtensionConjugation
-import group_theory.polycyclic_recognition.algebra.CentralizerExtensionSplitting
-import group_theory.polycyclic_recognition.algebra.NilpotentLangMap
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentExtensionLattice
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.CentralizerExtensionSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentLangMap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafArena
-import computability.vpvnp.PairSimulationLeafPhysicalInput
-import computability.vpvnp.PairSimulationLeafIncidentGeometry
-import computability.vpvnp.PairSimulationRouteSchedule
+import Computability.VPVNP.PairSimulationLeafArena
+import Computability.VPVNP.PairSimulationLeafPhysicalInput
+import Computability.VPVNP.PairSimulationLeafIncidentGeometry
+import Computability.VPVNP.PairSimulationRouteSchedule
 
 /-!
 # Preparing the routing checker from the private DFS arguments

@@ -1,7 +1,7 @@
-import analysis.factor_generation.EnergyDescent
-import analysis.factor_generation.Expectations
-import analysis.factor_generation.MatrixAlgebras
-import analysis.factor_generation.UniformPartitions
+import Analysis.FactorGeneration.EnergyDescent
+import Analysis.FactorGeneration.Expectations
+import Analysis.FactorGeneration.MatrixAlgebras
+import Analysis.FactorGeneration.UniformPartitions
 
 namespace OAI
 

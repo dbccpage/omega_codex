@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightHomeomorph
-import topology.artin_groups.realizations.WeightMapCover
+import Topology.ArtinGroups.Realizations.WeightHomeomorph
+import Topology.ArtinGroups.Realizations.WeightMapCover
 
 namespace OAI
 

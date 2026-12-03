@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.Reduction
-import combinatorics.ramsey.cycle_clique.construction.Triangle
+import Combinatorics.Ramsey.CycleClique.Construction.Reduction
+import Combinatorics.Ramsey.CycleClique.Construction.Triangle
 
 namespace OAI
 

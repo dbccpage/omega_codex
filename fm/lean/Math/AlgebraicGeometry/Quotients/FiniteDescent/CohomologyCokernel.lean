@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteHomologySequence
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteHomologySequence
 
 /-! # Cohomology Cokernel -/
 

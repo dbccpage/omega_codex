@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.MatrixDifferential
-import number_theory.arithmetic_groups.lattices.infinitesimal.Action
+import NumberTheory.Quaternion.Arithmetic.MatrixDifferential
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Action
 
 /-! # Algebraic Differential -/
 

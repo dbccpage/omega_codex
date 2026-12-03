@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.AllFinalCupZeros
-import combinatorics.polynomial_vacuum.algebra.ScaledRootGuard
-import combinatorics.polynomial_vacuum.algebra.ExchangeDiscrepancyBounds
+import Combinatorics.PolynomialVacuum.Algebra.AllFinalCupZeros
+import Combinatorics.PolynomialVacuum.Algebra.ScaledRootGuard
+import Combinatorics.PolynomialVacuum.Algebra.ExchangeDiscrepancyBounds
 
 namespace OAI
 

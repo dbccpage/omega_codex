@@ -1,7 +1,7 @@
-import hierarchy.GridDistributed
-import hierarchy.PhysicalTraceContraction
-import hierarchy.GridPhysicalSelectorOrder
-import hierarchy.GridHonestController
+import Hierarchy.GridDistributed
+import Hierarchy.PhysicalTraceContraction
+import Hierarchy.GridPhysicalSelectorOrder
+import Hierarchy.GridHonestController
 
 namespace OAI
 /-! # One self-programmed accelerator and the factors of its own physical trace -/

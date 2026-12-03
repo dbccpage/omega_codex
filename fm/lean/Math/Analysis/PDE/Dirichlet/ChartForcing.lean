@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.DirichletChartHolderFields
+import Analysis.PDE.Elliptic.DirichletChartHolderFields
 
 open Set Filter
 open scoped Topology ContDiff

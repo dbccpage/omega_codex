@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.ModularGeneric
+import Algebra.OddKaplansky.ModularGeneric
 
 namespace OAI
 

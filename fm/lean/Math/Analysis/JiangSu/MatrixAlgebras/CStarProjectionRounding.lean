@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
+import Analysis.TracialSplitting.PreparedBlocks
 
 namespace OAI
 

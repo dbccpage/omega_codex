@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.OpNormKernelMatrixSub
+import Probability.SKGap.Matrix.OpNormKernelMatrixSub
 
 namespace OAI
 

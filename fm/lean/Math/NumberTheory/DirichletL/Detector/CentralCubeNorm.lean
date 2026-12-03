@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.CubeCommonProfile
-import number_theory.dirichlet_l.prime_rows.RowCount
-import number_theory.dirichlet_l.prime_rows.ProfileIntegral
+import NumberTheory.DirichletL.PrimeRows.CubeCommonProfile
+import NumberTheory.DirichletL.PrimeRows.RowCount
+import NumberTheory.DirichletL.PrimeRows.ProfileIntegral
 
 namespace OAI
 

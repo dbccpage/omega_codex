@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryFrozenChosenPaths
+import Computability.BorderVNP.PackedHistoryFrozenChosenPaths
 
 /-! # Physical selection of one history across arbitrary signed declarations -/
 

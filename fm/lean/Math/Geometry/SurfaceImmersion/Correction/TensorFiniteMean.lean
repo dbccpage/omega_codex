@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.TensorMeanIteration
+import Geometry.SurfaceImmersion.Correction.TensorMeanIteration
 
 namespace OAI
 

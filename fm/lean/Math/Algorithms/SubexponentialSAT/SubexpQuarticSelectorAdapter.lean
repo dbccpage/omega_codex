@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticSelectorFrame
-import algorithms.subexponential_sat.SubexpQuarticProducerBounds
-import algorithms.subexponential_sat.SubexpMainProgram
-import algorithms.subexponential_sat.BitProgramCompile
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticSelectorFrame
+import Algorithms.SubexponentialSAT.SubexpQuarticProducerBounds
+import Algorithms.SubexponentialSAT.SubexpMainProgram
+import Algorithms.SubexponentialSAT.BitProgramCompile
 
 namespace OAI.Algorithms
 

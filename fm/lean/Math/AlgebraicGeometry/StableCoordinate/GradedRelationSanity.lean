@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
 import Mathlib
 
 namespace OAI

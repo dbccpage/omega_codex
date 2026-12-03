@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactTypedProgram
-import combinatorics.contingency_tables.sampling.ExactCoreCost
+import Combinatorics.ContingencyTables.Sampling.ExactTypedProgram
+import Combinatorics.ContingencyTables.Sampling.ExactCoreCost
 
 namespace OAI
 

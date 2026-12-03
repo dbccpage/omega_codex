@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FramedSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.SectionValueChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FramedSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.SectionValueChange
 
 /-! # Framed Evaluation Zero -/
 

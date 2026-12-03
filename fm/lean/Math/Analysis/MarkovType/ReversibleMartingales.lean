@@ -1,5 +1,5 @@
-import analysis.markov_type.FinitePaths
-import analysis.markov_type.FiniteSmoothMoments
+import Analysis.MarkovType.FinitePaths
+import Analysis.MarkovType.FiniteSmoothMoments
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith

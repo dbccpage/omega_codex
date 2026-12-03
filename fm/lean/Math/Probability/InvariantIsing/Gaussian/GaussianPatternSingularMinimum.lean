@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianPatternEuclideanNorm
+import Probability.InvariantIsing.Gaussian.GaussianPatternEuclideanNorm
 
 namespace OAI
 

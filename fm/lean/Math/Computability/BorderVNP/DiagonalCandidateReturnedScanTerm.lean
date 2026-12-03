@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateReturnedFields
+import Computability.BorderVNP.DiagonalCandidateReturnedFields
 
 /-! # Applying the native candidate criteria to a physically returned scan -/
 

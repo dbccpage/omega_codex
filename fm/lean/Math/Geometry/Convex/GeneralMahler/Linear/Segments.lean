@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.Powers
+import Geometry.Convex.GeneralMahler.Linear.Powers
 
 namespace OAI
 /-! End point profile tests for Eq26-27. Segment condition Eq4 (proved in scalar part). -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueJetRingLinear
-import computability.border_vnp.ResidueSocle
+import Computability.BorderVNP.ResidueJetRingLinear
+import Computability.BorderVNP.ResidueSocle
 import Mathlib.Algebra.MvPolynomial.PDeriv
 
 /-! # The Jacobian of the chart equations in the parameter jet

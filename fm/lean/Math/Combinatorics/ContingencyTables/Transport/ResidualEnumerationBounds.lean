@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.PaddedEnumerationBounds
-import combinatorics.contingency_tables.sampling.ExactBoxBounds
-import combinatorics.contingency_tables.transport.CanonicalDrawTabulation
+import Combinatorics.ContingencyTables.Sampling.PaddedEnumerationBounds
+import Combinatorics.ContingencyTables.Sampling.ExactBoxBounds
+import Combinatorics.ContingencyTables.Transport.CanonicalDrawTabulation
 
 namespace OAI
 

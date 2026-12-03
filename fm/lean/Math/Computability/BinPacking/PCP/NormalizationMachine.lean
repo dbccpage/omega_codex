@@ -1,5 +1,5 @@
-import computability.bin_packing.pcp.NormalizationLoopMachine
-import computability.bin_packing.reductions.BinaryHeaderMachine
+import Computability.BinPacking.PCP.NormalizationLoopMachine
+import Computability.BinPacking.Reductions.BinaryHeaderMachine
 
 namespace OAI
 

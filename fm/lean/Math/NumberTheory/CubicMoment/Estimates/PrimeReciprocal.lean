@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimaryPrimeUpper
-import number_theory.cubic_gram.Jacobi
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimeUpper
+import NumberTheory.CubicGram.Jacobi
 
 namespace OAI
 

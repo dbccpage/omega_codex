@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.SchemeImageGroup
-import algebraic_geometry.formal_geometry.completion.DominantMonoGroupFlat
-import algebraic_geometry.formal_geometry.completion.DominantOpenGroupIso
+import AlgebraicGeometry.FormalGeometry.Completion.SchemeImageGroup
+import AlgebraicGeometry.FormalGeometry.Completion.DominantMonoGroupFlat
+import AlgebraicGeometry.FormalGeometry.Completion.DominantOpenGroupIso
 
 /-! # Group Monomorphism Closed -/
 

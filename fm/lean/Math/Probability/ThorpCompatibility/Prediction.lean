@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.LightRescaling
+import Probability.ThorpCompatibility.LightRescaling
 
 namespace OAI
 

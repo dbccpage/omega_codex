@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceReverseCellMarking
+import Analysis.LipschitzHilbert.Trees.SourceReverseCellMarking
 
 namespace OAI
 

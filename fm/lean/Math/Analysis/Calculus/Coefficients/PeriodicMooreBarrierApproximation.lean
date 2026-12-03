@@ -1,5 +1,5 @@
-import analysis.calculus.coefficients.PeriodicMooreBarrierPositive
-import analysis.calculus.coefficients.Positive
+import Analysis.Calculus.Coefficients.PeriodicMooreBarrierPositive
+import Analysis.Calculus.Coefficients.Positive
 
 open Set Filter Module Metric InnerProductSpace
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

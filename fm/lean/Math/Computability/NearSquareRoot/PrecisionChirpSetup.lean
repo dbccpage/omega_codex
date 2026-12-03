@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionChirpSumProgram
-import computability.near_square_root.PrecisionChirpIndexWords
+import Computability.NearSquareRoot.PrecisionChirpSumProgram
+import Computability.NearSquareRoot.PrecisionChirpIndexWords
 
 /-! # Fixed-tape polynomial setup of the two normalized chirp tables -/
 

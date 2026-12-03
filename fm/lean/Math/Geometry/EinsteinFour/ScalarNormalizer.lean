@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarDirichlet
+import Geometry.EinsteinFour.ScalarDirichlet
 import Mathlib.Analysis.Matrix.Order
 
 namespace OAI

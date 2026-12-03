@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryFamilyRefinement
-import combinatorics.edit_approximation.queries.QueryBoundedBody
-import combinatorics.edit_approximation.refinement.PhysicalRandomBoundedQuery
+import Combinatorics.EditApproximation.Queries.QueryFamilyRefinement
+import Combinatorics.EditApproximation.Queries.QueryBoundedBody
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomBoundedQuery
 
 namespace OAI
 

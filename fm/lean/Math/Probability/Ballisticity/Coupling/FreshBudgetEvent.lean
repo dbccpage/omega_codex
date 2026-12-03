@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.coupling.SeedRadius
-import probability.ballisticity.coupling.StageSeedProfile
+import Probability.Ballisticity.Coupling.SeedRadius
+import Probability.Ballisticity.Coupling.StageSeedProfile
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideDenseRetention
-import hierarchy.TaggedWideSpillControlResident
-import hierarchy.ProbeFixedWideEarlyBanks
-import hierarchy.ProbeFixedWideSpillDates
+import Hierarchy.TaggedWideDenseRetention
+import Hierarchy.TaggedWideSpillControlResident
+import Hierarchy.ProbeFixedWideEarlyBanks
+import Hierarchy.ProbeFixedWideSpillDates
 
 namespace OAI
 /-! # All signed and spill comparison words of the actual corrected controller -/

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorReadyCaps
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorBoundsIncidence
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorReadyCaps
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorBoundsIncidence
 
 namespace OAI.Algorithms
 

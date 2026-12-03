@@ -1,9 +1,9 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.UniformHeatCumulative
-import geometry.rcd.heat.HeatControls
-import geometry.rcd.heat.DyadicHeatAtStability
-import geometry.rcd.heat.UniformHeatAtBounds
-import geometry.rcd.metric.DyadicMassComparison
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.UniformHeatCumulative
+import Geometry.RCD.Heat.HeatControls
+import Geometry.RCD.Heat.DyadicHeatAtStability
+import Geometry.RCD.Heat.UniformHeatAtBounds
+import Geometry.RCD.Metric.DyadicMassComparison
 
 namespace OAI
 

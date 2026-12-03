@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.EvaluatedOrdinaryFunctor
-import algebra.auslander_reiten.cones.ConcreteTwoConeEvaluation
+import Algebra.AuslanderReiten.Evaluation.EvaluatedOrdinaryFunctor
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeEvaluation
 
 namespace OAI
 

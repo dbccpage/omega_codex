@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.GoodSetFiberCorrection
+import NumberTheory.DukePrimeDegree.Geometry.GoodSetFiberCorrection
 import Mathlib.MeasureTheory.Measure.OpenPos
 import Mathlib.Topology.Compactness.LocallyCompact
 import Mathlib.Topology.Algebra.Monoid

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.MultiplicativeOrder
-import algebraic_geometry.resolution.blowups.ideal.Order
+import AlgebraicGeometry.Resolution.Blowups.Etale.MultiplicativeOrder
+import AlgebraicGeometry.Resolution.Blowups.Ideal.Order
 
 /-! # Power Order -/
 

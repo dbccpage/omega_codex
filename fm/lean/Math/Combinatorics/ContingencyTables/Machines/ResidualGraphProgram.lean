@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.DirectedBFSRuntime
-import combinatorics.contingency_tables.machines.SignedPairProgram
-import combinatorics.contingency_tables.transport.ResidualSearch
+import Combinatorics.ContingencyTables.Machines.DirectedBFSRuntime
+import Combinatorics.ContingencyTables.Machines.SignedPairProgram
+import Combinatorics.ContingencyTables.Transport.ResidualSearch
 
 namespace OAI
 

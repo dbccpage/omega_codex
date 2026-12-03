@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterUnsmoothing
+import NumberTheory.JointDickman.Analysis.CharacterUnsmoothing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocalSquareCutoff
+import NumberTheory.TotientAsymptotic.LocalSquareCutoff
 
 namespace OAI
 

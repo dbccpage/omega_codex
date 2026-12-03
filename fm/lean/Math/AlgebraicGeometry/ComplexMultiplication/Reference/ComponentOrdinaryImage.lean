@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.RelativeForgetClass
-import algebraic_geometry.complex_multiplication.reference.CycleRelativeAbsolute
-import algebraic_geometry.complex_multiplication.reference.SupportedCycle
+import AlgebraicGeometry.ComplexMultiplication.Reference.RelativeForgetClass
+import AlgebraicGeometry.ComplexMultiplication.Reference.CycleRelativeAbsolute
+import AlgebraicGeometry.ComplexMultiplication.Reference.SupportedCycle
 
 /-! # Component Ordinary Image -/
 

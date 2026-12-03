@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularRadonNikodym
-import analysis.kadison_kastler.ModularPairingUniqueness
+import Analysis.KadisonKastler.ModularRadonNikodym
+import Analysis.KadisonKastler.ModularPairingUniqueness
 
 namespace OAI
 

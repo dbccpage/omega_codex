@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.CapUpper
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CapUpper
 
 namespace OAI
 

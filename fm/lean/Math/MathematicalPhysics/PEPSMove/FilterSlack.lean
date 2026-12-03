@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_move.ModularDistance
-import mathematical_physics.peps_move.ConditionalPhase
+import MathematicalPhysics.PEPSMove.ModularDistance
+import MathematicalPhysics.PEPSMove.ConditionalPhase
 
 namespace OAI
 

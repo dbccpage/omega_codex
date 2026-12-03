@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.TensorEulerPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.IsoGeneratedFactors
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.EmbeddingProjectiveQuotient
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.TensorEulerPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.IsoGeneratedFactors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.EmbeddingProjectiveQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
 
 /-! # Line Bundle Euler Polynomial -/
 

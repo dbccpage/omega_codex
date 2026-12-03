@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.UniformIncidenceTransform
-import algebraic_geometry.resolution.blowups.global.CanonicalBoundaryComparison
-import algebraic_geometry.resolution.blowups.global_component.Center
-import algebraic_geometry.resolution.blowups.global_coefficient.EmbeddingIso
+import AlgebraicGeometry.Resolution.Blowups.Global.UniformIncidenceTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.CanonicalBoundaryComparison
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Center
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.EmbeddingIso
 
 /-! # Canonical Boundary Comparison -/
 

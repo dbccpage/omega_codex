@@ -1,4 +1,4 @@
-import hierarchy.DescentResetParentNumberSheet
+import Hierarchy.DescentResetParentNumberSheet
 
 namespace OAI
 /-! # The two consecutive public sheets of receiver metadata and original parent numbers -/

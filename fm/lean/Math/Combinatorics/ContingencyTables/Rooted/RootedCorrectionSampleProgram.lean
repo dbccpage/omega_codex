@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedCorrectionSemantics
-import combinatorics.contingency_tables.rooted.RootedBinDrawLaw
-import combinatorics.contingency_tables.rooted.RootedOracleFlatProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCorrectionSemantics
+import Combinatorics.ContingencyTables.Rooted.RootedBinDrawLaw
+import Combinatorics.ContingencyTables.Rooted.RootedOracleFlatProgram
 
 namespace OAI
 

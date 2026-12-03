@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitSupport
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotient
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitSupport
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotient
 
 /-! # Split Coset Relative Positions -/
 

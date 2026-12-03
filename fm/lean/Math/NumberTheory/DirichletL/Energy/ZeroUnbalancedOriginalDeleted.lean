@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.ZeroReferenceReflection
-import number_theory.dirichlet_l.energy.ZeroUnbalancedDeletedGeometry
-import number_theory.dirichlet_l.energy.ZeroReferenceError
+import NumberTheory.DirichletL.Energy.ZeroReferenceReflection
+import NumberTheory.DirichletL.Energy.ZeroUnbalancedDeletedGeometry
+import NumberTheory.DirichletL.Energy.ZeroReferenceError
 
 namespace OAI
 

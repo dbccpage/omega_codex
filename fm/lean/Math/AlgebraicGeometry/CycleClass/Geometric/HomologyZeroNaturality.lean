@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeHomologyExact
-import algebraic_geometry.cycle_class.geometric.ContractibleModel
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomologyExact
+import AlgebraicGeometry.CycleClass.Geometric.ContractibleModel
 
 /-! # Homology Zero Naturality -/
 

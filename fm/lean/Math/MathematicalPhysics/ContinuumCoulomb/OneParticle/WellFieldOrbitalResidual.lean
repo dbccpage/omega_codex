@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedMomentTail
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedWellField
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedMomentTail
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedWellField
 
 namespace OAI
 

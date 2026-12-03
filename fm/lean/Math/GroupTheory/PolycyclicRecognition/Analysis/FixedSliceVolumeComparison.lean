@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SubexponentialPathPacking
-import group_theory.polycyclic_recognition.analysis.FixedSlicePacking
+import GroupTheory.PolycyclicRecognition.Analysis.SubexponentialPathPacking
+import GroupTheory.PolycyclicRecognition.Analysis.FixedSlicePacking
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.native_price.Tape
+import Optimization.LinearProgramming.NativePrice.Tape
 
 /-! Forward scan of the paired continuation markers of a framed natural. -/
 namespace OAI

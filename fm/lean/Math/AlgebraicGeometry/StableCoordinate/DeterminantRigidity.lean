@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.DeterminantRing
-import algebraic_geometry.stable_coordinate.RigidityCoefficients
-import algebraic_geometry.stable_coordinate.FactorialClosure
+import AlgebraicGeometry.StableCoordinate.DeterminantRing
+import AlgebraicGeometry.StableCoordinate.RigidityCoefficients
+import AlgebraicGeometry.StableCoordinate.FactorialClosure
 import Mathlib.Algebra.CharP.Algebra
 
 namespace OAI

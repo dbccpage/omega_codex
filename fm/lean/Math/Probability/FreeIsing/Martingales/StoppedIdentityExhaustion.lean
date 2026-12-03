@@ -1,5 +1,5 @@
-import probability.free_ising.factors.ContinuousRecovery
-import probability.free_ising.martingales.StoppedProcessExhaustion
+import Probability.FreeIsing.Factors.ContinuousRecovery
+import Probability.FreeIsing.Martingales.StoppedProcessExhaustion
 
 namespace OAI
 

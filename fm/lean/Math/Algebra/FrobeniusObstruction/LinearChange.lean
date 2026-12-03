@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.Derivations
-import algebra.frobenius_obstruction.NilpotentInverse
+import Algebra.FrobeniusObstruction.Derivations
+import Algebra.FrobeniusObstruction.NilpotentInverse
 
 namespace OAI
 

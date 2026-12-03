@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.SourceMellinInversion
+import NumberTheory.DirichletL.Eisenstein.SourceMellinInversion
 
 namespace OAI
 

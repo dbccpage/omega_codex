@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticOffDiagonalPairSums
+import NumberTheory.Ostmann.Quadratic.QuadraticOffDiagonalPairSums
 
 namespace OAI
 

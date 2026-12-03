@@ -1,7 +1,7 @@
-import analysis.pure_infiniteness.FunctionalTensorRepresentation
-import analysis.nuclearity.RepresentedTensorFunctional
-import analysis.nuclearity.TensorFunctionalConjugation
-import analysis.weak_infiniteness.CPSchwarz
+import Analysis.PureInfiniteness.FunctionalTensorRepresentation
+import Analysis.Nuclearity.RepresentedTensorFunctional
+import Analysis.Nuclearity.TensorFunctionalConjugation
+import Analysis.WeakInfiniteness.CPSchwarz
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedRefinedLongJetComparison
-import combinatorics.progressions.geometry.PrincipalCubeSupportedCell
-import combinatorics.progressions.lattices.RelativeSliceAffineThreeFactorLaw
-import combinatorics.progressions.probability.AllocatedWholeDeckLaw
+import Combinatorics.Progressions.Estimates.AllocatedRefinedLongJetComparison
+import Combinatorics.Progressions.Geometry.PrincipalCubeSupportedCell
+import Combinatorics.Progressions.Lattices.RelativeSliceAffineThreeFactorLaw
+import Combinatorics.Progressions.Probability.AllocatedWholeDeckLaw
 
 namespace OAI
 

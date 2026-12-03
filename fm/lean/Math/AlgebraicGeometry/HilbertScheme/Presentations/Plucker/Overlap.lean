@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.Projective
-import algebraic_geometry.hilbert_scheme.presentations.plucker.OverlapAlgebra
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.Gluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.Projective
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.OverlapAlgebra
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.Gluing
 
 /-! # Overlap -/
 

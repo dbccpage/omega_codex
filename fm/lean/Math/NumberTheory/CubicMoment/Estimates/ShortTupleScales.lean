@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmoothNormPartition
-import number_theory.cubic_moment.estimates.ShortTupleMellin
+import NumberTheory.CubicMoment.Estimates.SmoothNormPartition
+import NumberTheory.CubicMoment.Estimates.ShortTupleMellin
 
 namespace OAI
 

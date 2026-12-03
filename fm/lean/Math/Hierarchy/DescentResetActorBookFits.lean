@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetAtlas
-import hierarchy.DescentPreparedPrivateRoots
-import hierarchy.DescentFallbackRecordFit
+import Hierarchy.DescentPhysicalResetAtlas
+import Hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentFallbackRecordFit
 
 namespace OAI
 /-! # Address bounds for the actual shared book read by the reset actor -/

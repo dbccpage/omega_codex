@@ -1,4 +1,4 @@
-import hierarchy.TraceIntervalCounts
+import Hierarchy.TraceIntervalCounts
 import Mathlib.Order.Interval.Finset.Nat
 
 namespace OAI

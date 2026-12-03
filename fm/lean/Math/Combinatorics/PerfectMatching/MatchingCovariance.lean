@@ -1,5 +1,5 @@
-import combinatorics.perfect_matching.Continuity
-import combinatorics.perfect_matching.Covariance
+import Combinatorics.PerfectMatching.Continuity
+import Combinatorics.PerfectMatching.Covariance
 
 namespace OAI
 

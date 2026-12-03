@@ -1,4 +1,4 @@
-import hierarchy.ProbeCoreBoard
+import Hierarchy.ProbeCoreBoard
 
 namespace OAI
 /-! # The public initial catalyst bits on the literal board columns -/

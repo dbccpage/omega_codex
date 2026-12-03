@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CorePriceExcess
-import analysis.coulomb_ionization.thomas_fermi.PatchTF
-import analysis.coulomb_ionization.variational.PatchMeasurable
+import Analysis.CoulombIonization.Variational.CorePriceExcess
+import Analysis.CoulombIonization.ThomasFermi.PatchTF
+import Analysis.CoulombIonization.Variational.PatchMeasurable
 
 namespace OAI
 

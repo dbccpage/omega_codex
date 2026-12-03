@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.SmoothConjugatePrimary
+import RepresentationTheory.VertexAlgebra.SmoothConjugatePrimary
 
 namespace OAI
 

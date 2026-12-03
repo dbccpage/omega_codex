@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.WedgeAlgebra
-import analysis.hodge_theory.decomposition.CovectorConnection
+import AlgebraicTopology.Kunneth.WedgeAlgebra
+import Analysis.HodgeTheory.Decomposition.CovectorConnection
 
 /-! # Wedge Covariant Derivative -/
 

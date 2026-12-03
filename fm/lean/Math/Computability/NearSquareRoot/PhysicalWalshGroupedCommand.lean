@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshGroupedFixed
-import computability.near_square_root.PhysicalWalshPaddingCommand
-import computability.near_square_root.PhysicalWalshGroupedRate
+import Computability.NearSquareRoot.PhysicalWalshGroupedFixed
+import Computability.NearSquareRoot.PhysicalWalshPaddingCommand
+import Computability.NearSquareRoot.PhysicalWalshGroupedRate
 
 /-! # Effective grouped selected-Walsh command
 

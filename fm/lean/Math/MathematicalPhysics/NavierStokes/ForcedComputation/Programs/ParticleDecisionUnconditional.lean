@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ParticleDecisionCorollaries
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteMachineHaltingDischarge
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ParticleDecisionCorollaries
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteMachineHaltingDischarge
 
 namespace OAI
 

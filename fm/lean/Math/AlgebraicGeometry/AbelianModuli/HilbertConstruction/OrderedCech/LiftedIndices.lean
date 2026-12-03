@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.FiniteSubsets
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.FiniteSubsets
 
 /-! # Lifted Indices -/
 

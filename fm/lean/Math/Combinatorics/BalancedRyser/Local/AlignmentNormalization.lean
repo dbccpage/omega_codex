@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedListProbability
-import combinatorics.balanced_ryser.probability.EqualityPatternOrdering
+import Combinatorics.BalancedRyser.Local.AlignedListProbability
+import Combinatorics.BalancedRyser.Probability.EqualityPatternOrdering
 
 namespace OAI
 

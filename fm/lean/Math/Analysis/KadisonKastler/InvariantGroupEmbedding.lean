@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.SubalgebraInvariantMean
-import analysis.kadison_kastler.IncreasingFiniteMean
-import analysis.kadison_kastler.FiniteGroupEmbedding
-import analysis.kadison_kastler.AmenableEmbedding
+import Analysis.KadisonKastler.SubalgebraInvariantMean
+import Analysis.KadisonKastler.IncreasingFiniteMean
+import Analysis.KadisonKastler.FiniteGroupEmbedding
+import Analysis.KadisonKastler.AmenableEmbedding
 
 namespace OAI
 

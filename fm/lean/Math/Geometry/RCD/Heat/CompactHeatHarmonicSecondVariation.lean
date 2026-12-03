@@ -1,8 +1,8 @@
-import geometry.rcd.heat.CompactHeatIntrinsicSecondVariation
-import geometry.rcd.sobolev.CanonicalHessianLocality
-import geometry.rcd.heat.UniformHeatActionRealization
-import geometry.rcd.harmonic.UniformLocalL1Pairing
-import geometry.rcd.heat.HeatCanonicalHessianVanishing
+import Geometry.RCD.Heat.CompactHeatIntrinsicSecondVariation
+import Geometry.RCD.Sobolev.CanonicalHessianLocality
+import Geometry.RCD.Heat.UniformHeatActionRealization
+import Geometry.RCD.Harmonic.UniformLocalL1Pairing
+import Geometry.RCD.Heat.HeatCanonicalHessianVanishing
 
 namespace OAI
 

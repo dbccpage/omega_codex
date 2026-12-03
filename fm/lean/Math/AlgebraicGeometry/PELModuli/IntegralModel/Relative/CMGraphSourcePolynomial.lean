@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.CMFieldGraphBounds
-import algebraic_geometry.pel_moduli.integral_model.relative.SourcePolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.CMFieldGraphBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.SourcePolynomial
 
 /-! # CM Graph Source Polynomial -/
 

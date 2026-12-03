@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PosteriorDensityContinuity
+import Analysis.CoulombRadii.RandomFields.PosteriorDensityContinuity
 
 namespace OAI
 

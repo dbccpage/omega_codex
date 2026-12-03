@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RulingRemainder
+import Geometry.SurfaceImmersion.Whitney.RulingRemainder
 
 namespace OAI
 

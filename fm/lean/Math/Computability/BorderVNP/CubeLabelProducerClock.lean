@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeLabelDirectoryTicks
-import computability.border_vnp.PackedDirectoryBits
-import computability.border_vnp.PackedGridSlots
-import computability.border_vnp.PackedGridRepeat
-import computability.border_vnp.ShortenPublicPaddedCapacity
+import Computability.BorderVNP.CubeLabelDirectoryTicks
+import Computability.BorderVNP.PackedDirectoryBits
+import Computability.BorderVNP.PackedGridSlots
+import Computability.BorderVNP.PackedGridRepeat
+import Computability.BorderVNP.ShortenPublicPaddedCapacity
 
 /-! # Counting all source slots, including holes, in the public label clock
 

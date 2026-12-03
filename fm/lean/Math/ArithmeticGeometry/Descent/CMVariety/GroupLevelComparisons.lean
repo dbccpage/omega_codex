@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.CanonicalDualComparisons
-import arithmetic_geometry.descent.cm_variety.ConcreteFiberLevelRigidity
+import ArithmeticGeometry.Descent.CMVariety.CanonicalDualComparisons
+import ArithmeticGeometry.Descent.CMVariety.ConcreteFiberLevelRigidity
 
 /-! # Group Level Comparisons -/
 

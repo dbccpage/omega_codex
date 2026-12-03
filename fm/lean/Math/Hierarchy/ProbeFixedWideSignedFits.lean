@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireWideSocketDirectory
-import hierarchy.ProbeFixedWideSignedSize
-import hierarchy.TaggedWireSettledTurn
-import hierarchy.TaggedWirePaidFits
+import Hierarchy.TaggedWireWideSocketDirectory
+import Hierarchy.ProbeFixedWideSignedSize
+import Hierarchy.TaggedWireSettledTurn
+import Hierarchy.TaggedWirePaidFits
 
 namespace OAI
 /-! # Exact speculative operand bounds for the signed native post-settlement turn -/

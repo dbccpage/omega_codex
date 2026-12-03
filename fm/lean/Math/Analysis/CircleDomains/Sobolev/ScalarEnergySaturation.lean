@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarImageEnergy
-import analysis.circle_domains.sobolev.ScalarImageGradient
+import Analysis.CircleDomains.Sobolev.ScalarImageEnergy
+import Analysis.CircleDomains.Sobolev.ScalarImageGradient
 
 namespace OAI
 

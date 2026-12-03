@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.TangentLift
-import analysis.biholder_transport.coordinates.ChartTransition
+import Analysis.BiholderTransport.Coordinates.TangentLift
+import Analysis.BiholderTransport.Coordinates.ChartTransition
 
 namespace OAI
 

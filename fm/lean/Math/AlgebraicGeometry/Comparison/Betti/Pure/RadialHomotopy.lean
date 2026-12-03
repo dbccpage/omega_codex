@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.pure.CovectorIntegral
-import algebraic_topology.de_rham.comparison.RadialOpenPoincare
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorIntegral
+import AlgebraicTopology.DeRham.Comparison.RadialOpenPoincare
 
 /-! # Radial Homotopy -/
 

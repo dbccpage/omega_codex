@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.BlockSubtraction
-import computability.multitape_weak_eth.Payload
-import computability.multitape_weak_eth.Terminals
-import computability.multitape_weak_eth.Tables
+import Computability.MultitapeWeakETH.BlockSubtraction
+import Computability.MultitapeWeakETH.Payload
+import Computability.MultitapeWeakETH.Terminals
+import Computability.MultitapeWeakETH.Tables
 
 /-! # Local correction, borrow propagation and folded payload coordinates -/
 

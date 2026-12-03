@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.PointChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.PointChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointBundle
 
 /-! # Point Base Change -/
 

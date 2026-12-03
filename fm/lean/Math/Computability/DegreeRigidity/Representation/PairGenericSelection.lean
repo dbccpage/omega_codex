@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.GenericTopology
+import Computability.DegreeRigidity.Representation.GenericTopology
 
 namespace OAI
 

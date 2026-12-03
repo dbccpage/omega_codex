@@ -1,4 +1,4 @@
-import probability.localization.TerminalBudget
+import Probability.Localization.TerminalBudget
 
 namespace OAI
 

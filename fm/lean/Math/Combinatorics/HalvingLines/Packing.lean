@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.ActivityRetention
+import Combinatorics.HalvingLines.ActivityRetention
 
 namespace OAI
 

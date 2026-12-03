@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticDualTailWeights
-import number_theory.cubic_moment.transform.MetaplecticUniformWeights
+import NumberTheory.CubicMoment.Transform.MetaplecticDualTailWeights
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformWeights
 
 namespace OAI
 

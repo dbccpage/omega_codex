@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.intrinsic.OverlapGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.OverlapGluing
 
 /-! # Overlap Pullback -/
 

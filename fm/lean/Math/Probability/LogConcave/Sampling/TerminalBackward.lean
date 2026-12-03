@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.dynamics.ProbabilityFlowPushforward
-import probability.log_concave.sampling.TimeBump
-import probability.log_concave.dynamics.SmoothFlowJoint
+import Probability.LogConcave.Dynamics.ProbabilityFlowPushforward
+import Probability.LogConcave.Sampling.TimeBump
+import Probability.LogConcave.Dynamics.SmoothFlowJoint
 
 namespace OAI
 

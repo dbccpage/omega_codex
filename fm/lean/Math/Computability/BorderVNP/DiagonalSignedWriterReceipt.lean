@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedHeaderWriterRun
-import computability.border_vnp.RoutingISAScheduleClockFinitePrefix
+import Computability.BorderVNP.DiagonalSignedHeaderWriterRun
+import Computability.BorderVNP.RoutingISAScheduleClockFinitePrefix
 
 /-! # The physical return attached to a chosen signed header and pin -/
 

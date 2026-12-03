@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LipschitzCurveLength
-import analysis.circle_domains.modulus.WeightedCurveLength
+import Analysis.CircleDomains.Sobolev.LipschitzCurveLength
+import Analysis.CircleDomains.Modulus.WeightedCurveLength
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

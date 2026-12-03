@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.PowerMap
-import algebraic_geometry.crystalline.cohomology.divided.AffineMaps
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.PowerMap
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AffineMaps
 
 /-! # Power Naturality -/
 

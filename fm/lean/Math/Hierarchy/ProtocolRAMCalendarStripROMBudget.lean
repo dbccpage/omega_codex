@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarStripPublicROM
+import Hierarchy.ProtocolRAMCalendarStripPublicROM
 
 namespace OAI
 /-! # One physical endpoint for the score, port and chronological scalar-price header -/

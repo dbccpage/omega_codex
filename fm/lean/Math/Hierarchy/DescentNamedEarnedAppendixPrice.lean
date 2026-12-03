@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedEarnedShellChipPrice
-import hierarchy.DescentTerminalChipBootExtent
-import hierarchy.DescentTerminalOriginalInvoice
+import Hierarchy.DescentNamedEarnedShellChipPrice
+import Hierarchy.DescentTerminalChipBootExtent
+import Hierarchy.DescentTerminalOriginalInvoice
 
 namespace OAI
 /-! # The original sixteen paid terminal columns and physical open-port appendix -/

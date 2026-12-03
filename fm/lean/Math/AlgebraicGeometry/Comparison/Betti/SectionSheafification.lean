@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.FlasqueBiproduct
-import algebraic_topology.de_rham.comparison.CechComplexAugmentation
-import algebraic_topology.cohomology.singular.SheafQuasiIso
+import AlgebraicGeometry.Comparison.Betti.FlasqueBiproduct
+import AlgebraicTopology.DeRham.Comparison.CechComplexAugmentation
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
 
 /-! # Section Sheafification -/
 

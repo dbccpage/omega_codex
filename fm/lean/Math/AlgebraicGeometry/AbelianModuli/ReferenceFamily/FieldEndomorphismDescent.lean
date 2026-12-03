@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientEndomorphismDescent
-import algebraic_geometry.abelian_scheme.tate_comparison.CoefficientFiberRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientEndomorphismDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.CoefficientFiberRecovery
 
 /-! # Field Endomorphism Descent -/
 

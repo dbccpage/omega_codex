@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_sieve.NonsquareJacobiCharacter
+import NumberTheory.Ostmann.QuadraticSieve.NonsquareJacobiCharacter
 
 namespace OAI
 

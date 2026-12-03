@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.TransferRecurrence
-import number_theory.ostmann.construction.GiantNormalizationReserve
-import number_theory.ostmann.construction.SelectedTransferEventually
+import NumberTheory.Ostmann.Conclusion.TransferRecurrence
+import NumberTheory.Ostmann.Construction.GiantNormalizationReserve
+import NumberTheory.Ostmann.Construction.SelectedTransferEventually
 
 namespace OAI
 

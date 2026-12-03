@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.SlotProbability
-import combinatorics.balanced_ryser.probability.TailGraph
+import Combinatorics.BalancedRyser.Probability.SlotProbability
+import Combinatorics.BalancedRyser.Probability.TailGraph
 
 namespace OAI
 

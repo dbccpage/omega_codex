@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.DyadicDistanceReplacements
-import geometry.rcd.sobolev.PoissonGradientBridge
+import Geometry.RCD.Harmonic.DyadicDistanceReplacements
+import Geometry.RCD.Sobolev.PoissonGradientBridge
 
 namespace OAI
 

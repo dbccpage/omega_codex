@@ -1,7 +1,7 @@
-import computability.vpvnp.MacaulayRowIndex
-import computability.vpvnp.GreedySuffixIndex
-import computability.vpvnp.EffectiveNullstellensatz
-import computability.vpvnp.MonomialBasis
+import Computability.VPVNP.MacaulayRowIndex
+import Computability.VPVNP.GreedySuffixIndex
+import Computability.VPVNP.EffectiveNullstellensatz
+import Computability.VPVNP.MonomialBasis
 
 /-!
 # Numeric basis queries for a finite reduced slice

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateGroup
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateGroup
 import Mathlib.Topology.Algebra.Group.Basic
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 

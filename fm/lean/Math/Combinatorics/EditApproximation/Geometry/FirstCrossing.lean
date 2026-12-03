@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.Cones
-import combinatorics.edit_approximation.geometry.BandRegret
+import Combinatorics.EditApproximation.Geometry.Cones
+import Combinatorics.EditApproximation.Geometry.BandRegret
 
 namespace OAI
 

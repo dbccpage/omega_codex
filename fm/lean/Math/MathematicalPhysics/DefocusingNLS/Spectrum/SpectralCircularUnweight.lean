@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularCorrection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularCorrection
 
 namespace OAI
 

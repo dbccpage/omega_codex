@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeAtkinPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeAtkinPairing
 
 namespace OAI
 

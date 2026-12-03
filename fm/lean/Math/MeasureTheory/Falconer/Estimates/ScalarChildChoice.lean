@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarInitialPathChildren
-import measure_theory.falconer.measures.ScalarPrefixPruning
+import MeasureTheory.Falconer.Estimates.ScalarInitialPathChildren
+import MeasureTheory.Falconer.Measures.ScalarPrefixPruning
 
 namespace OAI
 

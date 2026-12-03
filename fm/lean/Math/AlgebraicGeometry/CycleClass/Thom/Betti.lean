@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
-import algebraic_geometry.cycle_class.geometric.ProjectivePresentation
-import algebraic_topology.products.CupCohomology
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
+import AlgebraicGeometry.CycleClass.Geometric.ProjectivePresentation
+import AlgebraicTopology.Products.CupCohomology
 
 /-! # Betti -/
 

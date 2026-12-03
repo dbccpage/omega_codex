@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.GlobalSections
-import algebraic_geometry.crystalline.cohomology.large_zariski.InjectiveFlasque
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.GlobalSections
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.InjectiveFlasque
 
 /-! # Injective Flasque -/
 

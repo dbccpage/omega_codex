@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.SignedVertex
+import Geometry.Borsuk.Simplicial.SignedVertex
 
 namespace OAI
 

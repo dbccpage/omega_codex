@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.comparison.ActualComparisonSource
-import geometry.isometric_immersion.estimates.MovingSourceBounds
+import Geometry.IsometricImmersion.Comparison.ActualComparisonSource
+import Geometry.IsometricImmersion.Estimates.MovingSourceBounds
 
 namespace OAI
 

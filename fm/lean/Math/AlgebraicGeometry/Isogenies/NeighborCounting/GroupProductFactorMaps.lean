@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.AnnihilatorSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.AnnihilatorSheaf
 
 /-! # Group Product Factor Maps -/
 

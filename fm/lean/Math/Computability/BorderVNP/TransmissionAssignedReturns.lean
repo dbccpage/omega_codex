@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionForwardSend
+import Computability.BorderVNP.TransmissionForwardSend
 
 /-! # Complete native route histories for a fully assigned expansion term -/
 

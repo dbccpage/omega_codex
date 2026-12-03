@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.ExpandersLemmas
-import computability.unique_games.pcp.PreprocessingOverlayTables
+import Computability.UniqueGames.PCP.ExpandersLemmas
+import Computability.UniqueGames.PCP.PreprocessingOverlayTables
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PortWiring
+import LinearAlgebra.SpectralBooks.PortWiring
 
 /-! # Contraction across a partition into patches
 

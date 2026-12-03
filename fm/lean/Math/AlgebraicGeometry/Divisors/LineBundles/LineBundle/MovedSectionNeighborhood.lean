@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalUnitNeighborhood
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalSectionGluing
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalUnitNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalSectionGluing
 
 /-! # Moved Section Neighborhood -/
 

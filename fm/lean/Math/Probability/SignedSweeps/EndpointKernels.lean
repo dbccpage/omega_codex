@@ -1,5 +1,5 @@
-import probability.signed_sweeps.MarginalKernels
-import probability.signed_sweeps.FiniteProbability
+import Probability.SignedSweeps.MarginalKernels
+import Probability.SignedSweeps.FiniteProbability
 
 namespace OAI
 

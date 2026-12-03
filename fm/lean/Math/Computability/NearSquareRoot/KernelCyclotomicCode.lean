@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeCyclotomicExtension
+import LinearAlgebra.FiniteFourier.PrimeCyclotomicExtension
 import Mathlib.Algebra.Ring.InjSurj
 import Mathlib.Data.Dyadic
 import Mathlib.Logic.Encodable.Pi

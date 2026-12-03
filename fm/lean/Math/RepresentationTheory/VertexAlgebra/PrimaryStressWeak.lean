@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.HighFieldGraph
+import RepresentationTheory.VertexAlgebra.HighFieldGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.crossings.FiniteHitOscillation
+import Probability.Ballisticity.Crossings.FiniteHitOscillation
 
 namespace OAI
 

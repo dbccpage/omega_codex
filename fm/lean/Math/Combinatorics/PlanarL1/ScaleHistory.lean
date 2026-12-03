@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.SecondaryFamily
-import combinatorics.planar_l1.Dilation
+import Combinatorics.PlanarL1.SecondaryFamily
+import Combinatorics.PlanarL1.Dilation
 
 namespace OAI
 

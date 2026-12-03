@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.RestoredMaskCoverage
+import MeasureTheory.Falconer.Shells.RestoredMaskCoverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeRetainedOrdinals
-import hierarchy.ProtocolRAMPurchaseKey
-import hierarchy.ProtocolRAMPurchaseMarks
+import Hierarchy.ProbeRetainedOrdinals
+import Hierarchy.ProtocolRAMPurchaseKey
+import Hierarchy.ProtocolRAMPurchaseMarks
 
 namespace OAI
 /-! # Injective original DFS ordinals of the bought catalogue rows -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.proper_image.EtaleDifferential
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.EtaleDifferential
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas

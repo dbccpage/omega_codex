@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.TraceBalloonCutoff
-import analysis.circle_domains.sobolev.PhysicalCoordinateLines
+import Analysis.CircleDomains.Rigidity.TraceBalloonCutoff
+import Analysis.CircleDomains.Sobolev.PhysicalCoordinateLines
 
 namespace OAI
 

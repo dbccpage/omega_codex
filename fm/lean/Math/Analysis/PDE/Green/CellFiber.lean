@@ -1,5 +1,5 @@
-import analysis.pde.green.CellPencil
-import analysis.pde.green.FiberIntegral
+import Analysis.PDE.Green.CellPencil
+import Analysis.PDE.Green.FiberIntegral
 
 /-! Moving fibers of periodic cells and the determinant-energy identity. -/
 

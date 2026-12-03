@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiDyadicData
+import Geometry.RCD.Transport.RenyiDyadicData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.TwistIdentity
-import number_theory.padic_hodge.geometric_comparison.SheafCoefficientId
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.TwistIdentity
+import NumberTheory.PadicHodge.GeometricComparison.SheafCoefficientId
 
 /-! # Twist Sheaf Identity -/
 

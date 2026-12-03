@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LinearMapHomotopy
-import geometry.surface_immersion.whitney.CompactCrosscapIsolation
+import Geometry.SurfaceImmersion.Geometry.LinearMapHomotopy
+import Geometry.SurfaceImmersion.Whitney.CompactCrosscapIsolation
 
 namespace OAI
 

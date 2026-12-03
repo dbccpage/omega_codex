@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NumericFamilySupport
-import computability.degree_rigidity.effective.TupleSystemCertificate
+import Computability.DegreeRigidity.OrdinalCodes.NumericFamilySupport
+import Computability.DegreeRigidity.Effective.TupleSystemCertificate
 
 namespace OAI
 

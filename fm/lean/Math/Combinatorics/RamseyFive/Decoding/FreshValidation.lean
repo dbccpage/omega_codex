@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.ReverseCap
+import Combinatorics.RamseyFive.Decoding.ReverseCap
 
 namespace OAI
 

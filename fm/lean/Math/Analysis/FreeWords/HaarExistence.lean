@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.HaarGridElement
+import Analysis.FreeWords.HaarGridElement
 
 namespace OAI
 

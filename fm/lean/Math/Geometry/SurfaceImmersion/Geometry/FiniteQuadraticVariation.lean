@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticPhases
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticPhases
 
 namespace OAI
 

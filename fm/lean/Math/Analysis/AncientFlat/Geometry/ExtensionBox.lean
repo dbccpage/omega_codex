@@ -1,4 +1,4 @@
-import analysis.ancient_flat.geometry.ExtensionGeometry
+import Analysis.AncientFlat.Geometry.ExtensionGeometry
 
 namespace OAI
 noncomputable section

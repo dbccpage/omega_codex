@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.RepresentativeBucketCollisionLemmas
-import computability.perfect_completeness.foundations.GoodAdviceEventsLemmas
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Decoding.RepresentativeBucketCollisionLemmas
+import Computability.PerfectCompleteness.Foundations.GoodAdviceEventsLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
 
 namespace OAI
 

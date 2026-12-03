@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSeedRead
-import computability.border_vnp.PackedTerminalAugmentedPins
-import computability.border_vnp.PackedHistoryNormalizedProfile
+import Computability.BorderVNP.PackedFrozenSeedRead
+import Computability.BorderVNP.PackedTerminalAugmentedPins
+import Computability.BorderVNP.PackedHistoryNormalizedProfile
 
 /-! # All saved terminal pins on the genuine selected profile of the frozen signed grid -/
 

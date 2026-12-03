@@ -1,4 +1,4 @@
-import probability.sle.gauge.PrescribedRowSum
+import Probability.SLE.Gauge.PrescribedRowSum
 
 namespace OAI
 

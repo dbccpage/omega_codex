@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleRegisterLoomAligned
+import Computability.NearSquareRoot.ScheduleRegisterLoomAligned
 
 /-! # Uniform linear costs of aligned record calls -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.SmallTraceCutRanks
-import analysis.jiang_su.cuntz_semigroup.CuntzPeakSupport
-import analysis.jiang_su.comparison.ScalarStrictComparison
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.SmallTraceCutRanks
+import Analysis.JiangSu.CuntzSemigroup.CuntzPeakSupport
+import Analysis.JiangSu.Comparison.ScalarStrictComparison
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TateKernelLattice
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplication
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Assembly
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricIsogeny
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TateKernelLattice
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplication
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Assembly
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricIsogeny
 
 /-! # Tate Kernel -/
 

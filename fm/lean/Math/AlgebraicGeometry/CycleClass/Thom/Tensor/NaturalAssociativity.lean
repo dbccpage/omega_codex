@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.TripleCross
-import algebraic_topology.kunneth.Add
+import AlgebraicGeometry.CycleClass.Thom.TripleCross
+import AlgebraicTopology.Kunneth.Add
 
 /-! # Natural Associativity -/
 

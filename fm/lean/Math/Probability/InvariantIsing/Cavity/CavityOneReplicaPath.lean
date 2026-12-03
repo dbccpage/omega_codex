@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityResidualReplica
+import Probability.InvariantIsing.Cavity.CavityResidualReplica
 
 namespace OAI
 

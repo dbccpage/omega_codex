@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTopFractionData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTopFractionData
 
 /-! # Additive Top Fraction -/
 

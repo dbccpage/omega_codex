@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.ProductSamplingSourceAlmostSure
-import analysis.irrational_rotation.sampling.ProductSamplingTestCongruence
-import analysis.irrational_rotation.sampling.ProductSamplingUnitTests
+import Analysis.IrrationalRotation.Sampling.ProductSamplingSourceAlmostSure
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTestCongruence
+import Analysis.IrrationalRotation.Sampling.ProductSamplingUnitTests
 
 namespace OAI
 

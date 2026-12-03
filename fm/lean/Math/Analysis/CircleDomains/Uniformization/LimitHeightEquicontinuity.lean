@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.LimitHeightBounds
+import Analysis.CircleDomains.Uniformization.LimitHeightBounds
 
 namespace OAI
 

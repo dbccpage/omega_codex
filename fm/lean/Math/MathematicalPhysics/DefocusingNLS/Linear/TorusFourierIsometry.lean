@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.UnitTorusCoefficients
+import MathematicalPhysics.DefocusingNLS.Nonlinear.UnitTorusCoefficients
 
 namespace OAI
 

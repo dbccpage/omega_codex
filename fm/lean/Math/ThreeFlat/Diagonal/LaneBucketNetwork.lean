@@ -1,4 +1,4 @@
-import three_flat.diagonal.LaneCursorTrace
+import ThreeFlat.Diagonal.LaneCursorTrace
 
 namespace OAI
 /-! # Initial trivalent factors for a lane bucket

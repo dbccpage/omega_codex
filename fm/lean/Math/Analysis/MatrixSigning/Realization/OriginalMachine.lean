@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.OriginalOutputRoutine
-import analysis.matrix_signing.realization.MachineAdapter
+import Analysis.MatrixSigning.Realization.OriginalOutputRoutine
+import Analysis.MatrixSigning.Realization.MachineAdapter
 
 namespace OAI
 

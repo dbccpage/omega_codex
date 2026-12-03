@@ -1,5 +1,5 @@
-import computability.vpvnp.BooleanTranscript
-import computability.vpvnp.CircuitComposition
+import Computability.VPVNP.BooleanTranscript
+import Computability.VPVNP.CircuitComposition
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.EquivFin
 

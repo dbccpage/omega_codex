@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.ComputedStageParameters
+import Combinatorics.EditApproximation.Refinement.ComputedStageParameters
 
 namespace OAI
 

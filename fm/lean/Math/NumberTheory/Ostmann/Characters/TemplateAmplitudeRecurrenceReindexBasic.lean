@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PivotFrequencyReindex
+import NumberTheory.Ostmann.Construction.PivotFrequencyReindex
 
 namespace OAI
 

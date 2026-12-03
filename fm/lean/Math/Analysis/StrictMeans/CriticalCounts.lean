@@ -1,4 +1,4 @@
-import analysis.strict_means.CompactMorseEuler
+import Analysis.StrictMeans.CompactMorseEuler
 
 namespace OAI
 

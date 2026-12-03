@@ -1,8 +1,8 @@
-import hierarchy.DescentSignedTableDimensions
-import hierarchy.DescentParallelBase
-import hierarchy.DescentSharedCableSender
-import hierarchy.DescentPackedMaskedData
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentSignedTableDimensions
+import Hierarchy.DescentParallelBase
+import Hierarchy.DescentSharedCableSender
+import Hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Native bounded weighted ranking of the gathered two-sided parent records -/

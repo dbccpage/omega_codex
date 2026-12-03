@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.PermutationSymmetrization
-import number_theory.ostmann.construction.CoefficientSupport
+import NumberTheory.Ostmann.Conclusion.PermutationSymmetrization
+import NumberTheory.Ostmann.Construction.CoefficientSupport
 
 namespace OAI
 

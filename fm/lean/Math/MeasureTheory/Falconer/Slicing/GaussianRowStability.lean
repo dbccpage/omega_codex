@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianKernelGeometry
+import MeasureTheory.Falconer.Slicing.GaussianKernelGeometry
 
 namespace OAI
 

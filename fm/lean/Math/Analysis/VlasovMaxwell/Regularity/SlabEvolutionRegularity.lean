@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.continuation.SlabSmoothBootstrap
-import analysis.vlasov_maxwell.local_pde.SlabRHS
-import analysis.vlasov_maxwell.local_pde.StrongLocalExistence
+import Analysis.VlasovMaxwell.Continuation.SlabSmoothBootstrap
+import Analysis.VlasovMaxwell.LocalPDE.SlabRHS
+import Analysis.VlasovMaxwell.LocalPDE.StrongLocalExistence
 
 namespace OAI
 

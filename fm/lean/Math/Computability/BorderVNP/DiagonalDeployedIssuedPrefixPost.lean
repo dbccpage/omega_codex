@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalChargedPostProjection
-import computability.border_vnp.DiagonalIssuedWriterRetention
-import computability.border_vnp.DiagonalIssuedPrefixPhysicalPost
-import computability.border_vnp.DiagonalDeployedPublishedSourceBanks
-import computability.border_vnp.DiagonalPublishedPostInputs
+import Computability.BorderVNP.DiagonalChargedPostProjection
+import Computability.BorderVNP.DiagonalIssuedWriterRetention
+import Computability.BorderVNP.DiagonalIssuedPrefixPhysicalPost
+import Computability.BorderVNP.DiagonalDeployedPublishedSourceBanks
+import Computability.BorderVNP.DiagonalPublishedPostInputs
 
 /-! # The native frozen publication and its original tuple's pre-call and post-call clocks -/
 

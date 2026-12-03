@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.GroupRegularRepresentation
+import Analysis.Pureness.GroupAlgebra.GroupRegularRepresentation
 
 namespace OAI
 noncomputable section

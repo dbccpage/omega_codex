@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.Q
-import combinatorics.ramsey_five.geometry.ExceptionalCenters
+import Combinatorics.RamseyFive.Geometry.Q
+import Combinatorics.RamseyFive.Geometry.ExceptionalCenters
 
 namespace OAI
 

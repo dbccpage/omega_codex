@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.RepeatedBlockPrior
+import Probability.InvariantIsing.Cavity.RepeatedBlockPrior
 
 namespace OAI
 

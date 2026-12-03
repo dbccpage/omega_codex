@@ -1,5 +1,5 @@
-import computability.vpvnp.ParseOracleResources
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.ParseOracleResources
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # Gates and bit addresses of the joint scalar query

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientResidueDimension
-import number_theory.padic_hodge.integral_comparison.finite_etale.AdjunctionDegreeCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.FiniteEtaleFormTensor
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientResidueDimension
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.AdjunctionDegreeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FiniteEtaleFormTensor
 
 /-! # Finite Etale Adjunction Pairing -/
 

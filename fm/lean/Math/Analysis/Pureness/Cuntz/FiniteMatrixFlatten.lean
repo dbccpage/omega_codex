@@ -1,4 +1,4 @@
-import analysis.pureness.states.FiniteFamilyPullback
+import Analysis.Pureness.States.FiniteFamilyPullback
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

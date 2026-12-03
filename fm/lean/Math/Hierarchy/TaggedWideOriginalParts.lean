@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCarried
-import hierarchy.TaggedWireShelfReads
+import Hierarchy.TaggedWideCarried
+import Hierarchy.TaggedWireShelfReads
 
 namespace OAI
 /-! # Original row segments cover each true aggregate bond at its physical endpoints -/

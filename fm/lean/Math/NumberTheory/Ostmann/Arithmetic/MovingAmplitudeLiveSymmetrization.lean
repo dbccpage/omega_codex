@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeTerms
-import number_theory.ostmann.arithmetic.MovingTemplateLiveSymmetrization
-import number_theory.ostmann.arithmetic.MovingSymmetrizedProductLower
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeTerms
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLiveSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingSymmetrizedProductLower
 
 namespace OAI
 

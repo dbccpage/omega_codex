@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularWeighted
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularWeighted
 
 namespace OAI
 

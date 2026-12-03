@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileRect
-import computability.near_square_root.PhysicalWalshSwapData
-import computability.near_square_root.PhysicalWalshXorSquare
+import Computability.NearSquareRoot.PhysicalWalshCompileRect
+import Computability.NearSquareRoot.PhysicalWalshSwapData
+import Computability.NearSquareRoot.PhysicalWalshXorSquare
 
 /-! # Degree-independent Walsh rectangles with a squared logarithmic reserve -/
 

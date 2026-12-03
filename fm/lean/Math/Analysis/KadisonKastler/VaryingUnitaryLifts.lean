@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.VaryingQuotient
-import analysis.kadison_kastler.UnitaryLifts
+import Analysis.KadisonKastler.VaryingQuotient
+import Analysis.KadisonKastler.UnitaryLifts
 
 namespace OAI
 

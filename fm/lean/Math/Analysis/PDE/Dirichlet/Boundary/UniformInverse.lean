@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.boundary.InverseFamilyCompactness
-import analysis.pde.dirichlet.boundary.InverseOperator
-import analysis.pde.dirichlet.uniform.InverseCompactness
+import Analysis.PDE.Dirichlet.Boundary.InverseFamilyCompactness
+import Analysis.PDE.Dirichlet.Boundary.InverseOperator
+import Analysis.PDE.Dirichlet.Uniform.InverseCompactness
 
 noncomputable section
 open Set Module Filter

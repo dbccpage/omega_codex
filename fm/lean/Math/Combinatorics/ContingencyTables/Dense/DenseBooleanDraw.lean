@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.dense.DenseBooleanTrial
-import combinatorics.contingency_tables.dense.DenseBoundedRejection
-import combinatorics.contingency_tables.machines.FiniteWordRejection
-import combinatorics.contingency_tables.dense.DenseBitBudget
+import Combinatorics.ContingencyTables.Dense.DenseBooleanTrial
+import Combinatorics.ContingencyTables.Dense.DenseBoundedRejection
+import Combinatorics.ContingencyTables.Machines.FiniteWordRejection
+import Combinatorics.ContingencyTables.Dense.DenseBitBudget
 
 namespace OAI
 

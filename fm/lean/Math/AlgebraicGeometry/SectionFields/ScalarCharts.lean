@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.QCartier
+import AlgebraicGeometry.SectionFields.QCartier
 
 namespace OAI
 

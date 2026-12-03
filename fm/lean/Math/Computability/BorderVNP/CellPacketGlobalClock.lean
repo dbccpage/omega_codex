@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketPhysical
-import computability.border_vnp.CellPacketBitWidth
+import Computability.BorderVNP.CellPacketPhysical
+import Computability.BorderVNP.CellPacketBitWidth
 
 /-! # Transporting global binary identifiers in the physical private-cell call
 

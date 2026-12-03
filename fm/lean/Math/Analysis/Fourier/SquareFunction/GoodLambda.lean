@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.Maximal
+import Analysis.Fourier.SquareFunction.Maximal
 
 /-! The layer-cake and absorption step of the dyadic sharp-function argument. -/
 

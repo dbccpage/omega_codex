@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedAffineFixedPathRationalReference
+import Combinatorics.Progressions.Lattices.AllocatedAffineFixedPathRationalReference
 
 namespace OAI
 

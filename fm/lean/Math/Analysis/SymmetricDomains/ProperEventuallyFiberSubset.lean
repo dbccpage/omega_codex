@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FiberPolynomialNatDegree
+import Analysis.SymmetricDomains.FiberPolynomialNatDegree
 
 namespace OAI
 

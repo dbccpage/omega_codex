@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.InfiniteMultiplicationOverlap
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.Compatibility
-import number_theory.padic_hodge.integral_comparison.TateCompatibleCharacters
+import NumberTheory.PadicHodge.IntegralComparison.InfiniteMultiplicationOverlap
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.Compatibility
+import NumberTheory.PadicHodge.IntegralComparison.TateCompatibleCharacters
 
 /-! # Cocycle Limit -/
 

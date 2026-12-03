@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.RealBilinearFourier
-import representation_theory.weil.unitary_splitting.WeakGaussianNonzero
-import representation_theory.weil.unitary_splitting.WeylResolutionOperator
+import RepresentationTheory.Weil.UnitarySplitting.RealBilinearFourier
+import RepresentationTheory.Weil.UnitarySplitting.WeakGaussianNonzero
+import RepresentationTheory.Weil.UnitarySplitting.WeylResolutionOperator
 
 /-! # Real Weak Gaussian -/
 

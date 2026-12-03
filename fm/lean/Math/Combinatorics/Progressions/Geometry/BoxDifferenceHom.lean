@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.DenseProductApproximation
-import combinatorics.progressions.polynomial.PhasePreservingCauchySchwarz
-import combinatorics.progressions.probability.FiniteMassErrorSelection
+import Combinatorics.Progressions.Estimates.DenseProductApproximation
+import Combinatorics.Progressions.Polynomial.PhasePreservingCauchySchwarz
+import Combinatorics.Progressions.Probability.FiniteMassErrorSelection
 
 namespace OAI
 

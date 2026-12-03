@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.ShortSegmentLift
+import Geometry.HyperbolicGroups.ShortSegmentLift
 
 namespace OAI
 

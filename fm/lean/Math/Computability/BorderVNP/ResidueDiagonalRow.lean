@@ -1,7 +1,7 @@
-import computability.border_vnp.ResidueOutputSpecialization
-import computability.border_vnp.ResiduePinsPolynomial
-import computability.border_vnp.DiagonalEntry
-import computability.border_vnp.DiagonalSubstitution
+import Computability.BorderVNP.ResidueOutputSpecialization
+import Computability.BorderVNP.ResiduePinsPolynomial
+import Computability.BorderVNP.DiagonalEntry
+import Computability.BorderVNP.DiagonalSubstitution
 
 /-!
 # The row equation of the boundary diagonal

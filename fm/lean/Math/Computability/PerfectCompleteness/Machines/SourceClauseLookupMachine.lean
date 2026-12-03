@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.SourceClauseSelectMachine
-import computability.perfect_completeness.machines.UnaryBlockSkipMachine
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineDrain
+import Computability.PerfectCompleteness.Machines.SourceClauseSelectMachine
+import Computability.PerfectCompleteness.Machines.UnaryBlockSkipMachine
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineDrain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingFusionAssembly
-import computability.border_vnp.CrossingFrameProjection
+import Computability.BorderVNP.CrossingFusionAssembly
+import Computability.BorderVNP.CrossingFrameProjection
 
 /-!
 # Specialization to the signed universal path polynomial

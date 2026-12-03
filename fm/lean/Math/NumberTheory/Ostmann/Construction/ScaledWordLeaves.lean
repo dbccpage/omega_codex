@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.AtomSourceDescent
-import number_theory.ostmann.construction.SelectedWordReversal
+import NumberTheory.Ostmann.Construction.AtomSourceDescent
+import NumberTheory.Ostmann.Construction.SelectedWordReversal
 
 namespace OAI
 

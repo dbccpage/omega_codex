@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.Core
+import MathematicalPhysics.BFSS.Core
 
 namespace OAI
 

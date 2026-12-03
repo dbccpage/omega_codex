@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.BinaryProjective
+import Probability.StrongRayleigh.BinaryProjective
 
 namespace OAI
 

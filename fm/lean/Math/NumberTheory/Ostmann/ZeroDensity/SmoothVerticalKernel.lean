@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import number_theory.ostmann.zero_density.SmoothMellinInversion
-import number_theory.ostmann.characters.CharacterRightHalfPlane
+import NumberTheory.Ostmann.ZeroDensity.SmoothMellinInversion
+import NumberTheory.Ostmann.Characters.CharacterRightHalfPlane
 
 namespace OAI
 

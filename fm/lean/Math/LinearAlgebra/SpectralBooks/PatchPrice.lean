@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PlacementConvexity
-import linear_algebra.spectral_books.TangentPrice
+import LinearAlgebra.SpectralBooks.PlacementConvexity
+import LinearAlgebra.SpectralBooks.TangentPrice
 import Mathlib.Analysis.Normed.Module.Basic
 
 /-! # Prices on a Euclidean patch and their infinitesimal limits

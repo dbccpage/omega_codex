@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.PredualGNSSeparable
-import analysis.kadison_similarity.tracial.TracialMomentContinuity
+import Analysis.KadisonSimilarity.Tracial.PredualGNSSeparable
+import Analysis.KadisonSimilarity.Tracial.TracialMomentContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlCampaignNative
+import Optimization.LinearProgramming.PriceGame.ControlCampaignNative
 
 /-! # Dispatching from an ordinary reply tape using only the concrete program counter -/
 namespace OAI

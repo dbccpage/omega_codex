@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.ExistsMetricSignQuasimodesSubregions
-import geometry.smooth_yau.geometry.BoxProfileIntegralPos
-import geometry.smooth_yau.geometry.InverseChartIntrinsicLipschitz
-import geometry.smooth_yau.limits.ActualProfileMassPos
-import geometry.smooth_yau.limits.CompactExponentialEnvelopeLogBound
+import Geometry.SmoothYau.DifferentialEq.ExistsMetricSignQuasimodesSubregions
+import Geometry.SmoothYau.Geometry.BoxProfileIntegralPos
+import Geometry.SmoothYau.Geometry.InverseChartIntrinsicLipschitz
+import Geometry.SmoothYau.Limits.ActualProfileMassPos
+import Geometry.SmoothYau.Limits.CompactExponentialEnvelopeLogBound
 
 namespace OAI
 

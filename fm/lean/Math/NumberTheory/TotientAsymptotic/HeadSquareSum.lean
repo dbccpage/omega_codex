@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.HeadSquareCase
-import number_theory.totient_asymptotic.SquareLayerSum
+import NumberTheory.TotientAsymptotic.HeadSquareCase
+import NumberTheory.TotientAsymptotic.SquareLayerSum
 
 namespace OAI
 

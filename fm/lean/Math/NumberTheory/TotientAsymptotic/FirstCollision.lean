@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.SuffixRepresentatives
-import number_theory.totient_asymptotic.SuffixArithmetic
-import number_theory.totient_asymptotic.CollisionDyadicSize
+import NumberTheory.TotientAsymptotic.SuffixRepresentatives
+import NumberTheory.TotientAsymptotic.SuffixArithmetic
+import NumberTheory.TotientAsymptotic.CollisionDyadicSize
 
 namespace OAI
 

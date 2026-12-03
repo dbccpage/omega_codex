@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.quotient.PrincipalOpenLift
-import algebraic_geometry.resolution.blowups.coefficient.ComponentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Quotient.PrincipalOpenLift
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentBaseChange
 
 /-! # Quotient Principal Open Equiv -/
 

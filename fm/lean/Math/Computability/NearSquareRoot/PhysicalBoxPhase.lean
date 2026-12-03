@@ -1,8 +1,8 @@
-import computability.near_square_root.PrecisionPhaseTicket
-import computability.near_square_root.SynchronizedBoxPhaseRow
-import computability.near_square_root.FixedLayerFrame
-import computability.near_square_root.FixedCandidateArrays
-import computability.near_square_root.ProductReindex
+import Computability.NearSquareRoot.PrecisionPhaseTicket
+import Computability.NearSquareRoot.SynchronizedBoxPhaseRow
+import Computability.NearSquareRoot.FixedLayerFrame
+import Computability.NearSquareRoot.FixedCandidateArrays
+import Computability.NearSquareRoot.ProductReindex
 
 /-! # A diagonal branch of the chronological Fourier-word interpreter
 

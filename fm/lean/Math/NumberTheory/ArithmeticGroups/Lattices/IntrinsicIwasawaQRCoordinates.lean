@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRDiagonalTranslation
-import number_theory.arithmetic_groups.lattices.OperatorQRVal
-import number_theory.arithmetic_groups.lattices.IntrinsicMatrixKANBounds
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRDiagonalTranslation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRVal
+import NumberTheory.ArithmeticGroups.Lattices.IntrinsicMatrixKANBounds
 
 /-! # Intrinsic Iwasawa QR Coordinates -/
 

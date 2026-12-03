@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.MultiscaleSchedule
+import NumberTheory.GaussianMoat.MultiscaleSchedule
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteCurveTangencies
+import Geometry.SurfaceImmersion.Geometry.FiniteCurveTangencies
 
 namespace OAI
 

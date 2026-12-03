@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.NameDifferenceDense
-import computability.degree_rigidity.representation.GroundGenericRequirements
+import Computability.DegreeRigidity.SetModels.NameDifferenceDense
+import Computability.DegreeRigidity.Representation.GroundGenericRequirements
 
 namespace OAI
 

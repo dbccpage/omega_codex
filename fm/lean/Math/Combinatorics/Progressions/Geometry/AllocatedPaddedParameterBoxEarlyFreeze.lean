@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.PreparedFreezingEarlyLogBudget
-import combinatorics.progressions.estimates.AllocatedPaddedRecoveredPreparedFreeze
-import combinatorics.progressions.lattices.LayerSamplerIntegerBox
+import Combinatorics.Progressions.Dynamics.PreparedFreezingEarlyLogBudget
+import Combinatorics.Progressions.Estimates.AllocatedPaddedRecoveredPreparedFreeze
+import Combinatorics.Progressions.Lattices.LayerSamplerIntegerBox
 
 namespace OAI
 

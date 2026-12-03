@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.PrincipalCovers
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Factorization
-import algebraic_geometry.crystalline.cohomology.pd.ThickeningTopology
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.PrincipalCovers
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Factorization
+import AlgebraicGeometry.Crystalline.Cohomology.PD.ThickeningTopology
 
 /-! # Cover Lifting -/
 

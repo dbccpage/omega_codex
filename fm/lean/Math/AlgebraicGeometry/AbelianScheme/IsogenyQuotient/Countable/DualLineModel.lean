@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.DualModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.RecoveredLines
-import algebraic_geometry.abelian_scheme.isogeny_quotient.StagedProductRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.DualModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.RecoveredLines
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.StagedProductRecovery
 
 /-! # Dual Line Model -/
 

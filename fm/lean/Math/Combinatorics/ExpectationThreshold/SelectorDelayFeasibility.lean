@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorDelay
+import Combinatorics.ExpectationThreshold.SelectorDelay
 import Mathlib.Tactic.Ring
 
 namespace OAI

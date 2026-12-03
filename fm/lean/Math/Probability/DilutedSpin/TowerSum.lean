@@ -1,4 +1,4 @@
-import probability.diluted_spin.TowerPadding
+import Probability.DilutedSpin.TowerPadding
 
 namespace OAI
 

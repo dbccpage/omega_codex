@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.EuclideanPrice
+import LinearAlgebra.SpectralBooks.EuclideanPrice
 import Mathlib.Analysis.Normed.Affine.Isometry
 
 /-! # Restricting finite prices to an affine subspace -/

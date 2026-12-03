@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.CircularBoundaryProfiles
-import geometry.surface_immersion.primitive.FrozenCircularData
-import geometry.surface_immersion.primitive.VelocityTurnDominance
+import Geometry.SurfaceImmersion.Primitive.CircularBoundaryProfiles
+import Geometry.SurfaceImmersion.Primitive.FrozenCircularData
+import Geometry.SurfaceImmersion.Primitive.VelocityTurnDominance
 
 namespace OAI
 

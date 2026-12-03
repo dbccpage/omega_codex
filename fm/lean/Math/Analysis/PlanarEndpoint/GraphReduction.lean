@@ -1,7 +1,7 @@
-import analysis.planar_endpoint.Extension
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphSelection
-import analysis.planar_endpoint.GraphTree
+import Analysis.PlanarEndpoint.Extension
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphSelection
+import Analysis.PlanarEndpoint.GraphTree
 
 namespace OAI
 

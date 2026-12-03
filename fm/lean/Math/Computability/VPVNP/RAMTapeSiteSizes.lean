@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeInputParametersWidthCost
+import Computability.VPVNP.RAMTapeInputParametersWidthCost
 
 /-!
 # Preparing the word width and sorting block length after parsing

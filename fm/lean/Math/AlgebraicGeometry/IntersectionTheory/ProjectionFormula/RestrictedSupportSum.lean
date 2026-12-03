@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.RestrictedSupportCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.local.SupportMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RestrictedSupportCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SupportMultiplicity
 
 /-! # Restricted Support Sum -/
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialCommonLists
-import number_theory.dirichlet_l.inversion.InitialCommonRatios
-import number_theory.dirichlet_l.inversion.InitialOverlapIdealFourier
+import NumberTheory.DirichletL.Inversion.InitialCommonLists
+import NumberTheory.DirichletL.Inversion.InitialCommonRatios
+import NumberTheory.DirichletL.Inversion.InitialOverlapIdealFourier
 
 namespace OAI
 

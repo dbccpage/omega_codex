@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalCoefficient
 
 /-! # Generic Coefficient Scalar -/
 

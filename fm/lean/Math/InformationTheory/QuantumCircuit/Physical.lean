@@ -1,5 +1,5 @@
-import information_theory.quantum_circuit.Toffoli
-import information_theory.quantum_circuit.Reflection
+import InformationTheory.QuantumCircuit.Toffoli
+import InformationTheory.QuantumCircuit.Reflection
 
 namespace OAI
 

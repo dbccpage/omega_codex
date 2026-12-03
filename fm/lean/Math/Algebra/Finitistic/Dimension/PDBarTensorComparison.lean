@@ -1,6 +1,6 @@
-import algebra.finitistic.dimension.PDBarQuotientAction
-import algebra.finitistic.dimension.PDBarDetection
-import algebra.finitistic.bar.TensorModel
+import Algebra.Finitistic.Dimension.PDBarQuotientAction
+import Algebra.Finitistic.Dimension.PDBarDetection
+import Algebra.Finitistic.Bar.TensorModel
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import probability.fk_maps.ExcursionGeometry
-import probability.fk_maps.TraceLimit
+import Probability.FKMaps.ExcursionGeometry
+import Probability.FKMaps.TraceLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.ReducedReesComparison
-import algebraic_geometry.resolution.blowups.pointed.EtaleAffineFactorization
-import algebraic_geometry.resolution.blowups.global.EtaleBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.Global.ReducedReesComparison
+import AlgebraicGeometry.Resolution.Blowups.Pointed.EtaleAffineFactorization
+import AlgebraicGeometry.Resolution.Blowups.Global.EtaleBlowupCover
 
 /-! # Reduced Rees Point Cover -/
 

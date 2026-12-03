@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.projective.FormSectionIso
-import algebraic_geometry.crystalline.cohomology.base_affine.OrdinaryFormCoherence
-import number_theory.padic_hodge.geometric_comparison.integral.FormsOpenRestriction
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
-import number_theory.padic_hodge.integral_comparison.affine_open.ModuleGenerators
+import NumberTheory.PadicHodge.IntegralComparison.Projective.FormSectionIso
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OrdinaryFormCoherence
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FormsOpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.ModuleGenerators
 
 /-! # Form Quasicoherence -/
 

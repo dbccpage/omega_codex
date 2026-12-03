@@ -1,8 +1,8 @@
-import representation_theory.theta.adelic.LocalPositionInclusion
-import algebraic_geometry.hodge_conjecture.theta_cycle.SiegelGaussian
-import representation_theory.weil.local.FieldCoordinates
-import representation_theory.weil.local.RealTestSpace
-import representation_theory.theta.adelic.GeometricComparison
+import RepresentationTheory.Theta.Adelic.LocalPositionInclusion
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SiegelGaussian
+import RepresentationTheory.Weil.Local.FieldCoordinates
+import RepresentationTheory.Weil.Local.RealTestSpace
+import RepresentationTheory.Theta.Adelic.GeometricComparison
 
 /-! # Geometric Gaussians -/
 

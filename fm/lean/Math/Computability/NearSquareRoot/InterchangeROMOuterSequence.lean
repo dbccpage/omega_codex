@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRecursionOpen
-import computability.near_square_root.InterchangeROMRoute
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.InterchangeROMRecursionOpen
+import Computability.NearSquareRoot.InterchangeROMRoute
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-! # Composition of native stages under one literal recursive binder -/
 

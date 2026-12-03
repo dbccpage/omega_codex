@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallPartGeometry
+import NumberTheory.CubicMoment.Estimates.SmallPartGeometry
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

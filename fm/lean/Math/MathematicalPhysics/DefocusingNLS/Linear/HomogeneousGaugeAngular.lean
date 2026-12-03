@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGaugeDecay
-import mathematical_physics.defocusing_nls.profile.RadialAngularUpperExclusion
-import mathematical_physics.defocusing_nls.spectrum.SpectralLogGaugeCoefficients
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGaugeDecay
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAngularUpperExclusion
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLogGaugeCoefficients
 
 namespace OAI
 

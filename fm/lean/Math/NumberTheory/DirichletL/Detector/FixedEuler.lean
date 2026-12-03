@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.HighExcludedLocal
-import number_theory.dirichlet_l.hecke.RayFamily
-import number_theory.dirichlet_l.hecke.ModulusRefinement
+import NumberTheory.DirichletL.Detector.HighExcludedLocal
+import NumberTheory.DirichletL.Hecke.RayFamily
+import NumberTheory.DirichletL.Hecke.ModulusRefinement
 
 namespace OAI
 

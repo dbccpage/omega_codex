@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.coordinates.AffinePatchSquares
+import Geometry.IsometricImmersion.Coordinates.AffinePatchSquares
 
 namespace OAI
 

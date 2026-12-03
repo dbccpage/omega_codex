@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TypeIProductFourier
-import number_theory.cubic_moment.estimates.TypeIMixedDyads
-import number_theory.cubic_moment.estimates.GeometricPrimeBins
+import NumberTheory.CubicMoment.Estimates.TypeIProductFourier
+import NumberTheory.CubicMoment.Estimates.TypeIMixedDyads
+import NumberTheory.CubicMoment.Estimates.GeometricPrimeBins
 
 namespace OAI
 

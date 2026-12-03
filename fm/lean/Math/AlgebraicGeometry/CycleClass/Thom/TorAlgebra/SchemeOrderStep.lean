@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.SourceOrderStep
-import algebraic_geometry.cycle_class.thom.affine.PrincipalSchemeOrder
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.SourceOrderStep
+import AlgebraicGeometry.CycleClass.Thom.Affine.PrincipalSchemeOrder
 
 /-! # Scheme Order Step -/
 

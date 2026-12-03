@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.Polynomial
+import InformationTheory.QuantumCircuit.Polynomial
 
 namespace OAI
 

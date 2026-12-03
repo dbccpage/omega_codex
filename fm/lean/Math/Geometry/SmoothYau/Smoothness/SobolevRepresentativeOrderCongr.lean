@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ContinuousSobolevFirstDerivative
+import Geometry.SmoothYau.Smoothness.ContinuousSobolevFirstDerivative
 
 namespace OAI
 

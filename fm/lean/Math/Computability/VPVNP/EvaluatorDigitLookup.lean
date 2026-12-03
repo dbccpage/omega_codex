@@ -1,4 +1,4 @@
-import computability.vpvnp.EvaluatorRadixSpace
+import Computability.VPVNP.EvaluatorRadixSpace
 import Mathlib.Data.List.TakeDrop
 
 /-!

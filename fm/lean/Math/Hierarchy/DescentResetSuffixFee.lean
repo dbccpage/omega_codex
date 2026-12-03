@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStencilPitch
+import Hierarchy.DescentResetStencilPitch
 
 namespace OAI
 /-! # Bit invoice of the physical re-packing and terminal-cell computation -/

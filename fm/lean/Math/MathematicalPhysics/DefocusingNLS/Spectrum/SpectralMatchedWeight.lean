@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralContinuousWeight
-import mathematical_physics.defocusing_nls.profile.RadialProfileSplice
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralContinuousWeight
+import MathematicalPhysics.DefocusingNLS.Profile.RadialProfileSplice
 
 namespace OAI
 

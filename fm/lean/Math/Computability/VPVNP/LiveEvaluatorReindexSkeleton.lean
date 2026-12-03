@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorReindex
-import computability.vpvnp.LiveEvaluatorInitializeStages
+import Computability.VPVNP.LiveEvaluatorReindex
+import Computability.VPVNP.LiveEvaluatorInitializeStages
 
 /-!
 # Writing the zero-exponent evaluator input on the live tape

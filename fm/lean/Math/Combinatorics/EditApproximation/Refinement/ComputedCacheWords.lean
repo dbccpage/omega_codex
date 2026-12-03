@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalCachedWords
-import combinatorics.edit_approximation.refinement.ComputedEarlierInputBudget
+import Combinatorics.EditApproximation.Refinement.PhysicalCachedWords
+import Combinatorics.EditApproximation.Refinement.ComputedEarlierInputBudget
 
 namespace OAI
 

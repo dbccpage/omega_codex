@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.PrimeZetaLogAnalytic
-import number_theory.joint_dickman.analysis.PrimeZetaLogReal
-import number_theory.joint_dickman.analysis.ZetaPoleFactor
+import NumberTheory.JointDickman.Analysis.PrimeZetaLogAnalytic
+import NumberTheory.JointDickman.Analysis.PrimeZetaLogReal
+import NumberTheory.JointDickman.Analysis.ZetaPoleFactor
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 namespace OAI

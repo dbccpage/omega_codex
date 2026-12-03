@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileChildLiteral
-import computability.near_square_root.PhysicalWalshChildAdapter
+import Computability.NearSquareRoot.PhysicalWalshCompileChildLiteral
+import Computability.NearSquareRoot.PhysicalWalshChildAdapter
 
 /-! # Contract of the two concrete recursive row frames -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSuppliedOffsets
+import Computability.BorderVNP.PackedSuppliedOffsets
 
 /-! # The supplied offsets at true crossing ends and grouped ports -/
 

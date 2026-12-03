@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.FieldAutomorphismDescent
-import algebraic_geometry.abelian_moduli.reference_family.CanonicalDualDetection
-import algebraic_geometry.abelian_scheme.tate_comparison.LevelBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FieldAutomorphismDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CanonicalDualDetection
+import AlgebraicGeometry.AbelianScheme.TateComparison.LevelBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Automorphism Descent -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.SublevelClosure
+import Analysis.PDE.Dirichlet.SublevelClosure
 
 open Set Filter
 open scoped Topology

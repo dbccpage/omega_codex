@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSurvivingNative
+import Computability.VPVNP.CompressorSurvivingNative
 
 /-!
 # Address decoding for a surviving-subdivision visit

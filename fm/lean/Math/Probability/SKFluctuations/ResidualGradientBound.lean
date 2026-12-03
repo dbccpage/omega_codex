@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.TransformedDensityShape
+import Probability.SKFluctuations.TransformedDensityShape
 
 namespace OAI
 

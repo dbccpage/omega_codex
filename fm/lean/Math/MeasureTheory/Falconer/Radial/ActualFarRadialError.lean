@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularStationaryRadialError
-import measure_theory.falconer.angular.ActualFarCircleExpansion
+import MeasureTheory.Falconer.Angular.AngularStationaryRadialError
+import MeasureTheory.Falconer.Angular.ActualFarCircleExpansion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterFamily
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterFamily
 
 /-! # Parameter Family Maps -/
 

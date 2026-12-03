@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.BlockLeafCounts
-import measure_theory.falconer.recursion.PrefixMass
+import MeasureTheory.Falconer.Recursion.BlockLeafCounts
+import MeasureTheory.Falconer.Recursion.PrefixMass
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

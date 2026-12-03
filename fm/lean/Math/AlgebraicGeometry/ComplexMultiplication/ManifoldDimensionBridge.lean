@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.BundledAbelianBridge
-import algebraic_geometry.betti.SmoothDimension
-import algebraic_geometry.smooth.Equidimensional
+import AlgebraicGeometry.ComplexMultiplication.BundledAbelianBridge
+import AlgebraicGeometry.Betti.SmoothDimension
+import AlgebraicGeometry.Smooth.Equidimensional
 
 /-! # Manifold Dimension Bridge -/
 

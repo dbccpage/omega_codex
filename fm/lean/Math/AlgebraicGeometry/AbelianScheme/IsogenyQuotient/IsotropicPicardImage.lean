@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsotropicRigidification
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.AbelianImage
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsotropicRigidification
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.AbelianImage
 
 /-! # Isotropic Picard Image -/
 

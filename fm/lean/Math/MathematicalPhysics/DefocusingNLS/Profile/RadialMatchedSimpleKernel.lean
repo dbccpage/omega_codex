@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedKernelLine
-import mathematical_physics.defocusing_nls.spectrum.SpectralSimpleKernelEstimate
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactKernelLift
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedKernelLine
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSimpleKernelEstimate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactKernelLift
 
 namespace OAI
 

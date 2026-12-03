@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactThickenedIndicator
-import geometry.weak_hessian.local_bounds.Domain
-import geometry.weak_hessian.sobolev.CheegerClosedQuadraticEnergy
+import Geometry.WeakHessian.Calculus.CompactThickenedIndicator
+import Geometry.WeakHessian.LocalBounds.Domain
+import Geometry.WeakHessian.Sobolev.CheegerClosedQuadraticEnergy
 
 namespace OAI
 

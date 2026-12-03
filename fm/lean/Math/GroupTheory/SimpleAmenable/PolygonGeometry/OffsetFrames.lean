@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PrimitiveCentralLaws
-import group_theory.simple_amenable.polygon_geometry.CommonTranslatedCopies
-import group_theory.simple_amenable.random_fields.CanonicalPolygonCovariance
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveCentralLaws
+import GroupTheory.SimpleAmenable.PolygonGeometry.CommonTranslatedCopies
+import GroupTheory.SimpleAmenable.RandomFields.CanonicalPolygonCovariance
 
 namespace OAI
 

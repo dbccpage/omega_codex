@@ -1,4 +1,4 @@
-import probability.sle.mass.CanonicalMassConstruction
+import Probability.SLE.Mass.CanonicalMassConstruction
 
 namespace OAI
 

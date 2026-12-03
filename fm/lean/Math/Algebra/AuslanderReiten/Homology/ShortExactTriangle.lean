@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.MappingConeCokernel
-import algebra.auslander_reiten.coordinates.CochainStableComparison
+import Algebra.AuslanderReiten.Cones.MappingConeCokernel
+import Algebra.AuslanderReiten.Coordinates.CochainStableComparison
 import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
 
 namespace OAI

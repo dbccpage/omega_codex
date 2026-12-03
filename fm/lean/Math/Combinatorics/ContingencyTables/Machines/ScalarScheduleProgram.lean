@@ -1,5 +1,5 @@
-import combinatorics.matching_count.machines.TreeFastLookup
-import combinatorics.matching_count.complexity.TreePolynomialDivision
+import Combinatorics.MatchingCount.Machines.TreeFastLookup
+import Combinatorics.MatchingCount.Complexity.TreePolynomialDivision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.SmoothTopology
+import RepresentationTheory.VertexAlgebra.SmoothTopology
 
 namespace OAI
 

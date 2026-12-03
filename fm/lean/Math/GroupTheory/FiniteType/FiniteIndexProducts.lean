@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.EquivariantOrderChains
+import GroupTheory.FiniteType.EquivariantOrderChains
 
 namespace OAI
 

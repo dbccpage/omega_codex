@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.UniversalCoefficient
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Singular Finiteness Of -/

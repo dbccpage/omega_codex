@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.segment.Short
+import Geometry.Convex.GeneralMahler.Segment.Short
 
 namespace OAI
 /-! Uniform endpoint and mean estimates for larger widths. -/

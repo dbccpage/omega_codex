@@ -1,6 +1,6 @@
-import computability.vpvnp.HardnessWeights
-import computability.vpvnp.ParseEventWeights
-import computability.vpvnp.ParseTreeBits
+import Computability.VPVNP.HardnessWeights
+import Computability.VPVNP.ParseEventWeights
+import Computability.VPVNP.ParseTreeBits
 
 /-! # Weighted CNF for a grammar state
 

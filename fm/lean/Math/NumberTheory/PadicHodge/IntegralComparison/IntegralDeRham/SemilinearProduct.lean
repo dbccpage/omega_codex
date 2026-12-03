@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.DeRhamWedge
-import algebraic_geometry.crystalline.cohomology.DeRhamSemilinearA
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.DeRhamWedge
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamSemilinearA
 
 /-! # Semilinear Product -/
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnReplayed
-import hierarchy.ProtocolRAMDateSpillZero
-import hierarchy.ProtocolRAMRowText
+import Hierarchy.ProtocolRAMTurnReplayed
+import Hierarchy.ProtocolRAMDateSpillZero
+import Hierarchy.ProtocolRAMRowText
 
 namespace OAI
 /-! # Widths and cumulative edge loads of one actual dated spill -/

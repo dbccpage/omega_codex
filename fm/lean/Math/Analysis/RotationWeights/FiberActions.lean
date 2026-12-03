@@ -1,4 +1,4 @@
-import analysis.rotation_weights.TensorBasis
+import Analysis.RotationWeights.TensorBasis
 
 namespace OAI
 

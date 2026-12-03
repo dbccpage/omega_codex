@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchNonsingularFiber
-import computability.border_vnp.BranchPoleEliminant
-import computability.border_vnp.BranchPoleRatio
+import Computability.BorderVNP.BranchNonsingularFiber
+import Computability.BorderVNP.BranchPoleEliminant
+import Computability.BorderVNP.BranchPoleRatio
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # A bounded eliminant for a rational function on a finite parameter fiber

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.FixedChartSeedSupport
+import Geometry.NodalSets.Charts.FixedChartSeedSupport
 
 namespace OAI
 

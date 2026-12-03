@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RectangularRowNorm
-import analysis.kadison_kastler.FiniteRowAverages
+import Analysis.KadisonKastler.RectangularRowNorm
+import Analysis.KadisonKastler.FiniteRowAverages
 
 namespace OAI
 

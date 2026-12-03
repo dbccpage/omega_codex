@@ -1,4 +1,4 @@
-import hierarchy.ProbeStagePorts
+import Hierarchy.ProbeStagePorts
 
 namespace OAI
 /-! # Exact lengths of the dyadic subdivision of a permutation -/

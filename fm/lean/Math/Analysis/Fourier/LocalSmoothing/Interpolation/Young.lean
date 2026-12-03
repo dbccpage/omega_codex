@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.interpolation.Wave
-import analysis.fourier.local_smoothing.interpolation.Product
-import analysis.fourier.wave_packets.half.wave.NormalizedKernel
+import Analysis.Fourier.LocalSmoothing.Interpolation.Wave
+import Analysis.Fourier.LocalSmoothing.Interpolation.Product
+import Analysis.Fourier.WavePackets.Half.Wave.NormalizedKernel
 
 open OAI.Analysis.Fourier.Wave
 

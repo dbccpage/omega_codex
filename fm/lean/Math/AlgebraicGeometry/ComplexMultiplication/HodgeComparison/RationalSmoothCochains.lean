@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCochainNaturality
-import algebraic_geometry.complex_multiplication.hodge_comparison.ZeroCocycles
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCochainNaturality
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ZeroCocycles
 
 /-! # Rational Smooth Cochains -/
 

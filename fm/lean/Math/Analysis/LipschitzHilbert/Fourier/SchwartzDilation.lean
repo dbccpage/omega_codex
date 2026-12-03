@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.ScaledPlanarPacket
+import Analysis.LipschitzHilbert.Packets.ScaledPlanarPacket
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 namespace OAI

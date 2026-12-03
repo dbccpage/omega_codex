@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSelectedRouteTable
-import computability.border_vnp.DiagonalCubePublicationRoom
-import computability.border_vnp.DiagonalExternalSewScale
-import computability.border_vnp.PackedDirectoryBits
-import computability.border_vnp.PackedTerminalShape
+import Computability.BorderVNP.DiagonalSelectedRouteTable
+import Computability.BorderVNP.DiagonalCubePublicationRoom
+import Computability.BorderVNP.DiagonalExternalSewScale
+import Computability.BorderVNP.PackedDirectoryBits
+import Computability.BorderVNP.PackedTerminalShape
 
 /-! # Physical counts of the signed label and demand scheduler -/
 

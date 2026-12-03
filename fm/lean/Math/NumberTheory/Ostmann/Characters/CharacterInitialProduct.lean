@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterTargetCenters
-import number_theory.ostmann.construction.InitialAtomGuards
-import number_theory.ostmann.arithmetic.AtomIntervalRanges
+import NumberTheory.Ostmann.Characters.CharacterTargetCenters
+import NumberTheory.Ostmann.Construction.InitialAtomGuards
+import NumberTheory.Ostmann.Arithmetic.AtomIntervalRanges
 
 namespace OAI
 

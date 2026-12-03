@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.SmithSpecialRankTwo
-import geometry.heilbronn_triangle.AuxiliarySamplingLaw
+import Geometry.HeilbronnTriangle.SmithSpecialRankTwo
+import Geometry.HeilbronnTriangle.AuxiliarySamplingLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.VelocityNormalEstimates
+import Geometry.SurfaceImmersion.Primitive.VelocityNormalEstimates
 
 namespace OAI
 

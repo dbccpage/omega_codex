@@ -1,6 +1,6 @@
-import computability.vpvnp.FixedProgramTailOrder
-import computability.vpvnp.LiveCertificateAssembly
-import computability.vpvnp.LiveFirstTailPhysicalCount
+import Computability.VPVNP.FixedProgramTailOrder
+import Computability.VPVNP.LiveCertificateAssembly
+import Computability.VPVNP.LiveFirstTailPhysicalCount
 
 /-!
 # The fixed diagonal program's native initialization function

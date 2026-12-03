@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldFiniteRecursion
+import Probability.InvariantIsing.Fields.FieldFiniteRecursion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.NtLayer
-import geometry.convex.general_mahler.ProfileGrowth
+import Geometry.Convex.GeneralMahler.NtLayer
+import Geometry.Convex.GeneralMahler.ProfileGrowth
 
 namespace OAI
 /-! Combine the log-gains of the two matrices. -/

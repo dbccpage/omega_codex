@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.pointed.EtaleAffineFactorization
-import algebraic_geometry.resolution.blowups.pointed.FlatContainment
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
-import algebraic_geometry.resolution.blowups.affine.KernelOrderEquiv
+import AlgebraicGeometry.Resolution.Blowups.Pointed.EtaleAffineFactorization
+import AlgebraicGeometry.Resolution.Blowups.Pointed.FlatContainment
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelOrderEquiv
 
 /-! # Etale Ideal Sheaf Containment -/
 

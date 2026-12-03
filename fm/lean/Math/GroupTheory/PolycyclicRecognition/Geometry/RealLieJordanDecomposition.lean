@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RealJordanLieFactor
-import group_theory.polycyclic_recognition.geometry.InvertibleJordanDecomposition
+import GroupTheory.PolycyclicRecognition.Geometry.RealJordanLieFactor
+import GroupTheory.PolycyclicRecognition.Geometry.InvertibleJordanDecomposition
 import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 
 namespace OAI

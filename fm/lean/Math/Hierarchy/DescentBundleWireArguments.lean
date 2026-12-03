@@ -1,4 +1,4 @@
-import hierarchy.DescentBundleTerminal
+import Hierarchy.DescentBundleTerminal
 
 namespace OAI
 /-! # Incident cable references at flattened bundle operands -/

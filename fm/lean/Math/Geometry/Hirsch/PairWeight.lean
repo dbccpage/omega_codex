@@ -1,4 +1,4 @@
-import geometry.hirsch.CutOrder
+import Geometry.Hirsch.CutOrder
 
 noncomputable section
 

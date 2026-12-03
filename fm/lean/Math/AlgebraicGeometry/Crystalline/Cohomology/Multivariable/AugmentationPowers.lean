@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.GeneralPowers
-import algebraic_geometry.crystalline.cohomology.multivariable.Reduction
-import algebraic_geometry.crystalline.cohomology.AugmentationCoefficient
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.GeneralPowers
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Reduction
+import AlgebraicGeometry.Crystalline.Cohomology.AugmentationCoefficient
 
 /-! # Augmentation Powers -/
 

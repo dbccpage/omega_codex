@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandRootPull
-import hierarchy.DescentResetRootAllocator
-import hierarchy.DescentRotorWindowArchive
+import Hierarchy.DescentOperandRootPull
+import Hierarchy.DescentResetRootAllocator
+import Hierarchy.DescentRotorWindowArchive
 
 namespace OAI
 /-! # Both original root-operand banks on one dated reset tape -/

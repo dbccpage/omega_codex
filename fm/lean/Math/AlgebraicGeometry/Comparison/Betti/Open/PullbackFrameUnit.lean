@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.open.PullbackNormalization
+import AlgebraicGeometry.Comparison.Betti.Open.PullbackNormalization
 
 /-! # Pullback Frame Unit -/
 

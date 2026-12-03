@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealEulerSeries
+import NumberTheory.CubicMoment.Estimates.IdealEulerSeries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.mahler.ChartExtension
-import analysis.mahler.RegularStokesAssembly
+import Analysis.Mahler.ChartExtension
+import Analysis.Mahler.RegularStokesAssembly
 
 namespace OAI
 

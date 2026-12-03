@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.diagonal.Inner
-import algebraic_geometry.cycle_class.thom.open.CycleSingleThom
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.Inner
+import AlgebraicGeometry.CycleClass.Thom.Open.CycleSingleThom
 
 /-! # Gysin -/
 

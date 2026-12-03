@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeFallbackShapes
-import hierarchy.DescentIssuedFallbackOrdinal
+import Hierarchy.DescentNativeFallbackShapes
+import Hierarchy.DescentIssuedFallbackOrdinal
 
 namespace OAI
 /-! # Real book heights and bit ordinals on the selected reset frame -/

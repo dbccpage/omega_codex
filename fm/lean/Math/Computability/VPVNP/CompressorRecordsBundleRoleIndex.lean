@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsBundleKeys
-import computability.vpvnp.CompressorSlotOwnerDecode
+import Computability.VPVNP.CompressorRecordsBundleKeys
+import Computability.VPVNP.CompressorSlotOwnerDecode
 
 /-!
 # Converting the old source-port order to the role-record order

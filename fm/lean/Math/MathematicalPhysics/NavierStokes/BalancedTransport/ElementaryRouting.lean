@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.Routing
-import mathematical_physics.navier_stokes.balanced_transport.ElementaryParking
+import MathematicalPhysics.NavierStokes.BalancedTransport.Routing
+import MathematicalPhysics.NavierStokes.BalancedTransport.ElementaryParking
 
 namespace OAI
 

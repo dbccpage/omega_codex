@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.ProductChart
-import algebraic_geometry.divisors.line_bundles.affine.SpaceChartBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Open.ProductChart
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SpaceChartBaseChange
 
 /-! # Open Product Chart -/
 

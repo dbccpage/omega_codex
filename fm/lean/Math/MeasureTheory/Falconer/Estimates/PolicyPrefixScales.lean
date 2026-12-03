@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.PolicyJetData
-import measure_theory.falconer.recursion.PrefixPolicyGeometry
+import MeasureTheory.Falconer.Fourier.PolicyJetData
+import MeasureTheory.Falconer.Recursion.PrefixPolicyGeometry
 
 namespace OAI
 

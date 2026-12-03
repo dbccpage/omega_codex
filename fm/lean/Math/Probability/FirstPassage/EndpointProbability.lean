@@ -1,5 +1,5 @@
-import probability.first_passage.EndpointEvents
-import probability.first_passage.RareFast
+import Probability.FirstPassage.EndpointEvents
+import Probability.FirstPassage.RareFast
 
 namespace OAI
 

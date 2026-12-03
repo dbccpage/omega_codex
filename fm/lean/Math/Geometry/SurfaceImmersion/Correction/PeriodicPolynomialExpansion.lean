@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PeriodicTriangularRecursion
-import geometry.surface_immersion.correction.FiniteMetricPolynomial
+import Geometry.SurfaceImmersion.Primitive.PeriodicTriangularRecursion
+import Geometry.SurfaceImmersion.Correction.FiniteMetricPolynomial
 
 namespace OAI
 

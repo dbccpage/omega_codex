@@ -1,5 +1,5 @@
-import analysis.pureness.completion.ClosedStarIdealQuotientCStar
-import analysis.tracial_splitting.SimpleIdeals
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientCStar
+import Analysis.TracialSplitting.SimpleIdeals
 import Mathlib.Order.Zorn
 
 namespace OAI

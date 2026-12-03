@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
 
 /-! # Projective Rational Betti Iso -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CoordinateSupNorm
-import combinatorics.progressions.nilpotent.BCHConjugationLinear
+import Combinatorics.Progressions.Geometry.CoordinateSupNorm
+import Combinatorics.Progressions.Nilpotent.BCHConjugationLinear
 
 namespace OAI
 

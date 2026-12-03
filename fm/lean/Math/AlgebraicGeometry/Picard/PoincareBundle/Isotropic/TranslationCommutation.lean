@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.OriginRatios
-import algebraic_geometry.picard.poincare_bundle.isotropic.SubgroupFiberCommutativity
-import algebraic_geometry.picard.poincare_bundle.EqualOriginRatiosCommutation
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.OriginRatios
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.SubgroupFiberCommutativity
+import AlgebraicGeometry.Picard.PoincareBundle.EqualOriginRatiosCommutation
 
 /-! # Translation Commutation -/
 

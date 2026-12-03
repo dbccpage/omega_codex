@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.KahlerEnergyChain
-import geometry.prescribed_ricci.KaehlerTrace
+import Geometry.PrescribedRicci.KahlerEnergyChain
+import Geometry.PrescribedRicci.KaehlerTrace
 
 namespace OAI
 

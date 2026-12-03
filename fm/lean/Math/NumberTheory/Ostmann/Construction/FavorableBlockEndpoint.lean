@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FavorableGiantCutoff
-import number_theory.ostmann.construction.OneSidedDecayBudget
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Construction.FavorableGiantCutoff
+import NumberTheory.Ostmann.Construction.OneSidedDecayBudget
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

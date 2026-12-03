@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescriptionActions
-import algebraic_geometry.pel_moduli.cm_points.BlockRetraction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescriptionActions
+import AlgebraicGeometry.PELModuli.CMPoints.BlockRetraction
 
 /-! # Canonical Sheaf Block Retraction -/
 

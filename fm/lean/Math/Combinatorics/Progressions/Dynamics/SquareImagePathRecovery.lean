@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PrescribedSquareImagePartition
+import Combinatorics.Progressions.Estimates.PrescribedSquareImagePartition
 
 namespace OAI
 

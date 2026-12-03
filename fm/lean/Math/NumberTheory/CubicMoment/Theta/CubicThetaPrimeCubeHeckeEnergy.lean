@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHeckeRegularity
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHeckeRegularity
 
 namespace OAI
 

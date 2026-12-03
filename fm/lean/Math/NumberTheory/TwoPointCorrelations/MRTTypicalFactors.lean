@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTRamareIdentity
-import number_theory.two_point_correlations.MRTEulerProducts
+import NumberTheory.TwoPointCorrelations.MRTRamareIdentity
+import NumberTheory.TwoPointCorrelations.MRTEulerProducts
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

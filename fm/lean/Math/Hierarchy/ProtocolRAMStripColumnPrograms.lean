@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMStoredStageColumns
-import hierarchy.ProtocolRAMCoreEdgeLookup
-import hierarchy.ProtocolRAMCatalogueEdgeID
-import hierarchy.ProbeShapeMenus
-import hierarchy.ProbePayloadPlacement
-import hierarchy.ProbeChainPlacement
+import Hierarchy.ProtocolRAMStoredStageColumns
+import Hierarchy.ProtocolRAMCoreEdgeLookup
+import Hierarchy.ProtocolRAMCatalogueEdgeID
+import Hierarchy.ProbeShapeMenus
+import Hierarchy.ProbePayloadPlacement
+import Hierarchy.ProbeChainPlacement
 
 namespace OAI
 /-! # Physical programs and column readbacks for outer and purchased strip ports -/

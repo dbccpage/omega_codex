@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.FunctorFiniteBiproducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.FunctorFiniteCoproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.FunctorFiniteBiproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.FunctorFiniteCoproducts
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Functor Biproduct Dimension -/

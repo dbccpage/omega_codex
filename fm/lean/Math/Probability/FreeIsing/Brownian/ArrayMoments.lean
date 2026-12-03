@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayObservation
-import probability.free_ising.stochastic.SimpleIntegralIsometry
+import Probability.FreeIsing.Brownian.ArrayObservation
+import Probability.FreeIsing.Stochastic.SimpleIntegralIsometry
 
 namespace OAI
 

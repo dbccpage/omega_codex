@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.GroupRigidity
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardPullback
 
 /-! # Dual Maps -/
 

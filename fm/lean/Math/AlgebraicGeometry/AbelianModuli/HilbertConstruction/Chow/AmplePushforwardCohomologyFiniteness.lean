@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.AmplePushforwardAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.FinitenessProperty
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.AmplePowerSectionsFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.AmplePushforwardAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.FinitenessProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.AmplePowerSectionsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsPushforward
 
 /-! # Ample Pushforward Cohomology Finiteness -/
 

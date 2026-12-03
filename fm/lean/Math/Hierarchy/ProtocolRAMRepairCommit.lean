@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMRepairHistogram
-import hierarchy.ProtocolRAMAttemptGate
-import hierarchy.ProtocolRAMSignedStock
+import Hierarchy.ProtocolRAMRepairHistogram
+import Hierarchy.ProtocolRAMAttemptGate
+import Hierarchy.ProtocolRAMSignedStock
 
 namespace OAI
 /-! # One authoritative commodity bank after a simultaneous repair or acquisition -/

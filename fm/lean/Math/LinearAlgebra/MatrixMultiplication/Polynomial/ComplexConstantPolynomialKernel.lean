@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialLocalConstruction
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialLocalConstruction
 
 namespace OAI
 

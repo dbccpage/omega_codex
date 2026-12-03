@@ -1,8 +1,8 @@
-import category_theory.thomason.chains.SimplexChainHeight
-import category_theory.thomason.gray.CylinderAssembly
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
-import category_theory.thomason.strict.StrictIsomorphisms
-import category_theory.thomason.strict.UnderlyingCategory
+import CategoryTheory.Thomason.Chains.SimplexChainHeight
+import CategoryTheory.Thomason.Gray.CylinderAssembly
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
 import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
 import Mathlib.Data.Finset.Sort
 import Mathlib.Order.NonemptyFiniteChains

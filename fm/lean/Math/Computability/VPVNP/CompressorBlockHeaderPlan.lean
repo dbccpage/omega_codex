@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorDescriptorScalars
-import computability.vpvnp.CompressorDescriptorHeads
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorDescriptorScalars
+import Computability.VPVNP.CompressorDescriptorHeads
 
 /-!
 # Initial and per-substep header visits

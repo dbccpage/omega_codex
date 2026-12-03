@@ -1,6 +1,6 @@
-import computability.depth_three.TapeInputGuardLength
-import computability.depth_three.TapeUnaryCompare
-import computability.depth_three.LanguageParser
+import Computability.DepthThree.TapeInputGuardLength
+import Computability.DepthThree.TapeUnaryCompare
+import Computability.DepthThree.LanguageParser
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Tactic.Linarith
 

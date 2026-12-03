@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBatchDecode
-import computability.near_square_root.SynchronizedBatchPhases
+import Computability.NearSquareRoot.SynchronizedBatchDecode
+import Computability.NearSquareRoot.SynchronizedBatchPhases
 
 /-! # Reading phase coefficients from actual emitted slot descriptors -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.LatticeEigenline
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.LatticeEigenline
 
 /-! # Schur -/
 

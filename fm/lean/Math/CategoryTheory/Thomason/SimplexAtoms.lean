@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.Linearization
+import CategoryTheory.Thomason.Linearization
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.infinite_matroid.Partitional
-import combinatorics.infinite_matroid.IntersectionReduction
-import combinatorics.infinite_matroid.SeparateCounterexamples
-import combinatorics.infinite_matroid.Main
+import Combinatorics.InfiniteMatroid.Partitional
+import Combinatorics.InfiniteMatroid.IntersectionReduction
+import Combinatorics.InfiniteMatroid.SeparateCounterexamples
+import Combinatorics.InfiniteMatroid.Main
 
 namespace OAI
 

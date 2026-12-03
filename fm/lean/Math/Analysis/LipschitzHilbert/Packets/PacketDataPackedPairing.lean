@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataVectorEnvelope
-import analysis.lipschitz_hilbert.trees.SourceWeightedPairing
+import Analysis.LipschitzHilbert.Packets.PacketDataVectorEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceWeightedPairing
 
 namespace OAI
 

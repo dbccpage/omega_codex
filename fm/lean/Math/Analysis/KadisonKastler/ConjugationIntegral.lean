@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GaussianStateAverage
+import Analysis.KadisonKastler.GaussianStateAverage
 
 namespace OAI
 

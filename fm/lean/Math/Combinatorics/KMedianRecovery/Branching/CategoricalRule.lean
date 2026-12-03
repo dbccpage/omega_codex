@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.UniformBits
+import Combinatorics.KMedianRecovery.Encoding.UniformBits
 
 namespace OAI
 

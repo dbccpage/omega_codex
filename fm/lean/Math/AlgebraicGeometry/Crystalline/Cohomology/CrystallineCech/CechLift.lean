@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.Gluing
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.Gluing
 
 /-! # Cech Lift -/
 

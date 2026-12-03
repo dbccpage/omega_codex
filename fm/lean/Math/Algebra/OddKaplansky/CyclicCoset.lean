@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.NilpotentBasis
+import Algebra.OddKaplansky.NilpotentBasis
 
 namespace OAI
 

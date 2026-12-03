@@ -1,5 +1,5 @@
-import geometry.ruled_covering.PlanarIntegration
-import geometry.ruled_covering.SingularBounds
+import Geometry.RuledCovering.PlanarIntegration
+import Geometry.RuledCovering.SingularBounds
 
 namespace OAI
 

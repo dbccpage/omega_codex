@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.Swap
-import combinatorics.ramsey_five.entropy.HistoryCylinder
+import Combinatorics.RamseyFive.Decoding.Swap
+import Combinatorics.RamseyFive.Entropy.HistoryCylinder
 
 namespace OAI
 

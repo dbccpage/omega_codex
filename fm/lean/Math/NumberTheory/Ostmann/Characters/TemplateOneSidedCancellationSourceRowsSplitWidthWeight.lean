@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourceRowsSplitWidth
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourceRowsSplitWidth
 
 namespace OAI
 

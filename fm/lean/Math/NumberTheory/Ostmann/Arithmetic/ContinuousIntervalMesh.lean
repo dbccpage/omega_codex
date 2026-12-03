@@ -1,5 +1,5 @@
 import Mathlib.Topology.UniformSpace.HeineCantor
-import number_theory.ostmann.arithmetic.PrimePartitionVariation
+import NumberTheory.Ostmann.Arithmetic.PrimePartitionVariation
 
 namespace OAI
 

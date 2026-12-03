@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.BridgeScaleTail
+import Analysis.HardSphere.Thermodynamics.BridgeScaleTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.sphere_isometry.UltraSphere
-import analysis.sphere_isometry.DefectSequence
-import analysis.sphere_isometry.SphereCompletion
+import Analysis.SphereIsometry.UltraSphere
+import Analysis.SphereIsometry.DefectSequence
+import Analysis.SphereIsometry.SphereCompletion
 
 namespace OAI
 

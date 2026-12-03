@@ -1,5 +1,5 @@
-import hierarchy.DescentCanonicalScalars
-import hierarchy.DescentOrderedExceptionalRouter
+import Hierarchy.DescentCanonicalScalars
+import Hierarchy.DescentOrderedExceptionalRouter
 
 namespace OAI
 /-! # Actual ordered bit pairs at the vertices of the exceptional reset trees -/

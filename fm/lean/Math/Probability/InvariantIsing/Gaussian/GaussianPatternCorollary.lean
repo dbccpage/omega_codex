@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianPatternGroundLimit
-import probability.invariant_ising.gaussian.GaussianPatternNorms
-import probability.invariant_ising.pressure.RandomSqrtLimit
+import Probability.InvariantIsing.Gaussian.GaussianPatternGroundLimit
+import Probability.InvariantIsing.Gaussian.GaussianPatternNorms
+import Probability.InvariantIsing.Pressure.RandomSqrtLimit
 
 namespace OAI
 

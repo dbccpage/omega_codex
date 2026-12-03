@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Product
-import number_theory.padic_hodge.integral_comparison.crystalline.CoefficientPairing
-import number_theory.padic_hodge.integral_comparison.sheafified.BilinearPairing
-import number_theory.padic_hodge.integral_comparison.module.SheafTensor
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Product
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CoefficientPairing
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.BilinearPairing
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafTensor
 
 /-! # Sheaf Product -/
 

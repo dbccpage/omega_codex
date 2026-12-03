@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.ConeRadialCap
-import geometry.perimeter.regularity.GeoComposition
+import Geometry.Perimeter.Regularity.ConeRadialCap
+import Geometry.Perimeter.Regularity.GeoComposition
 
 namespace OAI
 

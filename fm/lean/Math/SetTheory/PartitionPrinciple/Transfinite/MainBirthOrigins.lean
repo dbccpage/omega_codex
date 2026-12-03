@@ -1,5 +1,5 @@
 import Mathlib.Data.Prod.Lex
-import set_theory.partition_principle.geometry.MainRectangles
+import SetTheory.PartitionPrinciple.Geometry.MainRectangles
 
 namespace OAI
 

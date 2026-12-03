@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CornerSymmetrization
-import analysis.commutator.FreeNormalizer
-import analysis.commutator.MatrixCompactGroup
+import Analysis.Commutator.CornerSymmetrization
+import Analysis.Commutator.FreeNormalizer
+import Analysis.Commutator.MatrixCompactGroup
 
 namespace OAI
 

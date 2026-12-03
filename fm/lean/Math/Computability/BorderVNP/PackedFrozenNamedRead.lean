@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenFormats
-import computability.border_vnp.PackedInheritedNamedWidthRead
+import Computability.BorderVNP.PackedFrozenFormats
+import Computability.BorderVNP.PackedInheritedNamedWidthRead
 
 /-! # Geometry, both width fields and immutable record image of an attained named node -/
 

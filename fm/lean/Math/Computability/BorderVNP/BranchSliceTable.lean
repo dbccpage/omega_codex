@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchSlice
-import computability.vpvnp.GrammarLabels
+import Computability.BorderVNP.BranchSlice
+import Computability.VPVNP.GrammarLabels
 
 /-! # Evaluating a weighted branch slice by a shared parse table
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszVinogradovMoment
-import number_theory.two_point.halasz.HalaszWindowOverlap
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovMoment
+import NumberTheory.TwoPoint.Halasz.HalaszWindowOverlap
 
 namespace OAI
 

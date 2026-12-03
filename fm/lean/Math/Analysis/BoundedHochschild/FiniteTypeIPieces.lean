@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.HomogeneousCornerTransport
-import analysis.bounded_hochschild.FiniteTracialDecomposition
+import Analysis.BoundedHochschild.HomogeneousCornerTransport
+import Analysis.BoundedHochschild.FiniteTracialDecomposition
 
 namespace OAI
 

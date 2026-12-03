@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Perturbation
+import Combinatorics.HalvingLines.Perturbation
 
 namespace OAI
 

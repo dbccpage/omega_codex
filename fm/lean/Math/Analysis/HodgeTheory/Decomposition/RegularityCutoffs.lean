@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.GardingExtension
-import algebraic_geometry.complex_multiplication.hodge_comparison.NestedCutoffExistence
-import analysis.hodge_theory.decomposition.ChartCoefficientFaithful
+import Analysis.HodgeTheory.Decomposition.GardingExtension
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NestedCutoffExistence
+import Analysis.HodgeTheory.Decomposition.ChartCoefficientFaithful
 
 /-! # Regularity Cutoffs -/
 

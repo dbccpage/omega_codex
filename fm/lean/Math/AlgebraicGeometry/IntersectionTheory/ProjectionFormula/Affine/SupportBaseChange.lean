@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.SupportStalk
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
 
 /-! # Support Base Change -/
 

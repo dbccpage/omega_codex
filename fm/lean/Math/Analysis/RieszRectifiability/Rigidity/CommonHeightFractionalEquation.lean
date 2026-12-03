@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.IntrinsicHeightData
-import analysis.riesz_rectifiability.kernel.LocalHeightData
-import analysis.riesz_rectifiability.limits.IntrinsicCompactEquation
-import analysis.riesz_rectifiability.rigidity.FractionalEquationFromRealPairing
+import Analysis.RieszRectifiability.Kernel.IntrinsicHeightData
+import Analysis.RieszRectifiability.Kernel.LocalHeightData
+import Analysis.RieszRectifiability.Limits.IntrinsicCompactEquation
+import Analysis.RieszRectifiability.Rigidity.FractionalEquationFromRealPairing
 
 namespace OAI
 

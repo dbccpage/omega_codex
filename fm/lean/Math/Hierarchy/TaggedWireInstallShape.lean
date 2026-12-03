@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoutedPackets
-import hierarchy.TaggedWireCoreMatrix
+import Hierarchy.TaggedWireRoutedPackets
+import Hierarchy.TaggedWireCoreMatrix
 
 namespace OAI
 /-! # Projection of the physical per-ball installations onto the two native banks -/

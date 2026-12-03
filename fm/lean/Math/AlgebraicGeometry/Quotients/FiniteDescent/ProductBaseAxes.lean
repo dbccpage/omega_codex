@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProductBaseLift
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductBaseLift
 
 /-! # Product Base Axes -/
 

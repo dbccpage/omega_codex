@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowGaussEnergy
+import NumberTheory.DirichletL.Detector.LowGaussEnergy
 
 namespace OAI
 

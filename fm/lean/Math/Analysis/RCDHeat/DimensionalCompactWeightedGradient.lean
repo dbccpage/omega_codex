@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.GeometricSlopeOptimization
+import Analysis.RCDHeat.GeometricSlopeOptimization
 
 namespace OAI
 

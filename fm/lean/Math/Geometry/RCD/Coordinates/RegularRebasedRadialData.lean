@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularLinearRadialData
-import geometry.rcd.coordinates.RegularPairFrames
-import geometry.rcd.coordinates.CommonFrameRadialFits
+import Geometry.RCD.Coordinates.RegularLinearRadialData
+import Geometry.RCD.Coordinates.RegularPairFrames
+import Geometry.RCD.Coordinates.CommonFrameRadialFits
 
 namespace OAI
 

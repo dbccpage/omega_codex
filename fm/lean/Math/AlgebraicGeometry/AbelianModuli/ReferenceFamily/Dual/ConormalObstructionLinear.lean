@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ConormalClassAddition
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.RegularScalars
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassScalars
-import algebraic_geometry.abelian_moduli.reference_family.StructureComplexScalars
-import algebraic_geometry.abelian_moduli.reference_family.dual.ConormalSheafClassCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ConormalClassAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.RegularScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureComplexScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ConormalSheafClassCriterion
 
 /-! # Conormal Obstruction Linear -/
 

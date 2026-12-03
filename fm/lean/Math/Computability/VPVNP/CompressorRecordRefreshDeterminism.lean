@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRefreshBuild
+import Computability.VPVNP.CompressorRecordRefreshBuild
 
 /-!
 # Uniqueness of a native degree-refresh execution

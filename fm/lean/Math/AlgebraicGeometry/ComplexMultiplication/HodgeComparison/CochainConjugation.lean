@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Formulas
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.Formulas
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 import Mathlib.Basic.Complex.Basic
 
 /-! # Cochain Conjugation -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevCoordinateFTC
+import Analysis.CircleDomains.Sobolev.SobolevCoordinateFTC
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 
 namespace OAI

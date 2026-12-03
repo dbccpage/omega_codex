@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularRebasedRadialData
-import geometry.rcd.coordinates.RestrictedCommutatorFit
+import Geometry.RCD.Coordinates.RegularRebasedRadialData
+import Geometry.RCD.Coordinates.RestrictedCommutatorFit
 
 namespace OAI
 

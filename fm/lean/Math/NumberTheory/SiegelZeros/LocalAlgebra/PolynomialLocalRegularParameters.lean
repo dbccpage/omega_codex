@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.RingTheory.Jacobson.Ring
 import Mathlib.RingTheory.KrullDimension.Polynomial
-import number_theory.siegel_zeros.selection.CoordinateBasisSplitting
+import NumberTheory.SiegelZeros.Selection.CoordinateBasisSplitting
 
 namespace OAI
 

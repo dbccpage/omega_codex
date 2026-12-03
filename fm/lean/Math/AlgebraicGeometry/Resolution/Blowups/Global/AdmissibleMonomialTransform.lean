@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.integral.CenterIncidence
-import algebraic_geometry.resolution.blowups.PrimeCenterBoundaryIncidence
-import algebraic_geometry.resolution.blowups.global.CanonicalBoundaryAtlas
-import algebraic_geometry.resolution.blowups.boundary.MonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.Integral.CenterIncidence
+import AlgebraicGeometry.Resolution.Blowups.PrimeCenterBoundaryIncidence
+import AlgebraicGeometry.Resolution.Blowups.Global.CanonicalBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialTransform
 
 /-! # Admissible Monomial Transform -/
 

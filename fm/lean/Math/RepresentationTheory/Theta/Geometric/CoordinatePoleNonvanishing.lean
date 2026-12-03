@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.SectionFrameNonvanishing
+import RepresentationTheory.Theta.Geometric.SectionFrameNonvanishing
 
 /-! # Coordinate Pole Nonvanishing -/
 

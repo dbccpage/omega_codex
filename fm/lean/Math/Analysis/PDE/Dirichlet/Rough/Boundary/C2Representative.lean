@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.periodic.extension.Holder
-import analysis.pde.dirichlet.closed.C2Regularity
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Holder
+import Analysis.PDE.Dirichlet.Closed.C2Regularity
 
 noncomputable section
 open Set Module

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.MapChainsEquivSimplexAll
+import Geometry.Borsuk.Simplicial.MapChainsEquivSimplexAll
 
 namespace OAI
 

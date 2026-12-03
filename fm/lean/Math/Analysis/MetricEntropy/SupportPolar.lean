@@ -1,4 +1,4 @@
-import analysis.metric_entropy.Basic
+import Analysis.MetricEntropy.Basic
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Tactic.Linarith
 

@@ -6,9 +6,9 @@ import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Tactic.Linarith
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
-import number_theory.catalan.analysis.LogMonomial
-import number_theory.catalan.determinants.RealColumnDeterminant
-import number_theory.catalan.estimates.Contract
+import NumberTheory.Catalan.Analysis.LogMonomial
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Estimates.Contract
 
 namespace OAI
 

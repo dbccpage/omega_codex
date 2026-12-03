@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.DualCenterPowerRoot
-import algebraic_geometry.resolution.blowups.retracted.CenterQuotient
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ColonRestriction
-import algebraic_geometry.resolution.blowups.WeightedGeneratorFamily
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DualCenterPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CenterQuotient
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ColonRestriction
+import AlgebraicGeometry.Resolution.Blowups.WeightedGeneratorFamily
 
 /-! # Frame Center Permissibility -/
 

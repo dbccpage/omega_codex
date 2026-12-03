@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.GramCharacterQuotients
+import Combinatorics.HadwigerCounterexample.GramCharacterQuotients
 
 namespace OAI
 

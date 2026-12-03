@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.ActualQuenched
+import Probability.IsingPerceptron.ActualQuenched
 
 namespace OAI
 

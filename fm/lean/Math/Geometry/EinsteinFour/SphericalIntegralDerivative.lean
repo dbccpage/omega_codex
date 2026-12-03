@@ -1,5 +1,5 @@
-import geometry.einstein_four.SphericalRotation
-import geometry.einstein_four.ContinuousFieldDerivative
+import Geometry.EinsteinFour.SphericalRotation
+import Geometry.EinsteinFour.ContinuousFieldDerivative
 
 namespace OAI
 

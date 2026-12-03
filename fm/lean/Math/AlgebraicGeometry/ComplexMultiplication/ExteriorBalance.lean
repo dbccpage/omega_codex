@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ExteriorGaloisBasis
+import AlgebraicGeometry.ComplexMultiplication.ExteriorGaloisBasis
 
 /-! # Exterior Balance -/
 

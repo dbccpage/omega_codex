@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_point.BasicNe
-import algebraic_topology.singular.SheafSubdivisionCochain
+import AlgebraicGeometry.ComplexPoint.BasicNe
+import AlgebraicTopology.Singular.SheafSubdivisionCochain
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-import algebraic_geometry.complex_point.Manifold
-import algebraic_geometry.smooth.Equidimensional
-import algebraic_geometry.complex_point.ProjectiveHausdorff
+import AlgebraicGeometry.ComplexPoint.Manifold
+import AlgebraicGeometry.Smooth.Equidimensional
+import AlgebraicGeometry.ComplexPoint.ProjectiveHausdorff
 
 /-! # Projective Paracompact -/
 

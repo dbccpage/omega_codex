@@ -1,6 +1,6 @@
-import computability.vpvnp.MacaulayBaseAdvice
-import computability.vpvnp.CompressorReaderBudgets
-import computability.vpvnp.RankQueryUniformResources
+import Computability.VPVNP.MacaulayBaseAdvice
+import Computability.VPVNP.CompressorReaderBudgets
+import Computability.VPVNP.RankQueryUniformResources
 
 /-! # Fixed Macaulay reader advice at an admissible compressor length
 

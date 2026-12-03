@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ProjectedResidueKernel
-import number_theory.joint_dickman.amplification.MajorArcFiniteSum
+import NumberTheory.JointDickman.Probability.ProjectedResidueKernel
+import NumberTheory.JointDickman.Amplification.MajorArcFiniteSum
 
 namespace OAI
 

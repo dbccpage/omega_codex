@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundPreparationFamilyImages
+import SetTheory.PartitionPrinciple.Geometry.GroundPreparationFamilyImages
 
 namespace OAI
 

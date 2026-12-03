@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.OpenMeanCorrection
-import analysis.circle_domains.selection.PerturbedMeanPeriodGraph
-import analysis.circle_domains.selection.MappedPointAvoidance
-import analysis.circle_domains.sobolev.CircleComplexEnergy
-import analysis.circle_domains.sobolev.PeriodBranchPhysicalEnergy
+import Analysis.CircleDomains.Topology.OpenMeanCorrection
+import Analysis.CircleDomains.Selection.PerturbedMeanPeriodGraph
+import Analysis.CircleDomains.Selection.MappedPointAvoidance
+import Analysis.CircleDomains.Sobolev.CircleComplexEnergy
+import Analysis.CircleDomains.Sobolev.PeriodBranchPhysicalEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CentralProjectionAveraging
-import analysis.kadison_kastler.FactorSpectralContraction
+import Analysis.KadisonKastler.CentralProjectionAveraging
+import Analysis.KadisonKastler.FactorSpectralContraction
 
 namespace OAI
 

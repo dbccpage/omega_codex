@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairReindex
-import algebraic_geometry.hodge_conjecture.degree_two.NormalMultiplicity
-import algebraic_geometry.divisor_class.chern.supported.Winding
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalFin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairReindex
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalMultiplicity
+import AlgebraicGeometry.DivisorClass.Chern.Supported.Winding
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalFin
 
 /-! # Fin One Normal Residue -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ExactTraceTests
-import analysis.circle_domains.transfer.RetainedOriginalTest
+import Analysis.CircleDomains.Rigidity.ExactTraceTests
+import Analysis.CircleDomains.Transfer.RetainedOriginalTest
 
 namespace OAI
 

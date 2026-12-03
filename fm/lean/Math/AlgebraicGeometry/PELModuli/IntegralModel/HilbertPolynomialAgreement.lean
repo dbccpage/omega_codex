@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.CanonicalFiberPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.FiberPolynomialLocality
+import AlgebraicGeometry.HilbertScheme.Presentations.CanonicalFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.FiberPolynomialLocality
 import Mathlib.Topology.Irreducible
 
 /-! # Hilbert Polynomial Agreement -/

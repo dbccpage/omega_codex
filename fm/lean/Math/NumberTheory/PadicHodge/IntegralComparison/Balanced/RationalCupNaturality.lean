@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.balanced.RationalCrystallineCup
-import number_theory.padic_hodge.integral_comparison.balanced.CupNaturality
-import number_theory.padic_hodge.integral_comparison.rational.CrystallineCupNaturality
-import number_theory.padic_hodge.integral_comparison.BilinearScalarExtension
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.RationalCrystallineCup
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Rational.CrystallineCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BilinearScalarExtension
 
 /-! # Rational Cup Naturality -/
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.RadicalCoefficient
+import Analysis.Laughlin.FourBody.RadicalCoefficient
 
 namespace OAI
 

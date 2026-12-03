@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Coupled
-import combinatorics.k_median_recovery.recovery.Data
+import Combinatorics.KMedianRecovery.Recovery.Coupled
+import Combinatorics.KMedianRecovery.Recovery.Data
 
 namespace OAI
 

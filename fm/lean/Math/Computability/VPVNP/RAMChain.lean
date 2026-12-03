@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMExecution
+import Computability.VPVNP.RAMExecution
 
 /-!
 # Successive calls with reset private memory and persistent external memory

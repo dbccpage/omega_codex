@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GammaSectionsComparison
-import algebraic_geometry.divisor_class.chern.sheaf.ResolutionClasses
+import AlgebraicGeometry.DivisorClass.Chern.GammaSectionsComparison
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.ResolutionClasses
 
 /-! # Section Coordinates -/
 

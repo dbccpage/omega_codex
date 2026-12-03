@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.conformal.Growth
-import geometry.cat0_fillings.calculus.Polynomial
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Conformal.Growth
+import Geometry.CAT0Fillings.Calculus.Polynomial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CriticalNormalizedCrossing
+import Probability.BenjaminiSchramm.CriticalNormalizedCrossing
 
 namespace OAI
 

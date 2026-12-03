@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.FixedRadialEntry
-import number_theory.dirichlet_l.moments.FirstSourceReduction
+import NumberTheory.DirichletL.Energy.FixedRadialEntry
+import NumberTheory.DirichletL.Moments.FirstSourceReduction
 
 namespace OAI
 

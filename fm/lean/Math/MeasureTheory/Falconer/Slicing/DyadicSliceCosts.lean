@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianPolynomialCosts
-import measure_theory.falconer.slicing.DyadicSliceSelection
+import MeasureTheory.Falconer.Slicing.GaussianPolynomialCosts
+import MeasureTheory.Falconer.Slicing.DyadicSliceSelection
 
 namespace OAI
 

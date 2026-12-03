@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CircleStationaryPartition
-import measure_theory.falconer.angular.AngularIntegrationByParts
+import MeasureTheory.Falconer.Angular.CircleStationaryPartition
+import MeasureTheory.Falconer.Angular.AngularIntegrationByParts
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 namespace OAI

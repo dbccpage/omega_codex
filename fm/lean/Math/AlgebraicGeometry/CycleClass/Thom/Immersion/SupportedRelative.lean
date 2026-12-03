@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedThomRelative
-import algebraic_geometry.cycle_class.thom.immersion.GoodShift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedThomRelative
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GoodShift
 
 /-! # Supported Relative -/
 

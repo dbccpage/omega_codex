@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPackMotionMeanMeasure
-import computability.border_vnp.CoverPackBins
+import Computability.BorderVNP.ShortenPackMotionMeanMeasure
+import Computability.BorderVNP.CoverPackBins
 
 /-!
 # Marginal counts of the actual quaternion and deck motions

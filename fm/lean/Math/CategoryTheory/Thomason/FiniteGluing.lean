@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.RankedAtoms
+import CategoryTheory.Thomason.RankedAtoms
 
 namespace OAI
 

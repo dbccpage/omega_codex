@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.PolynomialProjectiveStructure
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateConstants
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateValues
-import number_theory.pi_exponent.geometry.ProjectiveRatioCocycle
+import NumberTheory.PiExponent.Geometry.PolynomialProjectiveStructure
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateConstants
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateValues
+import NumberTheory.PiExponent.Geometry.ProjectiveRatioCocycle
 
 namespace OAI
 

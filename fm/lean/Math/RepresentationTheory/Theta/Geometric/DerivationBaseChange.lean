@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.TensorProduct.Finite
-import representation_theory.theta.geometric.PointCotangent
+import RepresentationTheory.Theta.Geometric.PointCotangent
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeHom
 
 /-! # Derivation Base Change -/

@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.CATZero
+import Geometry.HyperbolicGroups.CATZero
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

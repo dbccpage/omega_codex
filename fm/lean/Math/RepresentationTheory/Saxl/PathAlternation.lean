@@ -1,4 +1,4 @@
-import representation_theory.saxl.BandFactorization
+import RepresentationTheory.Saxl.BandFactorization
 
 namespace OAI
 

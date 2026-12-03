@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.SpectralMultiplicity
+import Combinatorics.MatchingPSD.SpectralMultiplicity
 
 namespace OAI
 

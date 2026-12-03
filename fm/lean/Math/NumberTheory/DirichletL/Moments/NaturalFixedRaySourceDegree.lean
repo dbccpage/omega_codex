@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.HeckeSlots
+import NumberTheory.DirichletL.Moments.HeckeSlots
 
 namespace OAI
 

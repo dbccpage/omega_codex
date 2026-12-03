@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge.MapDescent
-import algebraic_geometry.complex_multiplication.DecompositionEmbeddingBasis
+import AlgebraicGeometry.ComplexMultiplication.Hodge.MapDescent
+import AlgebraicGeometry.ComplexMultiplication.DecompositionEmbeddingBasis
 
 /-! # Line Map -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExternalResidueReduction
-import number_theory.ostmann.arithmetic.JointSquareLiftExclusions
+import NumberTheory.Ostmann.Construction.ExternalResidueReduction
+import NumberTheory.Ostmann.Arithmetic.JointSquareLiftExclusions
 
 namespace OAI
 

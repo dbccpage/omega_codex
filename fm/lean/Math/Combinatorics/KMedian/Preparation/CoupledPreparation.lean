@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationOuter
-import combinatorics.k_median.preparation.PreparationInner
-import combinatorics.k_median.preparation.RetainedActivations
+import Combinatorics.KMedian.Preparation.PreparationOuter
+import Combinatorics.KMedian.Preparation.PreparationInner
+import Combinatorics.KMedian.Preparation.RetainedActivations
 
 namespace OAI
 

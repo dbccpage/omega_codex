@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.GlobalCheegerEnergyMinimal
-import geometry.weak_hessian.sobolev.UpperGradientNormTendsto
-import geometry.weak_hessian.sobolev.AddConst
-import geometry.weak_hessian.sobolev.LocalSobolevLipschitz
+import Geometry.WeakHessian.Sobolev.GlobalCheegerEnergyMinimal
+import Geometry.WeakHessian.Sobolev.UpperGradientNormTendsto
+import Geometry.WeakHessian.Sobolev.AddConst
+import Geometry.WeakHessian.Sobolev.LocalSobolevLipschitz
 
 namespace OAI
 

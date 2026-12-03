@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
-import number_theory.ostmann.characters.RepeatedPrimePeriod
-import number_theory.ostmann.characters.RepeatedCharacterCancellation
+import NumberTheory.Ostmann.Characters.RepeatedPrimePeriod
+import NumberTheory.Ostmann.Characters.RepeatedCharacterCancellation
 
 namespace OAI
 

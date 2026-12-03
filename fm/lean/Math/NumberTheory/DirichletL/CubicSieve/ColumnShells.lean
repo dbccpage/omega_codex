@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.QuotientColumns
+import NumberTheory.DirichletL.CubicSieve.QuotientColumns
 
 namespace OAI
 

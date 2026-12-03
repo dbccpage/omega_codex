@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.NormalDefectDomain
-import geometry.surface_immersion.whitney.CrosscapStripRegularNeighborhood
+import Geometry.SurfaceImmersion.Geometry.NormalDefectDomain
+import Geometry.SurfaceImmersion.Whitney.CrosscapStripRegularNeighborhood
 
 namespace OAI
 

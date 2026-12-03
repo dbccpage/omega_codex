@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CutoffCore
-import analysis.circle_domains.topology.RealCircleRepresentative
-import analysis.circle_domains.sobolev.SmoothMeanPhysicalBranches
+import Analysis.CircleDomains.Topology.CutoffCore
+import Analysis.CircleDomains.Topology.RealCircleRepresentative
+import Analysis.CircleDomains.Sobolev.SmoothMeanPhysicalBranches
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarCatalystArchive
-import hierarchy.ProbeCatalystReservePartition
+import Hierarchy.ProtocolRAMCalendarCatalystArchive
+import Hierarchy.ProbeCatalystReservePartition
 
 namespace OAI
 /-! # Which original reserve bits the terminal RAM reports as unused -/

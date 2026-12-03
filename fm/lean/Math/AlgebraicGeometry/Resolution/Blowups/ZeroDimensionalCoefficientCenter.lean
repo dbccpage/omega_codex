@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.AuxiliaryIdeal
+import AlgebraicGeometry.Resolution.Blowups.Boundary.AuxiliaryIdeal
 import Mathlib.RingTheory.HopkinsLevitzki
 import Mathlib.RingTheory.Localization.Away.Lemmas
 import Mathlib.RingTheory.Etale.Basic

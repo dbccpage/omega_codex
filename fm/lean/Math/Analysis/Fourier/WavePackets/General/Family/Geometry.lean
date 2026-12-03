@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.dirichlet.Existence
-import analysis.fourier.wave_packets.ParameterExtension
+import Analysis.Fourier.WavePackets.Dirichlet.Existence
+import Analysis.Fourier.WavePackets.ParameterExtension
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

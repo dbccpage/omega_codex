@@ -1,6 +1,6 @@
-import group_theory.congruence.Coinvariants
-import group_theory.congruence.Stabilization
-import combinatorics.coboundary.Links
+import GroupTheory.Congruence.Coinvariants
+import GroupTheory.Congruence.Stabilization
+import Combinatorics.Coboundary.Links
 
 namespace OAI
 

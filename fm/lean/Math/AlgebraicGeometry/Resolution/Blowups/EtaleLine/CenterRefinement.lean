@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale_line.RetractionStep
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RetractionStep
 
 /-! # Center Refinement -/
 

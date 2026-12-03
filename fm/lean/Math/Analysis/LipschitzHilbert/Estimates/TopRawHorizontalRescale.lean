@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.PlanarHorizontalRescale
-import analysis.lipschitz_hilbert.estimates.SlopeBoxHorizontalRescale
-import analysis.lipschitz_hilbert.packets.TopRawPacketData
+import Analysis.LipschitzHilbert.Estimates.PlanarHorizontalRescale
+import Analysis.LipschitzHilbert.Estimates.SlopeBoxHorizontalRescale
+import Analysis.LipschitzHilbert.Packets.TopRawPacketData
 
 namespace OAI
 

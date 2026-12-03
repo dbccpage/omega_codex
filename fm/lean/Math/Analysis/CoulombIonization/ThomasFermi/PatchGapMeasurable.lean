@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.PatchGap
+import Analysis.CoulombIonization.ThomasFermi.PatchGap
 
 namespace OAI
 

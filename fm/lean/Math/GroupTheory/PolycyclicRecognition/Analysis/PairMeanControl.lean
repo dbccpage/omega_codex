@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.PairHeightCocycle
-import group_theory.polycyclic_recognition.algebra.DistortedHomomorphisms
+import GroupTheory.PolycyclicRecognition.Geometry.PairHeightCocycle
+import GroupTheory.PolycyclicRecognition.Algebra.DistortedHomomorphisms
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.IdealPowLayer
-import number_theory.jacobsthal.siegel.PolynomialLaurent
+import NumberTheory.Jacobsthal.Siegel.IdealPowLayer
+import NumberTheory.Jacobsthal.Siegel.PolynomialLaurent
 
 namespace OAI
 

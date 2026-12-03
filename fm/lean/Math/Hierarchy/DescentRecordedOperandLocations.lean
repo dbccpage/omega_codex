@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalVenuePredecessor
-import hierarchy.DescentRecordedOperandActors
-import hierarchy.DescentReachedSheetBounds
+import Hierarchy.DescentPhysicalVenuePredecessor
+import Hierarchy.DescentRecordedOperandActors
+import Hierarchy.DescentReachedSheetBounds
 
 namespace OAI
 /-! # Address ranges of the authentic reset census before funding begins -/

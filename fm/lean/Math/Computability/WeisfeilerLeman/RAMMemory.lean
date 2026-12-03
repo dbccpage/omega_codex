@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.SparseStore
+import Computability.WeisfeilerLeman.SparseStore
 
 namespace OAI
 

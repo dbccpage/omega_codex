@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinEnergy
-import analysis.lipschitz_hilbert.fourier.VerticalConvolutionLp
-import analysis.lipschitz_hilbert.trees.SourcePlanarGramSchur
+import Analysis.LipschitzHilbert.Fourier.VerticalBinEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalConvolutionLp
+import Analysis.LipschitzHilbert.Trees.SourcePlanarGramSchur
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientRowEvaluation
-import combinatorics.progressions.lattices.RetainedAffineCommonCover
+import Combinatorics.Progressions.Estimates.CoefficientRowEvaluation
+import Combinatorics.Progressions.Lattices.RetainedAffineCommonCover
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # A charged physical fold over a list of binary records -/
 

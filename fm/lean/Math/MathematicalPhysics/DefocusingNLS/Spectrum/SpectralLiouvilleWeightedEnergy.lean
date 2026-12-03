@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleInverseEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleInverseEnergy
 
 namespace OAI
 

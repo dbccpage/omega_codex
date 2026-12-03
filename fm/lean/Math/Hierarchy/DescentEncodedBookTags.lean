@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandTagRead
-import hierarchy.DescentPackedReadUnique
-import hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentDatedOperandTagRead
+import Hierarchy.DescentPackedReadUnique
+import Hierarchy.DescentPreviousOperandLayout
 
 namespace OAI
 /-! # The observed kind of a packed seven-page operand book -/

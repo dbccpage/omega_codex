@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LeadingInputStability
+import Geometry.SurfaceImmersion.Geometry.LeadingInputStability
 
 namespace OAI
 

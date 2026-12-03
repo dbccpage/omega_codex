@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentCopyEntries
-import number_theory.ostmann.construction.CopiedPriorFubini
+import NumberTheory.Ostmann.Construction.ConstituentCopyEntries
+import NumberTheory.Ostmann.Construction.CopiedPriorFubini
 
 namespace OAI
 

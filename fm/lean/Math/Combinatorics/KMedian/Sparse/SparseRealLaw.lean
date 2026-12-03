@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteKernels
-import combinatorics.k_median.sparse.SparseIntegerLaw
+import Combinatorics.KMedian.Probability.FiniteKernels
+import Combinatorics.KMedian.Sparse.SparseIntegerLaw
 
 namespace OAI
 

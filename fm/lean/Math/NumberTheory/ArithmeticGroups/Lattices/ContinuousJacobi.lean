@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.JacobiLinearization
-import number_theory.arithmetic_groups.lattices.ContinuousBracketChange
-import number_theory.arithmetic_groups.lattices.QuadraticBilinearRemainder
+import NumberTheory.ArithmeticGroups.Lattices.JacobiLinearization
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousBracketChange
+import NumberTheory.ArithmeticGroups.Lattices.QuadraticBilinearRemainder
 
 /-! # Continuous Jacobi -/
 

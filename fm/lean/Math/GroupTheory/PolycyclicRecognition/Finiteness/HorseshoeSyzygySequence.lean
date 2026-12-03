@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HorseshoeCover
+import GroupTheory.PolycyclicRecognition.Analysis.HorseshoeCover
 
 namespace OAI
 

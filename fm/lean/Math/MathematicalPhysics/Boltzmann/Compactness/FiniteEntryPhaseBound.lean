@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.EntrySites
-import mathematical_physics.boltzmann.branching.ReferenceCollisionGeometry
-import mathematical_physics.boltzmann.branching.SeedEscapeMeasure
-import mathematical_physics.boltzmann.compactness.LocalizedDampedBalance
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
-import mathematical_physics.boltzmann.compactness.SelectedOriginDeletion
+import MathematicalPhysics.Boltzmann.Branching.EntrySites
+import MathematicalPhysics.Boltzmann.Branching.ReferenceCollisionGeometry
+import MathematicalPhysics.Boltzmann.Branching.SeedEscapeMeasure
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedDampedBalance
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Compactness.SelectedOriginDeletion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GraphSquareRemoval
-import number_theory.joint_dickman.counting.BlockSquarePeriod
+import NumberTheory.JointDickman.Amplification.GraphSquareRemoval
+import NumberTheory.JointDickman.Counting.BlockSquarePeriod
 
 namespace OAI
 

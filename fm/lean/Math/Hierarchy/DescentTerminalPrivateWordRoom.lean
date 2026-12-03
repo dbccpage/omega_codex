@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateMeterNumbers
-import hierarchy.DescentOpenStageCount
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentPrivateMeterNumbers
+import Hierarchy.DescentOpenStageCount
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The private counter and the packed seat table fit the same original word -/

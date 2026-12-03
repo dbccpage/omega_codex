@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.terminal.PairGibbsBound
-import probability.sk_gap.entropy.SparseWeightedForm
-import probability.sk_gap.terminal.SmallFieldCount
+import Probability.SKGap.Terminal.PairGibbsBound
+import Probability.SKGap.Entropy.SparseWeightedForm
+import Probability.SKGap.Terminal.SmallFieldCount
 
 namespace OAI
 

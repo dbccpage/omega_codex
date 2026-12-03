@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierLeaves
-import computability.border_vnp.ParseBatchBitsQuery
+import Computability.BorderVNP.ParseBatchVerifierLeaves
+import Computability.BorderVNP.ParseBatchBitsQuery
 
 /-!
 # Ordered parse choices after the physical leaf test

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.Counters
-import algorithms.subexponential_sat.sqrt_log.LayoutRankSignature
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Counters
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutRankSignature
 import Mathlib.Data.Vector.Basic
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.SetTheory.Cardinal.Finite

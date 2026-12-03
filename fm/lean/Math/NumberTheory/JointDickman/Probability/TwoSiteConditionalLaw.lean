@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.TwoSiteSplitSums
+import NumberTheory.JointDickman.Probability.TwoSiteSplitSums
 
 namespace OAI
 

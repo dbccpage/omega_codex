@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.CanonicalFirst
-import number_theory.dirichlet_l.moments.GaussEnergy
-import number_theory.dirichlet_l.moments.Primitive
+import NumberTheory.DirichletL.Moments.CanonicalFirst
+import NumberTheory.DirichletL.Moments.GaussEnergy
+import NumberTheory.DirichletL.Moments.Primitive
 
 namespace OAI
 

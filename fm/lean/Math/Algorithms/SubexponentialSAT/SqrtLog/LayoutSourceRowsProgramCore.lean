@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.RowSelectionProgramTupleCheckRead
-import algorithms.subexponential_sat.SubexpScanPrimitives
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.UnaryForPrograms
-import algorithms.subexponential_sat.SubexpPostfixControl
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.RowSelectionProgramTupleCheckRead
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.UnaryForPrograms
+import Algorithms.SubexponentialSAT.SubexpPostfixControl
 
 namespace OAI.Algorithms
 

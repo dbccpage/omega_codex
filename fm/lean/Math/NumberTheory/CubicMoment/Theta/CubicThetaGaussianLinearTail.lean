@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGaussianPowerBound
-import number_theory.cubic_moment.theta.CubicThetaScalarGaussianReal
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussianPowerBound
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarGaussianReal
 
 namespace OAI
 

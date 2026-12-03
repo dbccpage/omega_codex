@@ -1,6 +1,6 @@
-import hierarchy.DescentCutAcquiredSources
-import hierarchy.DescentNodeCellRoleCount
-import hierarchy.DescentSparseAcquiredRole
+import Hierarchy.DescentCutAcquiredSources
+import Hierarchy.DescentNodeCellRoleCount
+import Hierarchy.DescentSparseAcquiredRole
 
 namespace OAI
 /-! Previous primitive labels and exact all-node counts from the same registered cut. -/

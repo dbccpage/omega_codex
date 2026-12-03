@@ -1,8 +1,8 @@
-import analysis.kadison_similarity.representation.ProjectionComparisonTransport
-import analysis.kadison_similarity.tracial.NormalTracialGeometry
-import analysis.kadison_similarity.tracial.TracialMatrixCenter
-import analysis.kadison_similarity.tracial.MatrixGNSNormality
-import analysis.kadison_similarity.tracial.MatrixRelativeCommutant
+import Analysis.KadisonSimilarity.Representation.ProjectionComparisonTransport
+import Analysis.KadisonSimilarity.Tracial.NormalTracialGeometry
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixCenter
+import Analysis.KadisonSimilarity.Tracial.MatrixGNSNormality
+import Analysis.KadisonSimilarity.Tracial.MatrixRelativeCommutant
 
 namespace OAI
 

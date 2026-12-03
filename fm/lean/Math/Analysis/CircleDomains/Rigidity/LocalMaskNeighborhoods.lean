@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PeriodBandGraph
+import Analysis.CircleDomains.Selection.PeriodBandGraph
 
 namespace OAI
 

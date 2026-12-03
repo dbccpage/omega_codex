@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.rotation.RealWeightedPositiveDiagonal
-import analysis.irrational_rotation.analysis.ParameterOrbitIdentity
-import analysis.irrational_rotation.analysis.RationalGraphs
-import analysis.irrational_rotation.rotation.RotationTrace
-import analysis.irrational_rotation.operators.FaithfulProjectionTrace
+import Analysis.IrrationalRotation.Rotation.RealWeightedPositiveDiagonal
+import Analysis.IrrationalRotation.Analysis.ParameterOrbitIdentity
+import Analysis.IrrationalRotation.Analysis.RationalGraphs
+import Analysis.IrrationalRotation.Rotation.RotationTrace
+import Analysis.IrrationalRotation.Operators.FaithfulProjectionTrace
 
 namespace OAI
 

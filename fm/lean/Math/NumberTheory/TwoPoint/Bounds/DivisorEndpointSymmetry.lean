@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeDegreeTail
+import NumberTheory.TwoPoint.Bounds.PrimeDegreeTail
 
 namespace OAI
 

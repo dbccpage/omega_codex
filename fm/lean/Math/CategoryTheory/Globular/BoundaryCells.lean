@@ -1,4 +1,4 @@
-import category_theory.globular.CylinderPresentations
+import CategoryTheory.Globular.CylinderPresentations
 
 namespace OAI
 

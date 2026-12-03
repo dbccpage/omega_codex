@@ -1,4 +1,4 @@
-import hierarchy.DescentOccupiedGain
+import Hierarchy.DescentOccupiedGain
 
 namespace OAI
 /-! # Independently scaled geometric marks, bundle counts, and paid local width -/

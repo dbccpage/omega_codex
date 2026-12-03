@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySupportDescent
-import number_theory.ostmann.arithmetic.HistorySupportDescentTests
-import number_theory.ostmann.construction.HistoryGiantGuard
+import NumberTheory.Ostmann.Arithmetic.HistorySupportDescent
+import NumberTheory.Ostmann.Arithmetic.HistorySupportDescentTests
+import NumberTheory.Ostmann.Construction.HistoryGiantGuard
 
 namespace OAI
 

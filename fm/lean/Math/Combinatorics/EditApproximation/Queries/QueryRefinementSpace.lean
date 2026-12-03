@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QueryGatherSpace
-import combinatorics.edit_approximation.queries.QueryLocalSelectorSpace
-import combinatorics.edit_approximation.queries.QuerySharedSpace
-import combinatorics.edit_approximation.queries.QueryContinuationSpace
-import combinatorics.edit_approximation.queries.QueryLocalRefinement
+import Combinatorics.EditApproximation.Queries.QueryGatherSpace
+import Combinatorics.EditApproximation.Queries.QueryLocalSelectorSpace
+import Combinatorics.EditApproximation.Queries.QuerySharedSpace
+import Combinatorics.EditApproximation.Queries.QueryContinuationSpace
+import Combinatorics.EditApproximation.Queries.QueryLocalRefinement
 
 namespace OAI
 

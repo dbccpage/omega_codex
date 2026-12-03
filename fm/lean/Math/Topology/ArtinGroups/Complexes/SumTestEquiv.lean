@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.complexes.FiniteSum
-import topology.artin_groups.complexes.Refl
-import topology.artin_groups.quivers.UnitTestVector
-import topology.artin_groups.quivers.TokenTestVector
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Complexes.FiniteSum
+import Topology.ArtinGroups.Complexes.Refl
+import Topology.ArtinGroups.Quivers.UnitTestVector
+import Topology.ArtinGroups.Quivers.TokenTestVector
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.gauge.DenseCoverAdaptedTests
-import probability.sle.geometry.FrontSuccessStopped
-import probability.sle.gauge.CoverEvents
+import Probability.SLE.Gauge.DenseCoverAdaptedTests
+import Probability.SLE.Geometry.FrontSuccessStopped
+import Probability.SLE.Gauge.CoverEvents
 
 namespace OAI
 

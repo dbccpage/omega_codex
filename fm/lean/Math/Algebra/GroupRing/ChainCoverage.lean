@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.CoreStripping
+import Algebra.GroupRing.CoreStripping
 
 namespace OAI
 

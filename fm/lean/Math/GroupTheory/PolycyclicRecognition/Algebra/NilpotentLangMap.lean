@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.PolynomialModelExponential
-import group_theory.polycyclic_recognition.algebra.DynkinFiniteDifference
-import group_theory.polycyclic_recognition.algebra.LinearInvariantInverse
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialModelExponential
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinFiniteDifference
+import GroupTheory.PolycyclicRecognition.Algebra.LinearInvariantInverse
 
 namespace OAI
 

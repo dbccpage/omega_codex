@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionObservationQueriesProgram
-import combinatorics.contingency_tables.counting.CompanionEvaluatedWeightLaw
-import combinatorics.contingency_tables.counting.CompanionPhaseWords
+import Combinatorics.ContingencyTables.Counting.CompanionObservationQueriesProgram
+import Combinatorics.ContingencyTables.Counting.CompanionEvaluatedWeightLaw
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseWords
 
 namespace OAI
 

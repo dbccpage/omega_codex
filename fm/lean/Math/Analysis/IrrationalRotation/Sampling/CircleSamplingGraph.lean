@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.CircleSamplingGraph
-import analysis.irrational_rotation.sampling.CircleSamplingLp
-import analysis.irrational_rotation.sampling.CircleCharacterDynamics
-import analysis.irrational_rotation.rotation.WeightedGraphMarginals
+import Analysis.IrrationalRotation.Model.CircleSamplingGraph
+import Analysis.IrrationalRotation.Sampling.CircleSamplingLp
+import Analysis.IrrationalRotation.Sampling.CircleCharacterDynamics
+import Analysis.IrrationalRotation.Rotation.WeightedGraphMarginals
 import Mathlib.MeasureTheory.Group.Arithmetic
 import Mathlib.MeasureTheory.Function.L1Space.Integrable
 import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality

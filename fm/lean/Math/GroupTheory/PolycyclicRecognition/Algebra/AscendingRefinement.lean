@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.AutomorphismExhaustion
-import group_theory.polycyclic_recognition.algebra.PairedExhaustionIndex
-import group_theory.polycyclic_recognition.algebra.IncreasingUnionDimension
+import GroupTheory.PolycyclicRecognition.Algebra.AutomorphismExhaustion
+import GroupTheory.PolycyclicRecognition.Algebra.PairedExhaustionIndex
+import GroupTheory.PolycyclicRecognition.Algebra.IncreasingUnionDimension
 
 namespace OAI
 

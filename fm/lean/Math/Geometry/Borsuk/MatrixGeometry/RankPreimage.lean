@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.support.SpectralSupport
+import Geometry.Borsuk.Support.SpectralSupport
 
 namespace OAI
 

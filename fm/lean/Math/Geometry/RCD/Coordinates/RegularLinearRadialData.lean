@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularCenterRadialData
-import geometry.rcd.harmonic.RadialLinearCoefficient
-import geometry.rcd.harmonic.RadialLinearRepresentatives
-import geometry.rcd.sobolev.RadialCutoffChange
+import Geometry.RCD.Coordinates.RegularCenterRadialData
+import Geometry.RCD.Harmonic.RadialLinearCoefficient
+import Geometry.RCD.Harmonic.RadialLinearRepresentatives
+import Geometry.RCD.Sobolev.RadialCutoffChange
 
 namespace OAI
 

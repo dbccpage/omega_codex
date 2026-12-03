@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicChannels
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicChannels
 
 namespace OAI
 

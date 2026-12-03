@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.CompareExchange
-import linear_algebra.matrix_exponent.diagonal.Input
-import linear_algebra.matrix_exponent.diagonal.Physical
-import linear_algebra.matrix_exponent.diagram.Basic
-import linear_algebra.matrix_exponent.diagonal.Cuts
-import linear_algebra.matrix_exponent.diagonal.AlphabetCode
-import linear_algebra.matrix_exponent.diagonal.TemplateSize
-import linear_algebra.matrix_exponent.diagonal.Fixing
+import LinearAlgebra.MatrixExponent.CompareExchange
+import LinearAlgebra.MatrixExponent.Diagonal.Input
+import LinearAlgebra.MatrixExponent.Diagonal.Physical
+import LinearAlgebra.MatrixExponent.Diagram.Basic
+import LinearAlgebra.MatrixExponent.Diagonal.Cuts
+import LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
+import LinearAlgebra.MatrixExponent.Diagonal.TemplateSize
+import LinearAlgebra.MatrixExponent.Diagonal.Fixing
 
 /-!
 # Substitution in a closed network of processors

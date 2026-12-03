@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeTupleResidueRow
-import number_theory.ostmann.arithmetic.ReconstructedPhaseWeight
+import NumberTheory.Ostmann.Arithmetic.PrimeTupleResidueRow
+import NumberTheory.Ostmann.Arithmetic.ReconstructedPhaseWeight
 
 namespace OAI
 

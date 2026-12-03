@@ -1,15 +1,15 @@
 import Mathlib
-import analysis.bounded_hochschild.CocycleNormalParts
-import analysis.bounded_hochschild.FactorFinitePaths
-import analysis.bounded_hochschild.FreeWords
-import analysis.bounded_hochschild.MatrixDisplacement
-import analysis.bounded_hochschild.UnitaryLifts
-import analysis.bounded_hochschild.FactorPrimitive
-import analysis.bounded_hochschild.TypeIICorners
-import analysis.bounded_hochschild.CenterPowers
-import analysis.bounded_hochschild.CommutativePrimitives
-import analysis.bounded_hochschild.AtomicPrimitives
-import analysis.bounded_hochschild.TypeIBlocks
+import Analysis.BoundedHochschild.CocycleNormalParts
+import Analysis.BoundedHochschild.FactorFinitePaths
+import Analysis.BoundedHochschild.FreeWords
+import Analysis.BoundedHochschild.MatrixDisplacement
+import Analysis.BoundedHochschild.UnitaryLifts
+import Analysis.BoundedHochschild.FactorPrimitive
+import Analysis.BoundedHochschild.TypeIICorners
+import Analysis.BoundedHochschild.CenterPowers
+import Analysis.BoundedHochschild.CommutativePrimitives
+import Analysis.BoundedHochschild.AtomicPrimitives
+import Analysis.BoundedHochschild.TypeIBlocks
 
 namespace OAI
 

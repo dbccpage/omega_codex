@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeNormalizationDefect
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralEndEvaluation
-import algebraic_geometry.abelian_scheme.tate_comparison.CoefficientUniqueness
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeNormalizationDefect
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralEndEvaluation
+import AlgebraicGeometry.AbelianScheme.TateComparison.CoefficientUniqueness
 
 /-! # Integral Hecke Convolution -/
 

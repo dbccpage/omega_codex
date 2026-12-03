@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RationalThresholdsDischarge
-import number_theory.joint_dickman.DischargedMain
+import NumberTheory.JointDickman.Amplification.RationalThresholdsDischarge
+import NumberTheory.JointDickman.DischargedMain
 
 namespace OAI
 

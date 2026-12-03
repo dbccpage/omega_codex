@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FullCorrelation
+import NumberTheory.DirichletL.Moments.FullCorrelation
 
 namespace OAI
 

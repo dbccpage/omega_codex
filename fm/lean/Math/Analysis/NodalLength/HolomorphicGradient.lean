@@ -1,4 +1,4 @@
-import analysis.nodal_length.Similarity
+import Analysis.NodalLength.Similarity
 
 namespace OAI
 

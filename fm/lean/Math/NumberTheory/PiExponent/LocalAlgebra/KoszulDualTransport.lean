@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.ConeComplex
-import number_theory.pi_exponent.local_algebra.KoszulDualCone
+import NumberTheory.PiExponent.LocalAlgebra.ConeComplex
+import NumberTheory.PiExponent.LocalAlgebra.KoszulDualCone
 
 namespace OAI
 

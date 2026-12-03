@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.Parameters
+import Analysis.MatrixSigning.Potential.Parameters
 
 namespace OAI
 

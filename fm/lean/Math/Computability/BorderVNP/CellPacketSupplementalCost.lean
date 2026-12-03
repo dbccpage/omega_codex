@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketSupplementalMemory
-import computability.border_vnp.CellPacketInitializerCost
+import Computability.BorderVNP.CellPacketSupplementalMemory
+import Computability.BorderVNP.CellPacketInitializerCost
 
 /-! # Sparse resource bounds with true sidecar-dependent use-check records -/
 

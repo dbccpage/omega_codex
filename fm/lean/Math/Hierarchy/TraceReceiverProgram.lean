@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverFieldMachine
-import hierarchy.TraceReceiverCommands
-import hierarchy.GridPhysicalAdmission
-import hierarchy.TraceResourceNodeRegistration
+import Hierarchy.TraceReceiverFieldMachine
+import Hierarchy.TraceReceiverCommands
+import Hierarchy.GridPhysicalAdmission
+import Hierarchy.TraceResourceNodeRegistration
 
 namespace OAI
 /-! # The common receiver executable and the field product of its selected sites -/

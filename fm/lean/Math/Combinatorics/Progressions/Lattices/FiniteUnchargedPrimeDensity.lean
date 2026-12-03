@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.FiniteCharacterOrderTail
+import Combinatorics.Progressions.Fourier.FiniteCharacterOrderTail
 
 namespace OAI
 

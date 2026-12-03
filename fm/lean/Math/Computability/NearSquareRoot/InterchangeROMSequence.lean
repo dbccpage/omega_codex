@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeTailBatch
-import computability.near_square_root.InterchangeROMEffectiveSeries
-import computability.near_square_root.ScheduleGeneratorSyntaxFold
+import Computability.NearSquareRoot.InterchangeTailBatch
+import Computability.NearSquareRoot.InterchangeROMEffectiveSeries
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFold
 
 /-! # A generated affine and recursive instruction sequence on one row
 

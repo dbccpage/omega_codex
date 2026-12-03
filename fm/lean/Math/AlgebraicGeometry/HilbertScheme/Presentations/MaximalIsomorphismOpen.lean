@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.OnOpenBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.RestrictedIsomorphismStalks
+import AlgebraicGeometry.HilbertScheme.Presentations.OnOpenBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.RestrictedIsomorphismStalks
 
 /-! # Maximal Isomorphism Open -/
 

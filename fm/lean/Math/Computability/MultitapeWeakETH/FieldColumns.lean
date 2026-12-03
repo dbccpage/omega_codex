@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.CorrectedDisplay
-import computability.multitape_weak_eth.Retention
+import Computability.MultitapeWeakETH.CorrectedDisplay
+import Computability.MultitapeWeakETH.Retention
 
 /-! # Applying the weighted four-column lemma to the successful field tables -/
 

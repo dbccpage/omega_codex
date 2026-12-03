@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.AlignedGlobalProduct
-import combinatorics.balanced_ryser.local.LocalParentMap
-import combinatorics.balanced_ryser.local.OneReuseDecomposition
+import Combinatorics.BalancedRyser.Local.AlignedGlobalProduct
+import Combinatorics.BalancedRyser.Local.LocalParentMap
+import Combinatorics.BalancedRyser.Local.OneReuseDecomposition
 
 namespace OAI
 

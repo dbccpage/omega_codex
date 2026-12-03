@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.PullbackKernelTorsion
-import algebraic_geometry.quotients.finite_descent.PicardPullbackId
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.PullbackKernelTorsion
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPullbackId
 
 /-! # Pullback Kernel Torsion -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverTerminalRows
-import hierarchy.TraceReceiverOwnerRegistered
+import Hierarchy.TraceReceiverTerminalRows
+import Hierarchy.TraceReceiverOwnerRegistered
 
 namespace OAI
 /-! # The S17 factor list and the terminal cache have the same elected owners -/

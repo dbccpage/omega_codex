@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_psd.DiagonalCone
+import Combinatorics.MatchingPSD.DiagonalCone
 
 namespace OAI
 

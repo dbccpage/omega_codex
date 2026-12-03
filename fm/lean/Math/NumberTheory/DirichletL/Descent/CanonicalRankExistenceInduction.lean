@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.CanonicalRankExistenceSuccessor
-import number_theory.dirichlet_l.descent.CanonicalRankDepthParameters
-import number_theory.dirichlet_l.descent.CanonicalEnergyExistenceData
+import NumberTheory.DirichletL.Descent.CanonicalRankExistenceSuccessor
+import NumberTheory.DirichletL.Descent.CanonicalRankDepthParameters
+import NumberTheory.DirichletL.Descent.CanonicalEnergyExistenceData
 
 namespace OAI
 

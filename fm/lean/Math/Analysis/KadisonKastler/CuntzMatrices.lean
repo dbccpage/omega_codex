@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.CompletelyBounded
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.CompletelyBounded
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

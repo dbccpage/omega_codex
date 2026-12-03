@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedVenueBookRate
+import Hierarchy.DescentDatedVenueBookRate
 
 namespace OAI
 /-! # One exponent for the native three-channel venue and its public directory -/

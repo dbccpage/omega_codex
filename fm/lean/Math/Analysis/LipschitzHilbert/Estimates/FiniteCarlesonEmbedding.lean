@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.FiniteCarlesonPacking
+import Analysis.LipschitzHilbert.Geometry.FiniteCarlesonPacking
 import Mathlib.MeasureTheory.Integral.Layercake
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 

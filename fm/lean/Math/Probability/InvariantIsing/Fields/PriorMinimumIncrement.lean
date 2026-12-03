@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorMinimumEnvelope
-import probability.invariant_ising.cavity.CavityAmplitudePenalty
+import Probability.InvariantIsing.Fields.PriorMinimumEnvelope
+import Probability.InvariantIsing.Cavity.CavityAmplitudePenalty
 
 namespace OAI
 

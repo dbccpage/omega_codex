@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CompactLineJump
-import analysis.circle_domains.sobolev.ParallelJumpIntegral
-import analysis.circle_domains.modulus.FiniteCircleLinePayment
+import Analysis.CircleDomains.Topology.CompactLineJump
+import Analysis.CircleDomains.Sobolev.ParallelJumpIntegral
+import Analysis.CircleDomains.Modulus.FiniteCircleLinePayment
 
 namespace OAI
 

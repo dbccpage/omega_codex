@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PrincipalSupportedUnitBlockLaw
+import Combinatorics.Progressions.Probability.PrincipalSupportedUnitBlockLaw
 
 namespace OAI
 

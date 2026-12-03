@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.PullbackUnit
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.PullbackUnit
 
 /-! # Pullback Forget Unit -/
 

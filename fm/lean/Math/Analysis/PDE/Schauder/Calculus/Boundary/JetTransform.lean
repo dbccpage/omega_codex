@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.Dilation
-import analysis.normed.function.holder.banach.Linear
+import Analysis.PDE.Nonlinear.Dilation
+import Analysis.Normed.Function.Holder.Banach.Linear
 
 /-! Actual lower jets and their Hölder norms under affine normalization. -/
 

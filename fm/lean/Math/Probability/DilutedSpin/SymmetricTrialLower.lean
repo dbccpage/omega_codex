@@ -1,7 +1,7 @@
-import probability.diluted_spin.BoundedCavityLower
-import probability.diluted_spin.ClippedModelFacts
-import probability.diluted_spin.FunctionalStability
-import probability.diluted_spin.PressureLiminf
+import Probability.DilutedSpin.BoundedCavityLower
+import Probability.DilutedSpin.ClippedModelFacts
+import Probability.DilutedSpin.FunctionalStability
+import Probability.DilutedSpin.PressureLiminf
 
 namespace OAI
 

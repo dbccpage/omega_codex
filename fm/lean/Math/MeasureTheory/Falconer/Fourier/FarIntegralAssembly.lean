@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FarRegionSplit
-import measure_theory.falconer.estimates.KernelL1Comparison
+import MeasureTheory.Falconer.Estimates.FarRegionSplit
+import MeasureTheory.Falconer.Estimates.KernelL1Comparison
 
 namespace OAI
 

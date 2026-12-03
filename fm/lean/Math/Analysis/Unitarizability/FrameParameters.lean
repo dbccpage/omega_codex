@@ -1,4 +1,4 @@
-import analysis.unitarizability.Parameters
+import Analysis.Unitarizability.Parameters
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.free_entropy.L2Convergence
+import Analysis.FreeEntropy.L2Convergence
 
 namespace OAI
 

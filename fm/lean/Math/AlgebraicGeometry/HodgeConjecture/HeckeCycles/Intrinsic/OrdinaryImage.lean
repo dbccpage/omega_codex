@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.OrdinaryEquiv
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.AlbaneseImage
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.OrdinaryEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.AlbaneseImage
 
 /-! # Ordinary Image -/
 

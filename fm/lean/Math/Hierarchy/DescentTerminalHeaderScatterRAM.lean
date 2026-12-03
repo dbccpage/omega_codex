@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalScanFacts
-import hierarchy.TaggedShorterEmitMachine
-import three_flat.ram.EffectLocation
+import Hierarchy.DescentTerminalScanFacts
+import Hierarchy.TaggedShorterEmitMachine
+import ThreeFlat.RAM.EffectLocation
 
 namespace OAI
 /-! # Fixed-size overwrite scatter from genuine reached sparse header rows -/

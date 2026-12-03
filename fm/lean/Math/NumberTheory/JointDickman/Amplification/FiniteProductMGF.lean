@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteHoeffding
+import NumberTheory.JointDickman.Amplification.FiniteHoeffding
 
 namespace OAI
 

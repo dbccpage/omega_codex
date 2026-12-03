@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PagePopulationDecay
+import NumberTheory.Ostmann.QuadraticCenter.PagePopulationDecay
 
 namespace OAI
 

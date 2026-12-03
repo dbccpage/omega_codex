@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentBucketLayout
-import computability.border_vnp.CubeSharedRowsSetup
+import Computability.BorderVNP.FragmentBucketLayout
+import Computability.BorderVNP.CubeSharedRowsSetup
 
 /-! # Loading the true fragment table bases from the extended evaluator controller -/
 

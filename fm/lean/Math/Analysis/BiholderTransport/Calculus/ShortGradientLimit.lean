@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ParametricLowerSequence
+import Analysis.BiholderTransport.Regularity.ParametricLowerSequence
 
 namespace OAI
 

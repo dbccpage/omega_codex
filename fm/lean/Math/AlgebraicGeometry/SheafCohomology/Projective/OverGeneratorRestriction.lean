@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.ModuleHomGluing
-import algebraic_geometry.sheaf_cohomology.projective.OverGenerator
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleHomGluing
+import AlgebraicGeometry.SheafCohomology.Projective.OverGenerator
 
 /-! # Over Generator Restriction -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.DialogueDeployment
-import optimization.linear_programming.oracle_spec.UnaryBootstrap
+import Optimization.LinearProgramming.OracleSpec.DialogueDeployment
+import Optimization.LinearProgramming.OracleSpec.UnaryBootstrap
 
 namespace OAI
 namespace Optimization

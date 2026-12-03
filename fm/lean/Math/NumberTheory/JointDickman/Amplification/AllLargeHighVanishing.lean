@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AllLargeHighExpectation
-import number_theory.joint_dickman.amplification.LargeHighVanishing
+import NumberTheory.JointDickman.Amplification.AllLargeHighExpectation
+import NumberTheory.JointDickman.Amplification.LargeHighVanishing
 
 namespace OAI
 

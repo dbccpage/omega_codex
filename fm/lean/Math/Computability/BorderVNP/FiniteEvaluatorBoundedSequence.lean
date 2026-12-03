@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCellsNative
+import Computability.BorderVNP.FiniteEvaluatorCellsNative
 
 /-! # Chronological field sums across a charged evaluator sequence
 

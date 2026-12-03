@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.DegreeZero
-import algebraic_geometry.crystalline.cohomology.cech.ZeroDifferential
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.DegreeZero
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.ZeroDifferential
 
 /-! # Values -/
 

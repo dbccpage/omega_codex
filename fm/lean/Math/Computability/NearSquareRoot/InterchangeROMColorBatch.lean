@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMColors
+import Computability.NearSquareRoot.InterchangeROMColors
 
 /-! # A fixed physical command for all finite color partitions
 

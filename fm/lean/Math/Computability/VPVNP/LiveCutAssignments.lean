@@ -1,5 +1,5 @@
-import computability.vpvnp.ChainAssignments
-import computability.vpvnp.LiveModes
+import Computability.VPVNP.ChainAssignments
+import Computability.VPVNP.LiveModes
 
 /-! # Raw cut assignments of the two live modes
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.WeightedHermitian
+import AlgebraicGeometry.FormalGeometry.Completion.WeightedHermitian
 import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 import Mathlib.LinearAlgebra.QuadraticForm.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Basis

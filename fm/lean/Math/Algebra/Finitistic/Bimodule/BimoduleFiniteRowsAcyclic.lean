@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleTotalInsertion
-import algebra.finitistic.bimodule.BimoduleExactRows
+import Algebra.Finitistic.Bimodule.BimoduleTotalInsertion
+import Algebra.Finitistic.Bimodule.BimoduleExactRows
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveContactSum
-import number_theory.pi_exponent.geometry.CurveProductFormula
+import NumberTheory.PiExponent.Geometry.CurveContactSum
+import NumberTheory.PiExponent.Geometry.CurveProductFormula
 
 namespace OAI
 

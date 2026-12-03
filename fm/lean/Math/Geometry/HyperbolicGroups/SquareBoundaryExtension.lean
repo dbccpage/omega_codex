@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ClosedCoverGluing
-import geometry.hyperbolic_groups.CubicalHomotopyExtension
+import Geometry.HyperbolicGroups.ClosedCoverGluing
+import Geometry.HyperbolicGroups.CubicalHomotopyExtension
 
 namespace OAI
 

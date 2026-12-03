@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.Magnetization
+import Probability.SKGap.Localization.Magnetization
 
 namespace OAI
 

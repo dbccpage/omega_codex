@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkFrequencyRepresentative
-import number_theory.ostmann.arithmetic.MovingSeparatedAverageNorm
+import NumberTheory.Ostmann.Arithmetic.BulkFrequencyRepresentative
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedAverageNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.flows.State
-import geometry.cannon.boundary.ThinQuadrilateral
+import Geometry.Cannon.Flows.State
+import Geometry.Cannon.Boundary.ThinQuadrilateral
 
 namespace OAI
 

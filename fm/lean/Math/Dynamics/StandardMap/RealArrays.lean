@@ -1,4 +1,4 @@
-import dynamics.standard_map.VagueSupport
+import Dynamics.StandardMap.VagueSupport
 
 namespace OAI
 

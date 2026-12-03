@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridAssembly
-import linear_algebra.finite_fourier.convolution_grid.AtTwoPackedOpen
-import linear_algebra.finite_fourier.prime_jet_packing.AtTwoPackedAxes
-import linear_algebra.finite_fourier.at_two_cost.AtTwoPackedTransformCost
-import linear_algebra.finite_fourier.prime_jet_packing.DyadicPackedAssemblyCost
-import linear_algebra.finite_fourier.PackedReduction
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridAssembly
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoPackedOpen
+import LinearAlgebra.FiniteFourier.PrimeJetPacking.AtTwoPackedAxes
+import LinearAlgebra.FiniteFourier.AtTwoCost.AtTwoPackedTransformCost
+import LinearAlgebra.FiniteFourier.PrimeJetPacking.DyadicPackedAssemblyCost
+import LinearAlgebra.FiniteFourier.PackedReduction
 
 /-! # The packed open convolution at the prime two
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.MarkedQuotientFrequencyBounds
-import combinatorics.progressions.geometry.MarkedDirectionCoordinates
+import Combinatorics.Progressions.Fourier.MarkedQuotientFrequencyBounds
+import Combinatorics.Progressions.Geometry.MarkedDirectionCoordinates
 
 namespace OAI
 

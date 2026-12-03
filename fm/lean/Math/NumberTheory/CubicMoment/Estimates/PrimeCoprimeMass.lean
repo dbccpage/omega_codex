@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FullPrimeRoughDivisor
-import number_theory.cubic_moment.estimates.GramEmptyRows
-import number_theory.cubic_moment.estimates.CoprimeMellinMass
+import NumberTheory.CubicMoment.Estimates.FullPrimeRoughDivisor
+import NumberTheory.CubicMoment.Estimates.GramEmptyRows
+import NumberTheory.CubicMoment.Estimates.CoprimeMellinMass
 
 namespace OAI
 

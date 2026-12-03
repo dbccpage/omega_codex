@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedExternalCandidatePrecenterPaths
-import combinatorics.progressions.linear.AllocatedExternalCandidateNormalizedKernelRestoration
+import Combinatorics.Progressions.Dynamics.AllocatedExternalCandidatePrecenterPaths
+import Combinatorics.Progressions.Linear.AllocatedExternalCandidateNormalizedKernelRestoration
 
 namespace OAI
 

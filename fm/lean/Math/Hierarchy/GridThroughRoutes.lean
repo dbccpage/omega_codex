@@ -1,5 +1,5 @@
-import hierarchy.GridThrough
-import hierarchy.GridLensWireRoutes
+import Hierarchy.GridThrough
+import Hierarchy.GridLensWireRoutes
 
 namespace OAI
 /-! # Physical rail labels of the equalities in a programmed grid -/

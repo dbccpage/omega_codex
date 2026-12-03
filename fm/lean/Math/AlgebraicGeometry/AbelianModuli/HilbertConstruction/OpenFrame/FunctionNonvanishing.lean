@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.CoordinateNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.CoordinateNonvanishing
 
 /-! # Function Nonvanishing -/
 

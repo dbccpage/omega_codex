@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakLayerEstimate
-import probability.critical_percolation.modular.ModularClusterCount
+import Probability.BenjaminiSchramm.PeakLayerEstimate
+import Probability.CriticalPercolation.Modular.ModularClusterCount
 
 namespace OAI
 

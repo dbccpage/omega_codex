@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwoStagePresentation
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistPolynomialMatrix
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousPolynomialMatrix
-import algebraic_geometry.sheaf_cohomology.projective.GradedModuleHilbertPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.TwoStagePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistPolynomialMatrix
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousPolynomialMatrix
+import AlgebraicGeometry.SheafCohomology.Projective.GradedModuleHilbertPolynomial
 
 /-! # Presentation Polynomial Module -/
 

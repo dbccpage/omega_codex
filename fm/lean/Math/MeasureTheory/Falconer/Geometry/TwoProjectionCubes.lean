@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionCube
+import MeasureTheory.Falconer.Geometry.ProjectionCube
 
 namespace OAI
 

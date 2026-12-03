@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableOddBase
-import optimization.linear_programming.compression.SignWireOuterStage
-import optimization.linear_programming.compression.SignWireWindow
+import Optimization.LinearProgramming.RAM.CallableOddBase
+import Optimization.LinearProgramming.Compression.SignWireOuterStage
+import Optimization.LinearProgramming.Compression.SignWireWindow
 import Mathlib.Algebra.Ring.Parity
 
 /-! Reconstruct the logical numeric caller from the migrated signed query row inside

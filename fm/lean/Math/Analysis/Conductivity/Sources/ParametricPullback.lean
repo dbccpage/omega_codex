@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.SmoothFamilyCorrectionTransport
+import Analysis.Conductivity.Branching.SmoothFamilyCorrectionTransport
 
 namespace OAI
 

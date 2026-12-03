@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FreeDoubleDualComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.DualBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FreeDoubleDualComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.DualBaseChange
 
 /-! # Complex Base Change -/
 

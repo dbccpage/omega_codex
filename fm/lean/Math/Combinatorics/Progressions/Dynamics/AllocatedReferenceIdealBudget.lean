@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedIdealRefinedPointwise
-import combinatorics.progressions.estimates.AllocatedProxyAccuracy
-import combinatorics.progressions.estimates.UniformProfileRadiusLog
+import Combinatorics.Progressions.Estimates.AllocatedIdealRefinedPointwise
+import Combinatorics.Progressions.Estimates.AllocatedProxyAccuracy
+import Combinatorics.Progressions.Estimates.UniformProfileRadiusLog
 
 namespace OAI
 

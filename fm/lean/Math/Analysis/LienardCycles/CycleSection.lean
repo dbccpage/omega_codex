@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.UpperAssembly
+import Analysis.LienardCycles.UpperAssembly
 
 namespace OAI
 

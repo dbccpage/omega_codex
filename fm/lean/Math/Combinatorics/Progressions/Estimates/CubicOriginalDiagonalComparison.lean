@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CubicDerivativeModel
-import combinatorics.progressions.estimates.CubicPermutedSeven
-import combinatorics.progressions.estimates.CubicRootExchange
+import Combinatorics.Progressions.Estimates.CubicDerivativeModel
+import Combinatorics.Progressions.Estimates.CubicPermutedSeven
+import Combinatorics.Progressions.Estimates.CubicRootExchange
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedBlockPermutationQuery
-import computability.near_square_root.SynchronizedNumberedBits
-import computability.near_square_root.CRTTableWordEquiv
-import computability.near_square_root.SynchronizedPhysicalRouting
+import Computability.NearSquareRoot.SynchronizedBlockPermutationQuery
+import Computability.NearSquareRoot.SynchronizedNumberedBits
+import Computability.NearSquareRoot.CRTTableWordEquiv
+import Computability.NearSquareRoot.SynchronizedPhysicalRouting
 
 /-! # Complete permutation tables for direct block opcodes
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.SliceIntegrals
+import MathematicalPhysics.BFSS.SliceIntegrals
 
 namespace OAI
 

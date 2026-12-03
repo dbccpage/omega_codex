@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.rational.CohomologyIsoNaturality
-import number_theory.padic_hodge.geometric_comparison.rational.ScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.Rational.CohomologyIsoNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Rational.ScalarExtension
 
 /-! # Algebraic Rational -/
 

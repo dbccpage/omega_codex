@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.AffineComparison
+import Probability.SKValue.GroundState.AffineComparison
 
 namespace OAI
 

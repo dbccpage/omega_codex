@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicMeanConstruction
+import Geometry.RCD.Harmonic.HarmonicMeanConstruction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.functor.SingleEdge
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CechSingle
-import number_theory.padic_hodge.integral_comparison.cech.ZeroSections
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleEdge
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CechSingle
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ZeroSections
 
 /-! # Single Edge -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.OrderedCollarLift
-import analysis.circle_domains.sobolev.SmoothMeanCircuit
+import Analysis.CircleDomains.Topology.OrderedCollarLift
+import Analysis.CircleDomains.Sobolev.SmoothMeanCircuit
 
 namespace OAI
 

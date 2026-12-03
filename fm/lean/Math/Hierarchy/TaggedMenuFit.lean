@@ -1,7 +1,7 @@
-import hierarchy.TaggedWidthInduction
-import hierarchy.TaggedWidthSliceLimit
-import hierarchy.TaggedWidthSlices
-import hierarchy.TaggedWidthVariation
+import Hierarchy.TaggedWidthInduction
+import Hierarchy.TaggedWidthSliceLimit
+import Hierarchy.TaggedWidthSlices
+import Hierarchy.TaggedWidthVariation
 
 namespace OAI
 /-! # Integer shorter-call work for the exposed tagged approximation -/

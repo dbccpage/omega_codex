@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.budget.Major
-import geometry.convex.general_mahler.BiWeight
+import Geometry.Convex.GeneralMahler.Budget.Major
+import Geometry.Convex.GeneralMahler.BiWeight
 
 namespace OAI
 /-! Scalar exterior and middle estimates via Cauchy--Schwarz. -/

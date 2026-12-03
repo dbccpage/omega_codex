@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.CoreWindowDualComparison
-import analysis.kadison_kastler.FiniteFactorAutomorphismProjection
-import analysis.kadison_kastler.MinimalProjectionEquivalence
-import analysis.kadison_kastler.TypeIFactorStability
-import analysis.kadison_kastler.InfiniteFactorProperInfiniteness
+import Analysis.KadisonKastler.CoreWindowDualComparison
+import Analysis.KadisonKastler.FiniteFactorAutomorphismProjection
+import Analysis.KadisonKastler.MinimalProjectionEquivalence
+import Analysis.KadisonKastler.TypeIFactorStability
+import Analysis.KadisonKastler.InfiniteFactorProperInfiniteness
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 
 namespace OAI

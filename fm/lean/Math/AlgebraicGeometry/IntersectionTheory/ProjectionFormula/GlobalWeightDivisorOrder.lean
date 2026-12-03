@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.EveryStalkOrder
-import algebraic_geometry.intersection_theory.projection_formula.GlobalParameterSum
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterComparison
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.EveryStalkOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalParameterSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterRestriction
 
 /-! # Global Weight Divisor Order -/
 

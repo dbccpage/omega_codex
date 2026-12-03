@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Partition
+import Combinatorics.HalvingLines.Partition
 
 namespace OAI
 

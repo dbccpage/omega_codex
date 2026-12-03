@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeCountChernoff
-import number_theory.joint_dickman.amplification.RegularityChernoffFactors
+import NumberTheory.JointDickman.Arithmetic.PrimeCountChernoff
+import NumberTheory.JointDickman.Amplification.RegularityChernoffFactors
 
 namespace OAI
 

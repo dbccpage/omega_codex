@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceTruncationLimits
+import Analysis.CircleDomains.Rigidity.TraceTruncationLimits
 
 namespace OAI
 

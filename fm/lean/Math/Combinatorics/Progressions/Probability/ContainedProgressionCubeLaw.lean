@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ContainedProgressionCubeMap
-import combinatorics.progressions.geometry.FiniteGoodSupport
-import combinatorics.progressions.lattices.NormalizedIntegerBoxZeroCube
+import Combinatorics.Progressions.Estimates.ContainedProgressionCubeMap
+import Combinatorics.Progressions.Geometry.FiniteGoodSupport
+import Combinatorics.Progressions.Lattices.NormalizedIntegerBoxZeroCube
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.finite.Entropy
+import Analysis.FourierLLogL.Finite.Entropy
 /-! # Comparison, data processing and Pinsker -/
 
 open Function Filter Set

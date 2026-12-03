@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarIssuingRoutes
-import computability.border_vnp.DiagonalSuppliedAtRosterRoutes
-import computability.border_vnp.DiagonalCalendarSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalCalendarIssuingRoutes
+import Computability.BorderVNP.DiagonalSuppliedAtRosterRoutes
+import Computability.BorderVNP.DiagonalCalendarSparsePlacementEvidence
 
 /-! # Original funded packets at the calendar's attained route -/
 

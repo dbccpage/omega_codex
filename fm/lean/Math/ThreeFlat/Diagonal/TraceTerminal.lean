@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceWordOrder
-import three_flat.diagonal.TraceRowCode
-import computability.vpvnp.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceWordOrder
+import ThreeFlat.Diagonal.TraceRowCode
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Terminal scalars from addressed CPU-row bits -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedTerrainAnchorRead
-import hierarchy.DescentDatedOperandPages
-import hierarchy.DescentDatedOriginSelector
+import Hierarchy.DescentDatedTerrainAnchorRead
+import Hierarchy.DescentDatedOperandPages
+import Hierarchy.DescentDatedOriginSelector
 
 namespace OAI
 /-! # The original signed grain found by the retained task’s four physical header pages -/

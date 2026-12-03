@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneDerivativeTail
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneDerivativeTail
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 namespace OAI

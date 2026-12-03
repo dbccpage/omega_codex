@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorMachine
-import computability.vpvnp.RankCursorSpaceLoop
+import Computability.VPVNP.RankCursorMachine
+import Computability.VPVNP.RankCursorSpaceLoop
 
 /-! # Peak storage through a full rank scan
 

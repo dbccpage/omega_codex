@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedEnormousProfiles
-import combinatorics.progressions.polynomial.SmallAffinePolynomial
+import Combinatorics.Progressions.Estimates.AllocatedEnormousProfiles
+import Combinatorics.Progressions.Polynomial.SmallAffinePolynomial
 
 namespace OAI
 

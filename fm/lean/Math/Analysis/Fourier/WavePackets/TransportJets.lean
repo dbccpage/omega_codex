@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.PaddedTrivialization
+import Analysis.Fourier.WavePackets.PaddedTrivialization
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

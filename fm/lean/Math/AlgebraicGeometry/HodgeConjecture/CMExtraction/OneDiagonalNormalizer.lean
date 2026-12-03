@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OneCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.NormalizedFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OneCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.NormalizedFrame
 
 /-! # One Diagonal Normalizer -/
 

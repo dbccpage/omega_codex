@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.CapReduction
+import Probability.GaussianPropeller.CapReduction
 
 namespace OAI
 

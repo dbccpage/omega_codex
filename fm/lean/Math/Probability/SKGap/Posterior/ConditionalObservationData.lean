@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.EmpiricalConditionalData
+import Probability.SKGap.Localization.EmpiricalConditionalData
 
 namespace OAI
 

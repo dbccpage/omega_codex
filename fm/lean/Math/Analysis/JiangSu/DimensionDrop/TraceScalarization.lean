@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.ProjectionRanks
-import analysis.jiang_su.matrix_algebras.ContinuousMatrixTraceIdeal
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.ProjectionRanks
+import Analysis.JiangSu.MatrixAlgebras.ContinuousMatrixTraceIdeal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredBankLocation
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentPaidResidentCensus
+import Hierarchy.DescentMeasuredBankLocation
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentPaidResidentCensus
 
 namespace OAI
 /-! # The physical bank actor badge at original and padded gate ordinals -/

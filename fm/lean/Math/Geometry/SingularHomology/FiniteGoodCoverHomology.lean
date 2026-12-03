@@ -1,4 +1,4 @@
-import geometry.singular_homology.FiniteSimplicialHomology
+import Geometry.SingularHomology.FiniteSimplicialHomology
 
 namespace OAI
 

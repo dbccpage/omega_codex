@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderLayout
-import optimization.linear_programming.geometry.LabelBasis
+import Optimization.LinearProgramming.Geometry.BorderLayout
+import Optimization.LinearProgramming.Geometry.LabelBasis
 
 /-! Relocatable input and output locations for the geometric Boolean label. The dual matrix,
 primal matrix and scalar price vector may belong to arbitrary retained caller storage. -/

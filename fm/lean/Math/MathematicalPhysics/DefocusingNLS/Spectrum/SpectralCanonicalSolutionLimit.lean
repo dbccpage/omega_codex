@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalForcingLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralInverseOutgoing
-import mathematical_physics.defocusing_nls.spectrum.SpectralSubunitFieldLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalForcingLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralInverseOutgoing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSubunitFieldLimit
 
 namespace OAI
 

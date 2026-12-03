@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.histories.InheritedMaskMargins
+import LinearAlgebra.MatrixFields.Histories.InheritedMaskMargins
 
 namespace OAI
 

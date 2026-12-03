@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.LineShiftIteratedDeriv
-import analysis.matrix_signing.optimization.Select
+import Analysis.MatrixSigning.Potential.LineShiftIteratedDeriv
+import Analysis.MatrixSigning.Optimization.Select
 
 namespace OAI
 

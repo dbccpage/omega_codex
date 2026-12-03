@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.RingSequenceColimitElements
+import NumberTheory.PadicHodge.PeriodInvariants.RingSequenceColimitElements
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-! # Ring Sequence Initial Algebra -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.section.VectorCup
-import algebraic_geometry.cycle_class.thom.BaseSectionChange
+import AlgebraicGeometry.CycleClass.Thom.Section.VectorCup
+import AlgebraicGeometry.CycleClass.Thom.BaseSectionChange
 
 /-! # Base Section Vector -/
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.CategoryMain
-import computability.degree_rigidity.computability.DegreeCoverage
+import Computability.DegreeRigidity.Representation.CategoryMain
+import Computability.DegreeRigidity.Computability.DegreeCoverage
 
 namespace OAI
 

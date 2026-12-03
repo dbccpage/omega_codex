@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreCatalogueBudget
-import hierarchy.ProtocolRAMCalendarOccurrenceROM
+import Hierarchy.ProtocolRAMCoreCatalogueBudget
+import Hierarchy.ProtocolRAMCalendarOccurrenceROM
 
 namespace OAI
 /-! # The numbered catalogue and complete market calendar share one subdivision -/

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductPrefixApproximation
-import analysis.irrational_rotation.analysis.FiniteMeasureApproximation
+import Analysis.IrrationalRotation.Sampling.ProductPrefixApproximation
+import Analysis.IrrationalRotation.Analysis.FiniteMeasureApproximation
 
 namespace OAI
 

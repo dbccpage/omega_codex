@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorScale
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorScale
 
 namespace OAI
 

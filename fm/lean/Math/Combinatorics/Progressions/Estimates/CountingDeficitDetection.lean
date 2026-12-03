@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.CountingKernelOuter
+import Combinatorics.Progressions.Linear.CountingKernelOuter
 
 namespace OAI
 

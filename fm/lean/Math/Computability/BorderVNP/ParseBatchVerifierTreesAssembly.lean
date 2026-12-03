@@ -1,7 +1,7 @@
-import computability.border_vnp.ParseBatchVerifierLeavesQuery
-import computability.border_vnp.ParseBatchVerifierLeavesBatch
-import computability.border_vnp.ParseBatchVerifierConjunction
-import computability.border_vnp.ParseBatchBitSum
+import Computability.BorderVNP.ParseBatchVerifierLeavesQuery
+import Computability.BorderVNP.ParseBatchVerifierLeavesBatch
+import Computability.BorderVNP.ParseBatchVerifierConjunction
+import Computability.BorderVNP.ParseBatchBitSum
 
 /-!
 # Composing the structure and leaf verifiers

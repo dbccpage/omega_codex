@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticScalarFourJet
-import probability.invariant_ising.magnetic.MagneticScalarSlabEndpoint
-import probability.invariant_ising.fields.FieldScalarOverlap
+import Probability.InvariantIsing.Magnetic.MagneticScalarFourJet
+import Probability.InvariantIsing.Magnetic.MagneticScalarSlabEndpoint
+import Probability.InvariantIsing.Fields.FieldScalarOverlap
 
 namespace OAI
 

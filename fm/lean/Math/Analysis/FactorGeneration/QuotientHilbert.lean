@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.Completion
-import analysis.factor_generation.Ultrapower
+import Analysis.FactorGeneration.Ultrapower
 
 namespace OAI
 

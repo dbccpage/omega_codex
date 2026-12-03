@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LinearDerivativeRemoval
-import combinatorics.progressions.lattices.IntegerSectionFactorization
+import Combinatorics.Progressions.Estimates.LinearDerivativeRemoval
+import Combinatorics.Progressions.Lattices.IntegerSectionFactorization
 
 namespace OAI
 

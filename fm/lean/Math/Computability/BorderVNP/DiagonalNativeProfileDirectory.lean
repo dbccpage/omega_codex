@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCanonicalBoot
-import computability.border_vnp.DiagonalNativePublishedWindow
+import Computability.BorderVNP.DiagonalNativeCanonicalBoot
+import Computability.BorderVNP.DiagonalNativePublishedWindow
 
 /-! # The true demand directory starts on the decoded enriched profile's output -/
 

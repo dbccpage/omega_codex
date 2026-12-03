@@ -1,4 +1,4 @@
-import computability.vpvnp.SliceArithmeticMul
+import Computability.VPVNP.SliceArithmeticMul
 
 /-!
 # Coefficient streams for multiplication in the advised field

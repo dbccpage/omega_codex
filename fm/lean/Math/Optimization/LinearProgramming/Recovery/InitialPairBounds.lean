@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.InitialPair
-import optimization.linear_programming.compression.PolyEnvelope
+import Optimization.LinearProgramming.Recovery.InitialPair
+import Optimization.LinearProgramming.Compression.PolyEnvelope
 
 /-! A single dimension-only operation polynomial covers the public LP loader and its
 one-pass high transpose. The first independent-row request uses only the original

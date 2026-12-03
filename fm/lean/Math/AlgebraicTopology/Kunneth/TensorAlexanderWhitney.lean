@@ -1,8 +1,8 @@
-import algebraic_topology.kunneth.AlexanderWhitney
-import algebraic_topology.kunneth.CohomologyTensorNe
-import algebraic_topology.products.Cup
-import algebraic_geometry.cycle_class.geometric.DualComplexUniversalCoefficient
-import algebraic_topology.products.CupCohomology
+import AlgebraicTopology.Kunneth.AlexanderWhitney
+import AlgebraicTopology.Kunneth.CohomologyTensorNe
+import AlgebraicTopology.Products.Cup
+import AlgebraicGeometry.CycleClass.Geometric.DualComplexUniversalCoefficient
+import AlgebraicTopology.Products.CupCohomology
 
 /-! # Tensor Alexander Whitney -/
 

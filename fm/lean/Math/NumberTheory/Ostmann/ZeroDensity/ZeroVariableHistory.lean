@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Monad
-import number_theory.ostmann.construction.HistoryResidueGate
-import number_theory.ostmann.arithmetic.SampledPrimeCoincidence
+import NumberTheory.Ostmann.Construction.HistoryResidueGate
+import NumberTheory.Ostmann.Arithmetic.SampledPrimeCoincidence
 
 namespace OAI
 

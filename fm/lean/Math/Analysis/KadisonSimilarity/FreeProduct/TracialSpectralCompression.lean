@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.SpectralArc
-import analysis.kadison_similarity.free_product.TracialArcCompression
-import analysis.kadison_similarity.free_product.SymmetryWordAlgebra
+import Analysis.KadisonSimilarity.FreeProduct.SpectralArc
+import Analysis.KadisonSimilarity.FreeProduct.TracialArcCompression
+import Analysis.KadisonSimilarity.FreeProduct.SymmetryWordAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
-import algebraic_topology.de_rham.comparison.ManifoldPureClasses
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
+import AlgebraicTopology.DeRham.Comparison.ManifoldPureClasses
 import Mathlib.Geometry.Manifold.Complex
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 

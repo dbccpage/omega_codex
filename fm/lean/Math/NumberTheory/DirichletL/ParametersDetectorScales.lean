@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ParametersSlotLengths
+import NumberTheory.DirichletL.ParametersSlotLengths
 
 namespace OAI
 

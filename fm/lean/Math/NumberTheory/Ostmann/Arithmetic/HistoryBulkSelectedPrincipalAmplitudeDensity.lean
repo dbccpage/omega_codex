@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsCutoff
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralBoundsGiant
-import number_theory.ostmann.arithmetic.HistorySelectedGiantDensityMass
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsCutoff
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralBoundsGiant
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedGiantDensityMass
 
 namespace OAI
 

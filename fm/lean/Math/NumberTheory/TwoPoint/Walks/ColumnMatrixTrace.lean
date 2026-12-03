@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualClosedPairCatalog
-import number_theory.two_point.bounds.MaskedClosedWordAverage
+import NumberTheory.TwoPoint.Bounds.ActualClosedPairCatalog
+import NumberTheory.TwoPoint.Bounds.MaskedClosedWordAverage
 
 namespace OAI
 

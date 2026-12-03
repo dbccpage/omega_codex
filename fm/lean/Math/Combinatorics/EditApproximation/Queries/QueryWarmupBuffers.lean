@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryLocalBuffers
-import combinatorics.edit_approximation.queries.QueryRepresentatives
-import combinatorics.edit_approximation.binary.BinaryWarmupReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryLocalBuffers
+import Combinatorics.EditApproximation.Queries.QueryRepresentatives
+import Combinatorics.EditApproximation.Binary.BinaryWarmupReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

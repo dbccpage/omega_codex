@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.JordanExteriorDiskChart
-import analysis.circle_domains.uniformization.RiemannDiskInverse
-import analysis.circle_domains.uniformization.FiniteLiftConformal
+import Analysis.CircleDomains.Uniformization.JordanExteriorDiskChart
+import Analysis.CircleDomains.Uniformization.RiemannDiskInverse
+import Analysis.CircleDomains.Uniformization.FiniteLiftConformal
 
 namespace OAI
 

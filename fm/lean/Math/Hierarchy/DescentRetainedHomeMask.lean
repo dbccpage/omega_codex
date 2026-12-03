@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedDecoder
-import hierarchy.DescentRetainedPrimitiveMover
+import Hierarchy.DescentResetRetainedDecoder
+import Hierarchy.DescentRetainedPrimitiveMover
 
 namespace OAI
 /-! # An authentic per-terminal mask and ordered donor packet for a reset -/

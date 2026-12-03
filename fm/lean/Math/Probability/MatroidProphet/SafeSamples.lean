@@ -1,5 +1,5 @@
-import probability.matroid_prophet.reverse.BirthLoss
-import probability.matroid_prophet.Baseline
+import Probability.MatroidProphet.Reverse.BirthLoss
+import Probability.MatroidProphet.Baseline
 
 namespace OAI
 

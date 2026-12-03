@@ -1,5 +1,5 @@
-import computability.vpvnp.Circuits
-import computability.vpvnp.ScalarDescent
+import Computability.VPVNP.Circuits
+import Computability.VPVNP.ScalarDescent
 
 /-!
 # Descent without changing the circuit topology

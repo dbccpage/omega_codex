@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.LocalIncomingReduction
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalIncomingReduction
 
 /-! # Local Minimal Short -/
 

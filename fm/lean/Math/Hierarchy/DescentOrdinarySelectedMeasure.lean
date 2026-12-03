@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinarySelectedInputs
+import Hierarchy.DescentOrdinarySelectedInputs
 
 namespace OAI
 /-! # Measured ordinary operands after the reference and birth programs execute -/

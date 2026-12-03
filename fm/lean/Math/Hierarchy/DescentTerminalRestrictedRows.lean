@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBundleMenu
-import hierarchy.DescentPrivateSpectrum
+import Hierarchy.DescentTerminalBundleMenu
+import Hierarchy.DescentPrivateSpectrum
 
 namespace OAI
 /-! # Terminal scalar rows storing only the private words actually used -/

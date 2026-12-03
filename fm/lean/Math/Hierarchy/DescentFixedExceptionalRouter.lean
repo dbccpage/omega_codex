@@ -1,6 +1,6 @@
-import hierarchy.DescentFixedNamedContact
-import hierarchy.DescentExceptionalRouter
-import hierarchy.DescentSubstitutionDegree
+import Hierarchy.DescentFixedNamedContact
+import Hierarchy.DescentExceptionalRouter
+import Hierarchy.DescentSubstitutionDegree
 
 namespace OAI
 /-! # End-to-end exceptional routing with two physical banks of binary relay trees -/

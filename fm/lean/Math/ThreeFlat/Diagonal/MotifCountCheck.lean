@@ -1,6 +1,6 @@
-import three_flat.diagonal.MotifHistogram
-import three_flat.routing.StableCompactionRank
-import three_flat.BitNetwork
+import ThreeFlat.Diagonal.MotifHistogram
+import ThreeFlat.Routing.StableCompactionRank
+import ThreeFlat.BitNetwork
 
 namespace OAI
 /-! # Checking private selector multiplicities by compacting constant ones

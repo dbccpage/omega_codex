@@ -1,5 +1,5 @@
-import algebra.finitistic.encoding.PresentationReindex
-import algebra.finitistic.selection.SelectionAlgebra
+import Algebra.Finitistic.Encoding.PresentationReindex
+import Algebra.Finitistic.Selection.SelectionAlgebra
 
 namespace OAI
 

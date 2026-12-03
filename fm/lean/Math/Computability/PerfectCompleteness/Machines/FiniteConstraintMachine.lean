@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.LocalCompletionMachineLemmas
-import computability.perfect_completeness.machines.MetadataFreeTapeLemmas
-import computability.perfect_completeness.reduction.FixedQueryCodec
+import Computability.PerfectCompleteness.Machines.LocalCompletionMachineLemmas
+import Computability.PerfectCompleteness.Machines.MetadataFreeTapeLemmas
+import Computability.PerfectCompleteness.Reduction.FixedQueryCodec
 
 namespace OAI
 

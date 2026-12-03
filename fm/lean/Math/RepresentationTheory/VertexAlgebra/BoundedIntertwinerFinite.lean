@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.BoundedIntertwinerNorm
+import RepresentationTheory.VertexAlgebra.BoundedIntertwinerNorm
 
 namespace OAI
 

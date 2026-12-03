@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Lattice
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GoodPrime
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Lattice
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GoodPrime
 
 /-! # Frames -/
 

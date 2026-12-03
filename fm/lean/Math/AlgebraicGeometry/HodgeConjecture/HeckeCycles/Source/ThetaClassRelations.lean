@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaBettiClass
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarFamily
-import algebraic_geometry.hodge_conjecture.cm_extraction.ThetaLiftKernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaBettiClass
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarFamily
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ThetaLiftKernel
 
 /-! # Theta Class Relations -/
 

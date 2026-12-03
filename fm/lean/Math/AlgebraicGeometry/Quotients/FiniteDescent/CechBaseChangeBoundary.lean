@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CechBaseMiddle
-import algebraic_geometry.quotients.finite_descent.CechBoundary
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseMiddle
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBoundary
 
 /-! # Cech Base Change Boundary -/
 

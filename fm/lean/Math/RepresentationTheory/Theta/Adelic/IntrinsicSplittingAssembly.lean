@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.IntrinsicLeftFactor
-import representation_theory.theta.adelic.IntrinsicRightFactor
-import representation_theory.theta.adelic.IntrinsicCoverTopology
+import RepresentationTheory.Theta.Adelic.IntrinsicLeftFactor
+import RepresentationTheory.Theta.Adelic.IntrinsicRightFactor
+import RepresentationTheory.Theta.Adelic.IntrinsicCoverTopology
 
 /-! # Intrinsic Splitting Assembly -/
 

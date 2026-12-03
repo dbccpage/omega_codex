@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.ArithmeticPatternMeans
-import number_theory.joint_dickman.amplification.CandidateForcedProbability
-import number_theory.joint_dickman.amplification.ActualCandidateProduct
+import NumberTheory.JointDickman.Amplification.ArithmeticPatternMeans
+import NumberTheory.JointDickman.Amplification.CandidateForcedProbability
+import NumberTheory.JointDickman.Amplification.ActualCandidateProduct
 
 namespace OAI
 

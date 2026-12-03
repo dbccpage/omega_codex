@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SheetEndpointHeight
+import GroupTheory.PolycyclicRecognition.Geometry.SheetEndpointHeight
 
 namespace OAI
 

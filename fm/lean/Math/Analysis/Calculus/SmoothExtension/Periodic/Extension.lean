@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.periodic.extension.Average
-import analysis.calculus.smooth_extension.periodic.extension.Compact
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Average
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Compact
 
 open Set Filter
 open scoped Topology ContDiff

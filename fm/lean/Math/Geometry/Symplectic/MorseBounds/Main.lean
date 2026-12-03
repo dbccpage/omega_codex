@@ -1,4 +1,4 @@
-import geometry.symplectic.morse_bounds.RelativeModel
-import geometry.symplectic.morse_bounds.Augmentation
-import geometry.symplectic.morse_bounds.CapTransfer
-import geometry.symplectic.morse_bounds.GroupGap
+import Geometry.Symplectic.MorseBounds.RelativeModel
+import Geometry.Symplectic.MorseBounds.Augmentation
+import Geometry.Symplectic.MorseBounds.CapTransfer
+import Geometry.Symplectic.MorseBounds.GroupGap

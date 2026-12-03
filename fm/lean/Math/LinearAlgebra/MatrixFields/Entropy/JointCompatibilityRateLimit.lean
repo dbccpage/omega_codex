@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointCompatibilityScaling
+import LinearAlgebra.MatrixFields.Construction.JointCompatibilityScaling
 
 namespace OAI
 

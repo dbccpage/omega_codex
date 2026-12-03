@@ -1,7 +1,7 @@
-import probability.free_ising.cavity.LogOdds
-import probability.free_ising.estimates.FiniteChain
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.spins.Kernel
+import Probability.FreeIsing.Cavity.LogOdds
+import Probability.FreeIsing.Estimates.FiniteChain
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Spins.Kernel
 
 namespace OAI
 

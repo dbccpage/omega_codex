@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.cycle.VectorBaseChange
-import algebraic_geometry.cycle_class.thom.cycle.VectorRecursion
-import algebraic_geometry.cycle_class.thom.open.SupportTransport
+import AlgebraicGeometry.CycleClass.Thom.Cycle.VectorBaseChange
+import AlgebraicGeometry.CycleClass.Thom.Cycle.VectorRecursion
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportTransport
 
 /-! # Vector Formula Transport -/
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireRoleChart
-import hierarchy.TaggedWireRoleIndices
-import hierarchy.TaggedWirePublicPorts
-import hierarchy.TaggedShorterStageDirectory
+import Hierarchy.TaggedWireRoleChart
+import Hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWirePublicPorts
+import Hierarchy.TaggedShorterStageDirectory
 
 namespace OAI
 /-! # Dimensions of the original role table for the selected physical directory -/

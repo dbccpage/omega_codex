@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.PolycyclicInvariantMean
+import GroupTheory.PolycyclicRecognition.Analysis.PolycyclicInvariantMean
 import Mathlib.Topology.MetricSpace.IsometricSMul
 
 namespace OAI

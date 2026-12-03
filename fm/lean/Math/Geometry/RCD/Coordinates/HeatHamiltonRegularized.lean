@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatHamiltonWeighted
-import geometry.rcd.heat.HeatReversePoincare
-import geometry.rcd.coordinates.RegularizedHamiltonIntegrability
+import Geometry.RCD.Heat.HeatHamiltonWeighted
+import Geometry.RCD.Heat.HeatReversePoincare
+import Geometry.RCD.Coordinates.RegularizedHamiltonIntegrability
 
 namespace OAI
 

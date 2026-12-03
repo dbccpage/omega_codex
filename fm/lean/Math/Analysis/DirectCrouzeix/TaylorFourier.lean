@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.DividedDifferences
+import Analysis.DirectCrouzeix.DividedDifferences
 
 namespace OAI
 

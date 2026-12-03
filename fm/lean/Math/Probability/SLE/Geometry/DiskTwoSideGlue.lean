@@ -1,5 +1,5 @@
-import probability.sle.geometry.DiskBoundaryRegion
-import probability.sle.geometry.ClosedComplexPair
+import Probability.SLE.Geometry.DiskBoundaryRegion
+import Probability.SLE.Geometry.ClosedComplexPair
 
 namespace OAI
 

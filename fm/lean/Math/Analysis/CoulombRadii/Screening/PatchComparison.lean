@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.FineCountTest
-import analysis.coulomb_radii.thomas_fermi.PatchGeometry
+import Analysis.CoulombRadii.Screening.FineCountTest
+import Analysis.CoulombRadii.ThomasFermi.PatchGeometry
 
 namespace OAI
 

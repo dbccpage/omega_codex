@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.RotationRepresentationRelations
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationDescent
-import group_theory.polycyclic_recognition.algebra.NilpotentContinuousRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.RotationRepresentationRelations
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationDescent
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentContinuousRepresentation
 
 namespace OAI
 

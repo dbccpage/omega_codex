@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.UsedVertices
+import Probability.ParisiFinite.UsedVertices
 
 namespace OAI
 

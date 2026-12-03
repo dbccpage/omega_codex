@@ -1,4 +1,4 @@
-import probability.diluted_spin.FullSelectedError
+import Probability.DilutedSpin.FullSelectedError
 
 namespace OAI
 

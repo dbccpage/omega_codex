@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.FullGluing
+import GroupTheory.Hyperbolic.FullGluing
 
 namespace OAI
 

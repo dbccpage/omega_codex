@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Count
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Count
 
 namespace OAI
 

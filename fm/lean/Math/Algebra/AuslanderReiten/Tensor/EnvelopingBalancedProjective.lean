@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.EnvelopingBalancedRegular
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedRegular
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.Algebra.Module.Projective
 import Mathlib.LinearAlgebra.Pi

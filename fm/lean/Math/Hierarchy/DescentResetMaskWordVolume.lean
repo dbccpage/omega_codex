@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetDateTariff
-import hierarchy.DescentResetReceivedVolume
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPhysicalResetDateTariff
+import Hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # The actual remapping table, three rank passes, and nine mask sources -/

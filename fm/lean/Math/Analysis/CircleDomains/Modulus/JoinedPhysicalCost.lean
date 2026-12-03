@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.JoinedAllowedPaths
-import analysis.circle_domains.topology.JoinedPathTolls
+import Analysis.CircleDomains.Topology.JoinedAllowedPaths
+import Analysis.CircleDomains.Topology.JoinedPathTolls
 
 namespace OAI
 

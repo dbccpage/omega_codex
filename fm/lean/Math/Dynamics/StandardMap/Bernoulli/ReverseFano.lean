@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.bernoulli.TailNameSaturation
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Bernoulli.TailNameSaturation
 
 namespace OAI
 

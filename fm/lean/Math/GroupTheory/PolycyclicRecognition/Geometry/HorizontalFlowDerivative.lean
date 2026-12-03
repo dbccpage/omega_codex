@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FlowLineDifferentiability
+import GroupTheory.PolycyclicRecognition.Geometry.FlowLineDifferentiability
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 namespace OAI

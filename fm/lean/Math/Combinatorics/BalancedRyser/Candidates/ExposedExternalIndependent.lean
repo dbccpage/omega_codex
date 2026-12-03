@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.ExposedExternalSum
+import Combinatorics.BalancedRyser.Candidates.ExposedExternalSum
 
 namespace OAI
 

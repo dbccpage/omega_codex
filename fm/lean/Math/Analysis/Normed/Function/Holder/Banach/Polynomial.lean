@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.banach.Bilinear
+import Analysis.Normed.Function.Holder.Banach.Bilinear
 
 open scoped BoundedContinuousFunction ContDiff
 noncomputable section

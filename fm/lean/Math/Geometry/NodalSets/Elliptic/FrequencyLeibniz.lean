@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Choose.Sum
-import geometry.nodal_sets.elliptic.ReciprocalDerivativeBound
+import Geometry.NodalSets.Elliptic.ReciprocalDerivativeBound
 
 namespace OAI
 

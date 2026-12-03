@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.sparse_saving.BenesCoins
+import Probability.ThorpRouting.SparseSaving.BenesCoins
 
 namespace OAI
 

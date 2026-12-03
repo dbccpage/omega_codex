@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.BaseSection
-import algebraic_geometry.quotients.finite_descent.RestrictedPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseSection
+import AlgebraicGeometry.Quotients.FiniteDescent.RestrictedPullback
 
 /-! # Base Section Pullback Restriction -/
 

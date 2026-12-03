@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.line.IsoRatios
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.Line.IsoRatios
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 
 /-! # Fiber Isomorphism Ratios -/
 

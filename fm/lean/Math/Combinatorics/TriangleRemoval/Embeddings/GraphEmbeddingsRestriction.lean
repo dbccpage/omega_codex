@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.GraphEmbeddings
+import Combinatorics.TriangleRemoval.Embeddings.GraphEmbeddings
 
 namespace OAI
 

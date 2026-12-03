@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.affine.MorphismSectionAlgebraPullback
-import number_theory.padic_hodge.geometric_comparison.OrdinarySection
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismSectionAlgebraPullback
+import NumberTheory.PadicHodge.GeometricComparison.OrdinarySection
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
 
 /-! # Morphism Ordinary Forms -/
 

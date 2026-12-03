@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.HighVectorsSeparated
-import computability.vertex_cover.analysis.ListMassHitMaximum
+import Computability.VertexCover.Reduction.HighVectorsSeparated
+import Computability.VertexCover.Analysis.ListMassHitMaximum
 
 namespace OAI
 

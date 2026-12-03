@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.JointDirectionLabels
-import group_theory.polycyclic_recognition.geometry.CompactFlowSegments
-import group_theory.polycyclic_recognition.geometry.WeightChamberLimits
-import group_theory.polycyclic_recognition.analysis.CompactAeExhaustion
+import GroupTheory.PolycyclicRecognition.Algebra.JointDirectionLabels
+import GroupTheory.PolycyclicRecognition.Geometry.CompactFlowSegments
+import GroupTheory.PolycyclicRecognition.Geometry.WeightChamberLimits
+import GroupTheory.PolycyclicRecognition.Analysis.CompactAeExhaustion
 
 namespace OAI
 

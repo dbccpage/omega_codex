@@ -1,5 +1,5 @@
-import probability.sle.geometry.NormalizedAccessGuide
-import probability.sle.geometry.PublishedCrosscutStraightening
+import Probability.SLE.Geometry.NormalizedAccessGuide
+import Probability.SLE.Geometry.PublishedCrosscutStraightening
 
 namespace OAI
 

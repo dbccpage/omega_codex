@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveGaussBoundaryMellin
-import number_theory.ostmann.QuadraticSieveRootGaussCoefficients
+import NumberTheory.Ostmann.QuadraticSieveGaussBoundaryMellin
+import NumberTheory.Ostmann.QuadraticSieveRootGaussCoefficients
 
 namespace OAI
 

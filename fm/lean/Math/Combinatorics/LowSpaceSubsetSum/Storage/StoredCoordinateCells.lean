@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.CoordinateBlocksCells
-import combinatorics.low_space_subset_sum.storage.PartitionBlockCells
-import combinatorics.low_space_subset_sum.storage.StoredCoordinatePreparation
+import Combinatorics.LowSpaceSubsetSum.Storage.CoordinateBlocksCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PartitionBlockCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredCoordinatePreparation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progression_coloring.NormBands
-import combinatorics.progression_coloring.CyclicModel
-import combinatorics.progression_coloring.SmallBoxAffinity
-import combinatorics.progression_coloring.AdaptiveMesh
+import Combinatorics.ProgressionColoring.NormBands
+import Combinatorics.ProgressionColoring.CyclicModel
+import Combinatorics.ProgressionColoring.SmallBoxAffinity
+import Combinatorics.ProgressionColoring.AdaptiveMesh
 
 namespace OAI
 

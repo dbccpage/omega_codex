@@ -1,5 +1,5 @@
-import probability.diluted_spin.ReservoirBondEnergy
-import probability.diluted_spin.ReservoirSitePoisson
+import Probability.DilutedSpin.ReservoirBondEnergy
+import Probability.DilutedSpin.ReservoirSitePoisson
 
 namespace OAI
 

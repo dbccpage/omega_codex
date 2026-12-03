@@ -1,5 +1,5 @@
-import analysis.pureness.operators.OrthogonalRanks
-import analysis.pureness.states.ScalarCorner
+import Analysis.Pureness.Operators.OrthogonalRanks
+import Analysis.Pureness.States.ScalarCorner
 
 namespace OAI
 namespace CuntzPureness

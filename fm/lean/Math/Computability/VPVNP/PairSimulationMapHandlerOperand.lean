@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapHandlerRun
-import computability.vpvnp.PairSimulationMapHandlerClock
+import Computability.VPVNP.PairSimulationMapHandlerRun
+import Computability.VPVNP.PairSimulationMapHandlerClock
 
 /-!
 # Calling a grouped matrix on its prepared physical operands

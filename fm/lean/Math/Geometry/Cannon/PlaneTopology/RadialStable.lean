@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.CrosscutIncidenceLocal
-import geometry.cannon.plane_topology.TameInitialInterval
-import geometry.cannon.planar_graphs.IncidentSubsetPatch
+import Geometry.Cannon.PlaneTopology.CrosscutIncidenceLocal
+import Geometry.Cannon.PlaneTopology.TameInitialInterval
+import Geometry.Cannon.PlanarGraphs.IncidentSubsetPatch
 
 namespace OAI
 

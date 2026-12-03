@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBottomBundlePowerRead
-import computability.border_vnp.CubePhysicalGridReportSlots
+import Computability.BorderVNP.DiagonalBottomBundlePowerRead
+import Computability.BorderVNP.CubePhysicalGridReportSlots
 
 /-! # The actual retained bottom host of a numbered unary occurrence -/
 

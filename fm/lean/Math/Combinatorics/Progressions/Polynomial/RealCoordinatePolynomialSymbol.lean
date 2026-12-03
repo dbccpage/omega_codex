@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.RealOrderedChartPatch
+import Combinatorics.Progressions.Geometry.RealOrderedChartPatch
 
 namespace OAI
 

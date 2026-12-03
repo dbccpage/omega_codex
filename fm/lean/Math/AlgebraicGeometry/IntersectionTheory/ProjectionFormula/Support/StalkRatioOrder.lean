@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.AdjacentSupportCoheight
-import algebraic_geometry.intersection_theory.projection_formula.CanonicalSurfaceReciprocity
-import algebraic_geometry.intersection_theory.projection_formula.OrderQuotientTransport
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicDivisorRatio
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdjacentSupportCoheight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CanonicalSurfaceReciprocity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OrderQuotientTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicDivisorRatio
 
 /-! # Stalk Ratio Order -/
 

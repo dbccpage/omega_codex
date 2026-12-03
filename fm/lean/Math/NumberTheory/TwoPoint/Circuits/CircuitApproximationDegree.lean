@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitGateComposition
+import NumberTheory.TwoPoint.Circuits.CircuitGateComposition
 
 namespace OAI
 

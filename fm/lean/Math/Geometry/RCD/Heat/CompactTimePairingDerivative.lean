@@ -1,4 +1,4 @@
-import geometry.rcd.heat.LipschitzTimePairing
+import Geometry.RCD.Heat.LipschitzTimePairing
 
 namespace OAI
 

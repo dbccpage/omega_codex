@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.QueryTree
-import probability.critical_percolation.exploration.State
+import Probability.CriticalPercolation.Exploration.QueryTree
+import Probability.CriticalPercolation.Exploration.State
 
 namespace OAI
 

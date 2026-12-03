@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.QuantileProductKernel
-import probability.invariant_ising.spectral.SpectralSymbols
+import Probability.InvariantIsing.Arrays.QuantileProductKernel
+import Probability.InvariantIsing.Spectral.SpectralSymbols
 
 namespace OAI
 

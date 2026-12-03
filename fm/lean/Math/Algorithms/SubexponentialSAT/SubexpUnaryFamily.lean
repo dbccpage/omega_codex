@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpUnaryFamilyProgram
-import algorithms.subexponential_sat.SubexpChunkDescriptor
-import algorithms.subexponential_sat.SubexpUnaryTableCorrectness
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpUnaryFamilyProgram
+import Algorithms.SubexponentialSAT.SubexpChunkDescriptor
+import Algorithms.SubexponentialSAT.SubexpUnaryTableCorrectness
 
 namespace OAI.Algorithms
 

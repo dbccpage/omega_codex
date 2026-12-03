@@ -1,4 +1,4 @@
-import combinatorics.crossing.GraphWalkTrace
+import Combinatorics.Crossing.GraphWalkTrace
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentSharedCableSerial
-import hierarchy.DescentStageCablePorts
-import hierarchy.DescentPackingOrdinals
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentStageCablePorts
+import Hierarchy.DescentPackingOrdinals
 
 namespace OAI
 /-! # Chronological signed cable slots at an actual measured group stage -/

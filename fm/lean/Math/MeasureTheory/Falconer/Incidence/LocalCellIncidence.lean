@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.LocalCellLines
+import MeasureTheory.Falconer.Estimates.LocalCellLines
 
 namespace OAI
 

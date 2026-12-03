@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ConvolutionPrimeFactorCount
+import LinearAlgebra.FiniteFourier.ConvolutionPrimeFactorCount
 import Mathlib.Data.Finset.Interval
 import Mathlib.Data.Nat.PrimeFin
 import Mathlib.Tactic

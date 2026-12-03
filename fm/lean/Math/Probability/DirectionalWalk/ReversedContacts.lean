@@ -1,4 +1,4 @@
-import probability.directional_walk.LateContacts
+import Probability.DirectionalWalk.LateContacts
 
 namespace OAI
 

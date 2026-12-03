@@ -1,7 +1,7 @@
-import combinatorics.ryser.construction.ActualHypergraph
-import combinatorics.ryser.construction.GadgetExistence
-import combinatorics.ryser.field.ExtensionSubfields
-import combinatorics.ryser.hypergraph.Infinitude
+import Combinatorics.Ryser.Construction.ActualHypergraph
+import Combinatorics.Ryser.Construction.GadgetExistence
+import Combinatorics.Ryser.Field.ExtensionSubfields
+import Combinatorics.Ryser.Hypergraph.Infinitude
 
 namespace OAI
 

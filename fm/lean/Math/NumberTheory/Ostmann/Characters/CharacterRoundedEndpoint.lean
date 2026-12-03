@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.MertensPrimeBands
-import number_theory.ostmann.construction.TargetPrimeWords
+import NumberTheory.Ostmann.Preliminaries.MertensPrimeBands
+import NumberTheory.Ostmann.Construction.TargetPrimeWords
 
 namespace OAI
 

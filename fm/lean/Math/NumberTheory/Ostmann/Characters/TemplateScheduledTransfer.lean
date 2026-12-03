@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeSourceUnitsNorms
-import number_theory.ostmann.characters.TemplateScheduledAmplitude
-import number_theory.ostmann.characters.TemplateTerminalFrequency
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeSourceUnitsNorms
+import NumberTheory.Ostmann.Characters.TemplateScheduledAmplitude
+import NumberTheory.Ostmann.Characters.TemplateTerminalFrequency
 
 namespace OAI
 

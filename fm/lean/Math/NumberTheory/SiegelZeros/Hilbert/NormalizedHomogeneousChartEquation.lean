@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.hilbert.ConeChartHomogeneousLocal
+import NumberTheory.SiegelZeros.Hilbert.ConeChartHomogeneousLocal
 
 namespace OAI
 

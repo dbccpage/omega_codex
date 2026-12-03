@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedPhase
-import hierarchy.ProtocolRAMCalendarChargePages
-import hierarchy.ProtocolRAMCatalystSlabLayout
-import hierarchy.ProbeStripChartTests
-import hierarchy.ProtocolRAMCalendarStripHistFields
-import hierarchy.ProtocolRAMCalendarStripForestHeader
+import Hierarchy.ProbeFixedPhase
+import Hierarchy.ProtocolRAMCalendarChargePages
+import Hierarchy.ProtocolRAMCatalystSlabLayout
+import Hierarchy.ProbeStripChartTests
+import Hierarchy.ProtocolRAMCalendarStripHistFields
+import Hierarchy.ProtocolRAMCalendarStripForestHeader
 
 namespace OAI
 /-! # Address-resolved installation of the two strip procedures on the fixed mesh -/

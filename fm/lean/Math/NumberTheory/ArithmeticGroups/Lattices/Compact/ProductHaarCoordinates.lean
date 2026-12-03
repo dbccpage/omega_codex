@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.InvariantMeasureCoordinates
-import number_theory.arithmetic_groups.lattices.compact.FactorHaarInvariance
+import NumberTheory.ArithmeticGroups.Lattices.InvariantMeasureCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Compact.FactorHaarInvariance
 
 /-! # Product Haar Coordinates -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.ExitTimeMeasurability
+import Analysis.CircleDomains.Probability.ExitTimeMeasurability
 
 namespace OAI
 

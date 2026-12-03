@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.CenteredSphereSecondJet
-import geometry.nodal_sets.charts.SphereChartConformal
-import geometry.nodal_sets.elliptic.StereographicArbitrarySecond
+import Geometry.NodalSets.Charts.CenteredSphereSecondJet
+import Geometry.NodalSets.Charts.SphereChartConformal
+import Geometry.NodalSets.Elliptic.StereographicArbitrarySecond
 
 namespace OAI
 

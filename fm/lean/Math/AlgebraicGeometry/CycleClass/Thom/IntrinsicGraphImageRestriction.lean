@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphAmbientOpen
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphAmbientOpen
 
 /-! # Intrinsic Graph Image Restriction -/
 

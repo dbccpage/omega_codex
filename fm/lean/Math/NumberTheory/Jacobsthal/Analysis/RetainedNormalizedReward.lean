@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.SourceNodeCoordinates
+import NumberTheory.Jacobsthal.Partitions.SourceNodeCoordinates
 
 namespace OAI
 

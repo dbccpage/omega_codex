@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ShiftedSieveRoots
+import NumberTheory.TotientAsymptotic.ShiftedSieveRoots
 
 namespace OAI
 

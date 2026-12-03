@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.AllDimensionalRadialTestBound
-import measure_theory.falconer.radial.RadialAtomless
-import measure_theory.falconer.radial.AllDimensionalMollifiedRadialBound
+import MeasureTheory.Falconer.Radial.AllDimensionalRadialTestBound
+import MeasureTheory.Falconer.Radial.RadialAtomless
+import MeasureTheory.Falconer.Radial.AllDimensionalMollifiedRadialBound
 
 namespace OAI
 

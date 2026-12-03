@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.CosetTestFamilies
-import representation_theory.weil.adelic_splitting.LocalCosetFourier
-import representation_theory.weil.adelic_splitting.FiniteCharacterProduct
-import representation_theory.weil.adelic_splitting.TestFamilyAction
+import RepresentationTheory.Weil.AdelicSplitting.CosetTestFamilies
+import RepresentationTheory.Weil.AdelicSplitting.LocalCosetFourier
+import RepresentationTheory.Weil.AdelicSplitting.FiniteCharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.TestFamilyAction
 
 /-! # Finite Annihilator -/
 

@@ -1,5 +1,5 @@
-import topology.pontryagin.Algebra
-import topology.pontryagin.FourierTransform
+import Topology.Pontryagin.Algebra
+import Topology.Pontryagin.FourierTransform
 import Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace
 import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap

@@ -1,8 +1,8 @@
-import analysis.planar_endpoint.AlmostOrthogonal
-import analysis.planar_endpoint.DyadicGraph
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphDual
-import analysis.planar_endpoint.TimeTree
+import Analysis.PlanarEndpoint.AlmostOrthogonal
+import Analysis.PlanarEndpoint.DyadicGraph
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphDual
+import Analysis.PlanarEndpoint.TimeTree
 
 namespace OAI
 

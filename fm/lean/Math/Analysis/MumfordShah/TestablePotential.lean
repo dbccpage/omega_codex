@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.LocalPotential
+import Analysis.MumfordShah.LocalPotential
 
 namespace OAI
 

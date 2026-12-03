@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.SingularGlobalNaturality
-import algebraic_geometry.complex_multiplication.reference.SingularConstantNaturality
-import algebraic_geometry.complex_multiplication.MapExtendComposition
-import algebraic_geometry.complex_multiplication.CanonicalSingularComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularGlobalNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularConstantNaturality
+import AlgebraicGeometry.ComplexMultiplication.MapExtendComposition
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSingularComparison
 
 /-! # Singular Hypercohomology Naturality -/
 

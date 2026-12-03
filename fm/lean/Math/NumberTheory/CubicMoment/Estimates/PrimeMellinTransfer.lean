@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeSharpCutoff
-import number_theory.cubic_moment.estimates.MellinWeightBounds
+import NumberTheory.CubicMoment.Estimates.PrimeSharpCutoff
+import NumberTheory.CubicMoment.Estimates.MellinWeightBounds
 
 namespace OAI
 

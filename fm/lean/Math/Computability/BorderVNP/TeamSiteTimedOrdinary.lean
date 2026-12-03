@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedRegular
+import Computability.BorderVNP.TeamSiteTimedRegular
 
 /-! # Ordinary RAM callbacks in the clocked team interpreter -/
 

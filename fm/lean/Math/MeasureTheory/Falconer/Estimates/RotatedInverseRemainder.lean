@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RotatedWeightedInverse
-import measure_theory.falconer.estimates.ScaledInverseRemainder
+import MeasureTheory.Falconer.Estimates.RotatedWeightedInverse
+import MeasureTheory.Falconer.Estimates.ScaledInverseRemainder
 
 namespace OAI
 

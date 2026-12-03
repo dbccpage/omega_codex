@@ -1,4 +1,4 @@
-import number_theory.power_free.RegularBlocks
+import NumberTheory.PowerFree.RegularBlocks
 
 namespace OAI
 

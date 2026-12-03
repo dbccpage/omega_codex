@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalogueActiveBill
-import hierarchy.ProtocolRAMCalendarPaidSlices
-import hierarchy.ProtocolRAMCalendarDebitCount
+import Hierarchy.ProtocolRAMCatalogueActiveBill
+import Hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCalendarDebitCount
 
 namespace OAI
 /-! # The signed native cash ledger pays the real catalogue inside a padded board -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.BulkProductDensity
+import NumberTheory.Ostmann.ZeroDensity.BulkProductDensity
 
 namespace OAI
 

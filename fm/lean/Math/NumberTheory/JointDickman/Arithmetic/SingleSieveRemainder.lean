@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SingleViolationBounds
+import NumberTheory.JointDickman.Amplification.SingleViolationBounds
 
 namespace OAI
 

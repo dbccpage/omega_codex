@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorDenseMotifs
+import ThreeFlat.Diagonal.CompressorDenseMotifs
 
 namespace OAI
 /-! # Branch-independent lengths of all shrinking-stage spans -/

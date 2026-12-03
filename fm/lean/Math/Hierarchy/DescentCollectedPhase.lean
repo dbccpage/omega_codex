@@ -1,7 +1,7 @@
-import hierarchy.DescentStateBounds
-import hierarchy.DescentNamedGeometry
-import hierarchy.DescentScannedAtomBudget
-import hierarchy.DescentStageNumbers
+import Hierarchy.DescentStateBounds
+import Hierarchy.DescentNamedGeometry
+import Hierarchy.DescentScannedAtomBudget
+import Hierarchy.DescentStageNumbers
 
 namespace OAI
 /-! # Paying and advancing one actual scanned ordinary branch -/

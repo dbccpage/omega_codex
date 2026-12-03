@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.extension.Sublevel
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Sublevel
 
 open Set Filter
 open scoped Topology ContDiff

@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialForwardKernel
-import probability.sle.loewner.CapacityForwardDerivative
+import Probability.SLE.Loewner.InitialForwardKernel
+import Probability.SLE.Loewner.CapacityForwardDerivative
 
 namespace OAI
 

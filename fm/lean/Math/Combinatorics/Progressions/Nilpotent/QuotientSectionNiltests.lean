@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PositiveReconstruction
-import combinatorics.progressions.nilpotent.IdealInvariantNiltestBudget
+import Combinatorics.Progressions.Estimates.PositiveReconstruction
+import Combinatorics.Progressions.Nilpotent.IdealInvariantNiltestBudget
 
 namespace OAI
 

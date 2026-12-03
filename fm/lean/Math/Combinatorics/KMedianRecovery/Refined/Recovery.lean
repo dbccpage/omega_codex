@@ -1,5 +1,5 @@
-import combinatorics.k_median_recovery.refined.ConditionalRecovery
-import combinatorics.k_median.Main
+import Combinatorics.KMedianRecovery.Refined.ConditionalRecovery
+import Combinatorics.KMedian.Main
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRootedReplicaTransport
-import probability.invariant_ising.cavity.CavityInnovationPrefix
+import Probability.InvariantIsing.Cavity.CavityRootedReplicaTransport
+import Probability.InvariantIsing.Cavity.CavityInnovationPrefix
 
 namespace OAI
 

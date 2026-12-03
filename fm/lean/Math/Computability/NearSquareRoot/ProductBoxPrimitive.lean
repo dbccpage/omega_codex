@@ -1,6 +1,6 @@
-import computability.near_square_root.ProductBoxStages
-import computability.near_square_root.ProductPhaseTable
-import computability.near_square_root.SynchronizedPhysicalFiber
+import Computability.NearSquareRoot.ProductBoxStages
+import Computability.NearSquareRoot.ProductPhaseTable
+import Computability.NearSquareRoot.SynchronizedPhysicalFiber
 
 /-! # Finite-record action of the physical stage shapes -/
 

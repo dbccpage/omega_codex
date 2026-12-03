@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.SkewCenteringField
-import probability.log_concave.sampling.AdjointCoordinateProductLeft
+import Probability.LogConcave.Sampling.SkewCenteringField
+import Probability.LogConcave.Sampling.AdjointCoordinateProductLeft
 
 namespace OAI
 

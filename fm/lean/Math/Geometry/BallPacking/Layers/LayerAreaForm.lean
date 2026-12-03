@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.CylinderAnnularNormalization
+import Geometry.BallPacking.Annuli.CylinderAnnularNormalization
 
 namespace OAI
 

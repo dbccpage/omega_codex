@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.Semiring
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.BinaryCharacter
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.DirectSumClass
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.Semiring
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.BinaryCharacter
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.DirectSumClass
 
 namespace OAI
 

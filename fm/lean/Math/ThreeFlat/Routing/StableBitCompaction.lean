@@ -1,6 +1,6 @@
-import three_flat.routing.StableCompactionOrder
-import three_flat.routing.StableCompactionWiring
-import three_flat.routing.BitonicSortNetwork
+import ThreeFlat.Routing.StableCompactionOrder
+import ThreeFlat.Routing.StableCompactionWiring
+import ThreeFlat.Routing.BitonicSortNetwork
 
 namespace OAI
 /-! # An efficient bit network for stable compaction of a masked array -/

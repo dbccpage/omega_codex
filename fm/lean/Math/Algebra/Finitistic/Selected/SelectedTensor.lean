@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedRectification
-import algebra.finitistic.localization.TensorCohomologyDiagram
-import algebra.finitistic.rectification.FullTensorProperties
+import Algebra.Finitistic.Selected.SelectedRectification
+import Algebra.Finitistic.Localization.TensorCohomologyDiagram
+import Algebra.Finitistic.Rectification.FullTensorProperties
 
 namespace OAI
 noncomputable section

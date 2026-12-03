@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.FrobeniusSq
+import Probability.SKGap.Localization.FrobeniusSq
 
 namespace OAI
 

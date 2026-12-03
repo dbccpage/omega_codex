@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.Coordinates
-import analysis.pde.concentration.physical.LatticeChart
-import analysis.pde.concentration.input.Integrability
+import Analysis.PDE.Concentration.Packet.Coordinates
+import Analysis.PDE.Concentration.Physical.LatticeChart
+import Analysis.PDE.Concentration.Input.Integrability
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

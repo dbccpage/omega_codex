@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockHeaderPacket
-import computability.vpvnp.CompressorBlockHeaderStartup
-import computability.vpvnp.CompressorRecordsScheduleCursor
+import Computability.VPVNP.CompressorBlockHeaderPacket
+import Computability.VPVNP.CompressorBlockHeaderStartup
+import Computability.VPVNP.CompressorRecordsScheduleCursor
 
 /-!
 # Cursor incidence as the third source packet of the block program

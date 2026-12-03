@@ -2,7 +2,7 @@ import Mathlib.Algebra.BigOperators.Associated
 import Mathlib.Data.Fintype.Perm
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
-import number_theory.ostmann.construction.TransferArithmetic
+import NumberTheory.Ostmann.Construction.TransferArithmetic
 
 namespace OAI
 

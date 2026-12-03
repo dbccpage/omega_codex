@@ -1,4 +1,4 @@
-import analysis.character_criterion.NoncommutingPair
+import Analysis.CharacterCriterion.NoncommutingPair
 
 namespace OAI
 

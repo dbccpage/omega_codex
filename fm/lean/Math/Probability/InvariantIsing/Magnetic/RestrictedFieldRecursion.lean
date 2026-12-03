@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedFieldTerminal
-import probability.invariant_ising.fields.FieldPublishedPairInput
-import probability.invariant_ising.arrays.NSpinFactorization
+import Probability.InvariantIsing.Magnetic.RestrictedFieldTerminal
+import Probability.InvariantIsing.Fields.FieldPublishedPairInput
+import Probability.InvariantIsing.Arrays.NSpinFactorization
 
 namespace OAI
 

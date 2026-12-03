@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.packing.BadBases
-import linear_algebra.matrix_exponent.packing.Reservations
-import linear_algebra.matrix_exponent.packing.Delivery
-import linear_algebra.matrix_exponent.packing.Suffix
+import LinearAlgebra.MatrixExponent.Packing.BadBases
+import LinearAlgebra.MatrixExponent.Packing.Reservations
+import LinearAlgebra.MatrixExponent.Packing.Delivery
+import LinearAlgebra.MatrixExponent.Packing.Suffix
 
 /-!
 # Selecting bases and a common mixer

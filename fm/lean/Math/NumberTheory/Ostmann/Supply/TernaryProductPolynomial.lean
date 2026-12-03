@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.Derivative
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Tactic.LinearCombination
-import number_theory.ostmann.construction.DistinctTupleProducts
+import NumberTheory.Ostmann.Construction.DistinctTupleProducts
 
 namespace OAI
 

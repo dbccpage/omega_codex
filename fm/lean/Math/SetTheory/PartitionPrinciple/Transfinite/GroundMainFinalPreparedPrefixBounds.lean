@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundBinaryRowNameSupportBounds
-import set_theory.partition_principle.forcing.GroundMainFinalStructuralSupportPreparation
+import SetTheory.PartitionPrinciple.Forcing.GroundBinaryRowNameSupportBounds
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStructuralSupportPreparation
 
 namespace OAI
 

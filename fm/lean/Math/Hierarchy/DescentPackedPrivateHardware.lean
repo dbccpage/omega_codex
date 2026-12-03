@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedPrivateMenu
-import hierarchy.DescentInstalledFallbackHeader
-import hierarchy.DescentPackedIssuedFallback
+import Hierarchy.DescentPackedPrivateMenu
+import Hierarchy.DescentInstalledFallbackHeader
+import Hierarchy.DescentPackedIssuedFallback
 
 namespace OAI
 /-! # Reconstructing real installed wires from relative tickets and integral sizes -/

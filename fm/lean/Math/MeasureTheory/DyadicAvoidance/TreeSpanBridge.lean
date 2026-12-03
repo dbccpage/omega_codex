@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.TreePreorder
-import measure_theory.dyadic_avoidance.WindowSpanSum
+import MeasureTheory.DyadicAvoidance.TreePreorder
+import MeasureTheory.DyadicAvoidance.WindowSpanSum
 
 namespace OAI
 

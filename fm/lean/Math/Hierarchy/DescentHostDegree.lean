@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicDegreeNumbers
-import hierarchy.DescentHostDirectory
+import Hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentHostDirectory
 
 namespace OAI
 /-! # Polynomial size and degree of the common post-subround directory -/

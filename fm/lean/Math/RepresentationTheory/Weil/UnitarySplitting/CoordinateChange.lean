@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.TestSpaceAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.TestSpaceAnalysis
 
 /-! # Coordinate Change -/
 

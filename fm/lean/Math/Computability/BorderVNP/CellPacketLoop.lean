@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketDispatch
+import Computability.BorderVNP.CellPacketDispatch
 
 /-! # The native scan of a cell's sparse source descriptors -/
 

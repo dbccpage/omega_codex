@@ -1,8 +1,8 @@
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
-import analysis.differential_forms.manifold.SquareZeroD
-import analysis.differential_forms.manifold.NormedSpace
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
+import Analysis.DifferentialForms.Manifold.SquareZeroD
+import Analysis.DifferentialForms.Manifold.NormedSpace
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
-import analysis.differential_forms.manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.Bidegree
 
 /-! # Projective Metric -/
 

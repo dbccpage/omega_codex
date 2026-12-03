@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.SourceRemainders
+import NumberTheory.DirichletL.MeanSquare.SourceRemainders
 
 namespace OAI
 

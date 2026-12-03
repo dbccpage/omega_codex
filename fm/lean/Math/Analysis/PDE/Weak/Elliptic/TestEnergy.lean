@@ -1,7 +1,7 @@
-import analysis.pde.weak.boundary.H1Translation
-import analysis.pde.weak.boundary.weak.Test
-import analysis.pde.weak.elliptic.Adjoint
-import analysis.pde.weak.elliptic.Energy
+import Analysis.PDE.Weak.Boundary.H1Translation
+import Analysis.PDE.Weak.Boundary.Weak.Test
+import Analysis.PDE.Weak.Elliptic.Adjoint
+import Analysis.PDE.Weak.Elliptic.Energy
 
 noncomputable section
 open Set _root_.MeasureTheory InnerProductSpace

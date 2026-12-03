@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedFlowStage
-import hierarchy.DescentResetIssuedWords
-import hierarchy.DescentResetContactRoster
-import hierarchy.DescentResetIssuedStencil
+import Hierarchy.DescentPackedFlowStage
+import Hierarchy.DescentResetIssuedWords
+import Hierarchy.DescentResetContactRoster
+import Hierarchy.DescentResetIssuedStencil
 
 namespace OAI
 /-! # The incoming and outgoing apertures use the same paid contact column -/

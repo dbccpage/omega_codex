@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualSizeBudget
-import combinatorics.uniform_k_server.AnchorLedger
+import Combinatorics.UniformKServer.ActualSizeBudget
+import Combinatorics.UniformKServer.AnchorLedger
 
 namespace OAI
 

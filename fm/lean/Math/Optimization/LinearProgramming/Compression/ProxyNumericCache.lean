@@ -1,8 +1,8 @@
-import optimization.linear_programming.ram.SafeRun
-import optimization.linear_programming.compression.ProxyDriverMetadata
-import optimization.linear_programming.compression.ProxyNormalHeader
-import optimization.linear_programming.compression.ProxyFuelCoefficients
-import optimization.linear_programming.compression.MinorProxyCacheStart
+import Optimization.LinearProgramming.RAM.SafeRun
+import Optimization.LinearProgramming.Compression.ProxyDriverMetadata
+import Optimization.LinearProgramming.Compression.ProxyNormalHeader
+import Optimization.LinearProgramming.Compression.ProxyFuelCoefficients
+import Optimization.LinearProgramming.Compression.MinorProxyCacheStart
 
 /-! A single native cache call from the normal numerical request tape. -/
 

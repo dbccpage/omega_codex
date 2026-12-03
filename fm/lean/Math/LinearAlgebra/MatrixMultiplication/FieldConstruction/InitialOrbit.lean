@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialEntropy
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialEntropy
 
 namespace OAI
 

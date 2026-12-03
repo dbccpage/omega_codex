@@ -1,4 +1,4 @@
-import probability.gamma_passage.LocalResamplingModel
+import Probability.GammaPassage.LocalResamplingModel
 import Mathlib.Topology.Order.Lattice
 import Mathlib.MeasureTheory.Constructions.Pi
 

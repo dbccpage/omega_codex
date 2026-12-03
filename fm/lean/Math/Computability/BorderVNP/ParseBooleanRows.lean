@@ -1,4 +1,4 @@
-import computability.vpvnp.BooleanTranscript
+import Computability.VPVNP.BooleanTranscript
 
 /-! # Local tests for a proposed shared Boolean computation
 

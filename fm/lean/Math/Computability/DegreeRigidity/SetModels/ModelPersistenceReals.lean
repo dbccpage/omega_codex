@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ModelOmegaJump
-import computability.degree_rigidity.constructibility.PersistenceRealClosure
+import Computability.DegreeRigidity.SetModels.ModelOmegaJump
+import Computability.DegreeRigidity.Constructibility.PersistenceRealClosure
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.GlobalModuleGenerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.EpimorphismCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Frames
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.GlobalModuleGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.EpimorphismCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
 
 /-! # Cover Global Generation -/
 

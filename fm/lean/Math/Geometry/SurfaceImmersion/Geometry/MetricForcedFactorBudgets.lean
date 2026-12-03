@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialMetricForcedBudgets
-import geometry.surface_immersion.correction.PolynomialSolveFactors
-import geometry.immersion.closed_surface.QuadraticSupport
+import Geometry.SurfaceImmersion.Correction.PolynomialMetricForcedBudgets
+import Geometry.SurfaceImmersion.Correction.PolynomialSolveFactors
+import Geometry.Immersion.ClosedSurface.QuadraticSupport
 
 namespace OAI
 

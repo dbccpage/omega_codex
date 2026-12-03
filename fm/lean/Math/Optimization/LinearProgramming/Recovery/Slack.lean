@@ -1,4 +1,4 @@
-import optimization.linear_programming.farkas.Subspace
+import Optimization.LinearProgramming.Farkas.Subspace
 
 /-! The homogeneous slack columns and uniqueness of the oriented point on a line. -/
 namespace OAI

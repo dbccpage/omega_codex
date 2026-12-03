@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.RationalBCHProducts
+import Combinatorics.Progressions.Nilpotent.RationalBCHProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.GramPosSemidef
+import Probability.ParisiFinite.GramPosSemidef
 
 namespace OAI
 

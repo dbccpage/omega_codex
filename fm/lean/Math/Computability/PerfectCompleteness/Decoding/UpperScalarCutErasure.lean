@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.UpperScalarCutReconstructionLemmas
-import computability.perfect_completeness.sampling.OriginalCutPairLaw
+import Computability.PerfectCompleteness.Decoding.UpperScalarCutReconstructionLemmas
+import Computability.PerfectCompleteness.Sampling.OriginalCutPairLaw
 
 namespace OAI
 

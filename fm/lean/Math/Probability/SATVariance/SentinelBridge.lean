@@ -1,4 +1,4 @@
-import probability.sat_variance.IsolatedSupports
+import Probability.SATVariance.IsolatedSupports
 
 namespace OAI
 

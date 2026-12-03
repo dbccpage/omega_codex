@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.RelativePatchBoxRestriction
-import combinatorics.progressions.geometry.UnconditionedJointReferenceSupport
-import combinatorics.progressions.lattices.ProductiveAbsoluteCRTPatches
-import combinatorics.progressions.probability.AllocatedZeroLayerLaw
+import Combinatorics.Progressions.Geometry.RelativePatchBoxRestriction
+import Combinatorics.Progressions.Geometry.UnconditionedJointReferenceSupport
+import Combinatorics.Progressions.Lattices.ProductiveAbsoluteCRTPatches
+import Combinatorics.Progressions.Probability.AllocatedZeroLayerLaw
 
 namespace OAI
 

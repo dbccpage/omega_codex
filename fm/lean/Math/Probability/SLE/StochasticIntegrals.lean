@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.SpatialMeans
+import Probability.SLE.SpatialMeans
 
 namespace OAI
 

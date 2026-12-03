@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Topology.MetricSpace.Thickening
-import geometry.nodal_sets.elliptic.RealWeakConvolution
+import Geometry.NodalSets.Elliptic.RealWeakConvolution
 
 namespace OAI
 

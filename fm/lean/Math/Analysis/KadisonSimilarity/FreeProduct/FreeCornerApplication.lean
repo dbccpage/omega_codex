@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.GeneratedDihedralAlgebras
-import analysis.kadison_similarity.free_product.SmallFreeCornerData
-import analysis.kadison_similarity.free_product.FreeCompressionDischarge
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedDihedralAlgebras
+import Analysis.KadisonSimilarity.FreeProduct.SmallFreeCornerData
+import Analysis.KadisonSimilarity.FreeProduct.FreeCompressionDischarge
 
 namespace OAI
 

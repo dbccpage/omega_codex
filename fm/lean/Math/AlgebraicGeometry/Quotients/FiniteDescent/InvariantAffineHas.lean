@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.InvariantAffineEq
-import algebraic_geometry.quotients.finite_descent.AffineGroupoidIs
-import algebraic_geometry.quotients.finite_descent.InvariantCoverHas
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantAffineEq
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineGroupoidIs
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantCoverHas
 
 /-! # Invariant Affine Has -/
 

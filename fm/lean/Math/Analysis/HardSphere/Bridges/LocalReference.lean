@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.kernels.ParameterSuccess
-import analysis.hard_sphere.kernels.TrialObserved
-import analysis.hard_sphere.bridges.BridgeReference
-import analysis.hard_sphere.kernels.KernelDensity
+import Analysis.HardSphere.Kernels.ParameterSuccess
+import Analysis.HardSphere.Kernels.TrialObserved
+import Analysis.HardSphere.Bridges.BridgeReference
+import Analysis.HardSphere.Kernels.KernelDensity
 
 namespace OAI
 

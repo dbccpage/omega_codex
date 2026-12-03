@@ -1,4 +1,4 @@
-import hierarchy.TraceRecordScale
+import Hierarchy.TraceRecordScale
 
 namespace OAI
 /-! # Sizes of retained width files and the counted native stage loop -/

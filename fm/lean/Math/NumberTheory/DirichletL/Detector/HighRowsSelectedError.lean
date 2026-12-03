@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsSelectedCancellation
-import number_theory.dirichlet_l.detector.HighRowsFirstRegion
+import NumberTheory.DirichletL.Detector.HighRowsSelectedCancellation
+import NumberTheory.DirichletL.Detector.HighRowsFirstRegion
 
 namespace OAI
 

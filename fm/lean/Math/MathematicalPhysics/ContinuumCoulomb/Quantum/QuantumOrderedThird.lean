@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedTripleFactors
-import mathematical_physics.continuum_coulomb.quantum.QuantumPolarizedThird
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedSubdivision
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdEnvelope
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedTripleFactors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPolarizedThird
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdEnvelope
 
 namespace OAI
 

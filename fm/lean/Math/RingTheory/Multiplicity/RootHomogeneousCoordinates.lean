@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.LechSignedUnit
-import ring_theory.multiplicity.RootUlrichModule
+import RingTheory.Multiplicity.LechSignedUnit
+import RingTheory.Multiplicity.RootUlrichModule
 
 namespace OAI
 

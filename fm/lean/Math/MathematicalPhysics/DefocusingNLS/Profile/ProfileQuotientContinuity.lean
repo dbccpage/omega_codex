@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.ProfileMatchingQuotient
-import mathematical_physics.defocusing_nls.profile.FreeSlowContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileMatchingQuotient
+import MathematicalPhysics.DefocusingNLS.Profile.FreeSlowContinuity
 
 namespace OAI
 

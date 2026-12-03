@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.IsogenyDifferential
-import representation_theory.theta.geometric.intrinsic.DualPointLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IsogenyDifferential
+import RepresentationTheory.Theta.Geometric.Intrinsic.DualPointLift
 
 /-! # Dual Point Lifts -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.HalfTurn
+import Combinatorics.StripMass.HalfTurn
 
 namespace OAI
 

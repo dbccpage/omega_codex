@@ -1,6 +1,6 @@
-import analysis.laughlin.three_body.NullFormula
-import analysis.laughlin.three_body.PhysicalKernel
-import analysis.laughlin.three_body.SpinProjectors
+import Analysis.Laughlin.ThreeBody.NullFormula
+import Analysis.Laughlin.ThreeBody.PhysicalKernel
+import Analysis.Laughlin.ThreeBody.SpinProjectors
 
 namespace OAI
 

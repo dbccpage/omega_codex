@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarLookupReportTests
-import computability.border_vnp.DiagonalCalendarLookupPacketLabels
-import computability.border_vnp.DiagonalReachedReportOpeningTerm
-import computability.border_vnp.DiagonalReplayReportAssembly
-import computability.border_vnp.DiagonalMatchedOriginalBundles
-import computability.border_vnp.DiagonalRoutedReportLabelTransport
+import Computability.BorderVNP.DiagonalCalendarLookupReportTests
+import Computability.BorderVNP.DiagonalCalendarLookupPacketLabels
+import Computability.BorderVNP.DiagonalReachedReportOpeningTerm
+import Computability.BorderVNP.DiagonalReplayReportAssembly
+import Computability.BorderVNP.DiagonalMatchedOriginalBundles
+import Computability.BorderVNP.DiagonalRoutedReportLabelTransport
 
 /-! # Resident and original packet rows on a returned lookup -/
 

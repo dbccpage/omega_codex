@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.LoomisWhitneyCoordinates
+import MeasureTheory.Falconer.Incidence.LoomisWhitneyCoordinates
 
 namespace OAI
 

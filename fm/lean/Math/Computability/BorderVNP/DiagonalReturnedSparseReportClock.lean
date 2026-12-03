@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSparsePreparedReports
-import computability.border_vnp.DiagonalVisitedReportWidths
+import Computability.BorderVNP.DiagonalSparsePreparedReports
+import Computability.BorderVNP.DiagonalVisitedReportWidths
 
 /-! # Transport the actually returned report source to the native post-scan roster -/
 

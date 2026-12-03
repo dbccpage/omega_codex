@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.GroupUnitLaws
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RightContraction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.GroupUnitLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RightContraction
 
 /-! # Group Right Units -/
 

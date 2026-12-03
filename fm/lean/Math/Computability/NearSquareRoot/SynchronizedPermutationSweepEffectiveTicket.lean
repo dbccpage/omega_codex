@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveRuler
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveSeed
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveRuler
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveSeed
 
 /-! # Effective compilation of the full Beneš directory from a Fourier ticket -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalSortBank
+import Hierarchy.DescentTerminalSortBank
 
 namespace OAI
 /-! # Linear paid volume of the very sort bank used for terminal coefficients -/

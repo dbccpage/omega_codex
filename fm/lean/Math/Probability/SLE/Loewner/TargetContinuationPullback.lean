@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetBrownianNormalization
-import probability.sle.angle.TargetPotentialIncrement
+import Probability.SLE.Angle.TargetBrownianNormalization
+import Probability.SLE.Angle.TargetPotentialIncrement
 
 namespace OAI
 

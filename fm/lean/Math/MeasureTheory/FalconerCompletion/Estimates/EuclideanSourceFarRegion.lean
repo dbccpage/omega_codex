@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.EuclideanFarNormalizedRegion
-import measure_theory.falconer_completion.recursion.FarDepthRegimeEventually
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanFarNormalizedRegion
+import MeasureTheory.FalconerCompletion.Recursion.FarDepthRegimeEventually
 
 namespace OAI
 

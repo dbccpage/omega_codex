@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSameReportVisits
-import computability.border_vnp.DiagonalSignedNativePacketSeeds
-import computability.border_vnp.DiagonalReturnedReportSplice
+import Computability.BorderVNP.DiagonalSameReportVisits
+import Computability.BorderVNP.DiagonalSignedNativePacketSeeds
+import Computability.BorderVNP.DiagonalReturnedReportSplice
 
 /-! # The issued supplemental array is unchanged by the native report assignment -/
 

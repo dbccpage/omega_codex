@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.PairingLocalizationIndependence
+import Analysis.RieszRectifiability.Kernel.PairingLocalizationIndependence
 
 namespace OAI
 

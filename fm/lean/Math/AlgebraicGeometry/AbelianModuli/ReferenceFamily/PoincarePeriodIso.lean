@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.PoincareIso
-import algebraic_geometry.abelian_moduli.reference_family.PoincarePeriodPairing
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PoincareIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincarePeriodPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodMaps
 
 /-! # Poincare Period Iso -/
 

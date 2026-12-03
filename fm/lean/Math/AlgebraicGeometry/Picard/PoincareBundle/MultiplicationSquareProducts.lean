@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicationPullbackSquare
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterProducts
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationPullbackSquare
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterProducts
 
 /-! # Multiplication Square Products -/
 

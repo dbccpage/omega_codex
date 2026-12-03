@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTreeNodeReaders
+import Computability.VPVNP.PairTreeNodeReaders
 
 /-!
 # Realizing each compressed occurrence by its physical preorder jobs

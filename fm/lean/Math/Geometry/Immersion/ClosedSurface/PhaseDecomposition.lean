@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.CompactPartition
-import geometry.immersion.closed_surface.GridPhases
+import Geometry.Immersion.ClosedSurface.CompactPartition
+import Geometry.Immersion.ClosedSurface.GridPhases
 
 namespace OAI
 

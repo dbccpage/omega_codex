@@ -1,5 +1,5 @@
-import probability.switch_chain.PairPoincare
-import probability.switch_chain.PairAggregation
+import Probability.SwitchChain.PairPoincare
+import Probability.SwitchChain.PairAggregation
 
 namespace OAI
 

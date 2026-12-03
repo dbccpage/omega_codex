@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.ComparisonConclusion
-import number_theory.padic_hodge.OccurrenceRadial
-import algebraic_geometry.hodge_conjecture.cm_extraction.OppositePurity
+import AlgebraicGeometry.HodgeConjecture.ComparisonConclusion
+import NumberTheory.PadicHodge.OccurrenceRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OppositePurity
 
 /-! # Comparison Assembly Uniform Comparison Radial -/
 

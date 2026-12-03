@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.calculus.TwoSpin
+import Probability.SKRatio.Calculus.TwoSpin
 
 namespace OAI
 

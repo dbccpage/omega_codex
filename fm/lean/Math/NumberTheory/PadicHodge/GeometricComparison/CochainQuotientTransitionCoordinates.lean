@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.PrincipalCochainExact
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotientTransition
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalCochainExact
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotientTransition
 
 /-! # Cochain Quotient Transition Coordinates -/
 

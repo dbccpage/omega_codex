@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.geometry.PopularGroupDirections
-import analysis.lipschitz_hilbert.geometry.ProjectionGroupSelection
-import analysis.lipschitz_hilbert.geometry.FarSelectionGeometry
+import Analysis.LipschitzHilbert.Geometry.PopularGroupDirections
+import Analysis.LipschitzHilbert.Geometry.ProjectionGroupSelection
+import Analysis.LipschitzHilbert.Geometry.FarSelectionGeometry
 import Mathlib.Data.Finset.Pairwise
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ScalarWedgeBounds
-import geometry.taming_compatibility.functional.CompactPairingBound
+import Geometry.TamingCompatibility.DifferentialForms.ScalarWedgeBounds
+import Geometry.TamingCompatibility.Functional.CompactPairingBound
 
 namespace OAI
 

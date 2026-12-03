@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DiskCentering
+import Analysis.CircleDomains.Topology.DiskCentering
 
 namespace OAI
 

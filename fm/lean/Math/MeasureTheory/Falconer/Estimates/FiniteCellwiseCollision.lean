@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.CellwiseCollisionPruning
-import measure_theory.falconer.measures.FiniteRelativePruning
+import MeasureTheory.Falconer.Measures.CellwiseCollisionPruning
+import MeasureTheory.Falconer.Measures.FiniteRelativePruning
 
 namespace OAI
 

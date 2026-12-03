@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixRepresentation
-import group_theory.polycyclic_recognition.geometry.PolynomialModelExponential
-import group_theory.polycyclic_recognition.geometry.AlgebraHomLieDifferential
-import group_theory.polycyclic_recognition.geometry.FaithfulDifferential
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialModelExponential
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraHomLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.FaithfulDifferential
 
 namespace OAI
 

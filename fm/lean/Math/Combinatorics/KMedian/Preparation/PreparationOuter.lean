@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.SignedStars
-import combinatorics.k_median.rounding.GridClipping
+import Combinatorics.KMedian.Probability.SignedStars
+import Combinatorics.KMedian.Rounding.GridClipping
 
 namespace OAI
 

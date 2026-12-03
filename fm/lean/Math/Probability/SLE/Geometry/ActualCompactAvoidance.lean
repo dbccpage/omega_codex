@@ -1,6 +1,6 @@
-import probability.sle.loewner.LoewnerCompactDriverNeighborhood
-import probability.sle.stochastic.BrownianFiniteTube
-import probability.sle.geometry.ActualFirstHeightSupport
+import Probability.SLE.Loewner.LoewnerCompactDriverNeighborhood
+import Probability.SLE.Stochastic.BrownianFiniteTube
+import Probability.SLE.Geometry.ActualFirstHeightSupport
 
 namespace OAI
 

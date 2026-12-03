@@ -1,4 +1,4 @@
-import computability.wl_identification.SchemaPresentation
+import Computability.WLIdentification.SchemaPresentation
 
 namespace OAI
 

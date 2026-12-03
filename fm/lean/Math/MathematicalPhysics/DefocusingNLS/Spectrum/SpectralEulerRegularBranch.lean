@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralEulerInvariants
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialOriginDecay
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEulerInvariants
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialOriginDecay
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.HarmonicLevelBound
-import number_theory.jacobsthal.estimates.OriginalPairMembership
-import number_theory.jacobsthal.estimates.PatternMainTerm
+import NumberTheory.Jacobsthal.Estimates.HarmonicLevelBound
+import NumberTheory.Jacobsthal.Estimates.OriginalPairMembership
+import NumberTheory.Jacobsthal.Estimates.PatternMainTerm
 
 namespace OAI
 

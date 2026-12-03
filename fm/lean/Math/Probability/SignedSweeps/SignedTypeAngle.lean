@@ -1,7 +1,7 @@
-import probability.signed_sweeps.TensorAngle
-import probability.signed_sweeps.HullDensityComparison
-import probability.signed_sweeps.GroupedCommute
-import probability.signed_sweeps.EvenBoard
+import Probability.SignedSweeps.TensorAngle
+import Probability.SignedSweeps.HullDensityComparison
+import Probability.SignedSweeps.GroupedCommute
+import Probability.SignedSweeps.EvenBoard
 
 namespace OAI
 

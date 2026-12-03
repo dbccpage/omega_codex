@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.Coordinates
+import MathematicalPhysics.Transonic.Phase.Coordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCommutantPackets
-import analysis.kadison_kastler.RegularCoreBasis
+import Analysis.KadisonKastler.RegularCommutantPackets
+import Analysis.KadisonKastler.RegularCoreBasis
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.CompactCompatibility
-import algebraic_geometry.cycles.functoriality.Support
+import AlgebraicGeometry.Cycles.Functoriality.CompactCompatibility
+import AlgebraicGeometry.Cycles.Functoriality.Support
 
 /-! # Dimension Preserving -/
 

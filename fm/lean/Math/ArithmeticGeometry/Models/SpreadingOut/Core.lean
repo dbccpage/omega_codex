@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.SmoothProperModel
-import arithmetic_geometry.models.spreading_out.SpreadFiniteDiagram
+import ArithmeticGeometry.Models.SpreadingOut.SmoothProperModel
+import ArithmeticGeometry.Models.SpreadingOut.SpreadFiniteDiagram
 
 /-! # Core -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.FactorPacketRows
-import algorithms.subexponential_sat.SubexpScopeCountSetup
-import algorithms.subexponential_sat.subexp.MatrixProgramSupport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.FactorPacketRows
+import Algorithms.SubexponentialSAT.SubexpScopeCountSetup
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSupport
 
 namespace OAI.Algorithms
 

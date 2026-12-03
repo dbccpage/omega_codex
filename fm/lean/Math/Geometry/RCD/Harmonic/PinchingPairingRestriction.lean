@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularPinchingFrame
-import geometry.rcd.sobolev.PoissonSpanLinearLift
-import geometry.rcd.coordinates.RadialFitRestriction
-import geometry.rcd.coordinates.CenteredNormalization
+import Geometry.RCD.Coordinates.RegularPinchingFrame
+import Geometry.RCD.Sobolev.PoissonSpanLinearLift
+import Geometry.RCD.Coordinates.RadialFitRestriction
+import Geometry.RCD.Coordinates.CenteredNormalization
 
 namespace OAI
 

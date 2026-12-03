@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedInactiveNaturalPlateau
+import Combinatorics.Progressions.Estimates.AllocatedInactiveNaturalPlateau
 
 namespace OAI
 

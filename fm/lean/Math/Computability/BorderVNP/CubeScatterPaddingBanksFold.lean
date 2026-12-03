@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingBanksFrame
-import computability.border_vnp.CubeTeamRowFold
+import Computability.BorderVNP.CubeScatterPaddingBanksFrame
+import Computability.BorderVNP.CubeTeamRowFold
 
 /-! # Owned bank readback at the end of the complete native team-row traversal
 

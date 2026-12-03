@@ -1,9 +1,9 @@
-import optimization.linear_programming.recovery.WitnessCallCode
-import optimization.linear_programming.recovery.SupportBundleContext
-import optimization.linear_programming.recovery.WitnessProgram
-import optimization.linear_programming.ram.CallableWindow
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableReentrant
+import Optimization.LinearProgramming.Recovery.WitnessCallCode
+import Optimization.LinearProgramming.Recovery.SupportBundleContext
+import Optimization.LinearProgramming.Recovery.WitnessProgram
+import Optimization.LinearProgramming.RAM.CallableWindow
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableReentrant
 
 /-! Invoke the ordinary rational witness solver on the final support flags, with the
 same field-independent instruction fragment and its rational register bound. -/

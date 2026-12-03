@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.ModelTransport
-import representation_theory.theta.geometric.period.Marking
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
+import RepresentationTheory.Theta.Geometric.Reference.ModelTransport
+import RepresentationTheory.Theta.Geometric.Period.Marking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
 
 /-! # Level Transport -/
 

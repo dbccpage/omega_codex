@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthPhysicalReindex
-import number_theory.dirichlet_l.energy.CanonicalHighPhysical
-import number_theory.dirichlet_l.energy.FirstSourceParameters
-import number_theory.dirichlet_l.energy.ZeroGrowthSource
+import NumberTheory.DirichletL.Energy.ZeroGrowthPhysicalReindex
+import NumberTheory.DirichletL.Energy.CanonicalHighPhysical
+import NumberTheory.DirichletL.Energy.FirstSourceParameters
+import NumberTheory.DirichletL.Energy.ZeroGrowthSource
 
 namespace OAI
 

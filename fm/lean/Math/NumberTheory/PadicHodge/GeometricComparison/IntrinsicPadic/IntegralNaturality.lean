@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FiniteReduction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralPullbackCriterion
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FiniteReduction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralPullbackCriterion
 
 /-! # Integral Naturality -/
 

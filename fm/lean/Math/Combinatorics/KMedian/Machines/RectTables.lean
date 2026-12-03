@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.GridTables
+import Combinatorics.KMedian.Machines.GridTables
 
 namespace OAI
 

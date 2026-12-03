@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteRecorder
-import mathematical_physics.navier_stokes.forced_computation.programs.ConfigurationTapes
-import mathematical_physics.navier_stokes.forced_computation.programs.RationalEncoding
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteRecorder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ConfigurationTapes
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RationalEncoding
 
 namespace OAI
 

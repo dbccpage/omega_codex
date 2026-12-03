@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.Transport
+import Analysis.FiniteFactor.CrossedProduct.Transport
 
 namespace OAI
 

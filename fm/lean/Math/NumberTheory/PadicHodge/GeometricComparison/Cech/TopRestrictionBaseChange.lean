@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TopRestriction
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TopRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
 
 /-! # Top Restriction Base Change -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicCodifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicCodifferential
 
 /-! # Closed One Mixed Derivatives -/
 

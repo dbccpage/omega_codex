@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.SchauderNormalization
-import analysis.pde.schauder.calculus.boundary.MatrixBounds
+import Analysis.PDE.Schauder.Boundary.SchauderNormalization
+import Analysis.PDE.Schauder.Calculus.Boundary.MatrixBounds
 
 /-! Boundary-preserving elliptic normalization in matrix coordinates. -/
 

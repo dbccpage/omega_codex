@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.SourceActiveLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PELLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.UnitaryAwayDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.SourceActiveLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PELLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.UnitaryAwayDensity
 
 /-! # Source Level -/
 

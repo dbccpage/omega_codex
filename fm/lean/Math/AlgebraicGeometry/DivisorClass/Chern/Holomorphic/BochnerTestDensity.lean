@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Gradient
-import algebraic_geometry.divisor_class.chern.projective_bochner.SchwartzTests
-import algebraic_geometry.divisor_class.chern.SchwartzCovectorGradient
-import algebraic_geometry.divisor_class.chern.projective_bochner.PairSupport
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Gradient
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.SchwartzTests
+import AlgebraicGeometry.DivisorClass.Chern.SchwartzCovectorGradient
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.PairSupport
 
 /-! # Bochner Test Density -/
 

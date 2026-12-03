@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.Zariski
-import number_theory.arithmetic_groups.lattices.IdentityComponent
+import NumberTheory.ArithmeticGroups.Lattices.Zariski
+import NumberTheory.ArithmeticGroups.Lattices.IdentityComponent
 
 /-! # Semisimple Center -/
 

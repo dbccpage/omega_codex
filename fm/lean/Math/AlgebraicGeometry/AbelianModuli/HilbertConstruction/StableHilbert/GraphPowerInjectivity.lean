@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerChartInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerGluedFamily
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CommonChartPointEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.CommonChartIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerChartInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerGluedFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CommonChartPointEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.CommonChartIso
 
 /-! # Graph Power Injectivity -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeightedStripCenter
-import analysis.kadison_kastler.ModularRootCommutation
+import Analysis.KadisonKastler.WeightedStripCenter
+import Analysis.KadisonKastler.ModularRootCommutation
 
 namespace OAI
 

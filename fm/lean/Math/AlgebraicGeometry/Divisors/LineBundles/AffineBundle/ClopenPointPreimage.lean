@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.PointPreimage
-import algebraic_geometry.divisors.line_bundles.point.CyclePartition
-import algebraic_geometry.divisors.line_bundles.closed.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
-import algebraic_geometry.divisors.line_bundles.PullbackRange
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.PointPreimage
+import AlgebraicGeometry.Divisors.LineBundles.Point.CyclePartition
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.PullbackRange
 
 /-! # Clopen Point Preimage -/
 

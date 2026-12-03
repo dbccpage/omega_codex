@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.RescaledDrift
-import combinatorics.balanced_ryser.selection.SelectionProcess
-import combinatorics.balanced_ryser.selection.SelectionScales
+import Combinatorics.BalancedRyser.Probability.RescaledDrift
+import Combinatorics.BalancedRyser.Selection.SelectionProcess
+import Combinatorics.BalancedRyser.Selection.SelectionScales
 
 namespace OAI
 

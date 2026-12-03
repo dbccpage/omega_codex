@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.FiberCycles
-import algebraic_geometry.divisors.line_bundles.smooth.IntegralPrincipalRelations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.FiberCycles
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.IntegralPrincipalRelations
 
 /-! # Integral Cycle Descent -/
 

@@ -1,4 +1,4 @@
-import combinatorics.crossing.FloorArithmetic
+import Combinatorics.Crossing.FloorArithmetic
 import Mathlib.Data.Finset.Prod
 import Mathlib.Order.Interval.Finset.Fin
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticFieldInverseConvex
-import probability.invariant_ising.magnetic.MagneticScaledSquareOrder
-import probability.invariant_ising.fields.FieldRadialCovariance
+import Probability.InvariantIsing.Magnetic.MagneticFieldInverseConvex
+import Probability.InvariantIsing.Magnetic.MagneticScaledSquareOrder
+import Probability.InvariantIsing.Fields.FieldRadialCovariance
 
 namespace OAI
 

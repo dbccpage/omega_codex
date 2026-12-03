@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISADeclaredRowTally
+import Computability.BorderVNP.CubeISADeclaredRowTally
 
 /-! # Keeping the outer unordered-pair cursor across a row tally
 

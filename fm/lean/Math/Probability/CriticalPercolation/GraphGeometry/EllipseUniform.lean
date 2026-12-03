@@ -1,11 +1,11 @@
 import Mathlib
-import probability.critical_percolation.product_measure.BitMeasure
-import probability.critical_percolation.graph_geometry.EuclideanEllipse
-import probability.critical_percolation.graph_geometry.MovingStrips
-import probability.critical_percolation.gluing.EllipseMoves
-import probability.critical_percolation.graph_geometry.EllipseOrigin
-import probability.critical_percolation.gluing.ApproximateMoveEndgame
-import probability.critical_percolation.modular.MoveTransport
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
+import Probability.CriticalPercolation.GraphGeometry.EuclideanEllipse
+import Probability.CriticalPercolation.GraphGeometry.MovingStrips
+import Probability.CriticalPercolation.Gluing.EllipseMoves
+import Probability.CriticalPercolation.GraphGeometry.EllipseOrigin
+import Probability.CriticalPercolation.Gluing.ApproximateMoveEndgame
+import Probability.CriticalPercolation.Modular.MoveTransport
 
 namespace OAI
 

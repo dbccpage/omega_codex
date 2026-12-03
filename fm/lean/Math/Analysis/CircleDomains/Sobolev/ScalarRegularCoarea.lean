@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarRegularCoordinates
-import analysis.circle_domains.sobolev.WeightedCoareaFiniteUnion
+import Analysis.CircleDomains.Sobolev.ScalarRegularCoordinates
+import Analysis.CircleDomains.Sobolev.WeightedCoareaFiniteUnion
 
 namespace OAI
 

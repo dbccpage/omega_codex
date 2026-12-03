@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.independent.AffineSections
-import number_theory.padic_hodge.integral_comparison.independent.AffineKernels
+import NumberTheory.PadicHodge.IntegralComparison.Independent.AffineSections
+import NumberTheory.PadicHodge.IntegralComparison.Independent.AffineKernels
 
 /-! # Affine Finite Generators -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspFourierObservable
-import number_theory.cubic_moment.theta.CubicThetaCuspStripFubini
-import number_theory.cubic_moment.theta.CubicThetaArithmeticTorus
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspFourierObservable
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStripFubini
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticTorus
 
 namespace OAI
 

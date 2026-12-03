@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledFlatSwaps
-import computability.near_square_root.CRTPositionProgram
+import Computability.NearSquareRoot.CRTControlledFlatSwaps
+import Computability.NearSquareRoot.CRTPositionProgram
 
 /-! # Native binary address semantics for the physical instruction stream -/
 

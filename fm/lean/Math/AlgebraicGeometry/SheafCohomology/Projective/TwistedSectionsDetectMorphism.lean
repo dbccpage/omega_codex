@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistedSectionsDetectIso
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsKernel
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedSectionsDetectIso
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsKernel
 
 /-! # Twisted Sections Detect Morphism -/
 

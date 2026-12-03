@@ -1,4 +1,4 @@
-import analysis.mahler.SphereFlux
+import Analysis.Mahler.SphereFlux
 
 namespace OAI
 

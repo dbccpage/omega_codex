@@ -1,5 +1,5 @@
-import hierarchy.DescentIndexedRowChoice
-import hierarchy.ProtocolRAMScan
+import Hierarchy.DescentIndexedRowChoice
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Physical RAM words for all candidate Walsh kernel sums -/

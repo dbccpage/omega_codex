@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.LargeKernelNorm
+import NumberTheory.Ostmann.QuadraticCenter.LargeKernelNorm
 
 namespace OAI
 

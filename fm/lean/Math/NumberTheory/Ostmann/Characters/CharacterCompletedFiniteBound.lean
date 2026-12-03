@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.CharacterCompletedFiniteFactors
-import number_theory.ostmann.characters.CharacterCompletedLogGrowth
-import number_theory.ostmann.zero_density.FiniteZeroLogDerivative
-import number_theory.ostmann.zero_density.FiniteZeroPolynomialLogDerivative
+import NumberTheory.Ostmann.Characters.CharacterCompletedFiniteFactors
+import NumberTheory.Ostmann.Characters.CharacterCompletedLogGrowth
+import NumberTheory.Ostmann.ZeroDensity.FiniteZeroLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.FiniteZeroPolynomialLogDerivative
 
 namespace OAI
 

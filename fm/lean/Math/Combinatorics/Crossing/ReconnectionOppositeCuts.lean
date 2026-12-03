@@ -1,5 +1,5 @@
-import combinatorics.crossing.ReconnectionOtherEdges
-import combinatorics.crossing.CutTraceSeparation
+import Combinatorics.Crossing.ReconnectionOtherEdges
+import Combinatorics.Crossing.CutTraceSeparation
 
 namespace OAI
 

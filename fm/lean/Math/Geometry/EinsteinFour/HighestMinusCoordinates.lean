@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestAction
+import Geometry.EinsteinFour.HighestAction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineDyadicTelescoping
-import analysis.lipschitz_hilbert.fourier.LineBoundedCommutatorL2
+import Analysis.LipschitzHilbert.Fourier.LineDyadicTelescoping
+import Analysis.LipschitzHilbert.Fourier.LineBoundedCommutatorL2
 
 namespace OAI
 

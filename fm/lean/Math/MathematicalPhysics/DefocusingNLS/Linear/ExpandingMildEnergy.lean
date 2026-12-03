@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingInteractionPicture
-import mathematical_physics.defocusing_nls.linear.ExpandingEnergyInner
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingInteractionPicture
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEnergyInner
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import combinatorics.progressions.estimates.CorrelationDerivative
-import combinatorics.progressions.estimates.UnitExpansionCorrelation
+import Combinatorics.Progressions.Estimates.CorrelationDerivative
+import Combinatorics.Progressions.Estimates.UnitExpansionCorrelation
 
 namespace OAI
 

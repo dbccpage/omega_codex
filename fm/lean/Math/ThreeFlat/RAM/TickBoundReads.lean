@@ -1,4 +1,4 @@
-import three_flat.ram.TickNavigationRun
+import ThreeFlat.RAM.TickNavigationRun
 
 namespace OAI
 /-! # Actual control words and unchanged raw inputs after group selection -/

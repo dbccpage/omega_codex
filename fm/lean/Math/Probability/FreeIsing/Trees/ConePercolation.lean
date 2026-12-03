@@ -1,5 +1,5 @@
-import probability.free_ising.trees.ConeCoding
-import probability.free_ising.trees.SubcriticalClusters
+import Probability.FreeIsing.Trees.ConeCoding
+import Probability.FreeIsing.Trees.SubcriticalClusters
 
 namespace OAI
 

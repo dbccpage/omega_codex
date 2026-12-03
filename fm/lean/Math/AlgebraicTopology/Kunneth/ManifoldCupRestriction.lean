@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.ManifoldWedgeRestriction
-import algebraic_topology.kunneth.SimplexCupIntegral
+import AlgebraicTopology.Kunneth.ManifoldWedgeRestriction
+import AlgebraicTopology.Kunneth.SimplexCupIntegral
 
 /-! # Manifold Cup Restriction -/
 

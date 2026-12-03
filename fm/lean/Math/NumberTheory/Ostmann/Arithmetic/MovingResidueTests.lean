@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingArithmeticSupport
+import NumberTheory.Ostmann.Arithmetic.MovingArithmeticSupport
 
 namespace OAI
 

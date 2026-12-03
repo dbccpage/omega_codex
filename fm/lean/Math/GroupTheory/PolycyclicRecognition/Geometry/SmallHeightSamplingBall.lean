@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightSamplingPolytope
+import GroupTheory.PolycyclicRecognition.Geometry.WeightSamplingPolytope
 
 namespace OAI
 

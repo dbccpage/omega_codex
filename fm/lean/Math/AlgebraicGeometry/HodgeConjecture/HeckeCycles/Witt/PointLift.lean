@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LiftMap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.ArithmeticBase
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Locus
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LiftMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.ArithmeticBase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Locus
 
 /-! # Point Lift -/
 

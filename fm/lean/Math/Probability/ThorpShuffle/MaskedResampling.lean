@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.MarginalEnergy
+import Probability.ThorpShuffle.MarginalEnergy
 
 namespace OAI
 

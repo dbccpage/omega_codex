@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AlgebraicAction
-import algebraic_geometry.abelian_moduli.reference_family.TorsionEtaleAt
-import algebraic_geometry.complex_multiplication.cm.IntegralPolarization
+import RepresentationTheory.Theta.Geometric.AlgebraicAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionEtaleAt
+import AlgebraicGeometry.ComplexMultiplication.CM.IntegralPolarization
 
 /-! # CM Isogenies -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.BlockEdgeForm
-import number_theory.two_point.bounds.FiniteAverages
+import NumberTheory.TwoPoint.Walks.BlockEdgeForm
+import NumberTheory.TwoPoint.Bounds.FiniteAverages
 
 namespace OAI
 

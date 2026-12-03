@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PeriodizedLevels
+import Analysis.CircleDomains.Sobolev.PeriodizedLevels
 import Mathlib.Analysis.Calculus.ContDiff.Defs
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex

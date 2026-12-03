@@ -1,7 +1,7 @@
-import hierarchy.DescentClosedReset
-import hierarchy.DescentResetExteriorRows
-import hierarchy.DescentPinCohorts
-import hierarchy.DescentExteriorPublicPins
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentResetExteriorRows
+import Hierarchy.DescentPinCohorts
+import Hierarchy.DescentExteriorPublicPins
 
 namespace OAI
 /-! # Exterior coordinate retained by a recorded reset -/

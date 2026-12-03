@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.PrimitiveTrace
-import probability.sk_gap.matrix.ClosedTrace
+import Probability.SKGap.Matrix.PrimitiveTrace
+import Probability.SKGap.Matrix.ClosedTrace
 
 namespace OAI
 

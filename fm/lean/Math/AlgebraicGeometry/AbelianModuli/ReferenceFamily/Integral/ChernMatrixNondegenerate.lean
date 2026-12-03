@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernIntegralPeriods
-import algebraic_geometry.abelian_moduli.reference_family.integral.MarkingRationalBasis
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernIntegralPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.MarkingRationalBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-! # Chern Matrix Nondegenerate -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.RefinedCechSheafResolution
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CoverCech
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.RefinedCechSheafResolution
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CoverCech
 
 /-! # Source Resolution -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.KernelCoefficientScaleLower
-import number_theory.ostmann.quadratic_center.NumericCommonCenterBasic
-import number_theory.ostmann.quadratic_center.ParameterSelection
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientScaleLower
+import NumberTheory.Ostmann.QuadraticCenter.NumericCommonCenterBasic
+import NumberTheory.Ostmann.QuadraticCenter.ParameterSelection
 
 namespace OAI
 

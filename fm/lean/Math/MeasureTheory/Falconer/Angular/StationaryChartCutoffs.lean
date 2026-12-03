@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.StationarySineChart
+import MeasureTheory.Falconer.Angular.StationarySineChart
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.Calculus.Deriv.Support

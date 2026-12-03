@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.WeightedPairUniformIntegrability
-import mathematical_physics.boltzmann.compactness.NormalizedKernelAction
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Branching.WeightedPairUniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedKernelAction
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 
 namespace OAI

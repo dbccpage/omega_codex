@@ -1,7 +1,7 @@
-import hierarchy.DescentResetRateData
-import hierarchy.DescentReached
-import hierarchy.DescentEpochReset
-import hierarchy.DescentNamedReset
+import Hierarchy.DescentResetRateData
+import Hierarchy.DescentReached
+import Hierarchy.DescentEpochReset
+import Hierarchy.DescentNamedReset
 
 namespace OAI
 /-! # A physical reset receipt for the reached parent -/

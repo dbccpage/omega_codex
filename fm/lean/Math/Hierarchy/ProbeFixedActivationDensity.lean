@@ -1,14 +1,14 @@
-import hierarchy.ProbeFixedActivationParent
-import hierarchy.ProbeFixedDiscrepancyCeilings
-import hierarchy.ProbeFixedGlobalRun
-import hierarchy.ProbeFixedGlobalVotes
-import hierarchy.ProbeFixedFailurePopulation
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProtocolRAMCalendarEconomicHistory
-import hierarchy.ProbeFixedScalarQuoteCells
-import hierarchy.ProbeInstalledPayloadWords
-import hierarchy.ProbeMarketStockFrame
-import hierarchy.ProbeDiscrepancyBoot
+import Hierarchy.ProbeFixedActivationParent
+import Hierarchy.ProbeFixedDiscrepancyCeilings
+import Hierarchy.ProbeFixedGlobalRun
+import Hierarchy.ProbeFixedGlobalVotes
+import Hierarchy.ProbeFixedFailurePopulation
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProtocolRAMCalendarEconomicHistory
+import Hierarchy.ProbeFixedScalarQuoteCells
+import Hierarchy.ProbeInstalledPayloadWords
+import Hierarchy.ProbeMarketStockFrame
+import Hierarchy.ProbeDiscrepancyBoot
 
 namespace OAI
 /-! # Mode three on the native outer ballot forces positive density on its frozen shelf -/

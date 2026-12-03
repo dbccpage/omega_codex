@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMOpcodeFields
+import Computability.VPVNP.PrimedInputRAMOpcodeFields
 
 /-!
 # Word operations for cursor route geometry

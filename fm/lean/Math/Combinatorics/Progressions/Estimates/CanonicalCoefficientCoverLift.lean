@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.LatticeCoverMeasure
-import combinatorics.progressions.linear.FiniteKernelRestriction
-import combinatorics.progressions.probability.EmptyCoefficientDensity
+import Combinatorics.Progressions.Lattices.LatticeCoverMeasure
+import Combinatorics.Progressions.Linear.FiniteKernelRestriction
+import Combinatorics.Progressions.Probability.EmptyCoefficientDensity
 
 namespace OAI
 

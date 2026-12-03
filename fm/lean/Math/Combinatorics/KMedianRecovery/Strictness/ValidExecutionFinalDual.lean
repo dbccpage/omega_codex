@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.RegularDualWitness
+import Combinatorics.KMedianRecovery.Strictness.RegularDualWitness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
 
 /-! # Integer Coordinate Degree Finiteness -/
 

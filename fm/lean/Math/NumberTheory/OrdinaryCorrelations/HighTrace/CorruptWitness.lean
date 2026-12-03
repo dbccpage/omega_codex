@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.Block
-import number_theory.ordinary_correlations.high_trace.WalkVertices
-import number_theory.ordinary_correlations.high_trace.AvoidEdgeSuffix
+import NumberTheory.OrdinaryCorrelations.HighTrace.Block
+import NumberTheory.OrdinaryCorrelations.HighTrace.WalkVertices
+import NumberTheory.OrdinaryCorrelations.HighTrace.AvoidEdgeSuffix
 
 namespace OAI
 

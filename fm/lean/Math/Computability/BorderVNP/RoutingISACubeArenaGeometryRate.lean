@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACubeArenaRate
+import Computability.BorderVNP.RoutingISACubeArenaRate
 
 /-! # Polynomial word bounds for the actual cube header following geometry
 

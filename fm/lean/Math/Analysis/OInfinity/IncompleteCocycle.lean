@@ -1,4 +1,4 @@
-import analysis.o_infinity.JointRohlinWitness
+import Analysis.OInfinity.JointRohlinWitness
 
 namespace OAI
 

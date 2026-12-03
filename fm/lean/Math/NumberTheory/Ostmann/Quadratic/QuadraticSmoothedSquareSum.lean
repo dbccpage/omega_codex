@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSmoothedEnergy
-import number_theory.ostmann.quadratic.QuadraticSmallKernelScale
+import NumberTheory.Ostmann.Quadratic.QuadraticSmoothedEnergy
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelScale
 
 namespace OAI
 

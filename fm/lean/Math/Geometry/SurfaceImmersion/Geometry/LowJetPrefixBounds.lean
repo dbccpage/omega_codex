@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LowJetChainRule
-import geometry.surface_immersion.geometry.CompactLocalBounds
+import Geometry.SurfaceImmersion.Geometry.LowJetChainRule
+import Geometry.SurfaceImmersion.Geometry.CompactLocalBounds
 
 namespace OAI
 

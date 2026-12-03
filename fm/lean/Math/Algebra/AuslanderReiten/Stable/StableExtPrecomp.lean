@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.CompleteTailMap
-import algebra.auslander_reiten.stable.StableExtNaturality
+import Algebra.AuslanderReiten.Complete.CompleteTailMap
+import Algebra.AuslanderReiten.Stable.StableExtNaturality
 
 namespace OAI
 

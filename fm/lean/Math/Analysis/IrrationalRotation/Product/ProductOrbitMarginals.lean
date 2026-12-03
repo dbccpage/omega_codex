@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductTailTrimming
-import analysis.irrational_rotation.rotation.WeightedGraphMarginals
+import Analysis.IrrationalRotation.Product.ProductTailTrimming
+import Analysis.IrrationalRotation.Rotation.WeightedGraphMarginals
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.ode.smooth_flow.Superposition
-import analysis.ode.smooth_flow.Integral
-import analysis.pde.schauder.calculus.ImplicitFamilyOpen
+import Analysis.ODE.SmoothFlow.Superposition
+import Analysis.ODE.SmoothFlow.Integral
+import Analysis.PDE.Schauder.Calculus.ImplicitFamilyOpen
 
 noncomputable section
 open Set Filter Metric

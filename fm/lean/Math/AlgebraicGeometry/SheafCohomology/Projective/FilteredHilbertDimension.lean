@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.FilteredAlgebraLowerGrowth
-import algebraic_geometry.sheaf_cohomology.projective.FilteredAlgebraUpperGrowth
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialGrowthDegree
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredAlgebraLowerGrowth
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredAlgebraUpperGrowth
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialGrowthDegree
 
 /-! # Filtered Hilbert Dimension -/
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.TerminalScale
+import NumberTheory.ShortEgyptian.TerminalScale
 
 namespace OAI
 

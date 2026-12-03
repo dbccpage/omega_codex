@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredPrefixRooms
-import hierarchy.DescentRegisterVenueFormat
-import hierarchy.DescentRegisteredCapacity
-import hierarchy.DescentRegisteredDegreeStep
-import hierarchy.DescentDatePortArchiveFits
+import Hierarchy.DescentRegisteredPrefixRooms
+import Hierarchy.DescentRegisterVenueFormat
+import Hierarchy.DescentRegisteredCapacity
+import Hierarchy.DescentRegisteredDegreeStep
+import Hierarchy.DescentDatePortArchiveFits
 
 namespace OAI
 /-! # Physical register dimensions as inputs to the next native placement -/

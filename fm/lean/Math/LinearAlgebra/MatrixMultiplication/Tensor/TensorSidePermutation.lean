@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_construction.FiniteFamily
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.FiniteFamily
 import Mathlib.Tactic.FinCases
 
 namespace OAI

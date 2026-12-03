@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ProtectedCircuit
-import linear_algebra.finite_fourier.CircuitRingCombine
+import LinearAlgebra.FiniteFourier.ProtectedCircuit
+import LinearAlgebra.FiniteFourier.CircuitRingCombine
 
 /-! # Recovering a tensor circuit over the integers
 

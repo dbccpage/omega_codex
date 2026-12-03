@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualInvariantTube
-import analysis.affine_bernstein.BaseExponentialIBP
+import Analysis.AffineBernstein.ActualInvariantTube
+import Analysis.AffineBernstein.BaseExponentialIBP
 
 namespace OAI
 

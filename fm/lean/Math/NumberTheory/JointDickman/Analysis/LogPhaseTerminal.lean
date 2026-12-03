@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.LogPhaseTerminalBudget
-import number_theory.joint_dickman.analysis.LogPhaseSecondDerivative
-import number_theory.joint_dickman.amplification.CorrelationPhase
+import NumberTheory.JointDickman.Analysis.LogPhaseTerminalBudget
+import NumberTheory.JointDickman.Analysis.LogPhaseSecondDerivative
+import NumberTheory.JointDickman.Amplification.CorrelationPhase
 
 namespace OAI
 

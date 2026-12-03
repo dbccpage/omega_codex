@@ -1,4 +1,4 @@
-import analysis.fourier.radial.BRIntegration
+import Analysis.Fourier.Radial.BRIntegration
 
 open OAI.Analysis.Fourier.Wave
 

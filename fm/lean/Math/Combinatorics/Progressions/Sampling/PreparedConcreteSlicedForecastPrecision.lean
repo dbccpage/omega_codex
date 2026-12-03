@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedSlicedForecastComparisonLogs
+import Combinatorics.Progressions.Sampling.PreparedSlicedForecastComparisonLogs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceRowCode
+import ThreeFlat.Diagonal.TraceRowCode
 
 namespace OAI
 /-! # Canonical binary coordinates for all CPU row guesses -/

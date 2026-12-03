@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DyadicSlopeVariance
+import MeasureTheory.Falconer.Estimates.DyadicSlopeVariance
 
 namespace OAI
 

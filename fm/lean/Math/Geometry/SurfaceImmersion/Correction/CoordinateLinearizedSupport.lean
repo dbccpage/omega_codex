@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ChartFullLinearization
+import Geometry.SurfaceImmersion.Atlas.ChartFullLinearization
 
 namespace OAI
 

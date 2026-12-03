@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.StationarySlope
-import group_theory.polycyclic_recognition.finiteness.ReducedCohomologyInput
+import GroupTheory.PolycyclicRecognition.Analysis.StationarySlope
+import GroupTheory.PolycyclicRecognition.Finiteness.ReducedCohomologyInput
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 
 namespace OAI

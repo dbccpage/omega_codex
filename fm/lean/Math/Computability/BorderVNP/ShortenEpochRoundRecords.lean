@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverLorentzProduct
-import computability.border_vnp.CoverSiteRoundingResult
-import computability.border_vnp.ShortenEpochLocalRecords
+import Computability.BorderVNP.CoverLorentzProduct
+import Computability.BorderVNP.CoverSiteRoundingResult
+import Computability.BorderVNP.ShortenEpochLocalRecords
 
 /-!
 # Retained public and expanded records at the final site motion

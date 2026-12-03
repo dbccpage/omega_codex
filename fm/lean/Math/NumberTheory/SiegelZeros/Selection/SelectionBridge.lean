@@ -11,7 +11,7 @@ import Mathlib.Tactic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.structure.OrderedBasis
+import NumberTheory.SiegelZeros.Structure.OrderedBasis
 
 namespace OAI
 

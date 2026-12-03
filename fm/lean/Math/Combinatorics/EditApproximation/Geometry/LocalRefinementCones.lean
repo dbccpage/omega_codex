@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.RefinementConeLocality
-import combinatorics.edit_approximation.geometry.LocalCells
-import combinatorics.edit_approximation.refinement.PhysicalSpatial
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.RefinementConeLocality
+import Combinatorics.EditApproximation.Geometry.LocalCells
+import Combinatorics.EditApproximation.Refinement.PhysicalSpatial
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

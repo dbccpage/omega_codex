@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompactPairs
+import GroupTheory.PolycyclicRecognition.Analysis.CompactPairs
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.FieldSimp
 

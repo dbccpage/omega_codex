@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillSource
-import hierarchy.ProbeFixedPaidOverflowAtCheckout
-import hierarchy.ProbeFixedWideRetainedPrefix
+import Hierarchy.ProbeFixedWideSpillSource
+import Hierarchy.ProbeFixedPaidOverflowAtCheckout
+import Hierarchy.ProbeFixedWideRetainedPrefix
 
 namespace OAI
 /-! # Every original paid spill and feed at the signed price check -/

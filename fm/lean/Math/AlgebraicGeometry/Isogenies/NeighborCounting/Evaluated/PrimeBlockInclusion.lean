@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.GenericBlockInclusion
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PrimeBlockComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.GenericBlockInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PrimeBlockComparison
 
 /-! # Prime Block Inclusion -/
 

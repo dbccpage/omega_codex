@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FreeSheafSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.FreeSheafSections
 
 /-! # Sections From Cohomology -/
 

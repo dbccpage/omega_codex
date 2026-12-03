@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.Iteration
+import Combinatorics.KMedian.Machines.Iteration
 
 namespace OAI
 

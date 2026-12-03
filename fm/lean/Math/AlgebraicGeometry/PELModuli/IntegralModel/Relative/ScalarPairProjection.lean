@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.PairBaseChangeProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PairBaseChangeProjection
 
 /-! # Scalar Pair Projection -/
 

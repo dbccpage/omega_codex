@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveVirtualPairPaperDescriptor
-import computability.vpvnp.LiveVirtualPairNativeAssembly
-import computability.vpvnp.LiveTerminalReachableFrame
+import Computability.VPVNP.LiveVirtualPairPaperDescriptor
+import Computability.VPVNP.LiveVirtualPairNativeAssembly
+import Computability.VPVNP.LiveTerminalReachableFrame
 
 /-! # The fixed pair's terminal execution on the selected descriptor
 

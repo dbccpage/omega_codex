@@ -1,9 +1,9 @@
-import computability.border_vnp.CellDirectoryCompact
-import computability.border_vnp.CellDirectoryDepth
-import computability.border_vnp.CellDirectoryLexical
-import computability.border_vnp.CellSerializedLength
-import computability.border_vnp.CellVisitWidth
-import computability.border_vnp.RoutingISASparseCells
+import Computability.BorderVNP.CellDirectoryCompact
+import Computability.BorderVNP.CellDirectoryDepth
+import Computability.BorderVNP.CellDirectoryLexical
+import Computability.BorderVNP.CellSerializedLength
+import Computability.BorderVNP.CellVisitWidth
+import Computability.BorderVNP.RoutingISASparseCells
 
 /-! # Physical length of the sparse program supplied to a private cell
 

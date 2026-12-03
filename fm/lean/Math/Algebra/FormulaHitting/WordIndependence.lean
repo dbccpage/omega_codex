@@ -1,5 +1,5 @@
-import algebra.formula_hitting.Series
-import algebra.formula_hitting.Independence
+import Algebra.FormulaHitting.Series
+import Algebra.FormulaHitting.Independence
 import Mathlib.Data.Finsupp.Basic
 import Mathlib.Algebra.BigOperators.Finsupp.Basic
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination

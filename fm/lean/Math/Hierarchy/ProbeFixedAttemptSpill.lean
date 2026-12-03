@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedPlacedSpill
-import hierarchy.ProbeFixedNonrepairSpill
-import hierarchy.ProbeFixedDatedRepairs
-import hierarchy.ProbeFixedRepairWordRoom
-import hierarchy.ProtocolRAMCatalystPurchasedOrigin
+import Hierarchy.ProbeFixedPlacedSpill
+import Hierarchy.ProbeFixedNonrepairSpill
+import Hierarchy.ProbeFixedDatedRepairs
+import Hierarchy.ProbeFixedRepairWordRoom
+import Hierarchy.ProtocolRAMCatalystPurchasedOrigin
 
 namespace OAI
 /-! # Born, rejected, failed and quiet trials on a single physical overflow tape -/

@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.ScalarForget
-import algebraic_geometry.complex_multiplication.reference_smooth.Hypercohomology
-import algebraic_geometry.comparison.betti.filtered.FormExtVanishing
-import algebraic_geometry.comparison.betti.filtered.SmoothComplex
-import algebraic_geometry.comparison.betti.complex.SheafCohomology
-import algebraic_geometry.comparison.betti.AdditiveConstantExt
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.ScalarForget
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Hypercohomology
+import AlgebraicGeometry.Comparison.Betti.Filtered.FormExtVanishing
+import AlgebraicGeometry.Comparison.Betti.Filtered.SmoothComplex
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafCohomology
+import AlgebraicGeometry.Comparison.Betti.AdditiveConstantExt
 
 /-! # Filtered Smooth Additive Acyclic -/
 

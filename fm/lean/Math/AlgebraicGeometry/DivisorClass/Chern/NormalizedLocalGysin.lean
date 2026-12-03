@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.LocalProductCoefficientOne
-import algebraic_geometry.hodge_conjecture.degree_two.SourceGysinIntrinsicAdjunction
-import algebraic_geometry.hodge_conjecture.degree_two.NormalCoordinateIntegration
+import AlgebraicGeometry.DivisorClass.Chern.LocalProductCoefficientOne
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceGysinIntrinsicAdjunction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalCoordinateIntegration
 
 /-! # Normalized Local Gysin -/
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.pullback.FrameComposition
+import RepresentationTheory.Theta.Geometric.Pullback.FrameComposition
 
 /-! # Associativity -/
 

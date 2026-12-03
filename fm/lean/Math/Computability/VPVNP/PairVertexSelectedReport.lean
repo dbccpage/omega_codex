@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexSiteReport
-import computability.vpvnp.PairTreeEmissions
+import Computability.VPVNP.PairVertexSiteReport
+import Computability.VPVNP.PairTreeEmissions
 
 /-! # One native report per occurrence, from the local row proofs -/
 

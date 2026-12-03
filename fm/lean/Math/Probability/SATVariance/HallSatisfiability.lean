@@ -1,4 +1,4 @@
-import probability.sat_variance.CapBridge
+import Probability.SATVariance.CapBridge
 
 namespace OAI
 

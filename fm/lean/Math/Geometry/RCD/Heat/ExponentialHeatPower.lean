@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatPowerIntegrability
+import Geometry.RCD.Heat.HeatPowerIntegrability
 
 namespace OAI
 

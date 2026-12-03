@@ -1,5 +1,5 @@
-import geometry.nikodym.riemannian.VolumeBeltrami
-import geometry.nikodym.SpaceFormChart
+import Geometry.Nikodym.Riemannian.VolumeBeltrami
+import Geometry.Nikodym.SpaceFormChart
 
 open Set _root_.MeasureTheory
 open scoped ENNReal ContDiff

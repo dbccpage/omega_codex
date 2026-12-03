@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Curvature
+import Geometry.QuadricBundles.Curvature
 
 namespace OAI
 

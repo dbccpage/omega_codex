@@ -1,10 +1,10 @@
-import number_theory.pi_exponent.ampleness.BlowupProperIntegral
-import number_theory.pi_exponent.ampleness.ExceptionalRecoveryMap
-import number_theory.pi_exponent.ampleness.GlobalBlowupAffineSquare
-import number_theory.pi_exponent.ampleness.GlobalExceptionalComparison
-import number_theory.pi_exponent.geometry.CanonicalRecoveryProperties
-import number_theory.pi_exponent.local_algebra.IdealModuleRestriction
-import number_theory.pi_exponent.local_algebra.IdealPullbackOpenSquare
+import NumberTheory.PiExponent.Ampleness.BlowupProperIntegral
+import NumberTheory.PiExponent.Ampleness.ExceptionalRecoveryMap
+import NumberTheory.PiExponent.Ampleness.GlobalBlowupAffineSquare
+import NumberTheory.PiExponent.Ampleness.GlobalExceptionalComparison
+import NumberTheory.PiExponent.Geometry.CanonicalRecoveryProperties
+import NumberTheory.PiExponent.LocalAlgebra.IdealModuleRestriction
+import NumberTheory.PiExponent.LocalAlgebra.IdealPullbackOpenSquare
 
 namespace OAI
 

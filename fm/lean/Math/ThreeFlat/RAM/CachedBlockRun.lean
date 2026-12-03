@@ -1,5 +1,5 @@
-import three_flat.ram.CachedBlockMass
-import three_flat.ram.CachedBlockLoader
+import ThreeFlat.RAM.CachedBlockMass
+import ThreeFlat.RAM.CachedBlockLoader
 
 namespace OAI
 /-! # Executing an installed block with public operands from live external cells -/

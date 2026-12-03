@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FieldFrameTransport
-import representation_theory.weil.local.FieldFourier
+import RepresentationTheory.Theta.Adelic.FieldFrameTransport
+import RepresentationTheory.Weil.Local.FieldFourier
 
 /-! # Field Tensor Transport -/
 

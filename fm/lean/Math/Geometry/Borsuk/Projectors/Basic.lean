@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.Model
+import Geometry.Borsuk.Model
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.GlobalChartedForcedMode
+import Geometry.SurfaceImmersion.Correction.GlobalChartedForcedMode
 
 namespace OAI
 

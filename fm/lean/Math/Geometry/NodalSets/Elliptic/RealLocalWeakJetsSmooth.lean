@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealAllWeakJetsSmooth
-import geometry.nodal_sets.elliptic.RealCutoffWeakJets
+import Geometry.NodalSets.Elliptic.RealAllWeakJetsSmooth
+import Geometry.NodalSets.Elliptic.RealCutoffWeakJets
 
 namespace OAI
 

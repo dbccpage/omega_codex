@@ -1,5 +1,5 @@
-import hierarchy.DescentParallelBaseStream
-import hierarchy.DescentRawCableRoster
+import Hierarchy.DescentParallelBaseStream
+import Hierarchy.DescentRawCableRoster
 
 namespace OAI
 /-! # The deduplicated two-sided receiver aperture for originally issued parent records -/

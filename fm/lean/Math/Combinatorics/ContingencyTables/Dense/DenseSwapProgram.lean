@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.MaximalListProgram
-import combinatorics.contingency_tables.dense.DenseDrawSemantics
+import Combinatorics.ContingencyTables.Machines.MaximalListProgram
+import Combinatorics.ContingencyTables.Dense.DenseDrawSemantics
 
 namespace OAI
 

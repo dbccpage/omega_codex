@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.SchurBlock
-import analysis.matrix_signing.optimization.ComplexValueProgram
+import Analysis.MatrixSigning.Potential.SchurBlock
+import Analysis.MatrixSigning.Optimization.ComplexValueProgram
 
 namespace OAI
 

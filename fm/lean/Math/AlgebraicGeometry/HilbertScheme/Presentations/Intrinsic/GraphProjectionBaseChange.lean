@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.GraphLocus
-import algebraic_geometry.hilbert_scheme.presentations.CartesianMorphismIsomorphismComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.GraphLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.CartesianMorphismIsomorphismComparison
 
 /-! # Graph Projection Base Change -/
 

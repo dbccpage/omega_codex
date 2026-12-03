@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.TupleRunBudgets
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryWordBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TupleRunBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryWordBounds
 
 /-! Concrete capacities for the actual addressed node source. Its reference
 snapshot is bounded only by retained query words, independently of caller

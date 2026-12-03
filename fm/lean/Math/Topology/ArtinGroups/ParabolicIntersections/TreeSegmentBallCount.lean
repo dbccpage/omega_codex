@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.TreeSegmentOccurrences
-import topology.artin_groups.parabolic_intersections.TreeBallCount
+import Topology.ArtinGroups.ParabolicIntersections.TreeSegmentOccurrences
+import Topology.ArtinGroups.ParabolicIntersections.TreeBallCount
 
 namespace OAI
 

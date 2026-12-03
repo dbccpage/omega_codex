@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceTypicalAlgebra
-import number_theory.ostmann.quadratic_center.ActualBiasedPopulationsBasic
+import NumberTheory.Ostmann.Characters.HigherBiasSourceTypicalAlgebra
+import NumberTheory.Ostmann.QuadraticCenter.ActualBiasedPopulationsBasic
 
 namespace OAI
 

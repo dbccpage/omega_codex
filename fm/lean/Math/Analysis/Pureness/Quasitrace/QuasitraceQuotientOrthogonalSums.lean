@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientOrthogonal
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientOrthogonal
 
 namespace OAI
 noncomputable section

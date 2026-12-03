@@ -1,4 +1,4 @@
-import probability.radial_transition.FockIntegral
+import Probability.RadialTransition.FockIntegral
 
 namespace OAI
 

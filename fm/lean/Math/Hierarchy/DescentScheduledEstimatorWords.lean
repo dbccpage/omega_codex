@@ -1,6 +1,6 @@
-import hierarchy.DescentResetEstimatorWordRoom
-import hierarchy.DescentScheduledResetAtPorts
-import hierarchy.DescentPhysicalResetPrime
+import Hierarchy.DescentResetEstimatorWordRoom
+import Hierarchy.DescentScheduledResetAtPorts
+import Hierarchy.DescentPhysicalResetPrime
 
 namespace OAI
 /-! # Word bounds on the original scheduled reset arena -/

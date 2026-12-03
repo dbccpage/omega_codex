@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.PolynomialPatchWeightedChartNiltest
-import combinatorics.progressions.probability.RelativeSliceFiniteLaw
+import Combinatorics.Progressions.Nilpotent.PolynomialPatchWeightedChartNiltest
+import Combinatorics.Progressions.Probability.RelativeSliceFiniteLaw
 
 namespace OAI
 

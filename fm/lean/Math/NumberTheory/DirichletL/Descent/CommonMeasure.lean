@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SlotProducts
+import NumberTheory.DirichletL.Descent.SlotProducts
 
 namespace OAI
 

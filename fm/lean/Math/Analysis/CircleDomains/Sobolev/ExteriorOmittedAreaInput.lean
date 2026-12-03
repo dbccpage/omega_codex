@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.TargetArea
-import analysis.circle_domains.modulus.PrincipalNormalization
+import Analysis.CircleDomains.Sobolev.TargetArea
+import Analysis.CircleDomains.Modulus.PrincipalNormalization
 
 namespace OAI
 

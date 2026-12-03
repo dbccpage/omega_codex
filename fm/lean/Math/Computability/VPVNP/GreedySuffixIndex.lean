@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayCoordinates
+import Computability.VPVNP.MacaulayCoordinates
 
 /-!
 # Querying basis ordinals after a prescribed row prefix

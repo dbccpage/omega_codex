@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanStationaryPacking
-import group_theory.polycyclic_recognition.geometry.CartanPathPacking
-import group_theory.polycyclic_recognition.geometry.CartanSegmentExponent
-import group_theory.polycyclic_recognition.algebra.TemplateThickeningLimit
-import group_theory.polycyclic_recognition.analysis.PathVolumeComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanStationaryPacking
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPathPacking
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSegmentExponent
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateThickeningLimit
+import GroupTheory.PolycyclicRecognition.Analysis.PathVolumeComparison
 
 namespace OAI
 

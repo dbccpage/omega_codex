@@ -1,4 +1,4 @@
-import linear_algebra.moore.Monotone
+import LinearAlgebra.Moore.Monotone
 
 /-! Nonnegativity at singular positive semidefinite matrices, obtained by
 positive regularization and continuity of the actual determinant polynomial. -/

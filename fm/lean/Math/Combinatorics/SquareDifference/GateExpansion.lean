@@ -1,4 +1,4 @@
-import combinatorics.square_difference.GoodPairSupport
+import Combinatorics.SquareDifference.GoodPairSupport
 
 namespace OAI
 

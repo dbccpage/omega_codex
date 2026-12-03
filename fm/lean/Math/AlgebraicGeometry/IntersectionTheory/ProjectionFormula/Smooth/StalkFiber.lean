@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.LocalizedBase
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.LocalizedBase
 
 /-! # Stalk Fiber -/
 

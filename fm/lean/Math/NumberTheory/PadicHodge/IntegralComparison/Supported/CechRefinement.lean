@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechRefinementTotal
-import number_theory.padic_hodge.integral_comparison.SupportedOrderedCechEdge
-import number_theory.padic_hodge.integral_comparison.supported.ZeroComplementComplex
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechRefinementTotal
+import NumberTheory.PadicHodge.IntegralComparison.SupportedOrderedCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.Supported.ZeroComplementComplex
 
 /-! # Cech Refinement -/
 

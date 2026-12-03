@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedIngressCode
-import hierarchy.DescentNamedFinalInputs
+import Hierarchy.DescentNamedIngressCode
+import Hierarchy.DescentNamedFinalInputs
 
 namespace OAI
 /-! # One issued reset, including the retiled ports and the restored primitive and argument pages -/

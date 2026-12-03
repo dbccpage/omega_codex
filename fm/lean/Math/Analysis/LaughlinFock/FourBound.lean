@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.FourRetained
-import analysis.laughlin_fock.TailOrbit
+import Analysis.LaughlinFock.FourRetained
+import Analysis.LaughlinFock.TailOrbit
 
 namespace OAI
 

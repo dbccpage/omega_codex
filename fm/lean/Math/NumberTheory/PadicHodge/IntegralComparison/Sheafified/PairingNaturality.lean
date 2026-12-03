@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.sheafified.BilinearPairing
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.BilinearPairing
 
 /-! # Pairing Naturality -/
 

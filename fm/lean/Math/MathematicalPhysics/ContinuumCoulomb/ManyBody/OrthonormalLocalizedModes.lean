@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.GramCorrection
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedLinearOrbitals
-import mathematical_physics.continuum_coulomb.one_particle.RealSpinOrbitals
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.GramCorrection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedLinearOrbitals
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RealSpinOrbitals
 
 namespace OAI
 

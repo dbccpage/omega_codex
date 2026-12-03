@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.ProfileDenominatorGap
-import mathematical_physics.defocusing_nls.certificates.AnalyticMatchingColumn
-import mathematical_physics.defocusing_nls.profile.ProfileQuotientAlgebra
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileDenominatorGap
+import MathematicalPhysics.DefocusingNLS.Certificates.AnalyticMatchingColumn
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileQuotientAlgebra
 
 namespace OAI
 

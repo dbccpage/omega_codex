@@ -1,4 +1,4 @@
-import computability.border_vnp.GeometryAdvicePrepareFrame
+import Computability.BorderVNP.GeometryAdvicePrepareFrame
 
 /-! # Reading the packed geometry header and gathering the input wires
 

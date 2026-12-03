@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetLeft
-import hierarchy.DescentRecordedReservationRead
+import Hierarchy.DescentPhysicalResetLeft
+import Hierarchy.DescentRecordedReservationRead
 
 namespace OAI
 /-! # Bounds for the retained depth and first-contact spectrum in a reset -/

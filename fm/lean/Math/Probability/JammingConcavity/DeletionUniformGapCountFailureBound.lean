@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.Deletion
+import Probability.JammingConcavity.Deletion
 
 namespace OAI
 

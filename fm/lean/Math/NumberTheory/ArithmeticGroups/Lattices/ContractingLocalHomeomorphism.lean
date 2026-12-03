@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ContractingInverseContinuity
+import NumberTheory.ArithmeticGroups.Lattices.ContractingInverseContinuity
 import Mathlib.Topology.OpenPartialHomeomorph.Continuity
 
 /-! # Contracting Local Homeomorphism -/

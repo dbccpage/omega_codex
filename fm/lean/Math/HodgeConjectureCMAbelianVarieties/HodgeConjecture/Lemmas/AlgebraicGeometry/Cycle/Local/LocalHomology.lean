@@ -5,10 +5,10 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.closed_immersion.NormalCoordinates
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.local.Purity
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.FlattenedSupport
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.RelativeCochainCone
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.ClosedImmersion.NormalCoordinates
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Local.Purity
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.FlattenedSupport
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.RelativeCochainCone
 
 namespace OAI.AlgebraicGeometry.Cycle.LocalLocalHomology
 

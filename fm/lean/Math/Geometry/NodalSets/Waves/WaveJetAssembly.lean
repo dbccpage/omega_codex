@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.EikonalPolynomial
+import Geometry.NodalSets.Elliptic.EikonalPolynomial
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedGoodHeaders
-import hierarchy.DescentSignedCableCodec
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentSignedCableCodec
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Reading a measured payload at the other end of the same previous grain -/

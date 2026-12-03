@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.StageWarmup
-import combinatorics.edit_approximation.geometry.GroupSmallConstants
+import Combinatorics.EditApproximation.Refinement.StageWarmup
+import Combinatorics.EditApproximation.Geometry.GroupSmallConstants
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.CompleteUnit
+import Combinatorics.Chromatic.GradedAlgebra.CompleteUnit
 
 namespace OAI
 

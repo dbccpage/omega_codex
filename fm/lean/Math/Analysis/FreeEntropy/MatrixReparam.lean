@@ -1,4 +1,4 @@
-import analysis.free_entropy.HeatCumulants
+import Analysis.FreeEntropy.HeatCumulants
 
 namespace OAI
 

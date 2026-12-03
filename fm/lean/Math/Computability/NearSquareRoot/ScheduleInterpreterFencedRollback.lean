@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterInit
-import computability.near_square_root.ScheduleInterpreterRollback
+import Computability.NearSquareRoot.ScheduleInterpreterInit
+import Computability.NearSquareRoot.ScheduleInterpreterRollback
 
 /-!
 # Preparing immutable restart data and rolling back fenced attempts

@@ -1,5 +1,5 @@
-import analysis.lipschitz_free.SupportReduction
-import analysis.lipschitz_free.SignedTests
+import Analysis.LipschitzFree.SupportReduction
+import Analysis.LipschitzFree.SignedTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicGysinAdjunction
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicTopPushforward
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicGysinAdjunction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicTopPushforward
 
 /-! # Intrinsic Gysin Top Trace -/
 

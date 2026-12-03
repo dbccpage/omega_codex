@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSortReplayFields
+import Computability.VPVNP.RAMTapeSortReplayFields
 
 /-! # The sorting suffix as a sequence of raw record blocks -/
 

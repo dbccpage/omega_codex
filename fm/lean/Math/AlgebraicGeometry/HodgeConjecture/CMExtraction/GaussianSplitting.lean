@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.GaussianLift
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.Complement
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GaussianLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.Complement
 
 /-! # Gaussian Splitting -/
 

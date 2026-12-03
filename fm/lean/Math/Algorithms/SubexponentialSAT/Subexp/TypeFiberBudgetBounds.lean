@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.TypeFiberProgram
-import algorithms.subexponential_sat.subexp.ConstraintMatrixSizeBasics
-import algorithms.subexponential_sat.subexp.MatrixEntryBudgetBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.TypeFiberProgram
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixSizeBasics
+import Algorithms.SubexponentialSAT.Subexp.MatrixEntryBudgetBounds
 
 namespace OAI.Algorithms
 

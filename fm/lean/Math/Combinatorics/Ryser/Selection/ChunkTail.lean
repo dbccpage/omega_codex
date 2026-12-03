@@ -1,8 +1,8 @@
-import combinatorics.ryser.selection.ChunkEnergy
-import combinatorics.ryser.selection.ChunkLoss
-import combinatorics.ryser.selection.IndependentTail
-import combinatorics.ryser.selection.RegularTail
-import combinatorics.ryser.selection.Estimates
+import Combinatorics.Ryser.Selection.ChunkEnergy
+import Combinatorics.Ryser.Selection.ChunkLoss
+import Combinatorics.Ryser.Selection.IndependentTail
+import Combinatorics.Ryser.Selection.RegularTail
+import Combinatorics.Ryser.Selection.Estimates
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

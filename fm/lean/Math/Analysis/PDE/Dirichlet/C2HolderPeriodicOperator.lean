@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.C2HolderNonlinear
-import analysis.normed.function.holder.C2HolderPeriodicity
+import Analysis.PDE.Dirichlet.C2HolderNonlinear
+import Analysis.Normed.Function.Holder.C2HolderPeriodicity
 
 open Set Module
 open scoped Matrix.Norms.Elementwise

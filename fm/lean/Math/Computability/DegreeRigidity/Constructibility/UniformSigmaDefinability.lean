@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SigmaParameterizedClosure
+import Computability.DegreeRigidity.Syntax.SigmaParameterizedClosure
 
 namespace OAI
 

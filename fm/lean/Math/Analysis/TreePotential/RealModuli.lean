@@ -1,4 +1,4 @@
-import analysis.tree_potential.Normalization
+import Analysis.TreePotential.Normalization
 
 namespace OAI
 

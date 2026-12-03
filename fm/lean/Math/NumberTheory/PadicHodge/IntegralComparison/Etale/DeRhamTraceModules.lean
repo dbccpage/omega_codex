@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.etale.DeRhamTraceCoordinates
-import algebraic_geometry.crystalline.cohomology.base_affine.OrdinaryFormCoherence
-import algebraic_geometry.picard.poincare_bundle.affine.QuasiCoherent
-import number_theory.padic_hodge.integral_comparison.AdjunctionSectionLift
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DeRhamTraceCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OrdinaryFormCoherence
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.QuasiCoherent
+import NumberTheory.PadicHodge.IntegralComparison.AdjunctionSectionLift
 
 /-! # De Rham Trace Modules -/
 

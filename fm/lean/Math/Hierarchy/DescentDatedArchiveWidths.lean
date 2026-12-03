@@ -1,7 +1,7 @@
-import hierarchy.DescentDatePortArchiveWidths
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentCalibratedResetChart
-import hierarchy.DescentSeedPriorWordWidths
+import Hierarchy.DescentDatePortArchiveWidths
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentCalibratedResetChart
+import Hierarchy.DescentSeedPriorWordWidths
 
 namespace OAI
 /-! # The seven operand banks and primitive tape returned to the next physical date -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.AffineGraphPlane
+import Analysis.RieszRectifiability.Flatness.AffineGraphPlane
 
 namespace OAI
 

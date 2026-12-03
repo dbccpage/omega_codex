@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.Model
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Model
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkRoles
-import computability.vpvnp.ShrinkSupplyReadout
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.ShrinkRoles
+import Computability.VPVNP.ShrinkSupplyReadout
+import Computability.VPVNP.RAMSerialization
 
 /-!
 # Reading a six-party supply map at its packed site

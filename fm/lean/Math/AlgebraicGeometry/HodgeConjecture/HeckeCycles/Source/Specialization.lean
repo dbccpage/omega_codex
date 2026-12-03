@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComparisonPolynomial
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Specialized
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComparisonPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Specialized
 
 /-! # Specialization -/
 

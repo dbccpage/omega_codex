@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryArchivedInput
-import hierarchy.DescentOriginalRangeWord
+import Hierarchy.DescentOrdinaryArchivedInput
+import Hierarchy.DescentOriginalRangeWord
 
 namespace OAI
 /-! # The old cells presented to W are the attained dated operand pages -/

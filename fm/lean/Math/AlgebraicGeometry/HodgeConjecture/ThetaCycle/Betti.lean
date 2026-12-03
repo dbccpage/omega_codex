@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cm
-import algebraic_topology.kunneth.CupPullbackSingular
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cm
+import AlgebraicTopology.Kunneth.CupPullbackSingular
 
 /-! # Betti -/
 

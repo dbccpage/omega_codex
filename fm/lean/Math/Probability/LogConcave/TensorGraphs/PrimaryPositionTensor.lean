@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.HessianIncidentEquiv
-import probability.log_concave.tensor_graphs.HessianIncidenceTensor
-import probability.log_concave.jet_estimates.JetMapPositions
-import probability.log_concave.jet_estimates.Reindex
+import Probability.LogConcave.TensorGraphs.HessianIncidentEquiv
+import Probability.LogConcave.TensorGraphs.HessianIncidenceTensor
+import Probability.LogConcave.JetEstimates.JetMapPositions
+import Probability.LogConcave.JetEstimates.Reindex
 
 namespace OAI
 

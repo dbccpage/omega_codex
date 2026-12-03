@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteSupplyChunk
-import computability.border_vnp.TeamSiteConsistencyExits
-import computability.border_vnp.TeamSiteTraversal
+import Computability.BorderVNP.TeamSiteSupplyChunk
+import Computability.BorderVNP.TeamSiteConsistencyExits
+import Computability.BorderVNP.TeamSiteTraversal
 
 /-! # Unique local instruction history from one processor's exact choices
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBaseChange
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalCoefficient
 
 /-! # Product Coefficient -/
 

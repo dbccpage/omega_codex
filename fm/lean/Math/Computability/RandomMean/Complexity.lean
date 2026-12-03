@@ -1,4 +1,4 @@
-import computability.random_mean.Realizer
+import Computability.RandomMean.Realizer
 
 namespace OAI
 

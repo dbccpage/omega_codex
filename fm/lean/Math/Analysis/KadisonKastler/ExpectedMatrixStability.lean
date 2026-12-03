@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.MatrixStagePairPreparation
-import analysis.kadison_kastler.PreparedMatrixStability
-import analysis.kadison_kastler.NormalTypeIII1Transport
-import analysis.kadison_kastler.NormalUnitaryConjugation
-import analysis.kadison_kastler.NormalStarEquivComposition
+import Analysis.KadisonKastler.MatrixStagePairPreparation
+import Analysis.KadisonKastler.PreparedMatrixStability
+import Analysis.KadisonKastler.NormalTypeIII1Transport
+import Analysis.KadisonKastler.NormalUnitaryConjugation
+import Analysis.KadisonKastler.NormalStarEquivComposition
 
 namespace OAI
 

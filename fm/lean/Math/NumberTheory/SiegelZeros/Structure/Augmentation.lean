@@ -1,7 +1,7 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.LocalRing.Basic
-import number_theory.siegel_zeros.local_algebra.SelectedLengthContradiction
+import NumberTheory.SiegelZeros.LocalAlgebra.SelectedLengthContradiction
 
 namespace OAI
 

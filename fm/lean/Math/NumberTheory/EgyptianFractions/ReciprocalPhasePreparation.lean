@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ForwardDifference
-import number_theory.egyptian_fractions.ReciprocalPhaseScale
+import NumberTheory.EgyptianFractions.ForwardDifference
+import NumberTheory.EgyptianFractions.ReciprocalPhaseScale
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPhase
-import hierarchy.ProtocolRAMCalendarStripPorts
-import hierarchy.ProtocolRAMCalendarChargePages
+import Hierarchy.ProbeFixedPhase
+import Hierarchy.ProtocolRAMCalendarStripPorts
+import Hierarchy.ProtocolRAMCalendarChargePages
 
 namespace OAI
 /-! # Native register and bank origins for the fixed, gated strip calendar -/

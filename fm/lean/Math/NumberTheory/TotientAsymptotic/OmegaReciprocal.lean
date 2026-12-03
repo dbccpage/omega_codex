@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SmoothResidualMass
+import NumberTheory.TotientAsymptotic.SmoothResidualMass
 
 namespace OAI
 

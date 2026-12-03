@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.MetricCoefficients
-import analysis.hodge_theory.decomposition.UnitaryTypes
-import analysis.hodge_theory.decomposition.Projectors
+import Analysis.HodgeTheory.Decomposition.MetricCoefficients
+import Analysis.HodgeTheory.Decomposition.UnitaryTypes
+import Analysis.HodgeTheory.Decomposition.Projectors
 
 /-! # Global Orthogonality -/
 

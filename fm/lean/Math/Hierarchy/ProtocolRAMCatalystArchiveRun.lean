@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMRowText
-import hierarchy.ProtocolRAMNativePaidReporter
-import hierarchy.ProtocolRAMCatalystArchiveTerminal
+import Hierarchy.ProtocolRAMRowText
+import Hierarchy.ProtocolRAMNativePaidReporter
+import Hierarchy.ProtocolRAMCatalystArchiveTerminal
 
 namespace OAI
 /-! # Executing the terminal owner scans, reserve scatter and routing reporter -/

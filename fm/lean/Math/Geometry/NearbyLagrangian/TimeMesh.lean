@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.TransportCutoffs
-import geometry.nearby_lagrangian.MixedGraphs
-import geometry.nearby_lagrangian.HamiltonianFlow
+import Geometry.NearbyLagrangian.TransportCutoffs
+import Geometry.NearbyLagrangian.MixedGraphs
+import Geometry.NearbyLagrangian.HamiltonianFlow
 
 namespace OAI
 

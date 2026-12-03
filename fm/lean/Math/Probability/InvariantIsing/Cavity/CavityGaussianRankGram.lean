@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGaussianRank
-import probability.invariant_ising.cavity.CavityWindowGram
+import Probability.InvariantIsing.Cavity.CavityGaussianRank
+import Probability.InvariantIsing.Cavity.CavityWindowGram
 
 namespace OAI
 

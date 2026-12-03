@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.RieszMajorantIntegrals
+import NumberTheory.Jacobsthal.Analysis.RieszMajorantIntegrals
 
 namespace OAI
 

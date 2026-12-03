@@ -1,6 +1,6 @@
 import Mathlib.SetTheory.Cardinal.Arithmetic
 import Mathlib.SetTheory.Cardinal.Regular
-import set_theory.partition_principle.geometry.RationalOrderBounds
+import SetTheory.PartitionPrinciple.Geometry.RationalOrderBounds
 
 namespace OAI
 

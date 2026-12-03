@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.Basic
-import geometry.nodal_sets.elliptic.CorrugationDiskWell
+import Geometry.NodalSets.Elliptic.CorrugationDiskWell
 
 namespace OAI
 

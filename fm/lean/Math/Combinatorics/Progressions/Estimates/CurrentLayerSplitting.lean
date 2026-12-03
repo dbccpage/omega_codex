@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.BCHSubgroupGridExistence
+import Combinatorics.Progressions.Nilpotent.BCHSubgroupGridExistence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.SectionTransport
-import number_theory.padic_hodge.integral_comparison.projective_point.DataScalar
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SectionTransport
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.DataScalar
 
 /-! # Section Transport Scalar -/
 

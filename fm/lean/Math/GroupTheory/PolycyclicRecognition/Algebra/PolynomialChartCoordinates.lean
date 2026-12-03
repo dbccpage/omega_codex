@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PositiveRescaling
-import group_theory.polycyclic_recognition.geometry.FiniteLieNorm
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveRescaling
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteLieNorm
 
 namespace OAI
 

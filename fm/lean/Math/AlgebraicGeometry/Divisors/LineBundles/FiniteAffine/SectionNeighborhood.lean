@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite.SectionParentClass
-import algebraic_geometry.divisors.line_bundles.finite.SectionCommonBoundary
-import algebraic_geometry.divisors.line_bundles.finite_affine.FiberMeeting
-import algebraic_geometry.divisors.line_bundles.finite_affine.ChartBounds
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionParentClass
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionCommonBoundary
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.FiberMeeting
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.ChartBounds
 
 /-! # Section Neighborhood -/
 

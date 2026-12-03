@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedMeasuredActorMemory
-import hierarchy.DescentNamedCapturedActorBounds
-import hierarchy.DescentDatedRootRegisterJoin
-import hierarchy.DescentDatedRolePriorFrames
+import Hierarchy.DescentNamedMeasuredActorMemory
+import Hierarchy.DescentNamedCapturedActorBounds
+import Hierarchy.DescentDatedRootRegisterJoin
+import Hierarchy.DescentDatedRolePriorFrames
 
 namespace OAI
 /-! # The indexed birth class read by the selected named reset -/

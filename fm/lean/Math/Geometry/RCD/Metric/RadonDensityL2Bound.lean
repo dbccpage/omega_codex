@@ -1,4 +1,4 @@
-import geometry.rcd.metric.SignedRadonLocal
+import Geometry.RCD.Metric.SignedRadonLocal
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

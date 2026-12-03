@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.WittSplitting
-import number_theory.padic_hodge.integral_comparison.witt.BaseChangeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.WittSplitting
+import NumberTheory.PadicHodge.IntegralComparison.Witt.BaseChangeNaturality
 
 /-! # Witt Permutation -/
 

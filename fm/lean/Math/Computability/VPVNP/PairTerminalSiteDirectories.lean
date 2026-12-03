@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTerminalPackedPrefix
-import computability.vpvnp.PairTerminalVertexFramePacked
+import Computability.VPVNP.PairTerminalPackedPrefix
+import Computability.VPVNP.PairTerminalVertexFramePacked
 
 /-!
 # Placement and traversal operands on a physical vertex call

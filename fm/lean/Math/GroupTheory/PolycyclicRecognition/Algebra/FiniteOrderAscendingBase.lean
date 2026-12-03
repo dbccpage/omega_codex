@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.AscendingBaseTransport
-import group_theory.polycyclic_recognition.algebra.NilpotentAbelianizationGenerators
+import GroupTheory.PolycyclicRecognition.Analysis.AscendingBaseTransport
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAbelianizationGenerators
 
 namespace OAI
 

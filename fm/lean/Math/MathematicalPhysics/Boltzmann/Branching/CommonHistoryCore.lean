@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.GeometricLocalizedEntry
-import mathematical_physics.boltzmann.jets.AnnularTightness
+import MathematicalPhysics.Boltzmann.Jets.GeometricLocalizedEntry
+import MathematicalPhysics.Boltzmann.Jets.AnnularTightness
 
 namespace OAI
 

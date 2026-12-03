@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SphereModel
+import MeasureTheory.Falconer.Angular.SphereModel
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries

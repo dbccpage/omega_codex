@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.Crystalline
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallinePullbackCoordinates
-import number_theory.padic_hodge.geometric_comparison.RationalizedConjugationPure
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.Crystalline
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallinePullbackCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.RationalizedConjugationPure
 
 /-! # Crystalline Pullback -/
 

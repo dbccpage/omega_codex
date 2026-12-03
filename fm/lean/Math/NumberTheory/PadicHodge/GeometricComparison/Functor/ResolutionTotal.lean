@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionBicomplex
 
 /-! # Resolution Total -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.InverseTraceFunction
-import geometry.prescribed_potential.LogHessianCalculus
-import geometry.prescribed_potential.MatrixTraceInequalities
+import Geometry.PrescribedPotential.InverseTraceFunction
+import Geometry.PrescribedPotential.LogHessianCalculus
+import Geometry.PrescribedPotential.MatrixTraceInequalities
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.SubexpNormalizationCorrectness
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.SubexpNormalizationCorrectness
+import Algorithms.SubexponentialSAT.BitProgramSpace
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.NormalizationSpace

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateCompiler
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.TeamPrivateCompiler
+import Computability.BorderVNP.TeamScales
 
 /-! # The processor clock for compiled private tape calls
 

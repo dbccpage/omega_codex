@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.InterpolationEpsilon
+import Analysis.AncientFlat.Regularity.InterpolationEpsilon
 
 namespace OAI
 noncomputable section

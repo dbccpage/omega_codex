@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.LinePacketFamily
-import analysis.lipschitz_hilbert.estimates.RawBMOMoments
+import Analysis.LipschitzHilbert.Packets.LinePacketFamily
+import Analysis.LipschitzHilbert.Estimates.RawBMOMoments
 
 namespace OAI
 

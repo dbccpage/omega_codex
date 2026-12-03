@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.normalization.Parameters
-import combinatorics.thin_trees.signing.Realization
+import Combinatorics.ThinTrees.Normalization.Parameters
+import Combinatorics.ThinTrees.Signing.Realization
 
 namespace OAI
 

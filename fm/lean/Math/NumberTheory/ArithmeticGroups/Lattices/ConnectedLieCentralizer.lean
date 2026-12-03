@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.MatrixDerivation
-import number_theory.arithmetic_groups.lattices.ConjugationCoordinatePolynomial
-import number_theory.arithmetic_groups.lattices.infinitesimal.TangentExtension
+import NumberTheory.ArithmeticGroups.Lattices.MatrixDerivation
+import NumberTheory.ArithmeticGroups.Lattices.ConjugationCoordinatePolynomial
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.TangentExtension
 
 /-! # Connected Lie Centralizer -/
 

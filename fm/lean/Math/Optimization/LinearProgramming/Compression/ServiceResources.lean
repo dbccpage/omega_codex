@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceParameters
-import optimization.linear_programming.oracle_spec.Compression
-import optimization.linear_programming.compression.PhysicalRestartCode
+import Optimization.LinearProgramming.Compression.ServiceParameters
+import Optimization.LinearProgramming.OracleSpec.Compression
+import Optimization.LinearProgramming.Compression.PhysicalRestartCode
 
 /-! One pair of fixed polynomials bounds the whole outer machine, including dynamic
 window clearing, table insertion, and every digit of a successful output. -/

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPointerIssue
+import Hierarchy.DescentTerminalPointerIssue
 
 namespace OAI
 /-! # Fixed scalar lookup dimensions on an attained branch -/

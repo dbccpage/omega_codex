@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.DiagramSchemeModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProjectiveClosedGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.DiagramBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FunctorBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.PullbackRecoveryIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.DiagramSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProjectiveClosedGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.DiagramBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FunctorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.PullbackRecoveryIso
 
 /-! # Projective Model Extension -/
 

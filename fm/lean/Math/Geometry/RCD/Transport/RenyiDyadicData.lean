@@ -1,4 +1,4 @@
-import geometry.rcd.transport.GlobalRenyiMidpoint
+import Geometry.RCD.Transport.GlobalRenyiMidpoint
 
 namespace OAI
 

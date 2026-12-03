@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCupCohomology
-import algebraic_topology.duality.poincare.CompactSupportColimit
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCupCohomology
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
 
 /-! # Compact Cohomology Cup -/
 

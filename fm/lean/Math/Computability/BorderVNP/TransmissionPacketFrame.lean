@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPacketWords
-import computability.border_vnp.RoutingISAExtendedFrame
+import Computability.BorderVNP.TransmissionPacketWords
+import Computability.BorderVNP.RoutingISAExtendedFrame
 
 /-! # Public scalar fields of the three-stage literal packet startup -/
 

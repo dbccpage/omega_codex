@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.DiagonalEstimateMass
-import number_theory.ostmann.characters.DiagonalEstimateNormalizationCounts
-import number_theory.ostmann.characters.PivotProductNormalizationCells
-import number_theory.ostmann.characters.SourceTemplateShells
+import NumberTheory.Ostmann.Characters.DiagonalEstimateMass
+import NumberTheory.Ostmann.Characters.DiagonalEstimateNormalizationCounts
+import NumberTheory.Ostmann.Characters.PivotProductNormalizationCells
+import NumberTheory.Ostmann.Characters.SourceTemplateShells
 
 namespace OAI
 

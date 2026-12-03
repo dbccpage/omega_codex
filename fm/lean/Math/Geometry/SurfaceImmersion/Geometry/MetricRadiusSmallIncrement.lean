@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactRadiusSmallIncrement
-import geometry.surface_immersion.atlas.MetricGoodPhaseData
+import Geometry.SurfaceImmersion.Geometry.CompactRadiusSmallIncrement
+import Geometry.SurfaceImmersion.Atlas.MetricGoodPhaseData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundLinkedTransitionRetarget
+import SetTheory.PartitionPrinciple.Geometry.GroundLinkedTransitionRetarget
 
 namespace OAI
 

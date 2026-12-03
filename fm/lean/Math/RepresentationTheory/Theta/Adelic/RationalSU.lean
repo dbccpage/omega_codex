@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FiniteSchwartz
-import representation_theory.weil.adelic_splitting.NormalizedRationalFamilies
+import RepresentationTheory.Theta.Adelic.FiniteSchwartz
+import RepresentationTheory.Weil.AdelicSplitting.NormalizedRationalFamilies
 
 /-! # Rational SU -/
 

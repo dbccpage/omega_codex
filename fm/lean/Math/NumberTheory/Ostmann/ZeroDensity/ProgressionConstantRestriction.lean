@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.PublishedProgressionInputs
+import NumberTheory.Ostmann.ZeroDensity.PublishedProgressionInputs
 
 namespace OAI
 

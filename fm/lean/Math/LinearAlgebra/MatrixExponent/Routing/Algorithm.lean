@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Padding
-import linear_algebra.matrix_exponent.routing.algorithm.Sorting
-import linear_algebra.matrix_exponent.routing.algorithm.Spec
-import linear_algebra.matrix_exponent.valued.Shared
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Padding
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Sorting
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Spec
+import LinearAlgebra.MatrixExponent.Valued.Shared
 
 /-!
 # The sorting protocol with deterministic control

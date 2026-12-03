@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularStripBounds
+import Analysis.KadisonKastler.ModularStripBounds
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.algebraic.CechResolution
-import algebraic_geometry.comparison.betti.finite.AffineCechAcyclic
-import algebraic_geometry.comparison.betti.TotalCohomologyAcyclic
-import algebraic_geometry.comparison.betti.AdditiveConstantExt
-import algebraic_geometry.comparison.betti.TotalExists
+import AlgebraicGeometry.Comparison.Betti.Algebraic.CechResolution
+import AlgebraicGeometry.Comparison.Betti.Finite.AffineCechAcyclic
+import AlgebraicGeometry.Comparison.Betti.TotalCohomologyAcyclic
+import AlgebraicGeometry.Comparison.Betti.AdditiveConstantExt
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 
 /-! # Cech Acyclic Terms -/
 

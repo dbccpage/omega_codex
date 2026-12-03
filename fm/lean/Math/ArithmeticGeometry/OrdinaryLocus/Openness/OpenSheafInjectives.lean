@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SkyscraperRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.SkyscraperRestriction
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 
 /-! # Open Sheaf Injectives -/

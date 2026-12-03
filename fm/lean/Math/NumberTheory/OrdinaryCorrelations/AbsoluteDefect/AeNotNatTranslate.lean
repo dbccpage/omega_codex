@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.ForwardSum
-import number_theory.ordinary_correlations.absolute_defect.PrefixEnergy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ForwardSum
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrefixEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryBatchRows
-import three_flat.diagonal.MotifSelectorChecks
+import ThreeFlat.Diagonal.HistoryBatchRows
+import ThreeFlat.Diagonal.MotifSelectorChecks
 
 namespace OAI
 /-! # Applying the two-run address generator to actual selector and tile batches -/

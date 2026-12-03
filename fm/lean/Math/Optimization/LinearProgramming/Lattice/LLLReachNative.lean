@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.LLLLoopNative
+import Optimization.LinearProgramming.Lattice.LLLLoopNative
 
 /-! Gram determinant invariants at every cursor reachable in the actual LLL execution. -/
 

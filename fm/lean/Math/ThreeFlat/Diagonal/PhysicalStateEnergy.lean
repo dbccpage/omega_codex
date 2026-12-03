@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalStage
+import ThreeFlat.Diagonal.PhysicalStage
 
 namespace OAI
 /-! # Changing coordinates in the energy and position count of a physical state -/

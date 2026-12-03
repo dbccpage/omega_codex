@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.CentralSequenceAbsorption
-import analysis.weak_infiniteness.CentralExactPair
-import analysis.weak_infiniteness.UnitalCuntzEmbedding
+import Analysis.PureInfiniteness.CentralSequenceAbsorption
+import Analysis.WeakInfiniteness.CentralExactPair
+import Analysis.WeakInfiniteness.UnitalCuntzEmbedding
 
 namespace OAI
 

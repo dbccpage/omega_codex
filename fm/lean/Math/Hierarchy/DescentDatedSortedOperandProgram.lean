@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSortedBroadcastRead
-import hierarchy.DescentOperandSelectorWidth
+import Hierarchy.DescentDatedSortedBroadcastRead
+import Hierarchy.DescentOperandSelectorWidth
 
 namespace OAI
 /-! # Actual scalar/routing instruction sequence before the final eight operand words -/

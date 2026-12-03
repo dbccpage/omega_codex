@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularDirichletCore
-import geometry.rcd.sobolev.WeakLaplacianProduct
-import geometry.rcd.sobolev.GoodLaplacianCutoff
+import Geometry.RCD.Coordinates.RegularDirichletCore
+import Geometry.RCD.Sobolev.WeakLaplacianProduct
+import Geometry.RCD.Sobolev.GoodLaplacianCutoff
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.construction.ParallelCoverObstruction
-import combinatorics.balanced_ryser.construction.TwoSplitCoverObstruction
-import combinatorics.balanced_ryser.incidence.ForcedSinglePencil
-import combinatorics.balanced_ryser.incidence.ParallelPencilForcing
-import combinatorics.balanced_ryser.probability.ForcedNonsplitLabels
+import Combinatorics.BalancedRyser.Construction.ParallelCoverObstruction
+import Combinatorics.BalancedRyser.Construction.TwoSplitCoverObstruction
+import Combinatorics.BalancedRyser.Incidence.ForcedSinglePencil
+import Combinatorics.BalancedRyser.Incidence.ParallelPencilForcing
+import Combinatorics.BalancedRyser.Probability.ForcedNonsplitLabels
 
 namespace OAI
 

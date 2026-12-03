@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.routing.GeometryEfficient
-import linear_algebra.matrix_exponent.coloring.Shift
-import linear_algebra.matrix_exponent.routing.Parameters
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.coloring.Pad
+import LinearAlgebra.MatrixExponent.Routing.GeometryEfficient
+import LinearAlgebra.MatrixExponent.Coloring.Shift
+import LinearAlgebra.MatrixExponent.Routing.Parameters
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Coloring.Pad
 
 /-!
 # The permutation group for finite detection

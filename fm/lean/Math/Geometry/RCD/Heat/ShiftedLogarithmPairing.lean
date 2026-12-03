@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.ShiftedLogarithmJets
-import geometry.rcd.harmonic.WeightedAffineComposition
+import Geometry.RCD.Coordinates.ShiftedLogarithmJets
+import Geometry.RCD.Harmonic.WeightedAffineComposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveOutsideCallCapacity
-import computability.vpvnp.LiveProgramPairActive
+import Computability.VPVNP.LiveOutsideCallCapacity
+import Computability.VPVNP.LiveProgramPairActive
 
 /-! # Native first-half stage conditions at the paper's length parameters -/
 

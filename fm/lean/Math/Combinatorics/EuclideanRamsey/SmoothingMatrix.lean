@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.DifferentialSplitting
+import Combinatorics.EuclideanRamsey.DifferentialSplitting
 
 namespace OAI
 

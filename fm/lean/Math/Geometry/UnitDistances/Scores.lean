@@ -1,4 +1,4 @@
-import geometry.unit_distances.RareEvents
+import Geometry.UnitDistances.RareEvents
 
 namespace OAI
 

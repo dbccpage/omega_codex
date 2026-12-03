@@ -1,4 +1,4 @@
-import computability.witnessed_choice.AnchoredTree
+import Computability.WitnessedChoice.AnchoredTree
 
 namespace OAI
 

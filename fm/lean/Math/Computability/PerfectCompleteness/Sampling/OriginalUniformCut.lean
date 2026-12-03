@@ -1,4 +1,4 @@
-import computability.perfect_completeness.sampling.OriginalUniformCutBase
+import Computability.PerfectCompleteness.Sampling.OriginalUniformCutBase
 
 namespace OAI
 

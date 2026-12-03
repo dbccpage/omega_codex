@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.flow.FractionalOrientation
-import combinatorics.thin_trees.flow.ParallelCopies
+import Combinatorics.ThinTrees.Flow.FractionalOrientation
+import Combinatorics.ThinTrees.Flow.ParallelCopies
 
 namespace OAI
 

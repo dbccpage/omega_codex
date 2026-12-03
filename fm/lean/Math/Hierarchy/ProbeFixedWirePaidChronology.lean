@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWirePaidPrefix
-import hierarchy.ProbeFixedPriorPaidPair
-import hierarchy.ProbeFixedPriorForest
-import hierarchy.ProbeFixedWirePrefixPage
+import Hierarchy.ProbeFixedWirePaidPrefix
+import Hierarchy.ProbeFixedPriorPaidPair
+import Hierarchy.ProbeFixedPriorForest
+import Hierarchy.ProbeFixedWirePrefixPage
 
 namespace OAI
 /-! # Actual paid widths, including retained purchases, at every prefix -/

@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Readouts
+import Computability.WeisfeilerLeman.Readouts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.LinearReflection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LinearReflection
 import Mathlib.Tactic.FieldSimp
 
 /-! # Reflection -/

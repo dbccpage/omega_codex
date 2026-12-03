@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import number_theory.ostmann.construction.FinitePriorComparison
-import number_theory.ostmann.arithmetic.CRTResidueAverage
+import NumberTheory.Ostmann.Construction.FinitePriorComparison
+import NumberTheory.Ostmann.Arithmetic.CRTResidueAverage
 
 namespace OAI
 

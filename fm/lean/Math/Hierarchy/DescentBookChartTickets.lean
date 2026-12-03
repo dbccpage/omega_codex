@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedSharedBook
-import hierarchy.DescentShortBookScan
+import Hierarchy.DescentIssuedSharedBook
+import Hierarchy.DescentShortBookScan
 
 namespace OAI
 /-! # Short tickets for a host's shared fallback rank table -/

@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.CountableConjugacyAssembly
-import analysis.kadison_kastler.MeasurableConjugacyAssembly
-import analysis.kadison_kastler.SpatialConjugacyTransport
-import analysis.kadison_kastler.CenterAlgebra
-import analysis.kadison_kastler.QuotientStrongTests
+import Analysis.KadisonKastler.CountableConjugacyAssembly
+import Analysis.KadisonKastler.MeasurableConjugacyAssembly
+import Analysis.KadisonKastler.SpatialConjugacyTransport
+import Analysis.KadisonKastler.CenterAlgebra
+import Analysis.KadisonKastler.QuotientStrongTests
 
 namespace OAI
 

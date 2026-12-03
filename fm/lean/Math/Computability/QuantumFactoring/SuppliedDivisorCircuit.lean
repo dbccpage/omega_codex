@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ProvidedSplits
-import computability.quantum_factoring.NodeControlCircuit
+import Computability.QuantumFactoring.ProvidedSplits
+import Computability.QuantumFactoring.NodeControlCircuit
 
 namespace OAI
 

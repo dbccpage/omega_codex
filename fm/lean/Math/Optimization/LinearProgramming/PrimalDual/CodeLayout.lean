@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Call
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Call
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Relocatable code layout for the two-call optimization reduction. The three
 terminal blocks precede the second call, enabling direct tag-to-PC returns. -/

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.PulseCurvaturePrincipal
+import Geometry.IsometricImmersion.Pulses.PulseCurvaturePrincipal
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Analysis.Normed.Group.Bounded

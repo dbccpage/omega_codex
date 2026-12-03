@@ -1,6 +1,6 @@
-import analysis.pureness.comparison.SpatialIdentification
-import analysis.pureness.comparison.MatrixExtendedTrace
-import analysis.pureness.comparison.FiniteRootCompatibility
+import Analysis.Pureness.Comparison.SpatialIdentification
+import Analysis.Pureness.Comparison.MatrixExtendedTrace
+import Analysis.Pureness.Comparison.FiniteRootCompatibility
 
 namespace OAI
 noncomputable section

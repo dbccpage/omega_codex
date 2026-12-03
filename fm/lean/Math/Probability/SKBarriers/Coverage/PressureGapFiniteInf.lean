@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.PressureGapProbability
-import probability.sk_barriers.coverage.FiniteRateAsymptotic
+import Probability.SKBarriers.Coverage.PressureGapProbability
+import Probability.SKBarriers.Coverage.FiniteRateAsymptotic
 
 namespace OAI
 

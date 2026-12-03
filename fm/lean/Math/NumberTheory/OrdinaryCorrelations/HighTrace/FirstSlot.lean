@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.Enum
+import NumberTheory.OrdinaryCorrelations.HighTrace.Enum
 
 namespace OAI
 

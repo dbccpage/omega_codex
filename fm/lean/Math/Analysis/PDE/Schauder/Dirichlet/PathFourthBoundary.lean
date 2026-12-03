@@ -1,10 +1,10 @@
-import analysis.pde.schauder.dirichlet.PathFourthChart
-import analysis.calculus.smooth_extension.periodic.ChartFiniteFields
-import analysis.pde.elliptic.boundary.PhysicalSmoothChart
-import analysis.pde.elliptic.boundary.HalfPatchClosure
-import analysis.pde.elliptic.boundary.fourth.Coverage
-import analysis.pde.elliptic.boundary.fourth.Restriction
-import analysis.calculus.smooth_extension.BoundaryFourthPeriodicChart
+import Analysis.PDE.Schauder.Dirichlet.PathFourthChart
+import Analysis.Calculus.SmoothExtension.Periodic.ChartFiniteFields
+import Analysis.PDE.Elliptic.Boundary.PhysicalSmoothChart
+import Analysis.PDE.Elliptic.Boundary.HalfPatchClosure
+import Analysis.PDE.Elliptic.Boundary.Fourth.Coverage
+import Analysis.PDE.Elliptic.Boundary.Fourth.Restriction
+import Analysis.Calculus.SmoothExtension.BoundaryFourthPeriodicChart
 
 noncomputable section
 open Set Filter Metric Module

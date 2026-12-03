@@ -1,20 +1,20 @@
-import analysis.mutually_unbiased.pair_sources.Rows0
-import analysis.mutually_unbiased.pair_sources.Rows1
-import analysis.mutually_unbiased.pair_sources.Rows2
-import analysis.mutually_unbiased.pair_sources.Rows3
-import analysis.mutually_unbiased.pair_sources.Rows4
-import analysis.mutually_unbiased.pair_sources.Rows5
-import analysis.mutually_unbiased.pair_sources.Rows6
-import analysis.mutually_unbiased.pair_sources.Rows7
-import analysis.mutually_unbiased.pair_sources.Rows8
-import analysis.mutually_unbiased.pair_sources.Rows9
-import analysis.mutually_unbiased.pair_sources.Rows10
-import analysis.mutually_unbiased.pair_sources.Rows11
-import analysis.mutually_unbiased.pair_sources.Rows12
-import analysis.mutually_unbiased.pair_sources.Rows13
-import analysis.mutually_unbiased.pair_sources.Rows14
-import analysis.mutually_unbiased.pair_sources.Rows15
-import analysis.mutually_unbiased.pair_merge.Main
+import Analysis.MutuallyUnbiased.PairSources.Rows0
+import Analysis.MutuallyUnbiased.PairSources.Rows1
+import Analysis.MutuallyUnbiased.PairSources.Rows2
+import Analysis.MutuallyUnbiased.PairSources.Rows3
+import Analysis.MutuallyUnbiased.PairSources.Rows4
+import Analysis.MutuallyUnbiased.PairSources.Rows5
+import Analysis.MutuallyUnbiased.PairSources.Rows6
+import Analysis.MutuallyUnbiased.PairSources.Rows7
+import Analysis.MutuallyUnbiased.PairSources.Rows8
+import Analysis.MutuallyUnbiased.PairSources.Rows9
+import Analysis.MutuallyUnbiased.PairSources.Rows10
+import Analysis.MutuallyUnbiased.PairSources.Rows11
+import Analysis.MutuallyUnbiased.PairSources.Rows12
+import Analysis.MutuallyUnbiased.PairSources.Rows13
+import Analysis.MutuallyUnbiased.PairSources.Rows14
+import Analysis.MutuallyUnbiased.PairSources.Rows15
+import Analysis.MutuallyUnbiased.PairMerge.Main
 
 namespace OAI
 

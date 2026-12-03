@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantIntegerReferenceSource
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedPrincipalAmplitudeDensity
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantIntegerReferenceSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedPrincipalAmplitudeDensity
 
 namespace OAI
 

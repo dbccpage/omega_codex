@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinaryPublicDenominator
-import optimization.linear_programming.compression.BinaryCanonical
+import Optimization.LinearProgramming.Compression.BinaryPublicDenominator
+import Optimization.LinearProgramming.Compression.BinaryCanonical
 
 namespace OAI
 namespace Optimization

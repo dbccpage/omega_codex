@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedBookPublicEntry
-import hierarchy.DescentNamedSourceSorted
-import hierarchy.DescentTerminalBookMeasured
-import hierarchy.DescentTerminalResidentRank
+import Hierarchy.DescentNamedBookPublicEntry
+import Hierarchy.DescentNamedSourceSorted
+import Hierarchy.DescentTerminalBookMeasured
+import Hierarchy.DescentTerminalResidentRank
 
 namespace OAI
 /-! Authentic six-field input to the fixed row plan from the reached chronology. -/

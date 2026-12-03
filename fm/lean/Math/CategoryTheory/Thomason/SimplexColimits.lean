@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.FiberComparisons
+import CategoryTheory.Thomason.FiberComparisons
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.LogarithmicSpatialForce
-import mathematical_physics.navier_stokes.shear_flows.ForceEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LogarithmicSpatialForce
+import MathematicalPhysics.NavierStokes.ShearFlows.ForceEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialSpectralNorm
-import analysis.kadison_similarity.tracial.TracialSpectralColumns
+import Analysis.KadisonSimilarity.Tracial.TracialSpectralNorm
+import Analysis.KadisonSimilarity.Tracial.TracialSpectralColumns
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.GraphIso
+import Combinatorics.ParityLifts.GraphIso
 
 namespace OAI
 

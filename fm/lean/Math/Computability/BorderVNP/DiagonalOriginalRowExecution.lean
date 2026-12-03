@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalOriginalRowStages
-import computability.border_vnp.DiagonalExternalSewEpoch
-import computability.border_vnp.ShortenPublicSubdivisionRows
+import Computability.BorderVNP.DiagonalOriginalRowStages
+import Computability.BorderVNP.DiagonalExternalSewEpoch
+import Computability.BorderVNP.ShortenPublicSubdivisionRows
 
 /-! # Sparse row transport through a real site epoch
 

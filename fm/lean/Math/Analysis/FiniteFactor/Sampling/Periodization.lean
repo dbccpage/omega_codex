@@ -1,5 +1,5 @@
-import analysis.finite_factor.PeriodizedUniform
-import analysis.finite_factor.crossed_product.AngleLaw
+import Analysis.FiniteFactor.PeriodizedUniform
+import Analysis.FiniteFactor.CrossedProduct.AngleLaw
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

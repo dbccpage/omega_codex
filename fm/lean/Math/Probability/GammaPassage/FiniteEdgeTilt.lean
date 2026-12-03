@@ -1,6 +1,6 @@
-import probability.gamma_passage.TiltComparison
-import probability.gamma_passage.Environment
-import probability.gamma_passage.GridIndependence
+import Probability.GammaPassage.TiltComparison
+import Probability.GammaPassage.Environment
+import Probability.GammaPassage.GridIndependence
 
 namespace OAI
 

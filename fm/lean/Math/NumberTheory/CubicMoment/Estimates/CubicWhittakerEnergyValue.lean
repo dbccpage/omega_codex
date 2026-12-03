@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicBesselSquareIntegral
-import number_theory.cubic_moment.estimates.CubicWhittakerEnergy
+import NumberTheory.CubicMoment.Estimates.CubicBesselSquareIntegral
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerEnergy
 
 namespace OAI
 

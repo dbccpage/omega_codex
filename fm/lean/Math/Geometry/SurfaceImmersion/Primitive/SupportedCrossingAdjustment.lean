@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.AdmissibleCrossingPath
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Primitive.AdmissibleCrossingPath
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

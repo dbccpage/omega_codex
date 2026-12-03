@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.FormSections
+import NumberTheory.PadicHodge.IntegralComparison.Etale.FormSections
 
 /-! # Intrinsic Form Normalization -/
 

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.SmoothBlock
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SmoothBlock
 
 namespace OAI
 

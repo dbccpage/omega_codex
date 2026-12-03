@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedVertexWriter
+import Computability.BorderVNP.CubeISAOwnedVertexWriter
 
 /-! # Computing the grouping bit and loop scales at a packet
 

@@ -1,4 +1,4 @@
-import category_theory.globular.ElementaryExpansion
+import CategoryTheory.Globular.ElementaryExpansion
 
 namespace OAI
 

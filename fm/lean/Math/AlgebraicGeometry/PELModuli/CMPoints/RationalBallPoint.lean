@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.HermitianDiagonalization
-import algebraic_geometry.pel_moduli.cm_points.ZeroPeriod
-import number_theory.arithmetic_groups.Diagonal
+import AlgebraicGeometry.PELModuli.CMPoints.HermitianDiagonalization
+import AlgebraicGeometry.PELModuli.CMPoints.ZeroPeriod
+import NumberTheory.ArithmeticGroups.Diagonal
 
 /-! # Rational Ball Point -/
 

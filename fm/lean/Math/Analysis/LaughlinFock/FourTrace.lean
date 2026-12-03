@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.CopyAverage
-import analysis.laughlin_fock.FourTraces
+import Analysis.LaughlinFock.CopyAverage
+import Analysis.LaughlinFock.FourTraces
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentMonomialBasis
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentMonomialBasis
 import Mathlib.Basic.Complex.Basic
 
 /-! # Monomial Evaluation -/

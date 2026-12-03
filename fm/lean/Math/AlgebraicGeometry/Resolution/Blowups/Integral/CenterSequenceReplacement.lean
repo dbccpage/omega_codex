@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.CenterFactorSequence
-import algebraic_geometry.resolution.blowups.smooth.CenterComponents
+import AlgebraicGeometry.Resolution.Blowups.Finite.CenterFactorSequence
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterComponents
 
 /-! # Center Sequence Replacement -/
 

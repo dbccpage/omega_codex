@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.FormalCircuit
+import LinearAlgebra.SpectralBooks.FormalCircuit
 
 /-! # Bounding the register count of division-free programs
 

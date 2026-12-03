@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.BilinearClose
-import analysis.biholder_transport.regularity.CenterSequenceCompact
-import analysis.biholder_transport.regularity.MaximumCenterSequence
+import Analysis.BiholderTransport.LinearAlgebra.BilinearClose
+import Analysis.BiholderTransport.Regularity.CenterSequenceCompact
+import Analysis.BiholderTransport.Regularity.MaximumCenterSequence
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.planar_packing.FiniteInverse
-import analysis.planar_packing.FiniteU
-import analysis.planar_packing.FiniteTail
-import analysis.planar_packing.FiniteSplit
-import analysis.planar_packing.FiniteLift
+import Analysis.PlanarPacking.FiniteInverse
+import Analysis.PlanarPacking.FiniteU
+import Analysis.PlanarPacking.FiniteTail
+import Analysis.PlanarPacking.FiniteSplit
+import Analysis.PlanarPacking.FiniteLift
 
 namespace OAI
 

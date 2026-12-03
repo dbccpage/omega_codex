@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CappedLoglogGrid
-import number_theory.totient_asymptotic.ThirdPrimeSize
+import NumberTheory.TotientAsymptotic.CappedLoglogGrid
+import NumberTheory.TotientAsymptotic.ThirdPrimeSize
 
 namespace OAI
 

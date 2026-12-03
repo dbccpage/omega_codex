@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.LeafScaleComposition
-import number_theory.duke_prime_degree.dynamics.ShearingCandidateWindows
+import NumberTheory.DukePrimeDegree.Geometry.LeafScaleComposition
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingCandidateWindows
 
 namespace OAI
 

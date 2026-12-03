@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeShellIndex
+import NumberTheory.Ostmann.Construction.PrimeShellIndex
 
 namespace OAI
 

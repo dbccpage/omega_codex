@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedFamilyMemoCode
-import combinatorics.edit_approximation.geometry.ParameterConstruction
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedFamilyMemoCode
+import Combinatorics.EditApproximation.Geometry.ParameterConstruction
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.packed.Completion
-import computability.integer_multiplication.strip.Static
+import Computability.IntegerMultiplication.Packed.Completion
+import Computability.IntegerMultiplication.Strip.Static
 
 namespace OAI
 namespace Computability

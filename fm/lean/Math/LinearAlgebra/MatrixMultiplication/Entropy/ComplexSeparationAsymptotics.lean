@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.separation.ComplexSeparationCounting
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexSeparationCounting
 import Mathlib.Data.Nat.Find
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset

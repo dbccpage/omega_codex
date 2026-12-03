@@ -1,5 +1,5 @@
-import probability.diluted_spin.AveragedMatrixSelection
-import probability.diluted_spin.ScheduledEnergyBound
+import Probability.DilutedSpin.AveragedMatrixSelection
+import Probability.DilutedSpin.ScheduledEnergyBound
 
 namespace OAI
 

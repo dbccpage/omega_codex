@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coding.FullEntropyCopySequence
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coding.FullEntropyCopySequence
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ReesProjectiveCoordinates
-import algebraic_geometry.resolution.blowups.ProjectiveProportionalMaps
+import AlgebraicGeometry.Resolution.Blowups.ReesProjectiveCoordinates
+import AlgebraicGeometry.Resolution.Blowups.ProjectiveProportionalMaps
 import Mathlib.Analysis.Complex.Polynomial.Basic
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 
 /-! # Rees Projective Comparison -/
 

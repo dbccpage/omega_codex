@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshBeforeSelector
-import computability.vpvnp.CompressorRefreshBlockPlan
-import computability.vpvnp.CompressorSelectedTermWorker
+import Computability.VPVNP.CompressorRefreshBeforeSelector
+import Computability.VPVNP.CompressorRefreshBlockPlan
+import Computability.VPVNP.CompressorSelectedTermWorker
 
 /-!
 # The actual term-worker input at a refresh boundary

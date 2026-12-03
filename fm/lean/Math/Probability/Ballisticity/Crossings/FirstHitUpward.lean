@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.crossings.CoordinateHitExact
+import Probability.Ballisticity.Crossings.CoordinateHitExact
 
 namespace OAI
 

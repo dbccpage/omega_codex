@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.HomologyProductAssociativity
+import AlgebraicGeometry.CycleClass.Thom.HomologyProductAssociativity
 
 /-! # Homology Product Naturality -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeGrouping
+import NumberTheory.CubicMoment.Estimates.PrimeGrouping
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NormalityIntervals
-import number_theory.totient_asymptotic.PublishedNormality
+import NumberTheory.TotientAsymptotic.NormalityIntervals
+import NumberTheory.TotientAsymptotic.PublishedNormality
 
 namespace OAI
 

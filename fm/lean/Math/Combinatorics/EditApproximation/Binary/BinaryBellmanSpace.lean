@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryBellmanReads
-import combinatorics.edit_approximation.binary.BinaryGeometrySpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryBellmanReads
+import Combinatorics.EditApproximation.Binary.BinaryGeometrySpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

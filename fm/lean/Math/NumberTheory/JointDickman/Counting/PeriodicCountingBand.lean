@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingRamp
-import number_theory.joint_dickman.counting.PeriodicProfileMeans
+import NumberTheory.JointDickman.Counting.CountingRamp
+import NumberTheory.JointDickman.Counting.PeriodicProfileMeans
 
 namespace OAI
 

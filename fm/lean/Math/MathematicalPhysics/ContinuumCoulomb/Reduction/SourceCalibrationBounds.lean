@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PrefactorSourceCalibration
-import mathematical_physics.continuum_coulomb.one_particle.PrefactorSpacing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PrefactorSourceCalibration
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PrefactorSpacing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.RelabelMeasure
-import probability.free_ising.factors.Transport
+import Probability.FreeIsing.Estimates.RelabelMeasure
+import Probability.FreeIsing.Factors.Transport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FourBalancedRelations
+import Combinatorics.Progressions.Estimates.FourBalancedRelations
 
 namespace OAI
 

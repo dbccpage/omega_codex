@@ -1,4 +1,4 @@
-import computability.integer_multiplication.earth.Bolt
+import Computability.IntegerMultiplication.Earth.Bolt
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.FullImprovement
-import number_theory.dirichlet_l.HeathBrownIteration
+import NumberTheory.DirichletL.CubicSieve.FullImprovement
+import NumberTheory.DirichletL.HeathBrownIteration
 
 namespace OAI
 

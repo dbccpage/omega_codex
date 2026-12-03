@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Data.Fintype.BigOperators
-import number_theory.pi_exponent.local_algebra.PrimeCutBudget
+import NumberTheory.PiExponent.LocalAlgebra.PrimeCutBudget
 
 namespace OAI
 

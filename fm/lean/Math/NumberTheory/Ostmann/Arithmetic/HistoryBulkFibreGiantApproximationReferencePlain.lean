@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationReferenceBasic
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingAssigned
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationReferenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingAssigned
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesPermutation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealCharacter
-import representation_theory.weil.unitary_splitting.TestSpaceAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.RealCharacter
+import RepresentationTheory.Weil.UnitarySplitting.TestSpaceAnalysis
 
 /-! # Real Chart Test Space -/
 

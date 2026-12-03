@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.FiniteGroups
+import ArithmeticGeometry.Models.SpreadingOut.FiniteGroups
 
 /-! # Group Diagram -/
 

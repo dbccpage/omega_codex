@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundExternalBirthLayers
+import SetTheory.PartitionPrinciple.Transfinite.GroundExternalBirthLayers
 
 namespace OAI
 

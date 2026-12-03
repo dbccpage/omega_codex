@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.HugeSelectiveBounded
+import Probability.ParisiFinite.HugeSelectiveBounded
 
 namespace OAI
 

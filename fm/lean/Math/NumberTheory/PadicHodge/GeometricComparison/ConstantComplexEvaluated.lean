@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.DiagonalEvaluation
-import number_theory.padic_hodge.geometric_comparison.BifunctorDiagonalIso
+import NumberTheory.PadicHodge.GeometricComparison.DiagonalEvaluation
+import NumberTheory.PadicHodge.GeometricComparison.BifunctorDiagonalIso
 import Mathlib.Algebra.Homology.Functor
 import Mathlib.CategoryTheory.Preadditive.FunctorCategory
 

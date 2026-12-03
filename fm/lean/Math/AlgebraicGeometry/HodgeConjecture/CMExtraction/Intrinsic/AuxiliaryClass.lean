@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AuxiliaryBettiHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AuxiliaryBettiHecke
 
 /-! # Auxiliary Class -/
 

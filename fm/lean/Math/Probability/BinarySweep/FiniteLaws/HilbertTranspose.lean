@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungTranspose
-import probability.binary_sweep.conditional.ConditionalSpecht
+import Probability.BinarySweep.YoungTheory.YoungTranspose
+import Probability.BinarySweep.Conditional.ConditionalSpecht
 
 namespace OAI
 

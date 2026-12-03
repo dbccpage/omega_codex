@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CollarExpansionInputNorm
-import geometry.relativity.cks.MixedMatrixJets
-import geometry.relativity.cks.RoundReferenceJets
+import Geometry.Relativity.CKS.CollarExpansionInputNorm
+import Geometry.Relativity.CKS.MixedMatrixJets
+import Geometry.Relativity.CKS.RoundReferenceJets
 
 namespace OAI
 

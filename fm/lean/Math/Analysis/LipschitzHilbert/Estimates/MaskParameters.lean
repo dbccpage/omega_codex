@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopShape
-import analysis.lipschitz_hilbert.estimates.MaskComparison
+import Analysis.LipschitzHilbert.Estimates.TopShape
+import Analysis.LipschitzHilbert.Estimates.MaskComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarReportInventory
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalDeployedLeadClock
+import Computability.BorderVNP.DiagonalCalendarReportInventory
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalDeployedLeadClock
 
 /-! # The common physical report frame of the frozen signed calendar -/
 

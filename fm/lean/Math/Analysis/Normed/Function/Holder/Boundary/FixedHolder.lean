@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.banach.Construct
+import Analysis.Normed.Function.Holder.Banach.Construct
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 

@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.hilbert.HomogeneousDeformation
+import NumberTheory.SiegelZeros.Hilbert.HomogeneousDeformation
 
 /-! # Rank of a rational matrix at regular evaluation points -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.EnvelopeForms
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeForms
+import NumberTheory.PadicHodge.IntegralComparison.EnvelopeForms
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeForms
 
 /-! # Envelope Forms -/
 

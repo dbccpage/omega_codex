@@ -1,5 +1,5 @@
-import hierarchy.DescentIncidentMeasuredOrder
-import hierarchy.DescentResetWindowRanksRAM
+import Hierarchy.DescentIncidentMeasuredOrder
+import Hierarchy.DescentResetWindowRanksRAM
 
 namespace OAI
 /-! The three weighted ordinary rank queries share a fixed native comparator

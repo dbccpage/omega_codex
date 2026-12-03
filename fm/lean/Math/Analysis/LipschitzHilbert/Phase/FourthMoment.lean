@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.QuantileGap
+import Analysis.LipschitzHilbert.Phase.QuantileGap
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.IntegrableOn

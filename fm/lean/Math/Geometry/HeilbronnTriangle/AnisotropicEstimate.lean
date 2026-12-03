@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.AnisotropicCount
-import geometry.heilbronn_triangle.FixedDetReduction
+import Geometry.HeilbronnTriangle.AnisotropicCount
+import Geometry.HeilbronnTriangle.FixedDetReduction
 
 namespace OAI
 

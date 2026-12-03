@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.GeometricCutoff
-import geometry.taming_compatibility.hodge.HodgeFrameDifferential
+import Geometry.TamingCompatibility.Charts.GeometricCutoff
+import Geometry.TamingCompatibility.Hodge.HodgeFrameDifferential
 
 namespace OAI
 

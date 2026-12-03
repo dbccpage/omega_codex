@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalVertexBank
-import computability.vpvnp.PairShrinkVertexImage
-import computability.vpvnp.PairRefreshVertexRun
+import Computability.VPVNP.PairTerminalVertexBank
+import Computability.VPVNP.PairShrinkVertexImage
+import Computability.VPVNP.PairRefreshVertexRun
 
 /-!
 # The complete fixed opcode table for a compressed pair's terminal phase

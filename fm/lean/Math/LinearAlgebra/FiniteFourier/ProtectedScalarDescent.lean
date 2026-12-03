@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ProtectedCyclotomicDescent
-import linear_algebra.finite_fourier.ProtectedDescent
+import LinearAlgebra.FiniteFourier.ProtectedCyclotomicDescent
+import LinearAlgebra.FiniteFourier.ProtectedDescent
 
 /-! # Integral recovery from the ninth- and eighth-root circuits
 

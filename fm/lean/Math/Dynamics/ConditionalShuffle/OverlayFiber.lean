@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ResampleFiber
+import Dynamics.ConditionalShuffle.ResampleFiber
 
 namespace OAI
 

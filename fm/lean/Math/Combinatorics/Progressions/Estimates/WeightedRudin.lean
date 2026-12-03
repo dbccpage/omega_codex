@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.FiniteFourierSmoothing
+import Combinatorics.Progressions.Fourier.FiniteFourierSmoothing
 
 namespace OAI
 

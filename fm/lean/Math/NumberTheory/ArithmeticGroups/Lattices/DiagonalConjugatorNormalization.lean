@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ConjugatedWeightCocharacter
-import number_theory.arithmetic_groups.lattices.EigenbasisMatrixSpectral
+import NumberTheory.ArithmeticGroups.Lattices.ConjugatedWeightCocharacter
+import NumberTheory.ArithmeticGroups.Lattices.EigenbasisMatrixSpectral
 
 /-! # Diagonal Conjugator Normalization -/
 

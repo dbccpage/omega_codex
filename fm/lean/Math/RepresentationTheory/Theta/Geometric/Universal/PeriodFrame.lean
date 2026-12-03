@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.universal.FamilyPeriodCharts
-import representation_theory.theta.geometric.intrinsic.FamilyFrameActions
-import representation_theory.theta.geometric.intrinsic_frame.Matrices
-import representation_theory.theta.geometric.family.ChartOpenImage
+import RepresentationTheory.Theta.Geometric.Universal.FamilyPeriodCharts
+import RepresentationTheory.Theta.Geometric.Intrinsic.FamilyFrameActions
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.Matrices
+import RepresentationTheory.Theta.Geometric.Family.ChartOpenImage
 
 /-! # Period Frame -/
 

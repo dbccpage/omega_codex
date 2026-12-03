@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.RetentionRowsAllHeights
+import Probability.Ballisticity.Walk.RetentionRowsAllHeights
 
 namespace OAI
 

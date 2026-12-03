@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDirectoryKeys
+import Computability.BorderVNP.PackedDirectoryKeys
 
 /-! # Inverting the source-bit address of a populated delivery interval -/
 

@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.Chunk
+import Combinatorics.Ryser.Selection.Chunk
 import Mathlib.Data.Finset.Prod
 
 namespace OAI

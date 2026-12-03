@@ -1,5 +1,5 @@
-import algebraic_geometry.commuting_derivations.LocalizationEquivalence
-import algebraic_geometry.abhyankar_sathaye.Stabilization
+import AlgebraicGeometry.CommutingDerivations.LocalizationEquivalence
+import AlgebraicGeometry.AbhyankarSathaye.Stabilization
 import Mathlib.RingTheory.MvPolynomial.Localization
 
 namespace OAI

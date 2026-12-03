@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.StateDomain
-import combinatorics.edit_approximation.geometry.WideBellman
-import combinatorics.edit_approximation.numerics.RationalRefinement
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.StateDomain
+import Combinatorics.EditApproximation.Geometry.WideBellman
+import Combinatorics.EditApproximation.Numerics.RationalRefinement
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

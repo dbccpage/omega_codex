@@ -1,4 +1,4 @@
-import hierarchy.DescentResetSenderFieldWidth
+import Hierarchy.DescentResetSenderFieldWidth
 
 namespace OAI
 /-! # Bounds on the finite sender selectors at the actual root-field width -/

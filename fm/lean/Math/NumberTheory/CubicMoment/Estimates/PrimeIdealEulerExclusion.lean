@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeIdealBall
-import number_theory.cubic_moment.estimates.ResidueIdealCharacters
+import NumberTheory.CubicMoment.Estimates.PrimeIdealBall
+import NumberTheory.CubicMoment.Estimates.ResidueIdealCharacters
 
 namespace OAI
 

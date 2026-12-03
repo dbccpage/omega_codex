@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.PMFLipschitzAverage
-import combinatorics.progressions.estimates.WeightedApproximationCaps
-import combinatorics.progressions.fourier.PlateauFourierMode
-import combinatorics.progressions.lattices.IntegerGridPlateauTransfer
+import Combinatorics.Progressions.Estimates.PMFLipschitzAverage
+import Combinatorics.Progressions.Estimates.WeightedApproximationCaps
+import Combinatorics.Progressions.Fourier.PlateauFourierMode
+import Combinatorics.Progressions.Lattices.IntegerGridPlateauTransfer
 
 namespace OAI
 

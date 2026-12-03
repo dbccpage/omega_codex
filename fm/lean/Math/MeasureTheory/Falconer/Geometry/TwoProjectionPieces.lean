@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.TwoProjectionFrame
-import measure_theory.falconer.shells.PositiveRestriction
+import MeasureTheory.Falconer.Geometry.TwoProjectionFrame
+import MeasureTheory.Falconer.Shells.PositiveRestriction
 
 namespace OAI
 

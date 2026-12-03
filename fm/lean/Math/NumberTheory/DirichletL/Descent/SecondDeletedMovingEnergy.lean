@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondDeletedPhysicalRecursive
-import number_theory.dirichlet_l.descent.SecondBalancedSource
+import NumberTheory.DirichletL.Descent.SecondDeletedPhysicalRecursive
+import NumberTheory.DirichletL.Descent.SecondBalancedSource
 
 namespace OAI
 

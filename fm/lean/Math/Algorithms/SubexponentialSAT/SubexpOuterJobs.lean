@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpExtractionHost
-import algorithms.subexponential_sat.RecordPrograms
-import algorithms.subexponential_sat.SubexpExponentController
-import algorithms.subexponential_sat.SubexpQueryOrder
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpExtractionHost
+import Algorithms.SubexponentialSAT.RecordPrograms
+import Algorithms.SubexponentialSAT.SubexpExponentController
+import Algorithms.SubexponentialSAT.SubexpQueryOrder
 
 namespace OAI.Algorithms
 

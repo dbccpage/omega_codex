@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarInitialDyadic
+import MeasureTheory.Falconer.Estimates.ScalarInitialDyadic
 
 namespace OAI
 

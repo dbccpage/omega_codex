@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ClosedModuleDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.Annihilator
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.AdjunctionUnit
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ClosedModuleDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.Annihilator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.AdjunctionUnit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
 
 /-! # Module Descent -/
 

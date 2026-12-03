@@ -1,11 +1,11 @@
-import computability.vpvnp.CompressorSliceSchedule
-import computability.vpvnp.CompressorRecordsDemandRAM
-import computability.vpvnp.CompressorSlotLevelRun
-import computability.vpvnp.CompressorSlotOwnerAux
-import computability.vpvnp.CompressorSlotOwnerDecode
-import computability.vpvnp.CompressorRecordsBundleGather
-import computability.vpvnp.CompressorRecordRefreshAllSlots
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.CompressorSliceSchedule
+import Computability.VPVNP.CompressorRecordsDemandRAM
+import Computability.VPVNP.CompressorSlotLevelRun
+import Computability.VPVNP.CompressorSlotOwnerAux
+import Computability.VPVNP.CompressorSlotOwnerDecode
+import Computability.VPVNP.CompressorRecordsBundleGather
+import Computability.VPVNP.CompressorRecordRefreshAllSlots
+import Computability.VPVNP.RAMFinite
 
 /-!
 # Costs of the physical slot and slice passes of Appendix E

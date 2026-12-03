@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Oracle
-import computability.integer_multiplication.code.Repeat
+import Computability.IntegerMultiplication.Code.Oracle
+import Computability.IntegerMultiplication.Code.Repeat
 
 namespace OAI
 namespace Computability

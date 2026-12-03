@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.DualIdentification
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.DualIdentification
 
 /-! # Intrinsic Poincare -/
 

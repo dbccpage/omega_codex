@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BundleIsoSectionRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresheafFiberSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BundleIsoSectionRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresheafFiberSheaf
 
 /-! # Bundle Iso Sheaf -/
 

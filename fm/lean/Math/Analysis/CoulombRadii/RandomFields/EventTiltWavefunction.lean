@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationWidthSquareSum
+import Analysis.CoulombRadii.RandomFields.ObservationWidthSquareSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.RationalBalls
+import MathematicalPhysics.SheetFlows.RationalBalls
 
 namespace OAI
 

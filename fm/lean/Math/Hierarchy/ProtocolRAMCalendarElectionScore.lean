@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCalendarGlobalHeader
-import hierarchy.ProtocolRAMCalendarJointHeader
-import hierarchy.ProtocolRAMCalendarScalarHistory
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMCalendarGlobalHeader
+import Hierarchy.ProtocolRAMCalendarJointHeader
+import Hierarchy.ProtocolRAMCalendarScalarHistory
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Both global tests read only earlier physical pages and the previous active stock -/

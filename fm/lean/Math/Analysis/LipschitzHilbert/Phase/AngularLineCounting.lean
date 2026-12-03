@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularBinOverlap
-import analysis.lipschitz_hilbert.fourier.LineCounting
+import Analysis.LipschitzHilbert.Phase.AngularBinOverlap
+import Analysis.LipschitzHilbert.Fourier.LineCounting
 
 namespace OAI
 

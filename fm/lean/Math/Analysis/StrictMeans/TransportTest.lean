@@ -1,4 +1,4 @@
-import analysis.strict_means.NormalizedTargets
+import Analysis.StrictMeans.NormalizedTargets
 
 namespace OAI
 

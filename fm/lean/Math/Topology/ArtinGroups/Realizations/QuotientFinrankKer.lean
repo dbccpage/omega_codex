@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.CornerScalar
-import topology.artin_groups.complexes.TermwiseSplitInjection
+import Topology.ArtinGroups.Quivers.CornerScalar
+import Topology.ArtinGroups.Complexes.TermwiseSplitInjection
 
 namespace OAI
 

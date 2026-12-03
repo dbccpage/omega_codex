@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridBasic
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridMixedInteger
-import number_theory.ostmann.arithmetic.MixedCellGridReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridMixedInteger
+import NumberTheory.Ostmann.Arithmetic.MixedCellGridReplacementBasic
 
 namespace OAI
 

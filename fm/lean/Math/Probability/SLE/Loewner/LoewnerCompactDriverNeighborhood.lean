@@ -1,5 +1,5 @@
-import probability.sle.loewner.LoewnerCompactSurvival
-import probability.sle.loewner.LoewnerInverseDriverContinuity
+import Probability.SLE.Loewner.LoewnerCompactSurvival
+import Probability.SLE.Loewner.LoewnerInverseDriverContinuity
 
 namespace OAI
 

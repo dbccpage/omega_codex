@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.XZActiveKernel
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedMapKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.XZActiveKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedMapKernel
 
 /-! # Mixed Active Kernel -/
 

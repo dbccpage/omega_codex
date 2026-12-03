@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.ComputedActualBandWork
+import Combinatorics.EditApproximation.Refinement.ComputedActualBandWork
 
 namespace OAI
 

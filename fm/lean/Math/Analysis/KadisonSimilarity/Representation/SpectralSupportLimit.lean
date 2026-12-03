@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.RegularizedPolarFactor
-import analysis.kadison_similarity.representation.SpectralStepDischarge
+import Analysis.KadisonSimilarity.Representation.RegularizedPolarFactor
+import Analysis.KadisonSimilarity.Representation.SpectralStepDischarge
 import Mathlib.Topology.MetricSpace.UniformConvergence
 
 namespace OAI

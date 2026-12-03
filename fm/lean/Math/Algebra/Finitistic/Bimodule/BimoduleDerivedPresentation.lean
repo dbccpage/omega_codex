@@ -1,6 +1,6 @@
-import algebra.finitistic.bimodule.BimoduleTotalPresentation
-import algebra.finitistic.ordinary.OrdinaryBimoduleDerivedTensor
-import algebra.finitistic.bimodule.BoundedBimoduleDerived
+import Algebra.Finitistic.Bimodule.BimoduleTotalPresentation
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleDerivedTensor
+import Algebra.Finitistic.Bimodule.BoundedBimoduleDerived
 
 namespace OAI
 noncomputable section

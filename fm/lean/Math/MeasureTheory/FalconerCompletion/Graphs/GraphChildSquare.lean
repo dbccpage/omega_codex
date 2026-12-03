@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphDegrees
+import MeasureTheory.FalconerCompletion.Graphs.GraphDegrees
 
 namespace OAI
 

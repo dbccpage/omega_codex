@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FourGeometricInputs
-import geometry.rcd.coordinates.FlatSplittingApproximation
+import Geometry.RCD.Coordinates.FourGeometricInputs
+import Geometry.RCD.Coordinates.FlatSplittingApproximation
 
 namespace OAI
 

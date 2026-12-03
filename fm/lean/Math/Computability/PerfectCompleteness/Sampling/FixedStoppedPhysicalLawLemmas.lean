@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.FixedStoppedDecoderContext
-import computability.perfect_completeness.foundations.SourcePhysicalSourceSwapLemmas
-import computability.perfect_completeness.foundations.StoppedPhysicalPrefixSwap
+import Computability.PerfectCompleteness.Decoding.FixedStoppedDecoderContext
+import Computability.PerfectCompleteness.Foundations.SourcePhysicalSourceSwapLemmas
+import Computability.PerfectCompleteness.Foundations.StoppedPhysicalPrefixSwap
 
 namespace OAI
 

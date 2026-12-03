@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.FinalBudgetPos
-import combinatorics.k_median_recovery.recovery.Project
+import Combinatorics.KMedianRecovery.Algorithms.FinalBudgetPos
+import Combinatorics.KMedianRecovery.Recovery.Project
 
 namespace OAI
 

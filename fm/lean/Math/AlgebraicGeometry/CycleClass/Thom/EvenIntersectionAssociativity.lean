@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SupportedCupDegrees
+import AlgebraicGeometry.CycleClass.Thom.SupportedCupDegrees
 
 /-! # Even Intersection Associativity -/
 

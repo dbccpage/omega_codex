@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.StructuredCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.StructuredCoefficientEnergy
 
 namespace OAI
 

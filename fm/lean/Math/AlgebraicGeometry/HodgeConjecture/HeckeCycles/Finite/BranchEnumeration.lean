@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BranchEnumeration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BranchEnumeration
 
 /-! # Branch Enumeration -/
 

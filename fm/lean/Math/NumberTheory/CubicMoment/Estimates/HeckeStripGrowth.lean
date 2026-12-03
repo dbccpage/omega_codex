@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeSmoothDual
-import number_theory.cubic_moment.estimates.PolynomialStrip
+import NumberTheory.CubicMoment.Estimates.HeckeSmoothDual
+import NumberTheory.CubicMoment.Estimates.PolynomialStrip
 
 namespace OAI
 

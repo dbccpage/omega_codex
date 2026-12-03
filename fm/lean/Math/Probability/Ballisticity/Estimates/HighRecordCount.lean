@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.FirstHitPairGap
-import probability.ballisticity.estimates.FirstHighRecord
+import Probability.Ballisticity.Crossings.FirstHitPairGap
+import Probability.Ballisticity.Estimates.FirstHighRecord
 
 namespace OAI
 

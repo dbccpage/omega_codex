@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressionHistory
+import Computability.VPVNP.CompressionHistory
 
 /-!
 # Composition of bounded compressor histories

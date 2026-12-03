@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.DyadicNormalizedGradient
-import geometry.rcd.sobolev.ColumnGradientValueBound
+import Geometry.RCD.Coordinates.DyadicNormalizedGradient
+import Geometry.RCD.Sobolev.ColumnGradientValueBound
 
 namespace OAI
 

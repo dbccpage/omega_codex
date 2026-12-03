@@ -1,12 +1,12 @@
-import category_theory.thomason.gray.GlobePastingDensity
-import category_theory.thomason.gray.GrayChainGlobeRestriction
-import category_theory.thomason.gray.GrayMappingEndpointEvaluation
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.gray.GraySimplexProjection
-import category_theory.thomason.gray.GridGlobeCylinderComparison
-import category_theory.thomason.gray.PastingGlobeChains
-import category_theory.thomason.gray.TripleGlobeRetractions
-import category_theory.thomason.transfer.TripleGlobeCylinderPushout
+import CategoryTheory.Thomason.Gray.GlobePastingDensity
+import CategoryTheory.Thomason.Gray.GrayChainGlobeRestriction
+import CategoryTheory.Thomason.Gray.GrayMappingEndpointEvaluation
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Gray.GraySimplexProjection
+import CategoryTheory.Thomason.Gray.GridGlobeCylinderComparison
+import CategoryTheory.Thomason.Gray.PastingGlobeChains
+import CategoryTheory.Thomason.Gray.TripleGlobeRetractions
+import CategoryTheory.Thomason.Transfer.TripleGlobeCylinderPushout
 
 namespace OAI
 

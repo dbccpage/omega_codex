@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.InitialConditioningBudget
-import combinatorics.progressions.geometry.OutsideProductTransport
-import combinatorics.progressions.lattices.ResidueCellNormLengths
-import combinatorics.progressions.lattices.RetainedPhysicalCRT
+import Combinatorics.Progressions.Dynamics.InitialConditioningBudget
+import Combinatorics.Progressions.Geometry.OutsideProductTransport
+import Combinatorics.Progressions.Lattices.ResidueCellNormLengths
+import Combinatorics.Progressions.Lattices.RetainedPhysicalCRT
 
 namespace OAI
 

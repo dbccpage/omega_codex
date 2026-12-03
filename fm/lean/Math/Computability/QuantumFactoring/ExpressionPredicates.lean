@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.ExpressionTemplateCircuit
+import Computability.QuantumFactoring.ExpressionTemplateCircuit
 
 namespace OAI
 

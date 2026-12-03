@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.IntrinsicSymbolAdjoint
-import analysis.hodge_theory.decomposition.SymbolDifferential
-import analysis.hodge_theory.decomposition.BilinearFormMetric
-import analysis.hodge_theory.decomposition.KoszulConnection
+import Analysis.HodgeTheory.Decomposition.IntrinsicSymbolAdjoint
+import Analysis.HodgeTheory.Decomposition.SymbolDifferential
+import Analysis.HodgeTheory.Decomposition.BilinearFormMetric
+import Analysis.HodgeTheory.Decomposition.KoszulConnection
 
 /-! # Bilinear Symbol Adjoint -/
 

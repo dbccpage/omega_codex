@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterTagFold
-import computability.near_square_root.ScheduleRegisterTagCodedEffective
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTable
+import Computability.NearSquareRoot.ScheduleRegisterTagFold
+import Computability.NearSquareRoot.ScheduleRegisterTagCodedEffective
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTable
 
 /-! # Assembling the generated parity-table command -/
 

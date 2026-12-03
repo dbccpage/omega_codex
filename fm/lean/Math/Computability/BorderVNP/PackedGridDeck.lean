@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridPaths
-import computability.border_vnp.CoverDeckProductRoute
+import Computability.BorderVNP.PackedGridPaths
+import Computability.BorderVNP.CoverDeckProductRoute
 
 /-! # Simple private paths in the actual product of congruence covers -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.Normalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Normalization
 import Mathlib.RingTheory.Polynomial.IsIntegral
 
 /-! # Field Normalization -/

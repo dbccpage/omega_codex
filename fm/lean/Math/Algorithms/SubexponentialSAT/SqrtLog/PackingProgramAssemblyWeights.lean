@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingProgramAssemblyMerge
-import algorithms.subexponential_sat.sqrt_log.PackingWeightProgramNative
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingProgramAssemblyMerge
+import Algorithms.SubexponentialSAT.SqrtLog.PackingWeightProgramNative
 
 namespace OAI.Algorithms
 

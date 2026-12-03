@@ -1,4 +1,4 @@
-import computability.logspace.CounterPrograms
+import Computability.Logspace.CounterPrograms
 
 namespace OAI
 

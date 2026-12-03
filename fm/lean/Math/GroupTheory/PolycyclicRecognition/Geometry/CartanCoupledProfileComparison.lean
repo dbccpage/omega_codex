@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanSourceTargetComparison
-import group_theory.polycyclic_recognition.geometry.CartanSourceBundleTerminals
-import group_theory.polycyclic_recognition.geometry.CartanTargetBundlePaths
-import group_theory.polycyclic_recognition.geometry.CartanCoupledTargetTuples
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSourceTargetComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSourceBundleTerminals
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTargetBundlePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoupledTargetTuples
 
 namespace OAI
 

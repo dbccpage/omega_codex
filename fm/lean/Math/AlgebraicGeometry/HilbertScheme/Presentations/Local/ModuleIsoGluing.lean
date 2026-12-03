@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.ModuleHomOverlapGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleHomOverlapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
 
 /-! # Module Iso Gluing -/
 

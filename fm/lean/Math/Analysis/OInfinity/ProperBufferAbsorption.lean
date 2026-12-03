@@ -1,5 +1,5 @@
-import analysis.o_infinity.BufferAnchor
-import analysis.o_infinity.ZeroUnitRows
+import Analysis.OInfinity.BufferAnchor
+import Analysis.OInfinity.ZeroUnitRows
 
 namespace OAI
 

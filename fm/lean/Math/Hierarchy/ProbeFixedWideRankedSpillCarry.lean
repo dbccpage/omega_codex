@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillRowRead
-import hierarchy.ProbeFixedWideSpillAccessSource
-import hierarchy.TaggedWideCalendarControlBounds
+import Hierarchy.ProbeFixedWideSpillRowRead
+import Hierarchy.ProbeFixedWideSpillAccessSource
+import Hierarchy.TaggedWideCalendarControlBounds
 
 namespace OAI
 /-! # The spill comparison on a register file emitted by the actual selected RAM execution -/

@@ -1,10 +1,10 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetRetraction
-import computability.vertex_cover.pcp.FiniteGraph
-import computability.vertex_cover.pcp.AmplificationIteration
-import computability.vertex_cover.pcp.RoundGap
-import computability.vertex_cover.pcp.RoundSize
-import computability.vertex_cover.fourier.SourceNonempty
+import Computability.VertexCover.PCP.AlphabetRetraction
+import Computability.VertexCover.PCP.FiniteGraph
+import Computability.VertexCover.PCP.AmplificationIteration
+import Computability.VertexCover.PCP.RoundGap
+import Computability.VertexCover.PCP.RoundSize
+import Computability.VertexCover.Fourier.SourceNonempty
 
 namespace OAI
 

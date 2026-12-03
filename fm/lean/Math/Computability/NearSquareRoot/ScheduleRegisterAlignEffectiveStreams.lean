@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleRegisterAlignEffectiveContext
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
-import computability.near_square_root.ScheduleRegisterAlign
-import computability.near_square_root.KernelEffectiveFamilyIterate
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveContext
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
+import Computability.NearSquareRoot.ScheduleRegisterAlign
+import Computability.NearSquareRoot.KernelEffectiveFamilyIterate
 import Batteries.Tactic.OpenPrivate
 
 /-! # Effective arity-dependent scans on the address streams -/

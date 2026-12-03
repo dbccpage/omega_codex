@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageCount
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageCount
 
 namespace OAI
 

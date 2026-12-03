@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.CanonicalBarSquare
-import algebra.auslander_reiten.ext.ExternalEvaluationTerms
-import algebra.auslander_reiten.bar.ModuleBarCubic
+import Algebra.AuslanderReiten.Bar.CanonicalBarSquare
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationTerms
+import Algebra.AuslanderReiten.Bar.ModuleBarCubic
 
 namespace OAI
 

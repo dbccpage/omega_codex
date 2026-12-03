@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelISAPassFootprint
-import computability.border_vnp.CubeLabelISAChooser
+import Computability.BorderVNP.CubeLabelISAPassFootprint
+import Computability.BorderVNP.CubeLabelISAChooser
 
 /-! # Word and address bounds for the complete label pass -/
 

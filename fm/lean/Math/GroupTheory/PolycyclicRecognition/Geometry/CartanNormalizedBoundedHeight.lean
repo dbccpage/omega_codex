@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSublinearBoundedHeight
-import group_theory.polycyclic_recognition.geometry.NormalizedPairBackwardHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSublinearBoundedHeight
+import GroupTheory.PolycyclicRecognition.Geometry.NormalizedPairBackwardHeight
 
 namespace OAI
 

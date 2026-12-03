@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ChowAmpleLine
-import algebraic_geometry.pel_moduli.integral_model.projective.LinePushforward
+import AlgebraicGeometry.PELModuli.IntegralModel.ChowAmpleLine
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.LinePushforward
 
 /-! # Chow Line Pushforward -/
 

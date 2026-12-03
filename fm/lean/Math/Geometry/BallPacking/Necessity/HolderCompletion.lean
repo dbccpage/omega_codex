@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.CauchyDuality
+import Geometry.BallPacking.Necessity.CauchyDuality
 
 namespace OAI
 

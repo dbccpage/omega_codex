@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeSeparatedSumIntervals
-import combinatorics.progressions.estimates.QuarticCyclicDiagonalComparison
-import combinatorics.progressions.fourier.QuarticExchangedFourier
+import Combinatorics.Progressions.Estimates.NativeSeparatedSumIntervals
+import Combinatorics.Progressions.Estimates.QuarticCyclicDiagonalComparison
+import Combinatorics.Progressions.Fourier.QuarticExchangedFourier
 
 namespace OAI
 

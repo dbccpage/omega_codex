@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationCoarseWindow
-import number_theory.ostmann.characters.TemplateOneSidedCancellationCore
-import number_theory.ostmann.characters.TemplateOneSidedCancellationDataNorm
-import number_theory.ostmann.characters.TemplateOneSidedWindowRegularityMasks
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationCoarseWindow
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationCore
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationDataNorm
+import NumberTheory.Ostmann.Characters.TemplateOneSidedWindowRegularityMasks
 
 namespace OAI
 

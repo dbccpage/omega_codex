@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.dynamics.TriangularEquiv
-import probability.log_concave.sampling.ProbabilityVelocity
+import Probability.LogConcave.Dynamics.TriangularEquiv
+import Probability.LogConcave.Sampling.ProbabilityVelocity
 
 namespace OAI
 

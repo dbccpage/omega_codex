@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.local_algebra.CoordinateFiniteSlice
-import number_theory.pi_exponent.local_algebra.CoordinateSliceLength
-import number_theory.pi_exponent.local_algebra.CoordinateTranscendenceBasis
-import number_theory.pi_exponent.local_algebra.PointLengthEquiv
+import NumberTheory.PiExponent.LocalAlgebra.CoordinateFiniteSlice
+import NumberTheory.PiExponent.LocalAlgebra.CoordinateSliceLength
+import NumberTheory.PiExponent.LocalAlgebra.CoordinateTranscendenceBasis
+import NumberTheory.PiExponent.LocalAlgebra.PointLengthEquiv
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.AdditiveCechPullbackBicomplex
-import algebraic_geometry.comparison.betti.AdditiveTotalColumn
-import algebraic_geometry.comparison.betti.projective.ReferenceForm
-import algebraic_geometry.comparison.betti.ConcreteCech
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechPullbackBicomplex
+import AlgebraicGeometry.Comparison.Betti.AdditiveTotalColumn
+import AlgebraicGeometry.Comparison.Betti.Projective.ReferenceForm
+import AlgebraicGeometry.Comparison.Betti.ConcreteCech
 
 /-! # Reference Form Cech Total -/
 

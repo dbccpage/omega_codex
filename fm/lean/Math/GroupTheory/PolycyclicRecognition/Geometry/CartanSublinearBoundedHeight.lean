@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSublinearRayComparison
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryBoundedHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSublinearRayComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryBoundedHeight
 
 namespace OAI
 

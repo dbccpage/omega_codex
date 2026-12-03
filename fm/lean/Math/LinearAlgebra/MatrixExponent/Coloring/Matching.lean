@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.coloring.Shift
+import LinearAlgebra.MatrixExponent.Coloring.Shift
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Logic.Equiv.Fin.Basic
 

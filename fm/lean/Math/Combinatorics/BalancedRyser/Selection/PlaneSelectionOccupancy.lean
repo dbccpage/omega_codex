@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.Selection
-import combinatorics.balanced_ryser.selection.SelectionOccupancy2
+import Combinatorics.BalancedRyser.Selection.Selection
+import Combinatorics.BalancedRyser.Selection.SelectionOccupancy2
 
 namespace OAI
 

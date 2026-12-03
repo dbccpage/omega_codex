@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryProgram
-import computability.multitape_weak_eth.HistoryOperand
-import computability.multitape_weak_eth.PlacedPackets
+import Computability.MultitapeWeakETH.HistoryProgram
+import Computability.MultitapeWeakETH.HistoryOperand
+import Computability.MultitapeWeakETH.PlacedPackets
 
 /-! # The joint child argument reader on an actual sparse execution history -/
 

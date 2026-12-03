@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_topology.GraphNeighborhoodCompact
-import probability.critical_percolation.growth.SparseDoubling
+import Probability.CriticalPercolation.GraphTopology.GraphNeighborhoodCompact
+import Probability.CriticalPercolation.Growth.SparseDoubling
 
 namespace OAI
 

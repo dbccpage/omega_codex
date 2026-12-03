@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideAttemptInvoice
-import hierarchy.ProbeFixedWideForest
-import hierarchy.ProbeFixedFundedBudget
+import Hierarchy.ProbeFixedWideAttemptInvoice
+import Hierarchy.ProbeFixedWideForest
+import Hierarchy.ProbeFixedFundedBudget
 
 namespace OAI
 /-! # The terminal width budget for every accepted word on the funded native calendar -/

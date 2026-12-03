@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.OddPowerNonlinearity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerNonlinearity
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

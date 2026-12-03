@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.RelativeCapacityRemoval
-import number_theory.dirichlet_l.energy.State
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceFiber
+import NumberTheory.DirichletL.Moments.RelativeCapacityRemoval
+import NumberTheory.DirichletL.Energy.State
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceFiber
 
 namespace OAI
 

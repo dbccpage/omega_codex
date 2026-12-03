@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.module.SectionHom
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenFrames
+import AlgebraicGeometry.Divisors.LineBundles.Module.SectionHom
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenFrames
 
 /-! # Open Section Frame -/
 

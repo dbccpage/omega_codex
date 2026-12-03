@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ProductSampling
-import analysis.irrational_rotation.analysis.SubmeasureLpDensity
+import Analysis.IrrationalRotation.Model.ProductSampling
+import Analysis.IrrationalRotation.Analysis.SubmeasureLpDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered.SingleGlobalSourceCoefficients
-import number_theory.padic_hodge.integral_comparison.functor.HomologySquare
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.SingleGlobalSourceCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologySquare
 
 /-! # Ordinary Coefficient Projection -/
 

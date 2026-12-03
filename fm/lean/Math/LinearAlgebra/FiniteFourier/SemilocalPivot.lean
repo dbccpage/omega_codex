@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ProtectedShears
+import LinearAlgebra.FiniteFourier.ProtectedShears
 
 /-! # Unit pivots over a semilocal ring
 

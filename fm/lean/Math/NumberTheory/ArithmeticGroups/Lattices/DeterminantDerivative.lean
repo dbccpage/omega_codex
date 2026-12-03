@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.Trace
-import number_theory.arithmetic_groups.lattices.LeftTranslation
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Trace
+import NumberTheory.ArithmeticGroups.Lattices.LeftTranslation
 
 /-! # Determinant Derivative -/
 

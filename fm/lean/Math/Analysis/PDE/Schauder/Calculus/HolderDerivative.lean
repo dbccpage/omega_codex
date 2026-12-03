@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.PointwiseDerivative
-import analysis.normed.function.holder.banach.Maps
+import Analysis.PDE.Schauder.Calculus.PointwiseDerivative
+import Analysis.Normed.Function.Holder.Banach.Maps
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

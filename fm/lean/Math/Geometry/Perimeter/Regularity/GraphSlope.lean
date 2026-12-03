@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.GraphDerivative
+import Geometry.Perimeter.Regularity.GraphDerivative
 
 namespace OAI
 

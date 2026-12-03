@@ -1,4 +1,4 @@
-import analysis.numerical_range.OrderedMultiplication
+import Analysis.NumericalRange.OrderedMultiplication
 
 namespace OAI
 

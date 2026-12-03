@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignPhysical
-import optimization.linear_programming.price_game.ControlReplaySource
+import Optimization.LinearProgramming.PriceGame.ControlCampaignPhysical
+import Optimization.LinearProgramming.PriceGame.ControlReplaySource
 
 /-! # Direct source-run contracts used by the physical finite-tape replay -/
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemClosedWindow
-import hierarchy.DescentResetStemStencilWord
+import Hierarchy.DescentResetStemClosedWindow
+import Hierarchy.DescentResetStemStencilWord
 
 namespace OAI
 /-! # Actual stencil execution at both ends of every cable in a closed reset -/

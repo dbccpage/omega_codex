@@ -1,7 +1,7 @@
-import algebra.depth_five.ComplexEmbedding
-import algebra.depth_five.CoefficientMap
-import algebra.depth_five.ImmMap
-import algebra.depth_five.CoefficientDescent
+import Algebra.DepthFive.ComplexEmbedding
+import Algebra.DepthFive.CoefficientMap
+import Algebra.DepthFive.ImmMap
+import Algebra.DepthFive.CoefficientDescent
 
 namespace OAI
 

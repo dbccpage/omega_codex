@@ -1,6 +1,6 @@
-import probability.gamma_passage.UniformShapeGeometry
-import probability.gamma_passage.ActualTimeConstant
-import probability.gamma_passage.SpatialModulus
+import Probability.GammaPassage.UniformShapeGeometry
+import Probability.GammaPassage.ActualTimeConstant
+import Probability.GammaPassage.SpatialModulus
 
 namespace OAI
 

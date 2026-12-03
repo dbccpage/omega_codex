@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScaledDyadicPacking
-import measure_theory.falconer.recursion.PrefixMass
+import MeasureTheory.Falconer.Geometry.ScaledDyadicPacking
+import MeasureTheory.Falconer.Recursion.PrefixMass
 
 namespace OAI
 

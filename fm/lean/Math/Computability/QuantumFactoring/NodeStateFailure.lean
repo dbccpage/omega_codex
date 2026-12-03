@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NodeStateNil
+import Computability.QuantumFactoring.NodeStateNil
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedReindex
-import number_theory.ostmann.arithmetic.MixedCellGridReplacement
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedReindex
+import NumberTheory.Ostmann.Arithmetic.MixedCellGridReplacement
 
 namespace OAI
 

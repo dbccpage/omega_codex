@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELKernelAnnihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PolarizationAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELKernelAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PolarizationAdapter
 
 /-! # Universal Function Paired Kernels -/
 

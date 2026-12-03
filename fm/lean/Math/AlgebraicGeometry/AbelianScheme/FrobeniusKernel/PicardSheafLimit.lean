@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardLimit
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCharacterSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardLimit
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCharacterSheaf
 import Mathlib.CategoryTheory.Sites.LeftExact
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Equalizers
 

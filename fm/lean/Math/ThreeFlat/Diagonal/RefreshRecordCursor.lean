@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshCursorLayout
-import three_flat.diagonal.RefreshRecordImage
-import three_flat.diagonal.RefreshScanPlan
+import ThreeFlat.Diagonal.RefreshCursorLayout
+import ThreeFlat.Diagonal.RefreshRecordImage
+import ThreeFlat.Diagonal.RefreshScanPlan
 
 namespace OAI
 /-! # The canonical cursor supplies every retained refresh-node array -/

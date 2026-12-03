@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularMonomialCriterion
-import combinatorics.chromatic.quantum_torus.OrdinaryElementaryExpressions
+import Combinatorics.Chromatic.Walls.TriangularMonomialCriterion
+import Combinatorics.Chromatic.QuantumTorus.OrdinaryElementaryExpressions
 
 namespace OAI
 

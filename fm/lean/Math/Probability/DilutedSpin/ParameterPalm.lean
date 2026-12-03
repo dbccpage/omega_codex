@@ -1,5 +1,5 @@
-import probability.diluted_spin.NormalizedPalm
-import probability.diluted_spin.SingletonRoot
+import Probability.DilutedSpin.NormalizedPalm
+import Probability.DilutedSpin.SingletonRoot
 
 namespace OAI
 

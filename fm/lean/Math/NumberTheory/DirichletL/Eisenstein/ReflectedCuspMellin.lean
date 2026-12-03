@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.SourceBesselExpansion
-import number_theory.dirichlet_l.eisenstein.InverseCuspCoordinates
+import NumberTheory.DirichletL.Eisenstein.SourceBesselExpansion
+import NumberTheory.DirichletL.Eisenstein.InverseCuspCoordinates
 
 namespace OAI
 

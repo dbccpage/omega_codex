@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleNoiseJumpBudget
-import combinatorics.triangle_removal.tracking.PrefixPairClosureBudget
+import Combinatorics.TriangleRemoval.Process.TriangleNoiseJumpBudget
+import Combinatorics.TriangleRemoval.Tracking.PrefixPairClosureBudget
 
 namespace OAI
 

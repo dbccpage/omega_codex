@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SurfaceCircularThreshold
-import geometry.surface_immersion.primitive.CircularFrozenCoefficients
+import Geometry.SurfaceImmersion.Primitive.SurfaceCircularThreshold
+import Geometry.SurfaceImmersion.Primitive.CircularFrozenCoefficients
 
 namespace OAI
 

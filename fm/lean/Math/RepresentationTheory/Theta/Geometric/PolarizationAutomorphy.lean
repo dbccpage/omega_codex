@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.LatticeSemicharacter
-import representation_theory.theta.geometric.dual.PeriodProjectivity
+import RepresentationTheory.Theta.Geometric.LatticeSemicharacter
+import RepresentationTheory.Theta.Geometric.Dual.PeriodProjectivity
 
 /-! # Polarization Automorphy -/
 

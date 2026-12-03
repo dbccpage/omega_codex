@@ -1,6 +1,6 @@
-import probability.sle.loewner.SmoothRawTraceContinuity
-import probability.sle.loewner.SmoothRawTraceBounds
-import probability.sle.loewner.SmoothDriverLipschitz
+import Probability.SLE.Loewner.SmoothRawTraceContinuity
+import Probability.SLE.Loewner.SmoothRawTraceBounds
+import Probability.SLE.Loewner.SmoothDriverLipschitz
 
 namespace OAI
 

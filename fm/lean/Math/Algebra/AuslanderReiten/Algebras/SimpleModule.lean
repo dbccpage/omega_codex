@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.CProjectiveResolution
-import algebra.auslander_reiten.ext.ExtBridge
+import Algebra.AuslanderReiten.Resolutions.CProjectiveResolution
+import Algebra.AuslanderReiten.Ext.ExtBridge
 
 namespace OAI
 

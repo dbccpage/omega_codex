@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.ReesGrading
+import Algebra.AffineCancellation.ReesGrading
 
 namespace OAI
 

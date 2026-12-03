@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.LSeries.Convolution
-import number_theory.ostmann.zero_density.DensityDetectorCoefficients
-import number_theory.ostmann.characters.CharacterRightHalfPlane
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorCoefficients
+import NumberTheory.Ostmann.Characters.CharacterRightHalfPlane
 
 namespace OAI
 

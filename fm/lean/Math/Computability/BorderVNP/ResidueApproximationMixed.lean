@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueApproximationPlace
-import computability.border_vnp.ResidueAmbientJet
+import Computability.BorderVNP.ResidueApproximationPlace
+import Computability.BorderVNP.ResidueAmbientJet
 
 /-! # The nonzero test in the mixed chart algebra
 

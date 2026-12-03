@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.RoughIntervalMoment
+import NumberTheory.TotientAsymptotic.RoughIntervalMoment
 
 namespace OAI
 

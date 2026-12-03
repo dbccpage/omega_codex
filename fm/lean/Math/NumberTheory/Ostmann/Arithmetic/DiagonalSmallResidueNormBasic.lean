@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.RegularNorm
-import number_theory.ostmann.construction.ActualRows
+import NumberTheory.Ostmann.Conclusion.RegularNorm
+import NumberTheory.Ostmann.Construction.ActualRows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.AffineFrobeniusRank
-import algebraic_geometry.picard.homomorphisms.Smooth
+import AlgebraicGeometry.Picard.Homomorphisms.AffineFrobeniusRank
+import AlgebraicGeometry.Picard.Homomorphisms.Smooth
 
 /-! # Smooth Frobenius Rank -/
 

@@ -1,4 +1,4 @@
-import probability.sat_computability.MaskLifetime
+import Probability.SATComputability.MaskLifetime
 
 namespace OAI
 

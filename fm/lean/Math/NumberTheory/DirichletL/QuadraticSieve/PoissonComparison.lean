@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.ScaleCaps
+import NumberTheory.DirichletL.CubicSieve.ScaleCaps
 
 namespace OAI
 

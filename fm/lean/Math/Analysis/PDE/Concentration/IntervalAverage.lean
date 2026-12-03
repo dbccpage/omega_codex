@@ -1,4 +1,4 @@
-import analysis.pde.green.ParametricSet
+import Analysis.PDE.Green.ParametricSet
 
 namespace OAI.Analysis.PDE.Concentration
 

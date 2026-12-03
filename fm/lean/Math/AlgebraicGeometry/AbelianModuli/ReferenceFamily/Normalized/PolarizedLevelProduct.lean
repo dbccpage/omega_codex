@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.DualProductComparison
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ProductLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.DualProductComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ProductLevel
 
 /-! # Polarized Level Product -/
 

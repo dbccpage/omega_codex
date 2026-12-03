@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.PhaseFourier
+import RepresentationTheory.Weil.AdelicSplitting.PhaseFourier
 
 /-! # Quadratic Matrix Coordinates -/
 

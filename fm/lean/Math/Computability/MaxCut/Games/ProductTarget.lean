@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineSubdivisionRows
-import computability.max_cut.machines.MachineBinaryParsing
+import Computability.MaxCut.Machines.MachineSubdivisionRows
+import Computability.MaxCut.Machines.MachineBinaryParsing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.laughlin.fock.ModeEmbedding
-import analysis.laughlin.fock.Hamiltonian
-import analysis.laughlin.planar.Model
+import Analysis.Laughlin.Fock.ModeEmbedding
+import Analysis.Laughlin.Fock.Hamiltonian
+import Analysis.Laughlin.Planar.Model
 
 namespace OAI
 

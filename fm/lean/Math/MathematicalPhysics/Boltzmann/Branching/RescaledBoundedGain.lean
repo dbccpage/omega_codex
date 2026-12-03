@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.CapColdBounds
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.compactness.NormalizedKernelAction
-import mathematical_physics.boltzmann.compactness.SelectedRemainderMeasure
+import MathematicalPhysics.Boltzmann.Approximation.CapColdBounds
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedKernelAction
+import MathematicalPhysics.Boltzmann.Compactness.SelectedRemainderMeasure
 
 namespace OAI
 

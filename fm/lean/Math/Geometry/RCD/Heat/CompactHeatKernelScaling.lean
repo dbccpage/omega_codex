@@ -1,5 +1,5 @@
-import geometry.rcd.heat.PositiveKernelScaling
-import geometry.rcd.heat.CanonicalStrictPositivity
+import Geometry.RCD.Heat.PositiveKernelScaling
+import Geometry.RCD.Heat.CanonicalStrictPositivity
 
 namespace OAI
 

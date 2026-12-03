@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.DegreeRankNativeInverseModels
+import Combinatorics.Progressions.Polynomial.DegreeRankNativeInverseModels
 
 namespace OAI
 

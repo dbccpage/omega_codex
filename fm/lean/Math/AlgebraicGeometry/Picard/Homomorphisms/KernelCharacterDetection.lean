@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.LineKernelCharacters
-import algebraic_geometry.picard.homomorphisms.FramedDescentComparison
-import algebraic_geometry.picard.homomorphisms.FrobeniusKernelBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.LineKernelCharacters
+import AlgebraicGeometry.Picard.Homomorphisms.FramedDescentComparison
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusKernelBaseChange
 
 /-! # Kernel Character Detection -/
 

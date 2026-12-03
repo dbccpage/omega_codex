@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWindowResidentSources
-import hierarchy.DescentResetWindowTicket
+import Hierarchy.DescentResetWindowResidentSources
+import Hierarchy.DescentResetWindowTicket
 
 namespace OAI
 /-! # A four-source bounded comparison for the post-reset signed scan -/

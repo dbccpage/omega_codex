@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinGroupProjection
-import probability.invariant_ising.fields.SpinSliceComparison
+import Probability.InvariantIsing.Fields.SpinGroupProjection
+import Probability.InvariantIsing.Fields.SpinSliceComparison
 
 namespace OAI
 

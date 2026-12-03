@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMEndpointPrefix
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Count absorbed width from the actual raw endpoint columns -/

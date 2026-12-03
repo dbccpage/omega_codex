@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.projective.CechLaurentPoints
-import algebraic_geometry.comparison.betti.projective.CechRingHomExt
-import algebraic_geometry.comparison.betti.projective.CechLaurentRestriction
-import algebraic_geometry.comparison.betti.projective.ChartEvaluation
+import AlgebraicGeometry.Comparison.Betti.Projective.CechLaurentPoints
+import AlgebraicGeometry.Comparison.Betti.Projective.CechRingHomExt
+import AlgebraicGeometry.Comparison.Betti.Projective.CechLaurentRestriction
+import AlgebraicGeometry.Comparison.Betti.Projective.ChartEvaluation
 
 /-! # Cech Regular Laurent Evaluation -/
 

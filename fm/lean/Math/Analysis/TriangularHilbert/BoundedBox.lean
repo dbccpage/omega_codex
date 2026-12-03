@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GridLine
+import Analysis.TriangularHilbert.GridLine
 
 namespace OAI
 

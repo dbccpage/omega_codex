@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.FiniteEvenMomentTransfer
-import combinatorics.progressions.estimates.FiniteNoSingletonRows
-import combinatorics.progressions.estimates.FiniteSectionCountBounds
-import combinatorics.progressions.estimates.FiniteSectionOrderedFree
-import combinatorics.progressions.estimates.ProductTensorSectionPointwise
+import Combinatorics.Progressions.Estimates.FiniteEvenMomentTransfer
+import Combinatorics.Progressions.Estimates.FiniteNoSingletonRows
+import Combinatorics.Progressions.Estimates.FiniteSectionCountBounds
+import Combinatorics.Progressions.Estimates.FiniteSectionOrderedFree
+import Combinatorics.Progressions.Estimates.ProductTensorSectionPointwise
 
 namespace OAI
 

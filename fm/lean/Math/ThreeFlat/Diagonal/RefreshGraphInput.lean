@@ -1,7 +1,7 @@
-import three_flat.diagonal.RefreshGraphWriter
-import three_flat.diagonal.SlotImageViews
-import three_flat.diagonal.RefreshStageNav
-import three_flat.ram.HeaderPipeline
+import ThreeFlat.Diagonal.RefreshGraphWriter
+import ThreeFlat.Diagonal.SlotImageViews
+import ThreeFlat.Diagonal.RefreshStageNav
+import ThreeFlat.RAM.HeaderPipeline
 
 namespace OAI
 /-! # Native refresh graph reads from its true packed predecessor image -/

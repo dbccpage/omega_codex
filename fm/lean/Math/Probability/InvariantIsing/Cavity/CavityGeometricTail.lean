@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectionGeometry
-import probability.invariant_ising.cavity.CavityFullTail
+import Probability.InvariantIsing.Cavity.CavityProjectionGeometry
+import Probability.InvariantIsing.Cavity.CavityFullTail
 
 namespace OAI
 

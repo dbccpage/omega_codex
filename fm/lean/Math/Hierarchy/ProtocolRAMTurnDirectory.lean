@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMScan
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeQuery
+import LinearAlgebra.FiniteFourier.PrimeQuery
 
 /-! # Ordinary kernel of the quadratic multiplier on digit tuples
 

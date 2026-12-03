@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big.AffineComparison
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusNaturality
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomologyNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Big.AffineComparison
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomologyNaturality
 
 /-! # Affine Frobenius -/
 

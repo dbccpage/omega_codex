@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberCoefficients
-import representation_theory.theta.geometric.dual.AffineBaseChangeChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberCoefficients
+import RepresentationTheory.Theta.Geometric.Dual.AffineBaseChangeChart
 
 /-! # Section Coefficients -/
 

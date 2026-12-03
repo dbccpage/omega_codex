@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.ReplacementChoicePartition
-import linear_algebra.spectral_books.port_graph.ReplacementPairIso
-import linear_algebra.spectral_books.port_graph.ReplacementSmallIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementPairIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementSmallIso
 
 /-! # Naturality of the cut pairing of checked old records -/
 

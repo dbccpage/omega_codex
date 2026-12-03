@@ -1,8 +1,8 @@
-import hierarchy.DescentMatcherRateNumbers
-import hierarchy.DescentPackedWinnerKey
-import hierarchy.DescentColonyCandidateHardware
-import hierarchy.DescentGLPermutationRAM
-import hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.DescentMatcherRateNumbers
+import Hierarchy.DescentPackedWinnerKey
+import Hierarchy.DescentColonyCandidateHardware
+import Hierarchy.DescentGLPermutationRAM
+import Hierarchy.ProtocolRAMRowChoiceFits
 
 namespace OAI
 /-! # Publishing compact matching names and paints from the two selected RAM words -/

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimePairSieveProduct
+import NumberTheory.JointDickman.Arithmetic.PrimePairSieveProduct
 
 namespace OAI
 

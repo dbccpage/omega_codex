@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ConditionalOrbitEntropy
+import NumberTheory.PrimePackets.ConditionalOrbitEntropy
 
 namespace OAI
 

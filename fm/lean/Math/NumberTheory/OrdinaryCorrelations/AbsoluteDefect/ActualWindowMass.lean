@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.BinnedStage
-import number_theory.ordinary_correlations.absolute_defect.MomentCoefficient
-import number_theory.ordinary_correlations.absolute_defect.AllPrimeInterval
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinnedStage
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MomentCoefficient
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AllPrimeInterval
 
 namespace OAI
 

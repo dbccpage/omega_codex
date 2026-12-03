@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireTerminalPortRead
-import hierarchy.ProbeFixedWidePurchasedBefore
-import hierarchy.ProbeFixedWideSignedCore
+import Hierarchy.TaggedWireTerminalPortRead
+import Hierarchy.ProbeFixedWidePurchasedBefore
+import Hierarchy.ProbeFixedWideSignedCore
 
 namespace OAI
 /-! # The real flat purchased shelf on the terminal replay -/

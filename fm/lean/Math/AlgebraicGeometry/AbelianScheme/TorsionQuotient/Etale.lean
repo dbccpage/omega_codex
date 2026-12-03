@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.PowerLocal
-import algebraic_geometry.abelian_scheme.torsion_quotient.SmoothCriterion
-import algebraic_geometry.abelian_scheme.torsion_quotient.FinitePresentationOf
-import algebraic_geometry.abelian_scheme.torsion_quotient.Left
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.PowerLocal
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SmoothCriterion
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FinitePresentationOf
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Left
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Etale -/

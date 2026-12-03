@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.variational.IndexedAncestry
-import probability.perceptron.variational.IndexedChildLaw
-import probability.perceptron.cascade.IndexedReplicaWeights
-import probability.perceptron.variational.IndexedTiltedRegular
+import Probability.Perceptron.Variational.IndexedAncestry
+import Probability.Perceptron.Variational.IndexedChildLaw
+import Probability.Perceptron.Cascade.IndexedReplicaWeights
+import Probability.Perceptron.Variational.IndexedTiltedRegular
 
 namespace OAI
 

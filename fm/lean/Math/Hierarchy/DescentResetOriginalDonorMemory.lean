@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginalDonorRead
-import hierarchy.DescentResetOriginalDonorSensors
-import hierarchy.DescentContactSparseSensors
+import Hierarchy.DescentResetOriginalDonorRead
+import Hierarchy.DescentResetOriginalDonorSensors
+import Hierarchy.DescentContactSparseSensors
 
 namespace OAI
 namespace Hierarchy.DescentContactOutputShape.Shape

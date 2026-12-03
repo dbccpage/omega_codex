@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricExt
 
 /-! # Over Coproduct -/
 

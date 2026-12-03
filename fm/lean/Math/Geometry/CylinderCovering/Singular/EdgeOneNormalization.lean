@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.singular.EdgeOneNormalizationDefinitions
-import geometry.cylinder_covering.rational.Normalization
-import geometry.cylinder_covering.ruled.Similarity
+import Geometry.CylinderCovering.Singular.EdgeOneNormalizationDefinitions
+import Geometry.CylinderCovering.Rational.Normalization
+import Geometry.CylinderCovering.Ruled.Similarity
 
 namespace OAI
 

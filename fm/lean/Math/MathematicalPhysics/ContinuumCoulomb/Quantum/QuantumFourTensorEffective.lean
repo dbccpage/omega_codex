@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorWeighted
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorCompression
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorWeighted
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorCompression
 
 namespace OAI
 

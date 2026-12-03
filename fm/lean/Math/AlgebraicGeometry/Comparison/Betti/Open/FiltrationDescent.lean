@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.ManifoldFilteredDifferential
-import algebraic_geometry.comparison.betti.ManifoldFilteredPullback
-import algebraic_geometry.comparison.betti.open.IntrinsicPurity
-import analysis.differential_forms.manifold.ManifoldSheaf
+import AlgebraicGeometry.Comparison.Betti.ManifoldFilteredDifferential
+import AlgebraicGeometry.Comparison.Betti.ManifoldFilteredPullback
+import AlgebraicGeometry.Comparison.Betti.Open.IntrinsicPurity
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
 
 /-! # Filtration Descent -/
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenWordCodeGraph
-import computability.degree_rigidity.set_models.ModelArithmeticComprehension
+import Computability.DegreeRigidity.CohenForcing.CohenWordCodeGraph
+import Computability.DegreeRigidity.SetModels.ModelArithmeticComprehension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorSpace
-import computability.vpvnp.LiveModes
+import Computability.VPVNP.LiveEvaluatorSpace
+import Computability.VPVNP.LiveModes
 
 /-!
 # Counting actual configuration strings on the live tail

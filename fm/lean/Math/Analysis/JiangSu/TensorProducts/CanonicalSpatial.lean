@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.UniformGamma
-import analysis.jiang_su.nuclearity.NuclearUnitization
-import analysis.jiang_su.tensor_products.Spatial
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.UniformGamma
+import Analysis.JiangSu.Nuclearity.NuclearUnitization
+import Analysis.JiangSu.TensorProducts.Spatial
 
 namespace OAI
 

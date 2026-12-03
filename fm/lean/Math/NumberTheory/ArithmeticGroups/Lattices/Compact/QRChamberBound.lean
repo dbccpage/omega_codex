@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.QRCompactLogBounds
-import number_theory.arithmetic_groups.lattices.OperatorQRLogTranslation
+import NumberTheory.ArithmeticGroups.Lattices.QRCompactLogBounds
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRLogTranslation
 
 /-! # QR Chamber Bound -/
 

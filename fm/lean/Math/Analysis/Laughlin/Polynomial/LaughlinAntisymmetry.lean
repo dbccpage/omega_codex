@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Rename
 import Mathlib.GroupTheory.Perm.Fin
-import analysis.laughlin.polynomial.LaughlinMultidegree
+import Analysis.Laughlin.Polynomial.LaughlinMultidegree
 
 namespace OAI
 

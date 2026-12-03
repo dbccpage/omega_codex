@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PrincipalOverlaps
+import ArithmeticGeometry.OrdinaryLocus.Openness.PrincipalOverlaps
 
 /-! # Principal Cech -/
 

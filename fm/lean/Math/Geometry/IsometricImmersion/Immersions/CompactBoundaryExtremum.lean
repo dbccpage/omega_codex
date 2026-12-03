@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.curvature.NegativeCurvatureHeight
+import Geometry.IsometricImmersion.Curvature.NegativeCurvatureHeight
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

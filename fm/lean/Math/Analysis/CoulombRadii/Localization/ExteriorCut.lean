@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.ShellSummable
-import analysis.coulomb_radii.localization.AnnularCut
+import Analysis.CoulombRadii.Screening.ShellSummable
+import Analysis.CoulombRadii.Localization.AnnularCut
 
 namespace OAI
 

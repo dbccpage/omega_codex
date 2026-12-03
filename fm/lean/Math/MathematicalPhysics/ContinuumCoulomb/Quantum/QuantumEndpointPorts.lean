@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumExchangeLanes
-import mathematical_physics.continuum_coulomb.quantum.QuantumGraphDegree
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumExchangeLanes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGraphDegree
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedCells
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

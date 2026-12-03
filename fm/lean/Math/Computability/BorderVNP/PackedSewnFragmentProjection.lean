@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnFragmentNormalize
-import computability.border_vnp.PackedSewnFragmentSource
+import Computability.BorderVNP.PackedSewnFragmentNormalize
+import Computability.BorderVNP.PackedSewnFragmentSource
 
 /-! # Site projections of the sorted exterior sewing stream
 

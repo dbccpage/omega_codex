@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.WeightedPullbackDegree
-import number_theory.pi_exponent.geometry.ProjectiveCoefficientBound
-import number_theory.pi_exponent.polynomials.WeightedHomogeneousSubstitution
+import NumberTheory.PiExponent.Approximation.WeightedPullbackDegree
+import NumberTheory.PiExponent.Geometry.ProjectiveCoefficientBound
+import NumberTheory.PiExponent.Polynomials.WeightedHomogeneousSubstitution
 
 namespace OAI
 

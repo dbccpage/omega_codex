@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicTopOpenSquare
-import algebraic_geometry.hodge_conjecture.degree_two.NestedNormalTopGysin
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairSourceSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicTopOpenSquare
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NestedNormalTopGysin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairSourceSupport
 
 /-! # Regular Top Gysin -/
 

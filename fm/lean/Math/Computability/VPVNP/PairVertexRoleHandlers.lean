@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexDispatch
+import Computability.VPVNP.PairVertexDispatch
 
 /-! # The three readers reached through the stored native vertex tag -/
 

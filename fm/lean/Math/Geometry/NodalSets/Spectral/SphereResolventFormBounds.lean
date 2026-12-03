@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereEnergyL2Injective
-import geometry.nodal_sets.charts.SphereFiniteVariationalFrame
+import Geometry.NodalSets.Charts.SphereEnergyL2Injective
+import Geometry.NodalSets.Charts.SphereFiniteVariationalFrame
 
 namespace OAI
 

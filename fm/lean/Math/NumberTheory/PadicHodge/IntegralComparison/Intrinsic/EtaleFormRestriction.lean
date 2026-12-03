@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleFormEvaluation
-import number_theory.padic_hodge.integral_comparison.integral.IntrinsicFormRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleFormEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Integral.IntrinsicFormRestriction
 
 /-! # Etale Form Restriction -/
 

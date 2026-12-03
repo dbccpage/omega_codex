@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.SchemeBaseChange
-import algebraic_geometry.formal_geometry.completion.IntegralSectionIso
-import algebraic_geometry.formal_geometry.completion.proper.AffineBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.SchemeBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralSectionIso
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.AffineBaseChange
 
 /-! # Torsor Normalization -/
 

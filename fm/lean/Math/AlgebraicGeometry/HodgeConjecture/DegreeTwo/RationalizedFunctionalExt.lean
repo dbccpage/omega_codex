@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.RationalizedChainClasses
+import AlgebraicTopology.Duality.Poincare.RationalizedChainClasses
 
 /-! # Rationalized Functional Ext -/
 

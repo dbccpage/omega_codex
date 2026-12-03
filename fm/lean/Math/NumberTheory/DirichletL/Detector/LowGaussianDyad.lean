@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.LowCentralTuple
-import number_theory.dirichlet_l.detector.LowRemoteMass
-import number_theory.dirichlet_l.detector.GaussianCommon
+import NumberTheory.DirichletL.Detector.LowCentralTuple
+import NumberTheory.DirichletL.Detector.LowRemoteMass
+import NumberTheory.DirichletL.Detector.GaussianCommon
 
 namespace OAI
 

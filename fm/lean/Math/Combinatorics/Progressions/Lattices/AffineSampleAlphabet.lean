@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.lattices.PrimeCoordinateCells
-import combinatorics.progressions.linear.KernelCoreComparison
+import Combinatorics.Progressions.Lattices.PrimeCoordinateCells
+import Combinatorics.Progressions.Linear.KernelCoreComparison
 
 namespace OAI
 

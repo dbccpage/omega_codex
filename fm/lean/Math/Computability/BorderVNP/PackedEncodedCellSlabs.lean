@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalTieNatural
-import computability.border_vnp.PackedCellAddressRead
+import Computability.BorderVNP.PackedFinalTieNatural
+import Computability.BorderVNP.PackedCellAddressRead
 
 /-! # Bit readout under the native encoding of a finite cell number
 

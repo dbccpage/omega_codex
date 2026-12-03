@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.QuotientOrderedCollar
-import analysis.circle_domains.probability.StartingLawBoundaryGate
-import analysis.circle_domains.probability.PhysicalOccupationPushforward
-import analysis.circle_domains.modulus.SphericalChartCost
+import Analysis.CircleDomains.Topology.QuotientOrderedCollar
+import Analysis.CircleDomains.Probability.StartingLawBoundaryGate
+import Analysis.CircleDomains.Probability.PhysicalOccupationPushforward
+import Analysis.CircleDomains.Modulus.SphericalChartCost
 
 namespace OAI
 

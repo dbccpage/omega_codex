@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.PresentedDegreeEmbedding
-import computability.degree_rigidity.set_models.ModelPersistenceReals
+import Computability.DegreeRigidity.SetModels.PresentedDegreeEmbedding
+import Computability.DegreeRigidity.SetModels.ModelPersistenceReals
 
 namespace OAI
 

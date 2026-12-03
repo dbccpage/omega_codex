@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.ChartIntegral
+import Analysis.HodgeTheory.Decomposition.ChartIntegral
 
 /-! # Chart Integrability -/
 

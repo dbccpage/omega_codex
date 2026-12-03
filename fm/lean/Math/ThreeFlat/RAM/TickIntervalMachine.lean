@@ -1,6 +1,6 @@
-import three_flat.ram.ContinuationLink
-import three_flat.ram.DeterministicBlock
-import three_flat.ram.WordSegment
+import ThreeFlat.RAM.ContinuationLink
+import ThreeFlat.RAM.DeterministicBlock
+import ThreeFlat.RAM.WordSegment
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic
 

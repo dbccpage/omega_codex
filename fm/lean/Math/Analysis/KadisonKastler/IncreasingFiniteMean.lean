@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteGroupAverage
-import analysis.kadison_kastler.InvariantOperatorMean
+import Analysis.KadisonKastler.FiniteGroupAverage
+import Analysis.KadisonKastler.InvariantOperatorMean
 
 namespace OAI
 

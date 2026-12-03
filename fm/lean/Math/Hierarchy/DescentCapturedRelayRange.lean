@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalRelayRange
-import hierarchy.DescentCapturedRelayRows
+import Hierarchy.DescentOriginalRelayRange
+import Hierarchy.DescentCapturedRelayRows
 
 namespace OAI
 /-! # All three range fields at an observed relay, including unused operand slots -/

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.complexes.FiniteSum
-import topology.artin_groups.quivers.PacketIndex
-import topology.artin_groups.functors.LeftHomPlacement
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Complexes.FiniteSum
+import Topology.ArtinGroups.Quivers.PacketIndex
+import Topology.ArtinGroups.Functors.LeftHomPlacement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.CommonRefinement
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.CommonRefinement
 
 /-! # Common Refinement Naturality -/
 

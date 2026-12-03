@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.UniformExternalNetScalarBudget
-import combinatorics.progressions.estimates.FixedObservableCorrelation
-import combinatorics.progressions.estimates.McShaneEnvelope
-import combinatorics.progressions.estimates.PositiveReconstruction
-import combinatorics.progressions.nilpotent.LocalMajorDenseSliceNiltest
+import Combinatorics.Progressions.Dynamics.UniformExternalNetScalarBudget
+import Combinatorics.Progressions.Estimates.FixedObservableCorrelation
+import Combinatorics.Progressions.Estimates.McShaneEnvelope
+import Combinatorics.Progressions.Estimates.PositiveReconstruction
+import Combinatorics.Progressions.Nilpotent.LocalMajorDenseSliceNiltest
 
 namespace OAI
 

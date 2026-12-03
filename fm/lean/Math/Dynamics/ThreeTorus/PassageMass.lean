@@ -1,5 +1,5 @@
-import dynamics.three_torus.StationaryPhase
-import dynamics.three_torus.Twists
+import Dynamics.ThreeTorus.StationaryPhase
+import Dynamics.ThreeTorus.Twists
 
 namespace OAI
 

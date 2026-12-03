@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.ChernLuFrameInequality
-import geometry.prescribed_potential.PotentialLinearCalculus
+import Geometry.PrescribedPotential.ChernLuFrameInequality
+import Geometry.PrescribedPotential.PotentialLinearCalculus
 
 namespace OAI
 

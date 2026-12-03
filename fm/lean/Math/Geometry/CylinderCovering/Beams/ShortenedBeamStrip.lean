@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.StripFinite
-import geometry.cylinder_covering.beams.sDefinitions
+import Geometry.CylinderCovering.Beams.StripFinite
+import Geometry.CylinderCovering.Beams.sDefinitions
 
 namespace OAI
 

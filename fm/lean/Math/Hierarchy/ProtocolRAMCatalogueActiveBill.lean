@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCatalogueOrdinal
-import hierarchy.TaggedWideActiveCost
-import hierarchy.ProtocolRAMCataloguePruning
-import hierarchy.ProtocolRAMBoughtLocations
-import hierarchy.ProtocolRAMCalendarOpeningBill
+import Hierarchy.ProtocolRAMCatalogueOrdinal
+import Hierarchy.TaggedWideActiveCost
+import Hierarchy.ProtocolRAMCataloguePruning
+import Hierarchy.ProtocolRAMBoughtLocations
+import Hierarchy.ProtocolRAMCalendarOpeningBill
 
 namespace OAI
 /-! # Charging only activated physical rows in a padded original catalogue -/

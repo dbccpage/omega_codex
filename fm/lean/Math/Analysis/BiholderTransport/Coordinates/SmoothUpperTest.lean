@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.volume.Measurable
-import analysis.biholder_transport.cost_geometry.UpperTest
-import analysis.biholder_transport.convexity.CoordinateSemiconvex
+import Analysis.BiholderTransport.Volume.Measurable
+import Analysis.BiholderTransport.CostGeometry.UpperTest
+import Analysis.BiholderTransport.Convexity.CoordinateSemiconvex
 
 namespace OAI
 

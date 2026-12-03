@@ -1,5 +1,5 @@
-import computability.integer_multiplication.cap.Mix
-import computability.integer_multiplication.loom.Tracks
+import Computability.IntegerMultiplication.Cap.Mix
+import Computability.IntegerMultiplication.Loom.Tracks
 
 namespace OAI
 namespace Computability

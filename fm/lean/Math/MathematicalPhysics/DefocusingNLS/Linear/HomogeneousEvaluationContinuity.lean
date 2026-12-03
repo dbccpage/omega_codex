@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousTranslation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousTranslation
 import Mathlib.Analysis.InnerProductSpace.Dual
 
 namespace OAI

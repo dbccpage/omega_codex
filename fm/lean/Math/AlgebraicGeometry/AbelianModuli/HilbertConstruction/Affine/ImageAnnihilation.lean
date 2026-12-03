@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RestrictedPowerAnnihilation
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.SectionEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RestrictedPowerAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.SectionEquality
 
 /-! # Image Annihilation -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularNearProfile
-import measure_theory.falconer.angular.AngularNearIntegral
-import measure_theory.falconer.angular.AngularCellKernels
+import MeasureTheory.Falconer.Angular.AngularNearProfile
+import MeasureTheory.Falconer.Angular.AngularNearIntegral
+import MeasureTheory.Falconer.Angular.AngularCellKernels
 
 namespace OAI
 

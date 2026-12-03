@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.SchrodingerAction
-import representation_theory.weil.local.RealBareKernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.SchrodingerAction
+import RepresentationTheory.Weil.Local.RealBareKernel
 
 /-! # Schrodinger Kernel -/
 

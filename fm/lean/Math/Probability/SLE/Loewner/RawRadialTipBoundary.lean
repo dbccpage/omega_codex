@@ -1,4 +1,4 @@
-import probability.sle.loewner.RawSurvivingAnalytic
+import Probability.SLE.Loewner.RawSurvivingAnalytic
 
 namespace OAI
 

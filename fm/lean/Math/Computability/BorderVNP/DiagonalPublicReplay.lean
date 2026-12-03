@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTaggedHistory
+import Computability.BorderVNP.DiagonalTaggedHistory
 
 /-! # Tagged replay of a prescribed public history
 

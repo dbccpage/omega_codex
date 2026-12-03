@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCompactErrors
-import mathematical_physics.defocusing_nls.linear.HomogeneousPrincipalPotential
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCompactErrors
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPrincipalPotential
 
 namespace OAI
 

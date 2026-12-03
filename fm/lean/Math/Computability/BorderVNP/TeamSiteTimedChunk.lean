@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteTimedEvent
-import computability.border_vnp.TeamSiteTimedStop
-import computability.border_vnp.TeamSiteInverse
+import Computability.BorderVNP.TeamSiteTimedEvent
+import Computability.BorderVNP.TeamSiteTimedStop
+import Computability.BorderVNP.TeamSiteInverse
 
 /-! # Exact full-loop replay of the timed site on every physical choice supply -/
 

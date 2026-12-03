@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.curvature.AffineConnection
+import Geometry.IsometricImmersion.Curvature.AffineConnection
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeGroupPhysicalRows
-import computability.border_vnp.CubeTeamRowClock
-import computability.border_vnp.CubeTeamBudgetFrame
-import computability.border_vnp.TransmissionLegCapacity
-import computability.border_vnp.PackedDirectoryBudget
+import Computability.BorderVNP.CubeGroupPhysicalRows
+import Computability.BorderVNP.CubeTeamRowClock
+import Computability.BorderVNP.CubeTeamBudgetFrame
+import Computability.BorderVNP.TransmissionLegCapacity
+import Computability.BorderVNP.PackedDirectoryBudget
 
 /-! # Charging the complete physical exterior incidence to the native team limit -/
 

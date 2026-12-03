@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.picard.OpenCoverEquality
+import RepresentationTheory.Theta.Geometric.Picard.OpenCoverEquality
 
 /-! # Base Twists -/
 

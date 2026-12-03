@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszDyadicDirichlet
-import number_theory.two_point.halasz.HalaszDyadicCutoff
-import number_theory.two_point.halasz.HalaszCutoffRemainder
+import NumberTheory.TwoPoint.Halasz.HalaszDyadicDirichlet
+import NumberTheory.TwoPoint.Halasz.HalaszDyadicCutoff
+import NumberTheory.TwoPoint.Halasz.HalaszCutoffRemainder
 
 namespace OAI
 

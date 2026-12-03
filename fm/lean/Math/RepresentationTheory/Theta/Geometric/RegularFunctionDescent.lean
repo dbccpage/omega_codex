@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.FlatAffineFunctionDescent
+import RepresentationTheory.Theta.Geometric.FlatAffineFunctionDescent
 
 /-! # Regular Function Descent -/
 

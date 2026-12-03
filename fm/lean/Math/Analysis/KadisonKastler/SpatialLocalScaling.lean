@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.LocalScalingCentrality
-import analysis.kadison_kastler.SpatialRightScaling
-import analysis.kadison_kastler.PointedMatrixSum
+import Analysis.KadisonKastler.LocalScalingCentrality
+import Analysis.KadisonKastler.SpatialRightScaling
+import Analysis.KadisonKastler.PointedMatrixSum
 
 namespace OAI
 

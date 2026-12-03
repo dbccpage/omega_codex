@@ -1,4 +1,4 @@
-import hierarchy.DescentGLNativeSelection
+import Hierarchy.DescentGLNativeSelection
 import Mathlib.Data.List.MinMax
 import Mathlib.Data.Prod.Lex
 

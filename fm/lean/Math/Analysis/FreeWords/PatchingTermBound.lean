@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.PatchingCornerBounds
-import analysis.free_words.PatchingTermTrace
-import analysis.free_words.PatchingTerms
+import Analysis.FreeWords.PatchingCornerBounds
+import Analysis.FreeWords.PatchingTermTrace
+import Analysis.FreeWords.PatchingTerms
 
 namespace OAI
 

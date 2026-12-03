@@ -1,4 +1,4 @@
-import hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentSharedCableSerial
 
 namespace OAI
 /-! # The physical fields and encoding of a short signed cable word -/

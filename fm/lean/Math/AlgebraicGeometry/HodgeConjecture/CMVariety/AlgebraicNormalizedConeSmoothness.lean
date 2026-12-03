@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.Affine
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusManifold
-import geometry.complex_torus.riemann_projectivity.AffineCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Affine
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusManifold
+import Geometry.ComplexTorus.RiemannProjectivity.AffineCone
 
 /-! # Algebraic Normalized Cone Smoothness -/
 

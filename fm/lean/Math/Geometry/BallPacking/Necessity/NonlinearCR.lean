@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.HolderCalculus
+import Geometry.BallPacking.Necessity.HolderCalculus
 
 namespace OAI
 

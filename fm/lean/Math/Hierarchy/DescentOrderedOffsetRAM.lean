@@ -1,6 +1,6 @@
-import three_flat.ram.OrdinalOpLoop
-import three_flat.ram.PhysicalExactRun
-import hierarchy.DescentSparseWordOrder
+import ThreeFlat.RAM.OrdinalOpLoop
+import ThreeFlat.RAM.PhysicalExactRun
+import Hierarchy.DescentSparseWordOrder
 
 namespace OAI
 /-! # A native scatter of every sparse packet's starting bit address -/

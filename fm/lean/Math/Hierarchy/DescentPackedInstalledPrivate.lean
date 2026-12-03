@@ -1,4 +1,4 @@
-import hierarchy.DescentMixedPrivateRoots
+import Hierarchy.DescentMixedPrivateRoots
 
 namespace OAI
 /-! # Scanning actual coarse group rows and relative root roles to publish installed cables -/

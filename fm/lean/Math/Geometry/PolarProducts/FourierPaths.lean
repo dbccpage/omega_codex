@@ -1,4 +1,4 @@
-import geometry.polar_products.FourierIntegrals
+import Geometry.PolarProducts.FourierIntegrals
 
 namespace OAI
 

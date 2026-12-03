@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateArrays
-import computability.near_square_root.FixedCandidateProduct
+import Computability.NearSquareRoot.FixedCandidateArrays
+import Computability.NearSquareRoot.FixedCandidateProduct
 
 /-! # Stream and resource interfaces of the fixed-exponent transforms -/
 

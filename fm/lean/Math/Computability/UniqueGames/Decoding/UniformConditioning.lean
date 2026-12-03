@@ -2,7 +2,7 @@ import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import computability.unique_games.foundations.Conditioning
+import Computability.UniqueGames.Foundations.Conditioning
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PeriodicReturnEstimate
+import MathematicalPhysics.Heisenberg.PeriodicReturnEstimate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientTotal
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientTotal
 
 /-! # Total Functor -/
 

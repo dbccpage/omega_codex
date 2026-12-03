@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeScalarJet
+import Geometry.TamingCompatibility.Hodge.HodgeScalarJet
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.joint_extraction.Population
-import linear_algebra.matrix_multiplication.recovery.HistorySymmetry
-import linear_algebra.matrix_multiplication.joint_extraction.IdealBranches
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Population
+import LinearAlgebra.MatrixMultiplication.Recovery.HistorySymmetry
+import LinearAlgebra.MatrixMultiplication.JointExtraction.IdealBranches
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 namespace OAI

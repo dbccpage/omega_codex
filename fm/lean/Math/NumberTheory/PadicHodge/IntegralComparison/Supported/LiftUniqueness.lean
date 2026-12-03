@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cochain.HomAcyclicProducts
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomAcyclicProducts
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Lift Uniqueness -/

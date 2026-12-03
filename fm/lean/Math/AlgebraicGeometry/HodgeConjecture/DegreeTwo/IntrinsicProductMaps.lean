@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.AffineFamiliesM
-import algebraic_geometry.hodge_conjecture.degree_two.AbelianTranslationsM
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AffineFamiliesM
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AbelianTranslationsM
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-! # Intrinsic Product Maps -/

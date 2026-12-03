@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothPrimitiveFamily
+import Geometry.SurfaceImmersion.Correction.SmoothPrimitiveFamily
 
 namespace OAI
 

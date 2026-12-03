@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.OnlineRetryPrefix
+import Combinatorics.ContingencyTables.Machines.OnlineRetryPrefix
 
 namespace OAI
 

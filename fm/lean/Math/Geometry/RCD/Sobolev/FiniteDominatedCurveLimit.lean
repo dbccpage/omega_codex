@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DominatedTestConvergence
-import geometry.rcd.sobolev.LocalLipschitzDenseCauchy
+import Geometry.RCD.Sobolev.DominatedTestConvergence
+import Geometry.RCD.Sobolev.LocalLipschitzDenseCauchy
 
 namespace OAI
 

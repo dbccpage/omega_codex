@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.IsogenyKernelLabels
+import RepresentationTheory.Theta.Geometric.IsogenyKernelLabels
 
 /-! # Kernel Label Fibers -/
 

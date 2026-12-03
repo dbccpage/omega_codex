@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RemainingIntrinsicProduct
-import number_theory.duke_prime_degree.entropy.RootProductInformation
+import NumberTheory.DukePrimeDegree.Geometry.RemainingIntrinsicProduct
+import NumberTheory.DukePrimeDegree.Entropy.RootProductInformation
 
 namespace OAI
 

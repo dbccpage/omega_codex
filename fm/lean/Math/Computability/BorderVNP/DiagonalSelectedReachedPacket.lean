@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedIssuedSaved
-import computability.border_vnp.DiagonalPublishedReachedRows
+import Computability.BorderVNP.DiagonalSelectedIssuedSaved
+import Computability.BorderVNP.DiagonalPublishedReachedRows
 
 /-! # The signed pre-call packet on an attained selected typed return -/
 

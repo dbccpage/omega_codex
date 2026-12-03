@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedComplement
-import mathematical_physics.continuum_coulomb.one_particle.ClassicalH1
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedComplement
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ClassicalH1
 
 namespace OAI
 

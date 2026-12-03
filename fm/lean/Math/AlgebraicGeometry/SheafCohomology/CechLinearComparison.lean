@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.CechScalars
+import AlgebraicGeometry.SheafCohomology.CechScalars
 
 /-! # Cech Linear Comparison -/
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationDiskJets
+import Geometry.NodalSets.Elliptic.CorrugationDiskJets
 
 namespace OAI
 

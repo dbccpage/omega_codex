@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLayoutTrace
-import algorithms.subexponential_sat.SubexpMainLayoutWordBounds
-import algorithms.subexponential_sat.SubexpMainLayoutPackingBounds
-import algorithms.subexponential_sat.SubexpMainScheduledLayout
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLayoutTrace
+import Algorithms.SubexponentialSAT.SubexpMainLayoutWordBounds
+import Algorithms.SubexponentialSAT.SubexpMainLayoutPackingBounds
+import Algorithms.SubexponentialSAT.SubexpMainScheduledLayout
 
 namespace OAI.Algorithms
 

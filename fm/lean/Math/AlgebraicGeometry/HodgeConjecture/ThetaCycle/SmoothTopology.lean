@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Charts
+import Analysis.DifferentialForms.Manifold.Charts
 import Mathlib.Topology.ContinuousMap.Compact
 
 /-! # Smooth Topology -/

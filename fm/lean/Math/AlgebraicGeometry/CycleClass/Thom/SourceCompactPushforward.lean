@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.CompactStageNaturality
+import AlgebraicGeometry.CycleClass.Thom.CompactStageNaturality
 
 /-! # Source Compact Pushforward -/
 

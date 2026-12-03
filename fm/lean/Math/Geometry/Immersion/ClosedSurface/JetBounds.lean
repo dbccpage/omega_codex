@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.ModeBounds
+import Geometry.Immersion.ClosedSurface.ModeBounds
 
 namespace OAI
 

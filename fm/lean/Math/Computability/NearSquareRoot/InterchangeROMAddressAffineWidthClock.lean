@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressAffineWidth
-import computability.near_square_root.InterchangeROMAddressGather
+import Computability.NearSquareRoot.InterchangeROMAddressAffineWidth
+import Computability.NearSquareRoot.InterchangeROMAddressGather
 
 /-! # Full-stream bound for the signed width compiler -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.product.TorsorNormalization
-import algebraic_geometry.formal_geometry.completion.SmoothIntegralComponents
-import algebraic_geometry.formal_geometry.completion.ComponentSection
+import AlgebraicGeometry.FormalGeometry.Completion.Product.TorsorNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothIntegralComponents
+import AlgebraicGeometry.FormalGeometry.Completion.ComponentSection
 
 /-! # Torsor Integral Component -/
 

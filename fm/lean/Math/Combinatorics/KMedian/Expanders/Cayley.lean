@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.expanders.Walsh
+import Combinatorics.KMedian.Expanders.Walsh
 
 namespace OAI
 

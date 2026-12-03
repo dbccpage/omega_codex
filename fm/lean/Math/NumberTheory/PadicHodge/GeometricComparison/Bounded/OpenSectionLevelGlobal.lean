@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.OpenSectionLevel
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionGlobal
-import number_theory.padic_hodge.integral_comparison.bounded_level.PresheafExt
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.OpenSectionLevel
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.PresheafExt
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Open Section Level Global -/
 

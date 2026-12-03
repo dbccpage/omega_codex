@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Transfer the winning pivot and array metadata from the selection scan to the rounding pass. -/
 namespace OAI

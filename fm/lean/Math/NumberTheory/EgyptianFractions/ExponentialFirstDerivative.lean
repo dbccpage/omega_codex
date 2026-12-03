@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.FirstDerivativeSum
-import number_theory.egyptian_fractions.ReciprocalPhaseVariation
+import NumberTheory.EgyptianFractions.FirstDerivativeSum
+import NumberTheory.EgyptianFractions.ReciprocalPhaseVariation
 
 namespace OAI
 noncomputable section

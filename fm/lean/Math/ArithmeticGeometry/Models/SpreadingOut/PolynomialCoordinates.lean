@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.HypersurfaceScalarExtension
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceScalarExtension
 import Mathlib.RingTheory.AdjoinRoot
 
 /-! # Polynomial Coordinates -/

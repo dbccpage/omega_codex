@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Width
+import LinearAlgebra.SpectralBooks.Width
 import Mathlib.Analysis.Normed.Module.Normalize
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Algebra.Group.Pointwise.Finset.Basic

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.arithmetic.LatticeRiemann
+import GroupTheory.SimpleAmenable.Arithmetic.LatticeRiemann
 
 namespace OAI
 

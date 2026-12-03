@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.MovingSymmetry
+import Analysis.AncientFlat.Evolution.MovingSymmetry
 
 namespace OAI
 noncomputable section

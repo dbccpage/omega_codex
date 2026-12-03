@@ -1,4 +1,4 @@
-import probability.signed_sweeps.BlockAngle
+import Probability.SignedSweeps.BlockAngle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.SpinCorrelation
+import Probability.ClassicalON.SpinCorrelation
 
 namespace OAI
 

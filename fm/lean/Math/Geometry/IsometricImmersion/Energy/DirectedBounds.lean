@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.WeightPrimitive
-import geometry.isometric_immersion.energy.MultiplierAbsorption
+import Geometry.IsometricImmersion.Energy.WeightPrimitive
+import Geometry.IsometricImmersion.Energy.MultiplierAbsorption
 
 namespace OAI
 

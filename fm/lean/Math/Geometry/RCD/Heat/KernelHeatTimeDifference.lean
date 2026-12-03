@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelHeatInitialLimit
-import geometry.rcd.heat.KernelTwoTimeAbsoluteSlope
+import Geometry.RCD.Heat.KernelHeatInitialLimit
+import Geometry.RCD.Heat.KernelTwoTimeAbsoluteSlope
 
 namespace OAI
 

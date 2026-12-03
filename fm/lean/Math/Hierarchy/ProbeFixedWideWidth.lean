@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFundedWidth
-import hierarchy.ProbeFixedBroadcastCap
+import Hierarchy.ProbeFixedFundedWidth
+import Hierarchy.ProbeFixedBroadcastCap
 
 namespace OAI
 /-! # Exact original normalized widths after the funded native reporter -/

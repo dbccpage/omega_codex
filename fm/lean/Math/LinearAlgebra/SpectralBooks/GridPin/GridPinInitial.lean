@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.grid_pin.GridPinCost
-import linear_algebra.spectral_books.grid_pin.GridPinUniform
-import linear_algebra.spectral_books.uniform_decorations.GridUniversalPolynomial
+import LinearAlgebra.SpectralBooks.GridPin.GridPinCost
+import LinearAlgebra.SpectralBooks.GridPin.GridPinUniform
+import LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
 
 /-! # Initializing the map sum with a bipartite independent-set grid -/
 

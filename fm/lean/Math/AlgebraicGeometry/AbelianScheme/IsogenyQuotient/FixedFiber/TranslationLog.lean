@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.ConcreteFrames
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TranslationFrameCoefficients
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.ConcreteFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TranslationFrameCoefficients
 
 /-! # Translation Log -/
 

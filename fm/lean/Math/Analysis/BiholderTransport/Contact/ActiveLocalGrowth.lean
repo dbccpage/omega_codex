@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MetricDefinitions
-import analysis.biholder_transport.coordinates.FiniteActiveGrowth
+import Analysis.BiholderTransport.Regularity.MetricDefinitions
+import Analysis.BiholderTransport.Coordinates.FiniteActiveGrowth
 
 namespace OAI
 

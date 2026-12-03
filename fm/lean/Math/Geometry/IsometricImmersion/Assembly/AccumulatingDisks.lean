@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.coordinates.RoundDisk
+import Geometry.IsometricImmersion.Coordinates.RoundDisk
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.LocallyFinite
 

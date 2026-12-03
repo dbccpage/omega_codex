@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorReturnedControlEntry
-import computability.border_vnp.CubeScatterReturnedPaddingFamily
-import computability.border_vnp.FiniteEvaluatorOwnedControlReturns
+import Computability.BorderVNP.FiniteEvaluatorReturnedControlEntry
+import Computability.BorderVNP.CubeScatterReturnedPaddingFamily
+import Computability.BorderVNP.FiniteEvaluatorOwnedControlReturns
 
 /-! # Simultaneous control returns on the genuine received evaluator state -/
 

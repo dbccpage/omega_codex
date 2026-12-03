@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.TameStability
+import Geometry.PrescribedRicci.TameStability
 
 namespace OAI
 

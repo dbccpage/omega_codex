@@ -1,4 +1,4 @@
-import hierarchy.DescentResetReaderInstall
+import Hierarchy.DescentResetReaderInstall
 
 namespace OAI
 /-! # The dated final stencil decoder and its two physical working columns -/

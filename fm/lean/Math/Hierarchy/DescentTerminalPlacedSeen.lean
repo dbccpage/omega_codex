@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSourceAddressBound
-import hierarchy.DescentTerminalBranchLibrary
-import hierarchy.DescentTerminalPlacedChip
+import Hierarchy.DescentTerminalSourceAddressBound
+import Hierarchy.DescentTerminalBranchLibrary
+import Hierarchy.DescentTerminalPlacedChip
 
 namespace OAI
 /-! # The true selected graph fits both adjacent reads of the physical joined bank -/

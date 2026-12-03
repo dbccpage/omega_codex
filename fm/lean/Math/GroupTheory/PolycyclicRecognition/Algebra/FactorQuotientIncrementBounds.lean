@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.QuotientChainDecay
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientChainDecay
 
 namespace OAI
 

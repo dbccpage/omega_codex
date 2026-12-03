@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.shell.Maximal
-import analysis.fourier.bochner_riesz.Projection
+import Analysis.Fourier.BochnerRiesz.Shell.Maximal
+import Analysis.Fourier.BochnerRiesz.Projection
 
 open OAI.Analysis.Fourier.Wave
 

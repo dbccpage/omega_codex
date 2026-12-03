@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterUnitParseval
+import NumberTheory.Ostmann.Characters.CharacterUnitParseval
 
 namespace OAI
 

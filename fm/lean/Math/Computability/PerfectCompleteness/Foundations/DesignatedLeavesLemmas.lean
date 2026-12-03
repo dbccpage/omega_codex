@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.RecursiveSpaces
-import computability.perfect_completeness.repetition.CleanCountingLemmas
-import computability.perfect_completeness.repetition.RepetitionRateLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaces
+import Computability.PerfectCompleteness.Repetition.CleanCountingLemmas
+import Computability.PerfectCompleteness.Repetition.RepetitionRateLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanRootCocycle
-import group_theory.polycyclic_recognition.algebra.LogarithmicCocycleWords
-import group_theory.polycyclic_recognition.geometry.CartanPolynomialBoxWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRootCocycle
+import GroupTheory.PolycyclicRecognition.Algebra.LogarithmicCocycleWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolynomialBoxWords
 
 namespace OAI
 

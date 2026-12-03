@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.mixed_merge.Main
-import analysis.mutually_unbiased.certificate.MixedResidual
-import analysis.mutually_unbiased.certificate.GramNonnegative
+import Analysis.MutuallyUnbiased.MixedMerge.Main
+import Analysis.MutuallyUnbiased.Certificate.MixedResidual
+import Analysis.MutuallyUnbiased.Certificate.GramNonnegative
 
 namespace OAI
 

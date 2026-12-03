@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.EnergyShift
+import Probability.IsingPerceptron.EnergyShift
 
 namespace OAI
 

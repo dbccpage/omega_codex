@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.TargetHeaderMachine
-import computability.unique_games.machines.MachineDrainManyLemmas
+import Computability.PerfectCompleteness.Machines.TargetHeaderMachine
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
 
 namespace OAI
 

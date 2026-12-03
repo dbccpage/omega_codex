@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.DegreeCast
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DegreeCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
 
 /-! # Cycle Degree Transport -/
 

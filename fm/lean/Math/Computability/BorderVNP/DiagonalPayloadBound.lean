@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalLocalTallies
-import computability.border_vnp.DiagonalTaggedHistoryStorage
+import Computability.BorderVNP.DiagonalLocalTallies
+import Computability.BorderVNP.DiagonalTaggedHistoryStorage
 
 /-! # Scalar occurrence counts carried by the physical box records -/
 

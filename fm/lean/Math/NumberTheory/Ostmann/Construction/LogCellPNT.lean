@@ -1,4 +1,4 @@
-import number_theory.ostmann.reuse.PrimeGaps
+import NumberTheory.Ostmann.Reuse.PrimeGaps
 
 namespace OAI
 

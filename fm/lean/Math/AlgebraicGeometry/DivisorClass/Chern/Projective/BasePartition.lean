@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.FrameScalarGlue
-import algebraic_geometry.divisor_class.chern.SmoothScalarExterior
-import algebraic_geometry.divisor_class.chern.holomorphic_line.MetricWeight
+import AlgebraicGeometry.DivisorClass.Chern.Projective.FrameScalarGlue
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarExterior
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.MetricWeight
 
 /-! # Base Partition -/
 

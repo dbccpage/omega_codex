@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateSelectionBridge
-import combinatorics.balanced_ryser.selection.SelectionPushforward2
+import Combinatorics.BalancedRyser.Candidates.CandidateSelectionBridge
+import Combinatorics.BalancedRyser.Selection.SelectionPushforward2
 
 namespace OAI
 

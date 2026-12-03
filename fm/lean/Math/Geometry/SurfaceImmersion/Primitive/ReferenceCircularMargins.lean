@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.ReferenceCircularOperator
-import geometry.surface_immersion.primitive.PrimitiveOperatorStability
+import Geometry.SurfaceImmersion.Primitive.ReferenceCircularOperator
+import Geometry.SurfaceImmersion.Primitive.PrimitiveOperatorStability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.modules.BimoduleEnveloping
-import algebra.auslander_reiten.fibers.FiniteFiberSides
-import algebra.auslander_reiten.algebras.FrobeniusOpposite
+import Algebra.AuslanderReiten.Modules.BimoduleEnveloping
+import Algebra.AuslanderReiten.Fibers.FiniteFiberSides
+import Algebra.AuslanderReiten.Algebras.FrobeniusOpposite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.BindingPairApproxIntegral
+import Analysis.CoulombIonization.Variational.BindingPairApproxIntegral
 
 namespace OAI
 

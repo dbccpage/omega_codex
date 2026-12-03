@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamDeclarationEntries
-import computability.border_vnp.CubeTeamScheduledMinimum
-import computability.border_vnp.CubeScatterTransmissionPayload
+import Computability.BorderVNP.CubeTeamDeclarationEntries
+import Computability.BorderVNP.CubeTeamScheduledMinimum
+import Computability.BorderVNP.CubeScatterTransmissionPayload
 
 /-! # Decoding the routed shared payload from actual public and owned-row checks -/
 

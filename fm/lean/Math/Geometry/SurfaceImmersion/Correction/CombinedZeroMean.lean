@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.LocalCombinedMean
-import geometry.immersion.closed_surface.FreeAmplitude
+import Geometry.SurfaceImmersion.Correction.LocalCombinedMean
+import Geometry.Immersion.ClosedSurface.FreeAmplitude
 
 namespace OAI
 

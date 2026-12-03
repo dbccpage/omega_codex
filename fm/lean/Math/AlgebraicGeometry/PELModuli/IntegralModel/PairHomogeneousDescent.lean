@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.HomogeneousPicardFppfMap
-import algebraic_geometry.pel_moduli.integral_model.PairPicardBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.HomogeneousPicardFppfMap
+import AlgebraicGeometry.PELModuli.IntegralModel.PairPicardBaseChange
 
 /-! # Pair Homogeneous Descent -/
 

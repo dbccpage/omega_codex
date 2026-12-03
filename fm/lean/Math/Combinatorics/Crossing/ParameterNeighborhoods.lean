@@ -1,5 +1,5 @@
-import combinatorics.crossing.FiniteSeparation
-import combinatorics.crossing.DrawingDefinition
+import Combinatorics.Crossing.FiniteSeparation
+import Combinatorics.Crossing.DrawingDefinition
 import Mathlib.Tactic.FunProp
 
 namespace OAI

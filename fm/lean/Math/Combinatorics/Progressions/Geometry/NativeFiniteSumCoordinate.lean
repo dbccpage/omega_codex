@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NativeIntegerSelfEquivalence
+import Combinatorics.Progressions.Lattices.NativeIntegerSelfEquivalence
 
 namespace OAI
 

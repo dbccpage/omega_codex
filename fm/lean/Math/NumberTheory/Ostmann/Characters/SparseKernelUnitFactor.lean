@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparseKernelMeans
+import NumberTheory.Ostmann.Characters.SparseKernelMeans
 
 namespace OAI
 

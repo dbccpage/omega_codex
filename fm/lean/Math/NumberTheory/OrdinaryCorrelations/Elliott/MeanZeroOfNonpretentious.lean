@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.Twist
-import number_theory.ordinary_correlations.absolute_defect.MovingParameters
-import number_theory.ordinary_correlations.elliott.CesaroNormFunctionEq
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Twist
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MovingParameters
+import NumberTheory.OrdinaryCorrelations.Elliott.CesaroNormFunctionEq
 
 namespace OAI
 

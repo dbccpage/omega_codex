@@ -1,4 +1,4 @@
-import three_flat.ram.PackedStageArchive
+import ThreeFlat.RAM.PackedStageArchive
 
 namespace OAI
 /-! # Running the word collector on a physically mounted bit segment -/

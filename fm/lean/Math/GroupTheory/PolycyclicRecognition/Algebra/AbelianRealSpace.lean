@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AbelianPolynomialCoordinates
-import group_theory.polycyclic_recognition.analysis.IntegralLinearExtension
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianPolynomialCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralLinearExtension
 
 namespace OAI
 

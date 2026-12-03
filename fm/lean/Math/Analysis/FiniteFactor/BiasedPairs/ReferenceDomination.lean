@@ -1,5 +1,5 @@
-import analysis.finite_factor.coupling.FiniteDisintegration
-import analysis.finite_factor.biased_pairs.PrefixLimit
+import Analysis.FiniteFactor.Coupling.FiniteDisintegration
+import Analysis.FiniteFactor.BiasedPairs.PrefixLimit
 
 namespace OAI
 

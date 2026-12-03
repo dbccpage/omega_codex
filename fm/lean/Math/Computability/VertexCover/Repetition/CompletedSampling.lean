@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.games.TotalVariation
-import computability.vertex_cover.games.KernelSampling
-import computability.vertex_cover.repetition.DistributionMaps
-import computability.vertex_cover.repetition.SharedSampling
+import Computability.VertexCover.Games.TotalVariation
+import Computability.VertexCover.Games.KernelSampling
+import Computability.VertexCover.Repetition.DistributionMaps
+import Computability.VertexCover.Repetition.SharedSampling
 
 namespace OAI
 

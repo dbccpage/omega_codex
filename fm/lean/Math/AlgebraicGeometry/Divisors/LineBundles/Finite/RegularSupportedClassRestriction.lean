@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.RegularSupportedCycle
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedSupportedLift
+import AlgebraicGeometry.Divisors.LineBundles.Finite.RegularSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedSupportedLift
 
 /-! # Regular Supported Class Restriction -/
 

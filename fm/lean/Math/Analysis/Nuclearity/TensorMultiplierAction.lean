@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.MultiplierIntertwining
-import analysis.weak_infiniteness.TensorMultiplier
+import Analysis.PureInfiniteness.MultiplierIntertwining
+import Analysis.WeakInfiniteness.TensorMultiplier
 
 namespace OAI
 

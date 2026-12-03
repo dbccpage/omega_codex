@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PhysicalDyadicMonotone
-import analysis.circle_domains.probability.IncreasingMeasureLimit
+import Analysis.CircleDomains.Selection.PhysicalDyadicMonotone
+import Analysis.CircleDomains.Probability.IncreasingMeasureLimit
 
 namespace OAI
 

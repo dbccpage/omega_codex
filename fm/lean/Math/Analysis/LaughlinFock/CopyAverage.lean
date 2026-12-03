@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_fock.FourBasis
-import analysis.laughlin_fock.FourCopies
-import analysis.laughlin_fock.ThreeRows
+import Analysis.LaughlinFock.FourBasis
+import Analysis.LaughlinFock.FourCopies
+import Analysis.LaughlinFock.ThreeRows
 
 namespace OAI
 

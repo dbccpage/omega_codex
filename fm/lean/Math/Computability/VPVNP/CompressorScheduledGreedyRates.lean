@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsShrinkGreedy
-import computability.vpvnp.CompressorBlockHeaderPlan
-import computability.vpvnp.CompressorCatalogRates
+import Computability.VPVNP.CompressorRecordsShrinkGreedy
+import Computability.VPVNP.CompressorBlockHeaderPlan
+import Computability.VPVNP.CompressorCatalogRates
 
 /-!
 # Uniform traffic of the shrinking assignment and level publishers

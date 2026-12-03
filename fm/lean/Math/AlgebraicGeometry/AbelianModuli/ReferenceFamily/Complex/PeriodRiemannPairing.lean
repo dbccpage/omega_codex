@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPeriodHodgeStructure
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RiemannForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPeriodHodgeStructure
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RiemannForm
 import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-! # Period Riemann Pairing -/

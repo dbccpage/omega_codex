@@ -1,4 +1,4 @@
-import probability.entangled_games.CoherentFilters
+import Probability.EntangledGames.CoherentFilters
 
 namespace OAI
 

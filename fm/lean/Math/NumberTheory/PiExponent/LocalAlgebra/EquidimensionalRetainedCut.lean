@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.PrimeHypersurfaceEquidimension
-import number_theory.pi_exponent.local_algebra.RetainedMinimalPrimeFamily
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHypersurfaceEquidimension
+import NumberTheory.PiExponent.LocalAlgebra.RetainedMinimalPrimeFamily
 
 namespace OAI
 

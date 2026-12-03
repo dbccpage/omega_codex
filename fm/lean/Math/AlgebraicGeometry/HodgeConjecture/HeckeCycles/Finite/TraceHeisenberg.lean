@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TracePairing
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FourierHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TracePairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FourierHeisenberg
 
 /-! # Trace Heisenberg -/
 

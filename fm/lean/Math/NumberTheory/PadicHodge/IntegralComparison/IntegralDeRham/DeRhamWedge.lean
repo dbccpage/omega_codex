@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.Wedge
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.Wedge
 
 /-! # De Rham Wedge -/
 

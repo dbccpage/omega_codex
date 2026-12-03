@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialExact
-import linear_algebra.matrix_multiplication.joint_extraction.OrdinarySelection
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialExact
+import LinearAlgebra.MatrixMultiplication.JointExtraction.OrdinarySelection
 
 namespace OAI
 

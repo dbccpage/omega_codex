@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.comparison.CurvatureComparisonControl
+import Geometry.IsometricImmersion.Comparison.CurvatureComparisonControl
 
 namespace OAI
 

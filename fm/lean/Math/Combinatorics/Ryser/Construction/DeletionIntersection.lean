@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.DeletionLines
-import combinatorics.ryser.construction.PlacementIntersection
+import Combinatorics.Ryser.Construction.DeletionLines
+import Combinatorics.Ryser.Construction.PlacementIntersection
 
 namespace OAI
 

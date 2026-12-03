@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UnconditionedArbitraryFixedPatchFamily
+import Combinatorics.Progressions.Estimates.UnconditionedArbitraryFixedPatchFamily
 
 namespace OAI
 

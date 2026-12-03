@@ -1,5 +1,5 @@
-import analysis.operator_algebra.FiniteOperatorPredual
-import analysis.pure_infiniteness.TwoMatrixNuclear
+import Analysis.OperatorAlgebra.FiniteOperatorPredual
+import Analysis.PureInfiniteness.TwoMatrixNuclear
 
 namespace OAI
 

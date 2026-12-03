@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.geodesics.CdLogMidpointBall
+import Geometry.WeakHessian.Geodesics.CdLogMidpointBall
 
 namespace OAI
 

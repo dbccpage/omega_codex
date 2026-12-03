@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_server.Caps
+import Combinatorics.KServer.Caps
 
 namespace OAI
 

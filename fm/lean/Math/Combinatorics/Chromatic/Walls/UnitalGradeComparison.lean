@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalCoproductComparison
-import combinatorics.chromatic.shuffle.UnitalGradeAlgebra
+import Combinatorics.Chromatic.Shuffle.UnitalCoproductComparison
+import Combinatorics.Chromatic.Shuffle.UnitalGradeAlgebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityOriginalFullSpin
-import probability.invariant_ising.cavity.CavityOverlapWeightedTest
-import probability.invariant_ising.cavity.CavityFieldModulus
+import Probability.InvariantIsing.Cavity.CavityOriginalFullSpin
+import Probability.InvariantIsing.Cavity.CavityOverlapWeightedTest
+import Probability.InvariantIsing.Cavity.CavityFieldModulus
 
 namespace OAI
 

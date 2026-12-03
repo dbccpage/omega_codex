@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.VectorBlocks
-import probability.sk_barriers.replicas.PairSplit
+import Probability.SKBarriers.Scalar.VectorBlocks
+import Probability.SKBarriers.Replicas.PairSplit
 
 namespace OAI
 

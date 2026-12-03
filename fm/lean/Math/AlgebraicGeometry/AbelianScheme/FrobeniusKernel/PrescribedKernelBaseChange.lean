@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TestBaseChangePoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardMapBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TestBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardMapBaseChange
 
 /-! # Prescribed Kernel Base Change -/
 

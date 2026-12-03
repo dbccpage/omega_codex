@@ -1,5 +1,5 @@
-import geometry.nikodym.IsometryConnection
-import geometry.nikodym.MetricGeodesic
+import Geometry.Nikodym.IsometryConnection
+import Geometry.Nikodym.MetricGeodesic
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

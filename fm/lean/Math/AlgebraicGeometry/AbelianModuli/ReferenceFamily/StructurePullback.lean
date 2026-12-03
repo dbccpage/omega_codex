@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.PushforwardCohomology
-import algebraic_geometry.abelian_moduli.reference_family.StructureComplexScalars
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechClasses
+import ArithmeticGeometry.OrdinaryLocus.Openness.PushforwardCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureComplexScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechClasses
 
 /-! # Structure Pullback -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideCash
-import hierarchy.TaggedWireWideLanguage
+import Hierarchy.ProbeFixedWideCash
+import Hierarchy.TaggedWireWideLanguage
 
 namespace OAI
 /-! # Checkout prices on every complete original, physically encoded choice path -/

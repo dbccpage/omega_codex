@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.IdealFilteredRows
-import ring_theory.multiplicity.IdealQuotientFunctor
+import RingTheory.Multiplicity.IdealFilteredRows
+import RingTheory.Multiplicity.IdealQuotientFunctor
 
 namespace OAI
 

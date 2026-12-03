@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frame.DeRhamProduct
-import number_theory.padic_hodge.integral_comparison.cech.ComplexDiagramCoordinates
-import number_theory.padic_hodge.integral_comparison.presheaf.CohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.Frame.DeRhamProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexDiagramCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CohomologyProduct
 
 /-! # Diagram Product -/
 

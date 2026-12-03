@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.NormalRestriction
+import Geometry.CAT0Fillings.Slicing.NormalRestriction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicTransport
-import representation_theory.theta.geometric.intrinsic.FrameRationalEquiv
-import algebraic_geometry.abelian_moduli.reference_family.family.MarkingCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.FrameRationalEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.MarkingCoordinates
 
 /-! # Central Periods -/
 

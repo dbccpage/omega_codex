@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemTemplatePorts
+import Hierarchy.DescentResetStemTemplatePorts
 
 namespace OAI
 /-! # Read compact physical stem metadata only on occupied actor rows -/

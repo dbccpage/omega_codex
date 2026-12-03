@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.RawPriceTransport
-import linear_algebra.spectral_books.site_tensor.Push
+import LinearAlgebra.SpectralBooks.RawPriceTransport
+import LinearAlgebra.SpectralBooks.SiteTensor.Push
 
 /-! # Wire distance is bounded by the price of a diagonal
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSelectedTemplateLogSymmetrization
-import number_theory.ostmann.arithmetic.MovingSymmetrizedFullCell
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedTemplateLogSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingSymmetrizedFullCell
 
 namespace OAI
 

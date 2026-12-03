@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.BaseChangeNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GraphEmbeddingCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.BaseChangeNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GraphEmbeddingCartesian
 
 /-! # Graph Parameter Compatibility -/
 

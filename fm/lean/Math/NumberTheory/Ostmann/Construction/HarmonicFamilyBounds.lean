@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SupportedPrimePrior
+import NumberTheory.Ostmann.Construction.SupportedPrimePrior
 
 namespace OAI
 

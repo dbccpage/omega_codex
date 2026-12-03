@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.word.WordTuple
+import Combinatorics.LowSpaceSubsetSum.Word.WordTuple
 
 namespace OAI
 

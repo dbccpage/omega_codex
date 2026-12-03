@@ -1,4 +1,4 @@
-import geometry.einstein_four.ContinuousRadialComparison
+import Geometry.EinsteinFour.ContinuousRadialComparison
 import Mathlib.Analysis.Matrix.Order
 
 namespace OAI

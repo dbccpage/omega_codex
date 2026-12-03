@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CrossingChords
-import analysis.circle_domains.rigidity.GapFluxTelescoping
+import Analysis.CircleDomains.Selection.CrossingChords
+import Analysis.CircleDomains.Rigidity.GapFluxTelescoping
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.JetCalculus
-import analysis.affine_bernstein.ParametricInverseMetric
+import Analysis.AffineBernstein.JetCalculus
+import Analysis.AffineBernstein.ParametricInverseMetric
 
 namespace OAI
 

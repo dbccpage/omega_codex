@@ -1,13 +1,13 @@
-import combinatorics.complete_crossing.LocalGeometry
-import combinatorics.crossing.ChainPieceInteriors
-import combinatorics.crossing.ChainTracePieces
-import combinatorics.crossing.DrawingSpokePorts
-import combinatorics.crossing.IncidentSpokePorts
-import combinatorics.crossing.MinimumChainVertexPieces
-import combinatorics.crossing.ShortVertexRadius
-import combinatorics.crossing.VertexPieceClearance
-import combinatorics.crossing.VertexSpokeBounds
-import combinatorics.crossing.VertexTraceDisks
+import Combinatorics.CompleteCrossing.LocalGeometry
+import Combinatorics.Crossing.ChainPieceInteriors
+import Combinatorics.Crossing.ChainTracePieces
+import Combinatorics.Crossing.DrawingSpokePorts
+import Combinatorics.Crossing.IncidentSpokePorts
+import Combinatorics.Crossing.MinimumChainVertexPieces
+import Combinatorics.Crossing.ShortVertexRadius
+import Combinatorics.Crossing.VertexPieceClearance
+import Combinatorics.Crossing.VertexSpokeBounds
+import Combinatorics.Crossing.VertexTraceDisks
 
 namespace OAI
 

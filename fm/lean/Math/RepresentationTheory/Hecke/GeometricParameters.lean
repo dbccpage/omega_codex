@@ -1,6 +1,6 @@
-import representation_theory.hecke.IntrinsicAuxiliaryDilation
-import representation_theory.hecke.IntrinsicFamily
-import representation_theory.hecke.IntrinsicParameters
+import RepresentationTheory.Hecke.IntrinsicAuxiliaryDilation
+import RepresentationTheory.Hecke.IntrinsicFamily
+import RepresentationTheory.Hecke.IntrinsicParameters
 
 /-! # Geometric Parameters -/
 

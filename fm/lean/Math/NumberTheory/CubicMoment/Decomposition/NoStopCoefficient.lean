@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.DistinguishedStoppingMatrix
+import NumberTheory.CubicMoment.Decomposition.DistinguishedStoppingMatrix
 
 namespace OAI
 

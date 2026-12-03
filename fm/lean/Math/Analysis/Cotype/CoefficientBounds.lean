@@ -1,4 +1,4 @@
-import analysis.cotype.Fourier
+import Analysis.Cotype.Fourier
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.CapacityRemoval
-import number_theory.dirichlet_l.energy.Bands
+import NumberTheory.DirichletL.Energy.CapacityRemoval
+import NumberTheory.DirichletL.Energy.Bands
 
 namespace OAI
 

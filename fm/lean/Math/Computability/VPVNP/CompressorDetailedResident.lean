@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorCurrentResident
-import computability.vpvnp.CompressorSelectedPayloadHistory
+import Computability.VPVNP.CompressorCurrentResident
+import Computability.VPVNP.CompressorSelectedPayloadHistory
 
 /-!
 # Selected payloads at a compressor boundary

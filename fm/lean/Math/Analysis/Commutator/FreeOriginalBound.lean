@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeBaseCompression
-import analysis.commutator.NormalFreeCorner
+import Analysis.Commutator.FreeBaseCompression
+import Analysis.Commutator.NormalFreeCorner
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticFrameTransitions
-import representation_theory.theta.geometric.complex.SectionEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticFrameTransitions
+import RepresentationTheory.Theta.Geometric.Complex.SectionEvaluation
 
 /-! # Frame Evaluation -/
 

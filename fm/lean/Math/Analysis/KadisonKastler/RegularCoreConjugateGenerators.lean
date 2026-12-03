@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreConjugation
-import analysis.kadison_kastler.ConjugateRightAlgebra
+import Analysis.KadisonKastler.RegularCoreConjugation
+import Analysis.KadisonKastler.ConjugateRightAlgebra
 
 namespace OAI
 

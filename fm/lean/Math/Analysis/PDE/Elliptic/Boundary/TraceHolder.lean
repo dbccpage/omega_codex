@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.CommutatorHolder
-import analysis.pde.elliptic.boundary.FieldRemainder
-import analysis.pde.elliptic.boundary.VectorFieldLocal
+import Analysis.PDE.Elliptic.Boundary.CommutatorHolder
+import Analysis.PDE.Elliptic.Boundary.FieldRemainder
+import Analysis.PDE.Elliptic.Boundary.VectorFieldLocal
 
 /-! The prescribed boundary extension contributes an explicit controlled
 Hölder source when subtracted from a differentiated chart equation. -/

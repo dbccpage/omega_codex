@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryHistoryBus
-import computability.border_vnp.CellPacketGeometryHistoryFits
+import Computability.BorderVNP.CellPacketGeometryHistoryBus
+import Computability.BorderVNP.CellPacketGeometryHistoryFits
 
 /-! # The physical output of the retained emitter gives the exact sorted network directory -/
 

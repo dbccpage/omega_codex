@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkDemandGather
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.CompressorShrinkDemandGather
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # Dispatching the shrinking width gather

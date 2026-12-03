@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonInteriorValues
+import Geometry.RCD.Sobolev.PoissonInteriorValues
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RetainedImageBoundary
-import analysis.circle_domains.reflection.RoundExteriorPoint
+import Analysis.CircleDomains.Topology.RetainedImageBoundary
+import Analysis.CircleDomains.Reflection.RoundExteriorPoint
 
 namespace OAI
 

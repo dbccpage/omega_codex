@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricSplitFrame
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedSourceDecomposition
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricSplitFrame
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedSourceDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberLattices
 
 /-! # Geometric Integral Blocks -/
 

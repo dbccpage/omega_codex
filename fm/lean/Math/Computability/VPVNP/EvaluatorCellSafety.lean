@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorDigitAction
-import computability.vpvnp.EvaluatorDigitSafety
-import computability.vpvnp.EvaluatorRoutineSafety
+import Computability.VPVNP.EvaluatorDigitAction
+import Computability.VPVNP.EvaluatorDigitSafety
+import Computability.VPVNP.EvaluatorRoutineSafety
 
 /-!
 # Time and peak storage for one complete label action

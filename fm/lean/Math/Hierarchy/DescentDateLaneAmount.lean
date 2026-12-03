@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedDonorCode
-import hierarchy.DescentPrivateDonorUniform
+import Hierarchy.DescentNamedDonorCode
+import Hierarchy.DescentPrivateDonorUniform
 
 namespace OAI
 /-! # The calendar compiler and the donor tariff select the same packing pitch -/

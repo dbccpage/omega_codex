@@ -1,6 +1,6 @@
-import analysis.laughlin.spin.HaarOrthogonality
-import analysis.laughlin.spin.Sandwich
-import analysis.laughlin.three_body.GroupIntertwining
+import Analysis.Laughlin.Spin.HaarOrthogonality
+import Analysis.Laughlin.Spin.Sandwich
+import Analysis.Laughlin.ThreeBody.GroupIntertwining
 
 namespace OAI
 

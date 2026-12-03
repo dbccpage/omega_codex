@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PositionLattices
-import representation_theory.theta.CosetTests
-import representation_theory.weil.adelic_splitting.CosetTestFamilies
-import representation_theory.theta.adelic.ThetaEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PositionLattices
+import RepresentationTheory.Theta.CosetTests
+import RepresentationTheory.Weil.AdelicSplitting.CosetTestFamilies
+import RepresentationTheory.Theta.Adelic.ThetaEvaluation
 
 /-! # Test Transport -/
 

@@ -1,4 +1,4 @@
-import computability.fourier_transform.ToeplitzLayers
+import Computability.FourierTransform.ToeplitzLayers
 
 namespace OAI
 

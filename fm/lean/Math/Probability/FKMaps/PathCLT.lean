@@ -1,4 +1,4 @@
-import probability.fk_maps.WalkBounds
+import Probability.FKMaps.WalkBounds
 
 namespace OAI
 

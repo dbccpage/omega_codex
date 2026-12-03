@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityPolarizationNaturality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescriptionActions
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourceTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.UnbundledPicardComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityPolarizationNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescriptionActions
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourceTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.UnbundledPicardComparison
 
 /-! # Canonical Pairing Isomorphism -/
 

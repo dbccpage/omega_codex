@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterLogPhase
-import number_theory.joint_dickman.amplification.IntegerPartialSummation
+import NumberTheory.JointDickman.Analysis.CharacterLogPhase
+import NumberTheory.JointDickman.Amplification.IntegerPartialSummation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_surgery.PlanarPatchContour
+import LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarPatchContour
 
 /-! # Euler's equation after retaining patch forests
 

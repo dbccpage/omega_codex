@@ -1,6 +1,6 @@
-import hierarchy.ProbeCoreBoard
-import hierarchy.ProbePayloadFixedJoins
-import hierarchy.TaggedWireRoutes
+import Hierarchy.ProbeCoreBoard
+import Hierarchy.ProbePayloadFixedJoins
+import Hierarchy.TaggedWireRoutes
 
 namespace OAI
 /-! # Residual and catalyst walks in the same charged edge catalogue -/

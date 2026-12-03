@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.GroupSheafification
+import AlgebraicGeometry.Picard.Homomorphisms.GroupSheafification
 
 /-! # Group Sheaf Maps -/
 

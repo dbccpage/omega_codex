@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.divisor_class.chern.TopCompactOpenCover
-import algebraic_geometry.cycle_class.thom.immersion.NormalSourceTrace
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.DivisorClass.Chern.TopCompactOpenCover
+import AlgebraicGeometry.CycleClass.Thom.Immersion.NormalSourceTrace
 
 /-! # Fixed Normal Cover -/
 

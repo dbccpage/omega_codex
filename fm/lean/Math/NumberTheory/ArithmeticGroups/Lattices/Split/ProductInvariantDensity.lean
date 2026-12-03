@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.WeightedMeasureCovariance
-import number_theory.arithmetic_groups.lattices.RightInvariantMeasureCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.WeightedMeasureCovariance
+import NumberTheory.ArithmeticGroups.Lattices.RightInvariantMeasureCoordinates
 import Mathlib.Tactic.Group
 
 /-! # Product Invariant Density -/

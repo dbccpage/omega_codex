@@ -1,4 +1,4 @@
-import analysis.pde.concentration.CurrentDivergence
+import Analysis.PDE.Concentration.CurrentDivergence
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

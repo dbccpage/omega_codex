@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.variational.AtomicMasterUniform
-import analysis.coulomb_radii.packets.RetainedInverseOffset
+import Analysis.CoulombRadii.Variational.AtomicMasterUniform
+import Analysis.CoulombRadii.Packets.RetainedInverseOffset
 
 namespace OAI
 

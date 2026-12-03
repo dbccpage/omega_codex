@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.AnisotropicFaithfulGap
-import number_theory.arithmetic_groups.lattices.CompactTransport
-import number_theory.arithmetic_groups.lattices.compact.QuotientLattice
+import NumberTheory.ArithmeticGroups.Lattices.AnisotropicFaithfulGap
+import NumberTheory.ArithmeticGroups.Lattices.CompactTransport
+import NumberTheory.ArithmeticGroups.Lattices.Compact.QuotientLattice
 
 /-! # Anisotropic Compactness -/
 

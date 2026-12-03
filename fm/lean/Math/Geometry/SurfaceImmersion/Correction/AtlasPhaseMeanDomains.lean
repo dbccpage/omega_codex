@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.PhaseMeanDomains
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
-import geometry.immersion.closed_surface.AtlasPartition
-import geometry.surface_immersion.geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Correction.PhaseMeanDomains
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
+import Geometry.Immersion.ClosedSurface.AtlasPartition
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
 
 namespace OAI
 

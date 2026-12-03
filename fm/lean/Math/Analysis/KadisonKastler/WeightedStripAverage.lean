@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeightedStripOperator
-import analysis.kadison_kastler.StripContourAverage
+import Analysis.KadisonKastler.WeightedStripOperator
+import Analysis.KadisonKastler.StripContourAverage
 
 namespace OAI
 

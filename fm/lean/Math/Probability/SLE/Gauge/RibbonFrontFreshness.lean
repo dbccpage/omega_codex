@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonCoordinateGeometry
-import probability.sle.loewner.FreshTipMapOut
+import Probability.SLE.Gauge.RibbonCoordinateGeometry
+import Probability.SLE.Loewner.FreshTipMapOut
 
 namespace OAI
 

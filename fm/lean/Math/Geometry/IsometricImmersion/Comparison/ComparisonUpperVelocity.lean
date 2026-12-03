@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.TaylorUpperCauchyBounds
-import geometry.isometric_immersion.comparison.ActualComparisonEquation
+import Geometry.IsometricImmersion.Taylor.TaylorUpperCauchyBounds
+import Geometry.IsometricImmersion.Comparison.ActualComparisonEquation
 
 namespace OAI
 

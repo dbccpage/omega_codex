@@ -1,4 +1,4 @@
-import analysis.modular_theory.LpGauge
+import Analysis.ModularTheory.LpGauge
 
 namespace OAI
 

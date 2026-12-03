@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SymmetricHeightKernel
+import Analysis.RieszRectifiability.Kernel.SymmetricHeightKernel
 
 namespace OAI
 

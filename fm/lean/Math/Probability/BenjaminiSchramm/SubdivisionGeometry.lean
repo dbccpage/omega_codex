@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.PublishedConsequences
-import probability.unimodular_percolation.subdivision.Coupling
-import probability.unimodular_percolation.deformation.Derivatives
+import Probability.BenjaminiSchramm.PublishedConsequences
+import Probability.UnimodularPercolation.Subdivision.Coupling
+import Probability.UnimodularPercolation.Deformation.Derivatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedPrimeEncoding
-import number_theory.two_point.bounds.BadCatalogCost
+import NumberTheory.TwoPoint.Walks.ProhibitedPrimeEncoding
+import NumberTheory.TwoPoint.Bounds.BadCatalogCost
 
 namespace OAI
 

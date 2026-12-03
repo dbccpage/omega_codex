@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.PolarizedIsoDescent
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.PolarizedIsoDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
 
 /-! # Comparison Descent -/
 

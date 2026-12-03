@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.StrongDenseTests
+import Analysis.Commutator.StrongDenseTests
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.TokenTestVector
-import topology.artin_groups.complexes.TestComplexVertexDifferential
-import topology.artin_groups.complexes.ScalarSupported
+import Topology.ArtinGroups.Quivers.TokenTestVector
+import Topology.ArtinGroups.Complexes.TestComplexVertexDifferential
+import Topology.ArtinGroups.Complexes.ScalarSupported
 
 namespace OAI
 

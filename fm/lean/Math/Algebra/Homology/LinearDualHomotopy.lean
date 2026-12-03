@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.homology.LinearDual
+import Algebra.Homology.LinearDual
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Linear Dual Homotopy -/

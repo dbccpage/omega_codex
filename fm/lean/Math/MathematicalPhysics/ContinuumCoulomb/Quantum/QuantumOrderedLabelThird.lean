@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelSubdivision
 
 namespace OAI
 

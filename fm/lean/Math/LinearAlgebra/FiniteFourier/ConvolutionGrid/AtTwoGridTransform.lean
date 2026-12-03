@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridProduct
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeAxis
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridProduct
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeAxis
 
 /-! # Prime-grid multiplication in the integral deformation
 

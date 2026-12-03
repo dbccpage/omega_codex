@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomTwist
-import number_theory.padic_hodge.integral_comparison.SchemeInternalHom
-import number_theory.padic_hodge.integral_comparison.contravariant.CoproductVanishing
-import number_theory.padic_hodge.integral_comparison.projective_resolution.Vanishing
-import algebraic_geometry.sheaf_cohomology.projective.LaurentDimensions
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomTwist
+import NumberTheory.PadicHodge.IntegralComparison.SchemeInternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.CoproductVanishing
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.Vanishing
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentDimensions
 
 /-! # Internal Hom Vanishing -/
 

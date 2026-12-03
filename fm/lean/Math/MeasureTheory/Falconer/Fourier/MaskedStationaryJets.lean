@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.QuadraticBudget
-import measure_theory.falconer.fourier.LocalStationaryJets
+import MeasureTheory.Falconer.Estimates.QuadraticBudget
+import MeasureTheory.Falconer.Fourier.LocalStationaryJets
 
 namespace OAI
 

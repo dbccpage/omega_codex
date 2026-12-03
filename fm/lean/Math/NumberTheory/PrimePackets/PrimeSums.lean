@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.MangoldtBounds
-import number_theory.prime_packets.PrimeFactors
+import NumberTheory.PrimePackets.MangoldtBounds
+import NumberTheory.PrimePackets.PrimeFactors
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Schwartz
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Schwartz
 
 /-! # Adjoint -/
 

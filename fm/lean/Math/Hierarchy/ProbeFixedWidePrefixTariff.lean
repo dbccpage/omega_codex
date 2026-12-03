@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePrefixProgram
-import hierarchy.ProtocolRAMPaidWidthReprice
-import hierarchy.ProtocolRAMCalendarPrefixPages
+import Hierarchy.ProbeFixedWidePrefixProgram
+import Hierarchy.ProtocolRAMPaidWidthReprice
+import Hierarchy.ProtocolRAMCalendarPrefixPages
 
 namespace OAI
 /-! # Price all authentic dated reports by reiterating the original width and reserve bills -/

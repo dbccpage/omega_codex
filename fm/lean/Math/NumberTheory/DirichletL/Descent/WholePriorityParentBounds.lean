@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.WholePriorityMass
+import NumberTheory.DirichletL.Descent.WholePriorityMass
 
 namespace OAI
 

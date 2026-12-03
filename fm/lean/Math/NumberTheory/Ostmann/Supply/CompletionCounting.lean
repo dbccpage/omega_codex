@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.CompletionArithmetic
+import NumberTheory.Ostmann.Supply.CompletionArithmetic
 
 namespace OAI
 

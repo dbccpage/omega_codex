@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.DilatedCoreDensity
+import MathematicalPhysics.Boltzmann.Branching.DilatedCoreDensity
 
 namespace OAI
 

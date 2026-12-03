@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RoughResidueHarmonic
-import number_theory.joint_dickman.arithmetic.PrimeProductIntervalLaw
+import NumberTheory.JointDickman.Arithmetic.RoughResidueHarmonic
+import NumberTheory.JointDickman.Arithmetic.PrimeProductIntervalLaw
 
 namespace OAI
 

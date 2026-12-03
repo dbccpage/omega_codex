@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorAlignRows
-import computability.near_square_root.ScheduleGeneratorPipelineRows
-import computability.near_square_root.ScheduleGeneratorPhase
-import computability.near_square_root.CommonAlphabetIOPipelineSource
+import Computability.NearSquareRoot.ScheduleGeneratorAlignRows
+import Computability.NearSquareRoot.ScheduleGeneratorPipelineRows
+import Computability.NearSquareRoot.ScheduleGeneratorPhase
+import Computability.NearSquareRoot.CommonAlphabetIOPipelineSource
 
 /-! # Uniform ROM generation for a machine with physical public input and output -/
 

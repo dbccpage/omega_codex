@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentPriorResetArchive
-import hierarchy.DescentPhysicalResetDate
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentPriorResetArchive
+import Hierarchy.DescentPhysicalResetDate
 
 namespace OAI
 /-! A numerical final emitter using the actually published primitive and stage-venue banks. -/

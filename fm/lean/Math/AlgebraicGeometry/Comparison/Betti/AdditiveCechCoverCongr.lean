@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 
 /-! # Additive Cech Cover Congr -/
 

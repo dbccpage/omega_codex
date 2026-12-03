@@ -1,6 +1,6 @@
-import probability.sle.gauge.SerpentineActualRadius
-import probability.sle.gauge.SerpentineActualAngleReflection
-import probability.sle.gauge.ExtendedExperimentStop
+import Probability.SLE.Gauge.SerpentineActualRadius
+import Probability.SLE.Gauge.SerpentineActualAngleReflection
+import Probability.SLE.Gauge.ExtendedExperimentStop
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ShortSlopeL1
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeL1
 
 namespace OAI
 

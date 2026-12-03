@@ -1,5 +1,5 @@
-import computability.depth_three.AlgebraQuotient
-import computability.depth_three.InterpolationSigns
+import Computability.DepthThree.AlgebraQuotient
+import Computability.DepthThree.InterpolationSigns
 
 namespace OAI
 

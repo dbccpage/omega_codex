@@ -1,4 +1,4 @@
-import hierarchy.DescentResetParentOriginHosts
+import Hierarchy.DescentResetParentOriginHosts
 
 namespace OAI
 /-! # One genuine dyadic high coordinate for all installed roots at a receiver -/

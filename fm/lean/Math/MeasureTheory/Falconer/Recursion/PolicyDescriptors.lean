@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PolicyInteriorInterval
+import MeasureTheory.Falconer.Recursion.PolicyInteriorInterval
 import Mathlib.Data.Finset.Prod
 import Mathlib.Data.Finset.Union
 

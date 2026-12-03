@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicObservedWordRoom
-import hierarchy.DescentDatedScheduleRoom
-import hierarchy.DescentChronologicalCapacity
+import Hierarchy.DescentPublicObservedWordRoom
+import Hierarchy.DescentDatedScheduleRoom
+import Hierarchy.DescentChronologicalCapacity
 
 namespace OAI
 /-! # Sufficient word width for the raw host/group/block key and true core count -/

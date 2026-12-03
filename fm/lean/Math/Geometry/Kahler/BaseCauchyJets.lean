@@ -1,4 +1,4 @@
-import geometry.kahler.BaseLogTests
+import Geometry.Kahler.BaseLogTests
 
 namespace OAI
 

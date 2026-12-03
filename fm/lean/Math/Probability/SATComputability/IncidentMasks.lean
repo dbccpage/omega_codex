@@ -1,4 +1,4 @@
-import probability.sat_computability.ObstructionMoment
+import Probability.SATComputability.ObstructionMoment
 
 namespace OAI
 

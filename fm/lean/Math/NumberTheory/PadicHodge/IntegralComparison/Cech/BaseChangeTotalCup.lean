@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.ProductBaseChangeCup
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
-import number_theory.padic_hodge.integral_comparison.presheaf.CohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ProductBaseChangeCup
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CohomologyProduct
 
 /-! # Base Change Total Cup -/
 

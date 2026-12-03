@@ -1,4 +1,4 @@
-import probability.fk_maps.MarkedBounds
+import Probability.FKMaps.MarkedBounds
 
 namespace OAI
 

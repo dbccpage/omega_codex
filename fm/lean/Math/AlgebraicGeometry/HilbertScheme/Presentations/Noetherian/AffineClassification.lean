@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.AffineParameterCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.AffineParameterCoordinates
 
 /-! # Affine Classification -/
 

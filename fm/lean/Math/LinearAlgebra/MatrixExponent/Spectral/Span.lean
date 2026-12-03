@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.spectral.Place
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Spectral.Place
 
 /-!
 # Ordinary linear combinations and bipartite decompositions

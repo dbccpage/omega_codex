@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.criticality.AutDisplacement
-import probability.critical_percolation.graph_geometry.UniformGeometry
-import probability.critical_percolation.product_measure.BernoulliErgodicity
+import Probability.CriticalPercolation.Criticality.AutDisplacement
+import Probability.CriticalPercolation.GraphGeometry.UniformGeometry
+import Probability.CriticalPercolation.ProductMeasure.BernoulliErgodicity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.exploration.ClosedPivotWeight
+import Probability.CriticalPercolation.Exploration.ClosedPivotWeight
 
 namespace OAI
 

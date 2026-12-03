@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateCoveredFamilySuccessor
-import combinatorics.progressions.estimates.NativeMarkedFreezingPhysicalData
-import combinatorics.progressions.sampling.FrozenMarkedRightOrbitGrid
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateCoveredFamilySuccessor
+import Combinatorics.Progressions.Estimates.NativeMarkedFreezingPhysicalData
+import Combinatorics.Progressions.Sampling.FrozenMarkedRightOrbitGrid
 
 namespace OAI
 

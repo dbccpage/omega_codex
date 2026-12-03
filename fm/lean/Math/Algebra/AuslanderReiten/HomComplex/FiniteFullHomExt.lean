@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.hom_complex.FiniteFullHomZero
-import algebra.auslander_reiten.hom_complex.PositiveFullHomProducts
-import algebra.auslander_reiten.hom_complex.FullHomDegreeProducts
-import algebra.auslander_reiten.ext.ExtIsoCongr
+import Algebra.AuslanderReiten.HomComplex.FiniteFullHomZero
+import Algebra.AuslanderReiten.HomComplex.PositiveFullHomProducts
+import Algebra.AuslanderReiten.HomComplex.FullHomDegreeProducts
+import Algebra.AuslanderReiten.Ext.ExtIsoCongr
 
 namespace OAI
 

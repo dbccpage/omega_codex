@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ContinuousPresentedPeriods
-import arithmetic_geometry.descent.cm_variety.MarkedActions
+import ArithmeticGeometry.Descent.CMVariety.ContinuousPresentedPeriods
+import ArithmeticGeometry.Descent.CMVariety.MarkedActions
 import Mathlib.Analysis.Calculus.FDeriv.Pi
 
 /-! # Continuous Presented Periods -/

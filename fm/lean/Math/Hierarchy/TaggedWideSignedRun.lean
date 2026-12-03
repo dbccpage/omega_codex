@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFundedBranchReceipt
-import hierarchy.TaggedWideCalendarRejected
-import hierarchy.TaggedWideHostAdmission
+import Hierarchy.TaggedWideFundedBranchReceipt
+import Hierarchy.TaggedWideCalendarRejected
+import Hierarchy.TaggedWideHostAdmission
 
 namespace OAI
 /-! # Native selected returns assemble the actual signed-site machine run -/

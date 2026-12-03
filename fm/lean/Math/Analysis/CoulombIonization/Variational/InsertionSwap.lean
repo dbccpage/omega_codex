@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.Spatial
-import analysis.coulomb_ionization.variational.SumPairsHalf
-import analysis.coulomb_ionization.variational.TensorLp
-import analysis.coulomb_ionization.form_domain.SumForm
+import Analysis.CoulombIonization.Variational.Spatial
+import Analysis.CoulombIonization.Variational.SumPairsHalf
+import Analysis.CoulombIonization.Variational.TensorLp
+import Analysis.CoulombIonization.FormDomain.SumForm
 
 namespace OAI
 

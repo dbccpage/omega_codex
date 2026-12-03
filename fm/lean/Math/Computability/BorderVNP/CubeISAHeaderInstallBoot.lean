@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISAHeaderInstallExtension
-import computability.border_vnp.CubeISAHeaderInstallModel
-import computability.border_vnp.CubeISAOwnedPacketCount
-import computability.border_vnp.CubeISAOwnedPacketRank
+import Computability.BorderVNP.CubeISAHeaderInstallExtension
+import Computability.BorderVNP.CubeISAHeaderInstallModel
+import Computability.BorderVNP.CubeISAOwnedPacketCount
+import Computability.BorderVNP.CubeISAOwnedPacketRank
 
 /-! # Physical cube-header inputs at the end of the booted geometry allocation -/
 

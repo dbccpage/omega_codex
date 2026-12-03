@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FrozenTranslationGerms
+import Geometry.SurfaceImmersion.Geometry.FrozenTranslationGerms
 
 namespace OAI
 

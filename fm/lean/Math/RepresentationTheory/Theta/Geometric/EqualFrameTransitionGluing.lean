@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.UnitGluing
-import representation_theory.theta.geometric.OpenFrameScalars
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.UnitGluing
+import RepresentationTheory.Theta.Geometric.OpenFrameScalars
 
 /-! # Equal Frame Transition Gluing -/
 

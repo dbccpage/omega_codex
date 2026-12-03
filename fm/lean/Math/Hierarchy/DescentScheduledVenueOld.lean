@@ -1,9 +1,9 @@
-import hierarchy.DescentScheduledPaddedPages
-import hierarchy.DescentScheduledArchiveFormat
-import hierarchy.DescentRegisteredResetStep
-import hierarchy.DescentArchivePadInputs
-import hierarchy.DescentResetPriorFieldCases
-import hierarchy.DescentResetOperandMovedSources
+import Hierarchy.DescentScheduledPaddedPages
+import Hierarchy.DescentScheduledArchiveFormat
+import Hierarchy.DescentRegisteredResetStep
+import Hierarchy.DescentArchivePadInputs
+import Hierarchy.DescentResetPriorFieldCases
+import Hierarchy.DescentResetOperandMovedSources
 
 namespace OAI
 /-! # The original archive supplies every retained input of the scheduled venue movement -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPalettePosted
-import hierarchy.DescentOperandLaneRead
+import Hierarchy.DescentOrdinaryPalettePosted
+import Hierarchy.DescentOperandLaneRead
 
 namespace OAI
 /-! Physical two-level digit extraction at a real or padded node of the immutable ordinary primitive archive. -/

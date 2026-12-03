@@ -1,4 +1,4 @@
-import number_theory.power_free.HilbertGrowth
+import NumberTheory.PowerFree.HilbertGrowth
 
 namespace OAI
 

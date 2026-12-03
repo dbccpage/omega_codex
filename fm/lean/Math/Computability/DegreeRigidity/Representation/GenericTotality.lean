@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.ProgramContinuity
-import computability.degree_rigidity.representation.GenericTruth
+import Computability.DegreeRigidity.Effective.ProgramContinuity
+import Computability.DegreeRigidity.Representation.GenericTruth
 
 namespace OAI
 

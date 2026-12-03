@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionReferencePoint
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierPicardBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionReferencePoint
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierPicardBaseChange
 
 /-! # Torsion Weil Base Change -/
 

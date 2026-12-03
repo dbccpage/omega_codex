@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.FilteredSections
-import algebraic_geometry.sheaf_cohomology.projective.FilteredHilbertDimension
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredSections
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredHilbertDimension
 
 /-! # Hilbert Dimension -/
 

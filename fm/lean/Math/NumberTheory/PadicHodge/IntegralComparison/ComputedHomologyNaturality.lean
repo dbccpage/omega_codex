@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CokernelKernelHomology
-import number_theory.padic_hodge.integral_comparison.ChainZeroCokernel
+import NumberTheory.PadicHodge.IntegralComparison.CokernelKernelHomology
+import NumberTheory.PadicHodge.IntegralComparison.ChainZeroCokernel
 
 /-! # Computed Homology Naturality -/
 

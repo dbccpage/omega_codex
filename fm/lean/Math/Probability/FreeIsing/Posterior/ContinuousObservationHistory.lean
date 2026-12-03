@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.CopyFiltration
-import probability.free_ising.stochastic.WienerSampler
+import Probability.FreeIsing.Conditioning.CopyFiltration
+import Probability.FreeIsing.Stochastic.WienerSampler
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.UpperRootFutureFibers
-import number_theory.duke_prime_degree.geometry.RootPrefixBasedMeasure
-import number_theory.duke_prime_degree.geometry.RootPrefixRestrictions
+import NumberTheory.DukePrimeDegree.Entropy.UpperRootFutureFibers
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixBasedMeasure
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixRestrictions
 
 namespace OAI
 

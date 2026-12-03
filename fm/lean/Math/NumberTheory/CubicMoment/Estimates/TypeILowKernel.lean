@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeILowNegligible
-import number_theory.cubic_moment.estimates.BilinearKernelIdentity
+import NumberTheory.CubicMoment.Estimates.TypeILowNegligible
+import NumberTheory.CubicMoment.Estimates.BilinearKernelIdentity
 
 namespace OAI
 

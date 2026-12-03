@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapArgumentWriter
-import computability.vpvnp.PairSimulationMapCallSetup
+import Computability.VPVNP.PairSimulationMapArgumentWriter
+import Computability.VPVNP.PairSimulationMapCallSetup
 
 /-!
 # Reading a published private descriptor as the input of a grouped map

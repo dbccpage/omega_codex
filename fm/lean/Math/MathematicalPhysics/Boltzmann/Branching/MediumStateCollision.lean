@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.PerturbedFiniteBlock
-import mathematical_physics.boltzmann.branching.ReferenceHistoryMoments
-import mathematical_physics.boltzmann.jets.GeometricPositiveCompact
+import MathematicalPhysics.Boltzmann.Branching.PerturbedFiniteBlock
+import MathematicalPhysics.Boltzmann.Branching.ReferenceHistoryMoments
+import MathematicalPhysics.Boltzmann.Jets.GeometricPositiveCompact
 
 namespace OAI
 

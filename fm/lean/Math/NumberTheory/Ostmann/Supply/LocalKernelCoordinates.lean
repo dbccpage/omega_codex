@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.BivariateTruncation
-import number_theory.ostmann.supply.LocalBlockConstant
-import number_theory.ostmann.supply.LocalKernelOperator
+import NumberTheory.Ostmann.Supply.BivariateTruncation
+import NumberTheory.Ostmann.Supply.LocalBlockConstant
+import NumberTheory.Ostmann.Supply.LocalKernelOperator
 
 namespace OAI
 

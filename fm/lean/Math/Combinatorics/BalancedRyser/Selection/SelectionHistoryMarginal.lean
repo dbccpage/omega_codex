@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionHistoryInvariant
+import Combinatorics.BalancedRyser.Selection.SelectionHistoryInvariant
 
 namespace OAI
 

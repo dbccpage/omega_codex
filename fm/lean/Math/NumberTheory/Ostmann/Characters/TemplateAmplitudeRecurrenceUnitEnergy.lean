@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitExpectation
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitExpectation
 
 namespace OAI
 

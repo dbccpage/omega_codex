@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.ComponentFactor
-import algebraic_geometry.intersection_theory.projection_formula.CurveSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.ComponentFactor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveSupports
 
 /-! # Curve Fiber Cycle -/
 

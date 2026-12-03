@@ -1,6 +1,6 @@
-import analysis.brenier.CompactMeasure
-import analysis.brenier.Conjugacy
-import analysis.brenier.Optimality
+import Analysis.Brenier.CompactMeasure
+import Analysis.Brenier.Conjugacy
+import Analysis.Brenier.Optimality
 
 namespace OAI
 

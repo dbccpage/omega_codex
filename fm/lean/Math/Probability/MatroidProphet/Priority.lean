@@ -1,6 +1,6 @@
-import probability.matroid_prophet.maximum.Basic
-import probability.matroid_prophet.GreedyOptimal
-import probability.matroid_prophet.algorithm.Rule
+import Probability.MatroidProphet.Maximum.Basic
+import Probability.MatroidProphet.GreedyOptimal
+import Probability.MatroidProphet.Algorithm.Rule
 
 namespace OAI
 

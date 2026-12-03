@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.coordinates.ExteriorCenterNets
-import geometry.isometric_immersion.coordinates.OrientationNet
+import Geometry.IsometricImmersion.Coordinates.ExteriorCenterNets
+import Geometry.IsometricImmersion.Coordinates.OrientationNet
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

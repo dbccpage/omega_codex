@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.StrongWeakPartialLimit
-import analysis.circle_domains.sobolev.MollificationEnergy
+import Analysis.CircleDomains.Sobolev.StrongWeakPartialLimit
+import Analysis.CircleDomains.Sobolev.MollificationEnergy
 
 namespace OAI
 

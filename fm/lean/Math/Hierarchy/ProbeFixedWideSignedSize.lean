@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSignedOutput
-import hierarchy.TaggedWideTerminalTariff
-import hierarchy.TaggedWireRoleRoomGrowth
+import Hierarchy.ProbeFixedWideSignedOutput
+import Hierarchy.TaggedWideTerminalTariff
+import Hierarchy.TaggedWireRoleRoomGrowth
 
 namespace OAI
 /-! # Charging the entire finite signed input to the native paid-width program -/

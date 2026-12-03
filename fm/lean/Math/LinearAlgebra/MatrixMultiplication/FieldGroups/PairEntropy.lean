@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_groups.PairWindows
-import linear_algebra.matrix_multiplication.joint_extraction.ConditionalCountEntropy
+import LinearAlgebra.MatrixMultiplication.FieldGroups.PairWindows
+import LinearAlgebra.MatrixMultiplication.JointExtraction.ConditionalCountEntropy
 
 namespace OAI
 

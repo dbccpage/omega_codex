@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArrayFamily
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayFamily
 
 namespace OAI
 

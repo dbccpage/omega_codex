@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.ShortExactConnecting
-import algebra.auslander_reiten.cocycles.RawCocycleProducts
+import Algebra.AuslanderReiten.Homology.ShortExactConnecting
+import Algebra.AuslanderReiten.Cocycles.RawCocycleProducts
 
 namespace OAI
 

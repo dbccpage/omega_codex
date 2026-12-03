@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.scalar.SuffixPartitionSusceptibility
-import probability.sk_barriers.replicas.TripleTimeBlocks
-import probability.sk_barriers.replicas.TripleTimeAnalytic
-import probability.sk_barriers.replicas.TripleQuadraticPressure
+import Probability.SKBarriers.Scalar.SuffixPartitionSusceptibility
+import Probability.SKBarriers.Replicas.TripleTimeBlocks
+import Probability.SKBarriers.Replicas.TripleTimeAnalytic
+import Probability.SKBarriers.Replicas.TripleQuadraticPressure
 
 namespace OAI
 

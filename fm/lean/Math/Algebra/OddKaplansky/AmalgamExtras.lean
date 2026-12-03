@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.PrescribedInverse
+import Algebra.OddKaplansky.PrescribedInverse
 
 namespace OAI
 

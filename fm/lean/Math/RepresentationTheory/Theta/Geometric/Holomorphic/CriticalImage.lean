@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CompactAnalyticImage
-import representation_theory.theta.geometric.holomorphic.Jacobian
+import RepresentationTheory.Theta.Geometric.CompactAnalyticImage
+import RepresentationTheory.Theta.Geometric.Holomorphic.Jacobian
 
 /-! # Critical Image -/
 

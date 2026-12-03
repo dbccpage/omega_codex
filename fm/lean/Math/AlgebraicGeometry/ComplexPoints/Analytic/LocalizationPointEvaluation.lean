@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.Affine
-import algebraic_geometry.foundations.scheme.LocalizationComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.Affine
+import AlgebraicGeometry.Foundations.Scheme.LocalizationComplexPoints
 import Mathlib.Topology.Algebra.GroupWithZero
 
 /-! # Localization Point Evaluation -/

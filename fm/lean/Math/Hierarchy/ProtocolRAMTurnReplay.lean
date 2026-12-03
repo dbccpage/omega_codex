@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Sparse native replay into a zero-initialized paid gate shelf -/

@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.ErrorRates
+import Probability.TraceReconstruction.ErrorRates
 
 namespace OAI
 

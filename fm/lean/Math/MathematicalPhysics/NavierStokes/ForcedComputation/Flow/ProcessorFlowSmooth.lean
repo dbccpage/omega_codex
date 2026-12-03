@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CompactDetectorMain
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarVariationDischarge
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCoefficientBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CompactDetectorMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarVariationDischarge
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCoefficientBounds
 import Mathlib.Algebra.Field.Periodic
 
 namespace OAI

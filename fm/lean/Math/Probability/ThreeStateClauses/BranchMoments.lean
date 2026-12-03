@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state_clauses.PosteriorLaw
+import Probability.ThreeStateClauses.PosteriorLaw
 
 namespace OAI
 

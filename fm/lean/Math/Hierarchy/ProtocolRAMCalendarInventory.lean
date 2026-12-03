@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarSegments
-import hierarchy.ProbeOuterAccount
+import Hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.ProbeOuterAccount
 
 namespace OAI
 /-! # Temporal views of the physical inventory and its signed posting archive -/

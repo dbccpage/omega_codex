@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.BranchFiniteEnding
-import analysis.conductivity.fourier.SpectralAffineCovector
-import analysis.conductivity.fourier.SpectralTerminalIntegral
+import Analysis.Conductivity.Branching.BranchFiniteEnding
+import Analysis.Conductivity.Fourier.SpectralAffineCovector
+import Analysis.Conductivity.Fourier.SpectralTerminalIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryFinalChart
+import Hierarchy.DescentOrdinaryFinalChart
 
 namespace OAI
 /-! # Width of the seven physical books returned by an ordinary date -/

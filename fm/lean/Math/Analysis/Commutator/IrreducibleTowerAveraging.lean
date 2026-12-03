@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.NormalRelativeCommutant
-import analysis.commutator.MatrixExpectationNested
+import Analysis.Commutator.NormalRelativeCommutant
+import Analysis.Commutator.MatrixExpectationNested
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.CupDimensions
-import algebraic_topology.kunneth.CanonicalCohomology
+import AlgebraicGeometry.AbelianVariety.CupDimensions
+import AlgebraicTopology.Kunneth.CanonicalCohomology
 
 /-! # Product Spanning -/
 

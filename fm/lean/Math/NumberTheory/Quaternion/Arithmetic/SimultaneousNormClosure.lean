@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.RationalNormCurveValues
-import number_theory.quaternion.arithmetic.LocalGaloisNormCurve
-import number_theory.quaternion.arithmetic.DenseParameterClosure
+import NumberTheory.Quaternion.Arithmetic.RationalNormCurveValues
+import NumberTheory.Quaternion.Arithmetic.LocalGaloisNormCurve
+import NumberTheory.Quaternion.Arithmetic.DenseParameterClosure
 
 /-! # Simultaneous Norm Closure -/
 

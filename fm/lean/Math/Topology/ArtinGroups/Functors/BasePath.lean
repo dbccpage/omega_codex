@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.PathImage
-import topology.artin_groups.functors.PathMarked
+import Topology.ArtinGroups.Functors.PathImage
+import Topology.ArtinGroups.Functors.PathMarked
 
 namespace OAI
 

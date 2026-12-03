@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryKernelImages
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryKernelImages
 
 /-! # Image Membership -/
 

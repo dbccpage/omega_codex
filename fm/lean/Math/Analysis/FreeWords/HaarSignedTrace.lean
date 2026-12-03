@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.HaarSignedWords
+import Analysis.FreeWords.HaarSignedWords
 
 namespace OAI
 

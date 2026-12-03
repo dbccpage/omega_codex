@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshMotif
-import three_flat.diagonal.CommonMotifGrid
-import three_flat.diagonal.MotifChosenEnergy
+import ThreeFlat.Diagonal.RefreshMotif
+import ThreeFlat.Diagonal.CommonMotifGrid
+import ThreeFlat.Diagonal.MotifChosenEnergy
 
 namespace OAI
 /-! # One numbered refresh table for each fixed temporary degree -/

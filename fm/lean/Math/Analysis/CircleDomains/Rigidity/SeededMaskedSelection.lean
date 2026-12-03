@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.OrderedMaskedSelection
-import analysis.circle_domains.topology.GreedyOpenSelection
-import analysis.circle_domains.topology.MapDiskExclusion
+import Analysis.CircleDomains.Rigidity.OrderedMaskedSelection
+import Analysis.CircleDomains.Topology.GreedyOpenSelection
+import Analysis.CircleDomains.Topology.MapDiskExclusion
 
 namespace OAI
 

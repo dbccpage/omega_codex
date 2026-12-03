@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.domains.Definitions
-import geometry.weak_mtw.geodesics.CompactGeodesic
+import Geometry.WeakMTW.Domains.Definitions
+import Geometry.WeakMTW.Geodesics.CompactGeodesic
 
 namespace OAI
 

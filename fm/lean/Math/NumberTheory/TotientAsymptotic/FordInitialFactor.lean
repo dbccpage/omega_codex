@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FordBandWitness
-import number_theory.totient_asymptotic.BandStateMass
-import number_theory.totient_asymptotic.InitialRoughEncoding
+import NumberTheory.TotientAsymptotic.FordBandWitness
+import NumberTheory.TotientAsymptotic.BandStateMass
+import NumberTheory.TotientAsymptotic.InitialRoughEncoding
 
 namespace OAI
 

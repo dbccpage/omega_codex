@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.DualEquivalence
-import representation_theory.foulkes_howe.PlethysmDual
+import RepresentationTheory.FoulkesHowe.DualEquivalence
+import RepresentationTheory.FoulkesHowe.PlethysmDual
 
 namespace OAI
 

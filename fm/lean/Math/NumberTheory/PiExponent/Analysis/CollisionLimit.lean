@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.analysis.FiniteDeterminantCollision
+import NumberTheory.PiExponent.Analysis.FiniteDeterminantCollision
 
 namespace OAI
 

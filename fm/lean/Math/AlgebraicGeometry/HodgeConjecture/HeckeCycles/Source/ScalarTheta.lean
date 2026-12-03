@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarDeterminant
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ThetaVector
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarDeterminant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ThetaVector
 
 /-! # Scalar Theta -/
 

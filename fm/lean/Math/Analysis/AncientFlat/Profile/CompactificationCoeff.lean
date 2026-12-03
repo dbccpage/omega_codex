@@ -1,4 +1,4 @@
-import analysis.ancient_flat.geometry.AnnularCompactHolder
+import Analysis.AncientFlat.Geometry.AnnularCompactHolder
 
 namespace OAI
 noncomputable section

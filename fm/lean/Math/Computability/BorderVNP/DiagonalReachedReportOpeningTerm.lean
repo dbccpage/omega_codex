@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenControlReportAllocation
+import Computability.BorderVNP.DiagonalFrozenControlReportAllocation
 
 /-! # Reading the actual opening and seed before a signed report -/
 

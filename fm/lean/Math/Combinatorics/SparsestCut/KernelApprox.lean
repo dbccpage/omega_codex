@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.PositiveKernels
+import Combinatorics.SparsestCut.PositiveKernels
 
 namespace OAI
 

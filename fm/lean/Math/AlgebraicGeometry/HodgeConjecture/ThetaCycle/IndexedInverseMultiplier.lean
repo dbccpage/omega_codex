@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IndexedCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.InverseSiegelAction
-import representation_theory.theta.adelic.ContinuousSquareRoot
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IndexedCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.InverseSiegelAction
+import RepresentationTheory.Theta.Adelic.ContinuousSquareRoot
 
 /-! # Indexed Inverse Multiplier -/
 

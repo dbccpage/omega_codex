@@ -1,4 +1,4 @@
-import probability.sat_computability.CandidateSurvival
+import Probability.SATComputability.CandidateSurvival
 
 namespace OAI
 

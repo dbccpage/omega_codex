@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedHistoryHostTables
-import computability.border_vnp.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalSelectedHistoryHostTables
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
 
 /-! # Reading the host tables on the selected frame's own wire layout -/
 

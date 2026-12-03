@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.InverseStationaryWeighted
-import measure_theory.falconer.angular.InverseStationaryTriangle
+import MeasureTheory.Falconer.Angular.InverseStationaryWeighted
+import MeasureTheory.Falconer.Angular.InverseStationaryTriangle
 
 namespace OAI
 

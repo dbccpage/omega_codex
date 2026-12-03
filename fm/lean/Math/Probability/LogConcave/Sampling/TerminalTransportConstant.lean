@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.MeanMaterialL2
-import probability.log_concave.analysis.PoincareVectorVariance
+import Probability.LogConcave.Sampling.MeanMaterialL2
+import Probability.LogConcave.Analysis.PoincareVectorVariance
 
 namespace OAI
 

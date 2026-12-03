@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ReindexedCubeDomain
+import Combinatorics.Progressions.Estimates.ReindexedCubeDomain
 
 namespace OAI
 

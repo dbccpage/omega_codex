@@ -1,5 +1,5 @@
-import combinatorics.spherical_ramsey.Coloring
-import combinatorics.spherical_ramsey.EnergyIdentity
+import Combinatorics.SphericalRamsey.Coloring
+import Combinatorics.SphericalRamsey.EnergyIdentity
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.character_criterion.CubeCalculus
+import Analysis.CharacterCriterion.CubeCalculus
 
 namespace OAI
 

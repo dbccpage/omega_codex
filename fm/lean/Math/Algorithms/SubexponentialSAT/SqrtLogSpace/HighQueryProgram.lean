@@ -1,12 +1,12 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryExecution
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryLocalBounds
-import algorithms.subexponential_sat.sqrt_log_space.HighBranchSpace
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamProgram
-import algorithms.subexponential_sat.sqrt_log_space.HighMarkedFrontend
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryPreparation
-import algorithms.subexponential_sat.sqrt_log_space.QuerySelectorFrames
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendReplay
-import algorithms.subexponential_sat.sqrt_log.LeafProgramOuterCarriedMono
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryLocalBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighBranchSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighMarkedFrontend
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryPreparation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QuerySelectorFrames
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendReplay
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramOuterCarriedMono
 
 /-! Fixed finite syntax for both marked and final accepted queries. The only
 program parameter is the fixed clause width. Every mark regenerates its own

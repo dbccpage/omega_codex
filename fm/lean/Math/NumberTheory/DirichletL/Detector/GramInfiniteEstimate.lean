@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramSourceEstimate
+import NumberTheory.DirichletL.Detector.GramSourceEstimate
 
 namespace OAI
 

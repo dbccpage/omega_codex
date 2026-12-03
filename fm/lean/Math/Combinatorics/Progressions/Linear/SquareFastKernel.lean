@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SquareSymbolRelative
+import Combinatorics.Progressions.Estimates.SquareSymbolRelative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicEigenL2
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicBounded
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicEigenL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicBounded
 
 namespace OAI
 

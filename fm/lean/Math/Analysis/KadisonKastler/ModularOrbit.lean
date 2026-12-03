@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularRootCommutation
-import analysis.kadison_kastler.RegularCoreIntersection
-import analysis.kadison_kastler.StripAverageMembership
+import Analysis.KadisonKastler.ModularRootCommutation
+import Analysis.KadisonKastler.RegularCoreIntersection
+import Analysis.KadisonKastler.StripAverageMembership
 
 namespace OAI
 

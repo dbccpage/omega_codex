@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralPasting
-import mathematical_physics.boltzmann.branching.RebuiltHotInitial
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralPasting
+import MathematicalPhysics.Boltzmann.Branching.RebuiltHotInitial
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
 
 namespace OAI
 

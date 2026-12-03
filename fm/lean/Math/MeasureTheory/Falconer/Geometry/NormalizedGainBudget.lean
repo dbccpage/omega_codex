@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProjectionPowerBudget
-import measure_theory.falconer.estimates.SampledRowCardinality
+import MeasureTheory.Falconer.Geometry.ProjectionPowerBudget
+import MeasureTheory.Falconer.Estimates.SampledRowCardinality
 
 namespace OAI
 

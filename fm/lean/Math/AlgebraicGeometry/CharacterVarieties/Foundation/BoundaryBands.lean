@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.SurfaceSurgery
+import AlgebraicGeometry.CharacterVarieties.Foundation.SurfaceSurgery
 import Mathlib.GroupTheory.Perm.List
 
 namespace OAI

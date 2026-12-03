@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PathLimits
+import Analysis.SeparableQuotients.PathLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.DegreeZero
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ProjectiveCoherentSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.DegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ProjectiveCoherentSectionFiniteness
 
 /-! # Zariski Degree Zero Finiteness -/
 

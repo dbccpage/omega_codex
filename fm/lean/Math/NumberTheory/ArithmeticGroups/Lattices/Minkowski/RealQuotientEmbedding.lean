@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.minkowski.RealClosedImage
-import number_theory.arithmetic_groups.lattices.HomCosetEmbedding
-import number_theory.arithmetic_groups.lattices.integral.FrameTopology
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.RealClosedImage
+import NumberTheory.ArithmeticGroups.Lattices.HomCosetEmbedding
+import NumberTheory.ArithmeticGroups.Lattices.Integral.FrameTopology
 
 /-! # Real Quotient Embedding -/
 

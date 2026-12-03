@@ -1,4 +1,4 @@
-import computability.vpvnp.WireTensor
+import Computability.VPVNP.WireTensor
 
 /-!
 # Matrix restrictions of a wire

@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.DefectIBP
-import geometry.convex.general_mahler.EntropyMap
+import Geometry.Convex.GeneralMahler.DefectIBP
+import Geometry.Convex.GeneralMahler.EntropyMap
 
 namespace OAI
 /-! Entropy scalar simplification. -/

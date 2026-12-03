@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.PerronAtOne
-import number_theory.joint_dickman.analysis.SquarefreePerronNormalization
+import NumberTheory.JointDickman.Analysis.PerronAtOne
+import NumberTheory.JointDickman.Analysis.SquarefreePerronNormalization
 
 namespace OAI
 

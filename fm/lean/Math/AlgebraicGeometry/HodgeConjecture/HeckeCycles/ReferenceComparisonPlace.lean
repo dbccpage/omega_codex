@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalEmbedding
-import algebraic_geometry.hodge_conjecture.cm_extraction.ParameterChoices
-import algebraic_geometry.hodge_conjecture.cm_extraction.ClosureSplitting
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QadicModelMap
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalEmbedding
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ParameterChoices
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ClosureSplitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QadicModelMap
 
 /-! # Reference Comparison Place -/
 

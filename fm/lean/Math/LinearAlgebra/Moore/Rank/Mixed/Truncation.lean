@@ -1,5 +1,5 @@
-import linear_algebra.moore.rank.mixed.Growth
-import linear_algebra.moore.rank.mixed.Positive
+import LinearAlgebra.Moore.Rank.Mixed.Growth
+import LinearAlgebra.Moore.Rank.Mixed.Positive
 
 noncomputable section
 namespace OAI.LinearAlgebra.Moore

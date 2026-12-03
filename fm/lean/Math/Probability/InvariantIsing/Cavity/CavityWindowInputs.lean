@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityActualGoodCompression
-import probability.invariant_ising.cavity.CavityActualFactorLimit
+import Probability.InvariantIsing.Cavity.CavityActualGoodCompression
+import Probability.InvariantIsing.Cavity.CavityActualFactorLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalShuffleCoalgebra
+import Combinatorics.Chromatic.Shuffle.GlobalShuffleCoalgebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalNodeBounds
-import computability.vpvnp.PairVertexRootFields
-import computability.vpvnp.PairTerminalPackedPrefix
+import Computability.VPVNP.PairTraversalNodeBounds
+import Computability.VPVNP.PairVertexRootFields
+import Computability.VPVNP.PairTerminalPackedPrefix
 
 /-!
 # Root row of a selected placement tree

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CyclicSqrtGaugeBalance
-import analysis.kadison_kastler.GaugeWindowTransport
-import analysis.kadison_kastler.FrequencyPacketTensor
+import Analysis.KadisonKastler.CyclicSqrtGaugeBalance
+import Analysis.KadisonKastler.GaugeWindowTransport
+import Analysis.KadisonKastler.FrequencyPacketTensor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.GammaSquareDifference
+import Geometry.RCD.Sobolev.GammaSquareDifference
 
 namespace OAI
 

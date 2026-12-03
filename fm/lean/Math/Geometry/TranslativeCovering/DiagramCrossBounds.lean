@@ -1,4 +1,4 @@
-import geometry.translative_covering.MatchingBounds
+import Geometry.TranslativeCovering.MatchingBounds
 
 namespace OAI
 

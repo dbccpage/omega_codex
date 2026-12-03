@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.PrefixVariationNonneg
-import probability.ballisticity.estimates.DirectBridge
+import Probability.Ballisticity.Estimates.PrefixVariationNonneg
+import Probability.Ballisticity.Estimates.DirectBridge
 
 namespace OAI
 

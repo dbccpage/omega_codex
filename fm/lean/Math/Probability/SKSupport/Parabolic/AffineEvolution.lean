@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.parabolic.ForwardRegularity
+import Probability.SKSupport.Parabolic.ForwardRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.FieldNormalization
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Scheme
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.FieldNormalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Scheme
 
 /-! # Normalization -/
 

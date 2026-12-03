@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.LogarithmicDiskLift
-import analysis.circle_domains.selection.LiftedMeanBands
-import analysis.circle_domains.selection.GeometricIndexPeriod
-import analysis.circle_domains.transfer.PeriodicFilling
+import Analysis.CircleDomains.Topology.LogarithmicDiskLift
+import Analysis.CircleDomains.Selection.LiftedMeanBands
+import Analysis.CircleDomains.Selection.GeometricIndexPeriod
+import Analysis.CircleDomains.Transfer.PeriodicFilling
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.Complete
-import computability.integer_multiplication.net.Pulse
+import Computability.IntegerMultiplication.Net.Complete
+import Computability.IntegerMultiplication.Net.Pulse
 
 namespace OAI
 namespace Computability

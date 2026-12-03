@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorStrongCutoffGradient
-import analysis.hodge_theory.decomposition.VectorTestDensity
+import Analysis.HodgeTheory.Decomposition.VectorStrongCutoffGradient
+import Analysis.HodgeTheory.Decomposition.VectorTestDensity
 
 /-! # Vector Nested Cutoffs -/
 

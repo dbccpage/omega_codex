@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSampledMaterialValues
-import hierarchy.DescentDatedOperandNarrowPrefix
-import hierarchy.DescentDatedOperandHeadTransfer
+import Hierarchy.DescentDatedSampledMaterialValues
+import Hierarchy.DescentDatedOperandNarrowPrefix
+import Hierarchy.DescentDatedOperandHeadTransfer
 
 namespace OAI
 /-! # The two narrow source families in the original signed host coordinates -/

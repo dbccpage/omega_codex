@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.ExternalTileVertexPresentation
-import set_theory.partition_principle.geometry.GroundCompressionStarIncidence
+import SetTheory.PartitionPrinciple.Geometry.ExternalTileVertexPresentation
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionStarIncidence
 
 namespace OAI
 

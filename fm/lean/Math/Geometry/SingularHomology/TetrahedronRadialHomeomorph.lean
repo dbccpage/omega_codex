@@ -1,5 +1,5 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.TetrahedronChainInjection
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.TetrahedronChainInjection
 
 namespace OAI
 

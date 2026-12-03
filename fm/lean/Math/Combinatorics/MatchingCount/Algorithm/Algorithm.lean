@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineInitialLaw
-import combinatorics.matching_count.tapes.Input
-import combinatorics.matching_count.sampling.Endpoints2
-import combinatorics.matching_count.machines.OnlineCase
-import combinatorics.matching_count.graphs.OnlineGraphInvariant
+import Combinatorics.MatchingCount.Algorithm.OnlineInitialLaw
+import Combinatorics.MatchingCount.Tapes.Input
+import Combinatorics.MatchingCount.Sampling.Endpoints2
+import Combinatorics.MatchingCount.Machines.OnlineCase
+import Combinatorics.MatchingCount.Graphs.OnlineGraphInvariant
 
 namespace OAI
 

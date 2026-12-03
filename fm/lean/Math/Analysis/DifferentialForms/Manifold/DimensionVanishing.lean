@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.OpenDeRham
-import analysis.differential_forms.manifold.OpenDeRhamX
+import Analysis.DifferentialForms.Manifold.OpenDeRham
+import Analysis.DifferentialForms.Manifold.OpenDeRhamX
 import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-! # Dimension Vanishing -/

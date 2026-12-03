@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELAction
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InfinitesimalLifting
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELAction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InfinitesimalLifting
 
 /-! # Lie Rank -/
 

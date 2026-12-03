@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.RectangleSobolevOne
-import geometry.isometric_immersion.energy.MultiplierIntegral
+import Geometry.IsometricImmersion.Energy.RectangleSobolevOne
+import Geometry.IsometricImmersion.Energy.MultiplierIntegral
 
 namespace OAI
 

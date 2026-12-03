@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.ComputedCountingWords
-import combinatorics.contingency_tables.rooted.RootedZeroLabels
+import Combinatorics.ContingencyTables.Counting.ComputedCountingWords
+import Combinatorics.ContingencyTables.Rooted.RootedZeroLabels
 
 namespace OAI
 

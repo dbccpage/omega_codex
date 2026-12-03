@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachinePaddingRowsLemmas
-import computability.unique_games.pcp.PreprocessingPaddingWords
+import Computability.UniqueGames.Machines.MachinePaddingRowsLemmas
+import Computability.UniqueGames.PCP.PreprocessingPaddingWords
 
 namespace OAI
 

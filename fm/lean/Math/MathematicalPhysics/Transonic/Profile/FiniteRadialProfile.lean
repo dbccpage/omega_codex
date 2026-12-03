@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.profile.GlobalVelocity
+import MathematicalPhysics.Transonic.Profile.GlobalVelocity
 
 namespace OAI
 

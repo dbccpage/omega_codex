@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FairOracle
-import computability.quantum_factoring.RuntimeListPreparation
+import Computability.QuantumFactoring.FairOracle
+import Computability.QuantumFactoring.RuntimeListPreparation
 
 namespace OAI
 

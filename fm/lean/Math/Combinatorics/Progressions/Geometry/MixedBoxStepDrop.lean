@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeMixedReflectionBridge
-import combinatorics.progressions.estimates.QuadraticPairStepDrop
+import Combinatorics.Progressions.Estimates.NativeMixedReflectionBridge
+import Combinatorics.Progressions.Estimates.QuadraticPairStepDrop
 
 namespace OAI
 

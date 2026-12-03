@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SectionNormalPair
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorThomTo
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SectionNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorThomTo
 
 /-! # Divisor Thom Model -/
 

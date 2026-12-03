@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.WeightedEndpointPair
+import NumberTheory.JointDickman.Amplification.WeightedEndpointPair
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.IntegerCuts
+import Analysis.Pureness.Cuntz.IntegerCuts
 
 namespace OAI
 namespace CuntzPureness

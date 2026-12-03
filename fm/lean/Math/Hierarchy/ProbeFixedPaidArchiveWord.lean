@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedBirthFees
-import hierarchy.ProbeFixedCatalystDateFrames
-import hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeFixedBirthFees
+import Hierarchy.ProbeFixedCatalystDateFrames
+import Hierarchy.ProbeFixedFailureWords
 
 namespace OAI
 /-! # Actual width-debit cells of every event at the end of the native calendar -/

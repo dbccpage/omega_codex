@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckPackSequence
+import Computability.BorderVNP.CoverDeckPackSequence
 
 /-! # Numerical invariants of a running physical pack bank -/
 

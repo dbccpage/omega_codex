@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.HaarTwistGenerators
-import analysis.free_words.LaurentSpan
+import Analysis.FreeWords.HaarTwistGenerators
+import Analysis.FreeWords.LaurentSpan
 
 namespace OAI
 

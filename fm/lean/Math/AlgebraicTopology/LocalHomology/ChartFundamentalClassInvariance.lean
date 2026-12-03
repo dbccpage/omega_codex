@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.ComplexClassDifferentiableInvariance
+import AlgebraicTopology.LocalHomology.ComplexClassDifferentiableInvariance
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.Calculus.FDeriv.Comp

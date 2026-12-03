@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryGeometricLieRanks
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryGeometricLieRanks
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
 
 /-! # Ordinary Integral Lie Ranks -/
 

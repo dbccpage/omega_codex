@@ -1,4 +1,4 @@
-import analysis.markov_type.RenormingBasic
+import Analysis.MarkovType.RenormingBasic
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 import Mathlib.Topology.Algebra.Module.Equiv
 import Mathlib.Topology.UniformSpace.Equiv

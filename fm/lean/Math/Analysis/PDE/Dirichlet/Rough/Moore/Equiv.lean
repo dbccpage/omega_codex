@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.moore.Inverse
+import Analysis.PDE.Dirichlet.Rough.Moore.Inverse
 
 open Set Module Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

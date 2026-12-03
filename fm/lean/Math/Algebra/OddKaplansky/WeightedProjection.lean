@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.AdmissibleCount
+import Algebra.OddKaplansky.AdmissibleCount
 
 namespace OAI
 

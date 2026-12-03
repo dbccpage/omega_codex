@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryPortLayout
-import three_flat.ram.HistoryJoinScan
+import ThreeFlat.Diagonal.HistoryPortLayout
+import ThreeFlat.RAM.HistoryJoinScan
 
 namespace OAI
 /-! # Actual affine source maps for inherited and freshly private bits -/

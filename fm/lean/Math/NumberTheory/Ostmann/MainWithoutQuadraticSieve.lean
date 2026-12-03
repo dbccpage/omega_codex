@@ -1,5 +1,5 @@
-import number_theory.ostmann.MainWithoutSiegel
-import number_theory.ostmann.quadratic.QuadraticSieveProof
+import NumberTheory.Ostmann.MainWithoutSiegel
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveProof
 
 namespace OAI
 

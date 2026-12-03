@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PositiveIsometryPullback
+import Analysis.KadisonKastler.PositiveIsometryPullback
 
 namespace OAI
 

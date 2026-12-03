@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ComponentInclusion
-import topology.coarse_assembly.DiagonalSpatialFamily
-import topology.coarse_assembly.IsometricExtension
+import Topology.CoarseAssembly.ComponentInclusion
+import Topology.CoarseAssembly.DiagonalSpatialFamily
+import Topology.CoarseAssembly.IsometricExtension
 
 namespace OAI
 

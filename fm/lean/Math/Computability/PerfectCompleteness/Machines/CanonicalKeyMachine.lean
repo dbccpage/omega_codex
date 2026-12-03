@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Fin
-import computability.perfect_completeness.machines.FiniteBlockMachineLemmas
-import computability.perfect_completeness.machines.KeyMetadataMachine
-import computability.unique_games.machines.MachineCompositionLemmas
+import Computability.PerfectCompleteness.Machines.FiniteBlockMachineLemmas
+import Computability.PerfectCompleteness.Machines.KeyMetadataMachine
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
 
 namespace OAI
 

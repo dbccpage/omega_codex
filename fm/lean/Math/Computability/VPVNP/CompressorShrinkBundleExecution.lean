@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkBundleAbsolute
-import computability.vpvnp.CompressorShrinkBundleFrame
-import computability.vpvnp.CompressorShrinkBundleWalk
+import Computability.VPVNP.CompressorShrinkBundleAbsolute
+import Computability.VPVNP.CompressorShrinkBundleFrame
+import Computability.VPVNP.CompressorShrinkBundleWalk
 
 /-!
 # The eleven scheduled sources of the dense shrinking setup

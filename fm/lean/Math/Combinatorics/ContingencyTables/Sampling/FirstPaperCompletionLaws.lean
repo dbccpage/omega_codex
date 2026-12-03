@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ReferenceFiniteDraw
+import Combinatorics.ContingencyTables.Transport.ReferenceFiniteDraw
 
 namespace OAI
 

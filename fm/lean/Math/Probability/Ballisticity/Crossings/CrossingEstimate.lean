@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.StationaryArrayLaw
-import probability.ballisticity.stationary.StationaryProfile2
+import Probability.Ballisticity.Stationary.StationaryArrayLaw
+import Probability.Ballisticity.Stationary.StationaryProfile2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.signed_sweeps.HoleEntropy
+import Probability.SignedSweeps.HoleEntropy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coupling.FiniteConditionalLawTests
-import dynamics.standard_map.coupling.FiniteVectorEntropy
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coupling.FiniteConditionalLawTests
+import Dynamics.StandardMap.Coupling.FiniteVectorEntropy
 
 namespace OAI
 

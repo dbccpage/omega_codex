@@ -1,4 +1,4 @@
-import geometry.triangular_covering.Main
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

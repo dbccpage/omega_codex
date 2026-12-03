@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.IntegralAugmentation
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegralAugmentation
 
 namespace OAI
 

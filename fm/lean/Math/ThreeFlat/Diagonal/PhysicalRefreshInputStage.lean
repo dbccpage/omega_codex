@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshTableChart
-import three_flat.diagonal.PhysicalStageRefresh
+import ThreeFlat.Diagonal.PhysicalRefreshTableChart
+import ThreeFlat.Diagonal.PhysicalStageRefresh
 
 namespace OAI
 /-! # Installing a refresh on the numbered input while its destination words stay explicit -/

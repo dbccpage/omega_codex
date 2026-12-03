@@ -1,4 +1,4 @@
-import analysis.strict_means.CriticalCounts
+import Analysis.StrictMeans.CriticalCounts
 
 namespace OAI
 

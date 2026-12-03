@@ -1,5 +1,5 @@
-import hierarchy.DescentBatchedRotor
-import hierarchy.DescentWordProduct
+import Hierarchy.DescentBatchedRotor
+import Hierarchy.DescentWordProduct
 
 namespace OAI
 /-! # Issuing a rotor pointer in whole payload units from layer, row and batch counters -/

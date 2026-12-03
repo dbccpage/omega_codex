@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalSubround
+import Hierarchy.DescentPhysicalSubround
 
 namespace OAI
 /-! # Independent copies with different prior histories placed in one physical group -/

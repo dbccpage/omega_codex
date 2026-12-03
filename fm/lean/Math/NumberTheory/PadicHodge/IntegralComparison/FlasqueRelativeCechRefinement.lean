@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.module.SupportedCechRefinement
-import number_theory.padic_hodge.integral_comparison.FlasqueOrderedRows
-import number_theory.padic_hodge.integral_comparison.FlasqueOrderedGlobal
-import number_theory.padic_hodge.integral_comparison.ordered_cech.EdgeRefinement
-import number_theory.padic_hodge.integral_comparison.relative_cech.RefinementQuasiIso
-import number_theory.padic_hodge.integral_comparison.relative_cech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.Module.SupportedCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueOrderedRows
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueOrderedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.EdgeRefinement
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.RefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Refinement
 
 /-! # Flasque Relative Cech Refinement -/
 

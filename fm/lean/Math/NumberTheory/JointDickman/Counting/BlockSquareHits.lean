@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.ArithmeticSquareHits
-import number_theory.joint_dickman.amplification.FiniteEventUnion
-import number_theory.joint_dickman.counting.BlockSiteErrorScale
+import NumberTheory.JointDickman.Amplification.ArithmeticSquareHits
+import NumberTheory.JointDickman.Amplification.FiniteEventUnion
+import NumberTheory.JointDickman.Counting.BlockSiteErrorScale
 
 namespace OAI
 

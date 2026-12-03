@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SurfaceVolumeGlobalLower
-import geometry.relativity.cks.CutAreaDefinitions
+import Geometry.Relativity.CKS.SurfaceVolumeGlobalLower
+import Geometry.Relativity.CKS.CutAreaDefinitions
 
 namespace OAI
 

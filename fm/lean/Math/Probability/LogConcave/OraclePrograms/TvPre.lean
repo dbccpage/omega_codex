@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.oracle_programs.FullTape
-import probability.log_concave.sampling.ProdMapEventReal
+import Probability.LogConcave.OraclePrograms.FullTape
+import Probability.LogConcave.Sampling.ProdMapEventReal
 
 namespace OAI
 

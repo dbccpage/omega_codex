@@ -1,6 +1,6 @@
-import computability.bin_packing.machines.GraphPackingGlobalExecution
-import computability.bin_packing.machines.GraphPackingPreparation
-import computability.bin_packing.machines.GraphPackingVerticesBound
+import Computability.BinPacking.Machines.GraphPackingGlobalExecution
+import Computability.BinPacking.Machines.GraphPackingPreparation
+import Computability.BinPacking.Machines.GraphPackingVerticesBound
 
 namespace OAI
 

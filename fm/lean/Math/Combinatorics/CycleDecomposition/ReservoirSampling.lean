@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.SamplingCuts
+import Combinatorics.CycleDecomposition.SamplingCuts
 
 namespace OAI
 

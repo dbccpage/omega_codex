@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.ComplexChartCoefficient
-import geometry.nodal_sets.elliptic.WeightedCoordinateOperator
+import Geometry.NodalSets.Coefficients.ComplexChartCoefficient
+import Geometry.NodalSets.Elliptic.WeightedCoordinateOperator
 
 namespace OAI
 

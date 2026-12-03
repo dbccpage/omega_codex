@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.information.Conditionals
-import computability.vertex_cover.information.Kernels
+import Computability.VertexCover.Information.Conditionals
+import Computability.VertexCover.Information.Kernels
 
 namespace OAI
 

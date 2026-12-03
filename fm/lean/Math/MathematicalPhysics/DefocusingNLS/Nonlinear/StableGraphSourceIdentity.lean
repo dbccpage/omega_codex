@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphSplitSource
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphSplitSource
 
 namespace OAI
 

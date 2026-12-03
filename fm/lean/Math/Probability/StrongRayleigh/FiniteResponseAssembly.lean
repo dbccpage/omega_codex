@@ -1,8 +1,8 @@
-import probability.strong_rayleigh.ResponseDerivative
-import probability.strong_rayleigh.ResponseDirectional
-import probability.strong_rayleigh.ResponseLipschitz
-import probability.strong_rayleigh.CovarianceRow
-import probability.strong_rayleigh.ElementaryResponse
+import Probability.StrongRayleigh.ResponseDerivative
+import Probability.StrongRayleigh.ResponseDirectional
+import Probability.StrongRayleigh.ResponseLipschitz
+import Probability.StrongRayleigh.CovarianceRow
+import Probability.StrongRayleigh.ElementaryResponse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ReferenceCarleson
-import analysis.lipschitz_hilbert.packets.ShortPacketBoxes
+import Analysis.LipschitzHilbert.Estimates.ReferenceCarleson
+import Analysis.LipschitzHilbert.Packets.ShortPacketBoxes
 
 namespace OAI
 

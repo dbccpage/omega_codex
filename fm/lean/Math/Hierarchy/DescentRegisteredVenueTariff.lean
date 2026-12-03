@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredResetCharges
-import hierarchy.DescentScheduledVenuePrice
+import Hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentScheduledVenuePrice
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.NativePitch

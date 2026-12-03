@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundRefinementAssignmentActionFamilies
+import SetTheory.PartitionPrinciple.Forcing.GroundRefinementAssignmentActionFamilies
 
 namespace OAI
 

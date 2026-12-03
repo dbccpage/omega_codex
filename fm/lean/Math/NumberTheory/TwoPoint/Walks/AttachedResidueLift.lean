@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ResidueWordDependence
-import number_theory.two_point.bounds.CommonResidueLift
+import NumberTheory.TwoPoint.Bounds.ResidueWordDependence
+import NumberTheory.TwoPoint.Bounds.CommonResidueLift
 
 namespace OAI
 

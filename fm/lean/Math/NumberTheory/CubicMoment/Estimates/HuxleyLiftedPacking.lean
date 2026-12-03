@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HuxleyFractionSeparation
+import NumberTheory.CubicMoment.Estimates.HuxleyFractionSeparation
 
 namespace OAI
 

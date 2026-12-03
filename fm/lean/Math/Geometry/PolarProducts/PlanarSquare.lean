@@ -1,4 +1,4 @@
-import geometry.polar_products.CanonicalCylinder
+import Geometry.PolarProducts.CanonicalCylinder
 
 namespace OAI
 

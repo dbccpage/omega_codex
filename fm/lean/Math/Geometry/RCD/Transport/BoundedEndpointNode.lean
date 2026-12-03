@@ -1,4 +1,4 @@
-import geometry.rcd.transport.BoundedOptimalRecovery
+import Geometry.RCD.Transport.BoundedOptimalRecovery
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiCompression
+import Geometry.EinsteinFour.JacobiCompression
 
 namespace OAI
 

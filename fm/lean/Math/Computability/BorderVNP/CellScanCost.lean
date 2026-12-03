@@ -1,6 +1,6 @@
-import computability.border_vnp.CellVisitClock
-import computability.border_vnp.CellSerializedLength
-import computability.border_vnp.CellLiteralLoops
+import Computability.BorderVNP.CellVisitClock
+import Computability.BorderVNP.CellSerializedLength
+import Computability.BorderVNP.CellLiteralLoops
 
 /-! # Cost of traversing the compact cell descriptor
 

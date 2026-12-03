@@ -1,5 +1,5 @@
-import analysis.pureness.traces.TracialStates
-import analysis.pureness.states.NormalizedPositiveState
+import Analysis.Pureness.Traces.TracialStates
+import Analysis.Pureness.States.NormalizedPositiveState
 import Mathlib.Tactic.LinearCombination
 
 namespace OAI

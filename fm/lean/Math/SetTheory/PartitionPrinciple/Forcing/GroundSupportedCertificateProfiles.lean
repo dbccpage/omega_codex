@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.SupportedCertificateRelations
+import SetTheory.PartitionPrinciple.Definability.SupportedCertificateRelations
 
 namespace OAI
 

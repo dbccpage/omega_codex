@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeChainSupport
-import algebraic_geometry.cycle_class.geometric.LocalHomologyPresheaf
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainSupport
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyPresheaf
 import Mathlib.LinearAlgebra.Finsupp.Supported
 import Mathlib.LinearAlgebra.Isomorphisms
 

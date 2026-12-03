@@ -1,4 +1,4 @@
-import hierarchy.DescentResetArgumentAtSocket
+import Hierarchy.DescentResetArgumentAtSocket
 
 namespace OAI
 /-! An original private rotor edge's issued header at the archived recipe slot. -/

@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.LatePlatePowerLoss
-import measure_theory.falconer.radial.PlateLossSeries
-import measure_theory.falconer.radial.PlateScaleChoices
+import MeasureTheory.Falconer.Radial.LatePlatePowerLoss
+import MeasureTheory.Falconer.Radial.PlateLossSeries
+import MeasureTheory.Falconer.Radial.PlateScaleChoices
 
 namespace OAI
 

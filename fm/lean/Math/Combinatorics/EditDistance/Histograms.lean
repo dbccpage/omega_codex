@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.HashCuts
+import Combinatorics.EditDistance.HashCuts
 
 namespace OAI
 

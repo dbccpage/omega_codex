@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSpinRecursion
-import probability.sk_barriers.spin_glass.SpinHessianFormula
-import probability.sk_barriers.hierarchy.RootTranslation
-import probability.sk_barriers.scalar.TerminalPathIntegral
+import Probability.SKBarriers.Scalar.ScalarSpinRecursion
+import Probability.SKBarriers.SpinGlass.SpinHessianFormula
+import Probability.SKBarriers.Hierarchy.RootTranslation
+import Probability.SKBarriers.Scalar.TerminalPathIntegral
 
 namespace OAI
 

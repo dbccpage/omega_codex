@@ -1,5 +1,5 @@
-import hierarchy.DescentResetShelfRuns
-import hierarchy.DescentRootTableEvaluation
+import Hierarchy.DescentResetShelfRuns
+import Hierarchy.DescentRootTableEvaluation
 
 namespace OAI
 /-! # Checked reads from a root page within the complete native shelf schedule -/

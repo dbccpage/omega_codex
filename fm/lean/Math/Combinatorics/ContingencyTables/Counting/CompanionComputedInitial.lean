@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionCellCatalogProgram
-import combinatorics.contingency_tables.counting.CompanionCanonicalEncoding
+import Combinatorics.ContingencyTables.Counting.CompanionCellCatalogProgram
+import Combinatorics.ContingencyTables.Counting.CompanionCanonicalEncoding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Choose.Sum
-import analysis.laughlin.spin.RelativeHighest
+import Analysis.Laughlin.Spin.RelativeHighest
 
 namespace OAI
 

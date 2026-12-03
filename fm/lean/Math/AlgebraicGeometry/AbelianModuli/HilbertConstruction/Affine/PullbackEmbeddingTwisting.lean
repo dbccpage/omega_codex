@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.PullbackRecoveryIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyKernelRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.TwistingAffinePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Pullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.PullbackRecoveryIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyKernelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.TwistingAffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Pullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.TwistingBundle
 
 /-! # Pullback Embedding Twisting -/
 

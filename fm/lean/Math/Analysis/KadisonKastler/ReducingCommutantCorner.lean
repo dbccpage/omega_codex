@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FactorProjectionSeparatesCommutant
-import analysis.kadison_kastler.NormalEquivOnto
-import analysis.kadison_kastler.CornerFactorStructure
+import Analysis.KadisonKastler.FactorProjectionSeparatesCommutant
+import Analysis.KadisonKastler.NormalEquivOnto
+import Analysis.KadisonKastler.CornerFactorStructure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.Orthogonal
+import Analysis.Laughlin.Spin.Orthogonal
 
 namespace OAI
 

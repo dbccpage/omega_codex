@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalComparisonStatement
-import number_theory.ostmann.conclusion.ActualComparisonProviders
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalComparisonStatement
+import NumberTheory.Ostmann.Conclusion.ActualComparisonProviders
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EmbeddingNumerics
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.GraphSquareMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphSectionFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EmbeddingNumerics
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.GraphSquareMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphSectionFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
 
 /-! # Graph Power Basis -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedAmplified
-import hierarchy.TaggedGapScale
+import Hierarchy.TaggedAmplified
+import Hierarchy.TaggedGapScale
 
 namespace OAI
 /-! # The price of an installed shorter-address bank at its parent height -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSiteRoles
-import computability.border_vnp.TeamSiteProcessorPrelude
+import Computability.BorderVNP.TransmissionSiteRoles
+import Computability.BorderVNP.TeamSiteProcessorPrelude
 
 /-! # Reaching the physical RAM block from the actual signed site input -/
 

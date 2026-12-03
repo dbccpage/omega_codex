@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SingleViolationSums
-import number_theory.joint_dickman.counting.CoefficientRegularityLoss
+import NumberTheory.JointDickman.Amplification.SingleViolationSums
+import NumberTheory.JointDickman.Counting.CoefficientRegularityLoss
 
 namespace OAI
 

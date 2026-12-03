@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.CenterFactorSequence
-import algebraic_geometry.resolution.blowups.disjoint.FactorBoundarySequenceTransport
+import AlgebraicGeometry.Resolution.Blowups.Finite.CenterFactorSequence
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorBoundarySequenceTransport
 
 /-! # Boundary Center Factor Sequence -/
 

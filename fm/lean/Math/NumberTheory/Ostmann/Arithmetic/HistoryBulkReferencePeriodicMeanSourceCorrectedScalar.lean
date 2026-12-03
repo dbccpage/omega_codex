@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCounterpartTransportActual
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsDefs
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanFactorizationDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCounterpartTransportActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanFactorizationDefs
 
 namespace OAI
 

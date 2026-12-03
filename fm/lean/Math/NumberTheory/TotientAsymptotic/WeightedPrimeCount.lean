@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.WeightedPrimeSet
+import NumberTheory.TotientAsymptotic.WeightedPrimeSet
 
 namespace OAI
 

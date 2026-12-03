@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryNormalizedBoundary
-import computability.border_vnp.PackedHistorySubdivisionReceipt
-import computability.border_vnp.ShortenEnrichedNamedPath
+import Computability.BorderVNP.PackedHistoryNormalizedBoundary
+import Computability.BorderVNP.PackedHistorySubdivisionReceipt
+import Computability.BorderVNP.ShortenEnrichedNamedPath
 
 /-! # The actual subdivision frame at an outer epoch boundary -/
 

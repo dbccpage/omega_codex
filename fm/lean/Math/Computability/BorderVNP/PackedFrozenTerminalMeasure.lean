@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFrozenSchemaLocalCost
-import computability.border_vnp.PackedFrozenAttainedMeasures
-import computability.border_vnp.PackedTerminalRoutingCapacity
-import computability.border_vnp.PackedSelectedEpochOffset
-import computability.border_vnp.PackedResources
+import Computability.BorderVNP.PackedFrozenSchemaLocalCost
+import Computability.BorderVNP.PackedFrozenAttainedMeasures
+import Computability.BorderVNP.PackedTerminalRoutingCapacity
+import Computability.BorderVNP.PackedSelectedEpochOffset
+import Computability.BorderVNP.PackedResources
 
 /-! # Physical size of the actual terminal record and payload schemas
 

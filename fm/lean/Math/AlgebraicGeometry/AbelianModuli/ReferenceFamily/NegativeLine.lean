@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.OrthogonalHermitianCoordinates
-import geometry.complex_ball.PrescribedSignsB
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OrthogonalHermitianCoordinates
+import Geometry.ComplexBall.PrescribedSignsB
 
 /-! # Negative Line -/
 

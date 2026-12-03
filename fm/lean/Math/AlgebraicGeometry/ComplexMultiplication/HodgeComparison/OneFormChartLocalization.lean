@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartFrameLp
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartFrameLp
 
 /-! # One Form Chart Localization -/
 

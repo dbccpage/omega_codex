@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzLocalizationKernel
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzLocalizationKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.GridIncidence
-import analysis.circle_domains.modulus.BandIncidence
-import analysis.circle_domains.transfer.GridSummability
+import Analysis.CircleDomains.Modulus.GridIncidence
+import Analysis.CircleDomains.Modulus.BandIncidence
+import Analysis.CircleDomains.Transfer.GridSummability
 
 namespace OAI
 

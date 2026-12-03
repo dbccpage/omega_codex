@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.ChartKernelIdeal
-import algebraic_geometry.pel_moduli.integral_model.SingleProjectiveChart
-import algebraic_geometry.pel_moduli.integral_model.projective.PolynomialKernel
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartFrameCoefficient
+import AlgebraicGeometry.PELModuli.IntegralModel.ChartKernelIdeal
+import AlgebraicGeometry.PELModuli.IntegralModel.SingleProjectiveChart
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.PolynomialKernel
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartFrameCoefficient
 
 /-! # Intrinsic Coordinate Ideal -/
 

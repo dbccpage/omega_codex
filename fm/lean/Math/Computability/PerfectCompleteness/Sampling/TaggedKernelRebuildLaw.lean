@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.DependentPredictionDifferenceLemmas
-import computability.perfect_completeness.repetition.CleanConditioning
-import computability.unique_games.foundations.ValueLemmas
+import Computability.PerfectCompleteness.Foundations.DependentPredictionDifferenceLemmas
+import Computability.PerfectCompleteness.Repetition.CleanConditioning
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

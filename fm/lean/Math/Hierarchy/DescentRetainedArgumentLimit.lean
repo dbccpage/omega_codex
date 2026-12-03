@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentPrivateShapeNumbers
 
 namespace OAI
 /-! The previous argument count and its drift-scaled width on the original retained register. -/

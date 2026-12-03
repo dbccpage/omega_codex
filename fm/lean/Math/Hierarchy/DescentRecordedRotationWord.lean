@@ -1,7 +1,7 @@
-import hierarchy.DescentInstalledRotorRoleRun
-import hierarchy.DescentRecordedPublicBoard
-import hierarchy.DescentMeasuredSenderDesk
-import hierarchy.DescentRecordedRotorLayers
+import Hierarchy.DescentInstalledRotorRoleRun
+import Hierarchy.DescentRecordedPublicBoard
+import Hierarchy.DescentMeasuredSenderDesk
+import Hierarchy.DescentRecordedRotorLayers
 
 namespace OAI
 /-! # Rotor operation digits from the observed reservation matrix of the reached reset -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.WeilPairing
+import AlgebraicGeometry.AbelianScheme.CartierDuality.WeilPairing
 
 /-! # Cartier Torsion Representative -/
 

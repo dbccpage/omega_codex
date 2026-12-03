@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RealifiedReconstruction
+import Combinatorics.Progressions.Estimates.RealifiedReconstruction
 
 namespace OAI
 

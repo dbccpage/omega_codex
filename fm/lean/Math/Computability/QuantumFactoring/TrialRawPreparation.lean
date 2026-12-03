@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.FairOracle
-import computability.quantum_factoring.TrialGuessLaw
-import computability.quantum_factoring.OrderSamplerMass
+import Computability.QuantumFactoring.FairOracle
+import Computability.QuantumFactoring.TrialGuessLaw
+import Computability.QuantumFactoring.OrderSamplerMass
 
 namespace OAI
 

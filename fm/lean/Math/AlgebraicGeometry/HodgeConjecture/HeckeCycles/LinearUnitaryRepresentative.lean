@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
-import representation_theory.theta.geometric.period.Ne
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
+import RepresentationTheory.Theta.Geometric.Period.Ne
 import Mathlib.LinearAlgebra.Determinant
 
 /-! # Linear Unitary Representative -/

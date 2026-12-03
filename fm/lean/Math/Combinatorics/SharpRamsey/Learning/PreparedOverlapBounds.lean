@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.PreparedResidualBounds
+import Combinatorics.SharpRamsey.Learning.PreparedResidualBounds
 
 namespace OAI
 

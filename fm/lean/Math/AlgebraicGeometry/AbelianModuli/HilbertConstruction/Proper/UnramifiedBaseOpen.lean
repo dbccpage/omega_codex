@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SourcePropertyOpenRecovery
-import algebraic_geometry.picard.theta_construction.LocalGroupFiberUnramified
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedFlatDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldExtensionReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SourcePropertyOpenRecovery
+import AlgebraicGeometry.Picard.ThetaConstruction.LocalGroupFiberUnramified
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedFlatDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldExtensionReflection
 
 /-! # Unramified Base Open -/
 

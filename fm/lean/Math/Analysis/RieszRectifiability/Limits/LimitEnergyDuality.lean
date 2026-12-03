@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CappedEnergyContinuity
-import analysis.riesz_rectifiability.kernel.LipschitzL2Density
+import Analysis.RieszRectifiability.Limits.CappedEnergyContinuity
+import Analysis.RieszRectifiability.Kernel.LipschitzL2Density
 
 namespace OAI
 

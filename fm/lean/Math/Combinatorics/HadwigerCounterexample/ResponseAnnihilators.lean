@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FrozenProjections
+import Combinatorics.HadwigerCounterexample.FrozenProjections
 
 namespace OAI
 

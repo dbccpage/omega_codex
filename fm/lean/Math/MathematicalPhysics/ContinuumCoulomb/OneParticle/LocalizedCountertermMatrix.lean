@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCounterterms
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWellOverlap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCounterterms
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWellOverlap
 
 namespace OAI
 

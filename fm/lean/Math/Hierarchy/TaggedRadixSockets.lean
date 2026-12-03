@@ -1,4 +1,4 @@
-import hierarchy.CatalystSubstitutionHost
+import Hierarchy.CatalystSubstitutionHost
 
 namespace OAI
 /-! # Socket indices and exact weights on appended banks of gates -/

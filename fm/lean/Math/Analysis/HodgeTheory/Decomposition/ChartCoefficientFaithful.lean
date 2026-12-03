@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ChartTestForms
-import analysis.hodge_theory.decomposition.CoefficientLinearity
+import Analysis.HodgeTheory.Decomposition.ChartTestForms
+import Analysis.HodgeTheory.Decomposition.CoefficientLinearity
 
 /-! # Chart Coefficient Faithful -/
 

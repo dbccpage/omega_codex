@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.CoefficientLimit
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientLimit
 
 /-! # Coefficient Limit Coordinates -/
 

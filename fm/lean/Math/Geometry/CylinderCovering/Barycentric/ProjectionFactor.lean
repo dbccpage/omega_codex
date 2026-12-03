@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.barycentric.Cost
-import geometry.cylinder_covering.barycentric.Correspondence
+import Geometry.CylinderCovering.Barycentric.Cost
+import Geometry.CylinderCovering.Barycentric.Correspondence
 
 namespace OAI
 

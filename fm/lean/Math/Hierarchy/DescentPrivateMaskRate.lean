@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateMaskShape
-import hierarchy.DescentResetStemProjectRate
+import Hierarchy.DescentPrivateMaskShape
+import Hierarchy.DescentResetStemProjectRate
 
 namespace OAI
 /-! # Space for the extracted private raw fields and the successor block rotation -/

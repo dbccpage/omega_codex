@@ -1,6 +1,6 @@
-import probability.sle.geometry.WaypointTubeGeometry
-import probability.sle.geometry.CrosscutExitSides
-import probability.sle.geometry.WaypointAngleNumerics
+import Probability.SLE.Geometry.WaypointTubeGeometry
+import Probability.SLE.Geometry.CrosscutExitSides
+import Probability.SLE.Geometry.WaypointAngleNumerics
 
 namespace OAI
 

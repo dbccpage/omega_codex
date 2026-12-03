@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryScalarDispatch
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryScalarDispatch
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

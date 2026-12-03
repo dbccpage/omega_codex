@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.chart.Error
-import analysis.pde.elliptic.boundary.BackgroundRemainder
-import analysis.pde.elliptic.boundary.chart.Mixed
+import Analysis.PDE.Elliptic.Boundary.Chart.Error
+import Analysis.PDE.Elliptic.Boundary.BackgroundRemainder
+import Analysis.PDE.Elliptic.Boundary.Chart.Mixed
 
 /-! Recovery of the full physical Hessian from the proved mixed boundary
 estimate.  The change-of-coordinate and background terms are lower order. -/

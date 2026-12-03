@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.RestrictionProjection
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.FactorProjections
-import algebraic_geometry.hodge_conjecture.cm_extraction.IteratedPullbackDetection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.RestrictionProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.FactorProjections
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IteratedPullbackDetection
 
 /-! # Restriction Fiber -/
 

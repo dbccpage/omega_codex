@@ -1,9 +1,9 @@
-import hierarchy.DescentRegisteredResetSum
-import hierarchy.DescentRegisteredArchiveTariff
-import hierarchy.DescentPriorNodePresenceVolume
-import hierarchy.DescentPriorNodePresenceRate
-import hierarchy.DescentDatePortArchivePitchRoom
-import hierarchy.DescentNamedSliceOpenInvoice
+import Hierarchy.DescentRegisteredResetSum
+import Hierarchy.DescentRegisteredArchiveTariff
+import Hierarchy.DescentPriorNodePresenceVolume
+import Hierarchy.DescentPriorNodePresenceRate
+import Hierarchy.DescentDatePortArchivePitchRoom
+import Hierarchy.DescentNamedSliceOpenInvoice
 
 namespace OAI
 /-! Pay the native host padding and the original-role-based presence publisher

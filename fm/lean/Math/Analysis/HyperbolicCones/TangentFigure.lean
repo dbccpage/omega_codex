@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.ConstantRank
-import analysis.hyperbolic_cones.TangentExpansion
+import Analysis.HyperbolicCones.ConstantRank
+import Analysis.HyperbolicCones.TangentExpansion
 
 namespace OAI
 

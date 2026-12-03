@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.entropy.DensityCurve
-import geometry.weak_hessian.transport.WeightedPlanComparison
-import geometry.weak_hessian.local_bounds.OneSidedKernel
-import geometry.weak_hessian.local_bounds.OneSidedBump
+import Geometry.WeakHessian.Entropy.DensityCurve
+import Geometry.WeakHessian.Transport.WeightedPlanComparison
+import Geometry.WeakHessian.LocalBounds.OneSidedKernel
+import Geometry.WeakHessian.LocalBounds.OneSidedBump
 
 namespace OAI
 

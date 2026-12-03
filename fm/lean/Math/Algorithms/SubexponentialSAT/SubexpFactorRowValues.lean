@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFactorRowStream
-import algorithms.subexponential_sat.SubexpRankedTable
-import algorithms.subexponential_sat.SubexpBasePValues
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFactorRowStream
+import Algorithms.SubexponentialSAT.SubexpRankedTable
+import Algorithms.SubexponentialSAT.SubexpBasePValues
 
 namespace OAI.Algorithms
 

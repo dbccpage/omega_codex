@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedReportArgument
-import computability.border_vnp.FiniteEvaluatorReturnedTerminalOperands
+import Computability.BorderVNP.DiagonalPublishedReportArgument
+import Computability.BorderVNP.FiniteEvaluatorReturnedTerminalOperands
 
 /-! # The physical arrays and paid calls of one issued sparse emission -/
 

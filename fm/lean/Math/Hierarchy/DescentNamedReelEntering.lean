@@ -1,13 +1,13 @@
-import hierarchy.DescentTerminalPostReelRoutes
-import hierarchy.DescentNamedPreflightFormat
-import hierarchy.DescentNamedEnteringColumns
-import hierarchy.DescentTerminalPlacedRouteColumns
+import Hierarchy.DescentTerminalPostReelRoutes
+import Hierarchy.DescentNamedPreflightFormat
+import Hierarchy.DescentNamedEnteringColumns
+import Hierarchy.DescentTerminalPlacedRouteColumns
 
-import hierarchy.DescentNamedSocketDates
-import hierarchy.DescentTerminalFundedPreflight
-import hierarchy.DescentTerminalPreflightPostReel
-import hierarchy.DescentTerminalPlacedSocketMask
-import hierarchy.DescentNamedPostReelRoute
+import Hierarchy.DescentNamedSocketDates
+import Hierarchy.DescentTerminalFundedPreflight
+import Hierarchy.DescentTerminalPreflightPostReel
+import Hierarchy.DescentTerminalPlacedSocketMask
+import Hierarchy.DescentNamedPostReelRoute
 
 namespace OAI
 /-! # Acquiring the normalized terminal leaf at its actual post-relocation date -/

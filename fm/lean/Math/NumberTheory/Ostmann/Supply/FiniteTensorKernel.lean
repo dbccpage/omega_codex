@@ -1,5 +1,5 @@
 import Mathlib.Data.Fin.Tuple.Basic
-import number_theory.ostmann.characters.TensorKernelEnergy
+import NumberTheory.Ostmann.Characters.TensorKernelEnergy
 
 namespace OAI
 

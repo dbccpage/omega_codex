@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorCallback
-import computability.border_vnp.TeamSiteChunkRun
+import Computability.BorderVNP.FiniteProcessorCallback
+import Computability.BorderVNP.TeamSiteChunkRun
 
 /-! # Chronological finite-field instruction blocks
 

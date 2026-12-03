@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTicketMaterialAnchor
-import hierarchy.DescentDatedTicketSocketCore
+import Hierarchy.DescentDatedTicketMaterialAnchor
+import Hierarchy.DescentDatedTicketSocketCore
 
 namespace OAI
 /-! # Original matching and sibling rows for the selected cable operand -/

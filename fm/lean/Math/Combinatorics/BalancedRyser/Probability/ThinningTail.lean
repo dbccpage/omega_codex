@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.BernoulliTail
-import combinatorics.balanced_ryser.probability.LogTail
+import Combinatorics.BalancedRyser.Probability.BernoulliTail
+import Combinatorics.BalancedRyser.Probability.LogTail
 
 namespace OAI
 

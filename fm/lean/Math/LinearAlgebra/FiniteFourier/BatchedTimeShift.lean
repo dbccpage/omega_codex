@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.KroneckerRank
+import LinearAlgebra.SpectralBooks.KroneckerRank
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-! # Rank charged to a change of time shift in binary feedback

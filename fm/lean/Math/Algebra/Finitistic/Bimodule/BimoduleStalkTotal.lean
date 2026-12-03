@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleAugmentedResolution
-import algebra.finitistic.bimodule.BimoduleShiftColumns
+import Algebra.Finitistic.Bimodule.BimoduleAugmentedResolution
+import Algebra.Finitistic.Bimodule.BimoduleShiftColumns
 
 namespace OAI
 noncomputable section

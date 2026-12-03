@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibrationSquareError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibrationSquareError
 
 namespace OAI
 

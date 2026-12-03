@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.NearbyMeanGrams
-import geometry.rcd.coordinates.NormalizedLocalL2
+import Geometry.RCD.Harmonic.NearbyMeanGrams
+import Geometry.RCD.Coordinates.NormalizedLocalL2
 
 namespace OAI
 

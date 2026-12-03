@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.sphere.geometry.Boundary
-import linear_algebra.matrix_exponent.sphere.waves.Scenario
-import linear_algebra.matrix_exponent.sphere.proof.Initial
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Scenario
+import LinearAlgebra.MatrixExponent.Sphere.Proof.Initial
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
 
 /-!
 # A fixed partition for an entire wave

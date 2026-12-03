@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.MorphismPairs
-import number_theory.padic_hodge.geometric_comparison.semilattice.FiniteProductPreservation
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismPairs
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.FiniteProductPreservation
 
 /-! # Morphism Pair Products -/
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.CornerArrowCoordinates
-import algebra.finitistic.rectification.TensorArrowSum
+import Algebra.Finitistic.Rectification.CornerArrowCoordinates
+import Algebra.Finitistic.Rectification.TensorArrowSum
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.ActiveGaussFactorization
+import NumberTheory.DirichletL.PrimeRows.ActiveGaussFactorization
 
 namespace OAI
 

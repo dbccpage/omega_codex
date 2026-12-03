@@ -1,4 +1,4 @@
-import computability.vpvnp.DegreeRefreshMotif
+import Computability.VPVNP.DegreeRefreshMotif
 
 /-!
 # Expanding all degree-refresh motifs

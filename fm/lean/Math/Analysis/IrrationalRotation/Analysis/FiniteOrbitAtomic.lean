@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.JointProjectionAtomic
-import analysis.irrational_rotation.analysis.MultiplicationPurePoint
+import Analysis.IrrationalRotation.Operators.JointProjectionAtomic
+import Analysis.IrrationalRotation.Analysis.MultiplicationPurePoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MeasuredCompactDensitySources
-import geometry.rcd.harmonic.PointedRadialDistance
+import Geometry.RCD.Metric.MeasuredCompactDensitySources
+import Geometry.RCD.Harmonic.PointedRadialDistance
 
 namespace OAI
 

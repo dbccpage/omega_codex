@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
 import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
 import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 import Mathlib.Analysis.Convex.Contractible

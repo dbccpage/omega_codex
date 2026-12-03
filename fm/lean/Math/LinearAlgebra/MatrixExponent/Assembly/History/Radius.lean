@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.assembly.history.Checks
-import linear_algebra.matrix_exponent.packing.Suffix
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Assembly.History.Checks
+import LinearAlgebra.MatrixExponent.Packing.Suffix
 
 /-! # Bounding the number of hidden spans by earlier incidences -/
 

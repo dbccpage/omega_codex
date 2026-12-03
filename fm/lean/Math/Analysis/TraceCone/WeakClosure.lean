@@ -1,5 +1,5 @@
-import analysis.trace_cone.GNS
-import analysis.trace_cone.StrongDensity
+import Analysis.TraceCone.GNS
+import Analysis.TraceCone.StrongDensity
 import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.GCongr

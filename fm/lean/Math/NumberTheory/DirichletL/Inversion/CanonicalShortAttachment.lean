@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.descent.CompleteMarkedPool
-import number_theory.dirichlet_l.descent.CompletionSplit
-import number_theory.dirichlet_l.descent.ReopenedBins
-import number_theory.dirichlet_l.inversion.ShortCanonicalNormalization
+import NumberTheory.DirichletL.Descent.CompleteMarkedPool
+import NumberTheory.DirichletL.Descent.CompletionSplit
+import NumberTheory.DirichletL.Descent.ReopenedBins
+import NumberTheory.DirichletL.Inversion.ShortCanonicalNormalization
 
 namespace OAI
 

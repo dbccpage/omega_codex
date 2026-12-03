@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.MetricChartReconstruction
-import geometry.immersion.closed_surface.DoubleModes
+import Geometry.SurfaceImmersion.Atlas.MetricChartReconstruction
+import Geometry.Immersion.ClosedSurface.DoubleModes
 
 namespace OAI
 

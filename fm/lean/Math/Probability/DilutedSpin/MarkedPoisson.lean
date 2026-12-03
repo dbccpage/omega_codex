@@ -1,4 +1,4 @@
-import probability.diluted_spin.PoissonMoments
+import Probability.DilutedSpin.PoissonMoments
 
 namespace OAI
 

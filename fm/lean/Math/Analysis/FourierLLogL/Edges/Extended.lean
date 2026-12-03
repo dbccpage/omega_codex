@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.edges.Charge
+import Analysis.FourierLLogL.Edges.Charge
 
 /-! # Full extensions and their bill -/
 open Function Set Filter

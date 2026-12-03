@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.geometry.RootNonposDescent
-import topology.artin_groups.harmonic.UnfoldedMatrix
+import Topology.ArtinGroups.Geometry.RootNonposDescent
+import Topology.ArtinGroups.Harmonic.UnfoldedMatrix
 
 namespace OAI
 

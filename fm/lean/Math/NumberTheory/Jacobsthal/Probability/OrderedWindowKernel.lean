@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.TerminalForceIntegral
+import NumberTheory.Jacobsthal.Analysis.TerminalForceIntegral
 
 namespace OAI
 

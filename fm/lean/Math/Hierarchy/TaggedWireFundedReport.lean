@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFundedTurnLive
-import hierarchy.TaggedWirePhysicalTerm
-import hierarchy.TaggedWideActivePartition
-import hierarchy.ProtocolRAMCatalogueCoreMount
+import Hierarchy.TaggedWireFundedTurnLive
+import Hierarchy.TaggedWirePhysicalTerm
+import Hierarchy.TaggedWideActivePartition
+import Hierarchy.ProtocolRAMCatalogueCoreMount
 
 namespace OAI
 /-! # Original physical report of a funded native calendar -/

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.upper.PolynomialTensor
-import linear_algebra.matrix_exponent.upper.PolynomialDegeneration
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Upper.PolynomialTensor
+import LinearAlgebra.MatrixExponent.Upper.PolynomialDegeneration
 import Lean.Elab.Tactic.Omega
 
 open OAI.LinearAlgebra.MatrixExponent

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.FrameSections
-import number_theory.pi_exponent.approximation.TensorPure
-import number_theory.pi_exponent.geometry.LineBundleGluingTransitions
+import NumberTheory.PiExponent.Approximation.FrameSections
+import NumberTheory.PiExponent.Approximation.TensorPure
+import NumberTheory.PiExponent.Geometry.LineBundleGluingTransitions
 
 namespace OAI
 

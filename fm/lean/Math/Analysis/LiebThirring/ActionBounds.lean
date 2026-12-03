@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.BoundaryValues
+import Analysis.LiebThirring.BoundaryValues
 
 namespace OAI
 

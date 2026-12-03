@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ActualScalarJump
+import Analysis.CircleDomains.Selection.ActualScalarJump
 
 namespace OAI
 

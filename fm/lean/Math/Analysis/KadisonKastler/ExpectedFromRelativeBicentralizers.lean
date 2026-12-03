@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RelativeProjectionInsertion
-import analysis.kadison_kastler.NormalizedStageReference
-import analysis.kadison_kastler.ExpectedFromProjectionCuts
+import Analysis.KadisonKastler.RelativeProjectionInsertion
+import Analysis.KadisonKastler.NormalizedStageReference
+import Analysis.KadisonKastler.ExpectedFromProjectionCuts
 
 namespace OAI
 

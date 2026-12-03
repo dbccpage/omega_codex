@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.geometry.CurveZeroPole
-import number_theory.pi_exponent.local_algebra.DVRValuationUnique
+import NumberTheory.PiExponent.Geometry.CurveZeroPole
+import NumberTheory.PiExponent.LocalAlgebra.DVRValuationUnique
 
 namespace OAI
 

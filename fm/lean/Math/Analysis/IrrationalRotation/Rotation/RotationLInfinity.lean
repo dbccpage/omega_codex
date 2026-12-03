@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.RotationLInfinity
-import analysis.irrational_rotation.rotation.RotationAlgebra
-import analysis.irrational_rotation.rotation.RotationMeasurable
-import analysis.irrational_rotation.rotation.RotationHilbert
-import analysis.irrational_rotation.rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Model.RotationLInfinity
+import Analysis.IrrationalRotation.Rotation.RotationAlgebra
+import Analysis.IrrationalRotation.Rotation.RotationMeasurable
+import Analysis.IrrationalRotation.Rotation.RotationHilbert
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.diluted_spin.PrefixProjection
-import probability.diluted_spin.ShapeEmbedding
+import Probability.DilutedSpin.PrefixProjection
+import Probability.DilutedSpin.ShapeEmbedding
 
 namespace OAI
 

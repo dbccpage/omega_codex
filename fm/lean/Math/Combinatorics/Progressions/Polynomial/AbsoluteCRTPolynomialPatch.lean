@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AbsoluteCRTWindow
-import combinatorics.progressions.lattices.ScoredCRTWindowPatch
+import Combinatorics.Progressions.Lattices.AbsoluteCRTWindow
+import Combinatorics.Progressions.Lattices.ScoredCRTWindowPatch
 
 namespace OAI
 

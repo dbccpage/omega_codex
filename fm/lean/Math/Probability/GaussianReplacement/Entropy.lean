@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Sphere
+import Probability.GaussianReplacement.Sphere
 
 namespace OAI
 

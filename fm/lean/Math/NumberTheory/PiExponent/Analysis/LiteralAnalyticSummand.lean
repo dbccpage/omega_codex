@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.analysis.DeterminantAnalyticBound
-import number_theory.pi_exponent.approximation.DeterminantContradiction
-import number_theory.pi_exponent.approximation.MatrixTranslationBounds
+import NumberTheory.PiExponent.Analysis.DeterminantAnalyticBound
+import NumberTheory.PiExponent.Approximation.DeterminantContradiction
+import NumberTheory.PiExponent.Approximation.MatrixTranslationBounds
 
 namespace OAI
 

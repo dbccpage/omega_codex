@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkCanonicalFieldSupport
-import computability.vpvnp.PairShrinkSiteFootprint
+import Computability.VPVNP.PairShrinkCanonicalFieldSupport
+import Computability.VPVNP.PairShrinkSiteFootprint
 
 /-!
 # External reads of the shrinking vertex interpreter

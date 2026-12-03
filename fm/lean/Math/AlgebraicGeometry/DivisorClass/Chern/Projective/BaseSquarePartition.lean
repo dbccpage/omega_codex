@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.BasePartition
-import algebraic_geometry.divisor_class.chern.SquarePartition
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BasePartition
+import AlgebraicGeometry.DivisorClass.Chern.SquarePartition
 
 /-! # Base Square Partition -/
 

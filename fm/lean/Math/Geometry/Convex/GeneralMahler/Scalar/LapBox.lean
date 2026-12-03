@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.Moments
-import geometry.convex.general_mahler.intervals.Log
+import Geometry.Convex.GeneralMahler.Scalar.Moments
+import Geometry.Convex.GeneralMahler.Intervals.Log
 
 namespace OAI
 /-! §07 interval enclosures for the Ymk via Taylor and CF. -/

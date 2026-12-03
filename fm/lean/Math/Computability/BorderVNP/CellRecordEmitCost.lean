@@ -1,7 +1,7 @@
-import computability.border_vnp.CellRecordEmit
-import computability.border_vnp.CellTypedRecordSize
-import computability.border_vnp.CellCQFListMapCost
-import computability.border_vnp.CellCQFListFlattenCost
+import Computability.BorderVNP.CellRecordEmit
+import Computability.BorderVNP.CellTypedRecordSize
+import Computability.BorderVNP.CellCQFListMapCost
+import Computability.BorderVNP.CellCQFListFlattenCost
 
 /-! # Actual native cost of constructing every public wiring descriptor
 

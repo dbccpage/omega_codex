@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.FrameRecognition
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReindexedOpenFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.FrameRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReindexedOpenFrameTransitions
 
 /-! # First Power Frame Realization -/
 

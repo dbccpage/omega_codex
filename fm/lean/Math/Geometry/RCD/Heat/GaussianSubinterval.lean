@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianMidpoint
+import Geometry.RCD.Heat.GaussianMidpoint
 
 namespace OAI
 

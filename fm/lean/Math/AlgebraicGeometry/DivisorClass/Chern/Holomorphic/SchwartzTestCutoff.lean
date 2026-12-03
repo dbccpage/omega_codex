@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiSchwartzTests
-import algebraic_geometry.divisor_class.chern.holomorphic.CutoffCoordinates
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Insertion
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartFrameTests
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiSchwartzTests
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CutoffCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Insertion
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartFrameTests
 
 /-! # Schwartz Test Cutoff -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.OneHotAlphabetProgram
-import algorithms.subexponential_sat.SubexpTupleRefinement
-import algorithms.subexponential_sat.subexp.ReadPlan
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.OneHotAlphabetProgram
+import Algorithms.SubexponentialSAT.SubexpTupleRefinement
+import Algorithms.SubexponentialSAT.Subexp.ReadPlan
 
 namespace OAI.Algorithms
 

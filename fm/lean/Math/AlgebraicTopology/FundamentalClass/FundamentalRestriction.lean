@@ -1,5 +1,5 @@
-import algebraic_topology.fundamental_class.IntegrationOrientation
-import algebraic_topology.fundamental_class.RelativeCoefficients
+import AlgebraicTopology.FundamentalClass.IntegrationOrientation
+import AlgebraicTopology.FundamentalClass.RelativeCoefficients
 
 /-! # Fundamental Restriction -/
 

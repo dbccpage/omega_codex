@@ -1,6 +1,6 @@
-import analysis.unitarizability.KernelObstruction
-import analysis.unitarizability.HilbertSum
-import analysis.unitarizability.FiniteSynthesis
+import Analysis.Unitarizability.KernelObstruction
+import Analysis.Unitarizability.HilbertSum
+import Analysis.Unitarizability.FiniteSynthesis
 
 namespace OAI
 

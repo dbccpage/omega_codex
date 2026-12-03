@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.TaylorCutoffs
-import analysis.path_selection.UniformFamilies
+import Analysis.PathSelection.TaylorCutoffs
+import Analysis.PathSelection.UniformFamilies
 
 namespace OAI
 

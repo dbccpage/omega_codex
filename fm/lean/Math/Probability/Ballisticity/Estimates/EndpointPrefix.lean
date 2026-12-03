@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.JointTubeSuccess
+import Probability.Ballisticity.Geometry.JointTubeSuccess
 
 namespace OAI
 

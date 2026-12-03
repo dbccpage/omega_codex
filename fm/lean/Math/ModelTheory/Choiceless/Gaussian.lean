@@ -1,4 +1,4 @@
-import model_theory.choiceless.Evaluation
+import ModelTheory.Choiceless.Evaluation
 
 namespace OAI
 

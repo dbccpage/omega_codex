@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.FarAngularStep
-import measure_theory.falconer.fourier.PolicyJetData
+import MeasureTheory.Falconer.Angular.FarAngularStep
+import MeasureTheory.Falconer.Fourier.PolicyJetData
 
 namespace OAI
 

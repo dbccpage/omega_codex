@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRecursiveProductBounds
-import number_theory.ostmann.arithmetic.MovingCompensationTargets
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveProductBounds
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationTargets
 
 namespace OAI
 

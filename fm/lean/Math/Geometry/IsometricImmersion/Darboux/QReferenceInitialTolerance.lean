@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.comparison.QFirstJetComparison
-import geometry.isometric_immersion.taylor.TaylorCauchyData
+import Geometry.IsometricImmersion.Comparison.QFirstJetComparison
+import Geometry.IsometricImmersion.Taylor.TaylorCauchyData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeArguments
-import computability.vpvnp.PairSimulationDFSDecode
+import Computability.VPVNP.PairNodeArguments
+import Computability.VPVNP.PairSimulationDFSDecode
 
 /-!
 # Pending arguments of the depth-first native hook

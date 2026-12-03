@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighCountSeed
-import algorithms.subexponential_sat.sqrt_log_space.HighIncidenceProgram
-import algorithms.subexponential_sat.sqrt_log_space.HashMarkedReturn
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighCountSeed
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighIncidenceProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMarkedReturn
 
 /-! Concrete outer count execution. The final canonicalization and marked
 return consume the entire accumulated binary count. Their compact boundary is

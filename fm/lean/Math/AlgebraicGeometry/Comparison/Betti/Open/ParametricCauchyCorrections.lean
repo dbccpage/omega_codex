@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.open.ParameterMixedJetApproximation
-import algebraic_geometry.comparison.betti.open.ParameterExhaustion
-import algebraic_geometry.comparison.betti.open.ExpandingParametricPrimitives
-import algebraic_geometry.comparison.betti.ParametricCorrectionOrders
+import AlgebraicGeometry.Comparison.Betti.Open.ParameterMixedJetApproximation
+import AlgebraicGeometry.Comparison.Betti.Open.ParameterExhaustion
+import AlgebraicGeometry.Comparison.Betti.Open.ExpandingParametricPrimitives
+import AlgebraicGeometry.Comparison.Betti.ParametricCorrectionOrders
 
 /-! # Parametric Cauchy Corrections -/
 

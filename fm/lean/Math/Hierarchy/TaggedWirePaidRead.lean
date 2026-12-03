@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireOriginalRead
+import Hierarchy.TaggedWireOriginalRead
 
 namespace OAI
 /-! # The selected native core and acquired operands in the global role directory -/

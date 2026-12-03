@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.CovariantDolbeault
-import analysis.hodge_theory.decomposition.CovectorConnectionTypes
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CovariantDolbeault
+import Analysis.HodgeTheory.Decomposition.CovectorConnectionTypes
 
 /-! # Covector Types -/
 

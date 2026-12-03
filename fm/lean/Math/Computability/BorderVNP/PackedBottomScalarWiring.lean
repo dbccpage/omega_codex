@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomSiteForced
+import Computability.BorderVNP.PackedBottomSiteForced
 
 /-! # Canonical work assignments for original sites with field-valued factors
 

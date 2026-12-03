@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCoupledRecurrenceCells
-import group_theory.polycyclic_recognition.geometry.CoupledRootIntervals
-import group_theory.polycyclic_recognition.algebra.RecurrentSourceBundles
-import group_theory.polycyclic_recognition.geometry.CanonicalExponentialMeasure
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoupledRecurrenceCells
+import GroupTheory.PolycyclicRecognition.Geometry.CoupledRootIntervals
+import GroupTheory.PolycyclicRecognition.Algebra.RecurrentSourceBundles
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalExponentialMeasure
 
 namespace OAI
 

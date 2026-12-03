@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.PrimePowerFactors
-import geometry.heilbronn_triangle.DividingPivot
-import geometry.heilbronn_triangle.TwoByTwoPivot
+import Geometry.HeilbronnTriangle.PrimePowerFactors
+import Geometry.HeilbronnTriangle.DividingPivot
+import Geometry.HeilbronnTriangle.TwoByTwoPivot
 
 namespace OAI
 

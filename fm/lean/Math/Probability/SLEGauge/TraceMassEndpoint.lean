@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.OptionalGreen
-import probability.sle_gauge.TerminalExhaustion
-import probability.sle_gauge.TraceRestriction
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.OptionalGreen
+import Probability.SLEGauge.TerminalExhaustion
+import Probability.SLEGauge.TraceRestriction
 
 namespace OAI
 

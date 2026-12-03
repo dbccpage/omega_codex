@@ -1,5 +1,5 @@
-import hierarchy.TaggedPruning
-import three_flat.routing.TypedWiring
+import Hierarchy.TaggedPruning
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Contracting a pruned network with its binary selector hidden

@@ -1,4 +1,4 @@
-import analysis.mahler.Medians
+import Analysis.Mahler.Medians
 import Mathlib.Analysis.Calculus.LHopital
 import Mathlib.Analysis.Convex.Caratheodory
 import Mathlib.Analysis.PSeries

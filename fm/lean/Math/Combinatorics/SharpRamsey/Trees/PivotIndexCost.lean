@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.validation.ValidationCosts
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalPotential
+import Combinatorics.SharpRamsey.Validation.ValidationCosts
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalPotential
 
 namespace OAI
 

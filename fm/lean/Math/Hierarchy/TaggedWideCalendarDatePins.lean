@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCalendarPinGeometry
-import hierarchy.TaggedWideControlFields
-import hierarchy.TaggedWideDatedPages
+import Hierarchy.TaggedWideCalendarPinGeometry
+import Hierarchy.TaggedWideControlFields
+import Hierarchy.TaggedWideDatedPages
 
 namespace OAI
 /-! # Dated socket coordinates and their native role and control pages -/

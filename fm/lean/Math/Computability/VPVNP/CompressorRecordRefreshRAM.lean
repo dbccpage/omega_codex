@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordTable
+import Computability.VPVNP.CompressorRecordTable
 
 /-!
 # Writing external segment records during a degree refresh

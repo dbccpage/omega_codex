@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedPriorIntegrability
-import probability.invariant_ising.magnetic.RestrictedEndpointTest
-import probability.invariant_ising.fields.VectorTransitionShift
+import Probability.InvariantIsing.Magnetic.RestrictedPriorIntegrability
+import Probability.InvariantIsing.Magnetic.RestrictedEndpointTest
+import Probability.InvariantIsing.Fields.VectorTransitionShift
 
 namespace OAI
 

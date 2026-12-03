@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterTranslations
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterTranslations
 
 /-! # Parameter Intrinsic Descent -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulkSamples
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferenceLaws
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceScalarCoordinatesBasic
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulkSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferenceLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceScalarCoordinatesBasic
 
 namespace OAI
 

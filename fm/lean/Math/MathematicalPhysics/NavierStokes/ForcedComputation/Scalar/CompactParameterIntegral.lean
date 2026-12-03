@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.FlowSuperposition
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.FlowSuperposition
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 

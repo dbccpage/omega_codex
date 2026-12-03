@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.FirstFourier
+import Probability.ThorpShuffle.FirstFourier
 
 namespace OAI
 

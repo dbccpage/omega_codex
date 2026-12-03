@@ -1,8 +1,8 @@
-import hierarchy.DescentGroupHostOrdinal
-import hierarchy.DescentPackedActorRaster
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentPackedCensusPorts
-import hierarchy.DescentReachedCensusCount
+import Hierarchy.DescentGroupHostOrdinal
+import Hierarchy.DescentPackedActorRaster
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentPackedCensusPorts
+import Hierarchy.DescentReachedCensusCount
 
 namespace OAI
 /-! # Original physical actor, signed cable, hub and history fields of a dated stage -/

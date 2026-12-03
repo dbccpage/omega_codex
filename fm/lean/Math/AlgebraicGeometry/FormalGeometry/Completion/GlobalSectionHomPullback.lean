@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.GlobalSectionComposition
-import algebraic_geometry.quotients.finite_descent.StructurePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.LineBundles
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionComposition
+import AlgebraicGeometry.Quotients.FiniteDescent.StructurePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.LineBundles
 
 /-! # Global Section Hom Pullback -/
 

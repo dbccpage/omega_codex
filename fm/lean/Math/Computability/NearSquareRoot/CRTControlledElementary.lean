@@ -1,5 +1,5 @@
-import computability.integer_multiplication.thin.Exchange
-import computability.near_square_root.BoundedProgram
+import Computability.IntegerMultiplication.Thin.Exchange
+import Computability.NearSquareRoot.BoundedProgram
 
 /-! # A finite map on two separated address fields
 

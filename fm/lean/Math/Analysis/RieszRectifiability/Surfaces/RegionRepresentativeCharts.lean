@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.RegionRepresentativeGeometry
+import Analysis.RieszRectifiability.Foundations.RegionRepresentativeGeometry
 
 namespace OAI
 

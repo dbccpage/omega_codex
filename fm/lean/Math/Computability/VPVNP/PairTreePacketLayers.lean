@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTreeDecodeDomain
+import Computability.VPVNP.PairTreeDecodeDomain
 
 /-! # Canonical ordered packets of all layers of the selected compression -/
 

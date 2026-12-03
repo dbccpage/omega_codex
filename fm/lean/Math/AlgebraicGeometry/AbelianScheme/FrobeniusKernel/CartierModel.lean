@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterGroups
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RepresentedGroups
-import algebraic_geometry.abelian_scheme.frobenius_kernel.AnnihilatorSheaf
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
-import algebraic_geometry.cartier_duality.PolarizedTorsion
-import algebraic_geometry.abelian_scheme.cartier_duality.AffineSheafIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterGroups
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RepresentedGroups
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.AnnihilatorSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffineSheafIso
 
 /-! # Cartier Model -/
 

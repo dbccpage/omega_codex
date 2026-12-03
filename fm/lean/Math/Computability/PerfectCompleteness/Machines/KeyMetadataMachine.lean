@@ -1,8 +1,8 @@
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.perfect_completeness.machines.FiniteBlockMachineLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.reduction.MachineSubstitution
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Machines.FiniteBlockMachineLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Reduction.MachineSubstitution
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalAddCorrect
-import analysis.matrix_signing.arithmetic.RationalSignAction
-import analysis.matrix_signing.machines.FixedDotPrimitives
+import Analysis.MatrixSigning.Arithmetic.RationalAddCorrect
+import Analysis.MatrixSigning.Arithmetic.RationalSignAction
+import Analysis.MatrixSigning.Machines.FixedDotPrimitives
 
 namespace OAI
 

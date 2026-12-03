@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.numerics.OptimizerBits
+import Combinatorics.EditApproximation.Numerics.OptimizerBits
 
 namespace OAI
 

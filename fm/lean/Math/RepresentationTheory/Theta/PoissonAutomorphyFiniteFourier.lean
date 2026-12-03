@@ -1,4 +1,4 @@
-import representation_theory.theta.IntegralAdeles
+import RepresentationTheory.Theta.IntegralAdeles
 import Mathlib.Data.Nat.ChineseRemainder
 
 /-! # Poisson Automorphy Finite Fourier -/

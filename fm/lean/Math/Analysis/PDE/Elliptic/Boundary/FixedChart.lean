@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.LocalHolder
+import Analysis.PDE.Elliptic.Boundary.LocalHolder
 
 /-! Uniform ellipticity in boundary coordinates is derived from the actual
 inverse Jacobians. Only the original physical operator bounds are inputs. -/

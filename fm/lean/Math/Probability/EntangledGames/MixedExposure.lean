@@ -1,4 +1,4 @@
-import probability.entangled_games.EffectExposure
+import Probability.EntangledGames.EffectExposure
 
 namespace OAI
 

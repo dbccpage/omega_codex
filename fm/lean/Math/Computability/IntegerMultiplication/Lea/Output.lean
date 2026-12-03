@@ -1,5 +1,5 @@
-import computability.integer_multiplication.lea.Wintry
-import computability.integer_multiplication.birch.Shell
+import Computability.IntegerMultiplication.Lea.Wintry
+import Computability.IntegerMultiplication.Birch.Shell
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PrescribedPlanCompression
-import geometry.rcd.metric.LowerCurvatureVolume
+import Geometry.RCD.Transport.PrescribedPlanCompression
+import Geometry.RCD.Metric.LowerCurvatureVolume
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.affine.HomogeneousPicardClasses
-import representation_theory.theta.geometric.affine.CoverLocalSurjectivity
+import RepresentationTheory.Theta.Geometric.Affine.HomogeneousPicardClasses
+import RepresentationTheory.Theta.Geometric.Affine.CoverLocalSurjectivity
 
 /-! # Homogeneous Picard Local Surjectivity -/
 

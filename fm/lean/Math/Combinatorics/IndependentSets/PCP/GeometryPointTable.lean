@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.GeometryExpr
+import Combinatorics.IndependentSets.Encoding.GeometryExpr
 
 namespace OAI
 

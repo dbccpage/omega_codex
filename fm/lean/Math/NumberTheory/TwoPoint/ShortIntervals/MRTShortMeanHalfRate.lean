@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTShortMeanRate
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortMeanRate
 
 namespace OAI
 

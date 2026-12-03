@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSiteCursorRun
-import hierarchy.DescentTerminalAddressLayout
+import Hierarchy.DescentTerminalSiteCursorRun
+import Hierarchy.DescentTerminalAddressLayout
 
 namespace OAI
 /-! # Paid site owners at the actual input sockets of the terminal emitter -/

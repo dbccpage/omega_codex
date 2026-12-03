@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.walls.CriticalWallTensor
-import analysis.conductivity.variational.ParametricSpatialDerivative
+import Analysis.Conductivity.Walls.CriticalWallTensor
+import Analysis.Conductivity.Variational.ParametricSpatialDerivative
 
 namespace OAI
 

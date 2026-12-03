@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatGlobalIntrinsicHessian
-import geometry.rcd.heat.CompactHeatScaledHessian
+import Geometry.RCD.Heat.CompactHeatGlobalIntrinsicHessian
+import Geometry.RCD.Heat.CompactHeatScaledHessian
 
 namespace OAI
 /-! # The actual second derivative has the canonical limiting Hessian value -/

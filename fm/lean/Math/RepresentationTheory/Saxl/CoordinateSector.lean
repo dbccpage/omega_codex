@@ -1,4 +1,4 @@
-import representation_theory.saxl.HighProjection
+import RepresentationTheory.Saxl.HighProjection
 
 namespace OAI
 

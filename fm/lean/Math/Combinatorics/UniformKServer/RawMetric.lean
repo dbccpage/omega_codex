@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawCertificate
-import combinatorics.uniform_k_server.Epochs
-import combinatorics.uniform_k_server.RawTyped
-import combinatorics.uniform_k_server.FiniteRepresentation
+import Combinatorics.UniformKServer.RawCertificate
+import Combinatorics.UniformKServer.Epochs
+import Combinatorics.UniformKServer.RawTyped
+import Combinatorics.UniformKServer.FiniteRepresentation
 
 namespace OAI
 

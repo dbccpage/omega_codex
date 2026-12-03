@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.RestrictionTorsion
-import algebraic_geometry.hilbert_scheme.presentations.EventualDegreeFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.RestrictionTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualDegreeFlatness
 
 /-! # Pivot Chart Torsion -/
 

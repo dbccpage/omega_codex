@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ContinuousIntegral
-import probability.free_ising.stochastic.IntegralAssociativityLimit
+import Probability.FreeIsing.Brownian.ContinuousIntegral
+import Probability.FreeIsing.Stochastic.IntegralAssociativityLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowMixedDerivative
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowMixedDerivative
 
 namespace OAI
 

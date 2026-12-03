@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.MultiscaleDensityPruning
+import MeasureTheory.Falconer.Measures.MultiscaleDensityPruning
 
 namespace OAI
 

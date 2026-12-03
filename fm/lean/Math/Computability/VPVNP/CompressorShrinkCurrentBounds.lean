@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkCurrentBranch
+import Computability.VPVNP.CompressorShrinkCurrentBranch
 
 /-!
 # Constructing all shrinking continuations within the input-length bounds

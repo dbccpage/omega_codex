@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellAddressCircuit
+import Computability.BorderVNP.PackedCellAddressCircuit
 
 /-! # Gate bounds for batched physical cell address allocation -/
 

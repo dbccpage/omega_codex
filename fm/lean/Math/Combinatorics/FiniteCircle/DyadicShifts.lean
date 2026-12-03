@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Fourier
+import Combinatorics.FiniteCircle.Fourier
 
 namespace OAI
 

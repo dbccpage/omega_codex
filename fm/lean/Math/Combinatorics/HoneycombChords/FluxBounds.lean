@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.Flux
+import Combinatorics.HoneycombChords.Flux
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.archimedean.LieMem
-import number_theory.arithmetic_groups.lattices.integral.Lie
-import number_theory.arithmetic_groups.lattices.minkowski.IntegralAction
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.LieMem
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Lie
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.IntegralAction
 
 /-! # Lie -/
 

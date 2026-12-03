@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.AbelianHodgeOne
-import representation_theory.theta.geometric.AbelianHolomorphicAlgebraization
-import algebraic_geometry.hodge_conjecture.cm_extraction.Naturality
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPrimitive
+import RepresentationTheory.Theta.Geometric.AbelianHodgeOne
+import RepresentationTheory.Theta.Geometric.AbelianHolomorphicAlgebraization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Naturality
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPrimitive
 
 /-! # Albanese Closed Form Lift -/
 

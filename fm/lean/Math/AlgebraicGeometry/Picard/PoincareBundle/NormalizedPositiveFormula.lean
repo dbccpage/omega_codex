@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.DiagonalLineClass
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionFactor
+import AlgebraicGeometry.Picard.PoincareBundle.DiagonalLineClass
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionFactor
 
 /-! # Normalized Positive Formula -/
 

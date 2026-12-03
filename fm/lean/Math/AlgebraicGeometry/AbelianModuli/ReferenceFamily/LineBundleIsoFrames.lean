@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorEquivalence
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
-import algebraic_geometry.quotients.finite_descent.DualEvaluationIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorBaseChange
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorEquivalence
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
+import AlgebraicGeometry.Quotients.FiniteDescent.DualEvaluationIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorBaseChange
 
 /-! # Line Bundle Iso Frames -/
 

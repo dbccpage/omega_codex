@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.AveragedEnergy
+import MathematicalPhysics.Heisenberg.AveragedEnergy
 
 namespace OAI
 

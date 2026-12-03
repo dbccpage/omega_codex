@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothPeriodicCorrector
-import geometry.surface_immersion.primitive.SlowPeriodicDerivative
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicCorrector
+import Geometry.SurfaceImmersion.Primitive.SlowPeriodicDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_topology.products.CapBoundary
-import algebraic_topology.duality.poincare.IntegralCapCoefficients
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicTopology.Products.CapBoundary
+import AlgebraicTopology.Duality.Poincare.IntegralCapCoefficients
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Support Relative Cap -/

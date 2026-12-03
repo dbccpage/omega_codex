@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarCash
-import hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMCalendarCash
+import Hierarchy.ProtocolRAMCalendarArena
 
 namespace OAI
 /-! # A concrete cumulative index for historical signed charge words -/

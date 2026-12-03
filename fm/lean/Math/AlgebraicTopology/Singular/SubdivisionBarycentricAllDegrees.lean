@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SubdivisionBarycentricChains
+import AlgebraicTopology.Singular.SubdivisionBarycentricChains
 import Mathlib.GroupTheory.Perm.Fin
 
 /-! # Subdivision Barycentric All Degrees -/

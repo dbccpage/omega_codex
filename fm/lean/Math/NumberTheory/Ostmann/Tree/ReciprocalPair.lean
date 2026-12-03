@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.ReciprocalCoordinates
-import number_theory.ostmann.characters.ReciprocalTwist
-import number_theory.ostmann.tree.BottomPairCoordinates
+import NumberTheory.Ostmann.Tree.ReciprocalCoordinates
+import NumberTheory.Ostmann.Characters.ReciprocalTwist
+import NumberTheory.Ostmann.Tree.BottomPairCoordinates
 
 namespace OAI
 

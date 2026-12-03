@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ConstantSplit
+import GroupTheory.SimpleAmenable.Homology.ConstantSplit
 
 namespace OAI
 

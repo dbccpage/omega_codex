@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-import algebra.finitistic.selection.TestModules
+import Algebra.Finitistic.Selection.TestModules
 
 namespace OAI
 namespace LittleFinitistic

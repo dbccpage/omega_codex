@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.VectorSiteBudget
+import Combinatorics.Progressions.Dynamics.VectorSiteBudget
 
 namespace OAI
 

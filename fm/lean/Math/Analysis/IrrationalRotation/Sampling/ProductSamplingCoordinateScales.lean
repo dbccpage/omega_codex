@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.PhaseBlocks
-import analysis.irrational_rotation.product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Model.PhaseBlocks
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
 
 namespace OAI
 

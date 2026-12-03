@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryTriangularChoice
-import combinatorics.edit_approximation.binary.BinaryBandAction
-import combinatorics.edit_approximation.binary.BinaryPhysicalContinuation
+import Combinatorics.EditApproximation.Binary.BinaryTriangularChoice
+import Combinatorics.EditApproximation.Binary.BinaryBandAction
+import Combinatorics.EditApproximation.Binary.BinaryPhysicalContinuation
 
 namespace OAI
 

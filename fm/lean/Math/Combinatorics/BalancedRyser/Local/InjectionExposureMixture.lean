@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.InjectionAuxiliaryExposure
+import Combinatorics.BalancedRyser.Local.InjectionAuxiliaryExposure
 
 namespace OAI
 

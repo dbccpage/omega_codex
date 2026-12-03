@@ -1,4 +1,4 @@
-import analysis.pde.schauder.boundary.jet.LiftCalculus
+import Analysis.PDE.Schauder.Boundary.Jet.LiftCalculus
 import Mathlib.Analysis.Normed.Operator.Bilinear
 
 noncomputable section

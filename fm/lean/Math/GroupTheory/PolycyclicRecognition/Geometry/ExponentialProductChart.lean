@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FiniteLieSmooth
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteLieSmooth
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
 import Mathlib.Analysis.Calculus.Deriv.Pi
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 import Mathlib.Analysis.Calculus.ContDiff.RCLike

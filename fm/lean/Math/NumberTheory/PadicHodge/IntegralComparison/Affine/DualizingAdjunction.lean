@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.LineValuedPurity
-import number_theory.padic_hodge.integral_comparison.DeterminantAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LineValuedPurity
+import NumberTheory.PadicHodge.IntegralComparison.DeterminantAdjunction
 
 /-! # Dualizing Adjunction -/
 

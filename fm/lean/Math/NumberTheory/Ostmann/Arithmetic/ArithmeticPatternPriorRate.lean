@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternCostRate
-import number_theory.ostmann.construction.SpectatorBulkScale
-import number_theory.ostmann.arithmetic.ArithmeticPrimeNormRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternCostRate
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.ArithmeticPrimeNormRate
 
 namespace OAI
 

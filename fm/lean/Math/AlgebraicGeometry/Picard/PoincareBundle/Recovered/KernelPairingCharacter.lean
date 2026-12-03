@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.recovered.IntrinsicScalars
-import algebraic_geometry.picard.poincare_bundle.kernel.GlobalDescentCharacter
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.IntrinsicScalars
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.GlobalDescentCharacter
 
 /-! # Kernel Pairing Character -/
 

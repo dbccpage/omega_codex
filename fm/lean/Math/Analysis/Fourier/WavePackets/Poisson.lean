@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Periodic
+import Analysis.Fourier.WavePackets.Periodic
 
 namespace OAI.Analysis.Fourier.WavePackets
 

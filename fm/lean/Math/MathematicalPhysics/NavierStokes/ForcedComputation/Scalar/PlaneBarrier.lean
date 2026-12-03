@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneMaximumCompact
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarComparison
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneMaximumCompact
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarComparison
 
 namespace OAI
 

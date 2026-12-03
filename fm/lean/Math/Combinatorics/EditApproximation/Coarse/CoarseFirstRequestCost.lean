@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseWidthCost
-import combinatorics.edit_approximation.probability.FreshCoordinateCost
-import combinatorics.edit_approximation.coarse.CoarseGlobalSeed
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseWidthCost
+import Combinatorics.EditApproximation.Probability.FreshCoordinateCost
+import Combinatorics.EditApproximation.Coarse.CoarseGlobalSeed
 
 namespace OAI
 

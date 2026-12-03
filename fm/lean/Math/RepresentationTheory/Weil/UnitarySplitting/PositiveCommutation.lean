@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.WeylResolutionOperator
-import representation_theory.weil.unitary_splitting.DiagonalNormGaussian
-import representation_theory.weil.unitary_splitting.CayleyCompositionPhase
+import RepresentationTheory.Weil.UnitarySplitting.WeylResolutionOperator
+import RepresentationTheory.Weil.UnitarySplitting.DiagonalNormGaussian
+import RepresentationTheory.Weil.UnitarySplitting.CayleyCompositionPhase
 
 /-! # Positive Commutation -/
 

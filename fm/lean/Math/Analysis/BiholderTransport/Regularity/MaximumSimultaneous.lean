@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MaximumPhaseCompact
-import analysis.biholder_transport.regularity.MaximumTrueCenter
-import analysis.biholder_transport.regularity.MaximumOuterSamples
-import analysis.biholder_transport.regularity.MaximumTrueOuter
-import analysis.biholder_transport.regularity.MaximumPoleCompact
-import analysis.biholder_transport.linear_algebra.FunctionalCoercive
-import analysis.biholder_transport.linear_algebra.BilinearDet
+import Analysis.BiholderTransport.Regularity.MaximumPhaseCompact
+import Analysis.BiholderTransport.Regularity.MaximumTrueCenter
+import Analysis.BiholderTransport.Regularity.MaximumOuterSamples
+import Analysis.BiholderTransport.Regularity.MaximumTrueOuter
+import Analysis.BiholderTransport.Regularity.MaximumPoleCompact
+import Analysis.BiholderTransport.LinearAlgebra.FunctionalCoercive
+import Analysis.BiholderTransport.LinearAlgebra.BilinearDet
 
 namespace OAI
 

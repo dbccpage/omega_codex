@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.tangent.Quadratic
-import geometry.cat0_fillings.density.Chart
-import geometry.cat0_fillings.density.NearEuclidean
+import Geometry.CAT0Fillings.Tangent.Quadratic
+import Geometry.CAT0Fillings.Density.Chart
+import Geometry.CAT0Fillings.Density.NearEuclidean
 
 namespace OAI
 

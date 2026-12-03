@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryHeadBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryHeadBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorSemantics
 
 /-! Polynomial overhead and prefix space for the complete actual tuple
 visitor. The number of heads and the proved maximum head-size exponent stay

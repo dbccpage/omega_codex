@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
-import analysis.lipschitz_hilbert.packets.PacketConvolution
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Packets.PacketConvolution
 
 namespace OAI
 

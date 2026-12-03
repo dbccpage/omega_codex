@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.CoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.CoefficientEdge
 
 /-! # Coefficient Quasi Iso -/
 

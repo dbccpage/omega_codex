@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Approximation
-import algebraic_geometry.intersection_theory.projection_formula.normalization.ResidueDegree
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardPrescribedFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Approximation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardPrescribedFiber
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-! # Singular Order Approximation -/

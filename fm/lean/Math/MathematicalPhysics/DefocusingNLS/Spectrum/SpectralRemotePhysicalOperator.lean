@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemotePhysicalFrame
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteEigenpair
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteLeadingSymbol
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemotePhysicalFrame
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteEigenpair
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteLeadingSymbol
 
 namespace OAI
 

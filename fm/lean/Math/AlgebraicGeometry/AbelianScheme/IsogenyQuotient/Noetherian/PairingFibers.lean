@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeFlip
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeFlip
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAdapter
 
 /-! # Pairing Fibers -/
 

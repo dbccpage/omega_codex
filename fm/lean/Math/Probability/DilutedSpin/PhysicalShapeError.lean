@@ -1,4 +1,4 @@
-import probability.diluted_spin.QSubsetDeviation
+import Probability.DilutedSpin.QSubsetDeviation
 
 namespace OAI
 

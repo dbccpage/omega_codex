@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.StampacchiaBound
+import Geometry.RCD.Sobolev.StampacchiaBound
 
 namespace OAI
 

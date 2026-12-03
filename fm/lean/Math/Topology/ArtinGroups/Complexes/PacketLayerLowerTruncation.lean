@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.ComplexPacketLowerBound
-import topology.artin_groups.complexes.LayerSocleDimensionLayer
-import topology.artin_groups.complexes.Cone2
-import topology.artin_groups.complexes.HighConeRetainedPure
+import Topology.ArtinGroups.Complexes.ComplexPacketLowerBound
+import Topology.ArtinGroups.Complexes.LayerSocleDimensionLayer
+import Topology.ArtinGroups.Complexes.Cone2
+import Topology.ArtinGroups.Complexes.HighConeRetainedPure
 
 namespace OAI
 

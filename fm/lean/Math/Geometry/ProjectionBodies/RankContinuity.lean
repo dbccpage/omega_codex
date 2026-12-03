@@ -1,4 +1,4 @@
-import geometry.projection_bodies.GaussianMeasures
+import Geometry.ProjectionBodies.GaussianMeasures
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_parameters.Distributions
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Distributions
 import Mathlib.Tactic.FinCases
 
 namespace OAI

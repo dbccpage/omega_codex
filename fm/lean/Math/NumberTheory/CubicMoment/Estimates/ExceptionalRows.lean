@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ShortFactorLargeValues
-import number_theory.cubic_moment.estimates.MomentRigidity
-import number_theory.cubic_moment.estimates.BalancedErrorMoment
+import NumberTheory.CubicMoment.Estimates.ShortFactorLargeValues
+import NumberTheory.CubicMoment.Estimates.MomentRigidity
+import NumberTheory.CubicMoment.Estimates.BalancedErrorMoment
 
 namespace OAI
 

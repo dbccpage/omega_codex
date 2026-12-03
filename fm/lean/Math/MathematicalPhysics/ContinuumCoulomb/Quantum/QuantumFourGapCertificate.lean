@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourEncoding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourEncoding
 
 namespace OAI
 

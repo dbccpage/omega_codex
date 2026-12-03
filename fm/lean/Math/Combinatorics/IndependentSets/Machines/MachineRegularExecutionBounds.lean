@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularOriginalBody
-import combinatorics.independent_sets.machines.Machine2
+import Combinatorics.IndependentSets.Machines.MachineRegularOriginalBody
+import Combinatorics.IndependentSets.Machines.Machine2
 
 namespace OAI
 

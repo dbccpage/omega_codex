@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonSurvival
-import probability.sle.geometry.PublishedPlanarDiskOpenness
+import Probability.SLE.Gauge.RibbonSurvival
+import Probability.SLE.Geometry.PublishedPlanarDiskOpenness
 import Mathlib.Analysis.Normed.Module.Connected
 
 namespace OAI

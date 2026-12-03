@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.MovingSmoothCount
-import number_theory.totient_asymptotic.DyadicCoordinateRow
+import NumberTheory.TotientAsymptotic.MovingSmoothCount
+import NumberTheory.TotientAsymptotic.DyadicCoordinateRow
 
 namespace OAI
 

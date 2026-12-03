@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationPrimeTrial
-import combinatorics.low_space_subset_sum.representation.RepresentationSeparatorParameters
-import combinatorics.low_space_subset_sum.representation.RepresentationBucketProgram
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPrimeTrial
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSeparatorParameters
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBucketProgram
 
 namespace OAI
 

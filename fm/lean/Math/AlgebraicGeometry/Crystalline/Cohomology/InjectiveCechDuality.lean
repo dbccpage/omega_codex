@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.FreeCechDualNaturality
-import algebraic_geometry.crystalline.cohomology.SimplicialInjective
-import algebraic_geometry.crystalline.cohomology.SheafCechAugmentation
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.FreeCechDualNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.SimplicialInjective
+import AlgebraicGeometry.Crystalline.Cohomology.SheafCechAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
 
 /-! # Injective Cech Duality -/
 

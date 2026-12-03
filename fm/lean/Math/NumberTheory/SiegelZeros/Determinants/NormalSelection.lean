@@ -1,7 +1,7 @@
 import Mathlib.Data.Set.Card
-import number_theory.siegel_zeros.differentials.ConormalPairing
-import number_theory.siegel_zeros.differentials.UnconditionalGlobalLogform
-import number_theory.siegel_zeros.local_algebra.GenericRegularity
+import NumberTheory.SiegelZeros.Differentials.ConormalPairing
+import NumberTheory.SiegelZeros.Differentials.UnconditionalGlobalLogform
+import NumberTheory.SiegelZeros.LocalAlgebra.GenericRegularity
 
 namespace OAI
 

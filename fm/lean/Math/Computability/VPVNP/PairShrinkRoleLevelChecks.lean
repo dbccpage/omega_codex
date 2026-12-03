@@ -1,9 +1,9 @@
-import computability.vpvnp.PairDispatchedRowEffects
-import computability.vpvnp.PairVertexRoleDomains
-import computability.vpvnp.PairVertexOrdinalRoleCost
-import computability.vpvnp.PairShrinkRoleRowUpdate
-import computability.vpvnp.PairVertexSelectedDesc
-import computability.vpvnp.PairSimulationFieldReadSafety
+import Computability.VPVNP.PairDispatchedRowEffects
+import Computability.VPVNP.PairVertexRoleDomains
+import Computability.VPVNP.PairVertexOrdinalRoleCost
+import Computability.VPVNP.PairShrinkRoleRowUpdate
+import Computability.VPVNP.PairVertexSelectedDesc
+import Computability.VPVNP.PairSimulationFieldReadSafety
 
 /-!
 # Selected shrinking rows in the terminal traversal

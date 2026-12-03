@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.BankAvoidance
+import Probability.SKBarriers.Dynamics.BankAvoidance
 
 namespace OAI
 

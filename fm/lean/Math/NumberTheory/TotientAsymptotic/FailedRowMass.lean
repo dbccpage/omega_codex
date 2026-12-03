@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LargeHeadRow
-import number_theory.totient_asymptotic.MovingSmoothMass
-import number_theory.totient_asymptotic.ExceptionalRowMass
+import NumberTheory.TotientAsymptotic.LargeHeadRow
+import NumberTheory.TotientAsymptotic.MovingSmoothMass
+import NumberTheory.TotientAsymptotic.ExceptionalRowMass
 
 namespace OAI
 

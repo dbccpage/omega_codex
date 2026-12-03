@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.line.CovectorNeg
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorNeg
 
 /-! # Covector Trace Transport -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAffineMask
+import Computability.NearSquareRoot.InterchangeROMAffineMask
 
 /-! # The fixed binary modulus program for variable radix and address width -/
 

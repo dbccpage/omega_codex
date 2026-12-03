@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.GlobalFiberRestriction
+import Analysis.KadisonSimilarity.Representation.GlobalFiberRestriction
 
 namespace OAI
 

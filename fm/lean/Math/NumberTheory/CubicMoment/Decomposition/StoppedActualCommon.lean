@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCommonLogSaving
-import number_theory.cubic_moment.decomposition.StoppedCommonEnergy
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonLogSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonEnergy
 
 namespace OAI
 

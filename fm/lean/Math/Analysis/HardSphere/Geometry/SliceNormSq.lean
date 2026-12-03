@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GroundPathWeight
-import analysis.hard_sphere.geometry.JoinConfiguration
+import Analysis.HardSphere.Geometry.GroundPathWeight
+import Analysis.HardSphere.Geometry.JoinConfiguration
 
 namespace OAI
 

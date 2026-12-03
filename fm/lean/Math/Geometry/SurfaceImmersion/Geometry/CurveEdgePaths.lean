@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.GeometricCurvePaths
+import Geometry.SurfaceImmersion.Geometry.GeometricCurvePaths
 
 namespace OAI
 

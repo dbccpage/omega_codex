@@ -1,4 +1,4 @@
-import algebra.determinantal.Transcendence
+import Algebra.Determinantal.Transcendence
 
 namespace OAI
 

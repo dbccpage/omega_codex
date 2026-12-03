@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenConditionCode
-import computability.degree_rigidity.cohen_forcing.CohenChainCondition
+import Computability.DegreeRigidity.CohenForcing.CohenConditionCode
+import Computability.DegreeRigidity.CohenForcing.CohenChainCondition
 
 namespace OAI
 

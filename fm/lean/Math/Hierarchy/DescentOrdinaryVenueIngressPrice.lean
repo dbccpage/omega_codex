@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryVenueClipRun
-import hierarchy.DescentOrdinaryActorTariff
-import hierarchy.DescentOrdinaryRasterTariff
-import hierarchy.DescentDonorMatcherSpace
+import Hierarchy.DescentOrdinaryVenueClipRun
+import Hierarchy.DescentOrdinaryActorTariff
+import Hierarchy.DescentOrdinaryRasterTariff
+import Hierarchy.DescentDonorMatcherSpace
 
 namespace OAI
 /-! # Public cost of both incoming pitch changes and the complete ordinary receiving phase -/

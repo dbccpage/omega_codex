@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.NaturalProductFrames
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalProductFrames
 
 /-! # Natural Scheme Cocycle -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverFrameQuotientTopology
+import Computability.BorderVNP.CoverFrameQuotientTopology
 import Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction
 import Mathlib.Analysis.Complex.Circle
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.TransportCutoffs
-import geometry.nearby_lagrangian.MixedGraphs
+import Geometry.NearbyLagrangian.TransportCutoffs
+import Geometry.NearbyLagrangian.MixedGraphs
 
 namespace OAI
 

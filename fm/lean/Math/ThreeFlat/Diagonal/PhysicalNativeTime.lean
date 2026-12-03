@@ -1,9 +1,9 @@
-import three_flat.diagonal.PhysicalNativeTicks
-import three_flat.diagonal.PhysicalShrinkBase
-import three_flat.diagonal.PhysicalShrinkAdmission
-import three_flat.diagonal.PhysicalRefreshAdmission
-import three_flat.diagonal.PhysicalBlockTreeSize
-import three_flat.diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.PhysicalNativeTicks
+import ThreeFlat.Diagonal.PhysicalShrinkBase
+import ThreeFlat.Diagonal.PhysicalShrinkAdmission
+import ThreeFlat.Diagonal.PhysicalRefreshAdmission
+import ThreeFlat.Diagonal.PhysicalBlockTreeSize
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
 
 namespace OAI
 /-! # The counted native compressor at the diagonal trace scale -/

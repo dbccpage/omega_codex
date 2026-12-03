@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.Main
-import geometry.surface_immersion.atlas.PhaseExteriorDomain
-import geometry.surface_immersion.atlas.PhaseExteriorPreservation
+import Geometry.Immersion.ClosedSurface.Main
+import Geometry.SurfaceImmersion.Atlas.PhaseExteriorDomain
+import Geometry.SurfaceImmersion.Atlas.PhaseExteriorPreservation
 
 namespace OAI
 

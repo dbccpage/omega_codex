@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.AtomicThinCounts
+import Analysis.CoulombRadii.ThomasFermi.AtomicThinCounts
 
 namespace OAI
 

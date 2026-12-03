@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.GridCollisionEstimate
-import analysis.circle_domains.transfer.GridWidthSelection
+import Analysis.CircleDomains.Transfer.GridCollisionEstimate
+import Analysis.CircleDomains.Transfer.GridWidthSelection
 import Mathlib.Data.Set.Card
 
 namespace OAI

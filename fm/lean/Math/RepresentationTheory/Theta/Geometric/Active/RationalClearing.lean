@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ExactClearingLattice
-import representation_theory.theta.geometric.cleared.ReferencePELIsogeny
-import representation_theory.theta.geometric.intrinsic.Trace
+import RepresentationTheory.Theta.Geometric.ExactClearingLattice
+import RepresentationTheory.Theta.Geometric.Cleared.ReferencePELIsogeny
+import RepresentationTheory.Theta.Geometric.Intrinsic.Trace
 
 /-! # Rational Clearing -/
 

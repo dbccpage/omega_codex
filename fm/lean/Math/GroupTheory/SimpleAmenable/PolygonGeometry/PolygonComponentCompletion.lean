@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.PolygonMonoidalData
+import GroupTheory.SimpleAmenable.Simplicial.PolygonMonoidalData
 
 namespace OAI
 

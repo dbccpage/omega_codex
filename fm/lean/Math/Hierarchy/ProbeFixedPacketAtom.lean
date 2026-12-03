@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedCalendarParameters
-import hierarchy.ProbeCoreBoard
+import Hierarchy.ProbeFixedCalendarParameters
+import Hierarchy.ProbeCoreBoard
 
 namespace OAI
 /-! # The packet menu, native code, and actual number of terms at a public attempt -/

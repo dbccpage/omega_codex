@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMeanSquareKernel
+import NumberTheory.TwoPoint.ShortIntervals.MRTMeanSquareKernel
 import Mathlib.Analysis.Fourier.Inversion
 
 namespace OAI

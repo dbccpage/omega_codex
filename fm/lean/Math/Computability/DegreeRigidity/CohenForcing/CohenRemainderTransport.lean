@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenUnusedTransport
-import computability.degree_rigidity.set_models.InternalInverseIso
+import Computability.DegreeRigidity.CohenForcing.CohenUnusedTransport
+import Computability.DegreeRigidity.SetModels.InternalInverseIso
 
 namespace OAI
 

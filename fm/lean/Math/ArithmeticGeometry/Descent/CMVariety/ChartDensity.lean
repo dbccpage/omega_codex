@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.AffineCoordinates
-import arithmetic_geometry.descent.cm_variety.BaseChangeMaps
+import ArithmeticGeometry.Descent.CMVariety.AffineCoordinates
+import ArithmeticGeometry.Descent.CMVariety.BaseChangeMaps
 
 /-! # Chart Density -/
 

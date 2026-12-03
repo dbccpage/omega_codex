@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedUniformDegreeDirectMasterBudget
+import Combinatorics.Progressions.Polynomial.PreparedUniformDegreeDirectMasterBudget
 
 namespace OAI
 

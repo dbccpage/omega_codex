@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeTestPairing
+import Geometry.TamingCompatibility.Hodge.HodgeTestPairing
 
 namespace OAI
 

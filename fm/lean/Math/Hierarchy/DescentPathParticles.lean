@@ -1,5 +1,5 @@
-import hierarchy.DescentParticleRead
-import hierarchy.DescentRecordedResetTokens
+import Hierarchy.DescentParticleRead
+import Hierarchy.DescentRecordedResetTokens
 
 namespace OAI
 /-! # The paid records and immutable exterior equalities count the actual archive nodes on every path -/

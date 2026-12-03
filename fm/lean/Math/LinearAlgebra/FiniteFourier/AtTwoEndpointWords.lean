@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.AtTwoEndpointPivot
-import linear_algebra.finite_fourier.SemilocalBorderShear
-import linear_algebra.finite_fourier.TransvectionLayer
+import LinearAlgebra.FiniteFourier.AtTwoEndpointPivot
+import LinearAlgebra.FiniteFourier.SemilocalBorderShear
+import LinearAlgebra.FiniteFourier.TransvectionLayer
 
 /-! # Bounded words for the small semilocal blocks of the prime-axis transforms
 

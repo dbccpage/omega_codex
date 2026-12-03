@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereLevels
-import analysis.circle_domains.topology.BasePathCodes
+import Analysis.CircleDomains.Topology.SphereLevels
+import Analysis.CircleDomains.Topology.BasePathCodes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionCodeBounds
-import combinatorics.contingency_tables.counting.CompanionStoredShape
+import Combinatorics.ContingencyTables.Counting.CompanionCodeBounds
+import Combinatorics.ContingencyTables.Counting.CompanionStoredShape
 
 namespace OAI
 

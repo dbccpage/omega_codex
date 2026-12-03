@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.BranchCost2
-import analysis.biholder_transport.linear_algebra.ContactDifferential
-import analysis.biholder_transport.regularity.Reversal
+import Analysis.BiholderTransport.CostGeometry.BranchCost2
+import Analysis.BiholderTransport.LinearAlgebra.ContactDifferential
+import Analysis.BiholderTransport.Regularity.Reversal
 
 namespace OAI
 

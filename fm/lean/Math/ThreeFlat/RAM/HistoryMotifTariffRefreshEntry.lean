@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryMotifTariffCosts
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.ram.HistorySelectedFamily
+import ThreeFlat.RAM.HistoryMotifTariffCosts
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.RAM.HistorySelectedFamily
 
 namespace OAI
 /-! # Refresh roster and catalogue reads at entry -/

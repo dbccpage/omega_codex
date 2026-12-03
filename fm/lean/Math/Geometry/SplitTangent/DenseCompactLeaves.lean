@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.OpenPositiveLeaves
-import geometry.split_tangent.DenseRationalVariation
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.OpenPositiveLeaves
+import Geometry.SplitTangent.DenseRationalVariation
 
 namespace OAI
 

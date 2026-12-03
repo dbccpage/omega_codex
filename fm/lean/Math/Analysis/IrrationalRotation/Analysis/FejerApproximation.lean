@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.FejerApproximation
-import analysis.irrational_rotation.analysis.FejerKernel
-import analysis.irrational_rotation.rotation.CircleKernelConvolution
+import Analysis.IrrationalRotation.Model.FejerApproximation
+import Analysis.IrrationalRotation.Analysis.FejerKernel
+import Analysis.IrrationalRotation.Rotation.CircleKernelConvolution
 
 namespace OAI
 

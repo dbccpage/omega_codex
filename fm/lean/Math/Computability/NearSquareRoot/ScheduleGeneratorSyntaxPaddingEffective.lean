@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPadding
-import computability.near_square_root.ScheduleGeneratorSyntaxPackOutputEffective
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPadding
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackOutputEffective
 
 /-! # Computability of padding a variable tape set into a fixed register bank -/
 

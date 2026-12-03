@@ -1,6 +1,6 @@
-import probability.gamma_passage.LocalExponentialEnergy
-import probability.gamma_passage.LocalIntegrability
-import probability.lattice_passage.EfronStein
+import Probability.GammaPassage.LocalExponentialEnergy
+import Probability.GammaPassage.LocalIntegrability
+import Probability.LatticePassage.EfronStein
 import Mathlib.Probability.Moments.Basic
 
 namespace OAI

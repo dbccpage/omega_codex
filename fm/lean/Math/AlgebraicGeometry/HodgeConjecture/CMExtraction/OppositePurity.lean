@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.GeometricThetaParameters
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OppositeParameters
+import NumberTheory.PadicHodge.GeometricThetaParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OppositeParameters
 
 /-! # Opposite Purity -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FaceSplice
-import geometry.hyperbolic_groups.BigonRemove
+import Geometry.HyperbolicGroups.FaceSplice
+import Geometry.HyperbolicGroups.BigonRemove
 
 namespace OAI
 

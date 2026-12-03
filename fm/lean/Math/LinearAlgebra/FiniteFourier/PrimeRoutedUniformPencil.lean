@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeRoutedUniform
-import linear_algebra.finite_fourier.PrimeRoutedAssembly
+import LinearAlgebra.FiniteFourier.PrimeRoutedUniform
+import LinearAlgebra.FiniteFourier.PrimeRoutedAssembly
 
 /-! # A uniform prime-template program for the entire routed pencil -/
 

@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.ExchangeDifference
-import combinatorics.polynomial_vacuum.algebra.LastDegrees
-import combinatorics.polynomial_vacuum.algebra.InterpolatedZero
+import Combinatorics.PolynomialVacuum.Algebra.ExchangeDifference
+import Combinatorics.PolynomialVacuum.Algebra.LastDegrees
+import Combinatorics.PolynomialVacuum.Algebra.InterpolatedZero
 
 namespace OAI
 

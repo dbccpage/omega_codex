@@ -1,4 +1,4 @@
-import model_theory.choiceless.Definability
+import ModelTheory.Choiceless.Definability
 
 namespace OAI
 

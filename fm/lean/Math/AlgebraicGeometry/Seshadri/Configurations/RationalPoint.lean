@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.PolynomialCharts
+import AlgebraicGeometry.Seshadri.Projective.PolynomialCharts
 
 namespace OAI
 

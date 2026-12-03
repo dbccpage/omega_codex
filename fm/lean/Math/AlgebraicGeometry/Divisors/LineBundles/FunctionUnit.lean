@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.GenericFiberEss
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiberEss
 
 /-! # Function Unit -/
 

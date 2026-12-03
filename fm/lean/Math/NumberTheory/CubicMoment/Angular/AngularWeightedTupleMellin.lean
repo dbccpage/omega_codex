@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularSmoothShortContinuity
+import NumberTheory.CubicMoment.Angular.AngularSmoothShortContinuity
 
 namespace OAI
 

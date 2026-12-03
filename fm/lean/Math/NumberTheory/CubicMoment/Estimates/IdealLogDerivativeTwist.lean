@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.IdealEulerPositivity
-import number_theory.cubic_moment.estimates.HeckeSmoothDual
-import number_theory.cubic_moment.estimates.RamifiedIdealParts
-import number_theory.cubic_moment.estimates.GramMellinTwist
+import NumberTheory.CubicMoment.Estimates.IdealEulerPositivity
+import NumberTheory.CubicMoment.Estimates.HeckeSmoothDual
+import NumberTheory.CubicMoment.Estimates.RamifiedIdealParts
+import NumberTheory.CubicMoment.Estimates.GramMellinTwist
 import Mathlib.Analysis.Calculus.Deriv.Shift
 
 namespace OAI

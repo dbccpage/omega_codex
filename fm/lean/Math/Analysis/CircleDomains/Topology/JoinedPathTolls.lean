@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.JoinedPaths
-import analysis.circle_domains.selection.CountableConcatenationTolls
+import Analysis.CircleDomains.Topology.JoinedPaths
+import Analysis.CircleDomains.Selection.CountableConcatenationTolls
 
 namespace OAI
 

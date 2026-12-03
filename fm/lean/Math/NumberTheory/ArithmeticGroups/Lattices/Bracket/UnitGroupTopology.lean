@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
 
 /-! # Unit Group Topology -/
 

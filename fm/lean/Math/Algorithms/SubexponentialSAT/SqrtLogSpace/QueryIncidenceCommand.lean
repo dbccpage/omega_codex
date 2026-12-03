@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryProducerSpace
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyPreparation
-import algorithms.subexponential_sat.SubexpSetupStorage
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryProducerSpace
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyPreparation
+import Algorithms.SubexponentialSAT.SubexpSetupStorage
 
 /-! Fixed native incidence command and its physical port ABI. The definitions
 are extracted unchanged from the same emitter-specializer composition. -/

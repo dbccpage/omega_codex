@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.Plane
-import geometry.cannon.plane_topology.Arc
-import geometry.cannon.plane_topology.HomeoPlane
+import Geometry.Cannon.PlaneTopology.Plane
+import Geometry.Cannon.PlaneTopology.Arc
+import Geometry.Cannon.PlaneTopology.HomeoPlane
 
 namespace OAI
 

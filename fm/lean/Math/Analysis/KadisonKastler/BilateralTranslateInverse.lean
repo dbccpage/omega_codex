@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BilateralL2Transport
+import Analysis.KadisonKastler.BilateralL2Transport
 
 namespace OAI
 

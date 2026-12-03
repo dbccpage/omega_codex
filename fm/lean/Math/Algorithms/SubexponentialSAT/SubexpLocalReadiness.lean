@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLocalSeedProgram
-import algorithms.subexponential_sat.SubexpLocalInitializedScan
-import algorithms.subexponential_sat.SubexpLocalGeometricProgram
-import algorithms.subexponential_sat.SubexpLocalCRTFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLocalSeedProgram
+import Algorithms.SubexponentialSAT.SubexpLocalInitializedScan
+import Algorithms.SubexponentialSAT.SubexpLocalGeometricProgram
+import Algorithms.SubexponentialSAT.SubexpLocalCRTFrames
 
 namespace OAI.Algorithms
 

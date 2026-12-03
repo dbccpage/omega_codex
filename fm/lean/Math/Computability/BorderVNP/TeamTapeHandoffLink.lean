@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeHandoffCodec
+import Computability.BorderVNP.TeamTapeHandoffCodec
 
 /-!
 # Physical sender and receiver on a shared team link

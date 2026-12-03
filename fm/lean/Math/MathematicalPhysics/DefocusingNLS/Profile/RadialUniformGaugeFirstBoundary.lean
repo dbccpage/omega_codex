@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformDerivativeBound
-import mathematical_physics.defocusing_nls.profile.RadialUniformTransportBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeFirstBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformDerivativeBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformTransportBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeFirstBoundary
 
 namespace OAI
 

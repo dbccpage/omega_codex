@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarBareReportAssignments
-import computability.border_vnp.DiagonalCalendarMarkedAssignedReportFields
+import Computability.BorderVNP.DiagonalCalendarBareReportAssignments
+import Computability.BorderVNP.DiagonalCalendarMarkedAssignedReportFields
 
 /-! # Funded sparse fields of the original calendar report -/
 

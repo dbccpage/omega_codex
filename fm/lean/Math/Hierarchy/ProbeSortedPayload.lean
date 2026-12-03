@@ -1,5 +1,5 @@
-import hierarchy.ProbePayloadStrip
-import hierarchy.ProbeSiteOrder
+import Hierarchy.ProbePayloadStrip
+import Hierarchy.ProbeSiteOrder
 
 namespace OAI
 /-! # The payload estimate is uniform in the physical order of every strip -/

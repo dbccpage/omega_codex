@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.ModFiveStripBound
-import number_theory.two_point_correlations.ModFiveContourKernel
+import NumberTheory.TwoPointCorrelations.ModFiveStripBound
+import NumberTheory.TwoPointCorrelations.ModFiveContourKernel
 
 namespace OAI
 

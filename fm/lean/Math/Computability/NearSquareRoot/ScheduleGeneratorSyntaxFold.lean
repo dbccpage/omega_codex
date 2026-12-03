@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntax
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
 
 /-! # Effective list folds for parameterized P192 program generation -/
 

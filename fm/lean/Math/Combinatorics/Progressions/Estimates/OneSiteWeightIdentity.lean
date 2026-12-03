@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.OneSiteFourierAverage
+import Combinatorics.Progressions.Fourier.OneSiteFourierAverage
 
 namespace OAI
 

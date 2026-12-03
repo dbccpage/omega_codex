@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LinearHomOrientedPurity
+import NumberTheory.PadicHodge.IntegralComparison.LinearHomOrientedPurity
 import Mathlib.Algebra.Homology.ShortComplex.Linear
 
 /-! # Oriented Purity Target Frame -/

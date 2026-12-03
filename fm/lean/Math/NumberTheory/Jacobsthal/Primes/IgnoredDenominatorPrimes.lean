@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.ActualUnalignedIncidence
-import number_theory.jacobsthal.partitions.BoxInflation
+import NumberTheory.Jacobsthal.Estimates.ActualUnalignedIncidence
+import NumberTheory.Jacobsthal.Partitions.BoxInflation
 
 namespace OAI
 

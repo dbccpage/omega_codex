@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CountertermEvaluation
-import mathematical_physics.continuum_coulomb.programs.RationalSumProgram
-import computability.quantum_factoring.BitStackListMapWith
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CountertermEvaluation
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalSumProgram
+import Computability.QuantumFactoring.BitStackListMapWith
 
 namespace OAI
 

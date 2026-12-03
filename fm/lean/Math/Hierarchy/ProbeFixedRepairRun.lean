@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedRepairSlot
-import hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProbeFixedRepairSlot
+import Hierarchy.ProtocolRAMCalendarVerdict
 
 namespace OAI
 /-! # Dated physical repair receipts from one authenticated and accepted calendar run -/

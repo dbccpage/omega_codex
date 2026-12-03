@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalResetDateOutput
-import hierarchy.DescentDatedVenueBelow
-import hierarchy.DescentStageVenueWireRoom
-import hierarchy.DescentVenueRosterDefinition
+import Hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentStageVenueWireRoom
+import Hierarchy.DescentVenueRosterDefinition
 
 namespace OAI
 /-! # Reading the newly emitted reset venue after the primitive role and metadata passes -/

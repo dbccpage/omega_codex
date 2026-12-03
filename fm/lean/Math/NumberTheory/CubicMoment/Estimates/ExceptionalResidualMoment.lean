@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FullExceptionalMoment
-import number_theory.cubic_moment.estimates.ExceptionalBenchmark
-import number_theory.cubic_moment.estimates.StructuredResidualFrequencies
+import NumberTheory.CubicMoment.Estimates.FullExceptionalMoment
+import NumberTheory.CubicMoment.Estimates.ExceptionalBenchmark
+import NumberTheory.CubicMoment.Estimates.StructuredResidualFrequencies
 
 namespace OAI
 

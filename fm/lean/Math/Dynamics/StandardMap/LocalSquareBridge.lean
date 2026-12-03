@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeScalars
+import Dynamics.StandardMap.BridgeScalars
 
 namespace OAI
 

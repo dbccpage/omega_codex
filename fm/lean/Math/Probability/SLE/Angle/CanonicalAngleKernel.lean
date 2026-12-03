@@ -1,4 +1,4 @@
-import probability.sle.geometry.NormalizedDiskAngle
+import Probability.SLE.Geometry.NormalizedDiskAngle
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.LayerLocality
-import probability.critical_percolation.criticality.PositiveCritical
-import probability.critical_percolation.exploration.LayerExposure
-import probability.critical_percolation.modular.CriticalHeavyNull
-import probability.critical_percolation.product_measure.LayerExpectation
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.LayerLocality
+import Probability.CriticalPercolation.Criticality.PositiveCritical
+import Probability.CriticalPercolation.Exploration.LayerExposure
+import Probability.CriticalPercolation.Modular.CriticalHeavyNull
+import Probability.CriticalPercolation.ProductMeasure.LayerExpectation
 
 namespace OAI
 

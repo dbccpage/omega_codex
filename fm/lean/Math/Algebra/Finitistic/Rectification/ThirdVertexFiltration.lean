@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.GradedVertexAcyclic
+import Algebra.Finitistic.Rectification.GradedVertexAcyclic
 
 namespace OAI
 noncomputable section

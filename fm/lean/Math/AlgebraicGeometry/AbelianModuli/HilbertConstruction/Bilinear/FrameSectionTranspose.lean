@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.FrameCoefficientCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleSectionIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.FrameCoefficientCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleSectionIdentity
 
 /-! # Frame Section Transpose -/
 

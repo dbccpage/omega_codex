@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.Constants
-import algebraic_geometry.complex_multiplication.reference_smooth.ScalarForget
-import algebraic_geometry.complex_multiplication.ScalarForgettingSheafification
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Constants
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.ScalarForget
+import AlgebraicGeometry.ComplexMultiplication.ScalarForgettingSheafification
 
 /-! # Canonical Constants -/
 

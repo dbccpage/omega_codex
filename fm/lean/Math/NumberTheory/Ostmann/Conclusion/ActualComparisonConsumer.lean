@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.ActualComparisonContradiction
-import number_theory.ostmann.conclusion.ActualParameterChoice
-import number_theory.ostmann.construction.SelectedDiagonalComparisonConsumer
+import NumberTheory.Ostmann.Conclusion.ActualComparisonContradiction
+import NumberTheory.Ostmann.Conclusion.ActualParameterChoice
+import NumberTheory.Ostmann.Construction.SelectedDiagonalComparisonConsumer
 
 namespace OAI
 

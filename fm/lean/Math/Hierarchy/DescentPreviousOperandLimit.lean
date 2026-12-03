@@ -1,4 +1,4 @@
-import hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentPreviousOperandLayout
 
 namespace OAI
 /-! The rounded final row of every earlier operand bank fits in its published rectangle. -/

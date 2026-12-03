@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SheafHomFunctoriality
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafHomFunctoriality
 
 /-! # Sheaf Hom Unit -/
 

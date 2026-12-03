@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonAlternatingStabilization
+import GroupTheory.SimpleAmenable.Configurations.PolygonAlternatingStabilization
 
 namespace OAI
 

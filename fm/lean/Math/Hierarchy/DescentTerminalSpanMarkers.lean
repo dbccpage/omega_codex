@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSpanCounts
-import hierarchy.DescentTerminalHeaderPrefixAny
-import hierarchy.DescentTerminalHeaderScatterRAM
+import Hierarchy.DescentTerminalSpanCounts
+import Hierarchy.DescentTerminalHeaderPrefixAny
+import Hierarchy.DescentTerminalHeaderScatterRAM
 
 namespace OAI
 /-! # Mark true allocated beginnings by one cheap overwrite at each site -/

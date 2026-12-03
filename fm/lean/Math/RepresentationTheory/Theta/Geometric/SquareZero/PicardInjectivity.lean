@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.square_zero.SchemeDetection
-import representation_theory.theta.geometric.dual.PicardInjectivity
-import algebraic_geometry.foundations.scheme.AffineSchemeComplexPoints
+import RepresentationTheory.Theta.Geometric.SquareZero.SchemeDetection
+import RepresentationTheory.Theta.Geometric.Dual.PicardInjectivity
+import AlgebraicGeometry.Foundations.Scheme.AffineSchemeComplexPoints
 
 /-! # Picard Injectivity -/
 

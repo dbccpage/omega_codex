@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TwoSectionMonomials
-import algebraic_geometry.abelian_moduli.hilbert_construction.ComponentRatioLocalCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TwoSectionMonomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ComponentRatioLocalCoordinates
 
 /-! # Monomial Component Coordinates -/
 

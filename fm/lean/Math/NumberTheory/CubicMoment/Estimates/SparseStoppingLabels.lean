@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedPrimeScale
-import number_theory.cubic_moment.estimates.SparsePieceSaving
-import number_theory.cubic_moment.decomposition.StoppedPrimeIntervals
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeScale
+import NumberTheory.CubicMoment.Estimates.SparsePieceSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeIntervals
 
 namespace OAI
 

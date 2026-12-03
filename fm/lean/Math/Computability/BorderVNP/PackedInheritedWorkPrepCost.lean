@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkPrepFrame
-import computability.border_vnp.PackedRoutingCost
+import Computability.BorderVNP.PackedInheritedWorkPrepFrame
+import Computability.BorderVNP.PackedRoutingCost
 
 /-! # Sparse gate cost of the subdivision's inherited width columns -/
 

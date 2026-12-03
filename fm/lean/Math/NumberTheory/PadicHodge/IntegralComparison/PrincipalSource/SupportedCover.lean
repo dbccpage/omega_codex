@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.SupportedCandidate
-import number_theory.padic_hodge.integral_comparison.principal.SelectedSupportCover
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.SupportedCandidate
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SelectedSupportCover
 
 /-! # Supported Cover -/
 

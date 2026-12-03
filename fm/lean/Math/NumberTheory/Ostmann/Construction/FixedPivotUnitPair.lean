@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.UnitRangedOriginalPair
-import number_theory.ostmann.construction.FixedPivotTwoCoordinates
+import NumberTheory.Ostmann.Arithmetic.UnitRangedOriginalPair
+import NumberTheory.Ostmann.Construction.FixedPivotTwoCoordinates
 
 namespace OAI
 

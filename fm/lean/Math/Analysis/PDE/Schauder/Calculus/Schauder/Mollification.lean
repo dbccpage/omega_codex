@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Bilinear
+import Analysis.PDE.Schauder.Calculus.Schauder.Bilinear
 
 /-! Positive mollification preserves the Hölder constant, with a quantitative approximation error. -/
 

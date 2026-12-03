@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRowAllocation
-import hierarchy.DescentTerminalSpanRead
+import Hierarchy.DescentTerminalRowAllocation
+import Hierarchy.DescentTerminalSpanRead
 
 namespace OAI
 /-! # Read fixed paid row ownership and offsets from native allocation on all real rows -/

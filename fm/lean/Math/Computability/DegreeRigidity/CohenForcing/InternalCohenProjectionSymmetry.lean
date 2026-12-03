@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenTailHomogeneity
-import computability.degree_rigidity.cohen_forcing.InternalCohenProjectedGeneric
+import Computability.DegreeRigidity.CohenForcing.InternalCohenTailHomogeneity
+import Computability.DegreeRigidity.CohenForcing.InternalCohenProjectedGeneric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothingDerivatives
-import geometry.immersion.closed_surface.WeightedBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingDerivatives
+import Geometry.Immersion.ClosedSurface.WeightedBounds
 
 namespace OAI
 

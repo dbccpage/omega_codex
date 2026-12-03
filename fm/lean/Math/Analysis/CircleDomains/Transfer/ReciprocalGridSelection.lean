@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.RandomShifts
-import analysis.circle_domains.selection.GoodSample
+import Analysis.CircleDomains.Probability.RandomShifts
+import Analysis.CircleDomains.Selection.GoodSample
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

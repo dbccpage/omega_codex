@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.MeshPathSpaces
-import topology.artin_groups.parabolic_intersections.MeshInsertionMatrix
+import Topology.ArtinGroups.ParabolicIntersections.MeshPathSpaces
+import Topology.ArtinGroups.ParabolicIntersections.MeshInsertionMatrix
 
 namespace OAI
 

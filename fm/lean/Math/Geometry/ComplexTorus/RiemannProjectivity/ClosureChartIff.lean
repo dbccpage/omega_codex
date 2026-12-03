@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ClosureChartF
-import algebraic_geometry.foundations.scheme.ProjectiveChartPoint
+import Geometry.ComplexTorus.RiemannProjectivity.ClosureChartF
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChartPoint
 
 /-! # Closure Chart Iff -/
 

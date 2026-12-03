@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Linearization
-import algebraic_geometry.picard.poincare_bundle.kernel.ActionMaps
-import algebraic_geometry.picard.poincare_bundle.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Linearization
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ActionMaps
+import AlgebraicGeometry.Picard.PoincareBundle.PullHom
 
 /-! # Global Kernel Linearization -/
 

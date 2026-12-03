@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.PeriodMapDifferential
-import representation_theory.theta.geometric.reference.ModelTransport
-import representation_theory.theta.geometric.rational.PeriodCM
+import RepresentationTheory.Theta.Geometric.Reference.PeriodMapDifferential
+import RepresentationTheory.Theta.Geometric.Reference.ModelTransport
+import RepresentationTheory.Theta.Geometric.Rational.PeriodCM
 
 /-! # Cleared Periods -/
 

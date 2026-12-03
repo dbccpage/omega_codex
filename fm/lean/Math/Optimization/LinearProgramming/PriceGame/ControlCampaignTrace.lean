@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignNative
-import optimization.linear_programming.price_game.ControlCampaignGuarded
+import Optimization.LinearProgramming.PriceGame.ControlCampaignNative
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuarded
 
 /-! # Composing genuine round guards along a complete campaign trace -/
 namespace OAI

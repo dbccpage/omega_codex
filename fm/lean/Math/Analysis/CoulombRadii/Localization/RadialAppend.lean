@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.RecordedCount
-import analysis.coulomb_radii.localization.Partial
+import Analysis.CoulombRadii.RandomFields.RecordedCount
+import Analysis.CoulombRadii.Localization.Partial
 
 namespace OAI
 

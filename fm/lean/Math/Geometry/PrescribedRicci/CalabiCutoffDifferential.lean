@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiCutoffCalculus
+import Geometry.PrescribedRicci.CalabiCutoffCalculus
 
 namespace OAI
 

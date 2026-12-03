@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.CoordinateRank
+import Probability.LogConcave.Sampling.CoordinateRank
 
 namespace OAI
 

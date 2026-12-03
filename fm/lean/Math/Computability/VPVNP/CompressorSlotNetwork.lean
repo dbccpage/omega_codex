@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotSchedule
-import computability.vpvnp.CompressorSlotOrder
+import Computability.VPVNP.CompressorSlotSchedule
+import Computability.VPVNP.CompressorSlotOrder
 
 /-!
 # The selected shrinking layout in the RAM slot directory

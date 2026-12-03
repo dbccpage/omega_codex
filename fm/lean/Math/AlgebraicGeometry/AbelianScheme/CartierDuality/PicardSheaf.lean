@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardHomomorphism
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafCharacterComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardHomomorphism
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafCharacterComparison
 
 /-! # Picard Sheaf -/
 

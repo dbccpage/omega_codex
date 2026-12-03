@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.OneFirst
-import algebraic_geometry.cycle_class.thom.tor_algebra.OneSecond
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.OneFirst
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.OneSecond
 import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 
 /-! # Symmetry -/

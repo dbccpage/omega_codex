@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.CurvePolicyKernel
-import probability.ballisticity.estimates.AeMaximalSquare
+import Probability.Ballisticity.Walk.CurvePolicyKernel
+import Probability.Ballisticity.Estimates.AeMaximalSquare
 
 namespace OAI
 

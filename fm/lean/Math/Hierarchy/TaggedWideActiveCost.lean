@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPrune
+import Hierarchy.ProtocolRAMPrune
 
 namespace OAI
 /-! # Injecting live reported charges into their original finite catalogue -/

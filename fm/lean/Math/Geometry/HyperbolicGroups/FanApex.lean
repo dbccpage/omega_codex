@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.LinkApex
+import Geometry.HyperbolicGroups.LinkApex
 
 namespace OAI
 

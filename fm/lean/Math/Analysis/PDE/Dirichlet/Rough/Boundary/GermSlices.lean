@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.ChartShift
+import Analysis.PDE.Dirichlet.Rough.Boundary.ChartShift
 
 noncomputable section
 open Set Filter

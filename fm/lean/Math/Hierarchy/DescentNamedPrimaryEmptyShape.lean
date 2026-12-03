@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPrimaryPacketRows
-import hierarchy.DescentRegisteredPrimaryVacancy
+import Hierarchy.DescentNamedPrimaryPacketRows
+import Hierarchy.DescentRegisteredPrimaryVacancy
 
 namespace OAI
 /-! # Reading the compact primary name when the archived local node is absent -/

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.InnerProductSpace.Calculus
-import geometry.nodal_sets.Model
+import Geometry.NodalSets.Model
 
 namespace OAI
 

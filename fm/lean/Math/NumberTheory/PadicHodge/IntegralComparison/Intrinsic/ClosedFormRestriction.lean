@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.ClosedFormSections
-import number_theory.padic_hodge.integral_comparison.intrinsic.ClosedQuotientRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ClosedFormSections
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ClosedQuotientRestriction
 
 /-! # Closed Form Restriction -/
 

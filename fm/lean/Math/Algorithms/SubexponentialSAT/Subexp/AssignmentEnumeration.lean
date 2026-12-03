@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalExpectation
-import algorithms.subexponential_sat.subexp.CoefficientSearch
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalExpectation
+import Algorithms.SubexponentialSAT.Subexp.CoefficientSearch
 
 namespace OAI.Algorithms
 

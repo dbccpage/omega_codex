@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TorusCharacters
-import representation_theory.hecke.CosetCalculusArithmeticMeasure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TorusCharacters
+import RepresentationTheory.Hecke.CosetCalculusArithmeticMeasure
 
 /-! # Unipotent -/
 

@@ -1,6 +1,6 @@
-import probability.sle.geometry.BoundedSpliceProbability
-import probability.sle.gauge.FirstFrontPassage
-import probability.sle.geometry.UniformAccessLocalization
+import Probability.SLE.Geometry.BoundedSpliceProbability
+import Probability.SLE.Gauge.FirstFrontPassage
+import Probability.SLE.Geometry.UniformAccessLocalization
 
 namespace OAI
 

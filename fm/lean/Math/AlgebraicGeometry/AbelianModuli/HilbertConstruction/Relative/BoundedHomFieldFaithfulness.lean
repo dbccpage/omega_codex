@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.HomFiberFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompositeFieldHomFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.HomFiberFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompositeFieldHomFaithfulness
 
 /-! # Bounded Hom Field Faithfulness -/
 

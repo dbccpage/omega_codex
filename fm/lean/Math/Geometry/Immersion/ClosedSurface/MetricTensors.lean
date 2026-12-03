@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.MeanSupport
-import geometry.immersion.closed_surface.ForcedModes
+import Geometry.Immersion.ClosedSurface.MeanSupport
+import Geometry.Immersion.ClosedSurface.ForcedModes
 
 namespace OAI
 

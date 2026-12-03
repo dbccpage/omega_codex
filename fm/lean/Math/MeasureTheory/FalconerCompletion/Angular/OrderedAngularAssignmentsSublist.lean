@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.CasimirWords
+import MeasureTheory.FalconerCompletion.Estimates.CasimirWords
 
 namespace OAI
 

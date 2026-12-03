@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.CorrectedBox01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.CorrectedBox01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.FourierSum
+import Analysis.FiniteFactor.Sampling.FourierSum
 
 namespace OAI
 

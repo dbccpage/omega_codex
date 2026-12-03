@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalPositiveCoreReceived
-import computability.border_vnp.DiagonalNativeJoinedRows
-import computability.border_vnp.DiagonalNativeHistoryCell
-import computability.border_vnp.DiagonalExternalFragmentValues
-import computability.border_vnp.DiagonalJoinedPrivateBank
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.DiagonalNativeJoinedRows
+import Computability.BorderVNP.DiagonalNativeHistoryCell
+import Computability.BorderVNP.DiagonalExternalFragmentValues
+import Computability.BorderVNP.DiagonalJoinedPrivateBank
 
 /-! # Original private banks at the actual positive program's owned sparse calls -/
 

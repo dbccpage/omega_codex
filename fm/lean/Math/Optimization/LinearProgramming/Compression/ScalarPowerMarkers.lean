@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.PowerTapeEncoder
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.PowerTapeEncoder
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Sign normalization and literal marker emission for canonical exponent tapes. -/
 namespace OAI

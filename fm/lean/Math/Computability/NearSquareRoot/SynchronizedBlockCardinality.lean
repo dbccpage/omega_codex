@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionBlockPhaseRank
-import computability.near_square_root.SynchronizedAxisLayout
+import Computability.NearSquareRoot.PrecisionBlockPhaseRank
+import Computability.NearSquareRoot.SynchronizedAxisLayout
 
 /-! # Physical size of a block measured in borrowing-batch coordinates -/
 

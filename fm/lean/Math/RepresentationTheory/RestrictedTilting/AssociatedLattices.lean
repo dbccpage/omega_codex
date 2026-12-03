@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.GlobalLattices
+import RepresentationTheory.RestrictedTilting.GlobalLattices
 
 namespace OAI
 

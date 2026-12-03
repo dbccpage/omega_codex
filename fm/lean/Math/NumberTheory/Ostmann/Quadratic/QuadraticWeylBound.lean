@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.RationalPhaseGlobal
-import number_theory.ostmann.quadratic.QuadraticDifferencing
+import NumberTheory.Ostmann.QuadraticCenter.RationalPhaseGlobal
+import NumberTheory.Ostmann.Quadratic.QuadraticDifferencing
 
 namespace OAI
 

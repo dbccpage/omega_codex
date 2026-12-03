@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ComplexConstants
-import algebraic_geometry.abelian_moduli.reference_family.open.GlobalSectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ComplexConstants
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.GlobalSectionNaturality
 
 /-! # Complex Constants -/
 

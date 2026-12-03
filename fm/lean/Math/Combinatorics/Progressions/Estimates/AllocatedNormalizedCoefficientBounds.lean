@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedArraySupport
+import Combinatorics.Progressions.Geometry.AllocatedArraySupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedSignedInput
+import Hierarchy.DescentDatedSignedInput
 
 namespace OAI
 /-! The retained parent supplies its signed rank and peer expressions at each physical candidate. -/

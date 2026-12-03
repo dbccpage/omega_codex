@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.MappingConeModule
-import algebra.auslander_reiten.complete.CompleteShiftDual
-import algebra.auslander_reiten.complete.FrobeniusGorenstein
+import Algebra.AuslanderReiten.Cones.MappingConeModule
+import Algebra.AuslanderReiten.Complete.CompleteShiftDual
+import Algebra.AuslanderReiten.Complete.FrobeniusGorenstein
 import Mathlib.RingTheory.Finiteness.Prod
 
 namespace OAI

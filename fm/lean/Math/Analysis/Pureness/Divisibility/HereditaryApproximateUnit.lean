@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.Hereditary
+import Analysis.Pureness.Divisibility.Hereditary
 import Mathlib.Topology.UniformSpace.Dini
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.Analysis.SpecificLimits.Basic

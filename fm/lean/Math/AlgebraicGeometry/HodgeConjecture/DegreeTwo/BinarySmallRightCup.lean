@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallCochains
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupAssociativity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallCochains
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupAssociativity
 
 /-! # Binary Small Right Cup -/
 

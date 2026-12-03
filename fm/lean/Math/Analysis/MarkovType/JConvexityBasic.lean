@@ -1,4 +1,4 @@
-import analysis.markov_type.RenormingBasic
+import Analysis.MarkovType.RenormingBasic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum

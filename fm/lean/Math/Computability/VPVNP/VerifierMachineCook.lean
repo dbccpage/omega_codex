@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.ConfigIndex
-import computability.vpvnp.BooleanTranscript
+import Computability.BinPacking.CookLevin.ConfigIndex
+import Computability.VPVNP.BooleanTranscript
 
 /-!
 # Boolean circuits for the gate-transcript verifier

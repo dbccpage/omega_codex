@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.AmenableEmbedding
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.Range
+import Analysis.KadisonKastler.AmenableEmbedding
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.Range
 
 namespace OAI
 

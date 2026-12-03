@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
-import algebraic_geometry.resolution.blowups.smooth.ClosedPointPowerRoot
-import algebraic_geometry.resolution.blowups.smooth.ClosedPointChartTransport
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ClosedPointPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ClosedPointChartTransport
 
 /-! # Controlled Power Scaling -/
 

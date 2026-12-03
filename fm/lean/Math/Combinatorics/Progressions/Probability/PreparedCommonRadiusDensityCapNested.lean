@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedFiniteForwardFixedCenterThreshold
-import combinatorics.progressions.sampling.ForecastPreparedScaleBudget
+import Combinatorics.Progressions.Estimates.PreparedFiniteForwardFixedCenterThreshold
+import Combinatorics.Progressions.Sampling.ForecastPreparedScaleBudget
 
 namespace OAI
 

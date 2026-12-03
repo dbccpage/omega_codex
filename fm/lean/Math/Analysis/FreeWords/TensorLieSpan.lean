@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.TensorLieKernel
+import Analysis.FreeWords.TensorLieKernel
 
 namespace OAI
 

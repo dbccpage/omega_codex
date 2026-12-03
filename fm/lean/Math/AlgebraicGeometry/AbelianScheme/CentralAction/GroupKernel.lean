@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InfinitesimalLifting
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InfinitesimalLifting
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupFunctor
 
 /-! # Group Kernel -/
 

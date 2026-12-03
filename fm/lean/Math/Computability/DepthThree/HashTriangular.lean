@@ -1,4 +1,4 @@
-import computability.depth_three.Hash
+import Computability.DepthThree.Hash
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.EquivFin
 

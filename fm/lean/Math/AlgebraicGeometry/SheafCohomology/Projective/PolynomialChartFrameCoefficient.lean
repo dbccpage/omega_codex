@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.PositivePowerChartGenerator
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.PositivePowerChartGenerator
 
 /-! # Polynomial Chart Frame Coefficient -/
 

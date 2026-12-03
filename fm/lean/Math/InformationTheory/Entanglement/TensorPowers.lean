@@ -1,6 +1,6 @@
-import information_theory.entanglement.ChoiTransfer
-import information_theory.entanglement.SecretDefinitions
-import information_theory.entanglement.MultiTensor
+import InformationTheory.Entanglement.ChoiTransfer
+import InformationTheory.Entanglement.SecretDefinitions
+import InformationTheory.Entanglement.MultiTensor
 
 namespace OAI
 

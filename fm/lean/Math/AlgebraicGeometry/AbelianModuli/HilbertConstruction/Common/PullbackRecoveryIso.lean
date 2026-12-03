@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.DiagramComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.DiagramComparison
 
 /-! # Pullback Recovery Iso -/
 

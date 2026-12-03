@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PositiveJumpCount
+import Analysis.CircleDomains.Selection.PositiveJumpCount
 import Mathlib.Data.Finset.Lattice.Fold
 
 namespace OAI

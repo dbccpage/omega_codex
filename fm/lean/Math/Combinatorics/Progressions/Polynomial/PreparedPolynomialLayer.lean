@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RankPreparationIteration
+import Combinatorics.Progressions.Linear.RankPreparationIteration
 
 namespace OAI
 

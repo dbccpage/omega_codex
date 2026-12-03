@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ConeArgument
+import Analysis.VlasovMaxwell.Retarded.ConeArgument
 
 namespace OAI
 

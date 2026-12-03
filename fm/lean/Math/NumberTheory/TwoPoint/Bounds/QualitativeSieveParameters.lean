@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.MertensScale
-import number_theory.two_point.bounds.SieveBoundaryScale
+import NumberTheory.TwoPoint.Bounds.MertensScale
+import NumberTheory.TwoPoint.Bounds.SieveBoundaryScale
 
 namespace OAI
 

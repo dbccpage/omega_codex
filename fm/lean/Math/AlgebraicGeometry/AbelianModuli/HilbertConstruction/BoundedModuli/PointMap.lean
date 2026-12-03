@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.UniversalMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.UniversalMap
 
 /-! # Point Map -/
 

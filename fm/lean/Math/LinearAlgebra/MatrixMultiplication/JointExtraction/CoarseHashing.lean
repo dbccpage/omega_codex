@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.Hashing
-import linear_algebra.matrix_multiplication.joint_extraction.LossCounts
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Hashing
+import LinearAlgebra.MatrixMultiplication.JointExtraction.LossCounts
 
 namespace OAI
 

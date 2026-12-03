@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.RankExponent
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.PolynomialOverhead
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.SpectralLimit
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.Scalar
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.RankExponent
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.PolynomialOverhead
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.SpectralLimit
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.Scalar
 
 namespace OAI
 

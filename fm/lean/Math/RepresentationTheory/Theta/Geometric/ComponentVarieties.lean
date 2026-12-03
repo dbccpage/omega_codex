@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.BaseChange
-import representation_theory.theta.geometric.Components
+import RepresentationTheory.Theta.Geometric.Projective.BaseChange
+import RepresentationTheory.Theta.Geometric.Components
 
 /-! # Component Varieties -/
 

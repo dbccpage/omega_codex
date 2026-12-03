@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowCompactAsymptotics
-import mathematical_physics.defocusing_nls.profile.SlowDerivativeAsymptotics
+import MathematicalPhysics.DefocusingNLS.Profile.SlowCompactAsymptotics
+import MathematicalPhysics.DefocusingNLS.Profile.SlowDerivativeAsymptotics
 
 namespace OAI
 

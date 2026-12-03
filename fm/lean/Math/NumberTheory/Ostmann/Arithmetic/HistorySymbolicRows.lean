@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySymbolicStep
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicStep
 
 namespace OAI
 

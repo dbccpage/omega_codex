@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ComparisonLargePart
+import NumberTheory.TotientAsymptotic.ComparisonLargePart
 
 namespace OAI
 

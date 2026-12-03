@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactInputBounds
-import combinatorics.contingency_tables.machines.ScheduledCountInput
+import Combinatorics.ContingencyTables.Sampling.ExactInputBounds
+import Combinatorics.ContingencyTables.Machines.ScheduledCountInput
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.local_algebra.FinsuppCandidates
-import number_theory.pi_exponent.local_algebra.RegularParameterSelection2
-import number_theory.pi_exponent.local_algebra.RegularSequenceExtObstruction
-import number_theory.pi_exponent.polynomials.PolynomialLocalLowExt
+import NumberTheory.PiExponent.LocalAlgebra.FinsuppCandidates
+import NumberTheory.PiExponent.LocalAlgebra.RegularParameterSelection2
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceExtObstruction
+import NumberTheory.PiExponent.Polynomials.PolynomialLocalLowExt
 
 namespace OAI
 

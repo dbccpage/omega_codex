@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.AlbaneseTopology
-import algebraic_geometry.pel_moduli.integral_model.Product
+import AlgebraicGeometry.PELModuli.IntegralModel.AlbaneseTopology
+import AlgebraicGeometry.PELModuli.IntegralModel.Product
 
 /-! # Product Geometry -/
 

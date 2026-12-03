@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularNoncubePoissonTotal
-import number_theory.cubic_moment.estimates.SinglePrimeTransition
-import number_theory.cubic_moment.estimates.SinglePrimeHeight
+import NumberTheory.CubicMoment.Angular.AngularNoncubePoissonTotal
+import NumberTheory.CubicMoment.Estimates.SinglePrimeTransition
+import NumberTheory.CubicMoment.Estimates.SinglePrimeHeight
 
 namespace OAI
 

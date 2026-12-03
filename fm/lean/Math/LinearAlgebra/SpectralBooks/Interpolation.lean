@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Lagrange
-import linear_algebra.spectral_books.InterpolationSupport
+import LinearAlgebra.SpectralBooks.InterpolationSupport
 
 /-!
 # Interpolation for the common-label restriction

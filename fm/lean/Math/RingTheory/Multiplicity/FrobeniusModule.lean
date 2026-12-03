@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TensorPushout
+import RingTheory.Multiplicity.TensorPushout
 
 namespace OAI
 

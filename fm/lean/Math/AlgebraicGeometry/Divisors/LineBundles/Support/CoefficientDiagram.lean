@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.relative.AffineMap
-import algebraic_geometry.divisors.line_bundles.QuotientLocalization
-import algebraic_geometry.divisors.line_bundles.deformation.ClosedSupport
+import AlgebraicGeometry.Divisors.LineBundles.Relative.AffineMap
+import AlgebraicGeometry.Divisors.LineBundles.QuotientLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.ClosedSupport
 
 /-! # Coefficient Diagram -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.ContinuousOptionalStopping
-import probability.free_ising.martingales.StrongMaximal
+import Probability.FreeIsing.Estimates.ContinuousOptionalStopping
+import Probability.FreeIsing.Martingales.StrongMaximal
 
 namespace OAI
 

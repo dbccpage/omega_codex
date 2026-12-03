@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinarySignedDate
+import Hierarchy.DescentOrdinarySignedDate
 
 namespace OAI
 /-! Exact clock and text charges for the complete ordinary signed raster. -/

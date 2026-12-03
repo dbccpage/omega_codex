@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewGlobalRecords
-import computability.border_vnp.DiagonalExternalSewRow
+import Computability.BorderVNP.DiagonalExternalSewGlobalRecords
+import Computability.BorderVNP.DiagonalExternalSewRow
 
 /-! # Inverse addresses in the four-slot exterior directory
 

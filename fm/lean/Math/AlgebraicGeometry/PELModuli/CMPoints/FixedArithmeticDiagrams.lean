@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.FixedCoefficientDiagrams
-import algebraic_geometry.pel_moduli.cm_points.ModelLifts
+import AlgebraicGeometry.PELModuli.CMPoints.FixedCoefficientDiagrams
+import AlgebraicGeometry.PELModuli.CMPoints.ModelLifts
 
 /-! # Fixed Arithmetic Diagrams -/
 

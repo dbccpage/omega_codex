@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.TripleMoving
-import algebraic_geometry.intersection_theory.projection_formula.general.GeneralChowIntersection
-import algebraic_geometry.intersection_theory.projection_formula.ChowSymmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.TripleMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.GeneralChowIntersection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowSymmetry
 
 /-! # Chow Associativity -/
 

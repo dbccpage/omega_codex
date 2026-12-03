@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessFrobenius
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessSourceTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessFrobenius
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessSourceTransport
 
 /-! # Quotient Source -/
 

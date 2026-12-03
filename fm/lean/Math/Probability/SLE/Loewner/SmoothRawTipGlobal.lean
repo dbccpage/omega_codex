@@ -1,5 +1,5 @@
-import probability.sle.loewner.SmoothRawTipLimit
-import probability.sle.loewner.ReverseLongContraction
+import Probability.SLE.Loewner.SmoothRawTipLimit
+import Probability.SLE.Loewner.ReverseLongContraction
 
 namespace OAI
 

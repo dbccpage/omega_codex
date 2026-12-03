@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.HighShellRadialBounds
+import MeasureTheory.Falconer.Shells.HighShellRadialBounds
 
 namespace OAI
 

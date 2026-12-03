@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FinitePresentation
+import AlgebraicGeometry.Picard.Homomorphisms.FinitePresentation
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.Over
 

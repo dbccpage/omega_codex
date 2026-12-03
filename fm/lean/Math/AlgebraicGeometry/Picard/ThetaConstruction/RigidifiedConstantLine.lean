@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.GenericLineHomogeneityReflection
-import algebraic_geometry.picard.theta_construction.RelativeNormalizationFibers
+import AlgebraicGeometry.Picard.ThetaConstruction.GenericLineHomogeneityReflection
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeNormalizationFibers
 
 /-! # Rigidified Constant Line -/
 

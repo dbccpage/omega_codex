@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactAnsatzAsymptotics
-import geometry.surface_immersion.primitive.LocalAnsatzProfiles
+import Geometry.SurfaceImmersion.Geometry.CompactAnsatzAsymptotics
+import Geometry.SurfaceImmersion.Primitive.LocalAnsatzProfiles
 
 namespace OAI
 

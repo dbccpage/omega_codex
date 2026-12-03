@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Isotropy
+import Geometry.LatticeCovering.Isotropy
 
 namespace OAI
 

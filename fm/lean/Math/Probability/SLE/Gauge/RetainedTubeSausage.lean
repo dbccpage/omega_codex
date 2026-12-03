@@ -1,5 +1,5 @@
-import probability.sle.gauge.PassageRetention
-import probability.sle.mass.StoppedConformalPassageMass
+import Probability.SLE.Gauge.PassageRetention
+import Probability.SLE.Mass.StoppedConformalPassageMass
 
 namespace OAI
 

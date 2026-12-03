@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.CubicalEndpointFaces
+import AlgebraicTopology.Cohomology.Singular.CubicalEndpointFaces
 import Mathlib.Data.Fintype.BigOperators
 
 /-! # Cubical Permutation Reindex -/

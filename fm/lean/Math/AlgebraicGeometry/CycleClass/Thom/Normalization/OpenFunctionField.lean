@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normalization.PrincipalBoundary
+import AlgebraicGeometry.CycleClass.Thom.Normalization.PrincipalBoundary
 
 /-! # Open Function Field -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCompactGeometry
-import hierarchy.DescentResetHaloBroadcast
+import Hierarchy.DescentResetCompactGeometry
+import Hierarchy.DescentResetHaloBroadcast
 
 namespace OAI
 /-! # Scalar self-halo pull and its packed broadcast at compact new hosts -/

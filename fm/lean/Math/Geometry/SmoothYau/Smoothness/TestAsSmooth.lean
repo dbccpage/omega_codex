@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.TestPairSubSquareBound
+import Geometry.SmoothYau.Estimates.TestPairSubSquareBound
 
 namespace OAI
 

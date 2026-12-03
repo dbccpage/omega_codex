@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.projective.BasePartition
-import algebraic_geometry.divisor_class.chern.projective.OneCoordinates
-import algebraic_geometry.divisor_class.chern.ScalarOpenConnection
-import algebraic_geometry.divisor_class.chern.RealScalarOperator
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BasePartition
+import AlgebraicGeometry.DivisorClass.Chern.Projective.OneCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.ScalarOpenConnection
+import AlgebraicGeometry.DivisorClass.Chern.RealScalarOperator
 
 /-! # Scalar Coordinates -/
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.CornerInverse
+import Probability.FKMaps.CornerInverse
 
 namespace OAI
 

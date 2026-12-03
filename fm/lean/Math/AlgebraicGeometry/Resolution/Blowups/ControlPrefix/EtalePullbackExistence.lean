@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.CenterComparison
-import algebraic_geometry.resolution.blowups.etale.PullbackCenter
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.Etale.PullbackCenter
 
 /-! # Etale Pullback Existence -/
 

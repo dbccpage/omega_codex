@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.SpectralArc
-import analysis.kadison_similarity.representation.SpectralStepDischarge
+import Analysis.KadisonSimilarity.FreeProduct.SpectralArc
+import Analysis.KadisonSimilarity.Representation.SpectralStepDischarge
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 
 namespace OAI

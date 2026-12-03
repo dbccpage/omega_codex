@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Coefficients
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Presheaf
-import algebraic_geometry.crystalline.cohomology.HomotopyOppositeUnop
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Coefficients
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Presheaf
+import AlgebraicGeometry.Crystalline.Cohomology.HomotopyOppositeUnop
 
 /-! # Presheaf Contraction -/
 

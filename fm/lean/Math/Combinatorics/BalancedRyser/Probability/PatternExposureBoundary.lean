@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.PatternIntegrability
+import Combinatorics.BalancedRyser.Probability.PatternIntegrability
 
 namespace OAI
 

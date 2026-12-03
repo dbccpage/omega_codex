@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.RelativeCube
-import algebraic_geometry.picard.homomorphisms.GroupFunctor
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.RelativeCube
+import AlgebraicGeometry.Picard.Homomorphisms.GroupFunctor
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 
 /-! # Difference Homomorphism -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FiniteLabelEntropy
-import number_theory.duke_prime_degree.entropy.ConditionalSigmaLimit
+import NumberTheory.DukePrimeDegree.Entropy.FiniteLabelEntropy
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalSigmaLimit
 
 namespace OAI
 

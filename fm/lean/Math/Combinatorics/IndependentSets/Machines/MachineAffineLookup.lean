@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineUnaryAffine
-import combinatorics.independent_sets.machines.MachineSubroutine
+import Combinatorics.IndependentSets.Machines.MachineUnaryAffine
+import Combinatorics.IndependentSets.Machines.MachineSubroutine
 
 namespace OAI
 

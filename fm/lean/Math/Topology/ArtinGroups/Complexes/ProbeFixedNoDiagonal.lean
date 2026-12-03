@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModel
-import topology.artin_groups.complexes.BasedComplexComplex
-import topology.artin_groups.complexes.IsolatedIndexCycle
-import topology.artin_groups.quivers.ProbeLeaf
+import Topology.ArtinGroups.Complexes.MinimalModel
+import Topology.ArtinGroups.Complexes.BasedComplexComplex
+import Topology.ArtinGroups.Complexes.IsolatedIndexCycle
+import Topology.ArtinGroups.Quivers.ProbeLeaf
 
 namespace OAI
 

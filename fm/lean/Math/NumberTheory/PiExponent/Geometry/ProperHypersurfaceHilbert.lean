@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.HilbertDifferenceDegree
-import number_theory.pi_exponent.polynomials.ColonHilbertPolynomial
+import NumberTheory.PiExponent.LocalAlgebra.HilbertDifferenceDegree
+import NumberTheory.PiExponent.Polynomials.ColonHilbertPolynomial
 
 namespace OAI
 

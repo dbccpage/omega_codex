@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMCalendarArena
 
 namespace OAI
 /-! # Earlier physical mode addresses for a finite mesh -/

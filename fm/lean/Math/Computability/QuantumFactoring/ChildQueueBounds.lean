@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.ChildQueue
+import Computability.QuantumFactoring.ChildQueue
 
 namespace OAI
 

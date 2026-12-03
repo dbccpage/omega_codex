@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.WeightedLowCoefficients
-import geometry.surface_immersion.correction.JetPolynomialAlgebra
+import Geometry.SurfaceImmersion.Atlas.WeightedLowCoefficients
+import Geometry.SurfaceImmersion.Correction.JetPolynomialAlgebra
 
 namespace OAI
 

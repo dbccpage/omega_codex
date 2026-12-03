@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.frame.SchemeUniversalTrivialization
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SchemeUniversalTrivialization
 
 /-! # Frame Scalar -/
 

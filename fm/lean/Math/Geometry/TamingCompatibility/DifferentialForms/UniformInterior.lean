@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.FrozenCoefficient
-import geometry.taming_compatibility.differential_forms.QuantitativeInterior
+import Geometry.TamingCompatibility.Elliptic.FrozenCoefficient
+import Geometry.TamingCompatibility.DifferentialForms.QuantitativeInterior
 
 namespace OAI
 

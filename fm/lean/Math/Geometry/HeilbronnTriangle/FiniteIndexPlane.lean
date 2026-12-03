@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.LatticePacking
+import Geometry.HeilbronnTriangle.LatticePacking
 
 namespace OAI
 

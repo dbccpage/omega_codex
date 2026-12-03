@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.LocalUniformity
-import number_theory.ostmann.preliminaries.Sizes
-import number_theory.ostmann.supply.LogRatioCauchy
+import NumberTheory.Ostmann.Preliminaries.LocalUniformity
+import NumberTheory.Ostmann.Preliminaries.Sizes
+import NumberTheory.Ostmann.Supply.LogRatioCauchy
 
 namespace OAI
 

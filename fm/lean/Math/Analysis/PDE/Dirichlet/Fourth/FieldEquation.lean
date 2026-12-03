@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.Equation
-import analysis.pde.elliptic.boundary.FieldCalculus
+import Analysis.PDE.Dirichlet.Fourth.Equation
+import Analysis.PDE.Elliptic.Boundary.FieldCalculus
 
 /-! Two variable-field derivatives of the actual Moore equation. The source
 is expressed using at most third derivatives of the potential. -/

@@ -1,5 +1,5 @@
-import combinatorics.ryser.geometry.Basic
-import combinatorics.ryser.hypergraph.Partite
+import Combinatorics.Ryser.Geometry.Basic
+import Combinatorics.Ryser.Hypergraph.Partite
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.Fintype.Option
 

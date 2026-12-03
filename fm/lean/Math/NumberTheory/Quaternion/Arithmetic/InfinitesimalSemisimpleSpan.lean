@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.SemisimpleScaling
-import number_theory.quaternion.arithmetic.SemisimplePerturbation
+import NumberTheory.Quaternion.Arithmetic.SemisimpleScaling
+import NumberTheory.Quaternion.Arithmetic.SemisimplePerturbation
 
 /-! # Infinitesimal Semisimple Span -/
 

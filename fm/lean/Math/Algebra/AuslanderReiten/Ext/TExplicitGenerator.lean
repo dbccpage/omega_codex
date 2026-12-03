@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.TExtPolynomial
-import algebra.auslander_reiten.cocycles.CocycleExt
+import Algebra.AuslanderReiten.Ext.TExtPolynomial
+import Algebra.AuslanderReiten.Cocycles.CocycleExt
 
 namespace OAI
 

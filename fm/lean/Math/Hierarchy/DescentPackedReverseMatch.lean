@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchingTable
+import Hierarchy.DescentPackedMatchingTable
 
 namespace OAI
 /-! # Reverse incidence in the published positive whole-match window -/

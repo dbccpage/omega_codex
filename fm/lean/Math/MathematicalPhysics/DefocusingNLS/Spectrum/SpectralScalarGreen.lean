@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalSourceCombination
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalSourceCombination
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 

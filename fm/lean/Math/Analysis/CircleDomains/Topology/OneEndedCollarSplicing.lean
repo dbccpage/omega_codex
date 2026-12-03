@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.TwoEndedCollarSplicing
-import analysis.circle_domains.modulus.ActualOneEndedBudget
+import Analysis.CircleDomains.Topology.TwoEndedCollarSplicing
+import Analysis.CircleDomains.Modulus.ActualOneEndedBudget
 
 namespace OAI
 

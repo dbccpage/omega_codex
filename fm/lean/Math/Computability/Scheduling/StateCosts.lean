@@ -1,4 +1,4 @@
-import computability.scheduling.PolynomialTactic
+import Computability.Scheduling.PolynomialTactic
 
 namespace OAI
 

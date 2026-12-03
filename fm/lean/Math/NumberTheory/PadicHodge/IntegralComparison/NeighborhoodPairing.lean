@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.NeighborhoodInverseImage
+import NumberTheory.PadicHodge.IntegralComparison.NeighborhoodInverseImage
 
 /-! # Neighborhood Pairing -/
 

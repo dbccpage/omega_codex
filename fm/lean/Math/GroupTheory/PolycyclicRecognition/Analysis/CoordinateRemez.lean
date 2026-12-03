@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CoordinatePolynomial
-import group_theory.polycyclic_recognition.algebra.PiFiberMass
-import group_theory.polycyclic_recognition.analysis.UnivariateRemez
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinatePolynomial
+import GroupTheory.PolycyclicRecognition.Algebra.PiFiberMass
+import GroupTheory.PolycyclicRecognition.Analysis.UnivariateRemez
 
 namespace OAI
 

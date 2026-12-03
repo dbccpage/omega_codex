@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Normed.Operator.Banach
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarGreen
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarGreen
 
 namespace OAI
 

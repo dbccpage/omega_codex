@@ -3,10 +3,10 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.sheaf.CohomologyStalkIs
-import algebraic_topology.sheaf.OpenRestriction
-import algebraic_topology.sheaf.FlasqueLowestIsoHom
+import Algebra.Homology.Notation
+import AlgebraicTopology.Sheaf.CohomologyStalkIs
+import AlgebraicTopology.Sheaf.OpenRestriction
+import AlgebraicTopology.Sheaf.FlasqueLowestIsoHom
 
 /-! # Open Restricted Vanishing -/
 

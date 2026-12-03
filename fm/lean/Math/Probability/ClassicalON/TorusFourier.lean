@@ -1,4 +1,4 @@
-import probability.classical_on.FiniteVolume
+import Probability.ClassicalON.FiniteVolume
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.UnitInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.UnitCompositeInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.UnitInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.UnitCompositeInjectivity
 
 /-! # Open Pullback Section Injectivity -/
 

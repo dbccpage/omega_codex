@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Isomorphisms
-import combinatorics.progressions.polynomial.RelativeSquarePolynomial
+import Combinatorics.Progressions.Polynomial.RelativeSquarePolynomial
 
 namespace OAI
 

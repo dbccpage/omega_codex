@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryAveragedTrace
-import group_theory.polycyclic_recognition.geometry.LieModelMetric
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryAveragedTrace
+import GroupTheory.PolycyclicRecognition.Geometry.LieModelMetric
 
 namespace OAI
 

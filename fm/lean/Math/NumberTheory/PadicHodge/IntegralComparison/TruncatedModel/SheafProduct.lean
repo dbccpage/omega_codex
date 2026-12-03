@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SheafSourceCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.SheafGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelResolutionGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.Intrinsic
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SheafSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SheafGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelResolutionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Intrinsic
 
 /-! # Sheaf Product -/
 

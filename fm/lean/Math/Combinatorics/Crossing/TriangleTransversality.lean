@@ -1,4 +1,4 @@
-import combinatorics.crossing.TriangleEntryExit
+import Combinatorics.Crossing.TriangleEntryExit
 
 namespace OAI
 

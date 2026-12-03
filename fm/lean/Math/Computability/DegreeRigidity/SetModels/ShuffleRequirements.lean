@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.FiniteShuffle
+import Computability.DegreeRigidity.Effective.FiniteShuffle
 
 namespace OAI
 

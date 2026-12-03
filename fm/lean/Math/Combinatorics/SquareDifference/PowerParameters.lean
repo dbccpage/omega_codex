@@ -1,4 +1,4 @@
-import combinatorics.square_difference.IntervalCrude
+import Combinatorics.SquareDifference.IntervalCrude
 
 namespace OAI
 

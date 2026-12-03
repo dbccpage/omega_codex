@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.flows.FlowSmoothExtension
+import Geometry.BallPacking.Flows.FlowSmoothExtension
 
 namespace OAI
 

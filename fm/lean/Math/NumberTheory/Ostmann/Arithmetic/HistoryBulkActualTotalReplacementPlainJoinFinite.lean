@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryActualComparisonDecayArithmetic
+import NumberTheory.Ostmann.Arithmetic.HistoryActualComparisonDecayArithmetic
 
 namespace OAI
 

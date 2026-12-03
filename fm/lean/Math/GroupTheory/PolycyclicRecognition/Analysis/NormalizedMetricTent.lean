@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MetricTent
-import group_theory.polycyclic_recognition.analysis.CocycleHaarAverage
+import GroupTheory.PolycyclicRecognition.Analysis.MetricTent
+import GroupTheory.PolycyclicRecognition.Analysis.CocycleHaarAverage
 
 namespace OAI
 

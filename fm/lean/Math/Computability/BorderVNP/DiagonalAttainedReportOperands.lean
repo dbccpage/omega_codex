@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeOwnerBankObserved
-import computability.border_vnp.DiagonalReturnedFundedOpen
+import Computability.BorderVNP.DiagonalNativeOwnerBankObserved
+import Computability.BorderVNP.DiagonalReturnedFundedOpen
 
 /-! # Issued report operands on the attained physical owner -/
 

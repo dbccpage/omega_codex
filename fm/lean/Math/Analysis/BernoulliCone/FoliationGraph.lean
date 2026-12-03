@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.JointIntervalIntegral
+import Analysis.BernoulliCone.JointIntervalIntegral
 
 namespace OAI
 

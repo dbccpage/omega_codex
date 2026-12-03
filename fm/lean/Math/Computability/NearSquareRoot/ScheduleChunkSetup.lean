@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleChunkTask
+import Computability.NearSquareRoot.ScheduleChunkTask
 
 /-!
 # External encodings of the fenced digit-product loop

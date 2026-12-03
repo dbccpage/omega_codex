@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.IntegerShiftWords
-import number_theory.two_point.bounds.MatrixMomentNorm
+import NumberTheory.TwoPoint.Bounds.IntegerShiftWords
+import NumberTheory.TwoPoint.Bounds.MatrixMomentNorm
 
 namespace OAI
 

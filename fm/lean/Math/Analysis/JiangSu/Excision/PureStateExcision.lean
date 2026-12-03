@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.excision.ExcisionFullnessError
-import analysis.jiang_su.excision.ExcisionCoefficientAssembly
-import analysis.jiang_su.excision.ExcisionSoftCompression
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Excision.ExcisionFullnessError
+import Analysis.JiangSu.Excision.ExcisionCoefficientAssembly
+import Analysis.JiangSu.Excision.ExcisionSoftCompression
 
 namespace OAI
 

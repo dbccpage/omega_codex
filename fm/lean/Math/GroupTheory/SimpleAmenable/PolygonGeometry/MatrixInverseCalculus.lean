@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.MatrixDensityCalculus
+import GroupTheory.SimpleAmenable.RandomFields.MatrixDensityCalculus
 
 namespace OAI
 

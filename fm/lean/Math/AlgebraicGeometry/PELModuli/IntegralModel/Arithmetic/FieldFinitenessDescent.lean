@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.FieldExtensionReduced
-import algebraic_geometry.pel_moduli.integral_model.finite.CoverType
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.FieldExtensionReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.CoverType
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 
 /-! # Field Finiteness Descent -/

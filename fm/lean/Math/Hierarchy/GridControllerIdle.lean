@@ -1,11 +1,11 @@
-import hierarchy.GridIdleGuard
-import hierarchy.GridSelfHeader
-import hierarchy.GridIdleLayout
-import hierarchy.GridOrderedSources
-import three_flat.ram.PhysicalPinsNat
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.PhysicalInputPhases
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.GridIdleGuard
+import Hierarchy.GridSelfHeader
+import Hierarchy.GridIdleLayout
+import Hierarchy.GridOrderedSources
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.PhysicalInputPhases
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Native publication of the identity controller's rail map and literal inputs -/

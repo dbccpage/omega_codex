@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.Model
+import MathematicalPhysics.NavierStokes.VelocityDetection.Model
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.HarmonicGlobalFrameDefect
+import Geometry.RCD.Coordinates.HarmonicGlobalFrameDefect
 
 namespace OAI
 

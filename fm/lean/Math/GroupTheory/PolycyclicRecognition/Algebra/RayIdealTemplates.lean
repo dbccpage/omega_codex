@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.RayMixedWidths
-import group_theory.polycyclic_recognition.geometry.CartanConjugationBounds
-import group_theory.polycyclic_recognition.algebra.RescaledWordSums
-import group_theory.polycyclic_recognition.geometry.BoundaryLimits
+import GroupTheory.PolycyclicRecognition.Algebra.RayMixedWidths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConjugationBounds
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledWordSums
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryLimits
 
 namespace OAI
 

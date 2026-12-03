@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.ExpectedRepair
-import measure_theory.dyadic_avoidance.PeriodicEnlargement
-import measure_theory.dyadic_avoidance.PeriodicEnvelope
+import MeasureTheory.DyadicAvoidance.ExpectedRepair
+import MeasureTheory.DyadicAvoidance.PeriodicEnlargement
+import MeasureTheory.DyadicAvoidance.PeriodicEnvelope
 
 namespace OAI
 

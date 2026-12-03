@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.ReducedPublishedInputs
-import number_theory.ostmann.zero_density.ProgressionWithoutPage
-import number_theory.ostmann.zero_density.ActualComplexZeroRegion
+import NumberTheory.Ostmann.Preliminaries.ReducedPublishedInputs
+import NumberTheory.Ostmann.ZeroDensity.ProgressionWithoutPage
+import NumberTheory.Ostmann.ZeroDensity.ActualComplexZeroRegion
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.PrimitiveCharacterSieve
-import number_theory.ostmann.quadratic_sieve.ComplexJacobiPrimitive
-import number_theory.ostmann.quadratic.QuadraticSieveDuality
-import number_theory.ostmann.preliminaries.AdditiveSieveProof
+import NumberTheory.Ostmann.Characters.PrimitiveCharacterSieve
+import NumberTheory.Ostmann.QuadraticSieve.ComplexJacobiPrimitive
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveDuality
+import NumberTheory.Ostmann.Preliminaries.AdditiveSieveProof
 
 namespace OAI
 

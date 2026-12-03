@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.PolarBounds
+import Geometry.Riemannian.HarmonicCore.PolarBounds
 
 namespace OAI
 

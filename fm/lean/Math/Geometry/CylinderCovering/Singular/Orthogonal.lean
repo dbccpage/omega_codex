@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.singular.Endpoint
+import Geometry.CylinderCovering.Singular.Endpoint
 
 namespace OAI
 

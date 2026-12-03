@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CornerPhaseSelectionCore
-import analysis.commutator.NormalTraceProjection
+import Analysis.Commutator.CornerPhaseSelectionCore
+import Analysis.Commutator.NormalTraceProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.RationalCharacterPairing
+import RepresentationTheory.Theta.Adelic.RationalCharacterPairing
 import Mathlib.RingTheory.Localization.Integer
 
 /-! # Character Dual Lattice -/

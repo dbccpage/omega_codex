@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.QuantitativeOuterPolynomialProducts
+import Combinatorics.Progressions.Polynomial.QuantitativeOuterPolynomialProducts
 
 namespace OAI
 

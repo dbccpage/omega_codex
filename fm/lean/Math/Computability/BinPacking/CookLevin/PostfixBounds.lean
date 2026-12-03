@@ -1,8 +1,8 @@
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
-import computability.bin_packing.computation.MachineInitialHeaders
-import computability.bin_packing.cook_levin.OutputOrder
+import Computability.BinPacking.Computation.MachineInitialHeaders
+import Computability.BinPacking.CookLevin.OutputOrder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.calculus.IntervalDifferentiation
-import probability.sk_barriers.calculus.BrascampLieb
+import Probability.SKBarriers.Calculus.IntervalDifferentiation
+import Probability.SKBarriers.Calculus.BrascampLieb
 
 namespace OAI
 

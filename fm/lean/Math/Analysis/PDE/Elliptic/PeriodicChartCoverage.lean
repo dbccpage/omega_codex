@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.chart.Coverage
+import Analysis.PDE.Elliptic.Boundary.Chart.Coverage
 
 /-! Physical neighborhoods covered by a fixed coordinate chart.  The
 right-inverse identity is derived from the chart's left-inverse germ. -/

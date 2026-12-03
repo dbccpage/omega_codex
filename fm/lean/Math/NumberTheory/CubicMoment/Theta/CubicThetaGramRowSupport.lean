@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveProfileSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveProfileSeparation
 
 namespace OAI
 

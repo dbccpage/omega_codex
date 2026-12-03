@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.ResolutionPullbackEdges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ResolutionPullbackEdges
 
 /-! # Cech Resolution Factorization -/
 

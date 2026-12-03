@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularizationProperties
-import measure_theory.falconer.estimates.RegularizationCount
+import MeasureTheory.Falconer.Estimates.RegularizationProperties
+import MeasureTheory.Falconer.Estimates.RegularizationCount
 
 namespace OAI
 

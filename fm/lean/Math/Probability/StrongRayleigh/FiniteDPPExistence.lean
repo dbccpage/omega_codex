@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.MatrixStability
-import probability.strong_rayleigh.MixedDeterminant
-import probability.strong_rayleigh.FiniteDPPWeights
+import Probability.StrongRayleigh.MatrixStability
+import Probability.StrongRayleigh.MixedDeterminant
+import Probability.StrongRayleigh.FiniteDPPWeights
 
 namespace OAI
 

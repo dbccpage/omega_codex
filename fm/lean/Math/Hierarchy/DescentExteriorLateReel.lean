@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorPrime
+import Hierarchy.DescentExteriorPrime
 
 namespace OAI
 /-! # Replay the saved public matrices a second time above the attained preflight -/

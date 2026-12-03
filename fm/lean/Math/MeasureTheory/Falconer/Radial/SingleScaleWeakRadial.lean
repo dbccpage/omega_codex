@@ -1,11 +1,11 @@
-import measure_theory.falconer.radial.WeakRadialLosses
-import measure_theory.falconer.radial.WeakRadialTotalCost
-import measure_theory.falconer.radial.SingleClassRadialGain
-import measure_theory.falconer.radial.RegularizationRadialGain
-import measure_theory.falconer.radial.RadialRegularClasses
-import measure_theory.falconer.radial.RadialProfileGap
-import measure_theory.falconer.radial.RadialPinScaleBounds
-import measure_theory.falconer.radial.RadialNearBallBounds
+import MeasureTheory.Falconer.Radial.WeakRadialLosses
+import MeasureTheory.Falconer.Radial.WeakRadialTotalCost
+import MeasureTheory.Falconer.Radial.SingleClassRadialGain
+import MeasureTheory.Falconer.Radial.RegularizationRadialGain
+import MeasureTheory.Falconer.Radial.RadialRegularClasses
+import MeasureTheory.Falconer.Radial.RadialProfileGap
+import MeasureTheory.Falconer.Radial.RadialPinScaleBounds
+import MeasureTheory.Falconer.Radial.RadialNearBallBounds
 
 namespace OAI
 

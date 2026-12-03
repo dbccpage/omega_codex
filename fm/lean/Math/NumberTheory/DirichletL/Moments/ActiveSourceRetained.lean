@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SourceRectangleEnergy
-import number_theory.dirichlet_l.moments.ActiveAllocation
+import NumberTheory.DirichletL.Moments.SourceRectangleEnergy
+import NumberTheory.DirichletL.Moments.ActiveAllocation
 
 namespace OAI
 

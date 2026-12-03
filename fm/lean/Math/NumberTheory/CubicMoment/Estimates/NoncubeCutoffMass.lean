@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
-import number_theory.cubic_moment.estimates.LowNoncubeMass
-import number_theory.cubic_moment.estimates.CoreIndexLogCount
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.LowNoncubeMass
+import NumberTheory.CubicMoment.Estimates.CoreIndexLogCount
 
 namespace OAI
 

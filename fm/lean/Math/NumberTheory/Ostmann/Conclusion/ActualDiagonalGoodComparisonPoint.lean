@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.ActualDiagonalGoodComparisonScalar
+import NumberTheory.Ostmann.Conclusion.ActualDiagonalGoodComparisonScalar
 
 namespace OAI
 

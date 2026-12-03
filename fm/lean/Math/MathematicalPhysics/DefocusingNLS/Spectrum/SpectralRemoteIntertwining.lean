@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteGauge
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteFrameEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteFrameEquation
 
 namespace OAI
 

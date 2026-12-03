@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensitySelectorGoodSet
-import analysis.lipschitz_hilbert.packets.PacketDataDensityJetNormalization
-import analysis.lipschitz_hilbert.packets.PacketDataActualPacketRecovery
-import analysis.lipschitz_hilbert.trees.SourceParentWidth
+import Analysis.LipschitzHilbert.Packets.PacketDataDensitySelectorGoodSet
+import Analysis.LipschitzHilbert.Packets.PacketDataDensityJetNormalization
+import Analysis.LipschitzHilbert.Packets.PacketDataActualPacketRecovery
+import Analysis.LipschitzHilbert.Trees.SourceParentWidth
 
 namespace OAI
 

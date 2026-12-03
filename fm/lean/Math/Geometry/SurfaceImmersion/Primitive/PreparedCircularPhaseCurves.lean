@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.UniformCircularPhaseCharts
-import geometry.surface_immersion.primitive.FiniteCircularPreparation
+import Geometry.SurfaceImmersion.Primitive.UniformCircularPhaseCharts
+import Geometry.SurfaceImmersion.Primitive.FiniteCircularPreparation
 
 namespace OAI
 

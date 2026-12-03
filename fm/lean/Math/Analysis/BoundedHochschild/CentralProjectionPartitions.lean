@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CentralProjectionSuprema
-import analysis.bounded_hochschild.PathStages
+import Analysis.BoundedHochschild.CentralProjectionSuprema
+import Analysis.BoundedHochschild.PathStages
 
 namespace OAI
 

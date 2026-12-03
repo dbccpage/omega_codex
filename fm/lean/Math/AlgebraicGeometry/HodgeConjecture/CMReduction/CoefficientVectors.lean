@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.LineTransfer
+import AlgebraicGeometry.ComplexMultiplication.CM.LineTransfer
 import Mathlib.LinearAlgebra.BilinearMap
 
 /-! # Coefficient Vectors -/

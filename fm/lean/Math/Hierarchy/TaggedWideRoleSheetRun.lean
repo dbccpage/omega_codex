@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideDatedEmitters
-import hierarchy.TaggedWideDatedAddresses
-import hierarchy.TaggedWideRoleScans
-import hierarchy.TaggedWideSideScan
-import three_flat.ram.ProcedureBank
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.TaggedWideDatedEmitters
+import Hierarchy.TaggedWideDatedAddresses
+import Hierarchy.TaggedWideRoleScans
+import Hierarchy.TaggedWideSideScan
+import ThreeFlat.RAM.ProcedureBank
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # The three successive physical role pages of an authentic dated frame -/

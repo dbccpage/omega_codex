@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.WordBallControlledSubspace
-import group_theory.polycyclic_recognition.analysis.HarmonicAveragingDimension
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallControlledSubspace
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicAveragingDimension
 
 namespace OAI
 

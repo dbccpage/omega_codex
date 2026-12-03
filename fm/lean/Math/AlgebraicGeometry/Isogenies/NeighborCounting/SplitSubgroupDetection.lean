@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.EtaleMembershipDescent
-import algebraic_geometry.isogenies.neighbor_counting.SplitPointSurjectivity
+import AlgebraicGeometry.Isogenies.NeighborCounting.EtaleMembershipDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitPointSurjectivity
 
 /-! # Split Subgroup Detection -/
 

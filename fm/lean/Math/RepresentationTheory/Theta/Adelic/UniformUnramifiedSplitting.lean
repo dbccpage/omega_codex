@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.AllIntegralVacuum
+import RepresentationTheory.Theta.Adelic.AllIntegralVacuum
 
 /-! # Uniform Unramified Splitting -/
 

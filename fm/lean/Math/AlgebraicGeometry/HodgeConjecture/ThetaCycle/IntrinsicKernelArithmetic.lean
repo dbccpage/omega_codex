@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineComponents
-import representation_theory.theta.kernel.IntrinsicSplitting
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineComponents
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitting
 
 /-! # Intrinsic Kernel Arithmetic -/
 

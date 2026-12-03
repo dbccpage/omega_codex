@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSiteShelves
-import hierarchy.DescentTerminalShelfControl
-import hierarchy.DescentTerminalDenseWindow
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.DescentTerminalSiteShelves
+import Hierarchy.DescentTerminalShelfControl
+import Hierarchy.DescentTerminalDenseWindow
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Two true packed source words and one immutable selector table per paid row -/

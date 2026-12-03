@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.GcdReduction
-import number_theory.dirichlet_l.cubic_sieve.RowMajorants
+import NumberTheory.DirichletL.QuadraticSieve.GcdReduction
+import NumberTheory.DirichletL.CubicSieve.RowMajorants
 
 namespace OAI
 

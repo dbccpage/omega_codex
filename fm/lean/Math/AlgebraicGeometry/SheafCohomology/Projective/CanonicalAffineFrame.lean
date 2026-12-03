@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.IdealModule
+import AlgebraicGeometry.SheafCohomology.Projective.IdealModule
 
 /-! # Canonical Affine Frame -/
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.AllocatedWindowMixedSupport
-import combinatorics.progressions.geometry.PhysicalRowChartMatching
-import combinatorics.progressions.polynomial.CoveredPolynomialSiteFactor
+import Combinatorics.Progressions.Geometry.AllocatedWindowMixedSupport
+import Combinatorics.Progressions.Geometry.PhysicalRowChartMatching
+import Combinatorics.Progressions.Polynomial.CoveredPolynomialSiteFactor
 
 namespace OAI
 

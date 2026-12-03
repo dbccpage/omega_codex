@@ -1,6 +1,6 @@
-import combinatorics.matrix_removal.HostRoleExtraction
-import combinatorics.matrix_removal.HostCopyBound
-import combinatorics.matrix_removal.ModeLocalization
+import Combinatorics.MatrixRemoval.HostRoleExtraction
+import Combinatorics.MatrixRemoval.HostCopyBound
+import Combinatorics.MatrixRemoval.ModeLocalization
 
 namespace OAI
 

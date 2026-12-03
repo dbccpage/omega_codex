@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPlacedStep
+import Computability.BorderVNP.ShortenPlacedStep
 
 /-!
 # Measured inputs to a physical shortening node

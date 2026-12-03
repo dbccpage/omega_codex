@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeTuplePartition
+import NumberTheory.CubicMoment.Estimates.LargeTuplePartition
 
 namespace OAI
 

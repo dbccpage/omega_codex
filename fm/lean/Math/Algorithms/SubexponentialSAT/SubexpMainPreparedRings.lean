@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPreparedRingStaging
-import algorithms.subexponential_sat.SubexpMainProgram
-import algorithms.subexponential_sat.SubexpSetupProcedure
-import algorithms.subexponential_sat.BitProgramCompile
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPreparedRingStaging
+import Algorithms.SubexponentialSAT.SubexpMainProgram
+import Algorithms.SubexponentialSAT.SubexpSetupProcedure
+import Algorithms.SubexponentialSAT.BitProgramCompile
 
 namespace OAI.Algorithms
 

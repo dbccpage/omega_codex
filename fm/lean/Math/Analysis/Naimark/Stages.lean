@@ -1,4 +1,4 @@
-import analysis.naimark.Dependencies
+import Analysis.Naimark.Dependencies
 
 namespace OAI
 

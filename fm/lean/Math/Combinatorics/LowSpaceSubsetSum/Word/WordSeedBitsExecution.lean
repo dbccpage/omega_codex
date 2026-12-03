@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.word.WordSeedMeasured
-import combinatorics.low_space_subset_sum.word.WordSeedDraws
-import combinatorics.low_space_subset_sum.storage.SignMaskExecution
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedMeasured
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedDraws
+import Combinatorics.LowSpaceSubsetSum.Storage.SignMaskExecution
 
 namespace OAI
 

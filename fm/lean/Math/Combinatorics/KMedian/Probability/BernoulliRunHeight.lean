@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseBernoulliRun
-import combinatorics.k_median.probability.BernoulliListOperations
-import combinatorics.k_median.sparse.SparseIterationHeight
+import Combinatorics.KMedian.Sparse.SparseBernoulliRun
+import Combinatorics.KMedian.Probability.BernoulliListOperations
+import Combinatorics.KMedian.Sparse.SparseIterationHeight
 
 namespace OAI
 

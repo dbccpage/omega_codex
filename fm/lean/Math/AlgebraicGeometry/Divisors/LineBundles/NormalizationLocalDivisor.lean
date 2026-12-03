@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.NormalizationStalkMap
-import algebraic_geometry.divisors.line_bundles.MorphismOrderStalk
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationStalkMap
+import AlgebraicGeometry.Divisors.LineBundles.MorphismOrderStalk
 
 /-! # Normalization Local Divisor -/
 

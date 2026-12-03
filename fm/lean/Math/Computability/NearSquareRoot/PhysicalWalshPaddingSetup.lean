@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshPadding
-import computability.near_square_root.PhysicalWalshPaddingHeader
-import computability.near_square_root.BoundedProduct
-import computability.near_square_root.PrecisionWalshWidth
+import Computability.NearSquareRoot.PhysicalWalshPadding
+import Computability.NearSquareRoot.PhysicalWalshPaddingHeader
+import Computability.NearSquareRoot.BoundedProduct
+import Computability.NearSquareRoot.PrecisionWalshWidth
 
 /-! # The physical padded spectator array from compact width parameters
 

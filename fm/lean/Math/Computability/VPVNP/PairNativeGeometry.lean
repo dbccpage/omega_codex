@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeGeometryFields
-import computability.vpvnp.RAMSiteBounds
+import Computability.VPVNP.PairNativeGeometryFields
+import Computability.VPVNP.RAMSiteBounds
 
 /-!
 # Loading live geometry inside a pair simulation burst

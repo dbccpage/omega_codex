@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CrystallineMonoidAction
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.BasePointCohomology
-import number_theory.padic_hodge.integral_comparison.crystalline.RestrictionJointKernel
-import number_theory.padic_hodge.integral_comparison.crystalline.FiniteLevelKernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CrystallineMonoidAction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.BasePointCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RestrictionJointKernel
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FiniteLevelKernel
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Crystalline Axes -/

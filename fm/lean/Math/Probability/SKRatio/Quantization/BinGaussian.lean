@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianCoordinates
-import probability.sk_ratio.matrices.GaussianQuadratic
-import probability.sk_ratio.matrices.GOERegression
-import probability.sk_ratio.quantization.BinCoefficients
+import Probability.SKRatio.Matrices.GaussianCoordinates
+import Probability.SKRatio.Matrices.GaussianQuadratic
+import Probability.SKRatio.Matrices.GOERegression
+import Probability.SKRatio.Quantization.BinCoefficients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.IntegralComparison
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtensionExact
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.RationalFrameFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.IntegralComparison
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtensionExact
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.RationalFrameFrobenius
 
 /-! # Rational Comparison -/
 

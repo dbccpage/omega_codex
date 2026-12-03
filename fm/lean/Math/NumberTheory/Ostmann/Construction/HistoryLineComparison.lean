@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BoundedLineComparison
+import NumberTheory.Ostmann.Arithmetic.BoundedLineComparison
 
 namespace OAI
 

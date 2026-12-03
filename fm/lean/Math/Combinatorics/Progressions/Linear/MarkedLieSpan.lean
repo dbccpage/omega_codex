@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.WeightedLieDegreeLengthSpan
+import Combinatorics.Progressions.Polynomial.WeightedLieDegreeLengthSpan
 
 namespace OAI
 

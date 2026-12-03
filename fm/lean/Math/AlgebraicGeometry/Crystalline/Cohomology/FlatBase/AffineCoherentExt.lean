@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.ProperCoherentExt
-import algebraic_geometry.sheaf_cohomology.AffineVanishing
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.ProperCoherentExt
+import AlgebraicGeometry.SheafCohomology.AffineVanishing
 
 /-! # Affine Coherent Ext -/
 

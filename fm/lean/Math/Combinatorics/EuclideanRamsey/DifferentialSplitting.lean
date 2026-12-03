@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.Hessian
+import Combinatorics.EuclideanRamsey.Hessian
 
 namespace OAI
 

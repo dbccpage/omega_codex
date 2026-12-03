@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarSourceFrames
-import group_theory.polycyclic_recognition.geometry.CartanOriginalNeighborOffset
-import group_theory.polycyclic_recognition.geometry.CartanPolarSourceProbability
-import group_theory.polycyclic_recognition.geometry.CartanTiledOffsetRates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarSourceFrames
+import GroupTheory.PolycyclicRecognition.Geometry.CartanOriginalNeighborOffset
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarSourceProbability
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledOffsetRates
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ModularRingPrograms
-import algorithms.subexponential_sat.SubexpScanPrimitives
-import algorithms.subexponential_sat.ProgramFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ModularRingPrograms
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.ProgramFrames
 
 namespace OAI.Algorithms
 

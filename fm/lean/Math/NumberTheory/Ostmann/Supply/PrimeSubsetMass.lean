@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeSubsetCellMixture
-import number_theory.ostmann.arithmetic.BulkPrimeCellMass
+import NumberTheory.Ostmann.Construction.PrimeSubsetCellMixture
+import NumberTheory.Ostmann.Arithmetic.BulkPrimeCellMass
 
 namespace OAI
 

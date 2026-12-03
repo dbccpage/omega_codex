@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Localization.LocalizationLocalization
-import number_theory.pi_exponent.local_algebra.LocalizationQuotientParameters
-import number_theory.pi_exponent.local_algebra.SplitClosedPointCompatibility
+import NumberTheory.PiExponent.LocalAlgebra.LocalizationQuotientParameters
+import NumberTheory.PiExponent.LocalAlgebra.SplitClosedPointCompatibility
 
 namespace OAI
 

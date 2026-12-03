@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.NonlinearDerivativeGain
-import geometry.perimeter.regularity.GeoComposition
+import Geometry.Perimeter.Regularity.NonlinearDerivativeGain
+import Geometry.Perimeter.Regularity.GeoComposition
 
 namespace OAI
 

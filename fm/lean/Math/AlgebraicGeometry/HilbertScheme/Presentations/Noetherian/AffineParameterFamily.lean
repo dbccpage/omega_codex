@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.AffineCoordinateLift
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.FamilyLocalizationDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.AffineCoordinateLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.FamilyLocalizationDetection
 
 /-! # Affine Parameter Family -/
 

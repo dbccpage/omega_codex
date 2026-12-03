@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireEntryOrder
+import Hierarchy.TaggedWireEntryOrder
 
 namespace OAI
 /-! # The unique positive chronological role of every exposed source bit -/

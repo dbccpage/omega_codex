@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.NormalizedRationalFamilies
-import representation_theory.weil.adelic_splitting.RationalGraphPositive
-import representation_theory.weil.adelic_splitting.CompatibilityReduction
+import RepresentationTheory.Weil.AdelicSplitting.NormalizedRationalFamilies
+import RepresentationTheory.Weil.AdelicSplitting.RationalGraphPositive
+import RepresentationTheory.Weil.AdelicSplitting.CompatibilityReduction
 
 /-! # Rational Compatibility -/
 

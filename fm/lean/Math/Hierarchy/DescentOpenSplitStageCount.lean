@@ -1,4 +1,4 @@
-import hierarchy.DescentOpenStageCount
+import Hierarchy.DescentOpenStageCount
 
 namespace OAI
 /-! # Exact copy and packing rates on the divisible terminal row quantum -/

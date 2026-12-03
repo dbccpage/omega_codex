@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.UniformGain
+import MathematicalPhysics.Boltzmann.Compactness.UniformGain
 
 namespace OAI
 

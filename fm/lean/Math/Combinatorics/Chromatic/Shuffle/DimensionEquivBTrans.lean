@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Centers
+import Combinatorics.Chromatic.Shuffle.Centers
 
 namespace OAI
 

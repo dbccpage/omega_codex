@@ -1,5 +1,5 @@
-import computability.integer_multiplication.loom.Horizon
-import computability.near_square_root.InterchangeTriangular
+import Computability.IntegerMultiplication.Loom.Horizon
+import Computability.NearSquareRoot.InterchangeTriangular
 
 /-!
 # Tape execution of triangular address changes at arbitrary widths

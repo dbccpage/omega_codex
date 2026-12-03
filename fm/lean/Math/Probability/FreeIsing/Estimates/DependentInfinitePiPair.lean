@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.InfinitePiPair
+import Probability.FreeIsing.Estimates.InfinitePiPair
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.RemoteScalingLimit
-import analysis.kadison_kastler.IsometryGraphShift
-import analysis.kadison_kastler.ModularScalingDefect
-import analysis.kadison_kastler.ModularDefectDensity
+import Analysis.KadisonKastler.RemoteScalingLimit
+import Analysis.KadisonKastler.IsometryGraphShift
+import Analysis.KadisonKastler.ModularScalingDefect
+import Analysis.KadisonKastler.ModularDefectDensity
 
 namespace OAI
 

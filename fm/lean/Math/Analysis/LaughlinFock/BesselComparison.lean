@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.CopyNormalization
+import Analysis.LaughlinFock.CopyNormalization
 
 namespace OAI
 

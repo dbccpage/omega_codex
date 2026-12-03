@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.UniformLatticeTransport
+import GroupTheory.PolycyclicRecognition.Lattices.UniformLatticeTransport
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.GroupTheory.Index
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CyclicCutNeighborhood
+import Combinatorics.Progressions.Estimates.CyclicCutNeighborhood
 
 namespace OAI
 

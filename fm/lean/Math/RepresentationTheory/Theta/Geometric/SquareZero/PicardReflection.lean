@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.normalized.SquareZeroDescent
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardInjection
+import RepresentationTheory.Theta.Geometric.Normalized.SquareZeroDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardInjection
 
 /-! # Picard Reflection -/
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.Conjugation
+import Analysis.Laughlin.Pair.Conjugation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFundedDate
-import hierarchy.TaggedWireOriginalLedger
-import hierarchy.TaggedWireWideFeedOperator
+import Hierarchy.TaggedWireFundedDate
+import Hierarchy.TaggedWireOriginalLedger
+import Hierarchy.TaggedWireWideFeedOperator
 
 namespace OAI
 /-! # Exact named ledger at each reachable cut of the funded family -/

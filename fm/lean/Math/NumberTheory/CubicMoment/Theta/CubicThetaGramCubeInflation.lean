@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramCubeLowerLayers
-import number_theory.cubic_moment.theta.CubicThetaKloostermanCubeInflation
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubeLowerLayers
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanCubeInflation
 
 namespace OAI
 

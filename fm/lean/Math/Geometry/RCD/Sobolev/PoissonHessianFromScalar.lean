@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.LocalPoissonDimensionalDensity
-import geometry.rcd.sobolev.LocalPoissonPairingBound
-import geometry.rcd.sobolev.PoissonSecondOrderData
-import geometry.rcd.sobolev.PoissonHessianInput
+import Geometry.RCD.Sobolev.LocalPoissonDimensionalDensity
+import Geometry.RCD.Sobolev.LocalPoissonPairingBound
+import Geometry.RCD.Sobolev.PoissonSecondOrderData
+import Geometry.RCD.Sobolev.PoissonHessianInput
 
 namespace OAI
 

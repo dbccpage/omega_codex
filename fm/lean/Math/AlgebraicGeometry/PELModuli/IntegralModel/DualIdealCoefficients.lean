@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberCoefficients
-import algebraic_geometry.pel_moduli.integral_model.DualNumberReduction
-import algebraic_geometry.pel_moduli.integral_model.relative.LiftDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.DualNumberReduction
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.LiftDerivations
 
 /-! # Dual Ideal Coefficients -/
 

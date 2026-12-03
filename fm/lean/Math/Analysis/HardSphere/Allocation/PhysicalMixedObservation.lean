@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalCodedMoment
-import analysis.hard_sphere.comparison.PhysicalObservedLaw
+import Analysis.HardSphere.Allocation.PhysicalCodedMoment
+import Analysis.HardSphere.Comparison.PhysicalObservedLaw
 
 namespace OAI
 

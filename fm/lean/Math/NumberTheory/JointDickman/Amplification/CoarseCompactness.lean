@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.UniformCoarseChannel
+import NumberTheory.JointDickman.Probability.UniformCoarseChannel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.CompactGGFiniteCode
+import Probability.Perceptron.Variational.CompactGGFiniteCode
 
 namespace OAI
 

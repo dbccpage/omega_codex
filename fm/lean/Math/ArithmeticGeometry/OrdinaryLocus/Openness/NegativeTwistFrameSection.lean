@@ -1,8 +1,8 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorBySectionEvaluation
-import arithmetic_geometry.ordinary_locus.openness.TensorSectionFrameCoefficients
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveNormalizedSections
-import algebraic_geometry.sheaf_cohomology.projective.OfLEChartSections
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductPolynomialSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorBySectionEvaluation
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorSectionFrameCoefficients
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveNormalizedSections
+import AlgebraicGeometry.SheafCohomology.Projective.OfLEChartSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductPolynomialSections
 
 /-! # Negative Twist Frame Section -/
 

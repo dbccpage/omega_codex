@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.ActualRadialCovector
-import geometry.rcd.sobolev.DirectionalGradientBound
-import geometry.rcd.coordinates.RadialFitFromCorrection
-import geometry.rcd.harmonic.LocalConstantHarmonic
-import geometry.rcd.harmonic.CenteredColumns
+import Geometry.RCD.Coordinates.ActualRadialCovector
+import Geometry.RCD.Sobolev.DirectionalGradientBound
+import Geometry.RCD.Coordinates.RadialFitFromCorrection
+import Geometry.RCD.Harmonic.LocalConstantHarmonic
+import Geometry.RCD.Harmonic.CenteredColumns
 
 namespace OAI
 

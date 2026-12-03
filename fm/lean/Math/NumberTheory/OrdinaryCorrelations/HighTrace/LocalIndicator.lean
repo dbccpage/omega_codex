@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.FreeResidues
-import number_theory.ordinary_correlations.high_trace.AvgAdd
-import number_theory.ordinary_correlations.high_trace.SpecificationSlotCount
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.AvgAdd
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecificationSlotCount
 
 namespace OAI
 

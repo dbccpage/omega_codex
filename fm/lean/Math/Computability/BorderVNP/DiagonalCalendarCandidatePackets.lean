@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarIssuedPackets
-import computability.border_vnp.DiagonalCalendarPreparedNativeNext
-import computability.border_vnp.DiagonalNativeSelectedContinuation
-import computability.border_vnp.DiagonalGuardedPreparationTransport
-import computability.border_vnp.DiagonalSelectedSupportedValueRewrite
+import Computability.BorderVNP.DiagonalCalendarIssuedPackets
+import Computability.BorderVNP.DiagonalCalendarPreparedNativeNext
+import Computability.BorderVNP.DiagonalNativeSelectedContinuation
+import Computability.BorderVNP.DiagonalGuardedPreparationTransport
+import Computability.BorderVNP.DiagonalSelectedSupportedValueRewrite
 
 /-! # The original guarded column on the attained native candidate plan -/
 

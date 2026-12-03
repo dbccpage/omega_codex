@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormSectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
-import algebraic_geometry.quotients.finite_descent.AffineBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormSectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Local Norm Sections -/
 

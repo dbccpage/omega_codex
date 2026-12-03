@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.PoolLaw
+import Combinatorics.Ryser.Selection.PoolLaw
 
 namespace OAI
 

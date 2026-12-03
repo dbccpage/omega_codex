@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.DensitySplit
+import NumberTheory.Ostmann.Tree.DensitySplit
 
 namespace OAI
 

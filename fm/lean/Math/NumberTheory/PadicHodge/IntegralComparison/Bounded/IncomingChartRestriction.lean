@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricOpenSections
-import number_theory.padic_hodge.integral_comparison.crystalline.PostcomposeComposition
-import number_theory.padic_hodge.integral_comparison.incoming.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricOpenSections
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.PostcomposeComposition
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SectionRestriction
 
 /-! # Incoming Chart Restriction -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundCompressionHeightSteps
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionHeightSteps
 
 namespace OAI
 

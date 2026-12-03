@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DualMapComparison
-import algebraic_geometry.picard.poincare_bundle.SharedRepresentation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DualMapComparison
+import AlgebraicGeometry.Picard.PoincareBundle.SharedRepresentation
 
 /-! # Shared Dual Map Comparison -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.MatrixLogDet
-import geometry.prescribed_potential.WirtingerConjugate
+import Geometry.PrescribedPotential.MatrixLogDet
+import Geometry.PrescribedPotential.WirtingerConjugate
 
 namespace OAI
 

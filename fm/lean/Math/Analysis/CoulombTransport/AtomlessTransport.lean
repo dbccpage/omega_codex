@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.BorelTransport
-import analysis.coulomb_transport.ContinuousCDF
-import analysis.coulomb_transport.AtomlessMap
+import Analysis.CoulombTransport.BorelTransport
+import Analysis.CoulombTransport.ContinuousCDF
+import Analysis.CoulombTransport.AtomlessMap
 
 namespace OAI
 

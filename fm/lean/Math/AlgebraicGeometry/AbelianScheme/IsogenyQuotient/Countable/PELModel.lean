@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.PolarizedLevelModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedActionDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RecoveredPELConditions
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.PolarizedLevelModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedActionDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RecoveredPELConditions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
 
 /-! # PEL Model -/
 

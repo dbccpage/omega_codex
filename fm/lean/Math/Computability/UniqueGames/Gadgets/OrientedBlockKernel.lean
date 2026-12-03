@@ -1,5 +1,5 @@
-import computability.unique_games.gadgets.AdaptivePathsLemmas
-import computability.unique_games.quadratic.BlockNoiseProbabilityLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Quadratic.BlockNoiseProbabilityLemmas
 
 namespace OAI
 

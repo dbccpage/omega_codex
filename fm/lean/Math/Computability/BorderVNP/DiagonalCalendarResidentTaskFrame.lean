@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarPublishOperands
-import computability.border_vnp.DiagonalCalendarPublicationRoom
-import computability.border_vnp.DiagonalCandidateStartupWords
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.FragmentRowsOwnedFit
-import computability.border_vnp.DiagonalPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalCalendarPublishOperands
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.DiagonalCandidateStartupWords
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.FragmentRowsOwnedFit
+import Computability.BorderVNP.DiagonalPrefixFinishCalibration
 
 /-! # The task width, private limit and task pointer on the selected boot -/
 

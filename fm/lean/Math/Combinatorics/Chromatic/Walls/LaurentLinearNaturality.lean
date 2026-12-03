@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.BothTaylorB
-import combinatorics.chromatic.graded_algebra.LaurentInfinity
+import Combinatorics.Chromatic.Shuffle.BothTaylorB
+import Combinatorics.Chromatic.GradedAlgebra.LaurentInfinity
 
 namespace OAI
 

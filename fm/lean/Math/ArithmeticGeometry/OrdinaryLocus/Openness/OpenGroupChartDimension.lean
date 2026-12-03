@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.GroupDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupDimension
 
 /-! # Open Group Chart Dimension -/
 

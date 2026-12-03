@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.MeshAdjacent
+import Topology.ArtinGroups.ParabolicIntersections.MeshAdjacent
 
 namespace OAI
 

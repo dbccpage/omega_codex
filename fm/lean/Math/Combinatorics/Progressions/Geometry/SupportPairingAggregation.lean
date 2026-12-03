@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.KernelSupportContraction
+import Combinatorics.Progressions.Linear.KernelSupportContraction
 
 namespace OAI
 

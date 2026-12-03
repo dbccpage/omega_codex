@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.GraphProjectionBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.proper.RelativeIsomorphismLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.GraphProjectionBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.RelativeIsomorphismLocus
 
 /-! # Family Graph Open -/
 

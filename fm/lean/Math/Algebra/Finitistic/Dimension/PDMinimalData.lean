@@ -1,5 +1,5 @@
-import algebra.finitistic.dimension.PDCoverRadical
-import algebra.finitistic.dimension.PDRadical
+import Algebra.Finitistic.Dimension.PDCoverRadical
+import Algebra.Finitistic.Dimension.PDRadical
 import Mathlib.Algebra.Category.ModuleCat.Projective
 
 namespace OAI

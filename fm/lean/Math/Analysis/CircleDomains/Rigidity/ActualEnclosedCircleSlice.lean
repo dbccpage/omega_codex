@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ActualFiniteDiskSlice
-import analysis.circle_domains.rigidity.EnclosedCrossingSum
-import analysis.circle_domains.rigidity.AxialClosedDiskIntegral
+import Analysis.CircleDomains.Topology.ActualFiniteDiskSlice
+import Analysis.CircleDomains.Rigidity.EnclosedCrossingSum
+import Analysis.CircleDomains.Rigidity.AxialClosedDiskIntegral
 
 namespace OAI
 

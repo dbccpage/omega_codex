@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentDiagonalSupport
-import number_theory.ostmann.tree.ComponentFactorial
+import NumberTheory.Ostmann.Construction.ConstituentDiagonalSupport
+import NumberTheory.Ostmann.Tree.ComponentFactorial
 
 namespace OAI
 

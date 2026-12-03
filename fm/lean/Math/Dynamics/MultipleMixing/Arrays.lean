@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.HilbertCodes
+import Dynamics.MultipleMixing.HilbertCodes
 
 namespace OAI
 

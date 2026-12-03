@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.UniformCrossingBounds
+import Geometry.SurfaceImmersion.Primitive.UniformCrossingBounds
 
 namespace OAI
 

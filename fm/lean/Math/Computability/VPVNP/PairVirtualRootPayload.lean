@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveVirtualPairCanonicalScan
-import computability.vpvnp.PairSimulationPhysicalScanData
-import computability.vpvnp.PairVertexRootPacket
+import Computability.VPVNP.LiveVirtualPairCanonicalScan
+import Computability.VPVNP.PairSimulationPhysicalScanData
+import Computability.VPVNP.PairVertexRootPacket
 
 /-!
 # Root wire arguments of the canonical compressed occurrence

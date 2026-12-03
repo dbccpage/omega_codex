@@ -1,7 +1,7 @@
-import analysis.modular_theory.AmplifiedModularAction
-import analysis.modular_theory.RightContinuity
-import analysis.operator_algebra.UnitaryMeanExpectation
-import analysis.modular_theory.FiniteStates
+import Analysis.ModularTheory.AmplifiedModularAction
+import Analysis.ModularTheory.RightContinuity
+import Analysis.OperatorAlgebra.UnitaryMeanExpectation
+import Analysis.ModularTheory.FiniteStates
 
 namespace OAI
 

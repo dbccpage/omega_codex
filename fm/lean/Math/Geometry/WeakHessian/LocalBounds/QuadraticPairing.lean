@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.PotentialPairing
-import geometry.weak_hessian.sobolev.QuadraticGradient
+import Geometry.WeakHessian.LocalBounds.PotentialPairing
+import Geometry.WeakHessian.Sobolev.QuadraticGradient
 
 namespace OAI
 

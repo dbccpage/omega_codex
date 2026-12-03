@@ -1,5 +1,5 @@
-import computability.depth_three.TapeInputPrepare
-import computability.depth_three.TapeInputBlocks
+import Computability.DepthThree.TapeInputPrepare
+import Computability.DepthThree.TapeInputBlocks
 import Mathlib.Tactic.Linarith
 
 namespace OAI

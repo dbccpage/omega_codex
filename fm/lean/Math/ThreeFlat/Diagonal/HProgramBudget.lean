@@ -1,4 +1,4 @@
-import three_flat.diagonal.DefectBudget
+import ThreeFlat.Diagonal.DefectBudget
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Ring
 

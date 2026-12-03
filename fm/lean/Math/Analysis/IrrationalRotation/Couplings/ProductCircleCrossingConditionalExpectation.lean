@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductCrossingConditionalExpectation
-import analysis.irrational_rotation.product.ProductCircleConditioning
+import Analysis.IrrationalRotation.Couplings.ProductCrossingConditionalExpectation
+import Analysis.IrrationalRotation.Product.ProductCircleConditioning
 
 namespace OAI
 

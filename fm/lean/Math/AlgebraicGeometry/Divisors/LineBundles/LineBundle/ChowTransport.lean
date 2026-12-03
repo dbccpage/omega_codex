@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenDivisor
-import algebraic_geometry.divisors.line_bundles.scheme.IsoOpenChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IsoOpenChow
 
 /-! # Chow Transport -/
 

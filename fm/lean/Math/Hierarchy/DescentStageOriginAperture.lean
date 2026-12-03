@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedOriginChoice
-import hierarchy.DescentNamedFundedScale
-import hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentFundedOriginChoice
+import Hierarchy.DescentNamedFundedScale
+import Hierarchy.DescentResetRetainedCalendarWidths
 
 namespace OAI
 /-! # The extra dated W origin book fits on the true epoch and cap calendars -/

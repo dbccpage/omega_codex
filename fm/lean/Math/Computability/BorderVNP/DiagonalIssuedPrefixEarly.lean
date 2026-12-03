@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedObservedFields
-import computability.border_vnp.DiagonalBootedJointClock
+import Computability.BorderVNP.DiagonalIssuedObservedFields
+import Computability.BorderVNP.DiagonalBootedJointClock
 
 /-! # The measured early clock on the inverse of an issued joint prefix -/
 

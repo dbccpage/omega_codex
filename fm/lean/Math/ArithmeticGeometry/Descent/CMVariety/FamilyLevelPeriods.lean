@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ChartTorsionReferences
-import arithmetic_geometry.descent.cm_variety.LevelComparison
+import ArithmeticGeometry.Descent.CMVariety.ChartTorsionReferences
+import ArithmeticGeometry.Descent.CMVariety.LevelComparison
 
 /-! # Family Level Periods -/
 

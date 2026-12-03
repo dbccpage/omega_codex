@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.chord_graph.ChordWiring
-import linear_algebra.spectral_books.PortWiring
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordWiring
+import LinearAlgebra.SpectralBooks.PortWiring
 
 /-! # The coordinate wiring of an integer-width polygon graph -/
 

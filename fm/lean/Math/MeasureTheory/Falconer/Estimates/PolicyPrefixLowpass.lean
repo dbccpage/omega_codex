@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PolicyLowBand
-import measure_theory.falconer.geometry.MaskedGeometry
+import MeasureTheory.Falconer.Estimates.PolicyLowBand
+import MeasureTheory.Falconer.Geometry.MaskedGeometry
 
 namespace OAI
 

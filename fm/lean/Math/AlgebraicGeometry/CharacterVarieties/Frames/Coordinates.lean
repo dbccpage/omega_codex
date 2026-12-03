@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.frames.InheritedSeams
-import algebraic_geometry.character_varieties.frames.BoundaryMarking
-import algebraic_geometry.character_varieties.frames.ShortSeams
-import algebraic_geometry.character_varieties.frames.SeamValues
+import AlgebraicGeometry.CharacterVarieties.Frames.InheritedSeams
+import AlgebraicGeometry.CharacterVarieties.Frames.BoundaryMarking
+import AlgebraicGeometry.CharacterVarieties.Frames.ShortSeams
+import AlgebraicGeometry.CharacterVarieties.Frames.SeamValues

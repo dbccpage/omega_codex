@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.FiltrationBounds
-import number_theory.padic_hodge.geometric_comparison.WeakAdmissibilityEquiv
+import NumberTheory.PadicHodge.GeometricComparison.FiltrationBounds
+import NumberTheory.PadicHodge.GeometricComparison.WeakAdmissibilityEquiv
 
 /-! # Power Filtration -/
 

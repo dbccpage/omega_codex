@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMCode
+import Computability.VPVNP.PrimedStackRAMCode
 import Mathlib.Logic.Embedding.Basic
 
 namespace OAI

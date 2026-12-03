@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.GlobalFrameForms
-import algebraic_geometry.divisor_class.chern.holomorphic.SupportedForms
-import analysis.hodge_theory.decomposition.SupportedCoordinates
-import analysis.hodge_theory.decomposition.AdjointLocality
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.GlobalFrameForms
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SupportedForms
+import Analysis.HodgeTheory.Decomposition.SupportedCoordinates
+import Analysis.HodgeTheory.Decomposition.AdjointLocality
 
 /-! # Chart Frame Tests -/
 

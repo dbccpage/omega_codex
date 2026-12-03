@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.AlgebraUnitIdealCech
-import algebraic_geometry.hilbert_scheme.presentations.linear.FormLocalizationCover
-import algebraic_geometry.hilbert_scheme.presentations.localized.GradedAction
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CechBoundaries
-import algebraic_geometry.hilbert_scheme.presentations.IntegerPolynomialGrading
+import AlgebraicGeometry.HilbertScheme.Presentations.AlgebraUnitIdealCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.FormLocalizationCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.GradedAction
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CechBoundaries
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegerPolynomialGrading
 
 /-! # Form Localized Cech -/
 

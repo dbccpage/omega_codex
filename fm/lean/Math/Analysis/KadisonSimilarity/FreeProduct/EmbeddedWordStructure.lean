@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.EmbeddedWordActions
+import Analysis.KadisonSimilarity.FreeProduct.EmbeddedWordActions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.EdgeAsymptotics
-import mathematical_physics.critical_sk.OverlapMoments
+import MathematicalPhysics.CriticalSK.EdgeAsymptotics
+import MathematicalPhysics.CriticalSK.OverlapMoments
 
 namespace OAI
 

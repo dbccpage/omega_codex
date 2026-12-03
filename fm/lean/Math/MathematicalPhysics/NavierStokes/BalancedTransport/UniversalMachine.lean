@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.UniversalInput
+import MathematicalPhysics.NavierStokes.BalancedTransport.UniversalInput
 
 namespace OAI
 

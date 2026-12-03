@@ -1,4 +1,4 @@
-import model_theory.categoricity.DirectedLimits
+import ModelTheory.Categoricity.DirectedLimits
 
 namespace OAI
 

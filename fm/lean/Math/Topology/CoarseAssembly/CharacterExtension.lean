@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.ExplicitCutDown
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.ExplicitCutDown
 import Mathlib.Algebra.Star.StarProjection
 
 namespace OAI

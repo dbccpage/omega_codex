@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NeutralPatchNull
+import NumberTheory.DukePrimeDegree.Geometry.NeutralPatchNull
 
 namespace OAI
 

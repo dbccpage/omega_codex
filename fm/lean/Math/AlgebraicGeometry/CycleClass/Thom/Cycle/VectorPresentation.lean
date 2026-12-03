@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.cycle.Vector
+import AlgebraicGeometry.CycleClass.Thom.Cycle.Vector
 
 /-! # Vector Presentation -/
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.RecordUntaggedSingleton
-import number_theory.ordinary_correlations.high_trace.Fiber
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordUntaggedSingleton
+import NumberTheory.OrdinaryCorrelations.HighTrace.Fiber
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.FirstJetSize
-import geometry.nodal_sets.elliptic.SeedDerivativeBounds
-import geometry.nodal_sets.elliptic.SeedJetLowerBound
-import geometry.nodal_sets.waves.LatticeFieldBounds
+import Geometry.NodalSets.Elliptic.FirstJetSize
+import Geometry.NodalSets.Elliptic.SeedDerivativeBounds
+import Geometry.NodalSets.Elliptic.SeedJetLowerBound
+import Geometry.NodalSets.Waves.LatticeFieldBounds
 
 namespace OAI
 

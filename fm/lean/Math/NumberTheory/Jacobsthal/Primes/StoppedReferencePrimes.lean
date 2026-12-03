@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.MovingStopMargins
-import number_theory.jacobsthal.paths.StoppedReferenceFinite
+import NumberTheory.Jacobsthal.Paths.MovingStopMargins
+import NumberTheory.Jacobsthal.Paths.StoppedReferenceFinite
 
 namespace OAI
 

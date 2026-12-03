@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AmplificationActiveFamily
-import number_theory.dirichlet_l.moments.AmplificationErrorEnergy
-import number_theory.dirichlet_l.moments.AmplificationChildEnergy
+import NumberTheory.DirichletL.Moments.AmplificationActiveFamily
+import NumberTheory.DirichletL.Moments.AmplificationErrorEnergy
+import NumberTheory.DirichletL.Moments.AmplificationChildEnergy
 
 namespace OAI
 

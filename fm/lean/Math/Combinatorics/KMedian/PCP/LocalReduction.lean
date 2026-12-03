@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.pcp.Boundary
-import combinatorics.k_median.pcp.Tester
+import Combinatorics.KMedian.PCP.Boundary
+import Combinatorics.KMedian.PCP.Tester
 
 namespace OAI
 

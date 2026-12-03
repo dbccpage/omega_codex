@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabPlanarTail
-import mathematical_physics.continuum_coulomb.nuclei.SlabSections
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabPlanarTail
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabSections
 
 namespace OAI
 

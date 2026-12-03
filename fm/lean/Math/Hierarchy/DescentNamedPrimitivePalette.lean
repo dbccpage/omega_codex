@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSeedEncoding
-import hierarchy.DescentArchivePalette
-import hierarchy.DescentPrimitiveView
-import hierarchy.DescentNamedHistoryShape
+import Hierarchy.DescentNamedSeedEncoding
+import Hierarchy.DescentArchivePalette
+import Hierarchy.DescentPrimitiveView
+import Hierarchy.DescentNamedHistoryShape
 
 namespace OAI
 /-! # A single primitive coefficient dictionary for all physically named terminal branches -/

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PrimitiveWords
-import group_theory.simple_amenable.polygon_geometry.Sectors
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveWords
+import GroupTheory.SimpleAmenable.PolygonGeometry.Sectors
 
 namespace OAI
 

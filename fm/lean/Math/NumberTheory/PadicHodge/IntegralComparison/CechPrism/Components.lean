@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.SemilatticeTupleIntersection
-import number_theory.padic_hodge.integral_comparison.SemilatticeCechAmalgamation
-import number_theory.padic_hodge.integral_comparison.NonemptyCechDifferential
+import NumberTheory.PadicHodge.IntegralComparison.SemilatticeTupleIntersection
+import NumberTheory.PadicHodge.IntegralComparison.SemilatticeCechAmalgamation
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechDifferential
 
 /-! # Components -/
 

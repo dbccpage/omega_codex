@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.PreimageExactness
-import algebraic_geometry.abelian_scheme.cartier_duality.QuotientRepresentability
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.PreimageExactness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.QuotientRepresentability
 
 /-! # Preimage Sheaf -/
 

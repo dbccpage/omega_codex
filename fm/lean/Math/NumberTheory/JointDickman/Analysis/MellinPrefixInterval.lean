@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinPrefixBound
+import NumberTheory.JointDickman.Analysis.MellinPrefixBound
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentration
-import analysis.lipschitz_hilbert.packets.SourceSupportedConcentrationMain
-import analysis.lipschitz_hilbert.packets.SourceSupportedErrorFamily
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationJoint
-import analysis.lipschitz_hilbert.trees.SourceLabeledActiveCardTail
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentration
+import Analysis.LipschitzHilbert.Packets.SourceSupportedConcentrationMain
+import Analysis.LipschitzHilbert.Packets.SourceSupportedErrorFamily
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationJoint
+import Analysis.LipschitzHilbert.Trees.SourceLabeledActiveCardTail
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebra.depth_five.MixedOperator
-import algebra.depth_five.OperatorRank
-import algebra.depth_five.MixedOperatorBidegree
-import algebra.depth_five.RankMeasure
+import Algebra.DepthFive.MixedOperator
+import Algebra.DepthFive.OperatorRank
+import Algebra.DepthFive.MixedOperatorBidegree
+import Algebra.DepthFive.RankMeasure
 
 namespace OAI
 

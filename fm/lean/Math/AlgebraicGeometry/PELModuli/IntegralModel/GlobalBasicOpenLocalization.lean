@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
-import algebraic_geometry.pel_moduli.integral_model.BasicOpenModuleRestriction
-import algebraic_geometry.pel_moduli.integral_model.SheafSectionsLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.BasicOpenModuleRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.SheafSectionsLocalization
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ExpLocalBounds
-import analysis.biholder_transport.coordinates.RadialFactor
-import analysis.biholder_transport.linear_algebra.PositiveSingular
+import Analysis.BiholderTransport.Coordinates.ExpLocalBounds
+import Analysis.BiholderTransport.Coordinates.RadialFactor
+import Analysis.BiholderTransport.LinearAlgebra.PositiveSingular
 
 namespace OAI
 

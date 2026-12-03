@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.RationalWalks
+import Combinatorics.ContingencyTables.Transport.RationalWalks
 
 namespace OAI
 

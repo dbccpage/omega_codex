@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.mixed_semantics.Rules
-import analysis.mutually_unbiased.mixed_moments.MixedShifts
-import analysis.mutually_unbiased.certificate.Integer
+import Analysis.MutuallyUnbiased.MixedSemantics.Rules
+import Analysis.MutuallyUnbiased.MixedMoments.MixedShifts
+import Analysis.MutuallyUnbiased.Certificate.Integer
 
 namespace OAI
 

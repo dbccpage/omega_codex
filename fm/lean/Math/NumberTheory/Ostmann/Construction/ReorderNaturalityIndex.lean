@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.OccurrencePermutation
+import NumberTheory.Ostmann.Arithmetic.OccurrencePermutation
 
 namespace OAI
 

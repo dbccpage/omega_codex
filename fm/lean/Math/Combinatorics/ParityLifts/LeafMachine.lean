@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.RealEval
+import Combinatorics.ParityLifts.RealEval
 
 namespace OAI
 

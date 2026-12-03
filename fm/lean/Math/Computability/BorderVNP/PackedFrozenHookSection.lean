@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenHookSaved
-import computability.border_vnp.PackedFrozenTapeSections
-import computability.border_vnp.PackedInheritedSeedPacket
+import Computability.BorderVNP.PackedFrozenHookSaved
+import Computability.BorderVNP.PackedFrozenTapeSections
+import Computability.BorderVNP.PackedInheritedSeedPacket
 
 /-! # Executable terminal-hook section on a sewn successor
 

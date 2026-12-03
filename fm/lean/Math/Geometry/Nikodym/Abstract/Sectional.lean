@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.Chart
-import geometry.nikodym.sectional.Chart
+import Geometry.Nikodym.Abstract.Chart
+import Geometry.Nikodym.Sectional.Chart
 
 noncomputable section
 open Set Bundle Manifold

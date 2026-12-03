@@ -1,4 +1,4 @@
-import probability.posterior_replicas.gaussian.ConstrainedGaussian
+import Probability.PosteriorReplicas.Gaussian.ConstrainedGaussian
 
 namespace OAI
 

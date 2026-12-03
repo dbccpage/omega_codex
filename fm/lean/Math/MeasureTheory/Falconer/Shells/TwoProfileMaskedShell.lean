@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.TwoProfileInverseScalar
-import measure_theory.falconer.shells.EndpointWeightedDistance
-import measure_theory.falconer.fourier.BaseJetAmplitude
+import MeasureTheory.Falconer.Recursion.TwoProfileInverseScalar
+import MeasureTheory.Falconer.Shells.EndpointWeightedDistance
+import MeasureTheory.Falconer.Fourier.BaseJetAmplitude
 
 namespace OAI
 

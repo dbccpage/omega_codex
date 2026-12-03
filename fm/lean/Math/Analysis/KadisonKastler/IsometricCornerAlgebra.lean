@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CompressedBicommutant
-import analysis.kadison_kastler.IsometryRangeCoordinates
+import Analysis.KadisonSimilarity.Representation.CompressedBicommutant
+import Analysis.KadisonKastler.IsometryRangeCoordinates
 
 namespace OAI
 

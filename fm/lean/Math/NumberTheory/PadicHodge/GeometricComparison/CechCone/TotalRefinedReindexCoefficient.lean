@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalRefinedReindex
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalRefinementCoefficient
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalProductReindexCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalRefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalRefinementCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalProductReindexCoefficient
 
 /-! # Total Refined Reindex Coefficient -/
 

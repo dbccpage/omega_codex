@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.SemifiniteCoreCenter
-import analysis.kadison_kastler.TypeICoreCenter
-import analysis.kadison_kastler.II1CoreCenter
-import analysis.kadison_kastler.InfiniteFactorProperInfiniteness
-import analysis.kadison_kastler.ProjectionSemifiniteness
-import analysis.kadison_kastler.ModularCoreTypeIIInfinity
+import Analysis.KadisonKastler.SemifiniteCoreCenter
+import Analysis.KadisonKastler.TypeICoreCenter
+import Analysis.KadisonKastler.II1CoreCenter
+import Analysis.KadisonKastler.InfiniteFactorProperInfiniteness
+import Analysis.KadisonKastler.ProjectionSemifiniteness
+import Analysis.KadisonKastler.ModularCoreTypeIIInfinity
 
 namespace OAI
 

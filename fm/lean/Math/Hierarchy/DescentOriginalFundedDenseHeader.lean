@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSeedRetainedGrain
-import hierarchy.DescentFundedDateInputs
-import hierarchy.DescentLowCountBook
-import hierarchy.DescentRoleMountSpan
-import hierarchy.DescentWideSeedOriginalInvoice
+import Hierarchy.DescentDatedSeedRetainedGrain
+import Hierarchy.DescentFundedDateInputs
+import Hierarchy.DescentLowCountBook
+import Hierarchy.DescentRoleMountSpan
+import Hierarchy.DescentWideSeedOriginalInvoice
 
 namespace OAI
 /-! # Dense terminal header words in the captured, role-mounted memory -/

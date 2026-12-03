@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedGridWitness
-import mathematical_physics.continuum_coulomb.reduction.ActualOneBodyParameters
-import mathematical_physics.continuum_coulomb.reduction.ActualResidualParameters
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedGridWitness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ActualOneBodyParameters
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ActualResidualParameters
 
 namespace OAI
 

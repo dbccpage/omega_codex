@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.CostDefinitions
-import geometry.cylinder_covering.physical.UnitEdgeFootprints
-import geometry.cylinder_covering.angular.Taylor
+import Geometry.CylinderCovering.Physical.CostDefinitions
+import Geometry.CylinderCovering.Physical.UnitEdgeFootprints
+import Geometry.CylinderCovering.Angular.Taylor
 
 namespace OAI
 

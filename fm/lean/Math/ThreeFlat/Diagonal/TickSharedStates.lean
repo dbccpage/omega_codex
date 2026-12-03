@@ -1,5 +1,5 @@
-import three_flat.diagonal.SharedHistoryRegister
-import three_flat.diagonal.TickAuxProjection
+import ThreeFlat.Diagonal.SharedHistoryRegister
+import ThreeFlat.Diagonal.TickAuxProjection
 
 namespace OAI
 /-! # Physical opening and closing indices for canonical, shared histories -/

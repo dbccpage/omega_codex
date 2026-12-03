@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingDigit
+import Computability.NearSquareRoot.ScheduleStagingDigit
 
 /-! # A short multiplication either returns its true answer or crosses a fence -/
 

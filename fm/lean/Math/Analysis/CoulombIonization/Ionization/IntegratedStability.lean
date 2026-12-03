@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.TrialSmoothTest
-import analysis.coulomb_ionization.field_analysis.HardyField
-import analysis.coulomb_ionization.variational.Electrostatic
+import Analysis.CoulombIonization.FormDomain.TrialSmoothTest
+import Analysis.CoulombIonization.FieldAnalysis.HardyField
+import Analysis.CoulombIonization.Variational.Electrostatic
 
 namespace OAI
 

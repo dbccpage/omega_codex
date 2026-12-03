@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorBlockLevelFit
-import computability.vpvnp.CompressorRecordsShrinkBranch
-import computability.vpvnp.CompressorShrinkGeometryHeadBanks
-import computability.vpvnp.CompressorShrinkInputUpperFrame
+import Computability.VPVNP.CompressorBlockLevelFit
+import Computability.VPVNP.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorShrinkGeometryHeadBanks
+import Computability.VPVNP.CompressorShrinkInputUpperFrame
 
 /-! # Header retention through the selected shrinking geometry
 

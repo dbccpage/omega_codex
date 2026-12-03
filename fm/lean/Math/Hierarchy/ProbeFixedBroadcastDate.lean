@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedBroadcastPages
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProbeFixedPaidDirectCells
-import hierarchy.ProtocolRAMCalendarCommitPrice
+import Hierarchy.ProbeFixedBroadcastPages
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProbeFixedPaidDirectCells
+import Hierarchy.ProtocolRAMCalendarCommitPrice
 
 namespace OAI
 /-! # What the chronological price commit actually writes to its broadcast bank -/

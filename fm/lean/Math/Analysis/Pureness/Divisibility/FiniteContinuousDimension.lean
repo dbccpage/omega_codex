@@ -1,6 +1,6 @@
-import analysis.pureness.divisibility.ContinuousSupportComparison
-import analysis.pureness.traces.ContinuousDimensionIntegral
-import analysis.pureness.projections.FiniteSpectralIntegralOrder
+import Analysis.Pureness.Divisibility.ContinuousSupportComparison
+import Analysis.Pureness.Traces.ContinuousDimensionIntegral
+import Analysis.Pureness.Projections.FiniteSpectralIntegralOrder
 
 namespace OAI
 noncomputable section

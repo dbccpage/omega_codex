@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingJetBound
-import mathematical_physics.defocusing_nls.linear.HomogeneousDilation
-import mathematical_physics.defocusing_nls.linear.ExpandingScaleTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingJetBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDilation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingScaleTransfer
 
 namespace OAI
 

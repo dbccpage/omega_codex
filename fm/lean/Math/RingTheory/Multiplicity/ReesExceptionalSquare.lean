@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.HomogeneousFunctor
-import ring_theory.multiplicity.ProjectiveReduction
-import ring_theory.multiplicity.ReesExceptionalRing
+import RingTheory.Multiplicity.HomogeneousFunctor
+import RingTheory.Multiplicity.ProjectiveReduction
+import RingTheory.Multiplicity.ReesExceptionalRing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySelfConsistencyLimit
+import Probability.InvariantIsing.Cavity.CavitySelfConsistencyLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.DenseOpenRestriction
-import algebraic_geometry.hodge_conjecture.cm_extraction.EigenlineCharacter
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DenseOpenRestriction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.EigenlineCharacter
 
 /-! # Dense Away Fixed -/
 

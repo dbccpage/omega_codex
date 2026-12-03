@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.DenseUnbalancedGraph
-import measure_theory.falconer.graphs.CoordinateGraph
-import measure_theory.falconer.geometry.GridProjectionTransfer
+import MeasureTheory.Falconer.Graphs.DenseUnbalancedGraph
+import MeasureTheory.Falconer.Graphs.CoordinateGraph
+import MeasureTheory.Falconer.Geometry.GridProjectionTransfer
 
 namespace OAI
 

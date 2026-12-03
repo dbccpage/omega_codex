@@ -1,5 +1,5 @@
-import geometry.einstein_four.ScalarPoissonKernelLocalRegularity
-import geometry.einstein_four.ScalarPoissonKernelMultiplier
+import Geometry.EinsteinFour.ScalarPoissonKernelLocalRegularity
+import Geometry.EinsteinFour.ScalarPoissonKernelMultiplier
 
 namespace OAI
 

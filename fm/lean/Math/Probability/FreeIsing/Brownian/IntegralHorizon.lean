@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.StoppedIsometry
-import probability.free_ising.estimates.ContinuousHorizonGluing
+import Probability.FreeIsing.Brownian.StoppedIsometry
+import Probability.FreeIsing.Estimates.ContinuousHorizonGluing
 
 namespace OAI
 

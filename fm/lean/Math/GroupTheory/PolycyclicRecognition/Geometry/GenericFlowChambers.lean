@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FlowDerivativeTransport
-import group_theory.polycyclic_recognition.analysis.GenericLipschitzProfile
+import GroupTheory.PolycyclicRecognition.Geometry.FlowDerivativeTransport
+import GroupTheory.PolycyclicRecognition.Analysis.GenericLipschitzProfile
 
 namespace OAI
 

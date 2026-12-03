@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.walls.CriticalWallBounds
+import Analysis.Conductivity.Walls.CriticalWallBounds
 
 namespace OAI
 

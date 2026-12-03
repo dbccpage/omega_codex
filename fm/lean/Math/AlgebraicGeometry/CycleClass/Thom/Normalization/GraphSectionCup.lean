@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.normalization.BaseImage
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphSection
-import algebraic_geometry.cycle_class.thom.supported.ProjectionImageIntersection
-import algebraic_geometry.cycle_class.thom.ProjectedImageSupportChange
+import AlgebraicGeometry.CycleClass.Thom.Normalization.BaseImage
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphSection
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionImageIntersection
+import AlgebraicGeometry.CycleClass.Thom.ProjectedImageSupportChange
 
 /-! # Graph Section Cup -/
 

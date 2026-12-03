@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.polynomial.MajorTranslationDegreeSymbol
+import Combinatorics.Progressions.Polynomial.MajorTranslationDegreeSymbol
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankInheritedCharges
+import Computability.BorderVNP.PackedBankInheritedCharges
 
 /-! # Exact tie count at an inherited site of a selected crossing
 

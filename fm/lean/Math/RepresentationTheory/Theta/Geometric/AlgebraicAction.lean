@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveGraph
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
-import algebraic_geometry.albanese.construction.ClosedPoints
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveGraph
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
 
 /-! # Algebraic Action -/
 

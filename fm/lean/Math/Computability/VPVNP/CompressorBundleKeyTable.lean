@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBundleKeyMaterialization
-import computability.vpvnp.CompressorRecordsBundleKeys
+import Computability.VPVNP.CompressorBundleKeyMaterialization
+import Computability.VPVNP.CompressorRecordsBundleKeys
 
 /-!
 # Materializing keys for every thick-wire and motif bundle

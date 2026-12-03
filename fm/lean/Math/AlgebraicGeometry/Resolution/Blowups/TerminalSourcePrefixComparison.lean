@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.pointed.TangentPrefixDescent
-import algebraic_geometry.resolution.blowups.control_prefix.EtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.Pointed.TangentPrefixDescent
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.EtalePullbackExistence
 
 /-! # Terminal Source Prefix Comparison -/
 

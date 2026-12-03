@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedCenteredStagedModelProductiveGood
-import combinatorics.progressions.estimates.RelativePatchSourceTestFinBounds
+import Combinatorics.Progressions.Estimates.PreparedCenteredStagedModelProductiveGood
+import Combinatorics.Progressions.Estimates.RelativePatchSourceTestFinBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LogEndpoint
+import NumberTheory.CubicMoment.Estimates.LogEndpoint
 
 namespace OAI
 

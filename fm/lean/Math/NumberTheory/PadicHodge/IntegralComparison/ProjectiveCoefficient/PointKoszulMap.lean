@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.KoszulMap
-import number_theory.padic_hodge.integral_comparison.koszul_point.CoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.KoszulMap
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.CoefficientCoordinates
 
 /-! # Point Koszul Map -/
 

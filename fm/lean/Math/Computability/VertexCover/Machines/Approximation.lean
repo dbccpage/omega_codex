@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.PreprocessingTables
-import computability.vertex_cover.analysis.GraphComplete
-import computability.vertex_cover.machines.Cardinal
+import Computability.VertexCover.PCP.PreprocessingTables
+import Computability.VertexCover.Analysis.GraphComplete
+import Computability.VertexCover.Machines.Cardinal
 
 namespace OAI
 

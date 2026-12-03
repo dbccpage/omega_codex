@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.SegrePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.SegrePresentation
 
 /-! # Coefficient Map -/
 

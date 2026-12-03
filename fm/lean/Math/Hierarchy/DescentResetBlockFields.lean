@@ -1,4 +1,4 @@
-import hierarchy.DescentTrunkBundleMaps
+import Hierarchy.DescentTrunkBundleMaps
 
 namespace OAI
 /-! # Read an installed reset block by its first physical bit and its address within that wire -/

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FinitePartitionVariance
+import Combinatorics.ContingencyTables.Transport.FinitePartitionVariance
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

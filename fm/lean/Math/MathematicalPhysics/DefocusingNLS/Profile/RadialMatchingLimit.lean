@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchingMap
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchingMap
 
 namespace OAI
 

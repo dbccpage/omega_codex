@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityContinuousCutoff
-import probability.invariant_ising.cavity.CavityHaarCascadeMatch
+import Probability.InvariantIsing.Cavity.CavityContinuousCutoff
+import Probability.InvariantIsing.Cavity.CavityHaarCascadeMatch
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFinalGap
-import number_theory.ostmann.construction.RoundedEnergyCutoffs
+import NumberTheory.Ostmann.Arithmetic.MovingFinalGap
+import NumberTheory.Ostmann.Construction.RoundedEnergyCutoffs
 
 namespace OAI
 

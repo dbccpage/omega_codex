@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.BadPairPatchCover
-import geometry.surface_immersion.geometry.FinitePairRelativeRegularization
+import Geometry.SurfaceImmersion.Geometry.BadPairPatchCover
+import Geometry.SurfaceImmersion.Geometry.FinitePairRelativeRegularization
 
 namespace OAI
 

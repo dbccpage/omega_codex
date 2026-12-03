@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.marked_tensor.AdjointCoordinates
+import Algebra.MarkedTensor.AdjointCoordinates
 
 namespace OAI
 

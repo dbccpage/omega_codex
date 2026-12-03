@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BettiEndAdditivity
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
-import number_theory.padic_hodge.geometric_comparison.Integrality
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BettiEndAdditivity
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
+import NumberTheory.PadicHodge.GeometricComparison.Integrality
 
 /-! # Betti Group Action -/
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.TruncatedSlabMoment
+import Probability.BenjaminiSchramm.TruncatedSlabMoment
 
 namespace OAI
 

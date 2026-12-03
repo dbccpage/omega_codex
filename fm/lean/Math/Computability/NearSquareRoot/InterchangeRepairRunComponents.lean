@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeRepairRun
-import computability.near_square_root.InterchangePredictRun
+import Computability.NearSquareRoot.InterchangeRepairRun
+import Computability.NearSquareRoot.InterchangePredictRun
 
 /-!
 # Packing extension-valued rows from ground-alphabet streams

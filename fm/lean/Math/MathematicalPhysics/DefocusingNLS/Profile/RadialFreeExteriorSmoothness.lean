@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralODESmoothness
-import mathematical_physics.defocusing_nls.profile.RadialMatchedMultiplierLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralODESmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedMultiplierLimit
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

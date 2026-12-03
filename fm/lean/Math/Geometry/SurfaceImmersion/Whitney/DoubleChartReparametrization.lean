@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LocalMonotoneTransition
-import geometry.surface_immersion.whitney.SmoothDoubleTransitions
+import Geometry.SurfaceImmersion.Geometry.LocalMonotoneTransition
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleTransitions
 
 namespace OAI
 

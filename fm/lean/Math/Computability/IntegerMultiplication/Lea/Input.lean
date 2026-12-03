@@ -1,5 +1,5 @@
-import computability.integer_multiplication.lea.Ruler
-import computability.integer_multiplication.Partial
+import Computability.IntegerMultiplication.Lea.Ruler
+import Computability.IntegerMultiplication.Partial
 
 namespace OAI
 namespace Computability

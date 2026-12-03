@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.MaskDiagonal
-import linear_algebra.spectral_books.NatSpectralExponent
-import linear_algebra.spectral_books.RawLogPrice
+import LinearAlgebra.SpectralBooks.MaskDiagonal
+import LinearAlgebra.SpectralBooks.NatSpectralExponent
+import LinearAlgebra.SpectralBooks.RawLogPrice
 
 /-! # Prices of partial diagonals on a fixed set of sites
 

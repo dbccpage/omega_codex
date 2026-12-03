@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryDescriptorProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryDescriptorProgram
 
 namespace OAI
 

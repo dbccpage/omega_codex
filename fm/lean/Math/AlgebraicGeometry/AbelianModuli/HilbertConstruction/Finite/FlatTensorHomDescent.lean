@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.AlgebraMapDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.MapRangeCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.AlgebraMapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.MapRangeCriterion
 
 /-! # Flat Tensor Hom Descent -/
 

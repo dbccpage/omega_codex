@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimeBareLift
-import representation_theory.weil.local.SpecialLinearCommutators
-import representation_theory.theta.geometric.SphericalGU
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeBareLift
+import RepresentationTheory.Weil.Local.SpecialLinearCommutators
+import RepresentationTheory.Theta.Geometric.SphericalGU
 
 /-! # Active Block Matrices -/
 

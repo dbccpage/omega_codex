@@ -1,8 +1,8 @@
-import combinatorics.ramsey.cycle_clique.construction.InteriorOrientations
-import combinatorics.ramsey.cycle_clique.construction.InteriorDetour
-import combinatorics.ramsey.cycle_clique.construction.OrientedTerminalWeights
-import combinatorics.ramsey.cycle_clique.construction.TerminalRepresentatives
-import combinatorics.ramsey.cycle_clique.construction.TerminalPacking
+import Combinatorics.Ramsey.CycleClique.Construction.InteriorOrientations
+import Combinatorics.Ramsey.CycleClique.Construction.InteriorDetour
+import Combinatorics.Ramsey.CycleClique.Construction.OrientedTerminalWeights
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalRepresentatives
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalPacking
 
 namespace OAI
 

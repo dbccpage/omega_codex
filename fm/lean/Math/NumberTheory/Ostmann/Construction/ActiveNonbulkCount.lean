@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SurvivingSlotCount
-import number_theory.ostmann.construction.ScheduledActiveCharacters
+import NumberTheory.Ostmann.Construction.SurvivingSlotCount
+import NumberTheory.Ostmann.Construction.ScheduledActiveCharacters
 
 namespace OAI
 

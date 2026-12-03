@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalOnlineBand
-import combinatorics.edit_approximation.geometry.CellGroupSelection
-import combinatorics.edit_approximation.probability.ExpectedRegret
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalOnlineBand
+import Combinatorics.EditApproximation.Geometry.CellGroupSelection
+import Combinatorics.EditApproximation.Probability.ExpectedRegret
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.IdealEuler
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.IdealEuler
 import Mathlib.NumberTheory.LSeries.PrimesInAP
 
 namespace OAI

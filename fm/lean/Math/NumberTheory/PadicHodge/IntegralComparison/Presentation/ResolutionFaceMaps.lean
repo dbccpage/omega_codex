@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.presentation.ResolutionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.ResolutionCoordinates
 
 /-! # Resolution Face Maps -/
 

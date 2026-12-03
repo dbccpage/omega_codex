@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedOriginalDigits
-import hierarchy.DescentPrimaryTokenCoordinates
-import hierarchy.DescentRecordedStencilCell
+import Hierarchy.DescentRetainedOriginalDigits
+import Hierarchy.DescentPrimaryTokenCoordinates
+import Hierarchy.DescentRecordedStencilCell
 
 namespace OAI
 /-! # Actual predecessor tokens on the reached reset's retained primary -/

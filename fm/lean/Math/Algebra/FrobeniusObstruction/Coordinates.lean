@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.FrobeniusRing
+import Algebra.FrobeniusObstruction.FrobeniusRing
 
 namespace OAI
 

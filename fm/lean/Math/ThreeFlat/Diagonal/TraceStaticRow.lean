@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceStaticPorts
-import three_flat.diagonal.TraceStaticMemory
-import three_flat.diagonal.TraceUniformPackets
-import three_flat.diagonal.TracePacketArray
-import three_flat.diagonal.TraceUniformEntry
+import ThreeFlat.Diagonal.TraceStaticPorts
+import ThreeFlat.Diagonal.TraceStaticMemory
+import ThreeFlat.Diagonal.TraceUniformPackets
+import ThreeFlat.Diagonal.TracePacketArray
+import ThreeFlat.Diagonal.TraceUniformEntry
 
 namespace OAI
 /-! # One polynomial Boolean gate table for every physical row -/

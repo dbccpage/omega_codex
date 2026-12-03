@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.WeightOne
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
 import Mathlib.LinearAlgebra.Projection
 
 /-! # Hodge Inverse -/

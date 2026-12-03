@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDenominators
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDenominators
 
 /-! # Level Matrices -/
 

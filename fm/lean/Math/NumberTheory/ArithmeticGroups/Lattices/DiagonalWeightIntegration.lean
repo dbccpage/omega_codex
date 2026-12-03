@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.IntegerWeightComponents
-import number_theory.arithmetic_groups.lattices.infinitesimal.Trace
+import NumberTheory.ArithmeticGroups.Lattices.IntegerWeightComponents
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Trace
 
 /-! # Diagonal Weight Integration -/
 

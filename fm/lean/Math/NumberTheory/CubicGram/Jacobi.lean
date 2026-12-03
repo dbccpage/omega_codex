@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.Conjugation
-import number_theory.cubic_gram.PrimaryNormalization
+import NumberTheory.CubicGram.Conjugation
+import NumberTheory.CubicGram.PrimaryNormalization
 
 namespace OAI
 

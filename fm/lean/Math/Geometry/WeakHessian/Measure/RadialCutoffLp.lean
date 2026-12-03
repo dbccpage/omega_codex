@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.measure.RadialCutoff
-import geometry.weak_hessian.sobolev.LocalSobolevLipschitz
+import Geometry.WeakHessian.Measure.RadialCutoff
+import Geometry.WeakHessian.Sobolev.LocalSobolevLipschitz
 
 namespace OAI
 

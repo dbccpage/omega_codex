@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabVerticalCoordinates
-import mathematical_physics.continuum_coulomb.nuclei.SlabProfile
-import mathematical_physics.continuum_coulomb.nuclei.SlabMonotonicity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabVerticalCoordinates
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabProfile
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabMonotonicity
 
 namespace OAI
 

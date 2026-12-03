@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.ContourExistence
-import analysis.crouzeix.EndpointInterpolation
-import analysis.crouzeix.RationalContours
+import Analysis.Crouzeix.ContourExistence
+import Analysis.Crouzeix.EndpointInterpolation
+import Analysis.Crouzeix.RationalContours
 
 namespace OAI
 

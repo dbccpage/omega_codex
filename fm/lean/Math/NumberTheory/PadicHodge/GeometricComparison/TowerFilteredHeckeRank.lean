@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ScalarTowerSubspace
-import number_theory.padic_hodge.geometric_comparison.FilteredHeckeDimensionTransport
-import number_theory.padic_hodge.geometric_comparison.HeckeSubspaceBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.ScalarTowerSubspace
+import NumberTheory.PadicHodge.GeometricComparison.FilteredHeckeDimensionTransport
+import NumberTheory.PadicHodge.GeometricComparison.HeckeSubspaceBaseChange
 
 /-! # Tower Filtered Hecke Rank -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalEndLocalLipschitz
-import analysis.conductivity.geometry.PhysicalCollarBand
+import Analysis.Conductivity.Variational.PhysicalEndLocalLipschitz
+import Analysis.Conductivity.Geometry.PhysicalCollarBand
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPowerWords
-import computability.border_vnp.PackedGridRepeat
+import Computability.BorderVNP.DiagonalPowerWords
+import Computability.BorderVNP.PackedGridRepeat
 
 /-! # Power words in repeated bottom boxes and parallel child packs -/
 

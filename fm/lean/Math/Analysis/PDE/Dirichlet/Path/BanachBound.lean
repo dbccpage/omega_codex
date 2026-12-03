@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.path.GlobalHolder
-import analysis.normed.function.holder.C2HolderUniformConstruct
+import Analysis.PDE.Dirichlet.Path.GlobalHolder
+import Analysis.Normed.Function.Holder.C2HolderUniformConstruct
 
 open Set Module
 open scoped Matrix ComplexOrder

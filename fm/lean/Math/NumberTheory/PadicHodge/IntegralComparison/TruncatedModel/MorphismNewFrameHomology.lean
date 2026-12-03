@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicComparisonSource
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicComparisonSource
 
 /-! # Morphism New Frame Homology -/
 

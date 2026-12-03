@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.nearby_lagrangian.HamiltonianCharts
-import geometry.nearby_lagrangian.PolarCharts
-import geometry.nearby_lagrangian.ProductSymplectic
-import geometry.nearby_lagrangian.CotangentLifts
-import geometry.nearby_lagrangian.FlatCotangent
+import Geometry.NearbyLagrangian.HamiltonianCharts
+import Geometry.NearbyLagrangian.PolarCharts
+import Geometry.NearbyLagrangian.ProductSymplectic
+import Geometry.NearbyLagrangian.CotangentLifts
+import Geometry.NearbyLagrangian.FlatCotangent
 
 namespace OAI
 

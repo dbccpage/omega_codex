@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSlicedBooleanSite
+import Combinatorics.Progressions.Estimates.AllocatedSlicedBooleanSite
 
 namespace OAI
 

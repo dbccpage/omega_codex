@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coding.TypicalWordCodebook
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coding.TypicalWordCodebook
 
 namespace OAI
 

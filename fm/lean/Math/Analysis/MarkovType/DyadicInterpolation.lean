@@ -1,6 +1,6 @@
-import analysis.markov_type.DyadicWeakType
-import analysis.markov_type.DyadicTreeMartingale
-import analysis.markov_type.DyadicBellman
+import Analysis.MarkovType.DyadicWeakType
+import Analysis.MarkovType.DyadicTreeMartingale
+import Analysis.MarkovType.DyadicBellman
 
 namespace OAI
 

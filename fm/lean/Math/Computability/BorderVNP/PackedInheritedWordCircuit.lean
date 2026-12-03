@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedFields
-import computability.border_vnp.PackedLookup
+import Computability.BorderVNP.PackedInheritedFields
+import Computability.BorderVNP.PackedLookup
 
 /-! # Batched final relocation of frozen public site words
 

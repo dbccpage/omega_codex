@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.StandardLattice
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.StandardLattice
 import Mathlib.NumberTheory.Padics.RingHoms
 
 /-! # Lattice -/

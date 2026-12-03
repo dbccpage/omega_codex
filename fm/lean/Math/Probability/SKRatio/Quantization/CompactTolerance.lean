@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.variational.CompactField
-import probability.sk_ratio.variational.ScalarCoherent
+import Probability.SKRatio.Variational.CompactField
+import Probability.SKRatio.Variational.ScalarCoherent
 
 namespace OAI
 

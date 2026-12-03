@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.AdjointFaithfulGap
-import number_theory.arithmetic_groups.lattices.FaithfulGapCompactImage
-import number_theory.arithmetic_groups.lattices.DiscreteOvergroupIndex
-import number_theory.arithmetic_groups.lattices.integral.AdjointSubgroup
+import NumberTheory.ArithmeticGroups.Lattices.AdjointFaithfulGap
+import NumberTheory.ArithmeticGroups.Lattices.FaithfulGapCompactImage
+import NumberTheory.ArithmeticGroups.Lattices.DiscreteOvergroupIndex
+import NumberTheory.ArithmeticGroups.Lattices.Integral.AdjointSubgroup
 
 /-! # Adjoint Index -/
 

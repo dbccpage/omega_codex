@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer_completion.estimates.CellBallMassFromLevel
-import measure_theory.falconer_completion.fourier.HalfDimensionalFourierWithCutoff
-import measure_theory.falconer_completion.shells.WeightedMaskTransform
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.FalconerCompletion.Estimates.CellBallMassFromLevel
+import MeasureTheory.FalconerCompletion.Fourier.HalfDimensionalFourierWithCutoff
+import MeasureTheory.FalconerCompletion.Shells.WeightedMaskTransform
 
 namespace OAI
 

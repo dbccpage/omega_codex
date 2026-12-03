@@ -1,4 +1,4 @@
-import hierarchy.CorrectionFrame
+import Hierarchy.CorrectionFrame
 
 namespace OAI
 /-! # Cardinality of the exterior ports on all independent copies -/

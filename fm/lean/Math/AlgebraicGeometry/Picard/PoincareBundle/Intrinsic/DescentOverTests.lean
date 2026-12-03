@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.IntrinsicModuleDescent
+import AlgebraicGeometry.Picard.Homomorphisms.IntrinsicModuleDescent
 
 /-! # Descent Over Tests -/
 

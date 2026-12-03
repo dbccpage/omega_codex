@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalSeedSchedule
-import combinatorics.edit_approximation.probability.FiniteSeedFinal
+import Combinatorics.EditApproximation.Refinement.PhysicalSeedSchedule
+import Combinatorics.EditApproximation.Probability.FiniteSeedFinal
 
 namespace OAI
 

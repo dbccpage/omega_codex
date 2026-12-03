@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.Model
-import combinatorics.k_median.binary.BinaryAutoFiniteLists
-import combinatorics.k_median.geometry.GraphListOperations
+import Combinatorics.KMedian.Model
+import Combinatorics.KMedian.Binary.BinaryAutoFiniteLists
+import Combinatorics.KMedian.Geometry.GraphListOperations
 
 namespace OAI
 

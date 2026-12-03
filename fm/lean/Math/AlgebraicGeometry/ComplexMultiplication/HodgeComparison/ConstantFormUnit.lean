@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.NormalizedPrimitives
-import algebraic_topology.de_rham.comparison.Projective
-import algebraic_topology.products.CupCohomologyAlgebra
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NormalizedPrimitives
+import AlgebraicTopology.DeRham.Comparison.Projective
+import AlgebraicTopology.Products.CupCohomologyAlgebra
 
 /-! # Constant Form Unit -/
 

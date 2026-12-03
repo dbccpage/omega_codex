@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.HomOverlap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.HomOverlap
 
 /-! # Morphism Base Overlap -/
 

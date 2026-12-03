@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungSpecht
-import probability.binary_sweep.representations.UnitaryTransport
+import Probability.BinarySweep.YoungTheory.YoungSpecht
+import Probability.BinarySweep.Representations.UnitaryTransport
 
 namespace OAI
 

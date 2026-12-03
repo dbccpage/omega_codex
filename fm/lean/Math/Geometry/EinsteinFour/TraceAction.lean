@@ -1,5 +1,5 @@
-import geometry.einstein_four.TraceActionIntertwining
-import geometry.einstein_four.GradientProjection
+import Geometry.EinsteinFour.TraceActionIntertwining
+import Geometry.EinsteinFour.GradientProjection
 
 namespace OAI
 

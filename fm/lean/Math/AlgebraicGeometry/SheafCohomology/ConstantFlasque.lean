@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.ClosedImmersionCohomology
-import algebraic_geometry.sheaf_cohomology.TopologicalKrullDim
-import algebraic_geometry.sheaf_cohomology.ZeroOutside
+import AlgebraicGeometry.SheafCohomology.ClosedImmersionCohomology
+import AlgebraicGeometry.SheafCohomology.TopologicalKrullDim
+import AlgebraicGeometry.SheafCohomology.ZeroOutside
 
 /-! # Constant Flasque -/
 

@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.FiniteRepresentations
-import analysis.nuclear_ultrapower.HilbertSchmidt
+import Analysis.NuclearUltrapower.FiniteRepresentations
+import Analysis.NuclearUltrapower.HilbertSchmidt
 
 namespace OAI
 

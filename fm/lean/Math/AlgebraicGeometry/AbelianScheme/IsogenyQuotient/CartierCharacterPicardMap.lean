@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CharacterPicardInjection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CharacterPicardInjection
 
 /-! # Cartier Character Picard Map -/
 

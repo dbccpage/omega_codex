@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.Polycyclic
-import probability.critical_percolation.nilpotent.FGExtensions
+import GroupTheory.PolycyclicRecognition.Algebra.Polycyclic
+import Probability.CriticalPercolation.Nilpotent.FGExtensions
 
 namespace OAI
 

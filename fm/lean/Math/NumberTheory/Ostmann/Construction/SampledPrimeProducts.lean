@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.NodeBulkProducts
-import number_theory.ostmann.arithmetic.SampledHistoryEnergy
+import NumberTheory.Ostmann.Arithmetic.NodeBulkProducts
+import NumberTheory.Ostmann.Arithmetic.SampledHistoryEnergy
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import combinatorics.complete_crossing.Counting
-import combinatorics.complete_crossing.CycleIdentity
-import combinatorics.complete_crossing.Deletion
-import combinatorics.complete_crossing.LowerBound
-import combinatorics.complete_crossing.Normalization
-import combinatorics.complete_crossing.TwoPage
+import Combinatorics.CompleteCrossing.Counting
+import Combinatorics.CompleteCrossing.CycleIdentity
+import Combinatorics.CompleteCrossing.Deletion
+import Combinatorics.CompleteCrossing.LowerBound
+import Combinatorics.CompleteCrossing.Normalization
+import Combinatorics.CompleteCrossing.TwoPage
 
 namespace OAI
 

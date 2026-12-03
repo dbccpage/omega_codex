@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedCablePhysical
-import computability.border_vnp.PackedDirectoryKeys
-import computability.border_vnp.PackedDirectoryBudget
-import computability.border_vnp.CubeLabelResources
+import Computability.BorderVNP.PackedCablePhysical
+import Computability.BorderVNP.PackedDirectoryKeys
+import Computability.BorderVNP.PackedDirectoryBudget
+import Computability.BorderVNP.CubeLabelResources
 
 /-! # Exact traffic volumes of the sparse cable and delivery producers -/
 

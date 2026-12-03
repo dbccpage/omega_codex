@@ -1,4 +1,4 @@
-import geometry.nikodym.PieceCover
+import Geometry.Nikodym.PieceCover
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularBochnerSquarePair
-import geometry.rcd.coordinates.RegularSquareSourceData
-import geometry.rcd.coordinates.BochnerFrameCompletion
-import geometry.rcd.coordinates.LaplacianCoordinateForm
+import Geometry.RCD.Coordinates.RegularBochnerSquarePair
+import Geometry.RCD.Coordinates.RegularSquareSourceData
+import Geometry.RCD.Coordinates.BochnerFrameCompletion
+import Geometry.RCD.Coordinates.LaplacianCoordinateForm
 
 namespace OAI
 

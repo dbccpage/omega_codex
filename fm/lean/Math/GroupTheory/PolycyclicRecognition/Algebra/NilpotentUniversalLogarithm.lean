@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentWordEvaluation
-import group_theory.polycyclic_recognition.algebra.RationalWordTruncationEvaluation
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentWordEvaluation
+import GroupTheory.PolycyclicRecognition.Algebra.RationalWordTruncationEvaluation
 
 namespace OAI
 

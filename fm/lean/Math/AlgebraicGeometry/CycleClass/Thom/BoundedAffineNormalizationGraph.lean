@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.OpenRange
-import algebraic_geometry.cycle_class.thom.finite.AffineSchemeGraph
-import algebraic_geometry.cycle_class.thom.proper.GraphOpenBaseBound
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.OpenRange
+import AlgebraicGeometry.CycleClass.Thom.Finite.AffineSchemeGraph
+import AlgebraicGeometry.CycleClass.Thom.Proper.GraphOpenBaseBound
 
 /-! # Bounded Affine Normalization Graph -/
 

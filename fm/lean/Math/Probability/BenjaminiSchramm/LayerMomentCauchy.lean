@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.MinimumHeightHit
-import probability.benjamini_schramm.UpperLayerSecondMoment
+import Probability.BenjaminiSchramm.MinimumHeightHit
+import Probability.BenjaminiSchramm.UpperLayerSecondMoment
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

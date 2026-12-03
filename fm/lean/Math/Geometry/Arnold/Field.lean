@@ -1,4 +1,4 @@
-import geometry.arnold.Factors
+import Geometry.Arnold.Factors
 
 namespace OAI
 

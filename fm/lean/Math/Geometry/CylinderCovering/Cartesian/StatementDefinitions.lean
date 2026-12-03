@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.cartesian.DomainDefinitions
+import Geometry.CylinderCovering.Cartesian.DomainDefinitions
 
 namespace OAI
 

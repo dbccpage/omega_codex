@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.caps.FiniteDefinitions
-import geometry.cylinder_covering.radial.Riemann
-import geometry.cylinder_covering.caps.FiniteArea
+import Geometry.CylinderCovering.Caps.FiniteDefinitions
+import Geometry.CylinderCovering.Radial.Riemann
+import Geometry.CylinderCovering.Caps.FiniteArea
 
 namespace OAI
 

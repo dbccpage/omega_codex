@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.Published
-import measure_theory.falconer.radial.RadialLpEnergy
+import MeasureTheory.Falconer.Estimates.Published
+import MeasureTheory.Falconer.Radial.RadialLpEnergy
 
 namespace OAI
 

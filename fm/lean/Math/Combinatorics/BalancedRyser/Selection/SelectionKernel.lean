@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.DeletionDomination
-import combinatorics.balanced_ryser.selection.SelectionPushforward
+import Combinatorics.BalancedRyser.Deletion.DeletionDomination
+import Combinatorics.BalancedRyser.Selection.SelectionPushforward
 
 namespace OAI
 

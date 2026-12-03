@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.SegreGraphPolynomials
-import algebraic_geometry.pel_moduli.cm_points.CoefficientHyperplane
-import algebraic_geometry.pel_moduli.cm_points.GraphFieldHilbertPolynomial
-import algebraic_geometry.pel_moduli.integral_model.presentations.FieldEmbeddings
+import AlgebraicGeometry.PELModuli.CMPoints.SegreGraphPolynomials
+import AlgebraicGeometry.PELModuli.CMPoints.CoefficientHyperplane
+import AlgebraicGeometry.PELModuli.CMPoints.GraphFieldHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.FieldEmbeddings
 
 /-! # Relative Graph Polynomials -/
 

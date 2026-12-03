@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.Oscillation
+import Analysis.Fourier.SquareFunction.Oscillation
 
 open OAI.Analysis.Fourier.Wave
 

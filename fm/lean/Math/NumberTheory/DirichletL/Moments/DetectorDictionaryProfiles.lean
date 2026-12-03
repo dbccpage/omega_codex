@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.DetectorDictionary
-import number_theory.dirichlet_l.hecke.InverseAmplificationRowwise
-import number_theory.dirichlet_l.hecke.DetectorDyadicCutoff
+import NumberTheory.DirichletL.Moments.DetectorDictionary
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRowwise
+import NumberTheory.DirichletL.Hecke.DetectorDyadicCutoff
 
 namespace OAI
 

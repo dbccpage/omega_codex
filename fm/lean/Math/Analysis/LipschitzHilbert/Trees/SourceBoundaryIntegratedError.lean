@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundaryEntropyError
-import analysis.lipschitz_hilbert.trees.SourceBoundaryJointMeasurable
-import analysis.lipschitz_hilbert.trees.BoundaryErrorFubini
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryEntropyError
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryJointMeasurable
+import Analysis.LipschitzHilbert.Trees.BoundaryErrorFubini
 
 namespace OAI
 

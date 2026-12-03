@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.GridMinCut
-import combinatorics.contingency_tables.dense.GridCutFlow
-import combinatorics.contingency_tables.dense.GridMetropolis
+import Combinatorics.ContingencyTables.Dense.GridMinCut
+import Combinatorics.ContingencyTables.Dense.GridCutFlow
+import Combinatorics.ContingencyTables.Dense.GridMetropolis
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HalfspaceQuotient
+import Analysis.BernoulliCone.HalfspaceQuotient
 
 namespace OAI
 

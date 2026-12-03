@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.Tangential
-import analysis.pde.dirichlet.DataGradient
+import Analysis.PDE.Dirichlet.Boundary.Tangential
+import Analysis.PDE.Dirichlet.DataGradient
 
 open Set Filter
 open scoped Topology

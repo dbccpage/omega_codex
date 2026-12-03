@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.DyadicSmoothEmbedding
-import analysis.lipschitz_hilbert.fourier.LineLowpassCell
+import Analysis.LipschitzHilbert.Estimates.DyadicSmoothEmbedding
+import Analysis.LipschitzHilbert.Fourier.LineLowpassCell
 
 namespace OAI
 

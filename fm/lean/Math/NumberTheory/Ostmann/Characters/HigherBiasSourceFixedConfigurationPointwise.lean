@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HigherBiasSourceFixedConfigurationCells
+import NumberTheory.Ostmann.Characters.HigherBiasSourceFixedConfigurationCells
 
 namespace OAI
 

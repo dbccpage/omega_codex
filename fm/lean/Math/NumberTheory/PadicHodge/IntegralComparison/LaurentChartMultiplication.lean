@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.LaurentPolynomialAction
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartHomogeneous
+import NumberTheory.PadicHodge.IntegralComparison.LaurentPolynomialAction
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartHomogeneous
 
 /-! # Laurent Chart Multiplication -/
 

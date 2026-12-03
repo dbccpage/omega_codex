@@ -1,10 +1,10 @@
-import computability.vpvnp.CompressorShrinkScheduledFinish
-import computability.vpvnp.CompressorShrinkOutputHeaders
-import computability.vpvnp.CompressorShrinkSelectedEmission
-import computability.vpvnp.CompressorCompiledResident
-import computability.vpvnp.CompressorSelectedPayloadFrames
-import computability.vpvnp.PairShrinkResidentSourceCapture
-import computability.vpvnp.PairShrinkResidentHeaderWords
+import Computability.VPVNP.CompressorShrinkScheduledFinish
+import Computability.VPVNP.CompressorShrinkOutputHeaders
+import Computability.VPVNP.CompressorShrinkSelectedEmission
+import Computability.VPVNP.CompressorCompiledResident
+import Computability.VPVNP.CompressorSelectedPayloadFrames
+import Computability.VPVNP.PairShrinkResidentSourceCapture
+import Computability.VPVNP.PairShrinkResidentHeaderWords
 
 /-! # The complete retained state of a scheduled shrinking pass
 

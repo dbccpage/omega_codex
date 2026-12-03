@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallOriginalMeanEnergy
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanChoicesDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallOriginalMeanEnergy
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanChoicesDefs
 
 namespace OAI
 

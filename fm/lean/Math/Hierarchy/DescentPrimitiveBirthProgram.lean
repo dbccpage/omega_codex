@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitiveBirthClassifier
-import hierarchy.DescentPrimitiveTapSpan
+import Hierarchy.DescentPrimitiveBirthClassifier
+import Hierarchy.DescentPrimitiveTapSpan
 
 namespace OAI
 /-! # The chronologically mounted opcode tables and the two actual checkpoint inputs -/

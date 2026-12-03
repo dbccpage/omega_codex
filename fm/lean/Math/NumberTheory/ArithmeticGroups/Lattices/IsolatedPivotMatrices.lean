@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UpperUnitriangularMatrices
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnitriangularMatrices
 import Mathlib.Order.Fin.Basic
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.LinearAlgebra.Matrix.Determinant.Misc

@@ -5,11 +5,11 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Algebra.Homology.Notation
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.sheaf.CohomologySection
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.FlasqueLowerVanishing
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.FlasqueCokernel
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicTopology.Sheaf.CohomologySection
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.FlasqueLowerVanishing
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.FlasqueCokernel
 
 namespace OAI.AlgebraicTopology.Sheaf.FlasqueLowestCohomology
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialVariance
-import combinatorics.thin_trees.pencil.Parameters
-import combinatorics.thin_trees.pencil.Realization
+import Analysis.MatrixSigning.Complexity.PolynomialVariance
+import Combinatorics.ThinTrees.Pencil.Parameters
+import Combinatorics.ThinTrees.Pencil.Realization
 
 namespace OAI
 

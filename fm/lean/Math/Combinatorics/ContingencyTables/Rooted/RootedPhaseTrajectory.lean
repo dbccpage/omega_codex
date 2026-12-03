@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedBooleanKernel
-import combinatorics.contingency_tables.counting.CompanionPhaseTrajectory
+import Combinatorics.ContingencyTables.Rooted.RootedBooleanKernel
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseTrajectory
 
 namespace OAI
 

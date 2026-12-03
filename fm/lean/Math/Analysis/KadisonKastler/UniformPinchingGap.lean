@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionFamilyMaximal
+import Analysis.KadisonKastler.ProjectionFamilyMaximal
 
 namespace OAI
 

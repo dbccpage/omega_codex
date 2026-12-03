@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.CechAlgebraProduct
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CechAlgebraProduct
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CechCup
 
 /-! # Presheaf Cup -/
 

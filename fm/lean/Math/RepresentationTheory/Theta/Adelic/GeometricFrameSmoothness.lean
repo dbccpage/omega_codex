@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.GeometricHalfFrame
-import representation_theory.theta.adelic.SmoothSquareRoot
-import representation_theory.theta.adelic.MatrixSmoothness
+import RepresentationTheory.Theta.Adelic.GeometricHalfFrame
+import RepresentationTheory.Theta.Adelic.SmoothSquareRoot
+import RepresentationTheory.Theta.Adelic.MatrixSmoothness
 
 /-! # Geometric Frame Smoothness -/
 

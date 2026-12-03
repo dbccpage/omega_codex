@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.curvature.CurvatureLowerTube
-import geometry.isometric_immersion.pulses.PulseDerivativeBounds
-import geometry.isometric_immersion.calculus.CoordinateJetNorm
+import Geometry.IsometricImmersion.Curvature.CurvatureLowerTube
+import Geometry.IsometricImmersion.Pulses.PulseDerivativeBounds
+import Geometry.IsometricImmersion.Calculus.CoordinateJetNorm
 
 namespace OAI
 

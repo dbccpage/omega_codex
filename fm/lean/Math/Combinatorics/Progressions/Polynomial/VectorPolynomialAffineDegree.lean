@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.VectorHomogenization
-import combinatorics.progressions.lattices.LayerSamplingRankAffine
+import Combinatorics.Progressions.Estimates.VectorHomogenization
+import Combinatorics.Progressions.Lattices.LayerSamplingRankAffine
 
 namespace OAI
 

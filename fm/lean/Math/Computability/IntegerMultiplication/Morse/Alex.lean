@@ -1,5 +1,5 @@
-import computability.integer_multiplication.morse.Opus
-import computability.integer_multiplication.code.Children
+import Computability.IntegerMultiplication.Morse.Opus
+import Computability.IntegerMultiplication.Code.Children
 
 namespace OAI
 namespace Computability

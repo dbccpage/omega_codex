@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.spectral.Rank
+import LinearAlgebra.MatrixExponent.Spectral.Rank
 
 /-!
 # Shared labels and wires

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstMixedExceptionalCap
-import number_theory.dirichlet_l.moments.FirstMixedCommonRadius
-import number_theory.dirichlet_l.moments.FirstMixedNormalizationActual
+import NumberTheory.DirichletL.Moments.FirstMixedExceptionalCap
+import NumberTheory.DirichletL.Moments.FirstMixedCommonRadius
+import NumberTheory.DirichletL.Moments.FirstMixedNormalizationActual
 
 namespace OAI
 

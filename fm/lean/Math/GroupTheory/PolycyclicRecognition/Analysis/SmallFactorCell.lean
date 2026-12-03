@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompactTupleThickening
+import GroupTheory.PolycyclicRecognition.Analysis.CompactTupleThickening
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

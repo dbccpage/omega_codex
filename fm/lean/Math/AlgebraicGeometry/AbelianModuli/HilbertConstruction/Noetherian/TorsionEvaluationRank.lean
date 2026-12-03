@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.TorsionCoefficientCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TorsionEvaluationRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.CokernelRelabeling
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TorsionStableRankLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.MatrixKernelGrassmannian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.TorsionCoefficientCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TorsionEvaluationRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.CokernelRelabeling
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TorsionStableRankLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.MatrixKernelGrassmannian
 
 /-! # Torsion Evaluation Rank -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SmoothReciprocalMass
-import number_theory.two_point.bounds.ReciprocalPaddingLaw
+import NumberTheory.TwoPoint.Bounds.SmoothReciprocalMass
+import NumberTheory.TwoPoint.Bounds.ReciprocalPaddingLaw
 
 namespace OAI
 

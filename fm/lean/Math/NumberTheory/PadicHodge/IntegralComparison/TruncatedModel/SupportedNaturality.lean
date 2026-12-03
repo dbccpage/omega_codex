@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedHomotopy
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedReindex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedReindex
 
 /-! # Supported Naturality -/
 

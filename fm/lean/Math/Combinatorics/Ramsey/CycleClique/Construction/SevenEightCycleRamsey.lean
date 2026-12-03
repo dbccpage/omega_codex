@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.CoverageK6
-import combinatorics.ramsey.cycle_clique.construction.CoverageK7
-import combinatorics.ramsey.cycle_clique.construction.CertifiedRamseyReduction
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK6
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK7
+import Combinatorics.Ramsey.CycleClique.Construction.CertifiedRamseyReduction
 
 namespace OAI
 

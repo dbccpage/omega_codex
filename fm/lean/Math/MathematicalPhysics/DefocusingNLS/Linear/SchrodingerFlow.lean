@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevTorus
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevTorus
 import Mathlib.Analysis.Normed.Group.Tannery
 
 namespace OAI

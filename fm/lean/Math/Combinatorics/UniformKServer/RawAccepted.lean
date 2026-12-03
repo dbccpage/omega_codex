@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawMetric
+import Combinatorics.UniformKServer.RawMetric
 
 namespace OAI
 

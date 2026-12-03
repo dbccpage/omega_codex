@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarThinConstraint
+import Geometry.Relativity.CKS.CollarThinConstraint
 
 namespace OAI
 

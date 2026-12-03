@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.StateBits2
-import combinatorics.k_median_recovery.geometry.LocalCandidates
+import Combinatorics.KMedianRecovery.Encoding.StateBits2
+import Combinatorics.KMedianRecovery.Geometry.LocalCandidates
 
 namespace OAI
 

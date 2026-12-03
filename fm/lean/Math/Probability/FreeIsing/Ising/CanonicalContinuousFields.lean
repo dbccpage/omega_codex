@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.ProgressiveVersionPushforward
-import probability.free_ising.ising.ContinuousPosterior
-import probability.free_ising.ising.CopyStoppedEnergy
-import probability.free_ising.posterior.ContinuousPosteriorInterior
+import Probability.FreeIsing.Estimates.ProgressiveVersionPushforward
+import Probability.FreeIsing.Ising.ContinuousPosterior
+import Probability.FreeIsing.Ising.CopyStoppedEnergy
+import Probability.FreeIsing.Posterior.ContinuousPosteriorInterior
 
 namespace OAI
 

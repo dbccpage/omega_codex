@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.ExternalTensor
+import Algebra.Finitistic.Rectification.ExternalTensor
 
 namespace OAI
 open scoped TensorProduct

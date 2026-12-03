@@ -1,9 +1,9 @@
-import analysis.planar_endpoint.information.Expectations
-import analysis.planar_endpoint.information.JointCompactness
-import analysis.planar_endpoint.information.JointLaws
-import analysis.planar_endpoint.information.Sampling
-import analysis.planar_endpoint.information.TailBounds
-import analysis.planar_endpoint.information.WeakLimits
+import Analysis.PlanarEndpoint.Information.Expectations
+import Analysis.PlanarEndpoint.Information.JointCompactness
+import Analysis.PlanarEndpoint.Information.JointLaws
+import Analysis.PlanarEndpoint.Information.Sampling
+import Analysis.PlanarEndpoint.Information.TailBounds
+import Analysis.PlanarEndpoint.Information.WeakLimits
 
 namespace OAI
 

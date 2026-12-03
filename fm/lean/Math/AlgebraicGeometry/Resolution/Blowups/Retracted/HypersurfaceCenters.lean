@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.HypersurfaceRetraction
-import algebraic_geometry.resolution.blowups.etale.Derivation
+import AlgebraicGeometry.Resolution.Blowups.Etale.HypersurfaceRetraction
+import AlgebraicGeometry.Resolution.Blowups.Etale.Derivation
 import Mathlib.Algebra.Polynomial.Derivation
 
 /-! # Hypersurface Centers -/

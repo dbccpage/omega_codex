@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialDyadicAssemblyBounds
+import NumberTheory.DirichletL.Inversion.InitialDyadicAssemblyBounds
 
 namespace OAI
 

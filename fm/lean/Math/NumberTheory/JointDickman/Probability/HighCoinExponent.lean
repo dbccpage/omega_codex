@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AmplificationScaleSum
+import NumberTheory.JointDickman.Amplification.AmplificationScaleSum
 
 namespace OAI
 

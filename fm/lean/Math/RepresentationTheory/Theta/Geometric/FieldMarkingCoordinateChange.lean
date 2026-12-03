@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.EmbeddedNormalizedTransport
-import representation_theory.theta.geometric.FieldMarkingPolarization
-import representation_theory.theta.geometric.FieldMarkingKernelRank
-import algebraic_geometry.abelian_moduli.reference_family.marked.PeriodTransport
+import RepresentationTheory.Theta.Geometric.EmbeddedNormalizedTransport
+import RepresentationTheory.Theta.Geometric.FieldMarkingPolarization
+import RepresentationTheory.Theta.Geometric.FieldMarkingKernelRank
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.PeriodTransport
 
 /-! # Field Marking Coordinate Change -/
 

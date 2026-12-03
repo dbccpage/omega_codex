@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionStoredSize
+import Combinatorics.ContingencyTables.Counting.CompanionStoredSize
 
 namespace OAI
 

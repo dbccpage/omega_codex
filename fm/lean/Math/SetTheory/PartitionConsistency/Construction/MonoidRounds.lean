@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.construction.MonoidTowers
-import set_theory.partition_consistency.algebra.DirectLimits
+import SetTheory.PartitionConsistency.Construction.MonoidTowers
+import SetTheory.PartitionConsistency.Algebra.DirectLimits
 
 namespace OAI
 

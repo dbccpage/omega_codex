@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ZeroCocycles
-import algebraic_geometry.complex_multiplication.hodge_comparison.PrimitiveTransitions
-import algebraic_topology.de_rham.comparison.SimplexIntegrationCochain
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ZeroCocycles
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PrimitiveTransitions
+import AlgebraicTopology.DeRham.Comparison.SimplexIntegrationCochain
 
 /-! # Normalized Primitives -/
 

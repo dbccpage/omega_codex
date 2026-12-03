@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableOddCalls
 
 /-! Resume a native service with its existing scalar and address memory intact. The
 caller may selectively install a request prefix before invoking this entry point. -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ExhaustiveSectionNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_section.Difference
+import NumberTheory.PadicHodge.IntegralComparison.ExhaustiveSectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.Difference
 
 /-! # All Bounded Sections Functor -/
 

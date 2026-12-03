@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.BoundaryBarrier
-import geometry.riemannian.harmonic_core.WeakMaximum
+import Geometry.Riemannian.HarmonicCore.BoundaryBarrier
+import Geometry.Riemannian.HarmonicCore.WeakMaximum
 
 namespace OAI
 

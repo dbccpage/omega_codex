@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.first.TwoOneInjection
-import number_theory.padic_hodge.geometric_comparison.first.TwoZeroSurjectivity
-import number_theory.padic_hodge.geometric_comparison.ExtendLinearCore
-import number_theory.padic_hodge.geometric_comparison.TrianglePrime
+import NumberTheory.PadicHodge.GeometricComparison.First.TwoOneInjection
+import NumberTheory.PadicHodge.GeometricComparison.First.TwoZeroSurjectivity
+import NumberTheory.PadicHodge.GeometricComparison.ExtendLinearCore
+import NumberTheory.PadicHodge.GeometricComparison.TrianglePrime
 import Mathlib.Algebra.Homology.DerivedCategory.Linear
 
 /-! # Two Prime Torsion -/

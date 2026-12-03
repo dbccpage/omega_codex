@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedHostReportBody
-import computability.border_vnp.DiagonalPositiveCoreReceived
-import computability.border_vnp.CellPacketGeometrySignedPublished
-import computability.border_vnp.CellPacketSupplementalProducerRows
+import Computability.BorderVNP.DiagonalSignedHostReportBody
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.CellPacketGeometrySignedPublished
+import Computability.BorderVNP.CellPacketSupplementalProducerRows
 
 /-! # The receiving team's genuine original boxes on its signed sparse report -/
 

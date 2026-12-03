@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ReciprocalPrimeBands
+import NumberTheory.TwoPoint.Bounds.ReciprocalPrimeBands
 
 namespace OAI
 

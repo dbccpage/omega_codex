@@ -1,4 +1,4 @@
-import analysis.separable_quotients.FiniteLp
+import Analysis.SeparableQuotients.FiniteLp
 
 namespace OAI
 

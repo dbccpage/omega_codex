@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.differentiation.HilbertCharts
-import geometry.integral_fillings.differentiation.Partitions
+import Geometry.IntegralFillings.Differentiation.HilbertCharts
+import Geometry.IntegralFillings.Differentiation.Partitions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.matroid_secretary.accounting.ExpectedCost
+import Probability.MatroidSecretary.Accounting.ExpectedCost
 
 namespace OAI
 

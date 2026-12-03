@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixDTendstoTop
+import Combinatorics.TriangleRemoval.Tracking.PrefixDTendstoTop
 
 namespace OAI
 

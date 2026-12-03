@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.BoundedIteration
-import combinatorics.independent_sets.reduction.StoredFloyd
+import Combinatorics.IndependentSets.PCP.BoundedIteration
+import Combinatorics.IndependentSets.Reduction.StoredFloyd
 
 namespace OAI
 

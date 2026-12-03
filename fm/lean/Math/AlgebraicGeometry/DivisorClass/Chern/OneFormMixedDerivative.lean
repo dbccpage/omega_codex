@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.MixedDerivativeProjection
+import AlgebraicGeometry.DivisorClass.Chern.MixedDerivativeProjection
 
 /-! # One Form Mixed Derivative -/
 

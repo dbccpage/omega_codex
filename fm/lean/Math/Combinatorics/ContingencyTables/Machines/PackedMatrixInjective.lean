@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.LiteralProgram
-import combinatorics.contingency_tables.machines.MatrixEncoding
-import combinatorics.contingency_tables.sampling.ProfilePublicMachine
+import Combinatorics.ContingencyTables.Machines.LiteralProgram
+import Combinatorics.ContingencyTables.Machines.MatrixEncoding
+import Combinatorics.ContingencyTables.Sampling.ProfilePublicMachine
 
 namespace OAI
 

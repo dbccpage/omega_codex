@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CurveGlobalMonomialLocal
-import number_theory.pi_exponent.geometry.CurvePlaceSectionOrder
-import number_theory.pi_exponent.geometry.ProjectiveLatticeOrder
-import number_theory.pi_exponent.polynomials.CompositePullbackCoefficient
+import NumberTheory.PiExponent.Geometry.CurveGlobalMonomialLocal
+import NumberTheory.PiExponent.Geometry.CurvePlaceSectionOrder
+import NumberTheory.PiExponent.Geometry.ProjectiveLatticeOrder
+import NumberTheory.PiExponent.Polynomials.CompositePullbackCoefficient
 
 namespace OAI
 

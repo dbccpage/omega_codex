@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszFiniteHolder
+import NumberTheory.TwoPoint.Halasz.HalaszFiniteHolder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.FrameAugmentation
-import number_theory.padic_hodge.integral_comparison.balanced.SourceNormalization
-import number_theory.padic_hodge.integral_comparison.frame_cech.GlobalEdge
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.FrameAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SourceNormalization
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.GlobalEdge
 
 /-! # Frame Source Normalization -/
 

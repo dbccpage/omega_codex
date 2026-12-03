@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.FrameRatios
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientFunctoriality
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.FrameRatios
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientFunctoriality
 
 /-! # Coefficient Ratios -/
 

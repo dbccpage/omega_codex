@@ -1,4 +1,4 @@
-import geometry.ruled_covering.SingularInverse
+import Geometry.RuledCovering.SingularInverse
 
 namespace OAI
 

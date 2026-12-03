@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalSpecificationEncoding
-import combinatorics.balanced_ryser.probability.FiniteDependencyRank
+import Combinatorics.BalancedRyser.Local.LocalSpecificationEncoding
+import Combinatorics.BalancedRyser.Probability.FiniteDependencyRank
 
 namespace OAI
 

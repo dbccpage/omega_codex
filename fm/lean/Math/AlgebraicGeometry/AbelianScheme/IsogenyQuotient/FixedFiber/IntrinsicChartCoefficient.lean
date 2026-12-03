@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.IntrinsicChartRange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.IntrinsicChartRange
 
 /-! # Intrinsic Chart Coefficient -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedAugment
-import probability.sk_barriers.locking.NarrowRetainedStats
-import probability.sk_barriers.locking.NarrowMomentBound
+import Probability.SKBarriers.Hierarchy.WeightedAugment
+import Probability.SKBarriers.Locking.NarrowRetainedStats
+import Probability.SKBarriers.Locking.NarrowMomentBound
 
 namespace OAI
 

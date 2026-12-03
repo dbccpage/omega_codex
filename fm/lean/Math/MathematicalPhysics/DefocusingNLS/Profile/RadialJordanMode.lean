@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
-import mathematical_physics.defocusing_nls.profile.RadialJordanChannels
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialJordanChannels
 
 namespace OAI
 

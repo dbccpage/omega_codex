@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedBootReel
-import hierarchy.DescentDatedSeedTokenPhase
+import Hierarchy.DescentObservedBootReel
+import Hierarchy.DescentDatedSeedTokenPhase
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

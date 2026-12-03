@@ -1,5 +1,5 @@
-import analysis.laughlin.exterior.SpinUnitary
-import analysis.laughlin.spin.ParticleSpinAction
+import Analysis.Laughlin.Exterior.SpinUnitary
+import Analysis.Laughlin.Spin.ParticleSpinAction
 
 namespace OAI
 

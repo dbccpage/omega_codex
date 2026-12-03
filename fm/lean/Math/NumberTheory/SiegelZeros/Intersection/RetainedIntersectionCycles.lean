@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Data.Fintype.BigOperators
-import number_theory.siegel_zeros.structure.PrimeCutBudget
+import NumberTheory.SiegelZeros.Structure.PrimeCutBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateGateScale
-import hierarchy.DescentPrivateShapeNumbers
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentPrivateGateScale
+import Hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # The cofinal clock bound for the terminal private gate on the chosen physical calendar -/

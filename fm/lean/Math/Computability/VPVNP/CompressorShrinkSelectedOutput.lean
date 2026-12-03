@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsShrinkOutputBuild
-import computability.vpvnp.CompressorShrinkResidentTerms
-import computability.vpvnp.CompressorShrinkOutputRetained
-import computability.vpvnp.CompressorSurvivingSweep
+import Computability.VPVNP.CompressorRecordsShrinkOutputBuild
+import Computability.VPVNP.CompressorShrinkResidentTerms
+import Computability.VPVNP.CompressorShrinkOutputRetained
+import Computability.VPVNP.CompressorSurvivingSweep
 
 /-! # The fixed output workers after a selected shrinking pass
 

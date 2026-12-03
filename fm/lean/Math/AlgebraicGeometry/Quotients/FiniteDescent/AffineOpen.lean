@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.AffineSquare
-import algebraic_geometry.quotients.finite_descent.OpenPullbackId
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSquare
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenPullbackId
 
 /-! # Affine Open -/
 

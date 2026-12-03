@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.mapped.SingleHomology
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomologyNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.SingleHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomologyNaturality
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Augmented Homology -/

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombPairSum
-import computability.quantum_factoring.NativeAIGAddWrapper
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombPairSum
+import Computability.QuantumFactoring.NativeAIGAddWrapper
 
 namespace OAI
 

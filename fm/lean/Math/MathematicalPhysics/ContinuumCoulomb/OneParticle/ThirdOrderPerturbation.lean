@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.SharpBlockPerturbation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SharpBlockPerturbation
 
 namespace OAI
 

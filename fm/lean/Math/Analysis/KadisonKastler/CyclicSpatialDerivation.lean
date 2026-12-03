@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.derivation.CyclicColumnTests
-import analysis.kadison_similarity.similarity.PaulsenDischarge
-import analysis.kadison_kastler.SimpleIrreducibleRepresentation
+import Analysis.KadisonSimilarity.Derivation.CyclicColumnTests
+import Analysis.KadisonSimilarity.Similarity.PaulsenDischarge
+import Analysis.KadisonKastler.SimpleIrreducibleRepresentation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.IntrinsicIwasawaQRCoordinates
-import number_theory.arithmetic_groups.lattices.ambient.UpperSplitConjugation
-import number_theory.arithmetic_groups.lattices.QRPositiveUnit
+import NumberTheory.ArithmeticGroups.Lattices.IntrinsicIwasawaQRCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.UpperSplitConjugation
+import NumberTheory.ArithmeticGroups.Lattices.QRPositiveUnit
 
 /-! # Intrinsic Iwasawa QR Units -/
 

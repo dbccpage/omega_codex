@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectedSpinNumerator
-import probability.invariant_ising.cavity.CavityRestrictedSpinTest
+import Probability.InvariantIsing.Cavity.CavityProjectedSpinNumerator
+import Probability.InvariantIsing.Cavity.CavityRestrictedSpinTest
 
 namespace OAI
 

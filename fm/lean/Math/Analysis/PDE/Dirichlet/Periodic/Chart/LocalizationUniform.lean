@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.chart.LocalizationUniformLinear
-import analysis.pde.dirichlet.periodic.chart.LocalizationUniformCutoff
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationUniformLinear
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationUniformCutoff
 
 open Set Metric
 open scoped Topology

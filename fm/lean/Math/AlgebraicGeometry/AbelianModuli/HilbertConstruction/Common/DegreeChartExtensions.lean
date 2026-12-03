@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.AffineChartExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.NonvanishingRestrictionMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FrameCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.AffineChartExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NonvanishingRestrictionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FrameCover
 
 /-! # Degree Chart Extensions -/
 

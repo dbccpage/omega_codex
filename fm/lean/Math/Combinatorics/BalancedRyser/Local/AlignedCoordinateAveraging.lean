@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedGlobalProduct
-import combinatorics.balanced_ryser.probability.UnusedOffsetAveraging
+import Combinatorics.BalancedRyser.Local.AlignedGlobalProduct
+import Combinatorics.BalancedRyser.Probability.UnusedOffsetAveraging
 
 namespace OAI
 

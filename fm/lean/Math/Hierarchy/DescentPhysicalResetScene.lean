@@ -1,9 +1,9 @@
-import hierarchy.DescentContactDonorFront
-import hierarchy.DescentPhysicalResetStemFront
-import hierarchy.DescentPhysicalResetEvidence
-import hierarchy.DescentPhysicalResetPeers
-import hierarchy.DescentContactPreROM
-import hierarchy.DescentResetTrunkCompactScalar
+import Hierarchy.DescentContactDonorFront
+import Hierarchy.DescentPhysicalResetStemFront
+import Hierarchy.DescentPhysicalResetEvidence
+import Hierarchy.DescentPhysicalResetPeers
+import Hierarchy.DescentContactPreROM
+import Hierarchy.DescentResetTrunkCompactScalar
 
 namespace OAI
 /-! # Chronological execution from the preceding physical actor census through all receiver stems -/

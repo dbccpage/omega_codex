@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPreSweeps
+import ThreeFlat.Diagonal.CompressorPreSweeps
 
 namespace OAI
 /-! # The ordered clear, color and offset passes publish the packing's actual chart -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredActorCharge
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentRegisteredActorCharge
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! The chronological actor opcode on the original calendar has a uniform bit tariff. -/

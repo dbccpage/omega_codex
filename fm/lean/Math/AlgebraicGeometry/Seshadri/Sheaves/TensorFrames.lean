@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.Restriction
-import algebraic_geometry.seshadri.sheaves.Frames
+import AlgebraicGeometry.Seshadri.Sheaves.Restriction
+import AlgebraicGeometry.Seshadri.Sheaves.Frames
 
 namespace OAI
 

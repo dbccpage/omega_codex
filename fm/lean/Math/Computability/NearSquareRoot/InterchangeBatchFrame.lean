@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeBatchRows
-import computability.near_square_root.InterchangeFrame
-import computability.integer_multiplication.loom.Fare
+import Computability.NearSquareRoot.InterchangeBatchRows
+import Computability.NearSquareRoot.InterchangeFrame
+import Computability.IntegerMultiplication.Loom.Fare
 
 /-!
 # Batching a central interchange in the native spectator layout

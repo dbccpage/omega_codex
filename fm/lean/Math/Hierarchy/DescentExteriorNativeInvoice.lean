@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorCalendar
-import hierarchy.DescentTerminalPacketSlotRAM
+import Hierarchy.DescentExteriorCalendar
+import Hierarchy.DescentTerminalPacketSlotRAM
 
 namespace OAI
 /-! # End-to-end bit charges for the native exterior ancestry, gather and relative-slot directory -/

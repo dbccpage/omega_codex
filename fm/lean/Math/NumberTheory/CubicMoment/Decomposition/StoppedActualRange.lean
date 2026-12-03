@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FixedScalePowers
+import NumberTheory.CubicMoment.Estimates.FixedScalePowers
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

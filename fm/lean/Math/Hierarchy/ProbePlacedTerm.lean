@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.WireIdentity
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
+import LinearAlgebra.SpectralBooks.WireIdentity
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
 
 namespace OAI
 /-! # Physical wire charges for the individual protocol terms -/

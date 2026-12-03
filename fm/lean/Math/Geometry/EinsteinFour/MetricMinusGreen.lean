@@ -1,4 +1,4 @@
-import geometry.einstein_four.MetricCurvatureGreen
+import Geometry.EinsteinFour.MetricCurvatureGreen
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReproduction
-import analysis.lipschitz_hilbert.trees.SourceKernelIntegral
+import Analysis.LipschitzHilbert.Trees.SourceReproduction
+import Analysis.LipschitzHilbert.Trees.SourceKernelIntegral
 
 namespace OAI
 

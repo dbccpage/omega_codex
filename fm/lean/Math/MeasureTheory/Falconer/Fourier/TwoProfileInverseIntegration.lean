@@ -1,7 +1,7 @@
-import measure_theory.falconer.recursion.TwoProfileInverse
-import measure_theory.falconer.fourier.InverseClassIntegration
-import measure_theory.falconer.angular.InverseSphereFubini
-import measure_theory.falconer.estimates.SpatialEndpointFamily
+import MeasureTheory.Falconer.Recursion.TwoProfileInverse
+import MeasureTheory.Falconer.Fourier.InverseClassIntegration
+import MeasureTheory.Falconer.Angular.InverseSphereFubini
+import MeasureTheory.Falconer.Estimates.SpatialEndpointFamily
 
 namespace OAI
 

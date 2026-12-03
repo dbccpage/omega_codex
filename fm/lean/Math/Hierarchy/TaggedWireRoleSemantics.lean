@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoleTableROM
-import hierarchy.TaggedWireRoleProgramCore
+import Hierarchy.TaggedWireRoleTableROM
+import Hierarchy.TaggedWireRoleProgramCore
 
 namespace OAI
 /-! # Native endpoint role banks for initial and terminal turns -/

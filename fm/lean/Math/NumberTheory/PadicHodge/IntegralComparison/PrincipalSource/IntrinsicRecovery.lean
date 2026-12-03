@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.CanonicalCover
-import number_theory.padic_hodge.integral_comparison.principal_source.IntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.CanonicalCover
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.IntrinsicCoordinates
 
 /-! # Intrinsic Recovery -/
 

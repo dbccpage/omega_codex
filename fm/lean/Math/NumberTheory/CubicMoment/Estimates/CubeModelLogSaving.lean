@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.CubeModelOverlap
-import number_theory.cubic_moment.estimates.LogCoefficientEnergy
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.CubeModelOverlap
+import NumberTheory.CubicMoment.Estimates.LogCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RetainedAffineCommonCover
+import Combinatorics.Progressions.Lattices.RetainedAffineCommonCover
 
 namespace OAI
 

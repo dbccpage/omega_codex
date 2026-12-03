@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCorrectedMatrixError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCorrectedMatrixError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorTemperatureCGF
-import probability.invariant_ising.pressure.ThermalPressure
+import Probability.InvariantIsing.Fields.PriorTemperatureCGF
+import Probability.InvariantIsing.Pressure.ThermalPressure
 
 namespace OAI
 

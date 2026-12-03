@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.TensorExactness
+import RepresentationTheory.RestrictedTilting.TensorExactness
 
 namespace OAI
 

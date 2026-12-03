@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PrimedCounterGuessWord
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

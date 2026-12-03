@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ZeroSchemeFiniteType
-import algebraic_geometry.formal_geometry.completion.GroupSubobject
-import algebraic_geometry.formal_geometry.completion.GroupMonomorphismClosed
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ZeroSchemeFiniteType
+import AlgebraicGeometry.FormalGeometry.Completion.GroupSubobject
+import AlgebraicGeometry.FormalGeometry.Completion.GroupMonomorphismClosed
 
 /-! # Zero Subgroup Closed -/
 

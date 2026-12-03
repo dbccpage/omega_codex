@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistorySeedPlan
-import computability.border_vnp.PackedHistoryNormalizedGridBirth
-import computability.border_vnp.PackedHistoryNormalizedProfile
+import Computability.BorderVNP.PackedHistorySeedPlan
+import Computability.BorderVNP.PackedHistoryNormalizedGridBirth
+import Computability.BorderVNP.PackedHistoryNormalizedProfile
 
 /-! # Accepted physical histories of the actual repeated verifier grid -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemTemplateScene
+import Hierarchy.DescentResetStemTemplateScene
 
 namespace OAI
 /-! # The signed calendar ticket selects the template of the actual reset -/

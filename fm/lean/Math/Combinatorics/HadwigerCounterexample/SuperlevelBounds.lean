@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.LargeSetHits
+import Combinatorics.HadwigerCounterexample.LargeSetHits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.wave.Ordinal
-import computability.integer_multiplication.atoll.Ensemble
+import Computability.IntegerMultiplication.Wave.Ordinal
+import Computability.IntegerMultiplication.Atoll.Ensemble
 
 namespace OAI
 namespace Computability

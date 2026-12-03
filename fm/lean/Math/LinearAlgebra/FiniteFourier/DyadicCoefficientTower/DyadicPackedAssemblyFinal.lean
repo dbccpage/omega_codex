@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicCoefficientsAxis
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicCoefficientsBasis
-import linear_algebra.finite_fourier.convolution_grid.DyadicPackedAssembly
-import linear_algebra.finite_fourier.deformation.DyadicPackedAssemblyStages
-import linear_algebra.finite_fourier.convolution_grid.DyadicPackedAssemblyProduct
-import linear_algebra.finite_fourier.DyadicTransformCost
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicCoefficientsAxis
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicCoefficientsBasis
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.DyadicPackedAssembly
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPackedAssemblyStages
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.DyadicPackedAssemblyProduct
+import LinearAlgebra.FiniteFourier.DyadicTransformCost
 
 /-! # The protected dyadic open list from its Fourier circuits -/
 

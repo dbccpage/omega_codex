@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionOverlap
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionPointTransport
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.TransportCocycle
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionOverlap
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionPointTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.TransportCocycle
 
 /-! # Action Relation -/
 

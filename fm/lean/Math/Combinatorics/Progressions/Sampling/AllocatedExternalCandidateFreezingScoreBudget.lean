@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedExternalCandidateExponentialFreezingBudget
+import Combinatorics.Progressions.Dynamics.AllocatedExternalCandidateExponentialFreezingBudget
 
 namespace OAI
 

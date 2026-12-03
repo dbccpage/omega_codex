@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.BinomialInterpolation
-import algorithms.subexponential_sat.subexp.MatrixSupport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.BinomialInterpolation
+import Algorithms.SubexponentialSAT.Subexp.MatrixSupport
 
 namespace OAI.Algorithms
 

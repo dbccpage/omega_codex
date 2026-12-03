@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.RightDecoderLemmas
-import computability.perfect_completeness.decoding.RightDecoderWitness
-import computability.perfect_completeness.foundations.OutputAnnihilator
+import Computability.PerfectCompleteness.Decoding.RightDecoderLemmas
+import Computability.PerfectCompleteness.Decoding.RightDecoderWitness
+import Computability.PerfectCompleteness.Foundations.OutputAnnihilator
 
 namespace OAI
 

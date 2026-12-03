@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.Clock
-import dynamics.entropy_counterexample.ReadoutCover
-import dynamics.entropy_counterexample.SpherePerturbation
+import Dynamics.EntropyCounterexample.Clock
+import Dynamics.EntropyCounterexample.ReadoutCover
+import Dynamics.EntropyCounterexample.SpherePerturbation
 
 namespace OAI
 

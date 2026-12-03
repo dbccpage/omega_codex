@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.modules.TInducedHom
-import algebra.auslander_reiten.ext.ExtendShortExact
-import algebra.auslander_reiten.homology.DerivedHomVanishing
-import algebra.auslander_reiten.homology.TriangleRecurrence
+import Algebra.AuslanderReiten.Modules.TInducedHom
+import Algebra.AuslanderReiten.Ext.ExtendShortExact
+import Algebra.AuslanderReiten.Homology.DerivedHomVanishing
+import Algebra.AuslanderReiten.Homology.TriangleRecurrence
 
 namespace OAI
 

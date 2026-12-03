@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationNeighborhood
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationCentered
-import analysis.lipschitz_hilbert.trees.SourceLatticeRawData
-import analysis.lipschitz_hilbert.estimates.TopRawHorizontalRescale
-import analysis.lipschitz_hilbert.estimates.TopCovariantHorizontalRescale
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationNeighborhood
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationCentered
+import Analysis.LipschitzHilbert.Trees.SourceLatticeRawData
+import Analysis.LipschitzHilbert.Estimates.TopRawHorizontalRescale
+import Analysis.LipschitzHilbert.Estimates.TopCovariantHorizontalRescale
 
 namespace OAI
 

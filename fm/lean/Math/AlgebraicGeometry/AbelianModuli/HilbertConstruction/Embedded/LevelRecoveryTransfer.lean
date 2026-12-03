@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.LevelIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.LevelIso
 
 /-! # Level Recovery Transfer -/
 

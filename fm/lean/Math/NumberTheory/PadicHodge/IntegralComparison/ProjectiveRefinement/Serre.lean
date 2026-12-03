@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.PureDuality
-import number_theory.padic_hodge.integral_comparison.projective_refinement.DualMap
-import number_theory.padic_hodge.integral_comparison.trace.PureFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.PureDuality
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.DualMap
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureFunctorNaturality
 
 /-! # Serre -/
 

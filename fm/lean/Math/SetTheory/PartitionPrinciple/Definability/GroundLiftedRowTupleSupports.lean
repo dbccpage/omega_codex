@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundRowTermSetNames
+import SetTheory.PartitionPrinciple.Forcing.GroundRowTermSetNames
 
 namespace OAI
 

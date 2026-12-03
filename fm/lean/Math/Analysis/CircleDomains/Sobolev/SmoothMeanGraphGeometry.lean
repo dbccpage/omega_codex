@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothMeanPeriodConsequences
+import Analysis.CircleDomains.Sobolev.SmoothMeanPeriodConsequences
 
 namespace OAI
 

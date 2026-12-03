@@ -1,4 +1,4 @@
-import group_theory.thompson.BasicPartition
+import GroupTheory.Thompson.BasicPartition
 import Mathlib.Data.Fintype.Card
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Tactic.Linarith

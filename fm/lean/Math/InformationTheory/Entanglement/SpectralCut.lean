@@ -1,4 +1,4 @@
-import information_theory.entanglement.EffectNormalization
+import InformationTheory.Entanglement.EffectNormalization
 
 namespace OAI
 

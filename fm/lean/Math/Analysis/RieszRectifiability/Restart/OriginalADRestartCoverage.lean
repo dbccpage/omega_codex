@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.SelectedRestartGeometry
-import analysis.riesz_rectifiability.nets.OriginalADCellBadCountBudget
+import Analysis.RieszRectifiability.Restart.SelectedRestartGeometry
+import Analysis.RieszRectifiability.Nets.OriginalADCellBadCountBudget
 
 namespace OAI
 

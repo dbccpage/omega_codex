@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexHeckeBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.TransportDifferences
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricPointEndExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexHeckeBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.TransportDifferences
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricPointEndExt
 
 /-! # Complex Hecke Point Independence -/
 

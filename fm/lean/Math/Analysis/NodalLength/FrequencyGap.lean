@@ -1,4 +1,4 @@
-import analysis.nodal_length.Eigenfunctions
+import Analysis.NodalLength.Eigenfunctions
 
 namespace OAI
 

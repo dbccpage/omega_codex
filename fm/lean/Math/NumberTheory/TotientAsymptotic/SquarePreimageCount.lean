@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LargeSquareCount
+import NumberTheory.TotientAsymptotic.LargeSquareCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.CharacteristicTaylor
+import Probability.StrongRayleigh.CharacteristicTaylor
 
 namespace OAI
 

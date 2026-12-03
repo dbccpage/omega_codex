@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Finiteness.Prod
-import number_theory.pi_exponent.local_algebra.FiniteFreeExtTransfer
-import number_theory.pi_exponent.local_algebra.FreeResolutionAssociatedHeight
-import number_theory.pi_exponent.local_algebra.PairResolutionShortComplex
+import NumberTheory.PiExponent.LocalAlgebra.FiniteFreeExtTransfer
+import NumberTheory.PiExponent.LocalAlgebra.FreeResolutionAssociatedHeight
+import NumberTheory.PiExponent.LocalAlgebra.PairResolutionShortComplex
 
 namespace OAI
 

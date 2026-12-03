@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FiniteFactorMass
-import number_theory.totient_asymptotic.PrimeBandPartition
-import number_theory.totient_asymptotic.IntervalPartCount
+import NumberTheory.TotientAsymptotic.FiniteFactorMass
+import NumberTheory.TotientAsymptotic.PrimeBandPartition
+import NumberTheory.TotientAsymptotic.IntervalPartCount
 
 namespace OAI
 

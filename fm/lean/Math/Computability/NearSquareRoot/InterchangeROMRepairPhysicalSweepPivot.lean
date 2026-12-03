@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweep
-import computability.near_square_root.InterchangeROMAddressEffective
-import computability.near_square_root.InterchangeSpectralPacked
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweep
+import Computability.NearSquareRoot.InterchangeROMAddressEffective
+import Computability.NearSquareRoot.InterchangeSpectralPacked
 
 /-! # A single compiled pivot on the occupied spectral field -/
 

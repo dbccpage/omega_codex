@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.Maximum
+import Analysis.PDE.Dirichlet.Periodic.Maximum
 import Mathlib.Algebra.Module.ZLattice.Basic
 
 open Set Module

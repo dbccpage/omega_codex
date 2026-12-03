@@ -1,6 +1,6 @@
-import computability.vpvnp.GrassmannFrameDimensions
-import computability.vpvnp.IndependentCompletion
-import computability.vpvnp.SubspaceOrbits
+import Computability.VPVNP.GrassmannFrameDimensions
+import Computability.VPVNP.IndependentCompletion
+import Computability.VPVNP.SubspaceOrbits
 
 /-!
 # A frame presentation for any Grassmannian pair

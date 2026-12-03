@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.TensorPreparation
-import computability.quantum_factoring.TransitionWords
-import computability.quantum_factoring.ListSamplerCircuit
+import Computability.QuantumFactoring.TensorPreparation
+import Computability.QuantumFactoring.TransitionWords
+import Computability.QuantumFactoring.ListSamplerCircuit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Pullback Section Tensor -/

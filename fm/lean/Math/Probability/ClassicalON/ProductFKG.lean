@@ -1,4 +1,4 @@
-import probability.classical_on.WeightedTilt
+import Probability.ClassicalON.WeightedTilt
 
 namespace OAI
 

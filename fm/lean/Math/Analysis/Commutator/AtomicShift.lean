@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.AtomicCoefficients
+import Analysis.Commutator.AtomicCoefficients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.self_similar.ProductLaw
+import MeasureTheory.SelfSimilar.ProductLaw
 
 namespace OAI
 

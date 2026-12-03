@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.ForcingProjection
+import Computability.DegreeRigidity.CohenForcing.ForcingProjection
 import Mathlib.Order.CompleteSublattice
 import Mathlib.Order.CompleteBooleanAlgebra
 import Mathlib.Data.Set.Countable

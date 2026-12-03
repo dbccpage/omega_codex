@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveChowCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntegralClosedSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeParameterNoetherian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveChowCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntegralClosedSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeParameterNoetherian
 import Mathlib.AlgebraicGeometry.Limits
 
 /-! # Quasi Projective Chow Cover -/

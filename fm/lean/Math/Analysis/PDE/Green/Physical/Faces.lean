@@ -1,4 +1,4 @@
-import analysis.pde.green.physical.TimeSupport
+import Analysis.PDE.Green.Physical.TimeSupport
 
 /-! Coordinate facts for cancellation of the auxiliary finite-box faces. -/
 

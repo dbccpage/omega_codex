@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_construction.ActiveLaws
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ActiveLaws
 import Mathlib.Data.Rat.BigOperators
 
 namespace OAI

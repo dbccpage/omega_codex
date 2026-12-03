@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsPinching
+import Geometry.Kahler.HartogsPinching
 
 namespace OAI
 

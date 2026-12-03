@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.TameLimit
+import Geometry.PrescribedRicci.TameLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.independent_set_graph.IndependentSetChoices
-import linear_algebra.spectral_books.independent_set_graph.IndependentSetTours
-import linear_algebra.spectral_books.independent_set_graph.IndependentSetSubcubicProjection
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetChoices
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetTours
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetSubcubicProjection
 
 /-! # Bipartite subcubic projections for finite tables and Hamiltonian cycle -/
 

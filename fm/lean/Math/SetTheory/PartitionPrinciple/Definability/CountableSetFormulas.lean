@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.AtomicTruth
-import set_theory.partition_principle.Model
-import set_theory.partition_principle.transfinite.CountableCoding
+import SetTheory.PartitionPrinciple.Forcing.AtomicTruth
+import SetTheory.PartitionPrinciple.Model
+import SetTheory.PartitionPrinciple.Transfinite.CountableCoding
 
 namespace OAI
 

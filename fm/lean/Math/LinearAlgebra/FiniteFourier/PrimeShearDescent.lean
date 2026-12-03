@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeShear
-import linear_algebra.finite_fourier.ExtensionCircuit
-import linear_algebra.finite_fourier.WorkingLengths
+import LinearAlgebra.FiniteFourier.PrimeShear
+import LinearAlgebra.FiniteFourier.ExtensionCircuit
+import LinearAlgebra.FiniteFourier.WorkingLengths
 
 /-! # Descending the four binary Fourier calls to odd characteristic
 

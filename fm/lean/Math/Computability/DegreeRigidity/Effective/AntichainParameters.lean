@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.AntichainCoding
+import Computability.DegreeRigidity.Effective.AntichainCoding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.AmbientTotal
-import number_theory.padic_hodge.integral_comparison.relative_cech.SupportedRecovery
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.AmbientTotal
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.SupportedRecovery
 
 /-! # Ambient Supported -/
 

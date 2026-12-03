@@ -1,7 +1,7 @@
-import probability.invariant_ising.arrays.TensorMinimumSequence
-import probability.invariant_ising.arrays.TensorMinimumIncrement
-import probability.invariant_ising.cavity.CavityEnvelopeTelescoping
-import probability.invariant_ising.cavity.CavityPenaltyRate
+import Probability.InvariantIsing.Arrays.TensorMinimumSequence
+import Probability.InvariantIsing.Arrays.TensorMinimumIncrement
+import Probability.InvariantIsing.Cavity.CavityEnvelopeTelescoping
+import Probability.InvariantIsing.Cavity.CavityPenaltyRate
 
 namespace OAI
 

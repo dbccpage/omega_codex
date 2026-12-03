@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.LeftTranslation
-import number_theory.arithmetic_groups.lattices.BaseChange
-import number_theory.arithmetic_groups.lattices.infinitesimal.Trace
+import NumberTheory.ArithmeticGroups.Lattices.LeftTranslation
+import NumberTheory.ArithmeticGroups.Lattices.BaseChange
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Trace
 
 /-! # Tangent Identity -/
 

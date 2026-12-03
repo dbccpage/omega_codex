@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MaskedFiniteTransfer
+import Analysis.CircleDomains.Rigidity.MaskedFiniteTransfer
 
 namespace OAI
 

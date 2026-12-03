@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Circuit
+import LinearAlgebra.FiniteFourier.Circuit
 
 /-! # Matrix action of a binary linear circuit -/
 

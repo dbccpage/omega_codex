@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularPrimeExplicit
-import number_theory.cubic_moment.angular.AngularNumeratorConductor
-import number_theory.cubic_moment.estimates.CubicSupplementaryPeriodicityProof
+import NumberTheory.CubicMoment.Angular.AngularPrimeExplicit
+import NumberTheory.CubicMoment.Angular.AngularNumeratorConductor
+import NumberTheory.CubicMoment.Estimates.CubicSupplementaryPeriodicityProof
 
 namespace OAI
 

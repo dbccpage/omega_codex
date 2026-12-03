@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.InitialCharacterStatisticBasic
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticBasic
 
 namespace OAI
 

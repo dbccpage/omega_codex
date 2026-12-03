@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.FullColumnTheorem
-import analysis.kadison_similarity.representation.OrthogonalColumns
+import Analysis.KadisonSimilarity.Tracial.FullColumnTheorem
+import Analysis.KadisonSimilarity.Representation.OrthogonalColumns
 
 namespace OAI
 

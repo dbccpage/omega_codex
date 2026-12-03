@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MajorArcEnergyRoot
+import NumberTheory.TwoPoint.Fourier.MajorArcEnergyRoot
 
 namespace OAI
 

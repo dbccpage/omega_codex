@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SmallFrame
-import number_theory.padic_hodge.integral_comparison.truncated.SmoothFrameMorphism
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SmallFrame
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SmoothFrameMorphism
 
 /-! # Local Iso -/
 

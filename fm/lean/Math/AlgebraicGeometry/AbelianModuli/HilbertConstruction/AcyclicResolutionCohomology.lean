@@ -1,6 +1,6 @@
 import Mathlib.CategoryTheory.Sites.Limits
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.BoundaryCokernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomologySpecifiedCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.BoundaryCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomologySpecifiedCycles
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 
 /-! # Acyclic Resolution Cohomology -/

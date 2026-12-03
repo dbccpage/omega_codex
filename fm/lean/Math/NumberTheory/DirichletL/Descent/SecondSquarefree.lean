@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondMarkedEnergy
-import number_theory.dirichlet_l.descent.SecondWeights
+import NumberTheory.DirichletL.Descent.SecondMarkedEnergy
+import NumberTheory.DirichletL.Descent.SecondWeights
 
 namespace OAI
 

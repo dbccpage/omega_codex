@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal.EqualityByParameterTests
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.EqualityByParameterTests
 import Mathlib.CategoryTheory.Subfunctor.Basic
 
 /-! # Parameter Overlap Ideals -/

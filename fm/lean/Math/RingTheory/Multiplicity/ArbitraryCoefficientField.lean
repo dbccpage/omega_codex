@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FieldNilpotentLift
+import RingTheory.Multiplicity.FieldNilpotentLift
 
 namespace OAI
 

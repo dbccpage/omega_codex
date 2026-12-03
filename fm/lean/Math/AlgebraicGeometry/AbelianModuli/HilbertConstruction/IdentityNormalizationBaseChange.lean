@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceBundle
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceBundle
 
 /-! # Identity Normalization Base Change -/
 

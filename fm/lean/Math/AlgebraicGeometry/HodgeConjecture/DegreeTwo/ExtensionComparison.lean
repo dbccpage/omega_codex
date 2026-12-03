@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BoundedFlasqueSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BoundedFlasqueSections
 
 /-! # Extension Comparison -/
 

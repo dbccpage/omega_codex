@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.CompatibleReducedFastReset
-import combinatorics.progressions.estimates.CommonFixedNativeSquareFamily
-import combinatorics.progressions.fourier.SquareModeGradedFrequency
-import combinatorics.progressions.geometry.SquareQuotientHeightTransport
+import Combinatorics.Progressions.Dynamics.CompatibleReducedFastReset
+import Combinatorics.Progressions.Estimates.CommonFixedNativeSquareFamily
+import Combinatorics.Progressions.Fourier.SquareModeGradedFrequency
+import Combinatorics.Progressions.Geometry.SquareQuotientHeightTransport
 
 namespace OAI
 

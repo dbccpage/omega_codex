@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.CubicFamily
+import Geometry.CylinderCovering.Angular.CubicFamily
 
 namespace OAI
 

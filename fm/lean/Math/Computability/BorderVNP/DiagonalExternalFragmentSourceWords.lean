@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalFragmentEndData
+import Computability.BorderVNP.DiagonalExternalFragmentEndData
 
 /-! # Reading the actual sparse source operands in the receiving team's memory
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.hom_complex.FullCochainTail
-import algebra.auslander_reiten.cocycles.CocycleFunctor
-import algebra.auslander_reiten.resolutions.ProjectiveResolutionFunctor
+import Algebra.AuslanderReiten.HomComplex.FullCochainTail
+import Algebra.AuslanderReiten.Cocycles.CocycleFunctor
+import Algebra.AuslanderReiten.Resolutions.ProjectiveResolutionFunctor
 
 namespace OAI
 

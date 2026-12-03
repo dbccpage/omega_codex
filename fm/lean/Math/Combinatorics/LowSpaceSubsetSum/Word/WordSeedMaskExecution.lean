@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.word.WordSeedPreparedBind
-import combinatorics.low_space_subset_sum.word.WordSeedDraws
-import combinatorics.low_space_subset_sum.word.WordSeedPermutationExecution
-import combinatorics.low_space_subset_sum.storage.FixedSizeSampleCells
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedPreparedBind
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedDraws
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedPermutationExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.FixedSizeSampleCells
 
 namespace OAI
 

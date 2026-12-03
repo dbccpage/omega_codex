@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ComplexCoareaJacobian
+import Analysis.CircleDomains.Sobolev.ComplexCoareaJacobian
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 

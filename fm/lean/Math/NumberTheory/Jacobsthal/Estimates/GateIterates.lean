@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.ContinuousReference
+import NumberTheory.Jacobsthal.Analysis.ContinuousReference
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.TensorPolarization
+import RepresentationTheory.FoulkesSixth.TensorPolarization
 
 namespace OAI
 

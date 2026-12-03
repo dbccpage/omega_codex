@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalFrozenSignedTask
 
 /-! # Scalar and directory parameters of the original selected source -/
 

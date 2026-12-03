@@ -1,4 +1,4 @@
-import probability.sle.mass.RationalTraceMassLocal
+import Probability.SLE.Mass.RationalTraceMassLocal
 
 namespace OAI
 

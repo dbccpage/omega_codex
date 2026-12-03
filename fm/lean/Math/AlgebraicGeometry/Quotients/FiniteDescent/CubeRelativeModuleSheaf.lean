@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CubeProperGlobalSections
-import algebraic_geometry.quotients.finite_descent.OpenCechDegreeZero
-import algebraic_geometry.quotients.finite_descent.CubeLineBundle
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProperGlobalSections
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenCechDegreeZero
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeLineBundle
 import Mathlib.CategoryTheory.Sites.Whiskering
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 

@@ -1,4 +1,4 @@
-import analysis.factor_generation.MatrixUnits
+import Analysis.FactorGeneration.MatrixUnits
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.InnerProductSpace.PiL2
 

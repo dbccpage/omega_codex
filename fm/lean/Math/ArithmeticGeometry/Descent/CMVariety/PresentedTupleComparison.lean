@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.AlgebraicEnhancement
-import arithmetic_geometry.descent.cm_variety.AbelianEndomorphism
-import arithmetic_geometry.descent.cm_variety.StandardModuli
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicEnhancement
+import ArithmeticGeometry.Descent.CMVariety.AbelianEndomorphism
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
 
 /-! # Presented Tuple Comparison -/
 

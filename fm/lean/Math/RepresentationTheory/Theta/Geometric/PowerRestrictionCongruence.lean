@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.MultilinearRestrictionComposition
+import RepresentationTheory.Theta.Geometric.MultilinearRestrictionComposition
 
 /-! # Power Restriction Congruence -/
 

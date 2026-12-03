@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExpandedScheduleHistory
-import number_theory.ostmann.construction.WordRangeBounds
+import NumberTheory.Ostmann.Construction.ExpandedScheduleHistory
+import NumberTheory.Ostmann.Construction.WordRangeBounds
 
 namespace OAI
 

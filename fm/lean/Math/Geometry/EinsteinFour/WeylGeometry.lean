@@ -1,5 +1,5 @@
-import geometry.einstein_four.Statement
-import geometry.einstein_four.TraceHessian
+import Geometry.EinsteinFour.Statement
+import Geometry.EinsteinFour.TraceHessian
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 
 namespace OAI

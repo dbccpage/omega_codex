@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.GaussianAbsTail
-import probability.ballisticity.estimates.FluctuationScaleUpperMultiple
+import Probability.Ballisticity.Estimates.GaussianAbsTail
+import Probability.Ballisticity.Estimates.FluctuationScaleUpperMultiple
 
 namespace OAI
 

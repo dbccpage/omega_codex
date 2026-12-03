@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.HoppingBox
-import mathematical_physics.continuum_coulomb.reduction.ComputableResolvent
-import mathematical_physics.continuum_coulomb.programs.RationalRectangleProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HoppingBox
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ComputableResolvent
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalRectangleProgram
 
 namespace OAI
 

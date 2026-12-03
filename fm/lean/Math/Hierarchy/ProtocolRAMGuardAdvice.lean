@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMAttemptThresholds
-import hierarchy.ProtocolRAMPrices
-import hierarchy.ProtocolRAMMenu
+import Hierarchy.ProtocolRAMAttemptThresholds
+import Hierarchy.ProtocolRAMPrices
+import Hierarchy.ProtocolRAMMenu
 
 namespace OAI
 /-! # Finite advice generating the scores of the actual maximizer and local tests -/

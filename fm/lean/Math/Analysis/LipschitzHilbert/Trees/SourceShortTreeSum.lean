@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceShortTreeOverlap
-import analysis.lipschitz_hilbert.trees.SourceShortDyadicBudget
+import Analysis.LipschitzHilbert.Geometry.SourceShortTreeOverlap
+import Analysis.LipschitzHilbert.Trees.SourceShortDyadicBudget
 
 namespace OAI
 

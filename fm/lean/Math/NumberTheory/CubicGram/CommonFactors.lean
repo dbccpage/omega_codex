@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.Mobius
-import number_theory.cubic_gram.GramPoisson
+import NumberTheory.CubicGram.Mobius
+import NumberTheory.CubicGram.GramPoisson
 
 namespace OAI
 

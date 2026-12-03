@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCorrection
-import mathematical_physics.defocusing_nls.profile.RadialExteriorTailData
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCorrection
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorTailData
 
 namespace OAI
 

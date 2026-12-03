@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramWeightedCore
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramControl
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramMemory
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramIncidence
-import algorithms.subexponential_sat.sqrt_log.MomentsProgramProduct
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramWeightedCore
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramControl
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramMemory
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramIncidence
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProgramProduct
 
 namespace OAI.Algorithms
 

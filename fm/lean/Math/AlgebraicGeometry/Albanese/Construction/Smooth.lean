@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
-import algebraic_geometry.foundations.scheme.ClosedProjective
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Smooth -/

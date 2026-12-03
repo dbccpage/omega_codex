@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterRectangleLog
+import NumberTheory.JointDickman.Analysis.CharacterRectangleLog
 
 namespace OAI
 

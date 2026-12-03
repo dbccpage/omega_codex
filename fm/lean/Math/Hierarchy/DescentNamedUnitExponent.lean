@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedHistoryShape
-import hierarchy.DescentNamedPrivateArchive
-import hierarchy.DescentPrivateMeterClock
+import Hierarchy.DescentNamedHistoryShape
+import Hierarchy.DescentNamedPrivateArchive
+import Hierarchy.DescentPrivateMeterClock
 
 namespace OAI
 /-! # A single public word holds the complete named branch's private exponent -/

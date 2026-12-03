@@ -1,4 +1,4 @@
-import analysis.strict_means.MorseGeometry
+import Analysis.StrictMeans.MorseGeometry
 
 namespace OAI
 

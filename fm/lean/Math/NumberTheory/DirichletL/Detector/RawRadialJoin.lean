@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RawMellinTerm
-import number_theory.dirichlet_l.detector.NestedMellin
+import NumberTheory.DirichletL.Detector.RawMellinTerm
+import NumberTheory.DirichletL.Detector.NestedMellin
 
 namespace OAI
 

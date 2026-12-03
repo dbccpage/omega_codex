@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.DictionaryCoefficientsDefinitions
+import Geometry.CylinderCovering.Rational.DictionaryCoefficientsDefinitions
 
 namespace OAI
 

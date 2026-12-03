@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.CoherentTwistPresentation
-import number_theory.pi_exponent.approximation.SectionOpens
+import NumberTheory.PiExponent.Approximation.CoherentTwistPresentation
+import NumberTheory.PiExponent.Approximation.SectionOpens
 
 namespace OAI
 

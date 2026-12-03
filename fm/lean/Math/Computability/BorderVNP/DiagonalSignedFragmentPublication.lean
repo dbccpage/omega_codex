@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeOwnerBank
-import computability.border_vnp.FiniteEvaluatorReportedFragmentInput
+import Computability.BorderVNP.DiagonalNativeOwnerBank
+import Computability.BorderVNP.FiniteEvaluatorReportedFragmentInput
 
 /-! # Retained fragment tables on the signed report return
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.SmoothResidueWindowMass
-import combinatorics.progressions.sampling.L1SamplingSurrogate
+import Combinatorics.Progressions.Lattices.SmoothResidueWindowMass
+import Combinatorics.Progressions.Sampling.L1SamplingSurrogate
 
 namespace OAI
 

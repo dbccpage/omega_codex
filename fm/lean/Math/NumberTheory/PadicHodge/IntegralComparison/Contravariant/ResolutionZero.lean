@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.Resolution
 
 /-! # Resolution Zero -/
 

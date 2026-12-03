@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.BookCollapseLeft
-import linear_algebra.spectral_books.BookCollapseRight
-import linear_algebra.spectral_books.BookGroupSupport
-import linear_algebra.spectral_books.site_price_eval.GroupedPriceLaws
-import linear_algebra.spectral_books.RawPriceTransport
-import linear_algebra.spectral_books.StretchClassPrice
+import LinearAlgebra.SpectralBooks.BookCollapseLeft
+import LinearAlgebra.SpectralBooks.BookCollapseRight
+import LinearAlgebra.SpectralBooks.BookGroupSupport
+import LinearAlgebra.SpectralBooks.SitePriceEval.GroupedPriceLaws
+import LinearAlgebra.SpectralBooks.RawPriceTransport
+import LinearAlgebra.SpectralBooks.StretchClassPrice
 
 /-!
 # Zero wire distances imply the two collapsed placement laws

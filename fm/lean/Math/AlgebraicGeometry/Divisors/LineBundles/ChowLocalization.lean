@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.CycleLocalization
-import algebraic_geometry.divisors.line_bundles.closed.ChowPushforward
-import algebraic_geometry.divisors.line_bundles.open.RelationLifting
+import AlgebraicGeometry.Divisors.LineBundles.CycleLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Open.RelationLifting
 
 /-! # Chow Localization -/
 

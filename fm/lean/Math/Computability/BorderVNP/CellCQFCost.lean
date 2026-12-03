@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPrivateProcedure
-import computability.quantum_factoring.BitStackFrames
-import computability.quantum_factoring.BitStackComposition
+import Computability.BorderVNP.CellPrivateProcedure
+import Computability.QuantumFactoring.BitStackFrames
+import Computability.QuantumFactoring.BitStackComposition
 
 /-! # Input-specific execution time of private Boolean-stack subroutines
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.IdealLocality
+import Computability.DegreeRigidity.SetModels.IdealLocality
 
 namespace OAI
 

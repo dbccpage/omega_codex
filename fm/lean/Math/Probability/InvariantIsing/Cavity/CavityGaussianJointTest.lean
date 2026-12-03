@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianContinuity
+import Probability.InvariantIsing.Cavity.CavityGaussianContinuity
 import Mathlib.Topology.TietzeExtension
 
 namespace OAI

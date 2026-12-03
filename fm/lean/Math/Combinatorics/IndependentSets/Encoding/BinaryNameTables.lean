@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.FiniteScan
+import Combinatorics.IndependentSets.Reduction.FiniteScan
 
 namespace OAI
 

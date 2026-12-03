@@ -1,4 +1,4 @@
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-!
 # From distinct visited cells to fences for repeated attempts

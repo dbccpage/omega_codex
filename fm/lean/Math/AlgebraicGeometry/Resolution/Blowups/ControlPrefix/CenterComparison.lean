@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.FixedLabels
-import algebraic_geometry.resolution.blowups.control_prefix.Composition
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.FixedLabels
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.Composition
 
 /-! # Center Comparison -/
 

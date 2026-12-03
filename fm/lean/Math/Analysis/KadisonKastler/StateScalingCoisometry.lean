@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StateScalingTransport
-import analysis.kadison_kastler.ProductCentralizerDiffuse
-import analysis.kadison_kastler.FiniteTraceMatrix
+import Analysis.KadisonKastler.StateScalingTransport
+import Analysis.KadisonKastler.ProductCentralizerDiffuse
+import Analysis.KadisonKastler.FiniteTraceMatrix
 
 namespace OAI
 

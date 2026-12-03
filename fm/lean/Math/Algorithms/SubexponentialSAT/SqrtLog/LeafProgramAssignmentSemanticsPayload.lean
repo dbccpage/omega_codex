@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNativeSemantics
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyStoredPayload
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNativeSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyStoredPayload
 
 namespace OAI.Algorithms
 

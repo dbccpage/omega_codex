@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.BundleCutoffCoordinates
-import geometry.surface_immersion.atlas.TensorPhaseDecomposition
+import Geometry.SurfaceImmersion.Atlas.BundleCutoffCoordinates
+import Geometry.SurfaceImmersion.Atlas.TensorPhaseDecomposition
 
 namespace OAI
 

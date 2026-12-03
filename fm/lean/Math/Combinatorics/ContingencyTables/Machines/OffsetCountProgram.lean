@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.ScaledWordProgram
+import Combinatorics.ContingencyTables.Machines.ScaledWordProgram
 import Mathlib.Algebra.Order.Floor.Div
 
 namespace OAI

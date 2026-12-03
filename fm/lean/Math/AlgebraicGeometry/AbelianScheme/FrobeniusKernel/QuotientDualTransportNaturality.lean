@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualNormalizedTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FamilyNormalizedPullback
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualNormalizedTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FamilyNormalizedPullback
 
 /-! # Quotient Dual Transport Naturality -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedDemandPublication
-import computability.border_vnp.CubeRouteJointPacket
+import Computability.BorderVNP.DiagonalSignedDemandPublication
+import Computability.BorderVNP.CubeRouteJointPacket
 
 /-! # The true combined signed reference packet supplies the demand publisher's inputs -/
 

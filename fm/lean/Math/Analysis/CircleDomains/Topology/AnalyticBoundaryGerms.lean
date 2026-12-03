@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.AnalyticJordanPhysicalContinuation
-import analysis.circle_domains.reflection.AnalyticJordanParametrization
+import Analysis.CircleDomains.Reflection.AnalyticJordanPhysicalContinuation
+import Analysis.CircleDomains.Reflection.AnalyticJordanParametrization
 
 namespace OAI
 

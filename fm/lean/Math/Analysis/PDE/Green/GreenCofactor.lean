@@ -1,6 +1,6 @@
-import analysis.pde.green.GreenAlgebra
-import analysis.pde.green.GreenOperator
-import analysis.calculus.quaternion.CofactorDivergence
+import Analysis.PDE.Green.GreenAlgebra
+import Analysis.PDE.Green.GreenOperator
+import Analysis.Calculus.Quaternion.CofactorDivergence
 
 /-! The actual quaternionic cofactor Green identity for compactly supported tests. -/
 

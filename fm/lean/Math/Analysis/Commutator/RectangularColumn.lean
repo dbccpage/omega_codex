@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ColumnEstimate
-import analysis.commutator.CyclicMatrix
+import Analysis.Commutator.ColumnEstimate
+import Analysis.Commutator.CyclicMatrix
 
 namespace OAI
 

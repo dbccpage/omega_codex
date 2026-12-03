@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.PrimeCompactWeights
-import number_theory.jacobsthal.probability.ActualCouplingUpdates
+import NumberTheory.Jacobsthal.Primes.PrimeCompactWeights
+import NumberTheory.Jacobsthal.Probability.ActualCouplingUpdates
 
 namespace OAI
 

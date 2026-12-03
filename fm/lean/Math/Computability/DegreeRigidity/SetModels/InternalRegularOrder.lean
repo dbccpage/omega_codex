@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalGeneratedAlgebra
+import Computability.DegreeRigidity.SetModels.InternalGeneratedAlgebra
 
 namespace OAI
 

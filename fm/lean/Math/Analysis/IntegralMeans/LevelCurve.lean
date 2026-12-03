@@ -1,4 +1,4 @@
-import analysis.integral_means.Winding
+import Analysis.IntegralMeans.Winding
 
 namespace OAI
 

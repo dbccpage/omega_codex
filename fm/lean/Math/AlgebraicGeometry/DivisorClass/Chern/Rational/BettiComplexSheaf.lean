@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.BettiSheafMaps
-import algebraic_geometry.divisor_class.chern.GlobalCoefficientSheafification
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.BettiSheafMaps
+import AlgebraicGeometry.DivisorClass.Chern.GlobalCoefficientSheafification
 
 /-! # Betti Complex Sheaf -/
 

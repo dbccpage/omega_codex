@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CovectorMetricCutoffBound
-import algebraic_geometry.divisor_class.chern.OneCovectorMetricBound
+import AlgebraicGeometry.DivisorClass.Chern.CovectorMetricCutoffBound
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorMetricBound
 
 /-! # Covector Metric Operator Bound -/
 

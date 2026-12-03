@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RayContinuation
+import NumberTheory.PrimePackets.RayContinuation
 
 namespace OAI
 

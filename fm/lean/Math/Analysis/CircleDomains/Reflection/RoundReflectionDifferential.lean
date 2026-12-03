@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.SmoothReflectionConjugacy
-import analysis.circle_domains.topology.SphereCoefficient
+import Analysis.CircleDomains.Reflection.SmoothReflectionConjugacy
+import Analysis.CircleDomains.Topology.SphereCoefficient
 
 namespace OAI
 

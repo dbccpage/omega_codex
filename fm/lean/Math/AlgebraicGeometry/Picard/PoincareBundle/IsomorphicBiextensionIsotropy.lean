@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.IsomorphicKernelFrames
-import algebraic_geometry.picard.poincare_bundle.biextension.OriginNormalization
-import algebraic_geometry.picard.poincare_bundle.TransverseKernelOriginUnits
+import AlgebraicGeometry.Picard.PoincareBundle.IsomorphicKernelFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.OriginNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseKernelOriginUnits
 
 /-! # Isomorphic Biextension Isotropy -/
 

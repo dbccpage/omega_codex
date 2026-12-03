@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.ComponentOrdinaryImage
-import algebraic_geometry.complex_multiplication.reference.EvenCycleBridge
+import AlgebraicGeometry.ComplexMultiplication.Reference.ComponentOrdinaryImage
+import AlgebraicGeometry.ComplexMultiplication.Reference.EvenCycleBridge
 
 /-! # Component Comparison -/
 

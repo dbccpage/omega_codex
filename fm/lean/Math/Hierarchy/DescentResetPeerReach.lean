@@ -1,9 +1,9 @@
-import hierarchy.DescentResetPeerFamilySupport
-import hierarchy.DescentResetPeerProgram
-import hierarchy.DescentResetTrunkMeta
-import hierarchy.DescentContactPreviousEnds
-import hierarchy.DescentResetHubRectangle
-import hierarchy.DescentResetLocalRosterPrice
+import Hierarchy.DescentResetPeerFamilySupport
+import Hierarchy.DescentResetPeerProgram
+import Hierarchy.DescentResetTrunkMeta
+import Hierarchy.DescentContactPreviousEnds
+import Hierarchy.DescentResetHubRectangle
+import Hierarchy.DescentResetLocalRosterPrice
 
 namespace OAI
 /-! # The measured previous neighbor roster covers every raw reset contact -/

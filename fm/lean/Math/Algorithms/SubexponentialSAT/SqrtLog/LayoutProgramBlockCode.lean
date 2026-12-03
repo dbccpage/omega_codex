@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramRowCode
-import algorithms.subexponential_sat.sqrt_log.LayoutBlocks
-import algorithms.subexponential_sat.subexp.ConstructivePacking
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramRowCode
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutBlocks
+import Algorithms.SubexponentialSAT.Subexp.ConstructivePacking
 
 namespace OAI.Algorithms
 

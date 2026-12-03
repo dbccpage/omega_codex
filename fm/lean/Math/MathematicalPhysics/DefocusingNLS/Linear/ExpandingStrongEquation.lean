@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingModeEquation
-import mathematical_physics.defocusing_nls.linear.FourierCoordinateDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingModeEquation
+import MathematicalPhysics.DefocusingNLS.Linear.FourierCoordinateDerivative
 
 namespace OAI
 

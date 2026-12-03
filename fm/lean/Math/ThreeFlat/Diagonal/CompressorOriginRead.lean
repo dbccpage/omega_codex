@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorBitOrigins
-import three_flat.diagonal.CompressorUpperSource
-import three_flat.diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.CompressorBitOrigins
+import ThreeFlat.Diagonal.CompressorUpperSource
+import ThreeFlat.Diagonal.CompressorDemandROM
 
 namespace OAI
 /-! # Recovering the original oriented old arc from a physical incident key -/

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedCensusFromSigned
-import hierarchy.DescentHubOrdinal
-import hierarchy.DescentOrdinaryHostCount
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentPackedCensusFromSigned
+import Hierarchy.DescentHubOrdinal
+import Hierarchy.DescentOrdinaryHostCount
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # The physical public hub bit at seed and ordinary common hosts -/

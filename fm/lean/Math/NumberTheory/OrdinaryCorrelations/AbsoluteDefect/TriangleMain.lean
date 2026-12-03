@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeHarmonicPowerBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeHarmonicPowerBound
 
 namespace OAI
 

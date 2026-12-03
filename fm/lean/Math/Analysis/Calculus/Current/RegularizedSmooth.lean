@@ -1,5 +1,5 @@
-import analysis.calculus.current.RegularizedDivergence
-import analysis.calculus.quaternion.CompactSmooth
+import Analysis.Calculus.Current.RegularizedDivergence
+import Analysis.Calculus.Quaternion.CompactSmooth
 
 /-! Full smoothness of the compactly averaged regularized current. -/
 

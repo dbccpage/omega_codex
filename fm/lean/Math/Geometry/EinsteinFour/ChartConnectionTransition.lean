@@ -1,4 +1,4 @@
-import geometry.einstein_four.ConnectionPullback
+import Geometry.EinsteinFour.ConnectionPullback
 
 namespace OAI
 

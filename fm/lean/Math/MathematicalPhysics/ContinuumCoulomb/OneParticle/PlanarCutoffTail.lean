@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarSiteCutoffs
-import mathematical_physics.continuum_coulomb.one_particle.PlanarOverlap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarSiteCutoffs
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarOverlap
 
 namespace OAI
 

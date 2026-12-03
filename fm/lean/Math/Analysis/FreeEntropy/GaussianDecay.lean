@@ -1,4 +1,4 @@
-import analysis.free_entropy.BlockGaussianQuantitative
+import Analysis.FreeEntropy.BlockGaussianQuantitative
 
 namespace OAI
 

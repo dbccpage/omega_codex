@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.RelativeResolution
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RelativeResolution
 import Mathlib.Algebra.Algebra.Bilinear
 
 /-! # Coefficient Pairing -/

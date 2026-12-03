@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.diagonal.Ambient
-import algebraic_geometry.cycle_class.thom.scheme.ProperSupport
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.Ambient
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProperSupport
 
 /-! # Support -/
 

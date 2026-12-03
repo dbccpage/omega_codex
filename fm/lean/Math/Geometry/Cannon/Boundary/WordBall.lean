@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.ImageAwayPuncture
-import geometry.cannon.plane_topology.Plane
+import Geometry.Cannon.Boundary.ImageAwayPuncture
+import Geometry.Cannon.PlaneTopology.Plane
 
 namespace OAI
 

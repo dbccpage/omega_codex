@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpTaylorFrames
-import algorithms.subexponential_sat.subexp.FactorPacketCoordinates
-import algorithms.subexponential_sat.ProgramFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpTaylorFrames
+import Algorithms.SubexponentialSAT.Subexp.FactorPacketCoordinates
+import Algorithms.SubexponentialSAT.ProgramFrames
 
 namespace OAI.Algorithms
 

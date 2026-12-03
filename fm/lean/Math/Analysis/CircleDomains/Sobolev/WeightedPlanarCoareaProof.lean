@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RegularCoareaProof
-import analysis.circle_domains.topology.PlaneCriticalFibers
+import Analysis.CircleDomains.Sobolev.RegularCoareaProof
+import Analysis.CircleDomains.Topology.PlaneCriticalFibers
 
 namespace OAI
 

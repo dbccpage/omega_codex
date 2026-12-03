@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.ComplexIntrinsicAction
-import representation_theory.theta.adelic.PeriodCoordinates
+import RepresentationTheory.Theta.Adelic.ComplexIntrinsicAction
+import RepresentationTheory.Theta.Adelic.PeriodCoordinates
 
 /-! # Period Place Projection -/
 

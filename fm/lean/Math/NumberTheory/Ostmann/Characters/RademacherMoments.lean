@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SquarefreeBonami
+import NumberTheory.Ostmann.Characters.SquarefreeBonami
 
 namespace OAI
 

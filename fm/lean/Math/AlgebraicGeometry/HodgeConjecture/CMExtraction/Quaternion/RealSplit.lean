@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.Noncompact
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.Noncompact
 import Mathlib.Analysis.Real.Sqrt
 
 /-! # Real Split -/

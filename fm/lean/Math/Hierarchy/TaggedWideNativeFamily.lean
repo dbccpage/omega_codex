@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideNativeMenu
-import hierarchy.TaggedWidePurchasedFamily
+import Hierarchy.TaggedWideNativeMenu
+import Hierarchy.TaggedWidePurchasedFamily
 
 namespace OAI
 /-! # Choosing and mounting the physical wide-family format before the parent data -/

@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.TorusWeightProjection
+import RepresentationTheory.RestrictedTilting.TorusWeightProjection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.joint_extraction.Population
-import linear_algebra.matrix_multiplication.joint_extraction.Canonicalization
-import linear_algebra.matrix_multiplication.joint_extraction.CompatibilityIncidence
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Population
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Canonicalization
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CompatibilityIncidence
 
 namespace OAI
 

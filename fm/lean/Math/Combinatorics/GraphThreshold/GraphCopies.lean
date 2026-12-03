@@ -1,7 +1,7 @@
-import combinatorics.graph_threshold.GraphSupport
-import combinatorics.graph_threshold.GraphProbability
-import combinatorics.graph_threshold.CopyOrbits
-import combinatorics.graph_threshold.GraphExpectedCopies
+import Combinatorics.GraphThreshold.GraphSupport
+import Combinatorics.GraphThreshold.GraphProbability
+import Combinatorics.GraphThreshold.CopyOrbits
+import Combinatorics.GraphThreshold.GraphExpectedCopies
 
 namespace OAI
 

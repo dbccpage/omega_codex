@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.InverseJetSupport
-import measure_theory.falconer.fourier.MaskJetCount
+import MeasureTheory.Falconer.Fourier.InverseJetSupport
+import MeasureTheory.Falconer.Fourier.MaskJetCount
 
 namespace OAI
 

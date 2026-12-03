@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.BoundField
-import geometry.convex.general_mahler.GaussianTail
+import Geometry.Convex.GeneralMahler.BoundField
+import Geometry.Convex.GeneralMahler.GaussianTail
 
 namespace OAI
 /-! §02 growth estimates for negative and positive bias layers. -/

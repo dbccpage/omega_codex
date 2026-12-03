@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.LocalPeriodicCorrector
-import geometry.surface_immersion.correction.FullPeriodicCorrector
+import Geometry.SurfaceImmersion.Correction.LocalPeriodicCorrector
+import Geometry.SurfaceImmersion.Correction.FullPeriodicCorrector
 
 namespace OAI
 

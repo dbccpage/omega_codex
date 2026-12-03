@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledEffectiveXor
+import Computability.NearSquareRoot.CRTControlledEffectiveXor
 
 /-! # Named masked-XOR programs on flat binary stripes -/
 

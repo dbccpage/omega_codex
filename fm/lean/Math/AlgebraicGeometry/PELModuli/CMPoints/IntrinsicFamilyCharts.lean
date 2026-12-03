@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.LocalizedCanonicalIdentityCharts
-import arithmetic_geometry.descent.cm_variety.SmoothBaseNeighborhood
-import arithmetic_geometry.descent.cm_variety.AffineFamilyNeighborhood
-import algebraic_geometry.pel_moduli.cm_points.ComplexPresentationDimension
+import ArithmeticGeometry.Descent.CMVariety.LocalizedCanonicalIdentityCharts
+import ArithmeticGeometry.Descent.CMVariety.SmoothBaseNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.AffineFamilyNeighborhood
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexPresentationDimension
 
 /-! # Intrinsic Family Charts -/
 

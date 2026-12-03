@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.TableBase
+import Computability.VertexCover.Machines.TableBase
 
 namespace OAI
 

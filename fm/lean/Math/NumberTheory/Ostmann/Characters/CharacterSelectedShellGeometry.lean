@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterBandGeometry
-import number_theory.ostmann.characters.CharacterConstructedRanges
-import number_theory.ostmann.characters.CharacterRoundedEndpoint
+import NumberTheory.Ostmann.Characters.CharacterBandGeometry
+import NumberTheory.Ostmann.Characters.CharacterConstructedRanges
+import NumberTheory.Ostmann.Characters.CharacterRoundedEndpoint
 
 namespace OAI
 

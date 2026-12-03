@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.ParabolicReadBraid
-import topology.artin_groups.coxeter.AlternatingLiftProd
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicReadBraid
+import Topology.ArtinGroups.Coxeter.AlternatingLiftProd
 
 namespace OAI
 

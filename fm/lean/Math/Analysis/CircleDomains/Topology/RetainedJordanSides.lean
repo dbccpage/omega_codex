@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.JordanSideCorrespondence
-import analysis.circle_domains.topology.QuotientCollarJordan
+import Analysis.CircleDomains.Topology.JordanSideCorrespondence
+import Analysis.CircleDomains.Topology.QuotientCollarJordan
 
 namespace OAI
 

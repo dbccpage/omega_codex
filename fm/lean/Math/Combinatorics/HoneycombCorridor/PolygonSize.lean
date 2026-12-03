@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.Traversals
+import Combinatorics.HoneycombCorridor.Traversals
 
 namespace OAI
 

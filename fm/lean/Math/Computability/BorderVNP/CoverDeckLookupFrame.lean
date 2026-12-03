@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverAddressCoding
-import computability.border_vnp.CoverDeckTower
+import Computability.BorderVNP.CoverAddressCoding
+import Computability.BorderVNP.CoverDeckTower
 
 /-!
 # Literal low-residue tables

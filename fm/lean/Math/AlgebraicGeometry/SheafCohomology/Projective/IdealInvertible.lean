@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.IdealModule
-import algebraic_geometry.sheaf_cohomology.projective.AffineRankOneRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.IdealModule
+import AlgebraicGeometry.SheafCohomology.Projective.AffineRankOneRestriction
 
 /-! # Ideal Invertible -/
 

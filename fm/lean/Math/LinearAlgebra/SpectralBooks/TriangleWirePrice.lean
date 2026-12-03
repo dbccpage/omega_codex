@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.TriangleAPFormat
-import linear_algebra.spectral_books.PlacedSpectralWires
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.TriangleAPFormat
+import LinearAlgebra.SpectralBooks.PlacedSpectralWires
 
 /-! # The price of a three-wire tensor
 

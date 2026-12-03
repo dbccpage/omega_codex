@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationGroupAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationGeometricTensor
-import representation_theory.theta.adelic.GeometricFrameCocycle
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationGroupAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationGeometricTensor
+import RepresentationTheory.Theta.Adelic.GeometricFrameCocycle
 
 /-! # Concrete Approximation Frame Action -/
 

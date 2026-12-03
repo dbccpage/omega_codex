@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSelectedTerms
-import computability.vpvnp.CompressorShrinkMotifOrder
-import computability.vpvnp.CompressorRecordScores
+import Computability.VPVNP.CompressorSelectedTerms
+import Computability.VPVNP.CompressorShrinkMotifOrder
+import Computability.VPVNP.CompressorRecordScores
 
 /-!
 # Layout scores from the selected term records

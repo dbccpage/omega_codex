@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.PhysicalCoordinates
+import MathematicalPhysics.PEPSMove.PhysicalCoordinates
 
 namespace OAI
 

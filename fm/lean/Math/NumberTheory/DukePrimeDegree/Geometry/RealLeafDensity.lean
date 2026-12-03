@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RootInformationScale
+import NumberTheory.DukePrimeDegree.Entropy.RootInformationScale
 import Mathlib.MeasureTheory.Covering.Besicovitch
 
 namespace OAI

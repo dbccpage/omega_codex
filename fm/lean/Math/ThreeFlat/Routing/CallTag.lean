@@ -1,5 +1,5 @@
-import three_flat.routing.CallPermutation
-import three_flat.routing.SwitchPins
+import ThreeFlat.Routing.CallPermutation
+import ThreeFlat.Routing.SwitchPins
 import Mathlib.Order.Interval.Finset.Fin
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedRoleInput
-import hierarchy.TaggedWireDatedMiddle
+import Hierarchy.TaggedWideDatedRoleInput
+import Hierarchy.TaggedWireDatedMiddle
 
 namespace OAI
 /-! # Reconstructing a preclip source width by reading the two dated spill banks -/

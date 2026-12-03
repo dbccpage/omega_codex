@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizedBlockBasis
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizedBlockBasis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsChoices
 
 /-! # Polarized Choices -/
 

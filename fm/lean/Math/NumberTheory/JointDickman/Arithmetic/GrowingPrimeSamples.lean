@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.GrowingMomentParameters
+import NumberTheory.JointDickman.Probability.GrowingMomentParameters
 
 namespace OAI
 

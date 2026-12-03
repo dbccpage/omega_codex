@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AwayLattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeCoordinates
+import RepresentationTheory.Theta.Geometric.AwayLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeCoordinates
 
 /-! # Localized Lattice Maps -/
 

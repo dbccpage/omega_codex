@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.FourierKernelBounds
+import NumberTheory.Ostmann.Supply.FourierKernelBounds
 
 namespace OAI
 

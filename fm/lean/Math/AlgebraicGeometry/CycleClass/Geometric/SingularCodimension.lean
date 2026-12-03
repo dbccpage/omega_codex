@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SupportFiniteType
-import algebraic_geometry.cycle_class.geometric.SingularLocus
+import AlgebraicGeometry.CycleClass.Geometric.SupportFiniteType
+import AlgebraicGeometry.CycleClass.Geometric.SingularLocus
 
 /-! # Singular Codimension -/
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.WeightedKernelCutoff
-import number_theory.joint_dickman.arithmetic.PartialPrimeChannel
-import number_theory.joint_dickman.arithmetic.PrimeCoarseChannel
+import NumberTheory.JointDickman.Probability.WeightedKernelCutoff
+import NumberTheory.JointDickman.Arithmetic.PartialPrimeChannel
+import NumberTheory.JointDickman.Arithmetic.PrimeCoarseChannel
 
 namespace OAI
 

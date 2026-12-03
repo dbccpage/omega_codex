@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ProetalePullback
-import algebraic_geometry.formal_geometry.completion.AdjunctionCoherence
+import AlgebraicGeometry.FormalGeometry.Completion.ProetalePullback
+import AlgebraicGeometry.FormalGeometry.Completion.AdjunctionCoherence
 
 /-! # Pullback Coherence -/
 

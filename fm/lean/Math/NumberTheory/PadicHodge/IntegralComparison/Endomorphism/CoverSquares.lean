@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ProEtaleCoverSquares
-import number_theory.padic_hodge.integral_comparison.TorsionPointCharacter
+import NumberTheory.PadicHodge.IntegralComparison.ProEtaleCoverSquares
+import NumberTheory.PadicHodge.IntegralComparison.TorsionPointCharacter
 
 /-! # Cover Squares -/
 

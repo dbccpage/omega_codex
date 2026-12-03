@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.MapPacket
-import topology.artin_groups.complexes.TotalHomDimensionReading
+import Topology.ArtinGroups.Harmonic.MapPacket
+import Topology.ArtinGroups.Complexes.TotalHomDimensionReading
 
 namespace OAI
 

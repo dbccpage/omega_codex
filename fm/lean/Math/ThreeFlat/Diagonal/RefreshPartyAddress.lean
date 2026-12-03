@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshPartyPorts
-import three_flat.diagonal.RefreshDensePins
-import three_flat.diagonal.RefreshDemandChoice
+import ThreeFlat.Diagonal.RefreshPartyPorts
+import ThreeFlat.Diagonal.RefreshDensePins
+import ThreeFlat.Diagonal.RefreshDemandChoice
 
 namespace OAI
 /-! # Physical refresh-party pin lookup for the selected history node -/

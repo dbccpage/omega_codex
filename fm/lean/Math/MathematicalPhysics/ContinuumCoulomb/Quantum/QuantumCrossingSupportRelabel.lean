@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalCrossing
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalCrossing
 
 namespace OAI
 

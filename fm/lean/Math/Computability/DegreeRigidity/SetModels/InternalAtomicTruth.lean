@@ -1,6 +1,6 @@
-import computability.degree_rigidity.syntax.AtomicDecisionFormula
-import computability.degree_rigidity.syntax.AtomicTruth
-import computability.degree_rigidity.set_models.InternalContainer
+import Computability.DegreeRigidity.Syntax.AtomicDecisionFormula
+import Computability.DegreeRigidity.Syntax.AtomicTruth
+import Computability.DegreeRigidity.SetModels.InternalContainer
 
 namespace OAI
 

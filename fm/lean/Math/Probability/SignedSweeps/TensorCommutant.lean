@@ -1,4 +1,4 @@
-import probability.signed_sweeps.TransposeSpecht
+import Probability.SignedSweeps.TransposeSpecht
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.ClosureCertificates
+import Combinatorics.Ramsey.CycleClique.Construction.ClosureCertificates
 
 namespace OAI
 

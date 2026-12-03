@@ -3,7 +3,7 @@ import Mathlib.Data.Nat.ChineseRemainder
 import Mathlib.NumberTheory.SelbergSieve
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import number_theory.jacobsthal.primes.LargePrimeDeletion
+import NumberTheory.Jacobsthal.Primes.LargePrimeDeletion
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedResetAtlas
-import hierarchy.DescentFrontEarlierRoot
-import hierarchy.DescentPhysicalNamedSectorDirectory
-import hierarchy.DescentPhysicalNamedOriginals
+import Hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentFrontEarlierRoot
+import Hierarchy.DescentPhysicalNamedSectorDirectory
+import Hierarchy.DescentPhysicalNamedOriginals
 
 namespace OAI
 /-! The full physical reset description obtained from the previous numeric venue. -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TransportedGeometricFirst
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneHalfFrame
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TransportedGeometricFirst
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneHalfFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentTheta
 
 /-! # Transported Form -/
 

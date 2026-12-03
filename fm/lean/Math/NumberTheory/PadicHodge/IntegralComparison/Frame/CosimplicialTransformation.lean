@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.Transformation
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.Transformation
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
 
 /-! # Cosimplicial Transformation -/
 

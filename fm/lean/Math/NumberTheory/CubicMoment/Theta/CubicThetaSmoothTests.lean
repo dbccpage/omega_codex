@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaChartSections
+import NumberTheory.CubicMoment.Theta.CubicThetaChartSections
 
 namespace OAI
 

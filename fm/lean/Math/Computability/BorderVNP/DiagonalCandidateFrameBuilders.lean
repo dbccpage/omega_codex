@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrameReportBuilders
-import computability.border_vnp.DiagonalSignedSelectedCandidates
-import computability.border_vnp.DiagonalSignedCandidateCubeWords
-import computability.border_vnp.DiagonalSharedDeclarationCapacity
+import Computability.BorderVNP.DiagonalFrameReportBuilders
+import Computability.BorderVNP.DiagonalSignedSelectedCandidates
+import Computability.BorderVNP.DiagonalSignedCandidateCubeWords
+import Computability.BorderVNP.DiagonalSharedDeclarationCapacity
 
 /-! # The observed report builders for one admitted broadcast's actual writer frame -/
 

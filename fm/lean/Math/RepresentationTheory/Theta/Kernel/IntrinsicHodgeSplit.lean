@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicSplitting
-import representation_theory.theta.kernel.IntrinsicFrameEntries
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitting
+import RepresentationTheory.Theta.Kernel.IntrinsicFrameEntries
 
 /-! # Intrinsic Hodge Split -/
 

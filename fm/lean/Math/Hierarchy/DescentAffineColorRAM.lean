@@ -1,8 +1,8 @@
-import hierarchy.DescentAffineColors
-import hierarchy.DescentGLPermutationRAM
-import hierarchy.DescentGLScoreRAM
-import hierarchy.DescentFirstMinimumRAM
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentAffineColors
+import Hierarchy.DescentGLPermutationRAM
+import Hierarchy.DescentGLScoreRAM
+import Hierarchy.DescentFirstMinimumRAM
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Physical common affine coloring of the selected colony slabs

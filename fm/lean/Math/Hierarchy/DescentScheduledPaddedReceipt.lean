@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledPaddedDate
-import hierarchy.DescentResetPriorHostPadHeld
-import hierarchy.DescentResetPriorHostPadRead
+import Hierarchy.DescentScheduledPaddedDate
+import Hierarchy.DescentResetPriorHostPadHeld
+import Hierarchy.DescentResetPriorHostPadRead
 
 namespace OAI
 /-! # The genuine prior venue and all normalized operand pages in one reached state -/

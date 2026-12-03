@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CommutativeSheavesAb
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CommutativeSheavesAb
 
 /-! # Sheaf Base Change -/
 

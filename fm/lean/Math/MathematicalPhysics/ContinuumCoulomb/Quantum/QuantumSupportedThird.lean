@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTripleSupported
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdEnvelope
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTripleSupported
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdEnvelope
 
 namespace OAI
 

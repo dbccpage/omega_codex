@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.NormalDifferentiable
-import algebraic_geometry.cycle_class.geometric.ComplexNormalAtlas
+import AlgebraicGeometry.CycleClass.Thom.Product.NormalDifferentiable
+import AlgebraicGeometry.CycleClass.Geometric.ComplexNormalAtlas
 
 /-! # Immersion -/
 

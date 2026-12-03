@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SquarePullbackNorm
-import number_theory.ostmann.arithmetic.PeriodicResidueSum
+import NumberTheory.Ostmann.Characters.SquarePullbackNorm
+import NumberTheory.Ostmann.Arithmetic.PeriodicResidueSum
 
 namespace OAI
 

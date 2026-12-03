@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.ClassPairShell
-import measure_theory.falconer.shells.RegularClassShell
+import MeasureTheory.Falconer.Shells.ClassPairShell
+import MeasureTheory.Falconer.Shells.RegularClassShell
 
 namespace OAI
 

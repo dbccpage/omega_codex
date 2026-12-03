@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.TreeNumericSummaries
+import Combinatorics.MatchingCount.Algorithm.TreeNumericSummaries
 
 namespace OAI
 

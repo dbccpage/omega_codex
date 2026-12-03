@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveWidth
+import Analysis.LienardCycles.PositiveWidth
 
 namespace OAI
 

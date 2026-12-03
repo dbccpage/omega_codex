@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.exterior.ScalarKoszul
-import number_theory.padic_hodge.integral_comparison.augmented.ProjectiveResolution
-import number_theory.padic_hodge.integral_comparison.koszul.OrientedTopCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.ScalarKoszul
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ProjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.OrientedTopCohomology
 import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-! # Koszul Resolution -/

@@ -1,6 +1,6 @@
-import analysis.quantum.ppt_square.InfinityMinors
-import analysis.quantum.ppt_square.Evaluation
-import analysis.quantum.ppt_square.MatrixSelection
+import Analysis.Quantum.PPTSquare.InfinityMinors
+import Analysis.Quantum.PPTSquare.Evaluation
+import Analysis.Quantum.PPTSquare.MatrixSelection
 
 namespace OAI
 

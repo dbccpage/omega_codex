@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteFamilyBounds
-import analysis.pureness.quasitrace.QuasitraceFunctionCarrier
+import Analysis.Pureness.States.FiniteFamilyBounds
+import Analysis.Pureness.Quasitrace.QuasitraceFunctionCarrier
 
 namespace OAI
 noncomputable section

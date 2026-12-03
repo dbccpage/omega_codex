@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingLimitRealization
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalIntegrable
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLimitRealization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalIntegrable
 
 namespace OAI
 

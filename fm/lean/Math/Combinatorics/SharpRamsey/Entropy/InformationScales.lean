@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.ExposureScales
+import Combinatorics.SharpRamsey.Parameters.ExposureScales
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.UnitSquarePoincare
+import Analysis.Conductivity.Variational.UnitSquarePoincare
 
 namespace OAI
 

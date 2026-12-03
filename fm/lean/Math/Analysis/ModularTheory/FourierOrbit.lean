@@ -1,4 +1,4 @@
-import analysis.modular_theory.SpectralFourier
+import Analysis.ModularTheory.SpectralFourier
 
 namespace OAI
 

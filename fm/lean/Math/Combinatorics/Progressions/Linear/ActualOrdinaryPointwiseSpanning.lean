@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BoundedSubmoduleIntersection
-import combinatorics.progressions.estimates.StrongRefiltrationReconstruction
+import Combinatorics.Progressions.Estimates.BoundedSubmoduleIntersection
+import Combinatorics.Progressions.Estimates.StrongRefiltrationReconstruction
 
 namespace OAI
 

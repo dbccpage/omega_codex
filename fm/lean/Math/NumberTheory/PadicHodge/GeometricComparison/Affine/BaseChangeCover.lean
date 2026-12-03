@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.affine.OpenBaseChangePushout
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenBaseChangePushout
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Base Change Cover -/

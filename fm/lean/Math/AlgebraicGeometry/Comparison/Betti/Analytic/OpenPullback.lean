@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SingularPresheafPullback
-import algebraic_geometry.comparison.betti.open.SmoothNaturality
+import AlgebraicGeometry.Comparison.Betti.SingularPresheafPullback
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothNaturality
 
 /-! # Open Pullback -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CurveCoordinates
-import algebraic_geometry.numerical_dimension.RationalDegrees
+import AlgebraicGeometry.NumericalDimension.CurveCoordinates
+import AlgebraicGeometry.NumericalDimension.RationalDegrees
 
 namespace OAI
 

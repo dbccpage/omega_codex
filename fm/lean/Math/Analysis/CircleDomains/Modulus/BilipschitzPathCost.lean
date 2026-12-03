@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LipschitzArclengthBounds
-import analysis.circle_domains.probability.PathOccupation
+import Analysis.CircleDomains.Sobolev.LipschitzArclengthBounds
+import Analysis.CircleDomains.Probability.PathOccupation
 
 namespace OAI
 

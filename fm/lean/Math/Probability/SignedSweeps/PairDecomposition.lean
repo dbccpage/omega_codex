@@ -1,5 +1,5 @@
-import probability.signed_sweeps.PairCentral
-import probability.signed_sweeps.IsotypicDecomposition
+import Probability.SignedSweeps.PairCentral
+import Probability.SignedSweeps.IsotypicDecomposition
 
 namespace OAI
 

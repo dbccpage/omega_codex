@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.SubalgebraGeneratorLifts
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.VeroneseFiniteGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.SubalgebraGeneratorLifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.VeroneseFiniteGeneration
 
 /-! # Degree One Generators -/
 

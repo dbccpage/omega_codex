@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.SectionZeroLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.SectionZeroLocus
 
 /-! # Zero Locus Recognition -/
 

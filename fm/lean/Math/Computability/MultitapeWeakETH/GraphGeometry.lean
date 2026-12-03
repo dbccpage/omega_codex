@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Supply
+import Computability.MultitapeWeakETH.Supply
 
 /-! # Quantitative placement estimates for a padded multigraph -/
 

@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.CurveModelPlaces
+import NumberTheory.PiExponent.Geometry.CurveModelPlaces
 
 namespace OAI
 

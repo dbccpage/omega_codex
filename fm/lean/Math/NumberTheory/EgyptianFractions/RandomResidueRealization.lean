@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.RandomCommonRealization
-import number_theory.egyptian_fractions.CyclicCeilingCount
-import number_theory.egyptian_fractions.FejerExponentialBudget
-import number_theory.egyptian_fractions.CeilResidue
+import NumberTheory.EgyptianFractions.RandomCommonRealization
+import NumberTheory.EgyptianFractions.CyclicCeilingCount
+import NumberTheory.EgyptianFractions.FejerExponentialBudget
+import NumberTheory.EgyptianFractions.CeilResidue
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.CoordinateProjection
-import algebraic_geometry.abelian_moduli.reference_family.family.AffineCoverIntersections
-import algebraic_geometry.abelian_moduli.reference_family.TangentBasePoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.CoordinateProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.AffineCoverIntersections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentBasePoint
 
 /-! # Cech Cover -/
 

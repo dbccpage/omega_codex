@@ -1,5 +1,5 @@
-import lie_theory.semisimple.CharacterTrivialityKills
-import lie_theory.semisimple.Regularity
+import LieTheory.Semisimple.CharacterTrivialityKills
+import LieTheory.Semisimple.Regularity
 import Lean.Util.CollectAxioms
 
 /-! # Character Triviality Eq -/

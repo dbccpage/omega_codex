@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPostedActorEvent
-import hierarchy.DescentNamedFundedPacket
+import Hierarchy.DescentNamedPostedActorEvent
+import Hierarchy.DescentNamedFundedPacket
 
 namespace OAI
 /-! # Dated actor and signed venue at the point where the original measured packet is consumed -/

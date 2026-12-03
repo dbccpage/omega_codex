@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.ParentEndPartition
-import analysis.conductivity.variational.FiniteEndPhysicalDescent
-import analysis.conductivity.sources.FacePasting
+import Analysis.Conductivity.Branching.ParentEndPartition
+import Analysis.Conductivity.Variational.FiniteEndPhysicalDescent
+import Analysis.Conductivity.Sources.FacePasting
 
 namespace OAI
 

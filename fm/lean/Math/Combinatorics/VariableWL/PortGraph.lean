@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.BlockGame
+import Combinatorics.VariableWL.BlockGame
 
 namespace OAI
 

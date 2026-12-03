@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedRotorPanel
-import hierarchy.DescentPackedLocalLookup
+import Hierarchy.DescentPackedRotorPanel
+import Hierarchy.DescentPackedLocalLookup
 
 namespace OAI
 /-! # Shared finite private-cable menu for occupied rotor and exceptional roots -/

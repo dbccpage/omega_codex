@@ -1,4 +1,4 @@
-import representation_theory.theta.CosetTests
+import RepresentationTheory.Theta.CosetTests
 
 /-! # Finite Heisenberg -/
 

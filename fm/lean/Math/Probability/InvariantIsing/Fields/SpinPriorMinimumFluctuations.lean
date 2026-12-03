@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.SpinPriorDiagonalMinimum
-import probability.invariant_ising.fields.SpinPriorObservableAverageLaw
-import probability.invariant_ising.fields.PriorMinimumFluctuations
-import probability.invariant_ising.arrays.PerturbationMinimumRates
+import Probability.InvariantIsing.Fields.SpinPriorDiagonalMinimum
+import Probability.InvariantIsing.Fields.SpinPriorObservableAverageLaw
+import Probability.InvariantIsing.Fields.PriorMinimumFluctuations
+import Probability.InvariantIsing.Arrays.PerturbationMinimumRates
 
 namespace OAI
 

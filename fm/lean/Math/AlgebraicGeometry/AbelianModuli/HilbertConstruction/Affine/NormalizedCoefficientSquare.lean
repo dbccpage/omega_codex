@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinateMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.CoefficientNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinatesOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinateMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.CoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinatesOver
 
 /-! # Normalized Coefficient Square -/
 

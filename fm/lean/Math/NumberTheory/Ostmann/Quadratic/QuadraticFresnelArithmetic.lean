@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFresnelSigns
+import NumberTheory.Ostmann.Quadratic.QuadraticFresnelSigns
 
 namespace OAI
 

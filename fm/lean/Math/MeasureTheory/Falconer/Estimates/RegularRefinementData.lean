@@ -1,7 +1,7 @@
-import measure_theory.falconer.incidence.ComparableFrozenPencils
-import measure_theory.falconer.estimates.RetainedRegularCells
-import measure_theory.falconer.geometry.RetainedCoarseCover
-import measure_theory.falconer.estimates.RegularCellConfiguration
+import MeasureTheory.Falconer.Incidence.ComparableFrozenPencils
+import MeasureTheory.Falconer.Estimates.RetainedRegularCells
+import MeasureTheory.Falconer.Geometry.RetainedCoarseCover
+import MeasureTheory.Falconer.Estimates.RegularCellConfiguration
 
 namespace OAI
 

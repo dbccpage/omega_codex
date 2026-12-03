@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardInjection
-import representation_theory.theta.geometric.ParameterizedPicardClass
-import algebraic_geometry.abelian_moduli.reference_family.PullbackTensorFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.SheafMonoid
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardInjection
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PullbackTensorFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.SheafMonoid
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Parameter Line Multiplication -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.CountertermProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.CountertermProgram
 
 namespace OAI
 

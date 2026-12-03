@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleChild
-import computability.vpvnp.PairNodeChildSegment
+import Computability.VPVNP.PairShrinkRoleChild
+import Computability.VPVNP.PairNodeChildSegment
 
 /-!
 # The child decoder in the hosted shrinking segment

@@ -1,8 +1,8 @@
-import analysis.nuclearity.RepresentedTensorKernel
-import analysis.nuclearity.TensorSurjectivity
-import analysis.nuclearity.ClosedIdealImage
-import analysis.nuclearity.PureProductIdealDetection
-import analysis.nuclearity.ProductPurePullback
+import Analysis.Nuclearity.RepresentedTensorKernel
+import Analysis.Nuclearity.TensorSurjectivity
+import Analysis.Nuclearity.ClosedIdealImage
+import Analysis.Nuclearity.PureProductIdealDetection
+import Analysis.Nuclearity.ProductPurePullback
 
 namespace OAI
 

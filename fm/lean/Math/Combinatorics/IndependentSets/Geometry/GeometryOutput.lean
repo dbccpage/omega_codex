@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.EnumerationSimple
-import combinatorics.independent_sets.geometry.GeometryLocations
-import combinatorics.independent_sets.geometry.GeometryAntipodes
-import combinatorics.independent_sets.encoding.GraphPrinter
+import Combinatorics.IndependentSets.Reduction.EnumerationSimple
+import Combinatorics.IndependentSets.Geometry.GeometryLocations
+import Combinatorics.IndependentSets.Geometry.GeometryAntipodes
+import Combinatorics.IndependentSets.Encoding.GraphPrinter
 
 namespace OAI
 

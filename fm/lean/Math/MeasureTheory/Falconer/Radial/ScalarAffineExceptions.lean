@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScalarBallCandidates
-import measure_theory.falconer.estimates.ScalarSumCells
+import MeasureTheory.Falconer.Geometry.ScalarBallCandidates
+import MeasureTheory.Falconer.Estimates.ScalarSumCells
 
 namespace OAI
 

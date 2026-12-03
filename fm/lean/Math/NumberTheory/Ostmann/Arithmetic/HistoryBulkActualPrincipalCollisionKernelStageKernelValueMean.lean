@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionKernelStageFubini
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionKernelStageKernelValue
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionKernelStageFubini
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionKernelStageKernelValue
 
 namespace OAI
 

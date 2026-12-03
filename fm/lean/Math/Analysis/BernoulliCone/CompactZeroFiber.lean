@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.PositiveTrace
+import Analysis.BernoulliCone.PositiveTrace
 
 namespace OAI
 

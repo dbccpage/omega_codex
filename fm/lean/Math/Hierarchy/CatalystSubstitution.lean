@@ -1,8 +1,8 @@
-import hierarchy.CatalystSubstitutionLocal
-import hierarchy.CatalystSubstitutionNetwork
-import hierarchy.GridSum
-import hierarchy.CorrectionFrame
-import hierarchy.CorrectionBenchmark
+import Hierarchy.CatalystSubstitutionLocal
+import Hierarchy.CatalystSubstitutionNetwork
+import Hierarchy.GridSum
+import Hierarchy.CorrectionFrame
+import Hierarchy.CorrectionBenchmark
 
 namespace OAI
 /-! # Substitution of an approximate tensor into an open oracle occurrence

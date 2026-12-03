@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.BinPrefixMeans
-import number_theory.joint_dickman.Basic
+import NumberTheory.JointDickman.Amplification.BinPrefixMeans
+import NumberTheory.JointDickman.Basic
 
 namespace OAI
 

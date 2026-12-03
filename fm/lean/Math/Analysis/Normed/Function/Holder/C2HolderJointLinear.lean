@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderJointBase
+import Analysis.Normed.Function.Holder.C2HolderJointBase
 
 /-! Joint C² evaluation for a normed linear space with two genuine bounded spatial jets. -/
 noncomputable section

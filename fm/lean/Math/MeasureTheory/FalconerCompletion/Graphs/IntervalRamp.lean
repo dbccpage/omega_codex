@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.CellPath
+import MeasureTheory.FalconerCompletion.Recursion.CellPath
 
 namespace OAI
 

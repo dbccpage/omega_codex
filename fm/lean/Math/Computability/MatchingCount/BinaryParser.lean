@@ -1,4 +1,4 @@
-import computability.matching_count.ParserSupport
+import Computability.MatchingCount.ParserSupport
 
 namespace OAI
 

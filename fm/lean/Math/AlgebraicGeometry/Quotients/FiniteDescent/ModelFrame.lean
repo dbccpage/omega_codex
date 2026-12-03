@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.ModelFiberNonzero
-import algebraic_geometry.quotients.finite_descent.PullbackSectionValue
-import algebraic_geometry.quotients.finite_descent.TrivialBundle
-import algebraic_geometry.quotients.finite_descent.SectionTriviality
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelFiberNonzero
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionValue
+import AlgebraicGeometry.Quotients.FiniteDescent.TrivialBundle
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionTriviality
 
 /-! # Model Frame -/
 

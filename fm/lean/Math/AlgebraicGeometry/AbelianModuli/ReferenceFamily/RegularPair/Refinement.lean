@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
-import algebraic_geometry.abelian_moduli.reference_family.cech.Add
-import algebraic_geometry.divisor_class.chern.cech.ClassRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Add
+import AlgebraicGeometry.DivisorClass.Chern.Cech.ClassRefinement
 
 /-! # Refinement -/
 

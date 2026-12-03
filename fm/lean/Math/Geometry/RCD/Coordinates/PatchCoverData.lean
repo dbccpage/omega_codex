@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.PatchLocalization
-import geometry.rcd.coordinates.PatchCenters
-import geometry.rcd.metric.VolumeRegime
+import Geometry.RCD.Coordinates.PatchLocalization
+import Geometry.RCD.Coordinates.PatchCenters
+import Geometry.RCD.Metric.VolumeRegime
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.strict_means.HeightIndex
+import Analysis.StrictMeans.HeightIndex
 
 namespace OAI
 

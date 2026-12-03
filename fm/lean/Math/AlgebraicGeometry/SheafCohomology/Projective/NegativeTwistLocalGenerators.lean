@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.CoproductSectionImages
-import algebraic_geometry.sheaf_cohomology.projective.NegativeChartCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.TwoStagePresentation
+import ArithmeticGeometry.OrdinaryLocus.Openness.CoproductSectionImages
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeChartCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.TwoStagePresentation
 
 /-! # Negative Twist Local Generators -/
 

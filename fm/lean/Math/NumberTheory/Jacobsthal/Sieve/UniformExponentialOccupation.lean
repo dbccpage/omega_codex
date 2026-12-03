@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.UncappedCompactMass
+import NumberTheory.Jacobsthal.Analysis.UncappedCompactMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RightCosetEDistance
+import Combinatorics.Progressions.Estimates.RightCosetEDistance
 
 namespace OAI
 

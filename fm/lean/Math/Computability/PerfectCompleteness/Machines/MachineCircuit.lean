@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.StatementCircuit
+import Computability.PerfectCompleteness.Machines.StatementCircuit
 
 namespace OAI
 

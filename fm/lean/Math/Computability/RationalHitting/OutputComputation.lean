@@ -1,4 +1,4 @@
-import computability.rational_hitting.GridComputation
+import Computability.RationalHitting.GridComputation
 
 namespace OAI
 

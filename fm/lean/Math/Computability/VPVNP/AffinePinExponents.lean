@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # Reading the monomial of an affine pin row from its packed exponent bits

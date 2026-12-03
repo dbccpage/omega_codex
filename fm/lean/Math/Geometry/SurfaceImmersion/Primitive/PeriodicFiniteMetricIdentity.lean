@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PeriodicAnsatzMetric
-import geometry.surface_immersion.primitive.PeriodicMetricRemainder
+import Geometry.SurfaceImmersion.Primitive.PeriodicAnsatzMetric
+import Geometry.SurfaceImmersion.Primitive.PeriodicMetricRemainder
 
 namespace OAI
 

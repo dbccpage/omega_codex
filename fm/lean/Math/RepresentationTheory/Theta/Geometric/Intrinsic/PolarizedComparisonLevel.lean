@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.PolarizedComparison
+import RepresentationTheory.Theta.Geometric.Intrinsic.PolarizedComparison
 
 /-! # Polarized Comparison Level -/
 

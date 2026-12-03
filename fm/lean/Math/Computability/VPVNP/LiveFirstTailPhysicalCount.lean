@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveFirstTailCount
-import computability.vpvnp.LiveFirstTailHeader
-import computability.vpvnp.LiveLinkedEvaluatorLocalCount
+import Computability.VPVNP.LiveFirstTailCount
+import Computability.VPVNP.LiveFirstTailHeader
+import Computability.VPVNP.LiveLinkedEvaluatorLocalCount
 
 /-!
 # The first evaluator group on the native distributed memory

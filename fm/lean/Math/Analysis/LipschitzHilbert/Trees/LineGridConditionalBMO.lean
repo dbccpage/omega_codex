@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.LineGridBMO
-import analysis.lipschitz_hilbert.estimates.MartingaleGoodLambda
+import Analysis.LipschitzHilbert.Trees.LineGridBMO
+import Analysis.LipschitzHilbert.Estimates.MartingaleGoodLambda
 
 namespace OAI
 

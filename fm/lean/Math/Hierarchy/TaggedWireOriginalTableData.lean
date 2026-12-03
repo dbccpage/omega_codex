@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireRolePageCore
-import hierarchy.TaggedWirePublicPorts
-import hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWireRolePageCore
+import Hierarchy.TaggedWirePublicPorts
+import Hierarchy.TaggedWireRoleIndices
 
 namespace OAI
 /-! # Tables of static original roles and signed site ordinals -/

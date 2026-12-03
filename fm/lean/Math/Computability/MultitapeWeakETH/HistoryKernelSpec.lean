@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ShrinkKernelReader
-import computability.vpvnp.PairRefreshTraversalOriginBits
-import computability.vpvnp.PairRefreshTraversalWitness
+import Computability.MultitapeWeakETH.ShrinkKernelReader
+import Computability.VPVNP.PairRefreshTraversalOriginBits
+import Computability.VPVNP.PairRefreshTraversalWitness
 
 /-! # Private words and global exponents of the two scheduled kernel readers -/
 

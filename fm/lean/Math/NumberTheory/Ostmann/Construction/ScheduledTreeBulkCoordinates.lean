@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledBulkMatchingCount
-import number_theory.ostmann.construction.ScheduledWordLeafProducts
-import number_theory.ostmann.tree.ArrangementReindex
+import NumberTheory.Ostmann.Construction.ScheduledBulkMatchingCount
+import NumberTheory.Ostmann.Construction.ScheduledWordLeafProducts
+import NumberTheory.Ostmann.Tree.ArrangementReindex
 
 namespace OAI
 

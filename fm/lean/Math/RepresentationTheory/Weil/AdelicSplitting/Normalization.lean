@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.TensorSpace
-import representation_theory.weil.adelic_splitting.Vacuum
-import representation_theory.weil.local.Generators
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
+import RepresentationTheory.Weil.AdelicSplitting.Vacuum
+import RepresentationTheory.Weil.Local.Generators
 
 /-! # Normalization -/
 

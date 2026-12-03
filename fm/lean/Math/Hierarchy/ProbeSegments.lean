@@ -1,5 +1,5 @@
-import geometry.hyperbolic_groups.ConeData
-import geometry.hyperbolic_groups.TangentRay
+import Geometry.HyperbolicGroups.ConeData
+import Geometry.HyperbolicGroups.TangentRay
 
 namespace OAI
 /-! # Finite oriented column axes from opposite test ports -/

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.ChainRule
-import analysis.pde.dirichlet.rough.parameter.InverseJets
+import Analysis.PDE.Elliptic.Boundary.ChainRule
+import Analysis.PDE.Dirichlet.Rough.Parameter.InverseJets
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

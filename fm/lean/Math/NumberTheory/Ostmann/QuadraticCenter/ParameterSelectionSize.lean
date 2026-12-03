@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.ParameterSelectionBasic
+import NumberTheory.Ostmann.QuadraticCenter.ParameterSelectionBasic
 
 namespace OAI
 

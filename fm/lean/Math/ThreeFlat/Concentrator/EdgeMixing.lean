@@ -1,5 +1,5 @@
-import computability.bin_packing.expanders.SpectralCut
-import three_flat.concentrator.Halving
+import Computability.BinPacking.Expanders.SpectralCut
+import ThreeFlat.Concentrator.Halving
 
 namespace OAI
 /-! # Induced port edges and the reserve matching -/

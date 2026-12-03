@@ -1,7 +1,7 @@
-import computability.vpvnp.CursorLanes
-import computability.vpvnp.CursorPaddingWidths
-import computability.vpvnp.CompressionState
-import computability.vpvnp.NetworkHalfIso
+import Computability.VPVNP.CursorLanes
+import Computability.VPVNP.CursorPaddingWidths
+import Computability.VPVNP.CompressionState
+import Computability.VPVNP.NetworkHalfIso
 
 /-!
 # The initial state of the compressor

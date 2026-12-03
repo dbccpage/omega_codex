@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetRangeFields
-import hierarchy.DescentDatedRolePriorFrames
+import Hierarchy.DescentDatedResetRangeFields
+import Hierarchy.DescentDatedRolePriorFrames
 
 namespace OAI
 /-! # Original scalar span counts at the reset venue checkpoint -/

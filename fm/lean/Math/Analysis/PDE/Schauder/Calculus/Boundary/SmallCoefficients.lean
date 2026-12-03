@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.boundary.Perturbation
-import analysis.pde.schauder.calculus.boundary.Absorption
-import analysis.pde.schauder.calculus.schauder.LowerHolder
+import Analysis.PDE.Schauder.Calculus.Boundary.Perturbation
+import Analysis.PDE.Schauder.Calculus.Boundary.Absorption
+import Analysis.PDE.Schauder.Calculus.Schauder.LowerHolder
 
 /-! From the flat Poisson estimate to a genuinely uniform small-coefficient estimate. -/
 

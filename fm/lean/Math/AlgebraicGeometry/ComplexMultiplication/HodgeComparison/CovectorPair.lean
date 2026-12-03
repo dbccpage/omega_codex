@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ExteriorMetricLowDegree
-import algebraic_geometry.complex_multiplication.hodge_comparison.CovectorMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ExteriorMetricLowDegree
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CovectorMetric
 
 /-! # Covector Pair -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AmplificationRegularityLoss
+import NumberTheory.JointDickman.Amplification.AmplificationRegularityLoss
 
 namespace OAI
 

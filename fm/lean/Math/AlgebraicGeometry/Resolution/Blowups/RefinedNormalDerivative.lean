@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.NeighborhoodCoefficientOrder
-import algebraic_geometry.resolution.blowups.relative.LogarithmicBoundary
-import algebraic_geometry.resolution.blowups.coordinate.HypersurfaceDimension
+import AlgebraicGeometry.Resolution.Blowups.NeighborhoodCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicBoundary
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.HypersurfaceDimension
 
 /-! # Refined Normal Derivative -/
 

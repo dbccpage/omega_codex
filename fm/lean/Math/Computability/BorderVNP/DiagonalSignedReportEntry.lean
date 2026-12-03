@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalOwnedControlReportSetup
-import computability.border_vnp.FiniteEvaluatorOwnedReportSeed
-import computability.border_vnp.DiagonalTallySignedHeaderSeed
-import computability.border_vnp.DiagonalTallyGadgetReadback
+import Computability.BorderVNP.DiagonalOwnedControlReportSetup
+import Computability.BorderVNP.FiniteEvaluatorOwnedReportSeed
+import Computability.BorderVNP.DiagonalTallySignedHeaderSeed
+import Computability.BorderVNP.DiagonalTallyGadgetReadback
 
 /-! # Seeding the genuine signed cell-report directory on the native control return -/
 

@@ -1,6 +1,6 @@
-import analysis.laughlin.operators.OrthonormalRows
-import analysis.laughlin.four_body.PairTarget
-import analysis.laughlin.four_body.CopyOrthogonality
+import Analysis.Laughlin.Operators.OrthonormalRows
+import Analysis.Laughlin.FourBody.PairTarget
+import Analysis.Laughlin.FourBody.CopyOrthogonality
 
 namespace OAI
 

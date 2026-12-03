@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.product_measure.BitMeasure
-import probability.critical_percolation.criticality.OpenRay
-import probability.critical_percolation.criticality.DirectionalTail
-import probability.critical_percolation.criticality.PositiveCritical
-import probability.critical_percolation.gluing.StripMoves
-import probability.critical_percolation.graph_geometry.StripUniform
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
+import Probability.CriticalPercolation.Criticality.OpenRay
+import Probability.CriticalPercolation.Criticality.DirectionalTail
+import Probability.CriticalPercolation.Criticality.PositiveCritical
+import Probability.CriticalPercolation.Gluing.StripMoves
+import Probability.CriticalPercolation.GraphGeometry.StripUniform
 
 namespace OAI
 

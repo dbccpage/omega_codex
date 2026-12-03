@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativePresentPivotQuotientModel
+import Combinatorics.Progressions.Estimates.NativePresentPivotQuotientModel
 
 namespace OAI
 

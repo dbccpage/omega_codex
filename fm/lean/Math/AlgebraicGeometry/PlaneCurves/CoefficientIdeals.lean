@@ -2,7 +2,7 @@ import Mathlib.Algebra.Polynomial.Coeff
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.Algebra.Polynomial.Taylor
 import Mathlib.RingTheory.Ideal.Maps
-import algebraic_geometry.plane_curves.PolynomialJets
+import AlgebraicGeometry.PlaneCurves.PolynomialJets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.RuledCrosscapStrip
-import geometry.surface_immersion.geometry.TransverseSupport
+import Geometry.SurfaceImmersion.Whitney.RuledCrosscapStrip
+import Geometry.SurfaceImmersion.Geometry.TransverseSupport
 
 namespace OAI
 

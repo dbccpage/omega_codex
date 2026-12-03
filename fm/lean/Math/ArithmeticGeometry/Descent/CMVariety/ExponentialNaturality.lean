@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialM
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialM
 
 /-! # Exponential Naturality -/
 

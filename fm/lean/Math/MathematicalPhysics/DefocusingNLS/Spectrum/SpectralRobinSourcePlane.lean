@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinColumnDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinColumnDerivative
 
 namespace OAI
 

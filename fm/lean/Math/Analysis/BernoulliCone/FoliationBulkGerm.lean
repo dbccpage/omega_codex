@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.PrimitiveLocal
+import Analysis.BernoulliCone.PrimitiveLocal
 
 namespace OAI
 

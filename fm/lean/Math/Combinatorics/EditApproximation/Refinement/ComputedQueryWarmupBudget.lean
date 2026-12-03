@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryWarmupUniformCost
-import combinatorics.edit_approximation.refinement.ComputedQueryProgramWork
-import combinatorics.edit_approximation.refinement.ComputedQueryNumericZero
+import Combinatorics.EditApproximation.Queries.QueryWarmupUniformCost
+import Combinatorics.EditApproximation.Refinement.ComputedQueryProgramWork
+import Combinatorics.EditApproximation.Refinement.ComputedQueryNumericZero
 
 namespace OAI
 

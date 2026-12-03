@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapePrivateISABank
-import computability.vpvnp.RAMTapeAddressLogLoad
-import computability.vpvnp.RAMTapeAddressLogStore
+import Computability.VPVNP.RAMTapePrivateISABank
+import Computability.VPVNP.RAMTapeAddressLogLoad
+import Computability.VPVNP.RAMTapeAddressLogStore
 
 /-!
 # Private load and store kernels in the RAM instruction bank

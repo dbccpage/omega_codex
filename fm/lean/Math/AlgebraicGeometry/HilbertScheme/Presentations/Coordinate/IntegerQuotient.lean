@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.IntegerGradedQuotient
-import algebraic_geometry.hilbert_scheme.presentations.graded.Quotient
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegerGradedQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Quotient
 
 /-! # Integer Quotient -/
 

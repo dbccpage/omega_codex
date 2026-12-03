@@ -1,7 +1,7 @@
-import number_theory.ostmann.zero_density.DensityFourthMoment
-import number_theory.ostmann.zero_density.DensityWeightedMoment
-import number_theory.ostmann.zero_density.DensityMollifierMean
-import number_theory.ostmann.zero_density.DensityDetectorAnalytic
+import NumberTheory.Ostmann.ZeroDensity.DensityFourthMoment
+import NumberTheory.Ostmann.ZeroDensity.DensityWeightedMoment
+import NumberTheory.Ostmann.ZeroDensity.DensityMollifierMean
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorAnalytic
 
 namespace OAI
 

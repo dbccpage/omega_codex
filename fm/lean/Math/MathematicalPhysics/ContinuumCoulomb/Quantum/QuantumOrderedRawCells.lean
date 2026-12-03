@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedCellTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedCellTable
 
 namespace OAI
 

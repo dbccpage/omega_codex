@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeDiskLowerBound
-import number_theory.cubic_moment.estimates.HeckeZeroFreeAlgebra
+import NumberTheory.CubicMoment.Estimates.HeckeDiskLowerBound
+import NumberTheory.CubicMoment.Estimates.HeckeZeroFreeAlgebra
 
 namespace OAI
 

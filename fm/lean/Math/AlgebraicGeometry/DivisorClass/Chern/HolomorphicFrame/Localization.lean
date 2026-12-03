@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.CoordinatesLp
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.CoordinatesLp
 
 /-! # Localization -/
 

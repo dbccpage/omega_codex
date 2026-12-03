@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_parameters.Weights
-import linear_algebra.matrix_multiplication.entropy.ComplexFiniteEntropy
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Weights
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexFiniteEntropy
 
 namespace OAI
 

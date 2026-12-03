@@ -1,5 +1,5 @@
-import probability.matroid_secretary.accounting.Contracts
-import probability.matroid_secretary.sampling.BernoulliConditionalFiber
+import Probability.MatroidSecretary.Accounting.Contracts
+import Probability.MatroidSecretary.Sampling.BernoulliConditionalFiber
 
 namespace OAI
 

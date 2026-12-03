@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.JetStateAmbient
-import measure_theory.falconer.shells.DistanceInverse
+import MeasureTheory.Falconer.Fourier.JetStateAmbient
+import MeasureTheory.Falconer.Shells.DistanceInverse
 
 namespace OAI
 

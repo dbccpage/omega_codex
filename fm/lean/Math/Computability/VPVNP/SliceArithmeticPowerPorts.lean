@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticMultiplyCall
-import computability.vpvnp.SliceArithmeticPower
+import Computability.VPVNP.SliceArithmeticMultiplyCall
+import Computability.VPVNP.SliceArithmeticPower
 
 /-! # Ports of the binary powering and inversion control -/
 

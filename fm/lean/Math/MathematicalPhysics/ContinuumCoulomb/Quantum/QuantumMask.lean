@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAncilla
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAncilla
 
 namespace OAI
 

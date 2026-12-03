@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-import number_theory.siegel_zeros.structure.CanonicalDivisorScalars
+import NumberTheory.SiegelZeros.Structure.CanonicalDivisorScalars
 
 namespace OAI
 

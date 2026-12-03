@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.Holomorphic
+import Analysis.Calculus.Quaternion.Holomorphic
 
 namespace OAI.Analysis.Calculus.Quaternion
 

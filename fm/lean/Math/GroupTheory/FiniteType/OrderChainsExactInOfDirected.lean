@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.OrderListChainsVertexSupport
-import group_theory.finite_type.TwistedBrinBasisFirstCut
+import GroupTheory.FiniteType.OrderListChainsVertexSupport
+import GroupTheory.FiniteType.TwistedBrinBasisFirstCut
 
 namespace OAI
 

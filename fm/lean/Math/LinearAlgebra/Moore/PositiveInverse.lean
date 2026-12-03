@@ -1,4 +1,4 @@
-import linear_algebra.moore.Form
+import LinearAlgebra.Moore.Form
 
 /-! A positive quaternionic matrix has a genuine two-sided quaternionic inverse. -/
 

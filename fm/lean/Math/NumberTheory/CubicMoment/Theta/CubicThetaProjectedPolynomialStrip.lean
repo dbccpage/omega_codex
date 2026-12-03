@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedLineBounds
-import number_theory.cubic_moment.theta.CubicThetaProjectedFiniteOrder
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedLineBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedFiniteOrder
 
 namespace OAI
 

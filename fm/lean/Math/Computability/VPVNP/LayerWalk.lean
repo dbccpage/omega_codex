@@ -1,5 +1,5 @@
-import computability.vpvnp.PortMatching
-import computability.vpvnp.WalkEnergy
+import Computability.VPVNP.PortMatching
+import Computability.VPVNP.WalkEnergy
 import Mathlib.Algebra.BigOperators.Field
 
 /-!

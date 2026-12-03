@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPriorHeaderProgram
-import hierarchy.DescentSignedPrefixReceipt
+import Hierarchy.DescentDatedPriorHeaderProgram
+import Hierarchy.DescentSignedPrefixReceipt
 
 namespace OAI
 /-! Physical windows, execution on arbitrary RAM, and the common poststate

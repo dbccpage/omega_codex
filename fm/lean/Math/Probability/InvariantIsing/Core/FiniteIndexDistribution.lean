@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.PositiveSpectralLabels
-import probability.invariant_ising.spectral.FiniteSpectralMeasure
+import Probability.InvariantIsing.Spectral.PositiveSpectralLabels
+import Probability.InvariantIsing.Spectral.FiniteSpectralMeasure
 
 namespace OAI
 

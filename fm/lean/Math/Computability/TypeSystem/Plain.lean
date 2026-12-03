@@ -1,5 +1,5 @@
-import computability.type_system.Spaces
-import computability.type_system.Potential
+import Computability.TypeSystem.Spaces
+import Computability.TypeSystem.Potential
 
 namespace OAI
 

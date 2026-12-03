@@ -1,4 +1,4 @@
-import geometry.rcd.metric.RescaledFiniteNets
+import Geometry.RCD.Metric.RescaledFiniteNets
 import Mathlib.Topology.MetricSpace.Completion
 
 namespace OAI

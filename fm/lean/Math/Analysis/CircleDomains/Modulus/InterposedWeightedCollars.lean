@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.WeightedIntermediateCollar
-import analysis.circle_domains.modulus.WeightedCollarTopology
+import Analysis.CircleDomains.Modulus.WeightedIntermediateCollar
+import Analysis.CircleDomains.Modulus.WeightedCollarTopology
 
 namespace OAI
 

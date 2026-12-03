@@ -1,6 +1,6 @@
-import analysis.factor_generation.Expectations
-import analysis.kadison_similarity.tracial.TracialExpectations
-import analysis.kadison_similarity.tracial.ConcreteHalfProjection
+import Analysis.FactorGeneration.Expectations
+import Analysis.KadisonSimilarity.Tracial.TracialExpectations
+import Analysis.KadisonSimilarity.Tracial.ConcreteHalfProjection
 
 namespace OAI
 

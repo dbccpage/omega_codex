@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.PathExpansion
+import Analysis.LipschitzHilbert.Trees.PathExpansion
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

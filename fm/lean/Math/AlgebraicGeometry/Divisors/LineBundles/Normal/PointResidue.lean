@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.geometric.ResidueRegular
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.ResidueRegular
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 import Mathlib.RingTheory.KrullDimension.Field
 

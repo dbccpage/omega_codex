@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakRowAction
-import analysis.kadison_kastler.ProjectionModuleMaps
+import Analysis.KadisonKastler.WeakRowAction
+import Analysis.KadisonKastler.ProjectionModuleMaps
 
 namespace OAI
 

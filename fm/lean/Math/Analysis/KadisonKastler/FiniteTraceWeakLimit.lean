@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ContractiveWeakLimit
-import analysis.kadison_kastler.ConcreteTraceTransfer
+import Analysis.KadisonKastler.ContractiveWeakLimit
+import Analysis.KadisonKastler.ConcreteTraceTransfer
 
 namespace OAI
 

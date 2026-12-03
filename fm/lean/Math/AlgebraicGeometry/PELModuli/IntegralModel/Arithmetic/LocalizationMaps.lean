@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ArithmeticCoefficientLocalization
-import algebraic_geometry.pel_moduli.integral_model.pel.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.ArithmeticCoefficientLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.BaseChange
 
 /-! # Localization Maps -/
 

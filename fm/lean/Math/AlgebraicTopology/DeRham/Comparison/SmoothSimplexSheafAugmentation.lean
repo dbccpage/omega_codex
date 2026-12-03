@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.SmoothSimplexAugmentation
-import analysis.differential_forms.manifold.DeRhamResolution
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexAugmentation
+import Analysis.DifferentialForms.Manifold.DeRhamResolution
 
 /-! # Smooth Simplex Sheaf Augmentation -/
 

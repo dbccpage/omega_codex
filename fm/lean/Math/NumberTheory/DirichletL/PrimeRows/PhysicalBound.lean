@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.WeightedTuple
-import number_theory.dirichlet_l.prime_rows.TupleBound
-import number_theory.dirichlet_l.prime_rows.ScalarGrowth
+import NumberTheory.DirichletL.PrimeRows.WeightedTuple
+import NumberTheory.DirichletL.PrimeRows.TupleBound
+import NumberTheory.DirichletL.PrimeRows.ScalarGrowth
 
 namespace OAI
 

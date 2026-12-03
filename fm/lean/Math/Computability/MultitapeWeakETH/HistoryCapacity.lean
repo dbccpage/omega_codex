@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.HistoryIncidence
-import computability.vpvnp.CompressorRefreshMapWorkspace
+import Computability.MultitapeWeakETH.HistoryIncidence
+import Computability.VPVNP.CompressorRefreshMapWorkspace
 
 /-! # The output states and private packets of retained descriptor passes -/
 

@@ -1,4 +1,4 @@
-import hierarchy.GraphContractions
+import Hierarchy.GraphContractions
 import Mathlib.Logic.Embedding.Basic
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 

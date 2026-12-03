@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveUnsmoothingScale
+import NumberTheory.TwoPoint.Fourier.ModFiveUnsmoothingScale
 
 namespace OAI
 

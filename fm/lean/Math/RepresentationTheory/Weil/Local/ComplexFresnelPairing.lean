@@ -1,5 +1,5 @@
-import representation_theory.weil.local.ComplexFresnelGaussian
-import representation_theory.weil.local.FresnelLimit
+import RepresentationTheory.Weil.Local.ComplexFresnelGaussian
+import RepresentationTheory.Weil.Local.FresnelLimit
 
 /-! # Complex Fresnel Pairing -/
 

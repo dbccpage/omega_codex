@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.Statement
+import Combinatorics.GraphThreshold.Statement
 import Mathlib.Algebra.Group.Action.Pointwise.Finset
 
 namespace OAI

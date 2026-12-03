@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.LinearAlgebra.Prod
-import number_theory.pi_exponent.local_algebra.KoszulBounded
+import NumberTheory.PiExponent.LocalAlgebra.KoszulBounded
 
 namespace OAI
 

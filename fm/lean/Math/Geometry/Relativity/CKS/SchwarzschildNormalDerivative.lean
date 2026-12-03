@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SchwarzschildAdvancedTime
+import Geometry.Relativity.CKS.SchwarzschildAdvancedTime
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicRelativeBatch
-import computability.border_vnp.ShortenCatalogStep
-import computability.border_vnp.CoverLorentzMoves
+import Computability.BorderVNP.ShortenPublicRelativeBatch
+import Computability.BorderVNP.ShortenCatalogStep
+import Computability.BorderVNP.CoverLorentzMoves
 
 /-!
 # Exact site descriptors of every physical shortening profile

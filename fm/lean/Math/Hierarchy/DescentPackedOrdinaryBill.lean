@@ -1,6 +1,6 @@
-import hierarchy.DescentMatcherRatePolynomials
-import hierarchy.DescentPackedMatchChooserInput
-import hierarchy.DescentPackedMatchInvoice
+import Hierarchy.DescentMatcherRatePolynomials
+import Hierarchy.DescentPackedMatchChooserInput
+import Hierarchy.DescentPackedMatchInvoice
 
 namespace OAI
 /-! # The bit cost of the complete ordinary census, chooser and packed matching pass -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedNormalizedTorusCutoff
-import combinatorics.progressions.lattices.AllocatedResidueAmbientFactor
+import Combinatorics.Progressions.Fourier.AllocatedNormalizedTorusCutoff
+import Combinatorics.Progressions.Lattices.AllocatedResidueAmbientFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ProjectionDirections
-import geometry.surface_immersion.geometry.LowerDimensionalRange
+import Geometry.SurfaceImmersion.Geometry.ProjectionDirections
+import Geometry.SurfaceImmersion.Geometry.LowerDimensionalRange
 
 namespace OAI
 

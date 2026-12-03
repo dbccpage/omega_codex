@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeUniformLogDerivative
-import number_theory.cubic_moment.estimates.EulerHeckeDisk
+import NumberTheory.CubicMoment.Estimates.HeckeUniformLogDerivative
+import NumberTheory.CubicMoment.Estimates.EulerHeckeDisk
 
 namespace OAI
 

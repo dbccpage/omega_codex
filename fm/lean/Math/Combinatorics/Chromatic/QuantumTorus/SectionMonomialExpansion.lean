@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TorusAdjointExpansion
+import Combinatorics.Chromatic.Walls.TorusAdjointExpansion
 
 namespace OAI
 

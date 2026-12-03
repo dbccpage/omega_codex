@@ -1,4 +1,4 @@
-import geometry.nikodym.riemannian.Coercivity
+import Geometry.Nikodym.Riemannian.Coercivity
 import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 noncomputable section

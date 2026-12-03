@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialProductCoordinates
-import group_theory.polycyclic_recognition.algebra.RepresentationParameterChart
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialProductCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationParameterChart
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedJointIntegralBoundsDefs
-import number_theory.ostmann.arithmetic.HistorySelectedJointIntegralBoundsMeasure
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedJointIntegralBoundsDefs
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedJointIntegralBoundsMeasure
 
 namespace OAI
 

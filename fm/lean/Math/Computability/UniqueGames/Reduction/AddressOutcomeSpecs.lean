@@ -1,7 +1,7 @@
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
-import computability.unique_games.reduction.FixedOutcomes
-import computability.unique_games.reduction.MachineAddressEdgeLemmas
-import computability.unique_games.reduction.OutputTranslationsLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.Reduction.FixedOutcomes
+import Computability.UniqueGames.Reduction.MachineAddressEdgeLemmas
+import Computability.UniqueGames.Reduction.OutputTranslationsLemmas
 
 namespace OAI
 

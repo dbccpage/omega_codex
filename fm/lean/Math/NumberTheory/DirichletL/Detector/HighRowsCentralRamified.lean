@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.HighRowsCentralBase
-import number_theory.dirichlet_l.detector.HighRowsCentralEntry
-import number_theory.dirichlet_l.detector.HighRowsSelectedRamified
+import NumberTheory.DirichletL.Detector.HighRowsCentralBase
+import NumberTheory.DirichletL.Detector.HighRowsCentralEntry
+import NumberTheory.DirichletL.Detector.HighRowsSelectedRamified
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.geometry.GeometricTubeSupport
-import probability.sle.gauge.RibbonSurvival
-import probability.sle.RadiusClocks
+import Probability.SLE.Geometry.GeometricTubeSupport
+import Probability.SLE.Gauge.RibbonSurvival
+import Probability.SLE.RadiusClocks
 
 namespace OAI
 

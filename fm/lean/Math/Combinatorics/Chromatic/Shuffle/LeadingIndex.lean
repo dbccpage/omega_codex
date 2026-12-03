@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Interaction
+import Combinatorics.Chromatic.Shuffle.Interaction
 
 namespace OAI
 

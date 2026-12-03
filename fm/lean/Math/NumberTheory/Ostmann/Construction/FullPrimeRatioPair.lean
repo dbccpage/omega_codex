@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FullPrimeOriginalPair
-import number_theory.ostmann.construction.OriginalProductRange
-import number_theory.ostmann.preliminaries.FiniteLayercake
+import NumberTheory.Ostmann.Construction.FullPrimeOriginalPair
+import NumberTheory.Ostmann.Construction.OriginalProductRange
+import NumberTheory.Ostmann.Preliminaries.FiniteLayercake
 
 namespace OAI
 

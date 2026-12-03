@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.packing.Frame
+import LinearAlgebra.MatrixExponent.Packing.Frame
 
 /-!
 # The graph interface to local concentration

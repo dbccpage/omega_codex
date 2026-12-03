@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.RegularTreeFilter
+import Computability.DegreeRigidity.SetModels.RegularTreeFilter
 
 namespace OAI
 

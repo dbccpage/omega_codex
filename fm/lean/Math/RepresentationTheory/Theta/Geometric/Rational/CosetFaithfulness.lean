@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.rational.ModuliMapRigidity
-import representation_theory.theta.geometric.projective.KernelIntegrality
-import representation_theory.theta.geometric.rational.PeriodInverse
+import RepresentationTheory.Theta.Geometric.Rational.ModuliMapRigidity
+import RepresentationTheory.Theta.Geometric.Projective.KernelIntegrality
+import RepresentationTheory.Theta.Geometric.Rational.PeriodInverse
 
 /-! # Coset Faithfulness -/
 

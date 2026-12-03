@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreSourceMeanBasic
-import number_theory.ostmann.arithmetic.HistoryBulkFibreSourceMeanValues
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreSourceMeanBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreSourceMeanValues
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawSamples
 
 namespace OAI
 

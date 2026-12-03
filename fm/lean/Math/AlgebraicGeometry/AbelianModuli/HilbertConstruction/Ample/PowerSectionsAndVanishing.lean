@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.BaseAmpleAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.BaseAmpleAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteMorphism
 
 /-! # Power Sections And Vanishing -/
 

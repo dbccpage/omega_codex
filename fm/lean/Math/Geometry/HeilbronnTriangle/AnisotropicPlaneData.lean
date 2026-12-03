@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.AnisotropicGeometry
-import geometry.heilbronn_triangle.IntegerPlaneEstimates
-import geometry.heilbronn_triangle.ExactPlaneCovolume
-import geometry.heilbronn_triangle.ShortKernelVectors
+import Geometry.HeilbronnTriangle.AnisotropicGeometry
+import Geometry.HeilbronnTriangle.IntegerPlaneEstimates
+import Geometry.HeilbronnTriangle.ExactPlaneCovolume
+import Geometry.HeilbronnTriangle.ShortKernelVectors
 
 namespace OAI
 

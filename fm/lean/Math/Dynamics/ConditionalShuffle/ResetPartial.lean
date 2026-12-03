@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ResetEnergy
+import Dynamics.ConditionalShuffle.ResetEnergy
 
 namespace OAI
 

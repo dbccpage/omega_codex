@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicOpenBallL2Compactness
-import geometry.rcd.metric.LocalizedMeasuredValueLimit
-import geometry.rcd.sobolev.InteriorSmoothTestBounds
+import Geometry.RCD.Harmonic.HarmonicOpenBallL2Compactness
+import Geometry.RCD.Metric.LocalizedMeasuredValueLimit
+import Geometry.RCD.Sobolev.InteriorSmoothTestBounds
 
 namespace OAI
 

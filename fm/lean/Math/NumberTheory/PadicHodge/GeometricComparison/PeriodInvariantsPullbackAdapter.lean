@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineOperators
-import number_theory.padic_hodge.period_invariants.CrystallinePullback
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineOperators
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallinePullback
 
 /-! # Period Invariants Pullback Adapter -/
 

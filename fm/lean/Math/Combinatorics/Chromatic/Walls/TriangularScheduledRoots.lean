@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteLatticePairing
+import Combinatorics.Chromatic.Walls.FiniteLatticePairing
 
 namespace OAI
 

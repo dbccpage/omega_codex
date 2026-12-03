@@ -1,10 +1,10 @@
-import measure_theory.falconer.estimates.RegularCoarsePreparation
-import measure_theory.falconer.incidence.FrozenCoarseConfiguration
-import measure_theory.falconer.incidence.FrozenCoarseObstruction
-import measure_theory.falconer.recursion.RegularPacketScaleBudget
-import measure_theory.falconer.estimates.CoarseFreezingBudget
-import measure_theory.falconer.estimates.SmallUnionLogs
-import measure_theory.falconer.incidence.UniformSmallCoverPencils
+import MeasureTheory.Falconer.Estimates.RegularCoarsePreparation
+import MeasureTheory.Falconer.Incidence.FrozenCoarseConfiguration
+import MeasureTheory.Falconer.Incidence.FrozenCoarseObstruction
+import MeasureTheory.Falconer.Recursion.RegularPacketScaleBudget
+import MeasureTheory.Falconer.Estimates.CoarseFreezingBudget
+import MeasureTheory.Falconer.Estimates.SmallUnionLogs
+import MeasureTheory.Falconer.Incidence.UniformSmallCoverPencils
 
 namespace OAI
 

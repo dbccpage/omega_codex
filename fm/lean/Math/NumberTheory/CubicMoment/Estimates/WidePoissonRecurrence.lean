@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.WideRadialOperator
-import number_theory.cubic_gram.NormRecurrence
+import NumberTheory.CubicMoment.Estimates.WideRadialOperator
+import NumberTheory.CubicGram.NormRecurrence
 
 namespace OAI
 

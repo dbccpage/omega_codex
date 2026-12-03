@@ -1,4 +1,4 @@
-import probability.diluted_spin.MarkerHistoryTransport
+import Probability.DilutedSpin.MarkerHistoryTransport
 
 namespace OAI
 

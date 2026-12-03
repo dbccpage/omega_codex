@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.EuclideanPairDirection
-import measure_theory.falconer_completion.graphs.ProfileChildCard
-import measure_theory.falconer_completion.sphere.SphereNoncomparableRapid
+import MeasureTheory.FalconerCompletion.Graphs.EuclideanPairDirection
+import MeasureTheory.FalconerCompletion.Graphs.ProfileChildCard
+import MeasureTheory.FalconerCompletion.Sphere.SphereNoncomparableRapid
 
 namespace OAI
 

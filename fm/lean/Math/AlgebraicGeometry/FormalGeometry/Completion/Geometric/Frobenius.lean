@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.Cohomology
-import algebraic_geometry.formal_geometry.completion.Frobenius
+import AlgebraicGeometry.FormalGeometry.Completion.Cohomology
+import AlgebraicGeometry.FormalGeometry.Completion.Frobenius
 
 /-! # Frobenius -/
 

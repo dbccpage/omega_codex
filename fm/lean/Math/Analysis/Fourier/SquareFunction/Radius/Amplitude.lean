@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.radius.Hilbert
+import Analysis.Fourier.SquareFunction.Radius.Hilbert
 
 /-! Bounded amplitudes and unitary modulations in the radius Hilbert space. -/
 

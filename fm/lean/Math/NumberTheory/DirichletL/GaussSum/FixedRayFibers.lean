@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.FixedThetaTwists
+import NumberTheory.DirichletL.Eisenstein.FixedThetaTwists
 
 namespace OAI
 

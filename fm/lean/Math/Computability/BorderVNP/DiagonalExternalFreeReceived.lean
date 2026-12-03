@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFreeGroups
-import computability.border_vnp.TransmissionReceivedFields
-import computability.border_vnp.DiagonalPins
+import Computability.BorderVNP.DiagonalExternalFreeGroups
+import Computability.BorderVNP.TransmissionReceivedFields
+import Computability.BorderVNP.DiagonalPins
 
 /-! # Used grouped inputs in the returning transmission memories
 

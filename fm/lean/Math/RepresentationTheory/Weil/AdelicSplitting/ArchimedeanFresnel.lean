@@ -1,9 +1,9 @@
-import representation_theory.weil.adelic_splitting.FresnelFieldTransport
-import representation_theory.weil.local.RealFieldEq
-import representation_theory.weil.local.ComplexFieldNormalization
-import representation_theory.weil.local.ComplexFieldGaussian
-import representation_theory.weil.local.RealWeyl
-import representation_theory.weil.local.ComplexWeyl
+import RepresentationTheory.Weil.AdelicSplitting.FresnelFieldTransport
+import RepresentationTheory.Weil.Local.RealFieldEq
+import RepresentationTheory.Weil.Local.ComplexFieldNormalization
+import RepresentationTheory.Weil.Local.ComplexFieldGaussian
+import RepresentationTheory.Weil.Local.RealWeyl
+import RepresentationTheory.Weil.Local.ComplexWeyl
 
 /-! # Archimedean Fresnel -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.FocusedSampleLaw
+import Probability.Perceptron.Variational.FocusedSampleLaw
 
 namespace OAI
 

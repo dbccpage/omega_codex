@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ParseCircuit
+import LinearAlgebra.SpectralBooks.ParseCircuit
 
 /-! # Coefficient queries for the signed universal polynomial
 

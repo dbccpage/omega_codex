@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SeparatedSymbolFourier
+import Analysis.LipschitzHilbert.Fourier.SeparatedSymbolFourier
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 
 namespace OAI

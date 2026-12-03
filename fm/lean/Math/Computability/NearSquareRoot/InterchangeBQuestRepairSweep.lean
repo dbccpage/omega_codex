@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeBQuestRepairComponents
-import computability.near_square_root.InterchangeBQuestSpectral
-import computability.near_square_root.InterchangeSpectralComponents
-import computability.near_square_root.InterchangeSpectralFibre
+import Computability.NearSquareRoot.InterchangeBQuestRepairComponents
+import Computability.NearSquareRoot.InterchangeBQuestSpectral
+import Computability.NearSquareRoot.InterchangeSpectralComponents
+import Computability.NearSquareRoot.InterchangeSpectralFibre
 
 /-!
 # Bounded spectral conversion of an extension-valued check row

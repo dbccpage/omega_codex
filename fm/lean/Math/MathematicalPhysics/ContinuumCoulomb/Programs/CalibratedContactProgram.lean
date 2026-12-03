@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.AutomaticCalibrationList
-import mathematical_physics.continuum_coulomb.programs.ContactSourceInputProgram
+import MathematicalPhysics.ContinuumCoulomb.Reduction.AutomaticCalibrationList
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactSourceInputProgram
 
 namespace OAI
 

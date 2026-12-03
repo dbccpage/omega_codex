@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticMultiplyInit
-import computability.vpvnp.SliceArithmeticCallOrder
-import computability.vpvnp.EvaluatorRadixSpace
+import Computability.VPVNP.SliceArithmeticMultiplyInit
+import Computability.VPVNP.SliceArithmeticCallOrder
+import Computability.VPVNP.EvaluatorRadixSpace
 
 /-!
 # A reusable multiplication call on packed extension-field elements

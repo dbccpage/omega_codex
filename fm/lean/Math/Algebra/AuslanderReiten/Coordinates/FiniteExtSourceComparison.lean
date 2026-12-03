@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.FiniteExtSourceCoordinates
+import Algebra.AuslanderReiten.Coordinates.FiniteExtSourceCoordinates
 
 namespace OAI
 

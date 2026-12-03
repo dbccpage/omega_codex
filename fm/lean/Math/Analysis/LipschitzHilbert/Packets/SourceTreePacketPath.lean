@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeExitBound
+import Analysis.LipschitzHilbert.Trees.SourceTreeExitBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.cotype.WalshAmplification
+import Analysis.Cotype.WalshAmplification
 
 namespace OAI
 

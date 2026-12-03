@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalPlacement
-import hierarchy.DescentObservedBitLoads
-import hierarchy.DescentResetPieces
+import Hierarchy.DescentPhysicalPlacement
+import Hierarchy.DescentObservedBitLoads
+import Hierarchy.DescentResetPieces
 
 namespace OAI
 /-! # All incidences and stored history in the one-bit subdivision of a marked branch -/

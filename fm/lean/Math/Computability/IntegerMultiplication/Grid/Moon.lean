@@ -1,5 +1,5 @@
-import computability.integer_multiplication.grid.Tax
-import computability.integer_multiplication.dusk.Trail
+import Computability.IntegerMultiplication.Grid.Tax
+import Computability.IntegerMultiplication.Dusk.Trail
 
 namespace OAI
 namespace Computability

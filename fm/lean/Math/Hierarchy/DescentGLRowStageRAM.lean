@@ -1,5 +1,5 @@
-import hierarchy.DescentGLInputRAM
-import hierarchy.DescentGLSpanRAM
+import Hierarchy.DescentGLInputRAM
+import Hierarchy.DescentGLSpanRAM
 
 namespace OAI
 /-! # A complete physical mixing row, from the original weight columns to the next span -/

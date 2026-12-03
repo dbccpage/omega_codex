@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticSquareSlabConvex
+import Probability.InvariantIsing.Magnetic.MagneticSquareSlabConvex
 import Mathlib.Analysis.Convex.Deriv
 
 namespace OAI

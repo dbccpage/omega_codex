@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.StarEnergyBudget
-import computability.vertex_cover.analysis.FiniteMeanConditionBest
+import Computability.VertexCover.Analysis.StarEnergyBudget
+import Computability.VertexCover.Analysis.FiniteMeanConditionBest
 
 namespace OAI
 

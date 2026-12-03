@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.GaussCharacters
-import number_theory.cubic_gram.PrimaryNormalization
+import NumberTheory.CubicGram.GaussCharacters
+import NumberTheory.CubicGram.PrimaryNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.lattice_passage.CalibrationMean
-import probability.lattice_passage.DirectionalConvergence
+import Probability.LatticePassage.CalibrationMean
+import Probability.LatticePassage.DirectionalConvergence
 
 namespace OAI
 

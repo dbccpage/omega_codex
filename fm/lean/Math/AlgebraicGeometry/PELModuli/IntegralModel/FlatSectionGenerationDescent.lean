@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.proper.FlatGlobalBaseChange
-import algebraic_geometry.pel_moduli.integral_model.proper.GlobalSections
-import algebraic_geometry.pel_moduli.integral_model.scalar.SectionGenerators
-import algebraic_geometry.pel_moduli.integral_model.section.SpanGeneration
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.FlatGlobalBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.GlobalSections
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.SectionGenerators
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.SpanGeneration
 
 /-! # Flat Section Generation Descent -/
 

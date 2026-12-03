@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.FixedDetReduction
-import geometry.heilbronn_triangle.SuccessiveEstimates
+import Geometry.HeilbronnTriangle.FixedDetReduction
+import Geometry.HeilbronnTriangle.SuccessiveEstimates
 
 namespace OAI
 

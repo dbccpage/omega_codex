@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.PELIsogenySpecialization
-import algebraic_geometry.isogenies.neighbor_counting.TargetReduction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedKernelBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.PELTargetComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.PELIsogenySpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.TargetReduction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedKernelBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.PELTargetComparison
 
 /-! # PEL Quotient -/
 

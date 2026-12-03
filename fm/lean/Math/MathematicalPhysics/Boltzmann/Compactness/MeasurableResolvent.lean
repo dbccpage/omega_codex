@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.MeasureTheory.Integral.Prod
 

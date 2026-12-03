@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.GeometricKernel
-import algebraic_geometry.group_schemes.Cartier
+import AlgebraicGeometry.GroupSchemes.GeometricKernel
+import AlgebraicGeometry.GroupSchemes.Cartier
 
 /-! # Connected Step -/
 

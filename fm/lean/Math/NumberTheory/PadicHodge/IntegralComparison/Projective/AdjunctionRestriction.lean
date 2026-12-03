@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionCharts
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
-import number_theory.padic_hodge.integral_comparison.etale.SectionCoordinatesRestriction
-import number_theory.padic_hodge.integral_comparison.LocalizedConormalBasisTransport
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionCharts
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.Etale.SectionCoordinatesRestriction
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedConormalBasisTransport
 
 /-! # Adjunction Restriction -/
 

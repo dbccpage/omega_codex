@@ -1,4 +1,4 @@
-import analysis.operator_algebra.FiniteHilbertCompression
+import Analysis.OperatorAlgebra.FiniteHilbertCompression
 
 namespace OAI
 

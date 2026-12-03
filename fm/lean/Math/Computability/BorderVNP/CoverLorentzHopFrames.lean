@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverLorentzSiteIncidence
-import computability.border_vnp.ShortenEpochFramedSegments
-import computability.border_vnp.CoverDeckBitArithmetic
+import Computability.BorderVNP.CoverLorentzSiteIncidence
+import Computability.BorderVNP.ShortenEpochFramedSegments
+import Computability.BorderVNP.CoverDeckBitArithmetic
 
 /-!
 # The actual frames and modular table lookups of a subdivided cable

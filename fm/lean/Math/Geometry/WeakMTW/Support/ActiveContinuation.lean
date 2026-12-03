@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.support.ActiveSmallScale
-import geometry.weak_mtw.geodesics.MinimizerCapture
+import Geometry.WeakMTW.Support.ActiveSmallScale
+import Geometry.WeakMTW.Geodesics.MinimizerCapture
 
 namespace OAI
 

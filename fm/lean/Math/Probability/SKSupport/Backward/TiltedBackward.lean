@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.parabolic.ForwardRegularity
-import probability.sk_support.parabolic.TiltedEvolution
+import Probability.SKSupport.Parabolic.ForwardRegularity
+import Probability.SKSupport.Parabolic.TiltedEvolution
 
 namespace OAI
 

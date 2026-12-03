@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.RelativeConcentration
-import number_theory.padic_hodge.integral_comparison.principal_reference.SupportedClass
-import number_theory.padic_hodge.integral_comparison.augmented_cech.AmbientSupported
+import NumberTheory.PadicHodge.IntegralComparison.Principal.RelativeConcentration
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.SupportedClass
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.AmbientSupported
 
 /-! # Relative Supported Class -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.WedgeAlgebra
-import number_theory.padic_hodge.integral_comparison.presheaf.CohomologyProduct
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.WedgeAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CohomologyProduct
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
 
 /-! # Cech Product -/
 

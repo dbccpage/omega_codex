@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicTensor
-import representation_theory.theta.geometric.AlgebraicHyperplaneBundle
-import algebraic_geometry.sheaf_cohomology.projective.ClosedGlobalGeneration
-import algebraic_geometry.sheaf_cohomology.projective.TensorSections
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicTensor
+import RepresentationTheory.Theta.Geometric.AlgebraicHyperplaneBundle
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedGlobalGeneration
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSections
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
 
 /-! # Common Generated Twist -/
 

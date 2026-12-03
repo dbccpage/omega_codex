@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.SurfaceGradientComp
+import Geometry.Perimeter.Regularity.SurfaceGradientComp
 
 namespace OAI
 

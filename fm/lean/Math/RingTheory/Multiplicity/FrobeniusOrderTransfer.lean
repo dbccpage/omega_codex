@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusTensorTransfer
+import RingTheory.Multiplicity.FrobeniusTensorTransfer
 
 namespace OAI
 

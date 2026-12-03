@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.Model
-import analysis.hard_sphere.geometry.RoundBox
+import Analysis.HardSphere.Model
+import Analysis.HardSphere.Geometry.RoundBox
 
 namespace OAI
 

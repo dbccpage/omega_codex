@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.ComplexChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.ParameterChoiceComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.ComplexChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.ParameterChoiceComparison
 
 /-! # Complex Choices -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.FiniteConditionalDensityTubeTransfer
+import Probability.Ballisticity.Geometry.FiniteConditionalDensityTubeTransfer
 
 namespace OAI
 

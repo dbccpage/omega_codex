@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.GradientProjection
+import Analysis.MumfordShah.GradientProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileContactStability
+import MeasureTheory.Falconer.Recursion.ProfileContactStability
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.FixedChartGeometry
-import geometry.surface_immersion.atlas.PhaseDenominatorNeighborhood
-import geometry.surface_immersion.correction.PolynomialNonlinearSolver
+import Geometry.SurfaceImmersion.Atlas.FixedChartGeometry
+import Geometry.SurfaceImmersion.Atlas.PhaseDenominatorNeighborhood
+import Geometry.SurfaceImmersion.Correction.PolynomialNonlinearSolver
 
 namespace OAI
 

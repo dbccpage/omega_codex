@@ -1,5 +1,5 @@
-import analysis.finite_factor.coupling.Limit
-import analysis.finite_factor.coupling.Infinite
+import Analysis.FiniteFactor.Coupling.Limit
+import Analysis.FiniteFactor.Coupling.Infinite
 
 namespace OAI
 

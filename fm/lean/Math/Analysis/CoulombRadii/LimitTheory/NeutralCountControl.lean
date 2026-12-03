@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.limit_theory.NeutralBaseline
+import Analysis.CoulombRadii.LimitTheory.NeutralBaseline
 
 namespace OAI
 

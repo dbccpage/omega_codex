@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentCopiedSupport
-import number_theory.ostmann.construction.FullWeightForcedNode
+import NumberTheory.Ostmann.Construction.ConstituentCopiedSupport
+import NumberTheory.Ostmann.Construction.FullWeightForcedNode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.Infinitesimal
-import algebraic_geometry.picard.theta_construction.InfinitesimalLift
+import AlgebraicGeometry.Picard.ThetaConstruction.Infinitesimal
+import AlgebraicGeometry.Picard.ThetaConstruction.InfinitesimalLift
 
 /-! # Infinitesimal Kernel -/
 

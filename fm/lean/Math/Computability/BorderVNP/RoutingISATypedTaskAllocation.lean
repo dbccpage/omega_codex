@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATypedTaskPackets
+import Computability.BorderVNP.RoutingISATypedTaskPackets
 
 /-! # Allocated scratch, burst and source intervals of the owned task scan
 

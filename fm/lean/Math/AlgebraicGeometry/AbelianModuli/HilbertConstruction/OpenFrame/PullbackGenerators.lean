@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.SectionGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.SectionGenerators
 
 /-! # Pullback Generators -/
 

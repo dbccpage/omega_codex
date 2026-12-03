@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.Midpoint
-import analysis.biholder_transport.cost_geometry.SectionDiameter
-import analysis.biholder_transport.coordinates.ManifoldLipschitz
-import analysis.biholder_transport.duality.RiemannianTransport
+import Analysis.BiholderTransport.Coordinates.Midpoint
+import Analysis.BiholderTransport.CostGeometry.SectionDiameter
+import Analysis.BiholderTransport.Coordinates.ManifoldLipschitz
+import Analysis.BiholderTransport.Duality.RiemannianTransport
 
 namespace OAI
 

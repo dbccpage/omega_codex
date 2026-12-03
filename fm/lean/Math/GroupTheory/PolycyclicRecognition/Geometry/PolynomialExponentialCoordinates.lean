@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.DynkinGlobalExponential
-import group_theory.polycyclic_recognition.geometry.NilpotentLieModel
-import group_theory.polycyclic_recognition.geometry.ExponentialSmoothHom
-import group_theory.polycyclic_recognition.geometry.SmoothHomLieDifferential
-import group_theory.polycyclic_recognition.geometry.NormedLiePolynomial
+import GroupTheory.PolycyclicRecognition.Geometry.DynkinGlobalExponential
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentLieModel
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialSmoothHom
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothHomLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.NormedLiePolynomial
 import Mathlib.Algebra.Group.TransferInstance
 
 namespace OAI

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCircuit
-import three_flat.diagonal.TraceCompose
+import ThreeFlat.Diagonal.TraceCircuit
+import ThreeFlat.Diagonal.TraceCompose
 
 namespace OAI
 /-! # A scalar-weighted family of local Boolean checks as trivalent cells -/

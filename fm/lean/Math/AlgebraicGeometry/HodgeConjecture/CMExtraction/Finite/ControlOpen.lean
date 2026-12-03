@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.LatticeControl
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.SymplecticTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.LatticeControl
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.SymplecticTopology
 
 /-! # Control Open -/
 

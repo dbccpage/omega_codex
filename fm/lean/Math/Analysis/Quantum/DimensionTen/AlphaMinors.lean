@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.BorderRelations
-import analysis.quantum.dimension_ten.MinorRelations
+import Analysis.Quantum.DimensionTen.BorderRelations
+import Analysis.Quantum.DimensionTen.MinorRelations
 
 namespace OAI
 

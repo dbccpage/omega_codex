@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Projection
-import combinatorics.progressions.geometry.TerminalChartSlowEvaluation
+import Combinatorics.Progressions.Geometry.TerminalChartSlowEvaluation
 
 namespace OAI
 

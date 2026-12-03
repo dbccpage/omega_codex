@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.LaneClamp
+import Computability.MultitapeWeakETH.LaneClamp
 
 /-! # A polynomial tape computation for the formula layer's local validator -/
 

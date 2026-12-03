@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticParabolicComparison
+import Probability.InvariantIsing.Magnetic.MagneticParabolicComparison
 
 namespace OAI
 

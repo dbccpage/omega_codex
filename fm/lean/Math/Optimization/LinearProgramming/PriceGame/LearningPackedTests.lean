@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningAddressMachine
-import optimization.linear_programming.price_game.ControlWire
+import Optimization.LinearProgramming.PriceGame.LearningAddressMachine
+import Optimization.LinearProgramming.PriceGame.ControlWire
 
 /-! # Reading the observations from packed trial data
 

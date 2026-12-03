@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PlanarPortRotation
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortRotation
 import Mathlib.GroupTheory.Perm.Fin
 
 /-! # The rotation obtained by reading port numbers cyclically -/

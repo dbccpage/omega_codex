@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.ResidueCycleSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.PointSectionNontrivial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.ResidueCycleSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.PointSectionNontrivial
 
 /-! # Minimal Source -/
 

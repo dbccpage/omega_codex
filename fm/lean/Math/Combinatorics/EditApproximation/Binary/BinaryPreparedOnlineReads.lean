@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryBandActionReads
-import combinatorics.edit_approximation.binary.BinaryUnskippedReads
-import combinatorics.edit_approximation.binary.BinaryPreparedOnline
+import Combinatorics.EditApproximation.Binary.BinaryBandActionReads
+import Combinatorics.EditApproximation.Binary.BinaryUnskippedReads
+import Combinatorics.EditApproximation.Binary.BinaryPreparedOnline
 
 namespace OAI
 

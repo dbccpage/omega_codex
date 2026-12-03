@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticNegMachine
-import algorithms.subexponential_sat.FourWordPrograms
-import algorithms.subexponential_sat.BankRoutines
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticNegMachine
+import Algorithms.SubexponentialSAT.FourWordPrograms
+import Algorithms.SubexponentialSAT.BankRoutines
 
 namespace OAI.Algorithms
 

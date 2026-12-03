@@ -1,6 +1,6 @@
-import geometry.nodal_sets.waves.LatticeGradientExpectation
-import geometry.nodal_sets.waves.LatticeSignMargin
-import geometry.nodal_sets.waves.SignSubballProbability
+import Geometry.NodalSets.Waves.LatticeGradientExpectation
+import Geometry.NodalSets.Waves.LatticeSignMargin
+import Geometry.NodalSets.Waves.SignSubballProbability
 
 namespace OAI
 

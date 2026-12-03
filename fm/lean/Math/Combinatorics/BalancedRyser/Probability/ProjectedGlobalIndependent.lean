@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AlignedGlobalProjectedIncidence
-import combinatorics.balanced_ryser.probability.ProjectionGuardRegression684a
+import Combinatorics.BalancedRyser.Incidence.AlignedGlobalProjectedIncidence
+import Combinatorics.BalancedRyser.Probability.ProjectionGuardRegression684a
 
 namespace OAI
 

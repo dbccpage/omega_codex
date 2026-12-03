@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstTwoPassEnergy
+import NumberTheory.DirichletL.Descent.FirstTwoPassEnergy
 
 namespace OAI
 

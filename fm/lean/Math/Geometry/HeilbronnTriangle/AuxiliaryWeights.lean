@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.UniformAction
-import geometry.heilbronn_triangle.AffineTripleOrbit
-import geometry.heilbronn_triangle.IndependentTupleCard
+import Geometry.HeilbronnTriangle.UniformAction
+import Geometry.HeilbronnTriangle.AffineTripleOrbit
+import Geometry.HeilbronnTriangle.IndependentTupleCard
 
 namespace OAI
 

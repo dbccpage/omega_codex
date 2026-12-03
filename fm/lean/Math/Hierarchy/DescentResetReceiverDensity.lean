@@ -1,6 +1,6 @@
-import hierarchy.DescentIncomingPitchBounds
-import hierarchy.DescentIncomingWalshWidth
-import hierarchy.DescentCalibratedResetChart
+import Hierarchy.DescentIncomingPitchBounds
+import Hierarchy.DescentIncomingWalshWidth
+import Hierarchy.DescentCalibratedResetChart
 
 namespace OAI
 /-! # Density of the common root, operand and primitive pitch returned by each genuine reset -/

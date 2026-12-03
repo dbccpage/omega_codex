@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.InnerFlux
-import geometry.cannon.circle_packing.Det
+import Geometry.Cannon.PlaneTopology.InnerFlux
+import Geometry.Cannon.CirclePacking.Det
 
 namespace OAI
 

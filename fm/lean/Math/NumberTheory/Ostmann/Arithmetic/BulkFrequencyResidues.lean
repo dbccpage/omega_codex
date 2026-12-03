@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFrequencyResidues
-import number_theory.ostmann.arithmetic.BulkSlotPolynomials
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyResidues
+import NumberTheory.Ostmann.Arithmetic.BulkSlotPolynomials
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ChartedEnvelope
-import geometry.nodal_sets.charts.MetricCoercivity
+import Geometry.NodalSets.Charts.ChartedEnvelope
+import Geometry.NodalSets.Charts.MetricCoercivity
 
 namespace OAI
 

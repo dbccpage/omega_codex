@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassMix
-import computability.integer_multiplication.dusk.Nerve
+import Computability.NearSquareRoot.KernelPassMix
+import Computability.IntegerMultiplication.Dusk.Nerve
 
 /-! # One selected dyadic multiplication on a marked complex record -/
 

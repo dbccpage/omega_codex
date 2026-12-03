@@ -1,6 +1,6 @@
-import analysis.laughlin.spin.Support
-import analysis.laughlin.three_body.RankTrace
-import analysis.laughlin.three_body.TraceLimit
+import Analysis.Laughlin.Spin.Support
+import Analysis.Laughlin.ThreeBody.RankTrace
+import Analysis.Laughlin.ThreeBody.TraceLimit
 
 namespace OAI
 

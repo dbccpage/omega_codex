@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.Tubes
+import Probability.GaussianInformation.Dyadic.Tubes
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

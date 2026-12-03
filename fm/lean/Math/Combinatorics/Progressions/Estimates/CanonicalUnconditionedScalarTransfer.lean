@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.ComparableScalarSelectedBudget
-import combinatorics.progressions.estimates.CanonicalEmptyLayerGeometry
-import combinatorics.progressions.geometry.ComparableScalarSliceParameterBox
-import combinatorics.progressions.linear.UnconditionedJointFrameDomination
-import combinatorics.progressions.nilpotent.NiltestScalarTransfer
+import Combinatorics.Progressions.Dynamics.ComparableScalarSelectedBudget
+import Combinatorics.Progressions.Estimates.CanonicalEmptyLayerGeometry
+import Combinatorics.Progressions.Geometry.ComparableScalarSliceParameterBox
+import Combinatorics.Progressions.Linear.UnconditionedJointFrameDomination
+import Combinatorics.Progressions.Nilpotent.NiltestScalarTransfer
 
 namespace OAI
 

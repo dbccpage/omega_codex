@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.HeckeExponents
-import algebraic_geometry.isogenies.neighbor_counting.joint.EvaluationDVR
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Assembly
+import AlgebraicGeometry.Isogenies.NeighborCounting.HeckeExponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.EvaluationDVR
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Assembly
 
 /-! # Hecke Evaluation -/
 

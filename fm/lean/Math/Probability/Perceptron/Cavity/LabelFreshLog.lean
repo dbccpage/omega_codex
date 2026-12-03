@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.LabelThermalLaw
-import probability.perceptron.cavity.LabelFreshKernel
+import Probability.Perceptron.Variational.LabelThermalLaw
+import Probability.Perceptron.Cavity.LabelFreshKernel
 
 namespace OAI
 

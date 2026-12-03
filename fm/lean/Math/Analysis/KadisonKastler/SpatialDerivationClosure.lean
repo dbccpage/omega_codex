@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CStarCommutatorClosure
-import analysis.kadison_kastler.DerivationStarReduction
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonKastler.CStarCommutatorClosure
+import Analysis.KadisonKastler.DerivationStarReduction
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.diluted_spin.CavityRateLimits
-import probability.diluted_spin.CompoundRate
-import probability.diluted_spin.MarkSiteCoupling
-import probability.diluted_spin.PoissonCountThinning
+import Probability.DilutedSpin.CavityRateLimits
+import Probability.DilutedSpin.CompoundRate
+import Probability.DilutedSpin.MarkSiteCoupling
+import Probability.DilutedSpin.PoissonCountThinning
 
 namespace OAI
 

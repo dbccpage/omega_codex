@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_price_eval.StretchPriceModel
-import linear_algebra.spectral_books.SubsetPriceOrdinary
+import LinearAlgebra.SpectralBooks.SitePriceEval.StretchPriceModel
+import LinearAlgebra.SpectralBooks.SubsetPriceOrdinary
 
 /-!
 # Prices in the presence of auxiliary sites

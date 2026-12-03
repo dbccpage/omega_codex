@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.KernelConflict
-import combinatorics.second_neighborhood.MatrixMapsCommute
+import Combinatorics.SecondNeighborhood.KernelConflict
+import Combinatorics.SecondNeighborhood.MatrixMapsCommute
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

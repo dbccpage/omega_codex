@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.InitialProfileClass
+import MeasureTheory.Falconer.Recursion.InitialProfileClass
 
 namespace OAI
 

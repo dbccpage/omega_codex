@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryLocalSourceKernel
-import combinatorics.edit_approximation.binary.BinaryLocalReadValues
+import Combinatorics.EditApproximation.Binary.BinaryLocalSourceKernel
+import Combinatorics.EditApproximation.Binary.BinaryLocalReadValues
 
 namespace OAI
 

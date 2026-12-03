@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.sDefinitions
-import geometry.cylinder_covering.beams.Algebra
+import Geometry.CylinderCovering.Beams.sDefinitions
+import Geometry.CylinderCovering.Beams.Algebra
 
 namespace OAI
 

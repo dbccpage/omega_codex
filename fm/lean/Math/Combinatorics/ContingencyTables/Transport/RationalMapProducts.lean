@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RationalProducts
-import combinatorics.contingency_tables.machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Transport.RationalProducts
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 namespace OAI

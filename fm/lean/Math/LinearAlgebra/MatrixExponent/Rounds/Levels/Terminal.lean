@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.rounds.levels.Passage
-import linear_algebra.matrix_exponent.rounds.contraction.Pass
-import linear_algebra.matrix_exponent.rounds.levels.Log
-import linear_algebra.matrix_exponent.assembly.prepare.Status
-import linear_algebra.matrix_exponent.rounds.stack.Mates
-import linear_algebra.matrix_exponent.rounds.Sweep
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Passage
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Log
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
+import LinearAlgebra.MatrixExponent.Rounds.Stack.Mates
+import LinearAlgebra.MatrixExponent.Rounds.Sweep
 
 /-!
 # Keeping the dependence on prior labels linear

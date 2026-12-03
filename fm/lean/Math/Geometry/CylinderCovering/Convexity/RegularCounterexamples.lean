@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.convexity.GlobalDefinitions
-import geometry.cylinder_covering.angular.SharpArea
-import geometry.cylinder_covering.convexity.TriangularSimilarity
-import geometry.cylinder_covering.convexity.RegularSimplexSimilarity
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Angular.SharpArea
+import Geometry.CylinderCovering.Convexity.TriangularSimilarity
+import Geometry.CylinderCovering.Convexity.RegularSimplexSimilarity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedPinGuard
+import Hierarchy.TaggedPinGuard
 
 namespace OAI
 /-! # A fixed trivalent signed site for the finite native mode menu -/

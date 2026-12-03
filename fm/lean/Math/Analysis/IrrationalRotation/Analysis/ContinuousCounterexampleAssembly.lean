@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.ParameterCircleOperator
-import analysis.irrational_rotation.operators.ContinuousProjectionTransport
-import analysis.irrational_rotation.spectral.RotationDeterminant
-import analysis.irrational_rotation.rotation.RotationAlgebra
-import analysis.irrational_rotation.rotation.CircleBackgroundBumps
+import Analysis.IrrationalRotation.Model.ParameterCircleOperator
+import Analysis.IrrationalRotation.Operators.ContinuousProjectionTransport
+import Analysis.IrrationalRotation.Spectral.RotationDeterminant
+import Analysis.IrrationalRotation.Rotation.RotationAlgebra
+import Analysis.IrrationalRotation.Rotation.CircleBackgroundBumps
 
 namespace OAI
 

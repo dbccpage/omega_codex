@@ -1,4 +1,4 @@
-import probability.matroid_prophet.reverse.SquareSum
+import Probability.MatroidProphet.Reverse.SquareSum
 
 namespace OAI
 

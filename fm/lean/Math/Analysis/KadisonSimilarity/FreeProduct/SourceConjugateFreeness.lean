@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.SourceConstantMoments
-import analysis.kadison_similarity.free_product.ConstantConjugateFreeness
+import Analysis.KadisonSimilarity.Tracial.SourceConstantMoments
+import Analysis.KadisonSimilarity.FreeProduct.ConstantConjugateFreeness
 
 namespace OAI
 

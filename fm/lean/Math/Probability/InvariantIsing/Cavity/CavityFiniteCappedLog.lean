@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityHaarSpinModel
-import probability.invariant_ising.cavity.CavityFinitePriorMoment
-import probability.invariant_ising.cavity.CavityMovingCappedLogAE
-import probability.invariant_ising.cavity.CavityStrictUniformPath
+import Probability.InvariantIsing.Cavity.CavityHaarSpinModel
+import Probability.InvariantIsing.Cavity.CavityFinitePriorMoment
+import Probability.InvariantIsing.Cavity.CavityMovingCappedLogAE
+import Probability.InvariantIsing.Cavity.CavityStrictUniformPath
 
 namespace OAI
 

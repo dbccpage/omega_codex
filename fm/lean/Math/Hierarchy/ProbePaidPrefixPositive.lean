@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarPaidSlices
-import hierarchy.ProtocolRAMCalendarPrefixWidths
-import hierarchy.ProtocolRAMCatalogueMount
+import Hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCalendarPrefixWidths
+import Hierarchy.ProtocolRAMCatalogueMount
 
 namespace OAI
 /-! # Positive prefix loads and the physical born row that carries them -/

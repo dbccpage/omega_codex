@@ -1,4 +1,4 @@
-import analysis.markov_type.SubdivisionLimit
+import Analysis.MarkovType.SubdivisionLimit
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

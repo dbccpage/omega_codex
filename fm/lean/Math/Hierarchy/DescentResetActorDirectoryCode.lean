@@ -1,8 +1,8 @@
-import hierarchy.DescentActorRootOffset
-import hierarchy.DescentActorDirectoryFlags
-import hierarchy.ProtocolRAMEndpointPrefix
-import hierarchy.DescentActorCompactRAM
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentActorRootOffset
+import Hierarchy.DescentActorDirectoryFlags
+import Hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.DescentActorCompactRAM
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # A fixed paid memory range for the new actor count and both directions of its directory -/

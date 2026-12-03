@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.moser.AnnularFinalPacking
-import geometry.ball_packing.surface_area.SurfaceInteriorBoxes
+import Geometry.BallPacking.Moser.AnnularFinalPacking
+import Geometry.BallPacking.SurfaceArea.SurfaceInteriorBoxes
 
 namespace OAI
 

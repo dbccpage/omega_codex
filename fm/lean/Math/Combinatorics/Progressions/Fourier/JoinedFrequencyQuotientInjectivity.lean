@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Lie.Prod
-import combinatorics.progressions.estimates.RefilteredPointwiseSplitting
-import combinatorics.progressions.linear.TopSubspaceAdaptedBasis
-import combinatorics.progressions.nilpotent.NiltestProbabilityProjection
+import Combinatorics.Progressions.Estimates.RefilteredPointwiseSplitting
+import Combinatorics.Progressions.Linear.TopSubspaceAdaptedBasis
+import Combinatorics.Progressions.Nilpotent.NiltestProbabilityProjection
 
 namespace OAI
 

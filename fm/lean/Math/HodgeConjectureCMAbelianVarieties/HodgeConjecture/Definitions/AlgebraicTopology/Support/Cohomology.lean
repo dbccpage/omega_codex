@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.sites.sheaf_cohomology.Pair
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.CategoryTheory.Sites.SheafCohomology.Pair
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Topology.Sets.Closeds
 

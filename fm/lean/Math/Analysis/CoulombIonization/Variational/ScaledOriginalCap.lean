@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.NetFieldVariationBarrier
-import analysis.coulomb_ionization.radial_bounds.CapInformationBarrier
-import analysis.coulomb_ionization.localization.ObservedExpandedAnnular
-import analysis.coulomb_ionization.radial_bounds.ExpandedAnnulusCapExcess
+import Analysis.CoulombIonization.ThomasFermi.NetFieldVariationBarrier
+import Analysis.CoulombIonization.RadialBounds.CapInformationBarrier
+import Analysis.CoulombIonization.Localization.ObservedExpandedAnnular
+import Analysis.CoulombIonization.RadialBounds.ExpandedAnnulusCapExcess
 
 namespace OAI
 

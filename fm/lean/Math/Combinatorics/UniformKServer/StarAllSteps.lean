@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarLocalCharges
+import Combinatorics.UniformKServer.StarLocalCharges
 
 namespace OAI
 

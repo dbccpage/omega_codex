@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.TraceDesignationSlices
-import number_theory.two_point.bounds.GoodTraceCost
+import NumberTheory.TwoPoint.Bounds.TraceDesignationSlices
+import NumberTheory.TwoPoint.Bounds.GoodTraceCost
 
 namespace OAI
 

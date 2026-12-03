@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Field.ZMod
-import computability.perfect_completeness.algebra.EvaluationMatrix
-import computability.perfect_completeness.sampling.RecordSeedSamplingLemmas
+import Computability.PerfectCompleteness.Algebra.EvaluationMatrix
+import Computability.PerfectCompleteness.Sampling.RecordSeedSamplingLemmas
 
 namespace OAI
 

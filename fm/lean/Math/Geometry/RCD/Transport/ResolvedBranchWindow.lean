@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ResolvedPairAgreement
-import geometry.rcd.sobolev.PositiveSublevelWindow
+import Geometry.RCD.Transport.ResolvedPairAgreement
+import Geometry.RCD.Sobolev.PositiveSublevelWindow
 
 namespace OAI
 

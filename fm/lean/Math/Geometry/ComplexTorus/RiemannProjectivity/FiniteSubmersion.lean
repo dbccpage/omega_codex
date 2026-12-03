@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.FiniteRank
-import geometry.complex_torus.riemann_projectivity.SubmersionCoordinatesExists
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteRank
+import Geometry.ComplexTorus.RiemannProjectivity.SubmersionCoordinatesExists
 
 /-! # Finite Submersion -/
 

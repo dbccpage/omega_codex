@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.ConditionalMultiplicity
+import Combinatorics.BalancedRyser.Probability.ConditionalMultiplicity
 
 namespace OAI
 

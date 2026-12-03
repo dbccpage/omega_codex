@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveFrameBounds
+import Geometry.SurfaceImmersion.Primitive.PrimitiveFrameBounds
 
 namespace OAI
 

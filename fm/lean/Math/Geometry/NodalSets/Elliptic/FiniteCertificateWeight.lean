@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CertificateSelection
+import Geometry.NodalSets.Elliptic.CertificateSelection
 
 namespace OAI
 

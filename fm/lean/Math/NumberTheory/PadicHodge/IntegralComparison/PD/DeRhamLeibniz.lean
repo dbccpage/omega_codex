@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamWedge
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.Leibniz
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamWedge
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.Leibniz
 
 /-! # De Rham Leibniz -/
 

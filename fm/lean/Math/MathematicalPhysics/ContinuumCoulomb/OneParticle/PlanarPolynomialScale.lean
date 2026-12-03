@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarCalibration
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarCalibration
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

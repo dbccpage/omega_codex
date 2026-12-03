@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.GeometricChartSandwich
+import AlgebraicGeometry.SurfaceCones.GeometricChartSandwich
 
 namespace OAI
 

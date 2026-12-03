@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.FreeGroupFiniteRadial
+import Analysis.Pureness.GroupAlgebra.FreeGroupFiniteRadial
 
 namespace OAI
 noncomputable section

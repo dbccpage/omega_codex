@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SymmetricSpace
-import combinatorics.chromatic.walls.Average
+import Combinatorics.Chromatic.Shuffle.SymmetricSpace
+import Combinatorics.Chromatic.Walls.Average
 
 namespace OAI
 

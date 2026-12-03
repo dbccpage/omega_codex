@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PullbackModuleSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackModuleSections
 import Mathlib.CategoryTheory.Adjunction.Unique
 
 /-! # Open Pullback Sections -/

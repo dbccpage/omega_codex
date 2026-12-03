@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryOpaqueTerminal
-import computability.border_vnp.CellPacketGeometryOpaqueDelivery
+import Computability.BorderVNP.CellPacketGeometryOpaqueTerminal
+import Computability.BorderVNP.CellPacketGeometryOpaqueDelivery
 
 /-! # Equality of the public opaque-address circuit and the native placement read -/
 

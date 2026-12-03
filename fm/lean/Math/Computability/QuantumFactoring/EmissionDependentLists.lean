@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.NetworkLoopEmission
-import computability.quantum_factoring.CircuitProgramEmission
-import computability.quantum_factoring.BitStackDependentChoice
-import computability.quantum_factoring.Emits
+import Computability.QuantumFactoring.NetworkLoopEmission
+import Computability.QuantumFactoring.CircuitProgramEmission
+import Computability.QuantumFactoring.BitStackDependentChoice
+import Computability.QuantumFactoring.Emits
 
 namespace OAI
 

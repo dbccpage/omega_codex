@@ -1,6 +1,6 @@
-import hierarchy.ProbeNativeGroups
-import hierarchy.ProbeActualGroups
-import hierarchy.ProbeMaskedRoute
+import Hierarchy.ProbeNativeGroups
+import Hierarchy.ProbeActualGroups
+import Hierarchy.ProbeMaskedRoute
 
 namespace OAI
 /-! # Positive purchase density in true, advised subdivision permutations -/

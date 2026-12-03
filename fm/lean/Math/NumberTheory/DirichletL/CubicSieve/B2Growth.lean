@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.Growth
+import NumberTheory.DirichletL.CubicSieve.Growth
 
 namespace OAI
 

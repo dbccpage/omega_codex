@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.HypersurfaceFiberDomain
-import arithmetic_geometry.descent.cm_variety.AbsoluteIrreducibilitySpread
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceFiberDomain
+import ArithmeticGeometry.Descent.CMVariety.AbsoluteIrreducibilitySpread
 
 /-! # Hypersurface Spread -/
 

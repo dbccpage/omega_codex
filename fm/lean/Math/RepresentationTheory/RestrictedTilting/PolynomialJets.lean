@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.JetTriviality
+import RepresentationTheory.RestrictedTilting.JetTriviality
 
 namespace OAI
 

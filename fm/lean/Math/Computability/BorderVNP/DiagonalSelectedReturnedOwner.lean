@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedPreCallSources
-import computability.border_vnp.DiagonalAdmittedReturnedOwner
+import Computability.BorderVNP.DiagonalSelectedPreCallSources
+import Computability.BorderVNP.DiagonalAdmittedReturnedOwner
 
 /-! # The returned writer on a selected signed physical history -/
 

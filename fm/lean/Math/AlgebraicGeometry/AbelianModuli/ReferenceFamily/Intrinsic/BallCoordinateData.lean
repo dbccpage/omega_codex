@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.RealPeriodChanges
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.BallReflectionLifts
-import algebraic_geometry.abelian_moduli.reference_family.complex.FiberBallPoint
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.RealPeriodChanges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.BallReflectionLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.FiberBallPoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
 
 /-! # Ball Coordinate Data -/
 

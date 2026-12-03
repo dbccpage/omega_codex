@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTTypicalEnergy
-import number_theory.two_point.short_intervals.MRTCofactorMoment
-import number_theory.two_point.short_intervals.MRTAmplification
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTCofactorMoment
+import NumberTheory.TwoPoint.ShortIntervals.MRTAmplification
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCalendarReceipt
-import hierarchy.TaggedWireEntryStateRead
-import hierarchy.TaggedWireTimelineLast
+import Hierarchy.TaggedWideCalendarReceipt
+import Hierarchy.TaggedWireEntryStateRead
+import Hierarchy.TaggedWireTimelineLast
 
 namespace OAI
 /-! # The initial matching aperture in the fixed physical calendar -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.AnnularNormalization
+import NumberTheory.DirichletL.Reflection.AnnularNormalization
 
 namespace OAI
 

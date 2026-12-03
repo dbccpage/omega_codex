@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportResidueEvaluation
-import algebraic_geometry.divisors.line_bundles.point.SupportNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportResidueEvaluation
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportNaturality
 
 /-! # Support Open Evaluation -/
 

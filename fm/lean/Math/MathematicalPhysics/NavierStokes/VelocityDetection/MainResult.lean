@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.EffectivePrescriptions
+import MathematicalPhysics.NavierStokes.VelocityDetection.EffectivePrescriptions
 
 namespace OAI
 

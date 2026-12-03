@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.FiniteInjury
+import Computability.DegreeRigidity.Effective.FiniteInjury
 
 namespace OAI
 

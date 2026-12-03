@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SectionsHomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.BoundaryNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.ResolutionShiftNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SectionsHomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.BoundaryNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ResolutionShiftNaturality
 
 /-! # Resolution Naturality -/
 

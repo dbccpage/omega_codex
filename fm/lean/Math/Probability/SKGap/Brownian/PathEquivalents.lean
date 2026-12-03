@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.brownian.PathBias
+import Probability.SKGap.Brownian.PathBias
 
 namespace OAI
 

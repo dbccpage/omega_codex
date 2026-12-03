@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.TensorPlaneCoordinates
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneCoordinates
 
 namespace OAI
 

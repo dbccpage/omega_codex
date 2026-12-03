@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IsolatedSupportAvoidance
-import algebraic_geometry.cycle_class.thom.section.StalkNonvanishing
+import AlgebraicGeometry.CycleClass.Thom.IsolatedSupportAvoidance
+import AlgebraicGeometry.CycleClass.Thom.Section.StalkNonvanishing
 
 /-! # Isolated Section Nonzero -/
 

@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.PathBounds
+import Analysis.DiamondDistortion.PathBounds
 
 namespace OAI
 

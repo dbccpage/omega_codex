@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ExponentialCommutator
-import analysis.kadison_kastler.Normalizer
-import analysis.kadison_kastler.UnitaryLogarithmBound
+import Analysis.KadisonKastler.ExponentialCommutator
+import Analysis.KadisonKastler.Normalizer
+import Analysis.KadisonKastler.UnitaryLogarithmBound
 
 namespace OAI
 

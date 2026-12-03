@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.LinearPhaseDerivativeIntegralBound
-import analysis.conductivity.variational.TransitionMajorant
+import Analysis.Conductivity.Fourier.LinearPhaseDerivativeIntegralBound
+import Analysis.Conductivity.Variational.TransitionMajorant
 
 namespace OAI
 

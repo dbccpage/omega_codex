@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMovingInverse
+import NumberTheory.TwoPoint.ShortIntervals.MRTMovingInverse
 
 namespace OAI
 

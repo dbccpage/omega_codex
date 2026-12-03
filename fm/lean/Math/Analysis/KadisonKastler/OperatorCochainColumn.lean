@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HaagerupContinuous
-import analysis.kadison_kastler.RectangularOperator
-import analysis.kadison_kastler.SquareCompleteBound
+import Analysis.KadisonKastler.HaagerupContinuous
+import Analysis.KadisonKastler.RectangularOperator
+import Analysis.KadisonKastler.SquareCompleteBound
 
 namespace OAI
 

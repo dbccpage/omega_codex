@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeGridLower
-import number_theory.totient_asymptotic.StrictPrefixContraction
+import NumberTheory.TotientAsymptotic.PrimeGridLower
+import NumberTheory.TotientAsymptotic.StrictPrefixContraction
 
 namespace OAI
 

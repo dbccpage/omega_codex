@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.ContractibleModel
-import algebraic_geometry.cycle_class.geometric.SingularChainSupport
-import algebraic_topology.cohomology.singular.ChainRepresentatives
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.ContractibleModel
+import AlgebraicGeometry.CycleClass.Geometric.SingularChainSupport
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
 
 /-! # Simplex Fillings -/
 

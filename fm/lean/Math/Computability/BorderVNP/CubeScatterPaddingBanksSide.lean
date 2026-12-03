@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingBanksFold
-import computability.border_vnp.CubeISAOwnedStrictSide
+import Computability.BorderVNP.CubeScatterPaddingBanksFold
+import Computability.BorderVNP.CubeISAOwnedStrictSide
 
 /-! # Actual strict-side return words below the vertex-directory append cursor -/
 

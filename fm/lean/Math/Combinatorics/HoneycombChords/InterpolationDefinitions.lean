@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.Bridges
+import Combinatorics.HoneycombChords.Bridges
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Algebra.Polynomial.Eval.Defs

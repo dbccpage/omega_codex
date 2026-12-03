@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.VariationPacketL1
-import analysis.lipschitz_hilbert.estimates.GeometricScaleWeights
+import Analysis.LipschitzHilbert.Packets.VariationPacketL1
+import Analysis.LipschitzHilbert.Estimates.GeometricScaleWeights
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

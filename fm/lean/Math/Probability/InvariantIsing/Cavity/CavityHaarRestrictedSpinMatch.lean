@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityStrictMarkedLimit
-import probability.invariant_ising.cavity.CavityRestrictedSpinLimit
+import Probability.InvariantIsing.Cavity.CavityStrictMarkedLimit
+import Probability.InvariantIsing.Cavity.CavityRestrictedSpinLimit
 
 namespace OAI
 

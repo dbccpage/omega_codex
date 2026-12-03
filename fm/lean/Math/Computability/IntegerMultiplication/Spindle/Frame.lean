@@ -1,4 +1,4 @@
-import computability.integer_multiplication.spindle.Silver
+import Computability.IntegerMultiplication.Spindle.Silver
 
 namespace OAI
 namespace Computability

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideFunded
-import hierarchy.TaggedWireWideLanguage
-import hierarchy.ProbeFixedWidePrivateHeader
-import hierarchy.ProbeFixedReadbackProducer
+import Hierarchy.ProbeFixedWideFunded
+import Hierarchy.TaggedWireWideLanguage
+import Hierarchy.ProbeFixedWidePrivateHeader
+import Hierarchy.ProbeFixedReadbackProducer
 
 namespace OAI
 /-! # Installing original selector words on the funded terminal tape -/

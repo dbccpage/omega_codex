@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimeInverseBins
+import NumberTheory.Jacobsthal.Primes.PrimeInverseBins
 
 namespace OAI
 

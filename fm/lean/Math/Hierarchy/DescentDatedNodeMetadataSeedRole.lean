@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedNodeMetadataSeed
-import hierarchy.DescentBundleSeed
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentBundleTerminal
+import Hierarchy.DescentDatedNodeMetadataSeed
+import Hierarchy.DescentBundleSeed
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentBundleTerminal
 
 namespace OAI
 /-! # The exact flattened arity in each initialized node metadata cell -/

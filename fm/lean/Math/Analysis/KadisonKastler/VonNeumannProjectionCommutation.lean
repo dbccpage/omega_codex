@@ -1,4 +1,4 @@
-import analysis.factor_generation.SpectralApproximation
+import Analysis.FactorGeneration.SpectralApproximation
 
 namespace OAI
 

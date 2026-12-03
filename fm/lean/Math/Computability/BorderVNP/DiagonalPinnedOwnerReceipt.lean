@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPinnedBroadcastRouting
-import computability.border_vnp.DiagonalBroadcastOwnerReceipt
-import computability.border_vnp.DiagonalBareOwnedHandoff
+import Computability.BorderVNP.DiagonalPinnedBroadcastRouting
+import Computability.BorderVNP.DiagonalBroadcastOwnerReceipt
+import Computability.BorderVNP.DiagonalBareOwnedHandoff
 
 /-! # Actual owned returns at the pinned original source -/
 

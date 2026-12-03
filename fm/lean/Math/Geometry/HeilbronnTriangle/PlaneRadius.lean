@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.SuccessiveMinima
-import geometry.heilbronn_triangle.LatticePacking
+import Geometry.HeilbronnTriangle.SuccessiveMinima
+import Geometry.HeilbronnTriangle.LatticePacking
 
 namespace OAI
 

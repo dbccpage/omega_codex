@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualPrimeScale
-import number_theory.two_point.bounds.PaddingBinMassTotal
+import NumberTheory.TwoPoint.Bounds.ActualPrimeScale
+import NumberTheory.TwoPoint.Bounds.PaddingBinMassTotal
 
 namespace OAI
 

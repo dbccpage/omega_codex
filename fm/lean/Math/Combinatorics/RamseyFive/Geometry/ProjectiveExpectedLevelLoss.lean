@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.bounds.DensityUpper
-import combinatorics.ramsey_five.entropy.MapFst
-import combinatorics.ramsey_five.entropy.LevelCellSubset
+import Combinatorics.RamseyFive.Bounds.DensityUpper
+import Combinatorics.RamseyFive.Entropy.MapFst
+import Combinatorics.RamseyFive.Entropy.LevelCellSubset
 
 namespace OAI
 

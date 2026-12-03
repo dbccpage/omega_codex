@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.CochainClassNaturality
-import number_theory.padic_hodge.integral_comparison.BilinearQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClassNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BilinearQuotient
 import Lean.Elab.Tactic.Omega
 
 /-! # Cohomology Cup -/

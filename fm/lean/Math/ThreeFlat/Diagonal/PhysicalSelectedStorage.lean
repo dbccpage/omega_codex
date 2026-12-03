@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalIndividualCharge
-import three_flat.ram.HistoryStageTariff
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
+import ThreeFlat.RAM.HistoryStageTariff
 
 namespace OAI
 /-! # Storage bounds for the assembled terminal rows -/

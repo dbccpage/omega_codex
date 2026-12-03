@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientPairCover
-import combinatorics.progressions.linear.AllocatedOriginalSourceProjection
+import Combinatorics.Progressions.Estimates.CoefficientPairCover
+import Combinatorics.Progressions.Linear.AllocatedOriginalSourceProjection
 
 namespace OAI
 

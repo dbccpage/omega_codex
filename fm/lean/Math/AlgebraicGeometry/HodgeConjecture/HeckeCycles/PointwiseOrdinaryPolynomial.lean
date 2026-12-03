@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Polynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Polynomial
 
 /-! # Pointwise Ordinary Polynomial -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WordCharacterStatistic
-import number_theory.ostmann.construction.HarmonicRepeatRemoval
+import NumberTheory.Ostmann.Construction.WordCharacterStatistic
+import NumberTheory.Ostmann.Construction.HarmonicRepeatRemoval
 
 namespace OAI
 

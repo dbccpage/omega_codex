@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.TapeController
-import combinatorics.uniform_k_server.RawTape
+import Combinatorics.UniformKServer.TapeController
+import Combinatorics.UniformKServer.RawTape
 
 namespace OAI
 

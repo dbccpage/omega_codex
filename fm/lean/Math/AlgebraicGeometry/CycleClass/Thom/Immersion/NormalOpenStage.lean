@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.NormalStageComparison
-import algebraic_geometry.cycle_class.thom.immersion.CompactOpenStage
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.NormalStageComparison
+import AlgebraicGeometry.CycleClass.Thom.Immersion.CompactOpenStage
 
 /-! # Normal Open Stage -/
 

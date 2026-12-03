@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MinimalResidualFamily
-import analysis.kadison_kastler.TypeIIIProjectionCoordinates
+import Analysis.KadisonKastler.MinimalResidualFamily
+import Analysis.KadisonKastler.TypeIIIProjectionCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.UniformNearbyAtlasSmallIncrement
-import geometry.immersion.closed_surface.PhaseDifferentials
+import Geometry.SurfaceImmersion.Atlas.UniformNearbyAtlasSmallIncrement
+import Geometry.Immersion.ClosedSurface.PhaseDifferentials
 
 namespace OAI
 

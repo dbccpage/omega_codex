@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.RealHeatRangeError
-import geometry.weak_hessian.sobolev.CheegerEnergyConst
+import Geometry.WeakHessian.HeatFlow.RealHeatRangeError
+import Geometry.WeakHessian.Sobolev.CheegerEnergyConst
 
 namespace OAI
 

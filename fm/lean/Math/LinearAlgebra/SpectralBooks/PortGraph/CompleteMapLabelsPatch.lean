@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsPatchCandidates
-import linear_algebra.spectral_books.planar_patch.CompleteMapLabelsPatchTransport
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsPatchBoundary
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchCandidates
+import LinearAlgebra.SpectralBooks.PlanarPatch.CompleteMapLabelsPatchTransport
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchBoundary
 
 /-! # The removal-round test on a single labeled port view
 

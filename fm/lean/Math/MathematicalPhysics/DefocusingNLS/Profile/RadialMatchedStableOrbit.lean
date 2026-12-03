@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedLinearStep
-import mathematical_physics.defocusing_nls.profile.RadialMatchedNonlinearStep
-import mathematical_physics.defocusing_nls.nonlinear.DiagonalCutoffStableOrbit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedLinearStep
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedNonlinearStep
+import MathematicalPhysics.DefocusingNLS.Nonlinear.DiagonalCutoffStableOrbit
 
 namespace OAI
 

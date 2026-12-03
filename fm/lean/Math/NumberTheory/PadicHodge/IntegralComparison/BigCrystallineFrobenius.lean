@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.global.FrobeniusGeometry
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Global.FrobeniusGeometry
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
 
 /-! # Big Crystalline Frobenius -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.LineCocycle
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.LineIdentity
-import algebraic_geometry.pel_moduli.integral_model.CocycleLinearizationDescent
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.OverPullHom
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.LineCocycle
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.LineIdentity
+import AlgebraicGeometry.PELModuli.IntegralModel.CocycleLinearizationDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.OverPullHom
 
 /-! # Line Linearization -/
 

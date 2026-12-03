@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.FourthWeightedKernel
+import Geometry.TamingCompatibility.DifferentialForms.FourthWeightedKernel
 
 namespace OAI
 

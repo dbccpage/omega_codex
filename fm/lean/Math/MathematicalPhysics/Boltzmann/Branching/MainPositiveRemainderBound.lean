@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.approximation.PositiveVolterraOffAxisAE
-import mathematical_physics.boltzmann.branching.NearbyMainCopies
-import mathematical_physics.boltzmann.compactness.KineticWindowL1
-import mathematical_physics.boltzmann.compactness.SelectedCoreSelection
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterraOffAxisAE
+import MathematicalPhysics.Boltzmann.Branching.NearbyMainCopies
+import MathematicalPhysics.Boltzmann.Compactness.KineticWindowL1
+import MathematicalPhysics.Boltzmann.Compactness.SelectedCoreSelection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceChartRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceChartRecognition
 
 /-! # Incidence Condition -/
 

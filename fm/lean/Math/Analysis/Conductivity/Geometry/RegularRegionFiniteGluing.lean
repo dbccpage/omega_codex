@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.RegularPatch
+import Analysis.Conductivity.Geometry.RegularPatch
 
 namespace OAI
 

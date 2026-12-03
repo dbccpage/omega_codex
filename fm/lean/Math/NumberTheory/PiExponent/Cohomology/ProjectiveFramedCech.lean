@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.ProjectiveCoordinateAcyclicity
+import NumberTheory.PiExponent.Cohomology.ProjectiveCoordinateAcyclicity
 
 namespace OAI
 

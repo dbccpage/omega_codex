@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.local_flow.SmoothFlowEndpoint
-import analysis.biholder_transport.calculus.SmoothExtensionNear
+import Analysis.BiholderTransport.LocalFlow.SmoothFlowEndpoint
+import Analysis.BiholderTransport.Calculus.SmoothExtensionNear
 
 namespace OAI
 

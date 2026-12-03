@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.specht.ColumnRestriction
-import representation_theory.universal_square.balance.BalancedColumns
-import representation_theory.universal_square.support.SignedInduction
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Specht.ColumnRestriction
+import RepresentationTheory.UniversalSquare.Balance.BalancedColumns
+import RepresentationTheory.UniversalSquare.Support.SignedInduction
 
 namespace OAI
 

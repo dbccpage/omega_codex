@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReferenceIntersectionFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReferenceIntersectionFunctor
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Reference Intersection Pullbacks -/

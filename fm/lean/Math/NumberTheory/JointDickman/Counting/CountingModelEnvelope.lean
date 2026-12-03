@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingSiteMoments
-import number_theory.joint_dickman.counting.BlockSiteErrorScale
+import NumberTheory.JointDickman.Counting.CountingSiteMoments
+import NumberTheory.JointDickman.Counting.BlockSiteErrorScale
 
 namespace OAI
 

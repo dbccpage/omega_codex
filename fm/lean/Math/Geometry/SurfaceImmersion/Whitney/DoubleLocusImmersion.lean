@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.DoubleLocusProjections
+import Geometry.SurfaceImmersion.Whitney.DoubleLocusProjections
 
 namespace OAI
 

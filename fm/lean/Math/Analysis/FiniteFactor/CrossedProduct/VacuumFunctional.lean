@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.finite_factor.crossed_product.GeneratedAlgebra
-import analysis.finite_factor.OperatorUltraweak
+import Analysis.FiniteFactor.CrossedProduct.GeneratedAlgebra
+import Analysis.FiniteFactor.OperatorUltraweak
 
 namespace OAI
 

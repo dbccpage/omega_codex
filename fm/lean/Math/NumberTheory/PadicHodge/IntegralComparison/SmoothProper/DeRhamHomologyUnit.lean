@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.HomologyPresheaf
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamUnit
-import number_theory.padic_hodge.integral_comparison.mapped.HomologyIsIso
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.HomologyPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamUnit
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.HomologyIsIso
 
 /-! # De Rham Homology Unit -/
 

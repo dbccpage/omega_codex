@@ -1,4 +1,4 @@
-import computability.fourier_circuit.PivotAlgebra
+import Computability.FourierCircuit.PivotAlgebra
 
 namespace OAI
 

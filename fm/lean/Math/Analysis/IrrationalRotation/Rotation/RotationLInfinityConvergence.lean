@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.RotationLInfinity
+import Analysis.IrrationalRotation.Rotation.RotationLInfinity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.ThreeSpectrum
+import Analysis.LaughlinGap.ThreeSpectrum
 
 namespace OAI
 

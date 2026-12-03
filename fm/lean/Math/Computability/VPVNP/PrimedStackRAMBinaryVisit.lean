@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMLeafVisit
+import Computability.VPVNP.PrimedStackRAMLeafVisit
 
 /-!
 # Internal visits of the primed counter

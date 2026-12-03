@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.Over
 import Mathlib.CategoryTheory.Sites.LeftExact

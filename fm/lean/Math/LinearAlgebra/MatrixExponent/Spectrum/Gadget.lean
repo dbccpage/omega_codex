@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.spectrum.Comparison
+import LinearAlgebra.MatrixExponent.Spectrum.Comparison
 
 section
 /-! # Uniform exponent savings on the spectrum -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.IncrementalPatching
+import Analysis.BoundedHochschild.IncrementalPatching
 
 namespace OAI
 

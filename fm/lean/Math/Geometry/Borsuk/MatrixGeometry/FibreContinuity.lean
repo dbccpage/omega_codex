@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.FibreHomotopy
+import Geometry.Borsuk.MatrixGeometry.FibreHomotopy
 
 namespace OAI
 

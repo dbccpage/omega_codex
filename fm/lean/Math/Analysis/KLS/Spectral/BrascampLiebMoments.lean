@@ -1,4 +1,4 @@
-import analysis.kls.measures.PotentialMeasure
+import Analysis.KLS.Measures.PotentialMeasure
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Analysis.Normed.Group.Bounded

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FreeWordCore
-import analysis.free_words.OperatorRows
+import Analysis.FreeWords.FreeWordCore
+import Analysis.FreeWords.OperatorRows
 
 namespace OAI
 

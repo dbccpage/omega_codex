@@ -1,5 +1,5 @@
-import computability.vpvnp.WireGeodesic
-import computability.vpvnp.ConfigurationCompletion
+import Computability.VPVNP.WireGeodesic
+import Computability.VPVNP.ConfigurationCompletion
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Topology.Compactness.Compact
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.MorphismCoordinate
-import algebraic_geometry.divisors.line_bundles.scheme.ModuleBasisIso
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.MorphismCoordinate
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ModuleBasisIso
 
 /-! # Surjective Iso -/
 

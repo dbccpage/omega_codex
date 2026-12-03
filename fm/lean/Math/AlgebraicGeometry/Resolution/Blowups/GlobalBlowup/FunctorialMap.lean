@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_blowup.Local
-import algebraic_geometry.resolution.blowups.global.ExceptionalPrincipality
-import algebraic_geometry.resolution.blowups.global_blowup.OpenMap
-import algebraic_geometry.resolution.blowups.ideal_sheaf.AffinePullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Local
+import AlgebraicGeometry.Resolution.Blowups.Global.ExceptionalPrincipality
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenMap
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.AffinePullback
 
 /-! # Functorial Map -/
 

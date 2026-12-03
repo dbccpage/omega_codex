@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorEvaluatorChain
-import computability.vpvnp.FixedLabelReadback
+import Computability.VPVNP.CompressorEvaluatorChain
+import Computability.VPVNP.FixedLabelReadback
 
 /-!
 # Proposition 9.1 for the joint compressor evaluator

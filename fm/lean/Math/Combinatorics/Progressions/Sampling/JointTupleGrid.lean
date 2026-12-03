@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.JointL1TupleQuadrature
-import combinatorics.progressions.probability.AveragedJointImageLaw
+import Combinatorics.Progressions.Estimates.JointL1TupleQuadrature
+import Combinatorics.Progressions.Probability.AveragedJointImageLaw
 
 namespace OAI
 

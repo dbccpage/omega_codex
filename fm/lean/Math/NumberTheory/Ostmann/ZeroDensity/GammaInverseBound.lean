@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
-import number_theory.ostmann.zero_density.GammaStripBound
+import NumberTheory.Ostmann.ZeroDensity.GammaStripBound
 
 namespace OAI
 

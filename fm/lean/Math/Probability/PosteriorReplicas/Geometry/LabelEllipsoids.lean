@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.GaussianLogMoment
-import probability.posterior_replicas.measures.ConstrainedDensityExpectation
+import Probability.PosteriorReplicas.Gaussian.GaussianLogMoment
+import Probability.PosteriorReplicas.Measures.ConstrainedDensityExpectation
 
 namespace OAI
 

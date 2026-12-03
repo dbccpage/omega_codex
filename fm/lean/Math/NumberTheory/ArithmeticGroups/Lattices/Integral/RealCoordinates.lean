@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.DiagonalActionSquareBound
+import NumberTheory.ArithmeticGroups.Lattices.DiagonalActionSquareBound
 import Mathlib.Topology.DiscreteSubset
 import Mathlib.Topology.Instances.Int
 

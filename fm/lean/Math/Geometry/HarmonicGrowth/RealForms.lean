@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.LieSaturation
+import Geometry.HarmonicGrowth.LieSaturation
 
 namespace OAI
 

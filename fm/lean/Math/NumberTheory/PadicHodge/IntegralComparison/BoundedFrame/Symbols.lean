@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Diagram
-import number_theory.padic_hodge.integral_comparison.relative_frame.Symbols
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Diagram
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.Symbols
 
 /-! # Symbols -/
 

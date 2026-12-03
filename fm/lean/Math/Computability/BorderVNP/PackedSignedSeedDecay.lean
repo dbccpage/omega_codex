@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistorySeedExecution
-import computability.border_vnp.PackedCompleteBoundary
-import computability.border_vnp.PackedEnrichedHistoryDecay
+import Computability.BorderVNP.PackedHistorySeedExecution
+import Computability.BorderVNP.PackedCompleteBoundary
+import Computability.BorderVNP.PackedEnrichedHistoryDecay
 
 /-! # Decay of the actual signed verifier grid at the selected batch length -/
 

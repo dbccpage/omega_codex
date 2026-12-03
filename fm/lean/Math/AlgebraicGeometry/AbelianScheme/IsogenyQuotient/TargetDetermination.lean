@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TargetRealization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FineTargetTateDetermination
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TargetRealization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FineTargetTateDetermination
 
 /-! # Target Determination -/
 

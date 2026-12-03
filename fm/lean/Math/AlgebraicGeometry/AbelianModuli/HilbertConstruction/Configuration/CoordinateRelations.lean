@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionConfigurationEvaluationKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.MonomialMatrix
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.EvaluationInvariance
-import algebraic_geometry.hilbert_scheme.presentations.DegreeCoordinateGrassmannian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionConfigurationEvaluationKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.MonomialMatrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.EvaluationInvariance
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeCoordinateGrassmannian
 
 /-! # Coordinate Relations -/
 

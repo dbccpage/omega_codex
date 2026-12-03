@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DivisorExtraction
+import NumberTheory.DirichletL.Moments.DivisorExtraction
 
 namespace OAI
 

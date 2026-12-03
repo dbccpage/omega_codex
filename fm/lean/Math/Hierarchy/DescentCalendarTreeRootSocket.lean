@@ -1,6 +1,6 @@
-import hierarchy.DescentFallbackRootSocket
-import hierarchy.DescentNumberedFallbackKeys
-import hierarchy.DescentFreshTreeRange
+import Hierarchy.DescentFallbackRootSocket
+import Hierarchy.DescentNumberedFallbackKeys
+import Hierarchy.DescentFreshTreeRange
 
 namespace OAI
 /-! # The original left tree argument through the installed key and socket -/

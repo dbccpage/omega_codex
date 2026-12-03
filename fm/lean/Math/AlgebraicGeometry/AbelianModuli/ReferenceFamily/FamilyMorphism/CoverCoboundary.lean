@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.MorphismRegularFormula
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.RegularPairRefinement
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.PulledPairRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.MorphismRegularFormula
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.RegularPairRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.PulledPairRefinement
 
 /-! # Cover Coboundary -/
 

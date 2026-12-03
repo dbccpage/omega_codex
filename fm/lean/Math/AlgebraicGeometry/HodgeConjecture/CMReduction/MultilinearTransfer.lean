@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.IteratedCup
-import algebraic_geometry.hodge_conjecture.cm_reduction.OppositePairs
-import algebraic_geometry.complex_multiplication.KnownAlgebraicity
+import AlgebraicGeometry.HodgeConjecture.CMReduction.IteratedCup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.OppositePairs
+import AlgebraicGeometry.ComplexMultiplication.KnownAlgebraicity
 import Mathlib.LinearAlgebra.PiTensorProduct.Generators
 
 /-! # Multilinear Transfer -/

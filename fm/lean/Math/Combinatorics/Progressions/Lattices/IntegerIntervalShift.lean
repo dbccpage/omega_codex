@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ShiftDifferenceCount
+import Combinatorics.Progressions.Estimates.ShiftDifferenceCount
 
 namespace OAI
 

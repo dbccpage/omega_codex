@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.AmplificationIteration
-import combinatorics.independent_sets.pcp.RoundGap
+import Combinatorics.IndependentSets.PCP.AmplificationIteration
+import Combinatorics.IndependentSets.PCP.RoundGap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TensorPolynomialBox
+import Combinatorics.Chromatic.Shuffle.TensorPolynomialBox
 
 namespace OAI
 

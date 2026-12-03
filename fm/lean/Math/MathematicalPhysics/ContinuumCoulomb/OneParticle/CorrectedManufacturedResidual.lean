@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedOrbitalResidual
-import mathematical_physics.continuum_coulomb.many_body.OrthonormalLocalizedModes
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedOrbitalResidual
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.OrthonormalLocalizedModes
 
 namespace OAI
 

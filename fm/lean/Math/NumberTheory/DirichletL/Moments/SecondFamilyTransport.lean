@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondHeightFamily
-import number_theory.dirichlet_l.moments.RestrictedEnergy
+import NumberTheory.DirichletL.Moments.SecondHeightFamily
+import NumberTheory.DirichletL.Moments.RestrictedEnergy
 
 namespace OAI
 

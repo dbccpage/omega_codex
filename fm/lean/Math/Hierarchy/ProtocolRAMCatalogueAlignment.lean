@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalogueRowFields
-import hierarchy.ProbeReportedGeometry
+import Hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProbeReportedGeometry
 
 namespace OAI
 /-! # Original catalogue names and endpoints of positive emitted rows -/

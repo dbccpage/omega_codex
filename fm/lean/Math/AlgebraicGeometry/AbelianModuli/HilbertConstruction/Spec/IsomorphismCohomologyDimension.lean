@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.CoefficientEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.CoefficientEuler
 
 /-! # Isomorphism Cohomology Dimension -/
 

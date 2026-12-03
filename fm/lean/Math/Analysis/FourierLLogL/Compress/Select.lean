@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Prefix
+import Analysis.FourierLLogL.Compress.Prefix
 /-! # Selecting conditional iid comparator -/
 open Set Function Filter
 open scoped BigOperators

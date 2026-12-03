@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstMiddleBound
-import number_theory.cubic_moment.theta.CubicThetaCentralLargeTupleGroupKernel
+import NumberTheory.CubicMoment.Estimates.ScaleFirstMiddleBound
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralLargeTupleGroupKernel
 
 namespace OAI
 

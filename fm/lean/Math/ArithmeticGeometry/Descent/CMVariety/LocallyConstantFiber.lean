@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.SmoothDensity
-import arithmetic_geometry.descent.cm_variety.AbelianFiber
+import ArithmeticGeometry.Descent.CMVariety.SmoothDensity
+import ArithmeticGeometry.Descent.CMVariety.AbelianFiber
 
 /-! # Locally Constant Fiber -/
 

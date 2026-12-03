@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelComputableMatrix
-import computability.near_square_root.KernelPass
+import Computability.NearSquareRoot.KernelComputableMatrix
+import Computability.NearSquareRoot.KernelPass
 
 /-! # Parallel row-bank composition on encoded dyadic matrices
 

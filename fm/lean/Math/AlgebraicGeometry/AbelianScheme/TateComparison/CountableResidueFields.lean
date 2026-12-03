@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CountableComplexEmbedding
+import AlgebraicGeometry.AbelianScheme.TateComparison.CountableComplexEmbedding
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.AlgebraicGeometry.ResidueField
 

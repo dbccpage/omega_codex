@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireOriginalSocketExpr
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.TaggedWireOriginalSocketExpr
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # Expressions selecting the dated physical width, ordinal, and opposite socket -/

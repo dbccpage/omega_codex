@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.Reduction
-import algebraic_geometry.pel_moduli.integral_model.Specialization
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduction
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
 
 /-! # Reduced Complex PEL -/
 

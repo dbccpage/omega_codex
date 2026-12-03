@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.SectionCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.EmbeddingRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.SectionCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.EmbeddingRecovery
 
 /-! # Canonical Completeness -/
 

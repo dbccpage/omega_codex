@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Ultraweak
+import Analysis.InterpolatedFactors.Ultraweak
 
 namespace OAI
 

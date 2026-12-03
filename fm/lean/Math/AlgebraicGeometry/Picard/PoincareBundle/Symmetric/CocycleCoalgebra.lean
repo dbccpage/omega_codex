@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.CocycleComultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleComultiplication
 
 /-! # Cocycle Coalgebra -/
 

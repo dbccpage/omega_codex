@@ -1,7 +1,7 @@
-import combinatorics.planar_l1.Bands
-import combinatorics.planar_l1.RadialTree
-import combinatorics.planar_l1.Gluing
-import combinatorics.planar_l1.Clipping
+import Combinatorics.PlanarL1.Bands
+import Combinatorics.PlanarL1.RadialTree
+import Combinatorics.PlanarL1.Gluing
+import Combinatorics.PlanarL1.Clipping
 
 namespace OAI
 

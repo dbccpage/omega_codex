@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.histories.ZeroHistorySums
-import linear_algebra.matrix_fields.parameters.TerminalPopulations
+import LinearAlgebra.MatrixFields.Histories.ZeroHistorySums
+import LinearAlgebra.MatrixFields.Parameters.TerminalPopulations
 
 namespace OAI
 

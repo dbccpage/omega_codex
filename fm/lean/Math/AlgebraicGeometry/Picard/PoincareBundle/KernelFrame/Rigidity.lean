@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.Global
-import algebraic_geometry.picard.poincare_bundle.affine.FamilyFrameUniqueness
-import algebraic_geometry.picard.poincare_bundle.PullSectionEquality
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.Global
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.FamilyFrameUniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.PullSectionEquality
 
 /-! # Rigidity -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PlaneCopying
-import linear_algebra.finite_fourier.PhasePrice
+import LinearAlgebra.FiniteFourier.PlaneCopying
+import LinearAlgebra.FiniteFourier.PhasePrice
 
 /-! # Moving matching phase labels by copying
 

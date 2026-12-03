@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.DistanceCutBounds
+import NumberTheory.DukePrimeDegree.Geometry.DistanceCutBounds
 
 namespace OAI
 

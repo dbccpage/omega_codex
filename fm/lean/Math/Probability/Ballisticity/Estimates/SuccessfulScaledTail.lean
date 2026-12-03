@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CappedMomentTransfer
+import Probability.Ballisticity.Estimates.CappedMomentTransfer
 
 namespace OAI
 

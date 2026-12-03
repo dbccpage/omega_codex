@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualPropagation
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
-import analysis.lipschitz_hilbert.trees.UnaryRunVariation
-import analysis.lipschitz_hilbert.packets.VariationPacketL1
-import analysis.lipschitz_hilbert.estimates.VariationDisjointExact
+import Analysis.LipschitzHilbert.Trees.SourceResidualPropagation
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Trees.UnaryRunVariation
+import Analysis.LipschitzHilbert.Packets.VariationPacketL1
+import Analysis.LipschitzHilbert.Estimates.VariationDisjointExact
 
 namespace OAI
 

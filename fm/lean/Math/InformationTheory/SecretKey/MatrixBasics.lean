@@ -1,4 +1,4 @@
-import information_theory.secret_key.Model
+import InformationTheory.SecretKey.Model
 
 namespace OAI
 

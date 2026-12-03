@@ -1,5 +1,5 @@
-import computability.vpvnp.JointScalarLeafPorts
-import computability.vpvnp.JointScalarRowPrefix
+import Computability.VPVNP.JointScalarLeafPorts
+import Computability.VPVNP.JointScalarRowPrefix
 
 /-!
 # Physical preparation and cleanup of a returning signed coefficient query

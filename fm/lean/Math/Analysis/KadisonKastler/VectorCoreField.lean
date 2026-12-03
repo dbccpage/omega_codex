@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RationalCoreExtension
-import analysis.kadison_kastler.HilbertCoefficientMeasurable
+import Analysis.KadisonKastler.RationalCoreExtension
+import Analysis.KadisonKastler.HilbertCoefficientMeasurable
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

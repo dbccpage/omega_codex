@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectorySigns
-import computability.border_vnp.PackedBottomGridSite
+import Computability.BorderVNP.CellDirectorySigns
+import Computability.BorderVNP.PackedBottomGridSite
 
 /-! # Positive sparse factors in the original physically routed grid -/
 

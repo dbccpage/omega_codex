@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWidePartyCircuit
-import hierarchy.TaggedWideSignedTerminalTariff
+import Hierarchy.ProbeFixedWidePartyCircuit
+import Hierarchy.TaggedWideSignedTerminalTariff
 
 namespace OAI
 /-! # One cubic-log price for the complete fixed menu of original party circuits -/

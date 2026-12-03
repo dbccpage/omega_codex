@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.fibers.FiberProjectionZero
+import Algebra.AuslanderReiten.Fibers.FiberProjectionZero
 
 namespace OAI
 

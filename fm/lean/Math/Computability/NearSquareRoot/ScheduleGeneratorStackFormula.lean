@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorAlphabetDigits
+import Computability.NearSquareRoot.ScheduleGeneratorAlphabetDigits
 import Mathlib.Computability.Partrec
 
 /-! # Effective numeric transitions of the two-phase stack compiler -/

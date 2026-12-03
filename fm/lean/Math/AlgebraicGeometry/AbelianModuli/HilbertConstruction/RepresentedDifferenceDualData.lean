@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.TranslationQuotientLine
-import algebraic_geometry.abelian_scheme.isogeny_quotient.HomogeneousPicardDescent
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.TranslationQuotientLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.HomogeneousPicardDescent
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 
 /-! # Represented Difference Dual Data -/
 

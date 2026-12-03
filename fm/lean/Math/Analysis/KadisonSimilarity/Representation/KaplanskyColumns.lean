@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.KaplanskyDischarge
-import analysis.kadison_similarity.derivation.ColumnCompression
+import Analysis.KadisonSimilarity.Representation.KaplanskyDischarge
+import Analysis.KadisonSimilarity.Derivation.ColumnCompression
 
 namespace OAI
 

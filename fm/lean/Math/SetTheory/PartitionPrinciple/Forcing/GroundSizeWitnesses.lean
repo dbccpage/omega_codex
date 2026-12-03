@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.DecodedFunctionGraphs
-import set_theory.partition_principle.definability.GroundPartialFunctionSpaces
+import SetTheory.PartitionPrinciple.Definability.DecodedFunctionGraphs
+import SetTheory.PartitionPrinciple.Definability.GroundPartialFunctionSpaces
 
 namespace OAI
 

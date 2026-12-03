@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorComparison
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorComparison
 
 namespace OAI
 

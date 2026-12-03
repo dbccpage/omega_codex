@@ -1,4 +1,4 @@
-import probability.sle.geometry.NormalizedRawRestart
+import Probability.SLE.Geometry.NormalizedRawRestart
 
 namespace OAI
 

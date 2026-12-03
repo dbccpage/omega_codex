@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.HolomorphicReflection
+import Analysis.DirectCrouzeix.HolomorphicReflection
 
 namespace OAI
 

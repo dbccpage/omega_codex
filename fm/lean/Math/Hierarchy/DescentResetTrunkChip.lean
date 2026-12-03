@@ -1,7 +1,7 @@
-import hierarchy.DescentResetTrunkPalette
-import hierarchy.DescentResetPeerCandidates
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentResetTrunkPalette
+import Hierarchy.DescentResetPeerCandidates
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Raw trunk-neighbor evidence in the relative old-self socket -/

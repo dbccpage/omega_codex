@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.SphereNorthSchwartz2
-import measure_theory.falconer_completion.sphere.SpherePlaneWave3
+import MeasureTheory.FalconerCompletion.Fourier.SphereNorthSchwartz2
+import MeasureTheory.FalconerCompletion.Sphere.SpherePlaneWave3
 
 namespace OAI
 

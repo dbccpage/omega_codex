@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.PureTotalHomEuler
-import topology.artin_groups.complexes.CornerPath
+import Topology.ArtinGroups.Complexes.PureTotalHomEuler
+import Topology.ArtinGroups.Complexes.CornerPath
 
 namespace OAI
 

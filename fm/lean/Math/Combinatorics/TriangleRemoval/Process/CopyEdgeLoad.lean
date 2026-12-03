@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.CodegreeVarianceRate
-import combinatorics.triangle_removal.probability.HistoryLawPastMean
+import Combinatorics.TriangleRemoval.Tracking.CodegreeVarianceRate
+import Combinatorics.TriangleRemoval.Probability.HistoryLawPastMean
 
 namespace OAI
 

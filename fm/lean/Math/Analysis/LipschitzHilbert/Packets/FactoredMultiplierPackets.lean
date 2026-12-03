@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PlanarSchwartzInversion
-import analysis.lipschitz_hilbert.packets.PacketLatticeAverage
+import Analysis.LipschitzHilbert.Fourier.PlanarSchwartzInversion
+import Analysis.LipschitzHilbert.Packets.PacketLatticeAverage
 import Mathlib.Analysis.Fourier.Convolution
 
 namespace OAI

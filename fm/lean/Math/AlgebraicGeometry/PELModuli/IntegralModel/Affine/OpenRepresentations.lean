@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PELActionBaseChange
-import algebraic_geometry.pel_moduli.integral_model.open.BaseFunctorRepresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PELActionBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseFunctorRepresentation
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Open Representations -/

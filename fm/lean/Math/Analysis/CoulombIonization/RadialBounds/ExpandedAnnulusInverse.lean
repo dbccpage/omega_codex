@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ActualBandInverseBarrier
-import analysis.coulomb_ionization.radial_bounds.ExpandedAnnulusGeometry
-import analysis.coulomb_ionization.radial_bounds.PointInverseEventsCell
+import Analysis.CoulombIonization.RadialBounds.ActualBandInverseBarrier
+import Analysis.CoulombIonization.RadialBounds.ExpandedAnnulusGeometry
+import Analysis.CoulombIonization.RadialBounds.PointInverseEventsCell
 
 namespace OAI
 

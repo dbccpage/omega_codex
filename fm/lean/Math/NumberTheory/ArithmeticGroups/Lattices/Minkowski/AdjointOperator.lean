@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.minkowski.LieBracket
-import number_theory.arithmetic_groups.lattices.archimedean.Lie
-import number_theory.arithmetic_groups.lattices.AnisotropicAdjointNilpotents
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieBracket
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.Lie
+import NumberTheory.ArithmeticGroups.Lattices.AnisotropicAdjointNilpotents
 
 /-! # Adjoint Operator -/
 

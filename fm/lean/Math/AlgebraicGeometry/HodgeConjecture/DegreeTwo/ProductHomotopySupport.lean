@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeAlexanderWhitney
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeAlexanderWhitney
 
 /-! # Product Homotopy Support -/
 

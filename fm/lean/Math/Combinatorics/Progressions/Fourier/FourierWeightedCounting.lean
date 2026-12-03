@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ConfigurationCenteredCounting
-import combinatorics.progressions.estimates.WeightedCenteredExpansion
+import Combinatorics.Progressions.Estimates.ConfigurationCenteredCounting
+import Combinatorics.Progressions.Estimates.WeightedCenteredExpansion
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.RoughKernel04
-import combinatorics.sum_product.alignment.RoughRational01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.RoughKernel04
+import Combinatorics.SumProduct.Alignment.RoughRational01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

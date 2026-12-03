@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sources.AngularGraph
-import analysis.conductivity.geometry.CylinderPointEnergy
+import Analysis.Conductivity.Sources.AngularGraph
+import Analysis.Conductivity.Geometry.CylinderPointEnergy
 
 namespace OAI
 

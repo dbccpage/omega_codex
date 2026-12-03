@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyProgram
-import optimization.linear_programming.compression.ProxyRangeSafety
-import optimization.linear_programming.compression.ProxyMantissaBits
+import Optimization.LinearProgramming.Compression.ProxyProgram
+import Optimization.LinearProgramming.Compression.ProxyRangeSafety
+import Optimization.LinearProgramming.Compression.ProxyMantissaBits
 
 /-! All-prefix rational register bounds for the fully linked logarithm proxy. -/
 

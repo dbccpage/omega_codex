@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalFixedReplay
-import hierarchy.DescentResetDigits
-import hierarchy.DescentInitialHost
-import hierarchy.Catalyst
-import three_flat.bit_network.CopyGraph
+import Hierarchy.DescentTerminalFixedReplay
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentInitialHost
+import Hierarchy.Catalyst
+import ThreeFlat.BitNetwork.CopyGraph
 
 namespace OAI
 /-! The literal initial ancestry is determined by the input approximation before any choice is read. -/

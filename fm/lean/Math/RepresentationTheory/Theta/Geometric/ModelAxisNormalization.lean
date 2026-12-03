@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.CechAxisTensorComparison
-import representation_theory.theta.geometric.CechAxisSectionValue
-import representation_theory.theta.geometric.MinimalNormalizedSections
-import algebraic_geometry.quotients.finite_descent.CechModelSections
+import RepresentationTheory.Theta.Geometric.CechAxisTensorComparison
+import RepresentationTheory.Theta.Geometric.CechAxisSectionValue
+import RepresentationTheory.Theta.Geometric.MinimalNormalizedSections
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelSections
 
 /-! # Model Axis Normalization -/
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CombinedQuadraticExpansion
-import geometry.surface_immersion.correction.PolynomialTaylorRemainder
-import geometry.surface_immersion.geometry.SecondVariationAlgebra
+import Geometry.SurfaceImmersion.Geometry.CombinedQuadraticExpansion
+import Geometry.SurfaceImmersion.Correction.PolynomialTaylorRemainder
+import Geometry.SurfaceImmersion.Geometry.SecondVariationAlgebra
 
 namespace OAI
 

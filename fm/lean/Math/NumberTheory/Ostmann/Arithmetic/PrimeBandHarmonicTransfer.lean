@@ -1,5 +1,5 @@
 import Mathlib.Order.Filter.AtTopBot.Basic
-import number_theory.ostmann.arithmetic.PrimeBandHarmonicTransferFinite
+import NumberTheory.Ostmann.Arithmetic.PrimeBandHarmonicTransferFinite
 
 namespace OAI
 

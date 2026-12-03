@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.IncidenceForest
+import NumberTheory.TwoPoint.Walks.IncidenceForest
 
 namespace OAI
 

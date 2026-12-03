@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.PowerSumLe
-import number_theory.ordinary_correlations.absolute_defect.TermMangoldtEq
-import number_theory.ordinary_correlations.absolute_defect.MangoldtAbscissa
-import number_theory.ordinary_correlations.absolute_defect.HorizontalProductBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PowerSumLe
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TermMangoldtEq
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MangoldtAbscissa
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.HorizontalProductBound
 
 namespace OAI
 

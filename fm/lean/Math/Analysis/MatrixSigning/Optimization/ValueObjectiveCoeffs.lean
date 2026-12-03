@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.ObjectiveCLM
-import analysis.matrix_signing.optimization.ValueOuterRadius
+import Analysis.MatrixSigning.Optimization.ObjectiveCLM
+import Analysis.MatrixSigning.Optimization.ValueOuterRadius
 
 namespace OAI
 

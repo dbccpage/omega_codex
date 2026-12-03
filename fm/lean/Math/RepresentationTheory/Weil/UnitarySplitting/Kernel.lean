@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.HeisenbergStability
-import representation_theory.weil.unitary_splitting.DensityMeasure
+import RepresentationTheory.Weil.UnitarySplitting.HeisenbergStability
+import RepresentationTheory.Weil.UnitarySplitting.DensityMeasure
 
 /-! # Kernel -/
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.BoundedRealifiedSquareOrbit
-import combinatorics.progressions.estimates.RealProjectedCoefficientLift
-import combinatorics.progressions.linear.RealRankHorizontalSymbol
-import combinatorics.progressions.nilpotent.RealifiedBCHProductEquiv
+import Combinatorics.Progressions.Estimates.BoundedRealifiedSquareOrbit
+import Combinatorics.Progressions.Estimates.RealProjectedCoefficientLift
+import Combinatorics.Progressions.Linear.RealRankHorizontalSymbol
+import Combinatorics.Progressions.Nilpotent.RealifiedBCHProductEquiv
 
 namespace OAI
 

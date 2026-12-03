@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlFeedbackMachine
+import Optimization.LinearProgramming.PriceGame.ControlFeedbackMachine
 
 /-! A typed request payload for the physically executable feedback controller. -/
 

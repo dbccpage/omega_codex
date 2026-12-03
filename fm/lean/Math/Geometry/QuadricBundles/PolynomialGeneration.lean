@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.SymmetricFlags
+import Geometry.QuadricBundles.SymmetricFlags
 
 namespace OAI
 

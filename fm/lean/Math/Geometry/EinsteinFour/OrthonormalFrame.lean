@@ -1,5 +1,5 @@
-import geometry.einstein_four.WeylGeometry
-import geometry.einstein_four.ScalarNormalizer
+import Geometry.EinsteinFour.WeylGeometry
+import Geometry.EinsteinFour.ScalarNormalizer
 
 namespace OAI
 

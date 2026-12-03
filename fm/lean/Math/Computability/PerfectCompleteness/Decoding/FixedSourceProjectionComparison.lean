@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.FixedProjectionErrorLemmas
-import computability.perfect_completeness.decoding.SourceChildProjectionComparison
+import Computability.PerfectCompleteness.Decoding.FixedProjectionErrorLemmas
+import Computability.PerfectCompleteness.Decoding.SourceChildProjectionComparison
 
 namespace OAI
 

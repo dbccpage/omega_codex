@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.MinimalBranchSupport
-import algebraic_geometry.divisors.line_bundles.LocalizedEquationExact
-import algebraic_geometry.divisors.line_bundles.SurfacePrimeFactors
+import AlgebraicGeometry.Divisors.LineBundles.MinimalBranchSupport
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedEquationExact
+import AlgebraicGeometry.Divisors.LineBundles.SurfacePrimeFactors
 
 /-! # Diagonal -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRefreshDeterminism
+import Computability.VPVNP.CompressorRecordRefreshDeterminism
 
 /-!
 # Correctness of all native degree-refresh branches

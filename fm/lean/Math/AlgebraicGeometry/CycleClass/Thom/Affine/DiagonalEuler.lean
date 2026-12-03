@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.affine.PairSupportKernel
-import algebraic_geometry.cycle_class.thom.affine.DiagonalEquations
-import algebraic_geometry.cycle_class.thom.local.QuotientEulerEquiv
-import algebraic_geometry.cycle_class.thom.StalkPrimeQuotient
-import algebraic_geometry.cycle_class.thom.tor_algebra.LocalDiagonalSequence
+import AlgebraicGeometry.CycleClass.Thom.Affine.PairSupportKernel
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalEquations
+import AlgebraicGeometry.CycleClass.Thom.Local.QuotientEulerEquiv
+import AlgebraicGeometry.CycleClass.Thom.StalkPrimeQuotient
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LocalDiagonalSequence
 
 /-! # Diagonal Euler -/
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorSingle
+import Algebra.AuslanderReiten.Tensor.ExternalTensorSingle
 import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 
 namespace OAI

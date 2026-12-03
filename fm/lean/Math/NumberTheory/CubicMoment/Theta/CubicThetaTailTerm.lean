@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaDerivativeTailBounds
-import number_theory.cubic_moment.theta.CubicThetaFirstPair
+import NumberTheory.CubicMoment.Theta.CubicThetaDerivativeTailBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaFirstPair
 
 namespace OAI
 

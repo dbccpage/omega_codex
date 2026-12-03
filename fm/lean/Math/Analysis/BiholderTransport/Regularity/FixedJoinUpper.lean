@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.PartialDerivatives
-import analysis.biholder_transport.coordinates.NormalCoordinates3
-import analysis.biholder_transport.coordinates.FixedJoinSmooth
+import Analysis.BiholderTransport.Calculus.PartialDerivatives
+import Analysis.BiholderTransport.Coordinates.NormalCoordinates3
+import Analysis.BiholderTransport.Coordinates.FixedJoinSmooth
 
 namespace OAI
 

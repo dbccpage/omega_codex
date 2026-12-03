@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.ComplementaryMass
+import Analysis.LipschitzHilbert.Trees.ComplementaryMass
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

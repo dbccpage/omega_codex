@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.SectionSupport
-import algebraic_geometry.cycle_class.thom.projection.TargetSupport
-import algebraic_geometry.cycle_class.thom.supported.Transport
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.SectionSupport
+import AlgebraicGeometry.CycleClass.Thom.Projection.TargetSupport
+import AlgebraicGeometry.CycleClass.Thom.Supported.Transport
 
 /-! # Base Image -/
 

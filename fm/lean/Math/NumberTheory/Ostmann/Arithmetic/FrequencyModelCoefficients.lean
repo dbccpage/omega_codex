@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.FrequencyModelPaths
+import NumberTheory.Ostmann.Arithmetic.FrequencyModelPaths
 
 namespace OAI
 

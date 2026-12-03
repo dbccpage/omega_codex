@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.GroupRankIso
-import algebraic_geometry.abelian_scheme.cartier_duality.Rank
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.GroupRankIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Rank
 
 /-! # Group Embedding Iso -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeNumberedCodec
-import combinatorics.matching_count.sampling.TreeIndexedPair
+import Combinatorics.MatchingCount.Tapes.TreeNumberedCodec
+import Combinatorics.MatchingCount.Sampling.TreeIndexedPair
 
 namespace OAI
 

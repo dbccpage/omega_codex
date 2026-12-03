@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PELComplementCompatibility
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingAction
+import RepresentationTheory.Theta.Geometric.PELComplementCompatibility
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingAction
 
 /-! # Marked PEL Complement -/
 

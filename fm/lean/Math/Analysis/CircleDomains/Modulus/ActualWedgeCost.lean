@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.UpperPairs
-import analysis.circle_domains.sobolev.FixedWidthIntegrability
+import Analysis.CircleDomains.Selection.UpperPairs
+import Analysis.CircleDomains.Sobolev.FixedWidthIntegrability
 
 namespace OAI
 

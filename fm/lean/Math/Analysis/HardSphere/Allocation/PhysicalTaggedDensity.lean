@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.comparison.ConditionalTagDensity
-import analysis.hard_sphere.allocation.PhysicalMixedObservation
-import analysis.hard_sphere.allocation.PhysicalAverageMoment
+import Analysis.HardSphere.Comparison.ConditionalTagDensity
+import Analysis.HardSphere.Allocation.PhysicalMixedObservation
+import Analysis.HardSphere.Allocation.PhysicalAverageMoment
 
 namespace OAI
 

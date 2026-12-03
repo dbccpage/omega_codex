@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedRecoveredPreparedFreeze
+import Combinatorics.Progressions.Estimates.AllocatedRecoveredPreparedFreeze
 
 namespace OAI
 

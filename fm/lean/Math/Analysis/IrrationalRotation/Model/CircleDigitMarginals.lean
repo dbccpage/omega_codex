@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.CircleCoupling
+import Analysis.IrrationalRotation.Model.CircleCoupling
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsPhaseRecipe
-import computability.vpvnp.CompressorRecordsCursorInit
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.CompressorRecordsCursorInit
 
 /-!
 # Native publication of a consecutive row of computed descriptor fields

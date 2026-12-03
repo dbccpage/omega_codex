@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.SmoothLocal
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SmoothLocal
 
 /-! # Smooth Criterion -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.ScaledInterpolation
+import Analysis.PDE.Elliptic.Boundary.ScaledInterpolation
 
 /-! The boundary interpolation remains uniform when the available interior
 ball is only a fixed fraction of the boundary depth. -/

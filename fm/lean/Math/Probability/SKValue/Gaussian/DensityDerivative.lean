@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.ForwardDensity
-import probability.sk_value.gaussian.DensityJump
+import Probability.SKValue.Equations.ForwardDensity
+import Probability.SKValue.Gaussian.DensityJump
 
 namespace OAI
 

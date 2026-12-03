@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CeilingZeroBand
+import Probability.BenjaminiSchramm.CeilingZeroBand
 
 namespace OAI
 

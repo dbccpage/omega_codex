@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.CountingSamplingScale
-import number_theory.joint_dickman.counting.CountingPrefixMean
-import number_theory.joint_dickman.counting.FiniteCountingComparison
-import number_theory.joint_dickman.amplification.FiniteGraphFluctuation
+import NumberTheory.JointDickman.Counting.CountingSamplingScale
+import NumberTheory.JointDickman.Counting.CountingPrefixMean
+import NumberTheory.JointDickman.Counting.FiniteCountingComparison
+import NumberTheory.JointDickman.Amplification.FiniteGraphFluctuation
 
 namespace OAI
 

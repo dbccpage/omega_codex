@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.DiskHalfPlane
+import Probability.SLE.DiskHalfPlane
 
 namespace OAI
 

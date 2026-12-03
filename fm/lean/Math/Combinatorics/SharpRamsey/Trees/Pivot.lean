@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.PivotLosses
+import Combinatorics.SharpRamsey.Trees.PivotLosses
 
 namespace OAI
 

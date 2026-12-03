@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianCurveMean
+import Probability.InvariantIsing.Cavity.CavityGaussianCurveMean
 
 namespace OAI
 

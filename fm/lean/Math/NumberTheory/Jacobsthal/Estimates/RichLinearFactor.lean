@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.ComplexComponentBound
+import NumberTheory.Jacobsthal.Harmonic.ComplexComponentBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SuffixSize
-import number_theory.totient_asymptotic.TupleMassBound
+import NumberTheory.TotientAsymptotic.SuffixSize
+import NumberTheory.TotientAsymptotic.TupleMassBound
 
 namespace OAI
 

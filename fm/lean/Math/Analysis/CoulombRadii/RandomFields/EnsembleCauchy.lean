@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.screening.OutCap
+import Analysis.CoulombRadii.Screening.OutCap
 
 namespace OAI
 

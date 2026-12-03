@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ExceptionalRows
-import number_theory.cubic_moment.estimates.GramLargeValues
+import NumberTheory.CubicMoment.Estimates.ExceptionalRows
+import NumberTheory.CubicMoment.Estimates.GramLargeValues
 
 namespace OAI
 

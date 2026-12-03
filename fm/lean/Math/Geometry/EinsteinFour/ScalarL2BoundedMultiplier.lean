@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarH1CompositionL2
+import Geometry.EinsteinFour.ScalarH1CompositionL2
 import Mathlib.MeasureTheory.Function.LpOrder
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.TypedReferenceGlobalEdge
-import number_theory.padic_hodge.geometric_comparison.FlasqueTransported
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.TypedReferenceGlobalEdge
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueTransported
 
 /-! # Typed Reference Edge Coordinates -/
 

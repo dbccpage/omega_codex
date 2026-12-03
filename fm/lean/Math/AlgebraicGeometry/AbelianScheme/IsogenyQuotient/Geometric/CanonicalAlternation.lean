@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.CanonicalAlternation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.PoincareSymmetry
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.CanonicalAlternation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.PoincareSymmetry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Canonical Alternation -/
 

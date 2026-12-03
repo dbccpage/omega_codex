@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.RefinementProductCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.RefinementProductCoordinates
 
 /-! # Refinement Product Reflect -/
 

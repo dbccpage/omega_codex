@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.WeakH1Laplacian
-import mathematical_physics.continuum_coulomb.one_particle.SplitPullback
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.WeakH1Laplacian
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitPullback
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.DifferentiableCurveLength
-import analysis.circle_domains.modulus.WeightedCurveLength
+import Analysis.CircleDomains.Sobolev.DifferentiableCurveLength
+import Analysis.CircleDomains.Modulus.WeightedCurveLength
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

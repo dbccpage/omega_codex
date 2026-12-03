@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingAction
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
 
 /-! # PEL Isogeny Marking Shift -/
 

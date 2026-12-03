@@ -1,7 +1,7 @@
-import analysis.triangular.energy.Theta
-import analysis.triangular.schwartz.FourierPair
-import analysis.triangular.envelope.Analytic
-import analysis.triangular.lattice.LatticeGeometry
+import Analysis.Triangular.Energy.Theta
+import Analysis.Triangular.Schwartz.FourierPair
+import Analysis.Triangular.Envelope.Analytic
+import Analysis.Triangular.Lattice.LatticeGeometry
 
 namespace OAI
 

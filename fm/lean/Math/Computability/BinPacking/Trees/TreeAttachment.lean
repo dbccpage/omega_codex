@@ -1,4 +1,4 @@
-import computability.bin_packing.trees.IntegerTreeGeometry
+import Computability.BinPacking.Trees.IntegerTreeGeometry
 
 namespace OAI
 

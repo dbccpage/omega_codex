@@ -2,8 +2,8 @@ import Mathlib.Data.Fin.Embedding
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.bin_packing.computation.MachineCloudPrefix
-import computability.bin_packing.reductions.MachineTransducer
+import Computability.BinPacking.Computation.MachineCloudPrefix
+import Computability.BinPacking.Reductions.MachineTransducer
 
 namespace OAI
 

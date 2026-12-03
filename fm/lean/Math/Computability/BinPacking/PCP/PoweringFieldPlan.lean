@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.PoweringMachineRow
-import computability.bin_packing.pcp.PoweringTableSemantics
+import Computability.BinPacking.Computation.PoweringMachineRow
+import Computability.BinPacking.PCP.PoweringTableSemantics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.renewal.Annuli
-import probability.renewal.Moments
+import Probability.Renewal.Annuli
+import Probability.Renewal.Moments
 
 namespace OAI
 

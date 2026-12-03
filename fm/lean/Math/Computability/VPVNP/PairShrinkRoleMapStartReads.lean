@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleMapStart
-import computability.vpvnp.PairSimulationFieldReadSafety
+import Computability.VPVNP.PairShrinkRoleMapStart
+import Computability.VPVNP.PairSimulationFieldReadSafety
 
 /-!
 # The five external addresses at entry to a shrinking map row

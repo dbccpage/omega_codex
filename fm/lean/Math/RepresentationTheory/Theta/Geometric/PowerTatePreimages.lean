@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ScalarLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.ScalarLattices
 
 /-! # Power Tate Preimages -/
 

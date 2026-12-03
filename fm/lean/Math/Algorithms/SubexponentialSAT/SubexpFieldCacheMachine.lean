@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldCacheLoop
-import algorithms.subexponential_sat.SubexpCRTCofactorMachine
-import algorithms.subexponential_sat.SubexpFlatAddCall
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldCacheLoop
+import Algorithms.SubexponentialSAT.SubexpCRTCofactorMachine
+import Algorithms.SubexponentialSAT.SubexpFlatAddCall
 
 namespace OAI.Algorithms
 

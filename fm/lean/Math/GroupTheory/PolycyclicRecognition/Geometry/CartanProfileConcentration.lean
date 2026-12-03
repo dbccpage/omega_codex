@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanProfileAffinity
-import group_theory.polycyclic_recognition.analysis.UniformProfileConcentration
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProfileAffinity
+import GroupTheory.PolycyclicRecognition.Analysis.UniformProfileConcentration
 
 namespace OAI
 

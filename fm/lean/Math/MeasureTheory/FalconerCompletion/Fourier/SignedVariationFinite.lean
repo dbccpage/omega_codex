@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.measures.SetToFunPostcompose
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Measures.SetToFunPostcompose
 
 namespace OAI
 

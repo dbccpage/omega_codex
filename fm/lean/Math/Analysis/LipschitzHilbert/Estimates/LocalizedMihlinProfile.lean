@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FourierKernelFirstMoment
+import Analysis.LipschitzHilbert.Fourier.FourierKernelFirstMoment
 
 namespace OAI
 

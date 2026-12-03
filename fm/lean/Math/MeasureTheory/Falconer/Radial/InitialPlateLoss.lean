@@ -1,8 +1,8 @@
-import measure_theory.falconer.radial.InitialPlateCover
-import measure_theory.falconer.radial.PlateScaleChoices
-import measure_theory.falconer.radial.PlatePowerBudget
-import measure_theory.falconer.radial.PlatePairLoss
-import measure_theory.falconer.radial.UniformAffineSlabs
+import MeasureTheory.Falconer.Radial.InitialPlateCover
+import MeasureTheory.Falconer.Radial.PlateScaleChoices
+import MeasureTheory.Falconer.Radial.PlatePowerBudget
+import MeasureTheory.Falconer.Radial.PlatePairLoss
+import MeasureTheory.Falconer.Radial.UniformAffineSlabs
 
 namespace OAI
 

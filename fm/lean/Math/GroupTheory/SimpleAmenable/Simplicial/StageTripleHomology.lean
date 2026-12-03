@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.DiagonalComparison
-import group_theory.simple_amenable.configurations.StageIteratedMaps2
-import group_theory.simple_amenable.homology.PowerEquivalence
+import GroupTheory.SimpleAmenable.Simplicial.DiagonalComparison
+import GroupTheory.SimpleAmenable.Configurations.StageIteratedMaps2
+import GroupTheory.SimpleAmenable.Homology.PowerEquivalence
 
 namespace OAI
 

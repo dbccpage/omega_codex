@@ -1,5 +1,5 @@
-import probability.matroid_prophet.BatchReveal
-import probability.matroid_prophet.certificates.Execution
+import Probability.MatroidProphet.BatchReveal
+import Probability.MatroidProphet.Certificates.Execution
 
 namespace OAI
 

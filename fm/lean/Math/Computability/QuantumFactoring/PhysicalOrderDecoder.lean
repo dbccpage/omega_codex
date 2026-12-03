@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RawTrialDecoder
-import computability.quantum_factoring.MinimumCandidateCircuit
+import Computability.QuantumFactoring.RawTrialDecoder
+import Computability.QuantumFactoring.MinimumCandidateCircuit
 
 namespace OAI
 

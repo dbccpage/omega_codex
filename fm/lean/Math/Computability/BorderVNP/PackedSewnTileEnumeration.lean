@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnTileFragments
+import Computability.BorderVNP.PackedSewnTileFragments
 
 /-! # Grouping the physical six-slot tile directory by attached port and copy -/
 

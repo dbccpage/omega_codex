@@ -1,6 +1,6 @@
-import three_flat.ram.ExpressionScan
-import three_flat.ram.ContractionMemory
-import three_flat.bit_network.OrderedGlue
+import ThreeFlat.RAM.ExpressionScan
+import ThreeFlat.RAM.ContractionMemory
+import ThreeFlat.BitNetwork.OrderedGlue
 
 namespace OAI
 /-! # Resolving one postorder child record stream in the native RAM

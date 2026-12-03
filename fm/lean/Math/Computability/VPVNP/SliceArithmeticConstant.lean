@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticEncoding
-import computability.vpvnp.RAMTapeWordOperands
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.SliceArithmeticEncoding
+import Computability.VPVNP.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # Returning the field constants zero and one on bit stacks

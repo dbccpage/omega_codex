@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ForcingRegularity
-import analysis.hodge_theory.decomposition.VectorHigherCutoffForcing
-import analysis.hodge_theory.decomposition.VectorTestDensity
+import Analysis.HodgeTheory.Decomposition.ForcingRegularity
+import Analysis.HodgeTheory.Decomposition.VectorHigherCutoffForcing
+import Analysis.HodgeTheory.Decomposition.VectorTestDensity
 
 /-! # Local Gain -/
 

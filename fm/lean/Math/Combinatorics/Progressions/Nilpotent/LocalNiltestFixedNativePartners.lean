@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PinnedSectionMeans
-import combinatorics.progressions.estimates.SampledSliceFixedModelPartners
+import Combinatorics.Progressions.Estimates.PinnedSectionMeans
+import Combinatorics.Progressions.Estimates.SampledSliceFixedModelPartners
 
 namespace OAI
 

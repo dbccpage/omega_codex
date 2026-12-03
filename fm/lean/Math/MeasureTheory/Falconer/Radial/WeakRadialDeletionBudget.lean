@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.FrostmanProfiles
-import measure_theory.falconer.radial.WeakRadialParameters
+import MeasureTheory.Falconer.Recursion.FrostmanProfiles
+import MeasureTheory.Falconer.Radial.WeakRadialParameters
 
 namespace OAI
 

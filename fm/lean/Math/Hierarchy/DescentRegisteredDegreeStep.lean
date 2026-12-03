@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredWindow
-import hierarchy.DescentOrdinarySlotDegree
-import hierarchy.DescentMaximumDegreeQuota
+import Hierarchy.DescentRegisteredWindow
+import Hierarchy.DescentOrdinarySlotDegree
+import Hierarchy.DescentMaximumDegreeQuota
 
 namespace OAI
 /-! The degree stored by the chosen physical date registers. -/

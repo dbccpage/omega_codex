@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSignedHome
-import hierarchy.DescentIncidentMeasuredOrder
-import hierarchy.DescentParentFilterFused
-import hierarchy.DescentResetWindowFields
-import hierarchy.DescentGraphPairing
+import Hierarchy.DescentDatedSignedHome
+import Hierarchy.DescentIncidentMeasuredOrder
+import Hierarchy.DescentParentFilterFused
+import Hierarchy.DescentResetWindowFields
+import Hierarchy.DescentGraphPairing
 
 namespace OAI
 /-! Transport the proven original marked cable incidence and its chronological material through the single physical naming. -/

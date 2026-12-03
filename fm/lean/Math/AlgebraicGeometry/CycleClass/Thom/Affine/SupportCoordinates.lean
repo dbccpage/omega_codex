@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.DiagonalStalk
-import algebraic_geometry.cycle_class.thom.open.StalkSupport
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalStalk
+import AlgebraicGeometry.CycleClass.Thom.Open.StalkSupport
 
 /-! # Support Coordinates -/
 

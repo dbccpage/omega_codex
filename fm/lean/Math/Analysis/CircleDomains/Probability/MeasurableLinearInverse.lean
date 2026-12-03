@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RegularMapPieces
+import Analysis.CircleDomains.Selection.RegularMapPieces
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.sunflower.CorrectionSpec
+import Combinatorics.Sunflower.CorrectionSpec
 
 /-! # One recursive step of the binary equality filter
 

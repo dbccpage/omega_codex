@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.CellLowerBound
+import Combinatorics.MatchingPSD.CellLowerBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortRowCrossPass
-import computability.vpvnp.RAMTapeSortRowBranch
+import Computability.VPVNP.RAMTapeSortRowCrossPass
+import Computability.VPVNP.RAMTapeSortRowBranch
 
 /-! # The cross-site branch of the physical sorting row -/
 

@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductCube
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductCubicalFaces
-import arithmetic_geometry.ordinary_locus.openness.ConstantSectionCoverPoint
-import arithmetic_geometry.ordinary_locus.openness.TrivialityFromBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductCube
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductCubicalFaces
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantSectionCoverPoint
+import ArithmeticGeometry.OrdinaryLocus.Openness.TrivialityFromBaseChange
 
 /-! # Pointed Constant Product Cube -/
 

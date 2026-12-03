@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCableSlots
-import hierarchy.DescentDenseHostTape
-import hierarchy.DescentOrderedReentry
+import Hierarchy.DescentResetCableSlots
+import Hierarchy.DescentDenseHostTape
+import Hierarchy.DescentOrderedReentry
 
 namespace OAI
 /-! # Emitting dense chronological IDs for the genuine ordered reset graph -/

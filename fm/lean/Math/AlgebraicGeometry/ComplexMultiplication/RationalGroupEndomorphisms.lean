@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.GroupEndomorphismRing
+import AlgebraicGeometry.ComplexMultiplication.GroupEndomorphismRing
 import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.Algebra.Algebra.Rat
 

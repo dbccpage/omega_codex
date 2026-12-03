@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalFrozenRoster
+import Hierarchy.DescentTerminalFrozenRoster
 import Mathlib.Data.Nat.Log
 
 namespace OAI

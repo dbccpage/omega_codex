@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupGeometry
-import number_theory.pi_exponent.ampleness.BlowupCurveMargin
-import number_theory.pi_exponent.geometry.CurveNormalizedDegreeTransfer
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupGeometry
+import NumberTheory.PiExponent.Ampleness.BlowupCurveMargin
+import NumberTheory.PiExponent.Geometry.CurveNormalizedDegreeTransfer
 
 namespace OAI
 

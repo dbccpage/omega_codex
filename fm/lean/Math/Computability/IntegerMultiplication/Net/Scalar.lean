@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Weight
+import Computability.IntegerMultiplication.Net.Weight
 
 namespace OAI
 namespace Computability

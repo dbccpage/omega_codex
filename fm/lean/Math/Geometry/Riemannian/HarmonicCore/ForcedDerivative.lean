@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.CutoffBounds
+import Geometry.Riemannian.HarmonicCore.CutoffBounds
 
 namespace OAI
 

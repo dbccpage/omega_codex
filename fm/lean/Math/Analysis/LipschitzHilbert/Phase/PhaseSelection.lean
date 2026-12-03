@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.FiniteFourierGain
+import Analysis.LipschitzHilbert.Phase.FiniteFourierGain
 import Mathlib.Analysis.Convex.SpecificFunctions.Pow
 import Mathlib.Analysis.Convex.Jensen
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm

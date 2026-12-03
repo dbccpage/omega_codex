@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.BadPrimeLogCells
+import NumberTheory.Ostmann.Construction.BadPrimeLogCells
 
 namespace OAI
 

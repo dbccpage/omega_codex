@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.RealCoefficientNormalization
+import NumberTheory.Jacobsthal.Analysis.RealCoefficientNormalization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.StartingPairFiltersTransport
-import measure_theory.falconer_completion.measures.NormalizedStartingPairCompletion
+import MeasureTheory.FalconerCompletion.Graphs.StartingPairFiltersTransport
+import MeasureTheory.FalconerCompletion.Measures.NormalizedStartingPairCompletion
 
 namespace OAI
 

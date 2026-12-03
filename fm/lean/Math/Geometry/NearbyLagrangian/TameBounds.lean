@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.MorseTransport
-import geometry.nearby_lagrangian.PhaseErrors
+import Geometry.NearbyLagrangian.MorseTransport
+import Geometry.NearbyLagrangian.PhaseErrors
 
 namespace OAI
 

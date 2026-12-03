@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CompensationEqualityPatternsSources
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementFiniteReindex
+import NumberTheory.Ostmann.Arithmetic.CompensationEqualityPatternsSources
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementFiniteReindex
 
 namespace OAI
 

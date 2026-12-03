@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.RegularizedPolarFactor
-import analysis.kadison_similarity.derivation.DicksonAdjoint
+import Analysis.KadisonSimilarity.Representation.RegularizedPolarFactor
+import Analysis.KadisonSimilarity.Derivation.DicksonAdjoint
 
 namespace OAI
 

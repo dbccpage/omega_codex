@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.AffineProjChartPolynomialEquiv
-import number_theory.jacobsthal.siegel.ConeProjectivePoint
+import NumberTheory.Jacobsthal.Siegel.AffineProjChartPolynomialEquiv
+import NumberTheory.Jacobsthal.Siegel.ConeProjectivePoint
 
 namespace OAI
 

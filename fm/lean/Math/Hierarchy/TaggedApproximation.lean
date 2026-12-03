@@ -1,5 +1,5 @@
-import hierarchy.Catalyst
-import hierarchy.TaggedData
+import Hierarchy.Catalyst
+import Hierarchy.TaggedData
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

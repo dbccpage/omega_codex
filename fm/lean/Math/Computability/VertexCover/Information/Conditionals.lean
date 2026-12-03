@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.information.ChainRule
+import Computability.VertexCover.Information.ChainRule
 
 namespace OAI
 

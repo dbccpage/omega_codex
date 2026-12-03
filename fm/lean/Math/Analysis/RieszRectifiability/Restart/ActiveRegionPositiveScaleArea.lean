@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.PlaneDiskHausdorffMeasure
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleCharts
-import analysis.riesz_rectifiability.foundations.VitaliLocalMassCharge
+import Analysis.RieszRectifiability.Flatness.PlaneDiskHausdorffMeasure
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleCharts
+import Analysis.RieszRectifiability.Foundations.VitaliLocalMassCharge
 
 namespace OAI
 

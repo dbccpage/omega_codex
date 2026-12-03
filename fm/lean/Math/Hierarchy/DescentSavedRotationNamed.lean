@@ -1,4 +1,4 @@
-import hierarchy.DescentRecordedSavedRotation
+import Hierarchy.DescentRecordedSavedRotation
 
 namespace OAI
 /-! # Named solver depth rows and zeroth Walsh coefficients after the rotation word is saved -/

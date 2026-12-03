@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.MarkedClosedHitSplit
-import analysis.circle_domains.probability.ClosedFusionScheme
+import Analysis.CircleDomains.Topology.MarkedClosedHitSplit
+import Analysis.CircleDomains.Probability.ClosedFusionScheme
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_section.Difference
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.Difference
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Short Exact -/

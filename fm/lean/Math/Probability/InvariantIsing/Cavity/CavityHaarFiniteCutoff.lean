@@ -1,8 +1,8 @@
-import probability.invariant_ising.cavity.CavityHaarRestrictedRegularized
-import probability.invariant_ising.cavity.CavityHaarRestrictedFloor
-import probability.invariant_ising.cavity.CavityFiniteRestrictedError
-import probability.invariant_ising.cavity.CavityCutoffFloorLimit
-import probability.invariant_ising.cavity.CavityHaarSpinNumerator
+import Probability.InvariantIsing.Cavity.CavityHaarRestrictedRegularized
+import Probability.InvariantIsing.Cavity.CavityHaarRestrictedFloor
+import Probability.InvariantIsing.Cavity.CavityFiniteRestrictedError
+import Probability.InvariantIsing.Cavity.CavityCutoffFloorLimit
+import Probability.InvariantIsing.Cavity.CavityHaarSpinNumerator
 
 namespace OAI
 

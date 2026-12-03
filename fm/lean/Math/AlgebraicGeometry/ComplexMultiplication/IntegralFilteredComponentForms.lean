@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.ManifoldFiltrationPullback
-import algebraic_geometry.comparison.betti.projective.ProjectiveFilteredComponents
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
+import AlgebraicGeometry.ComplexMultiplication.ManifoldFiltrationPullback
+import AlgebraicGeometry.Comparison.Betti.Projective.ProjectiveFilteredComponents
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
 
 /-! # Integral Filtered Component Forms -/
 

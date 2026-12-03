@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.SmoothedInputCloseness
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
-import geometry.surface_immersion.correction.ManifoldSmoothingLinearity
+import Geometry.SurfaceImmersion.Correction.SmoothedInputCloseness
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Correction.ManifoldSmoothingLinearity
 
 namespace OAI
 

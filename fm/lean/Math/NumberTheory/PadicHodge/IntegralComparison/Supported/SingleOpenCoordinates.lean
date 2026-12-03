@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.supported.SingleCoefficientCoordinates
-import number_theory.padic_hodge.integral_comparison.functor.MappedSingleCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTotal
-import number_theory.padic_hodge.integral_comparison.open.FunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SingleCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.MappedSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTotal
+import NumberTheory.PadicHodge.IntegralComparison.Open.FunctorCoordinates
 
 /-! # Single Open Coordinates -/
 

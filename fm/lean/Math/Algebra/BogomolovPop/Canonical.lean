@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.bogomolov_pop.Foundations
+import Algebra.BogomolovPop.Foundations
 
 namespace OAI
 

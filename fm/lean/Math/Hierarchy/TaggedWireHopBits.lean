@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireStitches
-import hierarchy.TaggedWireHopData
+import Hierarchy.TaggedWireStitches
+import Hierarchy.TaggedWireHopData
 
 namespace OAI
 /-! # One physical bit slot for each actual traversal of each routed bit -/

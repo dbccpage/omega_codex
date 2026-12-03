@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.TensorDualExt
+import NumberTheory.PadicHodge.GeometricComparison.TensorDualExt
 
 /-! # Evaluation Naturality -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.OriginalMixedRootEquivalence
+import Combinatorics.Progressions.Estimates.OriginalMixedRootEquivalence
 
 namespace OAI
 

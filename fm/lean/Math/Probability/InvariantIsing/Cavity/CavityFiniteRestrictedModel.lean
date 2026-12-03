@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteRestrictedNumerator
-import probability.invariant_ising.cavity.CavityLabeledRestrictedModel
+import Probability.InvariantIsing.Cavity.CavityFiniteRestrictedNumerator
+import Probability.InvariantIsing.Cavity.CavityLabeledRestrictedModel
 
 namespace OAI
 

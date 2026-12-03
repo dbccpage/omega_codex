@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.AnalyticSupport
+import Geometry.PrescribedPotential.AnalyticSupport
 
 namespace OAI
 

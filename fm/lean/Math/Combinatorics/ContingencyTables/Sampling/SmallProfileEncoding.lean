@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallBalancedEncoding
-import combinatorics.contingency_tables.transport.FiniteSupportVariance
+import Combinatorics.ContingencyTables.Sampling.SmallBalancedEncoding
+import Combinatorics.ContingencyTables.Transport.FiniteSupportVariance
 
 namespace OAI
 

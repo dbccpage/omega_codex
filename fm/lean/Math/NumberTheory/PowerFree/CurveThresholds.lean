@@ -1,4 +1,4 @@
-import number_theory.power_free.WeightedFunctions
+import NumberTheory.PowerFree.WeightedFunctions
 
 namespace OAI
 

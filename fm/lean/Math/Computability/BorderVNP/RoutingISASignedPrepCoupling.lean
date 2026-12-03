@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeSignedWindow
-import computability.border_vnp.DiagonalNativePreparedRoute
+import Computability.BorderVNP.DiagonalNativeSignedWindow
+import Computability.BorderVNP.DiagonalNativePreparedRoute
 
 /-! # Chronological choices of the signed pre-cell evaluation
 

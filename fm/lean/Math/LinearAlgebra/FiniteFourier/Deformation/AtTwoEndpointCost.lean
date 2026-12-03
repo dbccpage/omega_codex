@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointCircuits
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointOccupied
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointJetWord
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointCircuits
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointOccupied
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointJetWord
 
 /-! # Base gate counts for the two-local endpoint circuits -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorTyped
-import computability.border_vnp.CellTeamSupplementalClock
+import Computability.BorderVNP.CellSparseExteriorTyped
+import Computability.BorderVNP.CellTeamSupplementalClock
 
 /-! # Charging the supplemental initializer after native exterior compression -/
 

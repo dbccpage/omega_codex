@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.HeisenbergOffsets
-import mathematical_physics.continuum_coulomb.one_particle.CalibrationCoefficientError
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HeisenbergOffsets
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibrationCoefficientError
 
 namespace OAI
 

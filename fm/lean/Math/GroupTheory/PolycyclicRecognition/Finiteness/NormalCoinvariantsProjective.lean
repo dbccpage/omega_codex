@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.IteratedCoinvariantsHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.IteratedCoinvariantsHomology
 import Mathlib.CategoryTheory.Preadditive.Projective.Preserves
 
 namespace OAI

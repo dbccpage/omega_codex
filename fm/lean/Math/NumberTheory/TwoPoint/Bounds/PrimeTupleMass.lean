@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PaddingBinMassTotal
-import number_theory.two_point.bounds.PrimeSupplyScale
-import number_theory.two_point.walks.TuplePrimeArithmetic
+import NumberTheory.TwoPoint.Bounds.PaddingBinMassTotal
+import NumberTheory.TwoPoint.Bounds.PrimeSupplyScale
+import NumberTheory.TwoPoint.Walks.TuplePrimeArithmetic
 
 namespace OAI
 

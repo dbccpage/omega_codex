@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ThomGeometricCycle
-import algebraic_geometry.divisor_class.chern.NormalizedComparison
+import AlgebraicGeometry.DivisorClass.Chern.ThomGeometricCycle
+import AlgebraicGeometry.DivisorClass.Chern.NormalizedComparison
 
 /-! # Line -/
 

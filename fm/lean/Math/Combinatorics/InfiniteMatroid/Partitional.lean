@@ -1,6 +1,6 @@
-import combinatorics.infinite_matroid.CorollaryModel
-import combinatorics.infinite_matroid.Matroid
-import combinatorics.infinite_matroid.DoubleRay
+import Combinatorics.InfiniteMatroid.CorollaryModel
+import Combinatorics.InfiniteMatroid.Matroid
+import Combinatorics.InfiniteMatroid.DoubleRay
 
 namespace OAI
 

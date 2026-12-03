@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CanonicalFrame
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesDefs
+import NumberTheory.Ostmann.Construction.CanonicalFrame
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesDefs
 
 namespace OAI
 

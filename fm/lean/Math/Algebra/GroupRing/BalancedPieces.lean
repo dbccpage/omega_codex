@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ClusterLocalization
+import Algebra.GroupRing.ClusterLocalization
 
 namespace OAI
 

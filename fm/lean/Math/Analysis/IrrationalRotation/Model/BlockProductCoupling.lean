@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ProductCoupling
+import Analysis.IrrationalRotation.Model.ProductCoupling
 
 namespace OAI
 

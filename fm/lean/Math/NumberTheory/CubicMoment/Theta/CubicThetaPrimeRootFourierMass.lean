@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootFourierEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootFourierEnergy
 
 namespace OAI
 

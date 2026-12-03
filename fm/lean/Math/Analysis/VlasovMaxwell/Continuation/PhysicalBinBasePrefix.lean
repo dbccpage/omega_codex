@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.DensitySecondMoment
-import analysis.vlasov_maxwell.retarded.ConeEulerianIntegrand
+import Analysis.VlasovMaxwell.Geometry.DensitySecondMoment
+import Analysis.VlasovMaxwell.Retarded.ConeEulerianIntegrand
 
 namespace OAI
 

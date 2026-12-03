@@ -1,6 +1,6 @@
-import hierarchy.DescentScalarActorTickets
-import hierarchy.ProbeStageColumnScan
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentScalarActorTickets
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Simultaneously publish both short fields for every physical old and born actor -/

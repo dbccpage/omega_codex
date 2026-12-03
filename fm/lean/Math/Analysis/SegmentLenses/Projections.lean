@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Averaged
+import Analysis.SegmentLenses.Averaged
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RelativeSemisimpleCorrection
-import group_theory.polycyclic_recognition.algebra.CommutingSemisimpleFixedRepresentative
-import group_theory.polycyclic_recognition.algebra.LinearConjugationCentralizer
+import GroupTheory.PolycyclicRecognition.Algebra.RelativeSemisimpleCorrection
+import GroupTheory.PolycyclicRecognition.Algebra.CommutingSemisimpleFixedRepresentative
+import GroupTheory.PolycyclicRecognition.Algebra.LinearConjugationCentralizer
 
 namespace OAI
 

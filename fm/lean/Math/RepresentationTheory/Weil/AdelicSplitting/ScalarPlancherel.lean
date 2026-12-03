@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ComplexNormalization
-import representation_theory.weil.adelic_splitting.RealNormalization
+import RepresentationTheory.Weil.AdelicSplitting.ComplexNormalization
+import RepresentationTheory.Weil.AdelicSplitting.RealNormalization
 
 /-! # Scalar Plancherel -/
 

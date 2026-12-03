@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.QuotientUnitBall
-import analysis.kadison_kastler.ReducingRestriction
-import analysis.kadison_kastler.SeparableAlgebraPair
+import Analysis.KadisonKastler.QuotientUnitBall
+import Analysis.KadisonKastler.ReducingRestriction
+import Analysis.KadisonKastler.SeparableAlgebraPair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetNewActorDirectory
-import hierarchy.DescentReachedOriginalNumericFields
+import Hierarchy.DescentResetNewActorDirectory
+import Hierarchy.DescentReachedOriginalNumericFields
 
 namespace OAI
 /-! The original source inverse, in the precise row conventions of the public donor numberer. -/

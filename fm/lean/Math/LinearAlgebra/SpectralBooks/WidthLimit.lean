@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Width
+import LinearAlgebra.SpectralBooks.Width
 
 /-! # Continuity of Gaussian mean width for finite configurations -/
 

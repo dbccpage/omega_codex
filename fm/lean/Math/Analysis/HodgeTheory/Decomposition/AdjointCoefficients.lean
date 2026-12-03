@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.CoordinateMetric
+import Analysis.HodgeTheory.Decomposition.CoordinateMetric
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 /-! # Adjoint Coefficients -/

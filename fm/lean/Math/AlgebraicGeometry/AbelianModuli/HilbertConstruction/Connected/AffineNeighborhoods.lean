@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.ConnectedComponents
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.ConnectedComponents
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Affine Neighborhoods -/

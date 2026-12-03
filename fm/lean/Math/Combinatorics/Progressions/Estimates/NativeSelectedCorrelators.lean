@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeResidualMultiplier
+import Combinatorics.Progressions.Estimates.NativeResidualMultiplier
 
 namespace OAI
 

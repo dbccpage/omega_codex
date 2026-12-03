@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalizedJet
-import geometry.taming_compatibility.elliptic.MovingFrozenIdentity
-import geometry.taming_compatibility.functional.ParameterNormalizedJet
+import Geometry.TamingCompatibility.Functional.NormalizedJet
+import Geometry.TamingCompatibility.Elliptic.MovingFrozenIdentity
+import Geometry.TamingCompatibility.Functional.ParameterNormalizedJet
 
 namespace OAI
 

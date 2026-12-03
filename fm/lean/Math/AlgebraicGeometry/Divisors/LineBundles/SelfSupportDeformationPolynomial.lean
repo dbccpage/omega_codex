@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.CenterPolynomial
-import algebraic_geometry.divisors.line_bundles.deformation.ClosedSupport
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.CenterPolynomial
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.ClosedSupport
 
 /-! # Self Support Deformation Polynomial -/
 

@@ -1,6 +1,6 @@
-import analysis.pde.concentration.RadialBarrier
-import analysis.pde.concentration.LocalLaplacian
-import analysis.pde.dirichlet.Maximum
+import Analysis.PDE.Concentration.RadialBarrier
+import Analysis.PDE.Concentration.LocalLaplacian
+import Analysis.PDE.Dirichlet.Maximum
 
 namespace OAI.Analysis.PDE.Concentration
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.ScheduledPivotPartition
-import number_theory.ostmann.construction.ScheduledPrimePhase
-import number_theory.ostmann.construction.SchedulePivotUnary
-import number_theory.ostmann.construction.GroupedPhaseFactorization
+import NumberTheory.Ostmann.Construction.ScheduledPivotPartition
+import NumberTheory.Ostmann.Construction.ScheduledPrimePhase
+import NumberTheory.Ostmann.Construction.SchedulePivotUnary
+import NumberTheory.Ostmann.Construction.GroupedPhaseFactorization
 
 namespace OAI
 

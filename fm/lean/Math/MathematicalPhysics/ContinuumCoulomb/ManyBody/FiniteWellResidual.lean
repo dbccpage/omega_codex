@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalCutoffTail
-import mathematical_physics.continuum_coulomb.one_particle.WellFieldOrbitalResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalCutoffTail
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.WellFieldOrbitalResidual
 
 namespace OAI
 

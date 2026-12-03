@@ -1,5 +1,5 @@
-import probability.switch_chain.AugmentedMatrixEquiv
-import probability.switch_chain.ThreeVertexEncoding
+import Probability.SwitchChain.AugmentedMatrixEquiv
+import Probability.SwitchChain.ThreeVertexEncoding
 
 namespace OAI
 

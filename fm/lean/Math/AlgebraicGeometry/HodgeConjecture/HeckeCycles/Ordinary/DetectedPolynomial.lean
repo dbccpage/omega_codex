@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.SpecialDetection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialOrdinaryPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.SpecialDetection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialOrdinaryPolynomial
 
 /-! # Detected Polynomial -/
 

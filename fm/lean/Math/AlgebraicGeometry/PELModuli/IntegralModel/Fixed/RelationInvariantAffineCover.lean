@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.SourceFiniteAffineOpens
-import algebraic_geometry.pel_moduli.integral_model.fixed.SourceMorphismSpecialization
-import algebraic_geometry.pel_moduli.integral_model.coefficient.InvariantCoverLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SourceFiniteAffineOpens
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SourceMorphismSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.InvariantCoverLocalization
 
 /-! # Relation Invariant Affine Cover -/
 

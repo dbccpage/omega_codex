@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.PureComparisonIdentification
+import Combinatorics.Chromatic.GradedAlgebra.PureComparisonIdentification
 
 namespace OAI
 

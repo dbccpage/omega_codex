@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothChartTangent
-import algebraic_geometry.hodge_conjecture.degree_two.NormalDerivation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothChartTangent
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalDerivation
 
 /-! # Parameter Differential -/
 

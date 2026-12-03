@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SplitLabels
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitLatticeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SplitLabels
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitLatticeCoordinates
 
 /-! # Split Coordinates -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.Deriv.Slope
-import number_theory.jacobsthal.analysis.SourceProductLimit
+import NumberTheory.Jacobsthal.Analysis.SourceProductLimit
 
 namespace OAI
 

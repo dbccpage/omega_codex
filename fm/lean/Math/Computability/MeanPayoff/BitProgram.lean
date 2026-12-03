@@ -1,4 +1,4 @@
-import computability.mean_payoff.FiniteSuccess
+import Computability.MeanPayoff.FiniteSuccess
 
 namespace OAI
 

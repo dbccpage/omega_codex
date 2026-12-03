@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkRadialLimit
-import probability.perceptron.cavity.CavityQuadraticDrop
+import Probability.Perceptron.Cavity.BulkRadialLimit
+import Probability.Perceptron.Cavity.CavityQuadraticDrop
 
 namespace OAI
 

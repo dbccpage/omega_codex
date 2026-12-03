@@ -1,5 +1,5 @@
-import analysis.c_star_algebra.pure_infiniteness.ClosedIdeal
-import analysis.c_star_algebra.pure_infiniteness.IdealDetection
+import Analysis.CStarAlgebra.PureInfiniteness.ClosedIdeal
+import Analysis.CStarAlgebra.PureInfiniteness.IdealDetection
 
 namespace OAI
 

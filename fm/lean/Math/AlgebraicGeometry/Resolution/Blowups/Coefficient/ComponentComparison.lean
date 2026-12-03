@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.CoefficientComparison
-import algebraic_geometry.resolution.blowups.coefficient.Component
-import algebraic_geometry.resolution.blowups.smooth.DifferentialHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoefficientComparison
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.Component
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialHypersurface
 
 /-! # Component Comparison -/
 

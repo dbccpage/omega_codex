@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.CascadeMarking
-import probability.invariant_ising.haar.Rotation
-import probability.ising_perceptron.EnrichedFieldCap
+import Probability.InvariantIsing.Fields.CascadeMarking
+import Probability.InvariantIsing.Haar.Rotation
+import Probability.IsingPerceptron.EnrichedFieldCap
 
 namespace OAI
 

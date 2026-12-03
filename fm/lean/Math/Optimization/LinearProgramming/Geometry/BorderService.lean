@@ -1,6 +1,6 @@
-import optimization.linear_programming.oracle_spec.ReplyDeterminism
-import optimization.linear_programming.oracle_spec.IndexOrder
-import optimization.linear_programming.geometry.BorderProtocol
+import Optimization.LinearProgramming.OracleSpec.ReplyDeterminism
+import Optimization.LinearProgramming.OracleSpec.IndexOrder
+import Optimization.LinearProgramming.Geometry.BorderProtocol
 
 /-! The persistent service behind the scalar minor oracle. Its counted trace retains the
 physical scalar and address banks across every request, including a restarting one. -/

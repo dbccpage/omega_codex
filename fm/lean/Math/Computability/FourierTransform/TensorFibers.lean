@@ -1,4 +1,4 @@
-import computability.fourier_transform.BitLayout
+import Computability.FourierTransform.BitLayout
 
 namespace OAI
 

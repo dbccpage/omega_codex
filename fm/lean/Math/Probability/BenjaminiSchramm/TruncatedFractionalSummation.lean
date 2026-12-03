@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.RestrictedMomentHolder
+import Probability.BenjaminiSchramm.RestrictedMomentHolder
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

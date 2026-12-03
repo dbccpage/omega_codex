@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.LineConvolutionFrame
-import analysis.lipschitz_hilbert.fourier.FiniteTimeKernelMoment
+import Analysis.LipschitzHilbert.Packets.LineConvolutionFrame
+import Analysis.LipschitzHilbert.Fourier.FiniteTimeKernelMoment
 
 namespace OAI
 

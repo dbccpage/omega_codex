@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEnrichedSiteExecution
+import Computability.BorderVNP.ShortenEnrichedSiteExecution
 
 /-!
 # Uniform calibrated geometry on the complete public state

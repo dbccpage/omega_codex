@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.BetaZ
+import NumberTheory.OrdinaryCorrelations.HighTrace.BetaZ
 
 namespace OAI
 

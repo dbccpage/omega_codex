@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslationAffineChart
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.SectionCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslationAffineChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.SectionCoefficients
 
 /-! # Canonical Dual Chart Coefficients -/
 

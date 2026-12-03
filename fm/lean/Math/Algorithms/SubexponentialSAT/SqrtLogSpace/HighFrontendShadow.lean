@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighFrontendState
-import algorithms.subexponential_sat.BitProgramSelectedSpace
-import algorithms.subexponential_sat.sqrt_log.LeafProgramOuterCarried
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighFrontendState
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramOuterCarried
 
 /-! The actual frontend has a query-only polynomial step budget. Selected
 stack growth therefore bounds every visible output and every prefix without

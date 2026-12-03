@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionSenderHop
+import Computability.BorderVNP.TransmissionSenderHop
 
 /-! # Every genuine data comparison passes on the exterior assigned to the expansion term -/
 

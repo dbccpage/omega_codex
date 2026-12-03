@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.FamilyApproximation
-import geometry.nearby_lagrangian.RadialBlending
+import Geometry.NearbyLagrangian.FamilyApproximation
+import Geometry.NearbyLagrangian.RadialBlending
 
 namespace OAI
 

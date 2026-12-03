@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionIntegers
-import number_theory.ostmann.arithmetic.LogCellPartitionMixed
-import number_theory.ostmann.arithmetic.LogCellPartitionTuples
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionIntegers
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionMixed
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionTuples
 
 namespace OAI
 

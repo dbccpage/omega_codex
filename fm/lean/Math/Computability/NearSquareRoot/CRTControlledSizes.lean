@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBatches
-import computability.near_square_root.InterchangeLogSlack
+import Computability.NearSquareRoot.CRTControlledBatches
+import Computability.NearSquareRoot.InterchangeLogSlack
 
 /-! # Guard width and free bits for a batch of controlled switches -/
 

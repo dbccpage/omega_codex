@@ -1,6 +1,6 @@
-import hierarchy.DescentRecipeNodeTypes
-import hierarchy.DescentBundleTerminal
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentRecipeNodeTypes
+import Hierarchy.DescentBundleTerminal
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Site ordinals for the nodes and private words of a coefficient archive -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SignedPairPushforward
-import number_theory.joint_dickman.amplification.AmplificationDyadicIdentity
+import NumberTheory.JointDickman.Amplification.SignedPairPushforward
+import NumberTheory.JointDickman.Amplification.AmplificationDyadicIdentity
 
 namespace OAI
 

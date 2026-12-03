@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SoftPrimeCellSelection
-import number_theory.ostmann.construction.SmoothGiantSupport
+import NumberTheory.Ostmann.Construction.SoftPrimeCellSelection
+import NumberTheory.Ostmann.Construction.SmoothGiantSupport
 
 namespace OAI
 

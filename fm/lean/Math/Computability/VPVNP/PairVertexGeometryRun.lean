@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexGeometrySegment
-import computability.vpvnp.PairNativeLeafSetupRun
-import computability.vpvnp.PairNativeCacheClock
+import Computability.VPVNP.PairVertexGeometrySegment
+import Computability.VPVNP.PairNativeLeafSetupRun
+import Computability.VPVNP.PairNativeCacheClock
 
 /-! # Geometry-to-root-fields execution in the actual terminal vertex image -/
 

@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.CobagEmbedding
+import Combinatorics.TreewidthL1.CobagEmbedding
 
 namespace OAI
 

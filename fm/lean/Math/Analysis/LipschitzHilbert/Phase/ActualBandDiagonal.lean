@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ActualBinPairing
-import analysis.lipschitz_hilbert.fourier.AnnularBinPairing
-import analysis.lipschitz_hilbert.fourier.VerticalBinVector
+import Analysis.LipschitzHilbert.Estimates.ActualBinPairing
+import Analysis.LipschitzHilbert.Fourier.AnnularBinPairing
+import Analysis.LipschitzHilbert.Fourier.VerticalBinVector
 
 namespace OAI
 

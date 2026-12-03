@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Scalar
-import geometry.cat0_fillings.charts.Orientation
+import Geometry.CAT0Fillings.Charts.Scalar
+import Geometry.CAT0Fillings.Charts.Orientation
 
 namespace OAI
 

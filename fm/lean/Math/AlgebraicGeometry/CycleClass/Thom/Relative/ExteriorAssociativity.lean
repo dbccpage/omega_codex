@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.relative.TripleCrossSpanning
-import algebraic_geometry.cycle_class.thom.relative.ExteriorDegreeEvaluation
+import AlgebraicGeometry.CycleClass.Thom.Relative.TripleCrossSpanning
+import AlgebraicGeometry.CycleClass.Thom.Relative.ExteriorDegreeEvaluation
 
 /-! # Exterior Associativity -/
 

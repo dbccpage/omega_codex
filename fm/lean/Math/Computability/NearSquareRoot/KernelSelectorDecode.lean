@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelSelectorAlign
+import Computability.NearSquareRoot.KernelSelectorAlign
 
 /-! # Decoding a flat binary address into the columns of a Fourier template
 

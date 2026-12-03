@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.InteriorLocalization
+import Probability.FreeIsing.Posterior.InteriorLocalization
 
 namespace OAI
 

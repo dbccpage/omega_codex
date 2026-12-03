@@ -1,5 +1,5 @@
-import analysis.o_infinity.ConnectedHalfFlipGenerators
-import analysis.o_infinity.MixedTower
+import Analysis.OInfinity.ConnectedHalfFlipGenerators
+import Analysis.OInfinity.MixedTower
 
 namespace OAI
 

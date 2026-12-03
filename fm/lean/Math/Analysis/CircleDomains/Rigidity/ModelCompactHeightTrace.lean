@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactHeightPullback
-import analysis.circle_domains.rigidity.ModelSourceTracePairs
+import Analysis.CircleDomains.Topology.CompactHeightPullback
+import Analysis.CircleDomains.Rigidity.ModelSourceTracePairs
 
 namespace OAI
 

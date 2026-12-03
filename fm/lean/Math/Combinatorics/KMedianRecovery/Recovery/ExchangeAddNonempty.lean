@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.BadClientWeighted
+import Combinatorics.KMedianRecovery.Recovery.BadClientWeighted
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.PicardSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.PicardSections
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 
 /-! # Picard Inclusion Faithfulness -/

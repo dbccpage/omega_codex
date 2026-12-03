@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveSmoothingDescentBudget
-import number_theory.ostmann.QuadraticSieveSmoothingDescentFinite
+import NumberTheory.Ostmann.QuadraticSieveSmoothingDescentBudget
+import NumberTheory.Ostmann.QuadraticSieveSmoothingDescentFinite
 
 namespace OAI
 

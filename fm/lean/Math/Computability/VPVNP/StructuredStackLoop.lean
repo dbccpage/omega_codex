@@ -1,4 +1,4 @@
-import computability.vpvnp.StructuredStackLink
+import Computability.VPVNP.StructuredStackLink
 
 /-!
 # Exact instruction costs of a structured stack loop

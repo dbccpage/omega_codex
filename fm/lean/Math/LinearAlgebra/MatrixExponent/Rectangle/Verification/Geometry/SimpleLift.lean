@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.rectangle.verification.Gaps
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Gaps
 import Mathlib.Algebra.MvPolynomial.Equiv
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.Jacobian
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.Cuts
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.Ray
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Jacobian
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Cuts
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Ray
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Algebra.MvPolynomial.Rename
 import Mathlib.Algebra.MvPolynomial.Funext

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarRuzsa
+import MeasureTheory.Falconer.Estimates.ScalarRuzsa
 
 namespace OAI
 

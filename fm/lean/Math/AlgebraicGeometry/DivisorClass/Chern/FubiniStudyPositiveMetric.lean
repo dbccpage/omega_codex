@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.FubiniStudyHolomorphic
-import algebraic_geometry.divisor_class.chern.MetricCurvature
+import AlgebraicGeometry.DivisorClass.Chern.FubiniStudyHolomorphic
+import AlgebraicGeometry.DivisorClass.Chern.MetricCurvature
 
 /-! # Fubini Study Positive Metric -/
 

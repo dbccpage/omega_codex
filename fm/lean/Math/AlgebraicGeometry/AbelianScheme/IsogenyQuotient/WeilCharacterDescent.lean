@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CartierPicardSheafPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationCharacterSheaf
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.KernelSections
-import algebraic_geometry.abelian_scheme.cartier_duality.WeilPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CartierPicardSheafPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationCharacterSheaf
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.KernelSections
+import AlgebraicGeometry.AbelianScheme.CartierDuality.WeilPairing
 
 /-! # Weil Character Descent -/
 

@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.BagAssembly
+import Combinatorics.ListHadwiger.BagAssembly
 
 namespace OAI
 

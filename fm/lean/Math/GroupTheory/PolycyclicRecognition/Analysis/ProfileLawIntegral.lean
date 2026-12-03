@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ProfileLawProduct
+import GroupTheory.PolycyclicRecognition.Analysis.ProfileLawProduct
 
 namespace OAI
 

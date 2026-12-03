@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitInverseGerm
+import Probability.SLE.Loewner.SlitInverseGerm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Morphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Morphisms
 
 /-! # Base Change -/
 

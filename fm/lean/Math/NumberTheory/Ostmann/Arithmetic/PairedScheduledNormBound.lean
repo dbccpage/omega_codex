@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PairedScheduledSum
-import number_theory.ostmann.arithmetic.PatternFrequencyNormSum
+import NumberTheory.Ostmann.Arithmetic.PairedScheduledSum
+import NumberTheory.Ostmann.Arithmetic.PatternFrequencyNormSum
 
 namespace OAI
 

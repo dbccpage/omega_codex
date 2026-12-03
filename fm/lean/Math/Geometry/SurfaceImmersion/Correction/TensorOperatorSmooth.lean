@@ -1,8 +1,8 @@
-import geometry.surface_immersion.primitive.AtlasPrimitiveOperator
-import geometry.surface_immersion.correction.TensorSmoothingSymmetry
-import geometry.surface_immersion.correction.TensorMeanCoordinates
-import geometry.surface_immersion.atlas.AtlasMetricBounds
-import geometry.surface_immersion.correction.AtlasCorrectionLimit
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveOperator
+import Geometry.SurfaceImmersion.Correction.TensorSmoothingSymmetry
+import Geometry.SurfaceImmersion.Correction.TensorMeanCoordinates
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricBounds
+import Geometry.SurfaceImmersion.Correction.AtlasCorrectionLimit
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 
 namespace OAI

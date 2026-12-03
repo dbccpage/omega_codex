@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Gluing
+import Combinatorics.Hamiltonian.Gluing
 
 namespace OAI
 

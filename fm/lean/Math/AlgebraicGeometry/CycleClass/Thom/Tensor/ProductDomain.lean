@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.finite.TypeCharacters
+import AlgebraicGeometry.CycleClass.Thom.Finite.TypeCharacters
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

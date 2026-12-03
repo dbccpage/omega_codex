@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.Messages
+import Probability.ThreeState.Messages
 
 namespace OAI
 

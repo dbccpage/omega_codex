@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedCalendarParameters
-import hierarchy.ProtocolRAMCalendarMenuSizes
-import hierarchy.ProbeCofinalFormat
+import Hierarchy.ProbeFixedCalendarParameters
+import Hierarchy.ProtocolRAMCalendarMenuSizes
+import Hierarchy.ProbeCofinalFormat
 
 namespace OAI
 /-! # Mounting the same two finite catalogues and the same copied batch at every height -/

@@ -1,10 +1,10 @@
-import algebraic_geometry.complex_multiplication.CMCompactManifold
-import algebraic_geometry.complex_multiplication.FiniteComparison
-import algebraic_geometry.complex_point.Manifold
-import algebraic_geometry.complex_point.ProjectiveParacompact
-import algebraic_geometry.complex_point.ProjectiveHausdorff
-import algebraic_geometry.smooth.Equidimensional
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.CMCompactManifold
+import AlgebraicGeometry.ComplexMultiplication.FiniteComparison
+import AlgebraicGeometry.ComplexPoint.Manifold
+import AlgebraicGeometry.ComplexPoint.ProjectiveParacompact
+import AlgebraicGeometry.ComplexPoint.ProjectiveHausdorff
+import AlgebraicGeometry.Smooth.Equidimensional
+import Algebra.Homology.Notation
 
 /-! # Bare Comparison -/
 

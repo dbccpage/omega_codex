@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.relative.LogarithmicTransverseEquation
-import algebraic_geometry.resolution.blowups.coordinate.CenterBoundaryContainment
-import algebraic_geometry.resolution.blowups.boundary.CenterPivot
-import algebraic_geometry.resolution.blowups.etale.MonomialFrame
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicTransverseEquation
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterBoundaryContainment
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterPivot
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialFrame
 
 /-! # Transverse Contained Center Pivot -/
 

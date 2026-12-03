@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.smoothing.RotationCharge
+import Probability.ThorpRouting.Smoothing.RotationCharge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.chord.DoubleAverage
+import Geometry.CAT0Fillings.Chord.DoubleAverage
 
 namespace OAI
 

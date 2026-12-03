@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle_localization.ConditionalAngles
-import probability.sle.ClippedCoordinates
-import probability.sle.StochasticIntegrals
+import Probability.SLELocalization.ConditionalAngles
+import Probability.SLE.ClippedCoordinates
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoleIndices
-import hierarchy.TaggedWireWalkOrientation
+import Hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWireWalkOrientation
 
 namespace OAI
 /-! # Endpoint and occurrence indexing for each settled report -/

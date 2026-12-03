@@ -1,5 +1,5 @@
-import hierarchy.DescentGoodTapIssuedWord
-import hierarchy.DescentMountedStemWord
+import Hierarchy.DescentGoodTapIssuedWord
+import Hierarchy.DescentMountedStemWord
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

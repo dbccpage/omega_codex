@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.SparseCodes
+import Computability.DeterministicSum.SparseCodes
 
 namespace OAI
 

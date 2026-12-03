@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FiniteNearbyImages
-import measure_theory.falconer.estimates.PlanarQuarter
+import MeasureTheory.Falconer.Estimates.FiniteNearbyImages
+import MeasureTheory.Falconer.Estimates.PlanarQuarter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.diluted_spin.FullThermalAverage
-import probability.diluted_spin.SingletonRoot
-import probability.diluted_spin.TreeMeasurable
+import Probability.DilutedSpin.FullThermalAverage
+import Probability.DilutedSpin.SingletonRoot
+import Probability.DilutedSpin.TreeMeasurable
 
 namespace OAI
 

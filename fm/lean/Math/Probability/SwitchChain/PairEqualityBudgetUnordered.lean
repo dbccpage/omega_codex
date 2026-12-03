@@ -1,6 +1,6 @@
-import probability.switch_chain.PairEqualityBudget
-import probability.switch_chain.PairEqualityUnorderedSum
-import probability.switch_chain.CrossToggleGain
+import Probability.SwitchChain.PairEqualityBudget
+import Probability.SwitchChain.PairEqualityUnorderedSum
+import Probability.SwitchChain.CrossToggleGain
 
 namespace OAI
 

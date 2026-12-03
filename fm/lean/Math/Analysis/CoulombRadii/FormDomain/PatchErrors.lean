@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.EnsembleCauchy
-import analysis.coulomb_radii.screening.PatchComparison
+import Analysis.CoulombRadii.RandomFields.EnsembleCauchy
+import Analysis.CoulombRadii.Screening.PatchComparison
 
 namespace OAI
 

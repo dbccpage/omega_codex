@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.diagonal.OpenZero
-import algebraic_geometry.cycle_class.thom.diagonal.SupportedProduct
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenZero
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.SupportedProduct
 
 /-! # Coordinate Neighborhood -/
 

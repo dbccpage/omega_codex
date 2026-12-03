@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementContour
-import geometry.hyperbolic_groups.BoundaryList
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContour
+import Geometry.HyperbolicGroups.BoundaryList
 
 /-! # Boundary words of numbered patch records
 

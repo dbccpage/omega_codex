@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.CompactChoices
-import algebraic_geometry.isogenies.neighbor_counting.parameter.ImageComparison
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.CompactChoices
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.ImageComparison
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupDetection
 
 /-! # Compact Choice Detection -/
 

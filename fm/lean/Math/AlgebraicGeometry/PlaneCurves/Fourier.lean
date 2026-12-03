@@ -4,7 +4,7 @@ import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Topology.ContinuousMap.Basic
-import algebraic_geometry.plane_curves.LaurentCoefficients
+import AlgebraicGeometry.PlaneCurves.LaurentCoefficients
 
 namespace OAI
 

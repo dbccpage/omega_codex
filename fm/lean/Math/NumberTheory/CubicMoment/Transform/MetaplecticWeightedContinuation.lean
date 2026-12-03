@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticRegularMellin
-import number_theory.cubic_moment.transform.MetaplecticPoleCutoff
-import number_theory.cubic_moment.transform.MetaplecticScaleMellin
+import NumberTheory.CubicMoment.Transform.MetaplecticRegularMellin
+import NumberTheory.CubicMoment.Transform.MetaplecticPoleCutoff
+import NumberTheory.CubicMoment.Transform.MetaplecticScaleMellin
 
 namespace OAI
 

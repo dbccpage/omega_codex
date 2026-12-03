@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSliceResolution
-import number_theory.padic_hodge.geometric_comparison.bounded.CoveringSheafQuasiIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameCover
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSliceResolution
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CoveringSheafQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameCover
 
 /-! # Cech Sheaf Resolution -/
 

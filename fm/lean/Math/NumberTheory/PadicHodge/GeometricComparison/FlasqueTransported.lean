@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechTransportedGlobal
-import number_theory.padic_hodge.geometric_comparison.InverseCech
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechTransportedGlobal
+import NumberTheory.PadicHodge.GeometricComparison.InverseCech
 
 /-! # Flasque Transported -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DisjointPointCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.Detection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DisjointPointCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.Detection
 
 /-! # Component Point Equiv -/
 

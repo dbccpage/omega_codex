@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.CellularCatalog
+import Combinatorics.VariableWL.CellularCatalog
 
 namespace OAI
 

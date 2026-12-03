@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.ArtinianReduced
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.ArtinianReduced
 import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
 
 /-! # Integral Algebra -/

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarGlobalExistence
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarGlobalExistence
 
 namespace OAI
 

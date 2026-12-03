@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetLeft
-import hierarchy.DescentResetReceiverCPU
+import Hierarchy.DescentPhysicalResetLeft
+import Hierarchy.DescentResetReceiverCPU
 
 namespace OAI
 /-! # The dated reset continues from its selected stencil through every private root -/

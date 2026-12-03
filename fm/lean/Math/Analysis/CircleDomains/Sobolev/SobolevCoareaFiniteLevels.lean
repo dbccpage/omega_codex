@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevScalarCoarea
+import Analysis.CircleDomains.Sobolev.SobolevScalarCoarea
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 
 namespace OAI

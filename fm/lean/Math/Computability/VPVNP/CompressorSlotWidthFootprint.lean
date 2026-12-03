@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotWidthState
-import computability.vpvnp.CompressorSlotScanFootprint
+import Computability.VPVNP.CompressorSlotWidthState
+import Computability.VPVNP.CompressorSlotScanFootprint
 
 /-!
 # External addresses of the shrinking width scan

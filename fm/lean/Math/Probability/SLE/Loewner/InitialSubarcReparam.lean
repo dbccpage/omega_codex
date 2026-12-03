@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitChartRangeUniqueness
-import probability.sle.loewner.InitialForwardChart
+import Probability.SLE.Loewner.SlitChartRangeUniqueness
+import Probability.SLE.Loewner.InitialForwardChart
 
 namespace OAI
 

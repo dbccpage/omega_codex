@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RandomCommonRealization
-import number_theory.egyptian_fractions.ResidueWideDenominator
+import NumberTheory.EgyptianFractions.RandomCommonRealization
+import NumberTheory.EgyptianFractions.ResidueWideDenominator
 
 namespace OAI
 noncomputable section

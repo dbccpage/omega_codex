@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldFoldedKernel
+import Probability.InvariantIsing.Fields.FieldFoldedKernel
 import Mathlib.Probability.Distributions.Gaussian.Real
 
 namespace OAI

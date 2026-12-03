@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechResolutionLevel
-import number_theory.padic_hodge.geometric_comparison.AugmentedNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_level.Resolution
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechResolutionLevel
+import NumberTheory.PadicHodge.GeometricComparison.AugmentedNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.Resolution
 
 /-! # Cech Injective Level Homotopy -/
 

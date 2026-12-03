@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorContactMinimum
-import probability.invariant_ising.fields.SpinPriorFieldDerivativeMean
-import probability.ising_perceptron.TimeIncrement
+import Probability.InvariantIsing.Fields.SpinPriorContactMinimum
+import Probability.InvariantIsing.Fields.SpinPriorFieldDerivativeMean
+import Probability.IsingPerceptron.TimeIncrement
 
 namespace OAI
 

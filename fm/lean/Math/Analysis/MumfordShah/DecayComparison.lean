@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.TranslatedCompetitor
+import Analysis.MumfordShah.TranslatedCompetitor
 
 namespace OAI
 

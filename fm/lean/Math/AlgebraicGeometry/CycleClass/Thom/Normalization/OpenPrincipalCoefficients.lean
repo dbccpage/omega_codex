@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.Principal
-import algebraic_geometry.cycle_class.thom.normalization.PrincipalBoundary
+import AlgebraicGeometry.CycleClass.Thom.Open.Principal
+import AlgebraicGeometry.CycleClass.Thom.Normalization.PrincipalBoundary
 
 /-! # Open Principal Coefficients -/
 

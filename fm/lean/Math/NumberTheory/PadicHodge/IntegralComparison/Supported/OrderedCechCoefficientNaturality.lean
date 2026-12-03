@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCech
-import number_theory.padic_hodge.integral_comparison.BicomplexHorizontalEdge
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCech
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexHorizontalEdge
 
 /-! # Ordered Cech Coefficient Naturality -/
 

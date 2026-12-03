@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.RawRestartTests
-import probability.sle_gauge.FiniteAngleEigen
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.RawRestartTests
+import Probability.SLEGauge.FiniteAngleEigen
 
 namespace OAI
 

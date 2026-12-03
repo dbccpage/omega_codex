@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketTupleProgramExpand
-import algorithms.subexponential_sat.sqrt_log.BucketTupleProgramFinalize
-import algorithms.subexponential_sat.subexp.PackingBucketTable
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramExpand
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramFinalize
+import Algorithms.SubexponentialSAT.Subexp.PackingBucketTable
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarClockRegularity
-import probability.sk_fluctuations.ScalarProfileConcat
+import Probability.SKFluctuations.ScalarClockRegularity
+import Probability.SKFluctuations.ScalarProfileConcat
 
 namespace OAI
 

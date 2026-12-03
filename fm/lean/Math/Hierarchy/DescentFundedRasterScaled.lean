@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedRasterInvoice
-import hierarchy.DescentPaidSweepScaled
-import hierarchy.DescentOrdinaryRasterWordInvoice
+import Hierarchy.DescentFundedRasterInvoice
+import Hierarchy.DescentPaidSweepScaled
+import Hierarchy.DescentOrdinaryRasterWordInvoice
 
 namespace OAI
 /-! # Word charge for the chosen clip and the successor's paid and actor wiring -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.IntrinsicDirectionalEquation
+import Analysis.RieszRectifiability.Flatness.IntrinsicDirectionalEquation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBootLookupOwnership
-import computability.border_vnp.DiagonalRoutedIssuedInputs
-import computability.border_vnp.DiagonalPinnedOwnerReceipt
+import Computability.BorderVNP.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalRoutedIssuedInputs
+import Computability.BorderVNP.DiagonalPinnedOwnerReceipt
 
 /-! # The reconstructed exterior and owner scan on the literal issued native prefix -/
 

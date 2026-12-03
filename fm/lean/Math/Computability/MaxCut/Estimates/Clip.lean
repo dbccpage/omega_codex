@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.gadgets.Polynomial
-import computability.max_cut.encoding.BitCube
+import Computability.MaxCut.Gadgets.Polynomial
+import Computability.MaxCut.Encoding.BitCube
 
 namespace OAI
 

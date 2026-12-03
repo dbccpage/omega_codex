@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorFieldDerivativeMean
-import probability.ising_perceptron.OrderedQuantile
+import Probability.InvariantIsing.Arrays.TensorFieldDerivativeMean
+import Probability.IsingPerceptron.OrderedQuantile
 
 namespace OAI
 

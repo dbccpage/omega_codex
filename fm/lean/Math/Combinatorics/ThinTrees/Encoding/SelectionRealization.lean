@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.thin_trees.arithmetic.BoolPrograms
-import combinatorics.thin_trees.encoding.OrderedGraph
-import combinatorics.thin_trees.sparsification.Realization
+import Combinatorics.ThinTrees.Arithmetic.BoolPrograms
+import Combinatorics.ThinTrees.Encoding.OrderedGraph
+import Combinatorics.ThinTrees.Sparsification.Realization
 
 namespace OAI
 

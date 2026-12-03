@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
-import geometry.nodal_sets.elliptic.ContactTaylor
-import geometry.nodal_sets.elliptic.PhaseActualJet
+import Geometry.NodalSets.Elliptic.ContactTaylor
+import Geometry.NodalSets.Elliptic.PhaseActualJet
 
 namespace OAI
 

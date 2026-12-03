@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.DirectSumCoproduct
+import Algebra.Finitistic.Bar.DirectSumCoproduct
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 namespace OAI

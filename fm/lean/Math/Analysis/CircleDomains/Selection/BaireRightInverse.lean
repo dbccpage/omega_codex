@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasurableBaireBranch
+import Analysis.CircleDomains.Probability.MeasurableBaireBranch
 
 namespace OAI
 

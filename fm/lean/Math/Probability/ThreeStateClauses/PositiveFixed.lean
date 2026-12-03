@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state_clauses.BranchGrowth
-import probability.three_state_clauses.ScalarBounds
+import Probability.ThreeStateClauses.BranchGrowth
+import Probability.ThreeStateClauses.ScalarBounds
 
 namespace OAI
 

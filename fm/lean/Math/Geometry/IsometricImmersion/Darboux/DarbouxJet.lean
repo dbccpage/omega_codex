@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.calculus.HessianCommutator
-import geometry.isometric_immersion.energy.HeightEnergy
-import geometry.isometric_immersion.calculus.QuotientCalculus
+import Geometry.IsometricImmersion.Calculus.HessianCommutator
+import Geometry.IsometricImmersion.Energy.HeightEnergy
+import Geometry.IsometricImmersion.Calculus.QuotientCalculus
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.FieldSimp

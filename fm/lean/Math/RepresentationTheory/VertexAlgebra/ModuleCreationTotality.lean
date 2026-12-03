@@ -1,6 +1,6 @@
-import representation_theory.vertex_algebra.ModuleCreationVacuum
-import representation_theory.vertex_algebra.ModuleSpectralNorms
-import representation_theory.vertex_algebra.CreationDistribution
+import RepresentationTheory.VertexAlgebra.ModuleCreationVacuum
+import RepresentationTheory.VertexAlgebra.ModuleSpectralNorms
+import RepresentationTheory.VertexAlgebra.CreationDistribution
 
 namespace OAI
 

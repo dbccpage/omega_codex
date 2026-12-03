@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.PulledCoefficients
-import analysis.fourier.wave_packets.packet.FixedData
+import Analysis.Fourier.WavePackets.PulledCoefficients
+import Analysis.Fourier.WavePackets.Packet.FixedData
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.EuclideanHarmonicModel
+import Geometry.RCD.Harmonic.EuclideanHarmonicModel
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 namespace OAI

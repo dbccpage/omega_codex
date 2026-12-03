@@ -1,7 +1,7 @@
-import probability.spanning_forest.FiniteCycleIncidence
-import probability.spanning_forest.IncidenceCirculation
-import probability.spanning_forest.TransferProjection
-import probability.spanning_forest.CodeLaplacian
+import Probability.SpanningForest.FiniteCycleIncidence
+import Probability.SpanningForest.IncidenceCirculation
+import Probability.SpanningForest.TransferProjection
+import Probability.SpanningForest.CodeLaplacian
 
 namespace OAI
 

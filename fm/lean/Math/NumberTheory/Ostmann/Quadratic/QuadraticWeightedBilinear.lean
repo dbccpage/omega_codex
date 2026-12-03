@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFourierSeparation
+import NumberTheory.Ostmann.Quadratic.QuadraticFourierSeparation
 
 namespace OAI
 

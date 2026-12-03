@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedRecordedVenue
-import hierarchy.DescentNamedPriorVenueRoom
-import hierarchy.DescentRecordedOperandLocations
+import Hierarchy.DescentNamedRecordedVenue
+import Hierarchy.DescentNamedPriorVenueRoom
+import Hierarchy.DescentRecordedOperandLocations
 
 namespace OAI
 /-! # The selected native census has the original reached actor dimensions -/

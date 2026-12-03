@@ -1,7 +1,7 @@
-import geometry.nikodym.ManifoldEndpoints
-import geometry.nikodym.abstract.ChartVolume
-import geometry.nikodym.MetricEstimate
-import analysis.fourier.local_smoothing.FurtherResults
+import Geometry.Nikodym.ManifoldEndpoints
+import Geometry.Nikodym.Abstract.ChartVolume
+import Geometry.Nikodym.MetricEstimate
+import Analysis.Fourier.LocalSmoothing.FurtherResults
 
 open OAI.Analysis.Fourier.Wave
 

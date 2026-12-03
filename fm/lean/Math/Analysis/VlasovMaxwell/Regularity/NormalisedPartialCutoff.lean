@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SelectionWeight
-import analysis.vlasov_maxwell.retarded.SourceForceConeKernel
-import analysis.vlasov_maxwell.retarded.ConeKernelInterior
+import Analysis.VlasovMaxwell.Population.SelectionWeight
+import Analysis.VlasovMaxwell.Retarded.SourceForceConeKernel
+import Analysis.VlasovMaxwell.Retarded.ConeKernelInterior
 
 namespace OAI
 

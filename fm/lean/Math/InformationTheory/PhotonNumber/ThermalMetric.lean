@@ -1,5 +1,5 @@
-import information_theory.photon_number.Gibbs
-import analysis.DiagonalForms
+import InformationTheory.PhotonNumber.Gibbs
+import Analysis.DiagonalForms
 
 namespace OAI
 

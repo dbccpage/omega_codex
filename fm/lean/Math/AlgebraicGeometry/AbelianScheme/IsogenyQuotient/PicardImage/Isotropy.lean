@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.CoprimeKernelIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.SourceKernelCartierIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SheafIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.DualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.CoprimeKernelIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.SourceKernelCartierIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SheafIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.DualData
 
 /-! # Isotropy -/
 

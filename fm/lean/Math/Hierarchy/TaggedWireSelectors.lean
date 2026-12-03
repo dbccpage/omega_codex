@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifHistogram
-import hierarchy.TaggedData
+import ThreeFlat.Diagonal.MotifHistogram
+import Hierarchy.TaggedData
 
 namespace OAI
 /-! # Fixed native counter words for every histogram in one repair pass -/

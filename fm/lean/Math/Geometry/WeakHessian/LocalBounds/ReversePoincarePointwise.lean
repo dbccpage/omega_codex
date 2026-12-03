@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.ReversePoincareIntegral
-import geometry.weak_hessian.sobolev.CDSobolevLipschitz
+import Geometry.WeakHessian.Calculus.ReversePoincareIntegral
+import Geometry.WeakHessian.Sobolev.CDSobolevLipschitz
 
 namespace OAI
 

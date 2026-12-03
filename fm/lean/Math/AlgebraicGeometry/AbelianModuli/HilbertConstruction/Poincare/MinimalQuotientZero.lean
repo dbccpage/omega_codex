@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.QuotientResidueSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.TensorSurjectivityIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.ResidueSectionTensorCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.QuotientResidueSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.TensorSurjectivityIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.ResidueSectionTensorCriterion
 
 /-! # Minimal Quotient Zero -/
 

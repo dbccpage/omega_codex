@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UniformExteriorLine
-import number_theory.arithmetic_groups.lattices.BoundedRepresentation
+import NumberTheory.ArithmeticGroups.Lattices.UniformExteriorLine
+import NumberTheory.ArithmeticGroups.Lattices.BoundedRepresentation
 
 /-! # Uniform Exterior Line -/
 

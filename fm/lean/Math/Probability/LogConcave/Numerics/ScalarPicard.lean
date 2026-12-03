@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.oracle_programs.TerminalMeanEquivariant
-import probability.log_concave.oracle_programs.SampleParentEquivariant
-import probability.log_concave.oracle_programs.CircuitParameters
+import Probability.LogConcave.OraclePrograms.TerminalMeanEquivariant
+import Probability.LogConcave.OraclePrograms.SampleParentEquivariant
+import Probability.LogConcave.OraclePrograms.CircuitParameters
 
 namespace OAI
 

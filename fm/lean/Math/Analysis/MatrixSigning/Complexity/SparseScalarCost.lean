@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.SparseScalarNodes
+import Analysis.MatrixSigning.Arithmetic.SparseScalarNodes
 
 namespace OAI
 

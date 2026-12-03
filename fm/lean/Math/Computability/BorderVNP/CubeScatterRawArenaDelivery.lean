@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeTeamRawPhysicalScans
-import computability.border_vnp.CubeISAOwnedDeliveredPrefix
-import computability.border_vnp.CubeTeamOwnedReplaySetup
-import computability.border_vnp.CubeScatterArenaDelivered
+import Computability.BorderVNP.CubeTeamRawPhysicalScans
+import Computability.BorderVNP.CubeISAOwnedDeliveredPrefix
+import Computability.BorderVNP.CubeTeamOwnedReplaySetup
+import Computability.BorderVNP.CubeScatterArenaDelivered
 
 /-! # Initializing the raw native traversal from the genuine delivered words -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantUncorrectedOriginalMeanFactorization
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementUncorrectedGuarded
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantUncorrectedOriginalMeanFactorization
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementUncorrectedGuarded
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenRoutePlacement
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenRoutePlacement
 
 namespace OAI
 

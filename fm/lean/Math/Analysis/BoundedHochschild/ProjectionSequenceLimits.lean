@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.ProjectionChainSuprema
+import Analysis.BoundedHochschild.ProjectionChainSuprema
 
 namespace OAI
 

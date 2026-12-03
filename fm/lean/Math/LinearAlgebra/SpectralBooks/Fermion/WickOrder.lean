@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickFields
+import LinearAlgebra.SpectralBooks.Fermion.WickFields
 
 /-! # Partial matchings in the product of two normal-ordered fermion words
 

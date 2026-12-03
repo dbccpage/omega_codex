@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.LevelMaps
-import number_theory.padic_hodge.integral_comparison.incoming.ProductPreservation
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.LevelMaps
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.ProductPreservation
 
 /-! # Products -/
 

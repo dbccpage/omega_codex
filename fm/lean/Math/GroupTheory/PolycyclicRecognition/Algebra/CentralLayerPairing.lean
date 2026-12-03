@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ClassTwoCommutatorPairing
+import GroupTheory.PolycyclicRecognition.Algebra.ClassTwoCommutatorPairing
 import Mathlib.LinearAlgebra.TensorProduct.Basic
 
 namespace OAI

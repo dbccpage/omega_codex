@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.EtaleAdjunction
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.HomEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.EtaleAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.HomEvaluation
 
 /-! # Adjunction Evaluation -/
 

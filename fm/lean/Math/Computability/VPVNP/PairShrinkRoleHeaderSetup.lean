@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenHeaderTrace
-import computability.vpvnp.PairShrinkHiddenSegmentRun
+import Computability.VPVNP.PairShrinkHiddenHeaderTrace
+import Computability.VPVNP.PairShrinkHiddenSegmentRun
 
 /-! # Exact DFS stage for the hosted hidden-field header compiler -/
 

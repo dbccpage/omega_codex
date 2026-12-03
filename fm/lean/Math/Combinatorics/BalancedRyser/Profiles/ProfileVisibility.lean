@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.Real
-import combinatorics.balanced_ryser.profiles.Profile
+import Combinatorics.BalancedRyser.Profiles.Profile
 
 namespace OAI
 

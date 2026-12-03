@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FiniteUnitSymbolPairing
+import Analysis.LipschitzHilbert.Fourier.FiniteUnitSymbolPairing
 
 namespace OAI
 

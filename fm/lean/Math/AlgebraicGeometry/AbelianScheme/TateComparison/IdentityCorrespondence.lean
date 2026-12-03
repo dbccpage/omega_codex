@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELUnitIsomorphism
-import algebraic_geometry.abelian_scheme.tate_comparison.ModuliUniqueness
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralBranches
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELUnitIsomorphism
+import AlgebraicGeometry.AbelianScheme.TateComparison.ModuliUniqueness
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralBranches
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseTrace
 
 /-! # Identity Correspondence -/
 

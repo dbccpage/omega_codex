@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetTreeSmallParameters
-import number_theory.ostmann.characters.TreeLeafIndex
+import NumberTheory.Ostmann.Characters.QuartetTreeSmallParameters
+import NumberTheory.Ostmann.Characters.TreeLeafIndex
 
 namespace OAI
 

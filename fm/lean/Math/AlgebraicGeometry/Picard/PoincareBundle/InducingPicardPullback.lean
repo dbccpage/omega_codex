@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.InducingMap
-import algebraic_geometry.picard.poincare_bundle.product.PicardPullback
-import algebraic_geometry.picard.poincare_bundle.product.FamilyMap
-import algebraic_geometry.picard.poincare_bundle.poincare.TransverseFrames
+import AlgebraicGeometry.Picard.PoincareBundle.InducingMap
+import AlgebraicGeometry.Picard.PoincareBundle.Product.PicardPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Product.FamilyMap
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.TransverseFrames
 
 /-! # Inducing Picard Pullback -/
 

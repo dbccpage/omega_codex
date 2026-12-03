@@ -17,7 +17,7 @@ This file has been modified.
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import category_theory.concrete_category.Notation
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
 
 /-! # Projective Space Is -/

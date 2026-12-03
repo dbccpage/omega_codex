@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalTrunkHeader
-import hierarchy.DescentPhysicalResetSceneInputs
+import Hierarchy.DescentPhysicalTrunkHeader
+import Hierarchy.DescentPhysicalResetSceneInputs
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.CandidateFront

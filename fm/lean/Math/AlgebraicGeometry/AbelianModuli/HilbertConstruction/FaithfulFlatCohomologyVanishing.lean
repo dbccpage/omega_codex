@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FlatCohomologyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FlatCohomologyBaseChange
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-! # Faithful Flat Cohomology Vanishing -/

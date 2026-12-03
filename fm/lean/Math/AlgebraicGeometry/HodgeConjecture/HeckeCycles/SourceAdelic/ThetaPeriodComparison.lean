@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComplexGraphReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PeriodFromGraph
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComplexGraphReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PeriodFromGraph
 
 /-! # Theta Period Comparison -/
 

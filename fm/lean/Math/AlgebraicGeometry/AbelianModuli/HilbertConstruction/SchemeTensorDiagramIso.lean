@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSchemeDiagrams
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSpecTensorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSchemeDiagrams
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSpecTensorNaturality
 
 /-! # Scheme Tensor Diagram Iso -/
 

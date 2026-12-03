@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.SeparableTests
-import analysis.kadison_kastler.GeneratedAlgebraGap
-import analysis.kadison_kastler.LocalCoefficientTests
-import analysis.kadison_kastler.FiniteCoefficientTests
-import analysis.kadison_kastler.StabilityStatement
+import Analysis.KadisonKastler.SeparableTests
+import Analysis.KadisonKastler.GeneratedAlgebraGap
+import Analysis.KadisonKastler.LocalCoefficientTests
+import Analysis.KadisonKastler.FiniteCoefficientTests
+import Analysis.KadisonKastler.StabilityStatement
 
 namespace OAI
 

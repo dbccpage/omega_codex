@@ -1,5 +1,5 @@
-import geometry.rcd.transport.CompressedAllInverse
-import geometry.rcd.transport.ObservableSubplanDensity
+import Geometry.RCD.Transport.CompressedAllInverse
+import Geometry.RCD.Transport.ObservableSubplanDensity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedMatchGhosts
-import hierarchy.DescentPackedMatchPortInventory
-import hierarchy.DescentPackedInputNumber
-import hierarchy.DescentPackedLocalMatchSource
+import Hierarchy.DescentPackedMatchGhosts
+import Hierarchy.DescentPackedMatchPortInventory
+import Hierarchy.DescentPackedInputNumber
+import Hierarchy.DescentPackedLocalMatchSource
 
 namespace OAI
 /-! # The physical whole thin-item requests at each authentic occupied source -/

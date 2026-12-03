@@ -1,7 +1,7 @@
-import information_theory.boolean_noise.CubeSplits
-import information_theory.boolean_noise.JensenGaps
-import information_theory.boolean_noise.PerspectiveJensen
-import information_theory.soft_channel.SemigroupFlow
+import InformationTheory.BooleanNoise.CubeSplits
+import InformationTheory.BooleanNoise.JensenGaps
+import InformationTheory.BooleanNoise.PerspectiveJensen
+import InformationTheory.SoftChannel.SemigroupFlow
 
 namespace OAI
 

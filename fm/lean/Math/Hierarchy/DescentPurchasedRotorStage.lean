@@ -1,5 +1,5 @@
-import hierarchy.DescentPurchasedStageInstance
-import hierarchy.DescentFixedHostOperator
+import Hierarchy.DescentPurchasedStageInstance
+import Hierarchy.DescentFixedHostOperator
 
 namespace OAI
 /-! # The original purchased stage on one fixed spectral rotor -/

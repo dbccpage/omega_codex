@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPaidDirectCells
-import hierarchy.ProbeFixedPaidEconomicRows
-import hierarchy.ProbePaidEventBounds
+import Hierarchy.ProbeFixedPaidDirectCells
+import Hierarchy.ProbeFixedPaidEconomicRows
+import Hierarchy.ProbePaidEventBounds
 
 namespace OAI
 /-! # The five charged components of each original paid event -/

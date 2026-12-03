@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageComputeLeg
+import Computability.NearSquareRoot.InterchangeROMStageComputeLeg
 
 /-! # Effective generation of the eleven-step interchange stage -/
 

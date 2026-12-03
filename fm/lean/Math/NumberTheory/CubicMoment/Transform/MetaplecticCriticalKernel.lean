@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticTransformContour
-import number_theory.cubic_moment.transform.MetaplecticMellinMean
+import NumberTheory.CubicMoment.Transform.MetaplecticTransformContour
+import NumberTheory.CubicMoment.Transform.MetaplecticMellinMean
 
 namespace OAI
 

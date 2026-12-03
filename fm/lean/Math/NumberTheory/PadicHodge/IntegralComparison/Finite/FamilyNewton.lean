@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.MixedOrbitNewton
-import algebraic_geometry.sheaf_cohomology.projective.FilteredEndomorphismDifference
+import NumberTheory.PadicHodge.IntegralComparison.MixedOrbitNewton
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredEndomorphismDifference
 import Mathlib.Algebra.BigOperators.Fin
 
 /-! # Family Newton -/

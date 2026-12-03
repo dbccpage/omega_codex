@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEnrichedReplayPayload
-import computability.border_vnp.DiagonalEnrichedTerminal
-import computability.border_vnp.PackedEnrichedHistoryRecords
+import Computability.BorderVNP.DiagonalEnrichedReplayPayload
+import Computability.BorderVNP.DiagonalEnrichedTerminal
+import Computability.BorderVNP.PackedEnrichedHistoryRecords
 
 /-! # Scalar counts on the record payload of the full enriched physical history -/
 

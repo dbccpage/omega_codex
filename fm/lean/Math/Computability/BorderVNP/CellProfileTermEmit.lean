@@ -1,7 +1,7 @@
-import computability.border_vnp.CellProfileTermFold
-import computability.border_vnp.CellEmitRange
-import computability.border_vnp.CellEmitWord
-import computability.quantum_factoring.BitStackAdder
+import Computability.BorderVNP.CellProfileTermFold
+import Computability.BorderVNP.CellEmitRange
+import Computability.BorderVNP.CellEmitWord
+import Computability.QuantumFactoring.BitStackAdder
 
 /-! # Uniform cell descriptor procedures for Boolean folds
 

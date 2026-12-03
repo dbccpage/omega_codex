@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFiniteType
-import probability.invariant_ising.spectral.PositiveSpectralPartition
+import Probability.InvariantIsing.Magnetic.MagneticFiniteType
+import Probability.InvariantIsing.Spectral.PositiveSpectralPartition
 
 namespace OAI
 

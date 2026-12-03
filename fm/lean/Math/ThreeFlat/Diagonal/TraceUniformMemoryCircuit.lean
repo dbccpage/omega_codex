@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceUniformMemoryStages
-import three_flat.diagonal.TraceUniformSortBoundary
+import ThreeFlat.Diagonal.TraceUniformMemoryStages
+import ThreeFlat.Diagonal.TraceUniformSortBoundary
 
 namespace OAI
 /-! # One gate template for all physical memory-check rows -/

@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorProbeReader
-import computability.vpvnp.RAMProcessorProbePayload
-import computability.vpvnp.RAMProcessorGuardedPayload
+import Computability.VPVNP.RAMProcessorProbeReader
+import Computability.VPVNP.RAMProcessorProbePayload
+import Computability.VPVNP.RAMProcessorGuardedPayload
 
 /-!
 # External-probe stages of the burst processor

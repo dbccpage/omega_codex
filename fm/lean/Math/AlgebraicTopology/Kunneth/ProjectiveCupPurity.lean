@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.ManifoldIntegrationCup
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicTopology.Kunneth.ManifoldIntegrationCup
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Projective Cup Purity -/
 

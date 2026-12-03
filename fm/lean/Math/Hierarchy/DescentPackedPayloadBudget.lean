@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMinimum
+import Hierarchy.DescentPackedMinimum
 
 namespace OAI
 /-! # A shared lookup uses the payload width even when absolute addresses need a larger word -/

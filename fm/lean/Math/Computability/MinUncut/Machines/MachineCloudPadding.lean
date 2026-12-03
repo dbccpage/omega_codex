@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineCloudCount
+import Computability.MinUncut.Machines.MachineCloudCount
 
 namespace OAI
 

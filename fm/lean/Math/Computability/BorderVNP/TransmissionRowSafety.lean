@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionProgram
-import computability.border_vnp.TransmissionInverseScan
+import Computability.BorderVNP.TransmissionProgram
+import Computability.BorderVNP.TransmissionInverseScan
 
 /-! # Endpoint arithmetic and physical sender agreement at a directory row -/
 

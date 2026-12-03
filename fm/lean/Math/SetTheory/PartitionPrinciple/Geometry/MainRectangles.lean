@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GluingBirthRanges
+import SetTheory.PartitionPrinciple.Transfinite.GluingBirthRanges
 
 namespace OAI
 

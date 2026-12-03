@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.LipschitzMulCompact
+import Geometry.WeakHessian.Calculus.LipschitzMulCompact
 
 namespace OAI
 

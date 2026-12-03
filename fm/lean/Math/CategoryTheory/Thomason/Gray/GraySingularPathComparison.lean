@@ -1,10 +1,10 @@
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.gray.SingularCylinderEquivalence
-import category_theory.thomason.simplicial.FinitePosetCoordinates
-import category_theory.thomason.simplicial.SingularCounitSurjectivity
-import category_theory.thomason.simplicial.SingularPathSpaceAdjunction
-import category_theory.thomason.simplicial.TopologicalDeformationTransport
-import category_theory.thomason.strict.StreetSingularWeakReflection
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Gray.SingularCylinderEquivalence
+import CategoryTheory.Thomason.Simplicial.FinitePosetCoordinates
+import CategoryTheory.Thomason.Simplicial.SingularCounitSurjectivity
+import CategoryTheory.Thomason.Simplicial.SingularPathSpaceAdjunction
+import CategoryTheory.Thomason.Simplicial.TopologicalDeformationTransport
+import CategoryTheory.Thomason.Strict.StreetSingularWeakReflection
 
 namespace OAI
 

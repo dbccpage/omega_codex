@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedTopRow
-import number_theory.cubic_moment.theta.CubicThetaRamifiedPhaseRows
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedTopRow
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedPhaseRows
 
 namespace OAI
 

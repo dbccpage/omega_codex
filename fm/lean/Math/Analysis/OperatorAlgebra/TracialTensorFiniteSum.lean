@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialTensorVector
-import analysis.operator_algebra.GNSBundledOperators
+import Analysis.OperatorAlgebra.TracialTensorVector
+import Analysis.OperatorAlgebra.GNSBundledOperators
 
 namespace OAI
 

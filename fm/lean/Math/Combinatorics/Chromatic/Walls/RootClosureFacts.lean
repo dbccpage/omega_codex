@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.SeriesApproximation
-import combinatorics.chromatic.walls.RootProducts
+import Combinatorics.Chromatic.GradedAlgebra.SeriesApproximation
+import Combinatorics.Chromatic.Walls.RootProducts
 
 namespace OAI
 

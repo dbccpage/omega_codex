@@ -1,5 +1,5 @@
-import hierarchy.DescentResetNodeTariff
-import hierarchy.DescentDatedNodeMetadataOrdinary
+import Hierarchy.DescentResetNodeTariff
+import Hierarchy.DescentDatedNodeMetadataOrdinary
 
 namespace OAI
 /-! # Clocks and machine-description lengths for the two dated node metadata banks -/

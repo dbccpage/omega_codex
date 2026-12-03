@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.FiniteWeakProducts
-import analysis.riesz_rectifiability.kernel.CappedBilinearL2
+import Analysis.RieszRectifiability.Limits.FiniteWeakProducts
+import Analysis.RieszRectifiability.Kernel.CappedBilinearL2
 
 namespace OAI
 

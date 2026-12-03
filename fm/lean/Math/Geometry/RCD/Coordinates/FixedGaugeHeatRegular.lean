@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CompactHeatGaugeNormalization
-import geometry.rcd.coordinates.BoundedHeatLogRegular
-import geometry.rcd.metric.CompactFactorL2
+import Geometry.RCD.Coordinates.CompactHeatGaugeNormalization
+import Geometry.RCD.Coordinates.BoundedHeatLogRegular
+import Geometry.RCD.Metric.CompactFactorL2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.couplings.CircleCouplingCrossings
+import Analysis.IrrationalRotation.Couplings.CircleCouplingCrossings
 
 namespace OAI
 

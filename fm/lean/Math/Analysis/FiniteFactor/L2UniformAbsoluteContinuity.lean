@@ -1,4 +1,4 @@
-import analysis.finite_factor.TailEstimate
+import Analysis.FiniteFactor.TailEstimate
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
 
 namespace OAI

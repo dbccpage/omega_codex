@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeCoherence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeCoherence
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Ample -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitIsolation
+import NumberTheory.TwoPoint.Circuits.CircuitIsolation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryPeerReceipt
-import hierarchy.DescentGroupPeerOrder
-import hierarchy.DescentPackedFlowHeader
-import hierarchy.DescentPackedMatchTerrain
+import Hierarchy.DescentOrdinaryPeerReceipt
+import Hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentPackedFlowHeader
+import Hierarchy.DescentPackedMatchTerrain
 
 namespace OAI
 /-! The sorted numerical adjacency column is exactly the physical host rotor

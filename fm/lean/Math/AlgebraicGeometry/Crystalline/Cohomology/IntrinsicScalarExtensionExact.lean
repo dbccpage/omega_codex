@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtension
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtension
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 import Mathlib.RingTheory.Flat.Basic
 

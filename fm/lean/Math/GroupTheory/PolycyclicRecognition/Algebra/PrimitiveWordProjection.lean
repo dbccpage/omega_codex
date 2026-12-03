@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.WordTensorConvolution
+import GroupTheory.PolycyclicRecognition.Algebra.WordTensorConvolution
 
 namespace OAI
 

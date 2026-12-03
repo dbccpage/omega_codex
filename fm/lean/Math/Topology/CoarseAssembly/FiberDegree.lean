@@ -1,6 +1,6 @@
-import topology.coarse_assembly.FiberedGraph
-import topology.coarse_assembly.CongruenceFibers
-import topology.coarse_assembly.BoundedGeometry
+import Topology.CoarseAssembly.FiberedGraph
+import Topology.CoarseAssembly.CongruenceFibers
+import Topology.CoarseAssembly.BoundedGeometry
 
 namespace OAI
 

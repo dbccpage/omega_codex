@@ -1,5 +1,5 @@
-import combinatorics.crossing.OffsetSegments
-import combinatorics.crossing.SegmentAffineForms
+import Combinatorics.Crossing.OffsetSegments
+import Combinatorics.Crossing.SegmentAffineForms
 import Mathlib.Tactic.Abel
 
 namespace OAI

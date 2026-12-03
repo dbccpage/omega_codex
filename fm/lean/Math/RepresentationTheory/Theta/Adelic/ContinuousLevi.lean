@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.LeviPairing
-import representation_theory.weil.unitary_splitting.Weak
-import representation_theory.weil.unitary_splitting.LocalTest
+import RepresentationTheory.Theta.Adelic.LeviPairing
+import RepresentationTheory.Weil.UnitarySplitting.Weak
+import RepresentationTheory.Weil.UnitarySplitting.LocalTest
 
 /-! # Continuous Levi -/
 

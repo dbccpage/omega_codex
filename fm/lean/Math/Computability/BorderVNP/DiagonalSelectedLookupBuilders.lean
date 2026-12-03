@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupFrame
+import Computability.BorderVNP.DiagonalSelectedLookupFrame
 
 /-! # Scanning owners on an already selected publication -/
 

@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import linear_algebra.matrix_exponent.transcript.route.Choices
+import LinearAlgebra.MatrixExponent.Transcript.Route.Choices
 import Mathlib.Data.Finset.Image
-import linear_algebra.matrix_exponent.sphere.waves.Window
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
-import linear_algebra.matrix_exponent.assembly.Select
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Window
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+import LinearAlgebra.MatrixExponent.Assembly.Select
 
 /-!
 # One selector per occurrence

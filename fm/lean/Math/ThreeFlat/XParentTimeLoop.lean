@@ -1,5 +1,5 @@
-import three_flat.ram.DeterministicBlock
-import three_flat.ram.ContinuationLink
+import ThreeFlat.RAM.DeterministicBlock
+import ThreeFlat.RAM.ContinuationLink
 import Mathlib.Data.ZMod.Defs
 
 namespace OAI

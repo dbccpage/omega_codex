@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.MatchedSliceEstimate
-import analysis.circle_domains.rigidity.CompactScalarAxialDerivative
-import analysis.circle_domains.sobolev.SphereScalarLineSmooth
-import analysis.circle_domains.rigidity.TypicalAxialDiskTolls
+import Analysis.CircleDomains.Rigidity.MatchedSliceEstimate
+import Analysis.CircleDomains.Rigidity.CompactScalarAxialDerivative
+import Analysis.CircleDomains.Sobolev.SphereScalarLineSmooth
+import Analysis.CircleDomains.Rigidity.TypicalAxialDiskTolls
 
 namespace OAI
 

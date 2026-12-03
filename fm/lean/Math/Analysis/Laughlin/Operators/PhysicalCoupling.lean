@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.Polynomial
+import Analysis.Laughlin.Spin.Polynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakSubsolution
-import geometry.rcd.sobolev.BochnerCutoffIdentity
+import Geometry.RCD.Sobolev.WeakSubsolution
+import Geometry.RCD.Sobolev.BochnerCutoffIdentity
 
 namespace OAI
 

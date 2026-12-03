@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRankinUnfold
-import number_theory.cubic_moment.theta.CubicThetaPositiveStripFubini
-import number_theory.cubic_moment.theta.CubicThetaHorizontalEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaRankinUnfold
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStripFubini
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalEnergy
 
 namespace OAI
 

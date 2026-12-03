@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.UnitProfileProgram
-import combinatorics.contingency_tables.sampling.ProfileTrialSemantics
-import combinatorics.contingency_tables.sampling.AllSmallBoolean
+import Combinatorics.ContingencyTables.Sampling.UnitProfileProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileTrialSemantics
+import Combinatorics.ContingencyTables.Sampling.AllSmallBoolean
 
 namespace OAI
 

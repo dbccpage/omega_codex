@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.LiftedFilling
+import GroupTheory.Hyperbolic.LiftedFilling
 
 namespace OAI
 

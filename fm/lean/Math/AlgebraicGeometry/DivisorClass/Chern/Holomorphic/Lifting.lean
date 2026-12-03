@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Additive
-import algebraic_geometry.divisor_class.chern.IntegralSheafLattice
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Additive
+import AlgebraicGeometry.DivisorClass.Chern.IntegralSheafLattice
 
 /-! # Lifting -/
 

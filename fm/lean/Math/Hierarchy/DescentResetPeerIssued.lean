@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerReach
-import hierarchy.DescentResetPeerTariff
+import Hierarchy.DescentResetPeerReach
+import Hierarchy.DescentResetPeerTariff
 
 namespace OAI
 /-! # Three native peer words from the four unfiltered reset record families -/

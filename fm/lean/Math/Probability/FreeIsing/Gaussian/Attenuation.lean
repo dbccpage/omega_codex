@@ -1,5 +1,5 @@
-import probability.free_ising.energy.Attenuation
-import probability.free_ising.gaussian.SmallBall
+import Probability.FreeIsing.Energy.Attenuation
+import Probability.FreeIsing.Gaussian.SmallBall
 
 namespace OAI
 

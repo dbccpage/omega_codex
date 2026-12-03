@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.CorrelationPhase
+import NumberTheory.EgyptianFractions.CorrelationPhase

@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarPlannerNetwork
-import computability.border_vnp.DiagonalCalendarWriterDestinations
-import computability.border_vnp.DiagonalCandidateLiteralHostSource
-import computability.border_vnp.DiagonalPhysicalReturnCanonicalEntry
-import computability.border_vnp.PackedFrozenRoutingNames
-import computability.border_vnp.DiagonalCalendarIssuedPlacement
+import Computability.BorderVNP.DiagonalCalendarPlannerNetwork
+import Computability.BorderVNP.DiagonalCalendarWriterDestinations
+import Computability.BorderVNP.DiagonalCandidateLiteralHostSource
+import Computability.BorderVNP.DiagonalPhysicalReturnCanonicalEntry
+import Computability.BorderVNP.PackedFrozenRoutingNames
+import Computability.BorderVNP.DiagonalCalendarIssuedPlacement
 
 /-! # The native host slots of a calendar packet at its actual publication -/
 

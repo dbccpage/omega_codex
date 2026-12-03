@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.AffineBoxArea
-import analysis.affine_bernstein.WeightedCapInverse
-import analysis.affine_bernstein.SmoothCapTest
+import Analysis.AffineBernstein.AffineBoxArea
+import Analysis.AffineBernstein.WeightedCapInverse
+import Analysis.AffineBernstein.SmoothCapTest
 
 namespace OAI
 

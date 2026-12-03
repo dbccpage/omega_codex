@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.parameter.MultisetEnumeration
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleLineMultisetTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.MultisetEnumeration
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleLineMultisetTransport
 
 /-! # Etale Line Sum Counts -/
 

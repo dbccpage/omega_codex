@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_controlled.IdealReesComparison
-import algebraic_geometry.resolution.blowups.global_coefficient.ChartTransform
-import algebraic_geometry.resolution.blowups.coordinate.BoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.IdealReesComparison
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ChartTransform
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BoundaryTransform
 
 /-! # Family Blowup Chart -/
 

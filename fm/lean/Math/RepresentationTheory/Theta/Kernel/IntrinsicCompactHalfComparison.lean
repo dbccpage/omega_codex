@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicFrameRatio
-import representation_theory.theta.kernel.IntrinsicBallTopology
+import RepresentationTheory.Theta.Kernel.IntrinsicFrameRatio
+import RepresentationTheory.Theta.Kernel.IntrinsicBallTopology
 
 /-! # Intrinsic Compact Half Comparison -/
 

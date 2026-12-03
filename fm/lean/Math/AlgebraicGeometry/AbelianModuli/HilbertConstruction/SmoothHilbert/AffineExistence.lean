@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.GeneratedData
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ClosedUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.GeneratedData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ClosedUniversality
 
 /-! # Affine Existence -/
 

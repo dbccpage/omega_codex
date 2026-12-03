@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.ProjectiveEndomorphismDescent
-import algebraic_geometry.pel_moduli.cm_points.FixedModelProjectivity
-import algebraic_geometry.pel_moduli.cm_points.EndomorphismParameterDescent
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticTowerCoherence
+import AlgebraicGeometry.PELModuli.CMPoints.ProjectiveEndomorphismDescent
+import AlgebraicGeometry.PELModuli.CMPoints.FixedModelProjectivity
+import AlgebraicGeometry.PELModuli.CMPoints.EndomorphismParameterDescent
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticTowerCoherence
 
 /-! # Endomorphism Number Field Descent -/
 

@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.CenterRouteExposure
-import measure_theory.dyadic_avoidance.RoutedSetDensity
+import MeasureTheory.DyadicAvoidance.CenterRouteExposure
+import MeasureTheory.DyadicAvoidance.RoutedSetDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.PolynomialHomogeneousScaling
-import analysis.riesz_rectifiability.kernel.ShrinkingSchwartzLocalization
+import Analysis.RieszRectifiability.Kernel.PolynomialHomogeneousScaling
+import Analysis.RieszRectifiability.Kernel.ShrinkingSchwartzLocalization
 
 namespace OAI
 

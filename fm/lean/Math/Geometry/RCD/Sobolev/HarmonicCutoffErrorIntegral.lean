@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.HarmonicCutoffErrorBounds
-import geometry.rcd.heat.HeatBlockIntegrals
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.HarmonicCutoffErrorBounds
+import Geometry.RCD.Heat.HeatBlockIntegrals
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.bits.Add
+import Computability.IntegerMultiplication.Bits.Add
 
 namespace OAI
 namespace Computability

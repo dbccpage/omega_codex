@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.InverseSqrtMoment
+import Combinatorics.Progressions.Estimates.InverseSqrtMoment
 
 namespace OAI
 

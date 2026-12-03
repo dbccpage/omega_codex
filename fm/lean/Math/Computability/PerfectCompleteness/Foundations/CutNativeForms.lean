@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceLocalOddLists
-import computability.perfect_completeness.foundations.CutSlotAssembly
+import Computability.PerfectCompleteness.Construction.SourceLocalOddLists
+import Computability.PerfectCompleteness.Foundations.CutSlotAssembly
 
 namespace OAI
 

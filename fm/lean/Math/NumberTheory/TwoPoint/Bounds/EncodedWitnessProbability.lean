@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualWitnessRecord
-import number_theory.two_point.walks.WitnessProbabilityWeight
+import NumberTheory.TwoPoint.Bounds.ActualWitnessRecord
+import NumberTheory.TwoPoint.Walks.WitnessProbabilityWeight
 
 namespace OAI
 

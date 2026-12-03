@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.StationaryRadialCoefficient
+import MeasureTheory.Falconer.Angular.StationaryRadialCoefficient
 
 namespace OAI
 

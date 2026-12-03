@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmoothRankinSaving
-import number_theory.cubic_moment.decomposition.DistinguishedUniform
+import NumberTheory.CubicMoment.Estimates.SmoothRankinSaving
+import NumberTheory.CubicMoment.Decomposition.DistinguishedUniform
 
 namespace OAI
 

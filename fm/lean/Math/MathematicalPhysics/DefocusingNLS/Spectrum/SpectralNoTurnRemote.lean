@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnGeometry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnGeometry
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

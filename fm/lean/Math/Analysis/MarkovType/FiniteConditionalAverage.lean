@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteProbability
-import analysis.markov_type.FiniteSmoothMoments
+import Analysis.MarkovType.FiniteProbability
+import Analysis.MarkovType.FiniteSmoothMoments
 import Mathlib.Algebra.Module.Submodule.LinearMap
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.ProperCycleLinearity
-import algebraic_geometry.cycle_class.geometric.ProjectivePresentation
-import algebraic_topology.products.CupCohomology
-import algebraic_geometry.complex_multiplication.HomBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperCycleLinearity
+import AlgebraicGeometry.CycleClass.Geometric.ProjectivePresentation
+import AlgebraicTopology.Products.CupCohomology
+import AlgebraicGeometry.ComplexMultiplication.HomBaseChange
 
 /-! # Intersections -/
 

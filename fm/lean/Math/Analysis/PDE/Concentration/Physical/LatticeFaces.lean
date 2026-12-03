@@ -1,6 +1,6 @@
-import analysis.pde.concentration.physical.LatticeChart
-import analysis.pde.concentration.lattice.FluxPullback
-import analysis.pde.green.physical.FluxFaces
+import Analysis.PDE.Concentration.Physical.LatticeChart
+import Analysis.PDE.Concentration.Lattice.FluxPullback
+import Analysis.PDE.Green.Physical.FluxFaces
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

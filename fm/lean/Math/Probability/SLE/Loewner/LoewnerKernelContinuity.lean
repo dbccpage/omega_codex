@@ -1,5 +1,5 @@
-import probability.sle.loewner.LoewnerInverseDriverContinuity
-import probability.sle.loewner.UnivalentLocallyUniformLimit
+import Probability.SLE.Loewner.LoewnerInverseDriverContinuity
+import Probability.SLE.Loewner.UnivalentLocallyUniformLimit
 
 namespace OAI
 

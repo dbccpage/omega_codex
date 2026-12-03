@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.bubble.Euclidean
-import geometry.cat0_fillings.transport.Normalization
+import Geometry.CAT0Fillings.Bubble.Euclidean
+import Geometry.CAT0Fillings.Transport.Normalization
 
 namespace OAI
 

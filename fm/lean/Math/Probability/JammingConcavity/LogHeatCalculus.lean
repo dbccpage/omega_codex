@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.FiniteRowRecursion
+import Probability.JammingConcavity.FiniteRowRecursion
 
 namespace OAI
 

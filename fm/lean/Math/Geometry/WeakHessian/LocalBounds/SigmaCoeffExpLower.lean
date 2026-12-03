@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.Model
-import geometry.weak_hessian.calculus.DerivSinSubMul
+import Geometry.WeakHessian.Model
+import Geometry.WeakHessian.Calculus.DerivSinSubMul
 
 namespace OAI
 

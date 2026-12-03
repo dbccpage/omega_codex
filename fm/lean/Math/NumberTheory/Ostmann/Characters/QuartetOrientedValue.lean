@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.QuartetBadCoordinates
+import NumberTheory.Ostmann.Characters.QuartetBadCoordinates
 
 namespace OAI
 

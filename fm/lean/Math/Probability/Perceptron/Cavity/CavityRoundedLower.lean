@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityApproxStationary
-import probability.perceptron.variational.CappedAContinuity
-import probability.perceptron.cavity.BulkCavityRecursion
+import Probability.Perceptron.Cavity.CavityApproxStationary
+import Probability.Perceptron.Variational.CappedAContinuity
+import Probability.Perceptron.Cavity.BulkCavityRecursion
 
 namespace OAI
 

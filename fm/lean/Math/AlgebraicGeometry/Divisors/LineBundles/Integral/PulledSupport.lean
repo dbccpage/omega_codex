@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
-import algebraic_geometry.divisors.line_bundles.integral.FiberFieldNaturality
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberFieldNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Pulled Support -/

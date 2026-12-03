@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.RemovableGlobal
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialGrowth
+import Geometry.ComplexTorus.RiemannProjectivity.RemovableGlobal
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialGrowth
 import Mathlib.Topology.Algebra.MvPolynomial
 
 /-! # Polynomial Extension Of -/

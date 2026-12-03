@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedNativeWideNode
-import hierarchy.DescentSeedTokenProgram
+import Hierarchy.DescentSeedNativeWideNode
+import Hierarchy.DescentSeedTokenProgram
 
 namespace OAI
 /-! # The public code and clock of the combined initial register loader -/

@@ -1,10 +1,10 @@
-import hierarchy.ProbeFixedAffirmativeRows
-import hierarchy.ProbeFixedPrintedTape
-import hierarchy.ProbeFixedSelectedScore
-import hierarchy.ProbeFixedSelectedEconomy
-import hierarchy.ProbeFixedPayloadPopulation
-import hierarchy.ProbeFixedRowTiles
-import hierarchy.ProbeFixedQuoteFrames
+import Hierarchy.ProbeFixedAffirmativeRows
+import Hierarchy.ProbeFixedPrintedTape
+import Hierarchy.ProbeFixedSelectedScore
+import Hierarchy.ProbeFixedSelectedEconomy
+import Hierarchy.ProbeFixedPayloadPopulation
+import Hierarchy.ProbeFixedRowTiles
+import Hierarchy.ProbeFixedQuoteFrames
 
 namespace OAI
 /-! # Physical per-row witnesses for the two stock-commit settlements -/

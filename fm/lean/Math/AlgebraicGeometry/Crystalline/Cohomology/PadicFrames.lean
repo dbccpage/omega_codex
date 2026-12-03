@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.PadicPDP
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Lifting
+import AlgebraicGeometry.Crystalline.Cohomology.PadicPDP
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Lifting
 
 /-! # Padic Frames -/
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.RankedMemoKernelWork
-import combinatorics.edit_approximation.refinement.ComputedLocalKernelWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.RankedMemoKernelWork
+import Combinatorics.EditApproximation.Refinement.ComputedLocalKernelWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryParallelSide
-import hierarchy.DescentOrdinaryParentBlocks
-import hierarchy.DescentOrdinaryDonorOrder
+import Hierarchy.DescentOrdinaryParallelSide
+import Hierarchy.DescentOrdinaryParentBlocks
+import Hierarchy.DescentOrdinaryDonorOrder
 
 namespace OAI
 /-! # A short two-sided comparison equals the true ordinary source-grouped chronology -/

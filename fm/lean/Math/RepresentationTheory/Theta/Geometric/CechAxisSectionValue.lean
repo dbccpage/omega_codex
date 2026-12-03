@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CechAxisFunctional
-import algebraic_geometry.formal_geometry.completion.GlobalSectionCechPullback
+import RepresentationTheory.Theta.Geometric.CechAxisFunctional
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionCechPullback
 
 /-! # Cech Axis Section Value -/
 

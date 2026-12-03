@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.SectionBaseChange
-import number_theory.padic_hodge.integral_comparison.affine.ModuleScalars
-import number_theory.padic_hodge.integral_comparison.crystalline.Presentation
+import NumberTheory.PadicHodge.IntegralComparison.SectionBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleScalars
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Presentation
 
 /-! # Towers -/
 

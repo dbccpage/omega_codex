@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedBankCellStatic
-import computability.border_vnp.PackedBankInheritedScalarBounds
-import computability.border_vnp.PackedInheritedTieFields
-import computability.border_vnp.CellPacketFieldMonotone
-import computability.border_vnp.CellReportFieldWidth
+import Computability.BorderVNP.PackedBankCellStatic
+import Computability.BorderVNP.PackedBankInheritedScalarBounds
+import Computability.BorderVNP.PackedInheritedTieFields
+import Computability.BorderVNP.CellPacketFieldMonotone
+import Computability.BorderVNP.CellReportFieldWidth
 
 /-! # Raw and local numeric bounds for the final sorted physical cell
 

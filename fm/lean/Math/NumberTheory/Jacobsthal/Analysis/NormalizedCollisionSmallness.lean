@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.jacobsthal.estimates.UniformCollisionError
+import NumberTheory.Jacobsthal.Estimates.UniformCollisionError
 
 namespace OAI
 

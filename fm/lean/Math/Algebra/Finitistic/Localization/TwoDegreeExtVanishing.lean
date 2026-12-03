@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.QuadraticEncoding
+import Algebra.Finitistic.Encoding.QuadraticEncoding
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 
 namespace OAI

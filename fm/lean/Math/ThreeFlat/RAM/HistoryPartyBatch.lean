@@ -1,10 +1,10 @@
-import three_flat.ram.HistoryPartyBatchFields
-import three_flat.ram.HistoryReadyTape
-import three_flat.ram.HistorySelectedOps
-import three_flat.ram.HistoryScratch
-import three_flat.ram.HistoryDyadic
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.RAM.HistoryPartyBatchFields
+import ThreeFlat.RAM.HistoryReadyTape
+import ThreeFlat.RAM.HistorySelectedOps
+import ThreeFlat.RAM.HistoryScratch
+import ThreeFlat.RAM.HistoryDyadic
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Producing and executing both real batches of a selected histogram party -/

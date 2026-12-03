@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.RegularCurveCoordinates
-import geometry.surface_immersion.whitney.SmoothDoubleAtlas
-import geometry.surface_immersion.whitney.DoubleCurveVelocities
+import Geometry.SurfaceImmersion.Atlas.RegularCurveCoordinates
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleAtlas
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveVelocities
 
 namespace OAI
 

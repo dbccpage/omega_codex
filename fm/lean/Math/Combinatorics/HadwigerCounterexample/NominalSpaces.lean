@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.MatrixQuotients
-import combinatorics.hadwiger_counterexample.SparseLabelBounds
+import Combinatorics.HadwigerCounterexample.MatrixQuotients
+import Combinatorics.HadwigerCounterexample.SparseLabelBounds
 
 namespace OAI
 

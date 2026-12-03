@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.TieGroup
+import Combinatorics.LowSpaceSubsetSum.Streams.TieGroup
 
 namespace OAI
 

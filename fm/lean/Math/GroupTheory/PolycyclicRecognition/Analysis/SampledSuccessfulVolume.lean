@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.UniformIntervalSamples
+import GroupTheory.PolycyclicRecognition.Analysis.UniformIntervalSamples
 
 namespace OAI
 

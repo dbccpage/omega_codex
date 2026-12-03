@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.RoughProductMatrix
+import NumberTheory.CubicMoment.Estimates.RoughProductMatrix
 
 namespace OAI
 

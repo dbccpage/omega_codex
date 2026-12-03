@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MarkedHitLaws
-import analysis.circle_domains.probability.FusionSmallSets
+import Analysis.CircleDomains.Probability.MarkedHitLaws
+import Analysis.CircleDomains.Probability.FusionSmallSets
 import Mathlib.MeasureTheory.Measure.Typeclasses.SFinite
 import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 

@@ -1,6 +1,6 @@
-import hierarchy.GridChosenReceiverMapReturn
-import hierarchy.GridChosenReceiverRestore
-import hierarchy.TraceReceiverRestoredWriter
+import Hierarchy.GridChosenReceiverMapReturn
+import Hierarchy.GridChosenReceiverRestore
+import Hierarchy.TraceReceiverRestoredWriter
 
 namespace OAI
 /-! # The restored-roster and command-writer instruction blocks of the installed T -/

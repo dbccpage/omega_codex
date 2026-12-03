@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkWrapped
-import computability.border_vnp.PackedInheritedWorkOuter
-import computability.border_vnp.PackedHistoryNormalizedProcessor
+import Computability.BorderVNP.PackedInheritedWorkWrapped
+import Computability.BorderVNP.PackedInheritedWorkOuter
+import Computability.BorderVNP.PackedHistoryNormalizedProcessor
 
 /-! # The complete width-augmented tree on the selected machine's native histories -/
 

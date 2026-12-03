@@ -1,4 +1,4 @@
-import computability.rational_hitting.ProcedurePairs
+import Computability.RationalHitting.ProcedurePairs
 
 namespace OAI
 

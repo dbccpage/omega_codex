@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.TransverseSpanning
-import geometry.nodal_sets.elliptic.UniformContact
+import Geometry.NodalSets.Elliptic.TransverseSpanning
+import Geometry.NodalSets.Elliptic.UniformContact
 
 namespace OAI
 

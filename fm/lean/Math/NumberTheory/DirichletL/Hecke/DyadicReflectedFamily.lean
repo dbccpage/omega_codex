@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.DyadicReflection
-import number_theory.dirichlet_l.hecke.Conjugation
-import number_theory.dirichlet_l.hecke.DeletionBounds
+import NumberTheory.DirichletL.Hecke.DyadicReflection
+import NumberTheory.DirichletL.Hecke.Conjugation
+import NumberTheory.DirichletL.Hecke.DeletionBounds
 
 namespace OAI
 

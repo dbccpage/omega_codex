@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ReindexTheta
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicAnalysis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ReindexTheta
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicAnalysis
 
 /-! # Indexed Covariance -/
 

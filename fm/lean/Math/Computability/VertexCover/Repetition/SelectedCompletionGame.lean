@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.repetition.SelectedJointGame
-import computability.vertex_cover.games.KernelSampling
-import computability.vertex_cover.repetition.DistributionMaps
-import computability.vertex_cover.repetition.SelectedCompletion
+import Computability.VertexCover.Repetition.SelectedJointGame
+import Computability.VertexCover.Games.KernelSampling
+import Computability.VertexCover.Repetition.DistributionMaps
+import Computability.VertexCover.Repetition.SelectedCompletion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightState
-import number_theory.ostmann.construction.InitialCoordinatesTemplate
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightState
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplate
 
 namespace OAI
 

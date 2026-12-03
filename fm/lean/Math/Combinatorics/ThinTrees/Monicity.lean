@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Characteristic
+import Combinatorics.ThinTrees.Characteristic
 
 namespace OAI
 

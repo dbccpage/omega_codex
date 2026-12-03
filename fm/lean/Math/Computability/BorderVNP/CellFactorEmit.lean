@@ -1,8 +1,8 @@
-import computability.border_vnp.CellFactorEmitFields
-import computability.border_vnp.CellGadgetSteps
-import computability.border_vnp.CellPrefixEmit
-import computability.border_vnp.CellProfileWeaken
-import computability.border_vnp.CellTableTermEmit
+import Computability.BorderVNP.CellFactorEmitFields
+import Computability.BorderVNP.CellGadgetSteps
+import Computability.BorderVNP.CellPrefixEmit
+import Computability.BorderVNP.CellProfileWeaken
+import Computability.BorderVNP.CellTableTermEmit
 
 /-! # Native printing of private one-copy factor instructions
 

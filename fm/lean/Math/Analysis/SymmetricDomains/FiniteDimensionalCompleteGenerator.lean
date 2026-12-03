@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.OneParameterOneGenerator
-import analysis.symmetric_domains.OneParameterGeneratorAdd
+import Analysis.SymmetricDomains.OneParameterOneGenerator
+import Analysis.SymmetricDomains.OneParameterGeneratorAdd
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.AmpleLineVanishing
-import algebraic_geometry.quotients.finite_descent.TensorPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.AmpleLineVanishing
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
 
 /-! # Relative Ample Restriction Vanishing -/
 

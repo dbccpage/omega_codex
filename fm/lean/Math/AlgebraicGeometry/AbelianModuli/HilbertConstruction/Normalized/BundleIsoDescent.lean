@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.BundleNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubsingletonSheafExistence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.BundleNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubsingletonSheafExistence
 
 /-! # Bundle Iso Descent -/
 

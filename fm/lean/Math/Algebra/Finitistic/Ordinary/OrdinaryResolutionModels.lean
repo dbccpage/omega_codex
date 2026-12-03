@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleDerivedTensor
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorFunctor
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleDerivedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorFunctor
 
 namespace OAI
 noncomputable section

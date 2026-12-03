@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.TateTorsion
+import AlgebraicGeometry.AbelianScheme.CentralAction.TateTorsion
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 

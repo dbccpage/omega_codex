@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.cohomology.ProjectiveMonomialCechHigher
-import number_theory.pi_exponent.polynomials.ShiftedFreeGrading
+import NumberTheory.PiExponent.Cohomology.ProjectiveMonomialCechHigher
+import NumberTheory.PiExponent.Polynomials.ShiftedFreeGrading
 
 namespace OAI
 

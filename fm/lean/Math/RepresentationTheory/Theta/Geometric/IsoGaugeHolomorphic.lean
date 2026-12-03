@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.GaugeOpens
+import RepresentationTheory.Theta.Geometric.GaugeOpens
 
 /-! # Iso Gauge Holomorphic -/
 

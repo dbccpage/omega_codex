@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveExponentIterationBasic
-import number_theory.ostmann.QuadraticSieveExponentIterationThreshold
+import NumberTheory.Ostmann.QuadraticSieveExponentIterationBasic
+import NumberTheory.Ostmann.QuadraticSieveExponentIterationThreshold
 
 namespace OAI
 

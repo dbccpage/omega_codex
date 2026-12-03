@@ -1,6 +1,6 @@
-import probability.sle.geometry.WeightedCompactKernel
-import probability.sle.mass.CanonicalMassFirstVisit
-import probability.sle.geometry.CanonicalGreenPast
+import Probability.SLE.Geometry.WeightedCompactKernel
+import Probability.SLE.Mass.CanonicalMassFirstVisit
+import Probability.SLE.Geometry.CanonicalGreenPast
 
 namespace OAI
 

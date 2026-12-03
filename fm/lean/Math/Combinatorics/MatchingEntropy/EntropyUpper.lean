@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.SeparableBound
+import Combinatorics.MatchingEntropy.SeparableBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.RealPeriodicMoments
-import number_theory.joint_dickman.arithmetic.PrimeSiteResidues
-import number_theory.joint_dickman.amplification.AmplificationVolumeProducts
+import NumberTheory.JointDickman.Counting.RealPeriodicMoments
+import NumberTheory.JointDickman.Arithmetic.PrimeSiteResidues
+import NumberTheory.JointDickman.Amplification.AmplificationVolumeProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalFreshInputs
-import hierarchy.DescentNamedPublicRootRows
+import Hierarchy.DescentOriginalFreshInputs
+import Hierarchy.DescentNamedPublicRootRows
 
 namespace OAI
 /-! The original public rows and the fresh operand fields are read at the same actor memory. -/

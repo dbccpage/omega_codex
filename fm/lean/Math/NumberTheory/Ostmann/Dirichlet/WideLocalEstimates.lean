@@ -1,6 +1,6 @@
-import number_theory.ostmann.dirichlet.EntireJensen
-import number_theory.ostmann.dirichlet.WideLocalZero
-import number_theory.ostmann.dirichlet.WideNormalizedDisk
+import NumberTheory.Ostmann.Dirichlet.EntireJensen
+import NumberTheory.Ostmann.Dirichlet.WideLocalZero
+import NumberTheory.Ostmann.Dirichlet.WideNormalizedDisk
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.SeparatedCenters
+import Geometry.PeriodicTiling.SeparatedCenters
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Set.Countable
 

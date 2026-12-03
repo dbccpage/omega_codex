@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.QuotientHeader
-import combinatorics.sharp_ramsey.geometry.ProjectionMessageCost
+import Combinatorics.SharpRamsey.Geometry.QuotientHeader
+import Combinatorics.SharpRamsey.Geometry.ProjectionMessageCost
 
 namespace OAI
 

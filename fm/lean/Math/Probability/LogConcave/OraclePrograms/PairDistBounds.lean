@@ -1,9 +1,9 @@
 import Mathlib
-import probability.log_concave.oracle_programs.CircuitParameters
-import probability.log_concave.oracle_programs.MeanTreeBase
-import probability.log_concave.oracle_programs.CalibratedMeanCircuit
-import probability.log_concave.numerics.BaseVariationCenters
-import probability.log_concave.numerics.EvalLipschitz
+import Probability.LogConcave.OraclePrograms.CircuitParameters
+import Probability.LogConcave.OraclePrograms.MeanTreeBase
+import Probability.LogConcave.OraclePrograms.CalibratedMeanCircuit
+import Probability.LogConcave.Numerics.BaseVariationCenters
+import Probability.LogConcave.Numerics.EvalLipschitz
 
 namespace OAI
 

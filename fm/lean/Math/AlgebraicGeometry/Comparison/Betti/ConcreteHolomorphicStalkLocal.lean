@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ConcreteHolomorphicStalkMap
-import algebraic_geometry.comparison.betti.holomorphic.StalkValues
-import algebraic_geometry.comparison.betti.RegularStalkUnits
+import AlgebraicGeometry.Comparison.Betti.ConcreteHolomorphicStalkMap
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StalkValues
+import AlgebraicGeometry.Comparison.Betti.RegularStalkUnits
 
 /-! # Concrete Holomorphic Stalk Local -/
 

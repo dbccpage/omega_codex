@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.SummandAdmissibility
-import number_theory.padic_hodge.geometric_comparison.AlgebraicHeckeCommutation
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.SummandAdmissibility
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicHeckeCommutation
 
 /-! # Summand Admissibility From Comparisons -/
 

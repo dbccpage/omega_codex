@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.CurvedRegularShiftedHessian
+import Geometry.RCD.Coordinates.CurvedRegularShiftedHessian
 
 namespace OAI
 

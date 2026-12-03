@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.DyadicCutoff
-import analysis.fourier.local_smoothing.L2
-import analysis.fourier.restriction.FourierProduct
+import Analysis.Fourier.LocalSmoothing.DyadicCutoff
+import Analysis.Fourier.LocalSmoothing.L2
+import Analysis.Fourier.Restriction.FourierProduct
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 
 open OAI.Analysis.Fourier.Wave

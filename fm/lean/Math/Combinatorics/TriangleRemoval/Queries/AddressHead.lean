@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.IndexedWitnessCode
-import combinatorics.triangle_removal.queries.Address
-import combinatorics.triangle_removal.tracking.PrefixCodeSet
+import Combinatorics.TriangleRemoval.Process.IndexedWitnessCode
+import Combinatorics.TriangleRemoval.Queries.Address
+import Combinatorics.TriangleRemoval.Tracking.PrefixCodeSet
 
 namespace OAI
 

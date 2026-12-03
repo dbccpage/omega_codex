@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowBootMinimum
-import computability.border_vnp.CubeGroupNativeCheckedRun
+import Computability.BorderVNP.CubeISALocalRowBootMinimum
+import Computability.BorderVNP.CubeGroupNativeCheckedRun
 
 /-! # Public histogram and assignment arrays in the physical cube arena -/
 

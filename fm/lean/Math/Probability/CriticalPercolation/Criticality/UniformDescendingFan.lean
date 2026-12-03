@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.product_measure.FiniteOpenWitness
-import probability.critical_percolation.modular.ModularClusterMass
-import probability.critical_percolation.criticality.DescendingFan
-import probability.critical_percolation.graph_geometry.InfiniteEventSubsetHit
-import probability.critical_percolation.modular.CriticalHeavyNull
-import probability.critical_percolation.modular.HeavyHarris
+import Probability.CriticalPercolation.ProductMeasure.FiniteOpenWitness
+import Probability.CriticalPercolation.Modular.ModularClusterMass
+import Probability.CriticalPercolation.Criticality.DescendingFan
+import Probability.CriticalPercolation.GraphGeometry.InfiniteEventSubsetHit
+import Probability.CriticalPercolation.Modular.CriticalHeavyNull
+import Probability.CriticalPercolation.Modular.HeavyHarris
 
 namespace OAI
 

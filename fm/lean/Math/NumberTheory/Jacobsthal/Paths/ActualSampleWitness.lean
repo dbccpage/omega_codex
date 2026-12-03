@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.GoodSampleSelection
+import NumberTheory.Jacobsthal.Partitions.GoodSampleSelection
 
 namespace OAI
 

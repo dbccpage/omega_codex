@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBookPrivateEntry
+import Hierarchy.DescentTerminalBookPrivateEntry
 
 namespace OAI
 /-! # Exact six-field geometry before the row plan, including empty physical homes -/

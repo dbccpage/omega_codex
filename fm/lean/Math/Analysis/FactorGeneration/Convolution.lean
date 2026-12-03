@@ -3,7 +3,7 @@ import Mathlib.Analysis.InnerProductSpace.Orthonormal
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.GroupTheory.FreeGroup.Reduce
-import analysis.factor_generation.FreeWords
+import Analysis.FactorGeneration.FreeWords
 
 namespace OAI
 

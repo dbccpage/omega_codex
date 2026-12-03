@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckPackRunBounds
-import computability.border_vnp.PackedDeckEnergyArrays
+import Computability.BorderVNP.CoverDeckPackRunBounds
+import Computability.BorderVNP.PackedDeckEnergyArrays
 
 /-!
 # The normalized concentration bound for the compiled pack choices

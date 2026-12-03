@@ -1,7 +1,7 @@
-import probability.posterior_replicas.information.HaarStateBound
-import probability.posterior_replicas.information.HeadlineInformation
-import probability.posterior_replicas.learners.HaarLawIdentification
-import probability.posterior_replicas.learners.JointLawBridge
+import Probability.PosteriorReplicas.Information.HaarStateBound
+import Probability.PosteriorReplicas.Information.HeadlineInformation
+import Probability.PosteriorReplicas.Learners.HaarLawIdentification
+import Probability.PosteriorReplicas.Learners.JointLawBridge
 
 namespace OAI
 

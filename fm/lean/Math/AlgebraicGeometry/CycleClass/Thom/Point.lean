@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ResidueDegree
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.CycleClass.Thom.ResidueDegree
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 import Mathlib.LinearAlgebra.Dimension.Free
 
 /-! # Point -/

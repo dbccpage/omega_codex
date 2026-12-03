@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.RegularBilinearData
-import geometry.rcd.coordinates.UniformRegularPoissonDefect
-import geometry.rcd.sobolev.PoissonFamilyGradient
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.RegularBilinearData
+import Geometry.RCD.Coordinates.UniformRegularPoissonDefect
+import Geometry.RCD.Sobolev.PoissonFamilyGradient
 
 namespace OAI
 

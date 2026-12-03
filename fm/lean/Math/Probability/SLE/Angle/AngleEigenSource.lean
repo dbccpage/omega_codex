@@ -1,5 +1,5 @@
-import probability.sle.angle.AngleEigenStopped
-import probability.sle.KernelExpectation
+import Probability.SLE.Angle.AngleEigenStopped
+import Probability.SLE.KernelExpectation
 
 namespace OAI
 

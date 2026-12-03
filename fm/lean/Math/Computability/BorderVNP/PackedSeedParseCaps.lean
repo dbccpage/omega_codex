@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSeedParseTapes
-import computability.border_vnp.PackedSeedSelectedCaps
+import Computability.BorderVNP.PackedSeedParseTapes
+import Computability.BorderVNP.PackedSeedSelectedCaps
 
 /-! # Sewn cell thresholds and original-tape capacity at the prescribed batch length -/
 

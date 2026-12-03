@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.SplitTensor
+import RepresentationTheory.Theta.Adelic.SplitTensor
 
 /-! # General Split Action -/
 

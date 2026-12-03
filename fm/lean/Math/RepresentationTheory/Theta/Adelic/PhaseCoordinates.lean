@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.MomentumCoordinates
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.Adelic.MomentumCoordinates
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Phase Coordinates -/
 

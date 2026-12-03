@@ -1,7 +1,7 @@
-import computability.border_vnp.BranchArithmetic
-import computability.border_vnp.BranchCurveGeometric
-import computability.border_vnp.BranchFiniteCuts
-import computability.border_vnp.BranchNumberedReader
+import Computability.BorderVNP.BranchArithmetic
+import Computability.BorderVNP.BranchCurveGeometric
+import Computability.BorderVNP.BranchFiniteCuts
+import Computability.BorderVNP.BranchNumberedReader
 
 /-!
 # From image closure to the finite advice-field branch

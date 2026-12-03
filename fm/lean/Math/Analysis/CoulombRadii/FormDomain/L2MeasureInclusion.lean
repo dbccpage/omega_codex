@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.SumSwapNonnegative
+import Analysis.CoulombRadii.FieldAnalysis.SumSwapNonnegative
 
 namespace OAI
 

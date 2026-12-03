@@ -1,9 +1,9 @@
-import analysis.planar_endpoint.Extension
-import analysis.planar_endpoint.information.ChainRule
-import analysis.planar_endpoint.information.Determination
-import analysis.planar_endpoint.information.FiniteLaws
-import analysis.planar_endpoint.information.Sampling
-import analysis.planar_endpoint.information.WeakLimits
+import Analysis.PlanarEndpoint.Extension
+import Analysis.PlanarEndpoint.Information.ChainRule
+import Analysis.PlanarEndpoint.Information.Determination
+import Analysis.PlanarEndpoint.Information.FiniteLaws
+import Analysis.PlanarEndpoint.Information.Sampling
+import Analysis.PlanarEndpoint.Information.WeakLimits
 
 namespace OAI
 

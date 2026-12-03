@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreRouteImage
-import hierarchy.ProtocolRAMCalendarJointHeader
+import Hierarchy.ProtocolRAMCoreRouteImage
+import Hierarchy.ProtocolRAMCalendarJointHeader
 
 namespace OAI
 /-! # One allocation before the two CPU headers, shared by every selector and width class -/

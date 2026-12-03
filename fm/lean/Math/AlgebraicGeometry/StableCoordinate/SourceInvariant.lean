@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.LaurentDerivationTransport
-import algebraic_geometry.stable_coordinate.SourceLocalizedDerivation
-import algebraic_geometry.stable_coordinate.ModificationEmbedding
+import AlgebraicGeometry.StableCoordinate.LaurentDerivationTransport
+import AlgebraicGeometry.StableCoordinate.SourceLocalizedDerivation
+import AlgebraicGeometry.StableCoordinate.ModificationEmbedding
 
 namespace OAI
 

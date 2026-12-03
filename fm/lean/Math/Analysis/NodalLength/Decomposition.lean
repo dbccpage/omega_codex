@@ -1,4 +1,4 @@
-import analysis.nodal_length.Parametrix
+import Analysis.NodalLength.Parametrix
 
 namespace OAI
 

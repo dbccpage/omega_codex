@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.SemisimpleMatrixDiagonalization
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleMatrixDiagonalization
 import Mathlib.RingTheory.Polynomial.Basic
 
 /-! # Annihilator -/

@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # Hardware size of the fixed packed column scan -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.OverPullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedComparisonPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.OverPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedComparisonPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.BaseChange
 
 /-! # Base Change Pullbacks -/
 

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.rotation.Rotation
-import analysis.irrational_rotation.rotation.RotationHilbert
-import analysis.irrational_rotation.rotation.RotationDiagonalState
-import analysis.irrational_rotation.rotation.RotationAlgebra
+import Analysis.IrrationalRotation.Rotation.Rotation
+import Analysis.IrrationalRotation.Rotation.RotationHilbert
+import Analysis.IrrationalRotation.Rotation.RotationDiagonalState
+import Analysis.IrrationalRotation.Rotation.RotationAlgebra
 
 namespace OAI
 

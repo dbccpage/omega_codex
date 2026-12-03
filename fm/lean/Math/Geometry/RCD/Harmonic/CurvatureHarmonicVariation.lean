@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.UniformEventualLowerEnergy
-import geometry.rcd.sobolev.SupportedGammaIntegral
-import geometry.rcd.sobolev.RescaledLocalEnergyBound
-import geometry.rcd.sobolev.DirichletTestRecoverySequence
-import geometry.rcd.sobolev.CorrectionInteriorEnergy
+import Geometry.RCD.Sobolev.UniformEventualLowerEnergy
+import Geometry.RCD.Sobolev.SupportedGammaIntegral
+import Geometry.RCD.Sobolev.RescaledLocalEnergyBound
+import Geometry.RCD.Sobolev.DirichletTestRecoverySequence
+import Geometry.RCD.Sobolev.CorrectionInteriorEnergy
 
 namespace OAI
 

@@ -11,8 +11,8 @@ import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.foundations.KernelSampling
-import computability.unique_games.foundations.MixtureLemmas
+import Computability.UniqueGames.Foundations.KernelSampling
+import Computability.UniqueGames.Foundations.MixtureLemmas
 
 namespace OAI
 

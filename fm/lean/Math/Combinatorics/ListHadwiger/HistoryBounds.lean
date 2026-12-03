@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.History
+import Combinatorics.ListHadwiger.History
 
 namespace OAI
 

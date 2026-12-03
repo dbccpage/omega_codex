@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SmoothAffineRefinement
-import algebraic_geometry.seshadri.nodal.NodalBranch
+import AlgebraicGeometry.Seshadri.Geometry.SmoothAffineRefinement
+import AlgebraicGeometry.Seshadri.Nodal.NodalBranch
 
 namespace OAI
 

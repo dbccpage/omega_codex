@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.WeightedRieszRectangle
-import number_theory.ostmann.zero_density.RieszResidueTruncation
+import NumberTheory.Ostmann.ZeroDensity.WeightedRieszRectangle
+import NumberTheory.Ostmann.ZeroDensity.RieszResidueTruncation
 
 namespace OAI
 

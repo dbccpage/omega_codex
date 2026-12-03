@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.GeometricDivisorEuler
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorRestriction
-import algebraic_geometry.intersection_theory.projection_formula.divisor.RelativeHeight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricDivisorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.RelativeHeight
 
 /-! # Intrinsic Divisor Euler -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.NaturalExpressions
-import computability.quantum_factoring.NaturalExpressionCircuit
-import computability.quantum_factoring.NetworkStackCompiler
-import computability.quantum_factoring.NetworkEmissionWords
-import computability.quantum_factoring.AIGBitArithmeticEmission
+import Computability.QuantumFactoring.NaturalExpressions
+import Computability.QuantumFactoring.NaturalExpressionCircuit
+import Computability.QuantumFactoring.NetworkStackCompiler
+import Computability.QuantumFactoring.NetworkEmissionWords
+import Computability.QuantumFactoring.AIGBitArithmeticEmission
 
 namespace OAI
 

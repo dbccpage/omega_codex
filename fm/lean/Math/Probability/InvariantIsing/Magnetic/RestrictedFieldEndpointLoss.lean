@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedFieldFactorization
-import probability.invariant_ising.fields.FieldEndpointIntegrability
-import probability.invariant_ising.magnetic.RestrictedFieldStepLoss
+import Probability.InvariantIsing.Magnetic.RestrictedFieldFactorization
+import Probability.InvariantIsing.Fields.FieldEndpointIntegrability
+import Probability.InvariantIsing.Magnetic.RestrictedFieldStepLoss
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PointAlgebra
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PointAlgebra
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
 
 /-! # Scalar Maps -/
 

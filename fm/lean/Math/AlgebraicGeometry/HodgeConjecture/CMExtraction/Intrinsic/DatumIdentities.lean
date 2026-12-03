@@ -1,5 +1,5 @@
-import representation_theory.hecke.IntrinsicDatum
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteCoordinates
+import RepresentationTheory.Hecke.IntrinsicDatum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteCoordinates
 
 /-! # Datum Identities -/
 

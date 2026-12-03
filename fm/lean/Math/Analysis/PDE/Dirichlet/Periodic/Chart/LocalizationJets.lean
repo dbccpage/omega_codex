@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.periodic.chart.LocalizationAlgebra
-import analysis.pde.dirichlet.periodic.chart.LocalizationCurvature
-import analysis.pde.dirichlet.periodic.SmoothJetBounds
-import analysis.normed.function.holder.C2HolderOperator
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationAlgebra
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationCurvature
+import Analysis.PDE.Dirichlet.Periodic.SmoothJetBounds
+import Analysis.Normed.Function.Holder.C2HolderOperator
 
 open Set Metric
 open scoped Topology ContDiff

@@ -1,5 +1,5 @@
-import computability.loop_matching.BitAddRoutine
-import computability.loop_matching.BitLength
+import Computability.LoopMatching.BitAddRoutine
+import Computability.LoopMatching.BitLength
 
 namespace OAI
 

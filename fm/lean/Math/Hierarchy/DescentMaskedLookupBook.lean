@@ -1,5 +1,5 @@
-import hierarchy.DescentSIMDLookup
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentSIMDLookup
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Literal finite shift-free dictionary and last-batch masks for a packed map -/

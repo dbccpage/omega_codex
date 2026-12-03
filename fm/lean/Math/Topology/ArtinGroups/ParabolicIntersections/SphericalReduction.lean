@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.SphericalProperSupport
-import topology.artin_groups.parabolic_intersections.AcyclicTwistInput
-import topology.artin_groups.parabolic_intersections.StabilizerDescent
+import Topology.ArtinGroups.ParabolicIntersections.SphericalProperSupport
+import Topology.ArtinGroups.ParabolicIntersections.AcyclicTwistInput
+import Topology.ArtinGroups.ParabolicIntersections.StabilizerDescent
 
 namespace OAI
 

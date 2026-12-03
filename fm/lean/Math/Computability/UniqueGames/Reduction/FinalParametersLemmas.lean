@@ -4,10 +4,10 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.games.CompletedSamplingLemmas
-import computability.unique_games.games.FactorizationLemmas
-import computability.unique_games.reduction.ActualSourceLemmas
-import computability.unique_games.soundness.PartnerLinearLemmas
+import Computability.UniqueGames.Games.CompletedSamplingLemmas
+import Computability.UniqueGames.Games.FactorizationLemmas
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
+import Computability.UniqueGames.Soundness.PartnerLinearLemmas
 
 namespace OAI
 

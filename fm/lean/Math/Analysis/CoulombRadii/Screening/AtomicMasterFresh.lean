@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.radial_bounds.AtomicMasterError
-import analysis.coulomb_radii.field_analysis.FreshTransferScale
+import Analysis.CoulombRadii.RadialBounds.AtomicMasterError
+import Analysis.CoulombRadii.FieldAnalysis.FreshTransferScale
 
 namespace OAI
 

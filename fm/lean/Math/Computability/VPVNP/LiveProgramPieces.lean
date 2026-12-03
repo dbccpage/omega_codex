@@ -1,6 +1,6 @@
-import computability.vpvnp.LivePublicExpr
-import computability.vpvnp.LiveStageOperands
-import computability.vpvnp.LiveStageLinkPaths
+import Computability.VPVNP.LivePublicExpr
+import Computability.VPVNP.LiveStageOperands
+import Computability.VPVNP.LiveStageLinkPaths
 
 /-!
 # Linking native components with length-computable public operands

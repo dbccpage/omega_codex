@@ -1,5 +1,5 @@
-import analysis.pde.green.BoundaryExtension
-import analysis.pde.green.GreenCofactor
+import Analysis.PDE.Green.BoundaryExtension
+import Analysis.PDE.Green.GreenCofactor
 
 /-! Cofactor Green and energy identities with genuine zero boundary values. -/
 

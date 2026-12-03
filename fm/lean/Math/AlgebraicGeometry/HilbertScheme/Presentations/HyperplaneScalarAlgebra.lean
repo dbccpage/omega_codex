@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.Hyperplane
-import algebraic_geometry.hilbert_scheme.presentations.IntegerKillVariables
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.Hyperplane
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegerKillVariables
 
 /-! # Hyperplane Scalar Algebra -/
 

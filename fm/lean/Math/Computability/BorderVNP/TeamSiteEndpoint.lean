@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteLoop
-import computability.border_vnp.TeamLocalClockFinish
-import computability.border_vnp.TeamLocalClockStartup
+import Computability.BorderVNP.TeamSiteLoop
+import Computability.BorderVNP.TeamLocalClockFinish
+import Computability.BorderVNP.TeamLocalClockStartup
 
 /-!
 # Starting and finishing a physical processor block

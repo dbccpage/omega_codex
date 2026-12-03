@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SupportedPolynomialMeanDifference
-import geometry.surface_immersion.geometry.JetVariationSupport
+import Geometry.SurfaceImmersion.Correction.SupportedPolynomialMeanDifference
+import Geometry.SurfaceImmersion.Geometry.JetVariationSupport
 
 namespace OAI
 

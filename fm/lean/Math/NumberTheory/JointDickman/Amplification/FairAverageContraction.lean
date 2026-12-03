@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.FairLaplaceFeature
+import NumberTheory.JointDickman.Analysis.FairLaplaceFeature
 
 namespace OAI
 

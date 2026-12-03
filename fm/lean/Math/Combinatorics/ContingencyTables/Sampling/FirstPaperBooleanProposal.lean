@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperProposal
-import combinatorics.contingency_tables.transport.FiniteLawDecidableEq
+import Combinatorics.ContingencyTables.Sampling.FirstPaperProposal
+import Combinatorics.ContingencyTables.Transport.FiniteLawDecidableEq
 
 namespace OAI
 

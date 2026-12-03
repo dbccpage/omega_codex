@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.Clipping
-import mathematical_physics.peps_filters.Bipartite
-import mathematical_physics.peps_filters.SchmidtPairing
+import MathematicalPhysics.PEPSFilters.Clipping
+import MathematicalPhysics.PEPSFilters.Bipartite
+import MathematicalPhysics.PEPSFilters.SchmidtPairing
 
 namespace OAI
 

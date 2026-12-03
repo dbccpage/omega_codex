@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.PlanarPortRotation
-import linear_algebra.spectral_books.planar_patch.PlanarPatchCertificates
-import linear_algebra.spectral_books.planar_patch.PlanarPatchLocality
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortRotation
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchCertificates
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchLocality
 
 /-! # Canonical small-boundary patch partitions of spherical port graphs -/
 

@@ -1,4 +1,4 @@
-import category_theory.globular.SpineWhisker
+import CategoryTheory.Globular.SpineWhisker
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.AnnularExponent
+import NumberTheory.DirichletL.Reflection.AnnularExponent
 
 namespace OAI
 

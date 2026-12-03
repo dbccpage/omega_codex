@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalRootTestMixedSource
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalRootTestUnitSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalRootTestMixedSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalRootTestUnitSource
 
 namespace OAI
 

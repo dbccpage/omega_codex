@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedCandidateArena
-import computability.near_square_root.FixedCandidateEffectiveGuard
-import computability.near_square_root.FixedCandidateClock
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitArenaBody
+import Computability.NearSquareRoot.FixedCandidateArena
+import Computability.NearSquareRoot.FixedCandidateEffectiveGuard
+import Computability.NearSquareRoot.FixedCandidateClock
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitArenaBody
 
 /-! # Effective protected-search candidates, including slow parameter guesses -/
 

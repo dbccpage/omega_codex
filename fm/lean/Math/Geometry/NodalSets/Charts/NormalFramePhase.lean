@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.InitialPhasePolynomial
+import Geometry.NodalSets.Elliptic.InitialPhasePolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.ParameterSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.HeckeEvaluation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ParameterSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.HeckeEvaluation
 
 /-! # Choice Functor -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMRecords
 import Mathlib.Data.Set.Finite.List
 import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Tactic.DeriveFintype

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Probability.Distributions.Bernoulli
-import number_theory.jacobsthal.probability.HarmonicPrefixKernel
+import NumberTheory.Jacobsthal.Probability.HarmonicPrefixKernel
 
 namespace OAI
 

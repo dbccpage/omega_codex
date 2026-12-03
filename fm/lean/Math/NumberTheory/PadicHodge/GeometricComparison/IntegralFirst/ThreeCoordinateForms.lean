@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeLocalization
-import number_theory.padic_hodge.geometric_comparison.affine.FormsCech
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeLocalization
+import NumberTheory.PadicHodge.GeometricComparison.Affine.FormsCech
 
 /-! # Three Coordinate Forms -/
 

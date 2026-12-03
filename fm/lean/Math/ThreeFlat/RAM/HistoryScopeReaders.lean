@@ -1,10 +1,10 @@
-import three_flat.diagonal.HistoryScopeOffsets
-import three_flat.diagonal.ShrinkSupplySend
-import three_flat.diagonal.ShrinkSelectedSupply
-import three_flat.diagonal.ShrinkChildSend
-import three_flat.ram.HistoryGeometryPointer
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.ContractionMemory
+import ThreeFlat.Diagonal.HistoryScopeOffsets
+import ThreeFlat.Diagonal.ShrinkSupplySend
+import ThreeFlat.Diagonal.ShrinkSelectedSupply
+import ThreeFlat.Diagonal.ShrinkChildSend
+import ThreeFlat.RAM.HistoryGeometryPointer
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Reading the typed boundary source at an actual geometry descriptor -/

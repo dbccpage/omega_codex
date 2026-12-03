@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulkRows
-import number_theory.ostmann.arithmetic.GroupHaarImage
-import number_theory.ostmann.characters.BinaryHaar
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulkRows
+import NumberTheory.Ostmann.Arithmetic.GroupHaarImage
+import NumberTheory.Ostmann.Characters.BinaryHaar
 
 namespace OAI
 

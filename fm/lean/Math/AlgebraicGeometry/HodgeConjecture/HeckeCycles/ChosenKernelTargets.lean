@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ChosenKernelLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricSplitFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ChosenKernelLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricSplitFrame
 
 /-! # Chosen Kernel Targets -/
 

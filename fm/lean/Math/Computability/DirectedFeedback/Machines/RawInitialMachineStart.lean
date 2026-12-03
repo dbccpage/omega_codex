@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.GraphCounterFinish
+import Computability.DirectedFeedback.Machines.GraphCounterFinish
 
 namespace OAI
 

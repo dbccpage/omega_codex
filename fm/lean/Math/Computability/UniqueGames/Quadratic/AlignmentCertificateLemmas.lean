@@ -1,8 +1,8 @@
 import Mathlib.Algebra.CharP.Two
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.RingTheory.Trace.Basic
-import computability.unique_games.quadratic.BlockSpanLemmas
-import computability.unique_games.quadratic.GenericSeparationLemmas
+import Computability.UniqueGames.Quadratic.BlockSpanLemmas
+import Computability.UniqueGames.Quadratic.GenericSeparationLemmas
 
 namespace OAI
 

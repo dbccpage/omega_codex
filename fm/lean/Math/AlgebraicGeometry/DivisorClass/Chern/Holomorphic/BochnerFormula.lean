@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.DolbeaultAdjointHessian
-import algebraic_geometry.divisor_class.chern.DolbeaultTraceHessian
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultAdjointHessian
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultTraceHessian
 
 /-! # Bochner Formula -/
 

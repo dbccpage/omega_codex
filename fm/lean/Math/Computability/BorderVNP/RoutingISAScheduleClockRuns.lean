@@ -1,9 +1,9 @@
-import computability.border_vnp.RoutingISAScheduleClock
-import computability.border_vnp.CubeLabelNative
-import computability.border_vnp.CubeGroupNativeCheckedRun
-import computability.border_vnp.CubeISAHeaderInstallGeometry
-import computability.border_vnp.CubeISALengthScan
-import computability.border_vnp.TransmissionDataProgram
+import Computability.BorderVNP.RoutingISAScheduleClock
+import Computability.BorderVNP.CubeLabelNative
+import Computability.BorderVNP.CubeGroupNativeCheckedRun
+import Computability.BorderVNP.CubeISAHeaderInstallGeometry
+import Computability.BorderVNP.CubeISALengthScan
+import Computability.BorderVNP.TransmissionDataProgram
 
 /-! # Measured native grouping work on the actual boundary memories
 

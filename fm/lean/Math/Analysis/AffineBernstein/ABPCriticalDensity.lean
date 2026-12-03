@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.TangentShiftCalculus
-import analysis.affine_bernstein.ABPMatrix
+import Analysis.AffineBernstein.TangentShiftCalculus
+import Analysis.AffineBernstein.ABPMatrix
 
 namespace OAI
 

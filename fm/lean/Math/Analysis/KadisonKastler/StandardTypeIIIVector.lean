@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TypeIIICyclicSeparating
+import Analysis.KadisonKastler.TypeIIICyclicSeparating
 
 namespace OAI
 

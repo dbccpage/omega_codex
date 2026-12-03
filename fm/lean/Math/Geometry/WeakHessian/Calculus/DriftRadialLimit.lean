@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.RadialGammaLimit
+import Geometry.WeakHessian.Calculus.RadialGammaLimit
 
 namespace OAI
 

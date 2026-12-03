@@ -1,4 +1,4 @@
-import algebra.determinantal.LinearForms
+import Algebra.Determinantal.LinearForms
 
 namespace OAI
 

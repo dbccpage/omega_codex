@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.FixedSurfacePairPatch
+import Geometry.SurfaceImmersion.Whitney.FixedSurfacePairPatch
 
 namespace OAI
 

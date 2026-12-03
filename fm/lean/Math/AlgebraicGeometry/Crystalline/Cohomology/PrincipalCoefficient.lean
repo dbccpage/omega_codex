@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.finite.PrincipalIntersections
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.PrincipalIntersections
 import Mathlib.CategoryTheory.Limits.Preserves.Finite
 
 /-! # Principal Coefficient -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationPrivateLabels
+import Computability.VPVNP.PairSimulationPrivateLabels
 
 /-!
 # Private memory outside the histogram

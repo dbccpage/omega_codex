@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.PlanarRadialArea
+import Geometry.CubicTorus.Estimates.PlanarRadialArea
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentLocalTables
-import computability.border_vnp.BitVolume
+import Hierarchy.DescentLocalTables
+import Computability.BorderVNP.BitVolume
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

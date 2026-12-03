@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SameDen
+import Combinatorics.Chromatic.Shuffle.SameDen
 
 namespace OAI
 

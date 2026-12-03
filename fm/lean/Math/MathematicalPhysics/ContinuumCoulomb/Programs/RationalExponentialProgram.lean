@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalTaylorRegisters
-import computability.quantum_factoring.BitStackProcedures
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalTaylorRegisters
+import Computability.QuantumFactoring.BitStackProcedures
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.BankRoutines
-import algorithms.subexponential_sat.sqrt_log.LeafProgramCleanupWide
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.BankRoutines
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramCleanupWide
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

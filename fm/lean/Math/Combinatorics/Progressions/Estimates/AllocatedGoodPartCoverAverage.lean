@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.GoodPartSpatialAverage
-import combinatorics.progressions.probability.GeometricSelectedMass
+import Combinatorics.Progressions.Geometry.GoodPartSpatialAverage
+import Combinatorics.Progressions.Probability.GeometricSelectedMass
 
 namespace OAI
 

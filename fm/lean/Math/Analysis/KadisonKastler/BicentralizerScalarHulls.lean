@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateOrbitBicentralizer
-import analysis.kadison_kastler.StateOrbitMinimalCore
+import Analysis.KadisonKastler.StateOrbitBicentralizer
+import Analysis.KadisonKastler.StateOrbitMinimalCore
 
 namespace OAI
 

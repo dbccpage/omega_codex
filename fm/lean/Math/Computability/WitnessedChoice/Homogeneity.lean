@@ -1,4 +1,4 @@
-import computability.witnessed_choice.Counting
+import Computability.WitnessedChoice.Counting
 
 namespace OAI
 

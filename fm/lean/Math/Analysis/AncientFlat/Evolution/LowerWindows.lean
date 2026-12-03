@@ -1,6 +1,6 @@
-import analysis.ancient_flat.regularity.LowerOrderHolder
-import analysis.ancient_flat.geometry.WindowJets
-import analysis.ancient_flat.geometry.WindowGeometry
+import Analysis.AncientFlat.Regularity.LowerOrderHolder
+import Analysis.AncientFlat.Geometry.WindowJets
+import Analysis.AncientFlat.Geometry.WindowGeometry
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.UpperPairPatch
+import Probability.Ballisticity.Estimates.UpperPairPatch
 
 namespace OAI
 

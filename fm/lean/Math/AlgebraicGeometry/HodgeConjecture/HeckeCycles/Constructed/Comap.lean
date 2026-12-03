@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AbelianProjectivePresentation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Canonical
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Active
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BettiComparison
-import number_theory.padic_hodge.geometric_comparison.rational.HeckeAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.Naturality
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AbelianProjectivePresentation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Canonical
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Active
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BettiComparison
+import NumberTheory.PadicHodge.GeometricComparison.Rational.HeckeAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Naturality
 
 /-! # Comap -/
 

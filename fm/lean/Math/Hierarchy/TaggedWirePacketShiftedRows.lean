@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketPortBits
-import hierarchy.TaggedWirePacketTurnRows
+import Hierarchy.TaggedWirePacketPortBits
+import Hierarchy.TaggedWirePacketTurnRows
 
 namespace OAI
 /-! # The same two-barrel router reading shifted lanes of a gathered physical chord -/

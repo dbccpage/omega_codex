@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBFrameValue
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBFrameValue
 
 namespace OAI
 

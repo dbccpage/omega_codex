@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.NormalProjection
-import geometry.immersion.closed_surface.NormalJets
+import Geometry.Immersion.ClosedSurface.NormalProjection
+import Geometry.Immersion.ClosedSurface.NormalJets
 
 namespace OAI
 

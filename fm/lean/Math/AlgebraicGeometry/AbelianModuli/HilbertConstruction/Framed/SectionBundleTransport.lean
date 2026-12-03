@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.FramedSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.FramedSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
 
 /-! # Section Bundle Transport -/
 

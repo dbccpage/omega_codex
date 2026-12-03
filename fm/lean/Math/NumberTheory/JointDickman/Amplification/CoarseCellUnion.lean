@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CoarseGrid
+import NumberTheory.JointDickman.Amplification.CoarseGrid
 
 namespace OAI
 

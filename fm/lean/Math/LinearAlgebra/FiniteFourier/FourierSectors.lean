@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeDigits
-import linear_algebra.finite_fourier.CircuitParallel
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.PrimeDigits
+import LinearAlgebra.FiniteFourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 
 /-! # Fourier sectors in a heterogeneous tensor stage
 

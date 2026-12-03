@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.RadialCompactnessSequence
-import geometry.rcd.sobolev.RescaledHarmonicEnergy
+import Geometry.RCD.Harmonic.RadialCompactnessSequence
+import Geometry.RCD.Sobolev.RescaledHarmonicEnergy
 
 namespace OAI
 

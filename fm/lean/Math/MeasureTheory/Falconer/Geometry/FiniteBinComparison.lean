@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.BinEstimates
-import measure_theory.falconer.measures.FiniteMeasureProducts
+import MeasureTheory.Falconer.Geometry.BinEstimates
+import MeasureTheory.Falconer.Measures.FiniteMeasureProducts
 
 namespace OAI
 

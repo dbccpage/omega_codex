@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistResolution
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PowerForms
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistResolution
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PowerForms
 
 /-! # Frame Coordinate Squares -/
 

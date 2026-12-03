@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.RotationLocalPolynomials
-import combinatorics.chromatic.quantum_torus.IndependentSetElements
+import Combinatorics.Chromatic.GradedAlgebra.RotationLocalPolynomials
+import Combinatorics.Chromatic.QuantumTorus.IndependentSetElements
 
 namespace OAI
 

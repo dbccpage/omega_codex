@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.SequentialMatrices
+import InformationTheory.AmplitudeDamping.SequentialMatrices
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.first_passage.EndpointTranslation
+import Probability.FirstPassage.EndpointTranslation
 
 namespace OAI
 

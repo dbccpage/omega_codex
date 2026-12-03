@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupWeightLayout
-import computability.border_vnp.CubeSharedRowsSetup
+import Computability.BorderVNP.CubeGroupWeightLayout
+import Computability.BorderVNP.CubeSharedRowsSetup
 
 /-! # Public frame and raw-wire charge for the native group-weight computation -/
 

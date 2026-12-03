@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalConeReindex
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCone
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalConeReindex
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCone
 
 /-! # Diagonal Cone Reindex -/
 

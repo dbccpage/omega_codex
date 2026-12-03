@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPacketBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarTapeSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPacketBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarTapeSupport
 
 namespace OAI
 

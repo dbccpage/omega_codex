@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.spectral.Transport
-import linear_algebra.matrix_exponent.spectrum.Comparison
-import linear_algebra.matrix_exponent.spectral.Place
-import linear_algebra.matrix_exponent.routing.GeometryTerms
-import linear_algebra.matrix_exponent.prices.Tensor
+import LinearAlgebra.MatrixExponent.Spectral.Transport
+import LinearAlgebra.MatrixExponent.Spectrum.Comparison
+import LinearAlgebra.MatrixExponent.Spectral.Place
+import LinearAlgebra.MatrixExponent.Routing.GeometryTerms
+import LinearAlgebra.MatrixExponent.Prices.Tensor
 
 /-!
 # Compactness of ordinary prices of bounded scale

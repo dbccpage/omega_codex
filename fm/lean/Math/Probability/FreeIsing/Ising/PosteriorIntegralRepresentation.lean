@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CoordinateCompletion
-import probability.free_ising.ising.CovarianceTotalEnergy
+import Probability.FreeIsing.Ising.CoordinateCompletion
+import Probability.FreeIsing.Ising.CovarianceTotalEnergy
 
 namespace OAI
 

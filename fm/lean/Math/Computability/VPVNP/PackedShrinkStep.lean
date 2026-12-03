@@ -1,6 +1,6 @@
-import computability.vpvnp.PackedSubdivision
-import computability.vpvnp.ShrinkMotif
-import computability.vpvnp.ShrinkPayload
+import Computability.VPVNP.PackedSubdivision
+import Computability.VPVNP.ShrinkMotif
+import Computability.VPVNP.ShrinkPayload
 
 /-!
 # Quadratic energy bound for the actual shrinking step

@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedLayerSweep
-import computability.near_square_root.SynchronizedChronologicalBox
+import Computability.NearSquareRoot.FixedLayerSweep
+import Computability.NearSquareRoot.SynchronizedChronologicalBox
 
 /-! # Fixed-candidate transform program from physical opcode semantics
 

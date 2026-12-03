@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.CechComplexAugmentation
+import AlgebraicTopology.DeRham.Comparison.CechComplexAugmentation
 
 /-! # Open Cech Transport -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CompactMeasureDensity
+import Analysis.CircleDomains.Probability.CompactMeasureDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticHeatContinuity
-import probability.invariant_ising.magnetic.MagneticCurvatureBound
+import Probability.InvariantIsing.Magnetic.MagneticHeatContinuity
+import Probability.InvariantIsing.Magnetic.MagneticCurvatureBound
 
 namespace OAI
 

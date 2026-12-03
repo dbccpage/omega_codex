@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.DeRhamCechTotal
-import number_theory.padic_hodge.integral_comparison.affine.FrobeniusSheafificationUnit
+import NumberTheory.PadicHodge.IntegralComparison.DeRhamCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.Affine.FrobeniusSheafificationUnit
 
 /-! # De Rham Sheafification Unit -/
 

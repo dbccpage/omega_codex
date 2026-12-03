@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.FixedCoefficientModels
+import AlgebraicGeometry.PELModuli.CMPoints.FixedCoefficientModels
 
 /-! # Model Lifts -/
 

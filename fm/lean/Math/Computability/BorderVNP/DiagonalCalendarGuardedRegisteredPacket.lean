@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarSubstantiatedRegistrations
-import computability.border_vnp.DiagonalCalendarCandidatePackets
-import computability.border_vnp.DiagonalCalendarCandidateReader
-import computability.border_vnp.DiagonalCalendarFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarSubstantiatedRegistrations
+import Computability.BorderVNP.DiagonalCalendarCandidatePackets
+import Computability.BorderVNP.DiagonalCalendarCandidateReader
+import Computability.BorderVNP.DiagonalCalendarFeasiblePost
 
 /-! # Signed native packets from the registered original source
 

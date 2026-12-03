@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.BernsteinHigherRescue
-import geometry.prescribed_potential.BernsteinLocalC2
-import geometry.prescribed_potential.RealCutoffBounds
+import Geometry.PrescribedPotential.BernsteinHigherRescue
+import Geometry.PrescribedPotential.BernsteinLocalC2
+import Geometry.PrescribedPotential.RealCutoffBounds
 
 namespace OAI
 

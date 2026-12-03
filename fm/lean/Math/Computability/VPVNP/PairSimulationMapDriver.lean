@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationAnchorDecode
-import computability.vpvnp.PairSimulationMapStream
+import Computability.VPVNP.PairSimulationAnchorDecode
+import Computability.VPVNP.PairSimulationMapStream
 
 /-!
 # Native dispatch and repetition of the selected map rows

@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Consistency
+import Computability.WeisfeilerLeman.Consistency
 
 namespace OAI
 

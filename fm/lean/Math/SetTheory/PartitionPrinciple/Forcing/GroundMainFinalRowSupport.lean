@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundMainFinalOrdinaryInsertion
-import set_theory.partition_principle.geometry.GroundMainFinalRowOrdinaryZFC
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalOrdinaryInsertion
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalRowOrdinaryZFC
 
 namespace OAI
 

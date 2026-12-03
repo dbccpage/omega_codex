@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.CopyVectors
-import analysis.laughlin_fock.FockRotations
+import Analysis.LaughlinFock.CopyVectors
+import Analysis.LaughlinFock.FockRotations
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycles.functoriality.CompactProjection
-import algebraic_topology.de_rham.comparison.GeometricCycleTraceCharacterization
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicGeometry.Cycles.Functoriality.CompactProjection
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTraceCharacterization
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Cycle Support -/
 

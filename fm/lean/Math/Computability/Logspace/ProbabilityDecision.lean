@@ -1,5 +1,5 @@
-import computability.logspace.ConfigurationGraph
-import computability.logspace.HierarchicalEstimator
+import Computability.Logspace.ConfigurationGraph
+import Computability.Logspace.HierarchicalEstimator
 
 namespace OAI
 

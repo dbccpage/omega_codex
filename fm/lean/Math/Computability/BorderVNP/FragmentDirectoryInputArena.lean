@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAScheduleClockArgumentVisits
-import computability.border_vnp.FragmentBucketArena
+import Computability.BorderVNP.RoutingISAScheduleClockArgumentVisits
+import Computability.BorderVNP.FragmentBucketArena
 
 /-! # The schedule clock's fragment inputs at the actual signed-arena addresses -/
 

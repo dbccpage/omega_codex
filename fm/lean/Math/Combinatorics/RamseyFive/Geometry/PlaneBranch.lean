@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.RecursivePlane
+import Combinatorics.RamseyFive.Entropy.RecursivePlane
 
 namespace OAI
 

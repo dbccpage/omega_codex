@@ -1,18 +1,18 @@
 import Mathlib
-import probability.spherical_field.positivity.JointLaw
-import probability.spherical_field.entropy.Quantile
-import probability.spherical_field.perceptron.Concentration
-import probability.spherical_field.positivity.FiniteLaws
-import probability.spherical_field.gaussian.Poincare
-import probability.spherical_field.gibbs.MixedVariance
-import probability.spherical_field.gibbs.Contact
-import probability.spherical_field.gibbs.GaussianIdentities
-import probability.spherical_field.sphere.Rotations
-import probability.spherical_field.gibbs.LimitLaws
-import probability.spherical_field.control.SmoothTerminals
-import probability.spherical_field.heat.Continuity
-import probability.spherical_field.fields.BoundedUniform
-import probability.spherical_field.quantiles.AlmostEverywhere
+import Probability.SphericalField.Positivity.JointLaw
+import Probability.SphericalField.Entropy.Quantile
+import Probability.SphericalField.Perceptron.Concentration
+import Probability.SphericalField.Positivity.FiniteLaws
+import Probability.SphericalField.Gaussian.Poincare
+import Probability.SphericalField.Gibbs.MixedVariance
+import Probability.SphericalField.Gibbs.Contact
+import Probability.SphericalField.Gibbs.GaussianIdentities
+import Probability.SphericalField.Sphere.Rotations
+import Probability.SphericalField.Gibbs.LimitLaws
+import Probability.SphericalField.Control.SmoothTerminals
+import Probability.SphericalField.Heat.Continuity
+import Probability.SphericalField.Fields.BoundedUniform
+import Probability.SphericalField.Quantiles.AlmostEverywhere
 
 namespace OAI
 

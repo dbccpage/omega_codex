@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.GuardedCompiler
+import Algorithms.SubexponentialSAT.SqrtLogSpace.GuardedCompiler
 
 /-! Transfer a genuine bound on every source stack configuration through the
 guarded primitive compiler. The bound is independent of the number of source

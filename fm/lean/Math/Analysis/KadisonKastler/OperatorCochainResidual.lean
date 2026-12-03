@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.OperatorCochainStar
+import Analysis.KadisonKastler.OperatorCochainStar
 
 namespace OAI
 

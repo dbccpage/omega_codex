@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompleteLinearOperations
+import Analysis.KadisonKastler.CompleteLinearOperations
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 
 namespace OAI

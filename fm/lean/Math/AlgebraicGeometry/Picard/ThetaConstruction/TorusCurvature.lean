@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.TorusTheta
+import AlgebraicGeometry.Picard.ThetaConstruction.TorusTheta
 
 /-! # Torus Curvature -/
 

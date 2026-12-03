@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformCopy
-import optimization.linear_programming.geometry.UniformTable
+import Optimization.LinearProgramming.Geometry.UniformCopy
+import Optimization.LinearProgramming.Geometry.UniformTable
 
 /-! Source and transpose-table callbacks for the uniform Gram projector. -/
 namespace OAI

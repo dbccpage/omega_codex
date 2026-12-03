@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySupportDescentIntegrality
+import NumberTheory.Ostmann.Arithmetic.HistorySupportDescentIntegrality
 
 namespace OAI
 

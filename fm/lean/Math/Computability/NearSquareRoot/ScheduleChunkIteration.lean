@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Ring
-import computability.integer_multiplication.code.Repeat
-import computability.integer_multiplication.code.Auto
+import Computability.IntegerMultiplication.Code.Repeat
+import Computability.IntegerMultiplication.Code.Auto
 
 /-!
 # Iterating costed passes without storing a unary count of passes

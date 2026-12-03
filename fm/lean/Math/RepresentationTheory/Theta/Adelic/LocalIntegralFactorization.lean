@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IntegralUnitaryFactorization
-import representation_theory.theta.adelic.IntegralScalarFamily
+import RepresentationTheory.Theta.Adelic.IntegralUnitaryFactorization
+import RepresentationTheory.Theta.Adelic.IntegralScalarFamily
 
 /-! # Local Integral Factorization -/
 

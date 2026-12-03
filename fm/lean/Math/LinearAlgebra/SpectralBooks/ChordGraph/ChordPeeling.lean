@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.chord_graph.ChordGeometry
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordGeometry
 import Mathlib.Data.Finsupp.Basic
 import Mathlib.Data.Fintype.Prod
 

@@ -1,6 +1,6 @@
-import geometry.einstein_four.BianchiSlices
-import geometry.einstein_four.WeightedHessian
-import geometry.einstein_four.GradientCasimir
+import Geometry.EinsteinFour.BianchiSlices
+import Geometry.EinsteinFour.WeightedHessian
+import Geometry.EinsteinFour.GradientCasimir
 
 namespace OAI
 

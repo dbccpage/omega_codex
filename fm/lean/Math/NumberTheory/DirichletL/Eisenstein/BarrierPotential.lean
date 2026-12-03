@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.mean_square.UnitRows
-import number_theory.dirichlet_l.eisenstein.CuspHeight
+import NumberTheory.DirichletL.MeanSquare.UnitRows
+import NumberTheory.DirichletL.Eisenstein.CuspHeight
 
 namespace OAI
 

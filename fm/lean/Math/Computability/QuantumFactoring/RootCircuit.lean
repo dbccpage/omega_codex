@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.ModularMultiply
-import computability.quantum_factoring.ArithmeticPredicates
-import computability.quantum_factoring.BinaryRoots
+import Computability.QuantumFactoring.ModularMultiply
+import Computability.QuantumFactoring.ArithmeticPredicates
+import Computability.QuantumFactoring.BinaryRoots
 
 namespace OAI
 

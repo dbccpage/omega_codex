@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.EmissionCombinators
+import Computability.QuantumFactoring.EmissionCombinators
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.measures.NormalizedLeibnizAssignment
-import measure_theory.falconer.estimates.InverseLeibniz
-import measure_theory.falconer.fourier.MinimalPairSymbol
+import MeasureTheory.Falconer.Measures.NormalizedLeibnizAssignment
+import MeasureTheory.Falconer.Estimates.InverseLeibniz
+import MeasureTheory.Falconer.Fourier.MinimalPairSymbol
 
 namespace OAI
 

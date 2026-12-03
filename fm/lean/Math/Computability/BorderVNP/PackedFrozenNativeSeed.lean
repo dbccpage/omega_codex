@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenNativeSeedInterface
-import computability.border_vnp.PackedFrozenNativeBudget
+import Computability.BorderVNP.PackedFrozenNativeSeedInterface
+import Computability.BorderVNP.PackedFrozenNativeBudget
 
 /-! # The actual grouped verifier grid and its complete chronological history -/
 

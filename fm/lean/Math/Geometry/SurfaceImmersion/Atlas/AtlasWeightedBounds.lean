@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingTransition
+import Geometry.SurfaceImmersion.Correction.SmoothingTransition
 
 namespace OAI
 

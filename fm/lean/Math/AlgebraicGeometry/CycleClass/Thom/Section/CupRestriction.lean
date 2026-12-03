@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.section.Cup
-import algebraic_geometry.cycle_class.thom.BaseImageRestriction
-import algebraic_geometry.cycle_class.thom.BaseSectionRestriction
+import AlgebraicGeometry.CycleClass.Thom.Section.Cup
+import AlgebraicGeometry.CycleClass.Thom.BaseImageRestriction
+import AlgebraicGeometry.CycleClass.Thom.BaseSectionRestriction
 
 /-! # Cup Restriction -/
 

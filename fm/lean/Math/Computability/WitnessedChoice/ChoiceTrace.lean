@@ -1,4 +1,4 @@
-import computability.witnessed_choice.CumulativeEvaluation
+import Computability.WitnessedChoice.CumulativeEvaluation
 
 namespace OAI
 

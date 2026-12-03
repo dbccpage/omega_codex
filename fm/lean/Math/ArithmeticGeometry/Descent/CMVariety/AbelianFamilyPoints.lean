@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import algebraic_geometry.complex_points.analytic.SchemeClosed
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeClosed
 import Mathlib.Topology.Homeomorph.Lemmas
 
 /-! # Abelian Family Points -/

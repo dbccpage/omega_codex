@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference_fiber.MarkingValues
-import representation_theory.theta.geometric.intrinsic.PolarizedComparison
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.MarkingValues
+import RepresentationTheory.Theta.Geometric.Intrinsic.PolarizedComparison
 
 /-! # Polarized Iso -/
 

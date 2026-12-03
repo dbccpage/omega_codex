@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.ChannelModel
+import Analysis.Quantum.PPTSquare.ChannelModel
 
 namespace OAI
 

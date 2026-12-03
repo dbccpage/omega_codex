@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.CoinitialityPreservation
+import SetTheory.PartitionPrinciple.Transfinite.CoinitialityPreservation
 
 namespace OAI
 

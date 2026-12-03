@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.OriginalADActiveRegionLocalUpperAreaModel
-import analysis.riesz_rectifiability.restart.ActiveRegionAllRadiusLowerArea
+import Analysis.RieszRectifiability.Restart.OriginalADActiveRegionLocalUpperAreaModel
+import Analysis.RieszRectifiability.Restart.ActiveRegionAllRadiusLowerArea
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Ring.List
-import analysis.mutually_unbiased.tao.TaoArithmetic
-import analysis.mutually_unbiased.moments.DifferentMatrices
+import Analysis.MutuallyUnbiased.Tao.TaoArithmetic
+import Analysis.MutuallyUnbiased.Moments.DifferentMatrices
 
 namespace OAI
 

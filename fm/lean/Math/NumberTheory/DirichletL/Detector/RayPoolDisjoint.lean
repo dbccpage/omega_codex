@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.RayNormalization
+import NumberTheory.DirichletL.Detector.RayNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PhysicalPrefixMeasure
-import number_theory.duke_prime_degree.geometry.PrefixRectangleCandidates
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalPrefixMeasure
+import NumberTheory.DukePrimeDegree.Geometry.PrefixRectangleCandidates
 
 namespace OAI
 

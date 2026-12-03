@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELFiniteGroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicComponents
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicSpecialLinear
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientPadic
-import representation_theory.theta.adelic.SplitUnitary
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELFiniteGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicComponents
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicSpecialLinear
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientPadic
+import RepresentationTheory.Theta.Adelic.SplitUnitary
 
 /-! # PEL Padic -/
 

@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.Simplex
+import Combinatorics.PerfectMatching.Simplex
 import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
 import Mathlib.Analysis.Convex.Contractible

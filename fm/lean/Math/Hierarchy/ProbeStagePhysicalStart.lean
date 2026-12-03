@@ -1,6 +1,6 @@
-import hierarchy.ProbeStagePhysicalCommit
-import hierarchy.ProbeStagePrefixAdvance
-import hierarchy.ProbeStageRecordFrame
+import Hierarchy.ProbeStagePhysicalCommit
+import Hierarchy.ProbeStagePrefixAdvance
+import Hierarchy.ProbeStageRecordFrame
 
 namespace OAI
 /-! # Both endpoints read the chosen word and the actual earlier prefix before commits -/

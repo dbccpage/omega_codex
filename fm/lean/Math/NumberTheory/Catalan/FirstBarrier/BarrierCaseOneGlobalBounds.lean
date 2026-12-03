@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.Algebra.Polynomial.RuleOfSigns
-import number_theory.catalan.energy.BarrierBracketRootSimplicity
-import number_theory.catalan.energy.BarrierGlobalMaxReduction
-import number_theory.catalan.first_barrier.BarrierCaseOnePointY1
+import NumberTheory.Catalan.Energy.BarrierBracketRootSimplicity
+import NumberTheory.Catalan.Energy.BarrierGlobalMaxReduction
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOnePointY1
 
 namespace OAI
 

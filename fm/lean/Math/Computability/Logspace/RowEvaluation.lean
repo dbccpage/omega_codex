@@ -1,6 +1,6 @@
-import computability.logspace.EstimatorMachine
-import computability.logspace.EstimatorParameters
-import computability.logspace.QueryCombinators
+import Computability.Logspace.EstimatorMachine
+import Computability.Logspace.EstimatorParameters
+import Computability.Logspace.QueryCombinators
 
 namespace OAI
 

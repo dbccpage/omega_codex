@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SingularFactor
+import NumberTheory.JointDickman.Amplification.SingularFactor
 
 namespace OAI
 

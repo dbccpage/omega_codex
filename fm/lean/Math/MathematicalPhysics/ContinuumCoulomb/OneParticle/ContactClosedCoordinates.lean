@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.ContactVertexProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactVertexProgram
 
 namespace OAI
 

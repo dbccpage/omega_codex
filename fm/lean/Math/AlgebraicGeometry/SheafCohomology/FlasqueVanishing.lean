@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.API
-import algebraic_geometry.sheaf_cohomology.ZeroOutside
+import AlgebraicGeometry.SheafCohomology.API
+import AlgebraicGeometry.SheafCohomology.ZeroOutside
 
 /-! # Flasque Vanishing -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitFormula
-import number_theory.ostmann.zero_density.PrimePowerSupplyDecay
-import number_theory.ostmann.zero_density.SupplyErrorAssembly
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitFormula
+import NumberTheory.Ostmann.ZeroDensity.PrimePowerSupplyDecay
+import NumberTheory.Ostmann.ZeroDensity.SupplyErrorAssembly
 
 namespace OAI
 

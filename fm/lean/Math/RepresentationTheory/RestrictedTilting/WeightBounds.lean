@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.CharacterExpansions
+import RepresentationTheory.RestrictedTilting.CharacterExpansions
 
 namespace OAI
 

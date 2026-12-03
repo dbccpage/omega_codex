@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanUnitarySublinear
-import group_theory.polycyclic_recognition.geometry.CartanCoverGeometry
-import group_theory.polycyclic_recognition.algebra.RescaledBasisMonotone
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUnitarySublinear
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoverGeometry
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledBasisMonotone
 
 namespace OAI
 

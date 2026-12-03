@@ -1,7 +1,7 @@
-import three_flat.ram.HistoryJoinTreeCost
-import three_flat.ram.HistoryStageTariff
-import three_flat.ram.HistoryShrinkEmitter
-import three_flat.ram.HistoryMotifRates
+import ThreeFlat.RAM.HistoryJoinTreeCost
+import ThreeFlat.RAM.HistoryStageTariff
+import ThreeFlat.RAM.HistoryShrinkEmitter
+import ThreeFlat.RAM.HistoryMotifRates
 
 namespace OAI
 /-! # Native join, gather and site costs -/

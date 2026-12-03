@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalInductionExact
-import group_theory.polycyclic_recognition.algebra.RestrictionEquivalence
+import GroupTheory.PolycyclicRecognition.Algebra.NormalInductionExact
+import GroupTheory.PolycyclicRecognition.Algebra.RestrictionEquivalence
 import Mathlib.GroupTheory.GroupAction.ConjAct
 
 namespace OAI

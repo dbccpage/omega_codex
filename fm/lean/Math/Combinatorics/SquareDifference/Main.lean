@@ -1,4 +1,4 @@
-import combinatorics.square_difference.UniformInduction
+import Combinatorics.SquareDifference.UniformInduction
 
 namespace OAI
 

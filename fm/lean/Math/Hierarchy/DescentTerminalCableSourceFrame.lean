@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedFixedBook
-import hierarchy.DescentTerminalPreflightRun
-import hierarchy.DescentTerminalWingPitch
+import Hierarchy.DescentNamedFixedBook
+import Hierarchy.DescentTerminalPreflightRun
+import Hierarchy.DescentTerminalWingPitch
 
 namespace OAI
 /-! Original neighbor, wing and header-table words survive the weights, six-field book and controls. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.OuterSampling
-import computability.min_uncut.estimates.PatchExpectation
+import Computability.MinUncut.Estimates.OuterSampling
+import Computability.MinUncut.Estimates.PatchExpectation
 
 namespace OAI
 

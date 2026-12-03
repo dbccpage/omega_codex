@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPostedParentNumbers
-import hierarchy.DescentDatedSortedOperandAdapter
-import hierarchy.DescentDatedSampledWalkNumber
-import hierarchy.DescentDatedTicketNativePrivate
+import Hierarchy.DescentDatedPostedParentNumbers
+import Hierarchy.DescentDatedSortedOperandAdapter
+import Hierarchy.DescentDatedSampledWalkNumber
+import Hierarchy.DescentDatedTicketNativePrivate
 
 namespace OAI
 /-! # A carried private pointer reads the dense old-host ordinal on the original matched panel -/

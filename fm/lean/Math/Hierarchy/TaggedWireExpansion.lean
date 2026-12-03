@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.RawTiledTables
-import hierarchy.CorrectionProducts
+import LinearAlgebra.SpectralBooks.RawTiledTables
+import Hierarchy.CorrectionProducts
 
 namespace OAI
 /-! # Ordinary sums through successive physical wire replacements

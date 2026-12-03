@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ConjugateMulActionCompact
+import Analysis.SymmetricDomains.ConjugateMulActionCompact
 
 namespace OAI
 

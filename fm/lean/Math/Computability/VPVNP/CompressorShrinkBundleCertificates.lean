@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkBundleExecution
-import computability.vpvnp.CompressorShrinkBundleAccess
-import computability.vpvnp.CompressorShrinkPreparationAccess
-import computability.vpvnp.CompressorSourceWalkJoin
+import Computability.VPVNP.CompressorShrinkBundleExecution
+import Computability.VPVNP.CompressorShrinkBundleAccess
+import Computability.VPVNP.CompressorShrinkPreparationAccess
+import Computability.VPVNP.CompressorSourceWalkJoin
 
 /-! # Native shrinking source packets with their cursor and data certificates -/
 

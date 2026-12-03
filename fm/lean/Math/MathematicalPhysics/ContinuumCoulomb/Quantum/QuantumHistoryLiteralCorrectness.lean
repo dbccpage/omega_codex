@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryRoutedEnergy
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialFinalCount
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryRoutedEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialFinalCount
 
 namespace OAI
 

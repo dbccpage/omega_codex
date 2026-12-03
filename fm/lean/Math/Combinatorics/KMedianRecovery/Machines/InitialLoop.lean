@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.LoopSize
-import combinatorics.k_median_recovery.machines.StartResources
+import Combinatorics.KMedianRecovery.Machines.LoopSize
+import Combinatorics.KMedianRecovery.Machines.StartResources
 
 namespace OAI
 

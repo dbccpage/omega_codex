@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorAdvicePackStage
-import computability.vpvnp.LiveEvaluatorAdviceFrameReadback
-import computability.vpvnp.LiveEvaluatorTailCost
+import Computability.VPVNP.LiveEvaluatorAdvicePackStage
+import Computability.VPVNP.LiveEvaluatorAdviceFrameReadback
+import Computability.VPVNP.LiveEvaluatorTailCost
 
 /-!
 # Cost of the four linked advice preparation stages

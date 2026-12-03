@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.WeaklySingularIntegral
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.WeaklySingularIntegral
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

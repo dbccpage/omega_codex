@@ -1,4 +1,4 @@
-import probability.gamma_passage.MeanLimit
+import Probability.GammaPassage.MeanLimit
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Algebra.Order.Archimedean.Basic
 

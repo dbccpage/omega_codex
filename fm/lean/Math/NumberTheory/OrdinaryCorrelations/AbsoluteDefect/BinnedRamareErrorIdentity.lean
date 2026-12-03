@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.LocalSampling
-import number_theory.ordinary_correlations.absolute_defect.BinnedRamareError
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LocalSampling
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinnedRamareError
 
 namespace OAI
 

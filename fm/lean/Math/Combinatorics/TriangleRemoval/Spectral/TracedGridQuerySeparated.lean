@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.TracedGridQueryLog
-import combinatorics.triangle_removal.queries.Separated
-import combinatorics.triangle_removal.spectral.FreshLogCheckNone
+import Combinatorics.TriangleRemoval.Spectral.TracedGridQueryLog
+import Combinatorics.TriangleRemoval.Queries.Separated
+import Combinatorics.TriangleRemoval.Spectral.FreshLogCheckNone
 
 namespace OAI
 

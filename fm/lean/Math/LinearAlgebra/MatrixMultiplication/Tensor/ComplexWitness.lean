@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.ComplexCW75LabelHierarchy
-import linear_algebra.matrix_multiplication.separation.ComplexFiniteMMRealization
-import linear_algebra.matrix_multiplication.entropy.ConditionalLabels
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.ComplexCW75LabelHierarchy
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexFiniteMMRealization
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalLabels
 
 namespace OAI
 

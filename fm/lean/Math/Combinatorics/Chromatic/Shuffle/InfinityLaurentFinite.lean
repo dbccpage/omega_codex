@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.InfinityExpansionFaithful
-import combinatorics.chromatic.graded_algebra.LaurentRegradeFinite
+import Combinatorics.Chromatic.QuantumTorus.InfinityExpansionFaithful
+import Combinatorics.Chromatic.GradedAlgebra.LaurentRegradeFinite
 
 namespace OAI
 

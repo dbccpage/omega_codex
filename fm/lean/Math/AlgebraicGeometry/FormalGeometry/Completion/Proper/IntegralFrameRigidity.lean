@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.frame.AxisRigidity
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.AxisRigidity
 
 /-! # Integral Frame Rigidity -/
 

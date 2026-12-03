@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChangeGroup
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Assembly
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChangeGroup
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Assembly
 
 /-! # Torsion Base Change -/
 

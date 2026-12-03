@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedLipschitzBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedLipschitzBound
 
 namespace OAI
 

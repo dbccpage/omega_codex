@@ -1,4 +1,4 @@
-import computability.mean_payoff.TreeCopy
+import Computability.MeanPayoff.TreeCopy
 
 namespace OAI
 

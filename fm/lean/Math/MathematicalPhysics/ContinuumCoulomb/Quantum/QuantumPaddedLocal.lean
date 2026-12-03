@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedPauli
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedPauli
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedTable
 
 namespace OAI
 

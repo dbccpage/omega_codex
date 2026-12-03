@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstDyadicTail
-import number_theory.dirichlet_l.descent.OriginalZeroPhysical
+import NumberTheory.DirichletL.Descent.FirstDyadicTail
+import NumberTheory.DirichletL.Descent.OriginalZeroPhysical
 
 namespace OAI
 

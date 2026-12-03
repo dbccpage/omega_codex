@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.Fields
-import algebraic_geometry.intersection_theory.projection_formula.support.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Fields
 import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-! # Generic Degree -/

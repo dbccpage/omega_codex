@@ -1,5 +1,5 @@
-import hierarchy.DescentCommonPalette
-import hierarchy.DescentCommonResetLinks
+import Hierarchy.DescentCommonPalette
+import Hierarchy.DescentCommonResetLinks
 
 namespace OAI
 /-! # Common trivalent reset adjacency after dropping the coarse block -/

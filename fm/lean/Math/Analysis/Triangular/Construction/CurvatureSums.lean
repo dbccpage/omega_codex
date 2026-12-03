@@ -1,9 +1,9 @@
-import analysis.triangular.envelope.EnvelopeSumsBase
-import analysis.triangular.envelope.EnvelopeNorms
-import analysis.triangular.taylor.CurvatureData00
-import analysis.triangular.taylor.CurvatureData01
-import analysis.triangular.taylor.CurvatureData10
-import analysis.triangular.taylor.CurvatureData11
+import Analysis.Triangular.Envelope.EnvelopeSumsBase
+import Analysis.Triangular.Envelope.EnvelopeNorms
+import Analysis.Triangular.Taylor.CurvatureData00
+import Analysis.Triangular.Taylor.CurvatureData01
+import Analysis.Triangular.Taylor.CurvatureData10
+import Analysis.Triangular.Taylor.CurvatureData11
 
 namespace OAI
 

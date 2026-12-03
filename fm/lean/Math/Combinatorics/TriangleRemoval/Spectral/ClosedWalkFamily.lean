@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.ClosedWords
+import Combinatorics.TriangleRemoval.Spectral.ClosedWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.PublishedInputs
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
 
 namespace OAI
 

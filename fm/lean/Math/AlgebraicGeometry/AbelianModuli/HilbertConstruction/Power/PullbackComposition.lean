@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.PullbackOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.TensorCompositionUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.PullbackOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.TensorCompositionUnits
 
 /-! # Pullback Composition -/
 

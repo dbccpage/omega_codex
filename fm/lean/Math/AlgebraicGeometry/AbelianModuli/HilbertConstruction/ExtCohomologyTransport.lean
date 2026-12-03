@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ExtExactFunctorComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ExtExactFunctorComposition
 
 /-! # Ext Cohomology Transport -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkPlaced
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkPlaced
 
 namespace OAI
 

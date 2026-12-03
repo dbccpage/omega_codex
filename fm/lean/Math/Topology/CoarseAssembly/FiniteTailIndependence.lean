@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FiniteHeadNormalization
+import Topology.CoarseAssembly.FiniteHeadNormalization
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.singular.ParameterRange
-import geometry.cylinder_covering.singular.EdgeOneNormalization
-import geometry.cylinder_covering.singular.ExtensionsDefinitions
-import geometry.cylinder_covering.singular.EdgeOneCost
-import geometry.cylinder_covering.singular.EdgeOneResults
+import Geometry.CylinderCovering.Singular.ParameterRange
+import Geometry.CylinderCovering.Singular.EdgeOneNormalization
+import Geometry.CylinderCovering.Singular.ExtensionsDefinitions
+import Geometry.CylinderCovering.Singular.EdgeOneCost
+import Geometry.CylinderCovering.Singular.EdgeOneResults
 
 namespace OAI
 

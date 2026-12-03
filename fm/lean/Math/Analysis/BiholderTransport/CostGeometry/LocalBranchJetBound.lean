@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.contact.SmoothSupportSemibound
-import analysis.biholder_transport.coordinates.BranchChartBaseline
-import analysis.biholder_transport.coordinates.BranchChartJets
-import analysis.biholder_transport.coordinates.LocalOuterJetBound
+import Analysis.BiholderTransport.Contact.SmoothSupportSemibound
+import Analysis.BiholderTransport.Coordinates.BranchChartBaseline
+import Analysis.BiholderTransport.Coordinates.BranchChartJets
+import Analysis.BiholderTransport.Coordinates.LocalOuterJetBound
 
 namespace OAI
 

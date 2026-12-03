@@ -1,4 +1,4 @@
-import analysis.numerical_range.ConformalWinding
+import Analysis.NumericalRange.ConformalWinding
 
 namespace OAI
 

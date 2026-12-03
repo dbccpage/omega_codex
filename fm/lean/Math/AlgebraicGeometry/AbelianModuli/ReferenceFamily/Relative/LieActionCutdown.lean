@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.LieRankRestriction
-import algebraic_geometry.abelian_moduli.reference_family.integral.LieRankLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.LieRankRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.LieRankLocus
 
 /-! # Lie Action Cutdown -/
 

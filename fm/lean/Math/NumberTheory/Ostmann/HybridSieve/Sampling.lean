@@ -1,6 +1,6 @@
-import number_theory.ostmann.hybrid_sieve.OrdinateIntegral
-import number_theory.ostmann.hybrid_sieve.SamplingDerivative
-import number_theory.ostmann.hybrid_sieve.SamplingFamily
+import NumberTheory.Ostmann.HybridSieve.OrdinateIntegral
+import NumberTheory.Ostmann.HybridSieve.SamplingDerivative
+import NumberTheory.Ostmann.HybridSieve.SamplingFamily
 
 namespace OAI
 

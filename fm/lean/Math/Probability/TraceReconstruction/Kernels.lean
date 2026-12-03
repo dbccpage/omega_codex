@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.Binomial
+import Probability.TraceReconstruction.Binomial
 
 namespace OAI
 

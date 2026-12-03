@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.RemoteProductCopy
-import analysis.kadison_kastler.ScalingCoisometryEstimates
-import analysis.kadison_kastler.TwoRatioScalingDensity
-import analysis.kadison_kastler.StrongReferenceTests
+import Analysis.KadisonKastler.RemoteProductCopy
+import Analysis.KadisonKastler.ScalingCoisometryEstimates
+import Analysis.KadisonKastler.TwoRatioScalingDensity
+import Analysis.KadisonKastler.StrongReferenceTests
 
 namespace OAI
 

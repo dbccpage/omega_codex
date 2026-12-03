@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.CollisionPhase
+import Combinatorics.HoneycombCorridor.CollisionPhase
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.AnnularHandleDensity
+import Geometry.BallPacking.Annuli.AnnularHandleDensity
 
 namespace OAI
 

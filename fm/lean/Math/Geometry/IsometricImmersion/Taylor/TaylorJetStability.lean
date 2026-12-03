@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.TaylorSeparatedProduct
+import Geometry.IsometricImmersion.Taylor.TaylorSeparatedProduct
 
 namespace OAI
 

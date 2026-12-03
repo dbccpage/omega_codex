@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTableBoundSites
-import computability.border_vnp.PackedFieldBoundGrid
-import computability.border_vnp.PackedBankPacketFields
+import Computability.BorderVNP.PackedTableBoundSites
+import Computability.BorderVNP.PackedFieldBoundGrid
+import Computability.BorderVNP.PackedBankPacketFields
 
 /-! # Independent local address and global identifier bounds after placement -/
 

@@ -1,5 +1,5 @@
-import analysis.plane_spectrum.CircleDecay
-import geometry.plane_coloring.Compactness
+import Analysis.PlaneSpectrum.CircleDecay
+import Geometry.PlaneColoring.Compactness
 
 namespace OAI
 

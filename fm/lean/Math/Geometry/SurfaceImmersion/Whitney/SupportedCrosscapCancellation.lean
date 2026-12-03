@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapCancellationHeight
+import Geometry.SurfaceImmersion.Whitney.CrosscapCancellationHeight
 
 namespace OAI
 

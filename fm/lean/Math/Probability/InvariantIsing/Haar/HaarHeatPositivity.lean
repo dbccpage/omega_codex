@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarHeatContinuity
-import probability.invariant_ising.haar.HaarPolynomialMinimum
+import Probability.InvariantIsing.Haar.HaarHeatContinuity
+import Probability.InvariantIsing.Haar.HaarPolynomialMinimum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.relative.SlantCup
+import AlgebraicGeometry.CycleClass.Thom.Relative.SlantCup
 
 /-! # Cup Enlargement -/
 

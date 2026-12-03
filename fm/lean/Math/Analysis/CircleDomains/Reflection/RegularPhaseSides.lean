@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.InjectivePhaseLimit
-import analysis.circle_domains.modulus.HolomorphicStrictNorm
-import analysis.circle_domains.reflection.MovingCircleReflectionSides
+import Analysis.CircleDomains.Uniformization.InjectivePhaseLimit
+import Analysis.CircleDomains.Modulus.HolomorphicStrictNorm
+import Analysis.CircleDomains.Reflection.MovingCircleReflectionSides
 
 namespace OAI
 

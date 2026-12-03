@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.BaseSymmetry
+import Analysis.LienardCycles.BaseSymmetry
 
 namespace OAI
 

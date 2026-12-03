@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.TestDerivativeComm
+import Geometry.SmoothYau.Smoothness.TestDerivativeComm
 
 namespace OAI
 

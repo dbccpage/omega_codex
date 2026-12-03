@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.ActualCoordinateBlocks
-import number_theory.jacobsthal.partitions.EffectiveCoordinates
+import NumberTheory.Jacobsthal.Partitions.ActualCoordinateBlocks
+import NumberTheory.Jacobsthal.Partitions.EffectiveCoordinates
 
 namespace OAI
 

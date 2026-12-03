@@ -1,6 +1,6 @@
 import Mathlib.Data.Fin.Tuple.Finset
-import combinatorics.progressions.fixed_density.OrderedRegularizedCells
-import combinatorics.progressions.fixed_density.StructuredCleaning
+import Combinatorics.Progressions.FixedDensity.OrderedRegularizedCells
+import Combinatorics.Progressions.FixedDensity.StructuredCleaning
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.kahler.BaseScaleSum
+import Geometry.Kahler.BaseScaleSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleComponentCoordinates
-import analysis.circle_domains.topology.SphereClusterBridge
+import Analysis.CircleDomains.Topology.CircleComponentCoordinates
+import Analysis.CircleDomains.Topology.SphereClusterBridge
 
 namespace OAI
 

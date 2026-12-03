@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.NormCharacterUnramified
-import representation_theory.theta.adelic.HeckeUnramified
-import representation_theory.theta.adelic.UnramifiedVacuumFourier
+import RepresentationTheory.Theta.Adelic.NormCharacterUnramified
+import RepresentationTheory.Theta.Adelic.HeckeUnramified
+import RepresentationTheory.Theta.Adelic.UnramifiedVacuumFourier
 
 /-! # Unramified Place -/
 

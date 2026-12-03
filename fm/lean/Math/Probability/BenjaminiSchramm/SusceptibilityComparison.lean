@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SusceptibilityDerivativeLower
+import Probability.BenjaminiSchramm.SusceptibilityDerivativeLower
 
 namespace OAI
 

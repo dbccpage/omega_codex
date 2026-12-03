@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.PrimeTorsion
+import NumberTheory.PadicHodge.GeometricComparison.PrimeTorsion
 import Mathlib.CategoryTheory.Triangulated.Pretriangulated
 import Mathlib.CategoryTheory.Linear.LinearFunctor
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicPopulationAddresses
-import computability.border_vnp.ShortenPublicPopulationJoint
-import computability.border_vnp.ShortenPublicPopulationMovedRows
+import Computability.BorderVNP.ShortenPublicPopulationAddresses
+import Computability.BorderVNP.ShortenPublicPopulationJoint
+import Computability.BorderVNP.ShortenPublicPopulationMovedRows
 
 /-! # Numeric interval-directory input for the chosen whole-pack motions -/
 

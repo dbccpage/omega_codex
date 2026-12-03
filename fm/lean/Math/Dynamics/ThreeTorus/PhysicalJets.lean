@@ -1,5 +1,5 @@
-import dynamics.three_torus.PassageFamilies
-import dynamics.three_torus.PacketStates
+import Dynamics.ThreeTorus.PassageFamilies
+import Dynamics.ThreeTorus.PacketStates
 
 namespace OAI
 

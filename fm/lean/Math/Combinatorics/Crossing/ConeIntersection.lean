@@ -1,4 +1,4 @@
-import combinatorics.crossing.TriangleOrientations
+import Combinatorics.Crossing.TriangleOrientations
 
 namespace OAI
 

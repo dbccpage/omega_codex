@@ -1,4 +1,4 @@
-import analysis.tree_potential.WeakNull
+import Analysis.TreePotential.WeakNull
 
 namespace OAI
 

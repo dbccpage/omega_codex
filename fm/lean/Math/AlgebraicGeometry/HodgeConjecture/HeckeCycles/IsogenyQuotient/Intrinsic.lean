@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.ReferenceRealization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.Realization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.DescentIntrinsic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.PairLabels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.ReferenceRealization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.Realization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.DescentIntrinsic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.PairLabels
 
 /-! # Intrinsic -/
 

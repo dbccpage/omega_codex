@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSupportVisits
-import group_theory.polycyclic_recognition.analysis.SupportWordImage
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSupportVisits
+import GroupTheory.PolycyclicRecognition.Analysis.SupportWordImage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.WordDialogue
-import optimization.linear_programming.oracle_spec.DialogueDeployment
+import Optimization.LinearProgramming.OracleSpec.WordDialogue
+import Optimization.LinearProgramming.OracleSpec.DialogueDeployment
 
 namespace OAI
 namespace Optimization

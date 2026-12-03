@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCoordinateSectionNorm
-import number_theory.cubic_moment.theta.CubicThetaArithmeticCuspEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateSectionNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticCuspEnergy
 
 namespace OAI
 

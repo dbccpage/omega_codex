@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkTriangleTransport
-import geometry.hyperbolic_groups.ActualContact
-import geometry.hyperbolic_groups.WalkPayment
-import geometry.hyperbolic_groups.FrozenFaceSide
+import Geometry.HyperbolicGroups.WalkTriangleTransport
+import Geometry.HyperbolicGroups.ActualContact
+import Geometry.HyperbolicGroups.WalkPayment
+import Geometry.HyperbolicGroups.FrozenFaceSide
 
 namespace OAI
 

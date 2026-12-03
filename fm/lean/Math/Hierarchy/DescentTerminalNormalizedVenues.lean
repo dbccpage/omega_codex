@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMaskedReached
-import hierarchy.DescentTerminalRolePrefix
+import Hierarchy.DescentTerminalMaskedReached
+import Hierarchy.DescentTerminalRolePrefix
 
 namespace OAI
 /-! # The actual reached occupation page supplies both directions of the terminal live-site chart -/

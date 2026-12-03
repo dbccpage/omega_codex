@@ -1,9 +1,9 @@
-import computability.unique_games.decoding.ActualMatrixContradiction
-import computability.unique_games.decoding.ActualSeedSamplingLemmas
-import computability.unique_games.decoding.ActualSpectralLemmas
-import computability.unique_games.decoding.TableKeysAddressGameLemmas
-import computability.unique_games.gadgets.Final
-import computability.unique_games.inverse.ShortcodeTheorem
+import Computability.UniqueGames.Decoding.ActualMatrixContradiction
+import Computability.UniqueGames.Decoding.ActualSeedSamplingLemmas
+import Computability.UniqueGames.Decoding.ActualSpectralLemmas
+import Computability.UniqueGames.Decoding.TableKeysAddressGameLemmas
+import Computability.UniqueGames.Gadgets.Final
+import Computability.UniqueGames.Inverse.ShortcodeTheorem
 
 namespace OAI
 

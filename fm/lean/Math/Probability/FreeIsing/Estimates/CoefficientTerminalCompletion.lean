@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.RowEnergyCompletion
-import probability.free_ising.posterior.FilteringRepresentationClosure
+import Probability.FreeIsing.Brownian.RowEnergyCompletion
+import Probability.FreeIsing.Posterior.FilteringRepresentationClosure
 
 namespace OAI
 

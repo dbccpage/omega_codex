@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.projective.PositiveAssemblyCoefficient
-import algebraic_geometry.comparison.betti.projective.ZeroCycleModel
-import algebraic_geometry.comparison.betti.AdditiveHomology
-import algebraic_geometry.comparison.betti.projective_twist.ZeroCycles
-import algebraic_geometry.comparison.betti.projective.LaurentHomology
+import AlgebraicGeometry.Comparison.Betti.Projective.PositiveAssemblyCoefficient
+import AlgebraicGeometry.Comparison.Betti.Projective.ZeroCycleModel
+import AlgebraicGeometry.Comparison.Betti.AdditiveHomology
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.ZeroCycles
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentHomology
 
 /-! # Nonnegative Zero -/
 

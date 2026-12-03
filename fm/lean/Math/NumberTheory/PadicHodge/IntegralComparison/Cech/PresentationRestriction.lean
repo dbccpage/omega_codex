@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresentationMap
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresentationMap
 
 /-! # Presentation Restriction -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.RelativeExitScales
+import Analysis.LipschitzHilbert.Estimates.RelativeExitScales
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.SectionEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.SchemeDualTangent
+import RepresentationTheory.Theta.Geometric.Dual.SectionEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.SchemeDualTangent
 
 /-! # Section Tangent Evaluation -/
 

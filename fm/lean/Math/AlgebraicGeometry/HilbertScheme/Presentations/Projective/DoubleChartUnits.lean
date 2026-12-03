@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartUnits
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartUnits
 
 /-! # Double Chart Units -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.BurstTotal
-import mathematical_physics.navier_stokes.velocity_detection.BurstBlockRawReferenceLaplacian
+import MathematicalPhysics.NavierStokes.VelocityDetection.BurstTotal
+import MathematicalPhysics.NavierStokes.VelocityDetection.BurstBlockRawReferenceLaplacian
 
 namespace OAI
 

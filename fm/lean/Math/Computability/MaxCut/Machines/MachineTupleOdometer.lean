@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineUnaryMultiply
+import Computability.MaxCut.Machines.MachineUnaryMultiply
 
 namespace OAI
 

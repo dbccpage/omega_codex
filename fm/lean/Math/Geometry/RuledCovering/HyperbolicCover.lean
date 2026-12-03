@@ -1,4 +1,4 @@
-import geometry.ruled_covering.LocalCover
+import Geometry.RuledCovering.LocalCover
 
 namespace OAI
 

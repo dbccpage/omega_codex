@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.entropy.Kernel
-import probability.spherical_field.entropy.CappedDensity
+import Probability.SphericalField.Entropy.Kernel
+import Probability.SphericalField.Entropy.CappedDensity
 
 namespace OAI
 

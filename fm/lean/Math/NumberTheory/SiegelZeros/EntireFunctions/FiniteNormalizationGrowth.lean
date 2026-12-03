@@ -6,7 +6,7 @@ import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Conv
 import Mathlib.Tactic.Convert
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.hilbert.PrimeHilbertDimension
+import NumberTheory.SiegelZeros.Hilbert.PrimeHilbertDimension
 
 namespace OAI
 

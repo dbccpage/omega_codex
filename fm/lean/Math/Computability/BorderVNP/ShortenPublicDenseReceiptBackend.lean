@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicDenseReceiptTransport
-import computability.border_vnp.PackedRoundCost
-import computability.border_vnp.ShortenCompiledAt
+import Computability.BorderVNP.ShortenPublicDenseReceiptTransport
+import Computability.BorderVNP.PackedRoundCost
+import Computability.BorderVNP.ShortenCompiledAt
 
 /-! # Checked dense successor on the selected joint geometric and numeric input -/
 

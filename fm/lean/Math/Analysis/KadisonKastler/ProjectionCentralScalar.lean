@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.UniformProjectionGap
-import analysis.kadison_kastler.ProjectionCentralSpace
+import Analysis.KadisonKastler.UniformProjectionGap
+import Analysis.KadisonKastler.ProjectionCentralSpace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.MaskCore
-import linear_algebra.matrix_multiplication.recovery.InverseLinearRecovery
+import LinearAlgebra.MatrixMultiplication.FieldHistory.MaskCore
+import LinearAlgebra.MatrixMultiplication.Recovery.InverseLinearRecovery
 
 namespace OAI
 

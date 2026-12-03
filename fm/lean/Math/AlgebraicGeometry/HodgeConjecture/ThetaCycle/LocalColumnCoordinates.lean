@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalBallCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuadraticCoefficientMaps
-import algebraic_geometry.hodge_conjecture.theta_cycle.LocalUnitaryNeighborhoods
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalBallCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuadraticCoefficientMaps
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LocalUnitaryNeighborhoods
 
 /-! # Local Column Coordinates -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.OpenImmersionPoints
-import algebraic_geometry.foundations.scheme.AffineComplexPoints
-import algebraic_geometry.complex_points.analytic.SchemePointUnderlying
+import AlgebraicGeometry.Foundations.Scheme.OpenImmersionPoints
+import AlgebraicGeometry.Foundations.Scheme.AffineComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointUnderlying
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Affine Open Lifts -/

@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.CompositeSpectral
+import NumberTheory.EgyptianFractions.CompositeSpectral
 
 namespace OAI
 noncomputable section

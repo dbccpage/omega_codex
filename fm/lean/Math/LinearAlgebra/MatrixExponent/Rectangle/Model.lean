@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.RationalCircuits
+import LinearAlgebra.MatrixExponent.RationalCircuits
 
 /-!
 # The arithmetic exponent for rectangular products

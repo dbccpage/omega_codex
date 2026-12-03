@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanGeneratorPrefixes
-import group_theory.polycyclic_recognition.algebra.GeneratorWordPadding
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGeneratorPrefixes
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorWordPadding
 
 namespace OAI
 

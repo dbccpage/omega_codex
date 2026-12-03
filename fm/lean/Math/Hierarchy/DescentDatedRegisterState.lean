@@ -1,7 +1,7 @@
-import hierarchy.DescentPriorResetArchive
-import hierarchy.DescentPhysicalResetDate
-import hierarchy.DescentInitialDatePorts
-import hierarchy.DescentDatedOrdinaryVenueModel
+import Hierarchy.DescentPriorResetArchive
+import Hierarchy.DescentPhysicalResetDate
+import Hierarchy.DescentInitialDatePorts
+import Hierarchy.DescentDatedOrdinaryVenueModel
 
 namespace OAI
 /-! # The public registers at the cut between two consecutive native dates -/

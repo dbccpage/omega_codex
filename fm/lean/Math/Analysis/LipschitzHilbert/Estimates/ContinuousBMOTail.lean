@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.LineGridBMO_Tail
-import analysis.lipschitz_hilbert.trees.LineGridLimit
-import analysis.lipschitz_hilbert.estimates.TailLimit
+import Analysis.LipschitzHilbert.Trees.LineGridBMO_Tail
+import Analysis.LipschitzHilbert.Trees.LineGridLimit
+import Analysis.LipschitzHilbert.Estimates.TailLimit
 
 namespace OAI
 

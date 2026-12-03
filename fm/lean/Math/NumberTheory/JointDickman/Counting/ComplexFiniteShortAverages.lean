@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.ShortIntervalConsequences
-import number_theory.joint_dickman.counting.ComplexShortIntervalConsequences
+import NumberTheory.JointDickman.Counting.ShortIntervalConsequences
+import NumberTheory.JointDickman.Counting.ComplexShortIntervalConsequences
 
 namespace OAI
 

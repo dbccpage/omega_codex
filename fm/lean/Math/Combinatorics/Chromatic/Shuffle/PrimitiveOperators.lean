@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.PrimitiveSpace
-import combinatorics.chromatic.walls.PrimitiveStrings
+import Combinatorics.Chromatic.Shuffle.PrimitiveSpace
+import Combinatorics.Chromatic.Walls.PrimitiveStrings
 
 namespace OAI
 

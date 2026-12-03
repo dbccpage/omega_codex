@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.Model
+import Probability.StrongRayleigh.Model
 
 namespace OAI
 

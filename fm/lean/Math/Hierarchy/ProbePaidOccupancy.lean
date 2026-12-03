@@ -1,5 +1,5 @@
-import hierarchy.ProbeArchiveRowBound
-import hierarchy.ProbeStripOccupancy
+import Hierarchy.ProbeArchiveRowBound
+import Hierarchy.ProbeStripOccupancy
 
 namespace OAI
 /-! # Per-row archive bounds from the actual native occurrence owners and field numbers -/

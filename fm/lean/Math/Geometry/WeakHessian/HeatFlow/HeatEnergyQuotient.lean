@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CheegerEnergyConst
-import geometry.weak_hessian.local_bounds.SubConst
-import geometry.weak_hessian.heat_flow.CheegerHeatContinuous
+import Geometry.WeakHessian.Sobolev.CheegerEnergyConst
+import Geometry.WeakHessian.LocalBounds.SubConst
+import Geometry.WeakHessian.HeatFlow.CheegerHeatContinuous
 
 namespace OAI
 

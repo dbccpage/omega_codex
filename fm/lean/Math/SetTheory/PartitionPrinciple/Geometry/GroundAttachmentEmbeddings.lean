@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.IndexedAttachmentCodes
+import SetTheory.PartitionPrinciple.Definability.IndexedAttachmentCodes
 
 namespace OAI
 

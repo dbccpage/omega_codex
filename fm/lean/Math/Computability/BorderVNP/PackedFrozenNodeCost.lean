@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenNodeProgram
-import computability.border_vnp.PackedFrozenFreshCost
+import Computability.BorderVNP.PackedFrozenNodeProgram
+import Computability.BorderVNP.PackedFrozenFreshCost
 
 /-! # Gate bound for the four physical row writers of a shortening node -/
 

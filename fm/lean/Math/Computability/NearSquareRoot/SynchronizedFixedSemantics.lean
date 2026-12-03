@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedFixedFields
-import computability.near_square_root.SynchronizedSlotTable
-import computability.near_square_root.SynchronizedInternalRouting
-import computability.near_square_root.SynchronizedBlockSlots
+import Computability.NearSquareRoot.SynchronizedFixedFields
+import Computability.NearSquareRoot.SynchronizedSlotTable
+import Computability.NearSquareRoot.SynchronizedInternalRouting
+import Computability.NearSquareRoot.SynchronizedBlockSlots
 
 /-! # Execution of routed opcodes on the physical half selector -/
 

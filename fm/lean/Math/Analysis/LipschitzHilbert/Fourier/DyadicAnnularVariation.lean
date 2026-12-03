@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.ParityPackets
+import Analysis.LipschitzHilbert.Packets.ParityPackets
 
 namespace OAI
 

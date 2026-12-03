@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.C2HolderJointLinear
-import analysis.normed.function.holder.C2HolderRegularity
-import analysis.normed.function.holder.C2HolderDirichlet
+import Analysis.Normed.Function.Holder.C2HolderJointLinear
+import Analysis.Normed.Function.Holder.C2HolderRegularity
+import Analysis.Normed.Function.Holder.C2HolderDirichlet
 
 /-! Actual joint C² evaluation of a C² family in the complete stored-jet space. -/
 noncomputable section

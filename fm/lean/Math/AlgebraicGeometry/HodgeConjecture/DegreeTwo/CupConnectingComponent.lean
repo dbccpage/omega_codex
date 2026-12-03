@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportBoundaryRepresentatives
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupLift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportBoundaryRepresentatives
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupLift
 
 /-! # Cup Connecting Component -/
 

@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.diagonal.Replay
-import linear_algebra.matrix_exponent.diagonal.TemplateSize
-import linear_algebra.matrix_exponent.processor.Guard
-import linear_algebra.matrix_exponent.diagonal.Broadcast
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Diagonal.Replay
+import LinearAlgebra.MatrixExponent.Diagonal.TemplateSize
+import LinearAlgebra.MatrixExponent.Processor.Guard
+import LinearAlgebra.MatrixExponent.Diagonal.Broadcast
 
 /-!
 # A fixed template for one copy of the original stations

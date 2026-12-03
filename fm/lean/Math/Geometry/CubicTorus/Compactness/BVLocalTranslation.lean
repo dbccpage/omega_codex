@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVRadial
+import Geometry.CubicTorus.Estimates.BVRadial
 
 namespace OAI
 

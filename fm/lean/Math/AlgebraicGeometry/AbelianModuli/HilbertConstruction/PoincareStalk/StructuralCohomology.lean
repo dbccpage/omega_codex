@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.CohomologyResidue
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ResidueScalarIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.CohomologyRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.CohomologyResidue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ResidueScalarIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.CohomologyRestriction
 
 /-! # Structural Cohomology -/
 

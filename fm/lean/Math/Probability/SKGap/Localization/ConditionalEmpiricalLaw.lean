@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.posterior.GOEPointwisePosterior
-import probability.sk_gap.posterior.ConditionalObservationData
-import probability.sk_gap.stability.ConditionalMeanScalar
+import Probability.SKGap.Posterior.GOEPointwisePosterior
+import Probability.SKGap.Posterior.ConditionalObservationData
+import Probability.SKGap.Stability.ConditionalMeanScalar
 
 namespace OAI
 

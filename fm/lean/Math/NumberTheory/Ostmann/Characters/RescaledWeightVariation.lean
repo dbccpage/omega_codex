@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.WeightedQuadraticInverse
+import NumberTheory.Ostmann.QuadraticCenter.WeightedQuadraticInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.singular.CechDescent
-import algebraic_geometry.divisor_class.chern.singular.Refinement
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CechDescent
+import AlgebraicGeometry.DivisorClass.Chern.Singular.Refinement
 
 /-! # Descent Refinement -/
 

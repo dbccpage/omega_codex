@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePackets
+import Computability.BorderVNP.CubePackets
 
 /-!
 # Communication budget for the selected cube coordinate

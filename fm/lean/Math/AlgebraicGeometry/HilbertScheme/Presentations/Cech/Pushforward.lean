@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ConstantModuleContraction
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Square
+import AlgebraicGeometry.HilbertScheme.Presentations.ConstantModuleContraction
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Square
 
 /-! # Pushforward -/
 

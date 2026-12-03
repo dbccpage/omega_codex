@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedNamedSigned
-import hierarchy.DescentOriginalArgumentPointer
-import hierarchy.DescentNamedBoundary
+import Hierarchy.DescentSeedNamedSigned
+import Hierarchy.DescentOriginalArgumentPointer
+import Hierarchy.DescentNamedBoundary
 
 namespace OAI
 /-! # The first cable pointer under the physical seed renaming -/

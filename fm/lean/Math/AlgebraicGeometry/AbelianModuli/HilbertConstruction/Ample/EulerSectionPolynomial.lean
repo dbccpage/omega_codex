@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.SerreVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CoherentCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyEulerCharacteristic
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.SectionPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.SerreVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CoherentCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyEulerCharacteristic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.SectionPolynomial
 
 /-! # Euler Section Polynomial -/
 

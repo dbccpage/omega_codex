@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.Lattice
-import topology.coarse_assembly.ShortLoops
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.Lattice
+import Topology.CoarseAssembly.ShortLoops
 import Mathlib.Combinatorics.SimpleGraph.Walk.Decomp
 
 namespace OAI

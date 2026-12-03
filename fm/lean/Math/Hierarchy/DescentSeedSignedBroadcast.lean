@@ -1,8 +1,8 @@
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentPackedPorts
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedPorts
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! Broadcast an immutable small cell to all live group lanes and mask the incomplete chunk. -/

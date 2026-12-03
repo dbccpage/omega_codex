@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarNormalizationCost
+import MeasureTheory.Falconer.Geometry.ScalarNormalizationCost
 
 namespace OAI
 

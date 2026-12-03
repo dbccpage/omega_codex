@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordPreimageScan
+import Computability.VPVNP.CompressorRecordPreimageScan
 
 /-!
 # The persistent cursor and memory frame of the preimage pass

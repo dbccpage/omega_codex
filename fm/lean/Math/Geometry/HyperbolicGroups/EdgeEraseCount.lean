@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.MappedPicture
-import geometry.hyperbolic_groups.PermErasePair
-import geometry.hyperbolic_groups.EdgeErase
+import Geometry.HyperbolicGroups.MappedPicture
+import Geometry.HyperbolicGroups.PermErasePair
+import Geometry.HyperbolicGroups.EdgeErase
 
 namespace OAI
 

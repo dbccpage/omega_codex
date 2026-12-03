@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarPositivity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarPositivity
 
 namespace OAI
 

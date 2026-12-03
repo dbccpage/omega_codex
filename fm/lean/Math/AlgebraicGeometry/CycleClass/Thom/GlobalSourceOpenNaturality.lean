@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SourceOpenNaturality
-import algebraic_geometry.cycle_class.thom.GlobalSupportedSource
+import AlgebraicGeometry.CycleClass.Thom.SourceOpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.GlobalSupportedSource
 
 /-! # Global Source Open Naturality -/
 

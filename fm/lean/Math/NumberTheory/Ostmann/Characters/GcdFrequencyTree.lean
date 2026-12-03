@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.DivisorGrowth
-import number_theory.ostmann.characters.FrequencyHarmonic
-import number_theory.ostmann.characters.FrequencyTreeSum
+import NumberTheory.Ostmann.Arithmetic.DivisorGrowth
+import NumberTheory.Ostmann.Characters.FrequencyHarmonic
+import NumberTheory.Ostmann.Characters.FrequencyTreeSum
 
 namespace OAI
 

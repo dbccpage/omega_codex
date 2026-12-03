@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineFrameDeterminant
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallConnected
-import representation_theory.theta.adelic.BallHolomorphicSquare
-import representation_theory.theta.adelic.ContinuousSquareRoot
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallConnected
+import RepresentationTheory.Theta.Adelic.BallHolomorphicSquare
+import RepresentationTheory.Theta.Adelic.ContinuousSquareRoot
 
 /-! # Single Line Half Ratio -/
 

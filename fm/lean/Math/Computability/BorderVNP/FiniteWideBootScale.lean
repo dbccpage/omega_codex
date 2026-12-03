@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteWideBootRun
-import computability.border_vnp.GeometryAdviceRate
+import Computability.BorderVNP.FiniteWideBootRun
+import Computability.BorderVNP.GeometryAdviceRate
 
 /-! # Uniform cost and literal space for the finite-field boot
 

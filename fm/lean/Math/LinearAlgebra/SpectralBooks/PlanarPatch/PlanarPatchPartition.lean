@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchRounds
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchRounds
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 import Mathlib.Data.Finset.Union
 import Mathlib.Basic.Real.Basic

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.QuantitativeCutAverage
+import NumberTheory.DukePrimeDegree.Dynamics.QuantitativeCutAverage
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

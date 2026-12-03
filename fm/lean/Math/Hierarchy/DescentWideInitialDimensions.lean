@@ -1,5 +1,5 @@
-import hierarchy.DescentChosenExteriorHeadWidths
-import hierarchy.DescentWideOriginalCalendarBill
+import Hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentWideOriginalCalendarBill
 
 namespace OAI
 /-! # Uniform admission and exact word charges of the initial physical tape -/

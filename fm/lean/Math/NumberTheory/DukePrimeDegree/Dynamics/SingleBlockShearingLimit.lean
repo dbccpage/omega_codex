@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockNoncentral
-import number_theory.duke_prime_degree.dynamics.ShearingCompactness
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockNoncentral
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingCompactness
 
 namespace OAI
 

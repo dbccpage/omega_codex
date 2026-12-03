@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredTailFunding
-import hierarchy.DescentRegisteredTailCalendar
+import Hierarchy.DescentRegisteredTailFunding
+import Hierarchy.DescentRegisteredTailCalendar
 
 namespace OAI
 /-! # The calibrated real ordinary suffix at its exact physical register state -/

@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.RegularityLimit
-import analysis.pde.nonlinear.FamilyFreeze
-import analysis.pde.nonlinear.Dilation
+import Analysis.PDE.Nonlinear.RegularityLimit
+import Analysis.PDE.Nonlinear.FamilyFreeze
+import Analysis.PDE.Nonlinear.Dilation
 
 /-! Local regularity of a limit under uniformly Hölder, converging elliptic coefficients. -/
 

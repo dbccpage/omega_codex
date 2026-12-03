@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISABlockAppend
-import computability.border_vnp.CubeISASelectorRead
-import computability.border_vnp.CubeISARowAccumPhysical
+import Computability.BorderVNP.RoutingISABlockAppend
+import Computability.BorderVNP.CubeISASelectorRead
+import Computability.BorderVNP.CubeISARowAccumPhysical
 
 /-! # Native packet callback for the owned symbol-row scan
 

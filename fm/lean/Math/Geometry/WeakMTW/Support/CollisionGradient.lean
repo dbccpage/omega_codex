@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.ActionBranch
-import geometry.weak_mtw.support.CollisionTangentCoordinates
+import Geometry.WeakMTW.Variations.ActionBranch
+import Geometry.WeakMTW.Support.CollisionTangentCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ParameterEstimates
+import NumberTheory.JointDickman.Amplification.ParameterEstimates
 import Mathlib.NumberTheory.PrimeCounting
 import Mathlib.Data.Fin.Tuple.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset

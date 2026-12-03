@@ -1,5 +1,5 @@
-import analysis.planar_packing.MatrixIntervals
-import analysis.planar_packing.certificate.DEntries
+import Analysis.PlanarPacking.MatrixIntervals
+import Analysis.PlanarPacking.Certificate.DEntries
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.FourierPairing
+import RepresentationTheory.Weil.UnitarySplitting.FourierPairing
 
 /-! # Frame Transport -/
 

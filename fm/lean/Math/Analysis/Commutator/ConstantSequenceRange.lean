@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TracialDoubleCompression
+import Analysis.Commutator.TracialDoubleCompression
 
 namespace OAI
 

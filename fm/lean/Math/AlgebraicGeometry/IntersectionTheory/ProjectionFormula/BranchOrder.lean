@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalLength
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 

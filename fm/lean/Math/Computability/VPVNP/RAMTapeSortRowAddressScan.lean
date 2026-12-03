@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.RAMTapeWordSlice
-import computability.vpvnp.RAMSortRouting
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeWordSlice
+import Computability.VPVNP.RAMSortRouting
 
 /-! # Indexed bit reads and stride-bit flips in the row address machine -/
 

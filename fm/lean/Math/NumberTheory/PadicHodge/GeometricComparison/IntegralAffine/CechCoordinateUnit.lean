@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeSheafUnit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.CechBicomplex
-import number_theory.padic_hodge.geometric_comparison.cech.TermwiseIso
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeSheafUnit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.CechBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TermwiseIso
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 
 /-! # Cech Coordinate Unit -/
 

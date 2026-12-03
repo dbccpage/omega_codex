@@ -1,4 +1,4 @@
-import probability.continuum_transition.IdealSlopes
+import Probability.ContinuumTransition.IdealSlopes
 
 namespace OAI
 

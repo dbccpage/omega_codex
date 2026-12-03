@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.DeformationEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.DeformationEquiv
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Deformation Smooth -/

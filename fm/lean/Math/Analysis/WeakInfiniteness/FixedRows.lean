@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CutImplementation
-import analysis.weak_infiniteness.MatrixCutToolkit
+import Analysis.WeakInfiniteness.CutImplementation
+import Analysis.WeakInfiniteness.MatrixCutToolkit
 
 namespace OAI
 

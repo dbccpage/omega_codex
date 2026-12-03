@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeLinearTaylor
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeLinearTaylor
 
 namespace OAI
 

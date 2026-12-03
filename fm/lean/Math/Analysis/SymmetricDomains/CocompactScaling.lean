@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ForwardLocalDataCompact
+import Analysis.SymmetricDomains.ForwardLocalDataCompact
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.SurvivingWindowCode
-import combinatorics.ramsey_five.entropy.WindowTargetInputs
+import Combinatorics.RamseyFive.Marking.SurvivingWindowCode
+import Combinatorics.RamseyFive.Entropy.WindowTargetInputs
 
 namespace OAI
 

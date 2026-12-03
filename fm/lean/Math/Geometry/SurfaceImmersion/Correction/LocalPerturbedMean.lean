@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.UniformPerturbedMean
+import Geometry.SurfaceImmersion.Correction.UniformPerturbedMean
 
 namespace OAI
 

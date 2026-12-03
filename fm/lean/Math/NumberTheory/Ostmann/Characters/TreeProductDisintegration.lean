@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TreeSplitCoordinates
+import NumberTheory.Ostmann.Characters.TreeSplitCoordinates
 
 namespace OAI
 

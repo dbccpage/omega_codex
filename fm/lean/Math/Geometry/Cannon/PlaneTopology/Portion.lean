@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.plane_topology.Reverse
+import Geometry.Cannon.PlaneTopology.Reverse
 
 namespace OAI
 

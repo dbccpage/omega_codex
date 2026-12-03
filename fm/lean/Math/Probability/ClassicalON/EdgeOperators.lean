@@ -1,4 +1,4 @@
-import probability.classical_on.FourierOperator
+import Probability.ClassicalON.FourierOperator
 
 namespace OAI
 

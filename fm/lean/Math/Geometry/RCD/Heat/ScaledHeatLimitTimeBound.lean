@@ -1,6 +1,6 @@
-import geometry.rcd.heat.ScaledHeatTimeBound
-import geometry.rcd.metric.FixedGaugeLocalBounds
-import geometry.rcd.heat.ScaledHeatGlobalCompactness
+import Geometry.RCD.Heat.ScaledHeatTimeBound
+import Geometry.RCD.Metric.FixedGaugeLocalBounds
+import Geometry.RCD.Heat.ScaledHeatGlobalCompactness
 
 namespace OAI
 

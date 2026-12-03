@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntegralCoordinate
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFiberFactorization
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralCoordinate
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFiberFactorization
 
 /-! # Component Factor Data -/
 

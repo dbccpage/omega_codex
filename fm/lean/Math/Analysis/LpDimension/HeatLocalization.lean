@@ -1,4 +1,4 @@
-import analysis.lp_dimension.SpectralProjection
+import Analysis.LpDimension.SpectralProjection
 
 namespace OAI
 

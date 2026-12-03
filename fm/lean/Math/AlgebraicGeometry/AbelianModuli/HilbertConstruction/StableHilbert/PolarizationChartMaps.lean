@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelMonomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.QuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelMonomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.QuasiProjectivity
 
 /-! # Polarization Chart Maps -/
 

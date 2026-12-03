@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.GridLinear
-import probability.ballisticity.estimates.CappedExp
+import Probability.Ballisticity.Estimates.GridLinear
+import Probability.Ballisticity.Estimates.CappedExp
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.Agreement
-import number_theory.dirichlet_l.hecke.Reciprocal
+import NumberTheory.DirichletL.PrimeRows.Agreement
+import NumberTheory.DirichletL.Hecke.Reciprocal
 
 namespace OAI
 

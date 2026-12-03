@@ -1,6 +1,6 @@
-import hierarchy.DescentStageMeasures
-import hierarchy.DescentMarkedLoad
-import hierarchy.DescentOutgoingLoad
+import Hierarchy.DescentStageMeasures
+import Hierarchy.DescentMarkedLoad
+import Hierarchy.DescentOutgoingLoad
 
 namespace OAI
 /-! # Integer input columns for the colony multiplier on a marked network -/

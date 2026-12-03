@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.LLLReachNative
+import Optimization.LinearProgramming.Lattice.LLLReachNative
 
 /-! Provenance of every stored basis row during the classical LLL pass loop. -/
 

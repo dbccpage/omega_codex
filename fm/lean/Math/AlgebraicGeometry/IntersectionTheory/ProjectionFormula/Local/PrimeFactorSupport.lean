@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.CycleLocalOrder
-import algebraic_geometry.intersection_theory.projection_formula.PrimeEquationOrder
-import algebraic_geometry.intersection_theory.projection_formula.CoheightOneCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.CycleLocalOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeEquationOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoheightOneCodimension
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! # Prime Factor Support -/

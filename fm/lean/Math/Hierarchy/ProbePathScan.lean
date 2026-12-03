@@ -1,4 +1,4 @@
-import hierarchy.ProbeChains
+import Hierarchy.ProbeChains
 import Mathlib.Data.List.Chain
 
 namespace OAI

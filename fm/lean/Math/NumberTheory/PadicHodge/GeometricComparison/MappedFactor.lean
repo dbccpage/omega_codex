@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.functor.CompositeFactor
+import NumberTheory.PadicHodge.GeometricComparison.Functor.CompositeFactor
 
 /-! # Mapped Factor -/
 

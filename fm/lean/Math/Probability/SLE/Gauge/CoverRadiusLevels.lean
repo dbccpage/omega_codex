@@ -1,5 +1,5 @@
-import probability.sle.gauge.CoverSchedule
-import probability.sle.loewner.ActualRadiusStops
+import Probability.SLE.Gauge.CoverSchedule
+import Probability.SLE.Loewner.ActualRadiusStops
 
 namespace OAI
 

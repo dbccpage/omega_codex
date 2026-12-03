@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.HighestRow
+import Analysis.Laughlin.ThreeBody.HighestRow
 
 namespace OAI
 

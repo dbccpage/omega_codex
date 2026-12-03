@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.MeshPathEvaluation
+import Topology.ArtinGroups.ParabolicIntersections.MeshPathEvaluation
 
 namespace OAI
 

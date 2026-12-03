@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedResetRectangle
-import hierarchy.DescentPackedSiteZero
-import hierarchy.DescentPackedRectanglePins
-import hierarchy.DescentIssuedResidentReset
+import Hierarchy.DescentPackedResetRectangle
+import Hierarchy.DescentPackedSiteZero
+import Hierarchy.DescentPackedRectanglePins
+import Hierarchy.DescentIssuedResidentReset
 
 namespace OAI
 /-! # One native execution from the old packed graph to the original reset estimator bank -/

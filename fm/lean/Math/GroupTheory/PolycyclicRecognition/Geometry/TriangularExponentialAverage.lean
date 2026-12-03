@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularMatrixExponential
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularMatrixExponential
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 

@@ -1,4 +1,4 @@
-import analysis.strict_means.DescendingRanks
+import Analysis.StrictMeans.DescendingRanks
 
 namespace OAI
 

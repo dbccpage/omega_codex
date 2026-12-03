@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ExteriorDilation
+import Analysis.RieszRectifiability.Kernel.ExteriorDilation
 
 namespace OAI
 

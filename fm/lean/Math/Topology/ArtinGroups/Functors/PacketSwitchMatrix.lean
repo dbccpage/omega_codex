@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.HomSwitchMap
-import topology.artin_groups.functors.LeftPacketIndex
+import Topology.ArtinGroups.Functors.HomSwitchMap
+import Topology.ArtinGroups.Functors.LeftPacketIndex
 
 namespace OAI
 

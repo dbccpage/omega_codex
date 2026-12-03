@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedNamedBlock
-import hierarchy.DescentOrdinarySignedEmission
+import Hierarchy.DescentDatedNamedBlock
+import Hierarchy.DescentOrdinarySignedEmission
 
 namespace OAI
 /-! The actual named operand and the observed signed emitter select precisely

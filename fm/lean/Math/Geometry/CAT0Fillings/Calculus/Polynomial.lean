@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.calculus.PositiveBivariate
-import geometry.cat0_fillings.powers.PolynomialBound
+import Geometry.CAT0Fillings.Calculus.PositiveBivariate
+import Geometry.CAT0Fillings.Powers.PolynomialBound
 
 namespace OAI
 

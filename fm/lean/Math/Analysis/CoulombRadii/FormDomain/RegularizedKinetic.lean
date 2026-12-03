@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.H1Pairing
-import analysis.coulomb_radii.field_analysis.BodyCoefficient
+import Analysis.CoulombRadii.FormDomain.H1Pairing
+import Analysis.CoulombRadii.FieldAnalysis.BodyCoefficient
 
 namespace OAI
 

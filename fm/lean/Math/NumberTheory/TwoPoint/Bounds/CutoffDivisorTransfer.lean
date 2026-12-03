@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RoughCutoffAverage
+import NumberTheory.TwoPoint.Bounds.RoughCutoffAverage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.BarycentricBounds
+import RingTheory.BassTrace.BarycentricBounds
 
 namespace OAI
 

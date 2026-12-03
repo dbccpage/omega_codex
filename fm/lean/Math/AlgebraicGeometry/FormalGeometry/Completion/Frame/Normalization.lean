@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.frame.ScalarRescaling
-import algebraic_geometry.formal_geometry.completion.proper.IntegralFrameRigidity
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.ScalarRescaling
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.IntegralFrameRigidity
 
 /-! # Normalization -/
 

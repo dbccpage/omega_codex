@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousInvariantSemigroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousInvariantSemigroup
 import Mathlib.Analysis.Complex.Trigonometric
 
 namespace OAI

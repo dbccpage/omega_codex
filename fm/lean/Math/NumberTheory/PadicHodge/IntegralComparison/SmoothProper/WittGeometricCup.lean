@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CupRefinement
-import number_theory.padic_hodge.integral_comparison.cech.FamilyRefinement
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittGeometricRefinement
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechCup
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CupRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.FamilyRefinement
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittGeometricRefinement
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechCup
 
 /-! # Witt Geometric Cup -/
 

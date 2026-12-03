@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryParameterBudgets
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryParameterBudgets
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesBounds
 
 /-! The original explicit resource record for the actual packing has the
 sqrt-log bound from the new literal scope estimates. No identity with the old

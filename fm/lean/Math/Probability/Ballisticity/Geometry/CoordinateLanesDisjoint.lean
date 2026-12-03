@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.SharedConditionedContactBound
-import probability.ballisticity.walk.RegularPath
+import Probability.Ballisticity.Estimates.SharedConditionedContactBound
+import Probability.Ballisticity.Walk.RegularPath
 
 namespace OAI
 

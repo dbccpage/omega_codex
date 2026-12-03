@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkWrapper
-import computability.near_square_root.ScheduleAsymptotic
+import Computability.NearSquareRoot.ScheduleChunkWrapper
+import Computability.NearSquareRoot.ScheduleAsymptotic
 
 /-!
 # Comparison clocks for a fixed split

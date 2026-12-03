@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicFixedLevelTransport
+import RepresentationTheory.Theta.Kernel.IntrinsicFixedLevelTransport
 
 /-! # Top Fixed Level Transport -/
 

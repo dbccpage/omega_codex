@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.LevelIsoBaseOverlap
-import algebraic_geometry.pel_moduli.integral_model.RecoveredPolarizedIso
-import algebraic_geometry.pel_moduli.integral_model.ActionDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.LevelIsoBaseOverlap
+import AlgebraicGeometry.PELModuli.IntegralModel.RecoveredPolarizedIso
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionDescent
 
 /-! # Polarized Iso Descent -/
 

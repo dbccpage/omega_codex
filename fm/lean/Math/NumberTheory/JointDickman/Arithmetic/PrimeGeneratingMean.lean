@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.DivisorProductMean
-import number_theory.joint_dickman.amplification.FloorErrors
+import NumberTheory.JointDickman.Arithmetic.DivisorProductMean
+import NumberTheory.JointDickman.Amplification.FloorErrors
 
 namespace OAI
 

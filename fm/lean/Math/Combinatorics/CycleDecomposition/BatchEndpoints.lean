@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.BatchPathDeletion
+import Combinatorics.CycleDecomposition.BatchPathDeletion
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.TraceAdmissionRecoverySeed
-import three_flat.diagonal.TraceJournalRecovery
-import hierarchy.TraceDescriptorScan
-import hierarchy.TraceNativeAdmittedWork
-import three_flat.diagonal.PhysicalNodeDirectoryCap
+import Hierarchy.TraceAdmissionRecoverySeed
+import ThreeFlat.Diagonal.TraceJournalRecovery
+import Hierarchy.TraceDescriptorScan
+import Hierarchy.TraceNativeAdmittedWork
+import ThreeFlat.Diagonal.PhysicalNodeDirectoryCap
 
 namespace OAI
 /-! # Recovering the same numbered terminal factors as the native weighted trace -/

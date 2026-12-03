@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Localization.AtPrime.Basic
-import number_theory.siegel_zeros.intersection.IsolatedIntersectionSteps
-import number_theory.siegel_zeros.intersection.LocalPrefixCutDimension
-import number_theory.siegel_zeros.local_algebra.RegularCutHistory
+import NumberTheory.SiegelZeros.Intersection.IsolatedIntersectionSteps
+import NumberTheory.SiegelZeros.Intersection.LocalPrefixCutDimension
+import NumberTheory.SiegelZeros.LocalAlgebra.RegularCutHistory
 
 namespace OAI
 

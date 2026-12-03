@@ -1,4 +1,4 @@
-import analysis.finite_factor.diffuse.OperatorSupport
+import Analysis.FiniteFactor.Diffuse.OperatorSupport
 
 namespace OAI
 

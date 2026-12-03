@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HistoryFrequencyBudgetModulus
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetModulus
 
 namespace OAI
 

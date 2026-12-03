@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
-import algebraic_geometry.picard.poincare_bundle.bilinear.PullbackNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.PullbackNaturality
 
 /-! # Transport Composition -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalEnds
-import computability.border_vnp.DiagonalCellEntries
+import Computability.BorderVNP.CubePhysicalEnds
+import Computability.BorderVNP.DiagonalCellEntries
 
 /-! # Reading original local tensors after separating the packet ends
 

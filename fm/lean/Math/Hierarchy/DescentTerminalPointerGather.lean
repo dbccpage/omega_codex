@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPointerColumns
-import hierarchy.DescentTerminalPointerFrame
-import hierarchy.DescentOperandStateBanks
+import Hierarchy.DescentTerminalPointerColumns
+import Hierarchy.DescentTerminalPointerFrame
+import Hierarchy.DescentOperandStateBanks
 
 namespace OAI
 /-! # Gathering previous physical columns to a single terminal lookup across all blocks -/

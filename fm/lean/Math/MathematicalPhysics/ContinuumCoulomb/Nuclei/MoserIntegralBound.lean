@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserTransport
-import mathematical_physics.continuum_coulomb.one_particle.CoulombInverseFifth
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserTransport
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombInverseFifth
 
 namespace OAI
 

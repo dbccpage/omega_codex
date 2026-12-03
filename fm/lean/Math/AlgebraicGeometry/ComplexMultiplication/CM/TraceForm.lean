@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.ImaginaryElement
+import AlgebraicGeometry.ComplexMultiplication.CM.ImaginaryElement
 import Mathlib.LinearAlgebra.BilinearForm.Hom
 import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 import Mathlib.RingTheory.Trace.Basic

@@ -1,4 +1,4 @@
-import algebra.finitistic.selected.SelectedUnderlyingHomology
+import Algebra.Finitistic.Selected.SelectedUnderlyingHomology
 
 namespace OAI
 noncomputable section

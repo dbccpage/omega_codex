@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.EndomorphismFamiliesId
-import algebraic_geometry.hilbert_scheme.presentations.HomFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.EndomorphismFamiliesId
+import AlgebraicGeometry.HilbertScheme.Presentations.HomFunctor
 import Mathlib.CategoryTheory.HomCongr
 
 /-! # Endomorphism Hom -/

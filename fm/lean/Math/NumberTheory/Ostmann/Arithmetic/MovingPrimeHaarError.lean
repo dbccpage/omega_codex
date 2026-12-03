@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingInternalAverageError
-import number_theory.ostmann.arithmetic.PrimeSquareFibers
-import number_theory.ostmann.arithmetic.MovingPrimeAverages
+import NumberTheory.Ostmann.Arithmetic.MovingInternalAverageError
+import NumberTheory.Ostmann.Arithmetic.PrimeSquareFibers
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeAverages
 
 namespace OAI
 

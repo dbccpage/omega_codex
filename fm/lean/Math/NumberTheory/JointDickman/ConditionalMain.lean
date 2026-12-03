@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RationalThresholds
-import number_theory.joint_dickman.amplification.Ordering
+import NumberTheory.JointDickman.Amplification.RationalThresholds
+import NumberTheory.JointDickman.Amplification.Ordering
 
 namespace OAI
 

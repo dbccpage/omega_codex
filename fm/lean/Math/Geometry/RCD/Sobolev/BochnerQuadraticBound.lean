@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BochnerRadonDensity
+import Geometry.RCD.Sobolev.BochnerRadonDensity
 
 namespace OAI
 

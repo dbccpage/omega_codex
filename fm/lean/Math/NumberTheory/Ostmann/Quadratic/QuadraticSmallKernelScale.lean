@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSmallKernelPoisson
-import number_theory.ostmann.quadratic.QuadraticSecondCutoffs
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticSecondCutoffs
 
 namespace OAI
 

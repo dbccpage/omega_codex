@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.integral.FiberGenericPoint
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
 
 /-! # Fiber Field Naturality -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarDilationBound
+import MeasureTheory.Falconer.Estimates.ScalarDilationBound
 
 namespace OAI
 

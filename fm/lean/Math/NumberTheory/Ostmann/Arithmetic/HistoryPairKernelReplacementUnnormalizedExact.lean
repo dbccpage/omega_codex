@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelReplacementUnnormalized
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelReplacementUnnormalized
 
 namespace OAI
 

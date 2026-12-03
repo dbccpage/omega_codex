@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.DyadicNormalizedFamily
-import geometry.rcd.coordinates.InitialAnalyticBounds
-import geometry.rcd.heat.HeatRegimeBridges
-import geometry.rcd.coordinates.ScaledCoordinates
-import geometry.rcd.coordinates.MetricDyadicNormalization
+import Geometry.RCD.Coordinates.DyadicNormalizedFamily
+import Geometry.RCD.Coordinates.InitialAnalyticBounds
+import Geometry.RCD.Heat.HeatRegimeBridges
+import Geometry.RCD.Coordinates.ScaledCoordinates
+import Geometry.RCD.Coordinates.MetricDyadicNormalization
 
 namespace OAI
 

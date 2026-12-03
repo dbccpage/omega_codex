@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.EllipticEnergy
+import Geometry.IsometricImmersion.Caps.EllipticEnergy
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Tactic.NormNum
 

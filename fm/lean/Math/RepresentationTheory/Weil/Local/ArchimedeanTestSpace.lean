@@ -1,4 +1,4 @@
-import representation_theory.weil.local.RealCharacters
+import RepresentationTheory.Weil.Local.RealCharacters
 
 /-! # Archimedean Test Space -/
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic_frame.LatticeTransport
-import representation_theory.theta.geometric.intrinsic.ChartQuotient
-import representation_theory.theta.geometric.ParametrizedQuotient
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.LatticeTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.ChartQuotient
+import RepresentationTheory.Theta.Geometric.ParametrizedQuotient
 
 /-! # Torus Map -/
 

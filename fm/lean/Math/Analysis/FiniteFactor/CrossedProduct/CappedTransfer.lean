@@ -1,8 +1,8 @@
-import analysis.finite_factor.crossed_product.CappedPair
-import analysis.finite_factor.CompactZeroTransfer
-import analysis.finite_factor.L2UniformAbsoluteContinuity
-import analysis.finite_factor.crossed_product.OrderedTorusSampling
-import analysis.finite_factor.orbit_sampling.TorusLimitMarginals
+import Analysis.FiniteFactor.CrossedProduct.CappedPair
+import Analysis.FiniteFactor.CompactZeroTransfer
+import Analysis.FiniteFactor.L2UniformAbsoluteContinuity
+import Analysis.FiniteFactor.CrossedProduct.OrderedTorusSampling
+import Analysis.FiniteFactor.OrbitSampling.TorusLimitMarginals
 
 namespace OAI
 

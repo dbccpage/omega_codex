@@ -1,5 +1,5 @@
-import topology.coarse_assembly.InvolutionUnitaryPath
-import topology.coarse_assembly.K1TwoByTwo
+import Topology.CoarseAssembly.InvolutionUnitaryPath
+import Topology.CoarseAssembly.K1TwoByTwo
 import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 
 namespace OAI

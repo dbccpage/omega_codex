@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActiveTorsionChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsProjectorSum
-import algebraic_geometry.pel_moduli.cm_points.BlockTower
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveTorsionChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsProjectorSum
+import AlgebraicGeometry.PELModuli.CMPoints.BlockTower
 
 /-! # Active Level -/
 

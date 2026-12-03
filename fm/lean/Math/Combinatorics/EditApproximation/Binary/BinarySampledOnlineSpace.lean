@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryCountedActionSpace
-import combinatorics.edit_approximation.binary.BinaryTriangularSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryCountedActionSpace
+import Combinatorics.EditApproximation.Binary.BinaryTriangularSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

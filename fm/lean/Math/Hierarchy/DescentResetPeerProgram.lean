@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerCandidates
+import Hierarchy.DescentResetPeerCandidates
 
 namespace OAI
 /-! # Fixed-address reset peer directory, including its two shared literal tables -/

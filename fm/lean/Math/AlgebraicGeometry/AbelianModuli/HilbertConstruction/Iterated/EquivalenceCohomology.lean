@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyVanishingDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyVanishingDescent
 import Mathlib.CategoryTheory.Equivalence
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeRestorationDifference
-import number_theory.ostmann.arithmetic.BulkDeletionCost
+import NumberTheory.Ostmann.Construction.PrimeRestorationDifference
+import NumberTheory.Ostmann.Arithmetic.BulkDeletionCost
 
 namespace OAI
 

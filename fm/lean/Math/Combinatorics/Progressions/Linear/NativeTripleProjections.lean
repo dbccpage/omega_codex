@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CommonRefilteredFactorization
+import Combinatorics.Progressions.Estimates.CommonRefilteredFactorization
 
 namespace OAI
 

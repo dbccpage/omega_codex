@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.ExtensionCostBound
-import linear_algebra.finite_fourier.MonomialLayer
-import linear_algebra.finite_fourier.ShearLayerCost
-import linear_algebra.finite_fourier.ShearDescent
+import LinearAlgebra.FiniteFourier.ExtensionCostBound
+import LinearAlgebra.FiniteFourier.MonomialLayer
+import LinearAlgebra.FiniteFourier.ShearLayerCost
+import LinearAlgebra.FiniteFourier.ShearDescent
 
 /-! # Cost of a pair of extension-field grid layers -/
 

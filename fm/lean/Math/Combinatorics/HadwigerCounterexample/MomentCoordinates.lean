@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.ComponentIndices
-import combinatorics.hadwiger_counterexample.BinaryMatrices
+import Combinatorics.HadwigerCounterexample.ComponentIndices
+import Combinatorics.HadwigerCounterexample.BinaryMatrices
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.Data.Fintype.Option
 

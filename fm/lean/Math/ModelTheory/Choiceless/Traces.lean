@@ -1,4 +1,4 @@
-import model_theory.choiceless.Simulation
+import ModelTheory.Choiceless.Simulation
 
 namespace OAI
 

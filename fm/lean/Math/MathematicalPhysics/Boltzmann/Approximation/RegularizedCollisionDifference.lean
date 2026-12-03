@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.CutoffLipschitz
-import mathematical_physics.boltzmann.jets.JetBarriers
-import mathematical_physics.boltzmann.approximation.RegularizedLogBounds
+import MathematicalPhysics.Boltzmann.Approximation.CutoffLipschitz
+import MathematicalPhysics.Boltzmann.Jets.JetBarriers
+import MathematicalPhysics.Boltzmann.Approximation.RegularizedLogBounds
 
 namespace OAI
 

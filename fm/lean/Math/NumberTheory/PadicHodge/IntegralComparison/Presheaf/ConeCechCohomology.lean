@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.ConeCechMap
-import number_theory.padic_hodge.integral_comparison.presheaf.CohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ConeCechMap
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CohomologyProduct
 
 /-! # Cone Cech Cohomology -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
-import algebraic_geometry.pel_moduli.integral_model.Components
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Models -/
 

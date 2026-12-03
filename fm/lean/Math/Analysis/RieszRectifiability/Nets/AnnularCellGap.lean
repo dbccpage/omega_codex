@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.AnnularCellPairMasses
-import analysis.riesz_rectifiability.foundations.SmoothAnnularGapWitness
+import Analysis.RieszRectifiability.Nets.AnnularCellPairMasses
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularGapWitness
 
 namespace OAI
 

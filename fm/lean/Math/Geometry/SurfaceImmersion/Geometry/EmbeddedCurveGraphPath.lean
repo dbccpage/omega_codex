@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CurveEdgeLocalization
-import geometry.surface_immersion.geometry.InjectivePathConcatenation
+import Geometry.SurfaceImmersion.Geometry.CurveEdgeLocalization
+import Geometry.SurfaceImmersion.Geometry.InjectivePathConcatenation
 
 namespace OAI
 

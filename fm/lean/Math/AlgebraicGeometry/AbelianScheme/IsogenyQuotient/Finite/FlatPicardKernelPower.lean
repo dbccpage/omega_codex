@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalNormSection
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Frames
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Classes
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalNormSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Classes
 
 /-! # Flat Picard Kernel Power -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.HalfPlaneDisk
+import Analysis.CircleDomains.Topology.HalfPlaneDisk
 
 namespace OAI
 

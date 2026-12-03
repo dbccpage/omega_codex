@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMainFinalSupportConstruction
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalSupportConstruction
 
 namespace OAI
 

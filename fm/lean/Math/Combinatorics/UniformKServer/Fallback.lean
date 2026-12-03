@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.Basic
+import Combinatorics.UniformKServer.Basic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.CoordinateBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.Charts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.CoordinateBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.Charts
 
 /-! # Pullbacks -/
 

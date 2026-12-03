@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATypedTaskOwnership
+import Computability.BorderVNP.RoutingISATypedTaskOwnership
 
 /-! # The native report row order is the filtered list of global cell numbers -/
 

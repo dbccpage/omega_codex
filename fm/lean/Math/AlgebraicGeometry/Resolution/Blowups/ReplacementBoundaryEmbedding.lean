@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ReplacedCenterCoordinateIndices
+import AlgebraicGeometry.Resolution.Blowups.ReplacedCenterCoordinateIndices
 
 /-! # Replacement Boundary Embedding -/
 

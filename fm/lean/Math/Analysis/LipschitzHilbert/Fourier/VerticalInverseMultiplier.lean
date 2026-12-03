@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalConvolutionL1
-import analysis.lipschitz_hilbert.packets.PlanarFrequencyPackets
+import Analysis.LipschitzHilbert.Fourier.VerticalConvolutionL1
+import Analysis.LipschitzHilbert.Packets.PlanarFrequencyPackets
 
 namespace OAI
 

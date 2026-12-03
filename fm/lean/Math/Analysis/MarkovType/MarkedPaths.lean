@@ -1,5 +1,5 @@
-import analysis.markov_type.MarkedChains
-import analysis.markov_type.FinitePaths
+import Analysis.MarkovType.MarkedChains
+import Analysis.MarkovType.FinitePaths
 
 namespace OAI
 

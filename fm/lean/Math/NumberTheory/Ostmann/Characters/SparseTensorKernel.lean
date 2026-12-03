@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.FiniteTensorKernel
-import number_theory.ostmann.characters.SparseResidueMatrix
-import number_theory.ostmann.characters.SparseUnitPolydisc
+import NumberTheory.Ostmann.Supply.FiniteTensorKernel
+import NumberTheory.Ostmann.Characters.SparseResidueMatrix
+import NumberTheory.Ostmann.Characters.SparseUnitPolydisc
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.OpenChartDegree
+import AlgebraicGeometry.Seshadri.Intersection.OpenChartDegree
 
 namespace OAI
 

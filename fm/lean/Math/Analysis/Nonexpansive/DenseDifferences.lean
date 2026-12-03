@@ -1,4 +1,4 @@
-import analysis.nonexpansive.Basic
+import Analysis.Nonexpansive.Basic
 import Mathlib.Topology.Constructions.SumProd
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeBoundaryControl
-import computability.vpvnp.RAMTapeBoundaryDecision
+import Computability.VPVNP.RAMTapeBoundaryControl
+import Computability.VPVNP.RAMTapeBoundaryDecision
 
 /-!
 # Scanning the five fields of a boundary record

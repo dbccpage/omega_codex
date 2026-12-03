@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PointJetCoordinates
-import algebraic_geometry.intersection_theory.projection_formula.projection.FiniteProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PointJetCoordinates
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.FiniteProjective
 
 /-! # Tangent Finite -/
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.FiniteRecordedHistory
-import combinatorics.contingency_tables.counting.CompanionFlatReturnProgram
-import combinatorics.contingency_tables.rooted.RootedCappedReturn
+import Combinatorics.ContingencyTables.Transport.FiniteRecordedHistory
+import Combinatorics.ContingencyTables.Counting.CompanionFlatReturnProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCappedReturn
 
 namespace OAI
 

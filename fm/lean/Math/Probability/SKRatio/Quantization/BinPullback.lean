@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinPartition
-import probability.sk_ratio.variational.FieldFunctional
+import Probability.SKRatio.Quantization.BinPartition
+import Probability.SKRatio.Variational.FieldFunctional
 
 namespace OAI
 

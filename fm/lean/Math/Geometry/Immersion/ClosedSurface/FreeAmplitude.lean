@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.SupportedCancellation
-import geometry.immersion.closed_surface.MeanBilinearity
+import Geometry.Immersion.ClosedSurface.SupportedCancellation
+import Geometry.Immersion.ClosedSurface.MeanBilinearity
 
 namespace OAI
 

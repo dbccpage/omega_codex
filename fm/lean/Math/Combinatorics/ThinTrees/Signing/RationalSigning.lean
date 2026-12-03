@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Outside
-import combinatorics.thin_trees.normalization.Realization
-import combinatorics.thin_trees.signing.RealMatrixBridge
+import Analysis.MatrixSigning.Optimization.Outside
+import Combinatorics.ThinTrees.Normalization.Realization
+import Combinatorics.ThinTrees.Signing.RealMatrixBridge
 
 namespace OAI
 

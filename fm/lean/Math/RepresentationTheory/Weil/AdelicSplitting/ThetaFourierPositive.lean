@@ -1,8 +1,8 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanPositionFourier
-import representation_theory.weil.adelic_splitting.CosetThetaPrimal
-import representation_theory.weil.adelic_splitting.CosetThetaDual
-import representation_theory.weil.adelic_splitting.CosetFourierExpansion
-import representation_theory.weil.adelic_splitting.RapidLatticePoisson
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanPositionFourier
+import RepresentationTheory.Weil.AdelicSplitting.CosetThetaPrimal
+import RepresentationTheory.Weil.AdelicSplitting.CosetThetaDual
+import RepresentationTheory.Weil.AdelicSplitting.CosetFourierExpansion
+import RepresentationTheory.Weil.AdelicSplitting.RapidLatticePoisson
 
 /-! # Theta Fourier Positive -/
 

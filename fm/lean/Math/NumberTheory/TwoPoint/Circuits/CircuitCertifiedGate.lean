@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitSamplingException
-import number_theory.two_point.bounds.CrudeWordCounting
+import NumberTheory.TwoPoint.Circuits.CircuitSamplingException
+import NumberTheory.TwoPoint.Bounds.CrudeWordCounting
 
 namespace OAI
 

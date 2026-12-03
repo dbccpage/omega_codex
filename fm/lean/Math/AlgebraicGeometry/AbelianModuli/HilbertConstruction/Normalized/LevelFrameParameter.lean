@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.CoordinateProjectivePoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProperEquationParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.CoordinateProjectivePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProperEquationParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
 
 /-! # Level Frame Parameter -/
 

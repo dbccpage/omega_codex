@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.CrossingHxx
-import analysis.conductivity.variational.CrossingEstimates
-import analysis.conductivity.branching.CascadeProfile
+import Analysis.Conductivity.Variational.CrossingHxx
+import Analysis.Conductivity.Variational.CrossingEstimates
+import Analysis.Conductivity.Branching.CascadeProfile
 
 namespace OAI
 

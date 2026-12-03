@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.Model
-import combinatorics.tree_edit.Alignments
+import Combinatorics.BinaryEdit.Model
+import Combinatorics.TreeEdit.Alignments
 import Mathlib.Data.List.NodupEquivFin
 import Mathlib.Tactic
 

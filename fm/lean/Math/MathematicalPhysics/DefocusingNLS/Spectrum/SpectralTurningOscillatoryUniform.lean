@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleOscillatoryBounds
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPositiveTransfer
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningResidualUniform
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleOscillatoryBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPositiveTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningResidualUniform
 
 namespace OAI
 

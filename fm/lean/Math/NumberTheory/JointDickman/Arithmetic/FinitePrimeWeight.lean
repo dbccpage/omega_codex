@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SmoothInclusionExclusion
-import number_theory.joint_dickman.counting.BinShortAverages
+import NumberTheory.JointDickman.Arithmetic.SmoothInclusionExclusion
+import NumberTheory.JointDickman.Counting.BinShortAverages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.base.SmallDeRhamCech
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechComplex
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallDeRhamCech
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechComplex
 
 /-! # Intrinsic De Rham Total -/
 

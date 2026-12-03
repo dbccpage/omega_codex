@@ -1,4 +1,4 @@
-import hierarchy.ProbePotential
+import Hierarchy.ProbePotential
 
 namespace OAI
 /-! # The adaptive account under physical inventory and time increments -/

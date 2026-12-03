@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteOrbitAverage
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteOrbitAverage
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 
 namespace OAI

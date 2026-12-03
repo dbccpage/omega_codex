@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordRefreshPrepare
-import computability.vpvnp.CompressorRecordRefreshExpanderROM
-import computability.vpvnp.CompressorRecordRefreshSupplyScan
-import computability.vpvnp.CompressorRecordRefreshIncidence
+import Computability.VPVNP.CompressorRecordRefreshPrepare
+import Computability.VPVNP.CompressorRecordRefreshExpanderROM
+import Computability.VPVNP.CompressorRecordRefreshSupplyScan
+import Computability.VPVNP.CompressorRecordRefreshIncidence
 
 /-!
 # Completing a degree refresh from its selected term records

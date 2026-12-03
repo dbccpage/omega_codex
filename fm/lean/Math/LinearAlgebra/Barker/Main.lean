@@ -1,7 +1,7 @@
-import linear_algebra.barker.Parity
-import linear_algebra.barker.Wraparound
-import linear_algebra.barker.PeriodicModFour
-import linear_algebra.circulant_hadamard.Main
+import LinearAlgebra.Barker.Parity
+import LinearAlgebra.Barker.Wraparound
+import LinearAlgebra.Barker.PeriodicModFour
+import LinearAlgebra.CirculantHadamard.Main
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.GroupBoundsCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed.DataEmbeddingRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.GroupBoundsCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Fixed.DataEmbeddingRecovery
 
 /-! # Point Graph Bounds -/
 

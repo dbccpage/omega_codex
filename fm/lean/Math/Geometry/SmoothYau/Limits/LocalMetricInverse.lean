@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ExistsMetricPatchInverse
+import Geometry.SmoothYau.Geometry.ExistsMetricPatchInverse
 
 namespace OAI
 

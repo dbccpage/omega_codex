@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReference
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTermSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTermSelected
 
 namespace OAI
 

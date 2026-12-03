@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshEffectiveRoutesJoint
-import computability.near_square_root.PhysicalWalshCompileInteriorRectangleStage
-import computability.near_square_root.InterchangeROMBinarySelected
-import computability.near_square_root.FixedCandidateJointParameters
-import computability.near_square_root.FixedLayerWalshCompilerFor
+import Computability.NearSquareRoot.PhysicalWalshEffectiveRoutesJoint
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorRectangleStage
+import Computability.NearSquareRoot.InterchangeROMBinarySelected
+import Computability.NearSquareRoot.FixedCandidateJointParameters
+import Computability.NearSquareRoot.FixedLayerWalshCompilerFor
 
 /-! # The routed XOR programs for the actual fixed-candidate parameters -/
 

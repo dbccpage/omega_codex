@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FiniteRectangularContraction
-import analysis.commutator.HomogeneousBound
+import Analysis.Commutator.FiniteRectangularContraction
+import Analysis.Commutator.HomogeneousBound
 
 namespace OAI
 

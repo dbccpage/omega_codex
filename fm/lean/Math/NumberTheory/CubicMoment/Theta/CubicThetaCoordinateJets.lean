@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCoordinateAxis
-import number_theory.cubic_moment.theta.CubicThetaKernelSecondBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateAxis
+import NumberTheory.CubicMoment.Theta.CubicThetaKernelSecondBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentRegisteredVenuePitchBounds
-import hierarchy.DescentDatedReturnMetadata
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentRegisteredVenuePitchBounds
+import Hierarchy.DescentDatedReturnMetadata
 
 namespace OAI
 /-! Scalar widths of the final metadata at a family of ordinary dates

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.NormalizedFamily
-import analysis.pde.schauder.calculus.boundary.UniformFreeze
+import Analysis.PDE.Schauder.Calculus.Boundary.NormalizedFamily
+import Analysis.PDE.Schauder.Calculus.Boundary.UniformFreeze
 
 /-! A uniformly chosen scale at which every coefficient in an elliptic
 Hölder family becomes an absorbable boundary-preserving perturbation. -/

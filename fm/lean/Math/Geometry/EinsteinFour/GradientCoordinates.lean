@@ -1,4 +1,4 @@
-import geometry.einstein_four.GradientCoordinateModel
+import Geometry.EinsteinFour.GradientCoordinateModel
 
 namespace OAI
 

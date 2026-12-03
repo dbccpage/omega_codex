@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorSectionsSurjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.CechTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorSectionsSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.CechTensorComparison
 
 /-! # Section Tensor Model Criterion -/
 

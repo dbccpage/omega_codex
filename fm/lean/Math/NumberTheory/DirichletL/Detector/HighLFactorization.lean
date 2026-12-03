@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.FixedEuler
-import number_theory.dirichlet_l.detector.GlobalCorrection
+import NumberTheory.DirichletL.Detector.FixedEuler
+import NumberTheory.DirichletL.Detector.GlobalCorrection
 
 namespace OAI
 

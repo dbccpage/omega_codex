@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.TermLimit
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafCech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.TermLimit
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafCech
 
 /-! # Lifted Term Limit -/
 

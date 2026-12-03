@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSeedImage
-import three_flat.diagonal.TraceBucketReady
+import ThreeFlat.Diagonal.TraceSeedImage
+import ThreeFlat.Diagonal.TraceBucketReady
 
 namespace OAI
 /-! # Native seeding supplies the actual first-leaf operand image and capacity -/

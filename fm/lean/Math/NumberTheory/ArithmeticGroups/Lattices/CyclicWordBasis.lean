@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.BoundedCyclicWords
+import NumberTheory.ArithmeticGroups.Lattices.BoundedCyclicWords
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 
 /-! # Cyclic Word Basis -/

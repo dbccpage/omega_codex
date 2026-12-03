@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternLogIntegrand
-import number_theory.ostmann.arithmetic.MovingPatternBulkArithmetic
-import number_theory.ostmann.construction.OriginalSeparatedBulkBound
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogIntegrand
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkArithmetic
+import NumberTheory.Ostmann.Construction.OriginalSeparatedBulkBound
 
 namespace OAI
 

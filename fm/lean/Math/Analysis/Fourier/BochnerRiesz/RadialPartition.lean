@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.MaximalShell
+import Analysis.Fourier.BochnerRiesz.MaximalShell
 
 open _root_.MeasureTheory Set Metric Filter
 open scoped ENNReal ContDiff Topology

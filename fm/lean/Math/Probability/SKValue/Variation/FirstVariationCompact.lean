@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.evolution.IntegralPrimitiveTerminal
-import probability.sk_value.processes.CrossValueBound
-import probability.sk_value.variation.OrderVariations
+import Probability.SKValue.Evolution.IntegralPrimitiveTerminal
+import Probability.SKValue.Processes.CrossValueBound
+import Probability.SKValue.Variation.OrderVariations
 
 namespace OAI
 

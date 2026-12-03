@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveStageOperands
+import Computability.VPVNP.LiveStageOperands
 import Mathlib.Tactic.FinCases
 
 /-!

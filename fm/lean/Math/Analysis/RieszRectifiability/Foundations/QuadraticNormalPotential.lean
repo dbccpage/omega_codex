@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.KernelNear
-import analysis.riesz_rectifiability.kernel.NormalAnnularKernel
+import Analysis.RieszRectifiability.Kernel.KernelNear
+import Analysis.RieszRectifiability.Kernel.NormalAnnularKernel
 
 namespace OAI
 

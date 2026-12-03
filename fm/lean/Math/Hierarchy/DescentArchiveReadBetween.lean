@@ -1,6 +1,6 @@
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentRoleMountSpan
-import hierarchy.DescentLowCountBook
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentRoleMountSpan
+import Hierarchy.DescentLowCountBook
 
 namespace OAI
 /-! Earlier count and late role writes preserve every original register of the selected archive. -/

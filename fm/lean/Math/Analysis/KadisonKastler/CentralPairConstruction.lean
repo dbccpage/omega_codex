@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CentralPairFromRankModel
-import analysis.kadison_kastler.CentralPairCommonSource
-import analysis.kadison_kastler.CommonRankFactorFibers
-import analysis.kadison_kastler.CommonCentralGeneration
+import Analysis.KadisonKastler.CentralPairFromRankModel
+import Analysis.KadisonKastler.CentralPairCommonSource
+import Analysis.KadisonKastler.CommonRankFactorFibers
+import Analysis.KadisonKastler.CommonCentralGeneration
 
 namespace OAI
 

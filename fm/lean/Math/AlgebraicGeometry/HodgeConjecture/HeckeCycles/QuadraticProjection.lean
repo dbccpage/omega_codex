@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.Quadratic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.Quadratic
 
 /-! # Quadratic Projection -/
 

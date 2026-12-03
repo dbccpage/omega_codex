@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarCaps
-import combinatorics.uniform_k_server.StarLower
-import combinatorics.uniform_k_server.StarTrackers
-import combinatorics.uniform_k_server.EpochOutputParameters
+import Combinatorics.UniformKServer.StarCaps
+import Combinatorics.UniformKServer.StarLower
+import Combinatorics.UniformKServer.StarTrackers
+import Combinatorics.UniformKServer.EpochOutputParameters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeCommutation
+import NumberTheory.PadicHodge.GeometricComparison.HeckeCommutation
 
 /-! # Hecke Scalar Naturality -/
 

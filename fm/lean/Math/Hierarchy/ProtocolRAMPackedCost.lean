@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPackedRanked
-import hierarchy.ProtocolRAMRankGatherCost
+import Hierarchy.ProtocolRAMPackedRanked
+import Hierarchy.ProtocolRAMRankGatherCost
 
 namespace OAI
 /-! # Cost and cheap opcodes for recomputing the installed supergroup counter bank -/

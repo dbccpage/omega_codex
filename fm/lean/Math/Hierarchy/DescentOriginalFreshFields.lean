@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedFreshOperandAmounts
-import hierarchy.DescentNamedReachedCandidates
+import Hierarchy.DescentNamedFreshOperandAmounts
+import Hierarchy.DescentNamedReachedCandidates
 
 namespace OAI
 /-! # Positive public and rotor fields with the candidate bits of the same occurred reset -/

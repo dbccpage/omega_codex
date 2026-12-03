@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideCalendarPartyPins
+import Hierarchy.TaggedWideCalendarPartyPins
 
 namespace OAI
 /-! # Evaluating a concrete packed party from the original signed and installed fields -/

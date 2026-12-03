@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TensorGradeFiniteSum
+import Combinatorics.Chromatic.Walls.TensorGradeFiniteSum
 
 namespace OAI
 

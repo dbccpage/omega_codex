@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.QuotientInjectivity
-import algebraic_geometry.hilbert_scheme.presentations.affine.NormalizedMatrixPoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.QuotientInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.NormalizedMatrixPoints
 
 /-! # Classifying Affine Formula -/
 

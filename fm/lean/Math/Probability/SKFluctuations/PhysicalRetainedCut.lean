@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalDyadicClock
+import Probability.SKFluctuations.PhysicalDyadicClock
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.StableMassKernel
+import Probability.Perceptron.Variational.StableMassKernel
 
 namespace OAI
 

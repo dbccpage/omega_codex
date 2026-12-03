@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CoordinateGradientSize
-import analysis.circle_domains.sobolev.PriorSmoothedCompatibility
+import Analysis.CircleDomains.Sobolev.CoordinateGradientSize
+import Analysis.CircleDomains.Sobolev.PriorSmoothedCompatibility
 
 namespace OAI
 

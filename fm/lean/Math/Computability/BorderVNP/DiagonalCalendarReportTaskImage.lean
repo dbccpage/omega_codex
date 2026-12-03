@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarIssuedFullReturnMarkers
-import computability.border_vnp.DiagonalCalendarReportMarkerRoom
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.DiagonalCalendarReturnedTaskWords
-import computability.border_vnp.DiagonalCandidateReportTaskImage
+import Computability.BorderVNP.DiagonalCalendarIssuedFullReturnMarkers
+import Computability.BorderVNP.DiagonalCalendarReportMarkerRoom
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarReturnedTaskWords
+import Computability.BorderVNP.DiagonalCandidateReportTaskImage
 
 /-! # The complete original report geometry on the physically returned calendar packet -/
 

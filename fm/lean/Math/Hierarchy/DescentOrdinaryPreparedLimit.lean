@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentDatedOperandNativePreparation
 
 namespace OAI
 /-! The registered ordinary date includes its entire ticket workspace in its declared address limit. -/

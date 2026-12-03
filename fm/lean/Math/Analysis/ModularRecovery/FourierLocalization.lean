@@ -1,4 +1,4 @@
-import analysis.modular_recovery.FourthMoments
+import Analysis.ModularRecovery.FourthMoments
 
 namespace OAI
 

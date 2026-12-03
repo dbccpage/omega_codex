@@ -1,4 +1,4 @@
-import computability.depth_three.TapeHash
+import Computability.DepthThree.TapeHash
 
 namespace OAI
 

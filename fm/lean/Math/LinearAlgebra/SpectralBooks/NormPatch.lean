@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.PriceBlowup
-import linear_algebra.spectral_books.FinitePriceSpace
-import linear_algebra.spectral_books.FiniteMetricModel
+import LinearAlgebra.SpectralBooks.PriceBlowup
+import LinearAlgebra.SpectralBooks.FinitePriceSpace
+import LinearAlgebra.SpectralBooks.FiniteMetricModel
 
 /-! # Finite spectral realizations on an open patch of a normed space -/
 

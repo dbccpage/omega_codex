@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSignedSelectedArea
-import analysis.lipschitz_hilbert.trees.SourceUnsignedSizeMonotone
+import Analysis.LipschitzHilbert.Trees.SourceSignedSelectedArea
+import Analysis.LipschitzHilbert.Trees.SourceUnsignedSizeMonotone
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.GradedOpenClass
-import algebraic_geometry.divisors.line_bundles.finite.GradedClassZero
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedOpenClass
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GradedClassZero
 
 /-! # Graded Absolute Open Class -/
 

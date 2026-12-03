@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBinaryHaloOrdinals
-import computability.integer_multiplication.Short
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloOrdinals
+import Computability.IntegerMultiplication.Short
 
 /-! # Native stock layout for the two equal interchangeable fields -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.UnitLeftNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleScalars
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Gluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModuleMonomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.UnitLeftNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Gluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModuleMonomorphisms
 
 /-! # Section Multiplication -/
 

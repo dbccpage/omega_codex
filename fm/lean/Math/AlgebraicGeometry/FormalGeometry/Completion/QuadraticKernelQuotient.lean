@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NonnegativeQuadraticMk
-import algebraic_geometry.formal_geometry.completion.QuadraticHeightDescent
+import AlgebraicGeometry.FormalGeometry.Completion.NonnegativeQuadraticMk
+import AlgebraicGeometry.FormalGeometry.Completion.QuadraticHeightDescent
 
 /-! # Quadratic Kernel Quotient -/
 

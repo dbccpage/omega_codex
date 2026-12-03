@@ -1,5 +1,5 @@
-import computability.border_vnp.CellRecordGuardsDepth
-import computability.border_vnp.CellProfileCompact
+import Computability.BorderVNP.CellRecordGuardsDepth
+import Computability.BorderVNP.CellProfileCompact
 
 /-! # Size of the public generator for all sparse record guards
 

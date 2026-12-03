@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.DescriptorDerivativeScale
+import MeasureTheory.Falconer.Fourier.DescriptorDerivativeScale
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.MixedLimitRealProjection
-import analysis.circle_domains.uniformization.SelectedRealLimit
-import analysis.circle_domains.selection.ProtrusionTestGeometry
+import Analysis.CircleDomains.Uniformization.MixedLimitRealProjection
+import Analysis.CircleDomains.Uniformization.SelectedRealLimit
+import Analysis.CircleDomains.Selection.ProtrusionTestGeometry
 
 namespace OAI
 

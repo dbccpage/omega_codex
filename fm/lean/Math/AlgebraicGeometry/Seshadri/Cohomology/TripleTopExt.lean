@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.TripleExt
+import AlgebraicGeometry.Seshadri.Cohomology.TripleExt
 
 namespace OAI
 

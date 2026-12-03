@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.SmallerOpen
-import algebraic_geometry.cycle_class.thom.supported.ProjectionDegreeNaturality
+import AlgebraicGeometry.CycleClass.Thom.Product.SmallerOpen
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionDegreeNaturality
 
 /-! # Smaller Open Projection -/
 

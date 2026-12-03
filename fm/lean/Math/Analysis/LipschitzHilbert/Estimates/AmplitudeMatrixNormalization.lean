@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteMatrixDiscard
+import Analysis.LipschitzHilbert.Estimates.FiniteMatrixDiscard
 
 namespace OAI
 

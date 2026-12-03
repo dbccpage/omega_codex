@@ -1,5 +1,5 @@
-import number_theory.catalan.arithmetic.OddPrimeExtractionIndices
-import number_theory.catalan.arithmetic.OddPrimeWeight
+import NumberTheory.Catalan.Arithmetic.OddPrimeExtractionIndices
+import NumberTheory.Catalan.Arithmetic.OddPrimeWeight
 
 namespace OAI
 

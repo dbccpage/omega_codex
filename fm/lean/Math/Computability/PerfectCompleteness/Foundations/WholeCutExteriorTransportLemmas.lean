@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.CutTerminalZero
-import computability.perfect_completeness.foundations.WholeCutGrouping
+import Computability.PerfectCompleteness.Foundations.CutTerminalZero
+import Computability.PerfectCompleteness.Foundations.WholeCutGrouping
 
 namespace OAI
 

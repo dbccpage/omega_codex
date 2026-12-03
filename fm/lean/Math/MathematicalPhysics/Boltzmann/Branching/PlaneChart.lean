@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.TransverseAverage
-import mathematical_physics.boltzmann.collision.TransverseAverage
+import MathematicalPhysics.Boltzmann.Collision.TransverseAverage
+import MathematicalPhysics.Boltzmann.Collision.TransverseAverage
 
 namespace OAI
 

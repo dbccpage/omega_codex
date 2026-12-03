@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalizedGradientPair
-import geometry.rcd.sobolev.BoundaryMaximum
+import Geometry.RCD.Sobolev.LocalizedGradientPair
+import Geometry.RCD.Sobolev.BoundaryMaximum
 import Mathlib.Topology.ContinuousMap.CompactlySupported
 
 namespace OAI

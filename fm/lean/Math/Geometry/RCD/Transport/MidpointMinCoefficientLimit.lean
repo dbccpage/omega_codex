@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CurvatureMidpointLimit
+import Geometry.RCD.Transport.CurvatureMidpointLimit
 
 namespace OAI
 

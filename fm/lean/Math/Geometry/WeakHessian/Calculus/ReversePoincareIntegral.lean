@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatVarianceDerivative
-import geometry.weak_hessian.local_bounds.VarianceContinuity
+import Geometry.WeakHessian.HeatFlow.HeatVarianceDerivative
+import Geometry.WeakHessian.LocalBounds.VarianceContinuity
 
 namespace OAI
 

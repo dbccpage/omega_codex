@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointReader
-import computability.border_vnp.PackedHistoryPrefixBudget
+import Computability.BorderVNP.DiagonalJointReader
+import Computability.BorderVNP.PackedHistoryPrefixBudget
 
 /-! # The chosen reader and the reserved geometry circuit on the same team clock -/
 

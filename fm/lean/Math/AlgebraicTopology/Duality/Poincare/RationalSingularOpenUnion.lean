@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.SingularOpenUnion
-import algebraic_geometry.cycle_class.geometric.RationalSingularChains
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.SingularOpenUnion
+import AlgebraicGeometry.CycleClass.Geometric.RationalSingularChains
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Rational Singular Open Union -/
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleCocycleWindow
-import analysis.irrational_rotation.rotation.ParameterCircleReindex
+import Analysis.IrrationalRotation.Rotation.CircleCocycleWindow
+import Analysis.IrrationalRotation.Rotation.ParameterCircleReindex
 
 namespace OAI
 

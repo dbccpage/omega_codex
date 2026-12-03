@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistorySiteDepth
-import three_flat.diagonal.PhysicalRefreshInputStage
+import ThreeFlat.Diagonal.HistorySiteDepth
+import ThreeFlat.Diagonal.PhysicalRefreshInputStage
 
 namespace OAI
 /-! # Tree depth at each site of an installed refresh table -/

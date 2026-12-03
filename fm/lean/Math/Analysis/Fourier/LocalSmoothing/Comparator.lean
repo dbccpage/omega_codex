@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.square.Literal
+import Analysis.Fourier.SquareFunction.Square.Literal
 
 /-!
 # Comparator solution

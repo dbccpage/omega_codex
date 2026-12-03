@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordPrimeRealization
-import combinatorics.low_space_subset_sum.separators.SeparatorSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Word.WordPrimeRealization
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorSamplerCoupling
 
 namespace OAI
 

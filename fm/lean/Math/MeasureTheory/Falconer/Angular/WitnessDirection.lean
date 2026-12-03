@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialFreezing
-import measure_theory.falconer.radial.RadialSphereLaw
+import MeasureTheory.Falconer.Radial.RadialFreezing
+import MeasureTheory.Falconer.Radial.RadialSphereLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.product_measure.ExposureLaw
+import Probability.CriticalPercolation.ProductMeasure.ExposureLaw
 
 namespace OAI
 

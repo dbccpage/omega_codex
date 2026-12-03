@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.analytic.AnalyticTransfer
-import probability.binary_sweep.grid_bounds.GridLaw
-import probability.binary_sweep.finite_laws.BitBlocks
+import Probability.BinarySweep.Analytic.AnalyticTransfer
+import Probability.BinarySweep.GridBounds.GridLaw
+import Probability.BinarySweep.FiniteLaws.BitBlocks
 
 namespace OAI
 

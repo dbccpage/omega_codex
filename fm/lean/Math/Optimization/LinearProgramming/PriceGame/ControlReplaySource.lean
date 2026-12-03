@@ -1,8 +1,8 @@
-import optimization.linear_programming.price_game.ControlReplayBound
-import optimization.linear_programming.price_game.ControlReplayMachine
-import optimization.linear_programming.price_game.ControlCampaignReplay
-import optimization.linear_programming.price_game.ControlCampaignGuardIntersection
-import optimization.linear_programming.price_game.ControlExchanges
+import Optimization.LinearProgramming.PriceGame.ControlReplayBound
+import Optimization.LinearProgramming.PriceGame.ControlReplayMachine
+import Optimization.LinearProgramming.PriceGame.ControlCampaignReplay
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuardIntersection
+import Optimization.LinearProgramming.PriceGame.ControlExchanges
 
 /-! Refinement of the finite-tape native replay engine to the adaptive public price computation. -/
 

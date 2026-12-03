@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.sparse.Cutoff
-import analysis.fourier.restriction.Translations
+import Analysis.Fourier.Restriction.Sparse.Cutoff
+import Analysis.Fourier.Restriction.Translations
 
 open OAI.Analysis.Fourier.Wave
 

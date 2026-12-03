@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NaturalProjectionFormula
+import Computability.DegreeRigidity.OrdinalCodes.NaturalProjectionFormula
 import Mathlib.Computability.Primrec.Basic
 
 namespace OAI

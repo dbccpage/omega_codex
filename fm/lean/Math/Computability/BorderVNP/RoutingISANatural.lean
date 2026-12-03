@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAInverse
-import computability.border_vnp.RoutingISADeterministic
+import Computability.BorderVNP.RoutingISAInverse
+import Computability.BorderVNP.RoutingISADeterministic
 
 /-! # Natural address arithmetic on read-only signed team instructions -/
 

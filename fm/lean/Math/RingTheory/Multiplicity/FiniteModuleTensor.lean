@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusModule
-import ring_theory.multiplicity.LechFiniteFree
+import RingTheory.Multiplicity.FrobeniusModule
+import RingTheory.Multiplicity.LechFiniteFree
 
 namespace OAI
 

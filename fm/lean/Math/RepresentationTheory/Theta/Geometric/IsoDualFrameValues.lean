@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.OpenSectionValues
-import representation_theory.theta.geometric.ModuleIsoFrameUnits
+import RepresentationTheory.Theta.Geometric.Dual.OpenSectionValues
+import RepresentationTheory.Theta.Geometric.ModuleIsoFrameUnits
 
 /-! # Iso Dual Frame Values -/
 

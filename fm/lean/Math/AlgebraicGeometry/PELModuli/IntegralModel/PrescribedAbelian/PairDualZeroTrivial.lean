@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairDualZeroGluing
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairDualZeroRecovery
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.DualZeroUnitRecovery
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairCover
-import algebraic_geometry.pel_moduli.integral_model.FramedLineRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairDualZeroGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairDualZeroRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.DualZeroUnitRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairCover
+import AlgebraicGeometry.PELModuli.IntegralModel.FramedLineRecovery
 
 /-! # Pair Dual Zero Trivial -/
 

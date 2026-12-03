@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.GradientBound
+import Analysis.PDE.Schauder.Calculus.Schauder.GradientBound
 
 /-! Uniform zeroth and first derivative bounds for compact Newtonian data. -/
 

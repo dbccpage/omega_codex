@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleProgram
-import algorithms.subexponential_sat.sqrt_log_space.AttainedSignatureRescan
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleTraversal
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatureRescan
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleTraversal
 
 /-!
 # Concrete adapters for the attained-signature tuple controller

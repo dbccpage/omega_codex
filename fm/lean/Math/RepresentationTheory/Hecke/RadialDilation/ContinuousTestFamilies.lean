@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.TestStabilizer
+import RepresentationTheory.Hecke.RadialDilation.TestStabilizer
 
 /-! # Continuous Test Families -/
 

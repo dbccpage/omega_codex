@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedPatternFlagError
-import number_theory.ostmann.arithmetic.HistorySelectedScaledFlagError
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPatternFlagError
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedScaledFlagError
 
 namespace OAI
 

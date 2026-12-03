@@ -1,4 +1,4 @@
-import combinatorics.crossing.SurgeryFiniteDrawing
+import Combinatorics.Crossing.SurgeryFiniteDrawing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PhysicalInitialPoint
+import Analysis.CoulombRadii.Propagation.PhysicalInitialPoint
 
 namespace OAI
 

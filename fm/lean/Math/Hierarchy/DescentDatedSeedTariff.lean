@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSeedBounds
-import hierarchy.DescentSeedInitialTariff
-import hierarchy.DescentSeedNativeHardware
+import Hierarchy.DescentDatedSeedBounds
+import Hierarchy.DescentSeedInitialTariff
+import Hierarchy.DescentSeedNativeHardware
 
 namespace OAI
 

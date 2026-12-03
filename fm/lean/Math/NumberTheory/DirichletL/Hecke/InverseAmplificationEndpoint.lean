@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationRaw
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRaw
 
 namespace OAI
 

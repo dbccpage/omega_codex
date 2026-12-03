@@ -1,4 +1,4 @@
-import hierarchy.DescentStageMeasures
+import Hierarchy.DescentStageMeasures
 
 namespace OAI
 /-! # History words at one original host and block -/

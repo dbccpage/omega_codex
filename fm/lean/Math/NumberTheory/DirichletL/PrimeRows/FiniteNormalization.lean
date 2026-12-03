@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.MarkedNormalization
+import NumberTheory.DirichletL.PrimeRows.MarkedNormalization
 
 namespace OAI
 

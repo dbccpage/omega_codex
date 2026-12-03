@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortFactorPowers
-import number_theory.cubic_moment.estimates.ExceptionalExponents
+import NumberTheory.CubicMoment.Estimates.ShortFactorPowers
+import NumberTheory.CubicMoment.Estimates.ExceptionalExponents
 
 namespace OAI
 

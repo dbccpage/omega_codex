@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingMoments
+import Geometry.SurfaceImmersion.Correction.SmoothingMoments
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 

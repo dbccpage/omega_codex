@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CubeMixtureVertex
+import Combinatorics.Progressions.Probability.CubeMixtureVertex
 
 namespace OAI
 

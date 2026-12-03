@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.CycleSplitting
+import RingTheory.DirectFiniteness.CycleSplitting
 
 namespace OAI
 

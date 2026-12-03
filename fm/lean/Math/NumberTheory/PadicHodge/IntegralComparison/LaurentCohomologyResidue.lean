@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LaurentTopCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.LaurentTopCoordinates
 
 /-! # Laurent Cohomology Residue -/
 

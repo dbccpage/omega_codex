@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.limits.SupportedPinningTensor
+import Geometry.SmoothYau.Limits.SupportedPinningTensor
 
 namespace OAI
 

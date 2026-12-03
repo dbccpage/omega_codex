@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.closed.Equicontinuity
+import Analysis.PDE.Dirichlet.Closed.Equicontinuity
 
 open Set Metric Filter
 open scoped Topology

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledHistoryError
-import number_theory.ostmann.construction.FactorialExponential
-import number_theory.ostmann.construction.ConstituentMatchedCostData
+import NumberTheory.Ostmann.Construction.ScheduledHistoryError
+import NumberTheory.Ostmann.Construction.FactorialExponential
+import NumberTheory.Ostmann.Construction.ConstituentMatchedCostData
 
 namespace OAI
 

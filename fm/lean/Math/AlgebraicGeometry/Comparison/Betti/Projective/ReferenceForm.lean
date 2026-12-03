@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ReferenceFormCech
-import algebraic_geometry.comparison.betti.projective.HolomorphicFormsAcyclic
+import AlgebraicGeometry.Comparison.Betti.ReferenceFormCech
+import AlgebraicGeometry.Comparison.Betti.Projective.HolomorphicFormsAcyclic
 
 /-! # Reference Form -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.TensorLatticePure
+import NumberTheory.PadicHodge.GeometricComparison.TensorLatticePure
 
 /-! # Tensor Lattice Linear -/
 

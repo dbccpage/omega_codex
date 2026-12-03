@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.pure.CovectorReconstruction
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorReconstruction
 
 /-! # Vector Coefficients -/
 

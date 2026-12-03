@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.TrackedStep
-import combinatorics.sharp_ramsey.parameters.NumericalIteration
+import Combinatorics.SharpRamsey.Marking.TrackedStep
+import Combinatorics.SharpRamsey.Parameters.NumericalIteration
 
 namespace OAI
 

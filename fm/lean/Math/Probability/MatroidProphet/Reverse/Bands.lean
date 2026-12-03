@@ -1,5 +1,5 @@
-import probability.matroid_prophet.reverse.Hazard
-import probability.matroid_prophet.ExitNumerics
+import Probability.MatroidProphet.Reverse.Hazard
+import Probability.MatroidProphet.ExitNumerics
 
 namespace OAI
 

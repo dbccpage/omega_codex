@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubePointEvaluation
+import AlgebraicGeometry.Quotients.FiniteDescent.CubePointEvaluation
 
 /-! # Pointed Global Constants -/
 

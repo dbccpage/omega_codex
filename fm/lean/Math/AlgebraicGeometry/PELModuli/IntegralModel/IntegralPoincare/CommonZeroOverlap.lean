@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.DualZeroOverlap
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.OriginFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.DualZeroOverlap
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.OriginFrame
 
 /-! # Common Zero Overlap -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularEnergyDropping
+import MeasureTheory.Falconer.Angular.AngularEnergyDropping
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.SerreVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.SerreVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
 
 /-! # Serre Vanishing -/
 

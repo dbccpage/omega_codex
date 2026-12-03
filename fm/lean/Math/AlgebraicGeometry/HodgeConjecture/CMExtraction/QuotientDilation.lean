@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Dilation
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Algebra
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Dilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Algebra
 
 /-! # Quotient Dilation -/
 

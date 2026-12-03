@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.AdaptedBasisNilmanifold
-import combinatorics.progressions.sampling.SupportedQuotientExactGrid
+import Combinatorics.Progressions.Nilpotent.AdaptedBasisNilmanifold
+import Combinatorics.Progressions.Sampling.SupportedQuotientExactGrid
 
 namespace OAI
 

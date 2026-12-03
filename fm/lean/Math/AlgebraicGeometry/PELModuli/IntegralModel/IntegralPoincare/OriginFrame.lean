@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.DualZero
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.ZeroOverlap
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareFrame
-import algebraic_geometry.isogenies.neighbor_counting.RigidifiedIso
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.DualZero
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.ZeroOverlap
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareFrame
+import AlgebraicGeometry.Isogenies.NeighborCounting.RigidifiedIso
 
 /-! # Origin Frame -/
 

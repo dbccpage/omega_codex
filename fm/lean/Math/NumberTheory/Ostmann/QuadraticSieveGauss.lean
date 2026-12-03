@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveJacobiCharacter
+import NumberTheory.Ostmann.QuadraticSieveJacobiCharacter
 
 namespace OAI
 

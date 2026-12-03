@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.calculus.NormLpSqIntegral
-import geometry.weak_hessian.entropy.ZeroDensity
-import geometry.weak_hessian.local_bounds.RootApproximation
+import Geometry.WeakHessian.Calculus.NormLpSqIntegral
+import Geometry.WeakHessian.Entropy.ZeroDensity
+import Geometry.WeakHessian.LocalBounds.RootApproximation
 
 namespace OAI
 

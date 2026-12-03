@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.IntrinsicOperators
-import algebraic_geometry.divisor_class.chern.sheaf.TransitionCocycle
+import AlgebraicGeometry.DivisorClass.Chern.Cech.IntrinsicOperators
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TransitionCocycle
 
 /-! # Local Sections -/
 

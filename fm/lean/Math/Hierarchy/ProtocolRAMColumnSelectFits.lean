@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMRowChoiceFits
-import hierarchy.ProtocolRAMStripColumnInputs
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.ProtocolRAMStripColumnInputs
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! Bounds of the native finite column selector and its group directory. -/

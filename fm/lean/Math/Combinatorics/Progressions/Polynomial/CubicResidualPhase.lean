@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.HigherResidualRowDifferences
+import Combinatorics.Progressions.Estimates.HigherResidualRowDifferences
 
 namespace OAI
 

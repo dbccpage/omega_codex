@@ -1,4 +1,4 @@
-import group_theory.universal_group.Model
+import GroupTheory.UniversalGroup.Model
 
 namespace OAI
 

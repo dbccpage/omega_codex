@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorProxyCache
-import optimization.linear_programming.compression.MinorProxyCacheAllocate
+import Optimization.LinearProgramming.Compression.MinorProxyCache
+import Optimization.LinearProgramming.Compression.MinorProxyCacheAllocate
 
 /-! Prepare every header and the shared denominator from a dense positive magnitude
 tape, then invoke the native cached-log loop. -/

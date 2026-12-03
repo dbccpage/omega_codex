@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanChartSlack
-import group_theory.polycyclic_recognition.geometry.CartanFactorCharts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanChartSlack
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorCharts
 
 namespace OAI
 

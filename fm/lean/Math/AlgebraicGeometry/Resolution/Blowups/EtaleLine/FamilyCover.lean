@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale_line.BlowupCover
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.BlowupCover
 
 /-! # Family Cover -/
 

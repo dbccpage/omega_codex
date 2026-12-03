@@ -1,5 +1,5 @@
-import geometry.rcd.metric.InwardLocality
-import geometry.rcd.harmonic.LocalConstantHarmonic
+import Geometry.RCD.Metric.InwardLocality
+import Geometry.RCD.Harmonic.LocalConstantHarmonic
 
 namespace OAI
 

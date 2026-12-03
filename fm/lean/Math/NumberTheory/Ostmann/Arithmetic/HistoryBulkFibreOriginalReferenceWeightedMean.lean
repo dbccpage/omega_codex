@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferenceWeightedTerm
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferenceWeightedTerm
 
 namespace OAI
 

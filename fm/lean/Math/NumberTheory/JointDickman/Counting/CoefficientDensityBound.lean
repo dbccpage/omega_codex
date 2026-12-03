@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientMoments
+import NumberTheory.JointDickman.Counting.CoefficientMoments
 
 namespace OAI
 

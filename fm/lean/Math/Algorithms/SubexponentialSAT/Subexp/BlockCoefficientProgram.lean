@@ -1,12 +1,12 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixEncodedProgram
-import algorithms.subexponential_sat.subexp.MatrixWordEncoding
-import algorithms.subexponential_sat.subexp.BlockSearchLoop
-import algorithms.subexponential_sat.subexp.BlockCoefficientContext
-import algorithms.subexponential_sat.subexp.BlockCoefficientAssembly
-import algorithms.subexponential_sat.subexp.MatrixZeroSemantics
-import algorithms.subexponential_sat.subexp.BlockSearchPredicate
-import algorithms.subexponential_sat.subexp.BlockSearchTailSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixEncodedProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixWordEncoding
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchLoop
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientContext
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientAssembly
+import Algorithms.SubexponentialSAT.Subexp.MatrixZeroSemantics
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPredicate
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchTailSemantics
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPrimeNodeSubstitution
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeNodeSubstitution
 
 namespace OAI
 

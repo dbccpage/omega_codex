@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.analytic.EtaleJetCharts
+import AlgebraicGeometry.Seshadri.Analytic.EtaleJetCharts
 
 namespace OAI
 

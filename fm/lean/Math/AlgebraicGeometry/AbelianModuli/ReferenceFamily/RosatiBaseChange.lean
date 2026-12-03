@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
 
 /-! # Rosati Base Change -/
 

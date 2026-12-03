@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Prod
-import number_theory.jacobsthal.probability.UniformMoment
+import NumberTheory.Jacobsthal.Probability.UniformMoment
 
 namespace OAI
 

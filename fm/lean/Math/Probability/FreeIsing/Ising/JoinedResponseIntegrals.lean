@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.CopyCompensatedSquare
-import probability.free_ising.ising.ContinuousCopyCoefficients
+import Probability.FreeIsing.Conditioning.CopyCompensatedSquare
+import Probability.FreeIsing.Ising.ContinuousCopyCoefficients
 
 namespace OAI
 

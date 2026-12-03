@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.ControlPrefix
-import algebraic_geometry.resolution.blowups.global.OrderBoundPreservation
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderBoundPreservation
 
 /-! # Ordinary Bound -/
 

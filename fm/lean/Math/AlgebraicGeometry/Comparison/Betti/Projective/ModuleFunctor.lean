@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.projective.ModuleCechAcyclicity
-import algebraic_geometry.comparison.betti.AdditiveCoverNaturality
-import algebraic_geometry.comparison.betti.module.AnalytificationCechNaturality
-import algebraic_geometry.comparison.betti.projective_twist.ReferenceCechMap
+import AlgebraicGeometry.Comparison.Betti.Projective.ModuleCechAcyclicity
+import AlgebraicGeometry.Comparison.Betti.AdditiveCoverNaturality
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationCechNaturality
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.ReferenceCechMap
 
 /-! # Module Functor -/
 

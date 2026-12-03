@@ -1,4 +1,4 @@
-import hierarchy.ProbeRouteOccurrences
+import Hierarchy.ProbeRouteOccurrences
 
 namespace OAI
 /-! # The bit and occurrence indices of a routed word -/

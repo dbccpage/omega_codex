@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.Main
-import information_theory.secret_key.Main
+import Analysis.Quantum.DimensionTen.Main
+import InformationTheory.SecretKey.Main
 
 namespace OAI
 

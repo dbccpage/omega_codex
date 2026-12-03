@@ -1,8 +1,8 @@
-import representation_theory.foulkes_howe.EncodedCancellation
-import representation_theory.foulkes_howe.SecondCounts
-import representation_theory.foulkes_howe.SecondSwap
-import representation_theory.foulkes_howe.SecondEndpoints
-import representation_theory.foulkes_howe.GridCancellation
+import RepresentationTheory.FoulkesHowe.EncodedCancellation
+import RepresentationTheory.FoulkesHowe.SecondCounts
+import RepresentationTheory.FoulkesHowe.SecondSwap
+import RepresentationTheory.FoulkesHowe.SecondEndpoints
+import RepresentationTheory.FoulkesHowe.GridCancellation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentContactNumbers
+import Hierarchy.DescentContactNumbers
 
 namespace OAI
 /-! # A common bounded-degree directory for colonies reached by the motif -/

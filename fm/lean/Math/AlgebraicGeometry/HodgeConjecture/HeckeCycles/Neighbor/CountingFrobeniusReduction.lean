@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingOperators
 
 /-! # Counting Frobenius Reduction -/
 

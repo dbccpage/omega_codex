@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.NuclearSpatialTensor
-import analysis.pureness.tensor.OriginalScalarSpatialTensor
-import analysis.pureness.tensor.ScalarMatrixTensorCompletion
+import Analysis.Pureness.Tensor.NuclearSpatialTensor
+import Analysis.Pureness.Tensor.OriginalScalarSpatialTensor
+import Analysis.Pureness.Tensor.ScalarMatrixTensorCompletion
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SlotRemoval
-import number_theory.dirichlet_l.moments.RetainedEnergy
+import NumberTheory.DirichletL.Moments.SlotRemoval
+import NumberTheory.DirichletL.Moments.RetainedEnergy
 
 namespace OAI
 

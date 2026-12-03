@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotPacking
+import Computability.VPVNP.SlotPacking
 
 /-!
 # Translation on the unconsumed lane

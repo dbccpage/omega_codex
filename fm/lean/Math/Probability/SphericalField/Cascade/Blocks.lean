@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.poisson.WeightedTotal
-import probability.spherical_field.cascade.MarkedMass
+import Probability.SphericalField.Poisson.WeightedTotal
+import Probability.SphericalField.Cascade.MarkedMass
 
 namespace OAI
 

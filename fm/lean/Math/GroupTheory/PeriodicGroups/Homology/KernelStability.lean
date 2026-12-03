@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.steinberg.RankActions
+import GroupTheory.PeriodicGroups.Steinberg.RankActions
 
 namespace OAI
 

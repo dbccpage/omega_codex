@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.MixedLocalExtension
-import algebraic_geometry.seshadri.sheaves.TensorFramePure
+import AlgebraicGeometry.Seshadri.Cohomology.MixedLocalExtension
+import AlgebraicGeometry.Seshadri.Sheaves.TensorFramePure
 
 namespace OAI
 

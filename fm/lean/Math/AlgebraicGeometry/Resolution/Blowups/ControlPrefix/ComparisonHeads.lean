@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.CarrierComparisonHead
+import AlgebraicGeometry.Resolution.Blowups.CarrierComparisonHead
 
 /-! # Comparison Heads -/
 

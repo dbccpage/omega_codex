@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.BaseLineBundleSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.BaseLineBundleSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechComplex
 import Mathlib.LinearAlgebra.DFinsupp
 
 /-! # Line Bundle Cech Flat -/

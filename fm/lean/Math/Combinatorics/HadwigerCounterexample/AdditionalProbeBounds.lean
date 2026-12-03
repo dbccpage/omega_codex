@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SingletonPhaseTests
+import Combinatorics.HadwigerCounterexample.SingletonPhaseTests
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.hecke.ModelBlockCharacters
+import RepresentationTheory.Hecke.ModelBlockCharacters
 
 /-! # Coefficient Residue Square -/
 

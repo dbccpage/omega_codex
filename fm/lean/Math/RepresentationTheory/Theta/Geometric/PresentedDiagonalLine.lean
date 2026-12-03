@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.relative.DiagonalLine
-import representation_theory.theta.geometric.DiagonalLineTransport
-import arithmetic_geometry.descent.cm_variety.StandardModuli
+import RepresentationTheory.Theta.Geometric.Relative.DiagonalLine
+import RepresentationTheory.Theta.Geometric.DiagonalLineTransport
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
 
 /-! # Presented Diagonal Line -/
 

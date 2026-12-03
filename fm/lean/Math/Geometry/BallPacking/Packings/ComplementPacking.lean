@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.ball_maps.QuadricRelativeShellFlow
+import Geometry.BallPacking.BallMaps.QuadricRelativeShellFlow
 
 namespace OAI
 

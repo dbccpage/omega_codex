@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.immersions.InducedMetric
+import Geometry.IsometricImmersion.Immersions.InducedMetric
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

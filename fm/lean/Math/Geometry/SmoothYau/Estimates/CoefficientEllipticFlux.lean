@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.DistanceSquare
+import Geometry.SmoothYau.Smoothness.DistanceSquare
 
 namespace OAI
 

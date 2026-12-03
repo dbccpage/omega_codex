@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.SquareGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed.DegreeGenerationFieldDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.SquareGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Fixed.DegreeGenerationFieldDescent
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Square Field Generation -/

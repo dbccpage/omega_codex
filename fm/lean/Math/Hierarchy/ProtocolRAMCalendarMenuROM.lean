@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMMenuAlphabetWords
-import hierarchy.ProbeDiscrepancyBoot
-import hierarchy.ProtocolRAMCalendarMenuSizes
+import Hierarchy.ProtocolRAMMenuAlphabetWords
+import Hierarchy.ProbeDiscrepancyBoot
+import Hierarchy.ProtocolRAMCalendarMenuSizes
 
 namespace OAI
 /-! # Resident packet recommendations and selector alphabet lengths on the public input tape -/

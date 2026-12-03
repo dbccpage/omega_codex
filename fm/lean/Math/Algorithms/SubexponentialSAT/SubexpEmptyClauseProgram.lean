@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpScopeMembershipProgram
-import algorithms.subexponential_sat.ExecSparsifyEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpScopeMembershipProgram
+import Algorithms.SubexponentialSAT.ExecSparsifyEncoding
 
 namespace OAI.Algorithms
 

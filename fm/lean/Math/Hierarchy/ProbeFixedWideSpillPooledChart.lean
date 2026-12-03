@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSpillTurnChart
-import hierarchy.TaggedWideSpillPooledChart
+import Hierarchy.ProbeFixedWideSpillTurnChart
+import Hierarchy.TaggedWideSpillPooledChart
 
 namespace OAI
 /-! # The concrete per-date five-field RAM publication on physically sorted sparse rows -/

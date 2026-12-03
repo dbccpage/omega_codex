@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialFinalGeometry
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialFinalEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialFinalGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialFinalEnergy
 
 namespace OAI
 

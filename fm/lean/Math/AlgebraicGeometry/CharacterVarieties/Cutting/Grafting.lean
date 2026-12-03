@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.AtomicGallery
+import AlgebraicGeometry.CharacterVarieties.Cutting.AtomicGallery
 import Mathlib.Logic.Equiv.Bool
 
 namespace OAI

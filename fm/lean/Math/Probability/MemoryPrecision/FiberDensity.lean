@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.GaussianConvolution
-import probability.memory_precision.PointwiseDensity
-import probability.memory_precision.SphericalProjection
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.GaussianConvolution
+import Probability.MemoryPrecision.PointwiseDensity
+import Probability.MemoryPrecision.SphericalProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DemodulatedPoisson
-import analysis.kadison_kastler.BoundaryErgodicReduction
+import Analysis.KadisonKastler.DemodulatedPoisson
+import Analysis.KadisonKastler.BoundaryErgodicReduction
 
 namespace OAI
 

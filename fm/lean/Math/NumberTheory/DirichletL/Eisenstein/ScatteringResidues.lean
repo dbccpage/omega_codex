@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.SourceProjection
-import number_theory.dirichlet_l.eisenstein.ResidualFourierSeries
+import NumberTheory.DirichletL.Eisenstein.SourceProjection
+import NumberTheory.DirichletL.Eisenstein.ResidualFourierSeries
 
 namespace OAI
 

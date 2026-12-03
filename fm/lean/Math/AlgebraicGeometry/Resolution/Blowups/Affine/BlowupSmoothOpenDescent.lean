@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
-import algebraic_geometry.resolution.blowups.SupportedBlowupSmoothGluing
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.SupportedBlowupSmoothGluing
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Blowup Smooth Open Descent -/

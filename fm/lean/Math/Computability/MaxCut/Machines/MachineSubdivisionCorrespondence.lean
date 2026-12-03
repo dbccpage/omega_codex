@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineSubdivisionTableRead
-import computability.max_cut.encoding.SubdivisionEncoding
+import Computability.MaxCut.Machines.MachineSubdivisionTableRead
+import Computability.MaxCut.Encoding.SubdivisionEncoding
 
 namespace OAI
 

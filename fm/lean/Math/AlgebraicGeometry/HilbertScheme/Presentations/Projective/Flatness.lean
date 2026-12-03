@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.LocalizationFlat
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
-import algebraic_geometry.hilbert_scheme.presentations.projective.IdealEquivalence
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.LocalizationFlat
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IdealEquivalence
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Flatness -/

@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalStateEnergy
-import three_flat.diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalStateEnergy
+import ThreeFlat.Diagonal.PhysicalStageBinary
 
 namespace OAI
 /-! # Uniform bounds for the selected output of the physical binary shrink -/

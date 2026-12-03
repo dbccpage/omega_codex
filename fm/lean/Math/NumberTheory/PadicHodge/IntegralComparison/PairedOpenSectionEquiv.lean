@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.open.SectionAlgebraIso
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionAlgebraIso
 import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-! # Paired Open Section Equiv -/

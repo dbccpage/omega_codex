@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceZeroFilter
-import mathematical_physics.continuum_coulomb.reduction.SourceMatrix
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceZeroFilter
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceMatrix
 
 namespace OAI
 

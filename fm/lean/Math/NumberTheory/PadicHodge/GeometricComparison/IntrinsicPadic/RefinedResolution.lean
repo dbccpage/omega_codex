@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SourceResolution
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechDiagram
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransportNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SourceResolution
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechDiagram
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransportNaturality
 
 /-! # Refined Resolution -/
 

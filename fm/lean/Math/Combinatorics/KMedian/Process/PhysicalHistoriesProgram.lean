@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalRoundProgram
-import combinatorics.k_median.sparse.SparseTable
+import Combinatorics.KMedian.Process.PhysicalRoundProgram
+import Combinatorics.KMedian.Sparse.SparseTable
 
 namespace OAI
 

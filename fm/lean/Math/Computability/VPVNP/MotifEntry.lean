@@ -1,6 +1,6 @@
-import computability.vpvnp.MotifDemandPadding
-import computability.vpvnp.MotifPayload
-import computability.vpvnp.MotifParameters
+import Computability.VPVNP.MotifDemandPadding
+import Computability.VPVNP.MotifPayload
+import Computability.VPVNP.MotifParameters
 import Mathlib.Data.Nat.Bitwise
 
 /-!

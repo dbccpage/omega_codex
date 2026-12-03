@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.PushforwardFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Translations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.PushforwardFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Translations
 
 /-! # Structure Representation -/
 

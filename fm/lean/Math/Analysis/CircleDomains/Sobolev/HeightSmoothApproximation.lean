@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothLogarithmicModulus
+import Analysis.CircleDomains.Sobolev.SmoothLogarithmicModulus
 
 namespace OAI
 

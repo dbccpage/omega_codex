@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealCubeVarianceTensorization
-import geometry.nodal_sets.elliptic.RealFinCubeSlices
-import geometry.nodal_sets.elliptic.RealIntervalPoincare
+import Geometry.NodalSets.Elliptic.RealCubeVarianceTensorization
+import Geometry.NodalSets.Elliptic.RealFinCubeSlices
+import Geometry.NodalSets.Elliptic.RealIntervalPoincare
 
 namespace OAI
 

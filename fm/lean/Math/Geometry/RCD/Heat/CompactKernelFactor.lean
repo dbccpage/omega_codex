@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ContinuousKernelLog
+import Geometry.RCD.Heat.ContinuousKernelLog
 
 namespace OAI
 

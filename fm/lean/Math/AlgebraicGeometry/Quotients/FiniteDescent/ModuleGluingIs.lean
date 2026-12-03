@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
 
 /-! # Module Gluing Is -/
 

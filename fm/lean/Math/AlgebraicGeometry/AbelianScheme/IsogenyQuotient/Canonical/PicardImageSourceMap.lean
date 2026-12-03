@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardCompositeSurjective
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.Source
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardCompositeSurjective
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.Source
 
 /-! # Picard Image Source Map -/
 

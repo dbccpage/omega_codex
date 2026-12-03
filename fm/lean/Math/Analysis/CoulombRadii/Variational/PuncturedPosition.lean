@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.TfReaction
-import analysis.coulomb_radii.radial_bounds.Radial
+import Analysis.CoulombRadii.Propagation.TfReaction
+import Analysis.CoulombRadii.RadialBounds.Radial
 
 namespace OAI
 

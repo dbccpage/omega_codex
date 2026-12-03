@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.LogMetric
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
-import algebraic_geometry.divisor_class.chern.OneFormMixedDerivative
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.LogMetric
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.OneFormMixedDerivative
 
 /-! # Local Curvature -/
 

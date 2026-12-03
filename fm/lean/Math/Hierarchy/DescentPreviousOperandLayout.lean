@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPriorOperand
-import hierarchy.DescentOperandStateBanks
+import Hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentOperandStateBanks
 
 namespace OAI
 /-! # Address of a prior operand page indexed by physical block -/

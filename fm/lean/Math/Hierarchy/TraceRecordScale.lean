@@ -1,4 +1,4 @@
-import hierarchy.TraceDistributionScale
+import Hierarchy.TraceDistributionScale
 
 namespace OAI
 /-! # Register and descriptor sizes for repeated trace compression -/

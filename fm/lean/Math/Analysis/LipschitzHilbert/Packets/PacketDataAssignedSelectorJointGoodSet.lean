@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedSelectorControlledGoodSet
-import analysis.lipschitz_hilbert.trees.SourceSimultaneousCount
-import analysis.lipschitz_hilbert.estimates.PlaneSlopeLipschitz
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedSelectorControlledGoodSet
+import Analysis.LipschitzHilbert.Trees.SourceSimultaneousCount
+import Analysis.LipschitzHilbert.Estimates.PlaneSlopeLipschitz
 
 namespace OAI
 

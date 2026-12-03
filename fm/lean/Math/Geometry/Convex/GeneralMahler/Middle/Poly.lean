@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.middle.Features
-import geometry.convex.general_mahler.middle.Ratio
+import Geometry.Convex.GeneralMahler.Middle.Features
+import Geometry.Convex.GeneralMahler.Middle.Ratio
 
 namespace OAI
 /-! Middle-width certificate uses second derivative envelope on the

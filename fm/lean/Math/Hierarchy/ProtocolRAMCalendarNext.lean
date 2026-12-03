@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarPrevious
+import Hierarchy.ProtocolRAMCalendarPrevious
 
 namespace OAI
 /-! # Successive events on the physical outer and reserve calendar -/

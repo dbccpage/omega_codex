@@ -1,4 +1,4 @@
-import probability.signed_sweeps.MarkedSites
+import Probability.SignedSweeps.MarkedSites
 
 namespace OAI
 

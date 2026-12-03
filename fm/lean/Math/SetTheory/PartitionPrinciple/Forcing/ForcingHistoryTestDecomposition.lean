@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.RepresentativeIndexSteps
-import set_theory.partition_principle.transfinite.RefinementHistoryPrefixLevels
+import SetTheory.PartitionPrinciple.Geometry.RepresentativeIndexSteps
+import SetTheory.PartitionPrinciple.Transfinite.RefinementHistoryPrefixLevels
 
 namespace OAI
 

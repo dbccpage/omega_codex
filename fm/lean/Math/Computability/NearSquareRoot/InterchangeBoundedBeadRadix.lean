@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeBoundedBeadCore
-import computability.near_square_root.InterchangeBeadThreshold
-import computability.near_square_root.InterchangeBoundedBreeze
-import computability.near_square_root.InterchangeRadixSpace
+import Computability.NearSquareRoot.InterchangeBoundedBeadCore
+import Computability.NearSquareRoot.InterchangeBeadThreshold
+import Computability.NearSquareRoot.InterchangeBoundedBreeze
+import Computability.NearSquareRoot.InterchangeRadixSpace
 
 /-! # Joint time and space for prime-radix interchange on ordinary bead records -/
 

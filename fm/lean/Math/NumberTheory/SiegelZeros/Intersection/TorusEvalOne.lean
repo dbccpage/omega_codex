@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.structure.FiniteTypeFieldModelEquiv
+import NumberTheory.SiegelZeros.Structure.FiniteTypeFieldModelEquiv
 
 namespace OAI
 

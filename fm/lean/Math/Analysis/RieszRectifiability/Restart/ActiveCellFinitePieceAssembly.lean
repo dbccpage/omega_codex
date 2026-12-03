@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveCellNormalizedAssembly
-import analysis.riesz_rectifiability.foundations.FinitePieceCoordinates
+import Analysis.RieszRectifiability.Restart.ActiveCellNormalizedAssembly
+import Analysis.RieszRectifiability.Foundations.FinitePieceCoordinates
 
 namespace OAI
 

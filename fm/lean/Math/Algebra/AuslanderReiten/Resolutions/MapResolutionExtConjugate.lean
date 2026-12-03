@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.MapResolutionExtMk
+import Algebra.AuslanderReiten.Resolutions.MapResolutionExtMk
 
 namespace OAI
 

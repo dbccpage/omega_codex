@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionUniformArea
-import analysis.riesz_rectifiability.restart.ActiveRegionFineLimitModel
-import analysis.riesz_rectifiability.kernel.GlobalGrowth
-import analysis.riesz_rectifiability.flatness.PlaneBoxGrowth
+import Analysis.RieszRectifiability.Restart.ActiveRegionUniformArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionFineLimitModel
+import Analysis.RieszRectifiability.Kernel.GlobalGrowth
+import Analysis.RieszRectifiability.Flatness.PlaneBoxGrowth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.EdgeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.EdgeCoordinates
 
 /-! # Edge Additive -/
 

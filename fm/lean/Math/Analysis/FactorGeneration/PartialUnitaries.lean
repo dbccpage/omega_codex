@@ -1,7 +1,7 @@
 import Mathlib.Analysis.InnerProductSpace.Orthonormal
 import Mathlib.Topology.Order.IsLUB
 import Mathlib.Topology.Order.MonotoneConvergence
-import analysis.factor_generation.HilbertLimits
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.profile.RationalSmooth
+import MathematicalPhysics.Transonic.Profile.RationalSmooth
 
 namespace OAI
 

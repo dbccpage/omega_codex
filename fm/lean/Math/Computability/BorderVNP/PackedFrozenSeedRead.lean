@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSeedInputs
-import computability.border_vnp.PackedFrozenCompiledHistory
+import Computability.BorderVNP.PackedFrozenSeedInputs
+import Computability.BorderVNP.PackedFrozenCompiledHistory
 
 /-! # Exact signed terminal readback from the augmented public seed -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterStack
-import computability.vpvnp.RAMWordBits
+import Computability.VPVNP.PrimedCounterStack
+import Computability.VPVNP.RAMWordBits
 
 /-!
 # Fixed-width binary choices for a primed node

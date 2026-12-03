@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.transcript.protocol.OrderSpec
-import linear_algebra.matrix_exponent.transcript.ram.Calls
-import linear_algebra.matrix_exponent.radix.WideTag
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.assembly.Volumes
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.OrderSpec
+import LinearAlgebra.MatrixExponent.Transcript.RAM.Calls
+import LinearAlgebra.MatrixExponent.Radix.WideTag
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.transcript.protocol.Machine
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Machine
 
 /-! # Exact charges and dictionary emissions of a logical history -/
 

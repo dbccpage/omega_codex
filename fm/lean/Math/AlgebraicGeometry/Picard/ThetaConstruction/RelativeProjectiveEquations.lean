@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeMinimalFrameQuotient
-import algebraic_geometry.picard.theta_construction.RelativeMinimalNormalization
-import representation_theory.theta.geometric.Minimal
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeMinimalFrameQuotient
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeMinimalNormalization
+import RepresentationTheory.Theta.Geometric.Minimal
 
 /-! # Relative Projective Equations -/
 

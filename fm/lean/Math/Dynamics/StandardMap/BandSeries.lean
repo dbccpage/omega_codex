@@ -1,4 +1,4 @@
-import dynamics.standard_map.BandFlux
+import Dynamics.StandardMap.BandFlux
 
 namespace OAI
 

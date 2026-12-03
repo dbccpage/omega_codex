@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.LinkedFragmentSelection
+import Analysis.CircleDomains.Selection.LinkedFragmentSelection
 
 namespace OAI
 

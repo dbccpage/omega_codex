@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.LaplacianHilbertPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LaplacianHilbertPair
 
 /-! # Laplacian Symmetry -/
 

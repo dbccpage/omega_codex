@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageRoles
+import Computability.NearSquareRoot.InterchangeROMStageRoles
 
 /-! # Uniqueness of the literal rectangle-stage register addresses -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingModeEquation
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingModeEquation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalLocalization
 
 namespace OAI
 

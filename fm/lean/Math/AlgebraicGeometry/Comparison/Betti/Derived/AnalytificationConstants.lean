@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytification.ConstantSquare
-import algebraic_geometry.comparison.betti.derived.SingleSquare
+import AlgebraicGeometry.Comparison.Betti.Analytification.ConstantSquare
+import AlgebraicGeometry.Comparison.Betti.Derived.SingleSquare
 
 /-! # Analytification Constants -/
 

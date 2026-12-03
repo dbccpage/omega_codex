@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BundleMapOf
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.EffectiveEpiFunctionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BundleMapOf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EffectiveEpiFunctionDescent
 
 /-! # End Descent -/
 

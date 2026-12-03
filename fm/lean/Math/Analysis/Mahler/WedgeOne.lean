@@ -1,4 +1,4 @@
-import analysis.mahler.WedgeAssociativity
+import Analysis.Mahler.WedgeAssociativity
 import Mathlib.LinearAlgebra.Alternating.Uncurry.Fin
 
 namespace OAI

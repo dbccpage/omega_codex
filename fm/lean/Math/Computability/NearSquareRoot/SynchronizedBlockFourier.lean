@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedShortAxis
-import computability.near_square_root.SynchronizedAxisProduct
-import computability.near_square_root.SynchronizedBlocks
+import Computability.NearSquareRoot.SynchronizedShortAxis
+import Computability.NearSquareRoot.SynchronizedAxisProduct
+import Computability.NearSquareRoot.SynchronizedBlocks
 
 /-! # The exact logarithmic-depth word on a block of four to seven short axes
 

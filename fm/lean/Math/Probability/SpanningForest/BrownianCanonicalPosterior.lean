@@ -1,6 +1,6 @@
-import probability.spanning_forest.CanonicalPosteriorIdentification
-import probability.spanning_forest.BrownianPosteriorReduction
-import probability.spanning_forest.BinaryGaussianPosterior
+import Probability.SpanningForest.CanonicalPosteriorIdentification
+import Probability.SpanningForest.BrownianPosteriorReduction
+import Probability.SpanningForest.BinaryGaussianPosterior
 
 namespace OAI
 

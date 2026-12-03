@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.StableCMArithmetic
-import representation_theory.theta.geometric.finite.ActionFree
-import geometry.complex_ball.ArithmeticQuotientBoostBall
+import RepresentationTheory.Theta.Geometric.StableCMArithmetic
+import RepresentationTheory.Theta.Geometric.Finite.ActionFree
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
 
 /-! # Archimedean Group -/
 

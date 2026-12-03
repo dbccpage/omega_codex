@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Auto
+import Computability.IntegerMultiplication.Code.Auto
 
 /-! # Packing adjacent records into butterfly inputs
 

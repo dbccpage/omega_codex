@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.HyperplanePullbackFrames
-import representation_theory.theta.geometric.OpenFrameScalars
-import algebraic_geometry.hilbert_scheme.presentations.segre.Open
+import AlgebraicGeometry.PELModuli.IntegralModel.HyperplanePullbackFrames
+import RepresentationTheory.Theta.Geometric.OpenFrameScalars
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.Open
 
 /-! # Frame Ratios -/
 

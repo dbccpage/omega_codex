@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.Factorization
-import algebraic_geometry.comparison.betti.holomorphic.HolomorphicPullback
-import algebraic_geometry.comparison.betti.smooth.CochainNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Factorization
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HolomorphicPullback
+import AlgebraicGeometry.Comparison.Betti.Smooth.CochainNaturality
 
 /-! # Form Naturality -/
 

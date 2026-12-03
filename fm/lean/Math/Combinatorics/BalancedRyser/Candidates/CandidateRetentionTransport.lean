@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateSecondary
-import combinatorics.balanced_ryser.probability.RootSuccess
+import Combinatorics.BalancedRyser.Candidates.CandidateSecondary
+import Combinatorics.BalancedRyser.Probability.RootSuccess
 
 namespace OAI
 

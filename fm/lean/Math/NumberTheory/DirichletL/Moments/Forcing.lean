@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ChildRows
-import number_theory.dirichlet_l.moments.PartitionNorm
+import NumberTheory.DirichletL.Moments.ChildRows
+import NumberTheory.DirichletL.Moments.PartitionNorm
 
 namespace OAI
 

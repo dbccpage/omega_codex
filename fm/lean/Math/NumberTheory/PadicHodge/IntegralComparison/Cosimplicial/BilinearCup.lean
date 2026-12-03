@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.Cup
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.Cup
 import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-! # Bilinear Cup -/

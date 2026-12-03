@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.InnerHomCompression
+import Analysis.PureInfiniteness.InnerHomCompression
 
 namespace OAI
 

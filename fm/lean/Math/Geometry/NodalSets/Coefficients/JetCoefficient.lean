@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.FiniteWaveJet
+import Geometry.NodalSets.Waves.FiniteWaveJet
 
 namespace OAI
 

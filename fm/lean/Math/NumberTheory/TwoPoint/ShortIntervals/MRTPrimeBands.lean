@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeReciprocalTheorem
-import number_theory.two_point.short_intervals.MRTTypicalFactors
+import NumberTheory.TwoPoint.Bounds.PrimeReciprocalTheorem
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalFactors
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.WindowCodeDomains
-import combinatorics.ramsey_five.marking.HighNumerics
+import Combinatorics.RamseyFive.Marking.WindowCodeDomains
+import Combinatorics.RamseyFive.Marking.HighNumerics
 
 namespace OAI
 

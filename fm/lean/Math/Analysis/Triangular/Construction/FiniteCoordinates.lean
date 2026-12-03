@@ -1,4 +1,4 @@
-import analysis.triangular.construction.DirectCoordinates
+import Analysis.Triangular.Construction.DirectCoordinates
 
 namespace OAI
 

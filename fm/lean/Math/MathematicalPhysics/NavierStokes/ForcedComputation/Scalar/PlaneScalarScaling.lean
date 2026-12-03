@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneBarrier
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneBarrier
 
 namespace OAI
 

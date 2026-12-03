@@ -1,6 +1,6 @@
-import information_theory.photon_number.BeamForms
-import information_theory.photon_number.Generator
-import information_theory.photon_number.Interpolation
+import InformationTheory.PhotonNumber.BeamForms
+import InformationTheory.PhotonNumber.Generator
+import InformationTheory.PhotonNumber.Interpolation
 
 namespace OAI
 

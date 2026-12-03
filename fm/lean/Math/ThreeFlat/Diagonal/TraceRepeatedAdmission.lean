@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceIterationJournal
-import three_flat.diagonal.NavigationCounted
-import three_flat.diagonal.NavigationStageBounds
-import three_flat.diagonal.PhysicalNativeTicks
+import ThreeFlat.Diagonal.TraceIterationJournal
+import ThreeFlat.Diagonal.NavigationCounted
+import ThreeFlat.Diagonal.NavigationStageBounds
+import ThreeFlat.Diagonal.PhysicalNativeTicks
 
 namespace OAI
 /-! # Running a fixed native compressor for an arbitrary number of blocks

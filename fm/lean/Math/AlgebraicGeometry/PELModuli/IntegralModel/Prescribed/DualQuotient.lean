@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.Relation
-import algebraic_geometry.pel_moduli.integral_model.family.QuotientOf
-import algebraic_geometry.pel_moduli.integral_model.EtaleRelativeDimension
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.Relation
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.QuotientOf
+import AlgebraicGeometry.PELModuli.IntegralModel.EtaleRelativeDimension
 
 /-! # Dual Quotient -/
 

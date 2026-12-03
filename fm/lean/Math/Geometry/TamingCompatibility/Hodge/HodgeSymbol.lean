@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.DirectionalEnergy
+import Geometry.TamingCompatibility.DifferentialForms.DirectionalEnergy
 
 namespace OAI
 

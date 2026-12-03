@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.FiniteFreeCompletion
+import AlgebraicGeometry.Isogenies.NeighborCounting.FiniteFreeCompletion
 import Mathlib.RingTheory.Henselian
 
 /-! # Adic Transport -/

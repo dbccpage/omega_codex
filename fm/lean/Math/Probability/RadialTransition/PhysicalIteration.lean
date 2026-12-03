@@ -1,4 +1,4 @@
-import probability.radial_transition.UniformKac
+import Probability.RadialTransition.UniformKac
 
 namespace OAI
 

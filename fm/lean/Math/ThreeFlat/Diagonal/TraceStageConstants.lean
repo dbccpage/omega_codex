@@ -1,6 +1,6 @@
-import hierarchy.TraceShrinkWordConstants
-import three_flat.diagonal.PhysicalRefreshAdmission
-import three_flat.diagonal.PhysicalProgramRecords
+import Hierarchy.TraceShrinkWordConstants
+import ThreeFlat.Diagonal.PhysicalRefreshAdmission
+import ThreeFlat.Diagonal.PhysicalProgramRecords
 
 namespace OAI
 /-! # Fixed table and alphabet bounds for arbitrary repetition counts

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

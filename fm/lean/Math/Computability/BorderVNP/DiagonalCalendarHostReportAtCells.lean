@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarIssuedHostInstaller
-import computability.border_vnp.DiagonalCalendarOwnedHostWordsType
-import computability.border_vnp.DiagonalCalendarCanonicalReportSource
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalSameReportVisits
+import Computability.BorderVNP.DiagonalCalendarIssuedHostInstaller
+import Computability.BorderVNP.DiagonalCalendarOwnedHostWordsType
+import Computability.BorderVNP.DiagonalCalendarCanonicalReportSource
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalSameReportVisits
 
 /-! # The chosen native report on the original calendar's host cells -/
 

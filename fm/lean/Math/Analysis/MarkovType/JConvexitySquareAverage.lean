@@ -1,5 +1,5 @@
-import analysis.markov_type.JConvexityBasic
-import analysis.markov_type.JConvexityScalarSquares
+import Analysis.MarkovType.JConvexityBasic
+import Analysis.MarkovType.JConvexityScalarSquares
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity

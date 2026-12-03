@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ProductPVPointwiseBound
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValueBound
+import Analysis.LipschitzHilbert.Estimates.ProductPVPointwiseBound
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValueBound
 
 namespace OAI
 

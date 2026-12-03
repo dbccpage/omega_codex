@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialOverlapFourier
-import number_theory.dirichlet_l.inversion.InitialRayAttachment
-import number_theory.dirichlet_l.descent.SecondSeparatedColumns
+import NumberTheory.DirichletL.Inversion.InitialOverlapFourier
+import NumberTheory.DirichletL.Inversion.InitialRayAttachment
+import NumberTheory.DirichletL.Descent.SecondSeparatedColumns
 
 namespace OAI
 

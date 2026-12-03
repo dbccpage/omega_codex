@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ShortFactorGram
+import NumberTheory.CubicMoment.Estimates.ShortFactorGram
 import Mathlib.Combinatorics.Pigeonhole
 
 namespace OAI

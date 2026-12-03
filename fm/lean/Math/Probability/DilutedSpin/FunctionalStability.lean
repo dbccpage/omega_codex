@@ -1,6 +1,6 @@
-import probability.diluted_spin.FunctionalContinuity
-import probability.diluted_spin.IntegralError
-import probability.diluted_spin.MixedPatterns
+import Probability.DilutedSpin.FunctionalContinuity
+import Probability.DilutedSpin.IntegralError
+import Probability.DilutedSpin.MixedPatterns
 
 namespace OAI
 

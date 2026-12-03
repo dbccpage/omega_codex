@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech_tuple.Isomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CechTuple.Isomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyScalars
 
 /-! # Cech Tuple Comparison -/
 

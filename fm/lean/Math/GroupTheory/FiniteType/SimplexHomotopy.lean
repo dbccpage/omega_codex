@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.CubeDisk
-import group_theory.finite_type.DiskHEP
+import GroupTheory.FiniteType.CubeDisk
+import GroupTheory.FiniteType.DiskHEP
 
 namespace OAI
 

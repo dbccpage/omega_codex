@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.normal.CartierFiberRelation
-import algebraic_geometry.divisors.line_bundles.finite.CartierPushforward
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.finite.Fiber
-import algebraic_geometry.divisors.line_bundles.NormalizationDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Normal.CartierFiberRelation
+import AlgebraicGeometry.Divisors.LineBundles.Finite.CartierPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Finite.Fiber
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationDivisorPushforward
 
 /-! # Cartier Fiber Relation -/
 

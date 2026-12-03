@@ -1,4 +1,4 @@
-import algebraic_geometry.cartier_sections.InitialExponents
+import AlgebraicGeometry.CartierSections.InitialExponents
 import Mathlib.Data.Finsupp.Multiset
 import Mathlib.RingTheory.MvPowerSeries.Derivative
 

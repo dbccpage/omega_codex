@@ -1,4 +1,4 @@
-import probability.continuum_transition.ConstructionBounds
+import Probability.ContinuumTransition.ConstructionBounds
 
 namespace OAI
 

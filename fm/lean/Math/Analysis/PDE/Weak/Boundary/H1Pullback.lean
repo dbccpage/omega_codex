@@ -1,7 +1,7 @@
-import analysis.pde.weak.boundary.L2Pullback
-import analysis.pde.weak.boundary.GradientPullback
-import analysis.pde.weak.elliptic.H1
-import analysis.pde.weak.elliptic.Multiplier
+import Analysis.PDE.Weak.Boundary.L2Pullback
+import Analysis.PDE.Weak.Boundary.GradientPullback
+import Analysis.PDE.Weak.Elliptic.H1
+import Analysis.PDE.Weak.Elliptic.Multiplier
 
 /-! The gradient component of the genuine bounded H¹ chart pullback. -/
 

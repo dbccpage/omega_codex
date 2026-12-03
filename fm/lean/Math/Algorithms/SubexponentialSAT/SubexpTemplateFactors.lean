@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpTemplateTraversal
-import algorithms.subexponential_sat.SubexpBlueprintExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpTemplateTraversal
+import Algorithms.SubexponentialSAT.SubexpBlueprintExecution
 
 namespace OAI.Algorithms
 

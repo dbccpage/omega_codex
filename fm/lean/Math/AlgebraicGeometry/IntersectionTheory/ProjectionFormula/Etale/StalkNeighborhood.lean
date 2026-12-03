@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.EqualDimensionEtale
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.EqualDimensionEtale
 import Mathlib.RingTheory.Etale.Locus
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 

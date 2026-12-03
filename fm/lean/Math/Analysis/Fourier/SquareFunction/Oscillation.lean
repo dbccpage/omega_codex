@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.GlobalSharp
+import Analysis.Fourier.SquareFunction.GlobalSharp
 
 /-! Comparison constants and norm forms of the checked sharp inequality. -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityDiagonalFullMoment
-import probability.invariant_ising.cavity.CavityFiniteCovariance
+import Probability.InvariantIsing.Cavity.CavityDiagonalFullMoment
+import Probability.InvariantIsing.Cavity.CavityFiniteCovariance
 
 namespace OAI
 

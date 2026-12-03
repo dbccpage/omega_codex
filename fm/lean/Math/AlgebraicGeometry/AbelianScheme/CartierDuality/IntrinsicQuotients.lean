@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.AbelianQuotient
-import algebraic_geometry.abelian_scheme.cartier_duality.FiniteImages
-import algebraic_geometry.abelian_scheme.cartier_duality.GroupRepresentatives
+import AlgebraicGeometry.Quotients.FiniteDescent.AbelianQuotient
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FiniteImages
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GroupRepresentatives
 
 /-! # Intrinsic Quotients -/
 

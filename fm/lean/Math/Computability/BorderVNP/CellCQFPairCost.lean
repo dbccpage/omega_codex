@@ -1,7 +1,7 @@
-import computability.border_vnp.CellCQFCost
-import computability.quantum_factoring.BitStackChoice
-import computability.quantum_factoring.BitStackWords
-import computability.quantum_factoring.BitStackBasicProcedures
+import Computability.BorderVNP.CellCQFCost
+import Computability.QuantumFactoring.BitStackChoice
+import Computability.QuantumFactoring.BitStackWords
+import Computability.QuantumFactoring.BitStackBasicProcedures
 
 /-! # Actual costs of fixed Boolean-stack pairing and projections
 

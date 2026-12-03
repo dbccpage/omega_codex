@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineBinaryNameMachine
+import Computability.DirectedFeedback.Machines.MachineBinaryNameMachine
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.determinantal.RegularSections
+import Algebra.Determinantal.RegularSections
 
 namespace OAI
 

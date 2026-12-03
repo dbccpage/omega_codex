@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.GermTransport
+import Geometry.KahlerSplitting.GermTransport
 
 namespace OAI
 

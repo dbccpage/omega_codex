@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyCode
-import algorithms.subexponential_sat.sqrt_log_space.HashMassStaged
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyExecution
-import algorithms.subexponential_sat.sqrt_log_space.HashMarkedQueryAdapter
-import algorithms.subexponential_sat.sqrt_log_space.HashMassSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyCode
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassStaged
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMarkedQueryAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassSpace
 
 /-! Physical input bounds for all attained greedy histories and every trial,
 including losing candidates. All bounds concern literal retained words and

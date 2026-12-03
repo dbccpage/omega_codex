@@ -1,6 +1,6 @@
-import analysis.factor_generation.NormalTrace
-import analysis.factor_generation.TraceTransport
-import analysis.relative_generation.ConditionalMembership
+import Analysis.FactorGeneration.NormalTrace
+import Analysis.FactorGeneration.TraceTransport
+import Analysis.RelativeGeneration.ConditionalMembership
 
 namespace OAI
 

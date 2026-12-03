@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalCalendarOriginalEmissionOrdinals
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarOriginalEmissionOrdinals
 
 namespace OAI
 namespace Computability

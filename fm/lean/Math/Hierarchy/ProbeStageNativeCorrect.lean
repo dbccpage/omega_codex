@@ -1,5 +1,5 @@
-import hierarchy.ProbeStagePhase
-import hierarchy.ProbeStageExport
+import Hierarchy.ProbeStagePhase
+import Hierarchy.ProbeStageExport
 
 namespace OAI
 /-! # Running the complete subdivision from the input permutation -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.OpenImmersionCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.LocalizationMapCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.OpenImmersionCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocalizationMapCartesian
 
 /-! # Immersion Principal Criterion -/
 

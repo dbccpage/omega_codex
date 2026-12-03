@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireQuantityResources
-import hierarchy.ProbeFixedWideBallotOperandFits
-import hierarchy.ProbeFixedWideBallotFields
-import hierarchy.ProbeFixedUniformBatch
+import Hierarchy.TaggedWireQuantityResources
+import Hierarchy.ProbeFixedWideBallotOperandFits
+import Hierarchy.ProbeFixedWideBallotFields
+import Hierarchy.ProbeFixedUniformBatch
 
 namespace OAI
 /-! # The real menu ordinal and histogram counters for an elected strip's widths -/

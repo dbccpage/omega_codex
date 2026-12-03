@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.godement.TotalFlasque
-import algebraic_geometry.comparison.betti.FlasqueNatQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Godement.TotalFlasque
+import AlgebraicGeometry.Comparison.Betti.FlasqueNatQuasiIso
 
 /-! # Total Sections -/
 

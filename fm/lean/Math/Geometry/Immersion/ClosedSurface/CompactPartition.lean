@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.GridPartition
+import Geometry.Immersion.ClosedSurface.GridPartition
 
 namespace OAI
 

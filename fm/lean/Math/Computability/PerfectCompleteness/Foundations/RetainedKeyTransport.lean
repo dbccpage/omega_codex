@@ -1,4 +1,4 @@
-import computability.perfect_completeness.repetition.CleanCountingLemmas
+import Computability.PerfectCompleteness.Repetition.CleanCountingLemmas
 
 namespace OAI
 

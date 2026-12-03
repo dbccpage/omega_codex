@@ -1,13 +1,13 @@
-import three_flat.diagonal.NavigationRecordedWordStep
-import three_flat.diagonal.PhysicalRunRootNumber
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.diagonal.NavigationCounted
-import three_flat.diagonal.PhysicalNativeTime
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.Diagonal.NavigationRecordedWordStep
+import ThreeFlat.Diagonal.PhysicalRunRootNumber
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.NavigationCounted
+import ThreeFlat.Diagonal.PhysicalNativeTime
+import ThreeFlat.Diagonal.TickWorkspace
 
-import three_flat.diagonal.PhysicalNodeArchivePath
-import three_flat.diagonal.ShrinkChildAssemblyOrder
-import three_flat.diagonal.PhysicalProgramAssembly
+import ThreeFlat.Diagonal.PhysicalNodeArchivePath
+import ThreeFlat.Diagonal.ShrinkChildAssemblyOrder
+import ThreeFlat.Diagonal.PhysicalProgramAssembly
 
 namespace OAI
 /-! # Reading the true adaptive tensor history along the installed chronological row loop -/

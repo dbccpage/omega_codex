@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianRegression
-import probability.sk_gap.gaussian.ProductGaussianDensity
+import Probability.SKGap.Gaussian.GaussianRegression
+import Probability.SKGap.Gaussian.ProductGaussianDensity
 
 namespace OAI
 

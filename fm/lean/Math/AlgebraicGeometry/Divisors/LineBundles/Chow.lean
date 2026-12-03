@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ProjectivePresentation
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.CycleClass.Geometric.ProjectivePresentation
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-! # Chow -/

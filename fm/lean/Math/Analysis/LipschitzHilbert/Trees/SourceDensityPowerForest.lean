@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityScaledForest
-import analysis.lipschitz_hilbert.trees.SourceDensityTail
+import Analysis.LipschitzHilbert.Trees.SourceDensityScaledForest
+import Analysis.LipschitzHilbert.Trees.SourceDensityTail
 
 namespace OAI
 

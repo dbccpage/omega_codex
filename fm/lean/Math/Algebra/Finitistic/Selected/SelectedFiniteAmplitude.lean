@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedBaseIterates
-import algebra.finitistic.selected.SelectedOrdinaryDimension
+import Algebra.Finitistic.Selected.SelectedBaseIterates
+import Algebra.Finitistic.Selected.SelectedOrdinaryDimension
 
 namespace OAI
 noncomputable section

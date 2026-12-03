@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.IndexedRuns
-import number_theory.two_point.walks.ColumnWordGeometry
+import NumberTheory.TwoPoint.Walks.IndexedRuns
+import NumberTheory.TwoPoint.Walks.ColumnWordGeometry
 
 namespace OAI
 

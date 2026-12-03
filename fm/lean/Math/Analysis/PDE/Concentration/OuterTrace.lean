@@ -1,5 +1,5 @@
-import analysis.pde.concentration.OuterRegion
-import analysis.pde.concentration.cylinder.Trace
+import Analysis.PDE.Concentration.OuterRegion
+import Analysis.PDE.Concentration.Cylinder.Trace
 
 namespace OAI.Analysis.PDE.Concentration
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ReindexHeisenberg
-import representation_theory.theta.geometric.LinearTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ReindexHeisenberg
+import RepresentationTheory.Theta.Geometric.LinearTheta
 
 /-! # Reindex -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.certificates.Parameters05
-import mathematical_physics.transonic.certificates.Barrier05
-import mathematical_physics.transonic.exterior.Production
+import MathematicalPhysics.Transonic.Certificates.Parameters05
+import MathematicalPhysics.Transonic.Certificates.Barrier05
+import MathematicalPhysics.Transonic.Exterior.Production
 
 namespace OAI
 

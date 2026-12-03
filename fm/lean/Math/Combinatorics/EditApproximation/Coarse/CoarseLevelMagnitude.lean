@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseChildrenBitWork
+import Combinatorics.EditApproximation.Coarse.CoarseChildrenBitWork
 
 namespace OAI
 

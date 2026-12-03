@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianTailScale
-import probability.sk_gap.gaussian.GaussianTiltIdentity
+import Probability.SKGap.Gaussian.GaussianTailScale
+import Probability.SKGap.Gaussian.GaussianTiltIdentity
 
 namespace OAI
 

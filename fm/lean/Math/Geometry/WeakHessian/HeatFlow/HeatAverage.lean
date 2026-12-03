@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatContinuous
+import Geometry.WeakHessian.HeatFlow.CheegerHeatContinuous
 
 namespace OAI
 

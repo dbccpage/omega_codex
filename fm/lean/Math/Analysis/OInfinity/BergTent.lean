@@ -1,4 +1,4 @@
-import analysis.o_infinity.BergShift
+import Analysis.OInfinity.BergShift
 
 namespace OAI
 

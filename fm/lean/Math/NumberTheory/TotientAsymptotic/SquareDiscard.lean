@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.HeadSquareDiscard
-import number_theory.totient_asymptotic.PositiveSquareDiscard
+import NumberTheory.TotientAsymptotic.HeadSquareDiscard
+import NumberTheory.TotientAsymptotic.PositiveSquareDiscard
 
 namespace OAI
 

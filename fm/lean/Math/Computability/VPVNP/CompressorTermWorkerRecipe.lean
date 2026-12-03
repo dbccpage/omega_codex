@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorTermWorkerRun
-import computability.vpvnp.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.CompressorTermWorkerRun
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
 
 /-!
 # Fixed planner operands for the motif worker

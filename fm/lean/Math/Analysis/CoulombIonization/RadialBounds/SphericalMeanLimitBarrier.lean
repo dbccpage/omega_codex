@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.SphericalMeanFieldBarrier
+import Analysis.CoulombIonization.FieldAnalysis.SphericalMeanFieldBarrier
 
 namespace OAI
 

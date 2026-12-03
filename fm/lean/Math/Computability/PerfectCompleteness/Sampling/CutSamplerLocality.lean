@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.FactoredFunctionsLemmas
-import computability.perfect_completeness.sampling.CutSamplerRefinement
+import Computability.PerfectCompleteness.Construction.FactoredFunctionsLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerRefinement
 
 namespace OAI
 

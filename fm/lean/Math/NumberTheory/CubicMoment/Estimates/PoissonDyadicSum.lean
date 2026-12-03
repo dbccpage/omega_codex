@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.CubicDyadicDecay
-import number_theory.cubic_moment.estimates.NoncubePoissonAnnulus
+import NumberTheory.DirichletL.CubicDyadicDecay
+import NumberTheory.CubicMoment.Estimates.NoncubePoissonAnnulus
 
 namespace OAI
 

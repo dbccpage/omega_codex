@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Functions
-import analysis.differential_forms.manifold.ExteriorDerivative
+import Analysis.DifferentialForms.Manifold.Functions
+import Analysis.DifferentialForms.Manifold.ExteriorDerivative
 
 /-! # Degree Zero -/
 

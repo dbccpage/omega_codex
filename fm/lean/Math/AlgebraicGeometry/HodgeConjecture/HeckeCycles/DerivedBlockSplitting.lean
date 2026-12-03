@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.BlockSplitting
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.MultiplicativeFactor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.BlockSplitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.MultiplicativeFactor
 
 /-! # Derived Block Splitting -/
 

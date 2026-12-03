@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochFrameTransport
-import computability.border_vnp.ShortenEpochSegments
-import computability.border_vnp.CoverFrameTangentAngle
+import Computability.BorderVNP.ShortenEpochFrameTransport
+import Computability.BorderVNP.ShortenEpochSegments
+import Computability.BorderVNP.CoverFrameTangentAngle
 
 /-!
 # Framed segments and factor-permuting motions

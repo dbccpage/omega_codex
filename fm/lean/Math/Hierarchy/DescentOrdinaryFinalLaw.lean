@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryFinalChart
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentLocalPrivateNames
+import Hierarchy.DescentOrdinaryFinalChart
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentLocalPrivateNames
 
 namespace OAI
 /-! # Resolve first occurrences among active ordinary operands and retain their spans -/

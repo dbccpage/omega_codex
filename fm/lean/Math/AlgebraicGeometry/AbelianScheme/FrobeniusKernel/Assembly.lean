@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BlockProducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionFunctoriality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BlockProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionFunctoriality
 
 /-! # Assembly -/
 

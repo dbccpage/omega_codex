@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.BaseOpen
+import AlgebraicGeometry.Resolution.Blowups.Blowup.BaseOpen
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Projective Closed Immersion -/

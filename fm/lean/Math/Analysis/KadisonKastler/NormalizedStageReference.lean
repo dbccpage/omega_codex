@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormalizedMatrixAveraging
-import analysis.kadison_kastler.MatrixCentralRefinement
+import Analysis.KadisonKastler.NormalizedMatrixAveraging
+import Analysis.KadisonKastler.MatrixCentralRefinement
 
 namespace OAI
 

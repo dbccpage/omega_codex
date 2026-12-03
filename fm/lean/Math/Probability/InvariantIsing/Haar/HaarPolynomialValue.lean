@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarPolynomialRotation
-import probability.invariant_ising.haar.HaarCompactness
+import Probability.InvariantIsing.Haar.HaarPolynomialRotation
+import Probability.InvariantIsing.Haar.HaarCompactness
 
 namespace OAI
 

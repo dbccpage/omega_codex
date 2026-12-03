@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeAtlasVerifier
-import computability.near_square_root.InterchangeFlatAtlasCheck
-import computability.near_square_root.InterchangeFlatAtlasMask
-import computability.near_square_root.InterchangeFlatAtlasPacking
+import Computability.NearSquareRoot.InterchangeAtlasVerifier
+import Computability.NearSquareRoot.InterchangeFlatAtlasCheck
+import Computability.NearSquareRoot.InterchangeFlatAtlasMask
+import Computability.NearSquareRoot.InterchangeFlatAtlasPacking
 
 /-! # Equivalence between numerical tests and the finite chart conditions -/
 

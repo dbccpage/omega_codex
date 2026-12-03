@@ -1,6 +1,6 @@
-import hierarchy.DescentObservedTreeSocketKey
-import hierarchy.DescentGoodTapIssuedWord
-import hierarchy.DescentCapturedRelayRows
+import Hierarchy.DescentObservedTreeSocketKey
+import Hierarchy.DescentGoodTapIssuedWord
+import Hierarchy.DescentCapturedRelayRows
 
 namespace OAI
 /-! # Earlier registered observations at the actual fresh relay or device site -/

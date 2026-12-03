@@ -1,4 +1,4 @@
-import geometry.translative_covering.FiniteJanson
+import Geometry.TranslativeCovering.FiniteJanson
 
 namespace OAI
 

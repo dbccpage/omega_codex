@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Refinement
-import number_theory.padic_hodge.integral_comparison.cech.PairingNaturality
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PairingNaturality
 
 /-! # Refinement Cup -/
 

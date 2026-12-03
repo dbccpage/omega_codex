@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderShapes
+import Computability.VPVNP.LiveHeaderShapes
 
 /-!
 # Native descriptor writes for Section 14.1

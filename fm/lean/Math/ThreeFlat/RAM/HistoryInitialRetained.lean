@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInitialSeed
-import three_flat.ram.HistoryReadyTape
+import ThreeFlat.RAM.HistoryInitialSeed
+import ThreeFlat.RAM.HistoryReadyTape
 
 namespace OAI
 /-! # The three seed jobs and their retained memory -/

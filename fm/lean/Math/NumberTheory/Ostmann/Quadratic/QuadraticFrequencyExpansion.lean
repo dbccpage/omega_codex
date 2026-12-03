@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticFrequencyTerm
-import number_theory.ostmann.quadratic_center.SquarefreeFrequencyRectangle
+import NumberTheory.Ostmann.Quadratic.QuadraticFrequencyTerm
+import NumberTheory.Ostmann.QuadraticCenter.SquarefreeFrequencyRectangle
 
 namespace OAI
 

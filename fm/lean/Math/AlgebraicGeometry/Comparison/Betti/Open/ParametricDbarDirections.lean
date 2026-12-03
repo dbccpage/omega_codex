@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.ParametricTailCauchy
-import algebraic_geometry.comparison.betti.open.ParametricCorrectionDirections
-import algebraic_geometry.comparison.betti.open.ParametricSeriesDirectionalDerivative
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricTailCauchy
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricCorrectionDirections
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricSeriesDirectionalDerivative
 
 /-! # Parametric Dbar Directions -/
 

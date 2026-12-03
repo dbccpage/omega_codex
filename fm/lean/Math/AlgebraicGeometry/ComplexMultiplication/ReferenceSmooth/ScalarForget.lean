@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.FormSheaf
-import analysis.differential_forms.manifold.ComplexSheafHomology
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.FormSheaf
+import Analysis.DifferentialForms.Manifold.ComplexSheafHomology
 import Mathlib.CategoryTheory.Sites.LeftExact
 import Mathlib.Topology.Sheaves.LocallySurjective
 import Mathlib.Algebra.Homology.Functor

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceCircuitPad
-import three_flat.diagonal.TraceLocalNetwork
-import three_flat.diagonal.TraceCircuitArray
+import ThreeFlat.Diagonal.TraceCircuitPad
+import ThreeFlat.Diagonal.TraceLocalNetwork
+import ThreeFlat.Diagonal.TraceCircuitArray
 
 namespace OAI
 /-! # Rectangular array of scalar-weighted local circuits with shared input wires -/

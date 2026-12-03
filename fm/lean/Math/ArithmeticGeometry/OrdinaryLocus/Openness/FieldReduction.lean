@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FiniteRationalPoints
-import arithmetic_geometry.ordinary_locus.openness.Reduction
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteRationalPoints
+import ArithmeticGeometry.OrdinaryLocus.Openness.Reduction
 
 /-! # Field Reduction -/
 

@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialSymbolPolynomial
-import analysis.pureness.operators.DenseOperatorConvergence
+import Analysis.Pureness.Tensor.SpatialSymbolPolynomial
+import Analysis.Pureness.Operators.DenseOperatorConvergence
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFullGibbs
+import Probability.InvariantIsing.Cavity.CavityFullGibbs
 
 namespace OAI
 

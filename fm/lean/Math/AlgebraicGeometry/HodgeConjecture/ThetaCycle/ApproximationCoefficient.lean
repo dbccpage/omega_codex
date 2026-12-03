@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ProjectedCoefficient
-import algebraic_geometry.hodge_conjecture.theta_cycle.TransportedGraphFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ProjectedCoefficient
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TransportedGraphFrame
 
 /-! # Approximation Coefficient -/
 

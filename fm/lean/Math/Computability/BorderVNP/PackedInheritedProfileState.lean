@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankSiteFactorCheck
-import computability.border_vnp.PackedBankCharges
-import computability.border_vnp.PackedBankInheritedValue
+import Computability.BorderVNP.PackedBankSiteFactorCheck
+import Computability.BorderVNP.PackedBankCharges
+import Computability.BorderVNP.PackedBankInheritedValue
 
 /-! # Intrinsic origin and terminal states at birth
 

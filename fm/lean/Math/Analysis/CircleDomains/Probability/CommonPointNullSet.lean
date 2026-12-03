@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MatchedCommonPoints
-import analysis.circle_domains.rigidity.RemovableAreaZero
-import analysis.circle_domains.sobolev.RealCoordinateLines
+import Analysis.CircleDomains.Rigidity.MatchedCommonPoints
+import Analysis.CircleDomains.Rigidity.RemovableAreaZero
+import Analysis.CircleDomains.Sobolev.RealCoordinateLines
 
 namespace OAI
 

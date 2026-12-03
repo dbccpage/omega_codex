@@ -1,4 +1,4 @@
-import probability.lattice_passage.MetricCalibration
+import Probability.LatticePassage.MetricCalibration
 
 namespace OAI
 

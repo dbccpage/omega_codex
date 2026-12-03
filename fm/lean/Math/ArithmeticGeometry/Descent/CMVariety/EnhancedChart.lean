@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.SmoothArithmetic
-import arithmetic_geometry.descent.cm_variety.SmoothEnhancedTupleSpread
+import ArithmeticGeometry.Descent.CMVariety.SmoothArithmetic
+import ArithmeticGeometry.Descent.CMVariety.SmoothEnhancedTupleSpread
 
 /-! # Enhanced Chart -/
 

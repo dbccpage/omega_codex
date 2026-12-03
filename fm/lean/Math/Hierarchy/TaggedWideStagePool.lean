@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCoreCatalogueRowBudget
-import hierarchy.TaggedWidePoolPrice
-import hierarchy.TaggedShorterStageDirectory
-import hierarchy.TaggedDyadicBanks
+import Hierarchy.ProtocolRAMCoreCatalogueRowBudget
+import Hierarchy.TaggedWidePoolPrice
+import Hierarchy.TaggedShorterStageDirectory
+import Hierarchy.TaggedDyadicBanks
 
 namespace OAI
 /-! # Paid next-fit candidate arrays on the actual nine-digit probe template -/

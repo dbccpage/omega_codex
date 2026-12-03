@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.minkowski.LieEq
-import number_theory.arithmetic_groups.lattices.minkowski.ExponentialConjugation
-import number_theory.arithmetic_groups.lattices.ExponentialIntegration
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieEq
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.ExponentialConjugation
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialIntegration
 
 /-! # Archimedean Adjoint Exponential -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryFamilyMemo
-import combinatorics.edit_approximation.binary.BitMemoWorkOn
+import Combinatorics.EditApproximation.Queries.QueryFamilyMemo
+import Combinatorics.EditApproximation.Binary.BitMemoWorkOn
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeRouteInverse
-import computability.border_vnp.DiagonalOwnedVisitReconstruction
+import Computability.BorderVNP.DiagonalNativeRouteInverse
+import Computability.BorderVNP.DiagonalOwnedVisitReconstruction
 
 /-! # The owned scanner and actual constant installation at a decoded pinned assignment -/
 

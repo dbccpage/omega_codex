@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactPositiveFunctional
+import Analysis.CircleDomains.Topology.CompactPositiveFunctional
 import Mathlib.Analysis.Convex.Cone.Extension
 import Mathlib.Topology.ContinuousMap.Algebra
 

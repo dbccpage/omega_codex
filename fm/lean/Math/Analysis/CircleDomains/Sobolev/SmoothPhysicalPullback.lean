@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.PhysicalRoundIntegrals
-import analysis.circle_domains.sobolev.ComplexCovectorEnergy
-import analysis.circle_domains.sobolev.QuasiconformalSobolev
-import geometry.cannon.beltrami.DirichletPullback
+import Analysis.CircleDomains.Sobolev.PhysicalRoundIntegrals
+import Analysis.CircleDomains.Sobolev.ComplexCovectorEnergy
+import Analysis.CircleDomains.Sobolev.QuasiconformalSobolev
+import Geometry.Cannon.Beltrami.DirichletPullback
 
 namespace OAI
 

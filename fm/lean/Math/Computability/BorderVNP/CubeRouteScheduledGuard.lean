@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeRouteCompleteSchedule
-import computability.border_vnp.CubeRouteIncidentCapacity
-import computability.border_vnp.CubeRouteWrittenVolume
-import computability.border_vnp.TransmissionInverseBit
+import Computability.BorderVNP.CubeRouteCompleteSchedule
+import Computability.BorderVNP.CubeRouteIncidentCapacity
+import Computability.BorderVNP.CubeRouteWrittenVolume
+import Computability.BorderVNP.TransmissionInverseBit
 
 /-! # The actual checked-budget subtrace of the returned group program -/
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.ContractionBound
+import Analysis.Laughlin.Fock.ContractionBound
 
 namespace OAI
 

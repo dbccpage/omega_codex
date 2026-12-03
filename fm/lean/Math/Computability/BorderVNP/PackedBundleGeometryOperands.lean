@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundlePlacementPrefix
-import computability.border_vnp.PackedSuppliedOffsetPhysical
+import Computability.BorderVNP.PackedBundlePlacementPrefix
+import Computability.BorderVNP.PackedSuppliedOffsetPhysical
 
 /-! # Public header operands computed before the private placement pass
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentSelectedReturnPrefix
-import hierarchy.DescentPublicSignedProgram
-import hierarchy.DescentOrdinaryTicketChart
+import Hierarchy.DescentSelectedReturnPrefix
+import Hierarchy.DescentPublicSignedProgram
+import Hierarchy.DescentOrdinaryTicketChart
 
 namespace OAI
 /-! # The identical public prefix and its word charge on the actual named trajectory -/

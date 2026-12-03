@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabOriginSchedule
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabOriginSchedule
 
 namespace OAI
 

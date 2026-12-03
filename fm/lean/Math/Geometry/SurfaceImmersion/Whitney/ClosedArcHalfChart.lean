@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.EmbeddingNeighborhoodChart
-import geometry.surface_immersion.atlas.HalfIntervalChart
+import Geometry.SurfaceImmersion.Atlas.EmbeddingNeighborhoodChart
+import Geometry.SurfaceImmersion.Atlas.HalfIntervalChart
 
 namespace OAI
 

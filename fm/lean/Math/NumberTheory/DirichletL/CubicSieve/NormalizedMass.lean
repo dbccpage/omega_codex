@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.DivisorTargets
+import NumberTheory.DirichletL.CubicSieve.DivisorTargets
 
 namespace OAI
 

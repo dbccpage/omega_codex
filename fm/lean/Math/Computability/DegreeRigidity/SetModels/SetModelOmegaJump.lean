@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelSequences
+import Computability.DegreeRigidity.SetModels.SetModelSequences
 
 namespace OAI
 

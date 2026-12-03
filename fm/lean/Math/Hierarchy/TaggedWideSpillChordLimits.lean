@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideSpillFieldRoom
-import hierarchy.ProtocolRAMDateSpillPrefixOrder
-import hierarchy.ProtocolRAMDateSpillPaidOrder
-import hierarchy.TaggedWideRoleChordRoom
+import Hierarchy.TaggedWideSpillFieldRoom
+import Hierarchy.ProtocolRAMDateSpillPrefixOrder
+import Hierarchy.ProtocolRAMDateSpillPaidOrder
+import Hierarchy.TaggedWideRoleChordRoom
 
 namespace OAI
 /-! # The complete dated site aperture pays both genuine sparsely indexed spill words -/

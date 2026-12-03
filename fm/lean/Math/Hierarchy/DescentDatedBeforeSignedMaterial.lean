@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMaterialSockets
-import hierarchy.DescentDatedPriorHeaderRuns
+import Hierarchy.DescentDatedMaterialSockets
+import Hierarchy.DescentDatedPriorHeaderRuns
 
 namespace OAI
 /-! The earlier physical rotor builds the live reverse ranks used by the ordinary material stage. -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.OriginalChoiceControl
+import NumberTheory.DirichletL.Reflection.OriginalChoiceControl
 
 namespace OAI
 

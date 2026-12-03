@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedFlowIdentity
-import hierarchy.DescentPackedFlowRAM
+import Hierarchy.DescentPackedFlowIdentity
+import Hierarchy.DescentPackedFlowRAM
 
 namespace OAI
 /-! # The true grouped signed tags and common physical neighbor rows -/

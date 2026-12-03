@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.PoincareFixed
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.PoincareClasses
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareFixed
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.PoincareClasses
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 
 /-! # Picard Universal -/
 

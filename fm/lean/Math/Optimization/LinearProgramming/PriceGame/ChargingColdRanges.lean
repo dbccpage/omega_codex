@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ChargingColdLists
-import optimization.linear_programming.price_game.LearningAddressMachine
-import optimization.linear_programming.price_game.LearningGroupingSort
+import Optimization.LinearProgramming.PriceGame.ChargingColdLists
+import Optimization.LinearProgramming.PriceGame.LearningAddressMachine
+import Optimization.LinearProgramming.PriceGame.LearningGroupingSort
 
 /-! # Measuring the search ranges from a unary dimension
 

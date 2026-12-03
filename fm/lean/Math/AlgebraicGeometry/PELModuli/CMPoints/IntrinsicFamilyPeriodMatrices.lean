@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicHolomorphicPeriods
-import algebraic_geometry.pel_moduli.cm_points.ContinuousPresentedPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicHolomorphicPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.ContinuousPresentedPeriods
 
 /-! # Intrinsic Family Period Matrices -/
 

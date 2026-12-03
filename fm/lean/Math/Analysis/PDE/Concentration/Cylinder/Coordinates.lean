@@ -1,4 +1,4 @@
-import analysis.pde.concentration.AngularAverage
+import Analysis.PDE.Concentration.AngularAverage
 
 namespace OAI.Analysis.PDE.Concentration
 

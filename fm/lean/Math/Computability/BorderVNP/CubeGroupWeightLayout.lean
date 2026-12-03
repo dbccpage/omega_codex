@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamNativeBudget
+import Computability.BorderVNP.CubeTeamNativeBudget
 
 /-! # Inputs and exact prefix weights of the group histogram -/
 

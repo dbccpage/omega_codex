@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarLpCutoffConvergence
+import Analysis.OperatorAlgebra.ScalarLpCutoffConvergence
 
 namespace OAI
 

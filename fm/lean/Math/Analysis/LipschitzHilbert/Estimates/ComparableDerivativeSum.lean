@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ComparableDerivativeSupport
-import analysis.lipschitz_hilbert.fourier.LineDyadicReconstructionEnergy
+import Analysis.LipschitzHilbert.Estimates.ComparableDerivativeSupport
+import Analysis.LipschitzHilbert.Fourier.LineDyadicReconstructionEnergy
 
 namespace OAI
 

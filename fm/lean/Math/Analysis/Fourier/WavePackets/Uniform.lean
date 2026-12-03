@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Oscillatory
+import Analysis.Fourier.WavePackets.Oscillatory
 
 namespace OAI.Analysis.Fourier.WavePackets
 

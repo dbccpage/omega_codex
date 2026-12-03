@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base.CechScalarGeometricNaturality
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomologyNaturality
-import algebraic_geometry.crystalline.cohomology.SectionHypercohomologyInv
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Base.CechScalarGeometricNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomologyNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.SectionHypercohomologyInv
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Intrinsic Cech Scalar Total -/
 

@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceBitAddresses
-import three_flat.diagonal.TraceWorkspaceSectors
-import three_flat.diagonal.TraceSeedImage
-import three_flat.ram.TracePrototypeBoot
+import ThreeFlat.Diagonal.TraceBitAddresses
+import ThreeFlat.Diagonal.TraceWorkspaceSectors
+import ThreeFlat.Diagonal.TraceSeedImage
+import ThreeFlat.RAM.TracePrototypeBoot
 
 namespace OAI
 /-! # Selected native H startup at its actual three finite banks -/

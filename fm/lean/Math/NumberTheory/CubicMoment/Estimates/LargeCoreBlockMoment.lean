@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RealScaleLargeMoment
-import number_theory.cubic_moment.estimates.CoreBlockGeometry
+import NumberTheory.CubicMoment.Estimates.RealScaleLargeMoment
+import NumberTheory.CubicMoment.Estimates.CoreBlockGeometry
 
 namespace OAI
 

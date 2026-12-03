@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteTerminalDisks
-import analysis.circle_domains.modulus.FiniteCircleLinePayment
+import Analysis.CircleDomains.Topology.FiniteTerminalDisks
+import Analysis.CircleDomains.Modulus.FiniteCircleLinePayment
 
 namespace OAI
 

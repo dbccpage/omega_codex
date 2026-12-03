@@ -1,4 +1,4 @@
-import probability.continuum_transition.KacEnergy
+import Probability.ContinuumTransition.KacEnergy
 
 namespace OAI
 

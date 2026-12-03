@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.DivisibleCharacterExtension
-import combinatorics.progressions.lattices.LatticeCoordinateLifts
+import Combinatorics.Progressions.Fourier.DivisibleCharacterExtension
+import Combinatorics.Progressions.Lattices.LatticeCoordinateLifts
 
 namespace OAI
 

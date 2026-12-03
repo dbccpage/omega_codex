@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereSliceChart
-import analysis.circle_domains.modulus.SphericalChartCost
+import Analysis.CircleDomains.Topology.SphereSliceChart
+import Analysis.CircleDomains.Modulus.SphericalChartCost
 
 namespace OAI
 

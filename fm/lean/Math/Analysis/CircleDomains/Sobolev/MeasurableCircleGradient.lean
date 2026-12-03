@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.CircleWedgeCost
+import Analysis.CircleDomains.Modulus.CircleWedgeCost
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

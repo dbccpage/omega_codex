@@ -1,5 +1,5 @@
-import analysis.pde.green.physical.FullProjection
-import analysis.pde.green.BoundedGreen
+import Analysis.PDE.Green.Physical.FullProjection
+import Analysis.PDE.Green.BoundedGreen
 
 /-! Exact boundary jets under extension of the rational physical defining function. -/
 

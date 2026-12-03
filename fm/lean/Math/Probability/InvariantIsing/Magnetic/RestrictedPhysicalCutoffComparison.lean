@@ -1,9 +1,9 @@
-import probability.invariant_ising.cavity.CavityCoupledProjectors
-import probability.invariant_ising.cavity.CavityCoupledEnergy
-import probability.invariant_ising.magnetic.RestrictedProjectorCutoffLaw
-import probability.invariant_ising.magnetic.RestrictedBaseRawCutoff
-import probability.invariant_ising.cavity.CavityGeometricTest
-import probability.invariant_ising.magnetic.RestrictedOriginalComparison
+import Probability.InvariantIsing.Cavity.CavityCoupledProjectors
+import Probability.InvariantIsing.Cavity.CavityCoupledEnergy
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorCutoffLaw
+import Probability.InvariantIsing.Magnetic.RestrictedBaseRawCutoff
+import Probability.InvariantIsing.Cavity.CavityGeometricTest
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalComparison
 
 namespace OAI
 

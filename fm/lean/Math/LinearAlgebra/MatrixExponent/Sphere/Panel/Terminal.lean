@@ -1,15 +1,15 @@
-import linear_algebra.matrix_exponent.assembly.prepare.Parcel
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.transcript.route.Restore
-import linear_algebra.matrix_exponent.sphere.panel.Pattern
-import linear_algebra.matrix_exponent.sphere.waves.Window
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.sphere.panel.Wave
-import linear_algebra.matrix_exponent.sphere.control.Depth
-import linear_algebra.matrix_exponent.sphere.waves.Scenario
-import linear_algebra.matrix_exponent.sphere.concentration.Kits
-import linear_algebra.matrix_exponent.sphere.control.Initial
-import linear_algebra.matrix_exponent.sphere.print.Wiring
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Pattern
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Window
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+import LinearAlgebra.MatrixExponent.Sphere.Control.Depth
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Scenario
+import LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
+import LinearAlgebra.MatrixExponent.Sphere.Control.Initial
+import LinearAlgebra.MatrixExponent.Sphere.Print.Wiring
 
 /-!
 # Carrying the two exterior lists to a frozen collector

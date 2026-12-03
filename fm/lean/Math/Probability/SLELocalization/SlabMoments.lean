@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sle_localization.IntegratedMeshSimple
-import probability.sle.IntegralLimits
-import probability.sle.ItoIsometry
-import probability.sle.StochasticIntegrals
+import Probability.SLELocalization.IntegratedMeshSimple
+import Probability.SLE.IntegralLimits
+import Probability.SLE.ItoIsometry
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.DifferentiableMeanRemainder
+import Geometry.RCD.Sobolev.DifferentiableMeanRemainder
 
 namespace OAI
 

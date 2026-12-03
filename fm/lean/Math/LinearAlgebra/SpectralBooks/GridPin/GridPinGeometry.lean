@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.PlanarNumberedRotation
-import linear_algebra.spectral_books.port_graph.PortPinning
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarNumberedRotation
+import LinearAlgebra.SpectralBooks.PortGraph.PortPinning
 
 /-! # The rooted rectangular grid with numbered ports
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.FlatJet
-import analysis.pde.elliptic.boundary.RemainderNorm
+import Analysis.PDE.Elliptic.Boundary.FlatJet
+import Analysis.PDE.Elliptic.Boundary.RemainderNorm
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRoundForward
-import linear_algebra.spectral_books.port_graph.RecordReplacementSpherical
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSpherical
 
 /-! # Sphericity of the concrete forward map -/
 

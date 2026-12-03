@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTMixedScale
-import number_theory.two_point_correlations.MRTRealPrimeBins
+import NumberTheory.TwoPointCorrelations.MRTMixedScale
+import NumberTheory.TwoPointCorrelations.MRTRealPrimeBins
 
 namespace OAI
 

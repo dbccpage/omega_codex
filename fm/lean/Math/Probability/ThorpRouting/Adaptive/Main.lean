@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.adaptive.TupleKernel
+import Probability.ThorpRouting.Adaptive.TupleKernel
 
 namespace OAI
 

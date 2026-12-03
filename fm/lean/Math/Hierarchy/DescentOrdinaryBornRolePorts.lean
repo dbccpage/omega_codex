@@ -1,7 +1,7 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentOrdinaryBornRoleNumerals
-import hierarchy.DescentOrdinaryBornBook
-import hierarchy.DescentOrdinaryBornTariff
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentOrdinaryBornRoleNumerals
+import Hierarchy.DescentOrdinaryBornBook
+import Hierarchy.DescentOrdinaryBornTariff
 
 namespace OAI
 /-! # The anchor, signed side and original branch at each live newborn operand -/

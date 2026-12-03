@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.branching.CharacteristicProductTest
-import mathematical_physics.boltzmann.branching.CumulativeIntervalBalance
-import mathematical_physics.boltzmann.branching.PublishedInputs
-import mathematical_physics.boltzmann.compactness.KineticDensityMeasurable
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicProductTest
+import MathematicalPhysics.Boltzmann.Branching.CumulativeIntervalBalance
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Compactness.KineticDensityMeasurable
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic

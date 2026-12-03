@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicComplexBlocks
-import representation_theory.theta.adelic.CoordinateFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicComplexBlocks
+import RepresentationTheory.Theta.Adelic.CoordinateFrameAction
 
 /-! # Intrinsic Jacobi -/
 

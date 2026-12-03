@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidatePreparedPhysicalConclusion
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidatePreparedPhysicalConclusion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.principal.AlgebraIsomorphismNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.AlgebraIsomorphismNeighborhood
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 

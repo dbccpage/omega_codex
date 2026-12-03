@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.radial.EqualityCoverDefinitions
-import geometry.cylinder_covering.rational.EqualityCover
-import geometry.cylinder_covering.radial.TetraGeometry
+import Geometry.CylinderCovering.Radial.EqualityCoverDefinitions
+import Geometry.CylinderCovering.Rational.EqualityCover
+import Geometry.CylinderCovering.Radial.TetraGeometry
 
 namespace OAI
 

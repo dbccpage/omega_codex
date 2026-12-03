@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.NonbulkHarmonicBudget
-import number_theory.ostmann.construction.CellRoleBudget
-import number_theory.ostmann.construction.ActiveNonbulkCount
+import NumberTheory.Ostmann.Arithmetic.NonbulkHarmonicBudget
+import NumberTheory.Ostmann.Construction.CellRoleBudget
+import NumberTheory.Ostmann.Construction.ActiveNonbulkCount
 
 namespace OAI
 

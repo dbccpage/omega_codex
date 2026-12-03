@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.ShellAmplitude
+import Analysis.Fourier.WavePackets.ShellAmplitude
 
 namespace OAI.Analysis.Fourier.WavePackets
 

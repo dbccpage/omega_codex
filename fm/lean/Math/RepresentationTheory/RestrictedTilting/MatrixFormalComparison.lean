@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.TorusExtension
-import representation_theory.restricted_tilting.PolynomialIntertwiner
-import representation_theory.restricted_tilting.IntertwinerDescent
+import RepresentationTheory.RestrictedTilting.TorusExtension
+import RepresentationTheory.RestrictedTilting.PolynomialIntertwiner
+import RepresentationTheory.RestrictedTilting.IntertwinerDescent
 
 namespace OAI
 

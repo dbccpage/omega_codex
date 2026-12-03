@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.complex.Adjunction
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
 
 /-! # Adjunction Complex Uniqueness -/
 

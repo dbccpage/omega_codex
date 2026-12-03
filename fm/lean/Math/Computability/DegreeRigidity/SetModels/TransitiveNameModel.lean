@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.NameEncoding
-import computability.degree_rigidity.set_models.NameExtension
+import Computability.DegreeRigidity.SetModels.NameEncoding
+import Computability.DegreeRigidity.SetModels.NameExtension
 
 namespace OAI
 

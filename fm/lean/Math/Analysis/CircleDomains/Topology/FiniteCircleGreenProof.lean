@@ -1,9 +1,9 @@
-import analysis.circle_domains.topology.UnorientedCircleGreen
-import analysis.circle_domains.topology.JordanGreenProof
-import analysis.circle_domains.topology.TranslatedDiskGreen
-import analysis.circle_domains.sobolev.FiniteHoleIntegral
-import analysis.circle_domains.transfer.FiniteHoleCore
-import analysis.circle_domains.topology.CollarExtension
+import Analysis.CircleDomains.Topology.UnorientedCircleGreen
+import Analysis.CircleDomains.Topology.JordanGreenProof
+import Analysis.CircleDomains.Topology.TranslatedDiskGreen
+import Analysis.CircleDomains.Sobolev.FiniteHoleIntegral
+import Analysis.CircleDomains.Transfer.FiniteHoleCore
+import Analysis.CircleDomains.Topology.CollarExtension
 
 namespace OAI
 

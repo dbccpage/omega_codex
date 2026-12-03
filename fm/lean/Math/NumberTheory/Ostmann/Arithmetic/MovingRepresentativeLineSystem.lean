@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingInternalBaseAverage
+import NumberTheory.Ostmann.Arithmetic.MovingInternalBaseAverage
 
 namespace OAI
 

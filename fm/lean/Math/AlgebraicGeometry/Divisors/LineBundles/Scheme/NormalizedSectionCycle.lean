@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.NormalizedSection
-import algebraic_geometry.divisors.line_bundles.scheme.NormalizedGradedPush
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.NormalizedSection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.NormalizedGradedPush
 
 /-! # Normalized Section Cycle -/
 

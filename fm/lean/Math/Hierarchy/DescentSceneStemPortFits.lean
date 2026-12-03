@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetSceneInputs
-import hierarchy.DescentResetTrunkScalarBanks
+import Hierarchy.DescentPhysicalResetSceneInputs
+import Hierarchy.DescentResetTrunkScalarBanks
 
 namespace OAI
 /-! # Address bounds for the native masked stem registers -/

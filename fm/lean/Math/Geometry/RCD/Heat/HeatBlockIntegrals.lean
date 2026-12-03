@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianTimeConvolution
+import Geometry.RCD.Heat.GaussianTimeConvolution
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

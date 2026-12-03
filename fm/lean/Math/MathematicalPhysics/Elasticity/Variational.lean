@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Basic
+import MathematicalPhysics.Elasticity.Basic
 
 namespace OAI
 

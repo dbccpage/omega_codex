@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionCoordinateMaps
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionCoordinateMaps
 import Mathlib.Algebra.BigOperators.Pi
 
 /-! # Torsion Generators -/

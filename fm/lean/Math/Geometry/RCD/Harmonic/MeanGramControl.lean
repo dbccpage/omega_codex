@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.LinearNormalization
-import geometry.rcd.coordinates.MatrixNormConversion
+import Geometry.RCD.Coordinates.LinearNormalization
+import Geometry.RCD.Coordinates.MatrixNormConversion
 
 namespace OAI
 

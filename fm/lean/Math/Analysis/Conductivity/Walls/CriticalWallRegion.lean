@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.walls.CriticalWallFamilyCorrection
-import analysis.conductivity.branching.SmoothFamilyCorrectionTransport
+import Analysis.Conductivity.Walls.CriticalWallFamilyCorrection
+import Analysis.Conductivity.Branching.SmoothFamilyCorrectionTransport
 
 namespace OAI
 

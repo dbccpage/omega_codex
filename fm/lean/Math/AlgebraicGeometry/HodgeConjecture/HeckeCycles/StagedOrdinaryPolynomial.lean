@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AllOrdinaryFormulas
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CanonicalOrdinaryPolynomial
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.FormulaOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AllOrdinaryFormulas
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CanonicalOrdinaryPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.FormulaOperators
 
 /-! # Staged Ordinary Polynomial -/
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenColumnRealName
-import computability.degree_rigidity.cohen_forcing.SparseCohenFilter
-import computability.degree_rigidity.cohen_forcing.InternalCohenProjectedGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenColumnRealName
+import Computability.DegreeRigidity.CohenForcing.SparseCohenFilter
+import Computability.DegreeRigidity.CohenForcing.InternalCohenProjectedGeneric
 
 namespace OAI
 

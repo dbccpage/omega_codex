@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCoordinateRegularity
-import number_theory.cubic_moment.theta.CubicThetaSpatialDerivativeBound
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateRegularity
+import NumberTheory.CubicMoment.Theta.CubicThetaSpatialDerivativeBound
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 
 namespace OAI

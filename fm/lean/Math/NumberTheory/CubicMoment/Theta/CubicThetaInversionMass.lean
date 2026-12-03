@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeEnergyValue
-import number_theory.cubic_moment.theta.CubicThetaInversionEnergyInvolution
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeEnergyValue
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionEnergyInvolution
 
 namespace OAI
 

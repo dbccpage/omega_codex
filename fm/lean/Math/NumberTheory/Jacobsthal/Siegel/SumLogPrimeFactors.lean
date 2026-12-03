@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.E
-import number_theory.jacobsthal.siegel.RealLogDerivConductorCompletedLDivisorTsum
+import NumberTheory.Jacobsthal.Siegel.E
+import NumberTheory.Jacobsthal.Siegel.RealLogDerivConductorCompletedLDivisorTsum
 
 namespace OAI
 

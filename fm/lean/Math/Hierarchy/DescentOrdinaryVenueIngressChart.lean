@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryVenueClipNumbers
-import hierarchy.DescentMaterialActorPair
-import hierarchy.DescentScalarHaloProgram
-import hierarchy.DescentScalarVenueRaster
+import Hierarchy.DescentOrdinaryVenueClipNumbers
+import Hierarchy.DescentMaterialActorPair
+import Hierarchy.DescentScalarHaloProgram
+import Hierarchy.DescentScalarVenueRaster
 
 namespace OAI
 /-! # Fixed physical addresses of the ordinary receiving roster and ticket columns -/

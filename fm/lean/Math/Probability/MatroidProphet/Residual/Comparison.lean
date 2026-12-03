@@ -1,4 +1,4 @@
-import probability.matroid_prophet.density.Basic
+import Probability.MatroidProphet.Density.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 

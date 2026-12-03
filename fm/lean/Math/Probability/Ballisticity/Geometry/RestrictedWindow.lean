@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.entropy.OccupationEntropy2
+import Probability.Ballisticity.Entropy.OccupationEntropy2
 
 namespace OAI
 

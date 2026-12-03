@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientChange
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Functor
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Functor
 
 /-! # Iso -/
 

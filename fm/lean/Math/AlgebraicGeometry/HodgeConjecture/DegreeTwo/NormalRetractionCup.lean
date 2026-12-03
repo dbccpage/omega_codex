@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSupportRelative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSupportRelative
 
 /-! # Normal Retraction Cup -/
 

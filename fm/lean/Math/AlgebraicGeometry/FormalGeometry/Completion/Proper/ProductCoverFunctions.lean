@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.ChowModificationFunctions
-import algebraic_geometry.formal_geometry.completion.product.CoverModificationSections
-import algebraic_geometry.formal_geometry.completion.projective.Functions
-import algebraic_geometry.formal_geometry.completion.ComparisonProperty
+import AlgebraicGeometry.FormalGeometry.Completion.ChowModificationFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Product.CoverModificationSections
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.Functions
+import AlgebraicGeometry.FormalGeometry.Completion.ComparisonProperty
 
 /-! # Product Cover Functions -/
 

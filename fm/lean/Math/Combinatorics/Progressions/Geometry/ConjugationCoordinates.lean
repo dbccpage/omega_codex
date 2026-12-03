@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.BCHOuterGridChangeBasis
-import combinatorics.progressions.nilpotent.BCHUniformQuotientCharts
+import Combinatorics.Progressions.Nilpotent.BCHOuterGridChangeBasis
+import Combinatorics.Progressions.Nilpotent.BCHUniformQuotientCharts
 
 namespace OAI
 

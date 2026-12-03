@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWordISAClear
+import Computability.VPVNP.RAMTapeWordISAClear
 
 /-!
 # Fresh private workspace at every burst call

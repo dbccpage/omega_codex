@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.beams.FullDefinitions
-import geometry.cylinder_covering.beams.Main
-import geometry.cylinder_covering.beams.ShapeCompact
-import geometry.cylinder_covering.beams.Geometry
+import Geometry.CylinderCovering.Beams.FullDefinitions
+import Geometry.CylinderCovering.Beams.Main
+import Geometry.CylinderCovering.Beams.ShapeCompact
+import Geometry.CylinderCovering.Beams.Geometry
 
 namespace OAI
 

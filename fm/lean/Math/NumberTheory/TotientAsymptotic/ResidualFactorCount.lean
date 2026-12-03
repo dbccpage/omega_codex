@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.OmegaReciprocal
-import number_theory.totient_asymptotic.SuffixFactorization
+import NumberTheory.TotientAsymptotic.OmegaReciprocal
+import NumberTheory.TotientAsymptotic.SuffixFactorization
 
 namespace OAI
 

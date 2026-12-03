@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineFormsSheaf
-import number_theory.padic_hodge.geometric_comparison.AssociatedModule
-import number_theory.padic_hodge.geometric_comparison.cech.CechSheaf
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineFormsSheaf
+import NumberTheory.PadicHodge.GeometricComparison.AssociatedModule
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechSheaf
 
 /-! # Affine Forms Cech Vanishing -/
 

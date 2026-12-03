@@ -1,5 +1,5 @@
-import combinatorics.expectation_threshold.Basic
-import combinatorics.expectation_threshold.ProbabilitySubsetProduct
+import Combinatorics.ExpectationThreshold.Basic
+import Combinatorics.ExpectationThreshold.ProbabilitySubsetProduct
 import Mathlib.Algebra.Order.GroupWithZero.Basic
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

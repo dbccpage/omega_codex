@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.LabelSupport
+import RingTheory.DirectFiniteness.LabelSupport
 
 namespace OAI
 

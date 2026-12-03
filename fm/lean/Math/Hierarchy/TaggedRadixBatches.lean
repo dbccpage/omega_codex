@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixPayload
-import hierarchy.TaggedAmplified
+import Hierarchy.TaggedRadixPayload
+import Hierarchy.TaggedAmplified
 
 namespace OAI
 /-! # Amplified radix batches at the parent-height price and gap -/

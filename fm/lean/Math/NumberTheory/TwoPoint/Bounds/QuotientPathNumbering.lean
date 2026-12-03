@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.IndexedQuotientPaths
-import number_theory.two_point.bounds.FiniteWalkNumbering
+import NumberTheory.TwoPoint.Walks.IndexedQuotientPaths
+import NumberTheory.TwoPoint.Bounds.FiniteWalkNumbering
 
 namespace OAI
 

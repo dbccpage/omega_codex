@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalPackedPrefix
-import computability.vpvnp.PairTerminalPreludeBudget
-import computability.vpvnp.LiveCompressedPairPreludeCosts
+import Computability.VPVNP.PairTerminalPackedPrefix
+import Computability.VPVNP.PairTerminalPreludeBudget
+import Computability.VPVNP.LiveCompressedPairPreludeCosts
 
 /-!
 # Charges on the terminal trace reached from the detailed descriptor boundary

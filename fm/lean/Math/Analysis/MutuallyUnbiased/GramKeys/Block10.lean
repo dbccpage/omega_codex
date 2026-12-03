@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.moments.GramNormalization
+import Analysis.MutuallyUnbiased.Moments.GramNormalization
 
 namespace OAI
 

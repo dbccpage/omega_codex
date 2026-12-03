@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.finite.Affine
-import algebraic_geometry.crystalline.cohomology.large.FlatScalarExtension
-import algebraic_geometry.crystalline.cohomology.cech.SheafExactness
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.Affine
+import AlgebraicGeometry.Crystalline.Cohomology.Large.FlatScalarExtension
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.SheafExactness
 import Mathlib.RingTheory.WittVector.Isocrystal
 import Mathlib.RingTheory.Flat.Localization
 

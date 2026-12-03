@@ -1,4 +1,4 @@
-import computability.depth_three.MachineBasic
+import Computability.DepthThree.MachineBasic
 import Mathlib.Data.Fintype.Sets
 
 namespace OAI

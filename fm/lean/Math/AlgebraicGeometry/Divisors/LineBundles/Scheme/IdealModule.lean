@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SchemeIdealModule
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SchemeIdealModule
 import Mathlib.Algebra.Category.ModuleCat.Kernels
 
 /-! # Ideal Module -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffineAlgebraPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.KernelCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.Relations
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.SchemeRank
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffineAlgebraPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.KernelCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.Relations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.SchemeRank
 
 /-! # Affine Relations -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.FiniteAlphabetBounds
-import computability.min_uncut.search.ArithmeticExpression
+import Computability.MinUncut.Machines.FiniteAlphabetBounds
+import Computability.MinUncut.Search.ArithmeticExpression
 
 namespace OAI
 

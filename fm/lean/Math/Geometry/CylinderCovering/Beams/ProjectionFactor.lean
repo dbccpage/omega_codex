@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.angular.GeneralGeometry
-import geometry.cylinder_covering.angular.GeneralCoverage
-import geometry.cylinder_covering.convexity.CylinderSimilarity
-import geometry.cylinder_covering.beams.ProjectionFactorDefinitions
+import Geometry.CylinderCovering.Angular.GeneralGeometry
+import Geometry.CylinderCovering.Angular.GeneralCoverage
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
+import Geometry.CylinderCovering.Beams.ProjectionFactorDefinitions
 
 namespace OAI
 

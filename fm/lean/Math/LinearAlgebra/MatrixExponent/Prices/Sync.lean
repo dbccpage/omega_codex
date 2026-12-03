@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.prices.Tensor
+import LinearAlgebra.MatrixExponent.Prices.Tensor
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! # Synchronizing one polynomial parameter at a single new site -/

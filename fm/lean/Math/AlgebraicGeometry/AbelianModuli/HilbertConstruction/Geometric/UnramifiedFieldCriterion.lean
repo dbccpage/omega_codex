@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedFlatDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeUnramifiedFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldExtensionReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedFlatDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeUnramifiedFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldExtensionReflection
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Unramified Field Criterion -/

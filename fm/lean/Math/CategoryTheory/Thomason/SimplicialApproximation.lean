@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.BarycentricMesh
-import category_theory.thomason.CoherentGluing
+import CategoryTheory.Thomason.BarycentricMesh
+import CategoryTheory.Thomason.CoherentGluing
 
 namespace OAI
 

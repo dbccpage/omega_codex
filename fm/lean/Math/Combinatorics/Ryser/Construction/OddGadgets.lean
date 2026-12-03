@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.GadgetExistence
+import Combinatorics.Ryser.Construction.GadgetExistence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.radius.Hilbert
-import analysis.fourier.square_function.ConvolutionRegularity
+import Analysis.Fourier.SquareFunction.Radius.Hilbert
+import Analysis.Fourier.SquareFunction.ConvolutionRegularity
 
 open OAI.Analysis.Fourier.Wave
 

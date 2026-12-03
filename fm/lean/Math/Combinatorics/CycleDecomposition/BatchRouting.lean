@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.BatchPreparation
+import Combinatorics.CycleDecomposition.BatchPreparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.EuclideanImmersionLocalInjective
-import geometry.surface_immersion.atlas.ChartGermImmersion
+import Geometry.SurfaceImmersion.Geometry.EuclideanImmersionLocalInjective
+import Geometry.SurfaceImmersion.Atlas.ChartGermImmersion
 
 namespace OAI
 

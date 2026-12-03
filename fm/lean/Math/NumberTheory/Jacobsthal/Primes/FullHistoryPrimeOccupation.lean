@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.SourceSelectedCompactOccupation
+import NumberTheory.Jacobsthal.Renewal.SourceSelectedCompactOccupation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.HilbertCoefficientTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SaturationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientFunctoriality
+import AlgebraicGeometry.PELModuli.IntegralModel.HilbertCoefficientTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SaturationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientFunctoriality
 
 /-! # Field Base Change -/
 

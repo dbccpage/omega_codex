@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.FiniteDifference
+import Geometry.Riemannian.HarmonicCore.FiniteDifference
 
 namespace OAI
 

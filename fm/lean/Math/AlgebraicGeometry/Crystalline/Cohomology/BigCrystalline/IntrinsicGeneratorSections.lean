@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSectionCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicGeneratorCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicGenerators
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSectionCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicGeneratorCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicGenerators
 
 /-! # Intrinsic Generator Sections -/
 

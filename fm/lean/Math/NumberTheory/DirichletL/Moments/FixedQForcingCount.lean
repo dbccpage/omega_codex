@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalCount
-import number_theory.dirichlet_l.moments.RankinRadical
+import NumberTheory.DirichletL.Moments.SecondExceptionalCount
+import NumberTheory.DirichletL.Moments.RankinRadical
 
 namespace OAI
 

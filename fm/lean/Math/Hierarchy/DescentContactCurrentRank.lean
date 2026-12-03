@@ -1,6 +1,6 @@
-import hierarchy.DescentContactPeerAgreement
-import hierarchy.DescentResetJoinedClass
-import hierarchy.DescentPrivateCandidateShelf
+import Hierarchy.DescentContactPeerAgreement
+import Hierarchy.DescentResetJoinedClass
+import Hierarchy.DescentPrivateCandidateShelf
 
 namespace OAI
 /-! # The joined five physical digits recover the rank of the actual local source -/

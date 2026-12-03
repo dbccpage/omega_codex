@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RectangleFiberMass
+import GroupTheory.PolycyclicRecognition.Algebra.RectangleFiberMass
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension

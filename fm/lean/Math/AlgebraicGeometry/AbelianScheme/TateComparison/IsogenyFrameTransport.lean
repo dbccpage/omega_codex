@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricIsogeny
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
-import algebraic_geometry.abelian_scheme.tate_comparison.PEL
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricIsogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.PEL
 
 /-! # Isogeny Frame Transport -/
 

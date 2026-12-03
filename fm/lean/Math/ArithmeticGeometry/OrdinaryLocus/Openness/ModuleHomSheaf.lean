@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleDescent
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleDescent
 import Mathlib.CategoryTheory.Sites.SheafHom
 import Mathlib.CategoryTheory.Sites.Subsheaf
 

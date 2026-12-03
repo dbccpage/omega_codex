@@ -1,4 +1,4 @@
-import measure_theory.self_similar.Interpolation
+import MeasureTheory.SelfSimilar.Interpolation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.surface_cones.AffineCanonicalCoordinates
-import algebraic_geometry.surface_cones.SurfaceSmooth
-import algebraic_geometry.surface_cones.ExteriorSheaf
+import AlgebraicGeometry.SurfaceCones.AffineCanonicalCoordinates
+import AlgebraicGeometry.SurfaceCones.SurfaceSmooth
+import AlgebraicGeometry.SurfaceCones.ExteriorSheaf
 
 namespace OAI
 

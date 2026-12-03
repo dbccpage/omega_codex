@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarHarmonicLocalization
-import probability.sle.geometry.ConformalLaplacian
+import Probability.SLE.Stochastic.PlanarHarmonicLocalization
+import Probability.SLE.Geometry.ConformalLaplacian
 
 namespace OAI
 

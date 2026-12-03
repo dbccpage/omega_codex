@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutatedPureFace
-import combinatorics.chromatic.walls.InfinityLine
+import Combinatorics.Chromatic.GradedAlgebra.MutatedPureFace
+import Combinatorics.Chromatic.Walls.InfinityLine
 
 namespace OAI
 

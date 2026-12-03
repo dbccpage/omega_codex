@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexMapReduction
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMapReduction
 
 /-! # Double Complex Map Normalization -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistSheafTransport
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistAugmentation
-import algebraic_geometry.crystalline.cohomology.mapped.AugmentationZero
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistSheafTransport
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.AugmentationZero
 
 /-! # Twist Sheaf Augmentation -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.FinitePrimePhases
-import number_theory.two_point_correlations.DivisibilityPrefix
+import NumberTheory.TwoPointCorrelations.FinitePrimePhases
+import NumberTheory.TwoPointCorrelations.DivisibilityPrefix
 
 namespace OAI
 

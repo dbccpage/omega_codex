@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
-import computability.perfect_completeness.reduction.FixedCallBudgetLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Reduction.FixedCallBudgetLemmas
 
 namespace OAI
 

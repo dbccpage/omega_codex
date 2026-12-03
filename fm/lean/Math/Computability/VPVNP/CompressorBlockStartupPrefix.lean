@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBlockInitialPackets
+import Computability.VPVNP.CompressorBlockInitialPackets
 
 /-!
 # The level-zero source prefix from physical startup data

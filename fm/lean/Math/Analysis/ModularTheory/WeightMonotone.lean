@@ -1,7 +1,7 @@
-import analysis.modular_theory.WeightCutoffs
-import analysis.operator_algebra.ScalarLpIntervalCommutant
-import analysis.nuclearity.CommutingCompressionOrder
-import analysis.weak_infiniteness.CPSchwarz
+import Analysis.ModularTheory.WeightCutoffs
+import Analysis.OperatorAlgebra.ScalarLpIntervalCommutant
+import Analysis.Nuclearity.CommutingCompressionOrder
+import Analysis.WeakInfiniteness.CPSchwarz
 
 namespace OAI
 

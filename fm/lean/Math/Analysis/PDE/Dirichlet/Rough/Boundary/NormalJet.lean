@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.ParameterJets
+import Analysis.PDE.Dirichlet.Rough.Boundary.ParameterJets
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 

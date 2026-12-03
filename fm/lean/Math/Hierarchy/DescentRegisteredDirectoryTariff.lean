@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredResetCharges
-import hierarchy.DescentResetSelectedCompactTrunk
-import hierarchy.DescentResetSelectedReceipt
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentResetSelectedCompactTrunk
+import Hierarchy.DescentResetSelectedReceipt
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! The received bank and its following compact tables, at the original public

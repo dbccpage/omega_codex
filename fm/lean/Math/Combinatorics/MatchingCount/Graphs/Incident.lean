@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.HoleStrength
+import Combinatorics.MatchingCount.Graphs.HoleStrength
 
 namespace OAI
 

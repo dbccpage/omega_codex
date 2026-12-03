@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.FaceStencil
-import analysis.matrix_signing.potential.FreezePotential
-import analysis.matrix_signing.optimization.MinList
+import Analysis.MatrixSigning.Optimization.FaceStencil
+import Analysis.MatrixSigning.Potential.FreezePotential
+import Analysis.MatrixSigning.Optimization.MinList
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.BaseLocalizationDetection
-import algebraic_geometry.divisors.line_bundles.conormal.SymmetricLocalization
-import algebraic_geometry.divisors.line_bundles.normal.ConeConormalNaturality
+import AlgebraicGeometry.Divisors.LineBundles.BaseLocalizationDetection
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SymmetricLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeConormalNaturality
 
 /-! # Cone Local Detection -/
 

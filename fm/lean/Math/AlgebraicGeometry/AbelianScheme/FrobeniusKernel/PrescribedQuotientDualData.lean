@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalQuotientDualData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotients
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalQuotientDualData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotients
 
 /-! # Prescribed Quotient Dual Data -/
 

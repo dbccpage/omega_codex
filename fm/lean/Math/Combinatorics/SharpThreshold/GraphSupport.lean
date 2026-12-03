@@ -1,6 +1,6 @@
-import combinatorics.sharp_threshold.SupportIncidence
-import combinatorics.sharp_threshold.BlockIncidence
-import combinatorics.sharp_threshold.BlockCounting
-import combinatorics.sharp_threshold.BlockSize
+import Combinatorics.SharpThreshold.SupportIncidence
+import Combinatorics.SharpThreshold.BlockIncidence
+import Combinatorics.SharpThreshold.BlockCounting
+import Combinatorics.SharpThreshold.BlockSize
 
-import combinatorics.sharp_threshold.GraphBlockCapture
+import Combinatorics.SharpThreshold.GraphBlockCapture

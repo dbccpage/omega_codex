@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSourceTicketStream
-import hierarchy.DescentResetParentCodec
+import Hierarchy.DescentResetSourceTicketStream
+import Hierarchy.DescentResetParentCodec
 
 namespace OAI
 /-! # Packed prefix counts evaluated with the true reset-local word comparison -/

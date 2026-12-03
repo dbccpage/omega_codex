@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.WeightedVariance
-import analysis.coulomb_ionization.variational.FatouIntegrable
+import Analysis.CoulombIonization.Variational.WeightedVariance
+import Analysis.CoulombIonization.Variational.FatouIntegrable
 
 namespace OAI
 

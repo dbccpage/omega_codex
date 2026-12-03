@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.UnorientedCircleGreen
-import analysis.circle_domains.sobolev.FinitePeriodStokes
+import Analysis.CircleDomains.Topology.UnorientedCircleGreen
+import Analysis.CircleDomains.Sobolev.FinitePeriodStokes
 
 namespace OAI
 

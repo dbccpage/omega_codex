@@ -1,7 +1,7 @@
-import computability.vpvnp.PairResidentFrameColumn
-import computability.vpvnp.PairShrinkCallFields
-import computability.vpvnp.PairShrinkABFrameAddress
-import computability.vpvnp.PairShrinkSurvivingColumn
+import Computability.VPVNP.PairResidentFrameColumn
+import Computability.VPVNP.PairShrinkCallFields
+import Computability.VPVNP.PairShrinkABFrameAddress
+import Computability.VPVNP.PairShrinkSurvivingColumn
 
 /-!
 # Native frame schedule for one party of a shrinking motif

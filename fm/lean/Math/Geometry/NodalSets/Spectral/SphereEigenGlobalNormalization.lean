@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereReferenceMeasurePositive
-import geometry.nodal_sets.spectral.SphereEigenGlobalRepresentative
+import Geometry.NodalSets.Charts.SphereReferenceMeasurePositive
+import Geometry.NodalSets.Spectral.SphereEigenGlobalRepresentative
 
 namespace OAI
 

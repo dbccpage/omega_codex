@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coupling.AtomlessFinitePartition
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coupling.AtomlessFinitePartition
 
 namespace OAI
 

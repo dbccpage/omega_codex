@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.SiblingReflectNormal
+import Geometry.CubicTorus.Reflection.SiblingReflectNormal
 
 namespace OAI
 

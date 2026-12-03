@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeFrameClassification
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.RigidifiedNaturality
-import algebraic_geometry.formal_geometry.completion.projective.ConstantFamily
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFrameClassification
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.RigidifiedNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.ConstantFamily
 
 /-! # Relative Zero Charts -/
 

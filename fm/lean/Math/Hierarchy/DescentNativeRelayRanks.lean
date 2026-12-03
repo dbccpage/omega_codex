@@ -1,4 +1,4 @@
-import hierarchy.DescentDenseHostOrder
+import Hierarchy.DescentDenseHostOrder
 
 namespace OAI
 /-! # Transport of a measured right trunk rank to the installed rotor board -/

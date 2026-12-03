@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.CupMixedBoundary
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RectangleMixedCupSum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.CupMixedBoundary
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RectangleMixedCupSum
 
 /-! # Cup Alternating Tensor -/
 

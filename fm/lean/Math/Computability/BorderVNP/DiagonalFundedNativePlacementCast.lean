@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFundedCableRows
-import computability.border_vnp.DiagonalPinnedPlacementKeys
+import Computability.BorderVNP.DiagonalFundedCableRows
+import Computability.BorderVNP.DiagonalPinnedPlacementKeys
 
 /-! # Placements and writers at equal finite cable rectangles -/
 

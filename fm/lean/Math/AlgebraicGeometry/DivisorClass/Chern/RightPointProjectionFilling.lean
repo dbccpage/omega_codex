@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.RightPointCrossNormalization
-import algebraic_geometry.divisor_class.chern.rational.PositiveComplexSphere
-import algebraic_geometry.divisor_class.chern.relative.FillingCycle
+import AlgebraicGeometry.DivisorClass.Chern.RightPointCrossNormalization
+import AlgebraicGeometry.DivisorClass.Chern.Rational.PositiveComplexSphere
+import AlgebraicGeometry.DivisorClass.Chern.Relative.FillingCycle
 
 /-! # Right Point Projection Filling -/
 

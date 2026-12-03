@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.RelationInvariantAffineCover
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.CoefficientSpecialization
-import algebraic_geometry.pel_moduli.integral_model.RelationCover
-import algebraic_geometry.pel_moduli.integral_model.RelationAffineCoverIso
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.RelationInvariantAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.CoefficientSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.RelationCover
+import AlgebraicGeometry.PELModuli.IntegralModel.RelationAffineCoverIso
 
 /-! # Relation Affine Cover Specialization -/
 

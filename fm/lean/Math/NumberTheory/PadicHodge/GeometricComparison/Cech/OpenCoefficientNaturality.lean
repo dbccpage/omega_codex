@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.OpenBaseChangeNaturality
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.OpenBaseChangeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
 
 /-! # Open Coefficient Naturality -/
 

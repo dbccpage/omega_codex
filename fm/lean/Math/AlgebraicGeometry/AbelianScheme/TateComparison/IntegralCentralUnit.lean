@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PreconnectedHeckeDifferences
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralAlbaneseTrace
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingFiniteOrder
+import AlgebraicGeometry.AbelianScheme.TateComparison.PreconnectedHeckeDifferences
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralAlbaneseTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingFiniteOrder
 
 /-! # Integral Central Unit -/
 

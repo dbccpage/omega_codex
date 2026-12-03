@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.BatchedCoordinates
-import linear_algebra.finite_fourier.BatchedGeometry
-import linear_algebra.finite_fourier.BatchedBlockQuotient
+import LinearAlgebra.FiniteFourier.BatchedCoordinates
+import LinearAlgebra.FiniteFourier.BatchedGeometry
+import LinearAlgebra.FiniteFourier.BatchedBlockQuotient
 
 /-! # Simultaneous detection of arbitrary Fourier blocks -/
 

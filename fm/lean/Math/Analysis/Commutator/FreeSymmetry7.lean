@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.FreeSymmetry6
-import analysis.commutator.StageDensity
-import analysis.commutator.WordPermutations
-import analysis.commutator.WordTopology3
+import Analysis.Commutator.FreeSymmetry6
+import Analysis.Commutator.StageDensity
+import Analysis.Commutator.WordPermutations
+import Analysis.Commutator.WordTopology3
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.DirectionFamily
+import Combinatorics.SparsestCut.DirectionFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.CompressionExternalTileOverlaps
-import set_theory.partition_principle.geometry.RequestedOwnerSlotLaws
+import SetTheory.PartitionPrinciple.Geometry.CompressionExternalTileOverlaps
+import SetTheory.PartitionPrinciple.Geometry.RequestedOwnerSlotLaws
 
 namespace OAI
 

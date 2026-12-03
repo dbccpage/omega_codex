@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.AffineVanishing
-import algebraic_geometry.foundations.scheme.DehomogenizationC
+import Geometry.ComplexTorus.RiemannProjectivity.AffineVanishing
+import AlgebraicGeometry.Foundations.Scheme.DehomogenizationC
 
 /-! # Cone Chart By -/
 

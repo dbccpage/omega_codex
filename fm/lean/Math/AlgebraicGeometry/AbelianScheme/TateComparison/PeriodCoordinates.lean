@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PeriodNaturality
-import algebraic_geometry.abelian_scheme.tate_comparison.Circle
-import algebraic_geometry.abelian_scheme.tate_comparison.TateProducts
+import AlgebraicGeometry.AbelianScheme.TateComparison.PeriodNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.Circle
+import AlgebraicGeometry.AbelianScheme.TateComparison.TateProducts
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Period Coordinates -/

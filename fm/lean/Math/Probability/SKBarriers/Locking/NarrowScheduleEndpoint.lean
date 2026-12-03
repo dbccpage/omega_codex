@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleScheduleEndpoint
-import probability.sk_barriers.locking.NarrowScheduleMass
-import probability.sk_barriers.locking.NarrowRetainedStats
+import Probability.SKBarriers.Replicas.TripleScheduleEndpoint
+import Probability.SKBarriers.Locking.NarrowScheduleMass
+import Probability.SKBarriers.Locking.NarrowRetainedStats
 
 namespace OAI
 

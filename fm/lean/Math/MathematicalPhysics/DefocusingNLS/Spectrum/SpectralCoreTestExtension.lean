@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoreTestDensity
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicCoreInverse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoreTestDensity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicCoreInverse
 
 namespace OAI
 

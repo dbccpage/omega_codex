@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.OriginalAmbientDomination
-import combinatorics.ramsey_five.geometry.FiniteNode
-import combinatorics.ramsey_five.geometry.ProducedPairOriginal
+import Combinatorics.RamseyFive.Geometry.OriginalAmbientDomination
+import Combinatorics.RamseyFive.Geometry.FiniteNode
+import Combinatorics.RamseyFive.Geometry.ProducedPairOriginal
 
 namespace OAI
 

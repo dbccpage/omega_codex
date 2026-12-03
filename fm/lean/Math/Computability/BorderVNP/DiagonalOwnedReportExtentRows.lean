@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyAllocatedInputsDirectory
-import computability.border_vnp.DiagonalSignedPhysicalReportData
-import computability.border_vnp.FragmentTaskReportPublication
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsDirectory
+import Computability.BorderVNP.DiagonalSignedPhysicalReportData
+import Computability.BorderVNP.FragmentTaskReportPublication
 
 /-! # The report extent bound on the native owner's actual cell directory -/
 

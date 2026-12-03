@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.KuratowskiTotalBounded
+import Analysis.SphereIsometry.KuratowskiTotalBounded
 import Mathlib.Topology.Compactness.Compact
 import Mathlib.Topology.MetricSpace.Defs
 import Mathlib.Topology.UniformSpace.Cauchy

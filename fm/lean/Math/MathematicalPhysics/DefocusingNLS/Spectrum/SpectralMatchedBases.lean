@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularPhysicalBasis
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalBasis
-import mathematical_physics.defocusing_nls.profile.RadialProfileSplice
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularPhysicalBasis
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalBasis
+import MathematicalPhysics.DefocusingNLS.Profile.RadialProfileSplice
 
 namespace OAI
 

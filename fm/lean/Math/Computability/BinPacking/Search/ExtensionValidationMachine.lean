@@ -1,4 +1,4 @@
-import computability.bin_packing.search.SearchInitialItemsMachine
+import Computability.BinPacking.Search.SearchInitialItemsMachine
 
 namespace OAI
 

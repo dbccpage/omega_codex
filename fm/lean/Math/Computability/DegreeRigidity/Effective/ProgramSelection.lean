@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.ProgramTopology
-import computability.degree_rigidity.computability.Joins
-import computability.degree_rigidity.representation.Category
+import Computability.DegreeRigidity.Effective.ProgramTopology
+import Computability.DegreeRigidity.Computability.Joins
+import Computability.DegreeRigidity.Representation.Category
 
 namespace OAI
 

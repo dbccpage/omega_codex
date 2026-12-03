@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalOverlapClockSchedule
+import Probability.SKFluctuations.PhysicalOverlapClockSchedule
 
 namespace OAI
 

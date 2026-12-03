@@ -1,5 +1,5 @@
-import probability.sat_computability.RestoredCandidates
-import probability.sat_computability.UniformDelayConstant
+import Probability.SATComputability.RestoredCandidates
+import Probability.SATComputability.UniformDelayConstant
 
 namespace OAI
 

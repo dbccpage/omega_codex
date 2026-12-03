@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiPathPrimitive
+import Geometry.RCD.Transport.RenyiPathPrimitive
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteSewnTileCovers
-import computability.border_vnp.PackedSewnTileFragments
-import computability.border_vnp.DiagonalExternalSewFieldRows
+import Computability.BorderVNP.FiniteSewnTileCovers
+import Computability.BorderVNP.PackedSewnTileFragments
+import Computability.BorderVNP.DiagonalExternalSewFieldRows
 
 /-! # Scalar meaning of the emitted reconstruction row of a real terminal tile -/
 

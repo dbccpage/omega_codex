@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBundleKeyTable
-import computability.vpvnp.CompressorRecordsShrinkRAM
+import Computability.VPVNP.CompressorBundleKeyTable
+import Computability.VPVNP.CompressorRecordsShrinkRAM
 
 /-!
 # A fixed-bank worker for gathering the complete pair of bundle key tables

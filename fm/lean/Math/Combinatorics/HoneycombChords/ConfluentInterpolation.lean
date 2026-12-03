@@ -1,6 +1,6 @@
-import combinatorics.honeycomb_chords.LaurentTransfer
-import combinatorics.honeycomb_chords.InterpolationDefinitions
-import combinatorics.honeycomb_chords.ConfluentZeros
+import Combinatorics.HoneycombChords.LaurentTransfer
+import Combinatorics.HoneycombChords.InterpolationDefinitions
+import Combinatorics.HoneycombChords.ConfluentZeros
 
 namespace OAI
 

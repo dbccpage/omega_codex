@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PivotChoices
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Units
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PivotChoices
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Units
 
 /-! # Matrix Pivot -/
 

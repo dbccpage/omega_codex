@@ -1,5 +1,5 @@
-import combinatorics.ryser.selection.SmallCertificates
-import combinatorics.ryser.selection.Estimates
+import Combinatorics.Ryser.Selection.SmallCertificates
+import Combinatorics.Ryser.Selection.Estimates
 
 namespace OAI
 

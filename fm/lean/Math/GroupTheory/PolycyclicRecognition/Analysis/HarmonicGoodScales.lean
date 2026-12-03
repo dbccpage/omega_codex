@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialTripling
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialTripling
 
 namespace OAI
 

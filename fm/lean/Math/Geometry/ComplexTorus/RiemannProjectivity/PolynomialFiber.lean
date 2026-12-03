@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.GlueReduced
-import geometry.complex_torus.riemann_projectivity.ReducedFamiliesOn
-import geometry.complex_torus.riemann_projectivity.PolynomialExtensionOf
+import Geometry.ComplexTorus.RiemannProjectivity.GlueReduced
+import Geometry.ComplexTorus.RiemannProjectivity.ReducedFamiliesOn
+import Geometry.ComplexTorus.RiemannProjectivity.PolynomialExtensionOf
 
 /-! # Polynomial Fiber -/
 

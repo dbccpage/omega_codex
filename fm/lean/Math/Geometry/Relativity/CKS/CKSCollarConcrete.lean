@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarSourceParams
+import Geometry.Relativity.CKS.CollarSourceParams
 
 namespace OAI
 

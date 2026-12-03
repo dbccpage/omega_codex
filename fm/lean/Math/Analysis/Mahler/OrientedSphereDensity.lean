@@ -1,5 +1,5 @@
-import analysis.mahler.NormExteriorPower
-import analysis.mahler.SphereNormalization
+import Analysis.Mahler.NormExteriorPower
+import Analysis.Mahler.SphereNormalization
 import Mathlib.LinearAlgebra.Alternating.Uncurry.Fin
 
 namespace OAI

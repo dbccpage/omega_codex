@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.RadialCutoffStrongLimit
+import Geometry.RCD.Sobolev.RadialCutoffStrongLimit
 
 namespace OAI
 

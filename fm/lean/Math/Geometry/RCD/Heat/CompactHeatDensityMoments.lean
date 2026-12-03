@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatDensityTailMoments
-import geometry.rcd.harmonic.ContinuousRadialMoment
+import Geometry.RCD.Heat.CompactHeatDensityTailMoments
+import Geometry.RCD.Harmonic.ContinuousRadialMoment
 
 namespace OAI
 

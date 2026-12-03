@@ -1,6 +1,6 @@
-import three_flat.concentrator.Budgets
-import three_flat.concentrator.ExpanderSize
-import three_flat.concentrator.ReservePorts
+import ThreeFlat.Concentrator.Budgets
+import ThreeFlat.Concentrator.ExpanderSize
+import ThreeFlat.Concentrator.ReservePorts
 
 namespace OAI
 /-! # The fixed-degree family for the reserve pass -/

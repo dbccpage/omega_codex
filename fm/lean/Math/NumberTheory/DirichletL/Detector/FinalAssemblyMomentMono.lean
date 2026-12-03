@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.NonfloorMoments
+import NumberTheory.DirichletL.PrimeRows.NonfloorMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.circuits.CircuitComparison
-import number_theory.two_point.bounds.CommonResidueLift
-import number_theory.two_point.bounds.LitBlockGeometry
+import NumberTheory.TwoPoint.Circuits.CircuitComparison
+import NumberTheory.TwoPoint.Bounds.CommonResidueLift
+import NumberTheory.TwoPoint.Bounds.LitBlockGeometry
 import Mathlib.Data.Nat.Squarefree
 
 namespace OAI

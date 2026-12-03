@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Counting
+import NumberTheory.DirichletL.Moments.Counting
 
 namespace OAI
 

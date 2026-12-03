@@ -1,6 +1,6 @@
-import computability.unique_games.decoding.SparseLawLemmas
-import computability.unique_games.reduction.ExplicitLemmas
-import computability.unique_games.soundness.ActualCanonicalPullbackLemmas
+import Computability.UniqueGames.Decoding.SparseLawLemmas
+import Computability.UniqueGames.Reduction.ExplicitLemmas
+import Computability.UniqueGames.Soundness.ActualCanonicalPullbackLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.NatVolume
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.FiniteFourier
-import representation_theory.theta.CosetPoisson
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.NatVolume
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.FiniteFourier
+import RepresentationTheory.Theta.CosetPoisson
 
 /-! # Coset Poisson -/
 

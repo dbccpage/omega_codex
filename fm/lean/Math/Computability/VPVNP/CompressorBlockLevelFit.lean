@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBlockCapacity
+import Computability.VPVNP.CompressorBlockCapacity
 
 /-!
 # Physical endpoints of selected shrink and refresh substeps

@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkRoleSelectedChildren
-import computability.vpvnp.PairShrinkRoleParsed
-import computability.vpvnp.PairShrinkRolePhysicalHidden
-import computability.vpvnp.PairShrinkRoleSiteOperands
-import computability.vpvnp.PairShrinkCallFrameStores
+import Computability.VPVNP.PairShrinkRoleSelectedChildren
+import Computability.VPVNP.PairShrinkRoleParsed
+import Computability.VPVNP.PairShrinkRolePhysicalHidden
+import Computability.VPVNP.PairShrinkRoleSiteOperands
+import Computability.VPVNP.PairShrinkCallFrameStores
 
 /-!
 # Exact native parser at a selected shrinking site

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.GaussianCircuit
-import combinatorics.k_median.compression.DependentIntegerKernel
+import Combinatorics.KMedian.Compression.GaussianCircuit
+import Combinatorics.KMedian.Compression.DependentIntegerKernel
 
 namespace OAI
 

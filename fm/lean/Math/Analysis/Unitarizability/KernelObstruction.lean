@@ -1,4 +1,4 @@
-import analysis.unitarizability.KernelEnergy
+import Analysis.Unitarizability.KernelEnergy
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Tactic.Linarith

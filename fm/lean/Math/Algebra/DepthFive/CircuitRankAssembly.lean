@@ -1,4 +1,4 @@
-import algebra.depth_five.GateSums
+import Algebra.DepthFive.GateSums
 
 namespace OAI
 

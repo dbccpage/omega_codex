@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.prices.Space
-import linear_algebra.matrix_exponent.spectral.Extra
-import linear_algebra.matrix_exponent.spectral.Placements
-import linear_algebra.matrix_exponent.spectral.Transport
+import LinearAlgebra.MatrixExponent.Prices.Space
+import LinearAlgebra.MatrixExponent.Spectral.Extra
+import LinearAlgebra.MatrixExponent.Spectral.Placements
+import LinearAlgebra.MatrixExponent.Spectral.Transport
 
 /-!
 # Price determination at geodesic sites

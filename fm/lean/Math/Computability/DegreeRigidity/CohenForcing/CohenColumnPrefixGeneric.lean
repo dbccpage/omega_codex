@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.SparseCohenPrefixGeneric
-import computability.degree_rigidity.cohen_forcing.CohenColumnRealValue
-import computability.degree_rigidity.set_models.InternalSingletonColumn
-import computability.degree_rigidity.set_models.InternalOrderIsoTransport
+import Computability.DegreeRigidity.CohenForcing.SparseCohenPrefixGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenColumnRealValue
+import Computability.DegreeRigidity.SetModels.InternalSingletonColumn
+import Computability.DegreeRigidity.SetModels.InternalOrderIsoTransport
 
 namespace OAI
 

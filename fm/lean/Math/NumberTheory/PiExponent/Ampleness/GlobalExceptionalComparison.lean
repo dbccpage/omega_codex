@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.BlowupPresentationRestriction
-import number_theory.pi_exponent.approximation.TensorPowerRestriction
-import number_theory.pi_exponent.local_algebra.PresentedIdealIso
+import NumberTheory.PiExponent.Ampleness.BlowupPresentationRestriction
+import NumberTheory.PiExponent.Approximation.TensorPowerRestriction
+import NumberTheory.PiExponent.LocalAlgebra.PresentedIdealIso
 
 namespace OAI
 

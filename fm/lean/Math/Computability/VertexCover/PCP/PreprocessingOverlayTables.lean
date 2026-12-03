@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.ExpanderTables
-import computability.vertex_cover.pcp.GraphGap
-import computability.vertex_cover.pcp.LazyConstraint
+import Computability.VertexCover.PCP.ExpanderTables
+import Computability.VertexCover.PCP.GraphGap
+import Computability.VertexCover.PCP.LazyConstraint
 
 namespace OAI
 

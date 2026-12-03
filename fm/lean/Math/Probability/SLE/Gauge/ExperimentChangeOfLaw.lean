@@ -1,5 +1,5 @@
-import probability.sle.gauge.RandomPassageBounds
-import probability.sle.InverseMoments
+import Probability.SLE.Gauge.RandomPassageBounds
+import Probability.SLE.InverseMoments
 
 namespace OAI
 

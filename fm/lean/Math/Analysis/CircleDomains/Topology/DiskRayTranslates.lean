@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DiskRayLift
+import Analysis.CircleDomains.Topology.DiskRayLift
 
 namespace OAI
 

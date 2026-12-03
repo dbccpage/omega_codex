@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Model
 
 namespace OAI
 

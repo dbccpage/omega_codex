@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FixedCardinalityFlat
-import combinatorics.contingency_tables.machines.InitialFactorialBits
-import combinatorics.contingency_tables.machines.DependentWordProgram
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityFlat
+import Combinatorics.ContingencyTables.Machines.InitialFactorialBits
+import Combinatorics.ContingencyTables.Machines.DependentWordProgram
 
 namespace OAI
 

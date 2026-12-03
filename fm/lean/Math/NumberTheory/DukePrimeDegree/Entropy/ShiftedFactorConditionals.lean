@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.RootFactorConditionalProduct
-import number_theory.duke_prime_degree.geometry.ShiftedRootLeafHolonomy
+import NumberTheory.DukePrimeDegree.Entropy.RootFactorConditionalProduct
+import NumberTheory.DukePrimeDegree.Geometry.ShiftedRootLeafHolonomy
 
 namespace OAI
 

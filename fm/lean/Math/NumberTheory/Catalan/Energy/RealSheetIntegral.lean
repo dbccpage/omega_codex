@@ -8,8 +8,8 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.catalan.estimates.RealCoordinateProduct
-import number_theory.catalan.estimates.RealWeightedVandermonde
+import NumberTheory.Catalan.Estimates.RealCoordinateProduct
+import NumberTheory.Catalan.Estimates.RealWeightedVandermonde
 
 namespace OAI
 

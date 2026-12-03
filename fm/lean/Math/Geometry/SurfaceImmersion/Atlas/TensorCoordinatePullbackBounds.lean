@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CoordinateTensorPullback
-import geometry.surface_immersion.geometry.CompactLocalBounds
-import geometry.immersion.closed_surface.CoordinateBounds
+import Geometry.SurfaceImmersion.Atlas.CoordinateTensorPullback
+import Geometry.SurfaceImmersion.Geometry.CompactLocalBounds
+import Geometry.Immersion.ClosedSurface.CoordinateBounds
 
 namespace OAI
 

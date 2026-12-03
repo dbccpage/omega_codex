@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
-import geometry.hyperbolic_groups.PictureTriangulationEuler
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.PictureTriangulationEuler
 
 namespace OAI
 

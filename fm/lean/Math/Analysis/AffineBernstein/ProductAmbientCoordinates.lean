@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.AmbientStraightening
-import analysis.affine_bernstein.FixedBasisCoordinates
+import Analysis.AffineBernstein.AmbientStraightening
+import Analysis.AffineBernstein.FixedBasisCoordinates
 
 namespace OAI
 

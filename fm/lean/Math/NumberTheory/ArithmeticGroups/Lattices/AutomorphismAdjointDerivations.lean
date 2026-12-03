@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.KillingBracketCartanRealization
-import number_theory.arithmetic_groups.lattices.OrthogonalBracketAlgebra
+import NumberTheory.ArithmeticGroups.Lattices.KillingBracketCartanRealization
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalBracketAlgebra
 
 /-! # Automorphism Adjoint Derivations -/
 

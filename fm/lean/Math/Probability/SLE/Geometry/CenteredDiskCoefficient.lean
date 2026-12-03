@@ -1,5 +1,5 @@
-import probability.sle.geometry.CenteredStoppedMonotonicity
-import probability.sle.gauge.FiniteMomentBounds
+import Probability.SLE.Geometry.CenteredStoppedMonotonicity
+import Probability.SLE.Gauge.FiniteMomentBounds
 
 namespace OAI
 

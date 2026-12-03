@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.BlockBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.BlockSourceIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.BlockBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.BlockSourceIso
 
 /-! # Block Source Inclusion -/
 

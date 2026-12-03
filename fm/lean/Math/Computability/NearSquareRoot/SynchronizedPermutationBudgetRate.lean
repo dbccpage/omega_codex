@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationBudgetBox
-import computability.near_square_root.SynchronizedPermutationBudgetVolume
-import computability.near_square_root.PhysicalWalshXorReserve
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetBox
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetVolume
+import Computability.NearSquareRoot.PhysicalWalshXorReserve
 
 /-! # The guard, row clock, and physical volume of a synchronized permutation batch -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativePreparedRoute
-import computability.border_vnp.RoutingISAEvalCoreTicks
-import computability.border_vnp.DiagonalNativeSignedTags
+import Computability.BorderVNP.DiagonalNativePreparedRoute
+import Computability.BorderVNP.RoutingISAEvalCoreTicks
+import Computability.BorderVNP.DiagonalNativeSignedTags
 
 /-! # The measured cost of the four real routing passes at a prepared signed branch -/
 

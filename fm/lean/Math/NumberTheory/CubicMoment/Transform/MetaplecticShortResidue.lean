@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticInverseSplit
-import number_theory.cubic_moment.transform.MetaplecticRadialDensity
-import number_theory.cubic_moment.transform.MetaplecticRadialEulerTail
+import NumberTheory.CubicMoment.Transform.MetaplecticInverseSplit
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialDensity
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialEulerTail
 
 namespace OAI
 

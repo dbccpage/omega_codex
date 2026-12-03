@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.LaguerreOrthogonality
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerreOrthogonality
 import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 namespace OAI

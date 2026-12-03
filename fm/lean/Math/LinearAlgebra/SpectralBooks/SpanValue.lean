@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GroupedPower
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.ScalarRestriction
+import LinearAlgebra.SpectralBooks.GroupedPower
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.ScalarRestriction
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Spectral evaluation on finite linear spans and tensor powers

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.Data
-import algebraic_geometry.complex_multiplication.cm.TraceForm
+import NumberTheory.ArithmeticGroups.Data
+import AlgebraicGeometry.ComplexMultiplication.CM.TraceForm
 
 /-! # Trace -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.CompactMeasureL2Plan
-import analysis.circle_domains.probability.CompactMeasureBarycenter
-import analysis.circle_domains.sobolev.L2PositiveTests
+import Analysis.CircleDomains.Sobolev.CompactMeasureL2Plan
+import Analysis.CircleDomains.Probability.CompactMeasureBarycenter
+import Analysis.CircleDomains.Sobolev.L2PositiveTests
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

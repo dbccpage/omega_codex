@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorFieldInsertionLaw
-import probability.invariant_ising.fields.SpinPriorCascadeAverage
+import Probability.InvariantIsing.Fields.SpinPriorFieldInsertionLaw
+import Probability.InvariantIsing.Fields.SpinPriorCascadeAverage
 
 namespace OAI
 

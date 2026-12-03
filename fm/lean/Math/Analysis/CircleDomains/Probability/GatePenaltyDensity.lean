@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.CompactExitPenalty
-import analysis.circle_domains.sobolev.BoundedDensityEnergy
-import analysis.circle_domains.probability.ReversedPhysicalOccupation
-import analysis.circle_domains.selection.LastEntryCuts
-import analysis.circle_domains.sobolev.FiniteSphericalArea
+import Analysis.CircleDomains.Topology.CompactExitPenalty
+import Analysis.CircleDomains.Sobolev.BoundedDensityEnergy
+import Analysis.CircleDomains.Probability.ReversedPhysicalOccupation
+import Analysis.CircleDomains.Selection.LastEntryCuts
+import Analysis.CircleDomains.Sobolev.FiniteSphericalArea
 
 namespace OAI
 

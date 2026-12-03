@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionJetQuadratic
-import linear_algebra.finite_fourier.jet_reduction.ConvolutionJetReduction
+import LinearAlgebra.FiniteFourier.ConvolutionJetQuadratic
+import LinearAlgebra.FiniteFourier.JetReduction.ConvolutionJetReduction
 import Mathlib.Algebra.Polynomial.OfFn
 import Mathlib.RingTheory.AdjoinRoot
 import Mathlib.Tactic

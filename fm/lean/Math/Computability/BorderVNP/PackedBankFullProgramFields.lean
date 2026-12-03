@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankProgramCapacity
+import Computability.BorderVNP.PackedBankProgramCapacity
 
 /-! # Full stored program size on the original normalized history
 

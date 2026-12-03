@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.projective.RegularRatios
+import AlgebraicGeometry.DivisorClass.Chern.Projective.RegularRatios
 
 /-! # Regular Ratio Cocycle -/
 

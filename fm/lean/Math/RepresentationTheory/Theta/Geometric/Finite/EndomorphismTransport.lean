@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.RationalEndomorphismTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.RationalEndomorphismTransport
 
 /-! # Endomorphism Transport -/
 

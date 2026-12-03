@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.StandardEmbedding
+import Topology.ArtinGroups.ParabolicIntersections.StandardEmbedding
 
 namespace OAI
 

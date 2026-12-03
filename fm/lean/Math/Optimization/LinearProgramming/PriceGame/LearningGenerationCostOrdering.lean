@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.LearningGenerationCostHistorical
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCostHistorical
 
 namespace OAI
 namespace Optimization

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBinPack
-import hierarchy.ProtocolEmittedStackLookup
-import hierarchy.TaggedData
+import Hierarchy.DescentTerminalBinPack
+import Hierarchy.ProtocolEmittedStackLookup
+import Hierarchy.TaggedData
 
 namespace OAI
 /-! # A shared source-slot lookup table for terminal bins

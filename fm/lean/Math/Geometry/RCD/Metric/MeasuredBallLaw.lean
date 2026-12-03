@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedProbabilityLaw
+import Geometry.RCD.Coordinates.NormalizedProbabilityLaw
 
 namespace OAI
 

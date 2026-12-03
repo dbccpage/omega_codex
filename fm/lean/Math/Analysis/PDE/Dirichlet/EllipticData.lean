@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.PositiveDeterminant
-import analysis.pde.dirichlet.NormalBounded
-import analysis.pde.dirichlet.Coercivity
+import Analysis.PDE.Dirichlet.PositiveDeterminant
+import Analysis.PDE.Dirichlet.NormalBounded
+import Analysis.PDE.Dirichlet.Coercivity
 
 open Set Metric
 open scoped Matrix ComplexOrder MatrixOrder Topology Matrix.Norms.Elementwise

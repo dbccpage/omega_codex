@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.SmoothBranchMarginal
+import Analysis.CoulombTransport.SmoothBranchMarginal
 
 namespace OAI
 

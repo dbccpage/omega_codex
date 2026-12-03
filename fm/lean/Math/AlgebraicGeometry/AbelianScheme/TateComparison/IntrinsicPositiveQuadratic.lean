@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.TypeElevenBilinear
-import algebraic_geometry.abelian_moduli.reference_family.real.PeriodBilinearExt
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TypeElevenBilinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.PeriodBilinearExt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
 
 /-! # Intrinsic Positive Quadratic -/
 

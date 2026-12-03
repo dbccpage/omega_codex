@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TateComparison
-import representation_theory.theta.geometric.DifferentialNaturality
+import RepresentationTheory.Theta.Geometric.TateComparison
+import RepresentationTheory.Theta.Geometric.DifferentialNaturality
 
 /-! # PEL Trace -/
 

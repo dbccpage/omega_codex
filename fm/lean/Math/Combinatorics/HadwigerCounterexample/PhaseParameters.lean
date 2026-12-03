@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.FinitePhaseAlternative
-import combinatorics.hadwiger_counterexample.ConstructionScales
+import Combinatorics.HadwigerCounterexample.FinitePhaseAlternative
+import Combinatorics.HadwigerCounterexample.ConstructionScales
 
 namespace OAI
 

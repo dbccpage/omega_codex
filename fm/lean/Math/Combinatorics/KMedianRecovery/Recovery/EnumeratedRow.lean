@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.Nearest
+import Combinatorics.KMedianRecovery.Geometry.Nearest
 
 namespace OAI
 

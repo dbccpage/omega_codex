@@ -1,4 +1,4 @@
-import topology.coarse_assembly.LocallyFinite
+import Topology.CoarseAssembly.LocallyFinite
 import Mathlib.Topology.Compactness.Compact
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib.Combinatorics.Pigeonhole
-import number_theory.ostmann.construction.EndpointKernelPairCount
+import NumberTheory.Ostmann.Construction.EndpointKernelPairCount
 
 namespace OAI
 

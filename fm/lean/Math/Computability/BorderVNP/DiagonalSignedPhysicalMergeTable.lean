@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedPreparedPlacements
-import computability.border_vnp.CellPacketGeometrySignedPublished
+import Computability.BorderVNP.DiagonalSignedPreparedPlacements
+import Computability.BorderVNP.CellPacketGeometrySignedPublished
 
 /-! # The physical row fields on the published signed task table -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertRows
+import Analysis.KadisonKastler.HilbertRows
 
 namespace OAI
 

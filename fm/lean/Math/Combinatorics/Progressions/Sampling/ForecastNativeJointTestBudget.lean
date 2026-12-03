@@ -1,7 +1,7 @@
-import combinatorics.progressions.lattices.ForecastJointNativeResidue
-import combinatorics.progressions.lattices.ForecastNativeResidueTest
-import combinatorics.progressions.sampling.ForecastActiveGridIntegralComparison
-import combinatorics.progressions.sampling.ForecastActualPhysicalSourceContinuous
+import Combinatorics.Progressions.Lattices.ForecastJointNativeResidue
+import Combinatorics.Progressions.Lattices.ForecastNativeResidueTest
+import Combinatorics.Progressions.Sampling.ForecastActiveGridIntegralComparison
+import Combinatorics.Progressions.Sampling.ForecastActualPhysicalSourceContinuous
 
 namespace OAI
 

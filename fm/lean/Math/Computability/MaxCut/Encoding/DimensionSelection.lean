@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.MatrixGap
+import Computability.MaxCut.Games.MatrixGap
 
 namespace OAI
 

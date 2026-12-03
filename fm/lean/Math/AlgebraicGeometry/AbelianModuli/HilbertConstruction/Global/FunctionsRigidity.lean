@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsLocalRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.FiberEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsLocalRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.FiberEquality
 
 /-! # Functions Rigidity -/
 

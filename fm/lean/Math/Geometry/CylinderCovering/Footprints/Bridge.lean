@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.footprints.Footprints
-import geometry.cylinder_covering.footprints.Area
+import Geometry.CylinderCovering.Footprints.Footprints
+import Geometry.CylinderCovering.Footprints.Area
 
 namespace OAI
 

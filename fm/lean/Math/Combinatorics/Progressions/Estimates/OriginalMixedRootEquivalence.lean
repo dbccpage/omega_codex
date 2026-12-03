@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.QuarticRootExchange
-import combinatorics.progressions.linear.MixedSumKernelCorrelation
+import Combinatorics.Progressions.Estimates.QuarticRootExchange
+import Combinatorics.Progressions.Linear.MixedSumKernelCorrelation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFourier
-import mathematical_physics.defocusing_nls.linear.SobolevMultiplication
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFourier
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevMultiplication
 
 namespace OAI
 

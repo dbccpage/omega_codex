@@ -1,5 +1,5 @@
-import analysis.fourier.radial.sphere.Decay
-import analysis.fourier.restriction.Outgoing
+import Analysis.Fourier.Radial.Sphere.Decay
+import Analysis.Fourier.Restriction.Outgoing
 
 open OAI.Analysis.Fourier.Wave
 

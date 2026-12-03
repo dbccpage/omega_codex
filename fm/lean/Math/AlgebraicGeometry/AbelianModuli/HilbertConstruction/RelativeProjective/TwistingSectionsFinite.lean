@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ProjectiveTwistingSectionsFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.TwistingAffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ProjectiveTwistingSectionsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.TwistingAffinePullback
 
 /-! # Twisting Sections Finite -/
 

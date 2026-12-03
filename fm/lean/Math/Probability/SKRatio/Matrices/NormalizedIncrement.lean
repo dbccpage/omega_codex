@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.BrownianUnitLaw
+import Probability.SKRatio.Matrices.BrownianUnitLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PartialPartition
+import RingTheory.DirectFiniteness.PartialPartition
 
 namespace OAI
 

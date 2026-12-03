@@ -1,10 +1,10 @@
-import arithmetic_geometry.descent.cm_variety.AlgebraicPoints
-import arithmetic_geometry.descent.cm_variety.Rigidity
-import arithmetic_geometry.descent.cm_variety.SplitPeriods
-import arithmetic_geometry.descent.cm_variety.StandardModuli
-import arithmetic_geometry.descent.cm_variety.FiniteGeometricPoints
-import arithmetic_geometry.descent.cm_variety.GraphCM
-import algebraic_geometry.complex_multiplication.CMCore
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicPoints
+import ArithmeticGeometry.Descent.CMVariety.Rigidity
+import ArithmeticGeometry.Descent.CMVariety.SplitPeriods
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
+import ArithmeticGeometry.Descent.CMVariety.FiniteGeometricPoints
+import ArithmeticGeometry.Descent.CMVariety.GraphCM
+import AlgebraicGeometry.ComplexMultiplication.CMCore
 
 /-! # Abelian Descent -/
 

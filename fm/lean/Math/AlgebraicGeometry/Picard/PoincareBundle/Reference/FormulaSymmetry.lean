@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.InducingFormulaFieldSymmetry
-import algebraic_geometry.picard.poincare_bundle.reference.Symmetry
+import AlgebraicGeometry.Picard.PoincareBundle.InducingFormulaFieldSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.Symmetry
 
 /-! # Formula Symmetry -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityWeilAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicTorsionSheafFunctor
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SheafPairingAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityWeilAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicTorsionSheafFunctor
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SheafPairingAdjoints
 
 /-! # Cartier Duality Polarization Adjoints -/
 

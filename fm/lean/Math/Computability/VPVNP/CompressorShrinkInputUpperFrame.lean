@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorGreedyPacketFootprints
-import computability.vpvnp.CompressorShrinkPreparationAccess
-import computability.vpvnp.CompressorShrinkBundleAccess
+import Computability.VPVNP.CompressorGreedyPacketFootprints
+import Computability.VPVNP.CompressorShrinkPreparationAccess
+import Computability.VPVNP.CompressorShrinkBundleAccess
 
 /-! # The upper frame of the pre-selection input scans
 

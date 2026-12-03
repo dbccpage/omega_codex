@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.PolynomialSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FramedEvaluationZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.PolynomialSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FramedEvaluationZero
 
 /-! # Polynomial Coordinate Frame -/
 

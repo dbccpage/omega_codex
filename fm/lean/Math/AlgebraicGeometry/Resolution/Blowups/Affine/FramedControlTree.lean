@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale_line.PersistentCoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.PersistentCoefficientStep
 
 /-! # Framed Control Tree -/
 

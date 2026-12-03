@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorContactField
-import probability.invariant_ising.arrays.TensorArrayWard
-import probability.invariant_ising.spectral.SpectralTreeTail
+import Probability.InvariantIsing.Arrays.TensorContactField
+import Probability.InvariantIsing.Arrays.TensorArrayWard
+import Probability.InvariantIsing.Spectral.SpectralTreeTail
 
 namespace OAI
 

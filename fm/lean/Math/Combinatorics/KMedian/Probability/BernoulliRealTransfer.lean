@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.probability.BernoulliBatches
-import combinatorics.k_median.probability.FiniteVariance
-import combinatorics.k_median.sparse.SparseRealLaw
-import combinatorics.k_median.probability.BernoulliSquare
+import Combinatorics.KMedian.Probability.BernoulliBatches
+import Combinatorics.KMedian.Probability.FiniteVariance
+import Combinatorics.KMedian.Sparse.SparseRealLaw
+import Combinatorics.KMedian.Probability.BernoulliSquare
 
 namespace OAI
 

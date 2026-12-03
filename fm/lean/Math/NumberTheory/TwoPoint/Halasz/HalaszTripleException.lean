@@ -1,9 +1,9 @@
-import number_theory.two_point.halasz.HalaszPrimeException
-import number_theory.two_point.halasz.HalaszTripleEstimate
-import number_theory.two_point.halasz.HalaszWindowTail
-import number_theory.two_point.halasz.HalaszPrimePolynomial
-import number_theory.two_point.halasz.HalaszCoefficientBound
-import number_theory.two_point.halasz.HalaszTriplePrefix
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeException
+import NumberTheory.TwoPoint.Halasz.HalaszTripleEstimate
+import NumberTheory.TwoPoint.Halasz.HalaszWindowTail
+import NumberTheory.TwoPoint.Halasz.HalaszPrimePolynomial
+import NumberTheory.TwoPoint.Halasz.HalaszCoefficientBound
+import NumberTheory.TwoPoint.Halasz.HalaszTriplePrefix
 
 namespace OAI
 

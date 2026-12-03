@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.PresentationVanKampenRectanglePaths
+import GroupTheory.FiniteType.PresentationVanKampenRectanglePaths
 
 namespace OAI
 

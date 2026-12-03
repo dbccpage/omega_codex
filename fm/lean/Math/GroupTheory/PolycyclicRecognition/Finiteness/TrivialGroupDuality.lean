@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.FiniteIntegralRepresentations
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteIntegralRepresentations
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 namespace OAI

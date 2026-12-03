@@ -1,4 +1,4 @@
-import geometry.rcd.metric.RescaledPackingBound
+import Geometry.RCD.Metric.RescaledPackingBound
 
 namespace OAI
 

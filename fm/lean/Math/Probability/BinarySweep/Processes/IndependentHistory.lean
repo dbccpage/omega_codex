@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.processes.PointMassOne
+import Probability.BinarySweep.Processes.PointMassOne
 
 namespace OAI
 

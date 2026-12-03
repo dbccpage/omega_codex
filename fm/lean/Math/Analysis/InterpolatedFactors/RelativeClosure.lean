@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.CornerGeneration
+import Analysis.InterpolatedFactors.CornerGeneration
 
 namespace OAI
 

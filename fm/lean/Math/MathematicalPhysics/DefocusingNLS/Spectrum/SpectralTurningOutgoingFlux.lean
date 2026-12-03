@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningFluxCoarse
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningCutoffChoice
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningFluxCoarse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningCutoffChoice
 
 namespace OAI
 

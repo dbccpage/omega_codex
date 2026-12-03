@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.IdealCharacter
+import NumberTheory.DirichletL.IdealCharacter
 import Mathlib.NumberTheory.MulChar.Duality
 
 namespace OAI

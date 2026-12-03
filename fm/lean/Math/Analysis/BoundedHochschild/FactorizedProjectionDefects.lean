@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.RepresentedRightAverages
+import Analysis.BoundedHochschild.RepresentedRightAverages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.CoefficientDerivedNaturality
+import AlgebraicGeometry.Comparison.Betti.CoefficientDerivedNaturality
 
 /-! # Derived Quasi Iso Square -/
 

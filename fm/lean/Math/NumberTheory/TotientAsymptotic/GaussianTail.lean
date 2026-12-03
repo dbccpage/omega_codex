@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ProjectedGaussian
+import NumberTheory.TotientAsymptotic.ProjectedGaussian
 
 namespace OAI
 

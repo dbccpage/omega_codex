@@ -1,5 +1,5 @@
-import algebraic_topology.products.CupCohomology
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicTopology.Products.CupCohomology
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # Cup Pullback Singular -/
 

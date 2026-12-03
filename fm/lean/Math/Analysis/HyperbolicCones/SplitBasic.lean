@@ -1,6 +1,6 @@
-import analysis.hyperbolic_cones.RawBlocks
-import analysis.hyperbolic_cones.PencilConjugation
-import analysis.hyperbolic_cones.PositiveMaps
+import Analysis.HyperbolicCones.RawBlocks
+import Analysis.HyperbolicCones.PencilConjugation
+import Analysis.HyperbolicCones.PositiveMaps
 
 namespace OAI
 

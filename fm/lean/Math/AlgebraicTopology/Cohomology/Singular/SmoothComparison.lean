@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.SmoothHomotopy
-import algebraic_topology.cohomology.singular.Homotopy
-import algebraic_topology.cohomology.singular.Contractible
+import AlgebraicTopology.Cohomology.Singular.SmoothHomotopy
+import AlgebraicTopology.Cohomology.Singular.Homotopy
+import AlgebraicTopology.Cohomology.Singular.Contractible
 
 /-! # Smooth Comparison -/
 

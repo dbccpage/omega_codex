@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.FieldDiagonal
-import analysis.irrational_rotation.analysis.PurePointDiffuse
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Analysis.PurePointDiffuse
 
 namespace OAI
 

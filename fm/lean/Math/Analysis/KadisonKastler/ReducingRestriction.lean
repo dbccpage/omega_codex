@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CornerUnitary
+import Analysis.KadisonKastler.CornerUnitary
 
 namespace OAI
 

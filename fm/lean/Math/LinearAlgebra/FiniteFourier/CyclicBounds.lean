@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.FourierTheorem
+import LinearAlgebra.FiniteFourier.FourierTheorem
 
 /-! # Finite cyclic transforms with the constants of the group theorem -/
 

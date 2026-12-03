@@ -1,8 +1,8 @@
-import measure_theory.falconer.frostman.FrostmanProfileCells
-import measure_theory.falconer.estimates.ProfilePacking
-import measure_theory.falconer.estimates.ProfileAffine
-import measure_theory.falconer.estimates.RegularizationSubpower
-import measure_theory.falconer.estimates.RegularizationQuantifiers
+import MeasureTheory.Falconer.Frostman.FrostmanProfileCells
+import MeasureTheory.Falconer.Estimates.ProfilePacking
+import MeasureTheory.Falconer.Estimates.ProfileAffine
+import MeasureTheory.Falconer.Estimates.RegularizationSubpower
+import MeasureTheory.Falconer.Estimates.RegularizationQuantifiers
 
 namespace OAI
 

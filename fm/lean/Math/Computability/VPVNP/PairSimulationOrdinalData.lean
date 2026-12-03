@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalDataComplete
-import computability.vpvnp.PairSimulationSelectorReindex
+import Computability.VPVNP.PairSimulationTerminalDataComplete
+import Computability.VPVNP.PairSimulationSelectorReindex
 
 /-!
 # Physical ordinal emissions and dependent terminal data

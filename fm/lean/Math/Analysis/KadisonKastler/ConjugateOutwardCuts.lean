@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.OutwardCutEnergy
-import analysis.kadison_kastler.ConjugateFiniteThreshold
-import analysis.kadison_kastler.TwoVectorCutSelection
+import Analysis.KadisonKastler.OutwardCutEnergy
+import Analysis.KadisonKastler.ConjugateFiniteThreshold
+import Analysis.KadisonKastler.TwoVectorCutSelection
 
 namespace OAI
 

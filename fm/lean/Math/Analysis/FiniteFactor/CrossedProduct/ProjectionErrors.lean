@@ -1,8 +1,8 @@
-import analysis.finite_factor.crossed_product.ProjectionEvent
-import analysis.finite_factor.crossed_product.ProjectionConvolution
-import analysis.finite_factor.crossed_product.MaskedError
-import analysis.finite_factor.crossed_product.OmittedRatio
-import analysis.finite_factor.Truncation
+import Analysis.FiniteFactor.CrossedProduct.ProjectionEvent
+import Analysis.FiniteFactor.CrossedProduct.ProjectionConvolution
+import Analysis.FiniteFactor.CrossedProduct.MaskedError
+import Analysis.FiniteFactor.CrossedProduct.OmittedRatio
+import Analysis.FiniteFactor.Truncation
 
 namespace OAI
 

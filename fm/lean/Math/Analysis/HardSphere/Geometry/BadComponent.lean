@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.MicroCubeCover
+import Analysis.HardSphere.Geometry.MicroCubeCover
 
 namespace OAI
 

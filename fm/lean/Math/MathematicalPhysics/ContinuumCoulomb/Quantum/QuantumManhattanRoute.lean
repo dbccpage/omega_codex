@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridSlots
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridSlots
 import Mathlib.Data.Nat.Dist
 import Mathlib.Data.Int.NatAbs
 

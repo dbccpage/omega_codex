@@ -1,5 +1,5 @@
-import hierarchy.DescentChosenContactBudget
-import hierarchy.DescentObservedPairRoom
+import Hierarchy.DescentChosenContactBudget
+import Hierarchy.DescentObservedPairRoom
 
 namespace OAI
 /-! # Actual marked physical inputs construct every capacity and load of the chosen router -/

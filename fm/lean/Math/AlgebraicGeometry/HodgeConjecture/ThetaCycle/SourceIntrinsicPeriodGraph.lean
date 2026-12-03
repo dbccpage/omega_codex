@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceGeometricFrame
-import algebraic_geometry.hodge_conjecture.theta_cycle.IndexedGraphRelation
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceGeometricFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IndexedGraphRelation
 
 /-! # Source Intrinsic Period Graph -/
 

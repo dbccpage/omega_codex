@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualCounterpart
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualDefs
-import number_theory.ostmann.arithmetic.HistorySelectedXiCenter
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualCounterpart
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualDefs
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedXiCenter
 
 namespace OAI
 

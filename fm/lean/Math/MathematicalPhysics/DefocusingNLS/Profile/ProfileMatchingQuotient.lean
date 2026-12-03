@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.ProfileNonvanishing
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileNonvanishing
 
 namespace OAI
 

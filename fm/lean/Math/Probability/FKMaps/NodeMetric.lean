@@ -1,4 +1,4 @@
-import probability.fk_maps.CoreMetric
+import Probability.FKMaps.CoreMetric
 
 namespace OAI
 

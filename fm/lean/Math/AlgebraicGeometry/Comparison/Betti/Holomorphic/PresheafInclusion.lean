@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.Presheaf
-import analysis.differential_forms.manifold.IntrinsicOpenDeRham
-import analysis.differential_forms.manifold.CechDeRham
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Presheaf
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenDeRham
+import Analysis.DifferentialForms.Manifold.CechDeRham
 
 /-! # Presheaf Inclusion -/
 

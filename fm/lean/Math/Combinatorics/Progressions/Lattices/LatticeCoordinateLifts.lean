@@ -1,11 +1,11 @@
 import Mathlib.Algebra.Module.ZLattice.Covolume
 import Mathlib.Data.ZMod.Basic
 import Mathlib.GroupTheory.OrderOfElement
-import combinatorics.progressions.estimates.MinkowskiSecondInduction
-import combinatorics.progressions.lattices.FiniteLatticeBasis
-import combinatorics.progressions.linear.BasisImageSection
-import combinatorics.progressions.linear.MatrixSupInverse
-import combinatorics.progressions.sampling.RationalSpanGrid
+import Combinatorics.Progressions.Estimates.MinkowskiSecondInduction
+import Combinatorics.Progressions.Lattices.FiniteLatticeBasis
+import Combinatorics.Progressions.Linear.BasisImageSection
+import Combinatorics.Progressions.Linear.MatrixSupInverse
+import Combinatorics.Progressions.Sampling.RationalSpanGrid
 
 namespace OAI
 

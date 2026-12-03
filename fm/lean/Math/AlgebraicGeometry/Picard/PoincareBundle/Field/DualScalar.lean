@@ -1,10 +1,10 @@
-import algebraic_geometry.picard.poincare_bundle.RepresentedDualBaseChange
-import algebraic_geometry.picard.poincare_bundle.field.Extension
-import algebraic_geometry.picard.poincare_bundle.MonoidalScalarPreservation
-import algebraic_geometry.picard.poincare_bundle.poincare.ScalarClasses
-import algebraic_geometry.picard.poincare_bundle.DualMapCongruence
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareMultiplications
-import algebraic_geometry.picard.homomorphisms.GroupDescent
+import AlgebraicGeometry.Picard.PoincareBundle.RepresentedDualBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Field.Extension
+import AlgebraicGeometry.Picard.PoincareBundle.MonoidalScalarPreservation
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.ScalarClasses
+import AlgebraicGeometry.Picard.PoincareBundle.DualMapCongruence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareMultiplications
+import AlgebraicGeometry.Picard.Homomorphisms.GroupDescent
 
 /-! # Dual Scalar -/
 

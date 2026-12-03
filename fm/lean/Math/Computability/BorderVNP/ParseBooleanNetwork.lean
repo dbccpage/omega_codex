@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBooleanLayout
+import Computability.BorderVNP.ParseBooleanLayout
 
 /-! # Weighted Boolean verifiers as bounded-degree bit networks
 

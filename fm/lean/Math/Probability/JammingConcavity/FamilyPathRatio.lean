@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowReplicaMixtureFamilyReplicaNumeratorAe
+import Probability.JammingConcavity.RowReplicaMixtureFamilyReplicaNumeratorAe
 
 namespace OAI
 

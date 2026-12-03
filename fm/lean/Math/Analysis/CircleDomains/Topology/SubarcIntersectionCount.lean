@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PathImageCount
-import analysis.circle_domains.probability.CompactArcLaw
+import Analysis.CircleDomains.Topology.PathImageCount
+import Analysis.CircleDomains.Probability.CompactArcLaw
 
 namespace OAI
 

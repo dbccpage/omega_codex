@@ -1,9 +1,9 @@
-import arithmetic_geometry.descent.cm_variety.AffineCoefficientObjects
-import arithmetic_geometry.descent.cm_variety.ComplexParameter
-import arithmetic_geometry.descent.cm_variety.DenseAlgebraicCoordinates
-import arithmetic_geometry.descent.cm_variety.AlgebraicCoordinatePoints
-import algebraic_geometry.complex_points.analytic.PolynomialEvaluation
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import ArithmeticGeometry.Descent.CMVariety.AffineCoefficientObjects
+import ArithmeticGeometry.Descent.CMVariety.ComplexParameter
+import ArithmeticGeometry.Descent.CMVariety.DenseAlgebraicCoordinates
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicCoordinatePoints
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 
 /-! # Affine Coordinates -/

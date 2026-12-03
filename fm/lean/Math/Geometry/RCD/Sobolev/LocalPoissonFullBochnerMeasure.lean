@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LocalPoissonEnergyDensity
-import geometry.rcd.sobolev.PositiveSobolevTestMeasure
-import geometry.rcd.sobolev.SobolevTestFunctional
+import Geometry.RCD.Sobolev.LocalPoissonEnergyDensity
+import Geometry.RCD.Sobolev.PositiveSobolevTestMeasure
+import Geometry.RCD.Sobolev.SobolevTestFunctional
 
 namespace OAI
 

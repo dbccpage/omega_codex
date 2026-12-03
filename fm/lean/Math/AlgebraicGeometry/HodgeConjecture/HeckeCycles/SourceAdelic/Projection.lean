@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Topology
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryEquiv
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedAwayComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveAwayProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Topology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedAwayComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveAwayProjection
 
 /-! # Projection -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MinimalSpatialImplementer
-import analysis.kadison_kastler.AbelianDerivationAveraging
+import Analysis.KadisonKastler.MinimalSpatialImplementer
+import Analysis.KadisonKastler.AbelianDerivationAveraging
 
 namespace OAI
 

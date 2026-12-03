@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePhysicalLayout
-import three_flat.diagonal.TraceArrayLayout
+import ThreeFlat.Diagonal.TracePhysicalLayout
+import ThreeFlat.Diagonal.TraceArrayLayout
 
 namespace OAI
 /-! # The concrete physical verifier as a lane-cursor row layout -/

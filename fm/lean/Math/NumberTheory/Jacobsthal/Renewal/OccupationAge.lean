@@ -2,9 +2,9 @@ import AbsorptionCutoff.Supercritical.RenewalApprox
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Probability.Kernel.Composition.CompMap
 import Mathlib.Probability.Moments.IntegrableExpMul
-import number_theory.jacobsthal.estimates.MinorizingCostRegularity
-import number_theory.jacobsthal.estimates.PairedCostGrouping
-import number_theory.jacobsthal.renewal.RegenerativeOddOccupation
+import NumberTheory.Jacobsthal.Estimates.MinorizingCostRegularity
+import NumberTheory.Jacobsthal.Estimates.PairedCostGrouping
+import NumberTheory.Jacobsthal.Renewal.RegenerativeOddOccupation
 
 namespace OAI
 

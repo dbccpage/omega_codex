@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarMomentShift
-import probability.sk_barriers.scalar.PartitionOverlapIndex
-import probability.sk_barriers.parisi.CDFAtomicRepresentation
+import Probability.SKBarriers.Scalar.ScalarMomentShift
+import Probability.SKBarriers.Scalar.PartitionOverlapIndex
+import Probability.SKBarriers.Parisi.CDFAtomicRepresentation
 
 namespace OAI
 

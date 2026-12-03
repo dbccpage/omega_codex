@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.MomentNorm
-import probability.sk_fluctuations.Projection
+import Probability.SKFluctuations.MomentNorm
+import Probability.SKFluctuations.Projection
 
 namespace OAI
 

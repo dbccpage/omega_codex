@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszAvoidPrimes
+import NumberTheory.TwoPoint.Halasz.HalaszAvoidPrimes
 
 namespace OAI
 

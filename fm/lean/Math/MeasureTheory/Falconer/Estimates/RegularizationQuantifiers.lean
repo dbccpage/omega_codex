@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RegularizationScales
+import MeasureTheory.Falconer.Estimates.RegularizationScales
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

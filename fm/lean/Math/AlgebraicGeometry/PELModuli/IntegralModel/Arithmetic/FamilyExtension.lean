@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerDenominatorMap
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FamilyFunctorTransport
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.CartesianFamily
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerDenominatorMap
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FamilyFunctorTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.CartesianFamily
 
 /-! # Family Extension -/
 

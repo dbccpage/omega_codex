@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.GlobalSupportedSource
+import AlgebraicGeometry.CycleClass.Thom.GlobalSupportedSource
 
 /-! # Compact Stage -/
 

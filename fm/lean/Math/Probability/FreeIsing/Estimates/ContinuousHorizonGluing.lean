@@ -1,5 +1,5 @@
-import probability.free_ising.factors.ContinuousRecovery
-import probability.free_ising.martingales.ContinuousL2Limit
+import Probability.FreeIsing.Factors.ContinuousRecovery
+import Probability.FreeIsing.Martingales.ContinuousL2Limit
 
 namespace OAI
 

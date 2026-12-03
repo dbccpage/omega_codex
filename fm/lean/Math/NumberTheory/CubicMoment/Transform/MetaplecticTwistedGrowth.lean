@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticTwistedTransform
-import number_theory.cubic_moment.transform.MetaplecticCompletedLow
-import number_theory.cubic_moment.estimates.GammaQuotientGrowth
+import NumberTheory.CubicMoment.Transform.MetaplecticTwistedTransform
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletedLow
+import NumberTheory.CubicMoment.Estimates.GammaQuotientGrowth
 
 namespace OAI
 

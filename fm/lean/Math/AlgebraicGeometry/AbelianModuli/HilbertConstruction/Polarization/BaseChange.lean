@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FiberComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Base Change -/
 

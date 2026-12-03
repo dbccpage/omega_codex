@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.convolution.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.determinant.Kernel
-import linear_algebra.matrix_multiplication.auxiliary_separation.determinant.Basis
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialDegenerationComposition
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convolution.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Determinant.Kernel
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Determinant.Basis
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialDegenerationComposition
 
 namespace OAI
 

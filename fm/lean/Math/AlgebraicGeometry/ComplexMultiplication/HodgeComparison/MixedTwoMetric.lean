@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ExteriorTwoFrame
-import algebraic_geometry.complex_multiplication.hodge_comparison.MixedTwoCoefficient
-import algebraic_geometry.complex_multiplication.hodge_comparison.RealBasis
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ExteriorTwoFrame
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MixedTwoCoefficient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RealBasis
 
 /-! # Mixed Two Metric -/
 

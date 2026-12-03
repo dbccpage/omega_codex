@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterQueryOrigin
-import algorithms.subexponential_sat.sqrt_log.LeafScopeResourceBoundsGenerated
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramMarkedTable
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterQueryOrigin
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeResourceBoundsGenerated
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramMarkedTable
 
 namespace OAI.Algorithms
 

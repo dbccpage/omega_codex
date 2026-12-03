@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.Asymptotics
+import Combinatorics.ProgressionColoring.Asymptotics
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 
 namespace OAI

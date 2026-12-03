@@ -1,5 +1,5 @@
-import computability.unique_games.inverse.KMSBasisComparisonLemmas
-import computability.unique_games.inverse.MatrixChartIntervalsLemmas
+import Computability.UniqueGames.Inverse.KMSBasisComparisonLemmas
+import Computability.UniqueGames.Inverse.MatrixChartIntervalsLemmas
 
 namespace OAI
 

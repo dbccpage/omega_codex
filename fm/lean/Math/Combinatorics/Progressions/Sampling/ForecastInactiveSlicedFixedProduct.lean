@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastInactiveSlicedFixedAxisCap
+import Combinatorics.Progressions.Sampling.ForecastInactiveSlicedFixedAxisCap
 
 namespace OAI
 

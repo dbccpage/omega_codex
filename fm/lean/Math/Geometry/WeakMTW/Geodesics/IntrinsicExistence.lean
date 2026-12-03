@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.IntrinsicOn
-import geometry.weak_mtw.geodesics.LocalGeodesic
-import geometry.weak_mtw.coordinates.CoordinateExistence
+import Geometry.WeakMTW.Geodesics.IntrinsicOn
+import Geometry.WeakMTW.Geodesics.LocalGeodesic
+import Geometry.WeakMTW.Coordinates.CoordinateExistence
 
 namespace OAI
 

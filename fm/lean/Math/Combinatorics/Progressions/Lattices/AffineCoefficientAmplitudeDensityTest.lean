@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.WeightedCoefficientDensityApproximation
+import Combinatorics.Progressions.Probability.WeightedCoefficientDensityApproximation
 
 namespace OAI
 

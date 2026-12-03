@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.separator.NormalFamily
-import combinatorics.polynomial_vacuum.pairing.PairingMain
+import Combinatorics.PolynomialVacuum.Separator.NormalFamily
+import Combinatorics.PolynomialVacuum.Pairing.PairingMain
 
 namespace OAI
 

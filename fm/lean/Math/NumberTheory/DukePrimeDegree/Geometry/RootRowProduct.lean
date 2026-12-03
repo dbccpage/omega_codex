@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootRowShear
-import number_theory.duke_prime_degree.geometry.IndexedRootShear
+import NumberTheory.DukePrimeDegree.Geometry.RootRowShear
+import NumberTheory.DukePrimeDegree.Geometry.IndexedRootShear
 
 namespace OAI
 

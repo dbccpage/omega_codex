@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalArchivedChartRead
-import hierarchy.DescentTerminalSliceDated
-import hierarchy.DescentResetRegisteredOperandRows
-import hierarchy.DescentResetArchiveMetadata
+import Hierarchy.DescentTerminalArchivedChartRead
+import Hierarchy.DescentTerminalSliceDated
+import Hierarchy.DescentResetRegisteredOperandRows
+import Hierarchy.DescentResetArchiveMetadata
 
 namespace OAI
 /-! Identification of the original registered slice chart with the scheduled reset's actual banks. -/

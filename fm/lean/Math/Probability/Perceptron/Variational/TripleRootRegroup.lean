@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.LeafFreshLog
+import Probability.Perceptron.Cavity.LeafFreshLog
 
 namespace OAI
 

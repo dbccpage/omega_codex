@@ -1,5 +1,5 @@
-import computability.space_simulation.one_tape.Layout
-import computability.space_simulation.epoch.Core
+import Computability.SpaceSimulation.OneTape.Layout
+import Computability.SpaceSimulation.Epoch.Core
 
 namespace OAI
 

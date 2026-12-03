@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.ConcurrentCoordinateGates
-import group_theory.simple_amenable.homology.InwardTemplateResolutions
-import group_theory.simple_amenable.polygon_geometry.InwardGermTransport
+import GroupTheory.SimpleAmenable.CentralCovers.ConcurrentCoordinateGates
+import GroupTheory.SimpleAmenable.Homology.InwardTemplateResolutions
+import GroupTheory.SimpleAmenable.PolygonGeometry.InwardGermTransport
 
 namespace OAI
 

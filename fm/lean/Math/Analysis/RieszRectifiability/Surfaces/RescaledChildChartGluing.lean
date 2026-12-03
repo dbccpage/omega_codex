@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SeparatedParameterPatchGluing
-import analysis.riesz_rectifiability.surfaces.RescaledBallCharts
+import Analysis.RieszRectifiability.Foundations.SeparatedParameterPatchGluing
+import Analysis.RieszRectifiability.Surfaces.RescaledBallCharts
 
 namespace OAI
 

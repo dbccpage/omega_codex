@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedDeployment
-import computability.border_vnp.DiagonalFrozenStartupOperands
-import computability.border_vnp.PackedHistoryGeometryBranch
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalFrozenStartupOperands
+import Computability.BorderVNP.PackedHistoryGeometryBranch
 
 /-! # The actual deployed site as the chosen positive geometry reader -/
 

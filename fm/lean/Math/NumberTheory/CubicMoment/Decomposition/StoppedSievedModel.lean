@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedFullModel
-import number_theory.cubic_moment.estimates.SieveTruncationScale
+import NumberTheory.CubicMoment.Decomposition.StoppedFullModel
+import NumberTheory.CubicMoment.Estimates.SieveTruncationScale
 
 namespace OAI
 

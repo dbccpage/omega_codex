@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformEquation
-import computability.min_uncut.machines.UniformAlphabet
+import Computability.MinUncut.Estimates.UniformEquation
+import Computability.MinUncut.Machines.UniformAlphabet
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.ArithmeticShuffleCertificate
-import computability.degree_rigidity.ordinal_codes.NumericalCohenSets
-import computability.degree_rigidity.cohen_forcing.InternalCohenFilters
+import Computability.DegreeRigidity.Computability.ArithmeticShuffleCertificate
+import Computability.DegreeRigidity.OrdinalCodes.NumericalCohenSets
+import Computability.DegreeRigidity.CohenForcing.InternalCohenFilters
 
 namespace OAI
 

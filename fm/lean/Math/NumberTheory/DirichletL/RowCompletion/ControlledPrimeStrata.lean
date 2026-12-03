@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ReflectionFibers
+import NumberTheory.DirichletL.Eisenstein.ReflectionFibers
 
 namespace OAI
 

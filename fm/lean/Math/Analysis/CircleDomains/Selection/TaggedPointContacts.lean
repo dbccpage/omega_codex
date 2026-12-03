@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.SlotLawMeasures
-import analysis.circle_domains.modulus.TupleIncidence
+import Analysis.CircleDomains.Probability.SlotLawMeasures
+import Analysis.CircleDomains.Modulus.TupleIncidence
 
 namespace OAI
 

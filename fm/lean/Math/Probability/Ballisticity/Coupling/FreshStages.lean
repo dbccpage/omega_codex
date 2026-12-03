@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CellBadEvent
+import Probability.Ballisticity.Estimates.CellBadEvent
 
 namespace OAI
 

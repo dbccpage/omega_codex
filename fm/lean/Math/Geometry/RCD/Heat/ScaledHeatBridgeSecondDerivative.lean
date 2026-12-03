@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatBridgeSecondDerivative
+import Geometry.RCD.Heat.HeatBridgeSecondDerivative
 
 namespace OAI
 

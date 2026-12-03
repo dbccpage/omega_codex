@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalUnitTraceTuple
-import computability.border_vnp.DiagonalNativeEvalPacket
-import computability.border_vnp.FiniteWideBootRun
+import Computability.BorderVNP.FiniteDiagonalUnitTraceTuple
+import Computability.BorderVNP.DiagonalNativeEvalPacket
+import Computability.BorderVNP.FiniteWideBootRun
 
 /-! # Common first bit on every accepted full tuple of finite team processors
 

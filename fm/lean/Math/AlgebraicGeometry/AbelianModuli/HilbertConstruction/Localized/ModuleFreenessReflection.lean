@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.ModuleFreenessTransfer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.ModuleFreenessTransfer
 
 /-! # Module Freeness Reflection -/
 

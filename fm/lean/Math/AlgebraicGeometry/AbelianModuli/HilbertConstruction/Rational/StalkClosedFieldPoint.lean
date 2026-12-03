@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.StalkQuotientZeroSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.StalkQuotientZeroSection
 
 /-! # Stalk Closed Field Point -/
 

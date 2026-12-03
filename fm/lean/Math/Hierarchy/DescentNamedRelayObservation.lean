@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedRelaySocket
-import hierarchy.DescentNamedFreshMenus
-import hierarchy.DescentOriginalOperandLocation
-import hierarchy.DescentFreshOperandObservation
+import Hierarchy.DescentNamedRelaySocket
+import Hierarchy.DescentNamedFreshMenus
+import Hierarchy.DescentOriginalOperandLocation
+import Hierarchy.DescentFreshOperandObservation
 
 namespace OAI
 /-! # The attained public menu at an occupied original relay slot -/

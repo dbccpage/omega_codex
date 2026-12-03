@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphGlobalDomain
-import measure_theory.falconer.estimates.DistanceForm
+import MeasureTheory.Falconer.Graphs.GraphGlobalDomain
+import MeasureTheory.Falconer.Estimates.DistanceForm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.HolQuadraticSmul
-import analysis.symmetric_domains.QuadraticDomainConnectedComponent
+import Analysis.SymmetricDomains.HolQuadraticSmul
+import Analysis.SymmetricDomains.QuadraticDomainConnectedComponent
 
 namespace OAI
 

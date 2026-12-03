@@ -1,5 +1,5 @@
-import probability.free_ising.energy.IndependentMoments
-import probability.free_ising.energy.MomentInduction
+import Probability.FreeIsing.Energy.IndependentMoments
+import Probability.FreeIsing.Energy.MomentInduction
 
 namespace OAI
 

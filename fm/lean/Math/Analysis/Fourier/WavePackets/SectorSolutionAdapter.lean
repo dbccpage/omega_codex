@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.SectorPacketParameters
+import Analysis.Fourier.WavePackets.SectorPacketParameters
 
 open OAI.Analysis.Fourier.Wave
 

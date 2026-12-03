@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.SquareControl
-import geometry.weak_hessian.sobolev.LocalSobolevLipschitz
-import geometry.weak_hessian.transport.FiniteLocalization
+import Geometry.WeakHessian.LocalBounds.SquareControl
+import Geometry.WeakHessian.Sobolev.LocalSobolevLipschitz
+import Geometry.WeakHessian.Transport.FiniteLocalization
 
 namespace OAI
 

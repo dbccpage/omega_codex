@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMBankRulersRun
-import computability.near_square_root.InterchangeROMBankRulersPrepare
-import computability.near_square_root.InterchangeROMBankRulersCount
+import Computability.NearSquareRoot.InterchangeROMBankRulersRun
+import Computability.NearSquareRoot.InterchangeROMBankRulersPrepare
+import Computability.NearSquareRoot.InterchangeROMBankRulersCount
 
 /-! # A fixed physical header command for the packed interchange center -/
 

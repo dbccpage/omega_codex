@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.estimates.SharpHilbertThird
-import analysis.lipschitz_hilbert.estimates.HalfPowerDualTest
-import analysis.lipschitz_hilbert.fourier.ConvolutionBasicL1
-import analysis.lipschitz_hilbert.estimates.CubicDualityEstimate
+import Analysis.LipschitzHilbert.Estimates.SharpHilbertThird
+import Analysis.LipschitzHilbert.Estimates.HalfPowerDualTest
+import Analysis.LipschitzHilbert.Fourier.ConvolutionBasicL1
+import Analysis.LipschitzHilbert.Estimates.CubicDualityEstimate
 
 namespace OAI
 

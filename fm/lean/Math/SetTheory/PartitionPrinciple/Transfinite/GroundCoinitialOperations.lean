@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundCountableRelationSelections
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableRelationSelections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MultimodularMerges
+import Analysis.BoundedHochschild.MultimodularMerges
 
 namespace OAI
 

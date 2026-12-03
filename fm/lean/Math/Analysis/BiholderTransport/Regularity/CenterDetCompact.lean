@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.MovingHessianLimit
-import analysis.biholder_transport.linear_algebra.BilinearCompact
-import analysis.biholder_transport.linear_algebra.BilinearMatrix
-import analysis.biholder_transport.linear_algebra.BilinearClose
+import Analysis.BiholderTransport.LinearAlgebra.MovingHessianLimit
+import Analysis.BiholderTransport.LinearAlgebra.BilinearCompact
+import Analysis.BiholderTransport.LinearAlgebra.BilinearMatrix
+import Analysis.BiholderTransport.LinearAlgebra.BilinearClose
 
 namespace OAI
 

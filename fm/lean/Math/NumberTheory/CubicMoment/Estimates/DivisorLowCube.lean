@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorWeightedMean
-import number_theory.cubic_moment.estimates.SmallBLowCube
+import NumberTheory.CubicMoment.Estimates.DivisorWeightedMean
+import NumberTheory.CubicMoment.Estimates.SmallBLowCube
 
 namespace OAI
 

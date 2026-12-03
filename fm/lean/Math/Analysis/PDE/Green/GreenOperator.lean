@@ -1,4 +1,4 @@
-import analysis.pde.green.GreenReal
+import Analysis.PDE.Green.GreenReal
 
 /-! Green's identity for actual divergence-free real second-order operators. -/
 

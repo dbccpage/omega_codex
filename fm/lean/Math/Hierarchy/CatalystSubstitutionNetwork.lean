@@ -1,5 +1,5 @@
-import hierarchy.CatalystSubstitutionPorts
-import three_flat.routing.TypedWiring
+import Hierarchy.CatalystSubstitutionPorts
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Plugging a physical tensor network into one open call

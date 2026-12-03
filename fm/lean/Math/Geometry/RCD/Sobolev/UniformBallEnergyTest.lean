@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.UniformDensityEnergyTest
-import geometry.rcd.metric.EuclideanBallDensityLaw
-import geometry.rcd.coordinates.EuclideanDensityNormalization
-import geometry.rcd.transport.TranslatedCouplingCost
+import Geometry.RCD.Sobolev.UniformDensityEnergyTest
+import Geometry.RCD.Metric.EuclideanBallDensityLaw
+import Geometry.RCD.Coordinates.EuclideanDensityNormalization
+import Geometry.RCD.Transport.TranslatedCouplingCost
 
 namespace OAI
 

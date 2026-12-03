@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.capture.Append
+import Analysis.FourierLLogL.Capture.Append
 
 /-! # Adaptive frequency list along a plateau -/
 

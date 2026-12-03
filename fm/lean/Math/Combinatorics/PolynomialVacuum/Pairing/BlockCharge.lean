@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.pairing.MarkedRows
+import Combinatorics.PolynomialVacuum.Pairing.MarkedRows
 
 namespace OAI
 

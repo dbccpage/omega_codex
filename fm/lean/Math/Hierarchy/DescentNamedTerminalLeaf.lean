@@ -1,10 +1,10 @@
-import hierarchy.DescentNamedLeafOrder
-import hierarchy.DescentNamedLeafPurchase
-import hierarchy.DescentNamedPrivateSlots
-import hierarchy.DescentNamedPrimitivePalette
-import hierarchy.DescentNamedTerminalArity
-import hierarchy.DescentNamedUnitExponent
-import hierarchy.DescentTerminalBranchLibrary
+import Hierarchy.DescentNamedLeafOrder
+import Hierarchy.DescentNamedLeafPurchase
+import Hierarchy.DescentNamedPrivateSlots
+import Hierarchy.DescentNamedPrimitivePalette
+import Hierarchy.DescentNamedTerminalArity
+import Hierarchy.DescentNamedUnitExponent
+import Hierarchy.DescentTerminalBranchLibrary
 
 namespace OAI
 /-! # The terminal leaf of the physically selected common history -/

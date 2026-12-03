@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryAdjoint
-import analysis.lipschitz_hilbert.estimates.SupportedInnerIntegral
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryAdjoint
+import Analysis.LipschitzHilbert.Estimates.SupportedInnerIntegral
 
 namespace OAI
 

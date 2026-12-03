@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatDerivativeLipschitz
-import geometry.rcd.heat.CompactHeatMeanDifferentiable
-import geometry.rcd.metric.DerivativeValueCompactness
+import Geometry.RCD.Heat.CompactHeatDerivativeLipschitz
+import Geometry.RCD.Heat.CompactHeatMeanDifferentiable
+import Geometry.RCD.Metric.DerivativeValueCompactness
 
 namespace OAI
 

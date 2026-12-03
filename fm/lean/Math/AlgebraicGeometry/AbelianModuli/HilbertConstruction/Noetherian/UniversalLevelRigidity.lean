@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.UniversalHomFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.RigidityProjectiveBase
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.NoetherianAffineProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.UniversalHomFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.RigidityProjectiveBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.NoetherianAffineProjectivity
 
 /-! # Universal Level Rigidity -/
 

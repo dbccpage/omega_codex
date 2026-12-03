@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.Naturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.Criterion
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.Naturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.Criterion
 
 /-! # Target -/
 

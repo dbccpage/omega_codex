@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactSourcePairing
-import mathematical_physics.continuum_coulomb.nuclei.SlabRegularity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactSourcePairing
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabRegularity
 
 namespace OAI
 

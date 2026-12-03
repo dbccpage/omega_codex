@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsCount
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsCount
 
 namespace OAI
 

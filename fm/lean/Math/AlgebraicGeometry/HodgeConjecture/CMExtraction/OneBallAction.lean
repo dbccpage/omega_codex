@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneBallCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.RadiusChartConjugation
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScalarConjugateDerivative
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ArchFrame
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneBallCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RadiusChartConjugation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScalarConjugateDerivative
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ArchFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodAction
 
 /-! # One Ball Action -/
 

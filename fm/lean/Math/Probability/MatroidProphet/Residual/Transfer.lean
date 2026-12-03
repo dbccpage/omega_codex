@@ -1,5 +1,5 @@
-import probability.matroid_prophet.residual.Tail
-import probability.matroid_prophet.residual.Comparison
+import Probability.MatroidProphet.Residual.Tail
+import Probability.MatroidProphet.Residual.Comparison
 
 namespace OAI
 

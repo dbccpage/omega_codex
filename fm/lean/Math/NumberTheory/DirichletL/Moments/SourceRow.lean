@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.HeckeExpansion
-import number_theory.dirichlet_l.moments.RowNorm
+import NumberTheory.DirichletL.Moments.HeckeExpansion
+import NumberTheory.DirichletL.Moments.RowNorm
 
 namespace OAI
 

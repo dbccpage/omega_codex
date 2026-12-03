@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ProbeSourcePacking
-import group_theory.polycyclic_recognition.analysis.QuotientSectionHaar
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeSourcePacking
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientSectionHaar
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerDifferential
 import Mathlib.Analysis.Normed.Module.RCLike.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Order.Compact

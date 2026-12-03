@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RealNilpotentSpanningOperators
-import group_theory.polycyclic_recognition.algebra.NilpotentMatrixProducts
+import GroupTheory.PolycyclicRecognition.Algebra.RealNilpotentSpanningOperators
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentMatrixProducts
 
 namespace OAI
 

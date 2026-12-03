@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorLiteralResources
-import computability.vpvnp.LabelEvaluatorCanonical
-import computability.vpvnp.EvaluatorAdviceBounds
+import Computability.VPVNP.EvaluatorLiteralResources
+import Computability.VPVNP.LabelEvaluatorCanonical
+import Computability.VPVNP.EvaluatorAdviceBounds
 
 /-!
 # The literal evaluator for the canonical finite slice

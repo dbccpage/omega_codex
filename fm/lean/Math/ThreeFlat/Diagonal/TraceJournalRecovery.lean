@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceJournalRecoveryShrink
-import three_flat.diagonal.TraceJournalRecoveryRefresh
-import three_flat.diagonal.TraceJournalScanner
-import three_flat.diagonal.CursorSeedSites
+import ThreeFlat.Diagonal.TraceJournalRecoveryShrink
+import ThreeFlat.Diagonal.TraceJournalRecoveryRefresh
+import ThreeFlat.Diagonal.TraceJournalScanner
+import ThreeFlat.Diagonal.CursorSeedSites
 
 namespace OAI
 /-! # Recovering the genuinely selected typed site archive from the width-generic native passes

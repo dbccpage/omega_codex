@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Pencil
+import Analysis.MatrixSigning.Optimization.Pencil
 
 namespace OAI
 

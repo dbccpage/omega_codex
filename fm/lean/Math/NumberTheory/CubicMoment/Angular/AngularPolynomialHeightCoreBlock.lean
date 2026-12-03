@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularLargeCoreBlockMoment
-import number_theory.cubic_moment.angular.AngularSmallCoreBlockMoment
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Angular.AngularLargeCoreBlockMoment
+import NumberTheory.CubicMoment.Angular.AngularSmallCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

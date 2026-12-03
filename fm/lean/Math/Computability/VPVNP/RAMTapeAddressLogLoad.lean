@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeAddressLogRestore
-import computability.vpvnp.RAMTapeAddressLogValues
+import Computability.VPVNP.RAMTapeAddressLogRestore
+import Computability.VPVNP.RAMTapeAddressLogValues
 
 /-!
 # Private log lookup on a fixed finite bit-stack machine

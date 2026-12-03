@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.WedgeAlternating
-import algebraic_topology.kunneth.FinAlternatingProduct
+import AlgebraicTopology.Kunneth.WedgeAlternating
+import AlgebraicTopology.Kunneth.FinAlternatingProduct
 
 /-! # Wedge Leibniz -/
 

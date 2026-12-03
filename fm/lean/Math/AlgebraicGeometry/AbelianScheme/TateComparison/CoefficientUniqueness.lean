@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SphericalBasis
-import algebraic_geometry.abelian_scheme.tate_comparison.ConvolutionCoefficients
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import AlgebraicGeometry.AbelianScheme.TateComparison.SphericalBasis
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConvolutionCoefficients
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 
 /-! # Coefficient Uniqueness -/
 

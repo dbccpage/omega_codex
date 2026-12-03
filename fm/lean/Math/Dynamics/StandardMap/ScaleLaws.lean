@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayMoments
+import Dynamics.StandardMap.ArrayMoments
 
 namespace OAI
 

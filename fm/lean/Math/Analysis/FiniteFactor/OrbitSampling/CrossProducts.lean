@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.ProductMoments
-import analysis.finite_factor.orbit_sampling.SingleCorrelation
+import Analysis.FiniteFactor.OrbitSampling.ProductMoments
+import Analysis.FiniteFactor.OrbitSampling.SingleCorrelation
 
 namespace OAI
 

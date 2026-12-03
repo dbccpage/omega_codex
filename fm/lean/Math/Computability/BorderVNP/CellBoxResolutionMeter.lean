@@ -1,5 +1,5 @@
-import computability.border_vnp.CellBoxMapMeter
-import computability.border_vnp.CellBoxPrimitiveMeter
+import Computability.BorderVNP.CellBoxMapMeter
+import Computability.BorderVNP.CellBoxPrimitiveMeter
 
 /-! # Physical clock for compact box reference resolution and prefix sums -/
 

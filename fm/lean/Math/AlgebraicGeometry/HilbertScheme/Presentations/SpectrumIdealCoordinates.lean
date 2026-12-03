@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IdealFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IdealFunctoriality
 
 /-! # Spectrum Ideal Coordinates -/
 

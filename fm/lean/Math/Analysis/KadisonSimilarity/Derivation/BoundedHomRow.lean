@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.CStarRowSquare
-import analysis.kadison_similarity.derivation.GrothendieckMatrix
+import Analysis.KadisonSimilarity.Derivation.CStarRowSquare
+import Analysis.KadisonSimilarity.Derivation.GrothendieckMatrix
 
 namespace OAI
 

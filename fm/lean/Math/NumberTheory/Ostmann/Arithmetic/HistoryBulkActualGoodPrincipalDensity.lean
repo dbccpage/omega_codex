@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreIntegralReplacementFrameWeighted
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreIntegralReplacementFrameWeighted
 
 namespace OAI
 

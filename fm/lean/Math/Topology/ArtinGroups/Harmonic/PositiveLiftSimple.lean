@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.ReducedExpression
-import topology.artin_groups.geometry.LongestMulSelf
+import Topology.ArtinGroups.Harmonic.ReducedExpression
+import Topology.ArtinGroups.Geometry.LongestMulSelf
 
 namespace OAI
 

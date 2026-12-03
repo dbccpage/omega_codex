@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.AnchoredActualStep
-import geometry.surface_immersion.geometry.GeometricScaleThreshold
-import geometry.surface_immersion.geometry.UniformRadiusFixedOrderStep
+import Geometry.SurfaceImmersion.Geometry.AnchoredActualStep
+import Geometry.SurfaceImmersion.Geometry.GeometricScaleThreshold
+import Geometry.SurfaceImmersion.Geometry.UniformRadiusFixedOrderStep
 
 namespace OAI
 

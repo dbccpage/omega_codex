@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedSupportedSlicedResidue
+import Combinatorics.Progressions.Lattices.AllocatedSupportedSlicedResidue
 
 namespace OAI
 

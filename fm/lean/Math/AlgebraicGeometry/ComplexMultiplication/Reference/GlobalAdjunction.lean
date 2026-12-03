@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.GlobalPullback
-import algebraic_geometry.complex_multiplication.reference.InverseImageMap
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.InverseImageMap
 
 /-! # Global Adjunction -/
 

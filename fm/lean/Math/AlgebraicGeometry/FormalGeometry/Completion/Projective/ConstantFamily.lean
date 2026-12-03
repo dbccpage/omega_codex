@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
-import algebraic_geometry.formal_geometry.completion.geometric.Projectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Projectivity
 
 /-! # Constant Family -/
 

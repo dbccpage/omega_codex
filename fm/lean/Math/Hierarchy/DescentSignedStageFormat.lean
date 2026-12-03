@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedFeedWidths
-import hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentSignedFeedWidths
+import Hierarchy.DescentPublicDegreeNumbers
 
 namespace OAI
 /-! # The signed format at a real ordinary transition -/

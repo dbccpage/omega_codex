@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationClosureGeneration
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.LinearTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationClosureGeneration
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.LinearTransport
 
 /-! # Valuation Grassmannian -/
 

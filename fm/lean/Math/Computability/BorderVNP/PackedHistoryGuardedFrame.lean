@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryBroadcast
+import Computability.BorderVNP.PackedHistoryBroadcast
 
 /-! # Wiring the physical profile reservation into the public history frame
 

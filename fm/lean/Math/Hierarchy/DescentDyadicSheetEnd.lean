@@ -1,4 +1,4 @@
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Each whole addressable sheet fits inside its dyadic block rectangle -/

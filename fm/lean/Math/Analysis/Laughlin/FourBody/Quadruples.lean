@@ -1,5 +1,5 @@
 import Mathlib.Data.List.Nodup
-import analysis.laughlin.four_body.Basic
+import Analysis.Laughlin.FourBody.Basic
 
 namespace OAI
 

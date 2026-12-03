@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.Continuous
-import number_theory.padic_hodge.integral_comparison.incoming.ProductPreservation
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Continuous
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.ProductPreservation
 
 /-! # Monomorphism Products -/
 

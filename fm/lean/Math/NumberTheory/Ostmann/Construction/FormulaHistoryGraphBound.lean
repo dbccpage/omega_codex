@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HistoryFormulaFourier
-import number_theory.ostmann.arithmetic.ReconstructedDyadicGraph
+import NumberTheory.Ostmann.Construction.HistoryFormulaFourier
+import NumberTheory.Ostmann.Arithmetic.ReconstructedDyadicGraph
 
 namespace OAI
 

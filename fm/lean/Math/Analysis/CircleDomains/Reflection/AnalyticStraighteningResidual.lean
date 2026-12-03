@@ -1,6 +1,6 @@
-import analysis.circle_domains.reflection.AnalyticReflectionData
-import analysis.circle_domains.reflection.PrincipalBeltramiResidual
-import analysis.circle_domains.modulus.StrongWeightedPullback
+import Analysis.CircleDomains.Reflection.AnalyticReflectionData
+import Analysis.CircleDomains.Reflection.PrincipalBeltramiResidual
+import Analysis.CircleDomains.Modulus.StrongWeightedPullback
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.VectorCoefficients
-import algebraic_geometry.comparison.betti.open.ManifoldPurity
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.VectorCoefficients
+import AlgebraicGeometry.Comparison.Betti.Open.ManifoldPurity
 
 /-! # Coefficient Mem -/
 

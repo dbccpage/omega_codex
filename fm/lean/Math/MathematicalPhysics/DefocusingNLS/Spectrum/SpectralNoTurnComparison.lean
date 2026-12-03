@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnBoundarySystem
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnSlopeLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralBoundaryBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnBoundarySystem
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnSlopeLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBoundaryBound
 
 namespace OAI
 

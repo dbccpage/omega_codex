@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.TapeBits
-import optimization.linear_programming.farkas.Basic
-import optimization.linear_programming.compression.ProjectionSmallPoint
-import optimization.linear_programming.Specification
+import Optimization.LinearProgramming.RAM.TapeBits
+import Optimization.LinearProgramming.Farkas.Basic
+import Optimization.LinearProgramming.Compression.ProjectionSmallPoint
+import Optimization.LinearProgramming.Specification
 
 /-! Converting witness heights into the scalar RAM's binary input convention. -/
 

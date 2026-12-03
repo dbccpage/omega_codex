@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedChirp
+import Computability.NearSquareRoot.SynchronizedChirp
 import Mathlib.LinearAlgebra.Matrix.Circulant
 import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.OddSphereDimensionBoundFintype
+import Geometry.Borsuk.Simplicial.OddSphereDimensionBoundFintype
 
 namespace OAI
 

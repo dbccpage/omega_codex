@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CountMaskDistance
+import NumberTheory.JointDickman.Amplification.CountMaskDistance
 
 namespace OAI
 

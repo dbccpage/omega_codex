@@ -1,6 +1,6 @@
 import Mathlib.Basic.Real.Basic
 import Mathlib.LinearAlgebra.StdBasis
-import combinatorics.progressions.estimates.RealSymbolGradeQuotientSplitting
+import Combinatorics.Progressions.Estimates.RealSymbolGradeQuotientSplitting
 
 namespace OAI
 

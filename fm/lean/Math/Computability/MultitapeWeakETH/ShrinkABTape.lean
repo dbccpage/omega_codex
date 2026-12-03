@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ShrinkDemandAddress
-import computability.multitape_weak_eth.SliceColumn
-import computability.vpvnp.PairShrinkCanonicalJob
+import Computability.MultitapeWeakETH.ShrinkDemandAddress
+import Computability.MultitapeWeakETH.SliceColumn
+import Computability.VPVNP.PairShrinkCanonicalJob
 
 /-! # Gathering the repartitioned AB shrinking demand on tapes -/
 

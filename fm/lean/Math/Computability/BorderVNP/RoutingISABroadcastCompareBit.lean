@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISABroadcastRead
-import computability.border_vnp.RoutingISAPartnerLoop
+import Computability.BorderVNP.RoutingISABroadcastRead
+import Computability.BorderVNP.RoutingISAPartnerLoop
 
 /-! # Comparing one incident prefix word with the copied reference
 

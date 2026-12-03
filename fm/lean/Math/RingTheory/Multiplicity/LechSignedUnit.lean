@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.GradedLineBasisHasBasis
+import RingTheory.Multiplicity.GradedLineBasisHasBasis
 
 namespace OAI
 

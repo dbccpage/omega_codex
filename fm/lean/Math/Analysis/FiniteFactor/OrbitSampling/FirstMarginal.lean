@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.UniformEvent
-import analysis.finite_factor.orbit_sampling.Measures
+import Analysis.FiniteFactor.OrbitSampling.UniformEvent
+import Analysis.FiniteFactor.OrbitSampling.Measures
 
 namespace OAI
 

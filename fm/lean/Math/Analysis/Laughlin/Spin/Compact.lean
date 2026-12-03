@@ -2,7 +2,7 @@ import Mathlib.Analysis.Complex.Basic
 import Mathlib.Topology.Algebra.Star.Unitary
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.Topology.MetricSpace.ProperSpace
-import analysis.laughlin.spin.TensorAction
+import Analysis.Laughlin.Spin.TensorAction
 
 namespace OAI
 

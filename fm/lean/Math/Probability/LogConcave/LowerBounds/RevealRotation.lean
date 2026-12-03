@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.lower_bounds.RotationIsometry
-import probability.log_concave.sampling.MapProdSecondFiber
+import Probability.LogConcave.LowerBounds.RotationIsometry
+import Probability.LogConcave.Sampling.MapProdSecondFiber
 
 namespace OAI
 

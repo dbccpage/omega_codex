@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationDivisor
 
 /-! # Birational Algebra -/
 

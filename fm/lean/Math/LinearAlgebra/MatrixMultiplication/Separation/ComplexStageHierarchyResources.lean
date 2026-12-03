@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexHierarchySeparationRates
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexHierarchySeparationRates
 
 namespace OAI
 

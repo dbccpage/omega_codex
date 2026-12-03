@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.approximation.CapNonlinearHotLimit
-import mathematical_physics.boltzmann.branching.EuclideanBackwardMap
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
-import mathematical_physics.boltzmann.branching.SpacetimeFourierCoordinates
-import mathematical_physics.boltzmann.collision.VelocityAverageDifference
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
-import mathematical_physics.boltzmann.jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Approximation.CapNonlinearHotLimit
+import MathematicalPhysics.Boltzmann.Branching.EuclideanBackwardMap
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Branching.SpacetimeFourierCoordinates
+import MathematicalPhysics.Boltzmann.Collision.VelocityAverageDifference
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
 
 namespace OAI
 

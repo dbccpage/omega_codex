@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedReportCableTransport
-import computability.border_vnp.PackedBundleGeometryHeaders
+import Computability.BorderVNP.PackedReportCableTransport
+import Computability.BorderVNP.PackedBundleGeometryHeaders
 
 /-! # Transport of the sorted report headers to the allocated cable rectangle -/
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NormalitySize
-import number_theory.totient_asymptotic.SmoothSuffix
+import NumberTheory.TotientAsymptotic.NormalitySize
+import NumberTheory.TotientAsymptotic.SmoothSuffix
 
 namespace OAI
 

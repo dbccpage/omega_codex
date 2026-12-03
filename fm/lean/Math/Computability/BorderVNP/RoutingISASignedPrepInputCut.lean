@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepOwnedPhysical
-import computability.border_vnp.RoutingISASignedPrepReportTail
+import Computability.BorderVNP.RoutingISASignedPrepOwnedPhysical
+import Computability.BorderVNP.RoutingISASignedPrepReportTail
 
 /-! # The ownership and report cuts inside the genuine signed cell-input builder -/
 

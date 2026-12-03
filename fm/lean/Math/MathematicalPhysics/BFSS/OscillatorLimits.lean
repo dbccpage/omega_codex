@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.bfss.FiniteFamilies
-import mathematical_physics.bfss.SharpCutoffs
-import mathematical_physics.bfss.ProfileEnergy
+import MathematicalPhysics.BFSS.FiniteFamilies
+import MathematicalPhysics.BFSS.SharpCutoffs
+import MathematicalPhysics.BFSS.ProfileEnergy
 
 namespace OAI
 

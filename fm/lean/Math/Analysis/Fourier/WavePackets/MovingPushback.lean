@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.PeriodicDirichlet
-import analysis.pde.schauder.calculus.PhysicalPushback
+import Analysis.Fourier.WavePackets.PeriodicDirichlet
+import Analysis.PDE.Schauder.Calculus.PhysicalPushback
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

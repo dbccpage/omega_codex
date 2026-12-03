@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.Fine
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FiberProjectivity
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
+import AlgebraicGeometry.PELModuli.CMPoints.Fine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FiberProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
 
 /-! # Standard -/
 

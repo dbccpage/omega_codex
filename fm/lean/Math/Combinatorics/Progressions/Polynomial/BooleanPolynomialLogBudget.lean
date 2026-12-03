@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RawSourceTolerance
+import Combinatorics.Progressions.Estimates.RawSourceTolerance
 
 namespace OAI
 

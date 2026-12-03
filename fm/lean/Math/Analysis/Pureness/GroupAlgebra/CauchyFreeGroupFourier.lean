@@ -1,6 +1,6 @@
-import analysis.pureness.group_algebra.CauchyFreeGroupTensorQuotient
-import analysis.pureness.tensor.SpatialGroupFourier
-import analysis.pureness.tensor.SpatialSliceNaturality
+import Analysis.Pureness.GroupAlgebra.CauchyFreeGroupTensorQuotient
+import Analysis.Pureness.Tensor.SpatialGroupFourier
+import Analysis.Pureness.Tensor.SpatialSliceNaturality
 
 namespace OAI
 noncomputable section

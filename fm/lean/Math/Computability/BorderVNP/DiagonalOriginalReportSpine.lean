@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISASignedPrepBroadcast
+import Computability.BorderVNP.RoutingISASignedPrepBroadcast
 import Lean.Elab.Term
 
 /-! # Original calendar operands from a measured route

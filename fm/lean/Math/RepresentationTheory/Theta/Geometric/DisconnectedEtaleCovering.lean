@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.EtaleCovering
-import algebraic_geometry.complex_points.analytic.ProjectiveComponent
+import RepresentationTheory.Theta.Geometric.Projective.EtaleCovering
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveComponent
 
 /-! # Disconnected Etale Covering -/
 

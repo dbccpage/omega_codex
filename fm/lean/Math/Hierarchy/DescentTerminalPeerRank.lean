@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPeerKeySet
-import hierarchy.DescentTerminalCableSlots
-import hierarchy.DescentTerminalGraphPurchase
+import Hierarchy.DescentTerminalPeerKeySet
+import Hierarchy.DescentTerminalCableSlots
+import Hierarchy.DescentTerminalGraphPurchase
 
 namespace OAI
 /-! # A private operand's actual within-group ordinal from the two signed panels -/

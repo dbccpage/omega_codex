@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.UniformGraphHausdorff
+import Analysis.CircleDomains.Uniformization.UniformGraphHausdorff
 import Mathlib.Topology.Compactness.SigmaCompact
 import Mathlib.Topology.MetricSpace.Thickening
 

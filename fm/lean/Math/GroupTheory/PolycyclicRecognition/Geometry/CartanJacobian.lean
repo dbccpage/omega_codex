@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanAdjointAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanAdjointAction
 import Mathlib.LinearAlgebra.Eigenspace.Zero
 
 namespace OAI

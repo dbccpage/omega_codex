@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatCycles
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatCycles
 import Mathlib.Algebra.Category.Grp.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 

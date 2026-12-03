@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.IntrinsicReferenceGlobalCohomology
-import algebraic_geometry.complex_multiplication.reference.OrdinarySmoothGlobalUnits
-import algebraic_geometry.complex_multiplication.CanonicalSingularComparison
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicReferenceGlobalCohomology
+import AlgebraicGeometry.ComplexMultiplication.Reference.OrdinarySmoothGlobalUnits
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSingularComparison
 
 /-! # Global Units -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPermittedEndpointAvoidance
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPermittedEndpointAvoidance
 
 namespace OAI
 

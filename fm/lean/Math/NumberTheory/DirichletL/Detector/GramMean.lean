@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramGlobalExtension
+import NumberTheory.DirichletL.Detector.GramGlobalExtension
 
 namespace OAI
 

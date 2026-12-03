@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedFiniteNestedSourceRelativeInitializerBounds
-import combinatorics.progressions.geometry.PreparedBadProductSpatialBudget
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedSourceRelativeInitializerBounds
+import Combinatorics.Progressions.Geometry.PreparedBadProductSpatialBudget
 
 namespace OAI
 

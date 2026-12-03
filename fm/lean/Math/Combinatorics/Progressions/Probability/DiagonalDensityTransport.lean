@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Topology.Algebra.Module.FiniteDimension
-import combinatorics.progressions.lattices.AffineBoxTest
-import combinatorics.progressions.lattices.EuclideanDerivativeLattice
+import Combinatorics.Progressions.Lattices.AffineBoxTest
+import Combinatorics.Progressions.Lattices.EuclideanDerivativeLattice
 
 namespace OAI
 

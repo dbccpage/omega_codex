@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMassDerivative
-import mathematical_physics.defocusing_nls.profile.RadialTransportIntegration
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMassDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTransportIntegration
 
 namespace OAI
 

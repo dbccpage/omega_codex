@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianCappedNumerator
+import Probability.InvariantIsing.Cavity.CavityGaussianCappedNumerator
 
 namespace OAI
 

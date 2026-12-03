@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PerturbedMeanBounds
+import Geometry.SurfaceImmersion.Correction.PerturbedMeanBounds
 
 namespace OAI
 

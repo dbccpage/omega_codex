@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ScalarSiteCeilScaleBudget
-import combinatorics.progressions.geometry.AllocatedSupportedSlicedNaturalSiteError
+import Combinatorics.Progressions.Dynamics.ScalarSiteCeilScaleBudget
+import Combinatorics.Progressions.Geometry.AllocatedSupportedSlicedNaturalSiteError
 
 namespace OAI
 

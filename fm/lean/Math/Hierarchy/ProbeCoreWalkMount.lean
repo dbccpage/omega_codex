@@ -1,4 +1,4 @@
-import hierarchy.ProbeCoreWalks
+import Hierarchy.ProbeCoreWalks
 
 namespace OAI
 /-! # Placing original walks in the physical edge table -/

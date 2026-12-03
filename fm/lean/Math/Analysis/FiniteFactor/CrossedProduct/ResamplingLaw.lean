@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.ReferenceMixture
+import Analysis.FiniteFactor.CrossedProduct.ReferenceMixture
 
 namespace OAI
 

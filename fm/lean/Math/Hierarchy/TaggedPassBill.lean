@@ -1,4 +1,4 @@
-import hierarchy.TaggedApproximation
+import Hierarchy.TaggedApproximation
 import Mathlib.Tactic
 
 namespace OAI

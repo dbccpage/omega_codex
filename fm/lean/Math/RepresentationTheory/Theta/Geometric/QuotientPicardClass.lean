@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.picard.PicardPullback
-import representation_theory.theta.geometric.AlgebraicQuotient
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleEvaluation
+import RepresentationTheory.Theta.Geometric.Picard.PicardPullback
+import RepresentationTheory.Theta.Geometric.AlgebraicQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleEvaluation
 
 /-! # Quotient Picard Class -/
 

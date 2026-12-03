@@ -1,4 +1,4 @@
-import probability.sle.mass.LevelApproximationL2
+import Probability.SLE.Mass.LevelApproximationL2
 
 namespace OAI
 

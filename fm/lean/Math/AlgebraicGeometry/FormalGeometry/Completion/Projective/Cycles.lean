@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.FiniteModelCompletion
-import algebraic_geometry.quotients.finite_descent.ProjectivePerfectCech
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.FiniteModelCompletion
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectivePerfectCech
 
 /-! # Cycles -/
 

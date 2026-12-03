@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Tactic.Ring
-import number_theory.pi_exponent.polynomials.PolynomialFrameDegree
+import NumberTheory.PiExponent.Polynomials.PolynomialFrameDegree
 
 namespace OAI
 

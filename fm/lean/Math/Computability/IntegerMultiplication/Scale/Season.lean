@@ -1,6 +1,6 @@
-import computability.integer_multiplication.param.Space
-import computability.integer_multiplication.param.Payout
-import computability.integer_multiplication.fourier.Accuracy
+import Computability.IntegerMultiplication.Param.Space
+import Computability.IntegerMultiplication.Param.Payout
+import Computability.IntegerMultiplication.Fourier.Accuracy
 
 namespace OAI
 namespace Computability

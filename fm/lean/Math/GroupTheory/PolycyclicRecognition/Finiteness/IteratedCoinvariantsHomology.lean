@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.IteratedCoinvariants
-import group_theory.polycyclic_recognition.finiteness.NormalHomologyModuleFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.IteratedCoinvariants
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalHomologyModuleFiniteness
 
 namespace OAI
 

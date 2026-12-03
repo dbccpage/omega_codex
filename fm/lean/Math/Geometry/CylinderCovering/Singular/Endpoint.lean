@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.singular.Cost
+import Geometry.CylinderCovering.Singular.Cost
 
 namespace OAI
 

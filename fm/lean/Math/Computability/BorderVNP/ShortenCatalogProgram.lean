@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenStageSchedule
-import computability.border_vnp.ShortenPhysicalClosed
-import computability.border_vnp.ShortenPreparedChildren
+import Computability.BorderVNP.ShortenStageSchedule
+import Computability.BorderVNP.ShortenPhysicalClosed
+import Computability.BorderVNP.ShortenPreparedChildren
 
 /-!
 # From finitely prepared stage templates to the concrete physical program

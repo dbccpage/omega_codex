@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.L2MultiplierDistribution
-import analysis.coulomb_radii.form_domain.WeakSchwartzDerivative
+import Analysis.CoulombRadii.FormDomain.L2MultiplierDistribution
+import Analysis.CoulombRadii.FormDomain.WeakSchwartzDerivative
 
 namespace OAI
 

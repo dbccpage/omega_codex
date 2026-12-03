@@ -1,5 +1,5 @@
-import hierarchy.DescentSparseStep
-import hierarchy.DescentRecordedCore
+import Hierarchy.DescentSparseStep
+import Hierarchy.DescentRecordedCore
 
 namespace OAI
 /-! # The physical matched demands pay the normalized core invoice -/

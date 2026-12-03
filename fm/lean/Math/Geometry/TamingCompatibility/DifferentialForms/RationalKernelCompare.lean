@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationKernel
+import Geometry.TamingCompatibility.Concentration.ConcentrationKernel
 
 namespace OAI
 

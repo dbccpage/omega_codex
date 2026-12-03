@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.NormEncoding
-import geometry.heilbronn_triangle.LabelResidues
-import geometry.heilbronn_triangle.Parameters
+import Geometry.HeilbronnTriangle.NormEncoding
+import Geometry.HeilbronnTriangle.LabelResidues
+import Geometry.HeilbronnTriangle.Parameters
 
 namespace OAI
 

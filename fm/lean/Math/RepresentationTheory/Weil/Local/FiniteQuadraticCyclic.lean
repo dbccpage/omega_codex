@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FiniteQuadraticOdd
+import RepresentationTheory.Weil.Local.FiniteQuadraticOdd
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 
 /-! # Finite Quadratic Cyclic -/

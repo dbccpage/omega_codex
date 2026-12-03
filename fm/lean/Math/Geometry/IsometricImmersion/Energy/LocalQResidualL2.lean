@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QFirstSpatialBounds
-import geometry.isometric_immersion.darboux.QEnergyApplication
+import Geometry.IsometricImmersion.Darboux.QFirstSpatialBounds
+import Geometry.IsometricImmersion.Darboux.QEnergyApplication
 
 namespace OAI
 

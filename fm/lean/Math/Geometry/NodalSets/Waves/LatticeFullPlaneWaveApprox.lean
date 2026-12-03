@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.LatticePlaneWaveJets
-import geometry.nodal_sets.waves.RescaledLatticeTail
+import Geometry.NodalSets.Waves.LatticePlaneWaveJets
+import Geometry.NodalSets.Waves.RescaledLatticeTail
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatInterpolationMean
-import geometry.rcd.heat.CompactHeatLaplacianRemainder
-import geometry.rcd.heat.CompactHeatHessian
-import geometry.rcd.heat.ScaledHeatBridgeSecondDerivative
+import Geometry.RCD.Heat.CompactHeatInterpolationMean
+import Geometry.RCD.Heat.CompactHeatLaplacianRemainder
+import Geometry.RCD.Heat.CompactHeatHessian
+import Geometry.RCD.Heat.ScaledHeatBridgeSecondDerivative
 
 namespace OAI
 

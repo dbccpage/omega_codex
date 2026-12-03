@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredParentExecution
-import combinatorics.low_space_subset_sum.streams.CountedPrefixSearch
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredParentExecution
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedPrefixSearch
 
 namespace OAI
 

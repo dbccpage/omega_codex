@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceGoodPathArea
+import Analysis.LipschitzHilbert.Trees.SourceGoodPathArea
 
 namespace OAI
 

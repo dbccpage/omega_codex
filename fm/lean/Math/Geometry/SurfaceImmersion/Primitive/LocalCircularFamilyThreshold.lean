@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularFamilyThreshold
+import Geometry.SurfaceImmersion.Primitive.CircularFamilyThreshold
 
 namespace OAI
 

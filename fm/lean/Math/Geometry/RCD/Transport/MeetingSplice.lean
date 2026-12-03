@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MeetingSpliceGeometry
-import geometry.rcd.transport.ResolvedBranchMeasure
+import Geometry.RCD.Transport.MeetingSpliceGeometry
+import Geometry.RCD.Transport.ResolvedBranchMeasure
 
 namespace OAI
 

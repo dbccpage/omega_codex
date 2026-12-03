@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.InverseChartJets
+import Geometry.NodalSets.Charts.InverseChartJets
 
 namespace OAI
 

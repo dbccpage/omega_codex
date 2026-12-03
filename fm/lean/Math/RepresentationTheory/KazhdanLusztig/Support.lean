@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.BalancedPairings
+import RepresentationTheory.KazhdanLusztig.BalancedPairings
 
 namespace OAI
 

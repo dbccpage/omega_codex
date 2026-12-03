@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.EtaleRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.EtaleRestriction
 
 /-! # Iso Base -/
 

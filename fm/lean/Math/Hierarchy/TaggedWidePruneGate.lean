@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideEmissionFrame
-import hierarchy.ProtocolRAMPruneFlag
-import hierarchy.TaggedWideControlDense
-import hierarchy.TaggedWideNativeSeries
+import Hierarchy.TaggedWideEmissionFrame
+import Hierarchy.ProtocolRAMPruneFlag
+import Hierarchy.TaggedWideControlDense
+import Hierarchy.TaggedWideNativeSeries
 
 namespace OAI
 /-! # The dense observed CPU for genuine format publications and the last pruning word -/

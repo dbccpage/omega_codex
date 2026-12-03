@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Fin
-import algebraic_geometry.divisor_class.chern.PointLogSolverNonzero
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Fin
+import AlgebraicGeometry.DivisorClass.Chern.PointLogSolverNonzero
 
 /-! # Fubini Study Generated Multiple -/
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpModulusShape
-import algorithms.subexponential_sat.PowerPrograms
-import algorithms.subexponential_sat.ModularPrograms
-import algorithms.subexponential_sat.SubexpModulusConstruction
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpModulusShape
+import Algorithms.SubexponentialSAT.PowerPrograms
+import Algorithms.SubexponentialSAT.ModularPrograms
+import Algorithms.SubexponentialSAT.SubexpModulusConstruction
 
 namespace OAI.Algorithms
 

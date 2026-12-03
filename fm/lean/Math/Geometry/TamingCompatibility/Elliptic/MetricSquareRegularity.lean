@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ScalarSquare
-import geometry.taming_compatibility.functional.NormalizedFrame
-import geometry.taming_compatibility.differential_forms.SquareLower
+import Geometry.TamingCompatibility.DifferentialForms.ScalarSquare
+import Geometry.TamingCompatibility.Functional.NormalizedFrame
+import Geometry.TamingCompatibility.DifferentialForms.SquareLower
 
 namespace OAI
 

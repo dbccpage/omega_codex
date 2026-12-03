@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CoprimeDispersionPoisson
-import number_theory.cubic_moment.estimates.HeightPoissonTotal
+import NumberTheory.CubicMoment.Estimates.CoprimeDispersionPoisson
+import NumberTheory.CubicMoment.Estimates.HeightPoissonTotal
 
 namespace OAI
 

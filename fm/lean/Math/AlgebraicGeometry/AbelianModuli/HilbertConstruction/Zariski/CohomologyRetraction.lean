@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyPullbackLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyPullbackLaws
 
 /-! # Cohomology Retraction -/
 

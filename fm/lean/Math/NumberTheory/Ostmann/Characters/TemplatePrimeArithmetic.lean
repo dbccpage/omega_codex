@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateArithmeticSupport
-import number_theory.ostmann.characters.TemplatePrimeExposure
-import number_theory.ostmann.characters.TemplateWordMaps
+import NumberTheory.Ostmann.Characters.TemplateArithmeticSupport
+import NumberTheory.Ostmann.Characters.TemplatePrimeExposure
+import NumberTheory.Ostmann.Characters.TemplateWordMaps
 
 namespace OAI
 

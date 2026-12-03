@@ -1,4 +1,4 @@
-import probability.sat_variance.BystanderStops
+import Probability.SATVariance.BystanderStops
 
 namespace OAI
 

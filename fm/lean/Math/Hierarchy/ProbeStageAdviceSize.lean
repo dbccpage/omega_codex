@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageScale
+import Hierarchy.ProbeStageScale
 
 namespace OAI
 /-! # Space for mask rows and saturation events in subdivision blocks -/

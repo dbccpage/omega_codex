@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.BesselAllowance
-import analysis.laughlin.fock.SpectralDistance
+import Analysis.Laughlin.FourBody.BesselAllowance
+import Analysis.Laughlin.Fock.SpectralDistance
 
 namespace OAI
 

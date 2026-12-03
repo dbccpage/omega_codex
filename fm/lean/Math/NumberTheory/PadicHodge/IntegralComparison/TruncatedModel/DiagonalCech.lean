@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCech
-import number_theory.padic_hodge.integral_comparison.truncated_model.SectionRowRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.ZariskiSectionQuasiIso
-import number_theory.padic_hodge.geometric_comparison.module.SheafCoproducts
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCech
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SectionRowRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ZariskiSectionQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.Module.SheafCoproducts
 
 /-! # Diagonal Cech -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverMapProgram
-import three_flat.ram.TickTerminalRoot
+import Hierarchy.TraceReceiverMapProgram
+import ThreeFlat.RAM.TickTerminalRoot
 
 namespace OAI
 /-! # Charge of one emitted terminal-root map -/

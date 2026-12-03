@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankIncidenceCharges
-import computability.border_vnp.PackedBankInheritedWidths
-import computability.border_vnp.PackedBankMergeCharges
+import Computability.BorderVNP.PackedBankIncidenceCharges
+import Computability.BorderVNP.PackedBankInheritedWidths
+import Computability.BorderVNP.PackedBankMergeCharges
 
 /-! # Cumulative local resource charges of a chosen physical histogram
 

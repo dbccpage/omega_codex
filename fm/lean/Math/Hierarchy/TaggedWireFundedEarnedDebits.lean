@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFundedEarnedCredits
-import hierarchy.TaggedWireChosenStripDebit
-import hierarchy.TaggedWireElectedDebitWire
-import hierarchy.TaggedWireFundedDebitDate
+import Hierarchy.TaggedWireFundedEarnedCredits
+import Hierarchy.TaggedWireChosenStripDebit
+import Hierarchy.TaggedWireElectedDebitWire
+import Hierarchy.TaggedWireFundedDebitDate
 
 namespace OAI
 /-! # Classifying the two kinds of physical debit on an actual elected funded row -/

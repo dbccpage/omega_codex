@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.StateCentralizerVonNeumann
-import analysis.kadison_kastler.PointedSiteBalance
-import analysis.kadison_kastler.TwoRatioPointedConstruction
-import analysis.factor_generation.ProjectionLimits
+import Analysis.KadisonKastler.StateCentralizerVonNeumann
+import Analysis.KadisonKastler.PointedSiteBalance
+import Analysis.KadisonKastler.TwoRatioPointedConstruction
+import Analysis.FactorGeneration.ProjectionLimits
 
 namespace OAI
 

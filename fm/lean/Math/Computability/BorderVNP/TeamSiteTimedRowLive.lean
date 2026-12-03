@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedRowFinish
+import Computability.BorderVNP.TeamSiteTimedRowFinish
 
 /-! # From a timed native live chunk to the actual physical sorter verdict -/
 

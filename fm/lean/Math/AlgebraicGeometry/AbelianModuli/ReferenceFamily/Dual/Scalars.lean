@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ReductionOpens
-import algebraic_geometry.abelian_moduli.reference_family.dual.ConstantPointNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ReductionOpens
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ConstantPointNaturality
 
 /-! # Scalars -/
 

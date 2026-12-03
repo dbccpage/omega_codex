@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.WordPermutations
+import LinearAlgebra.SpectralBooks.WordPermutations
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Fintype.BigOperators
 

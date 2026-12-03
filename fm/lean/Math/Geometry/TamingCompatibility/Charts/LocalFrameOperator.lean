@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.AntiInvariantFrame
-import geometry.taming_compatibility.hodge.LocalCodifferential
+import Geometry.TamingCompatibility.DifferentialForms.AntiInvariantFrame
+import Geometry.TamingCompatibility.Hodge.LocalCodifferential
 
 namespace OAI
 

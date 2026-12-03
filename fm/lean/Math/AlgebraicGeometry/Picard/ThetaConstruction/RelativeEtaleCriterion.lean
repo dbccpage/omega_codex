@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeStalkFlatness
-import algebraic_geometry.picard.theta_construction.RelativeFiniteType
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeStalkFlatness
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFiniteType
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Relative Etale Criterion -/

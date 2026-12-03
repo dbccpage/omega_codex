@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.QueryIncidence
-import combinatorics.independent_sets.pcp.InitialGraph
+import Combinatorics.IndependentSets.PCP.QueryIncidence
+import Combinatorics.IndependentSets.PCP.InitialGraph
 
 namespace OAI
 

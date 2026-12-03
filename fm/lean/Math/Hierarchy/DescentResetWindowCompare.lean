@@ -1,5 +1,5 @@
-import hierarchy.DescentOrderedGrainPrecedence
-import hierarchy.DescentResetParentWindows
+import Hierarchy.DescentOrderedGrainPrecedence
+import Hierarchy.DescentResetParentWindows
 
 namespace OAI
 /-! # Original reset ordinals and source-aware predecessor comparisons -/

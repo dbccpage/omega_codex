@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRefreshPassRun
-import computability.vpvnp.CompressorCanonicalWorkerFit
-import computability.vpvnp.CompressorScheduledPassCases
-import computability.vpvnp.CompressorBlockClock
+import Computability.VPVNP.CompressorRefreshPassRun
+import Computability.VPVNP.CompressorCanonicalWorkerFit
+import Computability.VPVNP.CompressorScheduledPassCases
+import Computability.VPVNP.CompressorBlockClock
 
 /-!
 # A uniform native refresh emitter for the advised field

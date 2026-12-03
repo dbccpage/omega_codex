@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.CurveModelGenericPoint
-import number_theory.pi_exponent.geometry.CurveMonomialMap
-import number_theory.pi_exponent.geometry.CurveStalkGluing
+import NumberTheory.PiExponent.Geometry.CurveModelGenericPoint
+import NumberTheory.PiExponent.Geometry.CurveMonomialMap
+import NumberTheory.PiExponent.Geometry.CurveStalkGluing
 
 namespace OAI
 

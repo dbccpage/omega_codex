@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsPhaseRecipe
-import computability.vpvnp.CompressorRefreshMapOperands
-import computability.vpvnp.CompressorRecordRefreshDemandScan
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.CompressorRefreshMapOperands
+import Computability.VPVNP.CompressorRecordRefreshDemandScan
 
 /-!
 # Word coordinates of a refresh argument site

@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.stable_finiteness.Definitions
-import analysis.kaplansky.quotient.ClosedStarQuotient
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.StableFiniteness.Definitions
+import Analysis.Kaplansky.Quotient.ClosedStarQuotient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DensityTranslationLimits
+import GroupTheory.PolycyclicRecognition.Algebra.DensityTranslationLimits
 
 namespace OAI
 

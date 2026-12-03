@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.GeometricComparisonAdapter
+import NumberTheory.PadicHodge.GeometricComparisonAdapter
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Comparison Relations -/

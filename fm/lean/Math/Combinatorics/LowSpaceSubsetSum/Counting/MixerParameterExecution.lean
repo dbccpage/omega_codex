@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredLog2
-import combinatorics.low_space_subset_sum.storage.MixerOrderExecution
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredLog2
+import Combinatorics.LowSpaceSubsetSum.Storage.MixerOrderExecution
 
 namespace OAI
 

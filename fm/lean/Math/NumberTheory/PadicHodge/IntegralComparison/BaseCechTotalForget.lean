@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechForget
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechForget
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-! # Base Cech Total Forget -/

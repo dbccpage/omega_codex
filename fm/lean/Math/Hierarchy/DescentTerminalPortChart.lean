@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentQuotientHistory
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentQuotientHistory
 
 namespace OAI
 /-! # A terminal operand chart read from the physical signed-grain panel -/

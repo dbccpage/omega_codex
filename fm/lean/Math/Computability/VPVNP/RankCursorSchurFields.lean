@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorPorts
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RankCursorPorts
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # Loading the six Schur root fields from the rank cursor

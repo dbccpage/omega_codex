@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.weight.RaisingMaskedProduct
-import number_theory.arithmetic_groups.lattices.OperatorExponentialUnits
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingMaskedProduct
+import NumberTheory.ArithmeticGroups.Lattices.OperatorExponentialUnits
 
 /-! # Continuous Masked Unipotent Factors -/
 

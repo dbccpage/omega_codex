@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.GaussianComparison
+import Probability.Perceptron.Variational.GaussianComparison
 
 namespace OAI
 

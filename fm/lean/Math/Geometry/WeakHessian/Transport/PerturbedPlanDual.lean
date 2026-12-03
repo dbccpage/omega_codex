@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.PlanHeatEntropy
-import geometry.weak_hessian.transport.TestAction
-import geometry.weak_hessian.transport.PerturbedAction
+import Geometry.WeakHessian.HeatFlow.PlanHeatEntropy
+import Geometry.WeakHessian.Transport.TestAction
+import Geometry.WeakHessian.Transport.PerturbedAction
 
 namespace OAI
 

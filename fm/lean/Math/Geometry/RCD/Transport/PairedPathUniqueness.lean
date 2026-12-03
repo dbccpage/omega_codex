@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PairedPrefixUniqueness
+import Geometry.RCD.Transport.PairedPrefixUniqueness
 import Mathlib.Topology.Order.DenselyOrdered
 
 namespace OAI

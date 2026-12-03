@@ -1,6 +1,6 @@
-import combinatorics.progressions.nilpotent.BracketArrayEquation
-import combinatorics.progressions.nilpotent.BracketStepBudget
-import combinatorics.progressions.polynomial.QuantitativeOuterPolynomialProducts
+import Combinatorics.Progressions.Nilpotent.BracketArrayEquation
+import Combinatorics.Progressions.Nilpotent.BracketStepBudget
+import Combinatorics.Progressions.Polynomial.QuantitativeOuterPolynomialProducts
 
 namespace OAI
 

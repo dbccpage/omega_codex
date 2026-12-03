@@ -1,6 +1,6 @@
-import computability.integer_multiplication.bits.Small
-import computability.integer_multiplication.carry.Wide
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Bits.Small
+import Computability.IntegerMultiplication.Carry.Wide
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Binary word operations for routing tables
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SymbolicHistoryResidues
-import number_theory.ostmann.characters.TemplateActualPivotFactors
-import number_theory.ostmann.characters.TemplateOneSidedBudgetSampled
+import NumberTheory.Ostmann.Characters.SymbolicHistoryResidues
+import NumberTheory.Ostmann.Characters.TemplateActualPivotFactors
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetSampled
 
 namespace OAI
 

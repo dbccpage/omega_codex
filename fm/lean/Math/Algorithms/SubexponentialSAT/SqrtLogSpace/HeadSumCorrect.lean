@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumAssembly
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedSpace
-import algorithms.subexponential_sat.sqrt_log_space.HeadOrder
-import algorithms.subexponential_sat.sqrt_log_space.SignatureKeySource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumAssembly
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadOrder
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureKeySource
 
 /-! Semantic correctness of the concrete head accumulator. Native dictionary
 witnesses are retained only for the current partial sum, and their meaning is

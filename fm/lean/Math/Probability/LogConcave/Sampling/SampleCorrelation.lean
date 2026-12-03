@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.sampling.Correlation
-import probability.log_concave.numerics.Forward
-import probability.log_concave.analysis.GaussianPairSumLaw
-import probability.log_concave.complexity.EventuallySequences
+import Probability.LogConcave.Sampling.Correlation
+import Probability.LogConcave.Numerics.Forward
+import Probability.LogConcave.Analysis.GaussianPairSumLaw
+import Probability.LogConcave.Complexity.EventuallySequences
 
 namespace OAI
 

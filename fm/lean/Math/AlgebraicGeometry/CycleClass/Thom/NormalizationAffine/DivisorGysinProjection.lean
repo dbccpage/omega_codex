@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.DivisorGysin
-import algebraic_geometry.cycle_class.thom.normalization_divisor.AffineGraph
-import algebraic_geometry.cycle_class.thom.ProjectedDegree
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.DivisorGysin
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.AffineGraph
+import AlgebraicGeometry.CycleClass.Thom.ProjectedDegree
 
 /-! # Divisor Gysin Projection -/
 

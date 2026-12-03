@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.CircleParameterConsequences
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
-import analysis.irrational_rotation.analysis.EndpointIntervalBounds
+import Analysis.IrrationalRotation.Rotation.CircleParameterConsequences
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Analysis.EndpointIntervalBounds
 
 namespace OAI
 

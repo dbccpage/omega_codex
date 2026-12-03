@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.StableDuality
+import RingTheory.Tachikawa.StableDuality
 
 namespace OAI
 

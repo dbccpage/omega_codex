@@ -1,4 +1,4 @@
-import three_flat.routing.SpillHalvings
+import ThreeFlat.Routing.SpillHalvings
 
 namespace OAI
 /-! # Sparse records and the partial compaction relation -/

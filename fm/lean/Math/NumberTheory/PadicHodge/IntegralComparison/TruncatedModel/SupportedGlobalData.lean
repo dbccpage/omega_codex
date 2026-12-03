@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_supported.Pushforward
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedRows
-import number_theory.padic_hodge.integral_comparison.principal.DeRhamSectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.Pushforward
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedRows
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DeRhamSectionUnit
 
 /-! # Supported Global Data -/
 

@@ -1,4 +1,4 @@
-import computability.perfect_completeness.sampling.WholeArrayExteriorLaw
+import Computability.PerfectCompleteness.Sampling.WholeArrayExteriorLaw
 
 namespace OAI
 

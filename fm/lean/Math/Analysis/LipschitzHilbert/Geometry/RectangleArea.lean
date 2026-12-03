@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PlaneCoordinates
+import Analysis.LipschitzHilbert.Estimates.PlaneCoordinates
 import Mathlib.MeasureTheory.Group.Measure
 
 namespace OAI

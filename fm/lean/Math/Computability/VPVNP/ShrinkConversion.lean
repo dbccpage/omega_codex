@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkMotif
-import computability.vpvnp.SlotDemandKernel
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.ShrinkMotif
+import Computability.VPVNP.SlotDemandKernel
+import Computability.VPVNP.RAMSerialization
 
 /-!
 # Six-party identities on the packed demand words

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianProjectionEnergy
-import measure_theory.falconer.measures.NormalizedProjectedFrostman
+import MeasureTheory.Falconer.Slicing.GaussianProjectionEnergy
+import MeasureTheory.Falconer.Measures.NormalizedProjectedFrostman
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.pressure.GaussianHamiltonianCoordinates
-import probability.perceptron.variational.CountableGaussianIBP
+import Probability.Perceptron.Pressure.GaussianHamiltonianCoordinates
+import Probability.Perceptron.Variational.CountableGaussianIBP
 
 namespace OAI
 

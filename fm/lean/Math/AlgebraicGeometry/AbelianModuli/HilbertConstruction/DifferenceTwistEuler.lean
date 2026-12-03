@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.SquareExternalEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.OppositeAmpleEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ShearIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassEulerIsomorphism
-import algebraic_geometry.picard.theta_construction.DifferenceClassBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.SquareExternalEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OppositeAmpleEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ShearIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassEulerIsomorphism
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceClassBaseChange
 
 /-! # Difference Twist Euler -/
 

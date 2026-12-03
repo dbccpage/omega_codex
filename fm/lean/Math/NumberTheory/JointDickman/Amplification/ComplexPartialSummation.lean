@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.MinorArcRate
+import NumberTheory.JointDickman.Amplification.MinorArcRate
 
 namespace OAI
 

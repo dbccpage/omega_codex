@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifBase
+import Computability.VPVNP.MotifBase
 
 /-!
 # Fixed block of wire identities for all demand widths

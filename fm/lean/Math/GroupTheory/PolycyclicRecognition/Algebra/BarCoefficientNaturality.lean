@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FreeCoefficientCoinvariants
+import GroupTheory.PolycyclicRecognition.Algebra.FreeCoefficientCoinvariants
 
 namespace OAI
 

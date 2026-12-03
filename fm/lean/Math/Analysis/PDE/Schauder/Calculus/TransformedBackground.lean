@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.TransformedMoore
+import Analysis.PDE.Schauder.Calculus.TransformedMoore
 
 open Set Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise

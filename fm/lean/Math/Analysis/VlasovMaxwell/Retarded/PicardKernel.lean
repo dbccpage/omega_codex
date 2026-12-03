@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.NullConeFlux
-import analysis.vlasov_maxwell.geometry.ShiftedRho
-import analysis.vlasov_maxwell.geometry.CrossCLM
+import Analysis.VlasovMaxwell.Population.NullConeFlux
+import Analysis.VlasovMaxwell.Geometry.ShiftedRho
+import Analysis.VlasovMaxwell.Geometry.CrossCLM
 
 namespace OAI
 

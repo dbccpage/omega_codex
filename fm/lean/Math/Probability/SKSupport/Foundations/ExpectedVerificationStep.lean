@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.regularity.TimeStepBound
-import probability.sk_support.diffusion.StepDrift
+import Probability.SKSupport.Regularity.TimeStepBound
+import Probability.SKSupport.Diffusion.StepDrift
 
 namespace OAI
 

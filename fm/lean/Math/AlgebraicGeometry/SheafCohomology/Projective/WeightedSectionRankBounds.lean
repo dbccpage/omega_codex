@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousGeneratorImage
-import algebraic_geometry.sheaf_cohomology.projective.FilteredModuleFiniteFrame
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousGeneratorImage
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredModuleFiniteFrame
 
 /-! # Weighted Section Rank Bounds -/
 

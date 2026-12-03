@@ -1,4 +1,4 @@
-import probability.gamma_passage.AnalyticCore
+import Probability.GammaPassage.AnalyticCore
 
 namespace OAI
 

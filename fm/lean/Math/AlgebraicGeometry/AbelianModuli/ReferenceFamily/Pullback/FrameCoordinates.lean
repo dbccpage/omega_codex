@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.PullbackFrames
-import algebraic_geometry.abelian_moduli.reference_family.frame.OpenCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.PullbackFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.OpenCoordinates
 
 /-! # Frame Coordinates -/
 

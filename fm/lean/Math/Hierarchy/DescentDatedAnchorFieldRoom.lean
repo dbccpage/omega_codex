@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedAnchorFieldRoomCore
-import hierarchy.DescentDatedPhysicalMatcherIndex
+import Hierarchy.DescentDatedAnchorFieldRoomCore
+import Hierarchy.DescentDatedPhysicalMatcherIndex
 
 namespace OAI
 /-! # Bounds on the two fields at the physical ordinary matcher index -/

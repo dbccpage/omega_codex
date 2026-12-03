@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.PhysicalGlobalValue
-import combinatorics.edit_approximation.refinement.PhysicalRefinementReadWork
-import combinatorics.edit_approximation.geometry.WarmupQueryKeys
-import combinatorics.edit_approximation.geometry.RankedProgramRestriction
-import combinatorics.edit_approximation.refinement.PhysicalRequestEncoding
+import Combinatorics.EditApproximation.Refinement.PhysicalGlobalValue
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementReadWork
+import Combinatorics.EditApproximation.Geometry.WarmupQueryKeys
+import Combinatorics.EditApproximation.Geometry.RankedProgramRestriction
+import Combinatorics.EditApproximation.Refinement.PhysicalRequestEncoding
 
 namespace OAI
 

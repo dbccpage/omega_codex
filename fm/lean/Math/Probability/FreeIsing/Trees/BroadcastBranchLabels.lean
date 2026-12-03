@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.LabelDecomposition
-import probability.free_ising.trees.BroadcastLocality
+import Probability.FreeIsing.Estimates.LabelDecomposition
+import Probability.FreeIsing.Trees.BroadcastLocality
 
 namespace OAI
 

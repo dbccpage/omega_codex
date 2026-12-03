@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerRadixCoding
-import combinatorics.progressions.lattices.PhysicalSubboxResidueSlice
+import Combinatorics.Progressions.Lattices.IntegerRadixCoding
+import Combinatorics.Progressions.Lattices.PhysicalSubboxResidueSlice
 
 namespace OAI
 

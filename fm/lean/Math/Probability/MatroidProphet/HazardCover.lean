@@ -1,4 +1,4 @@
-import probability.matroid_prophet.ExitNumerics
+import Probability.MatroidProphet.ExitNumerics
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Data.Nat.Find
 

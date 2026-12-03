@@ -1,6 +1,6 @@
-import geometry.symplectic.morse_bounds.LocalCorrection
-import geometry.symplectic.morse_bounds.Composition
-import geometry.symplectic.morse_bounds.Ambient
+import Geometry.Symplectic.MorseBounds.LocalCorrection
+import Geometry.Symplectic.MorseBounds.Composition
+import Geometry.Symplectic.MorseBounds.Ambient
 
 namespace OAI
 

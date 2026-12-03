@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessorRow
-import computability.border_vnp.TeamSiteEndpointReject
+import Computability.BorderVNP.TeamSiteProcessorRow
+import Computability.BorderVNP.TeamSiteEndpointReject
 
 /-! # From a guarded live RAM row to a complete physical processor replay -/
 

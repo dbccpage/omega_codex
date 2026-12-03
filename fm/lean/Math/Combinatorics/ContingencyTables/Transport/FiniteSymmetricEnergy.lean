@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerLeafEnergy
+import Combinatorics.ContingencyTables.Transport.IntegerLeafEnergy
 
 namespace OAI
 

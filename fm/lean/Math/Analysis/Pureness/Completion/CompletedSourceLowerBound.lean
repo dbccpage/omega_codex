@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedSourceIncrements
+import Analysis.Pureness.Completion.CompletedSourceIncrements
 
 namespace OAI
 noncomputable section

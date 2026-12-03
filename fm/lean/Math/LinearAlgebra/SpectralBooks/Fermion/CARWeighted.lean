@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickOrder
+import LinearAlgebra.SpectralBooks.Fermion.WickOrder
 
 /-! # Fermionic anticommutation for finite superpositions of modes
 

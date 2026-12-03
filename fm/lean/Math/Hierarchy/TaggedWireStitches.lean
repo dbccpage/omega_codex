@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoutes
-import linear_algebra.spectral_books.PortWiring
+import Hierarchy.TaggedWireRoutes
+import LinearAlgebra.SpectralBooks.PortWiring
 
 namespace OAI
 /-! # The literal equality gates at consecutive physical route occurrences -/

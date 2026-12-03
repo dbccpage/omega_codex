@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.SupplyContourScales
-import number_theory.ostmann.zero_density.SupplyZeroDecay
+import NumberTheory.Ostmann.ZeroDensity.SupplyContourScales
+import NumberTheory.Ostmann.ZeroDensity.SupplyZeroDecay
 
 namespace OAI
 

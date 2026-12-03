@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticContinuationClosedPDE
-import probability.invariant_ising.magnetic.MagneticScaledBounds
-import probability.invariant_ising.magnetic.MagneticBoundedInverseComparison
-import probability.invariant_ising.magnetic.MagneticContinuationComparison
+import Probability.InvariantIsing.Magnetic.MagneticContinuationClosedPDE
+import Probability.InvariantIsing.Magnetic.MagneticScaledBounds
+import Probability.InvariantIsing.Magnetic.MagneticBoundedInverseComparison
+import Probability.InvariantIsing.Magnetic.MagneticContinuationComparison
 
 namespace OAI
 

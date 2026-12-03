@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ParametricIntegralAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ParametricIntegralAt
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.Analysis.Analytic.Polynomial

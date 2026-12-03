@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PresentationTangentSplitting
-import algebraic_geometry.abelian_moduli.reference_family.PresentedPointDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PresentationTangentSplitting
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PresentedPointDifferential
 
 /-! # Standard Smooth Dual Coordinates -/
 

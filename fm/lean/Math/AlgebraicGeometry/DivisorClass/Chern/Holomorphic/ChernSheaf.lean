@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Singular
-import algebraic_geometry.divisor_class.chern.ContinuousHolomorphicLog
-import algebraic_geometry.divisor_class.chern.LogIntegralSheaf
-import algebraic_geometry.divisor_class.chern.holomorphic.LogObstruction
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Singular
+import AlgebraicGeometry.DivisorClass.Chern.ContinuousHolomorphicLog
+import AlgebraicGeometry.DivisorClass.Chern.LogIntegralSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LogObstruction
 
 /-! # Chern Sheaf -/
 

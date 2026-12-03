@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatGlobalCompactness
-import geometry.rcd.sobolev.UniformSlicesWeightedIterated
+import Geometry.RCD.Heat.ScaledHeatGlobalCompactness
+import Geometry.RCD.Sobolev.UniformSlicesWeightedIterated
 
 namespace OAI
 

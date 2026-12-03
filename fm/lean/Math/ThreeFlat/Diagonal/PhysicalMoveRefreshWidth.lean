@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalStageBinary
-import three_flat.diagonal.PhysicalStateWidth
-import three_flat.diagonal.FixedMotifMaxWidth
+import ThreeFlat.Diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalStateWidth
+import ThreeFlat.Diagonal.FixedMotifMaxWidth
 
 namespace OAI
 /-! # Maximum edge width of every physical refresh branch -/

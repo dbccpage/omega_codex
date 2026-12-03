@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.FiberNormalize
+import Analysis.HardSphere.Comparison.FiberNormalize
 
 namespace OAI
 

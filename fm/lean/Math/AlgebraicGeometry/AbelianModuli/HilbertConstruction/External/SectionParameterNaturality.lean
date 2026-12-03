@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.SectionTensorMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorComparisonNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.SectionTensorMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorComparisonNaturality
 
 /-! # Section Parameter Naturality -/
 

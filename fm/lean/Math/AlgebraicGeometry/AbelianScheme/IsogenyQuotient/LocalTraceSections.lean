@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TraceSquareComposition
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LocalNormRefinement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormRankBasis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TraceSquareComposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LocalNormRefinement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormRankBasis
 
 /-! # Local Trace Sections -/
 

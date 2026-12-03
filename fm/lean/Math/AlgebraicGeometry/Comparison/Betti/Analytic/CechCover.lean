@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.SmoothForms
-import algebraic_geometry.comparison.betti.SeparatedPointTopology
-import algebraic_geometry.comparison.betti.SigmaCompactIntegration
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothForms
+import AlgebraicGeometry.Comparison.Betti.SeparatedPointTopology
+import AlgebraicGeometry.Comparison.Betti.SigmaCompactIntegration
 
 /-! # Cech Cover -/
 

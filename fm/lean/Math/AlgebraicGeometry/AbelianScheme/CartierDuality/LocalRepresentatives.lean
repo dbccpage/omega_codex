@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SliceRepresentabilityIs
-import algebraic_geometry.abelian_scheme.cartier_duality.RelativeRepresentabilityP
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SliceRepresentabilityIs
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RelativeRepresentabilityP
 
 /-! # Local Representatives -/
 

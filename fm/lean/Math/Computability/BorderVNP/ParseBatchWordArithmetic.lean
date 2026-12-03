@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchSortCompare
+import Computability.BorderVNP.ParseBatchSortCompare
 
 /-! # Binary address arithmetic for parse-table records
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameChartProjectivePoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.CoordinateProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameChartProjectivePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.CoordinateProjectiveBaseChange
 
 /-! # Frame Point Base Change -/
 

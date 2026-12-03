@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LocalToGlobalIsodiametric
-import geometry.rcd.sobolev.EuclideanEnergyRatios
+import Geometry.RCD.Metric.LocalToGlobalIsodiametric
+import Geometry.RCD.Sobolev.EuclideanEnergyRatios
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.Geometry
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import RepresentationTheory.Theta.Geometric.Geometry
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 
 /-! # Components -/
 

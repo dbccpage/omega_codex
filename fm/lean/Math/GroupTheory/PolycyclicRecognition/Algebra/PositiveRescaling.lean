@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RescaledBasisChange
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledBasisChange
 
 namespace OAI
 

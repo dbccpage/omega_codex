@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateCRTBatchKernel
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveConjugate
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveNative
+import Computability.NearSquareRoot.FixedCandidateCRTBatchKernel
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveConjugate
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveNative
 
 /-! # Effective physical batch composition for an actual CRT seed -/
 

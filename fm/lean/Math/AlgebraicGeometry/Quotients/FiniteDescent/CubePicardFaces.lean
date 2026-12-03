@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubePicardValue
-import algebraic_geometry.quotients.finite_descent.CubicalMultiplicationIs
+import AlgebraicGeometry.Quotients.FiniteDescent.CubePicardValue
+import AlgebraicGeometry.Quotients.FiniteDescent.CubicalMultiplicationIs
 
 /-! # Cube Picard Faces -/
 

@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteDyadicProbability
-import analysis.markov_type.FiniteMartingaleBasic
-import analysis.markov_type.FiniteMarcinkiewicz
+import Analysis.MarkovType.FiniteDyadicProbability
+import Analysis.MarkovType.FiniteMartingaleBasic
+import Analysis.MarkovType.FiniteMarcinkiewicz
 import Mathlib.Tactic.Module
 
 namespace OAI

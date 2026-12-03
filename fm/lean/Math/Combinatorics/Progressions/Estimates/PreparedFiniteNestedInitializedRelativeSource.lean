@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedFiniteNestedForwardCanonicalFixedCenterSource
-import combinatorics.progressions.polynomial.PreparedFiniteNestedDegreeSourceProfileScalars
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedForwardCanonicalFixedCenterSource
+import Combinatorics.Progressions.Polynomial.PreparedFiniteNestedDegreeSourceProfileScalars
 
 namespace OAI
 

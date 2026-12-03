@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_points.analytic.ImmersionNormalForm
-import algebraic_geometry.complex_points.analytic.NormalPairRecenter
-import algebraic_geometry.complex_points.analytic.ImmersionComplementDimension
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionNormalForm
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairRecenter
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionComplementDimension
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
 
 /-! # Intrinsic Immersion Normal Pair -/
 

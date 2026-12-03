@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.beltrami.SideOrientation
+import Geometry.Cannon.Beltrami.SideOrientation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.InjectiveCokernelSequence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.InjectiveCokernelSequence
 
 /-! # Restriction Cohomology Boundary -/
 

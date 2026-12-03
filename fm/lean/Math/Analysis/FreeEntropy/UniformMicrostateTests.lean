@@ -1,4 +1,4 @@
-import analysis.free_entropy.FisherDeficit
+import Analysis.FreeEntropy.FisherDeficit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.CountableLawRestriction
-import analysis.circle_domains.probability.PriorLawPresentation
-import analysis.circle_domains.probability.CodeLawCandidateConsequences
-import analysis.circle_domains.sobolev.FiniteHitSquareEnergy
+import Analysis.CircleDomains.Probability.CountableLawRestriction
+import Analysis.CircleDomains.Probability.PriorLawPresentation
+import Analysis.CircleDomains.Probability.CodeLawCandidateConsequences
+import Analysis.CircleDomains.Sobolev.FiniteHitSquareEnergy
 
 namespace OAI
 

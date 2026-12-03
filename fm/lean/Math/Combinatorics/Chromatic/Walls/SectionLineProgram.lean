@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.SectionGenericPerturbation
+import Combinatorics.Chromatic.Walls.SectionGenericPerturbation
 
 namespace OAI
 

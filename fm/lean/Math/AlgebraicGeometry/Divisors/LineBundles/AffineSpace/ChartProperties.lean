@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.global.DeformationProperties
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationProperties
 import Mathlib.AlgebraicGeometry.AffineSpace
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Geometrically.Integral

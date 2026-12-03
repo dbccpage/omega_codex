@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ChainProducts
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarInput
-import group_theory.polycyclic_recognition.analysis.MeasurePacking
+import GroupTheory.PolycyclicRecognition.Analysis.ChainProducts
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarInput
+import GroupTheory.PolycyclicRecognition.Analysis.MeasurePacking
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

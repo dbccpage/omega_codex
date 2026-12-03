@@ -1,9 +1,9 @@
-import computability.vpvnp.WireCATZero
-import computability.vpvnp.BalancedLayoutThreshold
-import computability.vpvnp.ExactTensorPowerLayout
-import computability.vpvnp.TerminalStarWitness
-import computability.vpvnp.CubeExclusion
-import computability.vpvnp.SpectralRealizable
+import Computability.VPVNP.WireCATZero
+import Computability.VPVNP.BalancedLayoutThreshold
+import Computability.VPVNP.ExactTensorPowerLayout
+import Computability.VPVNP.TerminalStarWitness
+import Computability.VPVNP.CubeExclusion
+import Computability.VPVNP.SpectralRealizable
 
 /-!
 # Excluding a Euclidean cube from spectral wire distances

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.GlobalCrystallineAdapter
-import number_theory.padic_hodge.geometric_comparison.crystalline.OperatorAdapter
-import number_theory.padic_hodge.geometric_comparison.crystalline.Separation
+import NumberTheory.PadicHodge.GeometricComparison.GlobalCrystallineAdapter
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.OperatorAdapter
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.Separation
 
 /-! # Small Crystalline Operators -/
 

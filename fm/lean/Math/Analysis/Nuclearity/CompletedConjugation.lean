@@ -1,6 +1,6 @@
-import analysis.nuclearity.RepresentedTensorFunctional
-import analysis.nuclearity.TensorFunctionalConjugation
-import analysis.nuclearity.TensorFixedElement
+import Analysis.Nuclearity.RepresentedTensorFunctional
+import Analysis.Nuclearity.TensorFunctionalConjugation
+import Analysis.Nuclearity.TensorFixedElement
 
 namespace OAI
 

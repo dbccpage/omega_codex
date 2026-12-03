@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListZip
-import combinatorics.k_median.optimization.SimplexListProgram
-import combinatorics.k_median.optimization.DualListOperations
+import Combinatorics.KMedian.Binary.BinaryListZip
+import Combinatorics.KMedian.Optimization.SimplexListProgram
+import Combinatorics.KMedian.Optimization.DualListOperations
 
 namespace OAI
 

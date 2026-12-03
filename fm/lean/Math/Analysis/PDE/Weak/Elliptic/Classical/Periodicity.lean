@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.PeriodicClassical
+import Analysis.PDE.Weak.Elliptic.PeriodicClassical
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMainFinalStructuralCommonSupportInduction
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStructuralCommonSupportInduction
 
 namespace OAI
 

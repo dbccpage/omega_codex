@@ -1,5 +1,5 @@
-import geometry.rcd.metric.BoundedFiniteDensity
-import geometry.rcd.sobolev.CompactRestrictedLaw
+import Geometry.RCD.Metric.BoundedFiniteDensity
+import Geometry.RCD.Sobolev.CompactRestrictedLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineSheafAdapter
-import number_theory.padic_hodge.geometric_comparison.ExtAdapter
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineSheafAdapter
+import NumberTheory.PadicHodge.GeometricComparison.ExtAdapter
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
 
 /-! # Small Crystalline Cohomology Adapter -/
 

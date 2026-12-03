@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Rows
+import NumberTheory.DirichletL.Reflection.Rows
 
 namespace OAI
 

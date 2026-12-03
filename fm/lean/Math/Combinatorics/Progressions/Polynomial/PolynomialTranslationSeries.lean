@@ -1,10 +1,10 @@
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Algebra.Group.MinimalAxioms
 import Mathlib.Algebra.Group.Subgroup.Lattice
-import combinatorics.progressions.estimates.WeightedDerivationDrop
-import combinatorics.progressions.polynomial.PolynomialDerivativeSeparation
-import combinatorics.progressions.polynomial.PolynomialPrimitive
-import combinatorics.progressions.polynomial.WeightedPolynomialPotential
+import Combinatorics.Progressions.Estimates.WeightedDerivationDrop
+import Combinatorics.Progressions.Polynomial.PolynomialDerivativeSeparation
+import Combinatorics.Progressions.Polynomial.PolynomialPrimitive
+import Combinatorics.Progressions.Polynomial.WeightedPolynomialPotential
 
 namespace OAI
 

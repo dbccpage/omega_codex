@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SmoothAffineRefinement
-import algebraic_geometry.seshadri.intersection.SurfaceCurveDegree
+import AlgebraicGeometry.Seshadri.Geometry.SmoothAffineRefinement
+import AlgebraicGeometry.Seshadri.Intersection.SurfaceCurveDegree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Extension
+import Computability.WeisfeilerLeman.Extension
 
 namespace OAI
 

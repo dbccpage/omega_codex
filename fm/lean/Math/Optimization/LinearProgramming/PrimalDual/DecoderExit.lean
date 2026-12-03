@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.Code
-import optimization.linear_programming.ram.RAMCount
-import optimization.linear_programming.Specification
+import Optimization.LinearProgramming.RAM.Code
+import Optimization.LinearProgramming.RAM.RAMCount
+import Optimization.LinearProgramming.Specification
 
 /-! Placing a decoder at an arbitrary return address and serializing the halt tag. -/
 namespace OAI

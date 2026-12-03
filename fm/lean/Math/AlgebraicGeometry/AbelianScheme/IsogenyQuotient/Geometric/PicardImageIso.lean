@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RepresentedPicardImageMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ProperMonoFinite
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Finite
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.BaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberHomEquality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RepresentedPicardImageMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProperMonoFinite
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Finite
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.BaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberHomEquality
 
 /-! # Picard Image Iso -/
 

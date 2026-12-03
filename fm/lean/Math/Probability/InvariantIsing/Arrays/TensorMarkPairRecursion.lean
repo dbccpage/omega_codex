@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.MarkPairRecursion
-import probability.invariant_ising.arrays.NSpinTensorAncestorInput
+import Probability.InvariantIsing.Fields.MarkPairRecursion
+import Probability.InvariantIsing.Arrays.NSpinTensorAncestorInput
 
 namespace OAI
 

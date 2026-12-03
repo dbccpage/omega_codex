@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.RamifiedTransform
+import NumberTheory.DirichletL.Eisenstein.RamifiedTransform
 
 namespace OAI
 

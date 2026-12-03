@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalPairBound
+import NumberTheory.DirichletL.Moments.SecondExceptionalPairBound
 
 namespace OAI
 

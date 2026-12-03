@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.ostmann.construction.SourcePriors
+import NumberTheory.Ostmann.Construction.SourcePriors
 
 namespace OAI
 

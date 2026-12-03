@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredResetArchive
-import hierarchy.DescentDatedNodeCellToken
-import hierarchy.DescentDatedInheritedRegister
+import Hierarchy.DescentRegisteredResetArchive
+import Hierarchy.DescentDatedNodeCellToken
+import Hierarchy.DescentDatedInheritedRegister
 
 namespace OAI
 /-! # The selected reset's final primitive archive, including all empty slots -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.MixedComplexBoundaryProjection
-import algebraic_geometry.quotients.finite_descent.CubeRectangleCech
-import algebraic_geometry.quotients.finite_descent.OpenCechShortComplex
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MixedComplexBoundaryProjection
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeRectangleCech
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenCechShortComplex
 
 /-! # Rectangle Mixed Class Projection -/
 

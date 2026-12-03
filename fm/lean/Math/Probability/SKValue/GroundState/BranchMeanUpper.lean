@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.ground_state.RandomGuerra
-import probability.sk_value.ground_state.CascadeMoments
+import Probability.SKValue.GroundState.RandomGuerra
+import Probability.SKValue.GroundState.CascadeMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.IdealModule
-import algebraic_geometry.divisors.line_bundles.RegularPrincipalGenerator
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealModule
+import AlgebraicGeometry.Divisors.LineBundles.RegularPrincipalGenerator
 
 /-! # Ideal Equation Frame -/
 

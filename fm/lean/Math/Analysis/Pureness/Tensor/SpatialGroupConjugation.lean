@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.SpatialCoordinateProjection
-import analysis.pureness.tensor.SpatialGroupPolynomialMap
-import analysis.pureness.operators.UnitaryAverages
+import Analysis.Pureness.Tensor.SpatialCoordinateProjection
+import Analysis.Pureness.Tensor.SpatialGroupPolynomialMap
+import Analysis.Pureness.Operators.UnitaryAverages
 
 namespace OAI
 noncomputable section

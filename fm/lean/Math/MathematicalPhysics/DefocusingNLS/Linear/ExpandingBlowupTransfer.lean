@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingBlowupClock
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingBlowupClock
 
 namespace OAI
 

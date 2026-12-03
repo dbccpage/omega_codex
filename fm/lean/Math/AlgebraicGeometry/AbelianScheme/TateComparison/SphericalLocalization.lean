@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralSphericalAlgebra
-import algebraic_geometry.abelian_scheme.tate_comparison.SubalgebraLocalization
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralSphericalAlgebra
+import AlgebraicGeometry.AbelianScheme.TateComparison.SubalgebraLocalization
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 
 /-! # Spherical Localization -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.EquationData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.EquationData
 
 /-! # Equation Values -/
 

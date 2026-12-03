@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityGroupOverlapInvariant
-import probability.invariant_ising.cavity.CavityProjectorHaarMean
-import probability.invariant_ising.cavity.CavityStabilizerAverage
+import Probability.InvariantIsing.Cavity.CavityGroupOverlapInvariant
+import Probability.InvariantIsing.Cavity.CavityProjectorHaarMean
+import Probability.InvariantIsing.Cavity.CavityStabilizerAverage
 
 namespace OAI
 

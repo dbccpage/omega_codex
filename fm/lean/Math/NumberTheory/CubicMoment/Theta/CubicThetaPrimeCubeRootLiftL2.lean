@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootAutomorphicL2
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootDomainMass
-import number_theory.cubic_moment.theta.CubicThetaPrimeLiftL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootAutomorphicL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootDomainMass
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeLiftL2
 
 namespace OAI
 

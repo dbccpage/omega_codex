@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PrimeSetQuadratic
+import NumberTheory.Ostmann.QuadraticCenter.PrimeSetQuadratic
 
 namespace OAI
 

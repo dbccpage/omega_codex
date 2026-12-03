@@ -1,5 +1,5 @@
-import combinatorics.two_way_automata.Chain
-import combinatorics.two_way_automata.Normalization
+import Combinatorics.TwoWayAutomata.Chain
+import Combinatorics.TwoWayAutomata.Normalization
 
 namespace OAI
 

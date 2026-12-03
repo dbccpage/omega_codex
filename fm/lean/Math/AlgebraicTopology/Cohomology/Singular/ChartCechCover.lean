@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.ChartOpenDiffeomorph
-import algebraic_topology.de_rham.comparison.SmoothCech
+import AlgebraicTopology.Cohomology.Singular.ChartOpenDiffeomorph
+import AlgebraicTopology.DeRham.Comparison.SmoothCech
 
 /-! # Chart Cech Cover -/
 

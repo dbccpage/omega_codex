@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ControlledCochains
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledCochains
 import Mathlib.Data.Fintype.Pi
 
 namespace OAI

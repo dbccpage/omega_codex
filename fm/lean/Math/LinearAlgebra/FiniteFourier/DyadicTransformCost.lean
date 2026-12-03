@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.convolution_grid.JetOccupiedGridCircuit
-import linear_algebra.finite_fourier.at_two_cost.AtTwoCost
-import linear_algebra.finite_fourier.deformation.DyadicDeformationCircuits
-import linear_algebra.finite_fourier.prime_jet_packing.DyadicPackedAssemblyCost
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.JetOccupiedGridCircuit
+import LinearAlgebra.FiniteFourier.AtTwoCost.AtTwoCost
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformationCircuits
+import LinearAlgebra.FiniteFourier.PrimeJetPacking.DyadicPackedAssemblyCost
 
 /-! # Costs of dyadic deformation at the two jet centers
 

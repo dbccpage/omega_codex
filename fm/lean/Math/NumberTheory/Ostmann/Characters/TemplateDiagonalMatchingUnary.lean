@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateDiagonalMatchingReindex
-import number_theory.ostmann.characters.TemplateDiagonalMatchingWhole
+import NumberTheory.Ostmann.Characters.TemplateDiagonalMatchingReindex
+import NumberTheory.Ostmann.Characters.TemplateDiagonalMatchingWhole
 
 namespace OAI
 

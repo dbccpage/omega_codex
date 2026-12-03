@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul.AugmentationBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.AugmentationBaseChange
 
 /-! # Oriented Purity Base Change -/
 

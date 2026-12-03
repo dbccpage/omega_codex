@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.EuclideanMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EuclideanMetric
 import Mathlib.Analysis.Matrix.PosDef
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 

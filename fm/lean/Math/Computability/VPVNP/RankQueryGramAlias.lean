@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryGramScalar
-import computability.vpvnp.RankQueryStackStages
-import computability.vpvnp.RankQueryDescribeArms
+import Computability.VPVNP.RankQueryGramScalar
+import Computability.VPVNP.RankQueryStackStages
+import Computability.VPVNP.RankQueryDescribeArms
 
 /-! # Installing Gram reads at the Schur engine's actual ports
 

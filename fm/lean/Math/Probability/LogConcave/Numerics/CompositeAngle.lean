@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.ChainTaylor
+import Probability.LogConcave.Numerics.ChainTaylor
 
 namespace OAI
 

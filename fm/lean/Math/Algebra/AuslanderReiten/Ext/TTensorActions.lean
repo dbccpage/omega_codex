@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.TTensorPolynomial
-import algebra.auslander_reiten.ext.TensorExtCoefficients
-import algebra.auslander_reiten.resolutions.BinaryKoszul
+import Algebra.AuslanderReiten.Ext.TTensorPolynomial
+import Algebra.AuslanderReiten.Ext.TensorExtCoefficients
+import Algebra.AuslanderReiten.Resolutions.BinaryKoszul
 
 namespace OAI
 

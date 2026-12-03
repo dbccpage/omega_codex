@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginalAuxBank
-import hierarchy.DescentResetPeerJointAuxValues
-import hierarchy.DescentResetSharedBroadcast
+import Hierarchy.DescentResetOriginalAuxBank
+import Hierarchy.DescentResetPeerJointAuxValues
+import Hierarchy.DescentResetSharedBroadcast
 
 namespace OAI
 /-! # Eight packed rank fields produced on one compact reset stage -/

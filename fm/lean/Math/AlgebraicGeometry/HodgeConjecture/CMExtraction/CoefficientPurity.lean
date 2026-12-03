@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CharacterPurityTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.LiftedRestriction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ScalarConjugate
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CharacterPurityTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LiftedRestriction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ScalarConjugate
 
 /-! # Coefficient Purity -/
 

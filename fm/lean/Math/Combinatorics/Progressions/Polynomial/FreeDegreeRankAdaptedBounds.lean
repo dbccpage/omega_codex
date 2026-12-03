@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FreeWeightedEvaluationBounds
-import combinatorics.progressions.linear.FreeWeightedRankGenerators
-import combinatorics.progressions.polynomial.DegreeRankAdaptedBasis
+import Combinatorics.Progressions.Estimates.FreeWeightedEvaluationBounds
+import Combinatorics.Progressions.Linear.FreeWeightedRankGenerators
+import Combinatorics.Progressions.Polynomial.DegreeRankAdaptedBasis
 
 namespace OAI
 

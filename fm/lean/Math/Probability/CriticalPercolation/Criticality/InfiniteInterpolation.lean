@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.InterpolationUniform
-import probability.critical_percolation.criticality.ExhaustionEvents
-import probability.critical_percolation.criticality.RestrictedInterpolation
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.InterpolationUniform
+import Probability.CriticalPercolation.Criticality.ExhaustionEvents
+import Probability.CriticalPercolation.Criticality.RestrictedInterpolation
 
 namespace OAI
 

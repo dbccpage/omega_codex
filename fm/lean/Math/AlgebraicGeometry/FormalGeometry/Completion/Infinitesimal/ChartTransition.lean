@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ChartRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ChartRestriction
 
 /-! # Chart Transition -/
 

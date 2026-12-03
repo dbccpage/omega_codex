@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapBijective
 import Mathlib.CategoryTheory.Sites.Equivalence
-import algebraic_geometry.sheaf_cohomology.AffineOne
+import AlgebraicGeometry.SheafCohomology.AffineOne
 
 /-! # Affine Two -/
 

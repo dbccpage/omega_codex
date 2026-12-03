@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.Regularity
-import algebraic_geometry.resolution.blowups.HypersurfaceCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Regularity
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceCoefficientTransform
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Noetherian Coordinate Transform -/

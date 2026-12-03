@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.AbelianMultilinearChains
+import GroupTheory.PolycyclicRecognition.Analysis.AbelianMultilinearChains
 
 namespace OAI
 

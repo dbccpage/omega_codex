@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorAdviceFrames
-import computability.vpvnp.CompressorRecordFrame
+import Computability.VPVNP.LiveEvaluatorAdviceFrames
+import Computability.VPVNP.CompressorRecordFrame
 
 /-!
 # Reading the published midpoint frames on the native machine

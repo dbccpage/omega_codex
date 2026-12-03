@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.DyadicErrors
-import computability.max_cut.machines.Machine2
+import Computability.MaxCut.Games.DyadicErrors
+import Computability.MaxCut.Machines.Machine2
 
 namespace OAI
 

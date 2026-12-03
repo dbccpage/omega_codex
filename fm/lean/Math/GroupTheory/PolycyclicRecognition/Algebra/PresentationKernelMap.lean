@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ProjectivePresentationComparison
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectivePresentationComparison
 
 namespace OAI
 

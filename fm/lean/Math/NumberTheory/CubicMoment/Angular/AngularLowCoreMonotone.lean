@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowCoreMonotone
-import number_theory.cubic_moment.angular.AngularLowCoreMellinIntegral
+import NumberTheory.CubicMoment.Estimates.LowCoreMonotone
+import NumberTheory.CubicMoment.Angular.AngularLowCoreMellinIntegral
 
 namespace OAI
 

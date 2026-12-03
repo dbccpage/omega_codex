@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ChartedVectorFieldBracket
+import GroupTheory.PolycyclicRecognition.Algebra.ChartedVectorFieldBracket
 
 namespace OAI
 

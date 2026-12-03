@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.QueryTree
+import Optimization.LinearProgramming.Lattice.QueryTree
 import Mathlib.Data.Nat.Size
 
 /-! Coefficient size of every sign query in the rational matrix normalization procedure. -/

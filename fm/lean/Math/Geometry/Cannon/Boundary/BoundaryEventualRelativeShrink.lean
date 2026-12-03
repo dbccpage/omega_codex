@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryPackingRelativeTests
-import geometry.cannon.modulus.ModulusFamilyMono
-import geometry.cannon.uniformization.EventualRelativeShrink
+import Geometry.Cannon.Boundary.BoundaryPackingRelativeTests
+import Geometry.Cannon.Modulus.ModulusFamilyMono
+import Geometry.Cannon.Uniformization.EventualRelativeShrink
 
 namespace OAI
 

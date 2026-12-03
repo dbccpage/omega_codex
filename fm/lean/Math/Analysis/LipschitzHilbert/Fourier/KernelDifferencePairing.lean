@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.ShortKernelPairing
-import analysis.lipschitz_hilbert.estimates.ShortSlopeCommutation
+import Analysis.LipschitzHilbert.Fourier.ShortKernelPairing
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeCommutation
 
 namespace OAI
 

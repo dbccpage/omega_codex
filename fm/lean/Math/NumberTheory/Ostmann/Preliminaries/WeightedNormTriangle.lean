@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.WeightedCorrelationEnergy
+import NumberTheory.Ostmann.QuadraticCenter.WeightedCorrelationEnergy
 
 namespace OAI
 

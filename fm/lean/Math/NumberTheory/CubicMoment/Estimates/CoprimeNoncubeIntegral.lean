@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LargeDivisorLogSaving
-import number_theory.cubic_moment.estimates.PrimeMassIntegral
-import number_theory.cubic_moment.estimates.SignedNoncubeIntegral
-import number_theory.cubic_moment.estimates.NormMellinMoments
+import NumberTheory.CubicMoment.Estimates.LargeDivisorLogSaving
+import NumberTheory.CubicMoment.Estimates.PrimeMassIntegral
+import NumberTheory.CubicMoment.Estimates.SignedNoncubeIntegral
+import NumberTheory.CubicMoment.Estimates.NormMellinMoments
 
 namespace OAI
 

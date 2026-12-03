@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ChartPairTransfer
-import measure_theory.falconer.radial.RadialScaleWindow
+import MeasureTheory.Falconer.Geometry.ChartPairTransfer
+import MeasureTheory.Falconer.Radial.RadialScaleWindow
 
 namespace OAI
 

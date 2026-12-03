@@ -1,5 +1,5 @@
-import combinatorics.crossing.BipartiteDartGeometry
-import combinatorics.crossing.PolygonalEndpointCasts
+import Combinatorics.Crossing.BipartiteDartGeometry
+import Combinatorics.Crossing.PolygonalEndpointCasts
 
 namespace OAI
 

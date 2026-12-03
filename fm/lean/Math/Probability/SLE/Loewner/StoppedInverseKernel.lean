@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawRestartRandomTests
-import probability.sle.geometry.StoppedFutureGreen
-import probability.sle.loewner.StoppedInversePaths
+import Probability.SLE.Loewner.RawRestartRandomTests
+import Probability.SLE.Geometry.StoppedFutureGreen
+import Probability.SLE.Loewner.StoppedInversePaths
 
 namespace OAI
 

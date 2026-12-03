@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.UnderlyingRepresentatives
-import algebra.finitistic.selected.SelectedChainDiagram
+import Algebra.Finitistic.Localization.UnderlyingRepresentatives
+import Algebra.Finitistic.Selected.SelectedChainDiagram
 
 namespace OAI
 noncomputable section

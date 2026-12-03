@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCompilerRows
-import computability.border_vnp.PackedGridOwnerBank
+import Computability.BorderVNP.PackedCompilerRows
+import Computability.BorderVNP.PackedGridOwnerBank
 
 /-! # Compiler row bounds for the routed fine verifier at birth
 

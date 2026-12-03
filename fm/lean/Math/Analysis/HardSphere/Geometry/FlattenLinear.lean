@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.LocalCloseLabels
+import Analysis.HardSphere.Geometry.LocalCloseLabels
 
 namespace OAI
 

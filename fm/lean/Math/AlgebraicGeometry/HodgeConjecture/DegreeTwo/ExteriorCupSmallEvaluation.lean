@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCup
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTensorHomology
-import algebraic_geometry.hodge_conjecture.degree_two.SmallCoefficientComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTensorHomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmallCoefficientComparison
 
 /-! # Exterior Cup Small Evaluation -/
 

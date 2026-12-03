@@ -1,5 +1,5 @@
-import analysis.mahler.OrientedSphereDensity
-import analysis.mahler.ReferenceSphere
+import Analysis.Mahler.OrientedSphereDensity
+import Analysis.Mahler.ReferenceSphere
 
 namespace OAI
 

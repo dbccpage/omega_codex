@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTurnPhysical
-import hierarchy.TaggedWireInstalledFinish
+import Hierarchy.TaggedWireTurnPhysical
+import Hierarchy.TaggedWireInstalledFinish
 
 namespace OAI
 /-! # Evaluating the physical terminal shelf on its five reported fields -/

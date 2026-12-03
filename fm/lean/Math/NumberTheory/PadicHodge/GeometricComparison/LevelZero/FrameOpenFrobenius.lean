@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.frame.GlobalSectionPullback
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrobeniusGlobalOpenMap
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
+import NumberTheory.PadicHodge.GeometricComparison.Frame.GlobalSectionPullback
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrobeniusGlobalOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
 
 /-! # Frame Open Frobenius -/
 

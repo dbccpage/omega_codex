@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularBins
+import Analysis.LipschitzHilbert.Phase.AngularBins
 import Mathlib.Data.Int.Interval
 
 namespace OAI

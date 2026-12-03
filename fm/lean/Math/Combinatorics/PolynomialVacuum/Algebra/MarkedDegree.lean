@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.TransportFiltration
-import combinatorics.polynomial_vacuum.algebra.Candidate
+import Combinatorics.PolynomialVacuum.Algebra.TransportFiltration
+import Combinatorics.PolynomialVacuum.Algebra.Candidate
 
 namespace OAI
 

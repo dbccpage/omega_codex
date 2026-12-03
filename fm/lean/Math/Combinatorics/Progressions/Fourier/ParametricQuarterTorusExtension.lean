@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.RealQuarterTorusExtension
+import Combinatorics.Progressions.Fourier.RealQuarterTorusExtension
 
 namespace OAI
 

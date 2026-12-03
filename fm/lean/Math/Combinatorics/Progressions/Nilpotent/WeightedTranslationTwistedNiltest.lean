@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.LocalMajorDenseSliceNiltest
-import combinatorics.progressions.polynomial.WeightedTranslationResiduePhase
+import Combinatorics.Progressions.Nilpotent.LocalMajorDenseSliceNiltest
+import Combinatorics.Progressions.Polynomial.WeightedTranslationResiduePhase
 
 namespace OAI
 

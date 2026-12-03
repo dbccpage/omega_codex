@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionTableChoices
+import Computability.BorderVNP.TransmissionTableChoices
 import Mathlib.Data.List.OfFn
 
 /-! # Dependence of physical transmission memory on the chronological choices -/

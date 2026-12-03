@@ -1,4 +1,4 @@
-import probability.sle.gauge.DenseCoverAdaptedTests
+import Probability.SLE.Gauge.DenseCoverAdaptedTests
 
 namespace OAI
 

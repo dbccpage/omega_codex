@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RationalSingularChains
-import algebraic_geometry.cycle_class.geometric.ComplexLocalVanishing
-import algebraic_geometry.cycle_class.geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.RationalSingularChains
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalVanishing
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 
 /-! # Rational Relative Homology -/

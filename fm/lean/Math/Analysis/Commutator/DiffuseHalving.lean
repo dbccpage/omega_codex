@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.FactorCorner
-import analysis.commutator.FactorComparison
-import analysis.commutator.SquareZeroMaximal
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.FactorComparison
+import Analysis.Commutator.SquareZeroMaximal
 
 namespace OAI
 

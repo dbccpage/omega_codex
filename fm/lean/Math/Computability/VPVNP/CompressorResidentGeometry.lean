@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkResidentRun
-import computability.vpvnp.CompressorBlockCapacity
+import Computability.VPVNP.CompressorShrinkResidentRun
+import Computability.VPVNP.CompressorBlockCapacity
 
 /-! # Physical table capacity for the shrinking resident group
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenStageSchedule
-import computability.border_vnp.PackedCoverScale
+import Computability.BorderVNP.ShortenStageSchedule
+import Computability.BorderVNP.PackedCoverScale
 
 /-!
 # Congruence levels for every executed public histogram

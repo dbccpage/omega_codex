@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.UniformJets
+import Geometry.NodalSets.Elliptic.UniformJets
 
 namespace OAI
 

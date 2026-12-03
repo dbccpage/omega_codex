@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCensusPorts
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentPackedCensusPorts
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Fixed local census lookup from signed physical quantum-port slots -/

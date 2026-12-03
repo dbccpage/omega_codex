@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.OrdinaryState
+import Combinatorics.PlanarL1.OrdinaryState
 
 namespace OAI
 

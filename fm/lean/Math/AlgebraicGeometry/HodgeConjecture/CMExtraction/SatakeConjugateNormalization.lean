@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.DualRadialSatake
-import algebraic_geometry.hodge_conjecture.cm_extraction.SatakeBaseChange
-import representation_theory.hecke.GaloisValuationCm
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DualRadialSatake
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SatakeBaseChange
+import RepresentationTheory.Hecke.GaloisValuationCm
 
 /-! # Satake Conjugate Normalization -/
 

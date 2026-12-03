@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ComponentLift
-import algebraic_geometry.isogenies.neighbor_counting.ComponentKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ComponentLift
+import AlgebraicGeometry.Isogenies.NeighborCounting.ComponentKernel
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-! # Component Surjective -/

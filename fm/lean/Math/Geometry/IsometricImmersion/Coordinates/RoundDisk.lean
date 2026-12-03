@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.immersions.BoundaryNormal
+import Geometry.IsometricImmersion.Immersions.BoundaryNormal
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg

@@ -1,5 +1,5 @@
-import three_flat.BitNetwork
-import three_flat.diagonal.LaneCursorRows
+import ThreeFlat.BitNetwork
+import ThreeFlat.Diagonal.LaneCursorRows
 
 namespace OAI
 /-! # Addressing the occurrences of a sparse row trace

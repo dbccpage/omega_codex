@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.CellGroupSelection
-import combinatorics.edit_approximation.refinement.ComputedGroupNumerical
-import combinatorics.edit_approximation.refinement.ComputedBandSpacing
+import Combinatorics.EditApproximation.Geometry.CellGroupSelection
+import Combinatorics.EditApproximation.Refinement.ComputedGroupNumerical
+import Combinatorics.EditApproximation.Refinement.ComputedBandSpacing
 
 namespace OAI
 

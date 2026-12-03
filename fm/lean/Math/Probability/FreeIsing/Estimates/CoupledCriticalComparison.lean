@@ -1,5 +1,5 @@
-import probability.free_ising.critical.GlobalEndgame
-import probability.free_ising.estimates.CoupledSmallLogLoss
+import Probability.FreeIsing.Critical.GlobalEndgame
+import Probability.FreeIsing.Estimates.CoupledSmallLogLoss
 
 namespace OAI
 

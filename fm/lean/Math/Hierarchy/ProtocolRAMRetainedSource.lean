@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWireRoleIndices
 
 namespace OAI
 /-! # The nonzero paid originals and the fixed goods and reserve rows -/

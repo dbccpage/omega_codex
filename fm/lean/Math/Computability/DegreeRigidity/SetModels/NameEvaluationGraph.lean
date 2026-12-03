@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.EvaluationNameCode
-import computability.degree_rigidity.set_models.NameValueCover
+import Computability.DegreeRigidity.SetModels.EvaluationNameCode
+import Computability.DegreeRigidity.SetModels.NameValueCover
 
 namespace OAI
 

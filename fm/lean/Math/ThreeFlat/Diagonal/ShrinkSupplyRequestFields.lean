@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkSupplyRequestValues
+import ThreeFlat.Diagonal.ShrinkSupplyRequestValues
 
 namespace OAI
 /-! # The four native fields of a supply request -/

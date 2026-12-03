@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkSliceTable
+import Computability.VPVNP.CompressorShrinkSliceTable
 
 /-!
 # Reading a surviving width from its admitted term

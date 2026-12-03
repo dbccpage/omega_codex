@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.FreeRotation
-import analysis.finite_factor.crossed_product.TorusModel
+import Analysis.FiniteFactor.CrossedProduct.FreeRotation
+import Analysis.FiniteFactor.CrossedProduct.TorusModel
 
 namespace OAI
 

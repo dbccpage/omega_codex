@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 
 /-! # Affine Rank One -/
 

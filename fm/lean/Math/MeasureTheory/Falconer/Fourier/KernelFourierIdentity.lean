@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.MeasureKernelConvolution
-import measure_theory.falconer.shells.ShellFrequencyEnergy
+import MeasureTheory.Falconer.Fourier.MeasureKernelConvolution
+import MeasureTheory.Falconer.Shells.ShellFrequencyEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingIsoAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingIsoAnnihilator
 
 /-! # Opposite Block Transport -/
 

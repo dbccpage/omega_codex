@@ -1,6 +1,6 @@
-import hierarchy.TraceNativeScale
-import three_flat.diagonal.TraceSeedPriceTerm
-import three_flat.ram.TraceStrideBound
+import Hierarchy.TraceNativeScale
+import ThreeFlat.Diagonal.TraceSeedPriceTerm
+import ThreeFlat.RAM.TraceStrideBound
 
 namespace OAI
 /-! # The physical seed charge of the native paired-input trace

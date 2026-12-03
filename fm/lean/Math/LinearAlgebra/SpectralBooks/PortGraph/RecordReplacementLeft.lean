@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementReverse
-import linear_algebra.spectral_books.port_graph.ReplacementLeftRoundTrip
-import linear_algebra.spectral_books.port_graph.ReplacementRoundMap
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementReverse
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementLeftRoundTrip
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundMap
 
 /-! # The old-map composite for the uniform replacement catalogue -/
 

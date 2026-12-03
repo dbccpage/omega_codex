@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FullOrdinaryMoment
-import number_theory.cubic_moment.estimates.SmallConductorLogPowers
+import NumberTheory.CubicMoment.Estimates.FullOrdinaryMoment
+import NumberTheory.CubicMoment.Estimates.SmallConductorLogPowers
 
 namespace OAI
 

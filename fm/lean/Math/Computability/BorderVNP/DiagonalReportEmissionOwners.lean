@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSparseReportOrdinals
-import computability.border_vnp.DiagonalReturnedHostSupply
+import Computability.BorderVNP.DiagonalSparseReportOrdinals
+import Computability.BorderVNP.DiagonalReturnedHostSupply
 
 namespace OAI
 namespace Computability

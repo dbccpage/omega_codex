@@ -1,5 +1,5 @@
-import number_theory.adeles.FiniteNorm
-import number_theory.adeles.InfiniteNorm
+import NumberTheory.Adeles.FiniteNorm
+import NumberTheory.Adeles.InfiniteNorm
 
 /-! # Idele Norm -/
 

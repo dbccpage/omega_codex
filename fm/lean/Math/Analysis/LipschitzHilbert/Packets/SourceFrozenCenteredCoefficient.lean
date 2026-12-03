@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceFrozenSpectrum
-import analysis.lipschitz_hilbert.trees.SourceCenteredMaskedVariation
+import Analysis.LipschitzHilbert.Packets.SourceFrozenSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceCenteredMaskedVariation
 
 namespace OAI
 

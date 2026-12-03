@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SlopePartitionGrid
+import Analysis.LipschitzHilbert.Trees.SlopePartitionGrid
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.KernelSmooth
+import Analysis.HyperbolicCones.KernelSmooth
 
 namespace OAI
 

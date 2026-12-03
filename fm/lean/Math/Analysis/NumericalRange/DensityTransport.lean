@@ -1,4 +1,4 @@
-import analysis.numerical_range.DilationDensity
+import Analysis.NumericalRange.DilationDensity
 
 namespace OAI
 

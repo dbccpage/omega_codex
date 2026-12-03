@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RawTrialLabelCircuit
-import computability.quantum_factoring.TrialControlCircuit
+import Computability.QuantumFactoring.RawTrialLabelCircuit
+import Computability.QuantumFactoring.TrialControlCircuit
 
 namespace OAI
 

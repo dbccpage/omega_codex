@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.ScalarDenseGraph
+import MeasureTheory.Falconer.Graphs.ScalarDenseGraph
 
 namespace OAI
 

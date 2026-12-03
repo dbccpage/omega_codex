@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedMarketLayout
-import hierarchy.ProbeFixedFailureFit
+import Hierarchy.ProbeFixedMarketLayout
+import Hierarchy.ProbeFixedFailureFit
 
 namespace OAI
 /-! # Native purchase readiness from the original CT run and the actual chronological prefix -/

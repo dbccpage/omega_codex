@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.stability.PlantedFieldCenter
-import probability.sk_gap.terminal.GibbsEventProbability
-import probability.sk_gap.terminal.SpinChebyshev
+import Probability.SKGap.Stability.PlantedFieldCenter
+import Probability.SKGap.Terminal.GibbsEventProbability
+import Probability.SKGap.Terminal.SpinChebyshev
 
 namespace OAI
 

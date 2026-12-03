@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementGeometryBasic
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeCounts
-import number_theory.ostmann.arithmetic.HistoryUnnormalizedFlagError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementGeometryBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeCounts
+import NumberTheory.Ostmann.Arithmetic.HistoryUnnormalizedFlagError
 
 namespace OAI
 

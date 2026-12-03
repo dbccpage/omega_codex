@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.AutomorphySections
+import RepresentationTheory.Theta.Geometric.AutomorphySections
 import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-! # Automorphy Trace -/

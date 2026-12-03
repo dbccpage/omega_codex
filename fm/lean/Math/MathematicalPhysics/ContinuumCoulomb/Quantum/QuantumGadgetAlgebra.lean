@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalError
-import mathematical_physics.continuum_coulomb.quantum.QuantumCircuitPauli
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalError
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCircuitPauli
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.BlockCounting
+import NumberTheory.JointDickman.Counting.BlockCounting
 
 namespace OAI
 

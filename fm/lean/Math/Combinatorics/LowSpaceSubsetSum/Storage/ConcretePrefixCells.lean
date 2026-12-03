@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.BudgetedPrefixCells
-import combinatorics.low_space_subset_sum.search.BudgetedConcretePrefix
+import Combinatorics.LowSpaceSubsetSum.Storage.BudgetedPrefixCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedConcretePrefix
 
 namespace OAI
 

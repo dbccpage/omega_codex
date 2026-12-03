@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMachineNetwork
-import computability.vpvnp.HardnessCNF
+import Computability.VPVNP.VerifierMachineNetwork
+import Computability.VPVNP.HardnessCNF
 
 /-! # Boolean expressions for the coefficient oracle's CNF
 

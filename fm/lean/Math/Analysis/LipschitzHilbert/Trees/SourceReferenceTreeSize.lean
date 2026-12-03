@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularOrdinaryTree
-import analysis.lipschitz_hilbert.trees.SourceUnsignedSizeMonotone
+import Analysis.LipschitzHilbert.Phase.SourceAngularOrdinaryTree
+import Analysis.LipschitzHilbert.Trees.SourceUnsignedSizeMonotone
 
 namespace OAI
 

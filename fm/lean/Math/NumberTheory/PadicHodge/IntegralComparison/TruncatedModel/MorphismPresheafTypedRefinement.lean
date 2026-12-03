@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafRefinement
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeTotal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafRefinement
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeTotal
 
 /-! # Morphism Presheaf Typed Refinement -/
 

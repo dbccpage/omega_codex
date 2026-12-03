@@ -1,8 +1,8 @@
-import geometry.nodal_sets.waves.CosineCovarianceBounds
-import geometry.nodal_sets.waves.FixedDomainLatticeFrequencyAnnulus
-import geometry.nodal_sets.waves.FixedDomainPlaneWaveSecondMoment
-import geometry.nodal_sets.waves.LatticeTwoPointCovariance
-import geometry.nodal_sets.waves.LatticeTwoPointGap
+import Geometry.NodalSets.Waves.CosineCovarianceBounds
+import Geometry.NodalSets.Waves.FixedDomainLatticeFrequencyAnnulus
+import Geometry.NodalSets.Waves.FixedDomainPlaneWaveSecondMoment
+import Geometry.NodalSets.Waves.LatticeTwoPointCovariance
+import Geometry.NodalSets.Waves.LatticeTwoPointGap
 
 namespace OAI
 

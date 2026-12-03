@@ -1,8 +1,8 @@
-import analysis.nonexpansive.Basic
-import analysis.nonexpansive.BlockEstimates
-import analysis.nonexpansive.TerminalSequence
-import analysis.nonexpansive.TreeBudget
-import analysis.nonexpansive.TreeTolerance
+import Analysis.Nonexpansive.Basic
+import Analysis.Nonexpansive.BlockEstimates
+import Analysis.Nonexpansive.TerminalSequence
+import Analysis.Nonexpansive.TreeBudget
+import Analysis.Nonexpansive.TreeTolerance
 import Mathlib.Order.Filter.Ultrafilter.Defs
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CanonicalOneForms
-import algebraic_geometry.complex_multiplication.hodge_comparison.BettiConjugation
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CanonicalOneForms
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BettiConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
 
 /-! # Canonical Real One Forms -/
 

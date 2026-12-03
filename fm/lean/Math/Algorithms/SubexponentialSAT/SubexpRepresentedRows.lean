@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpTaylorExecution
-import algorithms.subexponential_sat.SubexpResidueInverse
-import algorithms.subexponential_sat.SubexpExplicitLift
-import algorithms.subexponential_sat.SubexpAnnihilation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpTaylorExecution
+import Algorithms.SubexponentialSAT.SubexpResidueInverse
+import Algorithms.SubexponentialSAT.SubexpExplicitLift
+import Algorithms.SubexponentialSAT.SubexpAnnihilation
 
 namespace OAI.Algorithms
 

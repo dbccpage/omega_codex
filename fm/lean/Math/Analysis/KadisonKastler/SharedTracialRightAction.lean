@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.IrreducibleTracialState
-import analysis.kadison_kastler.ConjugateRightAlgebra
+import Analysis.KadisonKastler.IrreducibleTracialState
+import Analysis.KadisonKastler.ConjugateRightAlgebra
 
 namespace OAI
 

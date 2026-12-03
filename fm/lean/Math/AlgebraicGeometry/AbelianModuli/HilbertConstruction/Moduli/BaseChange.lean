@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Isomorphisms
 
 /-! # Base Change -/
 

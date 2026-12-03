@@ -1,5 +1,5 @@
-import probability.lattice_passage.NaturalMoment
-import probability.lattice_passage.EdgeInfluence
+import Probability.LatticePassage.NaturalMoment
+import Probability.LatticePassage.EdgeInfluence
 
 namespace OAI
 

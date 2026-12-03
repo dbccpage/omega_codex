@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundFlatCopyGraphs
-import set_theory.partition_principle.forcing.NameRenameSteps
+import SetTheory.PartitionPrinciple.Definability.GroundFlatCopyGraphs
+import SetTheory.PartitionPrinciple.Forcing.NameRenameSteps
 
 namespace OAI
 

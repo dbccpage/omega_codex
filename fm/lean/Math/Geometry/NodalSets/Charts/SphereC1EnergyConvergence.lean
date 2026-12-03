@@ -1,6 +1,6 @@
 import Mathlib.Topology.MetricSpace.Cauchy
 import Mathlib.Topology.UniformSpace.UniformConvergence
-import geometry.nodal_sets.charts.SphereFiniteChartEnergyUpper
+import Geometry.NodalSets.Charts.SphereFiniteChartEnergyUpper
 
 namespace OAI
 

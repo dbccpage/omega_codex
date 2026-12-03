@@ -1,8 +1,8 @@
 import Mathlib.Algebra.MvPolynomial.Degrees
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.Topology.MetricSpace.Lipschitz
-import combinatorics.progressions.estimates.UniformProductAccuracy
-import combinatorics.progressions.polynomial.RealPolynomialEvaluationMass
+import Combinatorics.Progressions.Estimates.UniformProductAccuracy
+import Combinatorics.Progressions.Polynomial.RealPolynomialEvaluationMass
 
 namespace OAI
 

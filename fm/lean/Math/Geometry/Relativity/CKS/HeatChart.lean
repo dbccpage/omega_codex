@@ -1,6 +1,6 @@
-import geometry.relativity.cks.FullSphereHeat
-import geometry.relativity.cks.AngularFreeze
-import geometry.relativity.cks.SphericalTensorChart
+import Geometry.Relativity.CKS.FullSphereHeat
+import Geometry.Relativity.CKS.AngularFreeze
+import Geometry.Relativity.CKS.SphericalTensorChart
 
 namespace OAI
 

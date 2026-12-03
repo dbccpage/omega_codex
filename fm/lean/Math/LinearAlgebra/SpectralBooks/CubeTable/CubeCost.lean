@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Cube
+import LinearAlgebra.SpectralBooks.Cube
 
 /-! # Endpoint coupling costs after reducing all coordinate gap widths
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingParallel
-import computability.border_vnp.ShortenNetworkHistory
+import Computability.BorderVNP.CrossingParallel
+import Computability.BorderVNP.ShortenNetworkHistory
 
 /-! # Adaptive epoch profiles and exterior contraction
 

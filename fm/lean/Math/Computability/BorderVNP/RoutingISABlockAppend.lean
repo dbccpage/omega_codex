@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISARuns
+import Computability.BorderVNP.RoutingISARuns
 
 /-! # Joining nonempty instruction blocks
 

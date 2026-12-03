@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorIteration
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorIteration
 
 namespace OAI
 

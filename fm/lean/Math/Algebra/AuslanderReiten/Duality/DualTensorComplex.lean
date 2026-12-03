@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.duality.DualTensorModule
-import algebra.auslander_reiten.tensor.BalancedTensorCategory
+import Algebra.AuslanderReiten.Duality.DualTensorModule
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCategory
 
 namespace OAI
 

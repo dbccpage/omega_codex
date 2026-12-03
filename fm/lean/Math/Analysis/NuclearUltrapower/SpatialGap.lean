@@ -1,6 +1,6 @@
-import analysis.nuclear_ultrapower.HilbertSchmidt
-import analysis.nuclear_ultrapower.TensorNorms
-import analysis.nuclear_ultrapower.Laplacian
+import Analysis.NuclearUltrapower.HilbertSchmidt
+import Analysis.NuclearUltrapower.TensorNorms
+import Analysis.NuclearUltrapower.Laplacian
 
 namespace OAI
 

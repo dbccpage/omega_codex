@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalOriginalScalarFrame
-import hierarchy.DescentResetOriginalDonorMemory
+import Hierarchy.DescentPhysicalOriginalScalarFrame
+import Hierarchy.DescentResetOriginalDonorMemory
 
 namespace OAI
 /-! # Earlier signed donor rows remain readable at the authentic numbering clock -/

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.TemperedChartRadius
+import NumberTheory.DukePrimeDegree.Geometry.TemperedChartRadius
 
 namespace OAI
 

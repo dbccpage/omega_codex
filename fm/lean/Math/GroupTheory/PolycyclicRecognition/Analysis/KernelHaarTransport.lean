@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.QuotientSectionMeasure
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientSectionMeasure
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.MeasureTheory.Group.Measure
 

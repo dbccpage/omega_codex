@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSiteLoads
-import hierarchy.DescentOccupiedActorLoads
-import hierarchy.DescentTrunkReadout
+import Hierarchy.DescentTerminalSiteLoads
+import Hierarchy.DescentOccupiedActorLoads
+import Hierarchy.DescentTrunkReadout
 
 namespace OAI
 /-! # Physical local balances carried with each chosen reset placement -/

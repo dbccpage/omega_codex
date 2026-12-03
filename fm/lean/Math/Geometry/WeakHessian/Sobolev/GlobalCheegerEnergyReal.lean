@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.GlobalCheegerEnergyMinimal
-import geometry.weak_hessian.sobolev.Minimal
+import Geometry.WeakHessian.Sobolev.GlobalCheegerEnergyMinimal
+import Geometry.WeakHessian.Sobolev.Minimal
 
 namespace OAI
 

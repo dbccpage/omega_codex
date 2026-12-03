@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstScale
-import number_theory.dirichlet_l.moments.FirstDiscardedEnergy
+import NumberTheory.DirichletL.Moments.FirstScale
+import NumberTheory.DirichletL.Moments.FirstDiscardedEnergy
 
 namespace OAI
 

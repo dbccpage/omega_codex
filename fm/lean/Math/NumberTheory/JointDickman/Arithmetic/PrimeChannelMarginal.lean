@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeCommonCell
-import number_theory.joint_dickman.arithmetic.PrimeMarginalComparison
+import NumberTheory.JointDickman.Arithmetic.PrimeCommonCell
+import NumberTheory.JointDickman.Arithmetic.PrimeMarginalComparison
 
 namespace OAI
 

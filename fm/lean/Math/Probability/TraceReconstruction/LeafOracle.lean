@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.InitialOverlap
+import Probability.TraceReconstruction.InitialOverlap
 
 namespace OAI
 

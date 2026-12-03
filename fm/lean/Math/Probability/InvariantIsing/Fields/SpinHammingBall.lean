@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinSliceProjection
-import probability.invariant_ising.magnetic.RestrictedSpinLog
+import Probability.InvariantIsing.Fields.SpinSliceProjection
+import Probability.InvariantIsing.Magnetic.RestrictedSpinLog
 
 namespace OAI
 

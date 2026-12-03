@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedXZTerm
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawExchange
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedXZTerm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawExchange
 
 namespace OAI
 

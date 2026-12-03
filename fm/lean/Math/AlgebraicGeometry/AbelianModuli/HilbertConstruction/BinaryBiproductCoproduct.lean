@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.FiniteCoproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.FiniteCoproducts
 
 /-! # Binary Biproduct Coproduct -/
 

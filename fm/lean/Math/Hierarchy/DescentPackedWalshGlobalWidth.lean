@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshCanonical
+import Hierarchy.DescentPackedWalshCanonical
 
 namespace OAI
 /-! # The real all-site integer sums fit in one central estimator word -/

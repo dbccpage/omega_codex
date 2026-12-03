@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredProfileMenu
-import hierarchy.DescentNamedProfileSeatFit
+import Hierarchy.DescentRegisteredProfileMenu
+import Hierarchy.DescentNamedProfileSeatFit
 
 namespace OAI
 /-! # Original selector row at a physical date -/

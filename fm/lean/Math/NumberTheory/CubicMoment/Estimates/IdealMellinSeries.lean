@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ShortMoebius
-import number_theory.cubic_moment.estimates.NormSeries
-import number_theory.cubic_moment.estimates.MellinSeries
+import NumberTheory.CubicMoment.Estimates.ShortMoebius
+import NumberTheory.CubicMoment.Estimates.NormSeries
+import NumberTheory.CubicMoment.Estimates.MellinSeries
 
 namespace OAI
 

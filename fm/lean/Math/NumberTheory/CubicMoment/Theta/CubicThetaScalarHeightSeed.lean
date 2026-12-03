@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRankinConvergence
+import NumberTheory.CubicMoment.Theta.CubicThetaRankinConvergence
 
 namespace OAI
 

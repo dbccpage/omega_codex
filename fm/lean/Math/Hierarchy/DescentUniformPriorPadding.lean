@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledResetAtPorts
-import hierarchy.DescentPriorNodePresenceRate
-import hierarchy.DescentResetHostPadPrice
+import Hierarchy.DescentScheduledResetAtPorts
+import Hierarchy.DescentPriorNodePresenceRate
+import Hierarchy.DescentResetHostPadPrice
 
 namespace OAI
 /-! Uniform address width of the previous-register alignment and all-node presence pages. -/

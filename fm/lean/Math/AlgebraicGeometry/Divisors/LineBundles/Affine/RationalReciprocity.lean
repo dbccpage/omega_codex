@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.ProperReciprocity
-import algebraic_geometry.divisors.line_bundles.geometric.Steinberg
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ProperReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.Steinberg
 
 /-! # Rational Reciprocity -/
 

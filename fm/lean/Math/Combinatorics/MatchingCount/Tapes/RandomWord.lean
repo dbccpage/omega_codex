@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.BinaryIncrement
-import combinatorics.matching_count.arithmetic.BinaryCopy
+import Combinatorics.MatchingCount.Arithmetic.BinaryIncrement
+import Combinatorics.MatchingCount.Arithmetic.BinaryCopy
 
 namespace OAI
 

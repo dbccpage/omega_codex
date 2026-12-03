@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.EncodedForcing
-import computability.degree_rigidity.effective.EffectiveWitness
+import Computability.DegreeRigidity.CohenForcing.EncodedForcing
+import Computability.DegreeRigidity.Effective.EffectiveWitness
 
 namespace OAI
 

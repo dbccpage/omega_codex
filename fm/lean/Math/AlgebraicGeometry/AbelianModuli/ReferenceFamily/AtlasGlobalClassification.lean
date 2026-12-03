@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.AtlasLocalClassification
-import algebraic_geometry.pel_moduli.integral_model.OverOpenCoverGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AtlasLocalClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.OverOpenCoverGluing
 
 /-! # Atlas Global Classification -/
 

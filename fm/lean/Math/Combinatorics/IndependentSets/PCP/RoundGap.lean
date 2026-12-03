@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.AmplificationRound
-import combinatorics.independent_sets.expansion.PoweringGap
+import Combinatorics.IndependentSets.PCP.AmplificationRound
+import Combinatorics.IndependentSets.Expansion.PoweringGap
 
 namespace OAI
 

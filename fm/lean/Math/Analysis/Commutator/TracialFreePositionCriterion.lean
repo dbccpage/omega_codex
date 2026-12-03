@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TracialGeneratedFreeBound
+import Analysis.Commutator.TracialGeneratedFreeBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.PositiveRootFactorization
+import NumberTheory.DukePrimeDegree.Geometry.PositiveRootFactorization
 
 namespace OAI
 

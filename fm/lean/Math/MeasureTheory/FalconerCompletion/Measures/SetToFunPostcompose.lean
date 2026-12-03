@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.shells.ComplexOfPositive
+import MeasureTheory.FalconerCompletion.Shells.ComplexOfPositive
 
 namespace OAI
 

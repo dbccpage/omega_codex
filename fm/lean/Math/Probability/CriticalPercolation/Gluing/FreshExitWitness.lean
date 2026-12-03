@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.SliceExploration
-import probability.critical_percolation.gluing.StripMoves
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
+import Probability.CriticalPercolation.Exploration.SliceExploration
+import Probability.CriticalPercolation.Gluing.StripMoves
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
 
 namespace OAI
 

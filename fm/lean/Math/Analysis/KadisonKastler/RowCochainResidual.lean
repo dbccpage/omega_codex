@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteRowCochains
-import analysis.kadison_kastler.FiniteCochainDifferential
+import Analysis.KadisonKastler.FiniteRowCochains
+import Analysis.KadisonKastler.FiniteCochainDifferential
 
 namespace OAI
 

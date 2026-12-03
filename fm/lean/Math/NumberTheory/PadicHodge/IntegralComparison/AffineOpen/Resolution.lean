@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ExactOpenRestriction
-import number_theory.padic_hodge.integral_comparison.affine.SpecHomology
-import number_theory.padic_hodge.integral_comparison.affine.ProjectiveResolutionTerms
-import number_theory.padic_hodge.integral_comparison.QuasicoherentTruncation
+import NumberTheory.PadicHodge.IntegralComparison.ExactOpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.SpecHomology
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ProjectiveResolutionTerms
+import NumberTheory.PadicHodge.IntegralComparison.QuasicoherentTruncation
 import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 
 /-! # Resolution -/

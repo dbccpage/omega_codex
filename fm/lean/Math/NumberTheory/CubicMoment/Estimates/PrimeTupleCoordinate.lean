@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargestPrimeSelection
-import number_theory.cubic_moment.estimates.StructuredConvolution
+import NumberTheory.CubicMoment.Estimates.LargestPrimeSelection
+import NumberTheory.CubicMoment.Estimates.StructuredConvolution
 
 namespace OAI
 

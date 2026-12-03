@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.density.GroundSpace
-import analysis.hard_sphere.fourier.FreeCompactForm
-import analysis.hard_sphere.thermodynamics.MixedCondensation
+import Analysis.HardSphere.Density.GroundSpace
+import Analysis.HardSphere.Fourier.FreeCompactForm
+import Analysis.HardSphere.Thermodynamics.MixedCondensation
 
 namespace OAI
 

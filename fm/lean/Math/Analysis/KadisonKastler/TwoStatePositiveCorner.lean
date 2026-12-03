@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.PolarIsometryTransport
-import analysis.kadison_kastler.TwoStateModularIdentification
-import analysis.kadison_kastler.PositiveConeSelfDual
-import analysis.kadison_kastler.CanonicalPositiveCone
-import analysis.kadison_kastler.StandardTypeIIIVector
+import Analysis.KadisonKastler.PolarIsometryTransport
+import Analysis.KadisonKastler.TwoStateModularIdentification
+import Analysis.KadisonKastler.PositiveConeSelfDual
+import Analysis.KadisonKastler.CanonicalPositiveCone
+import Analysis.KadisonKastler.StandardTypeIIIVector
 
 namespace OAI
 

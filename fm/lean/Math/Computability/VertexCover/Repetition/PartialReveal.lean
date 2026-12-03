@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.repetition.MaskedVariation
+import Computability.VertexCover.Repetition.MaskedVariation
 
 namespace OAI
 

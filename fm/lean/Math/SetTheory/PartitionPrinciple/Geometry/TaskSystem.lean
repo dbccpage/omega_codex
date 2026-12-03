@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.RecursiveAction
+import SetTheory.PartitionPrinciple.Forcing.RecursiveAction
 
 namespace OAI
 

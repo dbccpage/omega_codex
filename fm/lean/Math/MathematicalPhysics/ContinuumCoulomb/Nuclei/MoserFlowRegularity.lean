@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.PublishedFlowInput
-import mathematical_physics.continuum_coulomb.nuclei.MoserInverse
+import MathematicalPhysics.ContinuumCoulomb.Reduction.PublishedFlowInput
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserInverse
 
 namespace OAI
 

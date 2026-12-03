@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.SectorCover
-import number_theory.dirichlet_l.reflection.WholeRow
+import NumberTheory.DirichletL.Reflection.SectorCover
+import NumberTheory.DirichletL.Reflection.WholeRow
 
 namespace OAI
 

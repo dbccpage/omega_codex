@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.Basic
+import Combinatorics.GraphThreshold.Basic
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Tactic

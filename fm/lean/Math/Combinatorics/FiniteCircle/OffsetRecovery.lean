@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.WindowMatching
+import Combinatorics.FiniteCircle.WindowMatching
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryGroupSourceCost
-import combinatorics.edit_approximation.queries.QueryGroupKeyCost
-import combinatorics.edit_approximation.queries.QuerySourceBufferBounds
+import Combinatorics.EditApproximation.Queries.QueryGroupSourceCost
+import Combinatorics.EditApproximation.Queries.QueryGroupKeyCost
+import Combinatorics.EditApproximation.Queries.QuerySourceBufferBounds
 
 namespace OAI
 

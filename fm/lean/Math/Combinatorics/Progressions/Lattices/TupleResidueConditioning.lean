@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.IndependentFiniteConditioning
-import combinatorics.progressions.lattices.ResidueRefinedPeriod
+import Combinatorics.Progressions.Estimates.IndependentFiniteConditioning
+import Combinatorics.Progressions.Lattices.ResidueRefinedPeriod
 
 namespace OAI
 

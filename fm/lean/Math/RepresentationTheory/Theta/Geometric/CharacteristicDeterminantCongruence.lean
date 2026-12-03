@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.IntegralCharacteristicCoefficients
+import RepresentationTheory.Theta.Geometric.IntegralCharacteristicCoefficients
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-! # Characteristic Determinant Congruence -/

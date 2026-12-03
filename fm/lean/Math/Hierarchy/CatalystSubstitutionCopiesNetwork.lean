@@ -1,4 +1,4 @@
-import hierarchy.CorrectionBatch
+import Hierarchy.CorrectionBatch
 
 namespace OAI
 /-! # Physical independent copies of a pointwise approximation

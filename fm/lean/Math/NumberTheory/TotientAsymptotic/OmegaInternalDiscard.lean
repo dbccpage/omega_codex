@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.OmegaRemainderLayer
-import number_theory.totient_asymptotic.OmegaDiscardDecay
-import number_theory.totient_asymptotic.NormalInternalDiscard
+import NumberTheory.TotientAsymptotic.OmegaRemainderLayer
+import NumberTheory.TotientAsymptotic.OmegaDiscardDecay
+import NumberTheory.TotientAsymptotic.NormalInternalDiscard
 
 namespace OAI
 

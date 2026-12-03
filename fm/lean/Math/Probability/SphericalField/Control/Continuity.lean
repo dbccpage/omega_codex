@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.Truncation
+import Probability.SphericalField.Control.Truncation
 
 namespace OAI
 

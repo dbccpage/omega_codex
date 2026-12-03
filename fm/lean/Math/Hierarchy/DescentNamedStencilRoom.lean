@@ -1,5 +1,5 @@
-import hierarchy.DescentStencilNativeRoom
-import hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentStencilNativeRoom
+import Hierarchy.DescentNamedResetRootPagesFit
 
 namespace OAI
 /-! # The early reset estimator and rotation fit in the complete native date -/

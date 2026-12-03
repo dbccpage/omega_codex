@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWidePartyCapacity
-import hierarchy.ProbeFixedWidePacketRates
-import hierarchy.TaggedWidePartyTariff
-import hierarchy.TaggedWireTurnCost
+import Hierarchy.ProbeFixedWidePartyCapacity
+import Hierarchy.ProbeFixedWidePacketRates
+import Hierarchy.TaggedWidePartyTariff
+import Hierarchy.TaggedWireTurnCost
 
 namespace OAI
 /-! # Uniform prices of the actual outer and purchased signed party programs -/

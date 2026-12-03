@@ -1,5 +1,5 @@
 import Mathlib.Computability.TuringMachine.Computable
-import computability.bin_packing.pcp.RawInitialMachineBudget
+import Computability.BinPacking.PCP.RawInitialMachineBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.MappingCone
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.MappingCone
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.HomotopyCategory.ShortExact
 

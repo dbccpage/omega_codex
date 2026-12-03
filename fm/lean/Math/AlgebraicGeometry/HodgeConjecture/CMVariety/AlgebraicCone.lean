@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicImageCharts
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeCharts
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicImageCharts
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeCharts
 
 /-! # Algebraic Cone -/
 

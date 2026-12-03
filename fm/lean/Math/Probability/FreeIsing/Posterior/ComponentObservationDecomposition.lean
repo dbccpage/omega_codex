@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.ComponentPosteriorStationarity
+import Probability.FreeIsing.Posterior.ComponentPosteriorStationarity
 
 namespace OAI
 

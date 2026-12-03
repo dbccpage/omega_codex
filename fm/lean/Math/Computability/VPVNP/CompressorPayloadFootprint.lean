@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorPayloadCall
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.CompressorPayloadCall
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-!
 # Probe addresses of the admitted motif payload call

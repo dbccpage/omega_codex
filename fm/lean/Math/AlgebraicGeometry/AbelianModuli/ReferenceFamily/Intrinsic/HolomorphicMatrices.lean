@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.FamilyFrames
-import algebraic_geometry.pel_moduli.cm_points.ContinuousPresentedPeriods
+import RepresentationTheory.Theta.Geometric.Intrinsic.FamilyFrames
+import AlgebraicGeometry.PELModuli.CMPoints.ContinuousPresentedPeriods
 
 /-! # Holomorphic Matrices -/
 

@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.intersection.ConeProjectivePoint
+import NumberTheory.SiegelZeros.Intersection.ConeProjectivePoint
 
 namespace OAI
 

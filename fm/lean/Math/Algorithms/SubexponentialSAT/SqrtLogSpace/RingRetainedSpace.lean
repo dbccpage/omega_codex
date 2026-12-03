@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.RingResources
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryArithmetic
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryArithmetic
 
 /-! Fixed polynomial bounds for the actual retained ring words. The modulus
 is charged by its binary length. Arbitrary preserved caller words enter only

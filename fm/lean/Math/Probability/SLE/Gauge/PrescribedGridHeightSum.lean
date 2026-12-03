@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedCoverGrid
-import probability.sle.gauge.PrescribedHeightSum
+import Probability.SLE.Gauge.PrescribedCoverGrid
+import Probability.SLE.Gauge.PrescribedHeightSum
 
 namespace OAI
 

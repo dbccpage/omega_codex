@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.MatrixOrder
+import Analysis.LiebThirring.MatrixOrder
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.SliceArithmeticWord
+import Computability.VPVNP.SliceArithmeticWord
 
 /-!
 # One coefficient of a Horner round on bit stacks

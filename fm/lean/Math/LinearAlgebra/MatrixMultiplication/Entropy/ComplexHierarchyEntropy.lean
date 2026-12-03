@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexFiniteEntropy
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexFiniteEntropy
 
 namespace OAI
 

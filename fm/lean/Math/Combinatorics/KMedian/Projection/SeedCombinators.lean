@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.FiniteCoordinates
+import Combinatorics.KMedian.Machines.FiniteCoordinates
 
 namespace OAI
 

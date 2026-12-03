@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowBounds
+import Geometry.IsometricImmersion.Flows.FlowBounds
 
 namespace OAI
 

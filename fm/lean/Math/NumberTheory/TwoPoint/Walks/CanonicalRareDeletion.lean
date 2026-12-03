@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualRareDeletion
-import number_theory.two_point.bounds.ActualProhibitedDensity
+import NumberTheory.TwoPoint.Bounds.ActualRareDeletion
+import NumberTheory.TwoPoint.Bounds.ActualProhibitedDensity
 
 namespace OAI
 

@@ -1,12 +1,12 @@
-import hierarchy.DescentNamedRetainedHeaderRead
-import hierarchy.DescentNamedPrimaryPacketRows
-import hierarchy.DescentRegisteredRetainedSlot
-import hierarchy.DescentAcquiredPrimaryDonors
-import hierarchy.DescentOriginalPrimaryLimits
-import hierarchy.DescentIssuedResetShape
-import hierarchy.DescentInitialArgumentCapacity
-import hierarchy.DescentFundedJobCalendar
-import hierarchy.DescentNamedPanelPublicCapacity
+import Hierarchy.DescentNamedRetainedHeaderRead
+import Hierarchy.DescentNamedPrimaryPacketRows
+import Hierarchy.DescentRegisteredRetainedSlot
+import Hierarchy.DescentAcquiredPrimaryDonors
+import Hierarchy.DescentOriginalPrimaryLimits
+import Hierarchy.DescentIssuedResetShape
+import Hierarchy.DescentInitialArgumentCapacity
+import Hierarchy.DescentFundedJobCalendar
+import Hierarchy.DescentNamedPanelPublicCapacity
 
 namespace OAI
 /-! The registered argument pointer of every inherited node on the same issued operand panel. -/

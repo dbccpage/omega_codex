@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PrecenterForecastNativeAtomDictionary
+import Combinatorics.Progressions.Sampling.PrecenterForecastNativeAtomDictionary
 
 namespace OAI
 

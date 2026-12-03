@@ -1,4 +1,4 @@
-import computability.type_system.Interface
+import Computability.TypeSystem.Interface
 
 namespace OAI
 

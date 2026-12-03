@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightJoinKey
-import topology.artin_groups.realizations.WeightDual
+import Topology.ArtinGroups.Realizations.WeightJoinKey
+import Topology.ArtinGroups.Realizations.WeightDual
 
 namespace OAI
 

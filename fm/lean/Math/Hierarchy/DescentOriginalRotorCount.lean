@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalBirthSpan
-import hierarchy.DescentRotorMouthSpan
+import Hierarchy.DescentPhysicalBirthSpan
+import Hierarchy.DescentRotorMouthSpan
 
 namespace OAI
 /-! # Argument-span census for the entire installed good bank -/

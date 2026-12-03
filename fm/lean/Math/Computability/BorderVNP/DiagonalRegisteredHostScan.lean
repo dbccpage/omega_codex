@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPinnedGuards
-import computability.border_vnp.DiagonalRegisteredRoutedEnds
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
-import computability.border_vnp.RoutingISASignedPrepOwned
+import Computability.BorderVNP.DiagonalPinnedGuards
+import Computability.BorderVNP.DiagonalRegisteredRoutedEnds
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.RoutingISASignedPrepOwned
 
 /-! # The original host reader on its registered routed assignment -/
 

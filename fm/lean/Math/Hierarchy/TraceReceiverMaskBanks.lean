@@ -1,7 +1,7 @@
-import three_flat.diagonal.NavigationScalar
-import three_flat.diagonal.TraceBitHeaderOffsets
-import three_flat.diagonal.TraceMaskDictionary
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.Diagonal.NavigationScalar
+import ThreeFlat.Diagonal.TraceBitHeaderOffsets
+import ThreeFlat.Diagonal.TraceMaskDictionary
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Publishing both public mask arrays for the first native trace leaf -/

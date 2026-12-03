@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.BufferedSelectionDiagnostics
-import probability.sk_gap.localization.RecipeArgumentPullback
-import probability.sk_gap.localization.UniformStarted
+import Probability.SKGap.Localization.BufferedSelectionDiagnostics
+import Probability.SKGap.Localization.RecipeArgumentPullback
+import Probability.SKGap.Localization.UniformStarted
 
 namespace OAI
 

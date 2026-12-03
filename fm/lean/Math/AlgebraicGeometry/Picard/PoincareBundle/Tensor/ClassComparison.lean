@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
-import algebraic_geometry.picard.poincare_bundle.tensor.LineBundles
-import algebraic_geometry.picard.homomorphisms.SchemeGroup
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineBundles
+import AlgebraicGeometry.Picard.Homomorphisms.SchemeGroup
 
 /-! # Class Comparison -/
 

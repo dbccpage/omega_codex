@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.ColorAutomorphisms
+import Probability.FreeIsing.Estimates.ColorAutomorphisms
 
 namespace OAI
 

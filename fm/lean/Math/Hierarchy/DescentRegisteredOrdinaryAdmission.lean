@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOrdinaryMachine
-import hierarchy.DescentOrdinaryMountedInlet
-import hierarchy.DescentIssuedSignedChart
+import Hierarchy.DescentNamedOrdinaryMachine
+import Hierarchy.DescentOrdinaryMountedInlet
+import Hierarchy.DescentIssuedSignedChart
 
 namespace OAI
 /-! # Typed admission for the ordinary CPU on the original dated input banks -/

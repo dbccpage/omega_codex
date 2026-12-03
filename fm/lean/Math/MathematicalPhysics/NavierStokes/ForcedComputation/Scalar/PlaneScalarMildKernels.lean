@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatTimeContinuity
-import mathematical_physics.navier_stokes.forced_computation.scalar.WeaklySingularEquation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatTimeContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.WeaklySingularEquation
 
 namespace OAI
 

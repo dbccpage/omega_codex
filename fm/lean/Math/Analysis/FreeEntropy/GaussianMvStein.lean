@@ -1,4 +1,4 @@
-import analysis.free_entropy.TensorPoincare
+import Analysis.FreeEntropy.TensorPoincare
 
 namespace OAI
 

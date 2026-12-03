@@ -1,4 +1,4 @@
-import analysis.character_criterion.SymmetryFlow
+import Analysis.CharacterCriterion.SymmetryFlow
 
 namespace OAI
 

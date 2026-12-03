@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReturnedReportBundles
-import computability.border_vnp.CubePhysicalReceivedLedgerOrder
-import computability.border_vnp.DiagonalNativeReportBindings
+import Computability.BorderVNP.DiagonalReturnedReportBundles
+import Computability.BorderVNP.CubePhysicalReceivedLedgerOrder
+import Computability.BorderVNP.DiagonalNativeReportBindings
 
 /-! # The checked source bundles on the actual all-team report tape -/
 

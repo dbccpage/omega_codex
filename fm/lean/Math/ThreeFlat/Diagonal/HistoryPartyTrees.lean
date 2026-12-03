@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistogramOccupiedNetwork
+import ThreeFlat.Diagonal.HistogramOccupiedNetwork
 
 namespace OAI
 /-! # Explicit postorder trees of the tile and histogram contractions

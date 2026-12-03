@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.Block
-import topology.artin_groups.harmonic.Incidence
-import topology.artin_groups.harmonic.HarmonicUpperAntitone
+import Topology.ArtinGroups.Harmonic.Block
+import Topology.ArtinGroups.Harmonic.Incidence
+import Topology.ArtinGroups.Harmonic.HarmonicUpperAntitone
 
 namespace OAI
 

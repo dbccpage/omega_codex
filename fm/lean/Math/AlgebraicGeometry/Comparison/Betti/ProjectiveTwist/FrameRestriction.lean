@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.NestedOpenFrames
-import algebraic_geometry.comparison.betti.holomorphic.FrameGeneratorRestriction
-import algebraic_geometry.comparison.betti.projective.TransitionEvaluation
+import AlgebraicGeometry.Comparison.Betti.NestedOpenFrames
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FrameGeneratorRestriction
+import AlgebraicGeometry.Comparison.Betti.Projective.TransitionEvaluation
 
 /-! # Frame Restriction -/
 

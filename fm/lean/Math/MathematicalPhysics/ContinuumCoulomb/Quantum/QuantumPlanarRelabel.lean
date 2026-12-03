@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarRouteRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarRouteRealization
 
 namespace OAI
 

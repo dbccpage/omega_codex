@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.SchemeChernPullback
-import representation_theory.theta.geometric.CocycleClassNaturality
+import RepresentationTheory.Theta.Geometric.SchemeChernPullback
+import RepresentationTheory.Theta.Geometric.CocycleClassNaturality
 
 /-! # Scheme Chern Homotopy -/
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryChargedSeed
+import Combinatorics.EditApproximation.Queries.QueryChargedSeed
 
 namespace OAI
 

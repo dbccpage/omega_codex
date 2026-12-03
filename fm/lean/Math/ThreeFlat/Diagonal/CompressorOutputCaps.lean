@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorMaterialized
-import three_flat.diagonal.ShrinkIssuedWidth
+import ThreeFlat.Diagonal.CompressorMaterialized
+import ThreeFlat.Diagonal.ShrinkIssuedWidth
 
 namespace OAI
 /-! # Bounds on the encoder, the three outgoing data columns and the lengths of its split pieces -/

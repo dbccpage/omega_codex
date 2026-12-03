@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentSeedSignedBroadcast
-import hierarchy.DescentSeedInitialTable
-import hierarchy.DescentDatedSeedLayout
-import hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentSeedSignedBroadcast
+import Hierarchy.DescentSeedInitialTable
+import Hierarchy.DescentDatedSeedLayout
+import Hierarchy.DescentDatedOperandHeader
 
 namespace OAI
 /-! Public row counts and physical addresses of the initial signed, operand and directory banks. -/

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLocalCRTSetup
-import algorithms.subexponential_sat.SubexpLocalProductScan
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLocalCRTSetup
+import Algorithms.SubexponentialSAT.SubexpLocalProductScan
 
 namespace OAI.Algorithms
 

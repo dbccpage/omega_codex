@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.WeightedLoomisStep
+import MeasureTheory.Falconer.Incidence.WeightedLoomisStep
 
 namespace OAI
 

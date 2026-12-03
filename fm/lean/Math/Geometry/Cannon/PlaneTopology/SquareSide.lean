@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryUniformEmbeddedGraph
-import geometry.cannon.plane_topology.HomeoPlane
-import geometry.cannon.topology.Glue
+import Geometry.Cannon.Boundary.BoundaryUniformEmbeddedGraph
+import Geometry.Cannon.PlaneTopology.HomeoPlane
+import Geometry.Cannon.Topology.Glue
 
 namespace OAI
 

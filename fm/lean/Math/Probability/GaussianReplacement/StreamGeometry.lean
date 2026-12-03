@@ -1,5 +1,5 @@
-import probability.gaussian_replacement.StreamModel
-import probability.gaussian_regression.Nets
+import Probability.GaussianReplacement.StreamModel
+import Probability.GaussianRegression.Nets
 
 namespace OAI
 

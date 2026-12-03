@@ -1,5 +1,5 @@
-import hierarchy.ProbeCoreWalks
-import hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProbeCoreWalks
+import Hierarchy.ProtocolRAMPurchaseInventory
 
 namespace OAI
 /-! # Range of the two physical stock prices on the original lane layout -/

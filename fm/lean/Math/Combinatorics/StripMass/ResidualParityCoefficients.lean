@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.MergePairCandidate
+import Combinatorics.StripMass.MergePairCandidate
 
 namespace OAI
 

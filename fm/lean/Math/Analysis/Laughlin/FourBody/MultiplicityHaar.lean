@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.RetainedInclusions
-import analysis.laughlin.spin.HaarOrthogonality
-import analysis.laughlin.spin.Sandwich
+import Analysis.Laughlin.FourBody.RetainedInclusions
+import Analysis.Laughlin.Spin.HaarOrthogonality
+import Analysis.Laughlin.Spin.Sandwich
 
 namespace OAI
 

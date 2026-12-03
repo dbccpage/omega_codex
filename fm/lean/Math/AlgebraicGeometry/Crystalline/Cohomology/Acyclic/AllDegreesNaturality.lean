@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.AllDegreesComparison
-import algebraic_geometry.crystalline.cohomology.acyclic.PositiveSource
-import algebraic_geometry.crystalline.cohomology.acyclic.ZeroSource
-import algebraic_geometry.crystalline.cohomology.acyclic.PositiveExactFunctor
-import algebraic_geometry.crystalline.cohomology.acyclic.ZeroExactFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.AllDegreesComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.PositiveSource
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.ZeroSource
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.PositiveExactFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.ZeroExactFunctor
 
 /-! # All Degrees Naturality -/
 

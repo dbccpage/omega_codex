@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.open.BaseChange
-import algebraic_geometry.picard.poincare_bundle.DescentRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.Open.BaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.DescentRestriction
 
 /-! # Adjunction -/
 

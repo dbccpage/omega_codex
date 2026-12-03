@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ReferenceMetricStability
-import geometry.surface_immersion.geometry.SupportJetEquality
+import Geometry.SurfaceImmersion.Geometry.ReferenceMetricStability
+import Geometry.SurfaceImmersion.Geometry.SupportJetEquality
 
 namespace OAI
 

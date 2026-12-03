@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.HierarchicalUsefulCollision
-import computability.perfect_completeness.foundations.HierarchicalAdviceExperimentLemmas
+import Computability.PerfectCompleteness.Decoding.HierarchicalUsefulCollision
+import Computability.PerfectCompleteness.Foundations.HierarchicalAdviceExperimentLemmas
 
 namespace OAI
 

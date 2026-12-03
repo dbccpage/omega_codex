@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeSupportedStep
-import number_theory.ostmann.arithmetic.MovingAmplitudeNext
-import number_theory.ostmann.arithmetic.MovingRecursiveTemplateCaps
-import number_theory.ostmann.arithmetic.MovingOriginalLeafMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeSupportedStep
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeNext
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveTemplateCaps
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalLeafMultiplier
 
 namespace OAI
 

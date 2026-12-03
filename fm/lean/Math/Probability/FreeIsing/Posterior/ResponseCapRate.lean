@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.ResponseTruncation
+import Probability.FreeIsing.Posterior.ResponseTruncation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ConductorPresentation
+import NumberTheory.DirichletL.ConductorPresentation
 
 namespace OAI
 

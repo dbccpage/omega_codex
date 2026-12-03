@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.Haar
+import RepresentationTheory.Hecke.RadialDilation.Haar
 
 /-! # Local Lift Choice -/
 

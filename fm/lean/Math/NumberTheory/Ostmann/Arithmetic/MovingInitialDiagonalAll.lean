@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSelectedInitialEarlyDecay
-import number_theory.ostmann.arithmetic.MovingSelectedInitialDiagonalDecay
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedInitialEarlyDecay
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedInitialDiagonalDecay
 
 namespace OAI
 

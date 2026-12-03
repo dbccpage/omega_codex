@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.beams.StatementsDefinitions
-import geometry.cylinder_covering.beams.Radial
-import geometry.cylinder_covering.radial.Assembly
+import Geometry.CylinderCovering.Beams.StatementsDefinitions
+import Geometry.CylinderCovering.Beams.Radial
+import Geometry.CylinderCovering.Radial.Assembly
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNormalizedSeedFences
-import hierarchy.DescentNormalizedSeedEntry
-import hierarchy.DescentCalendarWordPurchase
+import Hierarchy.DescentNormalizedSeedFences
+import Hierarchy.DescentNormalizedSeedEntry
+import Hierarchy.DescentCalendarWordPurchase
 
 namespace OAI
 /-! Exact price of the dated instructions starting at the registered original seed. -/

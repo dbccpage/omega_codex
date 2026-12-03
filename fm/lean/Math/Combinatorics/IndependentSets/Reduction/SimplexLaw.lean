@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.NoUniformlyBadFinitePatterns
-import combinatorics.independent_sets.repetition.FiniteGame
+import Combinatorics.IndependentSets.Geometry.NoUniformlyBadFinitePatterns
+import Combinatorics.IndependentSets.Repetition.FiniteGame
 
 namespace OAI
 

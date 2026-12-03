@@ -1,5 +1,5 @@
-import analysis.pde.green.ActualSmooth
-import analysis.pde.concentration.CorrectedEnergy
+import Analysis.PDE.Green.ActualSmooth
+import Analysis.PDE.Concentration.CorrectedEnergy
 
 namespace OAI.Analysis.PDE.Concentration
 

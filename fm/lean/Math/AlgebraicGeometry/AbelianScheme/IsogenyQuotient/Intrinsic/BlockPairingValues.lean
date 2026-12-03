@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.BlockPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.BlockReferenceTorsion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeFlip
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.BlockPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.BlockReferenceTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeFlip
 
 /-! # Block Pairing Values -/
 

@@ -1,6 +1,6 @@
-import probability.sle.loewner.CanonicalRadiusKernel
-import probability.sle.gauge.ConformalDenseExperiment
-import probability.sle.gauge.RandomPassageBounds
+import Probability.SLE.Loewner.CanonicalRadiusKernel
+import Probability.SLE.Gauge.ConformalDenseExperiment
+import Probability.SLE.Gauge.RandomPassageBounds
 
 namespace OAI
 

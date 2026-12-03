@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialNonlinearPhaseFrame
-import geometry.surface_immersion.geometry.UnperturbedSolverFromBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialNonlinearPhaseFrame
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverFromBounds
 
 namespace OAI
 

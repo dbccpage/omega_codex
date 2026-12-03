@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionLastWrite
-import computability.border_vnp.TransmissionSenderStable
+import Computability.BorderVNP.TransmissionLastWrite
+import Computability.BorderVNP.TransmissionSenderStable
 
 /-! # Last writers from disjoint allocated destination intervals -/
 

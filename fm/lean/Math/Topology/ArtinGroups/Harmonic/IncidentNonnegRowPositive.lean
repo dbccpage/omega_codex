@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveComponentPositive
-import topology.artin_groups.harmonic.Incidence
+import Topology.ArtinGroups.Harmonic.PositiveComponentPositive
+import Topology.ArtinGroups.Harmonic.Incidence
 
 namespace OAI
 

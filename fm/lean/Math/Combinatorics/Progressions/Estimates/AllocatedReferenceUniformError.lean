@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedReferenceCoefficientMass
+import Combinatorics.Progressions.Probability.AllocatedReferenceCoefficientMass
 
 namespace OAI
 

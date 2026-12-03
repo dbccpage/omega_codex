@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.NormalizedDefectUnitLaws
-import algebraic_geometry.picard.poincare_bundle.finite.GroupCocycleSplitting
+import AlgebraicGeometry.Picard.PoincareBundle.NormalizedDefectUnitLaws
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.GroupCocycleSplitting
 
 /-! # Translation Cocycle -/
 

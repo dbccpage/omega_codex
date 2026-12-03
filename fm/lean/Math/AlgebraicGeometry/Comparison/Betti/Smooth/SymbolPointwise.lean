@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.HigherSmoothSymbols
-import algebraic_geometry.comparison.betti.AlternatingCovectors
+import AlgebraicGeometry.Comparison.Betti.HigherSmoothSymbols
+import AlgebraicGeometry.Comparison.Betti.AlternatingCovectors
 
 /-! # Symbol Pointwise -/
 

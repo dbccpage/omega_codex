@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReserveAddress
-import computability.near_square_root.CRTPositionProgramNative
-import computability.near_square_root.CRTPositionDescriptorEval
+import Computability.NearSquareRoot.CRTControlledReserveAddress
+import Computability.NearSquareRoot.CRTPositionProgramNative
+import Computability.NearSquareRoot.CRTPositionDescriptorEval
 
 /-! # Orienting a row schedule for a physical address pullback -/
 

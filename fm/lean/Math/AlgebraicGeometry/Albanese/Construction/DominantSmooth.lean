@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.DominantDimension
+import AlgebraicGeometry.Albanese.Construction.DominantDimension
 
 /-! # Dominant Smooth -/
 

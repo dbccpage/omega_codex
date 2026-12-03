@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.FiniteChowProjection
-import algebraic_geometry.divisors.line_bundles.line_bundle.IsoDivisor
-import algebraic_geometry.divisors.line_bundles.line_bundle.Intersection
-import algebraic_geometry.divisors.line_bundles.point.SupportRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FiniteChowProjection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.IsoDivisor
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Intersection
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportRegularFunction
 
 /-! # Finite Support Projection -/
 

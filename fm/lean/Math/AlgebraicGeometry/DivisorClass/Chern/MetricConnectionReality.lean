@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Connection
-import algebraic_geometry.divisor_class.chern.SmoothScalarExterior
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Connection
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarExterior
 
 /-! # Metric Connection Reality -/
 

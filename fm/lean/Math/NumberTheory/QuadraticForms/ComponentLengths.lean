@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.quadratic_forms.CyclotomicComponents
+import NumberTheory.QuadraticForms.CyclotomicComponents
 
 namespace OAI
 

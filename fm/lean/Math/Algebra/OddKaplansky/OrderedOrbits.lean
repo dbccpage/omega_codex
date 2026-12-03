@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.OrderedBlocks
+import Algebra.OddKaplansky.OrderedBlocks
 
 namespace OAI
 

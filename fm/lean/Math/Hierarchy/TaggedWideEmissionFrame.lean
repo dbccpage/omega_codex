@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMEmit
+import Hierarchy.ProtocolRAMEmit
 
 namespace OAI
 /-! # Transport of the nine emitted words over a RAM write frame -/

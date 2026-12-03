@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.NearCutSectionCharts
-import combinatorics.chromatic.walls.FinitePureMutation
+import Combinatorics.Chromatic.QuantumTorus.NearCutSectionCharts
+import Combinatorics.Chromatic.Walls.FinitePureMutation
 
 namespace OAI
 

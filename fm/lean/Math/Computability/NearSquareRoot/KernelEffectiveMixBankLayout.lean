@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelEffectiveTranspose
+import Computability.NearSquareRoot.KernelEffectiveTranspose
 
 /-! # The effective transpose on Walsh record banks -/
 

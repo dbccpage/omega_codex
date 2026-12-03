@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.SchemeInternalHom
+import NumberTheory.PadicHodge.IntegralComparison.SchemeInternalHom
 import Mathlib.CategoryTheory.HomCongr
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 

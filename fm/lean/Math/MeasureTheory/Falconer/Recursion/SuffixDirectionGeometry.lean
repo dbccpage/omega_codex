@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.SuffixDescriptors
-import measure_theory.falconer.estimates.PositiveDistanceWeight
+import MeasureTheory.Falconer.Recursion.SuffixDescriptors
+import MeasureTheory.Falconer.Estimates.PositiveDistanceWeight
 
 namespace OAI
 

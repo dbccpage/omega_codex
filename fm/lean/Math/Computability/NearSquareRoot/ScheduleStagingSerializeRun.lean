@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleStagingSerializeBody
-import computability.near_square_root.ScheduleStagingSerializeCheck
-import computability.near_square_root.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.ScheduleStagingSerializeBody
+import Computability.NearSquareRoot.ScheduleStagingSerializeCheck
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
 
 /-! # End-to-end bounds for installing a raw input pair -/
 

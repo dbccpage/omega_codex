@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.FiniteSetCovering
-import combinatorics.ryser.incidence.FiniteSetEstimates
+import Combinatorics.Ryser.Incidence.FiniteSetCovering
+import Combinatorics.Ryser.Incidence.FiniteSetEstimates
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Data.Rat.Cast.Lemmas
 

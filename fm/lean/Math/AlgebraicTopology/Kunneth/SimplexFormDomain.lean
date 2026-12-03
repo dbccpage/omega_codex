@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Smooth
+import AlgebraicTopology.Cohomology.Singular.Smooth
 import Mathlib.Analysis.Calculus.TangentCone.Real
 import Mathlib.Analysis.Convex.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations

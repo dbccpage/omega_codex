@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.IsomorphismDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.IsomorphismDivisorPushforward
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Fiber Pushforward -/

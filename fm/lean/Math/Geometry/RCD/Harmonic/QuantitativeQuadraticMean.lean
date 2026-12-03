@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.QuantitativeAffineMean
+import Geometry.RCD.Harmonic.QuantitativeAffineMean
 import Mathlib.Analysis.Calculus.Deriv.Pow
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Basic
-import combinatorics.balanced_ryser.local.LocalKernel
-import combinatorics.balanced_ryser.local.LocalPatternEvents
+import Combinatorics.BalancedRyser.Local.LocalKernel
+import Combinatorics.BalancedRyser.Local.LocalPatternEvents
 
 namespace OAI
 

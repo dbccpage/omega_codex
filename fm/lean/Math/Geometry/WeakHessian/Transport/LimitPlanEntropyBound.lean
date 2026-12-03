@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.Law
-import geometry.weak_hessian.entropy.ClosedEntropyAlong
+import Geometry.WeakHessian.LocalBounds.Law
+import Geometry.WeakHessian.Entropy.ClosedEntropyAlong
 
 namespace OAI
 

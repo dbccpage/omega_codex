@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.LargeParentMarked
-import analysis.hard_sphere.geometry.TorusNear
+import Analysis.HardSphere.Geometry.LargeParentMarked
+import Analysis.HardSphere.Geometry.TorusNear
 
 namespace OAI
 

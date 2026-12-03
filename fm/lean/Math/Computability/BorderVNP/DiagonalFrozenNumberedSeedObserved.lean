@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCompiledSeedPathUse
-import computability.border_vnp.DiagonalNumberedSeedReports
+import Computability.BorderVNP.DiagonalCompiledSeedPathUse
+import Computability.BorderVNP.DiagonalNumberedSeedReports
 
 /-! # All copied parameter observations on one frozen numbered history -/
 

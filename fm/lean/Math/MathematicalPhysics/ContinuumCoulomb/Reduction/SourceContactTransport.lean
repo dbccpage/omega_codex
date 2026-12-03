@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceIndexedGeometry
-import mathematical_physics.continuum_coulomb.reduction.SourceGridGeometry
-import mathematical_physics.continuum_coulomb.many_body.FockGraphEntries
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceIndexedGeometry
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceGridGeometry
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockGraphEntries
 
 namespace OAI
 

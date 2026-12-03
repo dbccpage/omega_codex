@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafImage
-import computability.vpvnp.PairSimulationRouteBankWrites
-import computability.vpvnp.PairSimulationLeafBootWrites
+import Computability.VPVNP.PairSimulationLeafImage
+import Computability.VPVNP.PairSimulationRouteBankWrites
+import Computability.VPVNP.PairSimulationLeafBootWrites
 
 /-!
 # Register writes of the native cursor leaf

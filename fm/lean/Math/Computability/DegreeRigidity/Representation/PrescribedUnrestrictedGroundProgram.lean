@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.PrescribedGroundOracleProgram
-import computability.degree_rigidity.syntax.DefinedPrefixRemoval
+import Computability.DegreeRigidity.Representation.PrescribedGroundOracleProgram
+import Computability.DegreeRigidity.Syntax.DefinedPrefixRemoval
 
 namespace OAI
 

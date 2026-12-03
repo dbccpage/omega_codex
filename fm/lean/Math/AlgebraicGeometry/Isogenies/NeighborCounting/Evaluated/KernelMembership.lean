@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActiveCoordinateEquiv
-import algebraic_geometry.isogenies.neighbor_counting.kernel.ImageMembership
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.BlockPointComparison
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActiveCoordinateEquiv
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.ImageMembership
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.BlockPointComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveSubspaces
 
 /-! # Kernel Membership -/
 

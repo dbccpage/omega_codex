@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UnconditionedArbitraryFixedPatchFamily
-import combinatorics.progressions.lattices.UnconditionedLatePrimeBudget
+import Combinatorics.Progressions.Estimates.UnconditionedArbitraryFixedPatchFamily
+import Combinatorics.Progressions.Lattices.UnconditionedLatePrimeBudget
 
 namespace OAI
 

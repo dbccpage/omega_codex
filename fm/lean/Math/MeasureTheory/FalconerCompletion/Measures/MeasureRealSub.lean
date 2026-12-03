@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.SignedVariationFinite
+import MeasureTheory.FalconerCompletion.Fourier.SignedVariationFinite
 
 namespace OAI
 

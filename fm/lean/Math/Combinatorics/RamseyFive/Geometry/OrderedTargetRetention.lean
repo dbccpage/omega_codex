@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TargetRetention
-import combinatorics.ramsey_five.entropy.OrderedRetention
+import Combinatorics.RamseyFive.Geometry.TargetRetention
+import Combinatorics.RamseyFive.Entropy.OrderedRetention
 
 namespace OAI
 

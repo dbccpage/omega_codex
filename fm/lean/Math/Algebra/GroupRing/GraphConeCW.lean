@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.SphereTopology
-import algebra.group_ring.ConeCells
+import Algebra.GroupRing.SphereTopology
+import Algebra.GroupRing.ConeCells
 
 namespace OAI
 

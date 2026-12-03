@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.ExteriorPower
-import combinatorics.progressions.lattices.LatticeSheetHaar
+import Combinatorics.Progressions.Lattices.LatticeSheetHaar
 
 namespace OAI
 

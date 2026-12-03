@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HorizontalCompactification
+import MathematicalPhysics.DefocusingNLS.Certificates.HorizontalCompactification
 
 namespace OAI
 

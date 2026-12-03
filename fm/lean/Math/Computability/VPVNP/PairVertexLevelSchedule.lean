@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexLevelLocator
-import computability.vpvnp.CompressorLevelOrder
-import computability.vpvnp.CompressorDirectoryBudget
+import Computability.VPVNP.PairVertexLevelLocator
+import Computability.VPVNP.CompressorLevelOrder
+import Computability.VPVNP.CompressorDirectoryBudget
 
 /-!
 # The level locator on the selected compression branch

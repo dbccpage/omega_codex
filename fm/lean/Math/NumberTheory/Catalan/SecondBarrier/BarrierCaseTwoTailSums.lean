@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import number_theory.catalan.energy.BarrierTailPairRational
+import NumberTheory.Catalan.Energy.BarrierTailPairRational
 
 namespace OAI
 

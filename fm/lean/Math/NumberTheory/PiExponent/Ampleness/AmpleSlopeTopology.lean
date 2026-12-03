@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.AmpleSlopeAlgebra
+import NumberTheory.PiExponent.Ampleness.AmpleSlopeAlgebra
 
 namespace OAI
 

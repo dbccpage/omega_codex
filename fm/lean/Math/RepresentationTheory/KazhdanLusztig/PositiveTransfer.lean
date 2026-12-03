@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.EdgeLocalization
+import RepresentationTheory.KazhdanLusztig.EdgeLocalization
 
 namespace OAI
 

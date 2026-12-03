@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.FiniteOperators
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.Heisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FourierHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.FiniteOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.Heisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FourierHeisenberg
 
 /-! # Heisenberg -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.NormalizedPrimitives
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalSmoothCochains
-import algebraic_topology.cohomology.singular.Contractible
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NormalizedPrimitives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalSmoothCochains
+import AlgebraicTopology.Cohomology.Singular.Contractible
 
 /-! # Local Cochain Normalization -/
 

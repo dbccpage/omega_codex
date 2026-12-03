@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BoundedLpSquare
+import Geometry.RCD.Sobolev.BoundedLpSquare
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.TeamGuard
-import computability.vpvnp.RAMTapeSiteFuel
-import computability.vpvnp.RAMTapeInputRoutines
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.StructuredStackClock
+import Computability.BorderVNP.TeamGuard
+import Computability.VPVNP.RAMTapeSiteFuel
+import Computability.VPVNP.RAMTapeInputRoutines
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.StructuredStackClock
 
 /-! # The signed local processor clock on every physical input
 

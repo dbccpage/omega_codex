@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RegularEvaluationKernel
-import group_theory.polycyclic_recognition.finiteness.TopHomologyKernel
-import group_theory.polycyclic_recognition.finiteness.CohomologicalFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.RegularEvaluationKernel
+import GroupTheory.PolycyclicRecognition.Finiteness.TopHomologyKernel
+import GroupTheory.PolycyclicRecognition.Finiteness.CohomologicalFiniteness
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
 
 namespace OAI

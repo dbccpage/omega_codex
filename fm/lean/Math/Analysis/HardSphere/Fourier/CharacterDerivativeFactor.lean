@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.operators.FreeTransition
-import analysis.hard_sphere.geometry.CoordinateLine
-import analysis.hard_sphere.geometry.HeatScalar
+import Analysis.HardSphere.Operators.FreeTransition
+import Analysis.HardSphere.Geometry.CoordinateLine
+import Analysis.HardSphere.Geometry.HeatScalar
 
 namespace OAI
 

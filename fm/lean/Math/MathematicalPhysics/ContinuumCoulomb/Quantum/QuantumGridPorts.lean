@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTranslatedPatch
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighborsFour
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTranslatedPatch
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighborsFour
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.HeckeWindowEnergy
+import NumberTheory.DirichletL.Moments.HeckeWindowEnergy
 
 namespace OAI
 

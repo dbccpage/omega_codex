@@ -1,4 +1,4 @@
-import analysis.steinitz.Transference
+import Analysis.Steinitz.Transference
 
 namespace OAI
 

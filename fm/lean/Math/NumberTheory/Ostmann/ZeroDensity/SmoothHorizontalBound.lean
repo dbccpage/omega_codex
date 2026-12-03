@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterHorizontalGrowth
-import number_theory.ostmann.zero_density.SmoothContourResidue
-import number_theory.ostmann.zero_density.SmoothMellinBounds
+import NumberTheory.Ostmann.Characters.CharacterHorizontalGrowth
+import NumberTheory.Ostmann.ZeroDensity.SmoothContourResidue
+import NumberTheory.Ostmann.ZeroDensity.SmoothMellinBounds
 
 namespace OAI
 

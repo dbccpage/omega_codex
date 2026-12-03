@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateBookTransport
-import hierarchy.DescentIssuedDonorChart
-import hierarchy.DescentActorDestination
+import Hierarchy.DescentPrivateBookTransport
+import Hierarchy.DescentIssuedDonorChart
+import Hierarchy.DescentActorDestination
 
 namespace OAI
 /-! # A common issued chart for the occupied nodes and their private operand books -/

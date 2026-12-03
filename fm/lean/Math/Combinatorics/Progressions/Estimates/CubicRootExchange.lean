@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CubicRootPermutation
-import combinatorics.progressions.estimates.QuarticRootExchange
+import Combinatorics.Progressions.Estimates.CubicRootPermutation
+import Combinatorics.Progressions.Estimates.QuarticRootExchange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialTensorVector
-import analysis.nuclearity.MinimalTensorExtension
+import Analysis.OperatorAlgebra.TracialTensorVector
+import Analysis.Nuclearity.MinimalTensorExtension
 
 namespace OAI
 

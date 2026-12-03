@@ -1,4 +1,4 @@
-import computability.integer_multiplication.staff.Nat
+import Computability.IntegerMultiplication.Staff.Nat
 
 namespace OAI
 namespace Computability

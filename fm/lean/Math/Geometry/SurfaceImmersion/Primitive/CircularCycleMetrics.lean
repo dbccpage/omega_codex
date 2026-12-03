@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FiniteCycleOrder
-import geometry.surface_immersion.primitive.PrimitiveCycleAssembly
+import Geometry.SurfaceImmersion.Geometry.FiniteCycleOrder
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCycleAssembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.OrderedInterpolationWeights
+import GroupTheory.PolycyclicRecognition.Geometry.OrderedInterpolationWeights
 import Mathlib.Algebra.BigOperators.Finsupp.Basic
 import Mathlib.Data.Finset.Sort
 

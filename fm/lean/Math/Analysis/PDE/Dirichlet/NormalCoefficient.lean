@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.NormalEntry
-import linear_algebra.moore.Boundary
+import Analysis.PDE.Dirichlet.NormalEntry
+import LinearAlgebra.Moore.Boundary
 
 open scoped Matrix ComplexOrder MatrixOrder
 

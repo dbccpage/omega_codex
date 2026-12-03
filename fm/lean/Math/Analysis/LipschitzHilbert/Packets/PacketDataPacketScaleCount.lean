@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataScaleGeometry
-import analysis.lipschitz_hilbert.geometry.PacketDataDirectionLabelCount
+import Analysis.LipschitzHilbert.Packets.PacketDataScaleGeometry
+import Analysis.LipschitzHilbert.Geometry.PacketDataDirectionLabelCount
 
 namespace OAI
 

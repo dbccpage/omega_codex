@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.BookFlat
-import linear_algebra.spectral_books.FlatHullDistance
-import linear_algebra.spectral_books.FlatHullEmbedding
+import LinearAlgebra.SpectralBooks.BookFlat
+import LinearAlgebra.SpectralBooks.FlatHullDistance
+import LinearAlgebra.SpectralBooks.FlatHullEmbedding
 
 /-!
 # The Euclidean hull of a flat and a tangent point

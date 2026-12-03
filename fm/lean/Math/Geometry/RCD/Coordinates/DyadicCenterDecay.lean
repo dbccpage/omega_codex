@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.OutwardCovectorGrowth
-import geometry.rcd.coordinates.DyadicRadialFits
+import Geometry.RCD.Coordinates.OutwardCovectorGrowth
+import Geometry.RCD.Coordinates.DyadicRadialFits
 
 namespace OAI
 

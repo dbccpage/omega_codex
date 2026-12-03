@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueQuantityPlanes
-import hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentVenueQuantityPlanes
+import Hierarchy.DescentDatedVenueSources
 
 namespace OAI
 /-! # Ordinary rank preservation through rectangular padding of original and successor hosts -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ParameterDensityMass
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Algebra.ParameterDensityMass
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
 
 namespace OAI
 

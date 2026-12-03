@@ -1,6 +1,6 @@
-import hierarchy.DescentCalibratedResetChart
-import hierarchy.DescentContactPreROMBounds
-import hierarchy.DescentContactOutputRate
+import Hierarchy.DescentCalibratedResetChart
+import Hierarchy.DescentContactPreROMBounds
+import Hierarchy.DescentContactOutputRate
 
 namespace OAI
 /-! # Every contact dictionary width at the selected reset pitch -/

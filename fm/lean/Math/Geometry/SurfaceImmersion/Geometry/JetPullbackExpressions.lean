@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.JetPolynomialDerivative
+import Geometry.SurfaceImmersion.Correction.JetPolynomialDerivative
 
 namespace OAI
 

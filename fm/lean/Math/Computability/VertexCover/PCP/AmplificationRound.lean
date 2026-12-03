@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringTest
-import computability.vertex_cover.pcp.AlphabetGraph
-import computability.vertex_cover.pcp.ClauseVerifier
-import computability.vertex_cover.pcp.FinalConstants
+import Computability.VertexCover.PCP.PoweringTest
+import Computability.VertexCover.PCP.AlphabetGraph
+import Computability.VertexCover.PCP.ClauseVerifier
+import Computability.VertexCover.PCP.FinalConstants
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ComplexPolarWeight
-import geometry.smooth_yau.smoothness.PhaseDerivativeLipschitz
+import Geometry.SmoothYau.Smoothness.ComplexPolarWeight
+import Geometry.SmoothYau.Smoothness.PhaseDerivativeLipschitz
 
 namespace OAI
 

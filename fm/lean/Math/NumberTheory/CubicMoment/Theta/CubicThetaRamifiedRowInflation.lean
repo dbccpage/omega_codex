@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedRowConductor
-import number_theory.cubic_moment.theta.CubicThetaFiniteInflation
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedRowConductor
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteInflation
 
 namespace OAI
 

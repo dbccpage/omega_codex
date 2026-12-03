@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.Datum
-import representation_theory.theta.geometric.torus.Data
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
+import RepresentationTheory.Theta.Geometric.Torus.Data
 
 /-! # Fiber -/
 

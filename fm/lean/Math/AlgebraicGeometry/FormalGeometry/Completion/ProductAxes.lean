@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.product.ProductAxes
-import algebraic_geometry.formal_geometry.completion.FlatJointInjection
+import AlgebraicGeometry.FormalGeometry.Completion.Product.ProductAxes
+import AlgebraicGeometry.FormalGeometry.Completion.FlatJointInjection
 
 /-! # Product Axes -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.SmallSupportDegreeTransport
-import algebraic_topology.duality.poincare.CanonicalCapExcisionClass
+import AlgebraicTopology.Duality.Poincare.SmallSupportDegreeTransport
+import AlgebraicTopology.Duality.Poincare.CanonicalCapExcisionClass
 
 /-! # Canonical Small Support Representative -/
 

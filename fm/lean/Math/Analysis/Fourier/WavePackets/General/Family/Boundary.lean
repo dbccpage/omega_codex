@@ -1,7 +1,7 @@
-import analysis.fourier.wave_packets.general.family.Interior
-import analysis.fourier.wave_packets.general.family.Symbol
-import analysis.pde.dirichlet.rough.joint.PhysicalChart
-import analysis.pde.elliptic.calculus.JointBoundaryChart
+import Analysis.Fourier.WavePackets.General.Family.Interior
+import Analysis.Fourier.WavePackets.General.Family.Symbol
+import Analysis.PDE.Dirichlet.Rough.Joint.PhysicalChart
+import Analysis.PDE.Elliptic.Calculus.JointBoundaryChart
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

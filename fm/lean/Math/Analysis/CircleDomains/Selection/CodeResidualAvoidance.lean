@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ResidualTailNull
-import analysis.circle_domains.selection.SquareVisitTolls
+import Analysis.CircleDomains.Probability.ResidualTailNull
+import Analysis.CircleDomains.Selection.SquareVisitTolls
 
 namespace OAI
 

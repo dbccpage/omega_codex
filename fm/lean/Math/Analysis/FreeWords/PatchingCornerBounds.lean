@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PatchTraceBounds
+import Analysis.FreeWords.PatchTraceBounds
 
 namespace OAI
 

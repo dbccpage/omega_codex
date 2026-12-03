@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.closed.JetCompactness
-import analysis.pde.dirichlet.LatticeUniformLimit
-import analysis.normed.function.holder.C2HolderCompactLimit
+import Analysis.PDE.Dirichlet.Closed.JetCompactness
+import Analysis.PDE.Dirichlet.LatticeUniformLimit
+import Analysis.Normed.Function.Holder.C2HolderCompactLimit
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction

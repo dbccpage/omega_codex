@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.WeakHarmonicSmooth
-import geometry.perimeter.regularity.EllipticHodgeIdentity
+import Geometry.Perimeter.Regularity.WeakHarmonicSmooth
+import Geometry.Perimeter.Regularity.EllipticHodgeIdentity
 
 namespace OAI
 

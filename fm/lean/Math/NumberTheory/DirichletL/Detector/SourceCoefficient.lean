@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CompletedCoefficient
-import number_theory.dirichlet_l.detector.CalibrationCancellation
+import NumberTheory.DirichletL.Detector.CompletedCoefficient
+import NumberTheory.DirichletL.Detector.CalibrationCancellation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.FamilyNewton
-import number_theory.padic_hodge.integral_comparison.coherent.TensorNilpotence
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FamilyNewton
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.TensorNilpotence
 
 /-! # Family Tensor Nilpotence -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedAddresses
-import computability.border_vnp.PackedInheritedState
-import computability.border_vnp.ShortenSeedDescriptorFrozen
+import Computability.BorderVNP.PackedInheritedAddresses
+import Computability.BorderVNP.PackedInheritedState
+import Computability.BorderVNP.ShortenSeedDescriptorFrozen
 
 /-! # Physical interval list for a retained site
 

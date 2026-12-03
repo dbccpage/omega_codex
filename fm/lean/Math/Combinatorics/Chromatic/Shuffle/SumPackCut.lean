@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.LabeledPolynomial
+import Combinatorics.Chromatic.Shuffle.LabeledPolynomial
 
 namespace OAI
 

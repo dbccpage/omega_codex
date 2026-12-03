@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.Action
-import representation_theory.theta.geometric.AbelianScheme
-import algebraic_geometry.abelian_scheme.tate_comparison.PELAdapters
-import algebraic_geometry.pel_moduli.cm_points.Realization
+import AlgebraicGeometry.PELModuli.CMPoints.Action
+import RepresentationTheory.Theta.Geometric.AbelianScheme
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELAdapters
+import AlgebraicGeometry.PELModuli.CMPoints.Realization
 
 /-! # Integral Model -/
 

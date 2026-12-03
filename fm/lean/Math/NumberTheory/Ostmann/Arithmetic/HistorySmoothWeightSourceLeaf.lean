@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSourceBasic
-import number_theory.ostmann.construction.InitialCoordinatesTemplateCells
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSourceBasic
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplateCells
 
 namespace OAI
 

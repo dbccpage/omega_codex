@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimePowerCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionGenerators
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionCoordinateMaps
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimePowerCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionGenerators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionCoordinateMaps
 
 /-! # Coordinate Reduction -/
 

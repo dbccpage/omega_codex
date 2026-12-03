@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedFiniteNormalizedSpin
-import probability.invariant_ising.cavity.CavityStrictFiniteSpin
-import probability.invariant_ising.cavity.CavityFiniteExponentLaw
+import Probability.InvariantIsing.Magnetic.RestrictedFiniteNormalizedSpin
+import Probability.InvariantIsing.Cavity.CavityStrictFiniteSpin
+import Probability.InvariantIsing.Cavity.CavityFiniteExponentLaw
 
 namespace OAI
 

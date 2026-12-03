@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberwiseCohomologyModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.CohomologyEulerComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ResiduePrime
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberwiseCohomologyModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.CohomologyEulerComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ResiduePrime
 
 /-! # Fiber Euler -/
 

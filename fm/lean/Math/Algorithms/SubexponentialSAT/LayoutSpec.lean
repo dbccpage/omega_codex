@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Factor
-import algorithms.subexponential_sat.CosetInvariance
-import algorithms.subexponential_sat.CosetCardinality
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Factor
+import Algorithms.SubexponentialSAT.CosetInvariance
+import Algorithms.SubexponentialSAT.CosetCardinality
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarHeightSeed
-import number_theory.cubic_moment.theta.CubicThetaModelRankinLimit
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarHeightSeed
+import NumberTheory.CubicMoment.Theta.CubicThetaModelRankinLimit
 
 namespace OAI
 

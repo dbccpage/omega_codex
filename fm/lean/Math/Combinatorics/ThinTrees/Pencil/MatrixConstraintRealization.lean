@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.thin_trees.arithmetic.ArraySums
-import combinatorics.thin_trees.pencil.PointPrograms
-import combinatorics.thin_trees.pencil.RationalAffineEval
+import Combinatorics.ThinTrees.Arithmetic.ArraySums
+import Combinatorics.ThinTrees.Pencil.PointPrograms
+import Combinatorics.ThinTrees.Pencil.RationalAffineEval
 
 namespace OAI
 

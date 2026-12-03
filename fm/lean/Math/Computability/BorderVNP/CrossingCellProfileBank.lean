@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingCellProfileRecords
+import Computability.BorderVNP.CrossingCellProfileRecords
 
 /-!
 # Concrete assignment banks for physical profile sites

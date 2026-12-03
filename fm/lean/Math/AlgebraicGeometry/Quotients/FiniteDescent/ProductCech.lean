@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProductFamilyCover
-import algebraic_geometry.quotients.finite_descent.AffineSectionOf
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductFamilyCover
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSectionOf
 
 /-! # Product Cech -/
 

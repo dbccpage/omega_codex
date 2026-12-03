@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.MvPolynomialClosure
-import algebraic_geometry.quotients.finite_descent.ProperIntegral
+import AlgebraicGeometry.SheafCohomology.Projective.MvPolynomialClosure
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperIntegral
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.RingTheory.Extension.Presentation.Basic
 

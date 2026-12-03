@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.OrderStabilizer
-import number_theory.arithmetic_groups.lattices.integral.EuclideanBracketRealization
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.OrderStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.Integral.EuclideanBracketRealization
 
 /-! # Killing Order Stabilizer Lattice -/
 

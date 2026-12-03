@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ClosedWordPadding
-import number_theory.two_point.bounds.CatalogVertexIndicator
+import NumberTheory.TwoPoint.Walks.ClosedWordPadding
+import NumberTheory.TwoPoint.Bounds.CatalogVertexIndicator
 
 namespace OAI
 

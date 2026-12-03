@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverLeafSetup
-import hierarchy.TraceReceiverTablesMount
-import hierarchy.TraceReceiverOwnerRun
-import hierarchy.GridReceiverDirectoryFrame
-import hierarchy.TraceReceiverScheduledSource
+import Hierarchy.TraceReceiverLeafSetup
+import Hierarchy.TraceReceiverTablesMount
+import Hierarchy.TraceReceiverOwnerRun
+import Hierarchy.GridReceiverDirectoryFrame
+import Hierarchy.TraceReceiverScheduledSource
 
 namespace OAI
 /-! # Executing the native receiver up to its compiled chronological caches -/

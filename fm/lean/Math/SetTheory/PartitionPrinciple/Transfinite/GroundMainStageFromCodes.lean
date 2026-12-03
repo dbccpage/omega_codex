@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.TaggedExtensionCodes
-import set_theory.partition_principle.geometry.GroundNaturalFamilyShift
+import SetTheory.PartitionPrinciple.Definability.TaggedExtensionCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundNaturalFamilyShift
 
 namespace OAI
 

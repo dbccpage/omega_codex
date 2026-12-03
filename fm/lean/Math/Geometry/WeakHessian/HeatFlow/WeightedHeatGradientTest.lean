@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.DriftHeatGradient
-import geometry.weak_hessian.heat_flow.WeightedHeatGammaL2
-import geometry.weak_hessian.heat_flow.BoundedSecondGenerator
+import Geometry.WeakHessian.HeatFlow.DriftHeatGradient
+import Geometry.WeakHessian.HeatFlow.WeightedHeatGammaL2
+import Geometry.WeakHessian.HeatFlow.BoundedSecondGenerator
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnFragmentSortPartition
+import Computability.BorderVNP.PackedSewnFragmentSortPartition
 
 /-! # From unique physical coverage to the ordered sewing partition
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.FiberCardinalityConstancy
+import NumberTheory.Jacobsthal.Partitions.FiberCardinalityConstancy
 
 namespace OAI
 

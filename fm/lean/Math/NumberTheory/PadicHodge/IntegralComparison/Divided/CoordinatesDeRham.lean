@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided.CoordinatesForms
-import number_theory.padic_hodge.integral_comparison.PoincareAugmentationFormula
+import NumberTheory.PadicHodge.IntegralComparison.Divided.CoordinatesForms
+import NumberTheory.PadicHodge.IntegralComparison.PoincareAugmentationFormula
 import Mathlib.Algebra.Homology.Functor
 
 /-! # Coordinates De Rham -/

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.Form
+import Analysis.FourierLLogL.Thermal.Form
 
 /-! # Positive Fourier expansions -/
 open Function Set Filter

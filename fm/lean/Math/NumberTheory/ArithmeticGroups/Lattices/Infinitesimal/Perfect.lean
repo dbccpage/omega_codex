@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.GeometricLieSemisimple
-import number_theory.arithmetic_groups.lattices.infinitesimal.ScalarEquiv
-import number_theory.arithmetic_groups.lattices.PerfectScalarExtension
+import NumberTheory.ArithmeticGroups.Lattices.GeometricLieSemisimple
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.ScalarEquiv
+import NumberTheory.ArithmeticGroups.Lattices.PerfectScalarExtension
 
 /-! # Perfect -/
 

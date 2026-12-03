@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.SummandSecondary
+import Topology.ArtinGroups.Complexes.SummandSecondary
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LocalSardTransfer
+import Geometry.SurfaceImmersion.Geometry.LocalSardTransfer
 
 namespace OAI
 

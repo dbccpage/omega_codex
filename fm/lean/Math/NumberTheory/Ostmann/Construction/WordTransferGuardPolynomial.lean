@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordTransferGuardReplay
+import NumberTheory.Ostmann.Construction.WordTransferGuardReplay
 
 namespace OAI
 

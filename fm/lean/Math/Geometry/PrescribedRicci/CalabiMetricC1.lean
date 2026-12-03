@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_ricci.ArrayWirtinger
-import geometry.prescribed_ricci.CalabiLower
-import geometry.prescribed_ricci.CalabiTensorBounds
-import geometry.prescribed_ricci.CompactPathBounds
-import geometry.prescribed_ricci.UniformCalabi
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.ArrayWirtinger
+import Geometry.PrescribedRicci.CalabiLower
+import Geometry.PrescribedRicci.CalabiTensorBounds
+import Geometry.PrescribedRicci.CompactPathBounds
+import Geometry.PrescribedRicci.UniformCalabi
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.metric_entropy.LabelEncoding
-import analysis.metric_entropy.CompressionCode
-import analysis.metric_entropy.WeightRounding
-import analysis.metric_entropy.CompressionLevels
-import analysis.metric_entropy.LogProfile
+import Analysis.MetricEntropy.LabelEncoding
+import Analysis.MetricEntropy.CompressionCode
+import Analysis.MetricEntropy.WeightRounding
+import Analysis.MetricEntropy.CompressionLevels
+import Analysis.MetricEntropy.LogProfile
 
 namespace OAI
 

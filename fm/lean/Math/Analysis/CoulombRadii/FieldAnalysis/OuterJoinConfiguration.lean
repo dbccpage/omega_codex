@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.RetainedFinePower
+import Analysis.CoulombRadii.FieldAnalysis.RetainedFinePower
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseDrawTabulation
-import combinatorics.contingency_tables.machines.EnumerationPointBounds
-import combinatorics.contingency_tables.sampling.PaddedEnumerationBounds
+import Combinatorics.ContingencyTables.Dense.DenseDrawTabulation
+import Combinatorics.ContingencyTables.Machines.EnumerationPointBounds
+import Combinatorics.ContingencyTables.Sampling.PaddedEnumerationBounds
 
 namespace OAI
 

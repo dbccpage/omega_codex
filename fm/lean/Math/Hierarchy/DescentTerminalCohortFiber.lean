@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeExteriorRows
-import hierarchy.DescentTerminalPacketSlotRAM
+import Hierarchy.DescentNativeExteriorRows
+import Hierarchy.DescentTerminalPacketSlotRAM
 
 namespace OAI
 /-! # Genuine attached pins are a complete active fiber over each surviving frozen cohort -/

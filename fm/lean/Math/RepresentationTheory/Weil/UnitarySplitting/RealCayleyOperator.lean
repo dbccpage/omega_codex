@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealCayley
-import representation_theory.weil.unitary_splitting.UltraCayleyOperator
+import RepresentationTheory.Weil.UnitarySplitting.RealCayley
+import RepresentationTheory.Weil.UnitarySplitting.UltraCayleyOperator
 
 /-! # Real Cayley Operator -/
 

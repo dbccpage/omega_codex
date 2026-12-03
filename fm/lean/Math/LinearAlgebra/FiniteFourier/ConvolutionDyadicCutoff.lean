@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ConvolutionSmoothPacking
+import LinearAlgebra.FiniteFourier.ConvolutionSmoothPacking
 
 /-! # The power cutoff for the two disjoint prime lists
 

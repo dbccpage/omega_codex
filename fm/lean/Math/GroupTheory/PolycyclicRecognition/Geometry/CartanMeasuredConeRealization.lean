@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanMeasuredCone
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasuredCone
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
 
 namespace OAI
 

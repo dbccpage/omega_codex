@@ -14,13 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.cycle.ComponentLocalGenerator
-import algebraic_geometry.cycle.ComponentDimension
-import algebraic_geometry.smooth.DimensionFormula
-import algebraic_geometry.smooth.PointwiseDimension
-import algebra.foundations.PolynomialCatenaryT
-import algebraic_geometry.cycle.ComponentNormal
-import algebraic_geometry.smooth.CatenaryDimension
+import AlgebraicGeometry.Cycle.ComponentLocalGenerator
+import AlgebraicGeometry.Cycle.ComponentDimension
+import AlgebraicGeometry.Smooth.DimensionFormula
+import AlgebraicGeometry.Smooth.PointwiseDimension
+import Algebra.Foundations.PolynomialCatenaryT
+import AlgebraicGeometry.Cycle.ComponentNormal
+import AlgebraicGeometry.Smooth.CatenaryDimension
 import Mathlib.RingTheory.IntegralClosure.GoingDown
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.Polynomial

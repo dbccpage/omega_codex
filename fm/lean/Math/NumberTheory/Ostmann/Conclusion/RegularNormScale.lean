@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.RegularNormCellEstimate
-import number_theory.ostmann.construction.LogCellPrimePrior
-import number_theory.ostmann.construction.NominalTotalsError
+import NumberTheory.Ostmann.Conclusion.RegularNormCellEstimate
+import NumberTheory.Ostmann.Construction.LogCellPrimePrior
+import NumberTheory.Ostmann.Construction.NominalTotalsError
 
 namespace OAI
 

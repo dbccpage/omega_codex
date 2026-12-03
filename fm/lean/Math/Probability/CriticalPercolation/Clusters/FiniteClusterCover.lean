@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.VertexBall
-import probability.critical_percolation.clusters.PercolationTail
-import probability.critical_percolation.clusters.InfiniteUniqueness
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
+import Probability.CriticalPercolation.Clusters.PercolationTail
+import Probability.CriticalPercolation.Clusters.InfiniteUniqueness
 
 namespace OAI
 

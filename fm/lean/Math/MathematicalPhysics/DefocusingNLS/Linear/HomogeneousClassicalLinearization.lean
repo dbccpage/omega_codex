@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousClassicalGenerator
-import mathematical_physics.defocusing_nls.linear.HomogeneousGeneratorCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousClassicalGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGeneratorCoordinates
 
 namespace OAI
 

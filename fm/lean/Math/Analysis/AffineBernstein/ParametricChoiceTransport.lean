@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricTransport
-import analysis.affine_bernstein.ParametricChoices
+import Analysis.AffineBernstein.ParametricTransport
+import Analysis.AffineBernstein.ParametricChoices
 
 namespace OAI
 

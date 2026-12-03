@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalSourceReindexBasic
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalSourceReindexPatterns
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalSourceReindexBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalSourceReindexPatterns
 
 namespace OAI
 

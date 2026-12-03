@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Truncation
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Truncation
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Degree Generated Ideal -/

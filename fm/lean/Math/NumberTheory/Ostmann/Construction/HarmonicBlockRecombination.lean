@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

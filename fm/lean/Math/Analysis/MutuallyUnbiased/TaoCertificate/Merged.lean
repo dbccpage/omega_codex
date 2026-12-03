@@ -1,3 +1,3 @@
-import analysis.mutually_unbiased.tao_certificate.Merge59
+import Analysis.MutuallyUnbiased.TaoCertificate.Merge59
 
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.TopHomologyCokernel
+import NumberTheory.PadicHodge.IntegralComparison.TopHomologyCokernel
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 
 /-! # Top Cycle Base Change -/

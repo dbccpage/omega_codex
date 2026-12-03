@@ -4,7 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftIso
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftIso
 
 /-! # Paired Twist Equivalence -/
 

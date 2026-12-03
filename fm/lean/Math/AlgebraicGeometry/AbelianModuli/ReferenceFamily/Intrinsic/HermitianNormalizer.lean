@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.DistinguishedHermitian
-import algebraic_geometry.abelian_moduli.reference_family.OrthogonalHermitianCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.DistinguishedHermitian
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OrthogonalHermitianCoordinates
 
 /-! # Hermitian Normalizer -/
 

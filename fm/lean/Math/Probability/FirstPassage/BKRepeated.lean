@@ -1,4 +1,4 @@
-import probability.first_passage.BKFamilies
+import Probability.FirstPassage.BKFamilies
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity

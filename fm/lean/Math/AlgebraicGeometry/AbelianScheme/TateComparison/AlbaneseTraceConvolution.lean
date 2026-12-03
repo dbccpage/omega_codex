@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricConvolution
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseTrace
-import algebraic_geometry.abelian_scheme.tate_comparison.TraceLaws
-import algebraic_geometry.abelian_scheme.tate_comparison.Interface
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.TraceLaws
+import AlgebraicGeometry.AbelianScheme.TateComparison.Interface
 
 /-! # Albanese Trace Convolution -/
 

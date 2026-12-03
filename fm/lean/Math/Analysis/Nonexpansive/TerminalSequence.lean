@@ -1,4 +1,4 @@
-import analysis.nonexpansive.GeneratedMaps
+import Analysis.Nonexpansive.GeneratedMaps
 import Mathlib.Order.Filter.Finite
 import Mathlib.Topology.Algebra.Monoid
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas

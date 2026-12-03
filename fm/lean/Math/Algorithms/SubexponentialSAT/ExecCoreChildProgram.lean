@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecClauseSelfFilterProgram
-import algorithms.subexponential_sat.ExecClauseRelationScanEncoding
-import algorithms.subexponential_sat.SubexpNormalizationProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecClauseSelfFilterProgram
+import Algorithms.SubexponentialSAT.ExecClauseRelationScanEncoding
+import Algorithms.SubexponentialSAT.SubexpNormalizationProgram
 
 namespace OAI.Algorithms
 

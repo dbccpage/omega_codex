@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.ChartEquiv
+import Analysis.DifferentialForms.Manifold.ChartEquiv
 
 /-! # Section Coordinates -/
 

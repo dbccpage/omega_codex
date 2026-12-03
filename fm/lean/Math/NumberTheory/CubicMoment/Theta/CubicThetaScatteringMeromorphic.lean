@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaMeromorphicIdentity
-import number_theory.cubic_moment.theta.CubicThetaZeroRadialMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaMeromorphicIdentity
+import NumberTheory.CubicMoment.Theta.CubicThetaZeroRadialMellin
 
 namespace OAI
 

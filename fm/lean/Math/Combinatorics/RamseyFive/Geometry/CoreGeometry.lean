@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.SubspacePointsEquiv
-import combinatorics.ramsey_five.geometry.Failure
+import Combinatorics.RamseyFive.Geometry.SubspacePointsEquiv
+import Combinatorics.RamseyFive.Geometry.Failure
 
 namespace OAI
 

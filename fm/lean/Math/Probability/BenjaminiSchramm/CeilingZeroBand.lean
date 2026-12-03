@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SlabExtensionGeometry
-import probability.benjamini_schramm.GeometricIncrement
+import Probability.BenjaminiSchramm.SlabExtensionGeometry
+import Probability.BenjaminiSchramm.GeometricIncrement
 
 namespace OAI
 

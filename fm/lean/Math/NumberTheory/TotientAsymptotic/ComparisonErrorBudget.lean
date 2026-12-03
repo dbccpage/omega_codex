@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionGridScale
-import number_theory.totient_asymptotic.CollisionSlack
+import NumberTheory.TotientAsymptotic.CollisionGridScale
+import NumberTheory.TotientAsymptotic.CollisionSlack
 
 namespace OAI
 

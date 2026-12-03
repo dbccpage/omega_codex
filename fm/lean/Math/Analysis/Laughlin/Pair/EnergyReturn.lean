@@ -1,5 +1,5 @@
-import analysis.laughlin.operators.CollectionAnnihilatorBound
-import analysis.laughlin.pair.FactorBounds
+import Analysis.Laughlin.Operators.CollectionAnnihilatorBound
+import Analysis.Laughlin.Pair.FactorBounds
 
 namespace OAI
 

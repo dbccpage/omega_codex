@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedKernelRange
+import NumberTheory.CubicMoment.Decomposition.StoppedKernelRange
 
 namespace OAI
 

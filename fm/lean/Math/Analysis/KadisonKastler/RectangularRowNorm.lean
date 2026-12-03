@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteMatrixBounds
+import Analysis.KadisonKastler.FiniteMatrixBounds
 
 namespace OAI
 

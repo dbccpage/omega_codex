@@ -1,7 +1,7 @@
-import hierarchy.GridPhysicalAges
-import hierarchy.GridAdmissionRoom
-import hierarchy.GridStructuralHeader
-import hierarchy.GridProgrammed
+import Hierarchy.GridPhysicalAges
+import Hierarchy.GridAdmissionRoom
+import Hierarchy.GridStructuralHeader
+import Hierarchy.GridProgrammed
 
 namespace OAI
 /-! # Selecting the small native input aperture before the programs are installed -/

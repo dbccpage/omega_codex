@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.MaskedActual
+import Analysis.TriangularHilbert.MaskedActual
 
 namespace OAI
 

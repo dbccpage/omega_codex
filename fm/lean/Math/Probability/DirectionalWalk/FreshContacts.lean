@@ -1,4 +1,4 @@
-import probability.directional_walk.ActualComparison
+import Probability.DirectionalWalk.ActualComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.RegularJordanNormalBox
+import Analysis.CircleDomains.Modulus.RegularJordanNormalBox
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PriorTensorReference
+import Probability.InvariantIsing.Fields.PriorTensorReference
 
 namespace OAI
 

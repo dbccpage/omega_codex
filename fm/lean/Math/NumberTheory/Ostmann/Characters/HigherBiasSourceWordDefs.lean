@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.BinEndpointSelection
-import number_theory.ostmann.characters.InitialCharacterStatisticRoles
+import NumberTheory.Ostmann.Characters.BinEndpointSelection
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticRoles
 
 namespace OAI
 

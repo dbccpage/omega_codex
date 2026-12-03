@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.IdealModuleRestriction
+import NumberTheory.PiExponent.LocalAlgebra.IdealModuleRestriction
 
 namespace OAI
 

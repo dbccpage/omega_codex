@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.ActualOneEndedSplicing
-import analysis.circle_domains.modulus.WeightedCollarArcs
-import analysis.circle_domains.topology.CollarEndpointSubsequence
+import Analysis.CircleDomains.Selection.ActualOneEndedSplicing
+import Analysis.CircleDomains.Modulus.WeightedCollarArcs
+import Analysis.CircleDomains.Topology.CollarEndpointSubsequence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.SecondNeutralUnitDescent
+import AlgebraicGeometry.Picard.PoincareBundle.SecondNeutralUnitDescent
 
 /-! # Second Unit Recovery -/
 

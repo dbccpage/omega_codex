@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyConstraint
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyContext
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyConstraint
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyContext
 
 namespace OAI
 

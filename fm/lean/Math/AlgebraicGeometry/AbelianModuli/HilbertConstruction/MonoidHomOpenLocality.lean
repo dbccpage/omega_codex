@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedMonoidHomEquations
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomOpenCoverDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedMonoidHomEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomOpenCoverDetection
 
 /-! # Monoid Hom Open Locality -/
 

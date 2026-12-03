@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverForest
-import three_flat.diagonal.PhysicalSelectedClock
+import Hierarchy.TraceReceiverForest
+import ThreeFlat.Diagonal.PhysicalSelectedClock
 
 namespace OAI
 /-! # Instruction rates of the native stage and receiver's terminal pin maps -/

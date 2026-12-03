@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinarySize
-import hierarchy.DescentDatedOperandSelectorUniform
+import Hierarchy.DescentRegisteredOrdinarySize
+import Hierarchy.DescentDatedOperandSelectorUniform
 
 namespace OAI
 /-! # The public data consumed by the three input phases and the operand selector -/

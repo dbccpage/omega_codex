@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelBinaryQueries
-import computability.near_square_root.KernelPassFrequency
+import Computability.NearSquareRoot.KernelBinaryQueries
+import Computability.NearSquareRoot.KernelPassFrequency
 
 /-! # Diagonal sign passes and exchange of the two binary halves -/
 

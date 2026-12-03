@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundMainBoundTaskOutput
-import set_theory.partition_principle.transfinite.LinkedSuccessorOutputFieldEquality
+import SetTheory.PartitionPrinciple.Geometry.GroundMainBoundTaskOutput
+import SetTheory.PartitionPrinciple.Transfinite.LinkedSuccessorOutputFieldEquality
 
 namespace OAI
 

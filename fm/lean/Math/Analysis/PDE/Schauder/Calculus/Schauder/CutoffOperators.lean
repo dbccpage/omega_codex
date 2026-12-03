@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.CutoffForcing
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffForcing
 
 /-! Bounded cutoff operators on the lower-order Hölder jets, independent of the unknown Hessian. -/
 

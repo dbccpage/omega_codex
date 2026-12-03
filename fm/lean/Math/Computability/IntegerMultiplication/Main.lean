@@ -1,4 +1,4 @@
-import computability.integer_multiplication.Foundation
+import Computability.IntegerMultiplication.Foundation
 
 /-! # Fixed-tape integer multiplication
 

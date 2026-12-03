@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProbeFixedPrintedOperands
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProtocolRAMBoughtCatalogueGeometry
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProbeFixedPrintedOperands
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProtocolRAMBoughtCatalogueGeometry
 
 namespace OAI
 /-! # Physical readback of the wide catalogue at the priced output of each true event -/

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorArray2
-import topology.artin_groups.quivers.ClosedNeighborhood
-import topology.artin_groups.realizations.QuotientFinrankKer
+import Topology.ArtinGroups.Complexes.GeneratorArray2
+import Topology.ArtinGroups.Quivers.ClosedNeighborhood
+import Topology.ArtinGroups.Realizations.QuotientFinrankKer
 
 namespace OAI
 

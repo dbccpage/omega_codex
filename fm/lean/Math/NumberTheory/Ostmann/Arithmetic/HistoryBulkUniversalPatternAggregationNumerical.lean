@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkUniversalPatternAggregationNumericalAmplitude
-import number_theory.ostmann.arithmetic.HistorySelectedUniversalMainBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkUniversalPatternAggregationNumericalAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedUniversalMainBudget
 
 namespace OAI
 

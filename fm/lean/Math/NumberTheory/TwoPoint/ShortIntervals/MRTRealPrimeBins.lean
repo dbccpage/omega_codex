@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTAmplificationPower
+import NumberTheory.TwoPoint.ShortIntervals.MRTAmplificationPower
 
 namespace OAI
 

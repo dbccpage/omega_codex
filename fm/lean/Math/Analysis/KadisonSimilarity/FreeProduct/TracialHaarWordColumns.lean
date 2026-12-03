@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.free_product.TracialWordBase
-import analysis.kadison_similarity.free_product.ConcreteRepeatedPropagation
-import analysis.kadison_similarity.free_product.PublishedWordCreation
-import analysis.kadison_similarity.free_product.WordPropagationTransfer
+import Analysis.KadisonSimilarity.FreeProduct.TracialWordBase
+import Analysis.KadisonSimilarity.FreeProduct.ConcreteRepeatedPropagation
+import Analysis.KadisonSimilarity.FreeProduct.PublishedWordCreation
+import Analysis.KadisonSimilarity.FreeProduct.WordPropagationTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceWindowAverage
-import analysis.lipschitz_hilbert.fourier.SkippedLineAverage
+import Analysis.LipschitzHilbert.Trees.SourceWindowAverage
+import Analysis.LipschitzHilbert.Fourier.SkippedLineAverage
 
 namespace OAI
 

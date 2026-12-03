@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.ClosedOne
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.ClosedDolbeault
-import algebraic_geometry.divisor_class.chern.holomorphic.ClosedDolbeaultSquare
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.ClosedOne
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.ClosedDolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ClosedDolbeaultSquare
 
 /-! # Closed Square -/
 

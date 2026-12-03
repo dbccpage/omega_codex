@@ -1,11 +1,11 @@
-import hierarchy.DescentSelectedBoardMaterial
-import hierarchy.DescentSelectedMatchBoard
-import hierarchy.DescentOriginalSignedPhase
-import hierarchy.DescentOrdinaryNamedModel
-import hierarchy.DescentOrdinaryReciprocalHost
-import hierarchy.DescentDatedSignedMeasuredRun
-import hierarchy.DescentDatedOriginalIncoming
-import hierarchy.DescentDatedOriginalMarkIdentity
+import Hierarchy.DescentSelectedBoardMaterial
+import Hierarchy.DescentSelectedMatchBoard
+import Hierarchy.DescentOriginalSignedPhase
+import Hierarchy.DescentOrdinaryNamedModel
+import Hierarchy.DescentOrdinaryReciprocalHost
+import Hierarchy.DescentDatedSignedMeasuredRun
+import Hierarchy.DescentDatedOriginalIncoming
+import Hierarchy.DescentDatedOriginalMarkIdentity
 
 namespace OAI
 /-! The donor board is observed at the original matching date: the selected two colors,

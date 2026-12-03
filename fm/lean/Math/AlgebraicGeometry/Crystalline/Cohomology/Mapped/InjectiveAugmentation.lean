@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.InjectiveAugmentationQuasi
-import algebraic_geometry.crystalline.cohomology.SingleAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.InjectiveAugmentationQuasi
+import AlgebraicGeometry.Crystalline.Cohomology.SingleAugmentation
 
 /-! # Injective Augmentation -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Cancellation
-import analysis.pde.schauder.calculus.schauder.NearField
+import Analysis.PDE.Schauder.Calculus.Schauder.Cancellation
+import Analysis.PDE.Schauder.Calculus.Schauder.NearField
 
 /-! The Newtonian Hessian principal value exists for Hölder data. -/
 

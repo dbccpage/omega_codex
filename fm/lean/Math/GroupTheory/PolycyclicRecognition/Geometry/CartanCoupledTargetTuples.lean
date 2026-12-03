@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCoupledSourceImage
-import group_theory.polycyclic_recognition.algebra.CoupledBundleStates
-import group_theory.polycyclic_recognition.geometry.CartanSourceTuplePacking
-import group_theory.polycyclic_recognition.algebra.PairAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoupledSourceImage
+import GroupTheory.PolycyclicRecognition.Algebra.CoupledBundleStates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSourceTuplePacking
+import GroupTheory.PolycyclicRecognition.Algebra.PairAction
 
 namespace OAI
 

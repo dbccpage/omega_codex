@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.RadialSatake
-import algebraic_geometry.hodge_conjecture.cm_extraction.DualRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RadialSatake
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DualRadial
 
 /-! # Satake Base Change -/
 

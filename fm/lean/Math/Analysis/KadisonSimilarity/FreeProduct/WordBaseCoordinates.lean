@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.WordMultiplicities
-import analysis.kadison_similarity.free_product.OrthogonalWordLevels
-import analysis.kadison_similarity.tracial.TracialBaseSpace
+import Analysis.KadisonSimilarity.FreeProduct.WordMultiplicities
+import Analysis.KadisonSimilarity.FreeProduct.OrthogonalWordLevels
+import Analysis.KadisonSimilarity.Tracial.TracialBaseSpace
 
 namespace OAI
 

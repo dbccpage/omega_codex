@@ -1,4 +1,4 @@
-import information_theory.entanglement.CPBlocks
+import InformationTheory.Entanglement.CPBlocks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.RieszNegativeTail
-import number_theory.ostmann.zero_density.RieszHorizontalEstimate
-import number_theory.ostmann.zero_density.CharacterContourZeros
+import NumberTheory.Ostmann.ZeroDensity.RieszNegativeTail
+import NumberTheory.Ostmann.ZeroDensity.RieszHorizontalEstimate
+import NumberTheory.Ostmann.ZeroDensity.CharacterContourZeros
 
 namespace OAI
 

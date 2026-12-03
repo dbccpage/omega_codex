@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseIndexedRootCost
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedRootCost
 
 namespace OAI
 

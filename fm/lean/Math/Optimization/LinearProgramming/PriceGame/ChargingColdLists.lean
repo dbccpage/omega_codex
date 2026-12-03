@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlWire
-import optimization.linear_programming.price_game.LearningGenerationCost
-import optimization.linear_programming.price_game.Skeletons
+import Optimization.LinearProgramming.PriceGame.ControlWire
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
+import Optimization.LinearProgramming.PriceGame.Skeletons
 
 /-! # Actual stack programs for cold-start expert records
 

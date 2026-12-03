@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SliceLp
-import analysis.coulomb_ionization.fermionic.CountableTests
+import Analysis.CoulombIonization.Variational.SliceLp
+import Analysis.CoulombIonization.Fermionic.CountableTests
 
 namespace OAI
 

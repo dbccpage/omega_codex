@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ShrinkingFiberCovers
-import analysis.circle_domains.selection.SmallHausdorffCovers
+import Analysis.CircleDomains.Selection.ShrinkingFiberCovers
+import Analysis.CircleDomains.Selection.SmallHausdorffCovers
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

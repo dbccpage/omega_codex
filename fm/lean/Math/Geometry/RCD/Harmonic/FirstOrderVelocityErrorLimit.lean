@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.FrameVelocityErrorLimit
-import geometry.rcd.coordinates.FirstOrderFrameErrorIntegral
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Coordinates.FrameVelocityErrorLimit
+import Geometry.RCD.Coordinates.FirstOrderFrameErrorIntegral
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

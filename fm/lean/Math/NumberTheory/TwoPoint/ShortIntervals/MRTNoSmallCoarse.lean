@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTExtraSmallIntegral
-import number_theory.two_point.short_intervals.MRTExtraEnergySum
-import number_theory.two_point.halasz.HalaszLargePrimeEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraSmallIntegral
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraEnergySum
+import NumberTheory.TwoPoint.Halasz.HalaszLargePrimeEnergy
 
 namespace OAI
 

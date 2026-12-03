@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnProgramCharges
-import computability.border_vnp.PackedInheritedWorkSignedSewnRoom
-import computability.border_vnp.PackedBankFullHistory
+import Computability.BorderVNP.PackedSewnProgramCharges
+import Computability.BorderVNP.PackedInheritedWorkSignedSewnRoom
+import Computability.BorderVNP.PackedBankFullHistory
 
 /-! # The private sorted cell load on the selected signed exterior wiring -/
 

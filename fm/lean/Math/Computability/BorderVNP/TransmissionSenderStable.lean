@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionTableSafety
+import Computability.BorderVNP.TransmissionTableSafety
 
 /-!
 # Sender acceptance is independent of preceding local choices

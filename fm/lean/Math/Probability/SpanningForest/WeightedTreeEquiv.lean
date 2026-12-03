@@ -1,5 +1,5 @@
-import probability.spanning_forest.WeightedTreeTransport
-import probability.spanning_forest.FiniteUSTRelabel
+import Probability.SpanningForest.WeightedTreeTransport
+import Probability.SpanningForest.FiniteUSTRelabel
 
 namespace OAI
 

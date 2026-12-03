@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.HomogenizationBaseChange
-import algebraic_geometry.resolution.blowups.HomogenizationTangent
+import AlgebraicGeometry.Resolution.Blowups.Relative.HomogenizationBaseChange
+import AlgebraicGeometry.Resolution.Blowups.HomogenizationTangent
 import Mathlib.RingTheory.RingHom.Etale
 
 /-! # Etale Naturality -/

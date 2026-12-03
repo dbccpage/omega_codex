@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ShiftMatrixWords
-import number_theory.two_point.bounds.IntegerEdges
-import number_theory.two_point.walks.ProhibitedWords
+import NumberTheory.TwoPoint.Bounds.ShiftMatrixWords
+import NumberTheory.TwoPoint.Bounds.IntegerEdges
+import NumberTheory.TwoPoint.Walks.ProhibitedWords
 
 namespace OAI
 

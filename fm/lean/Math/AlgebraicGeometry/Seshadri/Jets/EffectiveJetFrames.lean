@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.GeneralSurfaceEuler
-import algebraic_geometry.seshadri.jets.SectionJetDimensions
-import algebraic_geometry.seshadri.cohomology.GeneralSurfaceH2
+import AlgebraicGeometry.Seshadri.Intersection.GeneralSurfaceEuler
+import AlgebraicGeometry.Seshadri.Jets.SectionJetDimensions
+import AlgebraicGeometry.Seshadri.Cohomology.GeneralSurfaceH2
 
 namespace OAI
 

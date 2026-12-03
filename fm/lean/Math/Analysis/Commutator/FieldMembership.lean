@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DecomposableLimit
-import analysis.commutator.DiagonalCommute
-import analysis.commutator.ScalarField
+import Analysis.Commutator.DecomposableLimit
+import Analysis.Commutator.DiagonalCommute
+import Analysis.Commutator.ScalarField
 
 namespace OAI
 

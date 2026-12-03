@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.affine.FramedOpenControlTree
+import AlgebraicGeometry.Resolution.Blowups.Affine.FramedOpenControlTree
 
 /-! # Affine Etale Control Tree -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.ProductPhysicalStream
-import computability.near_square_root.ProductCanonical
-import computability.near_square_root.ProductBoxPrimitive
-import computability.near_square_root.PrecisionFlatWalsh
+import Computability.NearSquareRoot.ProductPhysicalStream
+import Computability.NearSquareRoot.ProductCanonical
+import Computability.NearSquareRoot.ProductBoxPrimitive
+import Computability.NearSquareRoot.PrecisionFlatWalsh
 
 /-! # Finite-record multiplication for the executable coprime-box shapes -/
 

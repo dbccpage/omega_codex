@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.OffsetMatrices
+import Analysis.Pureness.Cuntz.OffsetMatrices
 
 namespace OAI
 noncomputable section

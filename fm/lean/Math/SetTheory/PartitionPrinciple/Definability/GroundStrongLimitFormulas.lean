@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStrongLimitPowers
+import SetTheory.PartitionPrinciple.Transfinite.GroundStrongLimitPowers
 
 namespace OAI
 

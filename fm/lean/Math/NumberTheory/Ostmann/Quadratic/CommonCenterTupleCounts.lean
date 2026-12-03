@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.CardEmbedding
-import number_theory.ostmann.quadratic.CommonCenterAssembly
+import NumberTheory.Ostmann.Quadratic.CommonCenterAssembly
 
 namespace OAI
 

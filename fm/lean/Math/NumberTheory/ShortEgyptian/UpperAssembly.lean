@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.DenseSplit
+import NumberTheory.ShortEgyptian.DenseSplit
 
 namespace OAI
 

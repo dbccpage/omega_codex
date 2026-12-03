@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.CayleyProduct
-import representation_theory.weil.unitary_splitting.QuadraticNorm
+import RepresentationTheory.Weil.UnitarySplitting.CayleyProduct
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticNorm
 
 /-! # Tensor Unitary -/
 

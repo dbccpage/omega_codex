@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorOnlineWorkerInversion
+import Computability.VPVNP.CompressorOnlineWorkerInversion
 
 /-! # Extracting the source pass from an arbitrary accepting online run
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteCompositionGrowth
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteCompositionGrowth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.LaplaceMovingCutoff
-import number_theory.joint_dickman.analysis.LaplaceIntegrability
+import NumberTheory.JointDickman.Analysis.LaplaceMovingCutoff
+import NumberTheory.JointDickman.Analysis.LaplaceIntegrability
 
 namespace OAI
 

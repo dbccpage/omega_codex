@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorLogEnvelope
-import number_theory.cubic_moment.estimates.SmallBPoissonEnvelope
+import NumberTheory.CubicMoment.Estimates.DivisorLogEnvelope
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonEnvelope
 
 namespace OAI
 

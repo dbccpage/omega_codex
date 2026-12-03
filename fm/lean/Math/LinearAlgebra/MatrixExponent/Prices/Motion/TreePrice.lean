@@ -6,7 +6,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.RingTheory.HahnSeries.Summable
 import Mathlib.RingTheory.HahnSeries.Valuation
 import Mathlib.Algebra.Field.Subfield.Basic
-import linear_algebra.matrix_exponent.prices.Space
+import LinearAlgebra.MatrixExponent.Prices.Space
 
 /-! Sparse matrix approximation with an explicit factorization of the error. -/
 

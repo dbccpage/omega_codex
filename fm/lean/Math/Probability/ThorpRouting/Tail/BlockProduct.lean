@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.tail.Representative
+import Probability.ThorpRouting.Tail.Representative
 
 namespace OAI
 

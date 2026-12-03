@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.Likelihood
+import Probability.FreeIsing.Gaussian.Likelihood
 
 namespace OAI
 

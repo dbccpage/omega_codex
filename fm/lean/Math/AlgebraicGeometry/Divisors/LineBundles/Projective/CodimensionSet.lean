@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.CodimensionPointClass
-import algebraic_geometry.divisors.line_bundles.ClopenPointChow
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CodimensionPointClass
+import AlgebraicGeometry.Divisors.LineBundles.ClopenPointChow
 
 /-! # Codimension Set -/
 

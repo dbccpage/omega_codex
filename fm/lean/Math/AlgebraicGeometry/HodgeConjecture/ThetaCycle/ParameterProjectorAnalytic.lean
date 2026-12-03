@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoordinateProjector
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoordinateProjector
 
 /-! # Parameter Projector Analytic -/
 

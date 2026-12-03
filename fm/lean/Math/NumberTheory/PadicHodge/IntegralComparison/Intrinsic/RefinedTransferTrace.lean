@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.TopFormPullbackRefinement
-import number_theory.padic_hodge.integral_comparison.intrinsic.TopFormTransferDegree
-import number_theory.padic_hodge.integral_comparison.module_cech.TraceRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TopFormPullbackRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TopFormTransferDegree
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.TraceRefinement
 
 /-! # Refined Transfer Trace -/
 

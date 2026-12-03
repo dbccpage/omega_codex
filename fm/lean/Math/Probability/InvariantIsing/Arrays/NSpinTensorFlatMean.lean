@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.NSpinTensorGaussianLaw
-import probability.invariant_ising.gaussian.BaseGaussianVariance
-import probability.ising_perceptron.NamespaceSplit
+import Probability.InvariantIsing.Arrays.NSpinTensorGaussianLaw
+import Probability.InvariantIsing.Gaussian.BaseGaussianVariance
+import Probability.IsingPerceptron.NamespaceSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.LocalPrograms
+import Computability.DegreeRigidity.Effective.LocalPrograms
 import Mathlib.Topology.Baire.CompleteMetrizable
 
 namespace OAI

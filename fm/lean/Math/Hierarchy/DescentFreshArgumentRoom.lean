@@ -1,8 +1,8 @@
-import hierarchy.DescentCalendarNodeWidths
-import hierarchy.DescentBundleBank
-import hierarchy.DescentBundleNodeCapacity
-import hierarchy.DescentRetainedRangeWidth
-import hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentCalendarNodeWidths
+import Hierarchy.DescentBundleBank
+import Hierarchy.DescentBundleNodeCapacity
+import Hierarchy.DescentRetainedRangeWidth
+import Hierarchy.DescentNamedResetOutput
 
 namespace OAI
 /-! The funded argument strip and its range digits at an installed reset gate. -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveCompressedPairHandoff
+import Computability.VPVNP.LiveCompressedPairHandoff
 
 /-! # Readback of actual online and terminal memory through both pair dispatches -/
 

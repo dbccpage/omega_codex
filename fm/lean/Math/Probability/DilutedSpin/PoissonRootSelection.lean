@@ -1,5 +1,5 @@
-import probability.diluted_spin.PoissonReplacement
-import probability.diluted_spin.PoissonSiteThinning
+import Probability.DilutedSpin.PoissonReplacement
+import Probability.DilutedSpin.PoissonSiteThinning
 
 namespace OAI
 

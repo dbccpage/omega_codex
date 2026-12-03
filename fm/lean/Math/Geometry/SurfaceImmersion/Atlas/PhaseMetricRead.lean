@@ -1,8 +1,8 @@
-import geometry.surface_immersion.primitive.PhaseBoundaryProfile
-import geometry.surface_immersion.atlas.AtlasMetricRead
-import geometry.surface_immersion.atlas.JetMetricCoordinatePullback
-import geometry.surface_immersion.atlas.TensorCoordinatePullbackBounds
-import geometry.surface_immersion.geometry.MetricGaussInvariance
+import Geometry.SurfaceImmersion.Primitive.PhaseBoundaryProfile
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricRead
+import Geometry.SurfaceImmersion.Atlas.JetMetricCoordinatePullback
+import Geometry.SurfaceImmersion.Atlas.TensorCoordinatePullbackBounds
+import Geometry.SurfaceImmersion.Geometry.MetricGaussInvariance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.MatrixUnitTrace
+import MathematicalPhysics.Heisenberg.MatrixUnitTrace
 
 namespace OAI
 

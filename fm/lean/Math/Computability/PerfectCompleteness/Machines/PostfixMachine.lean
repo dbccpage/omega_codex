@@ -1,11 +1,11 @@
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.FinCases
-import computability.perfect_completeness.machines.PositionLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineInitialHeaders
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.pcp.SourceMachine
+import Computability.PerfectCompleteness.Machines.PositionLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineInitialHeaders
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.ProfileEntryBounds
-import mathematical_physics.defocusing_nls.profile.ProfileLinearMap
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileEntryBounds
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileLinearMap
 
 namespace OAI
 

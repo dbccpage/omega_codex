@@ -1,4 +1,4 @@
-import probability.posterior_replicas.gaussian.GaussianPolar
+import Probability.PosteriorReplicas.Gaussian.GaussianPolar
 
 namespace OAI
 

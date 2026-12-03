@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RestrictedSheafInjection
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RestrictedSheafInjection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
 
 /-! # Geometric Character Monomorphism -/
 

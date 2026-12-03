@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundExternalGenerators
-import set_theory.partition_principle.geometry.GroundRowAssignmentProjections
-import set_theory.partition_principle.transfinite.GroundCountableFunctionClosure
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalGenerators
+import SetTheory.PartitionPrinciple.Geometry.GroundRowAssignmentProjections
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableFunctionClosure
 
 namespace OAI
 

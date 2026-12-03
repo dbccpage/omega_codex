@@ -1,9 +1,9 @@
-import optimization.linear_programming.price_game.MarketScheduleMachine
-import optimization.linear_programming.price_game.MarketSchedulePadding
-import computability.quantum_factoring.BitStackTabulate
-import computability.quantum_factoring.BitStackListIndex
-import optimization.linear_programming.price_game.LearningGenerationCost
-import optimization.linear_programming.price_game.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.MarketScheduleMachine
+import Optimization.LinearProgramming.PriceGame.MarketSchedulePadding
+import Computability.QuantumFactoring.BitStackTabulate
+import Computability.QuantumFactoring.BitStackListIndex
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
 
 /-! # Flat binary action stream for the actual transshipment state machine -/
 

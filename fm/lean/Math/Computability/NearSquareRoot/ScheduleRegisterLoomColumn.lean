@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleRegisterLoom
+import Computability.NearSquareRoot.ScheduleRegisterLoom
 
 /-! # A fixed-register column of a serialized matrix of P192 trees -/
 

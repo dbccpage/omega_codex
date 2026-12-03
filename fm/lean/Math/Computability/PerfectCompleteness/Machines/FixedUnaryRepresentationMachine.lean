@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import computability.perfect_completeness.machines.UnaryRepresentationMachine
-import computability.unique_games.machines.MachineDrainManyLemmas
+import Computability.PerfectCompleteness.Machines.UnaryRepresentationMachine
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
 
 namespace OAI
 

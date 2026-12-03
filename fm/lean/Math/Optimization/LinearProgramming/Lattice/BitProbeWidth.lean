@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitProbe
-import optimization.linear_programming.lattice.DyadicEntrySize
+import Optimization.LinearProgramming.Lattice.BitProbe
+import Optimization.LinearProgramming.Lattice.DyadicEntrySize
 
 /-! Invariants for all sign answers in the finite residual probe. The current dyadic
 numerator stays strictly between the two signed endpoints of its positive denominator. -/

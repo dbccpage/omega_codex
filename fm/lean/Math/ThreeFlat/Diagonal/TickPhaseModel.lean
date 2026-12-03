@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickGroupStates
-import three_flat.diagonal.PackedChunkTransfer
+import ThreeFlat.Diagonal.TickGroupStates
+import ThreeFlat.Diagonal.PackedChunkTransfer
 
 namespace OAI
 /-! # One chronological physical row after multiplying the processor team -/

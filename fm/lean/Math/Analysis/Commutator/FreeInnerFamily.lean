@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FreeWordTensor
+import Analysis.Commutator.FreeWordTensor
 
 namespace OAI
 

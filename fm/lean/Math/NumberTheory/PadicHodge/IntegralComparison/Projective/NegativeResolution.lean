@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.KernelTowerResolution
-import number_theory.padic_hodge.integral_comparison.projective.NegativePresentation
+import NumberTheory.PadicHodge.IntegralComparison.KernelTowerResolution
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativePresentation
 
 /-! # Negative Resolution -/
 

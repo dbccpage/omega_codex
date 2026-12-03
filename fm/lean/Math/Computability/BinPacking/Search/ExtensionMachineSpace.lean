@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineCanonicalOutput
+import Computability.BinPacking.Computation.MachineCanonicalOutput
 
 namespace OAI
 

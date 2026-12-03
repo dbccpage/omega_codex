@@ -1,4 +1,4 @@
-import geometry.translative_covering.LocalizationRounding
+import Geometry.TranslativeCovering.LocalizationRounding
 
 namespace OAI
 

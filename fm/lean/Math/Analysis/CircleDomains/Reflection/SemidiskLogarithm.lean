@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.SemidiskContinuousExtension
+import Analysis.CircleDomains.Reflection.SemidiskContinuousExtension
 import Mathlib.Analysis.Complex.BranchLogRoot
 import Mathlib.Analysis.Convex.Contractible
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.interpolation.GuerraUpper
+import Probability.SKBarriers.Interpolation.GuerraUpper
 
 namespace OAI
 

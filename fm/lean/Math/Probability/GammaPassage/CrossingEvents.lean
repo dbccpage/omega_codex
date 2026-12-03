@@ -1,5 +1,5 @@
-import probability.gamma_passage.RareFastEvents
-import probability.gamma_passage.GridAttachments
+import Probability.GammaPassage.RareFastEvents
+import Probability.GammaPassage.GridAttachments
 
 namespace OAI
 

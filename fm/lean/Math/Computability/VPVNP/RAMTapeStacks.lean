@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTape
+import Computability.VPVNP.RAMTape
 
 /-!
 # Elementary bit-stack instructions

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedRoughSupport
-import number_theory.cubic_moment.decomposition.StoppingLogBoundary
+import NumberTheory.CubicMoment.Decomposition.StoppedRoughSupport
+import NumberTheory.CubicMoment.Decomposition.StoppingLogBoundary
 
 namespace OAI
 

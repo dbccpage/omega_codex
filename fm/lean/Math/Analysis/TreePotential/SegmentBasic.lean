@@ -1,4 +1,4 @@
-import analysis.tree_potential.CostGeometry
+import Analysis.TreePotential.CostGeometry
 
 namespace OAI
 

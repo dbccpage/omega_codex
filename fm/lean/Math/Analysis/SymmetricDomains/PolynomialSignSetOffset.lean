@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.EventualOffsetBall
-import analysis.symmetric_domains.BoundaryFiberClosureContinuity
-import analysis.symmetric_domains.PolynomialSignSetVector
+import Analysis.SymmetricDomains.EventualOffsetBall
+import Analysis.SymmetricDomains.BoundaryFiberClosureContinuity
+import Analysis.SymmetricDomains.PolynomialSignSetVector
 
 namespace OAI
 

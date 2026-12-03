@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.KillVariables
-import algebraic_geometry.hilbert_scheme.presentations.IntegerPolynomialGrading
+import AlgebraicGeometry.HilbertScheme.Presentations.KillVariables
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegerPolynomialGrading
 
 /-! # Integer Kill Variables -/
 

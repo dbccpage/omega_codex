@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.PhysicalGate
+import Probability.ParisiFinite.PhysicalGate
 
 namespace OAI
 

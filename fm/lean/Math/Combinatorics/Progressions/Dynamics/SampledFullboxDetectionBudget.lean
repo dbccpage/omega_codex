@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SampledCommonBox
+import Combinatorics.Progressions.Geometry.SampledCommonBox
 
 namespace OAI
 

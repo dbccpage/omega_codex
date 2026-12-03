@@ -1,8 +1,8 @@
 import Mathlib.RingTheory.IntegralClosure.GoingDown
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import number_theory.pi_exponent.local_algebra.PrimeHilbertDimension
-import number_theory.pi_exponent.polynomials.PolynomialMaximalHeight
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHilbertDimension
+import NumberTheory.PiExponent.Polynomials.PolynomialMaximalHeight
 
 namespace OAI
 

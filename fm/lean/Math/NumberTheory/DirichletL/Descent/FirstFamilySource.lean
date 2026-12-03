@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstFamilyEnergy
-import number_theory.dirichlet_l.descent.FirstBalancedSource
+import NumberTheory.DirichletL.Descent.FirstFamilyEnergy
+import NumberTheory.DirichletL.Descent.FirstBalancedSource
 
 namespace OAI
 

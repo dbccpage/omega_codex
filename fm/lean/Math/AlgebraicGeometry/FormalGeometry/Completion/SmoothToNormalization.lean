@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.ClopenNormalization
-import algebraic_geometry.formal_geometry.completion.SmoothIntegralComponents
-import algebraic_geometry.formal_geometry.completion.ComponentSection
-import algebraic_geometry.formal_geometry.completion.IntegralSectionIso
+import AlgebraicGeometry.FormalGeometry.Completion.ClopenNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothIntegralComponents
+import AlgebraicGeometry.FormalGeometry.Completion.ComponentSection
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralSectionIso
 
 /-! # Smooth To Normalization -/
 

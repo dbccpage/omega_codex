@@ -1,6 +1,6 @@
-import geometry.bundle_tests.Assembly
-import geometry.complex_bundle.Maps
-import geometry.complex_bundle.Tuples
+import Geometry.BundleTests.Assembly
+import Geometry.ComplexBundle.Maps
+import Geometry.ComplexBundle.Tuples
 
 namespace OAI
 

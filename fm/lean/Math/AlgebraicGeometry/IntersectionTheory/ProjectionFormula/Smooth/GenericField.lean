@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Order
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Order
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-! # Generic Field -/

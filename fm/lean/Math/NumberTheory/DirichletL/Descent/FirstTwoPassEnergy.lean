@@ -1,10 +1,10 @@
-import number_theory.dirichlet_l.descent.FirstLiveHeightStep
-import number_theory.dirichlet_l.descent.FirstDyadicFullEnergy
-import number_theory.dirichlet_l.descent.FirstDyadicOriginalBranches
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveParents
-import number_theory.dirichlet_l.descent.FirstLiveCountBudget
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveAggregate
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveEnergy
+import NumberTheory.DirichletL.Descent.FirstLiveHeightStep
+import NumberTheory.DirichletL.Descent.FirstDyadicFullEnergy
+import NumberTheory.DirichletL.Descent.FirstDyadicOriginalBranches
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveParents
+import NumberTheory.DirichletL.Descent.FirstLiveCountBudget
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveAggregate
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveEnergy
 
 namespace OAI
 

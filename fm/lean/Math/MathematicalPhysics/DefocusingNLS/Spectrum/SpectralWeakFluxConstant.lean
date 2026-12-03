@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralUnitTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralUnitTest
 
 namespace OAI
 

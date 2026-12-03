@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.ShrinkMapEntry
-import computability.multitape_weak_eth.ShrinkDemandInputs
-import computability.multitape_weak_eth.ShrinkSupplyInputs
-import computability.multitape_weak_eth.ResidentResults
+import Computability.MultitapeWeakETH.ShrinkMapEntry
+import Computability.MultitapeWeakETH.ShrinkDemandInputs
+import Computability.MultitapeWeakETH.ShrinkSupplyInputs
+import Computability.MultitapeWeakETH.ResidentResults
 
 /-! # Checking every resident map of a selected shrinking site on tape -/
 

@@ -1,5 +1,5 @@
-import analysis.planar_packing.ResidualBase
-import analysis.planar_packing.certificate.TableMoments63
+import Analysis.PlanarPacking.ResidualBase
+import Analysis.PlanarPacking.Certificate.TableMoments63
 
 namespace OAI
 

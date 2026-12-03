@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.PrimeSeriesTailDivisors
+import NumberTheory.Ostmann.Dirichlet.PrimeSeriesTailDivisors
 
 namespace OAI
 

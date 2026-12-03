@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.FilteredPolynomialLifts
+import NumberTheory.PadicHodge.IntegralComparison.FilteredPolynomialLifts
 
 /-! # Filtered Polynomial Relations -/
 

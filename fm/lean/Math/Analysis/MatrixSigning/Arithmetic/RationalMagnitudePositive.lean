@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalMagnitudeDivision
-import analysis.matrix_signing.arithmetic.RationalMagnitudeSign
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeDivision
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeSign
 
 namespace OAI
 

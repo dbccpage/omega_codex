@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.Dehomogenization
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.ProjectiveQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Dehomogenization
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.ProjectiveQuotient
 
 /-! # Dehomogenization -/
 

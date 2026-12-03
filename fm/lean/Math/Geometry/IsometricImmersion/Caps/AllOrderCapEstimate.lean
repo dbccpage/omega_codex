@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.C8ActualCapEstimate
-import geometry.isometric_immersion.caps.CapFlowUniqueness
+import Geometry.IsometricImmersion.Caps.C8ActualCapEstimate
+import Geometry.IsometricImmersion.Caps.CapFlowUniqueness
 
 namespace OAI
 

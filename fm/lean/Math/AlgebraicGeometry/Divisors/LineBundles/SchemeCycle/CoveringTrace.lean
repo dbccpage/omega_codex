@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.AmbientTrace
-import algebraic_geometry.cycle_class.thom.proper_image.CompactDiagram
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.AmbientTrace
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.CompactDiagram
 
 /-! # Covering Trace -/
 

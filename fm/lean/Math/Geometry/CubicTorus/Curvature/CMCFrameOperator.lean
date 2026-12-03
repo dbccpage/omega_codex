@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.PlaneQuadraticWeight
+import Geometry.CubicTorus.Estimates.PlaneQuadraticWeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankLedger
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepLinear
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankLedger
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepLinear
 
 /-! # Uniform volume bounds for the two check-bank sweeps -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatRemovalBudget
+import NumberTheory.Ostmann.Construction.RepeatRemovalBudget
 
 namespace OAI
 

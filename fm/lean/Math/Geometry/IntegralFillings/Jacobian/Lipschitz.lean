@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.jacobian.Mixed
-import geometry.integral_fillings.jacobian.Smoothing
+import Geometry.IntegralFillings.Jacobian.Mixed
+import Geometry.IntegralFillings.Jacobian.Smoothing
 
 namespace OAI
 

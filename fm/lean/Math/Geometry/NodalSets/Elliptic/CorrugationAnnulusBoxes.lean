@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import geometry.nodal_sets.charts.CorrugationFrameOperatorBounds
-import geometry.nodal_sets.elliptic.CorrugationAnnulusCell
+import Geometry.NodalSets.Charts.CorrugationFrameOperatorBounds
+import Geometry.NodalSets.Elliptic.CorrugationAnnulusCell
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.VarianceTailDifference
-import probability.ballisticity.coupling.GaussianQuenchedMass
+import Probability.Ballisticity.Estimates.VarianceTailDifference
+import Probability.Ballisticity.Coupling.GaussianQuenchedMass
 
 namespace OAI
 

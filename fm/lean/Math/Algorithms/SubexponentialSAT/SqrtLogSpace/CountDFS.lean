@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseCountProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSResource
-import algorithms.subexponential_sat.sqrt_log_space.EncodingBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseCountProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSResource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.EncodingBounds
 
 /-! Typed refinement of the concrete streaming frontier.
 

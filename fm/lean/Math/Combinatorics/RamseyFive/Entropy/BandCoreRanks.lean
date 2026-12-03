@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.GoodCoreRanks
+import Combinatorics.RamseyFive.Geometry.GoodCoreRanks
 
 namespace OAI
 

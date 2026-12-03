@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Dilution
+import Combinatorics.Sidorenko.Dilution
 
 namespace OAI
 

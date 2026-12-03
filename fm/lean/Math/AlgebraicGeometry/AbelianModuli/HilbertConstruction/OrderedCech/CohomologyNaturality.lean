@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.ZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.ZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechFunctor
 
 /-! # Cohomology Naturality -/
 

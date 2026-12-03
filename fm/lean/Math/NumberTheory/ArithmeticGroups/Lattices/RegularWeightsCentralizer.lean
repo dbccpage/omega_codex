@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.FaithfulDerivationCommutator
-import number_theory.arithmetic_groups.lattices.InvariantFormWeightPairing
-import number_theory.arithmetic_groups.lattices.RegularLinearForms
+import NumberTheory.ArithmeticGroups.Lattices.FaithfulDerivationCommutator
+import NumberTheory.ArithmeticGroups.Lattices.InvariantFormWeightPairing
+import NumberTheory.ArithmeticGroups.Lattices.RegularLinearForms
 
 /-! # Regular Weights Centralizer -/
 

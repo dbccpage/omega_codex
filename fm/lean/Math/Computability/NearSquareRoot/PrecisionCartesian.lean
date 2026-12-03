@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Dup
-import computability.near_square_root.CartesianSize
+import Computability.IntegerMultiplication.Code.Dup
+import Computability.NearSquareRoot.CartesianSize
 import Mathlib.Tactic
 
 /-! # Cartesian products of encoded streams

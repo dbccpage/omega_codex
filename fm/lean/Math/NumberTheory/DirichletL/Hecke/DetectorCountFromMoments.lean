@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorRawBranches
+import NumberTheory.DirichletL.Hecke.DetectorRawBranches
 
 namespace OAI
 

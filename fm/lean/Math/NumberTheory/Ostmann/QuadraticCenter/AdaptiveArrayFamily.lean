@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArrayBounds
-import number_theory.ostmann.quadratic_center.AdaptiveArrayParameters
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayBounds
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayParameters
 
 namespace OAI
 

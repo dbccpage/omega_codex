@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.HigherDirectionalJets
+import Geometry.PrescribedPotential.HigherDirectionalJets
 
 namespace OAI
 

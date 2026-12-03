@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.SmoothInverse
-import analysis.fourier.restriction.WeightedPhase
+import Analysis.Fourier.Restriction.SmoothInverse
+import Analysis.Fourier.Restriction.WeightedPhase
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 open OAI.Analysis.Fourier.Wave

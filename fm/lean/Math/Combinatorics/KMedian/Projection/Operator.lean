@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.L2
-import combinatorics.k_median.projection.Norm
+import Combinatorics.KMedian.Expanders.L2
+import Combinatorics.KMedian.Projection.Norm
 
 namespace OAI
 

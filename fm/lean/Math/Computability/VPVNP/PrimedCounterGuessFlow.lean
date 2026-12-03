@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterGuessWord
-import computability.vpvnp.PrimedInputRAMFlow
+import Computability.VPVNP.PrimedCounterGuessWord
+import Computability.VPVNP.PrimedInputRAMFlow
 
 /-!
 # Compiling the word-guess loop in the auxiliary program

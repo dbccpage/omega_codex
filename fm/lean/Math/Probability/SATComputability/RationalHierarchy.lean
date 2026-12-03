@@ -1,5 +1,5 @@
-import probability.sat_computability.RationalWeights
-import probability.diluted_spin.FiniteHierarchyDense
+import Probability.SATComputability.RationalWeights
+import Probability.DilutedSpin.FiniteHierarchyDense
 
 namespace OAI
 

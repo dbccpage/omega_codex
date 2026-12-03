@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundStageThreeActionInputs
-import set_theory.partition_principle.transfinite.GroundMainFinalStageThreeClosure
+import SetTheory.PartitionPrinciple.Forcing.GroundStageThreeActionInputs
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainFinalStageThreeClosure
 
 namespace OAI
 

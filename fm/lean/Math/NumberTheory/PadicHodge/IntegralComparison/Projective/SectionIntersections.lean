@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.LaurentChartMultiplication
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.LaurentChartMultiplication
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartCoordinates
 
 /-! # Section Intersections -/
 

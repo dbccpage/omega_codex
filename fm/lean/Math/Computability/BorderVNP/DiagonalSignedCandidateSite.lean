@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedSharedCandidate
-import computability.border_vnp.DiagonalSignedPublishedWriter
+import Computability.BorderVNP.DiagonalSignedSharedCandidate
+import Computability.BorderVNP.DiagonalSignedPublishedWriter
 
 /-! # Bare-header signed sites and the common physical frame of an admitted declaration -/
 

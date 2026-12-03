@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Homogeneity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.SecondAxis
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Homogeneity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.SecondAxis
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
 
 /-! # Dual Data -/
 

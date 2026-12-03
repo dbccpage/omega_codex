@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.GroupJetCoordinates
-import representation_theory.theta.geometric.PointCotangent
+import RepresentationTheory.Theta.Geometric.GroupJetCoordinates
+import RepresentationTheory.Theta.Geometric.PointCotangent
 
 /-! # Invariant Algebraic Forms -/
 

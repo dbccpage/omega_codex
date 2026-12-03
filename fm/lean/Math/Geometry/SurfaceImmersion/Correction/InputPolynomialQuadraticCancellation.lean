@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasPolynomialInputCancellation
-import geometry.surface_immersion.correction.AtlasPolynomialTargetProfiles
-import geometry.surface_immersion.correction.AtlasPolynomialOverlap
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialInputCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialTargetProfiles
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialOverlap
 
 namespace OAI
 

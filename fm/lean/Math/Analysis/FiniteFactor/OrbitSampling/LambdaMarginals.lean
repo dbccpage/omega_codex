@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.Cube
-import analysis.finite_factor.SubmeasureL2Density
+import Analysis.FiniteFactor.OrbitSampling.Cube
+import Analysis.FiniteFactor.SubmeasureL2Density
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.LinearHomotopy
+import Algebra.AuslanderReiten.Homology.LinearHomotopy
 
 namespace OAI
 

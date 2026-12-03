@@ -1,5 +1,5 @@
-import algebraic_geometry.commuting_derivations.LocalizationSetup
-import algebraic_geometry.commuting_derivations.ParameterBridge
+import AlgebraicGeometry.CommutingDerivations.LocalizationSetup
+import AlgebraicGeometry.CommutingDerivations.ParameterBridge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ProjectedPlaneFunction
-import analysis.circle_domains.rigidity.ZeroTraceConformalTransport
+import Analysis.CircleDomains.Topology.ProjectedPlaneFunction
+import Analysis.CircleDomains.Rigidity.ZeroTraceConformalTransport
 
 namespace OAI
 

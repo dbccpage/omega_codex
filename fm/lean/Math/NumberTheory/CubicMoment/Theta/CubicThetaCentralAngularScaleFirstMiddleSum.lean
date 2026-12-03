@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularScaleFirstMiddleSum
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularScaleFirstMiddleBound
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstMiddleSum
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularScaleFirstMiddleBound
 
 namespace OAI
 

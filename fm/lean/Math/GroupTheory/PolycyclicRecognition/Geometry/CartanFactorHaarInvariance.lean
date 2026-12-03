@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanHaarConjugation
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
-import group_theory.polycyclic_recognition.analysis.HaarMeasureTransfer
-import group_theory.polycyclic_recognition.analysis.ProbeSourcePacking
+import GroupTheory.PolycyclicRecognition.Geometry.CartanHaarConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Analysis.HaarMeasureTransfer
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeSourcePacking
 
 namespace OAI
 

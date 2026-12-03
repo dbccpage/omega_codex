@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PartitionMixing
+import Analysis.CircleDomains.Sobolev.PartitionMixing
 import Mathlib.Topology.Compactness.LocallyFinite
 
 namespace OAI

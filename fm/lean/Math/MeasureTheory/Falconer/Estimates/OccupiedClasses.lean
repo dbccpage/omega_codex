@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RegularizedMass
+import MeasureTheory.Falconer.Estimates.RegularizedMass
 
 namespace OAI
 

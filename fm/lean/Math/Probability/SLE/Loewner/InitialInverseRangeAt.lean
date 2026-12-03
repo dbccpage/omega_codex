@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialInversePartialDomain
+import Probability.SLE.Loewner.InitialInversePartialDomain
 
 namespace OAI
 

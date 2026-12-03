@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.AtomicNumber
-import analysis.coulomb_radii.spectral_theory.StrictBinding
+import Analysis.CoulombRadii.Screening.AtomicNumber
+import Analysis.CoulombRadii.SpectralTheory.StrictBinding
 
 namespace OAI
 

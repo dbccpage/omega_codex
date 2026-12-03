@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.EtaleDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.EtaleDetection
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 

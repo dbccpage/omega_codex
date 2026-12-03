@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SchwartzArithmeticFeatures
-import number_theory.joint_dickman.arithmetic.SmoothArithmeticTensor
+import NumberTheory.JointDickman.Amplification.SchwartzArithmeticFeatures
+import NumberTheory.JointDickman.Arithmetic.SmoothArithmeticTensor
 
 namespace OAI
 

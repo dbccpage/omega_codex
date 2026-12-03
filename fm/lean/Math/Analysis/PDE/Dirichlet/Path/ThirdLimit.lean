@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.closed.ThirdLimit
-import analysis.pde.dirichlet.path.LimitData
+import Analysis.PDE.Dirichlet.Closed.ThirdLimit
+import Analysis.PDE.Dirichlet.Path.LimitData
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction

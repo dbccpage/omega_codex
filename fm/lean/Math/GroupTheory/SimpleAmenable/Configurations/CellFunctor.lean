@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.LabelledMonoidal
-import group_theory.simple_amenable.simplicial.FiniteSetMonoidal
-import group_theory.simple_amenable.configurations.StageOrder
+import GroupTheory.SimpleAmenable.Simplicial.LabelledMonoidal
+import GroupTheory.SimpleAmenable.Simplicial.FiniteSetMonoidal
+import GroupTheory.SimpleAmenable.Configurations.StageOrder
 
 namespace OAI
 

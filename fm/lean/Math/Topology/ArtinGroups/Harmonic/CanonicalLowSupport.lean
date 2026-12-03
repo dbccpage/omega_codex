@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.UnfoldedFullWordMem
-import topology.artin_groups.harmonic.CanonicalFusionMultiplicity
+import Topology.ArtinGroups.Harmonic.UnfoldedFullWordMem
+import Topology.ArtinGroups.Harmonic.CanonicalFusionMultiplicity
 
 namespace OAI
 

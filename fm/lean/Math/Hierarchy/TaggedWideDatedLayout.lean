@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideBallotShape
-import hierarchy.TaggedWideScatter
-import hierarchy.TaggedWideDatedEmitters
-import hierarchy.TaggedWideSiteReplay
+import Hierarchy.TaggedWideBallotShape
+import Hierarchy.TaggedWideScatter
+import Hierarchy.TaggedWideDatedEmitters
+import Hierarchy.TaggedWideSiteReplay
 
 namespace OAI
 /-! # Fixed addresses of the history, elected-party and local comparison pages -/

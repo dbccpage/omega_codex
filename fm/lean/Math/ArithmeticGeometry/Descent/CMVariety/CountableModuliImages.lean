@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.UnpolarizedComparisons
-import arithmetic_geometry.descent.cm_variety.CountablePolarizationMaps
-import arithmetic_geometry.descent.cm_variety.CountableEncodings
-import arithmetic_geometry.descent.cm_variety.ModuliFiberFaithfulness
+import ArithmeticGeometry.Descent.CMVariety.UnpolarizedComparisons
+import ArithmeticGeometry.Descent.CMVariety.CountablePolarizationMaps
+import ArithmeticGeometry.Descent.CMVariety.CountableEncodings
+import ArithmeticGeometry.Descent.CMVariety.ModuliFiberFaithfulness
 
 /-! # Countable Moduli Images -/
 

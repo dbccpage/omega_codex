@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Small
-import combinatorics.independent_sets.reduction.SubchainView
-import combinatorics.independent_sets.reduction.ArbitraryRealJunta
+import Combinatorics.IndependentSets.Reduction.Small
+import Combinatorics.IndependentSets.Reduction.SubchainView
+import Combinatorics.IndependentSets.Reduction.ArbitraryRealJunta
 
 namespace OAI
 

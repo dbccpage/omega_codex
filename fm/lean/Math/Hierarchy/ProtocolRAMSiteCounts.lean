@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMScalarCounts
-import computability.border_vnp.FragmentBucketOrder
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.ProtocolRAMScalarCounts
+import Computability.BorderVNP.FragmentBucketOrder
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # The actual cardinalities used to build the stable endpoint-site directory -/

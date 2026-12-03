@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.WeakAddTendsto
+import Probability.Ballisticity.Estimates.WeakAddTendsto
 
 namespace OAI
 

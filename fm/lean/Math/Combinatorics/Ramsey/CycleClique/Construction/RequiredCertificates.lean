@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FiniteConstraints
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteConstraints
 
 namespace OAI
 

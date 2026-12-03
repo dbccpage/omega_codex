@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ComplexCenteredBridge
+import NumberTheory.TwoPoint.Bounds.ComplexCenteredBridge
 
 namespace OAI
 

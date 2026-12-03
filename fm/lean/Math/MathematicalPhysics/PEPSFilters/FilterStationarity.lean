@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_filters.Phases
-import mathematical_physics.peps_filters.UnitaryVariation
+import MathematicalPhysics.PEPSFilters.Phases
+import MathematicalPhysics.PEPSFilters.UnitaryVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ReesLocalizedChart
-import number_theory.pi_exponent.cohomology.GradedCech
+import NumberTheory.PiExponent.Ampleness.ReesLocalizedChart
+import NumberTheory.PiExponent.Cohomology.GradedCech
 
 namespace OAI
 

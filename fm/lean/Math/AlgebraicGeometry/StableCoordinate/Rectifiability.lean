@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.Definitions
-import algebraic_geometry.stable_coordinate.PrincipalIdeal
-import algebraic_geometry.stable_coordinate.AffineNormalization
+import AlgebraicGeometry.StableCoordinate.Definitions
+import AlgebraicGeometry.StableCoordinate.PrincipalIdeal
+import AlgebraicGeometry.StableCoordinate.AffineNormalization
 
 namespace OAI
 

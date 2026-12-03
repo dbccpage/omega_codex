@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughDensityDerivative
+import NumberTheory.JointDickman.Arithmetic.RoughDensityDerivative
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

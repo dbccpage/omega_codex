@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedStageTerminalLifts
-import analysis.circle_domains.modulus.NonsingularStokesBudget
+import Analysis.CircleDomains.Rigidity.MaskedStageTerminalLifts
+import Analysis.CircleDomains.Modulus.NonsingularStokesBudget
 
 namespace OAI
 

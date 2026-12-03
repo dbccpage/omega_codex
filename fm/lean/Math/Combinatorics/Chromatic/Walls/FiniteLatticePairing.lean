@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularLateStationarity
+import Combinatorics.Chromatic.Walls.TriangularLateStationarity
 
 namespace OAI
 

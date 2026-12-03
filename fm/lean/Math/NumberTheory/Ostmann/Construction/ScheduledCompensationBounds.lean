@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledIntegerRigidity
-import number_theory.ostmann.zero_density.CompletedCompensationPrior
+import NumberTheory.Ostmann.Construction.ScheduledIntegerRigidity
+import NumberTheory.Ostmann.ZeroDensity.CompletedCompensationPrior
 
 namespace OAI
 

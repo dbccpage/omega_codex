@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateIssuedEmission
-import computability.border_vnp.DiagonalReturnedFragmentGeometry
+import Computability.BorderVNP.DiagonalCandidateIssuedEmission
+import Computability.BorderVNP.DiagonalReturnedFragmentGeometry
 
 /-! # Network rows at the registered candidate's actual signed report return -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularExceptionalStructuredMoment
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Angular.AngularExceptionalStructuredMoment
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
 
 namespace OAI
 

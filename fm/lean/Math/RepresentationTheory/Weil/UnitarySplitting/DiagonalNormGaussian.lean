@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.NormGaussianNonzero
+import RepresentationTheory.Weil.UnitarySplitting.NormGaussianNonzero
 
 /-! # Diagonal Norm Gaussian -/
 

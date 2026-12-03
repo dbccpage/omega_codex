@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedWordCircuit
-import computability.border_vnp.ShortenSeedDescriptor
+import Computability.BorderVNP.PackedWordCircuit
+import Computability.BorderVNP.ShortenSeedDescriptor
 
 /-! # Boolean execution of the public interval split
 

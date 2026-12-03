@@ -4,10 +4,10 @@ import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.Localization.Submodule
-import number_theory.siegel_zeros.hilbert.ConeHomogeneousEquations
-import number_theory.siegel_zeros.intersection.PrimeHypersurfaceEquidimension
-import number_theory.siegel_zeros.intersection.RetainedIntersectionCycles
-import number_theory.siegel_zeros.local_algebra.LocalizedOneCutPropagation
+import NumberTheory.SiegelZeros.Hilbert.ConeHomogeneousEquations
+import NumberTheory.SiegelZeros.Intersection.PrimeHypersurfaceEquidimension
+import NumberTheory.SiegelZeros.Intersection.RetainedIntersectionCycles
+import NumberTheory.SiegelZeros.LocalAlgebra.LocalizedOneCutPropagation
 
 namespace OAI
 

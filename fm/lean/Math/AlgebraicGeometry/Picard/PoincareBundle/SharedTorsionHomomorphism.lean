@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.SharedRepresentation
-import algebraic_geometry.picard.poincare_bundle.PositiveScalar
-import algebraic_geometry.picard.poincare_bundle.product.Noetherian
-import algebraic_geometry.picard.poincare_bundle.TorsionHomomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.SharedRepresentation
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveScalar
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Noetherian
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionHomomorphism
 
 /-! # Shared Torsion Homomorphism -/
 

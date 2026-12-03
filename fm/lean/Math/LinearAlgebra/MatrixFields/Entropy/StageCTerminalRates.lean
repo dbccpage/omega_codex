@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.histories.HistorySums
-import linear_algebra.matrix_fields.tensors.CWStageCPlacements
+import LinearAlgebra.MatrixFields.Histories.HistorySums
+import LinearAlgebra.MatrixFields.Tensors.CWStageCPlacements
 
 namespace OAI
 

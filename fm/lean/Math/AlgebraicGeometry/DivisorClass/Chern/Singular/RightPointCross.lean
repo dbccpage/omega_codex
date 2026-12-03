@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TensorPoint
-import algebraic_geometry.divisor_class.chern.singular.CrossBoundary
+import AlgebraicGeometry.DivisorClass.Chern.TensorPoint
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CrossBoundary
 
 /-! # Right Point Cross -/
 

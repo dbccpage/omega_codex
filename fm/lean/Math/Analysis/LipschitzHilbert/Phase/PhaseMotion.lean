@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.estimates.ExponentialVariation
-import analysis.lipschitz_hilbert.estimates.LogEnergy
-import analysis.lipschitz_hilbert.phase.DiagonalPhaseSelection
-import analysis.lipschitz_hilbert.phase.PredictionNormalization
+import Analysis.LipschitzHilbert.Estimates.ExponentialVariation
+import Analysis.LipschitzHilbert.Estimates.LogEnergy
+import Analysis.LipschitzHilbert.Phase.DiagonalPhaseSelection
+import Analysis.LipschitzHilbert.Phase.PredictionNormalization
 
 namespace OAI
 

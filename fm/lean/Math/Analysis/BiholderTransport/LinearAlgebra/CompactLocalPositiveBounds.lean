@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ContDiffParametricQuadratic
+import Analysis.BiholderTransport.Regularity.ContDiffParametricQuadratic
 
 namespace OAI
 

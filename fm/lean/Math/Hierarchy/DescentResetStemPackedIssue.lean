@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemKeyRAM
-import hierarchy.DescentResetStemHeaders
-import hierarchy.DescentResetStemIssuer
+import Hierarchy.DescentResetStemKeyRAM
+import Hierarchy.DescentResetStemHeaders
+import Hierarchy.DescentResetStemIssuer
 
 namespace OAI
 /-! # One native signed-key and actor-descriptor issue over all public stem slots -/

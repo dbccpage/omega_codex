@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarRootLaw
-import hierarchy.DescentOriginalPeerRegions
+import Hierarchy.DescentCalendarRootLaw
+import Hierarchy.DescentOriginalPeerRegions
 
 namespace OAI
 /-! # Exponential address room for the selected root book, including original reservations -/

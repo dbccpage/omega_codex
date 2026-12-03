@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.MixedNorms
+import Analysis.LipschitzHilbert.Estimates.MixedNorms
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 namespace OAI

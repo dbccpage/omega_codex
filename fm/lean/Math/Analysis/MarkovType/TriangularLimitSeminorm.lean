@@ -1,6 +1,6 @@
-import analysis.markov_type.TriangularBasic
-import analysis.markov_type.SeminormUltralimit
-import analysis.markov_type.OrderedSequences
+import Analysis.MarkovType.TriangularBasic
+import Analysis.MarkovType.SeminormUltralimit
+import Analysis.MarkovType.OrderedSequences
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega

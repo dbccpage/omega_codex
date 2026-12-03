@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.convex.RationalSpan
-import linear_algebra.matrix_multiplication.auxiliary_separation.convex.RationalDenominators
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalSpan
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalDenominators
 import Mathlib.Analysis.Convex.Caratheodory
 import Mathlib.Geometry.Convex.Cone.Pointed
 import Mathlib.Tactic

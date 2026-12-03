@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlanePeriodicBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlanePeriodicBounds
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 
 namespace OAI

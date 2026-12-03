@@ -1,6 +1,6 @@
-import analysis.markov_type.SmoothMarkovType
-import analysis.markov_type.SmoothnessBounds
-import analysis.markov_type.MarkovRenorming
+import Analysis.MarkovType.SmoothMarkovType
+import Analysis.MarkovType.SmoothnessBounds
+import Analysis.MarkovType.MarkovRenorming
 
 namespace OAI
 

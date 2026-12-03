@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaIncomingCompactIntegral
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierObservable
-import number_theory.cubic_moment.theta.CubicThetaShiftedWindowTest
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingCompactIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierObservable
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedWindowTest
 
 namespace OAI
 

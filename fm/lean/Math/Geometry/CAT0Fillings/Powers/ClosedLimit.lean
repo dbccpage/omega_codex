@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.Multiplier
-import geometry.cat0_fillings.powers.Slope
+import Geometry.CAT0Fillings.Gradient.Multiplier
+import Geometry.CAT0Fillings.Powers.Slope
 
 namespace OAI
 

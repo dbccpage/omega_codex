@@ -11,9 +11,9 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.foundations.MixtureLemmas
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.foundations.ValueLemmas
+import Computability.UniqueGames.Foundations.MixtureLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.OverlapOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.OverlapOver
 import Mathlib.CategoryTheory.Category.Preorder
 
 /-! # Functor -/

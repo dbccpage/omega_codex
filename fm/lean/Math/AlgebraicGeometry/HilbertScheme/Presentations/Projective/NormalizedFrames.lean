@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartTopConstants
-import algebraic_geometry.hilbert_scheme.presentations.projective.LineScalarCocycle
-import algebraic_geometry.hilbert_scheme.presentations.FrameRescalingPullback
-import algebraic_geometry.hilbert_scheme.presentations.RationalTransitionNormalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartTopConstants
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.LineScalarCocycle
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameRescalingPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.RationalTransitionNormalization
 
 /-! # Normalized Frames -/
 

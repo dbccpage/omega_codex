@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavityIndex
-import probability.diluted_spin.FullSelectedThermal
+import Probability.DilutedSpin.CavityIndex
+import Probability.DilutedSpin.FullSelectedThermal
 
 namespace OAI
 

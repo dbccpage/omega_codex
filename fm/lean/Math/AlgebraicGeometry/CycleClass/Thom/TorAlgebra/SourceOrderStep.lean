@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.RegularEquationEulerStep
-import algebraic_geometry.cycle_class.thom.ResidualMinimalSourcePrime
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.RegularEquationEulerStep
+import AlgebraicGeometry.CycleClass.Thom.ResidualMinimalSourcePrime
 
 /-! # Source Order Step -/
 

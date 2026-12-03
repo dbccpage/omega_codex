@@ -1,6 +1,6 @@
-import analysis.pde.concentration.output.Sector
-import analysis.pde.concentration.output.Coordinates
-import analysis.pde.concentration.output.BallGeometry
+import Analysis.PDE.Concentration.Output.Sector
+import Analysis.PDE.Concentration.Output.Coordinates
+import Analysis.PDE.Concentration.Output.BallGeometry
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

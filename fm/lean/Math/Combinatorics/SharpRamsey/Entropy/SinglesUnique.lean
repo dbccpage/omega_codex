@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.PatchNotMem
+import Combinatorics.SharpRamsey.Entropy.PatchNotMem
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentSparseMatchedBins
+import Hierarchy.DescentSparseMatchedBins
 
 namespace OAI
 /-! # Exact correspondence of amounts and acceptance bits in sparse and full matching -/

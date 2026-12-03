@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PeriodTotal
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PeriodTotal
 import Mathlib.LinearAlgebra.Matrix.Reindex
 
 /-! # Oscillator Phase Order -/

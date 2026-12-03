@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.FiniteKernelBlocks
+import NumberTheory.Ostmann.Characters.FiniteKernelBlocks
 
 namespace OAI
 

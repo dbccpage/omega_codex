@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.RandomIndexSampling
-import probability.free_ising.trees.FiniteClusterSelector
+import Probability.FreeIsing.Estimates.RandomIndexSampling
+import Probability.FreeIsing.Trees.FiniteClusterSelector
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.OpNormKernelMatrixSub
-import probability.sk_ratio.matrices.TruncatedG
+import Probability.SKRatio.Matrices.OpNormKernelMatrixSub
+import Probability.SKRatio.Matrices.TruncatedG
 
 namespace OAI
 

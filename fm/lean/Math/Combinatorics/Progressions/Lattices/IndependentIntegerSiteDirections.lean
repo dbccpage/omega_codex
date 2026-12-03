@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Fin
-import combinatorics.progressions.estimates.LowerTriangularMinor
-import combinatorics.progressions.estimates.PrincipalCoefficientMarginal
+import Combinatorics.Progressions.Estimates.LowerTriangularMinor
+import Combinatorics.Progressions.Estimates.PrincipalCoefficientMarginal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularGraphInvariance
+import Analysis.KadisonKastler.ModularGraphInvariance
 
 namespace OAI
 

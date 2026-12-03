@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundNicePreparationWitnessBounds
-import set_theory.partition_principle.transfinite.GroundStructuralHistoryTestUnions
+import SetTheory.PartitionPrinciple.Forcing.GroundNicePreparationWitnessBounds
+import SetTheory.PartitionPrinciple.Transfinite.GroundStructuralHistoryTestUnions
 
 namespace OAI
 

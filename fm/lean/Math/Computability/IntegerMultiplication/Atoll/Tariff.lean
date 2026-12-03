@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Cord
-import computability.integer_multiplication.bureau.Sure
+import Computability.IntegerMultiplication.Atoll.Cord
+import Computability.IntegerMultiplication.Bureau.Sure
 
 namespace OAI
 namespace Computability

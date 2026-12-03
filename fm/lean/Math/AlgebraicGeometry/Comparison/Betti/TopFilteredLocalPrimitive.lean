@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.TopFilteredForms
-import algebraic_geometry.comparison.betti.holomorphic.LocalPoincare
+import AlgebraicGeometry.Comparison.Betti.TopFilteredForms
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.LocalPoincare
 
 /-! # Top Filtered Local Primitive -/
 

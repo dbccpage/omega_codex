@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.Rank
-import computability.perfect_completeness.foundations.ManyGoodRowsLemmas
+import Computability.PerfectCompleteness.Foundations.ManyGoodRowsLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MeanProbabilityConverse
-import group_theory.polycyclic_recognition.analysis.FiniteAffineSelection
+import GroupTheory.PolycyclicRecognition.Analysis.MeanProbabilityConverse
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteAffineSelection
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 namespace OAI

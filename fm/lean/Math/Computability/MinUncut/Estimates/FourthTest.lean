@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.LowGradient
-import computability.min_uncut.encoding.LocalDecoder
+import Computability.MinUncut.Analysis.LowGradient
+import Computability.MinUncut.Encoding.LocalDecoder
 
 namespace OAI
 

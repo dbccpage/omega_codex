@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.RationalLieLocalTangents
-import number_theory.quaternion.arithmetic.ProductLocalSpan
+import NumberTheory.Quaternion.Arithmetic.RationalLieLocalTangents
+import NumberTheory.Quaternion.Arithmetic.ProductLocalSpan
 
 /-! # Rational Local Tangent -/
 

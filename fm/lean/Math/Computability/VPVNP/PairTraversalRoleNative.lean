@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalRows
-import computability.vpvnp.PrimedStackRAMCode
+import Computability.VPVNP.PairTraversalRows
+import Computability.VPVNP.PrimedStackRAMCode
 
 /-!
 # Native writes of the role tags used by the descriptor dispatcher

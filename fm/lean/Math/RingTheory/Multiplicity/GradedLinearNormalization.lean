@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LinearNormalization
+import RingTheory.Multiplicity.LinearNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapHandlerImage
-import computability.vpvnp.PairSimulationMapChainWork
+import Computability.VPVNP.PairSimulationMapHandlerImage
+import Computability.VPVNP.PairSimulationMapChainWork
 
 /-!
 # Instruction and probe bounds for the fixed map handler family

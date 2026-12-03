@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.OffsetBlockProjection
-import probability.invariant_ising.cavity.CavityFullTail
+import Probability.InvariantIsing.Cavity.OffsetBlockProjection
+import Probability.InvariantIsing.Cavity.CavityFullTail
 
 namespace OAI
 

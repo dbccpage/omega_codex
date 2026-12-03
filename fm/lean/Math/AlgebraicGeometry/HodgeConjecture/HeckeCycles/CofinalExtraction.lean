@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpanRestriction
-import algebraic_geometry.hodge_conjecture.cm_extraction.Naturality
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpanRestriction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Naturality
 
 /-! # Cofinal Extraction -/
 

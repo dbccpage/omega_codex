@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SourceStrongSeparation
-import measure_theory.falconer.angular.CircleRotation
+import MeasureTheory.Falconer.Estimates.SourceStrongSeparation
+import MeasureTheory.Falconer.Angular.CircleRotation
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Analysis.Real.Pi.Bounds
 

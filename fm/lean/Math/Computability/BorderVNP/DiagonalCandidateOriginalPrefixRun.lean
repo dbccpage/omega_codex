@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReturnedCandidatePrefixRun
-import computability.border_vnp.DiagonalReportCutLayoutCast
-import computability.border_vnp.DiagonalOriginalPrefixRuns
+import Computability.BorderVNP.DiagonalReturnedCandidatePrefixRun
+import Computability.BorderVNP.DiagonalReportCutLayoutCast
+import Computability.BorderVNP.DiagonalOriginalPrefixRuns
 
 /-! # The original selected finite report source at its literal returned prefix -/
 

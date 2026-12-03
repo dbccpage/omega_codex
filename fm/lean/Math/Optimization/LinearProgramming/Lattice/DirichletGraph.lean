@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.Dirichlet
+import Optimization.LinearProgramming.Lattice.Dirichlet
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! The graph lattice used to obtain simultaneous rational approximations in Appendix A. -/

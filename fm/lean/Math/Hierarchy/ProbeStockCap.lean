@@ -1,4 +1,4 @@
-import hierarchy.ProbePotential
+import Hierarchy.ProbePotential
 
 namespace OAI
 /-! # Surplus inventory is discharged at its physical core-route cost -/

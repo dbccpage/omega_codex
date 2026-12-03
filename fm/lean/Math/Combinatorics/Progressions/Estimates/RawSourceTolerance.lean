@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.NestedDiracIntegral
-import combinatorics.progressions.polynomial.JointBooleanPolynomialComparison
-import combinatorics.progressions.polynomial.PolynomialPerturbationScaleLowerBound
-import combinatorics.progressions.probability.RawSourceLaw
+import Combinatorics.Progressions.Estimates.NestedDiracIntegral
+import Combinatorics.Progressions.Polynomial.JointBooleanPolynomialComparison
+import Combinatorics.Progressions.Polynomial.PolynomialPerturbationScaleLowerBound
+import Combinatorics.Progressions.Probability.RawSourceLaw
 
 namespace OAI
 

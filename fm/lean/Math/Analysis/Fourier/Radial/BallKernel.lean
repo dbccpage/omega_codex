@@ -1,4 +1,4 @@
-import analysis.fourier.radial.sphere.Transverse
+import Analysis.Fourier.Radial.Sphere.Transverse
 
 open OAI.Analysis.Fourier.Wave
 

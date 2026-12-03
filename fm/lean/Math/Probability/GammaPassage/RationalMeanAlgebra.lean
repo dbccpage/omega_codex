@@ -1,4 +1,4 @@
-import probability.gamma_passage.RationalMean
+import Probability.GammaPassage.RationalMean
 import Mathlib.Data.Int.Cast.Lemmas
 import Mathlib.Tactic.Positivity
 

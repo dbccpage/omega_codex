@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.PairingSmooth
+import Geometry.TamingCompatibility.DifferentialForms.PairingSmooth
 
 namespace OAI
 

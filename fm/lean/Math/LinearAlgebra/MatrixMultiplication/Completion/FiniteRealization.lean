@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.completion.Scripts
-import linear_algebra.matrix_multiplication.completion.Execution
-import linear_algebra.matrix_multiplication.separation.ExecutionApproximation
-import linear_algebra.matrix_multiplication.tensor.ComplexExecutionPairingBudget
-import linear_algebra.matrix_multiplication.separation.ComplexFiniteMMRealization
+import LinearAlgebra.MatrixMultiplication.Completion.Scripts
+import LinearAlgebra.MatrixMultiplication.Completion.Execution
+import LinearAlgebra.MatrixMultiplication.Separation.ExecutionApproximation
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexExecutionPairingBudget
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexFiniteMMRealization
 
 namespace OAI
 

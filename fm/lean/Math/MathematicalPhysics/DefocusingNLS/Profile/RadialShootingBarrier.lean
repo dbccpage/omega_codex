@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialShootingEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingEquation
 
 namespace OAI
 

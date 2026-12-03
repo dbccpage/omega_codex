@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedExteriorVote
-import hierarchy.DescentExteriorRootImage
-import hierarchy.DescentPackedEpochPins
+import Hierarchy.DescentSeedExteriorVote
+import Hierarchy.DescentExteriorRootImage
+import Hierarchy.DescentPackedEpochPins
 
 namespace OAI
 /-! The original packed seed, selector tape and both exterior proposals at independent physical width. -/

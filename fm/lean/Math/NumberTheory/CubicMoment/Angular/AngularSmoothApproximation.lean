@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularTruncatedDual
+import NumberTheory.CubicMoment.Angular.AngularTruncatedDual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.FiberPairing
-import measure_theory.falconer.graphs.FiberEnergy
+import MeasureTheory.Falconer.Graphs.FiberPairing
+import MeasureTheory.Falconer.Graphs.FiberEnergy
 
 namespace OAI
 

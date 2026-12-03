@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.VertexLinear
-import topology.artin_groups.functors.PathImage
+import Topology.ArtinGroups.Quivers.VertexLinear
+import Topology.ArtinGroups.Functors.PathImage
 
 namespace OAI
 

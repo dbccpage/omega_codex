@@ -1,6 +1,6 @@
-import probability.sle.loewner.TargetInverseContinuity
-import probability.sle.loewner.TargetTraceCandidate
-import probability.sle.geometry.RightLimitMeasurability
+import Probability.SLE.Loewner.TargetInverseContinuity
+import Probability.SLE.Loewner.TargetTraceCandidate
+import Probability.SLE.Geometry.RightLimitMeasurability
 
 namespace OAI
 

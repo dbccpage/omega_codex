@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.CyclicGraphEmbedding
+import Analysis.KadisonSimilarity.Derivation.CyclicGraphEmbedding
 import Mathlib.Topology.Sequences
 
 namespace OAI

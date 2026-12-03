@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.sheaf.PushforwardInjective
+import AlgebraicGeometry.Comparison.Betti.Sheaf.PushforwardInjective
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Algebra.Category.Grp.AB
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.IterationLimit
+import Geometry.RCD.Coordinates.IterationLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterEulerTail
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterEulerTail
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.NumberTheory.LSeries.Deriv

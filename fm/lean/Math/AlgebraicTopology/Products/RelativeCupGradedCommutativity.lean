@@ -1,6 +1,6 @@
-import algebraic_topology.products.RelativeReversal
-import algebraic_topology.products.CupGradedCommutativity
-import algebraic_geometry.cycle_class.geometric.RelativeCupCohomology
+import AlgebraicTopology.Products.RelativeReversal
+import AlgebraicTopology.Products.CupGradedCommutativity
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCupCohomology
 
 /-! # Relative Cup Graded Commutativity -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.TemperedChartRadius
+import NumberTheory.DukePrimeDegree.Geometry.TemperedChartRadius
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.AncestorPivotPrecision
-import number_theory.ostmann.arithmetic.SingleFrequencyTree
+import NumberTheory.Ostmann.Construction.AncestorPivotPrecision
+import NumberTheory.Ostmann.Arithmetic.SingleFrequencyTree
 
 namespace OAI
 

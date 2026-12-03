@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.UniformDescriptorFactors
-import measure_theory.falconer.geometry.NormalizedInverseFactors
-import measure_theory.falconer.fourier.DescriptorDerivativeScale
+import MeasureTheory.Falconer.Estimates.UniformDescriptorFactors
+import MeasureTheory.Falconer.Geometry.NormalizedInverseFactors
+import MeasureTheory.Falconer.Fourier.DescriptorDerivativeScale
 import Mathlib.Tactic.FinCases
 
 namespace OAI

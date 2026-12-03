@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenDenseEpoch
-import computability.border_vnp.ShortenDenseSiteHistory
+import Computability.BorderVNP.ShortenDenseEpoch
+import Computability.BorderVNP.ShortenDenseSiteHistory
 
 /-!
 # Site potential and exact flat tensor on the publicly sorted histories

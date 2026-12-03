@@ -1,4 +1,4 @@
-import computability.superstring.CollectionCode
+import Computability.Superstring.CollectionCode
 
 namespace OAI
 

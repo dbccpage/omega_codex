@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.PrivateTotalEnergyLaw
-import computability.vertex_cover.reduction.PrivateProjectionBatchLower
+import Computability.VertexCover.Reduction.PrivateTotalEnergyLaw
+import Computability.VertexCover.Reduction.PrivateProjectionBatchLower
 
 namespace OAI
 

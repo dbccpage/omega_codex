@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationResourceMoments
-import combinatorics.low_space_subset_sum.compression.CompressionDictionary
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationResourceMoments
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionDictionary
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CandidateProductMean
+import NumberTheory.JointDickman.Amplification.CandidateProductMean
 
 namespace OAI
 

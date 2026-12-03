@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussianSmallBall
-import computability.min_uncut.estimates.NormalizedWeights
+import Computability.MinUncut.Analysis.GaussianSmallBall
+import Computability.MinUncut.Estimates.NormalizedWeights
 
 namespace OAI
 

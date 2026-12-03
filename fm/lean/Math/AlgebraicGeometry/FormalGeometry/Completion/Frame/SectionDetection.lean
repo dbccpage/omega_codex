@@ -1,8 +1,8 @@
-import algebraic_geometry.quotients.finite_descent.ReducedSectionsEq
-import algebraic_geometry.quotients.finite_descent.TensorSection
-import algebraic_geometry.quotients.finite_descent.MonoidalLine
-import algebraic_geometry.quotients.finite_descent.ProjectiveCoordinatesApp
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import AlgebraicGeometry.Quotients.FiniteDescent.ReducedSectionsEq
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
+import AlgebraicGeometry.Quotients.FiniteDescent.MonoidalLine
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCoordinatesApp
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Section Detection -/
 

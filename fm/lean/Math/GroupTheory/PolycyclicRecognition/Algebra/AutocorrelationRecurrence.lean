@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HaarAveraging
+import GroupTheory.PolycyclicRecognition.Analysis.HaarAveraging
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

@@ -1,4 +1,4 @@
-import mathematical_physics.critical_mixing.Comparison
+import MathematicalPhysics.CriticalMixing.Comparison
 
 namespace OAI
 

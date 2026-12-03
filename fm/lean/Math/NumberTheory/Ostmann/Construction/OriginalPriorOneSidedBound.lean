@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialOneSidedBound
-import number_theory.ostmann.construction.FiniteEmbeddingPrior
+import NumberTheory.Ostmann.Characters.PolynomialOneSidedBound
+import NumberTheory.Ostmann.Construction.FiniteEmbeddingPrior
 
 namespace OAI
 

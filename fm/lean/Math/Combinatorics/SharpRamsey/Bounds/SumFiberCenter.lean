@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.construction.FiniteStreamTail
-import combinatorics.sharp_ramsey.bounds.Upper
+import Combinatorics.SharpRamsey.Construction.FiniteStreamTail
+import Combinatorics.SharpRamsey.Bounds.Upper
 
 namespace OAI
 

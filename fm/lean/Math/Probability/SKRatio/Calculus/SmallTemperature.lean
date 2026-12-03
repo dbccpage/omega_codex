@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.gaussian.GaussianEvents
-import probability.sk_ratio.variational.UniformDrift
+import Probability.SKRatio.Gaussian.GaussianEvents
+import Probability.SKRatio.Variational.UniformDrift
 
 namespace OAI
 

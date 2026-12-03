@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.FockHaar
-import analysis.laughlin.spin.EmbeddedSpinHaar
+import Analysis.Laughlin.Pair.FockHaar
+import Analysis.Laughlin.Spin.EmbeddedSpinHaar
 
 namespace OAI
 

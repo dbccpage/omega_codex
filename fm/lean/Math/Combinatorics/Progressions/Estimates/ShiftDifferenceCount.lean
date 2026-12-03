@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CorrelationDerivative
+import Combinatorics.Progressions.Estimates.CorrelationDerivative
 
 namespace OAI
 

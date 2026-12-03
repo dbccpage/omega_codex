@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.ProjectiveLaurentVertex
+import NumberTheory.PiExponent.Cohomology.ProjectiveLaurentVertex
 
 namespace OAI
 

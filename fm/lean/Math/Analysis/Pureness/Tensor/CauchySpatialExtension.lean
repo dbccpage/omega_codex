@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.CauchySpatialNullDescent
+import Analysis.Pureness.Tensor.CauchySpatialNullDescent
 
 namespace OAI
 noncomputable section

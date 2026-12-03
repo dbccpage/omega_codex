@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.BlockTower
-import algebraic_geometry.pel_moduli.cm_points.FiniteGroupPresentation
-import algebraic_geometry.pel_moduli.cm_points.BlockSchemeTower
+import AlgebraicGeometry.PELModuli.CMPoints.BlockTower
+import AlgebraicGeometry.PELModuli.CMPoints.FiniteGroupPresentation
+import AlgebraicGeometry.PELModuli.CMPoints.BlockSchemeTower
 
 /-! # Block Divisibility -/
 

@@ -1,5 +1,5 @@
-import three_flat.ram.LiteralTable
-import computability.vpvnp.PrimedInputRAMOpcodeFields
+import ThreeFlat.RAM.LiteralTable
+import Computability.VPVNP.PrimedInputRAMOpcodeFields
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

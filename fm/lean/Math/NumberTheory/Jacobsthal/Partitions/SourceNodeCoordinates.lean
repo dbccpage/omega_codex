@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.ScaledOriginalTail
-import number_theory.jacobsthal.estimates.SourceLowRemoval
+import NumberTheory.Jacobsthal.Estimates.ScaledOriginalTail
+import NumberTheory.Jacobsthal.Estimates.SourceLowRemoval
 
 namespace OAI
 

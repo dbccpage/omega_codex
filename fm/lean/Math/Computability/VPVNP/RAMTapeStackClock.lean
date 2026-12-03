@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeStackAccess
+import Computability.VPVNP.RAMTapeStackAccess
 
 /-!
 # Path counts and clock of the physical stack interpreter

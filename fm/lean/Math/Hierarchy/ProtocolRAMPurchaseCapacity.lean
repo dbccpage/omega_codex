@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseClock
-import hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProtocolRAMPurchaseClock
+import Hierarchy.ProtocolRAMPurchaseInventory
 
 namespace OAI
 /-! # A uniformly fitting physical allocation for all true CT stage purchases -/

@@ -1,5 +1,5 @@
-import analysis.pde.green.CellFiber
-import analysis.pde.green.NormalCutoff
+import Analysis.PDE.Green.CellFiber
+import Analysis.PDE.Green.NormalCutoff
 
 /-! Fiberwise normal-cutoff control yields the correct L1 time-test bound. -/
 

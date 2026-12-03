@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.CoefficientRoot
-import geometry.complex_torus.riemann_projectivity.RemovableGlobal
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericDegree
+import Geometry.ComplexTorus.RiemannProjectivity.CoefficientRoot
+import Geometry.ComplexTorus.RiemannProjectivity.RemovableGlobal
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericDegree
 
 /-! # Bounded Polynomial -/
 

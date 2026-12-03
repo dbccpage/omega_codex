@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.prepare.rate.Network
-import linear_algebra.matrix_exponent.assembly.SpanTiles
-import linear_algebra.matrix_exponent.assembly.SpanSupplies
-import linear_algebra.matrix_exponent.assembly.shipment.Bound
-import linear_algebra.matrix_exponent.assembly.prepare.Status
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.rounds.contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Rate.Network
+import LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+import LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+import LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
 
 /-!
 # Payload orders for a child host

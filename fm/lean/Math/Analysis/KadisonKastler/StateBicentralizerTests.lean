@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateCentralizerEquivalence
+import Analysis.KadisonKastler.StateCentralizerEquivalence
 
 namespace OAI
 

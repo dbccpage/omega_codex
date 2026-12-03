@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedCore
-import hierarchy.DescentPackingAllowance
+import Hierarchy.DescentRecordedCore
+import Hierarchy.DescentPackingAllowance
 
 namespace OAI
 /-! # A subround shrinks the true marked core in every summand -/

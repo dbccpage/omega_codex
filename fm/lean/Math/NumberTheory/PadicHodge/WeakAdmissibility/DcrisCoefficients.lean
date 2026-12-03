@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.ResidueCoefficientField
-import number_theory.padic_hodge.weak_admissibility.DcrisD
+import NumberTheory.PadicHodge.WeakAdmissibility.ResidueCoefficientField
+import NumberTheory.PadicHodge.WeakAdmissibility.DcrisD
 
 /-! # Dcris Coefficients -/
 

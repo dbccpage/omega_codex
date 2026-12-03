@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.ProjectiveDeRhamFactorized
-import number_theory.padic_hodge.BettiProductDimension
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.Crystalline
-import number_theory.padic_hodge.geometric_comparison.AbelianGlobalFilteredComparisons
-import number_theory.padic_hodge.geometric_comparison.finite.FiniteScalarExtension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductComparisonModel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ExtendingAdditivity
+import NumberTheory.PadicHodge.ProjectiveDeRhamFactorized
+import NumberTheory.PadicHodge.BettiProductDimension
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.Crystalline
+import NumberTheory.PadicHodge.GeometricComparison.AbelianGlobalFilteredComparisons
+import NumberTheory.PadicHodge.GeometricComparison.Finite.FiniteScalarExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductComparisonModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ExtendingAdditivity
 
 /-! # Crystalline Dimension -/
 

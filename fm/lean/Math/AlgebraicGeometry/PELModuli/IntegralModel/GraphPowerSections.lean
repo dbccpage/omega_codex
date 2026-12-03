@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.GraphPolarizationPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.GraphPolarizationPowers
 
 /-! # Graph Power Sections -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.StabilizerProfiles
+import MathematicalPhysics.BFSS.StabilizerProfiles
 
 namespace OAI
 

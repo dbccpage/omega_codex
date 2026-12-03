@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryReadCostBounds
-import combinatorics.edit_approximation.binary.BinaryContinuationReads
+import Combinatorics.EditApproximation.Binary.BinaryReadCostBounds
+import Combinatorics.EditApproximation.Binary.BinaryContinuationReads
 
 namespace OAI
 

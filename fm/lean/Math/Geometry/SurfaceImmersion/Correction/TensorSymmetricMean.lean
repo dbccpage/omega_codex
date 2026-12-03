@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.TensorMeanIteration
-import geometry.surface_immersion.atlas.TensorPhaseDecomposition
+import Geometry.SurfaceImmersion.Correction.TensorMeanIteration
+import Geometry.SurfaceImmersion.Atlas.TensorPhaseDecomposition
 
 namespace OAI
 

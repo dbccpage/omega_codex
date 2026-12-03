@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.LevelCounts
+import Computability.QuantumFactoring.LevelCounts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CRTCancellation
-import number_theory.ostmann.construction.GeneralPeriodicPoisson
+import NumberTheory.Ostmann.Construction.CRTCancellation
+import NumberTheory.Ostmann.Construction.GeneralPeriodicPoisson
 
 namespace OAI
 

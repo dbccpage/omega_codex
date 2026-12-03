@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ScalarAngularShell
+import MeasureTheory.Falconer.Angular.ScalarAngularShell
 
 namespace OAI
 

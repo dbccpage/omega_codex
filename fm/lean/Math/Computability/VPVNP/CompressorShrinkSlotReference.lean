@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorShrinkSlotLaunch
-import computability.vpvnp.CompressorShrinkSlotFrame
-import computability.vpvnp.CompressorShrinkSlotFixedOperands
-import computability.vpvnp.CompressorShrinkSelectedReadback
-import computability.vpvnp.CompressorShrinkBranchResident
-import computability.vpvnp.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.CompressorShrinkSlotLaunch
+import Computability.VPVNP.CompressorShrinkSlotFrame
+import Computability.VPVNP.CompressorShrinkSlotFixedOperands
+import Computability.VPVNP.CompressorShrinkSelectedReadback
+import Computability.VPVNP.CompressorShrinkBranchResident
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
 
 /-!
 # Physical entry values of the selected slot calendar

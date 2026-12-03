@@ -1,4 +1,4 @@
-import probability.diluted_spin.ShapeProjectionEnergy
+import Probability.DilutedSpin.ShapeProjectionEnergy
 
 namespace OAI
 

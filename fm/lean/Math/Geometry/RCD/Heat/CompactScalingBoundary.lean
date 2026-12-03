@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatKernelScaling
-import geometry.rcd.metric.FixedGaugeScaledPotential
+import Geometry.RCD.Heat.CompactHeatKernelScaling
+import Geometry.RCD.Metric.FixedGaugeScaledPotential
 
 namespace OAI
 

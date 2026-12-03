@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialMovingBulkTree
-import number_theory.ostmann.arithmetic.MovingSlotSystem
-import number_theory.ostmann.arithmetic.MovingSamplePrior
+import NumberTheory.Ostmann.Construction.InitialMovingBulkTree
+import NumberTheory.Ostmann.Arithmetic.MovingSlotSystem
+import NumberTheory.Ostmann.Arithmetic.MovingSamplePrior
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.FiniteCompactTests
+import Analysis.CircleDomains.Topology.FiniteCompactTests
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.MeasureTheory.Function.LpSpace.Complete

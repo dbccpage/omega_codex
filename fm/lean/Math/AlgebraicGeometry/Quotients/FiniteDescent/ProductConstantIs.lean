@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProductConstantOpen
-import algebraic_geometry.quotients.finite_descent.OpenFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductConstantOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenFrame
 import Mathlib.Topology.Connected.Clopen
 
 /-! # Product Constant Is -/

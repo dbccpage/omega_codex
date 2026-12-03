@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.RoughDivergence
-import algebraic_geometry.divisor_class.chern.TensorMetricRe
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughDivergence
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricRe
 
 /-! # Real Pair Symmetry -/
 

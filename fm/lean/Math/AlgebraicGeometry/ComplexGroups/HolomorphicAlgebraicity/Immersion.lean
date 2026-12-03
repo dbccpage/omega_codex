@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicRegularity
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ZeroLocus
-import algebraic_geometry.complex_points.analytic.LinearImmersionComplement
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicRegularity
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ZeroLocus
+import AlgebraicGeometry.ComplexPoints.Analytic.LinearImmersionComplement
 
 /-! # Immersion -/
 

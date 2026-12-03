@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.AdditionIntervalSieve
-import number_theory.joint_dickman.amplification.AdditionCutoffScale
+import NumberTheory.JointDickman.Arithmetic.AdditionIntervalSieve
+import NumberTheory.JointDickman.Amplification.AdditionCutoffScale
 
 namespace OAI
 

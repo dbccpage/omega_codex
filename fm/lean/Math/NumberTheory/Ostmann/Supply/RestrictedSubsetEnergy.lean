@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ConcreteSubsetEnergyBudget
-import number_theory.ostmann.supply.CenteredCoordinateSupport
+import NumberTheory.Ostmann.Supply.ConcreteSubsetEnergyBudget
+import NumberTheory.Ostmann.Supply.CenteredCoordinateSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticNeg
-import computability.vpvnp.SliceArithmeticConstant
-import computability.vpvnp.RankQueryStackNativeFrames
+import Computability.VPVNP.SliceArithmeticNeg
+import Computability.VPVNP.SliceArithmeticConstant
+import Computability.VPVNP.RankQueryStackNativeFrames
 
 /-! # Native scalar output for a coordinate pin -/
 

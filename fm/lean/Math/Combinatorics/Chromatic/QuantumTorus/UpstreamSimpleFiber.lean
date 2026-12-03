@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.SimplePlaneGeometry
-import combinatorics.chromatic.quantum_torus.UpstreamFiber
+import Combinatorics.Chromatic.QuantumTorus.SimplePlaneGeometry
+import Combinatorics.Chromatic.QuantumTorus.UpstreamFiber
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RealifiedTripleLayers
+import Combinatorics.Progressions.Estimates.RealifiedTripleLayers
 
 namespace OAI
 

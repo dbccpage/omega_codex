@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.SelectedPresentation
-import geometry.hyperbolic_groups.DiagramSampling
-import geometry.hyperbolic_groups.ActualLiftedChain
+import Geometry.HyperbolicGroups.SelectedPresentation
+import Geometry.HyperbolicGroups.DiagramSampling
+import Geometry.HyperbolicGroups.ActualLiftedChain
 
 namespace OAI
 

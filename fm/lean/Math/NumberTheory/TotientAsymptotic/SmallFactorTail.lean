@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SmallFactorMoment
+import NumberTheory.TotientAsymptotic.SmallFactorMoment
 
 namespace OAI
 

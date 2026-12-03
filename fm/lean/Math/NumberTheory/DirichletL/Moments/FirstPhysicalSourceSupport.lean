@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceNormalization
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
-import number_theory.dirichlet_l.moments.SourceLowerSupport
-import number_theory.dirichlet_l.moments.ExceptionalAmplitudePair
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceNormalization
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.SourceLowerSupport
+import NumberTheory.DirichletL.Moments.ExceptionalAmplitudePair
 
 namespace OAI
 

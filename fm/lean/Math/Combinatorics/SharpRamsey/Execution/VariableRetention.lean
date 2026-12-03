@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.ExecutedLawExtraction
+import Combinatorics.SharpRamsey.Execution.ExecutedLawExtraction
 
 namespace OAI
 

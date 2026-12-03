@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.EndpointScaledDefinitions
-import geometry.cylinder_covering.angular.EndpointCover
-import geometry.cylinder_covering.convexity.TriangularSimilarity
+import Geometry.CylinderCovering.Angular.EndpointScaledDefinitions
+import Geometry.CylinderCovering.Angular.EndpointCover
+import Geometry.CylinderCovering.Convexity.TriangularSimilarity
 
 namespace OAI
 

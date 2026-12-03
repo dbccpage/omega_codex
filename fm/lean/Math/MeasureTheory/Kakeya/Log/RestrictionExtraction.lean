@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.LocalCritical
+import Analysis.Fourier.Restriction.LocalCritical
 
 open OAI.Analysis.Fourier.Wave
 

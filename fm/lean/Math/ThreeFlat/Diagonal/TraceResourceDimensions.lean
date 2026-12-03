@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceTerminalEdges
+import ThreeFlat.Diagonal.TraceTerminalEdges
 
 namespace OAI
 /-! # The public number of terminal factors of the selected physical plan -/

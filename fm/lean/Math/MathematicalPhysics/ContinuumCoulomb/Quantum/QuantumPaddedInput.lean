@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWireState
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWireState
 
 namespace OAI
 

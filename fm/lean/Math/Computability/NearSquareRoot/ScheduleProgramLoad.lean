@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleProgram
-import computability.near_square_root.Specification
+import Computability.NearSquareRoot.ScheduleProgram
+import Computability.NearSquareRoot.Specification
 
 /-!
 # Physical storage for the interpreter's ROM

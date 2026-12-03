@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ProductCoordinateHigherElimination
-import algebraic_geometry.complex_points.analytic.ProjectiveScheme
+import AlgebraicGeometry.Comparison.Betti.ProductCoordinateHigherElimination
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveScheme
 
 /-! # Intersection Domains -/
 

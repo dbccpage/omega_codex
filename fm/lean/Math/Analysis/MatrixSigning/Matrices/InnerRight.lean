@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.TraceCLM
-import analysis.matrix_signing.matrices.Sandwich
+import Analysis.MatrixSigning.Matrices.TraceCLM
+import Analysis.MatrixSigning.Matrices.Sandwich
 
 namespace OAI
 

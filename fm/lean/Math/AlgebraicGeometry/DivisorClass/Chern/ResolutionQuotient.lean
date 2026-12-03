@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ResolutionLiftIndependence
-import algebraic_geometry.divisor_class.chern.TwoStepExt
-import algebraic_geometry.divisor_class.chern.SecondQuotientCocycles
+import AlgebraicGeometry.DivisorClass.Chern.ResolutionLiftIndependence
+import AlgebraicGeometry.DivisorClass.Chern.TwoStepExt
+import AlgebraicGeometry.DivisorClass.Chern.SecondQuotientCocycles
 
 /-! # Resolution Quotient -/
 

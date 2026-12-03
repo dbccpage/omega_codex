@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.InitialCyclicNeighbor
-import analysis.kadison_kastler.ReducingCommutantNear
+import Analysis.KadisonKastler.InitialCyclicNeighbor
+import Analysis.KadisonKastler.ReducingCommutantNear
 
 namespace OAI
 

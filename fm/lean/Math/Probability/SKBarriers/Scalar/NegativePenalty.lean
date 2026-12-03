@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.ConstantWeightStats
+import Probability.SKBarriers.Hierarchy.ConstantWeightStats
 
 namespace OAI
 

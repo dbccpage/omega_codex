@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalSelectedReturnedOwner
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalSelectedReturnedOwner
 
 /-! # The original emitted ownership at the calendar's true routed decoder -/
 

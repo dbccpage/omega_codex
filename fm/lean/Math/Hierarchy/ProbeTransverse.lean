@@ -1,4 +1,4 @@
-import hierarchy.CubeExclusion
+import Hierarchy.CubeExclusion
 
 namespace OAI
 /-! # The transverse factor in a maximal Euclidean spectral flat -/

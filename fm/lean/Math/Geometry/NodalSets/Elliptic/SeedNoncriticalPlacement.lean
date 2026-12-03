@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.SeedCoefficientPlacement
+import Geometry.NodalSets.Coefficients.SeedCoefficientPlacement
 
 namespace OAI
 

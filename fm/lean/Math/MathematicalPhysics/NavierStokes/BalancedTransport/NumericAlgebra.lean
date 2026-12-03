@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.NumericJets
-import mathematical_physics.navier_stokes.balanced_transport.ComputabilityRules
+import MathematicalPhysics.NavierStokes.BalancedTransport.NumericJets
+import MathematicalPhysics.NavierStokes.BalancedTransport.ComputabilityRules
 
 namespace OAI
 

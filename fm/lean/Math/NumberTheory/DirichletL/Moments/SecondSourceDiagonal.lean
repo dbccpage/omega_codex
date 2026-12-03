@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.SourceSecondZeroEnergy
-import number_theory.dirichlet_l.moments.CommonRadialData
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPair
+import NumberTheory.DirichletL.Moments.SourceSecondZeroEnergy
+import NumberTheory.DirichletL.Moments.CommonRadialData
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPair
 
 namespace OAI
 

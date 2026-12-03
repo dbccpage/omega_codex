@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ResidueRestriction
-import number_theory.two_point.bounds.ActualPaddingResidues
+import NumberTheory.TwoPoint.Bounds.ResidueRestriction
+import NumberTheory.TwoPoint.Bounds.ActualPaddingResidues
 
 namespace OAI
 

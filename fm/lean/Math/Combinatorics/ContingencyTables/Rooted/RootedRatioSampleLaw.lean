@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedRatioSampleProgram
-import combinatorics.contingency_tables.transport.FiniteObservableTransport
+import Combinatorics.ContingencyTables.Rooted.RootedRatioSampleProgram
+import Combinatorics.ContingencyTables.Transport.FiniteObservableTransport
 
 namespace OAI
 

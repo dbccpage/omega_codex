@@ -1,8 +1,8 @@
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.IntervalCases
-import optimization.linear_programming.compression.IngressIndex
-import optimization.linear_programming.compression.UniformIndex
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.Compression.IngressIndex
+import Optimization.LinearProgramming.Compression.UniformIndex
+import Optimization.LinearProgramming.RAM.StrideCopy
 
 /-! Save the service's live scalar tape in the odd physical cells of a call frame.
 The original and destination overlap, so data is copied in decreasing source order.

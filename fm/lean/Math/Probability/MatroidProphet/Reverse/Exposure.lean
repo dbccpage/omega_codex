@@ -1,5 +1,5 @@
-import probability.matroid_prophet.BatchReveal
-import probability.matroid_prophet.reverse.Paths
+import Probability.MatroidProphet.BatchReveal
+import Probability.MatroidProphet.Reverse.Paths
 import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.Range
 

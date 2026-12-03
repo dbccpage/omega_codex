@@ -1,4 +1,4 @@
-import analysis.naimark.States
+import Analysis.Naimark.States
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedComposites
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeKernel
 
 /-! # Scalar Lattices -/
 

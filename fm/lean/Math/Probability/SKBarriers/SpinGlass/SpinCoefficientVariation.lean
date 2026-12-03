@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinTerminalDerivative
-import probability.sk_barriers.spin_glass.SpinCovarianceVariation
+import Probability.SKBarriers.SpinGlass.SpinTerminalDerivative
+import Probability.SKBarriers.SpinGlass.SpinCovarianceVariation
 
 namespace OAI
 

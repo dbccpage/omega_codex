@@ -1,5 +1,5 @@
-import geometry.covering_density.EuclideanTransport
-import geometry.translative_covering.Main
+import Geometry.CoveringDensity.EuclideanTransport
+import Geometry.TranslativeCovering.Main
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.NegativeIsomorphism
-import algebraic_geometry.comparison.betti.projective.PositiveVanishing
-import algebraic_geometry.comparison.betti.projective.NonnegativeTwistAcyclic
+import AlgebraicGeometry.Comparison.Betti.Projective.NegativeIsomorphism
+import AlgebraicGeometry.Comparison.Betti.Projective.PositiveVanishing
+import AlgebraicGeometry.Comparison.Betti.Projective.NonnegativeTwistAcyclic
 
 /-! # Positive Isomorphism -/
 

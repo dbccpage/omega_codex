@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularCoreRepresentative
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
-import geometry.rcd.coordinates.SplittingApproximation
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Coordinates.RegularCoreRepresentative
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Coordinates.SplittingApproximation
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

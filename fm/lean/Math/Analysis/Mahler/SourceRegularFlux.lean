@@ -1,6 +1,6 @@
-import analysis.mahler.SourceCoordinateExterior
-import analysis.mahler.SourceCanonicalMeasure
-import analysis.mahler.SourceBoundaryIntegral
+import Analysis.Mahler.SourceCoordinateExterior
+import Analysis.Mahler.SourceCanonicalMeasure
+import Analysis.Mahler.SourceBoundaryIntegral
 
 namespace OAI
 

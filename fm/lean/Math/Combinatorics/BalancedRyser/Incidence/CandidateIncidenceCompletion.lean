@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateGlobalLineTail
-import combinatorics.balanced_ryser.candidates.CandidateGraphProbabilityReduction
-import combinatorics.balanced_ryser.incidence.CandidateSmallIncidence
+import Combinatorics.BalancedRyser.Candidates.CandidateGlobalLineTail
+import Combinatorics.BalancedRyser.Candidates.CandidateGraphProbabilityReduction
+import Combinatorics.BalancedRyser.Incidence.CandidateSmallIncidence
 
 namespace OAI
 

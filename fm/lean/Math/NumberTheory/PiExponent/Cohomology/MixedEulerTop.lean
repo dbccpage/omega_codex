@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.MixedEulerAmpleDimension
-import number_theory.pi_exponent.cohomology.MixedEulerPolarization
+import NumberTheory.PiExponent.Cohomology.MixedEulerAmpleDimension
+import NumberTheory.PiExponent.Cohomology.MixedEulerPolarization
 
 namespace OAI
 

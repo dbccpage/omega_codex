@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapRealCount
-import number_theory.totient_asymptotic.SmoothCofactorTail
+import NumberTheory.TotientAsymptotic.BootstrapRealCount
+import NumberTheory.TotientAsymptotic.SmoothCofactorTail
 
 namespace OAI
 

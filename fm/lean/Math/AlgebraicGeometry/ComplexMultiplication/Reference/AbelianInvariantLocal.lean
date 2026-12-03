@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.InvariantCoefficientFunctions
-import algebraic_geometry.complex_multiplication.IntrinsicAbelianAnalyticGroup
+import AlgebraicGeometry.ComplexMultiplication.Reference.InvariantCoefficientFunctions
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicAbelianAnalyticGroup
 
 /-! # Abelian Invariant Local -/
 

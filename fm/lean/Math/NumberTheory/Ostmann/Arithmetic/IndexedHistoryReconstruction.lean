@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CommonHistoryPeriod
-import number_theory.ostmann.construction.HistoryResidueGate
+import NumberTheory.Ostmann.Arithmetic.CommonHistoryPeriod
+import NumberTheory.Ostmann.Construction.HistoryResidueGate
 
 namespace OAI
 

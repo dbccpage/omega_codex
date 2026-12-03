@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.CutoffApproximation
-import number_theory.dirichlet_l.eisenstein.ConjugateLevelAction
+import NumberTheory.DirichletL.Eisenstein.CutoffApproximation
+import NumberTheory.DirichletL.Eisenstein.ConjugateLevelAction
 
 namespace OAI
 

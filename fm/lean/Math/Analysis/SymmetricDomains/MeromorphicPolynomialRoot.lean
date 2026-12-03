@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.BoundaryInjective
-import analysis.symmetric_domains.AnalyticMulZeroGerm
+import Analysis.SymmetricDomains.BoundaryInjective
+import Analysis.SymmetricDomains.AnalyticMulZeroGerm
 
 namespace OAI
 

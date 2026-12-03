@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISASignedPrepRange
-import computability.border_vnp.CubePhysicalGreedyTally
-import computability.border_vnp.CubeScatterTransmissionRouted
-import computability.border_vnp.CubeTeamOwnedScheduledWords
+import Computability.BorderVNP.RoutingISASignedPrepRange
+import Computability.BorderVNP.CubePhysicalGreedyTally
+import Computability.BorderVNP.CubeScatterTransmissionRouted
+import Computability.BorderVNP.CubeTeamOwnedScheduledWords
 
 /-! # The native team budget on the scheduled RAM of a returned signed writer -/
 

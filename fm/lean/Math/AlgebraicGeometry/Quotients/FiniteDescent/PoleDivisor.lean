@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.PoleSectionEq
-import algebraic_geometry.quotients.finite_descent.TensorSection
+import AlgebraicGeometry.Quotients.FiniteDescent.PoleSectionEq
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
 
 /-! # Pole Divisor -/
 

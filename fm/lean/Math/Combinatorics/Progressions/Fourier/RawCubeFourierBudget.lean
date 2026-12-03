@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.RelativeCubeUniformBudget
+import Combinatorics.Progressions.Dynamics.RelativeCubeUniformBudget
 
 namespace OAI
 

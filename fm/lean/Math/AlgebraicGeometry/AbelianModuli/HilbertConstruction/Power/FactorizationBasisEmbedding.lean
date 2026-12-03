@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.FactorizationChartGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSectionRatioSubring
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.FactorizationChartGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSectionRatioSubring
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectivePresentation
 
 /-! # Factorization Basis Embedding -/
 

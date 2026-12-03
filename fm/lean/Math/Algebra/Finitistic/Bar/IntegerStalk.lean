@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.IntegerDerivedMultibar
+import Algebra.Finitistic.Bar.IntegerDerivedMultibar
 
 namespace OAI
 noncomputable section

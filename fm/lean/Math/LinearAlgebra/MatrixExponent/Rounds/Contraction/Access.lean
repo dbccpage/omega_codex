@@ -1,19 +1,19 @@
-import linear_algebra.matrix_exponent.rounds.Local
-import linear_algebra.matrix_exponent.diagram.Normalize
-import linear_algebra.matrix_exponent.diagram.Pad
-import linear_algebra.matrix_exponent.sphere.panel.Wave
-import linear_algebra.matrix_exponent.transcript.Seats
+import LinearAlgebra.MatrixExponent.Rounds.Local
+import LinearAlgebra.MatrixExponent.Diagram.Normalize
+import LinearAlgebra.MatrixExponent.Diagram.Pad
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+import LinearAlgebra.MatrixExponent.Transcript.Seats
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Analysis.Real.Sqrt
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.rounds.Install
-import linear_algebra.matrix_exponent.assembly.attachment.Frame
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.packing.RestoreCost
-import linear_algebra.matrix_exponent.radix.WideTag
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.prepare.Status
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Rounds.Install
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Packing.RestoreCost
+import LinearAlgebra.MatrixExponent.Radix.WideTag
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
 
 /-! # Retaining station identities when reducing a raw diagram -/
 

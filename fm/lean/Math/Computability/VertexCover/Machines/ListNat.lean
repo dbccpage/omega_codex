@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringLabels
-import computability.vertex_cover.machines.ListMore
-import computability.vertex_cover.machines.Naturals
+import Computability.VertexCover.PCP.PoweringLabels
+import Computability.VertexCover.Machines.ListMore
+import Computability.VertexCover.Machines.Naturals
 
 namespace OAI
 

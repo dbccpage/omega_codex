@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.FluxBulk
+import Analysis.BernoulliCone.FluxBulk
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ConstantSchemeDegree
+import RepresentationTheory.Theta.Geometric.ConstantSchemeDegree
 import Mathlib.AlgebraicGeometry.Group.Affine
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

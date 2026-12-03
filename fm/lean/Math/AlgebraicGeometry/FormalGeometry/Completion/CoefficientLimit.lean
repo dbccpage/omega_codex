@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientTopology
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientTopology
 
 /-! # Coefficient Limit -/
 

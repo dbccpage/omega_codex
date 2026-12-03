@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldExtensionPoints
-import algebraic_geometry.abelian_scheme.tate_comparison.LevelEquivalence
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricDivision
-import algebraic_geometry.abelian_scheme.torsion_quotient.Group
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldExtensionPoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.LevelEquivalence
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricDivision
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Group
 
 /-! # Field Extension -/
 

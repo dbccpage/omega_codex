@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.CapMayerVietorisChains
-import algebraic_topology.duality.poincare.SmallSupportCover
-import algebraic_topology.duality.poincare.SmallSupportedCapClass
+import AlgebraicTopology.Duality.Poincare.CapMayerVietorisChains
+import AlgebraicTopology.Duality.Poincare.SmallSupportCover
+import AlgebraicTopology.Duality.Poincare.SmallSupportedCapClass
 
 /-! # Cap Mayer Vietoris Sum -/
 

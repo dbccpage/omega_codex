@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterSelectMix
-import computability.near_square_root.ScheduleRegisterMapping
-import computability.near_square_root.KernelPassMixPhysical
+import Computability.NearSquareRoot.ScheduleRegisterSelectMix
+import Computability.NearSquareRoot.ScheduleRegisterMapping
+import Computability.NearSquareRoot.KernelPassMixPhysical
 
 /-! # A common register bank for the physical dyadic mixing pass -/
 

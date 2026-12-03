@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.ComplexExchangeTransfer
-import combinatorics.progressions.fourier.NiltestConjugateFrequency
-import combinatorics.progressions.lattices.NativeFrozenAffineExpansion
-import combinatorics.progressions.lattices.NativeIntegerSelfEquivalence
-import combinatorics.progressions.nilpotent.NativeMultidegreeNiltest
+import Combinatorics.Progressions.Estimates.ComplexExchangeTransfer
+import Combinatorics.Progressions.Fourier.NiltestConjugateFrequency
+import Combinatorics.Progressions.Lattices.NativeFrozenAffineExpansion
+import Combinatorics.Progressions.Lattices.NativeIntegerSelfEquivalence
+import Combinatorics.Progressions.Nilpotent.NativeMultidegreeNiltest
 
 namespace OAI
 

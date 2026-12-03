@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszPhaseIntegral
+import NumberTheory.TwoPointCorrelations.HalaszPhaseIntegral
 
 namespace OAI
 

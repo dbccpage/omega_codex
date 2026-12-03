@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataUniformCrossReverse
-import analysis.lipschitz_hilbert.packets.PacketDataJetControl
+import Analysis.LipschitzHilbert.Packets.PacketDataUniformCrossReverse
+import Analysis.LipschitzHilbert.Packets.PacketDataJetControl
 
 namespace OAI
 

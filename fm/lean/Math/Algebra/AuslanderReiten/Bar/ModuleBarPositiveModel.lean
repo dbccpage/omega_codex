@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarTensorCentralAction
-import algebra.auslander_reiten.homology.FullPositiveComposite
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorCentralAction
+import Algebra.AuslanderReiten.Homology.FullPositiveComposite
 
 namespace OAI
 

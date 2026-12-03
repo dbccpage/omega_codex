@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualAffineWordComparison
-import number_theory.two_point.bounds.ActualPrimeWordComparison
+import NumberTheory.TwoPoint.Bounds.ActualAffineWordComparison
+import NumberTheory.TwoPoint.Bounds.ActualPrimeWordComparison
 
 namespace OAI
 

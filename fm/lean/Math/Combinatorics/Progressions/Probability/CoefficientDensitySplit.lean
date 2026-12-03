@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.JoinedCoefficientProfile
-import combinatorics.progressions.geometry.SplitFreeCoordinates
+import Combinatorics.Progressions.Estimates.JoinedCoefficientProfile
+import Combinatorics.Progressions.Geometry.SplitFreeCoordinates
 
 namespace OAI
 

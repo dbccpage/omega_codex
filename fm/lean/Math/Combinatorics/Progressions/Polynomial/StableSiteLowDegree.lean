@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.DensityNormalizationScales
-import combinatorics.progressions.probability.StableSiteDensityBounds
+import Combinatorics.Progressions.Probability.DensityNormalizationScales
+import Combinatorics.Progressions.Probability.StableSiteDensityBounds
 
 namespace OAI
 

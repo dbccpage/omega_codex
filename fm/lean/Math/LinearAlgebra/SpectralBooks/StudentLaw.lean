@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.StudentQuotient
+import LinearAlgebra.SpectralBooks.StudentQuotient
 import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 
 /-! # Convergence of Student upper tails to the Gaussian upper tail

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.SectionLifting
-import algebraic_geometry.crystalline.cohomology.InjectiveFirst
-import algebraic_geometry.crystalline.cohomology.DerivedEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.SectionLifting
+import AlgebraicGeometry.Crystalline.Cohomology.InjectiveFirst
+import AlgebraicGeometry.Crystalline.Cohomology.DerivedEvaluation
 
 /-! # First Derived Vanishing -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeSpectralMask
-import computability.near_square_root.InterchangeROMLeafMasksShape
-import computability.near_square_root.InterchangeROMTableMask
-import computability.near_square_root.BoundedProgramForget
+import Computability.NearSquareRoot.InterchangeSpectralMask
+import Computability.NearSquareRoot.InterchangeROMLeafMasksShape
+import Computability.NearSquareRoot.InterchangeROMTableMask
+import Computability.NearSquareRoot.BoundedProgramForget
 
 /-! # A single comparison scanner for all active request shapes and radices
 

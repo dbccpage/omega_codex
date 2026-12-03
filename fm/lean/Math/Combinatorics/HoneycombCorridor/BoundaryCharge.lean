@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.FaceBoundary
+import Combinatorics.HoneycombCorridor.FaceBoundary
 
 namespace OAI
 

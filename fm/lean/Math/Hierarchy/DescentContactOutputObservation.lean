@@ -1,5 +1,5 @@
-import hierarchy.DescentContactOutputIssued
-import hierarchy.DescentContactCastInputs
+import Hierarchy.DescentContactOutputIssued
+import Hierarchy.DescentContactCastInputs
 
 namespace OAI
 /-! # All four projected operand values from the attained original contact measurements -/

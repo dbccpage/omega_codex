@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RosatiForm
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PELMarking
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.Matrices
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RosatiForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PELMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Matrices
 
 /-! # Hermitian Marking -/
 

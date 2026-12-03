@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.uniform_decorations.GridRoundCircuit
+import LinearAlgebra.SpectralBooks.UniformDecorations.GridRoundCircuit
 
 /-! # Planar compression and pinning for every bipartite graph family
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.AdditionProgressionSieve
+import NumberTheory.JointDickman.Arithmetic.AdditionProgressionSieve
 
 namespace OAI
 

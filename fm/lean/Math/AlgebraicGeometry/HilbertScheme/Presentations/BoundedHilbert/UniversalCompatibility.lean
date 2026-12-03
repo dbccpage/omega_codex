@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.IntrinsicFamily
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.ChartPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.IntrinsicFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.ChartPullback
 
 /-! # Universal Compatibility -/
 

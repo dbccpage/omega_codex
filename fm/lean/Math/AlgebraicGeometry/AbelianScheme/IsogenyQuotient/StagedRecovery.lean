@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
-import algebraic_geometry.abelian_moduli.reference_family.CartesianFiberComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianFiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Staged Recovery -/
 

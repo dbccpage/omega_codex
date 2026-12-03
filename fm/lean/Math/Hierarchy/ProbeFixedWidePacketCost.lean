@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePacketMiddleCost
-import hierarchy.ProbeFixedWidePacketRates
-import hierarchy.TaggedWireSignedSocketKey
+import Hierarchy.ProbeFixedWidePacketMiddleCost
+import Hierarchy.ProbeFixedWidePacketRates
+import Hierarchy.TaggedWireSignedSocketKey
 
 namespace OAI
 /-! # The public rate of every word emitted by either actual dated ballot -/

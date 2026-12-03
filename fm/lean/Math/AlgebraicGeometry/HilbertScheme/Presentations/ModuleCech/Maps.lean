@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Square
-import algebraic_geometry.hilbert_scheme.presentations.localized.GradedExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Square
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.GradedExactness
 
 /-! # Maps -/
 

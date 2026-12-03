@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_duality.PolarizedTorsion
-import algebraic_geometry.picard.homomorphisms.KernelGeometry
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGeometry
 
 /-! # Flat Kernel Cartier Representation -/
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.PrimeFactorPrefix
-import number_theory.egyptian_fractions.DyadicBands
+import NumberTheory.EgyptianFractions.PrimeFactorPrefix
+import NumberTheory.EgyptianFractions.DyadicBands
 
 namespace OAI
 noncomputable section

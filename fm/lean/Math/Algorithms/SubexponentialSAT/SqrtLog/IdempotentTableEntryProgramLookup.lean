@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentTableEntryProgramSubtract
-import algorithms.subexponential_sat.sqrt_log.IdempotentProgramAlgebra
-import algorithms.subexponential_sat.SubexpScanPrimitives
-import algorithms.subexponential_sat.SubexpParameterProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentTableEntryProgramSubtract
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentProgramAlgebra
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.SubexpParameterProgram
 
 namespace OAI.Algorithms
 

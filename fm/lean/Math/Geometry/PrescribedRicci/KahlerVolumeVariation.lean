@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.CompactParameterIntegral
-import geometry.prescribed_ricci.GlobalKahlerEnergy
-import geometry.prescribed_ricci.KahlerGreenIdentity
-import geometry.prescribed_potential.PotentialDensity
+import Geometry.PrescribedRicci.CompactParameterIntegral
+import Geometry.PrescribedRicci.GlobalKahlerEnergy
+import Geometry.PrescribedRicci.KahlerGreenIdentity
+import Geometry.PrescribedPotential.PotentialDensity
 
 namespace OAI
 

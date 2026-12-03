@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FiniteSieveDensity
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.FiniteSieveDensity
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

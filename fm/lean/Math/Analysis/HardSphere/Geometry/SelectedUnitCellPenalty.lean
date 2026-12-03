@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.CubeCell
+import Analysis.HardSphere.Geometry.CubeCell
 
 namespace OAI
 

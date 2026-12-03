@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.SchauderIsometryEquation
-import analysis.pde.dirichlet.C2HolderCoefficient
-import analysis.pde.dirichlet.Derivative
+import Analysis.PDE.Dirichlet.SchauderIsometryEquation
+import Analysis.PDE.Dirichlet.C2HolderCoefficient
+import Analysis.PDE.Dirichlet.Derivative
 
 noncomputable section
 open Set Filter

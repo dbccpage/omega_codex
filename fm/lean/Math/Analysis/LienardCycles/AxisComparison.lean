@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CurvatureRange
+import Analysis.LienardCycles.CurvatureRange
 
 namespace OAI
 

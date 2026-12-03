@@ -1,7 +1,7 @@
-import analysis.nonexpansive.CandidatePredictions
-import analysis.nonexpansive.CandidateDetectors
-import analysis.nonexpansive.CandidateTreeTolerance
-import analysis.nonexpansive.SwitchingTreeData
+import Analysis.Nonexpansive.CandidatePredictions
+import Analysis.Nonexpansive.CandidateDetectors
+import Analysis.Nonexpansive.CandidateTreeTolerance
+import Analysis.Nonexpansive.SwitchingTreeData
 
 namespace OAI
 

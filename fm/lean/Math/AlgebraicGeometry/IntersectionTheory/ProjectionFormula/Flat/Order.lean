@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.QuotientTorBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.OrderQuotientTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.QuotientTorBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OrderQuotientTransport
 
 /-! # Order -/
 

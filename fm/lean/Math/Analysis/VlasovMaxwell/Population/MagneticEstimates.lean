@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SpatialEstimates
+import Analysis.VlasovMaxwell.Population.SpatialEstimates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.EndpointSupportSum
-import number_theory.joint_dickman.amplification.EndpointFourierReflection
+import NumberTheory.JointDickman.Amplification.EndpointSupportSum
+import NumberTheory.JointDickman.Amplification.EndpointFourierReflection
 
 namespace OAI
 

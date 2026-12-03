@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularGoodCoordinateSetsBounded
-import geometry.rcd.coordinates.FlatSplittingApproximation
-import geometry.rcd.coordinates.MeasuredCoordinates
-import geometry.rcd.metric.PointedCompactness
+import Geometry.RCD.Coordinates.RegularGoodCoordinateSetsBounded
+import Geometry.RCD.Coordinates.FlatSplittingApproximation
+import Geometry.RCD.Coordinates.MeasuredCoordinates
+import Geometry.RCD.Metric.PointedCompactness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalTensorCubicChain
-import algebra.auslander_reiten.cones.TwoConeRestriction
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCubicChain
+import Algebra.AuslanderReiten.Cones.TwoConeRestriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourcePhysical
-import number_theory.dirichlet_l.moments.DetectorDictionarySource
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourcePhysical
+import NumberTheory.DirichletL.Moments.DetectorDictionarySource
 
 namespace OAI
 

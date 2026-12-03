@@ -1,4 +1,4 @@
-import analysis.free_group_factor.UnitaryEvaluation
+import Analysis.FreeGroupFactor.UnitaryEvaluation
 
 namespace OAI
 

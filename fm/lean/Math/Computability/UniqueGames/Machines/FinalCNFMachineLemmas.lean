@@ -1,12 +1,12 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineControlLemmas
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.machines.MachineLookupDiscard
-import computability.unique_games.pcp.CleanupLemmas
-import computability.unique_games.pcp.Emitter
-import computability.unique_games.pcp.FinalBooleanVerifier
-import computability.unique_games.pcp.GraphTables
-import computability.unique_games.pcp.SourceMachine
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineControlLemmas
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.Machines.MachineLookupDiscard
+import Computability.UniqueGames.PCP.CleanupLemmas
+import Computability.UniqueGames.PCP.Emitter
+import Computability.UniqueGames.PCP.FinalBooleanVerifier
+import Computability.UniqueGames.PCP.GraphTables
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

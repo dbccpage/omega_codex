@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveDivisorCorrelation
-import number_theory.ostmann.QuadraticSieveLeadingCorrelations
-import number_theory.ostmann.QuadraticSieveLeadingIntegral
+import NumberTheory.Ostmann.QuadraticSieveDivisorCorrelation
+import NumberTheory.Ostmann.QuadraticSieveLeadingCorrelations
+import NumberTheory.Ostmann.QuadraticSieveLeadingIntegral
 
 namespace OAI
 

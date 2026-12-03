@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatBoundedLaplacian
-import geometry.rcd.sobolev.PointwiseIntegralBound
+import Geometry.RCD.Heat.HeatBoundedLaplacian
+import Geometry.RCD.Sobolev.PointwiseIntegralBound
 
 namespace OAI
 

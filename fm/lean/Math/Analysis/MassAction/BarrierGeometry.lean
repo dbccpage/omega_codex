@@ -1,6 +1,6 @@
-import analysis.mass_action.NetworkBarrier
-import analysis.mass_action.ReciprocalBox
-import analysis.mass_action.PolyhedronGeometry
+import Analysis.MassAction.NetworkBarrier
+import Analysis.MassAction.ReciprocalBox
+import Analysis.MassAction.PolyhedronGeometry
 
 namespace OAI
 

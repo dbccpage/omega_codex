@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteIncomingIntegral
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteCoordinateBounds
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteRootPropagation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteIncomingIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteCoordinateBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteRootPropagation
 
 namespace OAI
 

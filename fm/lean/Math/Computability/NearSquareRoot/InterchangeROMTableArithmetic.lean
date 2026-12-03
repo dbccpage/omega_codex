@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMTable
+import Computability.NearSquareRoot.InterchangeROMTable
 import Mathlib.Computability.Primrec.List
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Data.Matrix.Mul

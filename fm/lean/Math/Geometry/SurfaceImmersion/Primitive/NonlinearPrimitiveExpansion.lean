@@ -1,12 +1,12 @@
-import geometry.surface_immersion.atlas.NonlinearAtlasErrorBound
-import geometry.surface_immersion.atlas.NonlinearAtlasMapBound
-import geometry.surface_immersion.primitive.SupportedPrimitiveExpansion
-import geometry.surface_immersion.geometry.SingleTensorRestoreBound
-import geometry.surface_immersion.primitive.AtlasPrimitiveErrorBound
-import geometry.surface_immersion.atlas.SupportedPhaseMetric
-import geometry.surface_immersion.atlas.NonlinearAtlasAnsatz
-import geometry.surface_immersion.geometry.LocalSingleTensorRestoreBound
-import geometry.surface_immersion.correction.AtlasPrimitivePolynomial
+import Geometry.SurfaceImmersion.Atlas.NonlinearAtlasErrorBound
+import Geometry.SurfaceImmersion.Atlas.NonlinearAtlasMapBound
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitiveExpansion
+import Geometry.SurfaceImmersion.Geometry.SingleTensorRestoreBound
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveErrorBound
+import Geometry.SurfaceImmersion.Atlas.SupportedPhaseMetric
+import Geometry.SurfaceImmersion.Atlas.NonlinearAtlasAnsatz
+import Geometry.SurfaceImmersion.Geometry.LocalSingleTensorRestoreBound
+import Geometry.SurfaceImmersion.Correction.AtlasPrimitivePolynomial
 
 namespace OAI
 

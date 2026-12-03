@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.AcyclicCechBoundaryDetection
-import algebraic_geometry.abelian_moduli.reference_family.regular.CechPairRecovery
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AcyclicCechBoundaryDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CechPairRecovery
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
 
 /-! # Regular Boundary -/
 

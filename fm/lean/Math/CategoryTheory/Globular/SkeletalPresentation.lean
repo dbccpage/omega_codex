@@ -1,4 +1,4 @@
-import category_theory.globular.CylinderGluing
+import CategoryTheory.Globular.CylinderGluing
 
 namespace OAI
 

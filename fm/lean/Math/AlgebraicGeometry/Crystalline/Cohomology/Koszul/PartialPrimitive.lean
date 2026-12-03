@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.koszul.CoordinateHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.CoordinateHomotopy
 
 /-! # Partial Primitive -/
 

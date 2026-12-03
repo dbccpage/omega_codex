@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.symmetric.PresentedInducingProduct
-import algebraic_geometry.picard.poincare_bundle.isotropic.FramePointSymmetry
-import algebraic_geometry.picard.poincare_bundle.subgroup.InducingProductPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.PresentedInducingProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.FramePointSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.InducingProductPresentation
 
 /-! # Subgroup Fiber Commutativity -/
 

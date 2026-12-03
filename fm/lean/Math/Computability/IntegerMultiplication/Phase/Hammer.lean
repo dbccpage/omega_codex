@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Moment
+import Computability.IntegerMultiplication.Phase.Moment
 
 namespace OAI
 namespace Computability

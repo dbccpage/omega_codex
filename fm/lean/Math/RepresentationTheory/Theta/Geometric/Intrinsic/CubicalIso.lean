@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.CubeMaps
-import representation_theory.theta.geometric.cubical.ProductIso
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubeMaps
+import RepresentationTheory.Theta.Geometric.Cubical.ProductIso
 
 /-! # Cubical Iso -/
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateConstituentTarget
-import combinatorics.balanced_ryser.probability.FiniteFixedLaw
-import combinatorics.balanced_ryser.probability.PatternMomentModel
+import Combinatorics.BalancedRyser.Candidates.CandidateConstituentTarget
+import Combinatorics.BalancedRyser.Probability.FiniteFixedLaw
+import Combinatorics.BalancedRyser.Probability.PatternMomentModel
 
 namespace OAI
 

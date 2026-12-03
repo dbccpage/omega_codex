@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.Code
-import optimization.linear_programming.contract.AppOracleMachine
-import optimization.linear_programming.geometry.BorderTailColumns
-import optimization.linear_programming.geometry.PivotQueries
+import Optimization.LinearProgramming.RAM.Code
+import Optimization.LinearProgramming.Contract.AppOracleMachine
+import Optimization.LinearProgramming.Geometry.BorderTailColumns
+import Optimization.LinearProgramming.Geometry.PivotQueries
 
 /-! One structural proof runs the column loop over any scalar memory with decidable
 comparisons. The typed oracle values are rational, while `encode` places them in the

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireStripPacketReads
-import hierarchy.TaggedWirePacketFieldCost
-import hierarchy.ProtocolRAMStripNativeCost
+import Hierarchy.TaggedWireStripPacketReads
+import Hierarchy.TaggedWirePacketFieldCost
+import Hierarchy.ProtocolRAMStripNativeCost
 
 namespace OAI
 /-! # Instruction work of the actual primary/mate inputs feeding the selected candidate -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismFunctor
 
 /-! # Morphism Section Equivalence -/
 

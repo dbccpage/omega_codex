@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.CovariantFields
+import MathematicalPhysics.BFSS.CovariantFields
 
 namespace OAI
 

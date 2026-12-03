@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportRelativeMap
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportShiftNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportRelativeMap
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportShiftNaturality
 
 /-! # Intersect Support Naturality -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.DenseCycles
-import combinatorics.ramsey.cycle_clique.Independence
-import combinatorics.ramsey.cycle_clique.IndependenceTwo
+import Combinatorics.Ramsey.CycleClique.DenseCycles
+import Combinatorics.Ramsey.CycleClique.Independence
+import Combinatorics.Ramsey.CycleClique.IndependenceTwo
 
 namespace OAI
 

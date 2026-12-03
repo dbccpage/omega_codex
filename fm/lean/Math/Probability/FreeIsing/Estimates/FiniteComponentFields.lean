@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FiniteComponentGeometry
-import probability.free_ising.estimates.FiniteIsingSplit
+import Probability.FreeIsing.Estimates.FiniteComponentGeometry
+import Probability.FreeIsing.Estimates.FiniteIsingSplit
 
 namespace OAI
 

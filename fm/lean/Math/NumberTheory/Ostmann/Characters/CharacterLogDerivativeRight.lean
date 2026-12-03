@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SmoothDirichletIntegral
+import NumberTheory.Ostmann.ZeroDensity.SmoothDirichletIntegral
 
 namespace OAI
 

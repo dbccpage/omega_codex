@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.LabelBuffers
+import Optimization.LinearProgramming.Geometry.LabelBuffers
 import Mathlib.Data.List.OfFn
 
 /-! A scalar-only tape consisting of D in row-major order, then E, then one price per entry. -/

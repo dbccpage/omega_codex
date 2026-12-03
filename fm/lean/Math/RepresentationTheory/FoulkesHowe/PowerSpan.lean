@@ -1,6 +1,6 @@
-import representation_theory.foulkes_howe.DiagonalPolarization
-import representation_theory.foulkes_howe.MonomialMultilinear
-import representation_theory.foulkes_howe.Polarization
+import RepresentationTheory.FoulkesHowe.DiagonalPolarization
+import RepresentationTheory.FoulkesHowe.MonomialMultilinear
+import RepresentationTheory.FoulkesHowe.Polarization
 
 namespace OAI
 

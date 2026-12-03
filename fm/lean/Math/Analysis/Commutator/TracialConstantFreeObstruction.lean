@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreePositionObstruction
-import analysis.commutator.TracialGeneratedAlgebra
+import Analysis.Commutator.FreePositionObstruction
+import Analysis.Commutator.TracialGeneratedAlgebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkFullSupportPolynomials
-import number_theory.ostmann.arithmetic.BulkPairPrimeComparison
-import number_theory.ostmann.arithmetic.SmoothGatedPrimeRoots
+import NumberTheory.Ostmann.Arithmetic.BulkFullSupportPolynomials
+import NumberTheory.Ostmann.Arithmetic.BulkPairPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.SmoothGatedPrimeRoots
 
 namespace OAI
 

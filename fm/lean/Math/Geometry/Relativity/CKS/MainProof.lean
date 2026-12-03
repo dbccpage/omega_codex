@@ -1,6 +1,6 @@
-import geometry.relativity.cks.SchwarzschildIntrinsicEquality
-import geometry.relativity.cks.Transfer
-import geometry.relativity.cks.MainDefinitions
+import Geometry.Relativity.CKS.SchwarzschildIntrinsicEquality
+import Geometry.Relativity.CKS.Transfer
+import Geometry.Relativity.CKS.MainDefinitions
 
 namespace OAI
 

@@ -2,11 +2,11 @@ import Mathlib.Data.Nat.Log
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
-import linear_algebra.matrix_exponent.tagged.SortBack
-import linear_algebra.matrix_exponent.transcript.route.Packets
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+import LinearAlgebra.MatrixExponent.Tagged.SortBack
+import LinearAlgebra.MatrixExponent.Transcript.Route.Packets
 import Mathlib.GroupTheory.Perm.ViaEmbedding
-import linear_algebra.matrix_exponent.assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Compute
 
 section
 /-! # Budget for packing calls with a common table label -/

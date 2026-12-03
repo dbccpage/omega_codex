@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.RAMIndex
+import Optimization.LinearProgramming.RAM.RAMIndex
 import Mathlib.Tactic.FinCases
 import Mathlib.Data.Fin.VecNotation
 

@@ -1,4 +1,4 @@
-import three_flat.ram.TickChunkReads
+import ThreeFlat.RAM.TickChunkReads
 
 namespace OAI
 /-! # Reading physical endpoint pins after the interval cursor -/

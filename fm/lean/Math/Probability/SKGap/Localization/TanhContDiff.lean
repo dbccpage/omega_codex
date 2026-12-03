@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.LawMean
+import Probability.SKGap.Stability.LawMean
 
 namespace OAI
 

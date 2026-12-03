@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafQuotients
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafQuotients
 import Mathlib.Algebra.Category.Grp.Abelian
 import Mathlib.CategoryTheory.Preadditive.Transfer
 import Mathlib.CategoryTheory.Abelian.Transfer

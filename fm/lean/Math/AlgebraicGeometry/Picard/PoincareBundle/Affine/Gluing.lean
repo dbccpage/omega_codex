@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.Composition
-import algebraic_geometry.picard.poincare_bundle.QuasiCoherent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Composition
+import AlgebraicGeometry.Picard.PoincareBundle.QuasiCoherent
 
 /-! # Gluing -/
 

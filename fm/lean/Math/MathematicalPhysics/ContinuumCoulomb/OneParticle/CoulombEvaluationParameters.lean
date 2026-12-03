@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombQuadratureBudget
-import mathematical_physics.continuum_coulomb.one_particle.CoulombTruncationSchedule
-import mathematical_physics.continuum_coulomb.programs.RawCoulombMassBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombQuadratureBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombTruncationSchedule
+import MathematicalPhysics.ContinuumCoulomb.Programs.RawCoulombMassBound
 
 namespace OAI
 

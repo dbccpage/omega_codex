@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphChartVariation
-import measure_theory.falconer.graphs.GraphSignPartition
-import measure_theory.falconer.angular.RotatedConeKernel
+import MeasureTheory.Falconer.Graphs.GraphChartVariation
+import MeasureTheory.Falconer.Graphs.GraphSignPartition
+import MeasureTheory.Falconer.Angular.RotatedConeKernel
 
 namespace OAI
 

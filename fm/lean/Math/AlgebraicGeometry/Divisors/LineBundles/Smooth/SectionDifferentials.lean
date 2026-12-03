@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.smooth.SectionCotangent
-import algebraic_geometry.divisors.line_bundles.DifferentialCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.SectionCotangent
+import AlgebraicGeometry.Divisors.LineBundles.DifferentialCoordinates
 import Mathlib.RingTheory.LocalRing.Module
 
 /-! # Section Differentials -/

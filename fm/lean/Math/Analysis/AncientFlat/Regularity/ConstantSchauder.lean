@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.ConstantRepresentation
-import analysis.ancient_flat.regularity.HolderAlgebra
+import Analysis.AncientFlat.Evolution.ConstantRepresentation
+import Analysis.AncientFlat.Regularity.HolderAlgebra
 
 namespace OAI
 noncomputable section

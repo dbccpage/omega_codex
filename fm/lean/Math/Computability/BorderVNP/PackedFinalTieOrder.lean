@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSubdivisionGateOrder
+import Computability.BorderVNP.PackedSubdivisionGateOrder
 
 /-! # Fixed public row order of the final incidence ties
 

@@ -1,8 +1,8 @@
-import computability.near_square_root.FixedLayerSweep
-import computability.near_square_root.FixedLayerFrame
-import computability.near_square_root.FixedCandidateGuard
-import computability.near_square_root.SynchronizedRowMembership
-import computability.near_square_root.PhysicalBoxPhase
+import Computability.NearSquareRoot.FixedLayerSweep
+import Computability.NearSquareRoot.FixedLayerFrame
+import Computability.NearSquareRoot.FixedCandidateGuard
+import Computability.NearSquareRoot.SynchronizedRowMembership
+import Computability.NearSquareRoot.PhysicalBoxPhase
 
 /-! # Dispatching a physical row by its two encoded opcode bits -/
 

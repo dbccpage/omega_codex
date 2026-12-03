@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphChildSquare
+import MeasureTheory.FalconerCompletion.Graphs.GraphChildSquare
 
 namespace OAI
 

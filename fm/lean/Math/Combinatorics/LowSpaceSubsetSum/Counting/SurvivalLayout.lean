@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.MixerBalance
-import combinatorics.low_space_subset_sum.counting.HalfOrientations
+import Combinatorics.LowSpaceSubsetSum.Counting.MixerBalance
+import Combinatorics.LowSpaceSubsetSum.Counting.HalfOrientations
 
 namespace OAI
 

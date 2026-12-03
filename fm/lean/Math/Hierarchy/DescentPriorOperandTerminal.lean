@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandLaneRead
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentTerminalNodeDigit
+import Hierarchy.DescentOperandLaneRead
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentTerminalNodeDigit
 
 namespace OAI
 /-! # Literal two-level node-digit reads in the terminal pointer book -/

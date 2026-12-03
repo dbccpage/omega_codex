@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredResetDatePrice
-import hierarchy.DescentRegisteredResetGeometry
-import hierarchy.DescentRegisteredCutInvoice
-import hierarchy.DescentReachedCutDegree
+import Hierarchy.DescentRegisteredResetDatePrice
+import Hierarchy.DescentRegisteredResetGeometry
+import Hierarchy.DescentRegisteredCutInvoice
+import Hierarchy.DescentReachedCutDegree
 
 namespace OAI
 /-! Actual fixed menu and budgets for the reset projection of a named history. -/

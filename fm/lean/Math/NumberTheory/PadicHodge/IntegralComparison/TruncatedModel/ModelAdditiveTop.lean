@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTopCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered_cech.SingleCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTopCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.SingleCoefficientCoordinates
 
 /-! # Model Additive Top -/
 

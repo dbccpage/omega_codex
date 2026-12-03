@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatAction
-import geometry.weak_hessian.heat_flow.HeatDiagonal
+import Geometry.WeakHessian.HeatFlow.HeatAction
+import Geometry.WeakHessian.HeatFlow.HeatDiagonal
 
 namespace OAI
 

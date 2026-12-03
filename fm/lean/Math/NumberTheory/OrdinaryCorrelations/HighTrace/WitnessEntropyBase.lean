@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.CylinderBudget
-import number_theory.ordinary_correlations.high_trace.WitnessSlotCount
+import NumberTheory.OrdinaryCorrelations.HighTrace.CylinderBudget
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessSlotCount
 
 namespace OAI
 

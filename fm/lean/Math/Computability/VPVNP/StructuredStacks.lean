@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeStackLift
+import Computability.VPVNP.RAMTapeStackLift
 
 /-!
 # Structured finite-control programs for bit stacks

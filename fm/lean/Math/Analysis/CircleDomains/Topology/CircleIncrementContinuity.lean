@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.PeriodicFilling
+import Analysis.CircleDomains.Transfer.PeriodicFilling
 
 namespace OAI
 

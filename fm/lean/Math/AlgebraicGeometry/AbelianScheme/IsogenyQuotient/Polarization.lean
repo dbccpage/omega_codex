@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
-import algebraic_geometry.picard.poincare_bundle.Epi
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
+import AlgebraicGeometry.Picard.PoincareBundle.Epi
 
 /-! # Polarization -/
 

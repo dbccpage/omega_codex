@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.AmbientNaturality
-import algebraic_geometry.cycle_class.thom.SourceNaturality
-import algebraic_geometry.cycle_class.thom.HolomorphicHomeomorphDerivative
+import AlgebraicGeometry.CycleClass.Thom.AmbientNaturality
+import AlgebraicGeometry.CycleClass.Thom.SourceNaturality
+import AlgebraicGeometry.CycleClass.Thom.HolomorphicHomeomorphDerivative
 
 /-! # Commuting Square -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.trajectories.Trajectory
+import Probability.BinarySweep.Trajectories.Trajectory
 
 namespace OAI
 

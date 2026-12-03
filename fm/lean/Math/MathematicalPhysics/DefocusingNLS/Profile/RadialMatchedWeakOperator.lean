@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedMultiplierLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralLowerOrderConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedMultiplierLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLowerOrderConvergence
 
 namespace OAI
 

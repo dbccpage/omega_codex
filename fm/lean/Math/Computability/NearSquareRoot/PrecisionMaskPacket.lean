@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridRecover
-import computability.near_square_root.SynchronizedCRTStream
+import Computability.NearSquareRoot.PrecisionGridRecover
+import Computability.NearSquareRoot.SynchronizedCRTStream
 
 /-! # Reading the occupied coefficients from a padded result tape
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalPublicRows
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentGlobalControlRoom
-import hierarchy.DescentResetDigits
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentTerminalPublicRows
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # The true purchased terminal rows and the full exterior array fit one address exponent -/

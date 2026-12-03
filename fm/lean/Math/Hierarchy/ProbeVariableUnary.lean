@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifCountCheck
-import three_flat.routing.TypedWiring
+import ThreeFlat.Diagonal.MotifCountCheck
+import ThreeFlat.Routing.TypedWiring
 import Mathlib.Tactic.FinCases
 
 namespace OAI

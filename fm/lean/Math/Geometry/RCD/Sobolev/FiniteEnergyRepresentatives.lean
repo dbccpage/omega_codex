@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateBilinear
-import geometry.rcd.harmonic.GramDirectionalError
-import geometry.rcd.harmonic.CenteredColumns
+import Geometry.RCD.Coordinates.CoordinateBilinear
+import Geometry.RCD.Harmonic.GramDirectionalError
+import Geometry.RCD.Harmonic.CenteredColumns
 
 namespace OAI
 

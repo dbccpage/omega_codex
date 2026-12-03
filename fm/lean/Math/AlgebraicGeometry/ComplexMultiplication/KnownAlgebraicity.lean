@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMKnownResults
-import algebraic_geometry.complex_multiplication.hodge.MapDescent
+import AlgebraicGeometry.ComplexMultiplication.CMKnownResults
+import AlgebraicGeometry.ComplexMultiplication.Hodge.MapDescent
 
 /-! # Known Algebraicity -/
 

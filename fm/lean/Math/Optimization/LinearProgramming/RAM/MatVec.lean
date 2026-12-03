@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Row-major dense matrix-vector multiplication on the fixed scalar/address RAM. -/
 namespace OAI

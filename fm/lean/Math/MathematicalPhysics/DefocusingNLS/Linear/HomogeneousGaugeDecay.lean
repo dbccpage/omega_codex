@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedQuotient
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedQuotient
 
 namespace OAI
 

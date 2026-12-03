@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.FlowMaximal
+import NumberTheory.DukePrimeDegree.Dynamics.FlowMaximal
 
 namespace OAI
 

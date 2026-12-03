@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProcessorLoopClose
-import computability.border_vnp.FiniteNeutralReplay
-import computability.border_vnp.TeamSiteEndpointLive
+import Computability.BorderVNP.FiniteProcessorLoopClose
+import Computability.BorderVNP.FiniteNeutralReplay
+import Computability.BorderVNP.TeamSiteEndpointLive
 
 /-! # Field-augmented endpoint decoder, live loop and sender -/
 

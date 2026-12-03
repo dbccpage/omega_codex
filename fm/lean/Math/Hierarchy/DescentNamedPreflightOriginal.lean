@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPreflightFieldBound
-import hierarchy.DescentTerminalPointerPrice
+import Hierarchy.DescentNamedPreflightFieldBound
+import Hierarchy.DescentTerminalPointerPrice
 
 namespace OAI
 /-! # Native fixed register and scan bounds from the reached date and published original capacities -/

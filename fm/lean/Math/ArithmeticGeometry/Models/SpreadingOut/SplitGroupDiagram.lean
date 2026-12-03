@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.SplitFinite
-import arithmetic_geometry.models.spreading_out.GroupDiagram
+import ArithmeticGeometry.Models.SpreadingOut.SplitFinite
+import ArithmeticGeometry.Models.SpreadingOut.GroupDiagram
 
 /-! # Split Group Diagram -/
 

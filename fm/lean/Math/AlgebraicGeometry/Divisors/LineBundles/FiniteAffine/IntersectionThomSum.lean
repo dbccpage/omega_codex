@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.IntersectionSupport
-import algebraic_geometry.divisors.line_bundles.finite.AffineDivisorGysinProjection
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.IntersectionSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.AffineDivisorGysinProjection
 
 /-! # Intersection Thom Sum -/
 

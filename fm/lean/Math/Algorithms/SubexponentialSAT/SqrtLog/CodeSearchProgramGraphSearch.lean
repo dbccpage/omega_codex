@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramGraphOuterCallback
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramRecordSelection
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramGraphOuterCallback
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramRecordSelection
 
 namespace OAI.Algorithms
 

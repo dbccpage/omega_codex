@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.OpenModule
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenModule
 import Mathlib.CategoryTheory.Adjunction.Mates
 
 /-! # Open Pullback Is -/

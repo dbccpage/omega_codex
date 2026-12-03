@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenOriginalCellOwner
+import Computability.BorderVNP.PackedFrozenOriginalCellOwner
 
 /-! # The emitted directory as a directory of the original sources -/
 

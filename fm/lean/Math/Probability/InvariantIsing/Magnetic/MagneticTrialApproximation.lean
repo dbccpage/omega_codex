@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticVariationalBounds
-import probability.invariant_ising.core.TrialGridApproximation
+import Probability.InvariantIsing.Magnetic.MagneticVariationalBounds
+import Probability.InvariantIsing.Core.TrialGridApproximation
 
 namespace OAI
 

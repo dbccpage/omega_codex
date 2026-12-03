@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedRetainedPlacementRate
+import Hierarchy.DescentDatedRetainedPlacementRate
 
 namespace OAI
 /-! # The genuine prior-root and local-span inputs of the native primitive checkpoint -/

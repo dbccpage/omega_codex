@@ -1,4 +1,4 @@
-import hierarchy.DescentScheduledResetRankOperands
+import Hierarchy.DescentScheduledResetRankOperands
 
 namespace OAI
 /-! # Transporting the selected menu to its original reset board -/

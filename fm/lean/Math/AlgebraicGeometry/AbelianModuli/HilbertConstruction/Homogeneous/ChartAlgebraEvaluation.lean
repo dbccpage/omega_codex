@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.AwayEvaluation
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.LocalizationFlat
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.AwayEvaluation
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.LocalizationFlat
 
 /-! # Chart Algebra Evaluation -/
 

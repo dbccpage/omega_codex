@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteCornerGroups
+import Analysis.KadisonKastler.FiniteCornerGroups
 import Mathlib.Logic.Equiv.Fintype
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.rounding.WeightedPartial
-import combinatorics.k_median.rounding.ExceptionalStar
-import combinatorics.k_median.probability.SupportedLaw
+import Combinatorics.KMedian.Rounding.WeightedPartial
+import Combinatorics.KMedian.Rounding.ExceptionalStar
+import Combinatorics.KMedian.Probability.SupportedLaw
 
 namespace OAI
 

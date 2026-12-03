@@ -1,5 +1,5 @@
-import analysis.pde.green.NormalCutoff
-import analysis.pde.green.BoundaryBound
+import Analysis.PDE.Green.NormalCutoff
+import Analysis.PDE.Green.BoundaryBound
 
 /-! Small lateral normal flux gives a small bulk Green error on a periodic cell. -/
 

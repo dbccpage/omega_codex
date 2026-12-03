@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AlgebraicQuotient
-import algebraic_geometry.sheaf_cohomology.projective.IntegerTwistTransitions
+import RepresentationTheory.Theta.Geometric.AlgebraicQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.IntegerTwistTransitions
 
 /-! # Algebraic -/
 

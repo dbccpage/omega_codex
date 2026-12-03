@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedDetectedCanonicalGeometry
+import Combinatorics.Progressions.Estimates.PreparedDetectedCanonicalGeometry
 
 namespace OAI
 

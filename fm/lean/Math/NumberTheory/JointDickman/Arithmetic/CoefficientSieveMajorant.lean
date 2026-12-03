@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.SieveScale
-import number_theory.joint_dickman.arithmetic.ThreeFormSieve
-import number_theory.joint_dickman.arithmetic.PrimeHarmonicWeights
+import NumberTheory.JointDickman.Arithmetic.SieveScale
+import NumberTheory.JointDickman.Arithmetic.ThreeFormSieve
+import NumberTheory.JointDickman.Arithmetic.PrimeHarmonicWeights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.rational_hitting.FiniteCompiler
+import Computability.RationalHitting.FiniteCompiler
 
 namespace OAI
 

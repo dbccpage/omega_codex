@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionOracleChain
+import Combinatorics.ContingencyTables.Counting.CompanionOracleChain
 
 namespace OAI
 

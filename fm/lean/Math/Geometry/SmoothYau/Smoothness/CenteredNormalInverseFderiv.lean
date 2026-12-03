@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ExistsCenteredNormalInverse
+import Geometry.SmoothYau.Estimates.ExistsCenteredNormalInverse
 
 namespace OAI
 

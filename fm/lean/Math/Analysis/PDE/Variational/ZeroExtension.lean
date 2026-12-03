@@ -1,4 +1,4 @@
-import analysis.pde.variational.WeakGradient
+import Analysis.PDE.Variational.WeakGradient
 
 open Set _root_.MeasureTheory
 open scoped ContDiff InnerProductSpace

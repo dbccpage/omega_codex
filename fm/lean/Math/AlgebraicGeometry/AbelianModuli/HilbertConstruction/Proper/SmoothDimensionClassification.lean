@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DimensionCartesianReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DimensionCartesianReflection
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Smooth Dimension Classification -/

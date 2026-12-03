@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenProgramSchemas
-import computability.border_vnp.PackedFrozenCarryCost
-import computability.border_vnp.PackedHistoryNormalizedProcessor
-import computability.border_vnp.PackedSelectedEpochNodeFrames
+import Computability.BorderVNP.PackedFrozenProgramSchemas
+import Computability.BorderVNP.PackedFrozenCarryCost
+import Computability.BorderVNP.PackedHistoryNormalizedProcessor
+import Computability.BorderVNP.PackedSelectedEpochNodeFrames
 
 /-! # Fixed cumulative record formats for all physical epochs
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.AdjointAlgebra
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalMetricMeasure
+import Analysis.HodgeTheory.Decomposition.AdjointAlgebra
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalMetricMeasure
 
 /-! # Metric Adjoint -/
 

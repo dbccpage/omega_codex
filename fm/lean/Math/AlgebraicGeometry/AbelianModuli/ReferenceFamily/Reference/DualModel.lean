@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualProjectivity
-import algebraic_geometry.abelian_moduli.reference_family.reference.AlgebraicModel
-import representation_theory.theta.geometric.torus.Isogeny
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.AlgebraicModel
+import RepresentationTheory.Theta.Geometric.Torus.Isogeny
 
 /-! # Dual Model -/
 

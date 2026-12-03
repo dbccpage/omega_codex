@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.RelativeUniversalCoefficient
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
-import algebraic_topology.duality.poincare.RationalizedChainClasses
+import AlgebraicTopology.Duality.Poincare.RelativeUniversalCoefficient
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
+import AlgebraicTopology.Duality.Poincare.RationalizedChainClasses
 
 /-! # Relative Rational Evaluation Comparison -/
 

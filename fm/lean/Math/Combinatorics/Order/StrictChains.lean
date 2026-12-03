@@ -1,4 +1,4 @@
-import combinatorics.order.ChainToggle
+import Combinatorics.Order.ChainToggle
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

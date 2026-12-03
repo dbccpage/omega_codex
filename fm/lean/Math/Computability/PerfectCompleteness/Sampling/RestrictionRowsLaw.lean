@@ -1,8 +1,8 @@
 import Mathlib.LinearAlgebra.Basis.Defs
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
-import computability.unique_games.analysis.MatrixRestrictions
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
+import Computability.UniqueGames.Analysis.MatrixRestrictions
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

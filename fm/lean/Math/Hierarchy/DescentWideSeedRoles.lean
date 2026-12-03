@@ -1,10 +1,10 @@
-import hierarchy.DescentWideSeedPublication
-import hierarchy.DescentSeedWideBundleRead
-import hierarchy.DescentWideSeedRoleCode
+import Hierarchy.DescentWideSeedPublication
+import Hierarchy.DescentSeedWideBundleRead
+import Hierarchy.DescentWideSeedRoleCode
 
-import hierarchy.DescentWideSeedHeader
-import hierarchy.DescentSeedCensusRAM
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentWideSeedHeader
+import Hierarchy.DescentSeedCensusRAM
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Mounted census role tables for short seed lanes on a wide machine -/

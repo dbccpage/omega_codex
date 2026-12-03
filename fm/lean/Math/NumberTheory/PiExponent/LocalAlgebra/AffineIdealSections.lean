@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.BlowupIdeal
+import NumberTheory.PiExponent.Ampleness.BlowupIdeal
 
 namespace OAI
 

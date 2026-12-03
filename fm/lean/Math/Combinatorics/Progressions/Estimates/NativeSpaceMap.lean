@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SquarefreeActionMetric
+import Combinatorics.Progressions.Geometry.SquarefreeActionMetric
 
 namespace OAI
 

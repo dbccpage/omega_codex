@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ElementaryRealModel
-import computability.degree_rigidity.representation.NativeModelCompatibility
+import Computability.DegreeRigidity.SetModels.ElementaryRealModel
+import Computability.DegreeRigidity.Representation.NativeModelCompatibility
 
 namespace OAI
 

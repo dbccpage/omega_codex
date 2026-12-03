@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PermutationStretch
+import LinearAlgebra.SpectralBooks.PermutationStretch
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # Log prices on tensor coefficients at the sites of the stretch

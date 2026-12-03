@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FiniteWordMaximalPatching
-import analysis.commutator.PartialUnitaryCompletion
-import analysis.commutator.FiniteTestCompletion
+import Analysis.Commutator.FiniteWordMaximalPatching
+import Analysis.Commutator.PartialUnitaryCompletion
+import Analysis.Commutator.FiniteTestCompletion
 
 namespace OAI
 

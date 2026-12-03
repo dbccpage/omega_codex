@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ChosenTorsionKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
+import AlgebraicGeometry.AbelianScheme.TateComparison.ChosenTorsionKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
 
 /-! # Isogeny Quotient Kernels -/
 

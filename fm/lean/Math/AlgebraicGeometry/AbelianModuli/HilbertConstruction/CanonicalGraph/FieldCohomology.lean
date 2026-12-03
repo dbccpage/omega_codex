@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.CohomologyVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FieldProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.CohomologyVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FieldProjectivity
 
 /-! # Field Cohomology -/
 

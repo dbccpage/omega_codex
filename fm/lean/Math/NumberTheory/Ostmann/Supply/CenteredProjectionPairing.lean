@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.CenteredResidueProjection
-import number_theory.ostmann.supply.SpectralProjectionPairing
-import number_theory.ostmann.characters.SparseKernelEnergy
+import NumberTheory.Ostmann.Supply.CenteredResidueProjection
+import NumberTheory.Ostmann.Supply.SpectralProjectionPairing
+import NumberTheory.Ostmann.Characters.SparseKernelEnergy
 
 namespace OAI
 

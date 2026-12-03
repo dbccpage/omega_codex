@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedMatchInstalled
-import hierarchy.DescentPackedMatchStageReturn
-import hierarchy.DescentPackedMatchTerrain
-import hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentPackedMatchInstalled
+import Hierarchy.DescentPackedMatchStageReturn
+import Hierarchy.DescentPackedMatchTerrain
+import Hierarchy.DescentGroupPeerOrder
 
 namespace OAI
 /-! # The installed neighborhood matcher on one reached ordinary descent stage -/

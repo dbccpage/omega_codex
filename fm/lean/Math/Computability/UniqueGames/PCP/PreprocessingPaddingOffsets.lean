@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.PreprocessingRegularTablesLemmas
+import Computability.UniqueGames.PCP.PreprocessingRegularTablesLemmas
 
 namespace OAI
 

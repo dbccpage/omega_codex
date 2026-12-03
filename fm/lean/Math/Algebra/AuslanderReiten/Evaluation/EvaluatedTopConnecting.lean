@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.EvaluatedTopCoordinates
-import algebra.auslander_reiten.evaluation.EvaluatedTriangleArrows
+import Algebra.AuslanderReiten.Evaluation.EvaluatedTopCoordinates
+import Algebra.AuslanderReiten.Evaluation.EvaluatedTriangleArrows
 
 namespace OAI
 

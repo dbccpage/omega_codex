@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideDatedReportGraph
-import hierarchy.TaggedWireNativeReport
-import hierarchy.ProbeFixedWideDatedSheetReads
-import hierarchy.ProbeFixedDatedWireLedger
+import Hierarchy.TaggedWideDatedReportGraph
+import Hierarchy.TaggedWireNativeReport
+import Hierarchy.ProbeFixedWideDatedSheetReads
+import Hierarchy.ProbeFixedDatedWireLedger
 
 namespace OAI
 /-! # Sparse native dates give the exact original public bit rows -/

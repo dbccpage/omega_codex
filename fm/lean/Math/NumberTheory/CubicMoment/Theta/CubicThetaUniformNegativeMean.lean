@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaUniformNegativeLong
-import number_theory.cubic_moment.transform.MetaplecticNegativeShort
-import number_theory.cubic_moment.theta.CubicThetaUniformShort
-import number_theory.cubic_moment.theta.CubicThetaCompletedMean
+import NumberTheory.CubicMoment.Theta.CubicThetaUniformNegativeLong
+import NumberTheory.CubicMoment.Transform.MetaplecticNegativeShort
+import NumberTheory.CubicMoment.Theta.CubicThetaUniformShort
+import NumberTheory.CubicMoment.Theta.CubicThetaCompletedMean
 
 namespace OAI
 

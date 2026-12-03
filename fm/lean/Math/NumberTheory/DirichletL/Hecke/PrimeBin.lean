@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimeAnnular
-import number_theory.dirichlet_l.hecke.PrimeDyadicSource
+import NumberTheory.DirichletL.Hecke.PrimeAnnular
+import NumberTheory.DirichletL.Hecke.PrimeDyadicSource
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.Iterated
-import geometry.cat0_fillings.slices.WeakApproximation
+import Geometry.CAT0Fillings.Slicing.Iterated
+import Geometry.CAT0Fillings.Slices.WeakApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.machines.InputEncoding
+import GroupTheory.PeriodicGroups.Machines.InputEncoding
 
 namespace OAI
 

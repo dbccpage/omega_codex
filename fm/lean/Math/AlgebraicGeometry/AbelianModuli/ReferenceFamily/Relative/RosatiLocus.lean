@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.RosatiBasisPullback
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveFixedEquationLocus
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.RosatiBasisPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveFixedEquationLocus
 
 /-! # Rosati Locus -/
 

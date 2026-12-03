@@ -1,4 +1,4 @@
-import analysis.o_infinity.FiniteCAR
+import Analysis.OInfinity.FiniteCAR
 
 namespace OAI
 

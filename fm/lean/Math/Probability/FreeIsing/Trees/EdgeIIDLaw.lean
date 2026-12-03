@@ -1,8 +1,8 @@
-import probability.free_ising.estimates.InfinitePiPair
-import probability.free_ising.estimates.RandomIndexSampling
-import probability.free_ising.trees.EdgeLabelCoding
-import probability.free_ising.trees.EdgePercolationLaw
-import probability.free_ising.trees.FiniteClusterSelector
+import Probability.FreeIsing.Estimates.InfinitePiPair
+import Probability.FreeIsing.Estimates.RandomIndexSampling
+import Probability.FreeIsing.Trees.EdgeLabelCoding
+import Probability.FreeIsing.Trees.EdgePercolationLaw
+import Probability.FreeIsing.Trees.FiniteClusterSelector
 
 namespace OAI
 

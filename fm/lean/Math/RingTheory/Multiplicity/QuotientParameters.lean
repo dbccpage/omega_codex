@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusHomologySmall
+import RingTheory.Multiplicity.FrobeniusHomologySmall
 
 namespace OAI
 

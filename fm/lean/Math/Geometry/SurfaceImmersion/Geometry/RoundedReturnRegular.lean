@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RoundedReturnCurve
+import Geometry.SurfaceImmersion.Geometry.RoundedReturnCurve
 
 namespace OAI
 

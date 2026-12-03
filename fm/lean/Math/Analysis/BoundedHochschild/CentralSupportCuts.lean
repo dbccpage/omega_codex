@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.AbelianSupportEquivalence
+import Analysis.BoundedHochschild.AbelianSupportEquivalence
 
 namespace OAI
 

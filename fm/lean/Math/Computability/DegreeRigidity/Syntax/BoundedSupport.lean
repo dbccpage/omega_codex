@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.BoundedForcingCode
-import computability.degree_rigidity.set_models.InternalContainer
+import Computability.DegreeRigidity.CohenForcing.BoundedForcingCode
+import Computability.DegreeRigidity.SetModels.InternalContainer
 
 namespace OAI
 

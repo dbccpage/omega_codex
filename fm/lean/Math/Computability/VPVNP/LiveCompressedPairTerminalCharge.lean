@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTraversalControllerMemory
-import computability.vpvnp.PairTerminalPrefixSegment
-import computability.vpvnp.PairSimulationFinalBitScan
-import computability.vpvnp.CursorBranchCommunication
+import Computability.VPVNP.PairTraversalControllerMemory
+import Computability.VPVNP.PairTerminalPrefixSegment
+import Computability.VPVNP.PairSimulationFinalBitScan
+import Computability.VPVNP.CursorBranchCommunication
 
 /-!
 # Communication of the five native terminal stages

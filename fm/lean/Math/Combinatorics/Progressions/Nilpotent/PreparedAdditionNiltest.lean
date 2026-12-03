@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DilationCost
-import combinatorics.progressions.geometry.NativeTripleObservableMetric
+import Combinatorics.Progressions.Estimates.DilationCost
+import Combinatorics.Progressions.Geometry.NativeTripleObservableMetric
 
 namespace OAI
 

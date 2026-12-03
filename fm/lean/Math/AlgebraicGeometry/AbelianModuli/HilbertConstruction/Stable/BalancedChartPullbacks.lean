@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedChartOverlapMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedChartOverlapMorphisms
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Mono
 
 /-! # Balanced Chart Pullbacks -/

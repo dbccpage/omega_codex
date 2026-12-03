@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalCollapseDense
-import computability.degree_rigidity.set_models.CountableSetReal
+import Computability.DegreeRigidity.SetModels.InternalCollapseDense
+import Computability.DegreeRigidity.SetModels.CountableSetReal
 
 namespace OAI
 

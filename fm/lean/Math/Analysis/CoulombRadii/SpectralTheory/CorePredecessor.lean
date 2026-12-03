@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.CoreBudget
-import analysis.coulomb_radii.screening.CoreMoment
+import Analysis.CoulombRadii.RandomFields.CoreBudget
+import Analysis.CoulombRadii.Screening.CoreMoment
 
 namespace OAI
 

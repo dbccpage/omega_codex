@@ -1,4 +1,4 @@
-import computability.star_height.StreamTranslation
+import Computability.StarHeight.StreamTranslation
 
 namespace OAI
 

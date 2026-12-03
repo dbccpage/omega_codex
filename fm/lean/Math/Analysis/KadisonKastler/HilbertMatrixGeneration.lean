@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FullCornerEmbedding
-import analysis.kadison_kastler.OrthonormalMatrixUnits
+import Analysis.KadisonKastler.FullCornerEmbedding
+import Analysis.KadisonKastler.OrthonormalMatrixUnits
 import Mathlib.Basic.Denumerable
 
 namespace OAI

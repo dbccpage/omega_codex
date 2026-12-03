@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.MellinEnvelopeBound
-import number_theory.cubic_moment.estimates.LogCoefficientEnergy
-import number_theory.cubic_moment.estimates.FullPrimeNormRange
+import NumberTheory.CubicMoment.Estimates.MellinEnvelopeBound
+import NumberTheory.CubicMoment.Estimates.LogCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.FullPrimeNormRange
 
 namespace OAI
 

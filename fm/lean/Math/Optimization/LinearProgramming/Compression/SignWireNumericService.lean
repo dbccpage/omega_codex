@@ -1,9 +1,9 @@
-import optimization.linear_programming.compression.SignWireCached
-import optimization.linear_programming.compression.SignWireWindow
-import optimization.linear_programming.compression.SignWireCallback
-import optimization.linear_programming.compression.SignWireOuterStage
-import optimization.linear_programming.compression.CachedForms
-import optimization.linear_programming.compression.DyadicCallable
+import Optimization.LinearProgramming.Compression.SignWireCached
+import Optimization.LinearProgramming.Compression.SignWireWindow
+import Optimization.LinearProgramming.Compression.SignWireCallback
+import Optimization.LinearProgramming.Compression.SignWireOuterStage
+import Optimization.LinearProgramming.Compression.CachedForms
+import Optimization.LinearProgramming.Compression.DyadicCallable
 
 /-! The three-valued native callback at the physical BitRAM boundary. Its
 numerical inputs are ordinary data-position facts about an initialized finite

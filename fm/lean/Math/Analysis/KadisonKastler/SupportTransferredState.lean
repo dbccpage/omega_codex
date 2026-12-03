@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SupportVectorTransfer
-import analysis.kadison_kastler.SupportCompressedMatrix
+import Analysis.KadisonKastler.SupportVectorTransfer
+import Analysis.KadisonKastler.SupportCompressedMatrix
 
 namespace OAI
 

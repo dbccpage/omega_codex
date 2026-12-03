@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DescriptorExceptional
+import MeasureTheory.Falconer.Estimates.DescriptorExceptional
 
 namespace OAI
 

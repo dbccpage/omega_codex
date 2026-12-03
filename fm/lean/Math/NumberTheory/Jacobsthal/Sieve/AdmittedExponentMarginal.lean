@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Function.JacobianOneDim
-import number_theory.jacobsthal.estimates.HarmonicChangeOfVariable
-import number_theory.jacobsthal.paths.AdmittedHarmonicPaths
-import number_theory.jacobsthal.probability.HarmonicPrefixKernel
+import NumberTheory.Jacobsthal.Estimates.HarmonicChangeOfVariable
+import NumberTheory.Jacobsthal.Paths.AdmittedHarmonicPaths
+import NumberTheory.Jacobsthal.Probability.HarmonicPrefixKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialScalarBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarBoundary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_psd.PSDEvaluation
+import Combinatorics.MatchingPSD.PSDEvaluation
 
 namespace OAI
 

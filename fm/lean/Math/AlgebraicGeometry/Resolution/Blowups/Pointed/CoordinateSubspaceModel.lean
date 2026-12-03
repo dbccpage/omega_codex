@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterPointedFrame
-import algebraic_geometry.resolution.blowups.AdaptedEtaleFrame
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceIdeal
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleFrame
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceIdeal
 
 /-! # Coordinate Subspace Model -/
 

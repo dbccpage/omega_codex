@@ -1,4 +1,4 @@
-import group_theory.universal_group.TuringMachines
+import GroupTheory.UniversalGroup.TuringMachines
 
 namespace OAI
 

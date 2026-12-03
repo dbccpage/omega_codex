@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CohomologyConcentration
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.CohomologyConcentration
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
 
 /-! # Cohomology Concentration Naturality -/
 

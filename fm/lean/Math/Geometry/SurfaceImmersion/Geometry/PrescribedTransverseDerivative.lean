@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.TransverseFinitePatching
-import geometry.surface_immersion.geometry.SupportedScalarQuotient
+import Geometry.SurfaceImmersion.Geometry.TransverseFinitePatching
+import Geometry.SurfaceImmersion.Geometry.SupportedScalarQuotient
 
 namespace OAI
 

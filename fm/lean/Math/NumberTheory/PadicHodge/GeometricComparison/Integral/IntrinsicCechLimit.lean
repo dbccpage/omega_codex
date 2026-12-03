@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechLimit
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechLimit
 
 /-! # Intrinsic Cech Limit -/
 

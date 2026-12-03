@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterTransmissionRecovery
+import Computability.BorderVNP.CubeScatterTransmissionRecovery
 
 /-! # The joint route fiber on an actual observed exterior
 

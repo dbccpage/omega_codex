@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.LocallyProductSupportedClass
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.LocallyProductSupportedClass
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Locally Product Cycle Grading -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.GridInputs
-import linear_algebra.finite_fourier.FixedConvolution
+import LinearAlgebra.FiniteFourier.GridInputs
+import LinearAlgebra.FiniteFourier.FixedConvolution
 
 /-! # Specializing the two integral companion constructions
 

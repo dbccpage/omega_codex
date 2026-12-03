@@ -1,5 +1,5 @@
-import geometry.rcd.transport.OptimalCommonContactSet
-import analysis.rcd_heat.KantorovichRadius
+import Geometry.RCD.Transport.OptimalCommonContactSet
+import Analysis.RCDHeat.KantorovichRadius
 
 namespace OAI
 

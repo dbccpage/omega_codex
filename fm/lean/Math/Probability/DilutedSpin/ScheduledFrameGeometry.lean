@@ -1,6 +1,6 @@
-import probability.diluted_spin.PhysicalMultileafMoments
-import probability.diluted_spin.ShiftedFrameGeometry
-import probability.diluted_spin.VertexContinuity
+import Probability.DilutedSpin.PhysicalMultileafMoments
+import Probability.DilutedSpin.ShiftedFrameGeometry
+import Probability.DilutedSpin.VertexContinuity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularAlgebra
-import number_theory.cubic_moment.estimates.SchwartzLattice
-import number_theory.cubic_gram.GramPoisson
+import NumberTheory.CubicMoment.Angular.AngularAlgebra
+import NumberTheory.CubicMoment.Estimates.SchwartzLattice
+import NumberTheory.CubicGram.GramPoisson
 
 namespace OAI
 

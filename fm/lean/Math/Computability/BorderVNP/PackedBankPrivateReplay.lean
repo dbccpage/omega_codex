@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryPrivateSites
-import computability.border_vnp.PackedBankRoundSchema
+import Computability.BorderVNP.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedBankRoundSchema
 
 /-! # Induction on the original private-program replay
 

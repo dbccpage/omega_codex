@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.PolynomialGeneration
+import Geometry.QuadricBundles.PolynomialGeneration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.DensityTruncation
+import MeasureTheory.Falconer.Measures.DensityTruncation
 
 namespace OAI
 

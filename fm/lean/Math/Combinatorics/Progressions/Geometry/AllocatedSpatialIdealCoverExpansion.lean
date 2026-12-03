@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedAmbientBoxTests
-import combinatorics.progressions.lattices.AllocatedPointwiseResidueCover
+import Combinatorics.Progressions.Geometry.AllocatedAmbientBoxTests
+import Combinatorics.Progressions.Lattices.AllocatedPointwiseResidueCover
 
 namespace OAI
 

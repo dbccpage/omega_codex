@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SupportedSphereChartBounds
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientIncrementBounds
+import Geometry.NodalSets.Charts.SupportedSphereChartBounds
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientIncrementBounds
 
 namespace OAI
 

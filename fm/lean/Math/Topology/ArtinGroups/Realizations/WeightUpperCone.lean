@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.geometry.OrbitHalfspace
-import topology.artin_groups.realizations.AffineWeightMax
-import topology.artin_groups.realizations.FiniteWeightsCompact
+import Topology.ArtinGroups.Geometry.OrbitHalfspace
+import Topology.ArtinGroups.Realizations.AffineWeightMax
+import Topology.ArtinGroups.Realizations.FiniteWeightsCompact
 
 namespace OAI
 

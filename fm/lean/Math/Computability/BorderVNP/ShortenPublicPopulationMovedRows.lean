@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicPopulationInput
+import Computability.BorderVNP.ShortenPublicPopulationInput
 
 /-! # Moved bin addresses at the original public cable names
 

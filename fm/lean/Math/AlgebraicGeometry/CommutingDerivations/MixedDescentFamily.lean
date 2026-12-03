@@ -1,5 +1,5 @@
-import algebraic_geometry.commuting_derivations.DescentFamily
-import algebraic_geometry.commuting_derivations.LocalizedPartials
+import AlgebraicGeometry.CommutingDerivations.DescentFamily
+import AlgebraicGeometry.CommutingDerivations.LocalizedPartials
 
 namespace OAI
 

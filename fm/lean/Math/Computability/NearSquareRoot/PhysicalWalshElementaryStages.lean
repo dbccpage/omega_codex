@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshElementaryIndex
-import computability.near_square_root.PhysicalWalshNodeXorBits
+import Computability.NearSquareRoot.PhysicalWalshElementaryIndex
+import Computability.NearSquareRoot.PhysicalWalshNodeXorBits
 
 /-! # Partial aligned XOR on the physical lane during the elementary sweep -/
 

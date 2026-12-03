@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineSamplingEnergy
+import Analysis.LipschitzHilbert.Fourier.LineSamplingEnergy
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Function.LpSpace.Complete

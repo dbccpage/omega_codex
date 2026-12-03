@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateIssuedArgument
+import Computability.BorderVNP.DiagonalCandidateIssuedArgument
 
 /-! # The registered argument window on an equal planner layout -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.IndependentAlgebraicConstants
+import GroupTheory.PolycyclicRecognition.Algebra.IndependentAlgebraicConstants
 import Mathlib.FieldTheory.FinTrdeg
 import Mathlib.LinearAlgebra.Dimension.Free
 

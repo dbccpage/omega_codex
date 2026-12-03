@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.AmbientPullback
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.FiniteType
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.AmbientPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.FiniteType
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! # Immersion -/

@@ -1,4 +1,4 @@
-import analysis.strict_means.RankPairing
+import Analysis.StrictMeans.RankPairing
 
 namespace OAI
 

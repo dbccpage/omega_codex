@@ -1,6 +1,6 @@
 import Mathlib
 import Mathlib.LinearAlgebra.Projectivization.Basic
-import combinatorics.balanced_ryser.incidence.Projective2
+import Combinatorics.BalancedRyser.Incidence.Projective2
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.integral_fillings.slicing.RectifiableCoarea
-import geometry.integral_fillings.slicing.NormalRestriction
-import geometry.integral_fillings.slicing.ProfileIntegral
-import geometry.integral_fillings.currents.Negation
+import Geometry.IntegralFillings.Slicing.RectifiableCoarea
+import Geometry.IntegralFillings.Slicing.NormalRestriction
+import Geometry.IntegralFillings.Slicing.ProfileIntegral
+import Geometry.IntegralFillings.Currents.Negation
 
 namespace OAI
 

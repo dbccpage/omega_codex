@@ -16,11 +16,11 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.AffineMesh
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.AffineMesh
 import Mathlib.Analysis.Normed.Module.Basic
 
 import Mathlib.Analysis.Normed.Module.Convex
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.excision.Lebesgue
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Excision.Lebesgue
 
 namespace OAI.AlgebraicTopology.Singular.SubdivisionAffineRelativeMesh
 

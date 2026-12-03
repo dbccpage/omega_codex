@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.paths.Encore
+import Analysis.FourierLLogL.Paths.Encore
 /-! # The uniform output path -/
 
 open Function Set Filter

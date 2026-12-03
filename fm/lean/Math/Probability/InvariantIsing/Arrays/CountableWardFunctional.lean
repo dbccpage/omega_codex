@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.CountableReplicaRestriction
+import Probability.InvariantIsing.Arrays.CountableReplicaRestriction
 
 namespace OAI
 

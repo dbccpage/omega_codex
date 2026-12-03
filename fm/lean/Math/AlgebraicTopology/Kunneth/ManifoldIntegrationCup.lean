@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.ManifoldComparisonCochain
-import algebraic_topology.products.CupCohomology
+import AlgebraicTopology.Kunneth.ManifoldComparisonCochain
+import AlgebraicTopology.Products.CupCohomology
 
 /-! # Manifold Integration Cup -/
 

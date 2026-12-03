@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.FixedPrincipalCoefficientSpectrum
-import combinatorics.progressions.lattices.AllocatedResidueInterpolationMixture
-import combinatorics.progressions.sampling.CeilGridScaleRatio
+import Combinatorics.Progressions.Fourier.FixedPrincipalCoefficientSpectrum
+import Combinatorics.Progressions.Lattices.AllocatedResidueInterpolationMixture
+import Combinatorics.Progressions.Sampling.CeilGridScaleRatio
 
 namespace OAI
 

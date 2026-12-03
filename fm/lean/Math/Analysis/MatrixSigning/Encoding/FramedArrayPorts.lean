@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedStackPortLift
-import analysis.matrix_signing.encoding.FramedArrayRetrieval
+import Analysis.MatrixSigning.Machines.FixedStackPortLift
+import Analysis.MatrixSigning.Encoding.FramedArrayRetrieval
 
 namespace OAI
 

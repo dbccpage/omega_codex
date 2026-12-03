@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularStoppedCharacterRows
-import number_theory.cubic_moment.angular.AngularStoppedMellinRows
-import number_theory.cubic_moment.decomposition.StoppedDivisorRows
-import number_theory.cubic_moment.decomposition.StoppedMellinRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedMellinRows
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorRows
+import NumberTheory.CubicMoment.Decomposition.StoppedMellinRows
 
 namespace OAI
 

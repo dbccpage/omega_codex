@@ -1,4 +1,4 @@
-import probability.radial_transition.PackingBlob
+import Probability.RadialTransition.PackingBlob
 
 namespace OAI
 

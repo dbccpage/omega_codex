@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.Leak
-import probability.critical_percolation.criticality.SharpnessPhi
+import Probability.CriticalPercolation.Criticality.Leak
+import Probability.CriticalPercolation.Criticality.SharpnessPhi
 
 namespace OAI
 

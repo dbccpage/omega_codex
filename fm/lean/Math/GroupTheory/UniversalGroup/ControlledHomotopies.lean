@@ -1,4 +1,4 @@
-import group_theory.universal_group.Idempotents
+import GroupTheory.UniversalGroup.Idempotents
 
 namespace OAI
 

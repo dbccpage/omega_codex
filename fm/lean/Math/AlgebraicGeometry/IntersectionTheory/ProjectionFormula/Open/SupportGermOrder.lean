@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.OrderQuotientTransport
-import algebraic_geometry.intersection_theory.projection_formula.open.StalkSupport
-import algebraic_geometry.intersection_theory.projection_formula.GlobalParameterSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OrderQuotientTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.StalkSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalParameterSum
 
 /-! # Support Germ Order -/
 

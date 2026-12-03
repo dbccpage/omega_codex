@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.Reflection
+import Analysis.PDE.Schauder.Calculus.Boundary.Reflection
 
 /-! Even reflection is a norm-preserving fold onto the closed halfspace. -/
 

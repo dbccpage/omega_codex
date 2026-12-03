@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RelativeScalar
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineProducts
-import algebraic_geometry.picard.homomorphisms.KernelCharacterDetection
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RelativeScalar
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineProducts
+import AlgebraicGeometry.Picard.Homomorphisms.KernelCharacterDetection
 
 /-! # Relative Characters -/
 

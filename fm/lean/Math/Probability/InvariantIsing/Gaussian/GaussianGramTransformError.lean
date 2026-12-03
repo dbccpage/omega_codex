@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianGramResidualMean
+import Probability.InvariantIsing.Gaussian.GaussianGramResidualMean
 
 namespace OAI
 

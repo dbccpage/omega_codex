@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorSamplerCoupling
-import combinatorics.low_space_subset_sum.counting.PrimeSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Counting.PrimeSamplerCoupling
 
 namespace OAI
 

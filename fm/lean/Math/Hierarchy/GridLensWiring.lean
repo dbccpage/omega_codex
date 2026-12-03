@@ -1,6 +1,6 @@
-import hierarchy.GridAddressGluing
-import hierarchy.GridFactorProduct
-import hierarchy.UniversalGrid
+import Hierarchy.GridAddressGluing
+import Hierarchy.GridFactorProduct
+import Hierarchy.UniversalGrid
 
 namespace OAI
 /-! # Prices of the controller's actual shared-address wiring -/

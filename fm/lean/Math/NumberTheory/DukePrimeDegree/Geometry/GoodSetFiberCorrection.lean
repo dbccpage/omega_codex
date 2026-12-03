@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.InvariantMeasureGroup
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantMeasureGroup
 import Mathlib.MeasureTheory.Group.Measure
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov

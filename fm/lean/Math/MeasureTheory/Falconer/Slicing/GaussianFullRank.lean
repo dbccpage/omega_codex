@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GramSchmidtVolume
-import measure_theory.falconer.geometry.PiCoordinateSections
-import measure_theory.falconer.slicing.GaussianRows
+import MeasureTheory.Falconer.Slicing.GramSchmidtVolume
+import MeasureTheory.Falconer.Geometry.PiCoordinateSections
+import MeasureTheory.Falconer.Slicing.GaussianRows
 
 namespace OAI
 

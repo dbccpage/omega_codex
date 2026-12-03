@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialSquareTest
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialSquareTest
 
 namespace OAI
 

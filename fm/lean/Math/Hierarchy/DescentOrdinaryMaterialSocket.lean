@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryMaterialRoute
-import hierarchy.DescentScalarBookReshape
-import hierarchy.DescentActorRechunk
+import Hierarchy.DescentOrdinaryMaterialRoute
+import Hierarchy.DescentScalarBookReshape
+import Hierarchy.DescentActorRechunk
 
 namespace OAI
 /-! Receiving a physical parent across the old halo and projecting its actual group into a new block. -/

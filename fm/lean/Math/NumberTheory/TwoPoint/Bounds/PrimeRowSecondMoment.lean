@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimePaddingDeletion
+import NumberTheory.TwoPoint.Bounds.PrimePaddingDeletion
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentRetainedArgumentLimit
-import hierarchy.DescentResetRetainedDimensions
-import hierarchy.DescentResetRetainedPlacementChart
-import hierarchy.DescentOperandWidth
-import hierarchy.DescentResetDigits
-import hierarchy.DescentPackedWalshPrice
+import Hierarchy.DescentRetainedArgumentLimit
+import Hierarchy.DescentResetRetainedDimensions
+import Hierarchy.DescentResetRetainedPlacementChart
+import Hierarchy.DescentOperandWidth
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentPackedWalshPrice
 
 namespace OAI
 /-! # Public capacities and lane exponents of the reset operand mixer -/

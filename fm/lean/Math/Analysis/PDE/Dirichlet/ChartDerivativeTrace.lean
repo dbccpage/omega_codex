@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.closed.DerivativeTrace
+import Analysis.PDE.Dirichlet.Closed.DerivativeTrace
 
 open Set Filter
 open scoped Topology

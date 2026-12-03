@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ResidueExpansion
-import number_theory.two_point.AffineDeduction
+import NumberTheory.TwoPoint.Bounds.ResidueExpansion
+import NumberTheory.TwoPoint.AffineDeduction
 
 namespace OAI
 

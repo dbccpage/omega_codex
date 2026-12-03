@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.SectionChow
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowUnit
-import algebraic_geometry.intersection_theory.projection_formula.ClosedGeometricIntegral
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.SectionChow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowUnit
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ClosedGeometricIntegral
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
 
 /-! # Fiber Graph Section -/
 

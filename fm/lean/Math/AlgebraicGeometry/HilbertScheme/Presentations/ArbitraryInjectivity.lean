@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ArbitraryLocalInjectivity
-import algebraic_geometry.hilbert_scheme.presentations.LocalSpectraDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.ArbitraryLocalInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalSpectraDetection
 
 /-! # Arbitrary Injectivity -/
 

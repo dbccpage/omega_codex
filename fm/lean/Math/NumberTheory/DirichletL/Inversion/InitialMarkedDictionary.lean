@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialDetectorSource
+import NumberTheory.DirichletL.Inversion.InitialDetectorSource
 
 namespace OAI
 

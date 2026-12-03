@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.ConditionalIncidences
+import Computability.DirectedFeedback.Games.ConditionalIncidences
 
 namespace OAI
 

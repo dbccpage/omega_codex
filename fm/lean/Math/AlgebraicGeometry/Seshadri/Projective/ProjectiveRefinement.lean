@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SmoothAffineRefinement
-import algebraic_geometry.seshadri.projective.ProjectiveCoordinates
+import AlgebraicGeometry.Seshadri.Geometry.SmoothAffineRefinement
+import AlgebraicGeometry.Seshadri.Projective.ProjectiveCoordinates
 
 namespace OAI
 

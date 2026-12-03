@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.GammaL2Bound
-import geometry.rcd.sobolev.WeightedGammaGradientBound
+import Geometry.RCD.Sobolev.GammaL2Bound
+import Geometry.RCD.Sobolev.WeightedGammaGradientBound
 
 namespace OAI
 

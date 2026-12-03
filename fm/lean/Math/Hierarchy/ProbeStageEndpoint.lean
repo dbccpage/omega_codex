@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageRankRefinement
+import Hierarchy.ProbeStageRankRefinement
 
 namespace OAI
 /-! # The observable physical counter, rank and masks after an endpoint update -/

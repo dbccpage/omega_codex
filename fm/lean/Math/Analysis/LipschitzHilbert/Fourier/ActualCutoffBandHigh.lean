@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.ActualBandHigh
-import analysis.lipschitz_hilbert.fourier.NormalizedBandProjection
+import Analysis.LipschitzHilbert.Fourier.ActualBandHigh
+import Analysis.LipschitzHilbert.Fourier.NormalizedBandProjection
 
 namespace OAI
 

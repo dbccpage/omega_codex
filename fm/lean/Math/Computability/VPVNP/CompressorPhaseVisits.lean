@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorLevelCounts
-import computability.vpvnp.CompressorRecordsDirectory
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.CompressorLevelCounts
+import Computability.VPVNP.CompressorRecordsDirectory
+import Computability.VPVNP.RAMFinite
 
 /-!
 # Charged native directory scans on a selected compression branch

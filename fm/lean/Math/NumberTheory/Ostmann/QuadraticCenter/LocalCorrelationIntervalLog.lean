@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.NumberTheory.Harmonic.Bounds
-import number_theory.ostmann.quadratic_center.LocalCorrelationInterval
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationInterval
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.DyadicMeshTendsto
+import Probability.ParisiFinite.DyadicMeshTendsto
 
 namespace OAI
 

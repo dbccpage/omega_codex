@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCompletedReader
-import computability.border_vnp.DiagonalPreparedColumnFiber
+import Computability.BorderVNP.DiagonalCompletedReader
+import Computability.BorderVNP.DiagonalPreparedColumnFiber
 
 /-! # Actual ledger and lead-packet readback on the canonical inverse of the native fiber -/
 

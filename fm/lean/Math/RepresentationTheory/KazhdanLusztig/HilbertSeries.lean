@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.GradedSheaves
+import RepresentationTheory.KazhdanLusztig.GradedSheaves
 
 namespace OAI
 

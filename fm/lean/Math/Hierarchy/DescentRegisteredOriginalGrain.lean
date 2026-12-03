@@ -1,9 +1,9 @@
-import hierarchy.DescentProfiledPrefixCensus
-import hierarchy.DescentRegisteredOrdinaryHeaderWriter
-import hierarchy.DescentRegisterCutInduction
-import hierarchy.DescentPhysicalSignedLayout
-import hierarchy.DescentDatedRoutedArguments
-import hierarchy.DescentOrdinaryRegisteredWordRoom
+import Hierarchy.DescentProfiledPrefixCensus
+import Hierarchy.DescentRegisteredOrdinaryHeaderWriter
+import Hierarchy.DescentRegisterCutInduction
+import Hierarchy.DescentPhysicalSignedLayout
+import Hierarchy.DescentDatedRoutedArguments
+import Hierarchy.DescentOrdinaryRegisteredWordRoom
 
 namespace OAI
 /-! The printed cable serial, neighbor, flattened argument and grain fit the two

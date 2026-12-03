@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootTracePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootTracePairing
 
 namespace OAI
 

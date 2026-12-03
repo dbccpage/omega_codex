@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyCriticalSpatialBounds
-import probability.free_ising.ising.CopyNoiseLongBound
+import Probability.FreeIsing.Ising.CopyCriticalSpatialBounds
+import Probability.FreeIsing.Ising.CopyNoiseLongBound
 
 namespace OAI
 

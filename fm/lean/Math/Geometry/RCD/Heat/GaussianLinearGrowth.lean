@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianShellKernel
+import Geometry.RCD.Heat.GaussianShellKernel
 
 namespace OAI
 

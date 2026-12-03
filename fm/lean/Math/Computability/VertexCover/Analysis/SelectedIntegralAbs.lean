@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.PairEventMean
+import Computability.VertexCover.Reduction.PairEventMean
 
 namespace OAI
 

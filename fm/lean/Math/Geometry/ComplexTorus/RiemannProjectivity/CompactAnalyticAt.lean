@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProperAnalyticImage
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AnalyticFibers
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProperAnalyticImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AnalyticFibers
 import Mathlib.Topology.Algebra.Module.Equiv
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ShiftedCurveConcatenation
+import Probability.Ballisticity.Estimates.ShiftedCurveConcatenation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.CylinderShellCountBudget
-import combinatorics.progressions.estimates.CylinderUniformSections
-import combinatorics.progressions.estimates.StableSiteSectionLengths
-import combinatorics.progressions.linear.KernelCylinderTotal
+import Combinatorics.Progressions.Dynamics.CylinderShellCountBudget
+import Combinatorics.Progressions.Estimates.CylinderUniformSections
+import Combinatorics.Progressions.Estimates.StableSiteSectionLengths
+import Combinatorics.Progressions.Linear.KernelCylinderTotal
 
 namespace OAI
 

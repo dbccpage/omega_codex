@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.DenseInclusionExtension
-import computability.degree_rigidity.representation.AutomorphismName
+import Computability.DegreeRigidity.SetModels.DenseInclusionExtension
+import Computability.DegreeRigidity.Representation.AutomorphismName
 
 namespace OAI
 

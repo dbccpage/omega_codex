@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveNormalizedSections
-import arithmetic_geometry.ordinary_locus.openness.PushforwardOpenSections
-import arithmetic_geometry.ordinary_locus.openness.HomogeneousFilteredImage
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveTwistComparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveNormalizedSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.PushforwardOpenSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.HomogeneousFilteredImage
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveTwistComparison
 
 /-! # Projective Filtered Sections -/
 

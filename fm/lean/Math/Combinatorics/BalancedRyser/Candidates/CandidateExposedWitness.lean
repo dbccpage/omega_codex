@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.CandidateValidityWitness
+import Combinatorics.BalancedRyser.Candidates.CandidateValidityWitness
 
 namespace OAI
 

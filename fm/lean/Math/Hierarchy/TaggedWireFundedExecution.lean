@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireOriginalExecution
-import hierarchy.TaggedWideHostAdmission
-import hierarchy.ProbeFixedFundedHeader
-import hierarchy.ProbeFixedReadbackProducer
+import Hierarchy.TaggedWireOriginalExecution
+import Hierarchy.TaggedWideHostAdmission
+import Hierarchy.ProbeFixedFundedHeader
+import Hierarchy.ProbeFixedReadbackProducer
 
 namespace OAI
 /-! # The physical terminal store for each original funded path -/

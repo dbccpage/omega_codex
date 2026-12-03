@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PELIsogenyMarkingShift
+import RepresentationTheory.Theta.Geometric.PELIsogenyMarkingShift
 
 /-! # PEL Isogeny Unshift -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianGramResolvent
-import probability.invariant_ising.gaussian.GaussianPatternEigenvalueMeasurability
+import Probability.InvariantIsing.Gaussian.GaussianGramResolvent
+import Probability.InvariantIsing.Gaussian.GaussianPatternEigenvalueMeasurability
 
 namespace OAI
 

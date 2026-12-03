@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLatticeCoset
-import number_theory.cubic_moment.transform.MetaplecticHeight
+import NumberTheory.CubicMoment.Angular.AngularLatticeCoset
+import NumberTheory.CubicMoment.Transform.MetaplecticHeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FiniteDimensionalAverage
-import analysis.commutator.MainCommutantDistance
+import Analysis.Commutator.FiniteDimensionalAverage
+import Analysis.Commutator.MainCommutantDistance
 
 namespace OAI
 

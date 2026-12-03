@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.IncidentCoarseRounding
-import measure_theory.falconer.incidence.FrozenPacketSelection
+import MeasureTheory.Falconer.Estimates.IncidentCoarseRounding
+import MeasureTheory.Falconer.Incidence.FrozenPacketSelection
 
 namespace OAI
 

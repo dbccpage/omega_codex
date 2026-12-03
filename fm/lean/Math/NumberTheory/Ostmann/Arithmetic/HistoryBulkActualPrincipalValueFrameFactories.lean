@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalValueFrameBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalValueFrameBasic
 
 namespace OAI
 

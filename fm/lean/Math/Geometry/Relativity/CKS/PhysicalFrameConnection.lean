@@ -1,5 +1,5 @@
-import geometry.relativity.cks.AdaptedKoszul
-import geometry.relativity.cks.PhysicalFrameCalculus
+import Geometry.Relativity.CKS.AdaptedKoszul
+import Geometry.Relativity.CKS.PhysicalFrameCalculus
 
 namespace OAI
 

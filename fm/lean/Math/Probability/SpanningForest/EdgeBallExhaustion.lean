@@ -1,4 +1,4 @@
-import probability.spanning_forest.GraphBalls
+import Probability.SpanningForest.GraphBalls
 
 namespace OAI
 

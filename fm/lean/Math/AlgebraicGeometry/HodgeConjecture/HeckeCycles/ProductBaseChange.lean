@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductPoints
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductPoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
 
 /-! # Product Base Change -/
 

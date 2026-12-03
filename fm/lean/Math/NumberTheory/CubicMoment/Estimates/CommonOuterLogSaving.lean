@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.CommonOuterPowers
-import number_theory.cubic_moment.estimates.CubeErrorPowers
-import number_theory.cubic_moment.estimates.LogCoefficientEnergy
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.CommonOuterPowers
+import NumberTheory.CubicMoment.Estimates.CubeErrorPowers
+import NumberTheory.CubicMoment.Estimates.LogCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

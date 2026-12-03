@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.ShellDecay
-import analysis.fourier.square_function.shell.Kernel
+import Analysis.Fourier.WavePackets.ShellDecay
+import Analysis.Fourier.SquareFunction.Shell.Kernel
 
 open OAI.Analysis.Fourier.Wave
 

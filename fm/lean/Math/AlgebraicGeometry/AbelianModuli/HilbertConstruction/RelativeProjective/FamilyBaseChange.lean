@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.BaseFunctoriality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.BaseFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Families
 
 /-! # Family Base Change -/
 

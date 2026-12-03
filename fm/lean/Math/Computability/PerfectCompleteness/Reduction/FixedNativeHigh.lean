@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.FixedDecoderCleanRateLemmas
-import computability.perfect_completeness.reduction.FixedSourcePhysicalHighLemmas
-import computability.perfect_completeness.repetition.CleanPhysicalHighAverage
+import Computability.PerfectCompleteness.Decoding.FixedDecoderCleanRateLemmas
+import Computability.PerfectCompleteness.Reduction.FixedSourcePhysicalHighLemmas
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalHighAverage
 
 namespace OAI
 

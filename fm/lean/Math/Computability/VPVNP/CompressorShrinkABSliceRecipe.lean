@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorFlatRowWorker
-import computability.vpvnp.CompressorShrinkABSliceTable
+import Computability.VPVNP.CompressorFlatRowWorker
+import Computability.VPVNP.CompressorShrinkABSliceTable
 
 /-!
 # Whole-level calendar visits for the shrinking AB slice bank

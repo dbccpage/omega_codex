@@ -1,6 +1,6 @@
-import computability.vpvnp.TensorFlattening
-import computability.vpvnp.TensorDistributivity
-import computability.vpvnp.FlatteningBlockRank
+import Computability.VPVNP.TensorFlattening
+import Computability.VPVNP.TensorDistributivity
+import Computability.VPVNP.FlatteningBlockRank
 
 /-!
 # Direct sums in one-party flattenings

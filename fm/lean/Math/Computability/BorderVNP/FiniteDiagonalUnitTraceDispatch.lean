@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteDiagonalUnitTraceWideBoot
+import Computability.BorderVNP.FiniteDiagonalUnitTraceWideBoot
 
 /-! # The unit path with the all-batch finite-field startup
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityFixedChildStep
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredStepUniform
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredStep
-import number_theory.dirichlet_l.descent.ClippedChild
+import NumberTheory.DirichletL.Descent.GlobalPriorityFixedChildStep
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredStepUniform
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredStep
+import NumberTheory.DirichletL.Descent.ClippedChild
 
 namespace OAI
 

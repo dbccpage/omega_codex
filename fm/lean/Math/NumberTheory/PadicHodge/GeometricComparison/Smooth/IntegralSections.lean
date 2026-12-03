@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.LowDegreeFlat
+import NumberTheory.PadicHodge.GeometricComparison.Integral.LowDegreeFlat
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Integral Sections -/

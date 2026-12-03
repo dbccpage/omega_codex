@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalArchiveRowFields
-import three_flat.diagonal.NavigationArchiveFields
-import three_flat.ram.NavigationNodeRows
+import ThreeFlat.Diagonal.PhysicalArchiveRowFields
+import ThreeFlat.Diagonal.NavigationArchiveFields
+import ThreeFlat.RAM.NavigationNodeRows
 
 namespace OAI
 /-! # Mounted row contents and structural extent of an executed stage directory -/

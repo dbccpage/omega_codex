@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorGreedyWalkValid
-import computability.vpvnp.CompressorRecordsShrinkGreedy
-import computability.vpvnp.CompressorSourceOnline
+import Computability.VPVNP.CompressorGreedyWalkValid
+import Computability.VPVNP.CompressorRecordsShrinkGreedy
+import Computability.VPVNP.CompressorSourceOnline
 
 /-!
 # Cursor progress of the native greedy readers

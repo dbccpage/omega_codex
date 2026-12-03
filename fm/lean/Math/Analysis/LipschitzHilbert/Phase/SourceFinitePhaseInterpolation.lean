@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceCrudeMassBudget
-import analysis.lipschitz_hilbert.trees.SourceUniformDamping
-import analysis.lipschitz_hilbert.trees.SourceShiftNormalization
+import Analysis.LipschitzHilbert.Trees.SourceCrudeMassBudget
+import Analysis.LipschitzHilbert.Trees.SourceUniformDamping
+import Analysis.LipschitzHilbert.Trees.SourceShiftNormalization
 
 namespace OAI
 

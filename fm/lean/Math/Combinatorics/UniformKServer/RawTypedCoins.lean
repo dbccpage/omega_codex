@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawFinite
+import Combinatorics.UniformKServer.RawFinite
 
 namespace OAI
 

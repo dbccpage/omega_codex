@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CartierDegreeLength
-import number_theory.pi_exponent.geometry.SectionZeroStalk
+import NumberTheory.PiExponent.Geometry.CartierDegreeLength
+import NumberTheory.PiExponent.Geometry.SectionZeroStalk
 
 namespace OAI
 

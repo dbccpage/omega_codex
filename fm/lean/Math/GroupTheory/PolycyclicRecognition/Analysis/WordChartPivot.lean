@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WordChartHeight
+import GroupTheory.PolycyclicRecognition.Geometry.WordChartHeight
 
 namespace OAI
 

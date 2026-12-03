@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ZeroNaturality
-import number_theory.padic_hodge.integral_comparison.acyclic.PositiveNaturality
-import number_theory.padic_hodge.integral_comparison.InjectiveSectionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ZeroNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.PositiveNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveSectionCohomology
 
 /-! # To Injective -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchChooserInput
+import Hierarchy.DescentPackedMatchChooserInput
 
 namespace OAI
 namespace Hierarchy.DescentPacking.PackedMatch.Local.Stage.Chooser

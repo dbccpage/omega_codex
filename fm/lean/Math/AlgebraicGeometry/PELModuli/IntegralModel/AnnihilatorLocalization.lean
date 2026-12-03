@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.ModuleAnnihilation
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ModuleAnnihilation
 import Mathlib.RingTheory.Localization.Ideal
 
 /-! # Annihilator Localization -/

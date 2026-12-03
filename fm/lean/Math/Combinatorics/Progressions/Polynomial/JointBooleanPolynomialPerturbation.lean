@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import combinatorics.progressions.estimates.FactoredC2Difference
-import combinatorics.progressions.sampling.CanonicalSamplerTuple
+import Combinatorics.Progressions.Estimates.FactoredC2Difference
+import Combinatorics.Progressions.Sampling.CanonicalSamplerTuple
 
 namespace OAI
 

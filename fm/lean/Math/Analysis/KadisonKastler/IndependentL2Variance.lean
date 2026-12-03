@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertVariance
+import Analysis.KadisonKastler.HilbertVariance
 import Mathlib.Probability.Independence.Integration
 
 namespace OAI

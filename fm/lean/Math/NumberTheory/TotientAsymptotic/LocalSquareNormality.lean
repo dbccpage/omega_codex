@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalSquareCutoff
-import number_theory.totient_asymptotic.LocalNormalityMass
+import NumberTheory.TotientAsymptotic.LocalSquareCutoff
+import NumberTheory.TotientAsymptotic.LocalNormalityMass
 
 namespace OAI
 

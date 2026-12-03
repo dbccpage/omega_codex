@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.UnramifiedScalar
+import NumberTheory.DirichletL.Detector.UnramifiedScalar
 
 namespace OAI
 

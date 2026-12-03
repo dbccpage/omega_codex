@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowParameterHolomorphy
+import MathematicalPhysics.DefocusingNLS.Profile.SlowParameterHolomorphy
 
 namespace OAI
 

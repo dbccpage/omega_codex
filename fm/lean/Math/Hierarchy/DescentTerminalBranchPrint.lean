@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPrimitiveReceipts
-import hierarchy.DescentTerminalMaskedKeys
-import hierarchy.DescentTerminalEmittedChip
-import hierarchy.DescentTerminalSuffixData
+import Hierarchy.DescentTerminalPrimitiveReceipts
+import Hierarchy.DescentTerminalMaskedKeys
+import Hierarchy.DescentTerminalEmittedChip
+import Hierarchy.DescentTerminalSuffixData
 
 namespace OAI
 /-! # True reached input columns for the observation and scalar of the fixed terminal suffix -/

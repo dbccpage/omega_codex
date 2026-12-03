@@ -1,4 +1,4 @@
-import computability.depth_three.EntropyBits
+import Computability.DepthThree.EntropyBits
 import Mathlib.Data.List.GetD
 import Mathlib.Data.List.Count
 import Mathlib.Data.Fintype.Sum

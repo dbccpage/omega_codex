@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ModelScaleControl
+import Geometry.RCD.Metric.ModelScaleControl
 
 namespace OAI
 

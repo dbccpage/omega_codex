@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.AlgebraicSmoothCohomologyProduct
-import number_theory.padic_hodge.integral_comparison.intrinsic.OrdinaryCech
-import algebraic_geometry.comparison.betti.analytic.CechIdentification
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraicSmoothCohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.OrdinaryCech
+import AlgebraicGeometry.Comparison.Betti.Analytic.CechIdentification
 
 /-! # Cech Analytic Coordinates -/
 

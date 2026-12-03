@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryFiniteLoops
-import combinatorics.edit_approximation.probability.FiniteEnumerationWork
+import Combinatorics.EditApproximation.Binary.BinaryFiniteLoops
+import Combinatorics.EditApproximation.Probability.FiniteEnumerationWork
 
 namespace OAI
 

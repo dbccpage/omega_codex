@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.BatchedLinearLower
+import LinearAlgebra.FiniteFourier.BatchedLinearLower
 
 /-! # A two-minor obstruction with simultaneous errors
 

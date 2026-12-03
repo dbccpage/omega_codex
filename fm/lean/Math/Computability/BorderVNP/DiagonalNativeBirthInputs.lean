@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTrackedPowerRead
-import computability.border_vnp.DiagonalStageSavedTags
-import computability.border_vnp.DiagonalFlattenTagModels
+import Computability.BorderVNP.DiagonalTrackedPowerRead
+import Computability.BorderVNP.DiagonalStageSavedTags
+import Computability.BorderVNP.DiagonalFlattenTagModels
 
 /-! # The physical birth input at a retained site
 

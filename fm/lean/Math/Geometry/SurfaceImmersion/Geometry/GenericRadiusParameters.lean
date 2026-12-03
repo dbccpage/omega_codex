@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactRegularParameters
-import geometry.surface_immersion.geometry.LowerDimensionalImage
+import Geometry.SurfaceImmersion.Geometry.CompactRegularParameters
+import Geometry.SurfaceImmersion.Geometry.LowerDimensionalImage
 
 namespace OAI
 

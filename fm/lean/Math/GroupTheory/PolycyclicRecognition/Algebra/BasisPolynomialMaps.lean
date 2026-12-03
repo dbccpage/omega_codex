@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateOperations
-import group_theory.polycyclic_recognition.geometry.PolynomialCoordinateSmooth
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateOperations
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialCoordinateSmooth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameCoordinates
-import representation_theory.theta.geometric.FrameGlobalIsoRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameCoordinates
+import RepresentationTheory.Theta.Geometric.FrameGlobalIsoRestriction
 
 /-! # Line Frame Iso Transport -/
 

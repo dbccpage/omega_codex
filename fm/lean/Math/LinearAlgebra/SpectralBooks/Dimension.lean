@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GaussianTest
-import linear_algebra.spectral_books.StudentLaw
-import linear_algebra.spectral_books.StudentThreshold
+import LinearAlgebra.SpectralBooks.GaussianTest
+import LinearAlgebra.SpectralBooks.StudentLaw
+import LinearAlgebra.SpectralBooks.StudentThreshold
 
 /-! # From unbounded flat dimensions to the Gaussian rectangular test -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.Projectivity
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IsogenyHodge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Projectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IsogenyHodge
 
 /-! # Period Iso -/
 

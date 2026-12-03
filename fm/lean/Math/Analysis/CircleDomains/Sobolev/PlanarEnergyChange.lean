@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.EnergyChangeCoordinates
+import Analysis.CircleDomains.Sobolev.EnergyChangeCoordinates
 import Mathlib.MeasureTheory.Function.Jacobian
 
 namespace OAI

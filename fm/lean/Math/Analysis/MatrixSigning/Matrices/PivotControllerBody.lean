@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotTerminalMachine
+import Analysis.MatrixSigning.Matrices.PivotTerminalMachine
 
 namespace OAI
 

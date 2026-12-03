@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.NormSqLintegralEnorm
-import geometry.weak_hessian.sobolev.CheegerEnergyWeakBounded
+import Geometry.WeakHessian.Calculus.NormSqLintegralEnorm
+import Geometry.WeakHessian.Sobolev.CheegerEnergyWeakBounded
 
 namespace OAI
 

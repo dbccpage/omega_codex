@@ -1,4 +1,4 @@
-import probability.diluted_spin.PhysicalSingleton
+import Probability.DilutedSpin.PhysicalSingleton
 
 namespace OAI
 

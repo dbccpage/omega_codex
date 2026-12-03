@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.rational.PeriodEq
-import algebraic_geometry.complex_multiplication.EmbeddingDecomposition
+import RepresentationTheory.Theta.Geometric.Rational.PeriodEq
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingDecomposition
 
 /-! # Embedding Span -/
 

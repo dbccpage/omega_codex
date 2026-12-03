@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.NearGrid
-import measure_theory.falconer_completion.sphere.SphereShift
+import MeasureTheory.FalconerCompletion.Graphs.NearGrid
+import MeasureTheory.FalconerCompletion.Sphere.SphereShift
 
 namespace OAI
 

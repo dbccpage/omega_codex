@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.DistanceCollisionKernel
-import measure_theory.falconer_completion.sphere.SphereMeasureTransport
+import MeasureTheory.FalconerCompletion.Measures.DistanceCollisionKernel
+import MeasureTheory.FalconerCompletion.Sphere.SphereMeasureTransport
 
 namespace OAI
 

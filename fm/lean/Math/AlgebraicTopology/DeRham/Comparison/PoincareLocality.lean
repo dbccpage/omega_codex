@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.RadialOne
-import analysis.differential_forms.manifold.ExteriorDerivative
+import AlgebraicTopology.DeRham.Comparison.RadialOne
+import Analysis.DifferentialForms.Manifold.ExteriorDerivative
 
 /-! # Poincare Locality -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNativeGeometryArithmetic
+import Computability.VPVNP.PairNativeGeometryArithmetic
 
 /-!
 # Logarithmic operands inside the native pair burst

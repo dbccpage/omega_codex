@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.PureNormal
+import Analysis.PDE.Dirichlet.PureNormal
 
 open Filter
 open scoped Topology Matrix ComplexOrder MatrixOrder InnerProductSpace

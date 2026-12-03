@@ -1,2 +1,2 @@
-import measure_theory.self_similar.HomogeneousDimension
-import measure_theory.self_similar.AttractorFormula
+import MeasureTheory.SelfSimilar.HomogeneousDimension
+import MeasureTheory.SelfSimilar.AttractorFormula

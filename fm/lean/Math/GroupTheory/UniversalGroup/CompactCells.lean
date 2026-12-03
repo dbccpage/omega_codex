@@ -1,4 +1,4 @@
-import group_theory.universal_group.Milnor
+import GroupTheory.UniversalGroup.Milnor
 
 namespace OAI
 

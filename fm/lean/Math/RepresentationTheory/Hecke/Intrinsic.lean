@@ -1,8 +1,8 @@
-import representation_theory.hecke.CentralConstraint
-import representation_theory.hecke.Betti
-import representation_theory.hecke.SphericalActionModelInverse
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.TorusRestriction
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import RepresentationTheory.Hecke.CentralConstraint
+import RepresentationTheory.Hecke.Betti
+import RepresentationTheory.Hecke.SphericalActionModelInverse
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.TorusRestriction
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 
 /-! # Intrinsic -/
 

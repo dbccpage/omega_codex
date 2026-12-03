@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterScheduleRoles
-import number_theory.ostmann.arithmetic.AtomIntervalComplexity
+import NumberTheory.Ostmann.Characters.CharacterScheduleRoles
+import NumberTheory.Ostmann.Arithmetic.AtomIntervalComplexity
 
 namespace OAI
 

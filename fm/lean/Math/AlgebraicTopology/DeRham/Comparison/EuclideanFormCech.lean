@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.RelativeSmoothCechComparison
-import algebraic_topology.de_rham.comparison.CechComplexAugmentation
-import analysis.differential_forms.manifold.LocalNormedFormEquivalence
-import analysis.differential_forms.manifold.CechDeRham
+import AlgebraicTopology.DeRham.Comparison.RelativeSmoothCechComparison
+import AlgebraicTopology.DeRham.Comparison.CechComplexAugmentation
+import Analysis.DifferentialForms.Manifold.LocalNormedFormEquivalence
+import Analysis.DifferentialForms.Manifold.CechDeRham
 
 /-! # Euclidean Form Cech -/
 

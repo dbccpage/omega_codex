@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.AmbientPrediction
-import dynamics.entropy_counterexample.SphereDoublingCharts
-import dynamics.entropy_counterexample.Map
-import dynamics.entropy_counterexample.SphereCutoffTransport
+import Dynamics.EntropyCounterexample.AmbientPrediction
+import Dynamics.EntropyCounterexample.SphereDoublingCharts
+import Dynamics.EntropyCounterexample.Map
+import Dynamics.EntropyCounterexample.SphereCutoffTransport
 
 namespace OAI
 

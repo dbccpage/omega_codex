@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CanonicalPhaseTripleSmallBall
-import geometry.smooth_yau.estimates.PhaseDensityInvBound
-import geometry.smooth_yau.sphere_metric.CompactProfileThreePhaseData
-import geometry.smooth_yau.sphere_metric.ExistsAlignedUnit
+import Geometry.SmoothYau.Estimates.CanonicalPhaseTripleSmallBall
+import Geometry.SmoothYau.Estimates.PhaseDensityInvBound
+import Geometry.SmoothYau.SphereMetric.CompactProfileThreePhaseData
+import Geometry.SmoothYau.SphereMetric.ExistsAlignedUnit
 
 namespace OAI
 

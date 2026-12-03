@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ScalarHigherExteriorNaturality
-import group_theory.polycyclic_recognition.finiteness.AbelianNormalExteriorFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarHigherExteriorNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianNormalExteriorFiniteness
 
 namespace OAI
 

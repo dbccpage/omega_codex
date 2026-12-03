@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FinCoordinateGerms
-import algebraic_geometry.comparison.betti.GermSliceDivision
+import AlgebraicGeometry.Comparison.Betti.FinCoordinateGerms
+import AlgebraicGeometry.Comparison.Betti.GermSliceDivision
 
 /-! # Parameter Fin Coordinate Germs -/
 

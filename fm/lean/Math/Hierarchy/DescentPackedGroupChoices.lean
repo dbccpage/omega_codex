@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedStageChoices
-import hierarchy.DescentGroupedMeasuredPaint
+import Hierarchy.DescentPackedStageChoices
+import Hierarchy.DescentGroupedMeasuredPaint
 
 namespace OAI
 /-! # Native packed choice of the two parameters in an actual grouped stage -/

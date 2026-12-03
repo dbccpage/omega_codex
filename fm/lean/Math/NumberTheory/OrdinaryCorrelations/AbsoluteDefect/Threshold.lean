@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.FactorialExp
-import number_theory.ordinary_correlations.absolute_defect.Alpha
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FactorialExp
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Alpha
 
 namespace OAI
 

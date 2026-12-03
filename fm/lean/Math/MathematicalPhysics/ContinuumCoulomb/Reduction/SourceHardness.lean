@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryLiteralPromise
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryLiteralCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryLiteralPromise
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryLiteralCorrectness
 
 namespace OAI
 

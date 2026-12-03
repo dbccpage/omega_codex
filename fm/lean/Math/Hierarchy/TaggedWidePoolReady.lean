@@ -1,5 +1,5 @@
-import hierarchy.TaggedDyadicBanks
-import hierarchy.TaggedGapScale
+import Hierarchy.TaggedDyadicBanks
+import Hierarchy.TaggedGapScale
 
 namespace OAI
 /-! # Cutoffs and index words for the purchased compactors -/

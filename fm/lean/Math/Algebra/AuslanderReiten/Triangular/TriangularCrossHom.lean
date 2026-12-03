@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.triangular.TriangularCochain
-import algebra.auslander_reiten.tensor.BalancedTensorCategory
-import algebra.auslander_reiten.hom_complex.FullHomTransport
+import Algebra.AuslanderReiten.Triangular.TriangularCochain
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCategory
+import Algebra.AuslanderReiten.HomComplex.FullHomTransport
 
 namespace OAI
 

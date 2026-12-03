@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ActualSecondUniform
-import number_theory.dirichlet_l.descent.FreshWindows
+import NumberTheory.DirichletL.Descent.ActualSecondUniform
+import NumberTheory.DirichletL.Descent.FreshWindows
 
 namespace OAI
 

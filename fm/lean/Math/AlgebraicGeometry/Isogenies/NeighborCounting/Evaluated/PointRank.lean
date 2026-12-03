@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.SplitPointSurjectivity
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Sections
-import representation_theory.theta.geometric.ConstantSchemeDegree
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitPointSurjectivity
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Sections
+import RepresentationTheory.Theta.Geometric.ConstantSchemeDegree
 
 /-! # Point Rank -/
 

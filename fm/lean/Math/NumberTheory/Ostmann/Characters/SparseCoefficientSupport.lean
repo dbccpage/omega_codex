@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SparseCoefficientMajorant
-import number_theory.ostmann.characters.SparseProductCharacter
-import number_theory.ostmann.characters.SparseConductorCutoff
+import NumberTheory.Ostmann.Characters.SparseCoefficientMajorant
+import NumberTheory.Ostmann.Characters.SparseProductCharacter
+import NumberTheory.Ostmann.Characters.SparseConductorCutoff
 
 namespace OAI
 

@@ -1,14 +1,14 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.AeSelfGradientSquare
-import analysis.hard_sphere.form_domain.AeGradientPhase
-import analysis.hard_sphere.conditioning.LintegralReferenceMeasure
-import analysis.hard_sphere.bridges.AccessibleAuxiliary
-import analysis.hard_sphere.path_bounds.RegularVisitors
-import analysis.hard_sphere.collisions.InsertionProducer
-import analysis.hard_sphere.kernels.KernelPi
-import analysis.hard_sphere.kernels.ParametricTrial
-import analysis.hard_sphere.path_bounds.UniformVisitMGF
-import analysis.hard_sphere.density.GroundProjection
+import Analysis.HardSphere.FormDomain.AeSelfGradientSquare
+import Analysis.HardSphere.FormDomain.AeGradientPhase
+import Analysis.HardSphere.Conditioning.LintegralReferenceMeasure
+import Analysis.HardSphere.Bridges.AccessibleAuxiliary
+import Analysis.HardSphere.PathBounds.RegularVisitors
+import Analysis.HardSphere.Collisions.InsertionProducer
+import Analysis.HardSphere.Kernels.KernelPi
+import Analysis.HardSphere.Kernels.ParametricTrial
+import Analysis.HardSphere.PathBounds.UniformVisitMGF
+import Analysis.HardSphere.Density.GroundProjection
 
 namespace OAI
 

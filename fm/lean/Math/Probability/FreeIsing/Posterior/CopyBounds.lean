@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.ProgressivePrimitiveFubini
-import probability.free_ising.estimates.SharedInnovationBounds
-import probability.free_ising.posterior.FieldMoments
-import probability.free_ising.posterior.ProgressiveIsingPosterior
+import Probability.FreeIsing.Estimates.ProgressivePrimitiveFubini
+import Probability.FreeIsing.Estimates.SharedInnovationBounds
+import Probability.FreeIsing.Posterior.FieldMoments
+import Probability.FreeIsing.Posterior.ProgressiveIsingPosterior
 
 namespace OAI
 

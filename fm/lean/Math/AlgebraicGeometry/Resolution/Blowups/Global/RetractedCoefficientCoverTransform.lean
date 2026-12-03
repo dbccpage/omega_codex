@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.global.ReducedReesEtale
-import algebraic_geometry.resolution.blowups.global.ReducedReesPointCover
-import algebraic_geometry.resolution.blowups.global.RetractedCoefficientBlowupChart
-import algebraic_geometry.resolution.blowups.etale_line.BlowupCover
-import algebraic_geometry.resolution.blowups.smooth.AlgebraReduced
+import AlgebraicGeometry.Resolution.Blowups.Global.ReducedReesEtale
+import AlgebraicGeometry.Resolution.Blowups.Global.ReducedReesPointCover
+import AlgebraicGeometry.Resolution.Blowups.Global.RetractedCoefficientBlowupChart
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.BlowupCover
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AlgebraReduced
 
 /-! # Retracted Coefficient Cover Transform -/
 

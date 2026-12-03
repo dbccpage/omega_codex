@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemotePairRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemotePairRobin
 
 namespace OAI
 

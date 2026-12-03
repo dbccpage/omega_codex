@@ -1,6 +1,6 @@
-import hierarchy.DescentRelativeThreshold
-import hierarchy.DescentResetSelfPortsRAM
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentRelativeThreshold
+import Hierarchy.DescentResetSelfPortsRAM
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # Sixteen receiver-shared threshold words read from two physical host directories -/

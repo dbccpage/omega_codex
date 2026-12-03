@@ -1,10 +1,10 @@
-import analysis.pde.dirichlet.rough.GeometricFields
-import analysis.pde.dirichlet.rough.SmoothGeometricCurves
-import analysis.pde.dirichlet.rough.moore.DerivativeShift
-import analysis.pde.schauder.calculus.GeometricCurve
-import analysis.pde.schauder.calculus.deformation.Inverse
-import analysis.pde.schauder.calculus.deformation.Base
-import analysis.normed.function.holder.C2HolderEquationLimit
+import Analysis.PDE.Dirichlet.Rough.GeometricFields
+import Analysis.PDE.Dirichlet.Rough.SmoothGeometricCurves
+import Analysis.PDE.Dirichlet.Rough.Moore.DerivativeShift
+import Analysis.PDE.Schauder.Calculus.GeometricCurve
+import Analysis.PDE.Schauder.Calculus.Deformation.Inverse
+import Analysis.PDE.Schauder.Calculus.Deformation.Base
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
 
 noncomputable section
 open Set Filter Module Metric

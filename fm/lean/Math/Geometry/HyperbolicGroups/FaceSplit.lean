@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.FaceSplice
+import Geometry.HyperbolicGroups.FaceSplice
 
 namespace OAI
 

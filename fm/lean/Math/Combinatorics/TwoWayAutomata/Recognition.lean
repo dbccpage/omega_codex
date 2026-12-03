@@ -1,5 +1,5 @@
-import combinatorics.two_way_automata.ImageBound
-import combinatorics.two_way_automata.Source
+import Combinatorics.TwoWayAutomata.ImageBound
+import Combinatorics.TwoWayAutomata.Source
 
 namespace OAI
 

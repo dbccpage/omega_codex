@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseTrialProgram
-import combinatorics.contingency_tables.dense.DenseBooleanTrial
-import combinatorics.contingency_tables.dense.DenseBoundedRejection
+import Combinatorics.ContingencyTables.Dense.DenseTrialProgram
+import Combinatorics.ContingencyTables.Dense.DenseBooleanTrial
+import Combinatorics.ContingencyTables.Dense.DenseBoundedRejection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.BallGroupComparison
-import geometry.complex_ball.ArithmeticQuotientBoostBall
+import RepresentationTheory.Theta.Adelic.BallGroupComparison
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
 
 /-! # Ball Proper -/
 

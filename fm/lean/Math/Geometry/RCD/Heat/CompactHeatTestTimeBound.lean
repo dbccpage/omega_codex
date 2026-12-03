@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatMeanTimeBound
-import geometry.rcd.heat.CompactHeatInterpolationLaws
-import geometry.rcd.sobolev.CompactLipschitzTests
+import Geometry.RCD.Heat.CompactHeatMeanTimeBound
+import Geometry.RCD.Heat.CompactHeatInterpolationLaws
+import Geometry.RCD.Sobolev.CompactLipschitzTests
 
 namespace OAI
 

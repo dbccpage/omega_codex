@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.numerics.VectorOptimizerWork
+import Combinatorics.EditApproximation.Numerics.VectorOptimizerWork
 
 namespace OAI
 

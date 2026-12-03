@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference_fiber.Transport
-import representation_theory.theta.geometric.period.Models
-import algebraic_geometry.abelian_moduli.reference_family.reference.AlgebraicModel
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.Transport
+import RepresentationTheory.Theta.Geometric.Period.Models
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.AlgebraicModel
 
 /-! # Model Transport -/
 

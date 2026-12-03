@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkCursorColumns
-import three_flat.diagonal.ShrinkRecordBase
-import three_flat.diagonal.PhysicalShrinkFixed
-import three_flat.diagonal.RefreshCursorLayout
+import ThreeFlat.Diagonal.ShrinkCursorColumns
+import ThreeFlat.Diagonal.ShrinkRecordBase
+import ThreeFlat.Diagonal.PhysicalShrinkFixed
+import ThreeFlat.Diagonal.RefreshCursorLayout
 
 namespace OAI
 /-! # Uniform shrinking call at the navigation ABI's actual word scale -/

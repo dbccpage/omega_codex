@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.GaussSum
-import number_theory.ostmann.characters.AdditiveFourier
-import number_theory.ostmann.characters.SquarePullback
+import NumberTheory.Ostmann.Characters.AdditiveFourier
+import NumberTheory.Ostmann.Characters.SquarePullback
 
 namespace OAI
 

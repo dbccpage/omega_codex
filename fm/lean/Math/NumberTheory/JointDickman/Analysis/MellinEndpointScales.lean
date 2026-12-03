@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinLastBandGrowth
+import NumberTheory.JointDickman.Analysis.MellinLastBandGrowth
 
 namespace OAI
 

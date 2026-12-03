@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameLifts
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameLifts
 
 /-! # Pullback Lifts -/
 

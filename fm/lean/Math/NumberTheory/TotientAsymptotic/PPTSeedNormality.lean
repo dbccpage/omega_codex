@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PublishedNormality
-import number_theory.totient_asymptotic.BandComparison
+import NumberTheory.TotientAsymptotic.PublishedNormality
+import NumberTheory.TotientAsymptotic.BandComparison
 
 namespace OAI
 

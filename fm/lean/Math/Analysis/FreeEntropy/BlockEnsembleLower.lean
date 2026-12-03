@@ -1,4 +1,4 @@
-import analysis.free_entropy.TotalSecond
+import Analysis.FreeEntropy.TotalSecond
 
 namespace OAI
 

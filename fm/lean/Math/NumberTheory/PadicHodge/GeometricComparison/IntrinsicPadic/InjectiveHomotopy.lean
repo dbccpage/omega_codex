@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.RefinedResolution
-import number_theory.padic_hodge.geometric_comparison.ExactInjective
-import number_theory.padic_hodge.geometric_comparison.AugmentedNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.RefinedResolution
+import NumberTheory.PadicHodge.GeometricComparison.ExactInjective
+import NumberTheory.PadicHodge.GeometricComparison.AugmentedNaturality
 
 /-! # Injective Homotopy -/
 

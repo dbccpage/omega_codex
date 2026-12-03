@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCubeTripleStrictInverse
-import computability.border_vnp.FiniteEvaluatorCubeTripleNative
-import computability.border_vnp.CubeTeamOwnedDiagonalSound
-import computability.border_vnp.CubeTeamOwnedReturn
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleStrictInverse
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleNative
+import Computability.BorderVNP.CubeTeamOwnedDiagonalSound
+import Computability.BorderVNP.CubeTeamOwnedReturn
 
 /-! # Public vertex lookup column on every passing native team history
 

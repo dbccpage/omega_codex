@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.geometric.MapFaithful
-import algebraic_geometry.formal_geometry.completion.endomorphism.PicardQuadratic
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.MapFaithful
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.PicardQuadratic
 
 /-! # Line Bundle Invariance -/
 

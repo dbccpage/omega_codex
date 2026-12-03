@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshSiteTree
-import three_flat.diagonal.HistoryWordLayout
+import ThreeFlat.Diagonal.RefreshSiteTree
+import ThreeFlat.Diagonal.HistoryWordLayout
 
 namespace OAI
 /-! # Joining the unique inherited child to the genuine refresh coefficient -/

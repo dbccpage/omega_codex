@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.SchemeWeilIsotropy
-import algebraic_geometry.picard.poincare_bundle.OrthogonalRepresentation
+import AlgebraicGeometry.Picard.PoincareBundle.SchemeWeilIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.OrthogonalRepresentation
 
 /-! # Scheme Weil Canonical Isotropy -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.RadialIndicator
+import Analysis.HardSphere.Geometry.RadialIndicator
 
 namespace OAI
 

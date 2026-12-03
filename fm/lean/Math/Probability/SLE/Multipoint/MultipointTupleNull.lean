@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointDistanceKernel
+import Probability.SLE.Multipoint.MultipointDistanceKernel
 
 namespace OAI
 

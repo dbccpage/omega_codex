@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.Intersections
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.Intersections
 
 /-! # Chart Recovery -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.DescentColonySplitRAM
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentColonySplitRAM
 
 namespace OAI
 /-! # Monotone short donor ranks from the actual four-hop endpoint column -/

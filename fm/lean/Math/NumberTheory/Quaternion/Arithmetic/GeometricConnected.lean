@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.GeometricCurveGeneration
-import number_theory.quaternion.arithmetic.SplitPolynomialHom
-import number_theory.quaternion.arithmetic.SpecialLinear
+import NumberTheory.Quaternion.Arithmetic.GeometricCurveGeneration
+import NumberTheory.Quaternion.Arithmetic.SplitPolynomialHom
+import NumberTheory.Quaternion.Arithmetic.SpecialLinear
 
 /-! # Geometric Connected -/
 

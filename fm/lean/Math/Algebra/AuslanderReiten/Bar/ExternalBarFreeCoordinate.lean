@@ -1,9 +1,9 @@
-import algebra.auslander_reiten.bar.ModuleBarFreeAugmentation
-import algebra.auslander_reiten.bar.ModuleBarNative
-import algebra.auslander_reiten.tensor.ExternalTensorScalarPure
-import algebra.auslander_reiten.tensor.ExternalTensorRegular
-import algebra.auslander_reiten.tensor.ExternalTensorFunctor
-import algebra.auslander_reiten.tensor.ExternalTensorBottom
+import Algebra.AuslanderReiten.Bar.ModuleBarFreeAugmentation
+import Algebra.AuslanderReiten.Bar.ModuleBarNative
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalarPure
+import Algebra.AuslanderReiten.Tensor.ExternalTensorRegular
+import Algebra.AuslanderReiten.Tensor.ExternalTensorFunctor
+import Algebra.AuslanderReiten.Tensor.ExternalTensorBottom
 
 namespace OAI
 

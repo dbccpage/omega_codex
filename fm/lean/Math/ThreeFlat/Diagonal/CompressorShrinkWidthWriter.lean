@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorDemandReader
-import three_flat.diagonal.CompressorNativeGraph
-import three_flat.diagonal.ShrinkLayout
+import ThreeFlat.Diagonal.CompressorDemandReader
+import ThreeFlat.Diagonal.CompressorNativeGraph
+import ThreeFlat.Diagonal.ShrinkLayout
 
 namespace OAI
 /-! # Shrinking width writer at physical outgoing slot/lane addresses

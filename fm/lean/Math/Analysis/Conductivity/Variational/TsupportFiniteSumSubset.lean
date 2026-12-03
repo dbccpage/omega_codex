@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.PiolaFluxAdd
+import Analysis.Conductivity.Flux.PiolaFluxAdd
 
 namespace OAI
 

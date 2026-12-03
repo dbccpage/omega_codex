@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IncidenceLifting
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.LiftedQuotientIncidence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IncidenceLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LiftedQuotientIncidence
 
 /-! # Incidence Lifting -/
 

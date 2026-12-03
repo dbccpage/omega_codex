@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageCompactLevelCode
-import hierarchy.ProbeStageCheap
-import hierarchy.ProbeStageRegularization
+import Hierarchy.ProbeStageCompactLevelCode
+import Hierarchy.ProbeStageCheap
+import Hierarchy.ProbeStageRegularization
 
 namespace OAI
 /-! # Instruction tape and fixed text of the counted native subdivision -/

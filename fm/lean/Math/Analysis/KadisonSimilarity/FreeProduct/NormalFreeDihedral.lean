@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.representation.GeneratedNormalRange
-import analysis.kadison_similarity.free_product.NormalSpectralArc
-import analysis.kadison_similarity.free_product.GeneratedDihedralAlgebras
-import analysis.kadison_similarity.free_product.DihedralPositiveDensity
+import Analysis.KadisonSimilarity.Representation.GeneratedNormalRange
+import Analysis.KadisonSimilarity.FreeProduct.NormalSpectralArc
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedDihedralAlgebras
+import Analysis.KadisonSimilarity.FreeProduct.DihedralPositiveDensity
 
 namespace OAI
 

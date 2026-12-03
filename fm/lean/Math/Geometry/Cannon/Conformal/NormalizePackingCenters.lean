@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.conformal.SphereTile
+import Geometry.Cannon.Conformal.SphereTile
 
 namespace OAI
 

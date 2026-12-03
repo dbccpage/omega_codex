@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductBaseChange
 
 /-! # Product Factor Base Change -/
 

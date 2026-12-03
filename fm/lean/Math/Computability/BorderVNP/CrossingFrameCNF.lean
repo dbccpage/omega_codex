@@ -1,5 +1,5 @@
-import computability.border_vnp.UnsignedTranscript
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.BorderVNP.UnsignedTranscript
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-! # Weighted CNF transcripts for multi-output crossing verifiers
 

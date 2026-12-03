@@ -1,6 +1,6 @@
-import computability.loop_matching.BinaryMultiply
-import computability.loop_matching.InputMachine
-import computability.loop_matching.Accumulator
+import Computability.LoopMatching.BinaryMultiply
+import Computability.LoopMatching.InputMachine
+import Computability.LoopMatching.Accumulator
 
 namespace OAI
 

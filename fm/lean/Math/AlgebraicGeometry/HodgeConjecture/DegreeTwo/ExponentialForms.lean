@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialSmooth
-import algebraic_geometry.abelian_variety.InvariantClosed
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialSmooth
+import AlgebraicGeometry.AbelianVariety.InvariantClosed
 
 /-! # Exponential Forms -/
 

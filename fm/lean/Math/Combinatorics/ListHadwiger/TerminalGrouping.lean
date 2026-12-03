@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Knitting
+import Combinatorics.ListHadwiger.Knitting
 
 namespace OAI
 

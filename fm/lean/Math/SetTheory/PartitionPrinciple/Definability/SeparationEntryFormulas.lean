@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.SymmetricGroundForcing
+import SetTheory.PartitionPrinciple.Forcing.SymmetricGroundForcing
 
 namespace OAI
 

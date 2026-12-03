@@ -1,4 +1,4 @@
-import analysis.pureness.states.QuotientAnnihilatorMaximum
+import Analysis.Pureness.States.QuotientAnnihilatorMaximum
 
 namespace OAI
 noncomputable section

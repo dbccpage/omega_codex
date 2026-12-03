@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.GradedCoordinateLimit
-import group_theory.polycyclic_recognition.algebra.NormalizedGroupLaws
+import GroupTheory.PolycyclicRecognition.Algebra.GradedCoordinateLimit
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedGroupLaws
 
 namespace OAI
 

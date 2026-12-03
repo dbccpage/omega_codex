@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CompletelyBoundedFactorization
+import Analysis.BoundedHochschild.CompletelyBoundedFactorization
 
 namespace OAI
 

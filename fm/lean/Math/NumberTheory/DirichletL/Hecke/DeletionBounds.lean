@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.FiniteDeletion
+import NumberTheory.DirichletL.Hecke.FiniteDeletion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.lie.DerivationDefect
+import NumberTheory.ArithmeticGroups.Lattices.Lie.DerivationDefect
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Operator.Bilinear
 

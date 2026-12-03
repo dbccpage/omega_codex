@@ -2,9 +2,9 @@ import Mathlib.Data.Int.ModEq
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.Data.Nat.GCD.BigOperators
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.dynamics.NormalizedCoreBudget
-import combinatorics.progressions.estimates.UniformPhysicalVisitBounds
-import combinatorics.progressions.lattices.AffinePrimitiveLogBudget
+import Combinatorics.Progressions.Dynamics.NormalizedCoreBudget
+import Combinatorics.Progressions.Estimates.UniformPhysicalVisitBounds
+import Combinatorics.Progressions.Lattices.AffinePrimitiveLogBudget
 
 namespace OAI
 

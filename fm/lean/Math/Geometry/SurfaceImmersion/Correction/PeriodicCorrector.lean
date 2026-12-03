@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PeriodicCalculus
+import Geometry.SurfaceImmersion.Primitive.PeriodicCalculus
 
 namespace OAI
 

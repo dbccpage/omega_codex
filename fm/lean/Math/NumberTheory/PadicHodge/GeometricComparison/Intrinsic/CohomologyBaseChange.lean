@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.HomologyBaseChange
-import number_theory.padic_hodge.geometric_comparison.DualBase
-import number_theory.padic_hodge.geometric_comparison.SingularFinitenessOf
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.HomologyBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.DualBase
+import NumberTheory.PadicHodge.GeometricComparison.SingularFinitenessOf
 
 /-! # Cohomology Base Change -/
 

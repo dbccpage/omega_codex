@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.RegularNormAP
+import NumberTheory.Ostmann.Conclusion.RegularNormAP
 
 namespace OAI
 

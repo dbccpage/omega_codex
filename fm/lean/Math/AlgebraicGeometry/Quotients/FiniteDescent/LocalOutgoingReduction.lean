@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.LocalDifferentialNormalForm
-import algebraic_geometry.quotients.finite_descent.GaussianShortComplex
-import algebraic_geometry.quotients.finite_descent.ShortComplexEndpointHomotopy
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalDifferentialNormalForm
+import AlgebraicGeometry.Quotients.FiniteDescent.GaussianShortComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexEndpointHomotopy
 
 /-! # Local Outgoing Reduction -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSunflowerPairScan
-import algorithms.subexponential_sat.ExecClauseRelationScan
-import algorithms.subexponential_sat.Sunflower
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSunflowerPairScan
+import Algorithms.SubexponentialSAT.ExecClauseRelationScan
+import Algorithms.SubexponentialSAT.Sunflower
 
 namespace OAI.Algorithms
 

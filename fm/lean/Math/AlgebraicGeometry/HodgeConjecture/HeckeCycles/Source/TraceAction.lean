@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FunctionAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SurjectiveRepresentationSmoothness
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.NormalizedSplittings
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TraceTests
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Topology
-import representation_theory.hecke.radial_dilation.TensorCommutant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FunctionAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SurjectiveRepresentationSmoothness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.NormalizedSplittings
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TraceTests
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Topology
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
 
 /-! # Trace Action -/
 

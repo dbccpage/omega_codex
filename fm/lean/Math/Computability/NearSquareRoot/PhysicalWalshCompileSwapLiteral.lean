@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileSwapRulers
-import computability.near_square_root.KernelEffectiveFamilyTally
-import computability.near_square_root.KernelEffectiveFamilyProduct
-import computability.near_square_root.ScheduleRegisterSelect
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapRulers
+import Computability.NearSquareRoot.KernelEffectiveFamilyTally
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.ScheduleRegisterSelect
 
 /-! # Literal specialization of a joint Walsh ruler program
 

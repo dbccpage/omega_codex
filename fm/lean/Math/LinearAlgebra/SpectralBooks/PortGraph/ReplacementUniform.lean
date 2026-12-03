@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.decorated_maps.DecoratedMapClass
-import linear_algebra.spectral_books.port_graph.ReplacementDecoder
+import LinearAlgebra.SpectralBooks.DecoratedMaps.DecoratedMapClass
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoder
 
 /-!
 # Compiling the replacement tests into the uniform table

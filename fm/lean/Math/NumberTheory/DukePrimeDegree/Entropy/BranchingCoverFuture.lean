@@ -1,10 +1,10 @@
-import number_theory.duke_prime_degree.geometry.FirstCoverCode
-import number_theory.duke_prime_degree.geometry.CountableCutNeighborhoods
-import number_theory.duke_prime_degree.geometry.ExponentialCutFamily
-import number_theory.duke_prime_degree.entropy.UpperRootCutItineraries
-import number_theory.duke_prime_degree.geometry.SeparatedCutFamily
-import number_theory.duke_prime_degree.entropy.LayeredCoverPredecessors
-import number_theory.duke_prime_degree.entropy.ExponentialPredecessorScales
+import NumberTheory.DukePrimeDegree.Geometry.FirstCoverCode
+import NumberTheory.DukePrimeDegree.Geometry.CountableCutNeighborhoods
+import NumberTheory.DukePrimeDegree.Geometry.ExponentialCutFamily
+import NumberTheory.DukePrimeDegree.Entropy.UpperRootCutItineraries
+import NumberTheory.DukePrimeDegree.Geometry.SeparatedCutFamily
+import NumberTheory.DukePrimeDegree.Entropy.LayeredCoverPredecessors
+import NumberTheory.DukePrimeDegree.Entropy.ExponentialPredecessorScales
 
 namespace OAI
 

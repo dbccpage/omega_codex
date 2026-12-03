@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.AnnularPositiveCutoff
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
-import analysis.lipschitz_hilbert.fourier.LineConvolutionEnergy
+import Analysis.LipschitzHilbert.Fourier.AnnularPositiveCutoff
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionEnergy
 import Mathlib.Analysis.Fourier.Convolution
 
 namespace OAI

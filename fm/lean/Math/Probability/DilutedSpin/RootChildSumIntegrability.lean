@@ -1,5 +1,5 @@
-import probability.diluted_spin.HeightTransport
-import probability.diluted_spin.RootShapeEnergy
+import Probability.DilutedSpin.HeightTransport
+import Probability.DilutedSpin.RootShapeEnergy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.OwnProbabilityFieldCapBarrier
-import analysis.coulomb_ionization.field_analysis.CapProbabilityWeightBarrier
-import analysis.coulomb_ionization.radial_bounds.OwnProbabilityBudgetScaleBarrier
+import Analysis.CoulombIonization.FieldAnalysis.OwnProbabilityFieldCapBarrier
+import Analysis.CoulombIonization.FieldAnalysis.CapProbabilityWeightBarrier
+import Analysis.CoulombIonization.RadialBounds.OwnProbabilityBudgetScaleBarrier
 
 namespace OAI
 

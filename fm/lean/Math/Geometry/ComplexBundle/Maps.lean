@@ -1,4 +1,4 @@
-import geometry.complex_bundle.Coordinates
+import Geometry.ComplexBundle.Coordinates
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

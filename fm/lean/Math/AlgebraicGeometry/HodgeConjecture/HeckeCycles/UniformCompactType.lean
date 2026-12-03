@@ -1,6 +1,6 @@
-import representation_theory.hecke.UniformCompactType
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ReductionSpecification
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
+import RepresentationTheory.Hecke.UniformCompactType
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ReductionSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
 
 /-! # Uniform Compact Type -/
 

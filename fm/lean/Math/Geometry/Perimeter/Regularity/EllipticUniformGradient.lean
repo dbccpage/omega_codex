@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticPointwise
-import geometry.perimeter.regularity.EllipticSlopeComparison
+import Geometry.Perimeter.Regularity.EllipticPointwise
+import Geometry.Perimeter.Regularity.EllipticSlopeComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.BinarySmallReversal
-import algebraic_geometry.cycle_class.thom.BinarySmallSwap
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupCochain
-import algebraic_topology.products.CupGradedCommutativity
+import AlgebraicGeometry.CycleClass.Thom.BinarySmallReversal
+import AlgebraicGeometry.CycleClass.Thom.BinarySmallSwap
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupCochain
+import AlgebraicTopology.Products.CupGradedCommutativity
 
 /-! # Binary Small Cup Reversal -/
 

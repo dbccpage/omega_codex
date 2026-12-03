@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleRegisterLoomCostSyntax
-import computability.near_square_root.ScheduleRegisterLoomMatrix
-import computability.near_square_root.ScheduleRegisterTableEffective
-import computability.near_square_root.ScheduleRegisterLoomSyntax
+import Computability.NearSquareRoot.ScheduleRegisterLoomCostSyntax
+import Computability.NearSquareRoot.ScheduleRegisterLoomMatrix
+import Computability.NearSquareRoot.ScheduleRegisterTableEffective
+import Computability.NearSquareRoot.ScheduleRegisterLoomSyntax
 
 /-! # A packed arithmetic command generated from a literal table file -/
 

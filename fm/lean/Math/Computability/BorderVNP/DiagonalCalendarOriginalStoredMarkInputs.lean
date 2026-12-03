@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOriginalStoredReportContext
+import Computability.BorderVNP.DiagonalOriginalStoredReportContext
 
 /-! # Mark bounds on the actual rows of a stored original report -/
 

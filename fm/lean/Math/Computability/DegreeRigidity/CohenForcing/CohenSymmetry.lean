@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.ForcingSymmetry
+import Computability.DegreeRigidity.CohenForcing.ForcingSymmetry
 import Mathlib.Data.Set.Finite.Basic
 
 namespace OAI

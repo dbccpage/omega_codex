@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.PositiveFormulaIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
-import algebraic_geometry.picard.homomorphisms.SchemePullback
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveFormulaIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
 
 /-! # Positive Formula Affine Square -/
 

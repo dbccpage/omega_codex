@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.CartierDualityTorsionComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Intertwining
+import AlgebraicGeometry.PELModuli.CMPoints.CartierDualityTorsionComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Intertwining
 
 /-! # Character Iso Naturality -/
 

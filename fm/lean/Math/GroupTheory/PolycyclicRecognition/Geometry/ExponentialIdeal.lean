@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.GeneratorConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorConjugation
 import Mathlib.Algebra.Lie.Ideal
 
 namespace OAI

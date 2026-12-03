@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryHostPad
-import hierarchy.DescentRegisterTypes
+import Hierarchy.DescentOrdinaryHostPad
+import Hierarchy.DescentRegisterTypes
 
 namespace OAI
 /-! # Align the three predecessor archives with the physical height of the next reset -/

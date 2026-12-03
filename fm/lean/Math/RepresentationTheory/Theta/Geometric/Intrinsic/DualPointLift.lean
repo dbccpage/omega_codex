@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualNaturality
 
 /-! # Dual Point Lift -/
 

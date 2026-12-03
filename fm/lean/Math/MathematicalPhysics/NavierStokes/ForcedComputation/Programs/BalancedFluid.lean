@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedPath
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedEuclidean
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedPath
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedEuclidean
 
 namespace OAI
 

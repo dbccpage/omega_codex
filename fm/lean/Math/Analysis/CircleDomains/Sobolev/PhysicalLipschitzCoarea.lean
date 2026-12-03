@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PhysicalCoareaTransport
-import analysis.circle_domains.sobolev.LipschitzScalarCoarea
+import Analysis.CircleDomains.Sobolev.PhysicalCoareaTransport
+import Analysis.CircleDomains.Sobolev.LipschitzScalarCoarea
 
 namespace OAI
 

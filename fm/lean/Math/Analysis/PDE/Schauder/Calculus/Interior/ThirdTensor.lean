@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.HolderComponents
+import Analysis.PDE.Nonlinear.HolderComponents
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

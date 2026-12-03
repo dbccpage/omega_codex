@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.IrreducibleSupportIsomorphism
-import algebraic_geometry.cycle_class.geometric.StratumClosure
-import algebraic_geometry.complex_points.analytic.SchemePointUnderlying
+import AlgebraicGeometry.CycleClass.Geometric.IrreducibleSupportIsomorphism
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointUnderlying
 
 /-! # Regular Support Isomorphism -/
 

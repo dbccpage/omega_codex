@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
-import algebraic_topology.duality.poincare.ConnectingRepresentatives
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
+import AlgebraicTopology.Duality.Poincare.ConnectingRepresentatives
 
 /-! # Filling Cycle -/
 

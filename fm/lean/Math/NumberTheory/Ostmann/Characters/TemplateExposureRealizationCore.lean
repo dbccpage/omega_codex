@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplatePrimeExposure
+import NumberTheory.Ostmann.Characters.TemplatePrimeExposure
 
 namespace OAI
 

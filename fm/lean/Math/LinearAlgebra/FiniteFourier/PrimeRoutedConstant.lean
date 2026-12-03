@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeHermiteRows
-import linear_algebra.finite_fourier.PrimeTemplate
+import LinearAlgebra.FiniteFourier.PrimeHermiteRows
+import LinearAlgebra.FiniteFourier.PrimeTemplate
 
 /-! # The routed pencil in Hermite row coordinates
 

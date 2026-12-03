@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.OrthonormalizationContinuity
-import number_theory.arithmetic_groups.lattices.GramSchmidtPositiveDiagonal
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.OrthonormalizationContinuity
+import NumberTheory.ArithmeticGroups.Lattices.GramSchmidtPositiveDiagonal
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
 
 /-! # Operator QR Basis -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionScan
-import computability.border_vnp.TransmissionPinsInput
+import Computability.BorderVNP.TransmissionScan
+import Computability.BorderVNP.TransmissionPinsInput
 
 /-! # Read-only memory across a physical transmission range
 

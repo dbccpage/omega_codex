@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_line.Gradient
-import algebraic_geometry.divisor_class.chern.complex.ScaledCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.Gradient
+import AlgebraicGeometry.DivisorClass.Chern.Complex.ScaledCoefficient
 
 /-! # Sobolev Coefficient -/
 

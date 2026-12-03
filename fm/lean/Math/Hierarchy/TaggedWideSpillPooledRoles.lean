@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSpillPooledSnapshot
-import hierarchy.ProtocolRAMDateSpillPaidHalves
-import hierarchy.TaggedWireLiveRoleSides
+import Hierarchy.TaggedWideSpillPooledSnapshot
+import Hierarchy.ProtocolRAMDateSpillPaidHalves
+import Hierarchy.TaggedWireLiveRoleSides
 
 namespace OAI
 /-! # Native role and orientation readbacks for the dated pooled row -/

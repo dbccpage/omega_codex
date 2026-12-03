@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshSparseImage
-import three_flat.diagonal.RefreshWidthImage
+import ThreeFlat.Diagonal.RefreshSparseImage
+import ThreeFlat.Diagonal.RefreshWidthImage
 
 namespace OAI
 /-! # Numerical allocation conditions for one real refresh publication -/

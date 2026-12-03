@@ -1,5 +1,5 @@
-import probability.gamma_passage.GlobalConcentration
-import probability.gamma_passage.MeanPositive
+import Probability.GammaPassage.GlobalConcentration
+import Probability.GammaPassage.MeanPositive
 import Mathlib.Analysis.PSeries
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalRecoveredIssuedPost
+import Computability.BorderVNP.DiagonalRecoveredIssuedPost
 
 /-! # The original boot clock from the observed profile and nominal post -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.branch.FamilyEuler
-import algebraic_geometry.divisors.line_bundles.branch.Diagonal
-import algebraic_geometry.divisors.line_bundles.periodic.FiniteError
+import AlgebraicGeometry.Divisors.LineBundles.Branch.FamilyEuler
+import AlgebraicGeometry.Divisors.LineBundles.Branch.Diagonal
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.FiniteError
 
 /-! # Euler Balance -/
 

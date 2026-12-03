@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePacketWantedFields
-import hierarchy.TaggedWirePacketNeighbor
+import Hierarchy.TaggedWidePacketWantedFields
+import Hierarchy.TaggedWirePacketNeighbor
 
 namespace OAI
 /-! # The pre-release word in each original role's dated degree slot -/

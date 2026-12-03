@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicCoordinates
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Evaluation
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Evaluation
 
 /-! # Intrinsic Evaluation -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.row_completion.SupportBounds
-import number_theory.dirichlet_l.cubic_sieve.ReopeningSeparation
+import NumberTheory.DirichletL.RowCompletion.SupportBounds
+import NumberTheory.DirichletL.CubicSieve.ReopeningSeparation
 
 namespace OAI
 

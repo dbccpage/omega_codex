@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ConeRadius
-import analysis.vlasov_maxwell.regularity.PhysicalCutoffCoordinates
+import Analysis.VlasovMaxwell.Retarded.ConeRadius
+import Analysis.VlasovMaxwell.Regularity.PhysicalCutoffCoordinates
 
 namespace OAI
 

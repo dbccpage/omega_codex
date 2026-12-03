@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousPullback
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousPullback
 
 /-! # Character Picard -/
 

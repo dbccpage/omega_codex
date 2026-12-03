@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.AdicEstimates
+import NumberTheory.PadicHodge.PeriodInvariants.AdicEstimates
 
 /-! # Galois -/
 

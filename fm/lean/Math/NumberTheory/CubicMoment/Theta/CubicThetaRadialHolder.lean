@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialEnergyNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialEnergyNorm
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

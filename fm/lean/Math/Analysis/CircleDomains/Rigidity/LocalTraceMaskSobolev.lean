@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothRectangleExtension
-import analysis.circle_domains.sobolev.SobolevRepresentative
+import Analysis.CircleDomains.Sobolev.SmoothRectangleExtension
+import Analysis.CircleDomains.Sobolev.SobolevRepresentative
 
 namespace OAI
 

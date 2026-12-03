@@ -1,8 +1,8 @@
-import hierarchy.GridPinPublisherLayout
-import hierarchy.GridReceiverHeader
-import hierarchy.GridTraceCap
-import hierarchy.GridApproximationAdvice
-import three_flat.ram.GuessLoop
+import Hierarchy.GridPinPublisherLayout
+import Hierarchy.GridReceiverHeader
+import Hierarchy.GridTraceCap
+import Hierarchy.GridApproximationAdvice
+import ThreeFlat.RAM.GuessLoop
 
 namespace OAI
 /-! # Initial external bits, self-description, compact network and parameter words -/

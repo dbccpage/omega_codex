@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.banach.Polynomial
-import linear_algebra.moore.Derivative
+import Analysis.Normed.Function.Holder.Banach.Polynomial
+import LinearAlgebra.Moore.Derivative
 import Mathlib.Analysis.Matrix.Normed
 
 open scoped Matrix.Norms.Elementwise ContDiff

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ClosedRelationNeighborhood
+import Analysis.CircleDomains.Topology.ClosedRelationNeighborhood
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Topology.Instances.Real.Lemmas
 

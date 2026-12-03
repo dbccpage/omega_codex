@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.CenteredPrimitiveEnergy
-import number_theory.ostmann.supply.TensorOperators
+import NumberTheory.Ostmann.Supply.CenteredPrimitiveEnergy
+import NumberTheory.Ostmann.Supply.TensorOperators
 
 namespace OAI
 

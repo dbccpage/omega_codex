@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelArithmeticClosure
+import Computability.DegreeRigidity.SetModels.SetModelArithmeticClosure
 
 namespace OAI
 

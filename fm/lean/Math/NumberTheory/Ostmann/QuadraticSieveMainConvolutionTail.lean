@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveMainConvolutionSums
+import NumberTheory.Ostmann.QuadraticSieveMainConvolutionSums
 
 namespace OAI
 

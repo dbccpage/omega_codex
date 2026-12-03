@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredHaloChart
-import hierarchy.DescentHaloDonorChart
+import Hierarchy.DescentMeasuredHaloChart
+import Hierarchy.DescentHaloDonorChart
 
 namespace OAI
 

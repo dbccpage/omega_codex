@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.TwistedBinDistance
-import number_theory.joint_dickman.analysis.CharacterDistanceFilter
-import number_theory.joint_dickman.analysis.CharacterDistanceDivergence
-import number_theory.joint_dickman.amplification.HalaszRealCutoff
+import NumberTheory.JointDickman.Amplification.TwistedBinDistance
+import NumberTheory.JointDickman.Analysis.CharacterDistanceFilter
+import NumberTheory.JointDickman.Analysis.CharacterDistanceDivergence
+import NumberTheory.JointDickman.Amplification.HalaszRealCutoff
 
 namespace OAI
 

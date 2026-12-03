@@ -1,6 +1,6 @@
-import probability.diluted_spin.QIntegration
-import probability.diluted_spin.QTopologyBound
-import probability.diluted_spin.RootPatternProduct
+import Probability.DilutedSpin.QIntegration
+import Probability.DilutedSpin.QTopologyBound
+import Probability.DilutedSpin.RootPatternProduct
 
 namespace OAI
 

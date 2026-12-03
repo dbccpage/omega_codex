@@ -1,4 +1,4 @@
-import probability.unimodular_percolation.Main
+import Probability.UnimodularPercolation.Main
 
 namespace OAI
 

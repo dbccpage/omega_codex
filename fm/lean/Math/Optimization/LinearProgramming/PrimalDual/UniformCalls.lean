@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.CallSites
-import optimization.linear_programming.primal_dual.CallSegmentsTrace
+import Optimization.LinearProgramming.PrimalDual.CallSites
+import Optimization.LinearProgramming.PrimalDual.CallSegmentsTrace
 
 namespace OAI
 namespace Optimization

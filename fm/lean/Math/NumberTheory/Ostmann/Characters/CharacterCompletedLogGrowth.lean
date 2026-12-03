@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterCompletedDiskGrowth
+import NumberTheory.Ostmann.Characters.CharacterCompletedDiskGrowth
 
 namespace OAI
 

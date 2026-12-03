@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.MontelEquicontinuity
+import Analysis.CircleDomains.Uniformization.MontelEquicontinuity
 import Mathlib.Topology.Algebra.Support
 
 namespace OAI

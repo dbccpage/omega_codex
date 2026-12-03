@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.HeightOneDimension
-import algebraic_geometry.foundations.scheme.SupportDimension
-import algebraic_geometry.foundations.scheme.SupportAffineInclusion
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.DivisorClass.Chern.HeightOneDimension
+import AlgebraicGeometry.Foundations.Scheme.SupportDimension
+import AlgebraicGeometry.Foundations.Scheme.SupportAffineInclusion
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 
 /-! # Support Codimension -/
 

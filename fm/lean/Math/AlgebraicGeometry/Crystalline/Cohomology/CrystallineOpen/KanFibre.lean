@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Topology
-import algebraic_geometry.crystalline.cohomology.ResidualCover
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Topology
+import AlgebraicGeometry.Crystalline.Cohomology.ResidualCover
 import Mathlib.CategoryTheory.Functor.KanExtension.Adjunction
 
 /-! # Kan Fibre -/

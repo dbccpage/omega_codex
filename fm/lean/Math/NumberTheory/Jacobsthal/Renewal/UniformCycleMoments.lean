@@ -3,7 +3,7 @@ import Mathlib.MeasureTheory.Group.Prod
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 import Mathlib.Probability.Moments.IntegrableExpMul
-import number_theory.jacobsthal.renewal.OccupationAge
+import NumberTheory.Jacobsthal.Renewal.OccupationAge
 
 namespace OAI
 

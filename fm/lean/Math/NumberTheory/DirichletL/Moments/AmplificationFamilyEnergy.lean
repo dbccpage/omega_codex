@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AmplificationFamily
-import number_theory.dirichlet_l.moments.SourceSmoothedAllocation
-import number_theory.dirichlet_l.moments.GaussNormalization
+import NumberTheory.DirichletL.Moments.AmplificationFamily
+import NumberTheory.DirichletL.Moments.SourceSmoothedAllocation
+import NumberTheory.DirichletL.Moments.GaussNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.CenterBandExpansion
+import NumberTheory.TwoPoint.Bounds.CenterBandExpansion
 
 namespace OAI
 

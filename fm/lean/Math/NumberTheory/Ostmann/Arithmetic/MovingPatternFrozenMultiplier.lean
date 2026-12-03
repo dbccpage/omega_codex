@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternArithmeticComparison
-import number_theory.ostmann.arithmetic.MovingPatternBulkFrozen
-import number_theory.ostmann.construction.SelectedPrimeFubini
+import NumberTheory.Ostmann.Arithmetic.MovingPatternArithmeticComparison
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkFrozen
+import NumberTheory.Ostmann.Construction.SelectedPrimeFubini
 
 namespace OAI
 

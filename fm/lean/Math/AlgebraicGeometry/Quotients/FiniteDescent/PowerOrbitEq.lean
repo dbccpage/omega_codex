@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.AbelianQuotient
+import AlgebraicGeometry.Quotients.FiniteDescent.AbelianQuotient
 import Mathlib.GroupTheory.OrderOfElement
 
 /-! # Power Orbit Eq -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanControlledProducts
-import group_theory.polycyclic_recognition.analysis.ChainProducts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanControlledProducts
+import GroupTheory.PolycyclicRecognition.Analysis.ChainProducts
 import Mathlib.GroupTheory.SemidirectProduct
 
 namespace OAI

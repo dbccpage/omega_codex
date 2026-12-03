@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.hecke.FamilySeries
-import number_theory.dirichlet_l.hecke.CharacterAnalytic
-import number_theory.dirichlet_l.IdealCharacter
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Hecke.FamilySeries
+import NumberTheory.DirichletL.Hecke.CharacterAnalytic
+import NumberTheory.DirichletL.IdealCharacter
 
 namespace OAI
 

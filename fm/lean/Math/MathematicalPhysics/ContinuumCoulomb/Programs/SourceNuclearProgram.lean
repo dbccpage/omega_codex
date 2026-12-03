@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePhysicalThreshold
-import mathematical_physics.continuum_coulomb.programs.PhysicalNuclearProgram
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePhysicalThreshold
+import MathematicalPhysics.ContinuumCoulomb.Programs.PhysicalNuclearProgram
 
 namespace OAI
 

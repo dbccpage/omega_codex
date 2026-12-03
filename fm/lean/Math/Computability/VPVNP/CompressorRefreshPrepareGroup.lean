@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshCoreBuild
-import computability.vpvnp.CompressorRefreshBeforeSelector
+import Computability.VPVNP.CompressorRefreshCoreBuild
+import Computability.VPVNP.CompressorRefreshBeforeSelector
 
 /-!
 # Native refresh prefix before reading the selected term

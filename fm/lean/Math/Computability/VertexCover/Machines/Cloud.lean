@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.ExpanderFamily
-import computability.vertex_cover.machines.ListFilter
+import Computability.VertexCover.Machines.ExpanderFamily
+import Computability.VertexCover.Machines.ListFilter
 
 namespace OAI
 

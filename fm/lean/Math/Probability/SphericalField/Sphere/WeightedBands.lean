@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.sphere.Polar
+import Probability.SphericalField.Sphere.Polar
 
 namespace OAI
 

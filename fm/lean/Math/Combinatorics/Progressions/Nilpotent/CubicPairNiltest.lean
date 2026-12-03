@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CubicRootPermutation
+import Combinatorics.Progressions.Estimates.CubicRootPermutation
 
 namespace OAI
 

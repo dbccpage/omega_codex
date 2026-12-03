@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.VisibilityProfileFormulas
+import SetTheory.PartitionPrinciple.Definability.VisibilityProfileFormulas
 
 namespace OAI
 

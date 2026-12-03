@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.AlmostSimpleHull
-import number_theory.quaternion.arithmetic.HullCentralizer
-import number_theory.quaternion.arithmetic.ConnectedAdjointIdeals
+import NumberTheory.Quaternion.Arithmetic.AlmostSimpleHull
+import NumberTheory.Quaternion.Arithmetic.HullCentralizer
+import NumberTheory.Quaternion.Arithmetic.ConnectedAdjointIdeals
 
 /-! # Almost Simple Lie Ideals -/
 

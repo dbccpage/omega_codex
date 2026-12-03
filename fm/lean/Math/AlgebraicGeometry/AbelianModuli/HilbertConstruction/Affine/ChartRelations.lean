@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.NormalizedGrassmannian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.NormalizedGrassmannian
 
 /-! # Chart Relations -/
 

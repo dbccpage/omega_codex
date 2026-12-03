@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateSupportRemovalSelected
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalSelected
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveExponentSweep
+import Computability.VPVNP.LiveExponentSweep
 
 /-!
 # The exponent stage on the paper's serialized cut buffers

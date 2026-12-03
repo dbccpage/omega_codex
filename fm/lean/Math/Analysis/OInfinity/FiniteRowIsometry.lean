@@ -1,4 +1,4 @@
-import analysis.o_infinity.HalfFlipRecursion
+import Analysis.OInfinity.HalfFlipRecursion
 
 namespace OAI
 

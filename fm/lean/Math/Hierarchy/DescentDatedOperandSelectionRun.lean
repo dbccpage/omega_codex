@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandMux
-import hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentDatedOperandMux
+import Hierarchy.DescentOperandFamilyBook
 
 namespace OAI
 /-! # A dated operand selection computes its key from earlier physical words -/

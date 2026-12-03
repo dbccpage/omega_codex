@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.IntegerAcyclicHomComplex
+import AlgebraicGeometry.Comparison.Betti.IntegerAcyclicHomComplex
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle
 
 /-! # Hom Complex Single Iso -/

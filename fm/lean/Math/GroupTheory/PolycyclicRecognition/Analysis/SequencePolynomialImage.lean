@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.SequencePolynomialValues
-import group_theory.polycyclic_recognition.analysis.SequenceCompactSections
-import group_theory.polycyclic_recognition.analysis.SequenceCompactImage
-import group_theory.polycyclic_recognition.algebra.ParameterSplit
+import GroupTheory.PolycyclicRecognition.Algebra.SequencePolynomialValues
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceCompactSections
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceCompactImage
+import GroupTheory.PolycyclicRecognition.Algebra.ParameterSplit
 
 namespace OAI
 

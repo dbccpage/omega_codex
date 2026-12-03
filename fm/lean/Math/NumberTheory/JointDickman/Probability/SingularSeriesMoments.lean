@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SingularSeries
-import number_theory.joint_dickman.amplification.SingularFactor
+import NumberTheory.JointDickman.Amplification.SingularSeries
+import NumberTheory.JointDickman.Amplification.SingularFactor
 
 namespace OAI
 

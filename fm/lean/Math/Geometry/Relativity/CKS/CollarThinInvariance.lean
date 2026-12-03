@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarRawDEC
-import geometry.relativity.cks.CollarThinPrimitives
+import Geometry.Relativity.CKS.CollarRawDEC
+import Geometry.Relativity.CKS.CollarThinPrimitives
 
 namespace OAI
 

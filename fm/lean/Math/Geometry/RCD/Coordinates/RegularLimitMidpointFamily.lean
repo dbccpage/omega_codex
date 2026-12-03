@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPointedMidpoint
-import geometry.rcd.metric.PointedBoundedLifts
+import Geometry.RCD.Coordinates.RegularPointedMidpoint
+import Geometry.RCD.Metric.PointedBoundedLifts
 
 namespace OAI
 

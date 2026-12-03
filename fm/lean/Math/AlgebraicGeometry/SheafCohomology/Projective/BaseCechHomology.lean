@@ -6,7 +6,7 @@ This file has been modified.
 -/
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechForget
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechForget
 
 /-! # Base Cech Homology -/
 

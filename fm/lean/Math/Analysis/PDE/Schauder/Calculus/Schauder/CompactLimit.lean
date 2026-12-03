@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.JetCompactness
-import analysis.pde.schauder.calculus.schauder.Coefficient
+import Analysis.PDE.Dirichlet.JetCompactness
+import Analysis.PDE.Schauder.Calculus.Schauder.Coefficient
 
 /-! Bounded genuine Schauder jets pass to a pointwise limit without an assumed derivative limit. -/
 

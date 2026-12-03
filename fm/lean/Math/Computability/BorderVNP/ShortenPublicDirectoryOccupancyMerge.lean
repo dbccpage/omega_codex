@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicParallelNames
+import Computability.BorderVNP.ShortenPublicParallelNames
 
 /-! # Merging the independent cable presence column
 

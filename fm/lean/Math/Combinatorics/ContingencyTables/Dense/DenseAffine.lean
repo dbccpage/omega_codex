@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.AffinePenalty
+import Combinatorics.ContingencyTables.Transport.AffinePenalty
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.BigOperators.Field
 

@@ -1,5 +1,5 @@
-import analysis.finite_factor.biased_pairs.Measures
-import analysis.finite_factor.L2UniformAbsoluteContinuity
+import Analysis.FiniteFactor.BiasedPairs.Measures
+import Analysis.FiniteFactor.L2UniformAbsoluteContinuity
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,6 +1,6 @@
-import geometry.projection_volume.Basic
-import geometry.projection_volume.SupportGeometry
-import geometry.projection_volume.Brightness
+import Geometry.ProjectionVolume.Basic
+import Geometry.ProjectionVolume.SupportGeometry
+import Geometry.ProjectionVolume.Brightness
 import Mathlib.Analysis.Normed.Affine.Convex
 
 namespace OAI

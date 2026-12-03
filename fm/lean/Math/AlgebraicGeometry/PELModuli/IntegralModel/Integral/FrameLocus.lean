@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.GroupScheme
-import algebraic_geometry.abelian_moduli.reference_family.frame.Finiteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
-import algebraic_geometry.pel_moduli.integral_model.TorsionDivision
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.GroupScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Finiteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.TorsionDivision
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 
 /-! # Frame Locus -/

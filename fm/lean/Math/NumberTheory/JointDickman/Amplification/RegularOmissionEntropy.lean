@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RegularOmissionChoices
+import NumberTheory.JointDickman.Amplification.RegularOmissionChoices
 
 namespace OAI
 

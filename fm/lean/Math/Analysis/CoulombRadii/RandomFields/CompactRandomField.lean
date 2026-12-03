@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationPosteriorStep
+import Analysis.CoulombRadii.Propagation.PropagationPosteriorStep
 
 namespace OAI
 

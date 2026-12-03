@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.CoefficientLocality
-import geometry.nodal_sets.elliptic.CompactSmoothExtension
+import Geometry.NodalSets.Coefficients.CoefficientLocality
+import Geometry.NodalSets.Elliptic.CompactSmoothExtension
 
 namespace OAI
 

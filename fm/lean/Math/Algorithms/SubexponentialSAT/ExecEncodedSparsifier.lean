@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSparsifyExecution
-import algorithms.subexponential_sat.ExecSparsifyLeaves
-import algorithms.subexponential_sat.ExecWorklistLoopBounded
-import algorithms.subexponential_sat.ExecSparsifyStartup
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSparsifyExecution
+import Algorithms.SubexponentialSAT.ExecSparsifyLeaves
+import Algorithms.SubexponentialSAT.ExecWorklistLoopBounded
+import Algorithms.SubexponentialSAT.ExecSparsifyStartup
 
 namespace OAI.Algorithms
 

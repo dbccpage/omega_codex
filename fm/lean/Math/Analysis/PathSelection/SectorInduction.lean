@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.SecondClockFields
+import Analysis.PathSelection.SecondClockFields
 
 namespace OAI
 

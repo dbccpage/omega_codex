@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.MinorDirectTail
+import Optimization.LinearProgramming.Geometry.MinorDirectTail
 
 /-! Direct, no-clear installation of the geometric scalar packet in the persistent
 native service. Every register of the parked logical caller is restored. -/

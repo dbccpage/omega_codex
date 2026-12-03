@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.processor.LocalBank
-import linear_algebra.matrix_exponent.processor.FetchSlot
-import linear_algebra.matrix_exponent.processor.Capacity
-import linear_algebra.matrix_exponent.processor.PinIndexRead
-import linear_algebra.matrix_exponent.processor.Slots
-import linear_algebra.matrix_exponent.processor.vector.Cases
+import LinearAlgebra.MatrixExponent.Processor.LocalBank
+import LinearAlgebra.MatrixExponent.Processor.FetchSlot
+import LinearAlgebra.MatrixExponent.Processor.Capacity
+import LinearAlgebra.MatrixExponent.Processor.PinIndexRead
+import LinearAlgebra.MatrixExponent.Processor.Slots
+import LinearAlgebra.MatrixExponent.Processor.Vector.Cases
 
 /-! # A worker as a sum over local bits and independent class kernels -/
 

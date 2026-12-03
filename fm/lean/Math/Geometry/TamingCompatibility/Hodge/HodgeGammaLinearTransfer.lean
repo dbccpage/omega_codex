@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeGlobalParametrix
-import geometry.taming_compatibility.hodge.HodgeGammaSplit
-import geometry.taming_compatibility.hodge.HodgeGammaLocal
+import Geometry.TamingCompatibility.Hodge.HodgeGlobalParametrix
+import Geometry.TamingCompatibility.Hodge.HodgeGammaSplit
+import Geometry.TamingCompatibility.Hodge.HodgeGammaLocal
 
 namespace OAI
 

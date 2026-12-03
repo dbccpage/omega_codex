@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.GraphProjection
-import analysis.biholder_transport.coordinates.ActiveHullUniform
+import Analysis.BiholderTransport.Contact.GraphProjection
+import Analysis.BiholderTransport.Coordinates.ActiveHullUniform
 
 namespace OAI
 

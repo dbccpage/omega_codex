@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTableBenesQuery
-import computability.near_square_root.CRTTableWordPorts
-import computability.near_square_root.CRTTableWordEquiv
+import Computability.NearSquareRoot.CRTTableBenesQuery
+import Computability.NearSquareRoot.CRTTableWordPorts
+import Computability.NearSquareRoot.CRTTableWordEquiv
 
 /-! # Correctness of CRT word tables supplied to the Beneš compiler -/
 

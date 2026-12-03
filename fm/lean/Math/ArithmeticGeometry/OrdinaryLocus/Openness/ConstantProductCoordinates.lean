@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProductBaseAxes
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductBaseAxes
 import Mathlib.AlgebraicGeometry.Group.Abelian
 
 /-! # Constant Product Coordinates -/

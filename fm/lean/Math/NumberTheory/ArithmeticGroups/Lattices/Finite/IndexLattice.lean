@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MeasurableCosetSection
-import number_theory.arithmetic_groups.lattices.finite.FiberMeasure
+import NumberTheory.ArithmeticGroups.Lattices.MeasurableCosetSection
+import NumberTheory.ArithmeticGroups.Lattices.Finite.FiberMeasure
 import Mathlib.GroupTheory.Index
 
 /-! # Index Lattice -/

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.LimitFactor
-import combinatorics.polynomial_vacuum.cylinder.EmptyBoundary
+import Combinatorics.PolynomialVacuum.Cylinder.LimitFactor
+import Combinatorics.PolynomialVacuum.Cylinder.EmptyBoundary
 
 namespace OAI
 

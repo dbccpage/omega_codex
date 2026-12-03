@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMSortReplay
-import computability.vpvnp.RAMLayout
+import Computability.VPVNP.RAMSortReplay
+import Computability.VPVNP.RAMLayout
 
 /-!
 # Sorting stages and the physical exchange fields

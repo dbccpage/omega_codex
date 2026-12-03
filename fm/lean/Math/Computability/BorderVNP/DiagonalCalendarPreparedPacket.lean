@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarLocatedEmitter
-import computability.border_vnp.DiagonalCalendarPacketNumerals
-import computability.border_vnp.DiagonalCalendarControlWords
-import computability.border_vnp.PackedLocatedEmitterOperands
-import computability.border_vnp.PackedFrozenPreparedPacket
+import Computability.BorderVNP.DiagonalCalendarLocatedEmitter
+import Computability.BorderVNP.DiagonalCalendarPacketNumerals
+import Computability.BorderVNP.DiagonalCalendarControlWords
+import Computability.BorderVNP.PackedLocatedEmitterOperands
+import Computability.BorderVNP.PackedFrozenPreparedPacket
 
 /-! # Complete signed packet contents of the returned calendar deployment -/
 

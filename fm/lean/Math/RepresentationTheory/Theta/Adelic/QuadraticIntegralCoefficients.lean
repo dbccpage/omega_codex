@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.Integral
+import RepresentationTheory.Weil.AdelicSplitting.Integral
 
 /-! # Quadratic Integral Coefficients -/
 

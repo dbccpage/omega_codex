@@ -1,8 +1,8 @@
-import hierarchy.ProbeStockQuotes
-import hierarchy.ProbePayloadStrip
-import hierarchy.ProbePublicTimes
-import hierarchy.ProbeCommodityBounds
-import hierarchy.ProbeChainPlacement
+import Hierarchy.ProbeStockQuotes
+import Hierarchy.ProbePayloadStrip
+import Hierarchy.ProbePublicTimes
+import Hierarchy.ProbeCommodityBounds
+import Hierarchy.ProbeChainPlacement
 
 namespace OAI
 /-! # Public prices on the physical inventory and its two strip restrictions -/

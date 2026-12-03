@@ -1,4 +1,4 @@
-import group_theory.universal_group.Cayley
+import GroupTheory.UniversalGroup.Cayley
 
 namespace OAI
 

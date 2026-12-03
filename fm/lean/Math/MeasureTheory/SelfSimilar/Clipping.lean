@@ -1,4 +1,4 @@
-import measure_theory.self_similar.TriangularAverages
+import MeasureTheory.SelfSimilar.TriangularAverages
 
 namespace OAI
 

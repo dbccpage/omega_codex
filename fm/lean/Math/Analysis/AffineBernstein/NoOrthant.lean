@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.CompletePositiveCapFurther
-import analysis.affine_bernstein.AffineStripArea
-import analysis.affine_bernstein.OrthantHeight
+import Analysis.AffineBernstein.CompletePositiveCapFurther
+import Analysis.AffineBernstein.AffineStripArea
+import Analysis.AffineBernstein.OrthantHeight
 
 namespace OAI
 

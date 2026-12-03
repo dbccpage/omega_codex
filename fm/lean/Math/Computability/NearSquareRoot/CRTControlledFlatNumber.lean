@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledFlat
+import Computability.NearSquareRoot.CRTControlledFlat
 import Mathlib.Data.Nat.Bitwise
 import Mathlib.Order.Preorder.Finite
 

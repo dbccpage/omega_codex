@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ChartFrame
-import algebraic_geometry.abelian_moduli.reference_family.global.FrameOverComparison
-import algebraic_geometry.abelian_moduli.reference_family.dual.NormalizedFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ChartFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.FrameOverComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NormalizedFrameCover
 
 /-! # Open Frames -/
 

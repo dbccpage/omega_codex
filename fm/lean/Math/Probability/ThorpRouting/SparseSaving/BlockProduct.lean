@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.sparse_saving.Representative
+import Probability.ThorpRouting.SparseSaving.Representative
 
 namespace OAI
 

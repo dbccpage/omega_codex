@@ -1,7 +1,7 @@
-import hierarchy.DescentGlobalClockEnvelope
-import hierarchy.DescentGlobalControlRoom
-import hierarchy.DescentGLPhysicalTrajectory
-import hierarchy.DescentGLControlCode
+import Hierarchy.DescentGlobalClockEnvelope
+import Hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentGLPhysicalTrajectory
+import Hierarchy.DescentGLControlCode
 
 namespace OAI
 /-! # Charging the physical GL search and its selected Nielsen control ROM -/

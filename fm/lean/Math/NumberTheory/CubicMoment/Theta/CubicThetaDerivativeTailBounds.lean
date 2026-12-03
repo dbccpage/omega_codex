@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselGaussianSlope
+import NumberTheory.CubicMoment.Estimates.CubicBesselGaussianSlope
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

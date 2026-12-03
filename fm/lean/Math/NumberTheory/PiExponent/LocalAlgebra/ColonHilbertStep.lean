@@ -1,7 +1,7 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.RingTheory.Ideal.Colon
-import number_theory.pi_exponent.analysis.HilbertSeries
+import NumberTheory.PiExponent.Analysis.HilbertSeries
 
 namespace OAI
 

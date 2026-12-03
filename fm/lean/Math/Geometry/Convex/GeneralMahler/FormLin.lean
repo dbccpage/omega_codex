@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.LowDegree
+import Geometry.Convex.GeneralMahler.LowDegree
 
 namespace OAI
 /-! Linear profile identity, first part of Eq17. -/

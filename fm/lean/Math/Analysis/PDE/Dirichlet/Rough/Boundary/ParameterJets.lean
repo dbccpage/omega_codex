@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderDirichlet
-import analysis.normed.function.holder.C2HolderRegularity
+import Analysis.Normed.Function.Holder.C2HolderDirichlet
+import Analysis.Normed.Function.Holder.C2HolderRegularity
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 noncomputable section

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliBasis
-import mathematical_physics.continuum_coulomb.one_particle.RationalSquareRoot
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliBasis
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalSquareRoot
 
 namespace OAI
 

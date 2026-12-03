@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.ForcedHits
+import Combinatorics.SharpRamsey.Entropy.ForcedHits
 
 namespace OAI
 

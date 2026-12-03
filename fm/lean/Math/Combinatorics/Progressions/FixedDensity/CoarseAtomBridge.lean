@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Chebyshev
-import combinatorics.progressions.fixed_density.OrderedPatternPartition
+import Combinatorics.Progressions.FixedDensity.OrderedPatternPartition
 
 namespace OAI
 

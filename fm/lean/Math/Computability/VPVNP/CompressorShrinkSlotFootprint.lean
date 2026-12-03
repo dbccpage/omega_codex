@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSlotScheduledRuns
-import computability.vpvnp.CompressorLogAccess
+import Computability.VPVNP.CompressorShrinkSlotScheduledRuns
+import Computability.VPVNP.CompressorLogAccess
 
 /-!
 # External accesses in the shrinking slot preparation and column copies

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.FixedCutoffProfileBound
-import mathematical_physics.defocusing_nls.nonlinear.NormedCurveTaylor
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FixedCutoffProfileBound
+import MathematicalPhysics.DefocusingNLS.Nonlinear.NormedCurveTaylor
 
 namespace OAI
 

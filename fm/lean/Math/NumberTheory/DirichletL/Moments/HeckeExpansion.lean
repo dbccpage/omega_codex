@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.HeckeSlots
-import number_theory.dirichlet_l.moments.Extraction
+import NumberTheory.DirichletL.Moments.HeckeSlots
+import NumberTheory.DirichletL.Moments.Extraction
 
 namespace OAI
 

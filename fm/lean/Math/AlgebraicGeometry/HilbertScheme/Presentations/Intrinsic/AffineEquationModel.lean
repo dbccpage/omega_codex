@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.PolynomialCoefficients
-import algebraic_geometry.hilbert_scheme.presentations.closed.ImmersionKernelIso
-import algebraic_geometry.hilbert_scheme.presentations.affine.HomogeneousCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.PolynomialCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ImmersionKernelIso
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.HomogeneousCoordinateBaseChange
 
 /-! # Affine Equation Model -/
 

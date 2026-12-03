@@ -1,6 +1,6 @@
-import computability.vpvnp.ParseOracleRun
-import computability.vpvnp.GrammarSize
-import computability.vpvnp.SpaceRunMonotone
+import Computability.VPVNP.ParseOracleRun
+import Computability.VPVNP.GrammarSize
+import Computability.VPVNP.SpaceRunMonotone
 
 /-!
 # Resource bounds for the grammar coefficient checker

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul.ConcatenatedRegularity
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ConcatenatedRegularity
 
 /-! # Composite Section Kernel -/
 

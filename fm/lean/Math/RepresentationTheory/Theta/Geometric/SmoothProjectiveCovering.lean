@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DisconnectedEtaleCovering
-import representation_theory.theta.geometric.projective.ComponentFactorization
+import RepresentationTheory.Theta.Geometric.DisconnectedEtaleCovering
+import RepresentationTheory.Theta.Geometric.Projective.ComponentFactorization
 
 /-! # Smooth Projective Covering -/
 

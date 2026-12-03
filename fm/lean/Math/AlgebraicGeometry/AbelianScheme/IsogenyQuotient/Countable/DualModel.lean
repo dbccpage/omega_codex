@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.PolarizedPair
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.ParameterLines
-import algebraic_geometry.abelian_scheme.isogeny_quotient.StagedProductRecovery
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FpqcMixedPoincareRecovery
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.PolarizedPair
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.ParameterLines
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.StagedProductRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FpqcMixedPoincareRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalFunctions
 
 /-! # Dual Model -/
 

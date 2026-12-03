@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameReductionIso
-import number_theory.padic_hodge.integral_comparison.open.SmoothWittFrame
-import number_theory.padic_hodge.integral_comparison.crystalline.LevelReductionAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameReductionIso
+import NumberTheory.PadicHodge.IntegralComparison.Open.SmoothWittFrame
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LevelReductionAdjunction
 
 /-! # Smooth Witt Frame Reduction -/
 

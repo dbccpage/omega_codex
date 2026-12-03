@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealSymbolGradedCoefficientBound
-import combinatorics.progressions.probability.AllocatedRecoveredChartMass
+import Combinatorics.Progressions.Estimates.RealSymbolGradedCoefficientBound
+import Combinatorics.Progressions.Probability.AllocatedRecoveredChartMass
 
 namespace OAI
 

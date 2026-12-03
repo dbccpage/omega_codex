@@ -1,9 +1,9 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.CutoffPoissonRepresentative
-import geometry.rcd.sobolev.PoissonAnnularEnergy
-import geometry.rcd.sobolev.LocalRepresentativeGradient
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.CutoffPoissonRepresentative
+import Geometry.RCD.Sobolev.PoissonAnnularEnergy
+import Geometry.RCD.Sobolev.LocalRepresentativeGradient
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

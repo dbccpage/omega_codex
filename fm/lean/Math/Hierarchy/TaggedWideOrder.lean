@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOrderCore
-import hierarchy.TaggedPassExit
+import Hierarchy.TaggedWideOrderCore
+import Hierarchy.TaggedPassExit
 import Mathlib.Data.Fin.Tuple.Take
 
 namespace OAI

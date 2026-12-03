@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.NumericalThresholdStep
-import number_theory.pi_exponent.cohomology.MixedEulerCurveMargin
-import number_theory.pi_exponent.cohomology.MixedEulerSlope
+import NumberTheory.PiExponent.Approximation.NumericalThresholdStep
+import NumberTheory.PiExponent.Cohomology.MixedEulerCurveMargin
+import NumberTheory.PiExponent.Cohomology.MixedEulerSlope
 
 namespace OAI
 

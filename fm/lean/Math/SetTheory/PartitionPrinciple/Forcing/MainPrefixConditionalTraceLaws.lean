@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.MainPrefixSelectedTraceLaws
+import SetTheory.PartitionPrinciple.Transfinite.MainPrefixSelectedTraceLaws
 
 namespace OAI
 

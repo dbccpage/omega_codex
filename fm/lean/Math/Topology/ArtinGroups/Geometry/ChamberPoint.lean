@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.geometry.ChamberCovector
-import topology.artin_groups.coxeter.ArtinCoxeter
-import topology.artin_groups.geometry.LinearConvexHull
+import Topology.ArtinGroups.Geometry.ChamberCovector
+import Topology.ArtinGroups.Coxeter.ArtinCoxeter
+import Topology.ArtinGroups.Geometry.LinearConvexHull
 
 namespace OAI
 

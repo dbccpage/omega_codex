@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.LowLevelBadPairs
+import NumberTheory.Ostmann.Conclusion.LowLevelBadPairs
 
 namespace OAI
 

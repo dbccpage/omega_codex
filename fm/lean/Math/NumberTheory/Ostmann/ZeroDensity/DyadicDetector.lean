@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.BigOperators.Group.LocallyFinite
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Analysis.SpecialFunctions.Log.Base
-import number_theory.ostmann.zero_density.FiniteDetector
+import NumberTheory.Ostmann.ZeroDensity.FiniteDetector
 
 namespace OAI
 

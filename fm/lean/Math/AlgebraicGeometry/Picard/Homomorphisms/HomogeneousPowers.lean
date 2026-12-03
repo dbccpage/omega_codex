@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.HomogeneousGroup
-import algebraic_geometry.picard.homomorphisms.HomogeneousTensorPower
-import algebraic_geometry.picard.homomorphisms.SheafPowers
+import AlgebraicGeometry.Picard.Homomorphisms.HomogeneousGroup
+import AlgebraicGeometry.Picard.Homomorphisms.HomogeneousTensorPower
+import AlgebraicGeometry.Picard.Homomorphisms.SheafPowers
 
 /-! # Homogeneous Powers -/
 

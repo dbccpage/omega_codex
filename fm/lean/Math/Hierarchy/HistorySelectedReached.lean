@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedReceiverLoop
-import three_flat.ram.HistorySelectedFrame
-import three_flat.ram.HistoryStageResources
+import Hierarchy.HistorySelectedReceiverLoop
+import ThreeFlat.RAM.HistorySelectedFrame
+import ThreeFlat.RAM.HistoryStageResources
 
 namespace OAI
 /-! # Retaining physical receiver cache records at the actual election cursor -/

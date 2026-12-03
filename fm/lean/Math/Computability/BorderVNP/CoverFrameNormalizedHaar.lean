@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverFrameQuotientTopology
-import computability.border_vnp.CoverLorentzTile
-import computability.border_vnp.CoverHeckeCorrespondenceHaar
+import Computability.BorderVNP.CoverFrameQuotientTopology
+import Computability.BorderVNP.CoverLorentzTile
+import Computability.BorderVNP.CoverHeckeCorrespondenceHaar
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 
 /-! # Normalized Haar measure with full support on the quaternion frame quotient -/

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CoordinateNonlinearBounds
-import geometry.surface_immersion.correction.PolynomialNonlinearScales
-import geometry.immersion.closed_surface.TensorBounds
+import Geometry.SurfaceImmersion.Atlas.CoordinateNonlinearBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialNonlinearScales
+import Geometry.Immersion.ClosedSurface.TensorBounds
 
 namespace OAI
 

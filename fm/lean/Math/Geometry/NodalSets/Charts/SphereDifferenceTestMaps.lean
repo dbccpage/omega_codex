@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartCutoffApproximation
-import geometry.nodal_sets.elliptic.RealGlobalL2Multiplier
+import Geometry.NodalSets.Charts.SphereChartCutoffApproximation
+import Geometry.NodalSets.Elliptic.RealGlobalL2Multiplier
 
 namespace OAI
 

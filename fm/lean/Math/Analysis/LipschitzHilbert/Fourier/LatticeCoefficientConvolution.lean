@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.TileEnvelopeKernel
-import analysis.lipschitz_hilbert.packets.AnalyzingCoefficientNorm
+import Analysis.LipschitzHilbert.Fourier.TileEnvelopeKernel
+import Analysis.LipschitzHilbert.Packets.AnalyzingCoefficientNorm
 
 namespace OAI
 

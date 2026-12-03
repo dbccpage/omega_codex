@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionPieceTrajectory
-import computability.near_square_root.PrecisionPieceSize
-import computability.near_square_root.PrecisionRecursiveWalsh
+import Computability.NearSquareRoot.PrecisionPieceTrajectory
+import Computability.NearSquareRoot.PrecisionPieceSize
+import Computability.NearSquareRoot.PrecisionRecursiveWalsh
 
 /-! # Admissibility and error of the executed even Walsh schedule
 

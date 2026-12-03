@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularKernel
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularKernel
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

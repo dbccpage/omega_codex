@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapTotalCheck
-import computability.vpvnp.PairSimulationPrivateLabels
-import computability.vpvnp.PairSimulationMapStream
+import Computability.VPVNP.PairSimulationMapTotalCheck
+import Computability.VPVNP.PairSimulationPrivateLabels
+import Computability.VPVNP.PairSimulationMapStream
 
 /-!
 # Finishing a grouped map in the native private workspace

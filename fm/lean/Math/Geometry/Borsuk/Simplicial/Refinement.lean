@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.MapChainsEquivSimplexAll
-import geometry.borsuk.simplicial.BarycenterNeg
+import Geometry.Borsuk.Simplicial.MapChainsEquivSimplexAll
+import Geometry.Borsuk.Simplicial.BarycenterNeg
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.RotationExteriorComposition
-import analysis.hodge_theory.decomposition.RotationBracketComposition
-import analysis.hodge_theory.decomposition.ExteriorConstantBracket
+import Analysis.HodgeTheory.Decomposition.RotationExteriorComposition
+import Analysis.HodgeTheory.Decomposition.RotationBracketComposition
+import Analysis.HodgeTheory.Decomposition.ExteriorConstantBracket
 
 /-! # Local Laplacian Boundary -/
 

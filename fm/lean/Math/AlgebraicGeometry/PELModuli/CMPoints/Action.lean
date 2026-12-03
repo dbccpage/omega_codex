@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.GroupRealization
-import algebraic_geometry.pel_moduli.cm_points.PeriodAction
-import representation_theory.theta.geometric.AlgebraicAction
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import AlgebraicGeometry.PELModuli.CMPoints.GroupRealization
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodAction
+import RepresentationTheory.Theta.Geometric.AlgebraicAction
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Action -/
 

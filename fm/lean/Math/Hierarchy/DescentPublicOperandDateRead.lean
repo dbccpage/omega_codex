@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalPublicOperandInputs
+import Hierarchy.DescentPhysicalPublicOperandInputs
 
 namespace OAI
 /-! # The three public conversions and the joint operand lookup share the actual rendered reset memory -/

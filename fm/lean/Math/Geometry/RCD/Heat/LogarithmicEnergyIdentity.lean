@@ -1,5 +1,5 @@
-import geometry.rcd.heat.LocalLogarithmGammaByValue
-import geometry.rcd.sobolev.HessianVelocityPolarization
+import Geometry.RCD.Heat.LocalLogarithmGammaByValue
+import Geometry.RCD.Sobolev.HessianVelocityPolarization
 
 namespace OAI
 

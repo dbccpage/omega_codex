@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorPrefixWorkerFit
-import computability.vpvnp.CompressorShrinkHeaderGreedyPackets
-import computability.vpvnp.CompressorShrinkBundlePackets
-import computability.vpvnp.CompressorInitialScriptPackets
-import computability.vpvnp.CompressorOnlineBranchCut
-import computability.vpvnp.CompressorScheduledGreedyRates
+import Computability.VPVNP.CompressorPrefixWorkerFit
+import Computability.VPVNP.CompressorShrinkHeaderGreedyPackets
+import Computability.VPVNP.CompressorShrinkBundlePackets
+import Computability.VPVNP.CompressorInitialScriptPackets
+import Computability.VPVNP.CompressorOnlineBranchCut
+import Computability.VPVNP.CompressorScheduledGreedyRates
 
 /-!
 # A common clock for the fixed online descriptor program

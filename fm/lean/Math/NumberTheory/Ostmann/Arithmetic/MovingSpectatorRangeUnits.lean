@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternSpectatorUnits
-import number_theory.ostmann.arithmetic.BulkResidueCoprime
-import number_theory.ostmann.arithmetic.MovingPatternBulkFrozen
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSpectatorUnits
+import NumberTheory.Ostmann.Arithmetic.BulkResidueCoprime
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkFrozen
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

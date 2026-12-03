@@ -1,6 +1,6 @@
-import hierarchy.DescentGoodRouter
-import hierarchy.DescentOrderedRotorPins
-import hierarchy.DescentOrderedResetRows
+import Hierarchy.DescentGoodRouter
+import Hierarchy.DescentOrderedRotorPins
+import Hierarchy.DescentOrderedResetRows
 
 namespace OAI
 /-! # Boundary tables of a real paid rotor using chronological physical digits -/

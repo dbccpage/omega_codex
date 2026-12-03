@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.ModifiedReverseCoins
+import Probability.ThorpRouting.Casimir.ModifiedReverseCoins
 
 namespace OAI
 

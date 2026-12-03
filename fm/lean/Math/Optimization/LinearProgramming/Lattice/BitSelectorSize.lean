@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitSelectorConstants
-import optimization.linear_programming.lattice.ShortSelectorSize
+import Optimization.LinearProgramming.Lattice.BitSelectorConstants
+import Optimization.LinearProgramming.Lattice.ShortSelectorSize
 
 /-! The typed word accepted by the selector is polynomial in the public rounding parameters. -/
 namespace OAI

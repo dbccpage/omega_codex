@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalSourceSubtraction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalSourceSubtraction
 
 namespace OAI
 

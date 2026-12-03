@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.MaximalOccupation
-import number_theory.duke_prime_degree.geometry.LocalInjectivityHeight
+import NumberTheory.DukePrimeDegree.Dynamics.MaximalOccupation
+import NumberTheory.DukePrimeDegree.Geometry.LocalInjectivityHeight
 
 namespace OAI
 

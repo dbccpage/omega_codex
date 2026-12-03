@@ -1,5 +1,5 @@
-import geometry.nikodym.chart.Neighborhood
-import geometry.nikodym.beltrami.SegmentBounds
+import Geometry.Nikodym.Chart.Neighborhood
+import Geometry.Nikodym.Beltrami.SegmentBounds
 
 open OAI.Analysis.Fourier.Wave
 

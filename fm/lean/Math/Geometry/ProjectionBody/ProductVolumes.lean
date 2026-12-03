@@ -1,5 +1,5 @@
-import geometry.projection_body.SimplexVolume
-import geometry.projection_body.ProductFacetCharts
+import Geometry.ProjectionBody.SimplexVolume
+import Geometry.ProjectionBody.ProductFacetCharts
 
 namespace OAI
 

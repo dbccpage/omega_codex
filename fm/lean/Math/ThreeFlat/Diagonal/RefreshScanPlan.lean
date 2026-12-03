@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshStageRuns
-import three_flat.diagonal.RefreshStageWork
-import three_flat.ram.HeaderScanLayout
+import ThreeFlat.Diagonal.RefreshStageRuns
+import ThreeFlat.Diagonal.RefreshStageWork
+import ThreeFlat.RAM.HeaderScanLayout
 
 namespace OAI
 /-! # Exact scan times for the directory endpoints known at refresh boot -/

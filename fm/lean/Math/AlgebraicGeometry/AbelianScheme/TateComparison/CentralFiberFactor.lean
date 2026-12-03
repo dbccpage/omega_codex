@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.MultiplicationFactorRigidity
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingFiberTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricPELRigidity
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricSplitFrame
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.MultiplicationFactorRigidity
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingFiberTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricPELRigidity
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricSplitFrame
 
 /-! # Central Fiber Factor -/
 

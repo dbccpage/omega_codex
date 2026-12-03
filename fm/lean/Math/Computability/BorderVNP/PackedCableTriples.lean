@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedCellAddressCost
-import computability.border_vnp.PackedCellAddressPhysical
-import computability.border_vnp.PackedProfileCounts
-import computability.border_vnp.LabelIndexImage
+import Computability.BorderVNP.PackedCellAddressCost
+import Computability.BorderVNP.PackedCellAddressPhysical
+import Computability.BorderVNP.PackedProfileCounts
+import Computability.BorderVNP.LabelIndexImage
 
 /-! # Exporting the three cable words for the cube chooser
 

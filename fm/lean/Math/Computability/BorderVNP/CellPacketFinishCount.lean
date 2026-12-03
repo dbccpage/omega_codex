@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACompactFrame
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISACompactFrame
+import Computability.BorderVNP.RoutingISATableState
 import Mathlib.Data.Nat.ModEq
 
 /-! # Computing a packed descriptor's burst length in fixed-width registers -/

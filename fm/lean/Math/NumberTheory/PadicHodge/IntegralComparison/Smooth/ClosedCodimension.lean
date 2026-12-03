@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth.RegularSubopenLength
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedNeighborhood
-import number_theory.padic_hodge.integral_comparison.smooth.RelativeRank
-import number_theory.padic_hodge.integral_comparison.projective.RelativeDimension
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RegularSubopenLength
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RelativeRank
+import NumberTheory.PadicHodge.IntegralComparison.Projective.RelativeDimension
 
 /-! # Closed Codimension -/
 

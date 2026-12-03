@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.resolutions.ConcreteKoszulCoordinates
-import algebra.auslander_reiten.resolutions.SimpleCoverCubicConjugate
-import algebra.auslander_reiten.complete.ConcreteTateModel
-import algebra.auslander_reiten.resolutions.BinaryKoszulScalar
+import Algebra.AuslanderReiten.Resolutions.ConcreteKoszulCoordinates
+import Algebra.AuslanderReiten.Resolutions.SimpleCoverCubicConjugate
+import Algebra.AuslanderReiten.Complete.ConcreteTateModel
+import Algebra.AuslanderReiten.Resolutions.BinaryKoszulScalar
 
 namespace OAI
 

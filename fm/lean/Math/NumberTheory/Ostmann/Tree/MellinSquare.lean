@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.AffineEnergy
-import number_theory.ostmann.tree.Mellin
-import number_theory.ostmann.tree.UnitSums
+import NumberTheory.Ostmann.Tree.AffineEnergy
+import NumberTheory.Ostmann.Tree.Mellin
+import NumberTheory.Ostmann.Tree.UnitSums
 
 namespace OAI
 

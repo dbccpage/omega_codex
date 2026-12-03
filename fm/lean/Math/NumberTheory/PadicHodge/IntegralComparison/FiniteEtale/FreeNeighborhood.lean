@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamTraceRestriction
-import number_theory.padic_hodge.integral_comparison.finite_etale.FreeCover
-import number_theory.padic_hodge.integral_comparison.free.TensorTransport
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamTraceRestriction
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FreeCover
+import NumberTheory.PadicHodge.IntegralComparison.Free.TensorTransport
 
 /-! # Free Neighborhood -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionSeparation
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConversePlanIntegerSample
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationAncestors
-import number_theory.ostmann.construction.OffDiagonalParent
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionSeparation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConversePlanIntegerSample
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationAncestors
+import NumberTheory.Ostmann.Construction.OffDiagonalParent
 
 namespace OAI
 

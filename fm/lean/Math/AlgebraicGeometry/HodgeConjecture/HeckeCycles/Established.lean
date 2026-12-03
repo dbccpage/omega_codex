@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.Theta
-import algebraic_geometry.abelian_scheme.tate_comparison.Action
-import representation_theory.theta.geometric.Theorem
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.Theta
+import AlgebraicGeometry.AbelianScheme.TateComparison.Action
+import RepresentationTheory.Theta.Geometric.Theorem
 
 /-! # Established -/
 

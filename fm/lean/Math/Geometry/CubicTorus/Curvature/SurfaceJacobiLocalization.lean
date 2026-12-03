@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.MinimizerFirstTransitionTube
+import Geometry.CubicTorus.Profiles.MinimizerFirstTransitionTube
 
 namespace OAI
 

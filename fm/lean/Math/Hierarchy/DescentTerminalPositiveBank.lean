@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalHost
-import hierarchy.DescentTerminalTagGroups
-import hierarchy.TaggedWideBankCut
+import Hierarchy.DescentTerminalHost
+import Hierarchy.DescentTerminalTagGroups
+import Hierarchy.TaggedWideBankCut
 
 namespace OAI
 /-! # A packed positive-scale bank in a homogeneous open host -/

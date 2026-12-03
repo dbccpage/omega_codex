@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityRotationVectors
-import probability.invariant_ising.cavity.CavityHaarRestrictedWeight
-import probability.invariant_ising.cavity.CavityRestrictedFactorIndicator
-import probability.invariant_ising.cavity.CavityProductDisorderWeighted
+import Probability.InvariantIsing.Cavity.CavityRotationVectors
+import Probability.InvariantIsing.Cavity.CavityHaarRestrictedWeight
+import Probability.InvariantIsing.Cavity.CavityRestrictedFactorIndicator
+import Probability.InvariantIsing.Cavity.CavityProductDisorderWeighted
 
 namespace OAI
 

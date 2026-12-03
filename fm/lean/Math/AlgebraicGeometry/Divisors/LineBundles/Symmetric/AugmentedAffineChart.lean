@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineSchemeIso
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Inclusion
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineSchemeIso
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Inclusion
 
 /-! # Augmented Affine Chart -/
 

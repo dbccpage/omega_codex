@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.Degree
+import InformationTheory.QuantumCircuit.Degree
 
 namespace OAI
 

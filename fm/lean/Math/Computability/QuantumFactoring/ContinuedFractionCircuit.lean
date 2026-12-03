@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.SplitCandidate
-import computability.quantum_factoring.ContinuedFractionPairs
+import Computability.QuantumFactoring.SplitCandidate
+import Computability.QuantumFactoring.ContinuedFractionPairs
 
 namespace OAI
 

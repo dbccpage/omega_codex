@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighCountInit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighCountInit
 
 /-! Each marked count regenerates its own zero high-assignment odometer from
 its current physical mask. No common high set or retained previous seed is

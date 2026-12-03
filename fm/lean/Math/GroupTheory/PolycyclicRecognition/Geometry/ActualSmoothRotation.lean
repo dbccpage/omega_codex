@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SmoothFactorRotations
-import group_theory.polycyclic_recognition.geometry.SmoothRotationalTwist
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothFactorRotations
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothRotationalTwist
 
 namespace OAI
 

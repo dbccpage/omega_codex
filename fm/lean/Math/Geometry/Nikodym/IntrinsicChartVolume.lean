@@ -1,5 +1,5 @@
-import geometry.nikodym.IntrinsicChartMaps
-import geometry.nikodym.riemannian.VolumeChart
+import Geometry.Nikodym.IntrinsicChartMaps
+import Geometry.Nikodym.Riemannian.VolumeChart
 
 noncomputable section
 open Set _root_.MeasureTheory

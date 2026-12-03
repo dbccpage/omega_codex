@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.LongPeriodRegularGrid
-import combinatorics.progression_coloring.AnchoredPatternDefinitions
+import Combinatorics.ProgressionColoring.LongPeriodRegularGrid
+import Combinatorics.ProgressionColoring.AnchoredPatternDefinitions
 
 namespace OAI
 

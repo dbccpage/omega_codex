@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarMarketTypes
-import hierarchy.ProtocolRAMPurchaseShelves
+import Hierarchy.ProtocolRAMCalendarMarketTypes
+import Hierarchy.ProtocolRAMPurchaseShelves
 
 namespace OAI
 

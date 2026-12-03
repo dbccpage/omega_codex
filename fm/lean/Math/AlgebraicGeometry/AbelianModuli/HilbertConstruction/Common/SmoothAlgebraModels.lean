@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.SmoothAffineModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.SmoothAffineModels
 
 /-! # Smooth Algebra Models -/
 

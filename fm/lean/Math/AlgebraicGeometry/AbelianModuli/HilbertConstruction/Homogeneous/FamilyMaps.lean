@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranslationFamilyMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranslationFamilyMaps
 
 /-! # Family Maps -/
 

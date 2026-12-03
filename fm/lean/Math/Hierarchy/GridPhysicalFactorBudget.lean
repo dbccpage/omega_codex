@@ -1,7 +1,7 @@
-import hierarchy.PhysicalTracePins
-import hierarchy.TracePhysicalSiteCount
-import hierarchy.TraceNativeScale
-import hierarchy.TraceRecordScale
+import Hierarchy.PhysicalTracePins
+import Hierarchy.TracePhysicalSiteCount
+import Hierarchy.TraceNativeScale
+import Hierarchy.TraceRecordScale
 
 namespace OAI
 /-! # The number of terminal factors and external input bits per factor -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RadialCountSelection
-import analysis.coulomb_ionization.localization.CoreHistoryMassBarrier
+import Analysis.CoulombIonization.RadialBounds.RadialCountSelection
+import Analysis.CoulombIonization.Localization.CoreHistoryMassBarrier
 
 namespace OAI
 

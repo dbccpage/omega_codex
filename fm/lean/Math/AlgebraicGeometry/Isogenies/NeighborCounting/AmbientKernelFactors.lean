@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.BlockKernelExhaustion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.BlockKernelExhaustion
 
 /-! # Ambient Kernel Factors -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideGuardedBoard
-import hierarchy.TaggedWideGuardedBill
+import Hierarchy.TaggedWideGuardedBoard
+import Hierarchy.TaggedWideGuardedBill
 
 namespace OAI
 /-! # One parent format built from two original RAM gates and physical routed records -/

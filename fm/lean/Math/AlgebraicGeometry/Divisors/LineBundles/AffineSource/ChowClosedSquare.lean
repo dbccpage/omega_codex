@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceChowPointClass
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowBaseChange
 
 /-! # Chow Closed Square -/
 

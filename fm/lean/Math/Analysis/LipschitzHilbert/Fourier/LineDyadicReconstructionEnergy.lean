@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineResolution
-import analysis.lipschitz_hilbert.fourier.LineAnnularSum
-import analysis.lipschitz_hilbert.fourier.LineDyadicSpectrum
-import analysis.lipschitz_hilbert.trees.DyadicLineGrid
+import Analysis.LipschitzHilbert.Fourier.DyadicLineResolution
+import Analysis.LipschitzHilbert.Fourier.LineAnnularSum
+import Analysis.LipschitzHilbert.Fourier.LineDyadicSpectrum
+import Analysis.LipschitzHilbert.Trees.DyadicLineGrid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavitySiteMean
-import probability.diluted_spin.ReservoirInsertionEnergy
+import Probability.DilutedSpin.CavitySiteMean
+import Probability.DilutedSpin.ReservoirInsertionEnergy
 
 namespace OAI
 

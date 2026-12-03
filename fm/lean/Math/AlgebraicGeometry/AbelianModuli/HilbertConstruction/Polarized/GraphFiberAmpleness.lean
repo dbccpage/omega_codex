@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.GraphAmpleFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BiextensionPoincarePoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.GraphAmpleFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BiextensionPoincarePoint
 
 /-! # Graph Fiber Ampleness -/
 

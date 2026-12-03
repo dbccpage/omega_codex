@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedMatcherPageIndex
+import Hierarchy.DescentDatedMatcherPageIndex
 
 namespace OAI
 /-! # Bounds on the outgoing ordinal and role published by a genuine matcher page -/

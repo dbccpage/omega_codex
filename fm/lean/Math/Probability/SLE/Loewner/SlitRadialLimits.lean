@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitExtendedTrace
+import Probability.SLE.Loewner.SlitExtendedTrace
 
 namespace OAI
 

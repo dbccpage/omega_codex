@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.PositiveCoefficients
-import algebra.algebraic_obstruction.TaylorEvaluation
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.PositiveCoefficients
+import Algebra.AlgebraicObstruction.TaylorEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CenteredImagePaths
-import group_theory.polycyclic_recognition.analysis.CoarsePathRadius
+import GroupTheory.PolycyclicRecognition.Analysis.CenteredImagePaths
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathRadius
 
 namespace OAI
 

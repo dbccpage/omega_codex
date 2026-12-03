@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.RelativeAffinePoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.EmbeddedBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.RelativeAffinePoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.EmbeddedBaseChange
 
 /-! # Relative Affine Naturality -/
 

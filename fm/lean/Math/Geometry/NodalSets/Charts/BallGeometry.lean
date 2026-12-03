@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.MetricFrequencyBounds
+import Geometry.NodalSets.Charts.MetricFrequencyBounds
 
 namespace OAI
 

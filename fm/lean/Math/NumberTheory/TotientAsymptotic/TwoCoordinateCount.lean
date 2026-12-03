@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TwoCoordinateGrid
-import number_theory.totient_asymptotic.TwoBandUnionCount
+import NumberTheory.TotientAsymptotic.TwoCoordinateGrid
+import NumberTheory.TotientAsymptotic.TwoBandUnionCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.LikeCharacters
-import algebraic_geometry.group_schemes.DualCyclic
+import AlgebraicGeometry.GroupSchemes.LikeCharacters
+import AlgebraicGeometry.GroupSchemes.DualCyclic
 
 /-! # Character Generators -/
 

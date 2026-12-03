@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealBallCubeContainmentLemmas
+import Geometry.NodalSets.Elliptic.RealBallCubeContainmentLemmas
 
 namespace OAI
 

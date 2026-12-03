@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicEigenmode
-import mathematical_physics.defocusing_nls.profile.RadialMatchedEvenProfile
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicEigenmode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedEvenProfile
 
 namespace OAI
 

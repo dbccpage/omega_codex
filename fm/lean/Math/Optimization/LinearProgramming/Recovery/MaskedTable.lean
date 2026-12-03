@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.ConstraintBases
-import optimization.linear_programming.geometry.UniformCopy
-import optimization.linear_programming.geometry.UniformTable
+import Optimization.LinearProgramming.Recovery.ConstraintBases
+import Optimization.LinearProgramming.Geometry.UniformCopy
+import Optimization.LinearProgramming.Geometry.UniformTable
 
 /-! Append the support constraints below the matrix of the opposite subspace by
 writing its n×n diagonal restriction block from the actual scalar flags. -/

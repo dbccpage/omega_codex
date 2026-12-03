@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CorrelatingVerticalPair
+import Combinatorics.Progressions.Estimates.CorrelatingVerticalPair
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.FiniteCoverProducts
+import Algebra.AuslanderReiten.Resolutions.FiniteCoverProducts
 
 namespace OAI
 

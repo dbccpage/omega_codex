@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CompactParameterEllipticityLemmas
+import Geometry.NodalSets.Elliptic.CompactParameterEllipticityLemmas
 
 namespace OAI
 

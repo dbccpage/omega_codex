@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeEvaluation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointSpecializationFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointSpecializationFormula
 
 /-! # Fiber Formula Transfer -/
 

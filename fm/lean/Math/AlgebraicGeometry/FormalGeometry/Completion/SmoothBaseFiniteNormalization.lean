@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite.Normalization
-import algebraic_geometry.formal_geometry.completion.SmoothStalkDomains
-import algebraic_geometry.formal_geometry.completion.UnramifiedNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.Normalization
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothStalkDomains
+import AlgebraicGeometry.FormalGeometry.Completion.UnramifiedNormalization
 
 /-! # Smooth Base Finite Normalization -/
 

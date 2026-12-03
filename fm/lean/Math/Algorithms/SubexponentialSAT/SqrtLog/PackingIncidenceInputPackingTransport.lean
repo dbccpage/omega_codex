@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputAddressed
-import algorithms.subexponential_sat.sqrt_log.BucketProgramProducedRankLiteral
-import algorithms.subexponential_sat.subexp.PackingMetadata
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputAddressed
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramProducedRankLiteral
+import Algorithms.SubexponentialSAT.Subexp.PackingMetadata
 
 namespace OAI.Algorithms
 

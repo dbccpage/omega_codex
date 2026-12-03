@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PolynomialHeightCoreBlock
-import number_theory.cubic_moment.estimates.NoncubeCutoffMass
+import NumberTheory.CubicMoment.Estimates.PolynomialHeightCoreBlock
+import NumberTheory.CubicMoment.Estimates.NoncubeCutoffMass
 
 namespace OAI
 

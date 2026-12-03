@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteTupleFibers
-import combinatorics.progressions.polynomial.PositiveDegreeCyclicDifference
+import Combinatorics.Progressions.Estimates.FiniteTupleFibers
+import Combinatorics.Progressions.Polynomial.PositiveDegreeCyclicDifference
 
 namespace OAI
 

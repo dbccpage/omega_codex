@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.QuotientFine
-import algebraic_geometry.pel_moduli.integral_model.scalar.QuotientFibers
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairRigidity
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.QuotientFine
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.QuotientFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineBaseChange
 
 /-! # Pair Scalar Classification -/
 

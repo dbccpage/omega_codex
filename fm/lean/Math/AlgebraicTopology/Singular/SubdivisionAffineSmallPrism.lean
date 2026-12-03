@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SubdivisionAffinePrism
-import algebraic_topology.singular.SubdivisionAffineSmall
+import AlgebraicTopology.Singular.SubdivisionAffinePrism
+import AlgebraicTopology.Singular.SubdivisionAffineSmall
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 

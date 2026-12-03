@@ -1,5 +1,5 @@
-import hierarchy.DescentOldOccurrenceSlots
-import hierarchy.DescentOldOccurrenceFields
+import Hierarchy.DescentOldOccurrenceSlots
+import Hierarchy.DescentOldOccurrenceFields
 
 namespace OAI
 /-! # Physical original edge at each typed source-pool position -/

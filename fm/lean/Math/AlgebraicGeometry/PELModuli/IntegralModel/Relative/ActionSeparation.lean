@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.ActionFunctor
-import algebraic_geometry.pel_moduli.integral_model.open.BaseActionSeparation
-import algebraic_geometry.pel_moduli.integral_model.OverOpenCoverGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ActionFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseActionSeparation
+import AlgebraicGeometry.PELModuli.IntegralModel.OverOpenCoverGluing
 
 /-! # Action Separation -/
 

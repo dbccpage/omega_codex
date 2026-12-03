@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CharacterIsoPicardLifting
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SectionHomLocalSurjectivity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnbundledPicardPullbackHom
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.SourceLocalSurjectivity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CharacterIsoPicardLifting
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SectionHomLocalSurjectivity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnbundledPicardPullbackHom
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.SourceLocalSurjectivity
 
 /-! # Image Sheaf Iso -/
 

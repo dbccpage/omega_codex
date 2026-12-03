@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.DerivedBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.tor.Flat
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DerivedBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Flat
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Extension -/

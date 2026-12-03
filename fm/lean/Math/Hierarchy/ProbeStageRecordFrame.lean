@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageRecordPrepare
-import hierarchy.ProbeStageFallbackRefinement
+import Hierarchy.ProbeStageRecordPrepare
+import Hierarchy.ProbeStageFallbackRefinement
 
 namespace OAI
 /-! # Physical frame before the two endpoint commits -/

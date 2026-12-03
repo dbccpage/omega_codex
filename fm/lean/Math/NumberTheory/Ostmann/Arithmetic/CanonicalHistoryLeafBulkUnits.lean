@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulk
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulk
 
 namespace OAI
 

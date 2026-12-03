@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileCellFamily
-import measure_theory.falconer.fourier.ProfileMergeCutoff
+import MeasureTheory.Falconer.Recursion.ProfileCellFamily
+import MeasureTheory.Falconer.Fourier.ProfileMergeCutoff
 
 namespace OAI
 

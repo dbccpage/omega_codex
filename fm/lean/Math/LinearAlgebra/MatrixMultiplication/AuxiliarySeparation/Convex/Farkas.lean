@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.convex.RationalCone
-import linear_algebra.matrix_multiplication.auxiliary_separation.convex.FiniteConeClosed
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalCone
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.FiniteConeClosed
 import Mathlib.Analysis.Convex.Cone.Dual
 
 namespace OAI

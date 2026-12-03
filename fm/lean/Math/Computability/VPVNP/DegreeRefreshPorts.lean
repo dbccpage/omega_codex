@@ -1,5 +1,5 @@
-import computability.vpvnp.DegreeRefreshIncidence
-import computability.vpvnp.DegreeRefreshWidths
+import Computability.VPVNP.DegreeRefreshIncidence
+import Computability.VPVNP.DegreeRefreshWidths
 
 /-!
 # Incident external words in the degree refresh

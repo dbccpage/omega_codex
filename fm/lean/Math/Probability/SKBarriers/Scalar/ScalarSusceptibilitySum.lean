@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarOneAtom
-import probability.sk_barriers.hierarchy.RootSusceptibilitySum
-import probability.sk_barriers.calculus.ParameterMomentSquare
+import Probability.SKBarriers.Scalar.ScalarOneAtom
+import Probability.SKBarriers.Hierarchy.RootSusceptibilitySum
+import Probability.SKBarriers.Calculus.ParameterMomentSquare
 
 namespace OAI
 

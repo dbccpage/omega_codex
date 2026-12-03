@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Corridors
+import Combinatorics.Hamiltonian.Corridors
 
 namespace OAI
 

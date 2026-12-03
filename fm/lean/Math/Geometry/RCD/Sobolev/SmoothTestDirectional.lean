@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.InteriorSmoothTestBounds
+import Geometry.RCD.Sobolev.InteriorSmoothTestBounds
 
 namespace OAI
 

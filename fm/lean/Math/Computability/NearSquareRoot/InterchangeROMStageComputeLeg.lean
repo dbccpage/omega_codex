@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageComputeBanks
+import Computability.NearSquareRoot.InterchangeROMStageComputeBanks
 
 /-! # Effective chart selection for all six physical movement banks -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineFixedBlockMap
-import combinatorics.independent_sets.machines.MachineStateEquiv
-import combinatorics.independent_sets.machines.MachineAlphabetTransport
-import combinatorics.independent_sets.machines.MachineUnaryLess
-import combinatorics.independent_sets.machines.Alphabet
+import Combinatorics.IndependentSets.Machines.MachineFixedBlockMap
+import Combinatorics.IndependentSets.Machines.MachineStateEquiv
+import Combinatorics.IndependentSets.Machines.MachineAlphabetTransport
+import Combinatorics.IndependentSets.Machines.MachineUnaryLess
+import Combinatorics.IndependentSets.Machines.Alphabet
 
 namespace OAI
 

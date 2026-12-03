@@ -1,4 +1,4 @@
-import hierarchy.ProbeCoreBoard
+import Hierarchy.ProbeCoreBoard
 
 namespace OAI
 /-! # Address width of the fixed global site numbering -/

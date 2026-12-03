@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.Unnormalize
-import analysis.pde.schauder.calculus.boundary.Normalization
+import Analysis.PDE.Schauder.Calculus.Boundary.Unnormalize
+import Analysis.PDE.Schauder.Calculus.Boundary.Normalization
 
 /-! Quantitative affine geometry for normalized boundary balls. -/
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ExceptionalAffineChart
-import number_theory.pi_exponent.ampleness.ReesExceptionalSheaf
-import number_theory.pi_exponent.ampleness.ReesProductSchemeChart
+import NumberTheory.PiExponent.Ampleness.ExceptionalAffineChart
+import NumberTheory.PiExponent.Ampleness.ReesExceptionalSheaf
+import NumberTheory.PiExponent.Ampleness.ReesProductSchemeChart
 
 namespace OAI
 

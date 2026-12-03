@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActualColumnTrace
+import NumberTheory.TwoPoint.Bounds.ActualColumnTrace
 
 namespace OAI
 

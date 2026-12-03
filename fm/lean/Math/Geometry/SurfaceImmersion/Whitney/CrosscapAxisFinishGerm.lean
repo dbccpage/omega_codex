@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapAxisStartGerm
-import geometry.surface_immersion.whitney.SmoothArcReverse
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisStartGerm
+import Geometry.SurfaceImmersion.Whitney.SmoothArcReverse
 
 namespace OAI
 

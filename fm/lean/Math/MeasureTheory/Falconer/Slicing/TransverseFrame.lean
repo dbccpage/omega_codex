@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianControlledIncidence
-import measure_theory.falconer.geometry.FrameEmbedding
+import MeasureTheory.Falconer.Slicing.GaussianControlledIncidence
+import MeasureTheory.Falconer.Geometry.FrameEmbedding
 
 namespace OAI
 

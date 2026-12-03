@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveHilbertDimension
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveCoordinateBundleIso
-import arithmetic_geometry.ordinary_locus.openness.OpenGroupChartDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveHilbertDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveCoordinateBundleIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenGroupChartDimension
 
 /-! # Group Projective Hilbert Degree -/
 

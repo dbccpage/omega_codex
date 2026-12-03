@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.FinitePairOccurrence
-import number_theory.jacobsthal.estimates.RepeatedStepRowBound
+import NumberTheory.Jacobsthal.Estimates.FinitePairOccurrence
+import NumberTheory.Jacobsthal.Estimates.RepeatedStepRowBound
 
 namespace OAI
 

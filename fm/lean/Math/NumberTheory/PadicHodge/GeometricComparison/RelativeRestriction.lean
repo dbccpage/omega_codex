@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative.ComplexRestriction
-import number_theory.padic_hodge.integral_comparison.relative.ResolutionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ResolutionFunctor
 
 /-! # Relative Restriction -/
 

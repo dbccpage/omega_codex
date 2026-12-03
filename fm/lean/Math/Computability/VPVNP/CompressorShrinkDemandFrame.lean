@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsDemandWidths
+import Computability.VPVNP.CompressorRecordsDemandWidths
 
 /-!
 # Retaining the sorted width and field-start rectangles

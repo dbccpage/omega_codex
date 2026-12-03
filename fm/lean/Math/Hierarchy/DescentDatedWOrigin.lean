@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryOriginPorts
-import hierarchy.DescentDatedRoutedArguments
+import Hierarchy.DescentOrdinaryOriginPorts
+import Hierarchy.DescentDatedRoutedArguments
 
 namespace OAI
 /-! # The ordinary resolver's dated actor-origin bank and six native field lookups -/

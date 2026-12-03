@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.Generic
-import algebraic_geometry.pel_moduli.cm_points.ComponentFieldLift
-import algebraic_geometry.pel_moduli.cm_points.ComponentHeightBound
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
+import AlgebraicGeometry.PELModuli.CMPoints.Generic
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentFieldLift
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentHeightBound
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
 
 /-! # Component Descent -/
 

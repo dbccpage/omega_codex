@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.analytic.ResolutionNaturality
-import algebraic_geometry.comparison.betti.analytic.De
-import algebraic_geometry.comparison.betti.AdjunctionComplexUniqueness
-import algebraic_geometry.comparison.betti.derived.FunctorComposition
-import algebraic_geometry.comparison.betti.derived.FunctorIso
+import AlgebraicGeometry.Comparison.Betti.Analytic.ResolutionNaturality
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComplexUniqueness
+import AlgebraicGeometry.Comparison.Betti.Derived.FunctorComposition
+import AlgebraicGeometry.Comparison.Betti.Derived.FunctorIso
 
 /-! # Mate Naturality -/
 

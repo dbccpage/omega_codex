@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CayleyDirichletEnergy
+import GroupTheory.PolycyclicRecognition.Algebra.CayleyDirichletEnergy
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Finset.Powerset
 

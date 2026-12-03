@@ -1,9 +1,9 @@
-import analysis.fourier.square_function.amplitude.OperatorBounds
-import analysis.fourier.square_function.amplitude.Projection
-import analysis.fourier.square_function.AnnularCombining
-import analysis.fourier.square_function.CountableSquare
-import analysis.fourier.square_function.PowerWindow
-import analysis.fourier.wave_packets.ShellAmplitudeHilbert
+import Analysis.Fourier.SquareFunction.Amplitude.OperatorBounds
+import Analysis.Fourier.SquareFunction.Amplitude.Projection
+import Analysis.Fourier.SquareFunction.AnnularCombining
+import Analysis.Fourier.SquareFunction.CountableSquare
+import Analysis.Fourier.SquareFunction.PowerWindow
+import Analysis.Fourier.WavePackets.ShellAmplitudeHilbert
 
 open OAI.Analysis.Fourier.Wave
 
