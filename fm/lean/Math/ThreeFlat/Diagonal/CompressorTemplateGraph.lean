@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorLiveFields
+import ThreeFlat.Diagonal.CompressorLiveFields
 
 namespace OAI
 /-! # Evaluating the installed graph update against the selected physical graph -/

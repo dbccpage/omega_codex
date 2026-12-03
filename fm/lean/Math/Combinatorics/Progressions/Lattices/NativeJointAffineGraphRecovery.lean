@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeRoundedCyclicModel
+import Combinatorics.Progressions.Estimates.NativeRoundedCyclicModel
 
 namespace OAI
 

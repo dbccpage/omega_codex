@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.ImmersionJets
+import Geometry.Immersion.ClosedSurface.ImmersionJets
 
 namespace OAI
 

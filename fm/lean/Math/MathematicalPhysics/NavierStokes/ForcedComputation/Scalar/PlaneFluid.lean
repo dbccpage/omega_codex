@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarGlobal
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularForce
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingCutoffObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarGlobal
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularForce
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingCutoffObservation
 
 namespace OAI
 

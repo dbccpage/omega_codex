@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.CountDFS
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSResource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CountDFS
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSResource
 
 /-! Physical space at an actual refined DFS boundary.
 

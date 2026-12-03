@@ -1,5 +1,5 @@
-import probability.sle.angle.CanonicalAngleMixing
-import probability.sle.gauge.PrescribedOrdinaryTransfer
+import Probability.SLE.Angle.CanonicalAngleMixing
+import Probability.SLE.Gauge.PrescribedOrdinaryTransfer
 
 namespace OAI
 

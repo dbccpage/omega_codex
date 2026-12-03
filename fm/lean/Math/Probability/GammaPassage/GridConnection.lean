@@ -1,4 +1,4 @@
-import probability.gamma_passage.GridVerticalPaths
+import Probability.GammaPassage.GridVerticalPaths
 
 namespace OAI
 

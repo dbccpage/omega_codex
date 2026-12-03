@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoleInventory
-import hierarchy.ProtocolRAMCatalystReserveBits
+import Hierarchy.TaggedWireRoleInventory
+import Hierarchy.ProtocolRAMCatalystReserveBits
 
 namespace OAI
 /-! # The checked native settlement determines the original catalogue widths -/

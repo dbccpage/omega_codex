@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularDifferentialExpr
+import MeasureTheory.Falconer.Angular.AngularDifferentialExpr
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.Group.List.Basic
 

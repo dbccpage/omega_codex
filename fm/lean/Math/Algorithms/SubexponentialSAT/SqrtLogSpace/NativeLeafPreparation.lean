@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafStartup
-import algorithms.subexponential_sat.sqrt_log_space.NativeCodeAssembly
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyCode
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafStartup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCodeAssembly
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyCode
 
 /-! Actual physical preparation of the streamed greedy selector. The final
 suffix clears the argmin bank, preserves the serialized code history, and

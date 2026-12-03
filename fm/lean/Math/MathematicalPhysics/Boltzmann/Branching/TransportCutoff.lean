@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
 import Mathlib.Analysis.Calculus.FDeriv.Const
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Comp

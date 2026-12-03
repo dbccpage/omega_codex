@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingJointMixedPairRate
-import number_theory.ostmann.arithmetic.PrimePairResidues
-import number_theory.ostmann.construction.GiantResidueSumBound
+import NumberTheory.Ostmann.Arithmetic.MovingJointMixedPairRate
+import NumberTheory.Ostmann.Arithmetic.PrimePairResidues
+import NumberTheory.Ostmann.Construction.GiantResidueSumBound
 
 namespace OAI
 

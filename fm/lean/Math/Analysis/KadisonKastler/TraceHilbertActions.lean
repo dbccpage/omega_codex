@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConcreteTraceHilbert
-import analysis.kadison_kastler.FiniteBimodularBound
+import Analysis.KadisonKastler.ConcreteTraceHilbert
+import Analysis.KadisonKastler.FiniteBimodularBound
 
 namespace OAI
 

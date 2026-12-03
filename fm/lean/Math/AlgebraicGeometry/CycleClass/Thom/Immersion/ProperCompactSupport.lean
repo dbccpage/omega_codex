@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomCupSupport
-import algebraic_geometry.cycle_class.thom.immersion.SourceCompactPushforward
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportNaturality
-import algebraic_topology.de_rham.comparison.GeometricCycleTrace
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomCupSupport
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SourceCompactPushforward
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportNaturality
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTrace
 
 /-! # Proper Compact Support -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingMaskCounter
-import computability.vpvnp.JointScalarCore
+import Computability.BorderVNP.CrossingMaskCounter
+import Computability.VPVNP.JointScalarCore
 
 /-!
 # Boolean circuits for the scalar part of the crossing modes

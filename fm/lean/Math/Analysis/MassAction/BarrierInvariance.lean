@@ -1,6 +1,6 @@
-import analysis.mass_action.BarrierGeometry
-import analysis.mass_action.BarrierTrapping
-import analysis.mass_action.CompactContinuation
+import Analysis.MassAction.BarrierGeometry
+import Analysis.MassAction.BarrierTrapping
+import Analysis.MassAction.CompactContinuation
 
 namespace OAI
 

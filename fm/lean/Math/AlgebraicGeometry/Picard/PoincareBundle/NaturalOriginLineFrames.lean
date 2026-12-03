@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.GlobalFrameNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalFrameNaturality
 
 /-! # Natural Origin Line Frames -/
 

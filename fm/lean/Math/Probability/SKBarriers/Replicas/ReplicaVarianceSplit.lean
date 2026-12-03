@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.BlockStein
-import probability.sk_barriers.replicas.ReplicaOverlap
+import Probability.SKBarriers.Gaussian.BlockStein
+import Probability.SKBarriers.Replicas.ReplicaOverlap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentGLPackedShuffle
-import hierarchy.DescentGLNielsen
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.DescentGLPackedShuffle
+import Hierarchy.DescentGLNielsen
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # The full native passive inverse of the measured GL coordinate change -/

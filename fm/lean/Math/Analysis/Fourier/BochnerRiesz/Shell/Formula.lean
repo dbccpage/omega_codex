@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.AllTime
-import analysis.fourier.square_function.Shell
+import Analysis.Fourier.BochnerRiesz.AllTime
+import Analysis.Fourier.SquareFunction.Shell
 
 open OAI.Analysis.Fourier.Wave
 

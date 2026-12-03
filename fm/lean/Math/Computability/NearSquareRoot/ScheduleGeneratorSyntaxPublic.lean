@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxFamily
-import computability.near_square_root.ScheduleGeneratorPublicProgram
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFamily
+import Computability.NearSquareRoot.ScheduleGeneratorPublicProgram
 
 /-! # Public bit-input and bit-output ROM for P192 tree-stack commands -/
 

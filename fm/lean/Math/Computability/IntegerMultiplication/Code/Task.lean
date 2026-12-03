@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Move
+import Computability.IntegerMultiplication.Code.Move
 import Mathlib.Logic.Equiv.Fintype
 import Mathlib.Tactic.GCongr
 

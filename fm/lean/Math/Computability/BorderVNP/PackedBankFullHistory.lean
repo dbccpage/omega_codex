@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankFullProgramFields
-import computability.border_vnp.PackedBankFullSubdivisionEpoch
-import computability.border_vnp.PackedBankWeightedHistory
-import computability.border_vnp.PackedBankPublicHistory
+import Computability.BorderVNP.PackedBankFullProgramFields
+import Computability.BorderVNP.PackedBankFullSubdivisionEpoch
+import Computability.BorderVNP.PackedBankWeightedHistory
+import Computability.BorderVNP.PackedBankPublicHistory
 
 /-! # The full stored compiler load on actual enriched terminal sites -/
 

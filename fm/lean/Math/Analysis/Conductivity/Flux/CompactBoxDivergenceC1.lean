@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.UniformC1Bounds
+import Analysis.Conductivity.Variational.UniformC1Bounds
 
 namespace OAI
 

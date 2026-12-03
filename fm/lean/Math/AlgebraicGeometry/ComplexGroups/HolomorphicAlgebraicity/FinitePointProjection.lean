@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
-import algebraic_geometry.complex_points.analytic.SchemePointUnderlying
-import algebraic_geometry.complex_points.analytic.SchemePointClosedMap
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointUnderlying
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointClosedMap
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyInjective
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.Distinctness
+import NumberTheory.ShortEgyptian.Distinctness
 
 namespace OAI
 

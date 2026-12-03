@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.regular.EquationQuotients
+import AlgebraicGeometry.CycleClass.Thom.Regular.EquationQuotients
 
 /-! # Quotient Equation Scalar Change -/
 

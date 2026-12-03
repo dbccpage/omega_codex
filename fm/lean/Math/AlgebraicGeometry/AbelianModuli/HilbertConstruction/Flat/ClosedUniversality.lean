@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ClosedParameterEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.PullbackAffineCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ClosedParameterEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.PullbackAffineCharts
 
 /-! # Closed Universality -/
 

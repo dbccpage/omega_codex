@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.affine.DescentData
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.DescentData
 
 /-! # Descent Comparison -/
 

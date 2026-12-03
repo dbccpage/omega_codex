@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionPacketOrbit
-import topology.artin_groups.harmonic.FusionExpressionOrbit
-import topology.artin_groups.harmonic.CanonicalFusionLow
+import Topology.ArtinGroups.Harmonic.FusionPacketOrbit
+import Topology.ArtinGroups.Harmonic.FusionExpressionOrbit
+import Topology.ArtinGroups.Harmonic.CanonicalFusionLow
 
 namespace OAI
 

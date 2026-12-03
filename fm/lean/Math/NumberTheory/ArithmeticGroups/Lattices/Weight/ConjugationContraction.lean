@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.weight.ConjugationCoordinates
-import number_theory.arithmetic_groups.lattices.positive.DerivationNilpotence
+import NumberTheory.ArithmeticGroups.Lattices.Weight.ConjugationCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationNilpotence
 
 /-! # Conjugation Contraction -/
 

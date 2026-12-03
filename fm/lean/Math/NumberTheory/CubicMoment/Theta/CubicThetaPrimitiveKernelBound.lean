@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHeatMellinBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaHeatMellinBounds
 
 namespace OAI
 

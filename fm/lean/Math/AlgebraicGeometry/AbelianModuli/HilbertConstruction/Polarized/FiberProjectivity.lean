@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.PolarizationData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PolarizationData
 
 /-! # Fiber Projectivity -/
 

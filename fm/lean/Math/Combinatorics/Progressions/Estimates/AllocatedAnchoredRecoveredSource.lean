@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedPhysicalIntegerRankLaw
-import combinatorics.progressions.polynomial.AllocatedCenteredConditionalPolynomial
+import Combinatorics.Progressions.Lattices.AllocatedPhysicalIntegerRankLaw
+import Combinatorics.Progressions.Polynomial.AllocatedCenteredConditionalPolynomial
 
 namespace OAI
 

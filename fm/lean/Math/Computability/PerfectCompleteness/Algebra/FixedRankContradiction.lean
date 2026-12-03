@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.TwoResponseCollisionLemmas
-import computability.perfect_completeness.reduction.FixedCallBudgetLemmas
+import Computability.PerfectCompleteness.Decoding.TwoResponseCollisionLemmas
+import Computability.PerfectCompleteness.Reduction.FixedCallBudgetLemmas
 
 namespace OAI
 

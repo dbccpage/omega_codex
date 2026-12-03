@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOuterTail
-import hierarchy.DescentProfiledRegisteredInputPrice
+import Hierarchy.DescentProfiledOuterTail
+import Hierarchy.DescentProfiledRegisteredInputPrice
 
 namespace OAI
 /-! # The original two register readers and four final phases of each selected ordinary date -/

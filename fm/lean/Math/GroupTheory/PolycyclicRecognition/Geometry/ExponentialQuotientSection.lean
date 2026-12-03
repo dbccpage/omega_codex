@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.IdealSectionBoxCoordinates
-import group_theory.polycyclic_recognition.algebra.QuotientSectionCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.IdealSectionBoxCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientSectionCoordinates
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

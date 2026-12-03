@@ -1,4 +1,4 @@
-import geometry.rcd.transport.NoResolvedBranchWindow
+import Geometry.RCD.Transport.NoResolvedBranchWindow
 
 namespace OAI
 

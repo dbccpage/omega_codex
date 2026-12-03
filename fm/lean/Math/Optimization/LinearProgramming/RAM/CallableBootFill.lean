@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableBootOps
+import Optimization.LinearProgramming.RAM.CallableBootOps
 
 /-! Build the encoded odd address words immediately beyond the cap. The first nine
 old input words were saved before borrowing the low registers. Later words are read

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.IsometryComplement
+import Analysis.KadisonKastler.IsometryComplement
 
 namespace OAI
 

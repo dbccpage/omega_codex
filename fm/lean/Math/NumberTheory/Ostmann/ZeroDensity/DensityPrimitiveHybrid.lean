@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityCharacterFamily
-import number_theory.ostmann.zero_density.DensityDiscreteHybrid
+import NumberTheory.Ostmann.ZeroDensity.DensityCharacterFamily
+import NumberTheory.Ostmann.ZeroDensity.DensityDiscreteHybrid
 
 namespace OAI
 

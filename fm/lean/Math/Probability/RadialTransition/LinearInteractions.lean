@@ -1,4 +1,4 @@
-import probability.radial_transition.BoxPressure
+import Probability.RadialTransition.BoxPressure
 
 namespace OAI
 

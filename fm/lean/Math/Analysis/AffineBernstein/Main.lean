@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.HessianDominance
-import analysis.affine_bernstein.ConstantHessianQuadratic
-import analysis.affine_bernstein.QuadraticAffineImage
+import Analysis.AffineBernstein.HessianDominance
+import Analysis.AffineBernstein.ConstantHessianQuadratic
+import Analysis.AffineBernstein.QuadraticAffineImage
 
 namespace OAI
 

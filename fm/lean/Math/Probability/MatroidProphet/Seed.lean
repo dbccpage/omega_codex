@@ -1,5 +1,5 @@
-import probability.matroid_prophet.algorithm.SeedLaw
-import probability.matroid_prophet.SafeParity
+import Probability.MatroidProphet.Algorithm.SeedLaw
+import Probability.MatroidProphet.SafeParity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ExactFunctorResolution
-import algebraic_geometry.comparison.betti.FlasqueResolutionOpenSections
-import algebraic_geometry.comparison.betti.godement.Injective
+import AlgebraicGeometry.Comparison.Betti.ExactFunctorResolution
+import AlgebraicGeometry.Comparison.Betti.FlasqueResolutionOpenSections
+import AlgebraicGeometry.Comparison.Betti.Godement.Injective
 
 /-! # Open Sections -/
 

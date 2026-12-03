@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryMatrix
-import representation_theory.theta.adelic.RationalSU
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryMatrix
+import RepresentationTheory.Theta.Adelic.RationalSU
 
 /-! # Rational Local -/
 

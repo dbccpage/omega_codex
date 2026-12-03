@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.PreparedGeometry
-import combinatorics.sharp_ramsey.geometry.RadialPairCount
-import combinatorics.sharp_ramsey.geometry.SpanPairLine
+import Combinatorics.SharpRamsey.Learning.PreparedGeometry
+import Combinatorics.SharpRamsey.Geometry.RadialPairCount
+import Combinatorics.SharpRamsey.Geometry.SpanPairLine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPublicOperandControls
-import hierarchy.DescentDatedPublicValues
+import Hierarchy.DescentCalendarPublicOperandControls
+import Hierarchy.DescentDatedPublicValues
 
 namespace OAI
 /-! All public decoder values at the registered reset, indexed by its original measured inverse and charged packet rows. -/

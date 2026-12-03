@@ -1,8 +1,8 @@
-import probability.invariant_ising.magnetic.RestrictedOriginalFullSpin
-import probability.invariant_ising.magnetic.RestrictedOriginalFullOverlap
-import probability.invariant_ising.cavity.ConsecutiveProductProjection
-import probability.invariant_ising.cavity.ConsecutiveProductTreeSpin
-import probability.invariant_ising.magnetic.RestrictedCoordinateAverage
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalFullSpin
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalFullOverlap
+import Probability.InvariantIsing.Cavity.ConsecutiveProductProjection
+import Probability.InvariantIsing.Cavity.ConsecutiveProductTreeSpin
+import Probability.InvariantIsing.Magnetic.RestrictedCoordinateAverage
 
 namespace OAI
 

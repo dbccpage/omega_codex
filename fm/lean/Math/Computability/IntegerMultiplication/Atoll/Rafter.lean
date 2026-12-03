@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Order
-import computability.integer_multiplication.larch.Split
+import Computability.IntegerMultiplication.Atoll.Order
+import Computability.IntegerMultiplication.Larch.Split
 
 namespace OAI
 namespace Computability

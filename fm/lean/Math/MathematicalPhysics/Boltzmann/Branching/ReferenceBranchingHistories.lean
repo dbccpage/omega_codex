@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.ReferenceMinorization
-import mathematical_physics.boltzmann.branching.ReferenceFlightLaws
+import MathematicalPhysics.Boltzmann.Branching.ReferenceMinorization
+import MathematicalPhysics.Boltzmann.Branching.ReferenceFlightLaws
 
 namespace OAI
 

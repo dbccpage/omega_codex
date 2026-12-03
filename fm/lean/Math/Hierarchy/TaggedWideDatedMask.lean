@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDatedRoleInput
-import hierarchy.ProtocolRAMCatalogueEdgeCost
-import hierarchy.ProtocolRAMCatalogueRows
+import Hierarchy.TaggedWideDatedRoleInput
+import Hierarchy.ProtocolRAMCatalogueEdgeCost
+import Hierarchy.ProtocolRAMCatalogueRows
 
 namespace OAI
 /-! # Only actually acquired original catalogue rows publish dated paid widths -/

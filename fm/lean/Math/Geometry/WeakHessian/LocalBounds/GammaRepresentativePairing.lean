@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatRegularity
-import geometry.weak_hessian.heat_flow.MixedGeneratorPairing
+import Geometry.WeakHessian.HeatFlow.WeightedHeatRegularity
+import Geometry.WeakHessian.HeatFlow.MixedGeneratorPairing
 
 namespace OAI
 

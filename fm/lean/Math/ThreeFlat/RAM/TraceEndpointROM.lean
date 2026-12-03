@@ -1,4 +1,4 @@
-import three_flat.diagonal.TracePairLeafReady
+import ThreeFlat.Diagonal.TracePairLeafReady
 
 namespace OAI
 /-! # One common public register layout for all initial history atoms -/

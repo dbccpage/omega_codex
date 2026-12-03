@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.Deriv.Star
-import number_theory.ostmann.arithmetic.HistorySmoothWeightAtoms
-import number_theory.ostmann.arithmetic.HistorySmoothWeightBinZero
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSmooth
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightAtoms
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightBinZero
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSmooth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.BoundedDerivedEmbedding
+import Algebra.Finitistic.Localization.BoundedDerivedEmbedding
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TomitaClosedOperator
-import analysis.kadison_kastler.TomitaResolventFaithful
+import Analysis.KadisonKastler.TomitaClosedOperator
+import Analysis.KadisonKastler.TomitaResolventFaithful
 
 namespace OAI
 

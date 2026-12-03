@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.GaussianHopf
+import Analysis.PDE.Elliptic.Boundary.GaussianHopf
 
 /-! Propagation of a positive interior lower bound to the flat boundary.
 The translated annuli and their containment are proved explicitly. -/

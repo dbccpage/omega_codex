@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCoverAtkin
-import number_theory.cubic_moment.theta.CubicThetaPrimeCoverMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCoverAtkin
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCoverMeasure
 
 namespace OAI
 

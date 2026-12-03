@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.machines.FiniteControl
-import analysis.matrix_signing.machines.LiteralProgram
-import analysis.matrix_signing.potential.Normalizer
-import analysis.matrix_signing.realization.RawRationalBounds
+import Analysis.MatrixSigning.Machines.FiniteControl
+import Analysis.MatrixSigning.Machines.LiteralProgram
+import Analysis.MatrixSigning.Potential.Normalizer
+import Analysis.MatrixSigning.Realization.RawRationalBounds
 
 namespace OAI
 

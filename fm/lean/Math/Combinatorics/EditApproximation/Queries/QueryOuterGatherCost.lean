@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryInitialSupportCost
-import combinatorics.edit_approximation.queries.QueryBandInputCost
-import combinatorics.edit_approximation.queries.QueryBandGather
+import Combinatorics.EditApproximation.Queries.QueryInitialSupportCost
+import Combinatorics.EditApproximation.Queries.QueryBandInputCost
+import Combinatorics.EditApproximation.Queries.QueryBandGather
 
 namespace OAI
 

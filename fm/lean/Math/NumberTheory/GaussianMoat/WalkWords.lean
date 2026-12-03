@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.PosteriorSampling
+import NumberTheory.GaussianMoat.PosteriorSampling
 
 namespace OAI
 

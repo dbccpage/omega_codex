@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.AngularMeasure
-import analysis.crouzeix.PhysicalComparison
+import Analysis.Crouzeix.AngularMeasure
+import Analysis.Crouzeix.PhysicalComparison
 
 namespace OAI
 

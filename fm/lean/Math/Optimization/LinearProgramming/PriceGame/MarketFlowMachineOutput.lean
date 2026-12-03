@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketFlowMachineAllocation
-import optimization.linear_programming.price_game.MarketAugmentMachineStep
-import optimization.linear_programming.price_game.ControlScoreQuantize
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineAllocation
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineStep
+import Optimization.LinearProgramming.PriceGame.ControlScoreQuantize
 
 /-! The terminal packet combines the canonical price computation with allocation
 extraction. The canonical price vector is evaluated once and retained for both outputs. -/

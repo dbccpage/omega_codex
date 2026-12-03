@@ -1,4 +1,4 @@
-import probability.gamma_passage.CoordinateTails
+import Probability.GammaPassage.CoordinateTails
 import Mathlib.Data.Int.Interval
 
 namespace OAI

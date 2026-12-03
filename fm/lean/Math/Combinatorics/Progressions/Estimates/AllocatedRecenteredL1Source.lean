@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PhysicalRowsBudgetedL1Perturbation
-import combinatorics.progressions.estimates.AllocatedOriginalExponentialCover
+import Combinatorics.Progressions.Dynamics.PhysicalRowsBudgetedL1Perturbation
+import Combinatorics.Progressions.Estimates.AllocatedOriginalExponentialCover
 
 namespace OAI
 

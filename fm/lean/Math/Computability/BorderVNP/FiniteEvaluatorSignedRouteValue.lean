@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorSignedRouteReceipt
-import computability.border_vnp.FiniteEvaluatorPreparedTeam
-import computability.border_vnp.FiniteEvaluatorPaddingField
-import computability.border_vnp.FiniteEvaluatorSparseProgram
+import Computability.BorderVNP.FiniteEvaluatorSignedRouteReceipt
+import Computability.BorderVNP.FiniteEvaluatorPreparedTeam
+import Computability.BorderVNP.FiniteEvaluatorPaddingField
+import Computability.BorderVNP.FiniteEvaluatorSparseProgram
 
 /-! # Exact field contraction after the distributed routing return
 

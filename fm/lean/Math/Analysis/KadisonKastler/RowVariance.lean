@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RowVectorEstimate
+import Analysis.KadisonKastler.RowVectorEstimate
 
 namespace OAI
 

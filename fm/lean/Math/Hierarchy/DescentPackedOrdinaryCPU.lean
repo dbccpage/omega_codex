@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchPrepared
-import hierarchy.DescentPackedMatchChooserFrame
+import Hierarchy.DescentPackedMatchPrepared
+import Hierarchy.DescentPackedMatchChooserFrame
 
 namespace OAI
 /-! # The chronological census, affine chooser, matching and profile read in one program -/

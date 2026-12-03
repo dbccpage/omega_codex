@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.PureHomSpaceHomogeneous
-import topology.artin_groups.complexes.HomStep
+import Topology.ArtinGroups.Complexes.PureHomSpaceHomogeneous
+import Topology.ArtinGroups.Complexes.HomStep
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.ClockLocalExtension
+import Dynamics.EntropyCounterexample.ClockLocalExtension
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarEnvelope
-import probability.sk_ratio.certificates.CertifiedFunctions
+import Probability.SKRatio.Variational.ScalarEnvelope
+import Probability.SKRatio.Certificates.CertifiedFunctions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CyclicConjugateGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicConjugateGeneration
 
 namespace OAI
 

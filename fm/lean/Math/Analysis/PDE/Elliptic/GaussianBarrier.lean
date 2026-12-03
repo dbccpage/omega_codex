@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.Gaussian
-import analysis.pde.elliptic.LinearCalculus
+import Analysis.PDE.Elliptic.Gaussian
+import Analysis.PDE.Elliptic.LinearCalculus
 
 open InnerProductSpace
 noncomputable section

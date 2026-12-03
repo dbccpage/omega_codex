@@ -1,7 +1,7 @@
-import number_theory.ostmann.supply.KernelProducts
-import number_theory.ostmann.supply.TruncatedWeight
-import number_theory.ostmann.supply.UnitKernelGenerating
-import number_theory.ostmann.tree.UnitSums
+import NumberTheory.Ostmann.Supply.KernelProducts
+import NumberTheory.Ostmann.Supply.TruncatedWeight
+import NumberTheory.Ostmann.Supply.UnitKernelGenerating
+import NumberTheory.Ostmann.Tree.UnitSums
 
 namespace OAI
 

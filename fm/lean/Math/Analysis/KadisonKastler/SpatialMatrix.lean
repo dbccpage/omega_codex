@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SpatialProduct
-import analysis.kadison_kastler.HilbertMatrix
-import analysis.factor_generation.MatrixUnits
+import Analysis.KadisonKastler.SpatialProduct
+import Analysis.KadisonKastler.HilbertMatrix
+import Analysis.FactorGeneration.MatrixUnits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DenseCorrelationPairs
-import combinatorics.progressions.estimates.RealFiniteZeroExtension
+import Combinatorics.Progressions.Estimates.DenseCorrelationPairs
+import Combinatorics.Progressions.Estimates.RealFiniteZeroExtension
 
 namespace OAI
 

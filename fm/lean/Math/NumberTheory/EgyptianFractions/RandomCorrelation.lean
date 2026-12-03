@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.FiniteExposureAverage
-import number_theory.egyptian_fractions.ExposedCorrelation
+import NumberTheory.EgyptianFractions.FiniteExposureAverage
+import NumberTheory.EgyptianFractions.ExposedCorrelation
 
 namespace OAI
 noncomputable section

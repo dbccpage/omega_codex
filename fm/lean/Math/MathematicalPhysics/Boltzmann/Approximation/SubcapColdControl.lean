@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.CapColdBounds
-import mathematical_physics.boltzmann.approximation.CappedDensitySequence
+import MathematicalPhysics.Boltzmann.Approximation.CapColdBounds
+import MathematicalPhysics.Boltzmann.Approximation.CappedDensitySequence
 
 namespace OAI
 

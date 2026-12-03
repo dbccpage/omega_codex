@@ -1,6 +1,6 @@
-import topology.coarse_assembly.LateRipsCoarsening
-import topology.coarse_assembly.RegularizedCoarsening
-import topology.coarse_assembly.RipsFiniteTail
+import Topology.CoarseAssembly.LateRipsCoarsening
+import Topology.CoarseAssembly.RegularizedCoarsening
+import Topology.CoarseAssembly.RipsFiniteTail
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.GeneratedEtaleCoordinates
-import algebraic_geometry.seshadri.cohomology.SheafExactness
-import algebraic_geometry.seshadri.jets.PolynomialJets
+import AlgebraicGeometry.Seshadri.Geometry.GeneratedEtaleCoordinates
+import AlgebraicGeometry.Seshadri.Cohomology.SheafExactness
+import AlgebraicGeometry.Seshadri.Jets.PolynomialJets
 
 namespace OAI
 

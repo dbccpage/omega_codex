@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.BoundaryDegreeOne
-import geometry.surface_immersion.geometry.OrdinaryDegreeTwo
-import geometry.surface_immersion.geometry.DegreeOneReachability
+import Geometry.SurfaceImmersion.Geometry.BoundaryDegreeOne
+import Geometry.SurfaceImmersion.Geometry.OrdinaryDegreeTwo
+import Geometry.SurfaceImmersion.Geometry.DegreeOneReachability
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.HermiteSignature
-import analysis.symmetric_domains.RootMomentCoefficients
-import analysis.symmetric_domains.SignVariationsPositiveRoots
+import Analysis.SymmetricDomains.HermiteSignature
+import Analysis.SymmetricDomains.RootMomentCoefficients
+import Analysis.SymmetricDomains.SignVariationsPositiveRoots
 
 namespace OAI
 

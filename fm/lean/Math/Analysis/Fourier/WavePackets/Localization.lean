@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.ConvolutionIdentity
+import Analysis.Fourier.WavePackets.ConvolutionIdentity
 
 namespace OAI.Analysis.Fourier.WavePackets
 

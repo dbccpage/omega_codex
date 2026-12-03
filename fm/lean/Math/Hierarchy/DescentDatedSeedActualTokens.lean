@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedAcceptedTokens
-import hierarchy.DescentSeedOriginIdentity
+import Hierarchy.DescentSeedAcceptedTokens
+import Hierarchy.DescentSeedOriginIdentity
 
 namespace OAI
 /-! # Original global primitive receipts in the complete initialized memory -/

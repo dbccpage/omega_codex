@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.exterior.TraceRun
-import mathematical_physics.transonic.exterior.Weight
+import MathematicalPhysics.Transonic.Exterior.TraceRun
+import MathematicalPhysics.Transonic.Exterior.Weight
 
 namespace OAI
 

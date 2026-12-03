@@ -1,4 +1,4 @@
-import probability.sat_variance.RootDisintegration
+import Probability.SATVariance.RootDisintegration
 
 namespace OAI
 

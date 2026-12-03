@@ -1,6 +1,6 @@
-import geometry.einstein_four.JacobiScheme
-import geometry.einstein_four.JacobiPivots
-import geometry.einstein_four.ReferenceCompression
+import Geometry.EinsteinFour.JacobiScheme
+import Geometry.EinsteinFour.JacobiPivots
+import Geometry.EinsteinFour.ReferenceCompression
 
 namespace OAI
 

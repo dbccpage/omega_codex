@@ -1,7 +1,7 @@
-import geometry.convex.general_mahler.Laplace
-import geometry.convex.general_mahler.segment.All
-import geometry.convex.general_mahler.scalar.AllNodes
-import geometry.convex.general_mahler.middle.Good
+import Geometry.Convex.GeneralMahler.Laplace
+import Geometry.Convex.GeneralMahler.Segment.All
+import Geometry.Convex.GeneralMahler.Scalar.AllNodes
+import Geometry.Convex.GeneralMahler.Middle.Good
 
 namespace OAI
 

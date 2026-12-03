@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialMetricRemainder
-import geometry.surface_immersion.geometry.ScalarFastRemainderBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialMetricRemainder
+import Geometry.SurfaceImmersion.Geometry.ScalarFastRemainderBounds
 
 namespace OAI
 

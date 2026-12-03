@@ -1,6 +1,6 @@
-import group_theory.thompson.PartitionColorFamily
-import group_theory.thompson.RestrictionCovariance
-import group_theory.thompson.CorrelationVariance
+import GroupTheory.Thompson.PartitionColorFamily
+import GroupTheory.Thompson.RestrictionCovariance
+import GroupTheory.Thompson.CorrelationVariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.SectionNormalizationFamily
-import analysis.affine_bernstein.NormalizedFamilyDet
+import Analysis.AffineBernstein.SectionNormalizationFamily
+import Analysis.AffineBernstein.NormalizedFamilyDet
 
 namespace OAI
 

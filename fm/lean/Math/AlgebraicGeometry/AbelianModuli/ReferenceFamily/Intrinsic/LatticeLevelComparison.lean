@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.DivisionNaturality
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.DivisionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
 
 /-! # Lattice Level Comparison -/
 

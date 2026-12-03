@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FaithfulTensorRange
-import analysis.kadison_kastler.NormalTypeIII1Transport
-import analysis.kadison_kastler.SpatialSeparability
+import Analysis.KadisonKastler.FaithfulTensorRange
+import Analysis.KadisonKastler.NormalTypeIII1Transport
+import Analysis.KadisonKastler.SpatialSeparability
 
 namespace OAI
 

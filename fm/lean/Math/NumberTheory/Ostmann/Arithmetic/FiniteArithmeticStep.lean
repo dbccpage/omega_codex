@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FiniteScheduledPhase
+import NumberTheory.Ostmann.Construction.FiniteScheduledPhase
 
 namespace OAI
 

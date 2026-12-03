@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Reconstruction
-import algebraic_geometry.divisor_class.chern.holomorphic.MultiplierReal
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Reconstruction
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.MultiplierReal
 
 /-! # Localized Representative -/
 

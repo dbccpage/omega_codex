@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeGrid
-import number_theory.totient_asymptotic.CofactorMass
+import NumberTheory.TotientAsymptotic.PrimeGrid
+import NumberTheory.TotientAsymptotic.CofactorMass
 
 namespace OAI
 

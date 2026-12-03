@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelScaleBank
+import Computability.NearSquareRoot.KernelScaleBank
 
 /-! # Natural ordinal layout of a physical scale bank
 

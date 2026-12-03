@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModelFirstCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModelFirstCycles
 
 /-! # Model Residue Linearity -/
 

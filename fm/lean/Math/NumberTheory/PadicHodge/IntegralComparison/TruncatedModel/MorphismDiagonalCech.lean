@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRowRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCech
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechChange
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalSectionMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRowRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCech
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechChange
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalSectionMap
 
 /-! # Morphism Diagonal Cech -/
 

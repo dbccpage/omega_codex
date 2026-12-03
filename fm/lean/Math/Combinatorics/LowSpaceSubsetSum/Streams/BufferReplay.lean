@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.TieReplay
+import Combinatorics.LowSpaceSubsetSum.Streams.TieReplay
 import Mathlib.Data.List.TakeWhile
 
 namespace OAI

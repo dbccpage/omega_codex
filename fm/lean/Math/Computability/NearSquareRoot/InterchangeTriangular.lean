@@ -1,4 +1,4 @@
-import computability.integer_multiplication.port.Lag
+import Computability.IntegerMultiplication.Port.Lag
 
 /-!
 # Descending-row implementation of a triangular address change

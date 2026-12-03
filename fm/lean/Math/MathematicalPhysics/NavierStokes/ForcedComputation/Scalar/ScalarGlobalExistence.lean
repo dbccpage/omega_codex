@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarBounds
 
 namespace OAI
 

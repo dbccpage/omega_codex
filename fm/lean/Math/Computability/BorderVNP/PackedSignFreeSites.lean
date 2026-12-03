@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSignFreeGrid
-import computability.border_vnp.PackedBankRoundSites
-import computability.border_vnp.PackedBankSortedCell
+import Computability.BorderVNP.PackedSignFreeGrid
+import Computability.BorderVNP.PackedBankRoundSites
+import Computability.BorderVNP.PackedBankSortedCell
 
 /-! # Positive private factors after paid rounds and sorted cell-directory assembly -/
 

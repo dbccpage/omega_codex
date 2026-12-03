@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleTotalMaps
-import algebra.finitistic.ordinary.OrdinaryRestrictionHomology
-import algebra.finitistic.ordinary.OrdinaryTensorTotalQuasiIso
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTotalMaps
+import Algebra.Finitistic.Ordinary.OrdinaryRestrictionHomology
+import Algebra.Finitistic.Ordinary.OrdinaryTensorTotalQuasiIso
 
 namespace OAI
 noncomputable section

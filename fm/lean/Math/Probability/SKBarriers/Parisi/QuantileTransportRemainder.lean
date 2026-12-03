@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileMinimizer
-import probability.sk_barriers.parisi.QuantileBoundary
+import Probability.SKBarriers.Parisi.QuantileMinimizer
+import Probability.SKBarriers.Parisi.QuantileBoundary
 
 namespace OAI
 

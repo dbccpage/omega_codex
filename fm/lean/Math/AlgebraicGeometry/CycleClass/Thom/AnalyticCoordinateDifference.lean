@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.product.Immersion
+import AlgebraicGeometry.CycleClass.Thom.Product.Immersion
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-! # Analytic Coordinate Difference -/

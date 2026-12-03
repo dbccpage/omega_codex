@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.GermRegularization
-import algebraic_geometry.comparison.betti.finite.GermQuotient
-import algebraic_geometry.comparison.betti.NoetherianPrincipalQuotients
+import AlgebraicGeometry.Comparison.Betti.GermRegularization
+import AlgebraicGeometry.Comparison.Betti.Finite.GermQuotient
+import AlgebraicGeometry.Comparison.Betti.NoetherianPrincipalQuotients
 
 /-! # Noetherian Holomorphic Germs -/
 

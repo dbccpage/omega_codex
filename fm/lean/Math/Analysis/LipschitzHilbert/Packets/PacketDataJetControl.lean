@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataModelCostPolynomial
-import analysis.lipschitz_hilbert.packets.PacketDataCrossValue
+import Analysis.LipschitzHilbert.Packets.PacketDataModelCostPolynomial
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossValue
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalDegree
-import hierarchy.DescentRotorNetwork
+import Hierarchy.DescentPhysicalDegree
+import Hierarchy.DescentRotorNetwork
 
 namespace OAI
 /-! # The physical configured rotor with all private path cables present -/

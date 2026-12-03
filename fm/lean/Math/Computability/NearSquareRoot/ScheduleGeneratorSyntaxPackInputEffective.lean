@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPackInput
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackInput
 
 /-! # Effective decoding of packed stack readings -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.TrivialTensorChains
+import GroupTheory.PolycyclicRecognition.Analysis.TrivialTensorChains
 import Mathlib.RingTheory.Flat.CategoryTheory
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Localization.FractionRing

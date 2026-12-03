@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CharacteristicPositive
+import Analysis.LienardCycles.CharacteristicPositive
 
 namespace OAI
 

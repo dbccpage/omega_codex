@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.CompactCutoff
-import geometry.taming_compatibility.differential_forms.RiemannianSmoothLipschitz
-import geometry.taming_compatibility.charts.ScalarChartLift
+import Geometry.TamingCompatibility.Functional.CompactCutoff
+import Geometry.TamingCompatibility.DifferentialForms.RiemannianSmoothLipschitz
+import Geometry.TamingCompatibility.Charts.ScalarChartLift
 
 namespace OAI
 

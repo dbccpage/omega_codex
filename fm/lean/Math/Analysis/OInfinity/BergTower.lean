@@ -1,5 +1,5 @@
-import analysis.o_infinity.HalfFlipRecursion
-import analysis.o_infinity.BergRotation
+import Analysis.OInfinity.HalfFlipRecursion
+import Analysis.OInfinity.BergRotation
 
 namespace OAI
 

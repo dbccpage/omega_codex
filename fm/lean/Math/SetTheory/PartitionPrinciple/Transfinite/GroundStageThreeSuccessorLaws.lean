@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundFlatRestrictionGraphs
-import set_theory.partition_principle.geometry.RefinementLevelThreeTestGuards
+import SetTheory.PartitionPrinciple.Definability.GroundFlatRestrictionGraphs
+import SetTheory.PartitionPrinciple.Geometry.RefinementLevelThreeTestGuards
 
 namespace OAI
 

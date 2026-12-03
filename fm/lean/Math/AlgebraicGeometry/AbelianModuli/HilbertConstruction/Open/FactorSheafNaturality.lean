@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.FactorDegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.FactorDegreeZero
 
 /-! # Factor Sheaf Naturality -/
 

@@ -1,4 +1,4 @@
-import probability.spanning_forest.InnovationSubdivision
+import Probability.SpanningForest.InnovationSubdivision
 
 namespace OAI
 

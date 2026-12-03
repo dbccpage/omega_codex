@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.ForceEvaluation
+import MathematicalPhysics.NavierStokes.ShearFlows.ForceEvaluation
 
 namespace OAI
 

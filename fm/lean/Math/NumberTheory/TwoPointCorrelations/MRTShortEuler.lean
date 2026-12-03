@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTFactoredReciprocal
+import NumberTheory.TwoPointCorrelations.MRTFactoredReciprocal
 
 namespace OAI
 

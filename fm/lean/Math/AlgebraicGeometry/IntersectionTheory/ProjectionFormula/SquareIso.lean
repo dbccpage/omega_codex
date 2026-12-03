@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.GlobalProjective
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormAutomorphism
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormAutomorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeSupport
 
 /-! # Square Iso -/
 

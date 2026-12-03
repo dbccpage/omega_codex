@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalSewFourSlotLive
+import Computability.BorderVNP.DiagonalExternalSewFourSlotLive
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Stable public row ordinals of all four-slot exterior cable candidates -/

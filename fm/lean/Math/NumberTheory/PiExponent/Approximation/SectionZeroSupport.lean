@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.SectionImageSupport
-import number_theory.pi_exponent.local_algebra.SectionZeroIdeal
+import NumberTheory.PiExponent.Approximation.SectionImageSupport
+import NumberTheory.PiExponent.LocalAlgebra.SectionZeroIdeal
 
 namespace OAI
 

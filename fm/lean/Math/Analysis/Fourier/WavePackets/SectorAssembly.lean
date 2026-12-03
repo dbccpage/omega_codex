@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.Amplitude
-import analysis.fourier.wave_packets.Lp
+import Analysis.Fourier.WavePackets.Amplitude
+import Analysis.Fourier.WavePackets.Lp
 
 namespace OAI.Analysis.Fourier.WavePackets
 

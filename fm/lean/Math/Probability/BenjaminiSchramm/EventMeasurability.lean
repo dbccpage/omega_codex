@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PublishedConsequences
+import Probability.BenjaminiSchramm.PublishedConsequences
 
 namespace OAI
 

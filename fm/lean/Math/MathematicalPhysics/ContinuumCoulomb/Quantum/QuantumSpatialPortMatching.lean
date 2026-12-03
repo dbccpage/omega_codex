@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialPortProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRouteMatching
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialPortProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRouteMatching
 
 namespace OAI
 

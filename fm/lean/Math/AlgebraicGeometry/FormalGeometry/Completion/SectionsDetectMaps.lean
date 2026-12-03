@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.GlobalSectionGeneration
-import algebraic_geometry.sheaf_cohomology.projective.FixedNegativeQuotient
-import algebraic_geometry.sheaf_cohomology.projective.PositiveTwistEquivalence
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftIso
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionGeneration
+import AlgebraicGeometry.SheafCohomology.Projective.FixedNegativeQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.PositiveTwistEquivalence
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftIso
 
 /-! # Sections Detect Maps -/
 

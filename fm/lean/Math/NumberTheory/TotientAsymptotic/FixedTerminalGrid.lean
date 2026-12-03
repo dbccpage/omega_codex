@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.UnbandedTerminalCube
-import number_theory.totient_asymptotic.FixedTerminalRate
-import number_theory.totient_asymptotic.UnbandedGridVolume
+import NumberTheory.TotientAsymptotic.UnbandedTerminalCube
+import NumberTheory.TotientAsymptotic.FixedTerminalRate
+import NumberTheory.TotientAsymptotic.UnbandedGridVolume
 
 namespace OAI
 

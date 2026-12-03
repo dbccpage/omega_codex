@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenCubeEnumeration
-import computability.border_vnp.ShortenPreparedLabels
-import computability.border_vnp.PackedDeckMeanSamples
-import computability.border_vnp.PackedDeckEnergyArrays
+import Computability.BorderVNP.ShortenCubeEnumeration
+import Computability.BorderVNP.ShortenPreparedLabels
+import Computability.BorderVNP.PackedDeckMeanSamples
+import Computability.BorderVNP.PackedDeckEnergyArrays
 
 /-!
 # Exact deck transport for prepared geometric bin counts

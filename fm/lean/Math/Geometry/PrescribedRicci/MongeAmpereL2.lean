@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.KahlerPoincare
-import geometry.prescribed_ricci.KahlerVolumeVariation
-import geometry.prescribed_ricci.MongeAmpereEnergy
-import geometry.prescribed_potential.VolumeDeterminantBounds
+import Geometry.PrescribedRicci.KahlerPoincare
+import Geometry.PrescribedRicci.KahlerVolumeVariation
+import Geometry.PrescribedRicci.MongeAmpereEnergy
+import Geometry.PrescribedPotential.VolumeDeterminantBounds
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sum_product.alignment.AbelianMalcev01
-import combinatorics.sum_product.alignment.MalcevHorizontal03
-import combinatorics.sum_product.alignment.RationalTail02
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.AbelianMalcev01
+import Combinatorics.SumProduct.Alignment.MalcevHorizontal03
+import Combinatorics.SumProduct.Alignment.RationalTail02
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.GCD.BigOperators
-import number_theory.ostmann.characters.SparseWeightGrowth
+import NumberTheory.Ostmann.Characters.SparseWeightGrowth
 
 namespace OAI
 

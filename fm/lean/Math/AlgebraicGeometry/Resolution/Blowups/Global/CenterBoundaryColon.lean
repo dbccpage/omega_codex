@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.mixed.CenterTransverseColon
-import algebraic_geometry.resolution.blowups.global_boundary.Component
-import algebraic_geometry.resolution.blowups.locally.PrincipalColonFlatPullback
-import algebraic_geometry.resolution.blowups.global_boundary.SequenceCompatibility
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterTransverseColon
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Component
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalColonFlatPullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.SequenceCompatibility
 
 /-! # Center Boundary Colon -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectoryEval
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.PackedDirectoryEval
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-! # Frame setup and output-count publication for the public delivery directory -/
 

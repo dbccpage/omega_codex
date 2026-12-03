@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CohomologyConnectingScalars
-import algebraic_geometry.sheaf_cohomology.projective.FiniteHomologySequence
+import AlgebraicGeometry.PELModuli.IntegralModel.CohomologyConnectingScalars
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteHomologySequence
 
 /-! # Cohomology Exact Finiteness -/
 

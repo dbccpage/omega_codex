@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.machines.MachineControlEmbedding
-import computability.bin_packing.machines.PackingPoolMachine
-import computability.bin_packing.machines.PackingPowerProgram
+import Computability.BinPacking.Machines.MachineControlEmbedding
+import Computability.BinPacking.Machines.PackingPoolMachine
+import Computability.BinPacking.Machines.PackingPowerProgram
 
 namespace OAI
 

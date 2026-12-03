@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressAffineLanes
-import computability.near_square_root.InterchangeROMAddressDescriptor
+import Computability.NearSquareRoot.InterchangeROMAddressAffineLanes
+import Computability.NearSquareRoot.InterchangeROMAddressDescriptor
 
 /-! # Pricing an affine mask bank on a native interchange stream -/
 

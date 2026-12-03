@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.GraphProducts
-import combinatorics.k_median.expanders.L2
+import Combinatorics.KMedian.Expanders.GraphProducts
+import Combinatorics.KMedian.Expanders.L2
 
 namespace OAI
 

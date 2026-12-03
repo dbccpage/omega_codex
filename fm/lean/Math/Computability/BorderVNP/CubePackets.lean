@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeIdentity
+import Computability.BorderVNP.CubeIdentity
 import Mathlib.Data.Fintype.BigOperators
 
 /-!

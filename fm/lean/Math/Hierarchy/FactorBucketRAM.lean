@@ -1,5 +1,5 @@
-import hierarchy.FactorThresholds
-import three_flat.ram.OrdinalOpLoop
+import Hierarchy.FactorThresholds
+import ThreeFlat.RAM.OrdinalOpLoop
 
 namespace OAI
 /-! # Native word scans for geometric classes and round-robin ticks -/

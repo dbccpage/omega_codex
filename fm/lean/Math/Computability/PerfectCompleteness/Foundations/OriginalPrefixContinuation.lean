@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.OriginalChildBlocks
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.foundations.GeometricPathLemmas
-import computability.perfect_completeness.reduction.CompletionSoundness
+import Computability.PerfectCompleteness.Construction.OriginalChildBlocks
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Foundations.GeometricPathLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
 
 namespace OAI
 

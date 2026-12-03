@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Group.Subgroup.Finite
-import combinatorics.progressions.estimates.ControlledSurjectiveReconstruction
+import Combinatorics.Progressions.Estimates.ControlledSurjectiveReconstruction
 
 namespace OAI
 

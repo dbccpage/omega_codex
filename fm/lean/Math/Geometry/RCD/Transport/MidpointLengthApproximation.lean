@@ -1,5 +1,5 @@
-import geometry.rcd.transport.UniformLengthPartition
-import geometry.rcd.transport.MidpointReducedComparison
+import Geometry.RCD.Transport.UniformLengthPartition
+import Geometry.RCD.Transport.MidpointReducedComparison
 
 namespace OAI
 

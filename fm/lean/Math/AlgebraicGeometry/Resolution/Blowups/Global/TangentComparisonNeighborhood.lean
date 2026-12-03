@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.OverlapOrderPoint
-import algebraic_geometry.resolution.blowups.CongruentAffineNeighborhood
-import algebraic_geometry.resolution.blowups.global_controlled.Principality
+import AlgebraicGeometry.Resolution.Blowups.Global.OverlapOrderPoint
+import AlgebraicGeometry.Resolution.Blowups.CongruentAffineNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Principality
 
 /-! # Tangent Comparison Neighborhood -/
 

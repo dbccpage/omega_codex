@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.Model
+import Geometry.CubicTorus.Model
 
 namespace OAI
 

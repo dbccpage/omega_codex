@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedLongBinSaving
-import number_theory.cubic_moment.decomposition.StoppedShortBinSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedLongBinSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedShortBinSaving
 
 namespace OAI
 

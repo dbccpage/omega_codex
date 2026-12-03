@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SectorConstruction
+import Algebra.OddKaplansky.SectorConstruction
 
 namespace OAI
 

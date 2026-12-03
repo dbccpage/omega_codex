@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.contraction.GeneralDetection
-import representation_theory.universal_square.contraction.PolynomialDetection
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Contraction.GeneralDetection
+import RepresentationTheory.UniversalSquare.Contraction.PolynomialDetection
 
 namespace OAI
 

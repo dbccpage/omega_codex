@@ -1,18 +1,18 @@
-import analysis.mutually_unbiased.pair_semantics.Coordinates0
-import analysis.mutually_unbiased.pair_semantics.Coordinates1
-import analysis.mutually_unbiased.pair_semantics.Coordinates2
-import analysis.mutually_unbiased.pair_semantics.Coordinates3
-import analysis.mutually_unbiased.pair_semantics.Coordinates4
-import analysis.mutually_unbiased.pair_semantics.Coordinates5
-import analysis.mutually_unbiased.pair_semantics.Coordinates6
-import analysis.mutually_unbiased.pair_semantics.Coordinates7
-import analysis.mutually_unbiased.pair_semantics.Coordinates8
-import analysis.mutually_unbiased.pair_semantics.Coordinates9
-import analysis.mutually_unbiased.pair_semantics.Coordinates10
-import analysis.mutually_unbiased.pair_semantics.Coordinates11
-import analysis.mutually_unbiased.pair_semantics.Coordinates12
-import analysis.mutually_unbiased.pair_semantics.Coordinates13
-import analysis.mutually_unbiased.pair_semantics.Coordinates14
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates0
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates1
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates2
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates3
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates4
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates5
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates6
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates7
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates8
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates9
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates10
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates11
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates12
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates13
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates14
 
 namespace OAI
 

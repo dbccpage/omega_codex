@@ -1,5 +1,5 @@
-import probability.diluted_spin.ActualCharging
-import probability.diluted_spin.ProfileHistory
+import Probability.DilutedSpin.ActualCharging
+import Probability.DilutedSpin.ProfileHistory
 
 namespace OAI
 

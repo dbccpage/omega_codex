@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SamplingScales
+import MeasureTheory.Falconer.Estimates.SamplingScales
 
 namespace OAI
 

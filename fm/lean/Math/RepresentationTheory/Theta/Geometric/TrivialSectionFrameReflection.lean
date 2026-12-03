@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameScalar
-import algebraic_geometry.formal_geometry.completion.PullbackStructureComparison
-import algebraic_geometry.quotients.finite_descent.PullbackScalarsValue
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameScalar
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackStructureComparison
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackScalarsValue
 
 /-! # Trivial Section Frame Reflection -/
 

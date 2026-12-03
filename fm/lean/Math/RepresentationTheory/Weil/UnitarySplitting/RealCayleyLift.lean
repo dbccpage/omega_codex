@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.RealCayleyEnergy
-import representation_theory.weil.unitary_splitting.EnergyIntertwinerNormalization
-import representation_theory.weil.unitary_splitting.Surjectivity
-import representation_theory.weil.unitary_splitting.UltraCayleyLift
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyEnergy
+import RepresentationTheory.Weil.UnitarySplitting.EnergyIntertwinerNormalization
+import RepresentationTheory.Weil.UnitarySplitting.Surjectivity
+import RepresentationTheory.Weil.UnitarySplitting.UltraCayleyLift
 
 /-! # Real Cayley Lift -/
 

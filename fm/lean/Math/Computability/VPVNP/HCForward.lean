@@ -1,4 +1,4 @@
-import computability.vpvnp.HamiltonianGadget
+import Computability.VPVNP.HamiltonianGadget
 import Mathlib.GroupTheory.Perm.Cycle.Basic
 
 /-!

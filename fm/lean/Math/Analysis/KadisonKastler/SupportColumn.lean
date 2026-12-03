@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SupportColumnConstruction
-import analysis.kadison_kastler.Column
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.SupportColumnConstruction
+import Analysis.KadisonKastler.Column
+import Analysis.KadisonKastler.Algebra
 
 namespace OAI
 

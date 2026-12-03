@@ -1,7 +1,7 @@
-import analysis.nuclear_ultrapower.IntegralCertificate
-import analysis.nuclear_ultrapower.DyadicGroup
-import analysis.nuclear_ultrapower.HilbertSchmidt
-import analysis.nuclear_ultrapower.FiniteRepresentations
+import Analysis.NuclearUltrapower.IntegralCertificate
+import Analysis.NuclearUltrapower.DyadicGroup
+import Analysis.NuclearUltrapower.HilbertSchmidt
+import Analysis.NuclearUltrapower.FiniteRepresentations
 
 namespace OAI
 

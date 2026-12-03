@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.RAMRecords
 import Mathlib.Data.ZMod.Defs
 
 /-!

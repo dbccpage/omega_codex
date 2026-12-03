@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Matching
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Matching
 
 /-! # Cover Form Uniqueness -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.variation.ContactIntegral
+import Probability.SKValue.Variation.ContactIntegral
 
 namespace OAI
 

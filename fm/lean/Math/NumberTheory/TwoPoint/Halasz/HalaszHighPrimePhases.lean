@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszCosineMinorant
-import number_theory.two_point.halasz.HalaszHighPrimeInput
-import number_theory.two_point.short_intervals.MRTPrimeTailMass
+import NumberTheory.TwoPoint.Halasz.HalaszCosineMinorant
+import NumberTheory.TwoPoint.Halasz.HalaszHighPrimeInput
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrimeTailMass
 
 namespace OAI
 

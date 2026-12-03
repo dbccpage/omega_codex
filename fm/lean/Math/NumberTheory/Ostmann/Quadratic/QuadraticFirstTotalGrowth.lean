@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGcdSecondGrowth
-import number_theory.ostmann.quadratic.QuadraticFirstCorrectionIdentity
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdSecondGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstCorrectionIdentity
 
 namespace OAI
 

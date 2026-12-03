@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.RealScalarOperator
-import algebraic_geometry.divisor_class.chern.GlobalRealScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.RealScalarOperator
+import AlgebraicGeometry.DivisorClass.Chern.GlobalRealScalarForm
 
 /-! # Scalar Curvature Zero -/
 

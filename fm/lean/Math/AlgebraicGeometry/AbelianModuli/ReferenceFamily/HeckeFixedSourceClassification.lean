@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.HeckePairRecovery
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELSourceTransport
-import algebraic_geometry.abelian_moduli.reference_family.RigidPairedKernelClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HeckePairRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELSourceTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RigidPairedKernelClasses
 
 /-! # Hecke Fixed Source Classification -/
 

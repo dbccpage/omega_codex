@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterTransmissionRecovery
-import computability.border_vnp.CubeScatterCoownedTape
+import Computability.BorderVNP.CubeScatterTransmissionRecovery
+import Computability.BorderVNP.CubeScatterCoownedTape
 
 /-! # Multiplicity one for the physical transmission of a cube term
 

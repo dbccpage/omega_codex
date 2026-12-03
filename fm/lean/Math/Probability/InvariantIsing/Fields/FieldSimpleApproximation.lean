@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SimpleFieldComparison
+import Probability.InvariantIsing.Fields.SimpleFieldComparison
 
 namespace OAI
 

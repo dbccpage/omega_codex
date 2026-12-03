@@ -1,6 +1,6 @@
-import analysis.markov_type.StructuralL2Estimates
-import analysis.markov_type.FiniteMartingaleExtrapolation
-import analysis.markov_type.PowerRenormingFromDyadic
+import Analysis.MarkovType.StructuralL2Estimates
+import Analysis.MarkovType.FiniteMartingaleExtrapolation
+import Analysis.MarkovType.PowerRenormingFromDyadic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 

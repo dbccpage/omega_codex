@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFreeNetwork
-import computability.border_vnp.DiagonalExternalSewPhysical
+import Computability.BorderVNP.DiagonalExternalFreeNetwork
+import Computability.BorderVNP.DiagonalExternalSewPhysical
 
 /-! # Contraction at the actual grouped literal and pinned processor slots -/
 

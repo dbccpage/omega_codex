@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMBinaryHaloTypes
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloTypes
 
 /-! # Unary header to the padded five-axis validity mask in linear time -/
 

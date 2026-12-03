@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ScaledLatticeKernel
-import mathematical_physics.defocusing_nls.linear.SchwartzLocalizationKernel
+import MathematicalPhysics.DefocusingNLS.Certificates.ScaledLatticeKernel
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzLocalizationKernel
 
 namespace OAI
 

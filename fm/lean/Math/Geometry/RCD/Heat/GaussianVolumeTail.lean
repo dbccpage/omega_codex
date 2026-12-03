@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.GaussianOffDiagonal
-import geometry.rcd.sobolev.CutoffErrorEstimates
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.GaussianOffDiagonal
+import Geometry.RCD.Sobolev.CutoffErrorEstimates
 
 namespace OAI
 

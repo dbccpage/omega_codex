@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarPaidHistory
-import hierarchy.ProtocolRAMCalendarFeedCash
-import hierarchy.ProtocolRAMCalendarFeedLayout
+import Hierarchy.ProtocolRAMCalendarPaidHistory
+import Hierarchy.ProtocolRAMCalendarFeedCash
+import Hierarchy.ProtocolRAMCalendarFeedLayout
 
 namespace OAI
 /-! # Constructing the signed word history from each executed event's port reports -/

@@ -1,4 +1,4 @@
-import three_flat.diagonal.TracePhysicalAddress
+import ThreeFlat.Diagonal.TracePhysicalAddress
 
 namespace OAI
 /-! # Row-local ports for the ordinary trace and the replicated program text -/

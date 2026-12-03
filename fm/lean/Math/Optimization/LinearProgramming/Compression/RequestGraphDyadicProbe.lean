@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestGraphGrid
-import optimization.linear_programming.lattice.BitProbeDyadic
-import optimization.linear_programming.lattice.BitDriverWire
+import Optimization.LinearProgramming.Compression.RequestGraphGrid
+import Optimization.LinearProgramming.Lattice.BitProbeDyadic
+import Optimization.LinearProgramming.Lattice.BitDriverWire
 
 /-! The existing signed binary bisection engine can start directly at one residual
 row. It returns the unique normalized midpoint used to finish the graph request. -/

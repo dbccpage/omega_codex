@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefresh
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.CompressorRecordRefresh
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMBuckets
 
 /-!
 # Complete external-bundle pass of Appendix E

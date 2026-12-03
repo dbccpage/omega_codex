@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianChartPairKernel
-import measure_theory.falconer.recursion.PotentialPair
+import MeasureTheory.Falconer.Slicing.GaussianChartPairKernel
+import MeasureTheory.Falconer.Recursion.PotentialPair
 
 namespace OAI
 

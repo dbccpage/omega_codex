@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpDensePaddingSpec
-import algorithms.subexponential_sat.SubexpSelectedConversions
-import algorithms.subexponential_sat.SubexpDensePolynomial
-import algorithms.subexponential_sat.SubexpConvolutionAlgebra
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpDensePaddingSpec
+import Algorithms.SubexponentialSAT.SubexpSelectedConversions
+import Algorithms.SubexponentialSAT.SubexpDensePolynomial
+import Algorithms.SubexponentialSAT.SubexpConvolutionAlgebra
 
 namespace OAI.Algorithms
 

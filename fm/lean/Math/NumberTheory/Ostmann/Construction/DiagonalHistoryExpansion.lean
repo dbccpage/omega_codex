@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ActualHistoryPairExpansion
+import NumberTheory.Ostmann.Construction.ActualHistoryPairExpansion
 
 namespace OAI
 

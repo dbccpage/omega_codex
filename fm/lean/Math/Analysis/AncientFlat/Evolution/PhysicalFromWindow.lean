@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.PhysicalWindow
+import Analysis.AncientFlat.Evolution.PhysicalWindow
 
 namespace OAI
 noncomputable section

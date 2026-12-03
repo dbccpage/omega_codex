@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPlacedData
-import computability.border_vnp.TransmissionSenderStable
+import Computability.BorderVNP.TransmissionPlacedData
+import Computability.BorderVNP.TransmissionSenderStable
 
 /-! # Preservation of the source arrays below the cell and pair banks -/
 

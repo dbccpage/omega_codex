@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.currents.GeneralPush
-import geometry.cat0_fillings.fillings.Attainment
-import geometry.cat0_fillings.scaling.Metric
+import Geometry.CAT0Fillings.Currents.GeneralPush
+import Geometry.CAT0Fillings.Fillings.Attainment
+import Geometry.CAT0Fillings.Scaling.Metric
 
 namespace OAI
 

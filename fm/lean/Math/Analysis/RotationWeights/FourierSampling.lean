@@ -1,4 +1,4 @@
-import analysis.rotation_weights.WeakSampling
+import Analysis.RotationWeights.WeakSampling
 
 namespace OAI
 

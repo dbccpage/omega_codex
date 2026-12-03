@@ -1,4 +1,4 @@
-import probability.free_ising.martingales.ContinuousL2Limit
+import Probability.FreeIsing.Martingales.ContinuousL2Limit
 
 namespace OAI
 

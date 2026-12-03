@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.ReducedComplexPEL
-import algebraic_geometry.pel_moduli.integral_model.reduced.ClosedLift
-import algebraic_geometry.pel_moduli.integral_model.ComplexPointOpenCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ReducedComplexPEL
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ClosedLift
+import AlgebraicGeometry.PELModuli.IntegralModel.ComplexPointOpenCover
 
 /-! # Projective Component Cover -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNDiagonalConstant
-import combinatorics.chromatic.graded_algebra.CutoffRow
+import Combinatorics.Chromatic.Shuffle.HNDiagonalConstant
+import Combinatorics.Chromatic.GradedAlgebra.CutoffRow
 
 namespace OAI
 

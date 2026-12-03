@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeSources
-import number_theory.ostmann.construction.TemplateReinsert
+import NumberTheory.Ostmann.Construction.PrimeSources
+import NumberTheory.Ostmann.Construction.TemplateReinsert
 
 namespace OAI
 

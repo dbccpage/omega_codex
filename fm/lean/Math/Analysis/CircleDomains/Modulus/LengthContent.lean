@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.EnergyBallCover
+import Analysis.CircleDomains.Sobolev.EnergyBallCover
 import Mathlib.MeasureTheory.Measure.Hausdorff
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimitiveKernel
-import number_theory.cubic_moment.estimates.RieszHeatKernel
-import number_theory.cubic_moment.estimates.ThetaHeatKernelBound
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimitiveKernel
+import NumberTheory.CubicMoment.Estimates.RieszHeatKernel
+import NumberTheory.CubicMoment.Estimates.ThetaHeatKernelBound
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

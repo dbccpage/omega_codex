@@ -1,6 +1,6 @@
-import computability.near_square_root.PermutationLayoutConjugate
-import computability.near_square_root.PermutationLayoutPorts
-import computability.near_square_root.SynchronizedPermutationBatchBits
+import Computability.NearSquareRoot.PermutationLayoutConjugate
+import Computability.NearSquareRoot.PermutationLayoutPorts
+import Computability.NearSquareRoot.SynchronizedPermutationBatchBits
 
 /-! # A physical sparse-mask operation on the actual packed Beneš address -/
 

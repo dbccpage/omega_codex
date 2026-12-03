@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianScaleAbsorption
-import geometry.rcd.heat.GaussianLinearGrowth
+import Geometry.RCD.Heat.GaussianScaleAbsorption
+import Geometry.RCD.Heat.GaussianLinearGrowth
 
 namespace OAI
 

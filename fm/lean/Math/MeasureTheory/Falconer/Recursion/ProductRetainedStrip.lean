@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphRetainedEdges
+import MeasureTheory.Falconer.Graphs.GraphRetainedEdges
 
 namespace OAI
 

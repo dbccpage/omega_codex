@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SupportTemplates
+import GroupTheory.PolycyclicRecognition.Analysis.SupportTemplates
 import Mathlib.Topology.Maps.Proper.Basic
 
 namespace OAI

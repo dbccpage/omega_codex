@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreCovariance
+import Analysis.KadisonKastler.RegularCoreCovariance
 
 namespace OAI
 

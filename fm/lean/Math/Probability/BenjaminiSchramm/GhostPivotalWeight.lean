@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.GhostPivotalProbability
-import probability.benjamini_schramm.GhostMomentBound
-import probability.benjamini_schramm.GhostTiltedTransport
+import Probability.BenjaminiSchramm.GhostPivotalProbability
+import Probability.BenjaminiSchramm.GhostMomentBound
+import Probability.BenjaminiSchramm.GhostTiltedTransport
 
 namespace OAI
 

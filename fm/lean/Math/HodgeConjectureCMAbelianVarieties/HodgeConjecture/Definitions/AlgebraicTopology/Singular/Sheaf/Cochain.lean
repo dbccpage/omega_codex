@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.sheaf.Constant
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicTopology.Sheaf.Constant
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.Algebra.Homology.SingleHomology
@@ -26,7 +26,7 @@ import Mathlib.Topology.Connected.LocallyPathConnected
 import Mathlib.Topology.Homotopy.Contractible
 import Mathlib.Topology.Sheaves.Abelian
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.Contractible
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Contractible
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero
 import Mathlib.Topology.Homotopy.TopCat.ZerothHomotopy
 import Mathlib.Topology.Sheaves.Sheafify

@@ -1,4 +1,4 @@
-import hierarchy.DescentEnteredPhysicalReset
+import Hierarchy.DescentEnteredPhysicalReset
 
 namespace OAI
 /-! # Fixed reset instructions from their public address and table descriptions -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.RectangleMeans
-import probability.sle.SausagePointBound
+import Probability.SLE.RectangleMeans
+import Probability.SLE.SausagePointBound
 
 namespace OAI
 

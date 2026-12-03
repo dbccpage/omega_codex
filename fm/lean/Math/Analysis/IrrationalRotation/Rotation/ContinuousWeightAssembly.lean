@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.analysis.ContinuousConstruction
-import analysis.irrational_rotation.rotation.CircleBackgroundCost
-import analysis.irrational_rotation.rotation.AnalyticWeightBridge
-import analysis.irrational_rotation.analysis.NonnegativeCostIntegral
-import analysis.irrational_rotation.analysis.InvariantConull
+import Analysis.IrrationalRotation.Analysis.ContinuousConstruction
+import Analysis.IrrationalRotation.Rotation.CircleBackgroundCost
+import Analysis.IrrationalRotation.Rotation.AnalyticWeightBridge
+import Analysis.IrrationalRotation.Analysis.NonnegativeCostIntegral
+import Analysis.IrrationalRotation.Analysis.InvariantConull
 
 namespace OAI
 

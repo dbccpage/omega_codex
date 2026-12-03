@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SincMaskedLine
-import analysis.lipschitz_hilbert.trees.SourceReferenceBounds
+import Analysis.LipschitzHilbert.Fourier.SincMaskedLine
+import Analysis.LipschitzHilbert.Trees.SourceReferenceBounds
 
 namespace OAI
 

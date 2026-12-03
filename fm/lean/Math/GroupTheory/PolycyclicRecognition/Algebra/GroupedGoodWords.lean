@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SuccessfulWordPaths
-import group_theory.polycyclic_recognition.algebra.SourceBundleStates
+import GroupTheory.PolycyclicRecognition.Analysis.SuccessfulWordPaths
+import GroupTheory.PolycyclicRecognition.Algebra.SourceBundleStates
 import Mathlib.Data.List.OfFn
 
 namespace OAI

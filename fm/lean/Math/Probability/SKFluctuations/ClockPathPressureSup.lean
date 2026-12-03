@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockSampledRate
+import Probability.SKFluctuations.ClockSampledRate
 
 namespace OAI
 

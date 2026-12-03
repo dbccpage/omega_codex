@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.EffectiveFiniteDescent
-import arithmetic_geometry.models.spreading_out.GeometricDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.EffectiveFiniteDescent
+import ArithmeticGeometry.Models.SpreadingOut.GeometricDescent
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 

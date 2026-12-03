@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.RowComparisonConstruction
+import Probability.FreeIsing.Brownian.RowComparisonConstruction
 
 namespace OAI
 

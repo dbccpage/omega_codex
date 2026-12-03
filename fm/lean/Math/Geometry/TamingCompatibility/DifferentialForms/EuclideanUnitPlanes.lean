@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.PlaneNormalization
-import geometry.taming_compatibility.charts.RadialUnitCoordinates
+import Geometry.TamingCompatibility.Functional.PlaneNormalization
+import Geometry.TamingCompatibility.Charts.RadialUnitCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.WeightedReciprocal
+import Geometry.SurfaceImmersion.Atlas.WeightedReciprocal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.LiftCountingBasic
+import NumberTheory.Ostmann.QuadraticCenter.LiftCountingBasic
 
 namespace OAI
 

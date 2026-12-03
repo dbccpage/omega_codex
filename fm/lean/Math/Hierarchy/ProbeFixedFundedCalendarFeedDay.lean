@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarDayOuterBits
-import hierarchy.ProbeFixedFundedCalendarFeedShapesDay
-import hierarchy.TaggedWideRankedSpillCarry
-import hierarchy.TaggedWideCalendarSpillShelfRoom
+import Hierarchy.TaggedWideCalendarDayOuterBits
+import Hierarchy.ProbeFixedFundedCalendarFeedShapesDay
+import Hierarchy.TaggedWideRankedSpillCarry
+import Hierarchy.TaggedWideCalendarSpillShelfRoom
 
 namespace OAI
 /-! # The original feed chosen at a concrete funded calendar date -/

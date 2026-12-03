@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpAnnihilation
-import algorithms.subexponential_sat.sqrt_log.LayoutExactBuckets
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpAnnihilation
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutExactBuckets
 
 namespace OAI.Algorithms
 

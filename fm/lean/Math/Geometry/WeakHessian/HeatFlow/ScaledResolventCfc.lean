@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ComplexifyReal
+import Geometry.WeakHessian.LocalBounds.ComplexifyReal
 
 namespace OAI
 

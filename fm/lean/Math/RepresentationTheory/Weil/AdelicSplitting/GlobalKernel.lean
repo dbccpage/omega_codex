@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.LocalKernel
+import RepresentationTheory.Weil.AdelicSplitting.LocalKernel
 
 /-! # Global Kernel -/
 

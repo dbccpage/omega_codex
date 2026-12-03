@@ -1,4 +1,4 @@
-import analysis.free_entropy.PolynomialGrowth
+import Analysis.FreeEntropy.PolynomialGrowth
 
 namespace OAI
 

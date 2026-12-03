@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ReductionLayer
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.RestrictionLimits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ReductionLayer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.RestrictionLimits
 
 /-! # Reduction Kernel Restriction -/
 

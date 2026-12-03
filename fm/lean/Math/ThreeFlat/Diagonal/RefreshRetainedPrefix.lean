@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshCursorFrame
+import ThreeFlat.Diagonal.RefreshCursorFrame
 
 namespace OAI
 /-! # Previously published arrays remain available to the selected-node compiler -/

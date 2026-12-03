@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningGreen
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningInnerCone
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningOuterWeight
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningOscillatoryUniform
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningGreen
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningInnerCone
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningOuterWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningOscillatoryUniform
 
 namespace OAI
 

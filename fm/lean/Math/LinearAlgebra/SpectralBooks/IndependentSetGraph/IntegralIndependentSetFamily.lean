@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.boolean_choice.SignedBooleanGraphHardness
+import LinearAlgebra.SpectralBooks.BooleanChoice.SignedBooleanGraphHardness
 
 /-! # One integral independent-set graph family in every characteristic
 

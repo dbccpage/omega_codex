@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.GenericPolynomialQuotientFree
-import algebraic_geometry.hilbert_scheme.presentations.finite.TypePolynomialPresentation
-import algebraic_geometry.hilbert_scheme.presentations.affine.ChartBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.GenericPolynomialQuotientFree
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.TypePolynomialPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ChartBaseChange
 
 /-! # Finite Type Algebra Free -/
 

@@ -1,4 +1,4 @@
-import analysis.allen_cahn.ZeroDefect
+import Analysis.AllenCahn.ZeroDefect
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TraceDenseContractions
-import analysis.kadison_similarity.tracial.IntegerMomentScaling
-import analysis.kadison_similarity.tracial.TracialInputTransport
+import Analysis.KadisonSimilarity.Tracial.TraceDenseContractions
+import Analysis.KadisonSimilarity.Tracial.IntegerMomentScaling
+import Analysis.KadisonSimilarity.Tracial.TracialInputTransport
 
 namespace OAI
 

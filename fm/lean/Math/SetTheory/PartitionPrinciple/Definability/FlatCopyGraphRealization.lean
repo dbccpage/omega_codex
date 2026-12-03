@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.PresentedMeetActionCodes
-import set_theory.partition_principle.models.ExternalCopyQuotient
+import SetTheory.PartitionPrinciple.Forcing.PresentedMeetActionCodes
+import SetTheory.PartitionPrinciple.Models.ExternalCopyQuotient
 
 namespace OAI
 

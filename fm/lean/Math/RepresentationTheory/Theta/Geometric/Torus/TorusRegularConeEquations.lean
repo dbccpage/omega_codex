@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusPeriodAlgebraicCoordinates
-import representation_theory.theta.geometric.torus.TorusPointwiseRegularProjection
-import geometry.complex_torus.riemann_projectivity.SeparatingLinearCoordinates
-import geometry.complex_torus.riemann_projectivity.RegularCoordinate
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusPeriodAlgebraicCoordinates
+import RepresentationTheory.Theta.Geometric.Torus.TorusPointwiseRegularProjection
+import Geometry.ComplexTorus.RiemannProjectivity.SeparatingLinearCoordinates
+import Geometry.ComplexTorus.RiemannProjectivity.RegularCoordinate
 
 /-! # Torus Regular Cone Equations -/
 

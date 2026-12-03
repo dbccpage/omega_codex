@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalNodeCoordinates
+import Hierarchy.DescentOriginalNodeCoordinates
 
 namespace OAI
 /-! # Original node coordinates on a padded host rectangle -/

@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.PackedFormula
-import computability.multitape_weak_eth.CompressionCounts
-import computability.vpvnp.CompressionBudget
+import Computability.MultitapeWeakETH.PackedFormula
+import Computability.MultitapeWeakETH.CompressionCounts
+import Computability.VPVNP.CompressionBudget
 
 /-! # A finite shared-wire expansion for the exact model count
 

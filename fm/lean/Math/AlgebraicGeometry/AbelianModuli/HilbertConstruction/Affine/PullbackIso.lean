@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorProjectionNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.MapRealizationIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorProjectionNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.MapRealizationIso
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 import Mathlib.CategoryTheory.Comma.Over.Pullback
 

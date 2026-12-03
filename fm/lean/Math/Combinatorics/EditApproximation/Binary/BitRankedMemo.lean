@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BitMemoRun
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitMemoRun
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

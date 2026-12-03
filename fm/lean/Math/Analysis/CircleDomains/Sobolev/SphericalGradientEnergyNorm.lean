@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CoordinateEstimates
+import Analysis.CircleDomains.Sobolev.CoordinateEstimates
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

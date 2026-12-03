@@ -1,6 +1,6 @@
-import computability.vpvnp.MotifGrid
-import computability.vpvnp.MotifSelector
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.MotifGrid
+import Computability.VPVNP.MotifSelector
+import Computability.VPVNP.WireSpectrum
 
 /-!
 # Positive spectral energy of a connected supply motif

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeAddressLogControl
+import Computability.VPVNP.RAMTapeAddressLogControl
 
 /-!
 # Exact runs for private-log comparison and restoration

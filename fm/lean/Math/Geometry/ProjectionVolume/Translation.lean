@@ -1,4 +1,4 @@
-import geometry.projection_volume.Basic
+import Geometry.ProjectionVolume.Basic
 import Mathlib.MeasureTheory.Group.Action
 
 namespace OAI

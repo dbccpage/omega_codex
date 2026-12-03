@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.MetricGaussInvariance
+import Geometry.SurfaceImmersion.Geometry.MetricGaussInvariance
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import hierarchy.DescentHubTetherLedger
+import Hierarchy.DescentHubTetherLedger
 
 namespace OAI
 /-! # Surviving tether bijections in the three physical graph operations -/

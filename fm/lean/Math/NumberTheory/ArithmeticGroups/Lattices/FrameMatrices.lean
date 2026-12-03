@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UniformShortSpan
+import NumberTheory.ArithmeticGroups.Lattices.UniformShortSpan
 
 /-! # Frame Matrices -/
 

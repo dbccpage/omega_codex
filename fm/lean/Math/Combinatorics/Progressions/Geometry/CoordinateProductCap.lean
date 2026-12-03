@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.BigOperators
-import combinatorics.progressions.estimates.ShiftedSmoothSelectedMarginal
+import Combinatorics.Progressions.Estimates.ShiftedSmoothSelectedMarginal
 
 namespace OAI
 

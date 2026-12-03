@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.Coverings
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Coverings
 
 /-! # Lifts -/
 

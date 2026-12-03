@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentSupportedPairDecay
-import number_theory.ostmann.construction.ConstituentMatchedCostData
-import number_theory.ostmann.construction.FinalPairPeriodScale
+import NumberTheory.Ostmann.Construction.ConstituentSupportedPairDecay
+import NumberTheory.Ostmann.Construction.ConstituentMatchedCostData
+import NumberTheory.Ostmann.Construction.FinalPairPeriodScale
 
 namespace OAI
 

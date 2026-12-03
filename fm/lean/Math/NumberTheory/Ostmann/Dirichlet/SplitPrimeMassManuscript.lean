@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.PrimeSeriesTailScale
-import number_theory.ostmann.dirichlet.SplitPrimeMassExplicit
+import NumberTheory.Ostmann.Dirichlet.PrimeSeriesTailScale
+import NumberTheory.Ostmann.Dirichlet.SplitPrimeMassExplicit
 
 namespace OAI
 

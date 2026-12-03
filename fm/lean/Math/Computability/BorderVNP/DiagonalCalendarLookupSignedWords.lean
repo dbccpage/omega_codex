@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
 
 /-! # Signed extension words at a returned calendar site -/
 

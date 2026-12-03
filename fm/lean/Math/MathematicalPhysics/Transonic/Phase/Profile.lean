@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
-import mathematical_physics.transonic.profile.Existence
+import MathematicalPhysics.Transonic.Profile.Existence
 
 namespace OAI
 

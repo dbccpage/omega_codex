@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMTableCommand
-import computability.near_square_root.InterchangeSpectralStep
+import Computability.NearSquareRoot.InterchangeROMTableCommand
+import Computability.NearSquareRoot.InterchangeSpectralStep
 
 /-! # From three-way comparison marks to the repair ROM mask
 

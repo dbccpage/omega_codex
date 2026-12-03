@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNamedReceipt
-import computability.border_vnp.ShortenEnrichedStages
+import Computability.BorderVNP.PackedHistoryNamedReceipt
+import Computability.BorderVNP.ShortenEnrichedStages
 
 /-! # Reindexing a physical stage's occupied rows and histogram wires for the named history -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanSubgroupRealization
-import group_theory.polycyclic_recognition.geometry.CartanLocalProduct
-import group_theory.polycyclic_recognition.algebra.ConjugationLift
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSubgroupRealization
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLocalProduct
+import GroupTheory.PolycyclicRecognition.Algebra.ConjugationLift
 
 namespace OAI
 

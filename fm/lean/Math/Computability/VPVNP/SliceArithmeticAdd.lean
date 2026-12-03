@@ -1,4 +1,4 @@
-import computability.vpvnp.SliceArithmeticRound
+import Computability.VPVNP.SliceArithmeticRound
 
 /-!
 # Vector addition on serialized coefficient streams

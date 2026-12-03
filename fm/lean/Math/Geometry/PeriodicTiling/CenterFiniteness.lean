@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.EuclideanBasic
+import Geometry.PeriodicTiling.EuclideanBasic
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Data.Int.Interval

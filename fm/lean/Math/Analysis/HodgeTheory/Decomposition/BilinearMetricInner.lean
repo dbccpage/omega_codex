@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.BilinearFormMetric
-import analysis.hodge_theory.decomposition.CoordinateMetric
+import Analysis.HodgeTheory.Decomposition.BilinearFormMetric
+import Analysis.HodgeTheory.Decomposition.CoordinateMetric
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-! # Bilinear Metric Inner -/

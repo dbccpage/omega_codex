@@ -1,5 +1,5 @@
-import combinatorics.crossing.TransversalityStability
-import combinatorics.crossing.FiniteEventualRadius
+import Combinatorics.Crossing.TransversalityStability
+import Combinatorics.Crossing.FiniteEventualRadius
 
 namespace OAI
 

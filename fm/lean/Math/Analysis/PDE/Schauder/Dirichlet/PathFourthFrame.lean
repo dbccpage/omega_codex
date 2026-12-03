@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.PathTangent
-import analysis.pde.dirichlet.fourth.ClosedEquation
+import Analysis.PDE.Dirichlet.Fourth.PathTangent
+import Analysis.PDE.Dirichlet.Fourth.ClosedEquation
 
 noncomputable section
 open Set Module

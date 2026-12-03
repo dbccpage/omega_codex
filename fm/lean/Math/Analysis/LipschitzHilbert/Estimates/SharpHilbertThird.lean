@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.SharpHilbertL2
-import analysis.lipschitz_hilbert.estimates.SharpHilbertFourth
-import analysis.lipschitz_hilbert.fourier.ConvolutionThird
+import Analysis.LipschitzHilbert.Estimates.SharpHilbertL2
+import Analysis.LipschitzHilbert.Estimates.SharpHilbertFourth
+import Analysis.LipschitzHilbert.Fourier.ConvolutionThird
 
 namespace OAI
 

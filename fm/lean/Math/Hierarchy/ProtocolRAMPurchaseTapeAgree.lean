@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseSignedAllocation
-import hierarchy.ProtocolRAMBelow
+import Hierarchy.ProtocolRAMPurchaseSignedAllocation
+import Hierarchy.ProtocolRAMBelow
 
 namespace OAI
 /-! # Prefix agreement for complete numeric outputs of the signed purchase processor

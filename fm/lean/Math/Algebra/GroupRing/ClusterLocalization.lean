@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.FiniteClusters
+import Algebra.GroupRing.FiniteClusters
 
 namespace OAI
 

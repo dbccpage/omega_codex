@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.SamplingErrorEnvelope
-import number_theory.joint_dickman.amplification.AmplificationSquareRate
-import number_theory.joint_dickman.counting.SamplingComparisonLimit
+import NumberTheory.JointDickman.Counting.SamplingErrorEnvelope
+import NumberTheory.JointDickman.Amplification.AmplificationSquareRate
+import NumberTheory.JointDickman.Counting.SamplingComparisonLimit
 
 namespace OAI
 

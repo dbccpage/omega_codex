@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.SynchronizedLimit
-import probability.perceptron.cavity.FreshGGUniqueness
+import Probability.Perceptron.Variational.SynchronizedLimit
+import Probability.Perceptron.Cavity.FreshGGUniqueness
 
 namespace OAI
 

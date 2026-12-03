@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowGroupFields
-import computability.border_vnp.CubeISALocalRowGroupRoom
+import Computability.BorderVNP.CubeISALocalRowGroupFields
+import Computability.BorderVNP.CubeISALocalRowGroupRoom
 
 /-! # Constructing the actual frame for the seventh public scheduling instruction -/
 

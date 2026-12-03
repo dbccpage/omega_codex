@@ -1,6 +1,6 @@
-import combinatorics.ryser.line_cover.Overlap
-import combinatorics.ryser.geometry.Basic
-import combinatorics.ryser.incidence.PruningCore
+import Combinatorics.Ryser.LineCover.Overlap
+import Combinatorics.Ryser.Geometry.Basic
+import Combinatorics.Ryser.Incidence.PruningCore
 
 namespace OAI
 

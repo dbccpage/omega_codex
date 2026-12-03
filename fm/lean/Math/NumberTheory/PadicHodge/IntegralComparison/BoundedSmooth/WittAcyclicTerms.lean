@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittResolution
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFormPresheaf
-import number_theory.padic_hodge.integral_comparison.bounded_frame.AmbientSheaf
-import number_theory.padic_hodge.integral_comparison.bounded.FiniteFreeImage
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFormPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.AmbientSheaf
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.FiniteFreeImage
 
 /-! # Witt Acyclic Terms -/
 

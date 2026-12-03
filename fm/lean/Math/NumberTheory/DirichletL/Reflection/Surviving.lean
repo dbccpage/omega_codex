@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.PhysicalEnergy
-import number_theory.dirichlet_l.inversion.TerminalWidths
+import NumberTheory.DirichletL.Reflection.PhysicalEnergy
+import NumberTheory.DirichletL.Inversion.TerminalWidths
 
 namespace OAI
 

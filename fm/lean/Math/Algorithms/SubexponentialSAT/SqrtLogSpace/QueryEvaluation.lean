@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log.HashSelectScores
-import algorithms.subexponential_sat.sqrt_log.LeafProgramMarked
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeSemanticsShift
-import algorithms.subexponential_sat.sqrt_log.SquarefreeJet
-import algorithms.subexponential_sat.sqrt_log_space.BooleanDifferences
-import algorithms.subexponential_sat.sqrt_log_space.HeadEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRing
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectScores
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramMarked
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeSemanticsShift
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeJet
+import Algorithms.SubexponentialSAT.SqrtLogSpace.BooleanDifferences
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRing
 
 /-! Exact natural-valued query semantics. These identities preserve the ambient
 assignment type, including coordinates absent from every clause. -/

@@ -1,5 +1,5 @@
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
-import number_theory.pi_exponent.polynomials.PolynomialLocalResidueResolution
+import NumberTheory.PiExponent.Polynomials.PolynomialLocalResidueResolution
 
 namespace OAI
 

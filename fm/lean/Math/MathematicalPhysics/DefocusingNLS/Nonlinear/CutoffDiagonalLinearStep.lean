@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffDiagonalTransfer
-import mathematical_physics.defocusing_nls.linear.TorusLinearStepAssembly
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffDiagonalTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.TorusLinearStepAssembly
 
 namespace OAI
 

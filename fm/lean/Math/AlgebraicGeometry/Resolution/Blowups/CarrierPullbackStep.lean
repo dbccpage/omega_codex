@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.CarrierPullbackBase
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTo
+import AlgebraicGeometry.Resolution.Blowups.CarrierPullbackBase
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTo
 
 /-! # Carrier Pullback Step -/
 

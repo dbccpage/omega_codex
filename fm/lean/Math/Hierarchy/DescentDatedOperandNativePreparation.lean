@@ -1,10 +1,10 @@
-import hierarchy.DescentDatedSortedOperandProgram
-import hierarchy.DescentDatedOperandHeadTransfer
-import hierarchy.DescentDatedOperandSignedHeads
-import hierarchy.DescentDatedOperandCasts
-import hierarchy.DescentOperandSelectorWidth
-import hierarchy.DescentDatedMouthPersistence
-import hierarchy.DescentDatedSignedInput
+import Hierarchy.DescentDatedSortedOperandProgram
+import Hierarchy.DescentDatedOperandHeadTransfer
+import Hierarchy.DescentDatedOperandSignedHeads
+import Hierarchy.DescentDatedOperandCasts
+import Hierarchy.DescentOperandSelectorWidth
+import Hierarchy.DescentDatedMouthPersistence
+import Hierarchy.DescentDatedSignedInput
 
 namespace OAI
 /-! # Original native preparation and eight expressions for each dated operand -/

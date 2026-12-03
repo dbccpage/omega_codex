@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.MatrixHilbertCoordinates
+import Geometry.PrescribedPotential.MatrixHilbertCoordinates
 
 namespace OAI
 

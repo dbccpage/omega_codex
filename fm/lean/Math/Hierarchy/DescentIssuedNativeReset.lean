@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedReset
-import hierarchy.DescentNativeResetGeometry
+import Hierarchy.DescentIssuedReset
+import Hierarchy.DescentNativeResetGeometry
 
 namespace OAI
 /-! # Installing a reset from the same genuinely executed GL matrix -/

@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.approximation.NumericalMarginRestriction
-import number_theory.pi_exponent.geometry.CartierDegreeLength
-import number_theory.pi_exponent.geometry.CartierPowerFrames
-import number_theory.pi_exponent.geometry.CurveEffectiveTwist
-import number_theory.pi_exponent.local_algebra.SectionZeroIdeal
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Approximation.NumericalMarginRestriction
+import NumberTheory.PiExponent.Geometry.CartierDegreeLength
+import NumberTheory.PiExponent.Geometry.CartierPowerFrames
+import NumberTheory.PiExponent.Geometry.CurveEffectiveTwist
+import NumberTheory.PiExponent.LocalAlgebra.SectionZeroIdeal
 
 namespace OAI
 

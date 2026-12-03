@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.tagged.Hard
-import linear_algebra.matrix_exponent.shaving.Defs
+import LinearAlgebra.MatrixExponent.Tagged.Hard
+import LinearAlgebra.MatrixExponent.Shaving.Defs
 
 /-! # The two size estimates in the tagged-permutation argument -/
 

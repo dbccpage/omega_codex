@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCompactEvaluation
-import mathematical_physics.defocusing_nls.profile.RadialMatchedBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactEvaluation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedBoundary
 import Mathlib.Topology.UniformSpace.HeineCantor
 import Mathlib.Topology.UniformSpace.UniformConvergenceTopology
 

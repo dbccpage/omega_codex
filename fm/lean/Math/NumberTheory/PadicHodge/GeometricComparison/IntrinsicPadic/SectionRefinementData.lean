@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.section.FunctorRefinementOne
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Refinement
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.RefinementConeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Section.FunctorRefinementOne
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.RefinementConeCoordinates
 
 /-! # Section Refinement Data -/
 

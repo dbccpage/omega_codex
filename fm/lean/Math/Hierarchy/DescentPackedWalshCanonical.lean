@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedWalshWeightedSeed
-import hierarchy.DescentPackedWalshTotalColumn
-import hierarchy.DescentMeasuredRectangle
-import hierarchy.DescentCanonicalTrajectory
+import Hierarchy.DescentPackedWalshWeightedSeed
+import Hierarchy.DescentPackedWalshTotalColumn
+import Hierarchy.DescentMeasuredRectangle
+import Hierarchy.DescentCanonicalTrajectory
 
 namespace OAI
 /-! # The physical reset uses the canonical matrix of the actual two families of counts -/

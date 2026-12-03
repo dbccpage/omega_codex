@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleForbiddenBounds
-import mathematical_physics.defocusing_nls.spectrum.SpectralGreenScaledFrame
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleForbiddenBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGreenScaledFrame
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.FirstDerivativeSum
+import NumberTheory.EgyptianFractions.FirstDerivativeSum
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalInitial
-import combinatorics.edit_approximation.queries.QueryInitialProgramCost
-import combinatorics.edit_approximation.queries.QueryChargedSeedCost
-import combinatorics.edit_approximation.coarse.CoarseDescriptorWork
+import Combinatorics.EditApproximation.Queries.QueryPhysicalInitial
+import Combinatorics.EditApproximation.Queries.QueryInitialProgramCost
+import Combinatorics.EditApproximation.Queries.QueryChargedSeedCost
+import Combinatorics.EditApproximation.Coarse.CoarseDescriptorWork
 
 namespace OAI
 

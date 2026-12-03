@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatInterpolationMean
-import geometry.rcd.heat.CompactHeatInterpolationLaws
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Heat.CompactHeatInterpolationMean
+import Geometry.RCD.Heat.CompactHeatInterpolationLaws
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
 
 namespace OAI
 

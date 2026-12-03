@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchFieldEmbedding
-import computability.border_vnp.BranchCurveModel
+import Computability.BorderVNP.BranchFieldEmbedding
+import Computability.BorderVNP.BranchCurveModel
 
 /-!
 # The arithmetic function field of the constructed branch

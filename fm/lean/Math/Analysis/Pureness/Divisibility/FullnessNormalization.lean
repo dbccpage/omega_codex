@@ -1,4 +1,4 @@
-import analysis.pureness.traces.TraceTransfer
+import Analysis.Pureness.Traces.TraceTransfer
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 

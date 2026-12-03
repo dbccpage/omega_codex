@@ -1,4 +1,4 @@
-import combinatorics.crossing.GlobalCycleAveraging
+import Combinatorics.Crossing.GlobalCycleAveraging
 
 namespace OAI
 

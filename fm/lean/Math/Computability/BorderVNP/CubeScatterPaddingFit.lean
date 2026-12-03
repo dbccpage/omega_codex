@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPaddingTail
+import Computability.BorderVNP.CubeScatterPaddingTail
 
 /-! # Word bounds for the true physical padding scan
 

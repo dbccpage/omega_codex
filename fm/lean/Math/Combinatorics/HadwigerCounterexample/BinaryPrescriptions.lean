@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.RealizationConditions
-import combinatorics.hadwiger_counterexample.MixerConditions
+import Combinatorics.HadwigerCounterexample.RealizationConditions
+import Combinatorics.HadwigerCounterexample.MixerConditions
 
 namespace OAI
 

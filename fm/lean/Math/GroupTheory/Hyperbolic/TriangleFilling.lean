@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.RePairing
+import GroupTheory.Hyperbolic.RePairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QSpatialJets
-import geometry.isometric_immersion.taylor.ScalarChainExpansion
+import Geometry.IsometricImmersion.Darboux.QSpatialJets
+import Geometry.IsometricImmersion.Taylor.ScalarChainExpansion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.OuterContours
+import Analysis.CircleDomains.Selection.OuterContours
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 import Mathlib.Topology.Separation.DisjointCover
 

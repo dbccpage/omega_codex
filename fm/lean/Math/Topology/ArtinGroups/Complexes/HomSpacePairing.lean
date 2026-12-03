@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.Dual
-import topology.artin_groups.quivers.TraceLinear
+import Topology.ArtinGroups.Quivers.Dual
+import Topology.ArtinGroups.Quivers.TraceLinear
 
 namespace OAI
 

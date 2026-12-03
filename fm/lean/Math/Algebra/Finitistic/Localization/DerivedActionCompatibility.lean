@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.ModuleActionCompatibility
-import algebra.finitistic.localization.FiniteDerivedEvaluation
+import Algebra.Finitistic.Localization.ModuleActionCompatibility
+import Algebra.Finitistic.Localization.FiniteDerivedEvaluation
 
 namespace OAI
 noncomputable section

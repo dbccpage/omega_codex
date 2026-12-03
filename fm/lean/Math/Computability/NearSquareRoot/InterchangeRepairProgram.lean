@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeRepairSchedule
+import Computability.NearSquareRoot.InterchangeRepairSchedule
 
 /-!
 # The Hermite repair schedule on finite banks of records

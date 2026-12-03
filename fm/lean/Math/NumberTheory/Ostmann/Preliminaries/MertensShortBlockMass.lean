@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.LogCellFamilyWindow
-import number_theory.ostmann.preliminaries.MertensPrimeBands
+import NumberTheory.Ostmann.Construction.LogCellFamilyWindow
+import NumberTheory.Ostmann.Preliminaries.MertensPrimeBands
 
 namespace OAI
 

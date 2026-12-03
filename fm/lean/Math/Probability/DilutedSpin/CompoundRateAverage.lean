@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavityAllocatedMean
-import probability.diluted_spin.CompoundRate
+import Probability.DilutedSpin.CavityAllocatedMean
+import Probability.DilutedSpin.CompoundRate
 
 namespace OAI
 

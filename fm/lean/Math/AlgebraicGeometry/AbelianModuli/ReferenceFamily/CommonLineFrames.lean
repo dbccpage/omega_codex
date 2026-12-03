@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.TensorTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.TensorTransitions
 
 /-! # Common Line Frames -/
 

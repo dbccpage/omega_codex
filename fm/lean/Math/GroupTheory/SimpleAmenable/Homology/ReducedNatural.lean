@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.GroupNerveCoordinates
-import group_theory.simple_amenable.homology.ReducedTensorFinite
-import group_theory.simple_amenable.homology.ReducedTensorTwo
+import GroupTheory.SimpleAmenable.Simplicial.GroupNerveCoordinates
+import GroupTheory.SimpleAmenable.Homology.ReducedTensorFinite
+import GroupTheory.SimpleAmenable.Homology.ReducedTensorTwo
 
 namespace OAI
 

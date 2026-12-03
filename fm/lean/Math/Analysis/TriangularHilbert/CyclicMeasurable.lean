@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CompactMoment
+import Analysis.TriangularHilbert.CompactMoment
 
 namespace OAI
 

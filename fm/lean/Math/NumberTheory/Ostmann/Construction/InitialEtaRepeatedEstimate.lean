@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightLeaf
-import number_theory.ostmann.construction.InitialEtaRepeatedPhysical
-import number_theory.ostmann.construction.RepeatedWeightCounting
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightLeaf
+import NumberTheory.Ostmann.Construction.InitialEtaRepeatedPhysical
+import NumberTheory.Ostmann.Construction.RepeatedWeightCounting
 
 namespace OAI
 

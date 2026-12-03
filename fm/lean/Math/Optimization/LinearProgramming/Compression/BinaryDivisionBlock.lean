@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.BinaryDivisionCore
+import Optimization.LinearProgramming.Compression.BinaryDivisionCore
 
 namespace OAI
 namespace Optimization

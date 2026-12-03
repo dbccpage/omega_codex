@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.TruncatedTupleIntegrable
-import combinatorics.sharp_ramsey.entropy.MakePair
+import Combinatorics.SharpRamsey.Entropy.TruncatedTupleIntegrable
+import Combinatorics.SharpRamsey.Entropy.MakePair
 
 namespace OAI
 

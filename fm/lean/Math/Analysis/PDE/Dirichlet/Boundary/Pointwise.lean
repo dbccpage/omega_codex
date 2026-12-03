@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.boundary.ChartSchauder
-import analysis.pde.elliptic.DirichletCoordinateChart
-import analysis.pde.elliptic.PeriodicChartCoverage
-import analysis.pde.dirichlet.periodic.chart.SchauderReturn
+import Analysis.PDE.Dirichlet.Boundary.ChartSchauder
+import Analysis.PDE.Elliptic.DirichletCoordinateChart
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
+import Analysis.PDE.Dirichlet.Periodic.Chart.SchauderReturn
 
 open Set Metric InnerProductSpace
 open scoped Topology Matrix.Norms.Elementwise

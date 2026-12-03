@@ -1,4 +1,4 @@
-import probability.matroid_secretary.weights.FiniteWeightLawModel
+import Probability.MatroidSecretary.Weights.FiniteWeightLawModel
 
 namespace OAI
 

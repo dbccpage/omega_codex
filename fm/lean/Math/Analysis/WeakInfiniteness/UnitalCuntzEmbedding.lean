@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.OInfinityMap
-import analysis.weak_infiniteness.OrthogonalCores
-import analysis.weak_infiniteness.UniverseIndividualInfiniteness
+import Analysis.WeakInfiniteness.OInfinityMap
+import Analysis.WeakInfiniteness.OrthogonalCores
+import Analysis.WeakInfiniteness.UniverseIndividualInfiniteness
 
 namespace OAI
 

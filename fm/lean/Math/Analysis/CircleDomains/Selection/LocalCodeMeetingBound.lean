@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.CodeDustMeetingBound
-import analysis.circle_domains.selection.LocalizedMeetingUnion
-import analysis.circle_domains.selection.DomainMeetingBound
+import Analysis.CircleDomains.Selection.CodeDustMeetingBound
+import Analysis.CircleDomains.Selection.LocalizedMeetingUnion
+import Analysis.CircleDomains.Selection.DomainMeetingBound
 
 namespace OAI
 

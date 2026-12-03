@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.prime_packets.AdelicChoices
-import number_theory.prime_packets.AdelicFullStatement
-import number_theory.prime_packets.AdelicGeneralPacket
+import NumberTheory.PrimePackets.AdelicChoices
+import NumberTheory.PrimePackets.AdelicFullStatement
+import NumberTheory.PrimePackets.AdelicGeneralPacket
 
 namespace OAI
 

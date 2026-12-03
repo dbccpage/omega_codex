@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireSiteBits
-import hierarchy.TaggedWirePartyTrace
-import hierarchy.TaggedWidePadding
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.TaggedWireSiteBits
+import Hierarchy.TaggedWirePartyTrace
+import Hierarchy.TaggedWidePadding
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Static zero-padded coordinates for the actual chronological site states -/

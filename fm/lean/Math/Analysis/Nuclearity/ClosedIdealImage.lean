@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.NonUnitalClosedRange
-import analysis.jiang_su.nonunital.ClosedIdealBasic
+import Analysis.WeakInfiniteness.NonUnitalClosedRange
+import Analysis.JiangSu.Nonunital.ClosedIdealBasic
 
 namespace OAI
 

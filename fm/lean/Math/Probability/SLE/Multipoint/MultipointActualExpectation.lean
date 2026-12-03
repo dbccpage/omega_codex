@@ -1,8 +1,8 @@
-import probability.sle.multipoint.MultipointActualPhases
-import probability.sle.multipoint.MultipointLocalizedExpectation
-import probability.sle.multipoint.MultipointSelectedRate
-import probability.sle.multipoint.MultipointStateBounds
-import probability.sle.multipoint.MultipointTerminalProbability
+import Probability.SLE.Multipoint.MultipointActualPhases
+import Probability.SLE.Multipoint.MultipointLocalizedExpectation
+import Probability.SLE.Multipoint.MultipointSelectedRate
+import Probability.SLE.Multipoint.MultipointStateBounds
+import Probability.SLE.Multipoint.MultipointTerminalProbability
 
 namespace OAI
 

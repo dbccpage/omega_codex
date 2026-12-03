@@ -1,10 +1,10 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCandidateBlock
-import topology.artin_groups.harmonic.ProbeFixedDiagonal
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCandidateBlock
+import Topology.ArtinGroups.Harmonic.ProbeFixedDiagonal
 import Mathlib
-import topology.artin_groups.harmonic.CandidateBlockNonpos
-import topology.artin_groups.complexes.ProbeFixedNoDiagonal
-import topology.artin_groups.complexes.GeneratorArrayZeroLevel
+import Topology.ArtinGroups.Harmonic.CandidateBlockNonpos
+import Topology.ArtinGroups.Complexes.ProbeFixedNoDiagonal
+import Topology.ArtinGroups.Complexes.GeneratorArrayZeroLevel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsMultiplicative
+import NumberTheory.DirichletL.Detector.HighRowsMultiplicative
 
 namespace OAI
 

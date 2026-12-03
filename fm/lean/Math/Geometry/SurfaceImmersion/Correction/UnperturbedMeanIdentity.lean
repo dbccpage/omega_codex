@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ChartedFreeMetricSplit
+import Geometry.SurfaceImmersion.Correction.ChartedFreeMetricSplit
 
 namespace OAI
 

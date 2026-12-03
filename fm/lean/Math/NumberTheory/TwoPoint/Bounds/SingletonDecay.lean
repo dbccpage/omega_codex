@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.RankDecay
+import NumberTheory.TwoPoint.Walks.RankDecay
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteFourierParseval
-import number_theory.cubic_moment.theta.CubicThetaKloostermanFinite
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteFourierParseval
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanFinite
 
 namespace OAI
 

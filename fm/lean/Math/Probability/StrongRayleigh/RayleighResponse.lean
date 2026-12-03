@@ -1,7 +1,7 @@
-import probability.strong_rayleigh.RayleighOffDiagonal
-import probability.strong_rayleigh.GeneratingSlice
-import probability.strong_rayleigh.StableWronskian
-import probability.strong_rayleigh.FiniteResponseAssembly
+import Probability.StrongRayleigh.RayleighOffDiagonal
+import Probability.StrongRayleigh.GeneratingSlice
+import Probability.StrongRayleigh.StableWronskian
+import Probability.StrongRayleigh.FiniteResponseAssembly
 
 namespace OAI
 

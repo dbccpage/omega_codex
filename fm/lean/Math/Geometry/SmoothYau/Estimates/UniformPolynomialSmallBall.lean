@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ProbabilityBadJet
-import geometry.smooth_yau.sphere_metric.BoundedThreePolynomialNet
+import Geometry.SmoothYau.Smoothness.ProbabilityBadJet
+import Geometry.SmoothYau.SphereMetric.BoundedThreePolynomialNet
 
 namespace OAI
 

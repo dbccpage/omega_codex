@@ -1,4 +1,4 @@
-import hierarchy.FactorOccurrences
+import Hierarchy.FactorOccurrences
 import Mathlib.Data.List.Sort
 
 namespace OAI

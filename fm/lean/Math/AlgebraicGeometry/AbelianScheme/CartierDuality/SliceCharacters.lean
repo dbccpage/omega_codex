@@ -1,5 +1,5 @@
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterSheaf
 import Mathlib.CategoryTheory.Comma.Over.Pullback
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 

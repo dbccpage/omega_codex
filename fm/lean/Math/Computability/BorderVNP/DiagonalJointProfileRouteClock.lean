@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeProfileDirectory
-import computability.border_vnp.CubeRoutePinnedSchedule
-import computability.border_vnp.RoutingISASignedPrepPublic
+import Computability.BorderVNP.DiagonalNativeProfileDirectory
+import Computability.BorderVNP.CubeRoutePinnedSchedule
+import Computability.BorderVNP.RoutingISASignedPrepPublic
 
 /-! # Joint profile publication and four-pass transmission on the same native execution -/
 

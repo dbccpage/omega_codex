@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SpatialDistanceFormSeparation
+import MeasureTheory.Falconer.Estimates.SpatialDistanceFormSeparation
 
 namespace OAI
 

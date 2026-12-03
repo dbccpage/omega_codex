@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityReplicaTest
+import Probability.InvariantIsing.Cavity.CavityReplicaTest
 
 namespace OAI
 

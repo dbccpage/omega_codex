@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.NativeBoundedDerived
+import Algebra.Finitistic.Localization.NativeBoundedDerived
 
 namespace OAI
 noncomputable section

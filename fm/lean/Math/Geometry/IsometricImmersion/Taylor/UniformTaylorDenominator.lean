@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.UniformTaylorPolynomial
-import geometry.isometric_immersion.darboux.QActualSegmentTransfer
+import Geometry.IsometricImmersion.Taylor.UniformTaylorPolynomial
+import Geometry.IsometricImmersion.Darboux.QActualSegmentTransfer
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

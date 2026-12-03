@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacement
-import linear_algebra.spectral_books.BoundedPatchReplacementSmall
-import linear_algebra.spectral_books.port_graph.PortChordWidths
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPruneMap
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacement
+import LinearAlgebra.SpectralBooks.BoundedPatchReplacementSmall
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneMap
 
 /-! # The patch replacement theorem on the original open incidence graph -/
 

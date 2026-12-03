@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.LinearAlgebra.Pi
-import computability.unique_games.gadgets.AdaptivePathsLemmas
-import computability.unique_games.gadgets.ConcatenationLemmas
-import computability.unique_games.gadgets.QuotientLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Gadgets.ConcatenationLemmas
+import Computability.UniqueGames.Gadgets.QuotientLemmas
 
 namespace OAI
 

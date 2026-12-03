@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedOperandBill
-import hierarchy.DescentNamedHistoryShape
-import hierarchy.DescentNamedPrivateArchive
-import hierarchy.DescentPackedPrivateAliases
-import hierarchy.DescentTerminalRestrictedRows
+import Hierarchy.DescentNamedOperandBill
+import Hierarchy.DescentNamedHistoryShape
+import Hierarchy.DescentNamedPrivateArchive
+import Hierarchy.DescentPackedPrivateAliases
+import Hierarchy.DescentTerminalRestrictedRows
 
 namespace OAI
 /-! # The actual named terminal site's ragged operand slots and first private uses -/

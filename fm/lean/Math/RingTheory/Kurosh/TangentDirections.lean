@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.kurosh.LiftingStages
+import RingTheory.Kurosh.LiftingStages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandHeaderPair
-import hierarchy.DescentDatedMouthPersistence
+import Hierarchy.DescentDatedOperandHeaderPair
+import Hierarchy.DescentDatedMouthPersistence
 
 namespace OAI
 /-! # Original W selector ordinals and the three collected newborn fields on the actual two-prefix RAM -/

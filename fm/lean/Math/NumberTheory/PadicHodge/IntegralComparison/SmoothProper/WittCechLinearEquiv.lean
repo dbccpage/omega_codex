@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechTransitionData
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechTransitionData
 
 /-! # Witt Cech Linear Equiv -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SpatialPartitionEnergy
+import Analysis.HardSphere.Geometry.SpatialPartitionEnergy
 
 namespace OAI
 

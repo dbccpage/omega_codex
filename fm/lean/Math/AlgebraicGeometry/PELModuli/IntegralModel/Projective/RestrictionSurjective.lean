@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.IdealModule
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsSurjective
+import AlgebraicGeometry.SheafCohomology.Projective.IdealModule
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsSurjective
 import Mathlib.Topology.Sheaves.LocallySurjective
 
 /-! # Restriction Surjective -/

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.UniformTruthRecursion
-import computability.degree_rigidity.syntax.SatisfactionCertificateBound
+import Computability.DegreeRigidity.Constructibility.UniformTruthRecursion
+import Computability.DegreeRigidity.Syntax.SatisfactionCertificateBound
 
 namespace OAI
 

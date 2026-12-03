@@ -1,4 +1,4 @@
-import probability.sle.ChartMeasurability
+import Probability.SLE.ChartMeasurability
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

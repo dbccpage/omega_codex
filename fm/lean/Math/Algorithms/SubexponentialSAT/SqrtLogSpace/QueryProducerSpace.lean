@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadSpecializationProgram
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRingProgram
-import algorithms.subexponential_sat.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSpecializationProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
 
 /-! Immediate Boolean specialization followed by the actual additive dictionary
 normalizer. The input is a polynomial-size origin/singleton incidence stream;

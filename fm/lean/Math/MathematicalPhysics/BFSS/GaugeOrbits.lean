@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.DistanceBounds
+import MathematicalPhysics.BFSS.DistanceBounds
 
 namespace OAI
 

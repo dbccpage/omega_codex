@@ -1,4 +1,4 @@
-import computability.vpvnp.HamiltonianGadget
+import Computability.VPVNP.HamiltonianGadget
 
 /-!
 # Connectivity of the directed Hamiltonian-cycle gadget

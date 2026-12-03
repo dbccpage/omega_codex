@@ -1,8 +1,8 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.candidates.Candidates
-import combinatorics.balanced_ryser.construction.Construction
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.probability.ConfigurationBlockCardinality
+import Combinatorics.BalancedRyser.Candidates.Candidates
+import Combinatorics.BalancedRyser.Construction.Construction
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Probability.ConfigurationBlockCardinality
 
 namespace OAI
 

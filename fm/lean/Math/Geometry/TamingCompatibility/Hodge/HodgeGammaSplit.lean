@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.ResolventGammaScalar
-import geometry.taming_compatibility.hodge.HodgeVolterraKernel
-import geometry.taming_compatibility.hodge.HodgeKernelGammaBounds
+import Geometry.TamingCompatibility.HeatFlow.ResolventGammaScalar
+import Geometry.TamingCompatibility.Hodge.HodgeVolterraKernel
+import Geometry.TamingCompatibility.Hodge.HodgeKernelGammaBounds
 
 namespace OAI
 

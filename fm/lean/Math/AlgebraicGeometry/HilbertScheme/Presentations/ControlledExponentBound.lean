@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.MonomialFinitenessIs
+import AlgebraicGeometry.HilbertScheme.Presentations.MonomialFinitenessIs
 import Mathlib.Topology.Compactness.Compact
 
 /-! # Controlled Exponent Bound -/

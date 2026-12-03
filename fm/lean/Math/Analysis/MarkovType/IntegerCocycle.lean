@@ -1,4 +1,4 @@
-import analysis.markov_type.WordAction
+import Analysis.MarkovType.WordAction
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega

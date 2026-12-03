@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.FiberGroupLaws
+import ArithmeticGeometry.Descent.CMVariety.FiberGroupLaws
 
 /-! # Family Endomorphism Charts -/
 

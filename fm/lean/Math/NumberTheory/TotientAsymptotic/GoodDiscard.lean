@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.SquareDiscard
-import number_theory.totient_asymptotic.OmegaDiscard
-import number_theory.totient_asymptotic.NormalityDiscard
-import number_theory.totient_asymptotic.StrictSlackDiscard
+import NumberTheory.TotientAsymptotic.SquareDiscard
+import NumberTheory.TotientAsymptotic.OmegaDiscard
+import NumberTheory.TotientAsymptotic.NormalityDiscard
+import NumberTheory.TotientAsymptotic.StrictSlackDiscard
 
 namespace OAI
 

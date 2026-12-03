@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplatePhasePivotSplit
+import NumberTheory.Ostmann.Characters.TemplatePhasePivotSplit
 
 namespace OAI
 

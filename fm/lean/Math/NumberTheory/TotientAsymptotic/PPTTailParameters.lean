@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTComparisonBridge
-import number_theory.totient_asymptotic.NormalTerminalFactors
+import NumberTheory.TotientAsymptotic.PPTComparisonBridge
+import NumberTheory.TotientAsymptotic.NormalTerminalFactors
 
 namespace OAI
 

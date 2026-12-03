@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.EvaluatedCoverComparison
-import algebra.auslander_reiten.coordinates.FiniteSourceCoordinates
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCoverComparison
+import Algebra.AuslanderReiten.Coordinates.FiniteSourceCoordinates
 
 namespace OAI
 

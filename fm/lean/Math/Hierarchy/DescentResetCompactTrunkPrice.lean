@@ -1,6 +1,6 @@
-import hierarchy.DescentResetReceivedVolume
-import hierarchy.DescentPhysicalTrunkCost
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentPhysicalTrunkCost
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! The received directory is followed by three physical compact trunk tables.

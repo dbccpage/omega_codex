@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Insertion
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.NormBound
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointPointPairs
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Insertion
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.NormBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointPointPairs
 
 /-! # Insertion Bound -/
 

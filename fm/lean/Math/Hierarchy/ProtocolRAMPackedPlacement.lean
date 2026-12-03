@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterPackedRows
+import Hierarchy.TaggedShorterPackedRows
 
 namespace OAI
 /-! # Physical subslot coordinates from live old-group socket receipts -/

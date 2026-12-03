@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionPacketPerm
-import topology.artin_groups.complexes.PositiveWordActionAppend
-import topology.artin_groups.harmonic.RowReflect
-import topology.artin_groups.complexes.PacketPermEnumeration
+import Topology.ArtinGroups.Harmonic.FusionPacketPerm
+import Topology.ArtinGroups.Complexes.PositiveWordActionAppend
+import Topology.ArtinGroups.Harmonic.RowReflect
+import Topology.ArtinGroups.Complexes.PacketPermEnumeration
 
 namespace OAI
 

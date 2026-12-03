@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.BinaryTensorSynthesis
-import linear_algebra.finite_fourier.ProtectedTernaryTensors
+import LinearAlgebra.FiniteFourier.BinaryTensorSynthesis
+import LinearAlgebra.FiniteFourier.ProtectedTernaryTensors
 
 /-! # Bounded-width integral tensor products from protected Fourier kernels
 

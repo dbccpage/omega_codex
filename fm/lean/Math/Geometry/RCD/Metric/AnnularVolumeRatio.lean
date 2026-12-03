@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.ExactAnnularContraction
+import Geometry.RCD.Harmonic.ExactAnnularContraction
 
 namespace OAI
 

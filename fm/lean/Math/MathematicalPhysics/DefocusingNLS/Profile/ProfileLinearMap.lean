@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.ProfileCertificateComparisons
-import mathematical_physics.defocusing_nls.nonlinear.ParameterOpenness
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileCertificateComparisons
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ParameterOpenness
 
 namespace OAI
 

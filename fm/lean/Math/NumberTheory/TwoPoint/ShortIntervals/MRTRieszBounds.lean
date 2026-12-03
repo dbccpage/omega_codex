@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTRieszKernel
-import number_theory.two_point.fourier.ModFiveRectangleShift
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszKernel
+import NumberTheory.TwoPoint.Fourier.ModFiveRectangleShift
 
 namespace OAI
 

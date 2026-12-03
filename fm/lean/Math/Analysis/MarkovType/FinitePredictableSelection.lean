@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteMartingaleBasic
-import analysis.markov_type.FiniteConditionalAverage
+import Analysis.MarkovType.FiniteMartingaleBasic
+import Analysis.MarkovType.FiniteConditionalAverage
 import Mathlib.Data.Fintype.Basic
 import Mathlib.Order.Interval.Finset.Nat
 

@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.profile.PhysicalEntry
-import mathematical_physics.transonic.exterior.WindowSound
+import MathematicalPhysics.Transonic.Profile.PhysicalEntry
+import MathematicalPhysics.Transonic.Exterior.WindowSound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CircuitGrammar
-import computability.vpvnp.GrammarLabels
+import Computability.VPVNP.CircuitGrammar
+import Computability.VPVNP.GrammarLabels
 
 /-!
 # The coefficient equations at a small-circuit length

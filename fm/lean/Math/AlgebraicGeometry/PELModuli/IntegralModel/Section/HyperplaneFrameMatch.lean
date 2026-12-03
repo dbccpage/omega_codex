@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.section.ProjectiveCover
-import algebraic_geometry.pel_moduli.integral_model.HyperplanePullbackFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ProjectiveCover
+import AlgebraicGeometry.PELModuli.IntegralModel.HyperplanePullbackFrames
 
 /-! # Hyperplane Frame Match -/
 

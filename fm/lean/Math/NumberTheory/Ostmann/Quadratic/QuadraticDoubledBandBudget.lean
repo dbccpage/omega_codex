@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGrowthBandBalance
-import number_theory.ostmann.quadratic.QuadraticCorrectionWeightBalance
+import NumberTheory.Ostmann.Quadratic.QuadraticGrowthBandBalance
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionWeightBalance
 
 namespace OAI
 

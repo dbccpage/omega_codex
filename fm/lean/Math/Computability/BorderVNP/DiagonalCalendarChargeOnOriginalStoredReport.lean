@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarOriginalReportPayment
-import computability.border_vnp.DiagonalCalendarOriginalReportScan
-import computability.border_vnp.DiagonalCalendarStoredReportFactsAtOriginalInputs
-import computability.border_vnp.DiagonalStoredOriginalSourceOperands
+import Computability.BorderVNP.DiagonalCalendarOriginalReportPayment
+import Computability.BorderVNP.DiagonalCalendarOriginalReportScan
+import Computability.BorderVNP.DiagonalCalendarStoredReportFactsAtOriginalInputs
+import Computability.BorderVNP.DiagonalStoredOriginalSourceOperands
 
 /-! # Paying the registered local request with its stored original report -/
 

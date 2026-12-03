@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.BandActionGuards
-import combinatorics.edit_approximation.geometry.StateDomain
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.BandActionGuards
+import Combinatorics.EditApproximation.Geometry.StateDomain
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

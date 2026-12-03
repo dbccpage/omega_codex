@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.GoodRowSelectionAE
-import measure_theory.falconer.slicing.GaussianSelectPruned
-import measure_theory.falconer.slicing.GaussianPrunedMass
+import MeasureTheory.Falconer.Estimates.GoodRowSelectionAE
+import MeasureTheory.Falconer.Slicing.GaussianSelectPruned
+import MeasureTheory.Falconer.Slicing.GaussianPrunedMass
 
 namespace OAI
 

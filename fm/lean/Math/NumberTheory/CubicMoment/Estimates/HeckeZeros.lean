@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealLogDerivativeTwist
+import NumberTheory.CubicMoment.Estimates.IdealLogDerivativeTwist
 import Mathlib.Analysis.Analytic.Order
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLogCoefficients
+import NumberTheory.TwoPoint.Halasz.HalaszLogCoefficients
 
 namespace OAI
 

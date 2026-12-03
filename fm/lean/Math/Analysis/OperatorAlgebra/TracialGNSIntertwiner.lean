@@ -1,5 +1,5 @@
-import analysis.operator_algebra.GNSVectorDensity
-import analysis.tracial_splitting.GNSRepresentations
+import Analysis.OperatorAlgebra.GNSVectorDensity
+import Analysis.TracialSplitting.GNSRepresentations
 
 namespace OAI
 

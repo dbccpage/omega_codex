@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedCenteredJointProductivity
-import combinatorics.progressions.estimates.CanonicalEmptyLayerGeometry
-import combinatorics.progressions.geometry.ExplicitMixedUniformBox
+import Combinatorics.Progressions.Estimates.AllocatedCenteredJointProductivity
+import Combinatorics.Progressions.Estimates.CanonicalEmptyLayerGeometry
+import Combinatorics.Progressions.Geometry.ExplicitMixedUniformBox
 
 namespace OAI
 

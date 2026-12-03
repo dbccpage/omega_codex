@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.CechMorphismCoordinates
-import algebraic_geometry.picard.poincare_bundle.affine.CechInvariantQuasiCoherent
-import algebraic_geometry.picard.poincare_bundle.affine.QCPresentation
-import algebraic_geometry.picard.poincare_bundle.affine.InvariantUniversal
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechMorphismCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CechInvariantQuasiCoherent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.QCPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.InvariantUniversal
 
 /-! # Cech Invariant Maps -/
 

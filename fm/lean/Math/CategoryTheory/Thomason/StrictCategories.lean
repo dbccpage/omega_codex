@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.NormalizedChains
+import CategoryTheory.Thomason.NormalizedChains
 
 namespace OAI
 

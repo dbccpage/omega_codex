@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeGrid
+import Dynamics.StandardMap.BridgeGrid
 
 namespace OAI
 

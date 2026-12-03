@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.FirstAxisShift
+import Geometry.CubicTorus.Profiles.FirstAxisShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Topology.Algebra.MvPolynomial
-import number_theory.ostmann.arithmetic.MovingCanonicalComparison
+import NumberTheory.Ostmann.Arithmetic.MovingCanonicalComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVInteriorMultiplier
+import Geometry.CubicTorus.Estimates.BVInteriorMultiplier
 
 namespace OAI
 

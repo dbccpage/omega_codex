@@ -1,4 +1,4 @@
-import analysis.nuclearity.CPMultiplicativeDefect
+import Analysis.Nuclearity.CPMultiplicativeDefect
 
 namespace OAI
 

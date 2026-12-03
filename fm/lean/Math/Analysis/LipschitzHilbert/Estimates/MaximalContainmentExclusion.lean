@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.DilatedRectangleInterior
+import Analysis.LipschitzHilbert.Geometry.DilatedRectangleInterior
 
 namespace OAI
 

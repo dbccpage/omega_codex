@@ -1,6 +1,6 @@
-import computability.bin_packing.pcp.Cleanup
-import computability.bin_packing.pcp.CompareLoop
-import computability.bin_packing.pcp.Lookup
+import Computability.BinPacking.PCP.Cleanup
+import Computability.BinPacking.PCP.CompareLoop
+import Computability.BinPacking.PCP.Lookup
 
 namespace OAI
 

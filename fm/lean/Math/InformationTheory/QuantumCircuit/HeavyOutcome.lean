@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.ProductDistribution
+import InformationTheory.QuantumCircuit.ProductDistribution
 
 namespace OAI
 

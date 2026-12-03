@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.Coordinates
-import analysis.matrix_signing.matrices.SandwichShiftInverse
+import Analysis.MatrixSigning.Potential.Coordinates
+import Analysis.MatrixSigning.Matrices.SandwichShiftInverse
 
 namespace OAI
 

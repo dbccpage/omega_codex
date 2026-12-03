@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.ModelUnaveraged
-import analysis.symmetric_domains.ScalarModelSymmetric
-import analysis.symmetric_domains.ScalarConeImagePositive
+import Analysis.SymmetricDomains.ModelUnaveraged
+import Analysis.SymmetricDomains.ScalarModelSymmetric
+import Analysis.SymmetricDomains.ScalarConeImagePositive
 
 namespace OAI
 

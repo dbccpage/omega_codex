@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.SphereCoefficientFormComparison
-import geometry.nodal_sets.coefficients.SphereCoefficientLimitTail
-import geometry.nodal_sets.smooth_limit.SphereSummableSmoothPair
+import Geometry.NodalSets.Coefficients.SphereCoefficientFormComparison
+import Geometry.NodalSets.Coefficients.SphereCoefficientLimitTail
+import Geometry.NodalSets.SmoothLimit.SphereSummableSmoothPair
 
 namespace OAI
 

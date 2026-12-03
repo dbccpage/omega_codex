@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativeLowerRetraction
-import topology.artin_groups.realizations.NerveOrderRetractionEquiv
+import Topology.ArtinGroups.ParabolicIntersections.RelativeLowerRetraction
+import Topology.ArtinGroups.Realizations.NerveOrderRetractionEquiv
 
 namespace OAI
 

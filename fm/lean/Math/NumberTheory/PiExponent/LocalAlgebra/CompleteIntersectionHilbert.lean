@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.analysis.RegularSequenceSeries
+import NumberTheory.PiExponent.Analysis.RegularSequenceSeries
 
 namespace OAI
 

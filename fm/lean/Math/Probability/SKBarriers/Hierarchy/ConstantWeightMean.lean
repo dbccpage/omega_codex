@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.ConstantWeightStats
-import probability.sk_barriers.hierarchy.WeightedListMean
+import Probability.SKBarriers.Hierarchy.ConstantWeightStats
+import Probability.SKBarriers.Hierarchy.WeightedListMean
 
 namespace OAI
 

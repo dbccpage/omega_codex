@@ -1,4 +1,4 @@
-import geometry.hirsch.Barriers
+import Geometry.Hirsch.Barriers
 
 noncomputable section
 

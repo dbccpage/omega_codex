@@ -2,16 +2,16 @@ import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
-import linear_algebra.matrix_exponent.spectrum.Comparison
-import linear_algebra.matrix_exponent.spectral.Rank
+import LinearAlgebra.MatrixExponent.Spectrum.Comparison
+import LinearAlgebra.MatrixExponent.Spectral.Rank
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.Positivity
-import linear_algebra.matrix_exponent.prices.Space
-import linear_algebra.matrix_exponent.spectral.Place
+import LinearAlgebra.MatrixExponent.Prices.Space
+import LinearAlgebra.MatrixExponent.Spectral.Place
 import Mathlib.Tactic.Ring
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.Fintype.Perm
-import linear_algebra.matrix_exponent.routing.Partitions
+import LinearAlgebra.MatrixExponent.Routing.Partitions
 import Mathlib.Data.Nat.Log
 import Mathlib.Logic.Equiv.Fintype
 

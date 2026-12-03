@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenProductNaturality
-import algebraic_geometry.abelian_moduli.reference_family.affine.AlgebraSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenProductNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.AlgebraSquare
 
 /-! # Below Tensor Products -/
 

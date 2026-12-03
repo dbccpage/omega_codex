@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.local.Euler
-import algebraic_geometry.cycle_class.thom.tor_algebra.QuotientBaseChange
-import algebraic_geometry.cycle_class.thom.integral.ProductSupport
+import AlgebraicGeometry.CycleClass.Thom.Local.Euler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.QuotientBaseChange
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductSupport
 
 /-! # Euler Empty -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TensorColumnSeriesFiltration
-import combinatorics.chromatic.graded_algebra.ClearedSeparation
+import Combinatorics.Chromatic.Shuffle.TensorColumnSeriesFiltration
+import Combinatorics.Chromatic.GradedAlgebra.ClearedSeparation
 
 namespace OAI
 

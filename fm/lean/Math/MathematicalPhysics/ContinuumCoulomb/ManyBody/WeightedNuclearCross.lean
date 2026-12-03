@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.WeightedSourcePairing
-import mathematical_physics.continuum_coulomb.one_particle.H1BoundedForm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.WeightedSourcePairing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.H1BoundedForm
 
 namespace OAI
 

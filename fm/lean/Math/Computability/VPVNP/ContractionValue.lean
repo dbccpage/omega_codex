@@ -1,5 +1,5 @@
-import computability.vpvnp.StarContraction
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.StarContraction
+import Computability.VPVNP.WireSpectrum
 import Mathlib.Order.ConditionallyCompleteLattice.Group
 
 /-!

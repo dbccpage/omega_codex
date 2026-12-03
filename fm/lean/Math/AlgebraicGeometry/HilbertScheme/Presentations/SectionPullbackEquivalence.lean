@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.PullbackEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.LineBundles
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.PullbackEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.LineBundles
 
 /-! # Section Pullback Equivalence -/
 

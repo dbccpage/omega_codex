@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteLocalCellFactors
-import computability.border_vnp.PackedBottomBoxInterpreter
-import computability.border_vnp.PackedGridBoxRead
-import computability.border_vnp.PackedBottomBoxValue
+import Computability.BorderVNP.FiniteLocalCellFactors
+import Computability.BorderVNP.PackedBottomBoxInterpreter
+import Computability.BorderVNP.PackedGridBoxRead
+import Computability.BorderVNP.PackedBottomBoxValue
 
 /-! # Finite scalar table positions on the concrete fine grid slab
 

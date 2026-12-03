@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HalfPrimeEndpoint
+import NumberTheory.Ostmann.Construction.HalfPrimeEndpoint
 
 namespace OAI
 

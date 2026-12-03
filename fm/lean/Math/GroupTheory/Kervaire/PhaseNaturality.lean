@@ -1,4 +1,4 @@
-import group_theory.kervaire.PhaseSubadditivity
+import GroupTheory.Kervaire.PhaseSubadditivity
 
 namespace OAI
 

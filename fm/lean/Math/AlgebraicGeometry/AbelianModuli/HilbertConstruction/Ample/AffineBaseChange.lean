@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 
 /-! # Affine Base Change -/
 

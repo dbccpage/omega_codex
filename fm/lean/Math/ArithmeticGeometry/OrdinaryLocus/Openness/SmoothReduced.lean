@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SmoothReducedAlgebra
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReducedAlgebra
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 

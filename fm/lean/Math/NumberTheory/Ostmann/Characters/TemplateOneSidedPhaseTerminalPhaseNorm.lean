@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalIndexedNormEventual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalIndexedNormEventual
 
 namespace OAI
 

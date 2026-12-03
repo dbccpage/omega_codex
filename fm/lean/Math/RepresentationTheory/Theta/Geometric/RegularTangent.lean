@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TangentRealization
-import representation_theory.theta.geometric.affine.Tangents
+import RepresentationTheory.Theta.Geometric.TangentRealization
+import RepresentationTheory.Theta.Geometric.Affine.Tangents
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 
 /-! # Regular Tangent -/

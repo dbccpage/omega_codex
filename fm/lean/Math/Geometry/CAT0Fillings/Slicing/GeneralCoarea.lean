@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.NormalRestriction
-import geometry.cat0_fillings.slicing.ProfileIntegral
-import geometry.cat0_fillings.currents.Negation
-import geometry.cat0_fillings.currents.Addition
-import geometry.cat0_fillings.slicing.BoundaryTests
+import Geometry.CAT0Fillings.Slicing.NormalRestriction
+import Geometry.CAT0Fillings.Slicing.ProfileIntegral
+import Geometry.CAT0Fillings.Currents.Negation
+import Geometry.CAT0Fillings.Currents.Addition
+import Geometry.CAT0Fillings.Slicing.BoundaryTests
 
 namespace OAI
 

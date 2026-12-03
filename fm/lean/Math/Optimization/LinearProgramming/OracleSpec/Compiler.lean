@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.Machine
+import Optimization.LinearProgramming.OracleSpec.Machine
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! A finite structured language for programs that read one bit and write one bit at a

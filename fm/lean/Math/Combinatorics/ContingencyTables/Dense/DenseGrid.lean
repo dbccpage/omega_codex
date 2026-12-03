@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseRegularity
-import combinatorics.contingency_tables.dense.GridConductance
+import Combinatorics.ContingencyTables.Dense.DenseRegularity
+import Combinatorics.ContingencyTables.Dense.GridConductance
 
 namespace OAI
 

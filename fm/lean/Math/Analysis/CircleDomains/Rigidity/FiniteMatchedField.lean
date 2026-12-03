@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.CountableConstantPieces
-import analysis.circle_domains.selection.SelectedCoordinateTest
-import analysis.circle_domains.rigidity.MatchedRoundDisks
-import analysis.circle_domains.topology.PlaneComponentRelation
+import Analysis.CircleDomains.Selection.CountableConstantPieces
+import Analysis.CircleDomains.Selection.SelectedCoordinateTest
+import Analysis.CircleDomains.Rigidity.MatchedRoundDisks
+import Analysis.CircleDomains.Topology.PlaneComponentRelation
 
 namespace OAI
 

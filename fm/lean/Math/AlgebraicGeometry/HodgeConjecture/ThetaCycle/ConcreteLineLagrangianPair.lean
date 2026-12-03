@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationIntrinsicArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientSourceFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationIntrinsicArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientSourceFrame
 
 /-! # Concrete Line Lagrangian Pair -/
 

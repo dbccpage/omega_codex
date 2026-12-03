@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.OrderNormalForm
+import Computability.DegreeRigidity.Effective.OrderNormalForm
 
 namespace OAI
 

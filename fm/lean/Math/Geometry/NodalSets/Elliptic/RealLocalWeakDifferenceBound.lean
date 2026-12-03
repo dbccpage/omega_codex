@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealLocalWeakCutoff
-import geometry.nodal_sets.elliptic.RealWeakDifferenceBound
+import Geometry.NodalSets.Elliptic.RealLocalWeakCutoff
+import Geometry.NodalSets.Elliptic.RealWeakDifferenceBound
 
 namespace OAI
 

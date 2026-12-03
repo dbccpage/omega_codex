@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedCubeMass
-import number_theory.cubic_moment.angular.AngularStoppedSievedModel
-import number_theory.cubic_moment.decomposition.StoppedSquarefreeModel
-import number_theory.cubic_moment.decomposition.StoppedSievedModel
-import number_theory.cubic_moment.decomposition.StoppedCubeMass
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedCubeMass
+import NumberTheory.CubicMoment.Angular.AngularStoppedSievedModel
+import NumberTheory.CubicMoment.Decomposition.StoppedSquarefreeModel
+import NumberTheory.CubicMoment.Decomposition.StoppedSievedModel
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeMass
 
 namespace OAI
 

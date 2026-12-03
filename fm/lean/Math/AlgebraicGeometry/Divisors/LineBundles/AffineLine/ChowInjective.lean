@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.CartierLeftInverse
-import algebraic_geometry.divisors.line_bundles.affine_line.ZeroChow
-import algebraic_geometry.divisors.line_bundles.affine_line.ChowExtension
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.CartierLeftInverse
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ZeroChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ChowExtension
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Chow Injective -/
 

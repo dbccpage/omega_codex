@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPinnedPublicationReturn
-import computability.border_vnp.DiagonalSignedSlottedNetwork
+import Computability.BorderVNP.DiagonalPinnedPublicationReturn
+import Computability.BorderVNP.DiagonalSignedSlottedNetwork
 
 /-! # Raw declaration checks on a signed pre-call path at its published directory -/
 

@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MetricDefinitions
-import analysis.biholder_transport.linear_algebra.ActualRadial
-import analysis.biholder_transport.coordinates.SplitAction
-import analysis.biholder_transport.regularity.SecondScaled
-import analysis.biholder_transport.cost_geometry.BranchCost2
-import analysis.biholder_transport.coordinates.ProperPieces
+import Analysis.BiholderTransport.Regularity.MetricDefinitions
+import Analysis.BiholderTransport.LinearAlgebra.ActualRadial
+import Analysis.BiholderTransport.Coordinates.SplitAction
+import Analysis.BiholderTransport.Regularity.SecondScaled
+import Analysis.BiholderTransport.CostGeometry.BranchCost2
+import Analysis.BiholderTransport.Coordinates.ProperPieces
 
 namespace OAI
 

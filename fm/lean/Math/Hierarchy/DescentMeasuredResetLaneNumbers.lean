@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWalshScaleNumbers
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentResetWalshScaleNumbers
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # The measured Walsh word contains a whole selected reset subcube -/

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalExternalSewEnrichedLayout
-import computability.border_vnp.DiagonalEnrichedTerminal
-import computability.border_vnp.DiagonalExternalFreePhysical
-import computability.border_vnp.DiagonalPayloadBound
+import Computability.BorderVNP.DiagonalExternalSewEnrichedLayout
+import Computability.BorderVNP.DiagonalEnrichedTerminal
+import Computability.BorderVNP.DiagonalExternalFreePhysical
+import Computability.BorderVNP.DiagonalPayloadBound
 
 /-! # Exterior sewing on the histories returned by the enriched site machine -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.Odd
-import number_theory.cm_field.NormOneApproximation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.Odd
+import NumberTheory.CMField.NormOneApproximation
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 

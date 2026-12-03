@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.ShortIntegerCubeBudget
-import combinatorics.progressions.polynomial.LayerTailDegree
-import combinatorics.progressions.probability.EmptyCoefficientDensity
+import Combinatorics.Progressions.Lattices.ShortIntegerCubeBudget
+import Combinatorics.Progressions.Polynomial.LayerTailDegree
+import Combinatorics.Progressions.Probability.EmptyCoefficientDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.VisualTree
+import Topology.ArtinGroups.ParabolicIntersections.VisualTree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatGeneralRepresentation
+import Geometry.RCD.Heat.HeatGeneralRepresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.control.StripRegularity
+import Probability.SKValue.Control.StripRegularity
 
 namespace OAI
 

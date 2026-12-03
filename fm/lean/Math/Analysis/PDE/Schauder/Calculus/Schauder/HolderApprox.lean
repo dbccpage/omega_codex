@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.MollificationDerivatives
+import Analysis.PDE.Schauder.Calculus.Schauder.MollificationDerivatives
 
 /-! Quantitative convergence of positive mollification in every strictly lower Hölder exponent. -/
 

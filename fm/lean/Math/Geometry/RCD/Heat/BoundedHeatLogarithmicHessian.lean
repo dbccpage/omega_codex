@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BoundedHeatMixedGramBounds
-import geometry.rcd.heat.LogarithmicSquareGram
-import geometry.rcd.sobolev.HessianVelocityPolarization
+import Geometry.RCD.Heat.BoundedHeatMixedGramBounds
+import Geometry.RCD.Heat.LogarithmicSquareGram
+import Geometry.RCD.Sobolev.HessianVelocityPolarization
 
 namespace OAI
 

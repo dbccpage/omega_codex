@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ContinuationPolynomialContour
+import NumberTheory.DirichletL.ContinuationPolynomialContour
 
 namespace OAI
 

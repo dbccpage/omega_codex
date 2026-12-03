@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityBranches
-import number_theory.dirichlet_l.descent.GlobalPrincipalMassPrefactor
+import NumberTheory.DirichletL.Descent.GlobalPriorityBranches
+import NumberTheory.DirichletL.Descent.GlobalPrincipalMassPrefactor
 
 namespace OAI
 

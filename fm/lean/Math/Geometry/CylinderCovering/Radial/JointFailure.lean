@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.CapCoverage
+import Geometry.CylinderCovering.Radial.CapCoverage
 
 namespace OAI
 

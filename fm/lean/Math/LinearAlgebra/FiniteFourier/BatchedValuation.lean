@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ZariskiCurve
+import LinearAlgebra.SpectralBooks.ZariskiCurve
 import Mathlib.RingTheory.Valuation.LocalSubring
 import Mathlib.RingTheory.Nullstellensatz
 

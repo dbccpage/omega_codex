@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentMountedSortedRoster
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentMountedSortedRoster
 
 namespace OAI
 /-! # Size of the scan that restores canonical neighbor order once per host -/

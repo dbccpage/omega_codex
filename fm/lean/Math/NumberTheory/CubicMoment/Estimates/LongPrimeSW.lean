@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PublishedKummerPrime
+import NumberTheory.CubicMoment.Estimates.PublishedKummerPrime
 
 namespace OAI
 

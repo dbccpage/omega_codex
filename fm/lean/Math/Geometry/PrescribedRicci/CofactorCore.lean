@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.FiniteCofactor
-import geometry.prescribed_ricci.FiniteCofactorPatch
+import Geometry.PrescribedRicci.FiniteCofactor
+import Geometry.PrescribedRicci.FiniteCofactorPatch
 
 namespace OAI
 

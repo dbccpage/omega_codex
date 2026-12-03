@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteIncomingDecay
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteIncomingDecay
 
 namespace OAI
 

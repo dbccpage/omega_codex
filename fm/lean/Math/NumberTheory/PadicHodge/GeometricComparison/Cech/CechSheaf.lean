@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
-import algebraic_geometry.crystalline.cohomology.CochainCycle
-import algebraic_geometry.crystalline.cohomology.cech.Descent
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
+import AlgebraicGeometry.Crystalline.Cohomology.CochainCycle
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Descent
 
 /-! # Cech Sheaf -/
 

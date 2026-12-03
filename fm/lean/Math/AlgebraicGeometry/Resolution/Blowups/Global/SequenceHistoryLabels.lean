@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global.ControlBoundaryEndpoint
+import AlgebraicGeometry.Resolution.Blowups.Global.ControlBoundaryEndpoint
 
 /-! # Sequence History Labels -/
 

@@ -1,6 +1,6 @@
-import analysis.mass_action.Model
-import analysis.mass_action.FiniteMinimum
-import analysis.mass_action.PlateauGeometry
+import Analysis.MassAction.Model
+import Analysis.MassAction.FiniteMinimum
+import Analysis.MassAction.PlateauGeometry
 
 namespace OAI
 

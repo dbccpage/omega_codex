@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.HalfspacePolynomialCoefficients
+import Combinatorics.Chromatic.GradedAlgebra.HalfspacePolynomialCoefficients
 
 namespace OAI
 

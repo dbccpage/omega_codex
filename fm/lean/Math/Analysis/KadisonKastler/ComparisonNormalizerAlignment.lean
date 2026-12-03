@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularActionCorrection
-import analysis.kadison_kastler.ModularComparisonGap
+import Analysis.KadisonKastler.ModularActionCorrection
+import Analysis.KadisonKastler.ModularComparisonGap
 
 namespace OAI
 

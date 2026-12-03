@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiFiniteAdditivity
+import Geometry.RCD.Transport.RenyiFiniteAdditivity
 
 namespace OAI
 

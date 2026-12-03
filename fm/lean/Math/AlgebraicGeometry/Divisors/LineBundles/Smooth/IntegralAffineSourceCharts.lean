@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.geometric.IntegralOpenSource
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.IntegralOpenSource
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 

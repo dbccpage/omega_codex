@@ -1,4 +1,4 @@
-import computability.integer_multiplication.echo.Stability
+import Computability.IntegerMultiplication.Echo.Stability
 
 namespace OAI
 namespace Computability

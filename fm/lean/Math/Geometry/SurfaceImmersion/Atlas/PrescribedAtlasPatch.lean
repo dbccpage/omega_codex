@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CircularSmoothingAtlas
+import Geometry.SurfaceImmersion.Correction.CircularSmoothingAtlas
 
 namespace OAI
 

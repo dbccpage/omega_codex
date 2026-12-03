@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.DiagonalTor
-import algebraic_geometry.intersection_theory.projection_formula.ExternalTensorFinite
-import algebraic_geometry.intersection_theory.projection_formula.ExternalTensorSupport
-import algebraic_geometry.intersection_theory.projection_formula.SplitSurjectiveSpectrum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DiagonalTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ExternalTensorFinite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ExternalTensorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SplitSurjectiveSpectrum
 
 /-! # Diagonal Support -/
 

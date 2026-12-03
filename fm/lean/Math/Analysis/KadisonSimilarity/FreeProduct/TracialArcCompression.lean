@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.ArcCompression
-import analysis.kadison_similarity.free_product.SymmetryExpectation
-import analysis.kadison_similarity.tracial.TracialCornerExpectations
+import Analysis.KadisonSimilarity.FreeProduct.ArcCompression
+import Analysis.KadisonSimilarity.FreeProduct.SymmetryExpectation
+import Analysis.KadisonSimilarity.Tracial.TracialCornerExpectations
 
 namespace OAI
 

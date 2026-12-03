@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedMatrixError
-import mathematical_physics.continuum_coulomb.programs.PolynomialHoppingSmallness
-import mathematical_physics.continuum_coulomb.nuclei.RoundingPolynomialBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedMatrixError
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialHoppingSmallness
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.RoundingPolynomialBudget
 
 namespace OAI
 

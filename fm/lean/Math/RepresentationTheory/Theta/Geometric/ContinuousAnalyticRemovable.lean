@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Quotient
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ZeroLocus
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Quotient
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ZeroLocus
 
 /-! # Continuous Analytic Removable -/
 

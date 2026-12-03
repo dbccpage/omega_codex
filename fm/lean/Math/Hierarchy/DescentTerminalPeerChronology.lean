@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedTicketChronology
-import hierarchy.DescentSiteNameRead
-import hierarchy.DescentTerminalCableOrder
+import Hierarchy.DescentPackedTicketChronology
+import Hierarchy.DescentSiteNameRead
+import Hierarchy.DescentTerminalCableOrder
 
 namespace OAI
 /-! # A native order key for fine wires at a fixed unordered terminal pair -/

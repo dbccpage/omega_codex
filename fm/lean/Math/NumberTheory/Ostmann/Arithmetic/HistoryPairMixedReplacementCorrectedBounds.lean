@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryActiveSourceDomain
+import NumberTheory.Ostmann.Arithmetic.HistoryActiveSourceDomain
 
 namespace OAI
 

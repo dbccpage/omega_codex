@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DirichletGraphFactor
-import number_theory.ostmann.construction.DyadicGuardedHistory
+import NumberTheory.Ostmann.ZeroDensity.DirichletGraphFactor
+import NumberTheory.Ostmann.Construction.DyadicGuardedHistory
 
 namespace OAI
 

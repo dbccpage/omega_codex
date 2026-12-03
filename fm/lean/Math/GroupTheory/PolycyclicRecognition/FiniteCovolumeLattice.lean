@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ConditionalGroupRecognition
+import GroupTheory.PolycyclicRecognition.Algebra.ConditionalGroupRecognition
 
 namespace OAI
 

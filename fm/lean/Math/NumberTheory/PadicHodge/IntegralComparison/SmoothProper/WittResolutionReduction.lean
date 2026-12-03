@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittPresentationReduction
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittPresentationResolution
-import number_theory.padic_hodge.integral_comparison.cech.PresentationSheafAugmentationNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_frame.ResolutionAcyclicity
-import number_theory.padic_hodge.integral_comparison.bounded.CohomologyTransition
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittPresentationReduction
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittPresentationResolution
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresentationSheafAugmentationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.ResolutionAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CohomologyTransition
 
 /-! # Witt Resolution Reduction -/
 

@@ -1,4 +1,4 @@
-import analysis.nodal_length.Persistence
+import Analysis.NodalLength.Persistence
 
 namespace OAI
 

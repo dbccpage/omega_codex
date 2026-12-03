@@ -1,6 +1,6 @@
-import hierarchy.DescentContactSelectedJoint
-import hierarchy.DescentContactHaloLimits
-import hierarchy.DescentContactMeasuredUnits
+import Hierarchy.DescentContactSelectedJoint
+import Hierarchy.DescentContactHaloLimits
+import Hierarchy.DescentContactMeasuredUnits
 
 namespace OAI
 /-! # Every original contact sensor used by the four-field native output -/

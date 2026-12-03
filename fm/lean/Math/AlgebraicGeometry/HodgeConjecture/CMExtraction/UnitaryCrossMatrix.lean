@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Multiplicity
-import geometry.complex_ball.ArithmeticQuotientSplitUnitary
-import representation_theory.hecke.radial_dilation.SplitPairedTrace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Multiplicity
+import Geometry.ComplexBall.ArithmeticQuotientSplitUnitary
+import RepresentationTheory.Hecke.RadialDilation.SplitPairedTrace
 
 /-! # Unitary Cross Matrix -/
 

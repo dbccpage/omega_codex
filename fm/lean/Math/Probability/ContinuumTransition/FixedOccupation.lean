@@ -1,4 +1,4 @@
-import probability.continuum_transition.GrandBlocks
+import Probability.ContinuumTransition.GrandBlocks
 
 namespace OAI
 

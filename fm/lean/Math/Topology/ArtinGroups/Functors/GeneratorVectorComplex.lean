@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorVector
-import topology.artin_groups.functors.ZigzagLinear
+import Topology.ArtinGroups.Complexes.GeneratorVector
+import Topology.ArtinGroups.Functors.ZigzagLinear
 
 namespace OAI
 

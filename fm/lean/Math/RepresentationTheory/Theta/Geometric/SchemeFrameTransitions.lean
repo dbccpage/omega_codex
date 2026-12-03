@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
-import representation_theory.theta.geometric.SchemeSectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
+import RepresentationTheory.Theta.Geometric.SchemeSectionNaturality
 
 /-! # Scheme Frame Transitions -/
 

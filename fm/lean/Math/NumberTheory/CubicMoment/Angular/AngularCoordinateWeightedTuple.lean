@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IndependentMellin
-import number_theory.cubic_moment.angular.AngularShortUnsplitTuple
+import NumberTheory.CubicMoment.Estimates.IndependentMellin
+import NumberTheory.CubicMoment.Angular.AngularShortUnsplitTuple
 
 namespace OAI
 

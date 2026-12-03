@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.OpenArchAxis
+import Analysis.LienardCycles.OpenArchAxis
 
 namespace OAI
 

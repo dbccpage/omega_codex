@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.History
+import MathematicalPhysics.NavierStokes.VelocityDetection.History
 
 namespace OAI
 

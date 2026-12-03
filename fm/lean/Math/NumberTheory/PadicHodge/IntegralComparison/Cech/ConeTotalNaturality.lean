@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.ConeTotalMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConeTotalMapCoordinates
 
 /-! # Cone Total Naturality -/
 

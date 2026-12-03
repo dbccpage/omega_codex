@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.Computation
-import optimization.linear_programming.price_game.StatesOracle
-import optimization.linear_programming.price_game.Experts
+import Optimization.LinearProgramming.PriceGame.Computation
+import Optimization.LinearProgramming.PriceGame.StatesOracle
+import Optimization.LinearProgramming.PriceGame.Experts
 import Mathlib.Data.List.FinRange
 
 /-! Sequentially acquire all parent feedback using only designated root queries. -/

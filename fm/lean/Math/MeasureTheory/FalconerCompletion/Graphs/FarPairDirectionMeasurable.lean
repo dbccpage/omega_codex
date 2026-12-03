@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.graphs.EuclideanPairDirection
-import measure_theory.falconer_completion.graphs.NormIteratedFDerivSmoothStar
-import measure_theory.falconer_completion.shells.ShellEffectiveScale
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Graphs.EuclideanPairDirection
+import MeasureTheory.FalconerCompletion.Graphs.NormIteratedFDerivSmoothStar
+import MeasureTheory.FalconerCompletion.Shells.ShellEffectiveScale
 
 namespace OAI
 

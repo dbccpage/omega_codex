@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.TraceTagged
-import probability.critical_percolation.exploration.Users
+import Probability.CriticalPercolation.Exploration.TraceTagged
+import Probability.CriticalPercolation.Exploration.Users
 
 namespace OAI
 

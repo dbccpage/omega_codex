@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.ProjectiveVectorPoint
-import algebraic_geometry.foundations.scheme.ClosedProjective
-import algebraic_geometry.foundations.scheme.HomogeneousEvalMap
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveVectorPoint
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
+import AlgebraicGeometry.Foundations.Scheme.HomogeneousEvalMap
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Projectivization.Basic

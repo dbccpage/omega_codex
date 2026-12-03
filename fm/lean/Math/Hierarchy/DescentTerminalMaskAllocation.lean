@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalMaskedRAM
-import hierarchy.DescentTerminalHomeAllocation
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalMaskedRAM
+import Hierarchy.DescentTerminalHomeAllocation
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Literal terminal decoder next to the reached nine-channel physical row -/

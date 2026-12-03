@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.SmallGroupLower
-import linear_algebra.spectral_books.WireMetricBaseChange
+import LinearAlgebra.FiniteFourier.SmallGroupLower
+import LinearAlgebra.SpectralBooks.WireMetricBaseChange
 
 /-! # The Fourier lower bound from the characteristic-wise non-tree theorem
 

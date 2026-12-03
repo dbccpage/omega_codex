@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialAlgebra
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialAlgebra
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 
 /-! # Divided Algebra -/

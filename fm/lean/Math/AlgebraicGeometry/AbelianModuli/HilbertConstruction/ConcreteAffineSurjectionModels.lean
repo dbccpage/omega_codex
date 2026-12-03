@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DescendedTensorSurjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TensorSurjectionDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatTensorHomDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DescendedTensorSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TensorSurjectionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatTensorHomDescent
 import Mathlib.RingTheory.FiniteStability
 
 /-! # Concrete Affine Surjection Models -/

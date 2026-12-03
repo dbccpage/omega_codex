@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallViewLookupProgram
-import combinatorics.matching_count.complexity.TreePolynomialSums
+import Combinatorics.ContingencyTables.Sampling.SmallViewLookupProgram
+import Combinatorics.MatchingCount.Complexity.TreePolynomialSums
 
 namespace OAI
 

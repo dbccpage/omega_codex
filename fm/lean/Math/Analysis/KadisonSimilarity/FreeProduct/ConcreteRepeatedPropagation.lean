@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TracialCreationCoordinates
-import analysis.kadison_similarity.tracial.TracialSmallColumn
-import analysis.kadison_similarity.free_product.TracialPropagationEndgame
+import Analysis.KadisonSimilarity.Tracial.TracialCreationCoordinates
+import Analysis.KadisonSimilarity.Tracial.TracialSmallColumn
+import Analysis.KadisonSimilarity.FreeProduct.TracialPropagationEndgame
 
 namespace OAI
 

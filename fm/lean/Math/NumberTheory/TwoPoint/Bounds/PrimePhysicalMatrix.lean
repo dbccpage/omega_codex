@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.GraphMatrixCompression
-import number_theory.two_point.bounds.ShiftMatrixTranslation
+import NumberTheory.TwoPoint.Bounds.GraphMatrixCompression
+import NumberTheory.TwoPoint.Bounds.ShiftMatrixTranslation
 
 namespace OAI
 

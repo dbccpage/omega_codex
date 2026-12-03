@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticCoincidences
-import number_theory.ostmann.arithmetic.WeightedFlagComparison
+import NumberTheory.Ostmann.Arithmetic.ArithmeticCoincidences
+import NumberTheory.Ostmann.Arithmetic.WeightedFlagComparison
 
 namespace OAI
 

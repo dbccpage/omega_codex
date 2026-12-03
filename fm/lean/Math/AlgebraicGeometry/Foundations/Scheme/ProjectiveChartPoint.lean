@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectiveVectorScale
-import algebraic_geometry.foundations.scheme.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveVectorScale
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
 
 /-! # Projective Chart Point -/
 

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PrescribedSubfield
+import RingTheory.DirectFiniteness.PrescribedSubfield
 
 namespace OAI
 

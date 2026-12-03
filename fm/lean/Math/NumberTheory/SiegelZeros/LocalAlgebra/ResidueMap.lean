@@ -6,8 +6,8 @@ import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.FieldSimp
-import number_theory.siegel_zeros.differentials.ConormalNonvanishing
-import number_theory.siegel_zeros.intersection.TorusProjectiveClosure
+import NumberTheory.SiegelZeros.Differentials.ConormalNonvanishing
+import NumberTheory.SiegelZeros.Intersection.TorusProjectiveClosure
 
 namespace OAI
 

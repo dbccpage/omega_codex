@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.GraphKernelBounds
-import measure_theory.falconer.graphs.GraphTransportIntegrability
+import MeasureTheory.Falconer.Fourier.GraphKernelBounds
+import MeasureTheory.Falconer.Graphs.GraphTransportIntegrability
 
 namespace OAI
 

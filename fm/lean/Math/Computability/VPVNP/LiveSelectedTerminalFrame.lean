@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairVertexAssembly
-import computability.vpvnp.PairTerminalProgramControl
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.LiveCompressedPairVertexAssembly
+import Computability.VPVNP.PairTerminalProgramControl
+import Computability.VPVNP.PairTerminalFootprint
 
 /-! # Address protection on every prefix of the selected terminal traversal -/
 

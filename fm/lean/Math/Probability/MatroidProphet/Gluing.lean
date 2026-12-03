@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Simulation
+import Probability.MatroidProphet.Simulation
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

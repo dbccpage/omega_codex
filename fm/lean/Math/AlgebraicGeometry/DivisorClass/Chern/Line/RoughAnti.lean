@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.line.TensorMetricTest
-import algebraic_geometry.divisor_class.chern.line.Cutoff
-import algebraic_geometry.divisor_class.chern.line.CovectorConnectionOperator
+import AlgebraicGeometry.DivisorClass.Chern.Line.TensorMetricTest
+import AlgebraicGeometry.DivisorClass.Chern.Line.Cutoff
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorConnectionOperator
 
 /-! # Rough Anti -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumExchangeRounding
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZHeisenberg
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumExchangeRounding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZHeisenberg
 
 namespace OAI
 

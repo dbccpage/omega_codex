@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMHistogram
-import hierarchy.ProbeCatalogue
+import Hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProbeCatalogue
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

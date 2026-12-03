@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMatchedTicketFlags
-import hierarchy.DescentDatedTicketPreparationTotal
+import Hierarchy.DescentDatedMatchedTicketFlags
+import Hierarchy.DescentDatedTicketPreparationTotal
 
 namespace OAI
 /-! # Eight native ticket outputs feed the actual scalar operand key and its public grain -/

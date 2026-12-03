@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.RelativeQuantization
+import Analysis.BoundedHochschild.RelativeQuantization
 
 namespace OAI
 

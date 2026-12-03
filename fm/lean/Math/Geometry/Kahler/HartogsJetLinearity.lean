@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsNormalTables
+import Geometry.Kahler.HartogsNormalTables
 
 namespace OAI
 

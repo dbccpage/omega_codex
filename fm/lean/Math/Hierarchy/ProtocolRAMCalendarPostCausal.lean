@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBelow
-import hierarchy.ProtocolRAMCalendarRun
+import Hierarchy.ProtocolRAMBelow
+import Hierarchy.ProtocolRAMCalendarRun
 
 namespace OAI
 /-! # Selectors beyond a stage's high address cannot affect tests, audits or mode receipts -/

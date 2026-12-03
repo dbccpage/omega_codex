@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceBitNetwork
-import three_flat.diagonal.TraceBitParameterBudget
-import three_flat.diagonal.TraceSeedVolume
-import three_flat.diagonal.TickWorkspace
-import three_flat.diagonal.DefectBudget
+import ThreeFlat.Diagonal.TraceBitNetwork
+import ThreeFlat.Diagonal.TraceBitParameterBudget
+import ThreeFlat.Diagonal.TraceSeedVolume
+import ThreeFlat.Diagonal.TickWorkspace
+import ThreeFlat.Diagonal.DefectBudget
 
 namespace OAI
 /-! # Disjoint scratch sectors for virtual H addressing and its finite lookup tables -/

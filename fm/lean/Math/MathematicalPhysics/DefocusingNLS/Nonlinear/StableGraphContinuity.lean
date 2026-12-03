@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphContraction
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphContraction
 import Mathlib.Topology.UniformSpace.UniformApproximation
 
 namespace OAI

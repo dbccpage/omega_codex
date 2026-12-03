@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.integral.TateNaturality
-import number_theory.padic_hodge.integral_comparison.DualCharacteristicPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Integral.TateNaturality
+import NumberTheory.PadicHodge.IntegralComparison.DualCharacteristicPolynomial
 
 /-! # Tate Characteristic Polynomial -/
 

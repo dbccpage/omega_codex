@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.moments.IntegratedCompletionSquare
+import Probability.SKSupport.Moments.IntegratedCompletionSquare
 
 namespace OAI
 

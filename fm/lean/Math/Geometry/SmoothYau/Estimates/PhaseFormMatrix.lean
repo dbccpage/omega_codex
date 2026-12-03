@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.RealForm
+import Geometry.SmoothYau.Geometry.RealForm
 
 namespace OAI
 

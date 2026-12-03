@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SeededGradedRealSelection
-import analysis.circle_domains.selection.SelectedRealFamily
-import analysis.circle_domains.selection.RealTestLevelData
+import Analysis.CircleDomains.Selection.SeededGradedRealSelection
+import Analysis.CircleDomains.Selection.SelectedRealFamily
+import Analysis.CircleDomains.Selection.RealTestLevelData
 
 namespace OAI
 

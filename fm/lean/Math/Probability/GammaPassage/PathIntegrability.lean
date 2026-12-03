@@ -1,5 +1,5 @@
-import probability.gamma_passage.Environment
-import probability.gamma_passage.FirstMoment
+import Probability.GammaPassage.Environment
+import Probability.GammaPassage.FirstMoment
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Tactic.Ring
 

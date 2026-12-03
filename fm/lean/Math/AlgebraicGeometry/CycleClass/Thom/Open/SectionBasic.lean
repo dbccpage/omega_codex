@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.GlobalSectionUnitEvaluation
+import AlgebraicGeometry.CycleClass.Thom.GlobalSectionUnitEvaluation
 
 /-! # Section Basic -/
 

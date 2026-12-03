@@ -1,7 +1,7 @@
-import measure_theory.dyadic_avoidance.FiniteTableModel
-import measure_theory.dyadic_avoidance.OrderedRouting
-import measure_theory.dyadic_avoidance.RoutingPath
-import measure_theory.dyadic_avoidance.RandomSetDensity
+import MeasureTheory.DyadicAvoidance.FiniteTableModel
+import MeasureTheory.DyadicAvoidance.OrderedRouting
+import MeasureTheory.DyadicAvoidance.RoutingPath
+import MeasureTheory.DyadicAvoidance.RandomSetDensity
 
 namespace OAI
 

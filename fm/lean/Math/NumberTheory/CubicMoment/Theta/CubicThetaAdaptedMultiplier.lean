@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedMultiplier
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedMultiplier
 
 namespace OAI
 

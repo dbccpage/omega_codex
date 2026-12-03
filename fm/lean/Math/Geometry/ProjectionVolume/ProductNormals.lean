@@ -1,5 +1,5 @@
-import geometry.projection_volume.ProductProjection
-import geometry.projection_volume.SimplexNormals
+import Geometry.ProjectionVolume.ProductProjection
+import Geometry.ProjectionVolume.SimplexNormals
 
 namespace OAI
 

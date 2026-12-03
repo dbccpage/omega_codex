@@ -1,6 +1,6 @@
-import hierarchy.DescentResetReceivedEvidencePrice
-import hierarchy.DescentContactPreROMPrice
-import hierarchy.DescentContactDonorFrontPrice
+import Hierarchy.DescentResetReceivedEvidencePrice
+import Hierarchy.DescentContactPreROMPrice
+import Hierarchy.DescentContactDonorFrontPrice
 
 namespace OAI
 /-! A single finite bill for the six native phases between the actor catalog and the trunk. -/

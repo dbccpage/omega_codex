@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.JointCollision
-import analysis.hard_sphere.geometry.DependentChecks
+import Analysis.HardSphere.Bridges.JointCollision
+import Analysis.HardSphere.Geometry.DependentChecks
 
 namespace OAI
 

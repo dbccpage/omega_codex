@@ -1,6 +1,6 @@
-import combinatorics.crossing.UniformSpokeRadii
-import combinatorics.crossing.RoundCircleChords
-import combinatorics.crossing.DiskSegments
+import Combinatorics.Crossing.UniformSpokeRadii
+import Combinatorics.Crossing.RoundCircleChords
+import Combinatorics.Crossing.DiskSegments
 
 namespace OAI
 

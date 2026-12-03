@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.GenericUniversalHomogeneity
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneityLineBaseChange
+import AlgebraicGeometry.Picard.ThetaConstruction.GenericUniversalHomogeneity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneityLineBaseChange
 
 /-! # Generic Homogeneity Naturality -/
 

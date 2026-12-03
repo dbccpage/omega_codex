@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismOpenCoverRigidity
-import algebraic_geometry.pel_moduli.integral_model.reduced.TestBaseCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismOpenCoverRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.TestBaseCover
 
 /-! # Open Polarized Rigidity -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.RegularPushoutBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.RegularPushoutBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

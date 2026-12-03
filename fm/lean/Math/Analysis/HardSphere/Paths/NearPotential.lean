@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.paths.TimeGaps
+import Analysis.HardSphere.Paths.TimeGaps
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshSweep
-import computability.near_square_root.PhysicalWalshNodeSpec
-import computability.near_square_root.PhysicalWalshPadding
+import Computability.NearSquareRoot.PhysicalWalshSweep
+import Computability.NearSquareRoot.PhysicalWalshNodeSpec
+import Computability.NearSquareRoot.PhysicalWalshPadding
 
 /-! # Rounded even-piece execution on the padded record stream
 

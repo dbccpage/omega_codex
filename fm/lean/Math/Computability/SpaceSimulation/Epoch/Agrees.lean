@@ -1,4 +1,4 @@
-import computability.space_simulation.epoch.Nodes
+import Computability.SpaceSimulation.Epoch.Nodes
 
 namespace OAI
 

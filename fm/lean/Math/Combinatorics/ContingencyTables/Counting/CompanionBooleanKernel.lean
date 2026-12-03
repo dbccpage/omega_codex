@@ -1,8 +1,8 @@
-import combinatorics.contingency_tables.counting.CompanionBooleanPhase
-import combinatorics.contingency_tables.counting.CompanionConcentration
-import combinatorics.contingency_tables.transport.FiniteLawMoments
-import combinatorics.contingency_tables.transport.FiniteChainSlowdown
-import combinatorics.contingency_tables.transport.RealPathApproximation
+import Combinatorics.ContingencyTables.Counting.CompanionBooleanPhase
+import Combinatorics.ContingencyTables.Counting.CompanionConcentration
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Transport.FiniteChainSlowdown
+import Combinatorics.ContingencyTables.Transport.RealPathApproximation
 
 namespace OAI
 

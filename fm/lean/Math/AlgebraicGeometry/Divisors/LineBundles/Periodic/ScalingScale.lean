@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.periodic.ScalingOf
-import algebraic_geometry.divisors.line_bundles.periodic.FactorEuler
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.ScalingOf
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.FactorEuler
 
 /-! # Scaling Scale -/
 

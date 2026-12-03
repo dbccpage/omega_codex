@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TwistCechKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.ChartValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReindexedOpenFrameTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.TransitionEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TwistCechKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.ChartValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReindexedOpenFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.TransitionEquations
 
 /-! # Twist Frame Compatibility -/
 

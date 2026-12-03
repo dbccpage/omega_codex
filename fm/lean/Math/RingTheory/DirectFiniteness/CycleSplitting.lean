@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.BalanceObstruction
+import RingTheory.DirectFiniteness.BalanceObstruction
 
 namespace OAI
 

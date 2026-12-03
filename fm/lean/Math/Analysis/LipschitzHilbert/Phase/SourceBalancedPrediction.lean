@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictionShrink
-import analysis.lipschitz_hilbert.trees.HierarchyNormalization
+import Analysis.LipschitzHilbert.Phase.SourcePredictionShrink
+import Analysis.LipschitzHilbert.Trees.HierarchyNormalization
 
 namespace OAI
 

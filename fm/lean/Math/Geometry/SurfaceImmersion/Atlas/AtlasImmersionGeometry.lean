@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.GoodSmoothingAtlas
-import geometry.surface_immersion.geometry.C1ImmersionJets
-import geometry.immersion.closed_surface.AtlasPhases
-import geometry.immersion.closed_surface.MetricBounds
+import Geometry.SurfaceImmersion.Correction.GoodSmoothingAtlas
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionJets
+import Geometry.Immersion.ClosedSurface.AtlasPhases
+import Geometry.Immersion.ClosedSurface.MetricBounds
 
 namespace OAI
 

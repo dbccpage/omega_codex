@@ -1,5 +1,5 @@
-import group_theory.thompson.DyadicArithmetic
-import group_theory.thompson.BasicInterval
+import GroupTheory.Thompson.DyadicArithmetic
+import GroupTheory.Thompson.BasicInterval
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 namespace OAI

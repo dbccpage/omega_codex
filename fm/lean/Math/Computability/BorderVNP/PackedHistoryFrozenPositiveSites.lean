@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedHistoryChosenProjectedReserved
-import computability.border_vnp.PackedFrozenNativeProjection
-import computability.border_vnp.PackedFrozenSeedInputs
-import computability.border_vnp.DiagonalPositiveExteriorRoutes
-import computability.border_vnp.DiagonalPositiveHeaderClaims
+import Computability.BorderVNP.PackedHistoryChosenProjectedReserved
+import Computability.BorderVNP.PackedFrozenNativeProjection
+import Computability.BorderVNP.PackedFrozenSeedInputs
+import Computability.BorderVNP.DiagonalPositiveExteriorRoutes
+import Computability.BorderVNP.DiagonalPositiveHeaderClaims
 
 /-! # The complete frozen profile validator on raw positive signed exteriors -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryOdds
+import NumberTheory.JointDickman.Amplification.AuxiliaryOdds
 
 namespace OAI
 

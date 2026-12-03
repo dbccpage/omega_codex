@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.ParameterBranchesIs
+import AlgebraicGeometry.Divisors.LineBundles.ParameterBranchesIs
 
 /-! # Parameter Scalars Tower -/
 

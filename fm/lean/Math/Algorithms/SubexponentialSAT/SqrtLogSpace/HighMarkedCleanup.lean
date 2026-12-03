@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySpace
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryCleanup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryCleanup
 /-! Actual lower-workspace reclamation in the shared leaf ABI. Source masters,
 collector, count and upper caller words are preserved by the paid cleanup. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HighMarkedFrontend

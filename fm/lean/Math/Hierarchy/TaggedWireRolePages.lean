@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRolePageCore
+import Hierarchy.TaggedWireRolePageCore
 
 namespace OAI
 /-! # A single native memory image for consecutive public role tables -/

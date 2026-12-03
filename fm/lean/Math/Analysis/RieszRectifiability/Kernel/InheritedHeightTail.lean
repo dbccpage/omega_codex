@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.InheritedHeightMoments
-import analysis.riesz_rectifiability.kernel.InfiniteHeightTail
+import Analysis.RieszRectifiability.Kernel.InheritedHeightMoments
+import Analysis.RieszRectifiability.Kernel.InfiniteHeightTail
 
 namespace OAI
 

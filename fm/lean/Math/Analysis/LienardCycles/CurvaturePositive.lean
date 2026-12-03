@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ActualSlopeComparison
+import Analysis.LienardCycles.ActualSlopeComparison
 
 namespace OAI
 

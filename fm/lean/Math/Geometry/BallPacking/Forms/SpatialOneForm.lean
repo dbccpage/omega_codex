@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moser.SymplecticFamily
+import Geometry.BallPacking.Moser.SymplecticFamily
 
 namespace OAI
 

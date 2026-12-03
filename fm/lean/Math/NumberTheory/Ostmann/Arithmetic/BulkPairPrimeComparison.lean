@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkLogSliceComparison
-import number_theory.ostmann.arithmetic.MovingKernelPair
+import NumberTheory.Ostmann.Arithmetic.BulkLogSliceComparison
+import NumberTheory.Ostmann.Arithmetic.MovingKernelPair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.StateTrajectory
+import Probability.Ballisticity.Walk.StateTrajectory
 
 namespace OAI
 

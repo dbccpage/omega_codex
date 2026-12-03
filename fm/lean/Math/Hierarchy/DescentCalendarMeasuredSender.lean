@@ -1,4 +1,4 @@
-import hierarchy.DescentMeasuredSenderDesk
+import Hierarchy.DescentMeasuredSenderDesk
 
 namespace OAI
 /-! # The prepared chronological sender register at the reset calendar's physical leaf count -/

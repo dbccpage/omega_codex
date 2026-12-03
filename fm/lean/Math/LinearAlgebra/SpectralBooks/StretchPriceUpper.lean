@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PermutationControl
-import linear_algebra.spectral_books.StretchPrice
+import LinearAlgebra.SpectralBooks.PermutationControl
+import LinearAlgebra.SpectralBooks.StretchPrice
 
 /-! # Upper price bounds for the same tagged product word
 

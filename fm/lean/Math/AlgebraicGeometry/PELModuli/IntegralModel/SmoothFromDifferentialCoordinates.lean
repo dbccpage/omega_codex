@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.PolynomialEtaleCoordinates
-import algebraic_geometry.abelian_scheme.torsion_quotient.EtaleCancellationOf
+import AlgebraicGeometry.PELModuli.IntegralModel.PolynomialEtaleCoordinates
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.EtaleCancellationOf
 import Mathlib.RingTheory.Smooth.Fiber
 
 /-! # Smooth From Differential Coordinates -/

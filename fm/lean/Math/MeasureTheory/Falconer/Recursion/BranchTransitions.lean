@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularNearProgress
-import measure_theory.falconer.recursion.BranchRepresentativeCharges
+import MeasureTheory.Falconer.Angular.AngularNearProgress
+import MeasureTheory.Falconer.Recursion.BranchRepresentativeCharges
 
 namespace OAI
 

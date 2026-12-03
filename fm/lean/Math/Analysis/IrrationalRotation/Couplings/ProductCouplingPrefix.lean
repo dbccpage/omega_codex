@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductCouplingCircle
-import analysis.irrational_rotation.sampling.PrefixCompactTransfer
+import Analysis.IrrationalRotation.Couplings.ProductCouplingCircle
+import Analysis.IrrationalRotation.Sampling.PrefixCompactTransfer
 
 namespace OAI
 

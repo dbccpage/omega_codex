@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.ParametersHalfLaws
+import LinearAlgebra.MatrixFields.Entropy.ParametersHalfLaws
 
 namespace OAI
 

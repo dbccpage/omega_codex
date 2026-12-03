@@ -1,7 +1,7 @@
-import hierarchy.DescentResetStemObservedInputs
-import hierarchy.DescentResetTrunkOriginalHeaders
-import hierarchy.DescentDateStemRegisterRead
-import hierarchy.DescentCalendarStemCoordinates
+import Hierarchy.DescentResetStemObservedInputs
+import Hierarchy.DescentResetTrunkOriginalHeaders
+import Hierarchy.DescentDateStemRegisterRead
+import Hierarchy.DescentCalendarStemCoordinates
 
 namespace OAI
 /-! # Transport of old signed chips and the newly built stem headers together -/

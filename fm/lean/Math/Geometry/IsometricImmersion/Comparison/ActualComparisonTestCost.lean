@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.PulseOperatorMoment
-import geometry.isometric_immersion.comparison.ComparisonCoefficientSmooth
-import geometry.isometric_immersion.darboux.QContainingRectangle
+import Geometry.IsometricImmersion.Pulses.PulseOperatorMoment
+import Geometry.IsometricImmersion.Comparison.ComparisonCoefficientSmooth
+import Geometry.IsometricImmersion.Darboux.QContainingRectangle
 
 namespace OAI
 

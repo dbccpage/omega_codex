@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.FatouIntegrable
-import analysis.coulomb_ionization.variational.HardySquare
+import Analysis.CoulombIonization.Variational.FatouIntegrable
+import Analysis.CoulombIonization.Variational.HardySquare
 
 namespace OAI
 

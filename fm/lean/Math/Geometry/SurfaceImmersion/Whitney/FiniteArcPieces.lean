@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CompactArcSubdivision
-import geometry.surface_immersion.geometry.CurveEdgeWitness
+import Geometry.SurfaceImmersion.Whitney.CompactArcSubdivision
+import Geometry.SurfaceImmersion.Geometry.CurveEdgeWitness
 
 namespace OAI
 

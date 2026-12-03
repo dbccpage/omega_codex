@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticGraphSymmetry
-import number_theory.joint_dickman.amplification.FiniteCutoffMean
+import NumberTheory.JointDickman.Amplification.ArithmeticGraphSymmetry
+import NumberTheory.JointDickman.Amplification.FiniteCutoffMean
 
 namespace OAI
 

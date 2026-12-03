@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.HalfGaussianMoment
-import mathematical_physics.boltzmann.collision.AxialJointAnalytic
-import mathematical_physics.boltzmann.collision.AxialSecondMismatch
-import mathematical_physics.boltzmann.collision.SheetIntervals
-import mathematical_physics.boltzmann.collision.VelocityWeight
-import mathematical_physics.boltzmann.jets.GeometricMesh
+import MathematicalPhysics.Boltzmann.Branching.HalfGaussianMoment
+import MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic
+import MathematicalPhysics.Boltzmann.Collision.AxialSecondMismatch
+import MathematicalPhysics.Boltzmann.Collision.SheetIntervals
+import MathematicalPhysics.Boltzmann.Collision.VelocityWeight
+import MathematicalPhysics.Boltzmann.Jets.GeometricMesh
 
 namespace OAI
 

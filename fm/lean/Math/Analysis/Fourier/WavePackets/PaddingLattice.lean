@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.QuaternionPadding
-import analysis.pde.concentration.packet.PeriodBasis
+import Analysis.Fourier.WavePackets.QuaternionPadding
+import Analysis.PDE.Concentration.Packet.PeriodBasis
 import Mathlib.LinearAlgebra.Basis.Prod
 
 noncomputable section

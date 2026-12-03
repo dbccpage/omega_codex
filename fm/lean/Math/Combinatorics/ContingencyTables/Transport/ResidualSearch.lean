@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteDirectedBFS
-import combinatorics.contingency_tables.transport.PublishedEdmondsKarp
+import Combinatorics.ContingencyTables.Transport.FiniteDirectedBFS
+import Combinatorics.ContingencyTables.Transport.PublishedEdmondsKarp
 import Mathlib.Data.List.ChainOfFn
 import Mathlib.Data.List.OfFn
 import Mathlib.Algebra.Order.BigOperators.Group.Finset

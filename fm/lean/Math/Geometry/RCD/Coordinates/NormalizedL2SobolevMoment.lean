@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DyadicTailBound
-import geometry.rcd.sobolev.GeometricTailMoment
+import Geometry.RCD.Sobolev.DyadicTailBound
+import Geometry.RCD.Sobolev.GeometricTailMoment
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

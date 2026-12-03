@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.LocalFrequencyLeibniz
-import geometry.nodal_sets.elliptic.RoundDenominatorDerivatives
+import Geometry.NodalSets.Elliptic.LocalFrequencyLeibniz
+import Geometry.NodalSets.Elliptic.RoundDenominatorDerivatives
 
 namespace OAI
 

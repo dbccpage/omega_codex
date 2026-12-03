@@ -1,4 +1,4 @@
-import geometry.einstein_four.VolumeConstants
+import Geometry.EinsteinFour.VolumeConstants
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Analysis.Calculus.Deriv.MeanValue

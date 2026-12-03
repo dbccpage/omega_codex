@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMExecution
+import Computability.VPVNP.RAMExecution
 
 /-!
 # Elementary programs for the burst RAM

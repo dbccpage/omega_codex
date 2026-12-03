@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.WeakRadial
-import measure_theory.falconer.geometry.SmallChartCube
-import measure_theory.falconer.radial.RadialCapExtension
+import MeasureTheory.Falconer.Radial.WeakRadial
+import MeasureTheory.Falconer.Geometry.SmallChartCube
+import MeasureTheory.Falconer.Radial.RadialCapExtension
 
 namespace OAI
 

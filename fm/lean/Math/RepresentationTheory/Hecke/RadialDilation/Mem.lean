@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.Cm
+import RepresentationTheory.Hecke.RadialDilation.Cm
 
 /-! # Mem -/
 

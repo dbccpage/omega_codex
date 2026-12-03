@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatIntegralSmoothing
+import Geometry.WeakHessian.HeatFlow.HeatIntegralSmoothing
 
 namespace OAI
 

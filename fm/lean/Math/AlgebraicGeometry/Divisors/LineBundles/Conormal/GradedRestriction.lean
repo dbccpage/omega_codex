@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.ConormalRestriction
-import algebraic_geometry.divisors.line_bundles.symmetric.ScalarGrading
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ConormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.ScalarGrading
 
 /-! # Graded Restriction -/
 

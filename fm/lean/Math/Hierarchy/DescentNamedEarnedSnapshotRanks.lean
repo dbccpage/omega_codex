@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedIssuedSnapshotRanks
-import hierarchy.DescentRegisterOriginalCourse
-import hierarchy.DescentNamedPrefixState
-import hierarchy.DescentProfiledResetRankOperand
+import Hierarchy.DescentNamedIssuedSnapshotRanks
+import Hierarchy.DescentRegisterOriginalCourse
+import Hierarchy.DescentNamedPrefixState
+import Hierarchy.DescentProfiledResetRankOperand
 
 namespace OAI
 /-! # Final reset ranks on the true accepted profiled instruction history -/

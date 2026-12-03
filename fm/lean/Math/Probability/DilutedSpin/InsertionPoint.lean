@@ -1,6 +1,6 @@
-import probability.diluted_spin.CompoundPhysicalMean
-import probability.diluted_spin.CountBridgeTools
-import probability.diluted_spin.InsertionCoefficient
+import Probability.DilutedSpin.CompoundPhysicalMean
+import Probability.DilutedSpin.CountBridgeTools
+import Probability.DilutedSpin.InsertionCoefficient
 
 namespace OAI
 

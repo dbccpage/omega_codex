@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.StabilizerSaturation
+import NumberTheory.ArithmeticGroups.Lattices.StabilizerSaturation
 
 /-! # Tensor Closed Image -/
 

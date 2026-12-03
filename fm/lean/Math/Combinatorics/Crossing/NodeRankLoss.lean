@@ -1,6 +1,6 @@
-import combinatorics.crossing.EvaluationAmbient
-import combinatorics.crossing.SubspaceProjection
-import combinatorics.crossing.PolynomialLinearMatrix
+import Combinatorics.Crossing.EvaluationAmbient
+import Combinatorics.Crossing.SubspaceProjection
+import Combinatorics.Crossing.PolynomialLinearMatrix
 
 namespace OAI
 

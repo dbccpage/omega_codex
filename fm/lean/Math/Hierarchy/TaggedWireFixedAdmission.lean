@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireBootAdmission
-import hierarchy.ProbeFixedElectionPages
+import Hierarchy.TaggedWireBootAdmission
+import Hierarchy.ProbeFixedElectionPages
 
 namespace OAI
 /-! # The literal selector tape and authenticated branch of a calibrated native protocol -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.PureHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FunctionAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.PureHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FunctionAction
 
 /-! # Function Covariance -/
 

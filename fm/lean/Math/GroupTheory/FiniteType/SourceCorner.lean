@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.BinaryAlgebraPresentation
+import GroupTheory.FiniteType.BinaryAlgebraPresentation
 
 namespace OAI
 

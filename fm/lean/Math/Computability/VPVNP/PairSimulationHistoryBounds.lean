@@ -1,8 +1,8 @@
-import computability.vpvnp.PairSimulationKernels
-import computability.vpvnp.ShrinkStateWitness
-import computability.vpvnp.ShrinkStateHistory
-import computability.vpvnp.RefreshHistory
-import computability.vpvnp.RefreshMonomialWitness
+import Computability.VPVNP.PairSimulationKernels
+import Computability.VPVNP.ShrinkStateWitness
+import Computability.VPVNP.ShrinkStateHistory
+import Computability.VPVNP.RefreshHistory
+import Computability.VPVNP.RefreshMonomialWitness
 
 /-!
 # Size of the binary stream at a final vertex

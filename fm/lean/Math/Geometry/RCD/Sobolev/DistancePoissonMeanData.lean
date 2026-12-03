@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.DistancePoissonExtensions
-import geometry.rcd.sobolev.DistancePoissonBudget
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Sobolev.DistancePoissonExtensions
+import Geometry.RCD.Sobolev.DistancePoissonBudget
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.density.FiniteDensity
-import probability.sk_support.density.CoerciveMoments
-import probability.sk_support.moments.PositiveGradientError
+import Probability.SKSupport.Density.FiniteDensity
+import Probability.SKSupport.Density.CoerciveMoments
+import Probability.SKSupport.Moments.PositiveGradientError
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.tapes.OnlineWord
-import combinatorics.matching_count.complexity.OnlineFrameCost
-import combinatorics.matching_count.complexity.OnlineFoldCost
+import Combinatorics.MatchingCount.Tapes.OnlineWord
+import Combinatorics.MatchingCount.Complexity.OnlineFrameCost
+import Combinatorics.MatchingCount.Complexity.OnlineFoldCost
 
 namespace OAI
 

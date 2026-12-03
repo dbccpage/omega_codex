@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.FormalJetIndices
-import number_theory.pi_exponent.jets.JetGeometry
+import NumberTheory.PiExponent.Jets.FormalJetIndices
+import NumberTheory.PiExponent.Jets.JetGeometry
 
 namespace OAI
 

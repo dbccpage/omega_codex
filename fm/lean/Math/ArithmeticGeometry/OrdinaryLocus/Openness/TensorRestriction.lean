@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SheafRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafRestriction
 
 /-! # Tensor Restriction -/
 

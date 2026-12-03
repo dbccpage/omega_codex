@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternPriorSupport
-import number_theory.ostmann.arithmetic.MovingSmallFrequencyUnits
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPriorSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSmallFrequencyUnits
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.HalfPlaneRay
-import analysis.circle_domains.reflection.CayleyBoundaryOrder
-import analysis.circle_domains.topology.DiskBoundarySide
+import Analysis.CircleDomains.Topology.HalfPlaneRay
+import Analysis.CircleDomains.Reflection.CayleyBoundaryOrder
+import Analysis.CircleDomains.Topology.DiskBoundarySide
 
 namespace OAI
 

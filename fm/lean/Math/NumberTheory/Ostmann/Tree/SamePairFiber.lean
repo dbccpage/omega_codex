@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetSamePairBound
-import number_theory.ostmann.tree.CrossQuartetFiber
+import NumberTheory.Ostmann.Characters.QuartetSamePairBound
+import NumberTheory.Ostmann.Tree.CrossQuartetFiber
 
 namespace OAI
 

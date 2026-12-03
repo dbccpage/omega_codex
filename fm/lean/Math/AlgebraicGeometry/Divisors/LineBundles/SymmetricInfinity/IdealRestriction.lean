@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.HyperplaneIntersection
-import algebraic_geometry.divisors.line_bundles.cartier.IdealPullbackIso
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Bundle
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.HyperplaneIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealPullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Bundle
 
 /-! # Ideal Restriction -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarRegionMeasure
-import group_theory.polycyclic_recognition.geometry.CartanMeasuredConeCells
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarRegionMeasure
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasuredConeCells
 
 namespace OAI
 

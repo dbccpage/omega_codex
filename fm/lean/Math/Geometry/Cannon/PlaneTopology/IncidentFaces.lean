@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.plane_topology.NoncutEdgeTwoFaces
-import geometry.cannon.plane_topology.FacialStar
-import geometry.cannon.boundary.GraphPreconnected
-import geometry.cannon.planar_graphs.FiniteClosedLocal
+import Geometry.Cannon.PlaneTopology.NoncutEdgeTwoFaces
+import Geometry.Cannon.PlaneTopology.FacialStar
+import Geometry.Cannon.Boundary.GraphPreconnected
+import Geometry.Cannon.PlanarGraphs.FiniteClosedLocal
 
 namespace OAI
 

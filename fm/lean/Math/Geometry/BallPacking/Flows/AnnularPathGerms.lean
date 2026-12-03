@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.flows.AnnularInverseDomain
+import Geometry.BallPacking.Flows.AnnularInverseDomain
 
 namespace OAI
 

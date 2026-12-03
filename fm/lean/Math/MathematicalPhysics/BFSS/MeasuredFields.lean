@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.CoreCompactness
-import mathematical_physics.bfss.SmallPatches
+import MathematicalPhysics.BFSS.CoreCompactness
+import MathematicalPhysics.BFSS.SmallPatches
 
 namespace OAI
 

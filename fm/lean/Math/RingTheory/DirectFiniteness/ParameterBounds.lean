@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.FrameTransport
+import RingTheory.DirectFiniteness.FrameTransport
 
 namespace OAI
 

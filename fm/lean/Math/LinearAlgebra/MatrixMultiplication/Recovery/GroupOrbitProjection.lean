@@ -1,9 +1,9 @@
-import linear_algebra.matrix_multiplication.tensor.CompleteWordPair
-import linear_algebra.matrix_multiplication.entropy.FiniteAverage
-import linear_algebra.matrix_multiplication.recovery.OrbitCounting
-import linear_algebra.matrix_multiplication.joint_extraction.Canonicalization
-import linear_algebra.matrix_multiplication.recovery.EquivOrbitTransport
-import linear_algebra.matrix_multiplication.recovery.InheritedMaskOrbitFilter
+import LinearAlgebra.MatrixMultiplication.Tensor.CompleteWordPair
+import LinearAlgebra.MatrixMultiplication.Entropy.FiniteAverage
+import LinearAlgebra.MatrixMultiplication.Recovery.OrbitCounting
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Canonicalization
+import LinearAlgebra.MatrixMultiplication.Recovery.EquivOrbitTransport
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMaskOrbitFilter
 import Mathlib.Data.Fintype.Perm
 
 namespace OAI

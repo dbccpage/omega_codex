@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.NumericalAmplenessTheorem
-import number_theory.pi_exponent.geometry.AdmissibleCurveDegreeData
+import NumberTheory.PiExponent.Ampleness.NumericalAmplenessTheorem
+import NumberTheory.PiExponent.Geometry.AdmissibleCurveDegreeData
 
 namespace OAI
 

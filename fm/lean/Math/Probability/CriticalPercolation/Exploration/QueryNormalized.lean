@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.QueryBand
-import probability.critical_percolation.exploration.Score
-import probability.critical_percolation.criticality.DyadicBound
+import Probability.CriticalPercolation.Exploration.QueryBand
+import Probability.CriticalPercolation.Exploration.Score
+import Probability.CriticalPercolation.Criticality.DyadicBound
 
 namespace OAI
 

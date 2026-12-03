@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.spectral_theory.SectorFormBottom
+import Analysis.CoulombRadii.SpectralTheory.SectorFormBottom
 
 namespace OAI
 

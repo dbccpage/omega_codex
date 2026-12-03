@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.BicomplexOne
-import number_theory.padic_hodge.geometric_comparison.module.TotalOneMap
-import number_theory.padic_hodge.geometric_comparison.module.QuasiIsoCycleCriterion
+import NumberTheory.PadicHodge.GeometricComparison.BicomplexOne
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalOneMap
+import NumberTheory.PadicHodge.GeometricComparison.Module.QuasiIsoCycleCriterion
 
 /-! # Total One Quasi Iso -/
 

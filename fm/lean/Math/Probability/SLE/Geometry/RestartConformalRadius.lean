@@ -1,4 +1,4 @@
-import probability.sle.StoppedMeasures
+import Probability.SLE.StoppedMeasures
 
 namespace OAI
 

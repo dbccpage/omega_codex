@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.ShiftIsogeny
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationDegree
-import number_theory.padic_hodge.integral_comparison.finite.FlatGenericDegree
-import algebraic_geometry.sheaf_cohomology.IntrinsicDimension
-import algebraic_geometry.intersection_theory.projection_formula.CyclePushforward
-import algebraic_geometry.quotients.finite_descent.SmoothStalk
-import algebraic_geometry.sheaf_cohomology.projective.DominantResidueDegree
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.ShiftIsogeny
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationDegree
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatGenericDegree
+import AlgebraicGeometry.SheafCohomology.IntrinsicDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CyclePushforward
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothStalk
+import AlgebraicGeometry.SheafCohomology.Projective.DominantResidueDegree
 
 /-! # Degree Is -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FreeProjectionMoments
-import analysis.kadison_kastler.TraceNormPerturbation
+import Analysis.KadisonKastler.FreeProjectionMoments
+import Analysis.KadisonKastler.TraceNormPerturbation
 
 namespace OAI
 

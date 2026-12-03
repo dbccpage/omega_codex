@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkMarkers
-import hierarchy.DescentResetActorDirectory
+import Hierarchy.DescentResetTrunkMarkers
+import Hierarchy.DescentResetActorDirectory
 
 namespace OAI
 /-! # The actual reset actor suffices to mark geometric trunk neighbors -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorFiberPartition
+import NumberTheory.DirichletL.Hecke.DetectorFiberPartition
 
 namespace OAI
 

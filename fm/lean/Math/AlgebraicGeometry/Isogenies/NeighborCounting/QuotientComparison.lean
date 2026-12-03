@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Power
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientAction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Power
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientAction
 
 /-! # Quotient Comparison -/
 

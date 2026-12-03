@@ -1,6 +1,6 @@
-import topology.coarse_assembly.LoopCircle
-import topology.coarse_assembly.LocallyFinite
-import topology.coarse_assembly.FiniteRips
+import Topology.CoarseAssembly.LoopCircle
+import Topology.CoarseAssembly.LocallyFinite
+import Topology.CoarseAssembly.FiniteRips
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 namespace OAI

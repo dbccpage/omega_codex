@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedPoissonCommutator
-import geometry.rcd.harmonic.CommutatorRepresentatives
+import Geometry.RCD.Coordinates.NormalizedPoissonCommutator
+import Geometry.RCD.Harmonic.CommutatorRepresentatives
 
 namespace OAI
 

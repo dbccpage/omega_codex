@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Tactic.FunProp
-import number_theory.catalan.polynomial.CentralCoefficients
+import NumberTheory.Catalan.Polynomial.CentralCoefficients
 
 namespace OAI
 

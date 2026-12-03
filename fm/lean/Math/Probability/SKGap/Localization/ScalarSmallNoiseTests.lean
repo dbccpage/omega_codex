@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ScalarConsistency
-import probability.sk_gap.gaussian.GaussianTiltMass
+import Probability.SKGap.Localization.ScalarConsistency
+import Probability.SKGap.Gaussian.GaussianTiltMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.ParameterSampling
-import geometry.heilbronn_triangle.IntegerPointLawPairs
+import Geometry.HeilbronnTriangle.ParameterSampling
+import Geometry.HeilbronnTriangle.IntegerPointLawPairs
 
 namespace OAI
 

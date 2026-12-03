@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AnchoredResidueProjectionTransfer
+import Combinatorics.Progressions.Lattices.AnchoredResidueProjectionTransfer
 
 namespace OAI
 

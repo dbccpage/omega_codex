@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedTreeValues
-import hierarchy.DescentGoodNativeRow
-import hierarchy.DescentStemCoordinateObserved
-import hierarchy.DescentBankSavedPacket
+import Hierarchy.DescentNamedTreeValues
+import Hierarchy.DescentGoodNativeRow
+import Hierarchy.DescentStemCoordinateObserved
+import Hierarchy.DescentBankSavedPacket
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

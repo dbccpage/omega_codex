@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.BCHSmoothPartitionBudget
+import Combinatorics.Progressions.Nilpotent.BCHSmoothPartitionBudget
 
 namespace OAI
 

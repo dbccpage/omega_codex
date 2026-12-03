@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.InjectiveResolutionSections
-import algebraic_geometry.sheaf_cohomology.Module
+import AlgebraicGeometry.SheafCohomology.Cech.InjectiveResolutionSections
+import AlgebraicGeometry.SheafCohomology.Module
 
 /-! # Affine Section Exact -/
 

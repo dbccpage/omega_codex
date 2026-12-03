@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.FiniteConvolution
+import Analysis.IrrationalRotation.Analysis.FiniteConvolution
 
 namespace OAI
 

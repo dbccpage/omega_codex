@@ -1,4 +1,4 @@
-import hierarchy.ProbeScore
+import Hierarchy.ProbeScore
 
 namespace OAI
 /-! # Explicit penalized inventory prices and the probe purchase account -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedProfileDimensions
-import combinatorics.progressions.lattices.AllocatedCoveredResidueComparison
+import Combinatorics.Progressions.Estimates.AllocatedProfileDimensions
+import Combinatorics.Progressions.Lattices.AllocatedCoveredResidueComparison
 
 namespace OAI
 

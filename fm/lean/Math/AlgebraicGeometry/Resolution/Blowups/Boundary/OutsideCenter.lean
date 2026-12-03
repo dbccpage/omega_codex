@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.UnitDenominatorBoundaryModel
-import algebraic_geometry.resolution.blowups.blowup.ChartOpenBaseChange
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.UnitDenominatorBoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartOpenBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 
 /-! # Outside Center -/
 

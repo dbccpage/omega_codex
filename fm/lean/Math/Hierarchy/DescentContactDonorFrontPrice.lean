@@ -1,5 +1,5 @@
-import hierarchy.DescentContactDonorFront
-import hierarchy.DescentContactSenderPrice
+import Hierarchy.DescentContactDonorFront
+import Hierarchy.DescentContactSenderPrice
 
 namespace OAI
 /-! # Instruction and clock accounts for original sender and halo across all old ports -/

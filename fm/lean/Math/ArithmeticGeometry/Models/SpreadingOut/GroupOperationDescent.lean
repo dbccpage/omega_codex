@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.GenericMorphisms
-import arithmetic_geometry.models.spreading_out.GroupBaseChange
+import ArithmeticGeometry.Models.SpreadingOut.GenericMorphisms
+import ArithmeticGeometry.Models.SpreadingOut.GroupBaseChange
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Group Operation Descent -/

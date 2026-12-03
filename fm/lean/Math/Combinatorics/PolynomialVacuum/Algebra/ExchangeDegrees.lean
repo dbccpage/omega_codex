@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.Triangularity
+import Combinatorics.PolynomialVacuum.Algebra.Triangularity
 
 namespace OAI
 

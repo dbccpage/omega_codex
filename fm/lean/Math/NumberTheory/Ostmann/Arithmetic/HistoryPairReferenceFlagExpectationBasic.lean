@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagsTransport
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagsTransport
 
 namespace OAI
 

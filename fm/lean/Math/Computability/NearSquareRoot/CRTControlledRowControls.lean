@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledFlat
+import Computability.NearSquareRoot.CRTControlledFlat
 
 /-! # Source controls in rows with a fixed high prefix
 

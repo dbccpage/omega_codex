@@ -1,8 +1,8 @@
-import algebraic_topology.fundamental_class.IntegrationDuffyOrientation
-import algebraic_topology.fundamental_class.LocalSimplex
-import algebraic_topology.de_rham.comparison.SmoothSimplexIntegration
-import algebraic_topology.de_rham.comparison.TopBidegree
-import geometry.foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.FundamentalClass.IntegrationDuffyOrientation
+import AlgebraicTopology.FundamentalClass.LocalSimplex
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexIntegration
+import AlgebraicTopology.DeRham.Comparison.TopBidegree
+import Geometry.Foundations.ConvexStdSimplexMetric
 import Mathlib.Analysis.Convex.Basic
 
 /-! # Simplex Geometry -/

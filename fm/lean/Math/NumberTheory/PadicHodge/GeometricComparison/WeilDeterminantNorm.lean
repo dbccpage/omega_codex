@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.WeilRoot
+import NumberTheory.PadicHodge.GeometricComparison.WeilRoot
 import Mathlib.LinearAlgebra.Charpoly.BaseChange
 
 /-! # Weil Determinant Norm -/

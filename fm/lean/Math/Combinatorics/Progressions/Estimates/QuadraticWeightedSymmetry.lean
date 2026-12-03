@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.QuadraticBoxExpansion
+import Combinatorics.Progressions.Geometry.QuadraticBoxExpansion
 
 namespace OAI
 

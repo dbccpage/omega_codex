@@ -1,5 +1,5 @@
-import optimization.linear_programming.native_price.NatRAM
-import optimization.linear_programming.native_price.PacketBits
+import Optimization.LinearProgramming.NativePrice.NatRAM
+import Optimization.LinearProgramming.NativePrice.PacketBits
 import Mathlib.Tactic.NormNum
 
 /-! The signed rational reader for a native arithmetic-RAM tape of scalar bits. -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSecondBounds
-import probability.invariant_ising.fields.FieldGaussianPairDerivative
+import Probability.InvariantIsing.Fields.FieldSecondBounds
+import Probability.InvariantIsing.Fields.FieldGaussianPairDerivative
 
 namespace OAI
 

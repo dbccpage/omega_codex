@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalUnitTraceSelected
-import computability.border_vnp.PackedHistoryReservedPaths
+import Computability.BorderVNP.FiniteDiagonalUnitTraceSelected
+import Computability.BorderVNP.PackedHistoryReservedPaths
 
 /-! # The finite-field wide startup reads the actual adaptive pack profile
 

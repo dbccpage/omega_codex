@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.EtaleGraphOpenImmersion
-import algebraic_geometry.cycle_class.thom.RestrictedGraphFiber
+import AlgebraicGeometry.CycleClass.Thom.EtaleGraphOpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.RestrictedGraphFiber
 
 /-! # Etale Local Graph -/
 

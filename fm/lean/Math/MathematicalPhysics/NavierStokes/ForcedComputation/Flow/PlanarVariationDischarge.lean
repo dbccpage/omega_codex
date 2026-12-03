@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarFlowSmooth
-import mathematical_physics.navier_stokes.forced_computation.flow.FlowVariational
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarFlowSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.FlowVariational
 
 namespace OAI
 

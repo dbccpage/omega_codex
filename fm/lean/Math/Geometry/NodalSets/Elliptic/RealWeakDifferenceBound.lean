@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealL2SmoothTesting
-import geometry.nodal_sets.elliptic.RealWeakTranslationPairing
+import Geometry.NodalSets.Elliptic.RealL2SmoothTesting
+import Geometry.NodalSets.Elliptic.RealWeakTranslationPairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowCompactExtension
-import mathematical_physics.continuum_coulomb.nuclei.FlowIntervalUniqueness
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowCompactExtension
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowIntervalUniqueness
 
 namespace OAI
 

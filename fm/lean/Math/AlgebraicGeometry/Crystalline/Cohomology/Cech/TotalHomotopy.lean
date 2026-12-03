@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.module.TotalHomotopy
-import algebraic_geometry.crystalline.cohomology.cech.TotalQuasiIso
+import AlgebraicGeometry.Crystalline.Cohomology.Module.TotalHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalQuasiIso
 
 /-! # Total Homotopy -/
 

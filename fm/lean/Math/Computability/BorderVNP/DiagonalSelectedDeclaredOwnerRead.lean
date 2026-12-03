@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedLookupBuilders
-import computability.border_vnp.DiagonalCandidateOriginalDelivery
+import Computability.BorderVNP.DiagonalSelectedLookupBuilders
+import Computability.BorderVNP.DiagonalCandidateOriginalDelivery
 
 /-! # Reading a declared cell owner from its selected physical frame -/
 

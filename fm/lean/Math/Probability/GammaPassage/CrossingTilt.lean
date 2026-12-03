@@ -1,7 +1,7 @@
-import probability.gamma_passage.TiltEnvelope
-import probability.gamma_passage.TiltRegionCount
-import probability.gamma_passage.CrossingEvents
-import probability.first_passage.TiltPath
+import Probability.GammaPassage.TiltEnvelope
+import Probability.GammaPassage.TiltRegionCount
+import Probability.GammaPassage.CrossingEvents
+import Probability.FirstPassage.TiltPath
 
 namespace OAI
 

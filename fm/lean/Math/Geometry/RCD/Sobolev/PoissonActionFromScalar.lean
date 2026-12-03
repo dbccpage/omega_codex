@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LocalPoissonMixedShifted
-import geometry.rcd.sobolev.PoissonShiftedMeasure
-import geometry.rcd.sobolev.HessianActionInput
+import Geometry.RCD.Sobolev.LocalPoissonMixedShifted
+import Geometry.RCD.Sobolev.PoissonShiftedMeasure
+import Geometry.RCD.Sobolev.HessianActionInput
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RecursiveNames
-import computability.degree_rigidity.cohen_forcing.CohenFilterReal
+import Computability.DegreeRigidity.SetModels.RecursiveNames
+import Computability.DegreeRigidity.CohenForcing.CohenFilterReal
 
 namespace OAI
 

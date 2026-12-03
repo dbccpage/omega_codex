@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.FilledMetric
-import analysis.circle_domains.sobolev.StaircaseGradient
+import Analysis.CircleDomains.Transfer.FilledMetric
+import Analysis.CircleDomains.Sobolev.StaircaseGradient
 
 namespace OAI
 

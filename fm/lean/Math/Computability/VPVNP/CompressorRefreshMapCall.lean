@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRefreshMapCallData
-import computability.vpvnp.CompressorRefreshMapWorkspace
-import computability.vpvnp.CompressorRefreshArgumentPlan
-import computability.vpvnp.PairSimulationMapArgumentInput
+import Computability.VPVNP.CompressorRefreshMapCallData
+import Computability.VPVNP.CompressorRefreshMapWorkspace
+import Computability.VPVNP.CompressorRefreshArgumentPlan
+import Computability.VPVNP.PairSimulationMapArgumentInput
 
 /-!
 # Publishing the raw refresh call into the private map interpreter

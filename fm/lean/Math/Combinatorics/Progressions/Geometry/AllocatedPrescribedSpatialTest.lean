@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AllocatedPolynomialSpatialTest
+import Combinatorics.Progressions.Polynomial.AllocatedPolynomialSpatialTest
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.volume.UpperJacobianBarrier
-import analysis.biholder_transport.regularity.ActiveDifference
-import analysis.biholder_transport.linear_algebra.ChartFirstMatrix
+import Analysis.BiholderTransport.Volume.UpperJacobianBarrier
+import Analysis.BiholderTransport.Regularity.ActiveDifference
+import Analysis.BiholderTransport.LinearAlgebra.ChartFirstMatrix
 
 namespace OAI
 

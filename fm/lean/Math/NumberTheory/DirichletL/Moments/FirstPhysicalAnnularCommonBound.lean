@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalDyadicRows
-import number_theory.dirichlet_l.moments.FirstAnnularMajorant
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceCommonBound
+import NumberTheory.DirichletL.Moments.FirstPhysicalDyadicRows
+import NumberTheory.DirichletL.Moments.FirstAnnularMajorant
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceCommonBound
 
 namespace OAI
 

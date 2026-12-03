@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.FinitePacking
+import InformationTheory.AmplitudeDamping.FinitePacking
 
 namespace OAI
 

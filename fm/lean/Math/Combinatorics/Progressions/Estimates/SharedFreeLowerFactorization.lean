@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.SharedFreeFullOrbitBudget
-import combinatorics.progressions.dynamics.SharedFreeLowerComparisonBudget
-import combinatorics.progressions.lattices.AffineRefinedCoefficients
-import combinatorics.progressions.polynomial.PolynomialOrbitLogSum
-import combinatorics.progressions.polynomial.SharedFreeCommonPolynomialCorrections
+import Combinatorics.Progressions.Dynamics.SharedFreeFullOrbitBudget
+import Combinatorics.Progressions.Dynamics.SharedFreeLowerComparisonBudget
+import Combinatorics.Progressions.Lattices.AffineRefinedCoefficients
+import Combinatorics.Progressions.Polynomial.PolynomialOrbitLogSum
+import Combinatorics.Progressions.Polynomial.SharedFreeCommonPolynomialCorrections
 
 namespace OAI
 

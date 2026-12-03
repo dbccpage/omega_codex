@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.TransferConjugation
-import analysis.laughlin.operators.TruncatedConjugation
+import Analysis.Laughlin.FourBody.TransferConjugation
+import Analysis.Laughlin.Operators.TruncatedConjugation
 
 namespace OAI
 

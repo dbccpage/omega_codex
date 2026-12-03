@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryMemo
-import combinatorics.edit_approximation.geometry.HeightPowerWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedQueryMemo
+import Combinatorics.EditApproximation.Geometry.HeightPowerWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

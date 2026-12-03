@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.AlignedRecordPrefix
+import Probability.Ballisticity.Estimates.AlignedRecordPrefix
 
 namespace OAI
 

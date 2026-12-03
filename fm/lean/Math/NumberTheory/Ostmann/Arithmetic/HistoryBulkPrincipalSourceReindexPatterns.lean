@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CompensationEqualityPatternsTests
-import number_theory.ostmann.arithmetic.HistoryBulkUniversalPatternAggregationOriginalPatterns
+import NumberTheory.Ostmann.Arithmetic.CompensationEqualityPatternsTests
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkUniversalPatternAggregationOriginalPatterns
 
 namespace OAI
 

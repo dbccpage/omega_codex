@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppingThreshold
+import NumberTheory.CubicMoment.Decomposition.StoppingThreshold
 
 namespace OAI
 

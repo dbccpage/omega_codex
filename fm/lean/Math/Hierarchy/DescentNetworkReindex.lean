@@ -1,4 +1,4 @@
-import hierarchy.DescentNetworkWorld
+import Hierarchy.DescentNetworkWorld
 
 namespace OAI
 /-! # Renumbering an old network with its physical site and edge permutations -/

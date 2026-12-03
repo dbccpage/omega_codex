@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.FiberBlock
+import Probability.GaussianReplacement.FiberBlock
 
 namespace OAI
 

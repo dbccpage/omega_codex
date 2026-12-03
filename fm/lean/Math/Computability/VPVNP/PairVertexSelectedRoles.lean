@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexActiveOccurrence
-import computability.vpvnp.PairVertexFrameData
-import computability.vpvnp.PairSelectedPacketFormat
+import Computability.VPVNP.PairVertexActiveOccurrence
+import Computability.VPVNP.PairVertexFrameData
+import Computability.VPVNP.PairSelectedPacketFormat
 
 /-! # Dispatching the three installed handlers on true selected packets -/
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireGoodsCursor
-import hierarchy.TaggedWideGoodsWidth
-import hierarchy.ProtocolRAMCalendarHeldStock
-import hierarchy.ProbeCommodityBounds
+import Hierarchy.TaggedWireGoodsCursor
+import Hierarchy.TaggedWideGoodsWidth
+import Hierarchy.ProtocolRAMCalendarHeldStock
+import Hierarchy.ProbeCommodityBounds
 
 namespace OAI
 /-! # Concrete commodity-width operand on the permanent original RAM archive -/

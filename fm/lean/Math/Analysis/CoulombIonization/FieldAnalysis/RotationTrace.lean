@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.ConfigurationCoordinates
+import Analysis.CoulombIonization.Variational.ConfigurationCoordinates
 
 namespace OAI
 

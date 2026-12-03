@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalShapeData
-import hierarchy.DescentTerminalDataPlane
-import hierarchy.DescentTerminalScatterBounded
-import hierarchy.DescentTerminalLocalPortGather
-import hierarchy.DescentTerminalRouteIssue
-import hierarchy.DescentTerminalLeafHeap
+import Hierarchy.DescentTerminalShapeData
+import Hierarchy.DescentTerminalDataPlane
+import Hierarchy.DescentTerminalScatterBounded
+import Hierarchy.DescentTerminalLocalPortGather
+import Hierarchy.DescentTerminalRouteIssue
+import Hierarchy.DescentTerminalLeafHeap
 
 namespace OAI
 /-! # Single executable terminal prefix and its reached memory on every proposed summand -/

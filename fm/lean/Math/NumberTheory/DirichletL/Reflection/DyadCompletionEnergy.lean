@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.DyadReassembly
+import NumberTheory.DirichletL.Reflection.DyadReassembly
 
 namespace OAI
 

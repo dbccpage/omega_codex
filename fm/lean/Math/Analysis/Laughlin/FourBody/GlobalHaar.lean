@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.CopyOperatorHaar
-import analysis.laughlin.four_body.Hermitian
-import analysis.laughlin.four_body.RetainedReconstruction
+import Analysis.Laughlin.FourBody.CopyOperatorHaar
+import Analysis.Laughlin.FourBody.Hermitian
+import Analysis.Laughlin.FourBody.RetainedReconstruction
 
 namespace OAI
 

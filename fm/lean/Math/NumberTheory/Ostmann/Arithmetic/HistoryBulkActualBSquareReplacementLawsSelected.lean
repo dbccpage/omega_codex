@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualBSquareReplacementLaws
-import number_theory.ostmann.arithmetic.HistoryBulkActualBSquareReplacementSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualBSquareReplacementLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualBSquareReplacementSelected
 
 namespace OAI
 

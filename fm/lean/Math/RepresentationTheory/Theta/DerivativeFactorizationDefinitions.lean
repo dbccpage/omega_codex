@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.WeightedTheta
-import algebraic_geometry.complex_multiplication.ThetaCovariance
-import algebraic_geometry.complex_multiplication.SymplecticThetaCompletion
+import AlgebraicGeometry.ComplexMultiplication.WeightedTheta
+import AlgebraicGeometry.ComplexMultiplication.ThetaCovariance
+import AlgebraicGeometry.ComplexMultiplication.SymplecticThetaCompletion
 
 /-! # Derivative Factorization Definitions -/
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.inversion.InitialRawDictionary
-import number_theory.dirichlet_l.hecke.DetectorCoefficientTransfer
-import number_theory.dirichlet_l.hecke.DetectorRelativePrime
-import number_theory.dirichlet_l.detector.RayPoolGood
+import NumberTheory.DirichletL.Inversion.InitialRawDictionary
+import NumberTheory.DirichletL.Hecke.DetectorCoefficientTransfer
+import NumberTheory.DirichletL.Hecke.DetectorRelativePrime
+import NumberTheory.DirichletL.Detector.RayPoolGood
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedPassGeometry
-import hierarchy.TaggedRadixStages
-import hierarchy.CorrectionFrame
-import hierarchy.TaggedData
+import Hierarchy.TaggedPassGeometry
+import Hierarchy.TaggedRadixStages
+import Hierarchy.CorrectionFrame
+import Hierarchy.TaggedData
 
 namespace OAI
 /-! # The three oracle sockets and their exact exposed weight in a radix pass -/

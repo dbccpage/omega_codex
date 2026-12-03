@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.product_measure.Delta
-import probability.critical_percolation.exploration.QueryTree
-import probability.critical_percolation.modular.PushMass
+import Probability.CriticalPercolation.ProductMeasure.Delta
+import Probability.CriticalPercolation.Exploration.QueryTree
+import Probability.CriticalPercolation.Modular.PushMass
 
 namespace OAI
 

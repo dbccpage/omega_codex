@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.KernelPopulationBound
+import NumberTheory.Ostmann.Quadratic.KernelPopulationBound
 
 namespace OAI
 

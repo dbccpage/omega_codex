@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CrystallineFunctoriality
-import algebraic_geometry.formal_geometry.completion.Endomorphisms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CrystallineFunctoriality
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphisms
 
 /-! # Crystalline Monoid Action -/
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalStage
-import computability.vpvnp.Compression
+import ThreeFlat.Diagonal.PhysicalStage
+import Computability.VPVNP.Compression
 
 namespace OAI
 /-! # A halving bound for the energy and size of a physical state -/

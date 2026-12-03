@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.IntrinsicRealWeightedSplitting
-import representation_theory.weil.unitary_splitting.TensorModelCongruences
-import representation_theory.weil.unitary_splitting.Assembly
+import RepresentationTheory.Theta.Adelic.IntrinsicRealWeightedSplitting
+import RepresentationTheory.Weil.UnitarySplitting.TensorModelCongruences
+import RepresentationTheory.Weil.UnitarySplitting.Assembly
 
 /-! # Intrinsic Real Left Factor -/
 

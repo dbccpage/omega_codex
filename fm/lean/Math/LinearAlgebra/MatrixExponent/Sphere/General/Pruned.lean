@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.diagram.Normalize
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.transcript.route.Restore
-import linear_algebra.matrix_exponent.sphere.layout.Encode
-import linear_algebra.matrix_exponent.assembly.restore.Spans
-import linear_algebra.matrix_exponent.diagram.Pad
+import LinearAlgebra.MatrixExponent.Diagram.Normalize
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Spans
+import LinearAlgebra.MatrixExponent.Diagram.Pad
 
 /-! # Endpoints retained by loop removal -/
 

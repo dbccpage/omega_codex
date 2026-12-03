@@ -1,4 +1,4 @@
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.DescriptorExpr
 
 namespace OAI
 /-! # Reading trivalent cell words from a compact factor history

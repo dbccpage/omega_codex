@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.ThetaKernel
-import number_theory.padic_hodge.weak_admissibility.AdicQuotients
+import NumberTheory.PadicHodge.WeakAdmissibility.ThetaKernel
+import NumberTheory.PadicHodge.WeakAdmissibility.AdicQuotients
 
 /-! # Theta Quotients -/
 

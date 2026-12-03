@@ -1,7 +1,7 @@
-import hierarchy.DescentRetainedOverlapSize
-import hierarchy.DescentResetRetainedDimensions
-import hierarchy.DescentDatedSignedArea
-import hierarchy.DescentOverlapTables
+import Hierarchy.DescentRetainedOverlapSize
+import Hierarchy.DescentResetRetainedDimensions
+import Hierarchy.DescentDatedSignedArea
+import Hierarchy.DescentOverlapTables
 
 namespace OAI
 /-! # Fiscal and physical layout for the retained reset operand decoder -/

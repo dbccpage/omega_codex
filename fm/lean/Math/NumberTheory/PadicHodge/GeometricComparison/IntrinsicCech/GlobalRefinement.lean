@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.GlobalSectionNormalization
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.UnitRefinement
-import number_theory.padic_hodge.geometric_comparison.cech.GlobalRefinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.GlobalSectionNormalization
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.UnitRefinement
+import NumberTheory.PadicHodge.GeometricComparison.Cech.GlobalRefinement
 
 /-! # Global Refinement -/
 

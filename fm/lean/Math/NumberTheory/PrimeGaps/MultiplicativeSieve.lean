@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.AdditiveSieve
+import NumberTheory.PrimeGaps.AdditiveSieve
 
 namespace OAI
 

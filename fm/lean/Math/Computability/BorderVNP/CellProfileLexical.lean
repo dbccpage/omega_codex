@@ -1,5 +1,5 @@
-import computability.border_vnp.CellProfileGenerator
-import computability.border_vnp.CellPrefixLexical
+import Computability.BorderVNP.CellProfileGenerator
+import Computability.BorderVNP.CellPrefixLexical
 
 /-! # Lexical indices in the complete compact profile checker -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.paths.Energies
+import Analysis.FourierLLogL.Paths.Energies
 /-! # The uniform output path -/
 
 open Function Set Filter

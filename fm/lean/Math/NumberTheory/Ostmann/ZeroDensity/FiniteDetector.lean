@@ -1,7 +1,7 @@
 import Mathlib.NumberTheory.LSeries.DirichletContinuation
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import number_theory.ostmann.zero_density.Mollifier
+import NumberTheory.Ostmann.ZeroDensity.Mollifier
 
 namespace OAI
 

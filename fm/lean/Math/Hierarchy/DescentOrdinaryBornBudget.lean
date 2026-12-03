@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryBornChart
+import Hierarchy.DescentOrdinaryBornChart
 
 namespace OAI
 /-! Size and tariff of the original operand and role-port tables at an ordinary date. -/

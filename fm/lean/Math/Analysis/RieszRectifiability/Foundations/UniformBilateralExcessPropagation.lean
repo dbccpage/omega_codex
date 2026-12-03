@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.UniformExcessPropagation
-import analysis.riesz_rectifiability.limits.OriginalBilateralSequenceLimit
+import Analysis.RieszRectifiability.Foundations.UniformExcessPropagation
+import Analysis.RieszRectifiability.Limits.OriginalBilateralSequenceLimit
 
 namespace OAI
 

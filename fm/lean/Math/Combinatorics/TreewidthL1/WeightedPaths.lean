@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.Model
+import Combinatorics.TreewidthL1.Model
 
 namespace OAI
 

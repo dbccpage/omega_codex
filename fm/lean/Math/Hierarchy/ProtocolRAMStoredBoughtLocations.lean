@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBoughtOrdinal
-import hierarchy.ProtocolRAMStoredPurchaseCount
+import Hierarchy.ProtocolRAMBoughtOrdinal
+import Hierarchy.ProtocolRAMStoredPurchaseCount
 import Mathlib.Data.Fintype.Fin
 
 namespace OAI

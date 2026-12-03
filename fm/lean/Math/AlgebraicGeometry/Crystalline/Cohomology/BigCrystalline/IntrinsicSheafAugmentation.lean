@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSheafResolution
-import algebraic_geometry.crystalline.cohomology.mapped.AugmentationZero
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.AugmentationZero
 
 /-! # Intrinsic Sheaf Augmentation -/
 

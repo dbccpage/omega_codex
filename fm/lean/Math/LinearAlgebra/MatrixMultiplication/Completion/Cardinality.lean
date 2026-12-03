@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.completion.Labels
+import LinearAlgebra.MatrixMultiplication.Completion.Labels
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Data.Fintype.BigOperators
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.DirectedFluxCost
+import Geometry.IsometricImmersion.Energy.DirectedFluxCost
 
 namespace OAI
 

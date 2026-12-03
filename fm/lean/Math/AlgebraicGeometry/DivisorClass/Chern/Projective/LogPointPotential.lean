@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.GlobalRealScalarForm
-import algebraic_geometry.divisor_class.chern.RegularizedLogWeight
-import algebraic_geometry.divisor_class.chern.RealChartExtension
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Potential
+import AlgebraicGeometry.DivisorClass.Chern.GlobalRealScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedLogWeight
+import AlgebraicGeometry.DivisorClass.Chern.RealChartExtension
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Potential
 
 /-! # Log Point Potential -/
 

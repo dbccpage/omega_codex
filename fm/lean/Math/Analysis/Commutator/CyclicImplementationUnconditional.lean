@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CyclicSpatialImplementation
-import analysis.commutator.RectangularColumn
+import Analysis.Commutator.CyclicSpatialImplementation
+import Analysis.Commutator.RectangularColumn
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingProtectedTarget
+import NumberTheory.Ostmann.Arithmetic.MovingProtectedTarget
 
 namespace OAI
 

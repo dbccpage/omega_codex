@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.IdealEquationFrame
-import algebraic_geometry.divisors.line_bundles.scheme.ModuleHomOfBasis
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealEquationFrame
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ModuleHomOfBasis
 
 /-! # Equation Comparison -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.ConfigurationOrbits
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.NormalizedRepresentatives
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.ConfigurationOrbits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.NormalizedRepresentatives
 
 /-! # Orbit Point Equivalence -/
 

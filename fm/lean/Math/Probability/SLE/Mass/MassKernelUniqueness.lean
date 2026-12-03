@@ -1,4 +1,4 @@
-import probability.sle.mass.MassMartingaleUniqueness
+import Probability.SLE.Mass.MassMartingaleUniqueness
 
 namespace OAI
 

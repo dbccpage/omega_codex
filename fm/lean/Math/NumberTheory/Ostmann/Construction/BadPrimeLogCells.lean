@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeWordCellGeometry
-import number_theory.ostmann.arithmetic.MovingCellChoice
+import NumberTheory.Ostmann.Arithmetic.PrimeWordCellGeometry
+import NumberTheory.Ostmann.Arithmetic.MovingCellChoice
 
 namespace OAI
 

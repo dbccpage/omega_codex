@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineSchwartzCommutatorEstimate
+import Analysis.LipschitzHilbert.Fourier.LineSchwartzCommutatorEstimate
 
 namespace OAI
 

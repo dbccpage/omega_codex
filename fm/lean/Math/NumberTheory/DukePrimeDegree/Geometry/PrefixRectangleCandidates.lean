@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixIntrinsicCandidates
-import number_theory.duke_prime_degree.geometry.PrefixRegionFibers
-import number_theory.duke_prime_degree.geometry.NextProductTranslations
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixIntrinsicCandidates
+import NumberTheory.DukePrimeDegree.Geometry.PrefixRegionFibers
+import NumberTheory.DukePrimeDegree.Geometry.NextProductTranslations
 
 namespace OAI
 

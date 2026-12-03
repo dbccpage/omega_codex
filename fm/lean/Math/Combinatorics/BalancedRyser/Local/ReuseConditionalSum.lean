@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.ReuseGlobalExtension
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.ReuseGlobalExtension
 
 namespace OAI
 

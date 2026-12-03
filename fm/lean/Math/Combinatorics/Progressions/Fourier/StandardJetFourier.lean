@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedJetFourierData
-import combinatorics.progressions.sampling.AllocatedProbabilityGrid
+import Combinatorics.Progressions.Fourier.AllocatedJetFourierData
+import Combinatorics.Progressions.Sampling.AllocatedProbabilityGrid
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AmbientProjectiveModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.RecoveredIntersectionSmoothness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReferenceIntersectionProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AmbientProjectiveModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RecoveredIntersectionSmoothness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReferenceIntersectionProjectivity
 
 /-! # Ambient Scheme Models -/
 

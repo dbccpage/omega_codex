@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.InitialOddDraw
-import number_theory.jacobsthal.estimates.OnePairCost
+import NumberTheory.Jacobsthal.Estimates.InitialOddDraw
+import NumberTheory.Jacobsthal.Estimates.OnePairCost
 
 namespace OAI
 

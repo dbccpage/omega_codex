@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowPeriod
-import number_theory.dirichlet_l.detector.CalibrationSupport
+import NumberTheory.DirichletL.Detector.LowPeriod
+import NumberTheory.DirichletL.Detector.CalibrationSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.rcd_heat.TestPlanContinuous
+import Analysis.RCDHeat.TestPlanContinuous
 
 namespace OAI
 

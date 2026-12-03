@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageCorrectedIdentities
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageCorrectedScalarDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageCorrectedIdentities
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageCorrectedScalarDefs
 
 namespace OAI
 

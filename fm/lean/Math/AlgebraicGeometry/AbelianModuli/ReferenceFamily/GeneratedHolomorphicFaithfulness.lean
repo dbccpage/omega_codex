@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SectionComparisonRegularOpens
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RegularGaugeGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionComparisonRegularOpens
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RegularGaugeGluing
 
 /-! # Generated Holomorphic Faithfulness -/
 

@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryMedianSpace
-import combinatorics.edit_approximation.binary.BinaryOptimizerSpace
-import combinatorics.edit_approximation.binary.BinaryCountedGroup
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryMedianSpace
+import Combinatorics.EditApproximation.Binary.BinaryOptimizerSpace
+import Combinatorics.EditApproximation.Binary.BinaryCountedGroup
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

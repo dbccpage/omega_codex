@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ModeledFieldPEL
-import algebraic_geometry.isogenies.neighbor_counting.IntegralLieRanksQuotient
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModeledFieldPEL
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralLieRanksQuotient
 
 /-! # Modeled Field Integral PEL -/
 

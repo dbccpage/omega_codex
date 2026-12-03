@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.HyperplaneGenerators
-import algebraic_geometry.divisors.line_bundles.AffineSourceChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.HyperplaneGenerators
+import AlgebraicGeometry.Divisors.LineBundles.AffineSourceChowLocalization
 
 /-! # Generation Step -/
 

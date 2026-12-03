@@ -1,6 +1,6 @@
-import linear_algebra.moore.rank.mixed.Derivative
-import linear_algebra.moore.rank.mixed.Cofactor
-import linear_algebra.mixed_discriminant.Polarization
+import LinearAlgebra.Moore.Rank.Mixed.Derivative
+import LinearAlgebra.Moore.Rank.Mixed.Cofactor
+import LinearAlgebra.MixedDiscriminant.Polarization
 
 noncomputable section
 

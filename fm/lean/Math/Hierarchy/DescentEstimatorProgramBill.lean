@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedWalshLedger
-import hierarchy.DescentEstimatorLiteralIssue
-import hierarchy.DescentPackedWalshStaticText
-import hierarchy.DescentGLPhysicalInvoice
+import Hierarchy.DescentPackedWalshLedger
+import Hierarchy.DescentEstimatorLiteralIssue
+import Hierarchy.DescentPackedWalshStaticText
+import Hierarchy.DescentGLPhysicalInvoice
 
 namespace OAI
 /-! # The whole estimator, including the literal-printing prelude and its original instruction text -/

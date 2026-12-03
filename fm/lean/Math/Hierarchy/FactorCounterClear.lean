@@ -1,4 +1,4 @@
-import hierarchy.FactorBucketPass
+import Hierarchy.FactorBucketPass
 
 namespace OAI
 /-! # Clearing the native counter bank before the owner pass -/

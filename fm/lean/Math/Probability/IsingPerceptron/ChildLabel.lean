@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.NoiseGibbsRegular
+import Probability.IsingPerceptron.NoiseGibbsRegular
 
 namespace OAI
 

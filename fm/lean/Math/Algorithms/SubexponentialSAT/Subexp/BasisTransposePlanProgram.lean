@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.UnaryForPrograms
-import algorithms.subexponential_sat.SubexpNormalizeProgram
-import algorithms.subexponential_sat.subexp.GatherProgram
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.ListRegisterProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.UnaryForPrograms
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.Subexp.GatherProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.ListRegisterProgram
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.Saturation
-import dynamics.entropy_counterexample.SphereCompactSupport
-import dynamics.entropy_counterexample.SphereCharts
+import Dynamics.EntropyCounterexample.Saturation
+import Dynamics.EntropyCounterexample.SphereCompactSupport
+import Dynamics.EntropyCounterexample.SphereCharts
 
 namespace OAI
 

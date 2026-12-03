@@ -1,5 +1,5 @@
-import probability.sat_computability.SupercriticalProbability
-import probability.sat_computability.MaskDeletionTimes
+import Probability.SATComputability.SupercriticalProbability
+import Probability.SATComputability.MaskDeletionTimes
 
 namespace OAI
 

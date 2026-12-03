@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.recovery.OrbitRecovery
-import linear_algebra.matrix_multiplication.recovery.RecoveryGrowth
+import LinearAlgebra.MatrixMultiplication.Recovery.OrbitRecovery
+import LinearAlgebra.MatrixMultiplication.Recovery.RecoveryGrowth
 
 namespace OAI
 

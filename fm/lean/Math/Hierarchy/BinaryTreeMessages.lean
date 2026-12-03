@@ -1,4 +1,4 @@
-import hierarchy.BinaryTreeTablePorts
+import Hierarchy.BinaryTreeTablePorts
 
 namespace OAI
 /-! # Messages for the binary-tree contraction

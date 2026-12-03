@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.EtaleCoordinates
-import number_theory.padic_hodge.geometric_comparison.smooth.WittGlobalSliceResolution
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ChartImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.EtaleCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.WittGlobalSliceResolution
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ChartImage
 
 /-! # Etale Slice Resolution -/
 

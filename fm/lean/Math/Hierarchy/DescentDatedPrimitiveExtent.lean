@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentOrdinaryPaletteLayout
-import hierarchy.DescentOrdinaryPaletteBirthLayout
-import hierarchy.DescentPrimitivePalettePrintedBits
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentOrdinaryPaletteLayout
+import Hierarchy.DescentOrdinaryPaletteBirthLayout
+import Hierarchy.DescentPrimitivePalettePrintedBits
 
 namespace OAI
 /-! Public address of the complete primitive archive, relative to the preceding operand book. -/

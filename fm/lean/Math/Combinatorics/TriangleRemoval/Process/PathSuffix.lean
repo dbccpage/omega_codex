@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.TriangleGrowth
-import combinatorics.triangle_removal.process.Parent
-import combinatorics.triangle_removal.process.Within
-import combinatorics.triangle_removal.tracking.RootedExposedCollisionWitness
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth
+import Combinatorics.TriangleRemoval.Process.Parent
+import Combinatorics.TriangleRemoval.Process.Within
+import Combinatorics.TriangleRemoval.Tracking.RootedExposedCollisionWitness
 
 namespace OAI
 

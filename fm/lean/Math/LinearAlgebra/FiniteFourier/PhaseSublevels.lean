@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PhasePrice
-import linear_algebra.spectral_books.SpectralSublevels
+import LinearAlgebra.FiniteFourier.PhasePrice
+import LinearAlgebra.SpectralBooks.SpectralSublevels
 
 /-! # Closed sublevels of the controlled-phase rectangle value
 

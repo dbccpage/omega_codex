@@ -1,4 +1,4 @@
-import computability.wl_identification.RefinementCorrectness
+import Computability.WLIdentification.RefinementCorrectness
 
 namespace OAI
 

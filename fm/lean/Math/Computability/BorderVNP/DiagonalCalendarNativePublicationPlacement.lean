@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarReportOpenRoom
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.DiagonalPublishedSlottedReadback
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarReportOpenRoom
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalPublishedSlottedReadback
 
 /-! # Native geometry and physical placement at a calibrated planner return -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.FiniteNormalizedFrame
+import Combinatorics.Progressions.Linear.FiniteNormalizedFrame
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.AnalyticalLimits
+import Combinatorics.Ryser.Selection.AnalyticalLimits
 import Mathlib.Tactic.NormNum
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Affine
+import Analysis.PDE.Schauder.Calculus.Schauder.Affine
 
 /-! Returning a local Hessian Hölder estimate to the original coordinates. -/
 

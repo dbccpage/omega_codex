@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMMemoryMessages
-import computability.vpvnp.RAMWordBounds
+import Computability.VPVNP.RAMMemoryMessages
+import Computability.VPVNP.RAMWordBounds
 
 /-!
 # Word bounds throughout the distributed RAM sort

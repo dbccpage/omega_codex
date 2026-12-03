@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.Metric
+import Combinatorics.EditDistance.Metric
 
 namespace OAI
 

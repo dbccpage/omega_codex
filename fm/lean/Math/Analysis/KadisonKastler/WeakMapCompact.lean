@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompleteWeakLimits
+import Analysis.KadisonKastler.CompleteWeakLimits
 import Mathlib.Topology.Compactness.Compact
 
 namespace OAI

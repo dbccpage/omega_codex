@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CompletionSplit
+import NumberTheory.DirichletL.Descent.CompletionSplit
 
 namespace OAI
 

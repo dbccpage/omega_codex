@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.NestedAverage
+import Analysis.LipschitzHilbert.Estimates.NestedAverage
 
 namespace OAI
 

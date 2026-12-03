@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombKernelSmooth
-import mathematical_physics.continuum_coulomb.reduction.Dilation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombKernelSmooth
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Dilation
 
 namespace OAI
 

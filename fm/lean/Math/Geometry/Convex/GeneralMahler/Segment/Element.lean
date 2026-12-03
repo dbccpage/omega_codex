@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.Circle
+import Geometry.Convex.GeneralMahler.Scalar.Circle
 
 namespace OAI
 /-! Elementary small angle quantitative inequalities. -/

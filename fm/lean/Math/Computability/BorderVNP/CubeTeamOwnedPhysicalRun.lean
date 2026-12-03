@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedPhysicalRoles
-import computability.border_vnp.CubeTeamOwnedPhysicalReadback
+import Computability.BorderVNP.CubeTeamOwnedPhysicalRoles
+import Computability.BorderVNP.CubeTeamOwnedPhysicalReadback
 
 /-! # Native execution of every owned row and publication of the verified banks -/
 

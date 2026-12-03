@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.AnalyticDiskLogDerivative
+import NumberTheory.CubicMoment.Estimates.AnalyticDiskLogDerivative
 
 namespace OAI
 

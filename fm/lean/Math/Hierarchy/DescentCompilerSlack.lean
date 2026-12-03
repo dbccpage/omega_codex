@@ -1,4 +1,4 @@
-import hierarchy.DescentCompilerIteration
+import Hierarchy.DescentCompilerIteration
 import Mathlib.Data.Fintype.Card
 
 namespace OAI

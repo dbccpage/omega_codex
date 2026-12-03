@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.TimeAdvance
-import combinatorics.k_median.process.FrozenBatchBound
+import Combinatorics.KMedian.Geometry.TimeAdvance
+import Combinatorics.KMedian.Process.FrozenBatchBound
 
 namespace OAI
 

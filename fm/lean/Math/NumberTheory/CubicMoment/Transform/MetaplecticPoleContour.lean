@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinContour
+import NumberTheory.CubicMoment.Estimates.MellinContour
 import Mathlib.Analysis.Complex.RemovableSingularity
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 

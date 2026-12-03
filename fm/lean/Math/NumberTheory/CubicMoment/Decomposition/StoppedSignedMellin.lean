@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedMellinRows
-import number_theory.cubic_moment.estimates.MellinSignedIntegration
+import NumberTheory.CubicMoment.Decomposition.StoppedMellinRows
+import NumberTheory.CubicMoment.Estimates.MellinSignedIntegration
 
 namespace OAI
 

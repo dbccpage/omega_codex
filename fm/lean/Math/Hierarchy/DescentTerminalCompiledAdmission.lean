@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCompiledPrefixRuntime
-import hierarchy.DescentTerminalRowFrames
+import Hierarchy.DescentTerminalCompiledPrefixRuntime
+import Hierarchy.DescentTerminalRowFrames
 
 namespace OAI
 /-! # Both sticky words and the private scalar on the actual combined prefix -/

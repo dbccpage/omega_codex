@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.simplex.OverlapVolume
+import Geometry.CylinderCovering.Simplex.OverlapVolume
 
 namespace OAI
 

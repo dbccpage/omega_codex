@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Transfers
+import Analysis.DiamondDistortion.Transfers
 
 namespace OAI
 

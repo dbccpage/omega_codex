@@ -1,4 +1,4 @@
-import computability.integer_multiplication.TMModel
+import Computability.IntegerMultiplication.TMModel
 
 /-! Exact erase-and-rewind trace on a marked visited interval. Static tracks
 (such as previously installed fences) are carried unchanged. -/

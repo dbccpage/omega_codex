@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.CompactificationIdentity
+import Analysis.AncientFlat.Profile.CompactificationIdentity
 
 namespace OAI
 noncomputable section

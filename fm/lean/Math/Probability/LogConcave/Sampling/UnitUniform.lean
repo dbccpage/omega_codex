@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.Model
+import Probability.LogConcave.Model
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.OriginFrameComparison
-import algebraic_geometry.picard.poincare_bundle.kernel.IntersectionSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.OriginFrameComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.IntersectionSymmetry
 
 /-! # Frame Point Symmetry -/
 

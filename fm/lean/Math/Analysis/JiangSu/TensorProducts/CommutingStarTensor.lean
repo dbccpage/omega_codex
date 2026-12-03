@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.Regularization
-import analysis.jiang_su.tensor_products.SimpleCStarAlgebraic
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.Regularization
+import Analysis.JiangSu.TensorProducts.SimpleCStarAlgebraic
 
 namespace OAI
 

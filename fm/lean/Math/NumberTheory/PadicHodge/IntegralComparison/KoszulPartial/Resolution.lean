@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulBasisResolution
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Forget
-import number_theory.padic_hodge.integral_comparison.resolution.CohomologyMaps
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulBasisResolution
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Forget
+import NumberTheory.PadicHodge.IntegralComparison.Resolution.CohomologyMaps
 
 /-! # Resolution -/
 

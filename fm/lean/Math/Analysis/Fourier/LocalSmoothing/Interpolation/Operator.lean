@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.interpolation.Weak
-import analysis.fourier.restriction.OperatorInterpolation
+import Analysis.Fourier.LocalSmoothing.Interpolation.Weak
+import Analysis.Fourier.Restriction.OperatorInterpolation
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

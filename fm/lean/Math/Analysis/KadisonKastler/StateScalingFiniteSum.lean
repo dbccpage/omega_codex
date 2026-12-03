@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateScalingPartialIsometry
+import Analysis.KadisonKastler.StateScalingPartialIsometry
 
 namespace OAI
 

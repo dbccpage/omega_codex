@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.GenericNormalization
-import number_theory.jacobsthal.siegel.Homogenize
+import NumberTheory.Jacobsthal.Siegel.GenericNormalization
+import NumberTheory.Jacobsthal.Siegel.Homogenize
 
 namespace OAI
 

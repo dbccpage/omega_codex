@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixVectorTrace
-import analysis.kadison_kastler.ClippedCoefficients
+import Analysis.KadisonKastler.MatrixVectorTrace
+import Analysis.KadisonKastler.ClippedCoefficients
 
 namespace OAI
 

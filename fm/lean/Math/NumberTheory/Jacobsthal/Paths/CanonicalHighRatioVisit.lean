@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.FullOccupationRatioTail
+import NumberTheory.Jacobsthal.Renewal.FullOccupationRatioTail
 
 namespace OAI
 

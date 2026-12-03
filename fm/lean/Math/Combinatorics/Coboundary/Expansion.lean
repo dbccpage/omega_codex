@@ -1,5 +1,5 @@
-import combinatorics.coboundary.Mixing
-import combinatorics.coboundary.Averaging
+import Combinatorics.Coboundary.Mixing
+import Combinatorics.Coboundary.Averaging
 
 namespace OAI
 

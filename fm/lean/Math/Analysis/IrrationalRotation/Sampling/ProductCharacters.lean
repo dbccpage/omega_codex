@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.irrational_rotation.model.ProductCharacters
+import Analysis.IrrationalRotation.Model.ProductCharacters
 
 namespace OAI
 

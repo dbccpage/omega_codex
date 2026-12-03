@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationNormalizedCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.affine.NormalizedCriterion
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.DegreeRankProfile
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationNormalizedCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.NormalizedCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.DegreeRankProfile
 
 /-! # Valuation Chart Point -/
 

@@ -1,5 +1,5 @@
-import probability.spanning_forest.InnovationSubdivision
-import probability.spanning_forest.InnovationLawIdentification
+import Probability.SpanningForest.InnovationSubdivision
+import Probability.SpanningForest.InnovationLawIdentification
 
 namespace OAI
 

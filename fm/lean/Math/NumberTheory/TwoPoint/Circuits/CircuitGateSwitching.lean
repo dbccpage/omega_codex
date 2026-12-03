@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitDecisionRestriction
-import number_theory.two_point.circuits.CircuitSwitchingLemma
+import NumberTheory.TwoPoint.Circuits.CircuitDecisionRestriction
+import NumberTheory.TwoPoint.Circuits.CircuitSwitchingLemma
 
 namespace OAI
 

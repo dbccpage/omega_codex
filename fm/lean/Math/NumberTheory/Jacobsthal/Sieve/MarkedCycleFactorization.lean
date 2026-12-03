@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.MarkedCostSublaws
+import NumberTheory.Jacobsthal.Probability.MarkedCostSublaws
 
 namespace OAI
 

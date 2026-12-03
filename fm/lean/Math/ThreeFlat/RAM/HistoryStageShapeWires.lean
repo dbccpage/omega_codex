@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryPortMap
-import three_flat.diagonal.HistoryWordLayout
-import three_flat.diagonal.HistoryPostorder
+import ThreeFlat.RAM.HistoryPortMap
+import ThreeFlat.Diagonal.HistoryWordLayout
+import ThreeFlat.Diagonal.HistoryPostorder
 
 namespace OAI
 /-! # Numeric kernel and old-child addresses of an individual ordered stage -/

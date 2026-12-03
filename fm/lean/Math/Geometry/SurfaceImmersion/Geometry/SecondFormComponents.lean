@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ActualSecondFormFrame
-import geometry.surface_immersion.primitive.CrossingProjectionBounds
-import geometry.immersion.closed_surface.ChartModel
+import Geometry.SurfaceImmersion.Geometry.ActualSecondFormFrame
+import Geometry.SurfaceImmersion.Primitive.CrossingProjectionBounds
+import Geometry.Immersion.ClosedSurface.ChartModel
 
 namespace OAI
 

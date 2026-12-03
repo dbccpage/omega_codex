@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.Conormal
-import algebraic_geometry.divisors.line_bundles.global_conormal.ChowJointDetection
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Conormal
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.ChowJointDetection
 
 /-! # Chow Joint Detection -/
 

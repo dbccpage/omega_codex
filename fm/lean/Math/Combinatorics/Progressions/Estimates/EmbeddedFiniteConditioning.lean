@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.FiniteConditionedMass
-import combinatorics.progressions.probability.NormalizedDensityL1
+import Combinatorics.Progressions.Probability.FiniteConditionedMass
+import Combinatorics.Progressions.Probability.NormalizedDensityL1
 
 namespace OAI
 

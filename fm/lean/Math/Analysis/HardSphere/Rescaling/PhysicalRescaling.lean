@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.BoxWeight
+import Analysis.HardSphere.Geometry.BoxWeight
 
 namespace OAI
 

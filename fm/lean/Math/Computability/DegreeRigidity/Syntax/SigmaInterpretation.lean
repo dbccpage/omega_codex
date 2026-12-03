@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GenericFilterName
-import computability.degree_rigidity.syntax.MembershipInterpretation
+import Computability.DegreeRigidity.Representation.GenericFilterName
+import Computability.DegreeRigidity.Syntax.MembershipInterpretation
 
 namespace OAI
 

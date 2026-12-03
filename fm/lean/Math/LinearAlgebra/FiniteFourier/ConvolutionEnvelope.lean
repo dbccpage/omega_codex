@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionRecurrence
-import linear_algebra.finite_fourier.ConvolutionCost
+import LinearAlgebra.FiniteFourier.ConvolutionRecurrence
+import LinearAlgebra.FiniteFourier.ConvolutionCost
 
 /-! # The shorter-length envelope in the integral convolution bound -/
 

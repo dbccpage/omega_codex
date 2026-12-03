@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.LeadingCancellation
-import algebraic_geometry.hilbert_scheme.presentations.LeadingTermProductRemainder
+import AlgebraicGeometry.HilbertScheme.Presentations.LeadingCancellation
+import AlgebraicGeometry.HilbertScheme.Presentations.LeadingTermProductRemainder
 
 /-! # Leading Representation Lowering -/
 

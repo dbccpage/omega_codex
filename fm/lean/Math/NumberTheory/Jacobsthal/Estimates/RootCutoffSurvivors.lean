@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.CrossingBandGeometry
-import number_theory.jacobsthal.sieve.SurvivorResidueShift
+import NumberTheory.Jacobsthal.Partitions.CrossingBandGeometry
+import NumberTheory.Jacobsthal.Sieve.SurvivorResidueShift
 
 namespace OAI
 

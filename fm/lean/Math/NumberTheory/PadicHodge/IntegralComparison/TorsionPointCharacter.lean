@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.TorsionSchemeCharacter
-import algebraic_geometry.formal_geometry.completion.TorsionPointAction
+import NumberTheory.PadicHodge.IntegralComparison.TorsionSchemeCharacter
+import AlgebraicGeometry.FormalGeometry.Completion.TorsionPointAction
 
 /-! # Torsion Point Character -/
 

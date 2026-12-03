@@ -1,4 +1,4 @@
-import geometry.projection_volume.Basic
+import Geometry.ProjectionVolume.Basic
 import Mathlib.Analysis.Normed.Affine.AddTorsorBases
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.MeasureTheory.Measure.OpenPos

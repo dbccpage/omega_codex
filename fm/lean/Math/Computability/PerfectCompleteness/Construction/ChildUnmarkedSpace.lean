@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.BilinearWitnessLemmas
-import computability.perfect_completeness.decoding.ChildAssemblyProjection
-import computability.perfect_completeness.sampling.UniformChildSum
+import Computability.PerfectCompleteness.Algebra.BilinearWitnessLemmas
+import Computability.PerfectCompleteness.Decoding.ChildAssemblyProjection
+import Computability.PerfectCompleteness.Sampling.UniformChildSum
 
 namespace OAI
 

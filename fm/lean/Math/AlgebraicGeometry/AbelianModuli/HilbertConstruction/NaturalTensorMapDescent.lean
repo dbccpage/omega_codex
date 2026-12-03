@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatTensorIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatTensorIsoDescent
 
 /-! # Natural Tensor Map Descent -/
 

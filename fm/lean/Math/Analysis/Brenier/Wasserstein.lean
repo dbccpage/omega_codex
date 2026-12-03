@@ -1,4 +1,4 @@
-import analysis.brenier.Optimality
+import Analysis.Brenier.Optimality
 
 namespace OAI
 

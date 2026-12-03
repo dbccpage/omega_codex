@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.LocalDomain
+import AlgebraicGeometry.Resolution.Blowups.Etale.LocalDomain
 
 /-! # Local Coordinate Prime -/
 

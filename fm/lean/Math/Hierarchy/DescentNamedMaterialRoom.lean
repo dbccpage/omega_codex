@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredDonorExtent
-import hierarchy.DescentIssuedMaterialExtentRoom
-import hierarchy.DescentDatedMaterialRoom
-import hierarchy.DescentDatedSignedAny
+import Hierarchy.DescentRegisteredDonorExtent
+import Hierarchy.DescentIssuedMaterialExtentRoom
+import Hierarchy.DescentDatedMaterialRoom
+import Hierarchy.DescentDatedSignedAny
 
 namespace OAI
 /-! # The selected original donor supplies the full material bank on the fixed date -/

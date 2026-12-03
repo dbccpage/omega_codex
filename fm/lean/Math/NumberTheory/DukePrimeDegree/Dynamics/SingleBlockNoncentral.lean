@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockTransverse
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockTransverse
 import Mathlib.Order.Filter.AtTopBot.Basic
 
 namespace OAI

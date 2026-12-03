@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTwistLowerBound
+import Topology.ArtinGroups.Complexes.PositiveTwistLowerBound
 
 namespace OAI
 

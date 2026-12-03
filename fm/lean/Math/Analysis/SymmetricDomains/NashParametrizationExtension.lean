@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.Vector
-import analysis.symmetric_domains.AnalyticExtensionSemialgebraicAlgebraic
+import Analysis.SymmetricDomains.Vector
+import Analysis.SymmetricDomains.AnalyticExtensionSemialgebraicAlgebraic
 
 namespace OAI
 

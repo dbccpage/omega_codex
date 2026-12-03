@@ -1,4 +1,4 @@
-import analysis.modular_recovery.FiniteMoments
+import Analysis.ModularRecovery.FiniteMoments
 
 namespace OAI
 

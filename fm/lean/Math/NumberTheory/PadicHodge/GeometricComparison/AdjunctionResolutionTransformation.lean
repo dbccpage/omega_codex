@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.complex.Adjunction
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Adjunction Resolution Transformation -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.LLL
+import Optimization.LinearProgramming.Lattice.LLL
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 

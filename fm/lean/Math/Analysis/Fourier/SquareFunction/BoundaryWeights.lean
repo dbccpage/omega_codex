@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.Summation
+import Analysis.Fourier.SquareFunction.Summation
 
 /-! Dyadic shell widths and the summable numerical losses at the strict
 Stein threshold. -/

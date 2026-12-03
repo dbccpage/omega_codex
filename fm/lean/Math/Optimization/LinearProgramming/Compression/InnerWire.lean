@@ -1,4 +1,4 @@
-import optimization.linear_programming.games.RecoveryMachineWire
+import Optimization.LinearProgramming.Games.RecoveryMachineWire
 
 /-! Four public control fields for the minor arithmetic service. The two dimensions are
 written in unary by the surrounding address RAM and the lookup rank is written in binary. -/

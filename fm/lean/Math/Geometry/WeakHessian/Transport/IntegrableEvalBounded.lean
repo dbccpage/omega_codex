@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.GammaNatMulLeft
-import geometry.weak_hessian.local_bounds.AscendingSlope
-import geometry.weak_hessian.geodesics.SquareControl
+import Geometry.WeakHessian.LocalBounds.GammaNatMulLeft
+import Geometry.WeakHessian.LocalBounds.AscendingSlope
+import Geometry.WeakHessian.Geodesics.SquareControl
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.RemainingProductKernel
-import number_theory.duke_prime_degree.entropy.FutureAtomCovariance
-import number_theory.duke_prime_degree.entropy.RemainingExpansionInformation
-import number_theory.duke_prime_degree.dynamics.OneSidedCoboundary
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductKernel
+import NumberTheory.DukePrimeDegree.Entropy.FutureAtomCovariance
+import NumberTheory.DukePrimeDegree.Entropy.RemainingExpansionInformation
+import NumberTheory.DukePrimeDegree.Dynamics.OneSidedCoboundary
 
 namespace OAI
 

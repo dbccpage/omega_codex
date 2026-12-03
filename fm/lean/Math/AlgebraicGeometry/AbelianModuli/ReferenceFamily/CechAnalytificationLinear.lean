@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.AnalytificationScalars
-import algebraic_geometry.sheaf_cohomology.CechLinearComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.AnalytificationScalars
+import AlgebraicGeometry.SheafCohomology.CechLinearComparison
 
 /-! # Cech Analytification Linear -/
 

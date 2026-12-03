@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.RescaledBallCharts
-import analysis.riesz_rectifiability.foundations.ImmediateChildPartition
+import Analysis.RieszRectifiability.Surfaces.RescaledBallCharts
+import Analysis.RieszRectifiability.Foundations.ImmediateChildPartition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.ReflectionPool
+import NumberTheory.DirichletL.GaussSum.ReflectionPool
 
 namespace OAI
 

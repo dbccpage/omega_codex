@@ -1,10 +1,10 @@
-import hierarchy.ProtocolRAMCatalystPurchasedBirth
-import hierarchy.ProtocolRAMCatalystBirthArchive
-import hierarchy.ProtocolRAMNativeStripFormats
-import hierarchy.ProtocolRAMCalendarStripPortBanks
-import hierarchy.ProbePurchaseArchiveOrigin
-import hierarchy.ProtocolRAMCoreCatalogueOperands
-import hierarchy.ProtocolRAMPurchaseCalendarROM
+import Hierarchy.ProtocolRAMCatalystPurchasedBirth
+import Hierarchy.ProtocolRAMCatalystBirthArchive
+import Hierarchy.ProtocolRAMNativeStripFormats
+import Hierarchy.ProtocolRAMCalendarStripPortBanks
+import Hierarchy.ProbePurchaseArchiveOrigin
+import Hierarchy.ProtocolRAMCoreCatalogueOperands
+import Hierarchy.ProtocolRAMPurchaseCalendarROM
 
 namespace OAI
 /-! # The original frozen shelf at the actual entry of a purchased date -/

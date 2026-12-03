@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.flows.EscapingLevelEnergyObstruction
-import geometry.cannon.flows.FarDiam
+import Geometry.Cannon.Flows.EscapingLevelEnergyObstruction
+import Geometry.Cannon.Flows.FarDiam
 
 namespace OAI
 

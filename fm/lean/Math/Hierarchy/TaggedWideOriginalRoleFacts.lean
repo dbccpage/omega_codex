@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOriginalSweep
-import hierarchy.TaggedWideRolePageRun
+import Hierarchy.TaggedWideOriginalSweep
+import Hierarchy.TaggedWideRolePageRun
 
 namespace OAI
 /-! # Retaining every actual dated role field through the original sequence -/

@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.PulseCurvaturePrincipal
-import geometry.isometric_immersion.darboux.QPrincipal
-import geometry.isometric_immersion.calculus.AffineCovariantHessian
+import Geometry.IsometricImmersion.Pulses.PulseCurvaturePrincipal
+import Geometry.IsometricImmersion.Darboux.QPrincipal
+import Geometry.IsometricImmersion.Calculus.AffineCovariantHessian
 
 namespace OAI
 

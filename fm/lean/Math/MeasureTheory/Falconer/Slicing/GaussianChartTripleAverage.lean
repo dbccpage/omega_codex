@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GnomonicSliceLaw
-import measure_theory.falconer.recursion.AnchoredTriplePotential
+import MeasureTheory.Falconer.Slicing.GnomonicSliceLaw
+import MeasureTheory.Falconer.Recursion.AnchoredTriplePotential
 
 namespace OAI
 

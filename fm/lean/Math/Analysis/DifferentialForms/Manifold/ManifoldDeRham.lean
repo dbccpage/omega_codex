@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Derivative
+import Analysis.DifferentialForms.Manifold.Derivative
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex

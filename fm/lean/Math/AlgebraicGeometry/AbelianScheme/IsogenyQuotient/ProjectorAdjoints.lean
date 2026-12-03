@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ConjugateProjectors
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SourcePairingFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ConjugateProjectors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SourcePairingFormula
 
 /-! # Projector Adjoints -/
 

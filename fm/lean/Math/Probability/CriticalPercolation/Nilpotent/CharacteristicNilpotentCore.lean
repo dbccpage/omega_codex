@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.SolvableGrowth
+import Probability.CriticalPercolation.LinearGroups.SolvableGrowth
 
 namespace OAI
 

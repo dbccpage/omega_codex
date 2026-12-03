@@ -1,6 +1,6 @@
-import combinatorics.discrete_convexity.Basic
-import combinatorics.discrete_convexity.CoordinateObservations
-import combinatorics.discrete_convexity.UnionBound
+import Combinatorics.DiscreteConvexity.Basic
+import Combinatorics.DiscreteConvexity.CoordinateObservations
+import Combinatorics.DiscreteConvexity.UnionBound
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

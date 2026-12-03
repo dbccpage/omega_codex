@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.IntegralPrecision
+import Combinatorics.KMedianRecovery.Algorithms.IntegralPrecision
 
 namespace OAI
 

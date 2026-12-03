@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.VectorCutoffGradient
+import Analysis.HodgeTheory.Decomposition.VectorCutoffGradient
 
 /-! # Vector Cutoff Insertion -/
 

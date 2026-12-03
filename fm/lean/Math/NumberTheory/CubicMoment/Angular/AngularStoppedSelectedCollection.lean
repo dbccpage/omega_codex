@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularStoppedSelectedRow
-import number_theory.cubic_moment.decomposition.StoppedSelectedCollection
-import number_theory.cubic_moment.decomposition.StoppedSelectedReindex
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularStoppedSelectedRow
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedCollection
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedReindex
 
 namespace OAI
 

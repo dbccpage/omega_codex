@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarIssuedHistory
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalSelectedIssuedOwnerTables
+import Computability.BorderVNP.DiagonalCalendarIssuedHistory
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalSelectedIssuedOwnerTables
 
 /-! # Issued sparse private cells on the single chosen frozen calendar -/
 

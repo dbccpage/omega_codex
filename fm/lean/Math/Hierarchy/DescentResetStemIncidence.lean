@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemPortData
-import hierarchy.DescentResetStemDescriptorRAM
-import hierarchy.DescentResetStemObservedWord
+import Hierarchy.DescentResetStemPortData
+import Hierarchy.DescentResetStemDescriptorRAM
+import Hierarchy.DescentResetStemObservedWord
 
 namespace OAI
 /-! # Detecting a physical stem at a receiver from its endpoint and neighbor words -/

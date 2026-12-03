@@ -1,7 +1,7 @@
-import algebra.modules.ScalarModuleUnderlyingGroup
-import algebraic_geometry.sheaves.ModuleSheafRestrictionCarrier
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalCohomologyExcision
+import Algebra.Modules.ScalarModuleUnderlyingGroup
+import AlgebraicGeometry.Sheaves.ModuleSheafRestrictionCarrier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalCohomologyExcision
 
 /-! # Module Carrier -/
 

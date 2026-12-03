@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.MontelExpandingDomains
+import Analysis.SymmetricDomains.MontelExpandingDomains
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.EqualScaleCellSeparation
+import Analysis.CircleDomains.Topology.EqualScaleCellSeparation
 
 namespace OAI
 

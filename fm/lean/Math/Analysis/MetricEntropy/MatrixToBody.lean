@@ -1,6 +1,6 @@
-import analysis.metric_entropy.ConvexBody
-import analysis.metric_entropy.PolarCover
-import analysis.metric_entropy.CoordinateTransport
+import Analysis.MetricEntropy.ConvexBody
+import Analysis.MetricEntropy.PolarCover
+import Analysis.MetricEntropy.CoordinateTransport
 import Mathlib.Tactic.Linarith
 
 namespace OAI

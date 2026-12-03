@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticAmplification
-import number_theory.joint_dickman.probability.QuotientSiteUnion
+import NumberTheory.JointDickman.Amplification.ArithmeticAmplification
+import NumberTheory.JointDickman.Probability.QuotientSiteUnion
 
 namespace OAI
 

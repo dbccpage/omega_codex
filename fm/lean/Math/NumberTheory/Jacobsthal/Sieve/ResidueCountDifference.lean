@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Data.Int.GCD
 import Mathlib.Tactic
-import number_theory.jacobsthal.sieve.EulerProductRatio
+import NumberTheory.Jacobsthal.Sieve.EulerProductRatio
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.CascadeSeedRetainedLaw
-import probability.invariant_ising.fields.CascadeKeepUpdate
-import probability.invariant_ising.arrays.TensorAncestorRandomization
+import Probability.InvariantIsing.Fields.CascadeSeedRetainedLaw
+import Probability.InvariantIsing.Fields.CascadeKeepUpdate
+import Probability.InvariantIsing.Arrays.TensorAncestorRandomization
 
 namespace OAI
 

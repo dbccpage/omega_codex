@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.cutting.GraftCircuits
-import algebraic_geometry.character_varieties.foundation.BoundaryReordering
+import AlgebraicGeometry.CharacterVarieties.Cutting.GraftCircuits
+import AlgebraicGeometry.CharacterVarieties.Foundation.BoundaryReordering
 
 namespace OAI
 

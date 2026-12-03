@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorOwnedSources
+import Computability.BorderVNP.FiniteEvaluatorOwnedSources
 
 /-! # The actual field value returned by one owned public assignment
 

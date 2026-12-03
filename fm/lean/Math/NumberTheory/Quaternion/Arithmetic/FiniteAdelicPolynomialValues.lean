@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.FiniteAdelicLattice
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicLattice
 
 /-! # Finite Adelic Polynomial Values -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
-import group_theory.polycyclic_recognition.algebra.BoundedGeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedGeneratorSchemes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.BilinearFourier
-import number_theory.egyptian_fractions.ThreePrimeMinorEnergy
+import NumberTheory.EgyptianFractions.BilinearFourier
+import NumberTheory.EgyptianFractions.ThreePrimeMinorEnergy
 
 namespace OAI
 noncomputable section

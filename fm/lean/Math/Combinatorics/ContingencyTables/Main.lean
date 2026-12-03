@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.FactorialLift
-import combinatorics.contingency_tables.UnconditionalMain
+import Combinatorics.ContingencyTables.FactorialLift
+import Combinatorics.ContingencyTables.UnconditionalMain
 /-!
 # Sampling and counting contingency tables
 

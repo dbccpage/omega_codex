@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.Collars
+import MathematicalPhysics.RapidForcing.Collars
 
 namespace OAI
 

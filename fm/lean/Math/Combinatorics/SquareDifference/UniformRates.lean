@@ -1,4 +1,4 @@
-import combinatorics.square_difference.FiniteKernel
+import Combinatorics.SquareDifference.FiniteKernel
 
 namespace OAI
 

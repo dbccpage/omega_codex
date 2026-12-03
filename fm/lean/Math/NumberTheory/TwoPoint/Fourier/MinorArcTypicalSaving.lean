@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcDyadicIntegral
-import number_theory.two_point.fourier.MinorArcTypicalIntegral
+import NumberTheory.TwoPoint.Fourier.MinorArcDyadicIntegral
+import NumberTheory.TwoPoint.Fourier.MinorArcTypicalIntegral
 
 namespace OAI
 

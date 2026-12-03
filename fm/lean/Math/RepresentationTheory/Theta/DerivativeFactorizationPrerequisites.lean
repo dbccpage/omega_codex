@@ -1,4 +1,4 @@
-import representation_theory.theta.DerivativeFactorizationDefinitions
+import RepresentationTheory.Theta.DerivativeFactorizationDefinitions
 
 /-! # Derivative Factorization Prerequisites -/
 

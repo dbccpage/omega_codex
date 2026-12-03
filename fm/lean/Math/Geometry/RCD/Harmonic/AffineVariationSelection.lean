@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.VanishingRadiusCost
+import Geometry.RCD.Coordinates.VanishingRadiusCost
 import Mathlib.MeasureTheory.Integral.Average
 
 namespace OAI

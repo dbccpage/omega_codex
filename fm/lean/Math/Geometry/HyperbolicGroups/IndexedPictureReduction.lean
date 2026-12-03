@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.WordPictureFold
-import geometry.hyperbolic_groups.IndexedWordPicture
-import geometry.hyperbolic_groups.IndexedPictureFold
+import Geometry.HyperbolicGroups.WordPictureFold
+import Geometry.HyperbolicGroups.IndexedWordPicture
+import Geometry.HyperbolicGroups.IndexedPictureFold
 
 namespace OAI
 

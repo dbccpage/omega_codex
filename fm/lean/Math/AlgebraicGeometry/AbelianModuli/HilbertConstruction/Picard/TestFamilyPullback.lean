@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.BundlePicardClass
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.BundlePicardClass
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyFunctor
 
 /-! # Test Family Pullback -/
 

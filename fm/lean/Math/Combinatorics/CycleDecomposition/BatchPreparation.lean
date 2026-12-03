@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.CollisionEstimates
+import Combinatorics.CycleDecomposition.CollisionEstimates
 
 namespace OAI
 

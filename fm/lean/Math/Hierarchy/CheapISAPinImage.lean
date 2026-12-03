@@ -1,6 +1,6 @@
-import hierarchy.CheapISABanks
-import three_flat.diagonal.TraceWordTests
-import three_flat.diagonal.TraceBanks
+import Hierarchy.CheapISABanks
+import ThreeFlat.Diagonal.TraceWordTests
+import ThreeFlat.Diagonal.TraceBanks
 
 namespace OAI
 /-! # Fixed Boolean input pins and the observed low bits of the constant-ISA simulation -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.CompactTestsInMeasure
+import Probability.InvariantIsing.Spectral.CompactTestsInMeasure
 
 namespace OAI
 

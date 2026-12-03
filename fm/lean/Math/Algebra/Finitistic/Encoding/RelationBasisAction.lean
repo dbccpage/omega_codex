@@ -1,5 +1,5 @@
-import algebra.finitistic.encoding.RelationBasisCoefficients
-import algebra.finitistic.selection.SelectionEncoding
+import Algebra.Finitistic.Encoding.RelationBasisCoefficients
+import Algebra.Finitistic.Selection.SelectionEncoding
 
 namespace OAI
 noncomputable section

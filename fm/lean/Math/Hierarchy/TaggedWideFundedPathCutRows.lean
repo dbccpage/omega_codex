@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideFundedCursorRows
-import hierarchy.WidthSignedPathCertificate
-import hierarchy.TaggedWideFundedReceiptCuts
-import hierarchy.ProbeFixedPathCash
+import Hierarchy.TaggedWideFundedCursorRows
+import Hierarchy.WidthSignedPathCertificate
+import Hierarchy.TaggedWideFundedReceiptCuts
+import Hierarchy.ProbeFixedPathCash
 
 namespace OAI
 /-! # Cofinal funding of the row geometry on every actual encoded calendar path -/

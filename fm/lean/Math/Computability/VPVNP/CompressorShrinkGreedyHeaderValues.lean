@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkHeaderReads
-import computability.vpvnp.CompressorShrinkHistoryDirectory
-import computability.vpvnp.CompressorBlockHeaderRun
-import computability.vpvnp.CompressorGreedyPlannerFootprint
+import Computability.VPVNP.CompressorShrinkHeaderReads
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.CompressorBlockHeaderRun
+import Computability.VPVNP.CompressorGreedyPlannerFootprint
 
 /-!
 # The greedy workers' physical input header after a shrinking substep

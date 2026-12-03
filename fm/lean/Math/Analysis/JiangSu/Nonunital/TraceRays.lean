@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.CompactTraceBase
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.CompactTraceBase
 
 namespace OAI
 

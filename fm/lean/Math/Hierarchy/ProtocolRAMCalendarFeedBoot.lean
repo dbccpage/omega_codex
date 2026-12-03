@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarFeedStock
-import hierarchy.ProtocolRAMCalendarBoot
-import hierarchy.ProtocolRAMCalendarFeedLifetime
+import Hierarchy.ProtocolRAMCalendarFeedStock
+import Hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProtocolRAMCalendarFeedLifetime
 
 namespace OAI
 /-! # Installing the actual reserve-slice ROM in the finite permutation header -/

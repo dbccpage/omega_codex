@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochDirections
+import Computability.BorderVNP.ShortenEpochDirections
 
 /-!
 # Finite enumeration for product deck samples

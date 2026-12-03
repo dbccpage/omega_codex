@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.Augmentation
-import algebraic_geometry.complex_multiplication.reference_smooth.Integration
-import algebraic_geometry.complex_multiplication.GlobalNaturality
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Augmentation
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Integration
+import AlgebraicGeometry.ComplexMultiplication.GlobalNaturality
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Hypercohomology -/

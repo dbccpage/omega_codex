@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerClasses
-import algebraic_geometry.abelian_scheme.tate_comparison.ProjectiveFormFaithfulness
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseProjectivity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerClasses
+import AlgebraicGeometry.AbelianScheme.TateComparison.ProjectiveFormFaithfulness
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseProjectivity
 
 /-! # Albanese Form Faithfulness -/
 

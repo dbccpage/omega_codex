@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideInverseAccepted
-import hierarchy.TaggedWireActiveRouting
+import Hierarchy.TaggedWideInverseAccepted
+import Hierarchy.TaggedWireActiveRouting
 
 namespace OAI
 /-! # Reading and admitting the original parent words and selector pins -/

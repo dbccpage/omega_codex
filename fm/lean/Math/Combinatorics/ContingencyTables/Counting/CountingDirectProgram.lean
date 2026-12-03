@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingPreparedState
-import combinatorics.contingency_tables.rooted.RootedOracleConfigProgram
-import combinatorics.contingency_tables.machines.FractionRepetitionProgram
+import Combinatorics.ContingencyTables.Counting.CountingPreparedState
+import Combinatorics.ContingencyTables.Rooted.RootedOracleConfigProgram
+import Combinatorics.ContingencyTables.Machines.FractionRepetitionProgram
 
 namespace OAI
 

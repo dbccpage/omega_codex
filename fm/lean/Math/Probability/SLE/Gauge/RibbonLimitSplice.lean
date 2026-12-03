@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonLimitPassageGeometry
-import probability.sle.geometry.GuideSplice
+import Probability.SLE.Gauge.RibbonLimitPassageGeometry
+import Probability.SLE.Geometry.GuideSplice
 
 namespace OAI
 

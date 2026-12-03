@@ -1,6 +1,6 @@
-import combinatorics.crossing.DetectorAnnihilation
-import combinatorics.crossing.DetectorRelabeling
-import combinatorics.crossing.OrderedNodeIndices
+import Combinatorics.Crossing.DetectorAnnihilation
+import Combinatorics.Crossing.DetectorRelabeling
+import Combinatorics.Crossing.OrderedNodeIndices
 
 namespace OAI
 

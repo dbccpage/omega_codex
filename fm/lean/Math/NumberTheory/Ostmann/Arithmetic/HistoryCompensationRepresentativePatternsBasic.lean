@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.CompensationEqualityPatternsHistory
-import number_theory.ostmann.arithmetic.HistoryPairRepresentatives
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportPair
+import NumberTheory.Ostmann.Arithmetic.CompensationEqualityPatternsHistory
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRepresentatives
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportPair
 
 namespace OAI
 

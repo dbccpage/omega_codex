@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.PotentialSplit
+import Analysis.LiebThirring.PotentialSplit
 
 namespace OAI
 

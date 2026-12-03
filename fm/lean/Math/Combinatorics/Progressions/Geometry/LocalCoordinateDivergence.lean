@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LocalProductContinuity
-import combinatorics.progressions.geometry.DivergenceSupport
+import Combinatorics.Progressions.Estimates.LocalProductContinuity
+import Combinatorics.Progressions.Geometry.DivergenceSupport
 
 namespace OAI
 

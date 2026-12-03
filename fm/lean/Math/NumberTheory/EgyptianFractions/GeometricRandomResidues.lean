@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RandomResidueRealization
-import number_theory.egyptian_fractions.GeometricRandomRanges
+import NumberTheory.EgyptianFractions.RandomResidueRealization
+import NumberTheory.EgyptianFractions.GeometricRandomRanges
 
 namespace OAI
 noncomputable section

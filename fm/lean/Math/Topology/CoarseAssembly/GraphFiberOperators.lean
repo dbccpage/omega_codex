@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CongruenceEdgeOperators
-import topology.coarse_assembly.FiberedGraph
+import Topology.CoarseAssembly.CongruenceEdgeOperators
+import Topology.CoarseAssembly.FiberedGraph
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCoordinateEnergyClosure
-import number_theory.cubic_moment.theta.CubicThetaPoincareLocalization
-import number_theory.cubic_moment.theta.CubicThetaCoreSections
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateEnergyClosure
+import NumberTheory.CubicMoment.Theta.CubicThetaPoincareLocalization
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreSections
 
 namespace OAI
 

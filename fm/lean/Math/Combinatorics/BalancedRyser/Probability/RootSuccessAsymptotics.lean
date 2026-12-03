@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Choose
-import combinatorics.balanced_ryser.probability.RootSuccess
+import Combinatorics.BalancedRyser.Probability.RootSuccess
 
 namespace OAI
 

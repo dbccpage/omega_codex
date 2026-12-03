@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedCandidateWriterLabel
+import Computability.BorderVNP.DiagonalSelectedCandidateWriterLabel
 
 /-! # The result type of the selected physical writer -/
 

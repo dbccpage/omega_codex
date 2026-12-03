@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderExpressions
-import computability.vpvnp.PrimedStackRAMLayout
-import computability.vpvnp.RAMParameters
+import Computability.VPVNP.LiveHeaderExpressions
+import Computability.VPVNP.PrimedStackRAMLayout
+import Computability.VPVNP.RAMParameters
 
 /-!
 # Public geometry and disjoint working regions of the live program

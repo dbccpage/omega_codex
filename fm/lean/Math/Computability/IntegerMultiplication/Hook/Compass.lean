@@ -1,4 +1,4 @@
-import computability.integer_multiplication.hook.Inlet
+import Computability.IntegerMultiplication.Hook.Inlet
 
 namespace OAI
 namespace Computability

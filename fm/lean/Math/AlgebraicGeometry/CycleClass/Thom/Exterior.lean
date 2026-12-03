@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.ComponentRestriction
-import algebraic_geometry.cycle_class.thom.ComponentProductSupports
-import algebraic_geometry.cycle_class.thom.product.ComponentEquiv
-import algebraic_geometry.cycle_class.thom.integral.Product
+import AlgebraicGeometry.CycleClass.Thom.ComponentRestriction
+import AlgebraicGeometry.CycleClass.Thom.ComponentProductSupports
+import AlgebraicGeometry.CycleClass.Thom.Product.ComponentEquiv
+import AlgebraicGeometry.CycleClass.Thom.Integral.Product
 
 /-! # Exterior -/
 

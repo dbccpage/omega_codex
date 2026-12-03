@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.CompressionProjectionTransport
+import Analysis.KadisonSimilarity.FreeProduct.CompressionProjectionTransport
 
 namespace OAI
 

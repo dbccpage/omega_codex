@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.PivotPrefixLayout
-import optimization.linear_programming.geometry.PivotStageRAM
+import Optimization.LinearProgramming.Geometry.PivotPrefixLayout
+import Optimization.LinearProgramming.Geometry.PivotStageRAM
 
 /-! Concrete prefix storage and the fixed instruction block that commits an accepted row. -/
 namespace OAI

@@ -1,5 +1,5 @@
-import algebra.depth_five.ImmFirstTrace
-import algebra.depth_five.PathMassLowerBound
+import Algebra.DepthFive.ImmFirstTrace
+import Algebra.DepthFive.PathMassLowerBound
 
 namespace OAI
 

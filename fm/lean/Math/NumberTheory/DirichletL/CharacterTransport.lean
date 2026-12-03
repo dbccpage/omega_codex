@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.FiniteConductor
+import NumberTheory.DirichletL.FiniteConductor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTPrimeProducts
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrimeProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.balanced_ryser.local.LocalTwoReuseMean
+import Combinatorics.BalancedRyser.Local.LocalTwoReuseMean
 
 namespace OAI
 

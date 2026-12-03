@@ -1,7 +1,7 @@
-import computability.near_square_root.CommonAlphabetRead
-import computability.near_square_root.CommonAlphabetWrite
-import computability.near_square_root.CommonAlphabetMotion
-import computability.near_square_root.CommonAlphabetSpace
+import Computability.NearSquareRoot.CommonAlphabetRead
+import Computability.NearSquareRoot.CommonAlphabetWrite
+import Computability.NearSquareRoot.CommonAlphabetMotion
+import Computability.NearSquareRoot.CommonAlphabetSpace
 
 /-! # Exact physical trace of a block-serialized multitape machine -/
 

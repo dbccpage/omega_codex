@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.calculus.FiniteTaylor
+import Analysis.BiholderTransport.Calculus.FiniteTaylor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Frobenius
+import Algebra.FormalGroup.Honda.Frobenius
 
 namespace OAI
 

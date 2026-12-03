@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Uniqueness of the tick count at a terminal instruction

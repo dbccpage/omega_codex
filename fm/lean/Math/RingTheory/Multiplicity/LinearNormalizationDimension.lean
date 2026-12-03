@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.GradedLinearNormalization
-import ring_theory.multiplicity.LechLengthLe
+import RingTheory.Multiplicity.GradedLinearNormalization
+import RingTheory.Multiplicity.LechLengthLe
 
 namespace OAI
 

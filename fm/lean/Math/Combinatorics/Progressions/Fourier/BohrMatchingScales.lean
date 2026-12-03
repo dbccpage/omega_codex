@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteCellRefinement
-import combinatorics.progressions.fourier.BohrTorusApproximation
+import Combinatorics.Progressions.Estimates.FiniteCellRefinement
+import Combinatorics.Progressions.Fourier.BohrTorusApproximation
 
 namespace OAI
 

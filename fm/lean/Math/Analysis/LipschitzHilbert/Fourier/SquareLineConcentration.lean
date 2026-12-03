@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ShortPositiveSquare
-import analysis.lipschitz_hilbert.estimates.LongDyadicSum
-import analysis.lipschitz_hilbert.packets.PacketLineConcentration
+import Analysis.LipschitzHilbert.Estimates.ShortPositiveSquare
+import Analysis.LipschitzHilbert.Estimates.LongDyadicSum
+import Analysis.LipschitzHilbert.Packets.PacketLineConcentration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalogueRowFields
-import hierarchy.ProbeReportPlacement
-import hierarchy.ProbeCoreBoard
+import Hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProbeReportPlacement
+import Hierarchy.ProbeCoreBoard
 
 namespace OAI
 /-! # The fixed partition of all original terminal report ordinals -/

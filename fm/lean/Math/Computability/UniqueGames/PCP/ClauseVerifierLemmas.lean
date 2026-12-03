@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.unique_games.foundations.PinskerLemmas
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
+import Computability.UniqueGames.Foundations.PinskerLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
 
 namespace OAI
 

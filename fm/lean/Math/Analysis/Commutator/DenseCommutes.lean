@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.WeakOperatorAlgebra
+import Analysis.Commutator.WeakOperatorAlgebra
 
 namespace OAI
 

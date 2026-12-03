@@ -1,5 +1,5 @@
-import optimization.linear_programming.native_price.Tape
-import optimization.linear_programming.lattice.QueryWire
+import Optimization.LinearProgramming.NativePrice.Tape
+import Optimization.LinearProgramming.Lattice.QueryWire
 
 /-! Materialize the two-bit reply of the lattice sign oracle from the native
 comparison's literal three-way return tag. -/

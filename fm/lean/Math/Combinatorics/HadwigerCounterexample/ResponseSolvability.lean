@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ResidualCutPairs
+import Combinatorics.HadwigerCounterexample.ResidualCutPairs
 
 namespace OAI
 

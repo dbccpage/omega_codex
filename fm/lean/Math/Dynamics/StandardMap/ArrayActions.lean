@@ -1,4 +1,4 @@
-import dynamics.standard_map.CriticalLimits
+import Dynamics.StandardMap.CriticalLimits
 
 namespace OAI
 

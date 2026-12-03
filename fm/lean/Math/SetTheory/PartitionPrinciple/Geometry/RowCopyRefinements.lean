@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.NameMixingRanks
-import set_theory.partition_principle.forcing.RowNames
+import SetTheory.PartitionPrinciple.Forcing.NameMixingRanks
+import SetTheory.PartitionPrinciple.Forcing.RowNames
 
 namespace OAI
 

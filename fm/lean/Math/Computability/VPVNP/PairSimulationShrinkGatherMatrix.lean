@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkGatherImage
-import computability.vpvnp.PairSimulationMapHandlerFrame
+import Computability.VPVNP.PairSimulationShrinkGatherImage
+import Computability.VPVNP.PairSimulationMapHandlerFrame
 
 /-!
 # Running one selected party gather and its matrix in the same machine

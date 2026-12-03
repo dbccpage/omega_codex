@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SectionPointSeparation
-import algebraic_geometry.abelian_moduli.hilbert_construction.ComponentwiseClosedDimensionDrop
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SectionPointSeparation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ComponentwiseClosedDimensionDrop
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-! # Pointed Section Component Cuts -/

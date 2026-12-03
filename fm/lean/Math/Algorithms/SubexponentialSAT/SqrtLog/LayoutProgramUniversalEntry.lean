@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramGuard
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScanRestore
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramDiagonalTest
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScalarFromCountsDefinitions
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramDefect
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramGuard
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScanRestore
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramDiagonalTest
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalarFromCountsDefinitions
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramDefect
 
 namespace OAI.Algorithms
 

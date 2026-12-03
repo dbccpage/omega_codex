@@ -1,5 +1,5 @@
-import number_theory.cubic_gram.LatticeCounts
-import number_theory.cubic_gram.IntegerBasis
+import NumberTheory.CubicGram.LatticeCounts
+import NumberTheory.CubicGram.IntegerBasis
 
 namespace OAI
 

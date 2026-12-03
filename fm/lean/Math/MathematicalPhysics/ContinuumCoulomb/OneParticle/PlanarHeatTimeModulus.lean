@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatBoxBounds
-import mathematical_physics.continuum_coulomb.reduction.UniformSamplesOn
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatBoxBounds
+import MathematicalPhysics.ContinuumCoulomb.Reduction.UniformSamplesOn
 
 namespace OAI
 

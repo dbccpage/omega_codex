@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.FiniteCapTransfer
-import combinatorics.binary_edit.EncodedImage
+import Combinatorics.BinaryEdit.FiniteCapTransfer
+import Combinatorics.BinaryEdit.EncodedImage
 
 namespace OAI
 

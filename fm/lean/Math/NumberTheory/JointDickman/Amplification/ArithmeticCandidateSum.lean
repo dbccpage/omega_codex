@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GraphCandidateDecoding
+import NumberTheory.JointDickman.Amplification.GraphCandidateDecoding
 
 namespace OAI
 

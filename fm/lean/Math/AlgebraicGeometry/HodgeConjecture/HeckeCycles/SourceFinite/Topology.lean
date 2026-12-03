@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Product
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicTopology
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedPlaceProduct
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Product
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedPlaceProduct
 
 /-! # Topology -/
 

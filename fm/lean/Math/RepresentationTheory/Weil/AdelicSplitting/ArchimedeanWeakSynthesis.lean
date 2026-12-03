@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.CorrectedWeakAnalysis
-import representation_theory.weil.adelic_splitting.ArchimedeanPhasePlancherel
-import representation_theory.weil.unitary_splitting.WeylSynthesis
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedWeakAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanPhasePlancherel
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesis
 
 /-! # Archimedean Weak Synthesis -/
 

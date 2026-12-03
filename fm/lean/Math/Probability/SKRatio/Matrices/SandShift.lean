@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.FourierMoment
-import probability.sk_ratio.matrices.OpNormNonneg
+import Probability.SKRatio.Matrices.FourierMoment
+import Probability.SKRatio.Matrices.OpNormNonneg
 
 namespace OAI
 

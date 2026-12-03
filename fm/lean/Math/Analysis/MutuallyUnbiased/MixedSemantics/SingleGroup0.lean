@@ -1,20 +1,20 @@
-import analysis.mutually_unbiased.mixed_semantics.GroupedColumns
-import analysis.mutually_unbiased.mixed_semantics.Nodes0
-import analysis.mutually_unbiased.mixed_semantics.SingleRules
-import analysis.mutually_unbiased.pair_semantics.Canonical0
-import analysis.mutually_unbiased.pair_semantics.Canonical1
-import analysis.mutually_unbiased.pair_semantics.Canonical160
-import analysis.mutually_unbiased.pair_semantics.Canonical162
-import analysis.mutually_unbiased.pair_semantics.Canonical249
-import analysis.mutually_unbiased.pair_semantics.Canonical27
-import analysis.mutually_unbiased.pair_semantics.Canonical28
-import analysis.mutually_unbiased.pair_semantics.Sound0
-import analysis.mutually_unbiased.pair_semantics.Sound1
-import analysis.mutually_unbiased.pair_semantics.Sound21
-import analysis.mutually_unbiased.pair_semantics.Sound22
-import analysis.mutually_unbiased.pair_semantics.Sound3
-import analysis.mutually_unbiased.pair_semantics.Sound4
-import analysis.mutually_unbiased.pair_semantics.Sound6
+import Analysis.MutuallyUnbiased.MixedSemantics.GroupedColumns
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes0
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleRules
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical0
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical1
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical160
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical162
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical249
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical27
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical28
+import Analysis.MutuallyUnbiased.PairSemantics.Sound0
+import Analysis.MutuallyUnbiased.PairSemantics.Sound1
+import Analysis.MutuallyUnbiased.PairSemantics.Sound21
+import Analysis.MutuallyUnbiased.PairSemantics.Sound22
+import Analysis.MutuallyUnbiased.PairSemantics.Sound3
+import Analysis.MutuallyUnbiased.PairSemantics.Sound4
+import Analysis.MutuallyUnbiased.PairSemantics.Sound6
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SurjectiveGradedProjectiveMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SurjectiveGradedProjectiveMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
 import Mathlib.Algebra.Algebra.Operations
 
 /-! # Degree One Polynomial Presentation -/

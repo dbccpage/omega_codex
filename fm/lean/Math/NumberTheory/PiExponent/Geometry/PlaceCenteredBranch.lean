@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CurveCenters
-import number_theory.pi_exponent.geometry.PlaceValuationRing
-import number_theory.pi_exponent.jets.OrdinaryDVRBranchJet
-import number_theory.pi_exponent.local_algebra.FibreContact
+import NumberTheory.PiExponent.Geometry.CurveCenters
+import NumberTheory.PiExponent.Geometry.PlaceValuationRing
+import NumberTheory.PiExponent.Jets.OrdinaryDVRBranchJet
+import NumberTheory.PiExponent.LocalAlgebra.FibreContact
 
 namespace OAI
 

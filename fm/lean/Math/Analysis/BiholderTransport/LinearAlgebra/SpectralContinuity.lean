@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.UniformMiddle
+import Analysis.BiholderTransport.Regularity.UniformMiddle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldFiniteTransformBounds
+import Probability.InvariantIsing.Fields.FieldFiniteTransformBounds
 
 namespace OAI
 

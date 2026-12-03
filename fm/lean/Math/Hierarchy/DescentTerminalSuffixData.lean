@@ -1,11 +1,11 @@
-import hierarchy.DescentTerminalShapeData
-import hierarchy.DescentPackedPrivateSum
-import hierarchy.DescentPrivateExponentRAM
-import hierarchy.DescentTerminalRowPlan
-import hierarchy.DescentTerminalSiteOffsets
-import hierarchy.DescentTerminalPacketSlotFrame
-import hierarchy.DescentTerminalMaskedRAM
-import hierarchy.DescentTerminalPositionIssue
+import Hierarchy.DescentTerminalShapeData
+import Hierarchy.DescentPackedPrivateSum
+import Hierarchy.DescentPrivateExponentRAM
+import Hierarchy.DescentTerminalRowPlan
+import Hierarchy.DescentTerminalSiteOffsets
+import Hierarchy.DescentTerminalPacketSlotFrame
+import Hierarchy.DescentTerminalMaskedRAM
+import Hierarchy.DescentTerminalPositionIssue
 
 namespace OAI
 /-! # Banks and memory states of the terminal meter suffix -/

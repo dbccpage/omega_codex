@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.StateKernelInvariance
+import NumberTheory.Jacobsthal.Probability.StateKernelInvariance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.unitarizability.Model
+import Analysis.Unitarizability.Model
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 namespace OAI

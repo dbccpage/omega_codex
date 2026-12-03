@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PicardInjection
-import algebraic_geometry.abelian_moduli.reference_family.CartesianMixedProduct
-import algebraic_geometry.pel_moduli.cm_points.AbelianProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PicardInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianMixedProduct
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianProducts
 
 /-! # Recovered Picard Injection -/
 

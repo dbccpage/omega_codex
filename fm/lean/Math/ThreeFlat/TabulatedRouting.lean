@@ -1,5 +1,5 @@
-import three_flat.ExpanderTabulation
-import three_flat.ExpanderTablePower
+import ThreeFlat.ExpanderTabulation
+import ThreeFlat.ExpanderTablePower
 
 namespace OAI
 /-! # A uniformly tabulated scalar expander at each dyadic order -/

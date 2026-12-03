@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.NormalizationLevi
-import representation_theory.weil.adelic_splitting.SymplecticGeneration
-import representation_theory.weil.adelic_splitting.QuadraticGenerators
+import RepresentationTheory.Weil.AdelicSplitting.NormalizationLevi
+import RepresentationTheory.Weil.AdelicSplitting.SymplecticGeneration
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticGenerators
 
 /-! # Graph Reduction -/
 

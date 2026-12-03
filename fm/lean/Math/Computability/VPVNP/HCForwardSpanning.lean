@@ -1,5 +1,5 @@
-import computability.vpvnp.HCForward
-import computability.vpvnp.HCGadgetSpanning
+import Computability.VPVNP.HCForward
+import Computability.VPVNP.HCGadgetSpanning
 
 /-! The assignment traversal connects all track and clause vertices in one directed cycle. -/
 

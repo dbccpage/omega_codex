@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointCompatibilityIncidence
+import LinearAlgebra.MatrixFields.Construction.JointCompatibilityIncidence
 
 namespace OAI
 

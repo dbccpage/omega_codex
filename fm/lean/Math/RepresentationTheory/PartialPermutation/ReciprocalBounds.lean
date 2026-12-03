@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.partial_permutation.SymmetricTransfer
-import representation_theory.partial_permutation.TableauLimits
-import representation_theory.partial_permutation.SpechtClassification
+import RepresentationTheory.PartialPermutation.SymmetricTransfer
+import RepresentationTheory.PartialPermutation.TableauLimits
+import RepresentationTheory.PartialPermutation.SpechtClassification
 
 namespace OAI
 

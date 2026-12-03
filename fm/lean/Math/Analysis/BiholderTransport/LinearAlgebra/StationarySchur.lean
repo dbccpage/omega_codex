@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.contact.EnvelopePole
+import Analysis.BiholderTransport.Contact.EnvelopePole
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.estimates.OrbitBasepointNormalization
-import combinatorics.progressions.lattices.RealifiedFiltrationLattices
-import combinatorics.progressions.nilpotent.FactorwiseBCHCovers
-import combinatorics.progressions.nilpotent.RealifiedBCHFiniteAtlas
+import Combinatorics.Progressions.Estimates.OrbitBasepointNormalization
+import Combinatorics.Progressions.Lattices.RealifiedFiltrationLattices
+import Combinatorics.Progressions.Nilpotent.FactorwiseBCHCovers
+import Combinatorics.Progressions.Nilpotent.RealifiedBCHFiniteAtlas
 
 namespace OAI
 

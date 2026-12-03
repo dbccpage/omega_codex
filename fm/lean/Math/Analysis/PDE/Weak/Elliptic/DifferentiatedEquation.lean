@@ -1,7 +1,7 @@
-import analysis.pde.weak.elliptic.Product
-import analysis.pde.weak.elliptic.SmoothGradient
-import analysis.pde.weak.elliptic.TestSupport
-import analysis.pde.dirichlet.Derivative
+import Analysis.PDE.Weak.Elliptic.Product
+import Analysis.PDE.Weak.Elliptic.SmoothGradient
+import Analysis.PDE.Weak.Elliptic.TestSupport
+import Analysis.PDE.Dirichlet.Derivative
 
 noncomputable section
 open Set _root_.MeasureTheory InnerProductSpace

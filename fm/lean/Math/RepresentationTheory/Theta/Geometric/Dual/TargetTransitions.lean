@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.DualTransitionComparison
-import representation_theory.theta.geometric.ConstantTransitionValues
-import representation_theory.theta.geometric.dual.AffineBaseChangeChart
+import RepresentationTheory.Theta.Geometric.DualTransitionComparison
+import RepresentationTheory.Theta.Geometric.ConstantTransitionValues
+import RepresentationTheory.Theta.Geometric.Dual.AffineBaseChangeChart
 
 /-! # Target Transitions -/
 

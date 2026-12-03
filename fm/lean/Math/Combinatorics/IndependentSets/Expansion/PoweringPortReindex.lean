@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringGap
+import Combinatorics.IndependentSets.Expansion.PoweringGap
 
 namespace OAI
 

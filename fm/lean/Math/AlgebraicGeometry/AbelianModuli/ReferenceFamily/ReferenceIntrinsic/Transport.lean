@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.HodgeKernel
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodAction
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPeriodHodgeStructure
-import algebraic_geometry.abelian_moduli.reference_family.HodgeInverse
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.HodgeKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPeriodHodgeStructure
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HodgeInverse
 
 /-! # Transport -/
 

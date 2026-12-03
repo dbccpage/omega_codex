@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FormalDepartures
-import number_theory.two_point.walks.IncidenceDecoding
+import NumberTheory.TwoPoint.Bounds.FormalDepartures
+import NumberTheory.TwoPoint.Walks.IncidenceDecoding
 
 namespace OAI
 

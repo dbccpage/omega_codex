@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshWordInputs
-import three_flat.diagonal.PhysicalRefreshInputStage
+import ThreeFlat.Diagonal.PhysicalRefreshWordInputs
+import ThreeFlat.Diagonal.PhysicalRefreshInputStage
 
 namespace OAI
 /-! # Preparing the selected native refresh stage and its physical output form -/

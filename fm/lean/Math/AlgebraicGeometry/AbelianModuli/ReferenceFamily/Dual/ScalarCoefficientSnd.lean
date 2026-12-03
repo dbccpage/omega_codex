@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.CoefficientScalars
-import algebraic_geometry.abelian_moduli.reference_family.open.ComplexConstants
-import algebraic_geometry.abelian_moduli.reference_family.dual.CechCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.CoefficientScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ComplexConstants
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CechCoefficient
 
 /-! # Scalar Coefficient Snd -/
 

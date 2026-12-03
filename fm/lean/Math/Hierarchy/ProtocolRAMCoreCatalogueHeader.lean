@@ -1,9 +1,9 @@
-import hierarchy.ProbeCoreCode
-import hierarchy.ProbeSiteAddress
-import hierarchy.ProbeReportSockets
-import hierarchy.ProtocolRAMReportGroupROM
-import hierarchy.ProbeStagePublicGroups
-import hierarchy.ProtocolRAMSupergroupDirectory
+import Hierarchy.ProbeCoreCode
+import Hierarchy.ProbeSiteAddress
+import Hierarchy.ProbeReportSockets
+import Hierarchy.ProtocolRAMReportGroupROM
+import Hierarchy.ProbeStagePublicGroups
+import Hierarchy.ProtocolRAMSupergroupDirectory
 
 namespace OAI
 /-! # Public row format for native core-catalogue endpoints

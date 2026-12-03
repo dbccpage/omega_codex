@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceFrameAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourcePeriodAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.AdaptedTotal
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourcePeriodAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.AdaptedTotal
 
 /-! # Source Half Det Action -/
 

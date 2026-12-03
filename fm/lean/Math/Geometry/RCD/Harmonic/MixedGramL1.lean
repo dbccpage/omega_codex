@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SobolevQuadraticEnergy
-import geometry.rcd.harmonic.WeightedCoreConvergence
+import Geometry.RCD.Sobolev.SobolevQuadraticEnergy
+import Geometry.RCD.Harmonic.WeightedCoreConvergence
 
 namespace OAI
 

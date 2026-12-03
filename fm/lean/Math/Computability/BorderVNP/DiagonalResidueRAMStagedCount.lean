@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalResidueRAMPrepare
-import computability.border_vnp.DiagonalResidueRAMCount
-import computability.border_vnp.RoutingISABlockAppend
+import Computability.BorderVNP.DiagonalResidueRAMPrepare
+import Computability.BorderVNP.DiagonalResidueRAMCount
+import Computability.BorderVNP.RoutingISABlockAppend
 
 /-!
 # The advised residue trace count on the delivered literal bits

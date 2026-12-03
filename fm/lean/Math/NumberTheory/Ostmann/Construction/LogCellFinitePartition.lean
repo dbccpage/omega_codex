@@ -1,4 +1,4 @@
-import number_theory.ostmann.Section07SmoothPartition
+import NumberTheory.Ostmann.Section07SmoothPartition
 
 namespace OAI
 

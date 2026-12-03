@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceGeometryPencil
-import computability.vpvnp.SliceGeometryProjection
+import Computability.VPVNP.SliceGeometryPencil
+import Computability.VPVNP.SliceGeometryProjection
 import Mathlib.RingTheory.Nullstellensatz
 
 /-!

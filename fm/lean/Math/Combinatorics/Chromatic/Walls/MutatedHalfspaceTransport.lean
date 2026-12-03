@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutatedNoCutTransport
-import combinatorics.chromatic.graded_algebra.MutatedNoCutCone
+import Combinatorics.Chromatic.Walls.MutatedNoCutTransport
+import Combinatorics.Chromatic.GradedAlgebra.MutatedNoCutCone
 
 namespace OAI
 

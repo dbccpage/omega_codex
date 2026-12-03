@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.MapDiskExclusion
+import Analysis.CircleDomains.Topology.MapDiskExclusion
 
 namespace OAI
 

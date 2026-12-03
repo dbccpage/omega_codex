@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyRound
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyRound
 
 /-! Uniform storage for the actual streamed candidate scan. The attempt
 premises describe executions and prefixes of the fixed preparation/query/padding

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoreTestExtension
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicFormLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralPressureAway
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoreTestExtension
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicFormLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPressureAway
 
 namespace OAI
 

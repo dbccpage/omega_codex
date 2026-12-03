@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.SubmoduleInterval
+import Computability.MaxCut.Games.SubmoduleInterval
 
 namespace OAI
 

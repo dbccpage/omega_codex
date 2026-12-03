@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.SymmetricNames
+import SetTheory.PartitionConsistency.Forcing.SymmetricNames
 
 namespace OAI
 

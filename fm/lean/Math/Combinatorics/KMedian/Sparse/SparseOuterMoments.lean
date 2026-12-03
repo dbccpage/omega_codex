@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationMoments
-import combinatorics.k_median.probability.FiniteClipping
-import combinatorics.k_median.sparse.SparseRealLaw
-import combinatorics.k_median.sparse.SparseOuterLaw
+import Combinatorics.KMedian.Preparation.PreparationMoments
+import Combinatorics.KMedian.Probability.FiniteClipping
+import Combinatorics.KMedian.Sparse.SparseRealLaw
+import Combinatorics.KMedian.Sparse.SparseOuterLaw
 
 namespace OAI
 

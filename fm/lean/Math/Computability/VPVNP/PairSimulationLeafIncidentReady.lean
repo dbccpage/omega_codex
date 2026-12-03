@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafIncidentMachine
-import computability.vpvnp.PairSimulationLeafIncidentBank
+import Computability.VPVNP.PairSimulationLeafIncidentMachine
+import Computability.VPVNP.PairSimulationLeafIncidentBank
 
 /-!
 # Native incident loader at the auxiliary stack-interpreter boundary

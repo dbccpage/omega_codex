@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreCoordinates
-import number_theory.cubic_moment.transform.MetaplecticSupportedSum
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreCoordinates
+import NumberTheory.CubicMoment.Transform.MetaplecticSupportedSum
 
 namespace OAI
 

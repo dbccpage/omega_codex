@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.RegularPin
+import MathematicalPhysics.Heisenberg.RegularPin
 
 namespace OAI
 

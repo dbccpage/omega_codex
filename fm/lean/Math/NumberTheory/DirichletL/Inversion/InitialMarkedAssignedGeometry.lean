@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceProducts
-import number_theory.dirichlet_l.inversion.InitialQuotientGeometry
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceProducts
+import NumberTheory.DirichletL.Inversion.InitialQuotientGeometry
 
 namespace OAI
 

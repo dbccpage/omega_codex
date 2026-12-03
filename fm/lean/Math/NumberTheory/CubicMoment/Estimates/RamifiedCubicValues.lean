@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicSupplementaryPeriodicityProof
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProofSplitting
+import NumberTheory.CubicMoment.Estimates.CubicSupplementaryPeriodicityProof
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProofSplitting
 
 namespace OAI
 

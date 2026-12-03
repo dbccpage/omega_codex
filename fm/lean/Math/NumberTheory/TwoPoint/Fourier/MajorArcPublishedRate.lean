@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MajorArcDivisorBounds
-import number_theory.two_point.short_intervals.MRTArcRate
+import NumberTheory.TwoPoint.Fourier.MajorArcDivisorBounds
+import NumberTheory.TwoPoint.ShortIntervals.MRTArcRate
 
 namespace OAI
 

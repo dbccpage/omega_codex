@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenBirthTape
-import computability.border_vnp.PackedInheritedSeedPacket
+import Computability.BorderVNP.PackedFrozenBirthTape
+import Computability.BorderVNP.PackedInheritedSeedPacket
 
 /-! # Compiling the main birth records in one public frame
 

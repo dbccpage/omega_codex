@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedProductLogSaving
-import number_theory.cubic_moment.estimates.CenteredProductHeight
+import NumberTheory.CubicMoment.Decomposition.StoppedProductLogSaving
+import NumberTheory.CubicMoment.Estimates.CenteredProductHeight
 
 namespace OAI
 

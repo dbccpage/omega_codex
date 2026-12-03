@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkSurvivingSelected
-import computability.vpvnp.PairShrinkCallHeader
-import computability.vpvnp.PairSimulationSliceReads
-import computability.vpvnp.PairShrinkArgumentReadBounds
+import Computability.VPVNP.PairShrinkSurvivingSelected
+import Computability.VPVNP.PairShrinkCallHeader
+import Computability.VPVNP.PairSimulationSliceReads
+import Computability.VPVNP.PairShrinkArgumentReadBounds
 
 /-!
 # External reads of the selected surviving-field gather

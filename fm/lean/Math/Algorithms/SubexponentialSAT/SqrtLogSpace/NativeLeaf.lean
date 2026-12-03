@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramStorage
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
-import algorithms.subexponential_sat.sqrt_log_space.NativeSpace
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSBoundarySpace
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSVisit
-import algorithms.subexponential_sat.sqrt_log_space.CopySpace
-import algorithms.subexponential_sat.SubexpPrimeProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramStorage
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSBoundarySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSVisit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CopySpace
+import Algorithms.SubexponentialSAT.SubexpPrimeProgram
 
 /-! Actual adapters for the streamed counting leaf. Both initial code rows
 and newly generated rows use the canonical modulus word's exact width. -/

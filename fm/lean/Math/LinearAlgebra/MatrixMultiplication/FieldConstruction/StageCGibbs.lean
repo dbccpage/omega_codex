@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.ActiveGibbs
-import linear_algebra.matrix_multiplication.joint_extraction.MarginalSupport
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ActiveGibbs
+import LinearAlgebra.MatrixMultiplication.JointExtraction.MarginalSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorWitnessRows
-import number_theory.dirichlet_l.hecke.DetectorPhysicalSelection
+import NumberTheory.DirichletL.Hecke.DetectorWitnessRows
+import NumberTheory.DirichletL.Hecke.DetectorPhysicalSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotLevel
-import computability.vpvnp.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.CompressorSlotLevel
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
 import Mathlib.Data.List.OfFn
 
 /-!

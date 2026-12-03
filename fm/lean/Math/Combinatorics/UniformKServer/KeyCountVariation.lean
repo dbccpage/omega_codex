@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.PrefixMovement
+import Combinatorics.UniformKServer.PrefixMovement
 
 namespace OAI
 

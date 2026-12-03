@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.SubgroupFromParameterModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.KernelParameter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ParameterSubgroupTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.SubgroupFromParameterModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.KernelParameter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ParameterSubgroupTransport
 
 /-! # Parameter Subgroup Condition Reflection -/
 

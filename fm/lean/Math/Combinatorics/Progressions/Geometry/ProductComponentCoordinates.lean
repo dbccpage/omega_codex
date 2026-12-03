@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.TripleProductBasisBounds
+import Combinatorics.Progressions.Linear.TripleProductBasisBounds
 
 namespace OAI
 

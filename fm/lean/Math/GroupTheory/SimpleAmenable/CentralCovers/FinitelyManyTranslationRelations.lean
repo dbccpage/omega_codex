@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.TrackTranslationChart
-import group_theory.simple_amenable.central_covers.BoundedRelationCover
+import GroupTheory.SimpleAmenable.Configurations.TrackTranslationChart
+import GroupTheory.SimpleAmenable.CentralCovers.BoundedRelationCover
 
 namespace OAI
 

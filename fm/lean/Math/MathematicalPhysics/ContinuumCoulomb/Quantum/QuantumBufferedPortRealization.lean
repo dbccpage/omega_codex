@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedPortChain
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortChainBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedPortChain
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortChainBounds
 
 namespace OAI
 

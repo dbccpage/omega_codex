@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Group.AddCircle
-import combinatorics.progressions.polynomial.ConstantPolynomialSingleSiteRealization
+import Combinatorics.Progressions.Polynomial.ConstantPolynomialSingleSiteRealization
 
 namespace OAI
 

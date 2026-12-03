@@ -1,4 +1,4 @@
-import analysis.pde.variational.CellL2
+import Analysis.PDE.Variational.CellL2
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 open Set _root_.MeasureTheory

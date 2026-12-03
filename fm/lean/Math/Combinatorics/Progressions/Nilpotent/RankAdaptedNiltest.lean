@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.NativeRankQuotientOrbit
+import Combinatorics.Progressions.Linear.NativeRankQuotientOrbit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapArcEndpoint
-import geometry.surface_immersion.whitney.CrosscapAxisCoordinates
+import Geometry.SurfaceImmersion.Whitney.CrosscapArcEndpoint
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisCoordinates
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

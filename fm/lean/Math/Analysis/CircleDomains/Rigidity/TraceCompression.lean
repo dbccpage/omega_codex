@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
-import analysis.circle_domains.probability.LocalNullImage
+import Analysis.CircleDomains.Probability.LocalNullImage
 
 namespace OAI
 

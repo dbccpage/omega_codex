@@ -1,5 +1,5 @@
-import analysis.normed.function.sobolev.WeakIterated
-import analysis.normed.function.sobolev.FourierDecay
+import Analysis.Normed.Function.Sobolev.WeakIterated
+import Analysis.Normed.Function.Sobolev.FourierDecay
 
 open OAI.Analysis.Fourier.Wave
 

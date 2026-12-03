@@ -1,8 +1,8 @@
 import Mathlib.CategoryTheory.Limits.Preserves.Opposites
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionHomologyData
-import number_theory.padic_hodge.integral_comparison.ext.SourceExactFunctorModule
-import number_theory.padic_hodge.integral_comparison.ShortCyclesExactFunctor
-import number_theory.padic_hodge.integral_comparison.ext.SourceMappedSequenceConnecting
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionHomologyData
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceExactFunctorModule
+import NumberTheory.PadicHodge.IntegralComparison.ShortCyclesExactFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceMappedSequenceConnecting
 
 /-! # Exact Functor Homology -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.HighRankReplacement
-import combinatorics.sharp_ramsey.marking.ClassTransport
+import Combinatorics.SharpRamsey.Execution.HighRankReplacement
+import Combinatorics.SharpRamsey.Marking.ClassTransport
 
 namespace OAI
 

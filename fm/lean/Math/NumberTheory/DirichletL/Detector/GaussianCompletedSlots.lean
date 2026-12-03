@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GaussianSlots
-import number_theory.dirichlet_l.detector.GaussianDecomposition
+import NumberTheory.DirichletL.Detector.GaussianSlots
+import NumberTheory.DirichletL.Detector.GaussianDecomposition
 
 namespace OAI
 

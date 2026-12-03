@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.AnchorEventsRealized
+import Combinatorics.SharpRamsey.Entropy.AnchorEventsRealized
 
 namespace OAI
 

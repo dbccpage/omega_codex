@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationCoreData
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsSplitWidth
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationCoreData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsSplitWidth
 
 namespace OAI
 

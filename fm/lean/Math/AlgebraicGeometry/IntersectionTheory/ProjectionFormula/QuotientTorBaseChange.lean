@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.TorLength
-import algebraic_geometry.intersection_theory.projection_formula.SurfacePrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.TorLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SurfacePrimeEuler
 
 /-! # Quotient Tor Base Change -/
 

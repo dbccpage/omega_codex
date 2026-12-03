@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.ShortDerivative
+import Dynamics.SmoothObstruction.ShortDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FieldLimit
+import Analysis.LiebThirring.FieldLimit
 
 namespace OAI
 

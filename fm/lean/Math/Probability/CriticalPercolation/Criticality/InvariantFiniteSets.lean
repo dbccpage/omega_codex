@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.criticality.AutDisplacement
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.graph_geometry.OpenGraphIso
+import Probability.CriticalPercolation.Criticality.AutDisplacement
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphIso
 
 namespace OAI
 

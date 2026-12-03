@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.FiniteEnergyRepresentatives
+import Geometry.RCD.Sobolev.FiniteEnergyRepresentatives
 
 namespace OAI
 

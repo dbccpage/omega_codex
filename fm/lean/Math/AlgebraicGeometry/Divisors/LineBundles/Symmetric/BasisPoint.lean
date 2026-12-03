@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.RankOneProjective
-import algebraic_geometry.divisors.line_bundles.BasisSumFunctional
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.RankOneProjective
+import AlgebraicGeometry.Divisors.LineBundles.BasisSumFunctional
 
 /-! # Basis Point -/
 

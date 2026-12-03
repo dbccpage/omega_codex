@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedSourceScalesShells
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSourceScalesShells
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import representation_theory.vertex_algebra.NetVacuum
-import representation_theory.vertex_algebra.MobiusContinuity
-import representation_theory.vertex_algebra.RotationImplementer
-import representation_theory.vertex_algebra.FixedArc
-import representation_theory.vertex_algebra.MobiusStandardTopology
+import RepresentationTheory.VertexAlgebra.NetVacuum
+import RepresentationTheory.VertexAlgebra.MobiusContinuity
+import RepresentationTheory.VertexAlgebra.RotationImplementer
+import RepresentationTheory.VertexAlgebra.FixedArc
+import RepresentationTheory.VertexAlgebra.MobiusStandardTopology
 
 namespace OAI
 

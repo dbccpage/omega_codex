@@ -1,5 +1,5 @@
-import analysis.modular_theory.NormalAdjointMap
-import analysis.modular_theory.ProjectionExhaustion
+import Analysis.ModularTheory.NormalAdjointMap
+import Analysis.ModularTheory.ProjectionExhaustion
 
 namespace OAI
 

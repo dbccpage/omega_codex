@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.AngleLaw
-import analysis.finite_factor.crossed_product.StageCoupling
+import Analysis.FiniteFactor.CrossedProduct.AngleLaw
+import Analysis.FiniteFactor.CrossedProduct.StageCoupling
 
 namespace OAI
 

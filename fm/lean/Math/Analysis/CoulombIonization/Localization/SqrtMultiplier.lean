@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.ObservationLikelihood
+import Analysis.CoulombIonization.Localization.ObservationLikelihood
 
 namespace OAI
 

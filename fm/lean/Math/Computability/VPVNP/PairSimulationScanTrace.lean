@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationAssembly
-import computability.vpvnp.PairSimulationFinalBits
+import Computability.VPVNP.PairSimulationAssembly
+import Computability.VPVNP.PairSimulationFinalBits
 
 /-!
 # Native final-arc calls inside the compressed occurrence count

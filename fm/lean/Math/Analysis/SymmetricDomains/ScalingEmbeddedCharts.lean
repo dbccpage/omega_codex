@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ChartJacobianNeZero
-import analysis.symmetric_domains.ChartLimitMapsAnchor
+import Analysis.SymmetricDomains.ChartJacobianNeZero
+import Analysis.SymmetricDomains.ChartLimitMapsAnchor
 
 namespace OAI
 

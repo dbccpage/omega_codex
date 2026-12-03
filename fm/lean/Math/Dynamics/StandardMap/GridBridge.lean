@@ -1,4 +1,4 @@
-import dynamics.standard_map.LocalSquareBridge
+import Dynamics.StandardMap.LocalSquareBridge
 
 namespace OAI
 

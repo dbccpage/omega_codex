@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.CornerCompression
+import Analysis.FreeWords.CornerCompression
 
 namespace OAI
 

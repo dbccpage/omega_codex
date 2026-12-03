@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FaithfulCoisometryBicentralizers
-import analysis.kadison_kastler.SpatialScalarBicentralizer
+import Analysis.KadisonKastler.FaithfulCoisometryBicentralizers
+import Analysis.KadisonKastler.SpatialScalarBicentralizer
 
 namespace OAI
 

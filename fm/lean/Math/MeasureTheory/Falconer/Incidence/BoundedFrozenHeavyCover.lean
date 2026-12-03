@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.FrozenHeavyCover
-import measure_theory.falconer.geometry.TubeAnchorNet
+import MeasureTheory.Falconer.Incidence.FrozenHeavyCover
+import MeasureTheory.Falconer.Geometry.TubeAnchorNet
 
 namespace OAI
 

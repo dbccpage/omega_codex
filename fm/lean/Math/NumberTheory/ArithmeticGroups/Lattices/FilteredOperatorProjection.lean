@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
-import number_theory.arithmetic_groups.lattices.FilteredMatrixUnitProjection
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.FilteredMatrixUnitProjection
 
 /-! # Filtered Operator Projection -/
 

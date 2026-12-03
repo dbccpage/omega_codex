@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AnnihilatorIntervalBound
-import combinatorics.progressions.geometry.FiniteCoordinateSlice
-import combinatorics.progressions.probability.FiniteConditionedMass
+import Combinatorics.Progressions.Estimates.AnnihilatorIntervalBound
+import Combinatorics.Progressions.Geometry.FiniteCoordinateSlice
+import Combinatorics.Progressions.Probability.FiniteConditionedMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.ExactFiniteAbelianization
+import Analysis.PureInfiniteness.ExactFiniteAbelianization
 
 namespace OAI
 

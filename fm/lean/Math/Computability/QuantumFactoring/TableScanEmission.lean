@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TableDirectPhi
-import computability.quantum_factoring.NetworkListOperationsEmission
+import Computability.QuantumFactoring.TableDirectPhi
+import Computability.QuantumFactoring.NetworkListOperationsEmission
 
 namespace OAI
 

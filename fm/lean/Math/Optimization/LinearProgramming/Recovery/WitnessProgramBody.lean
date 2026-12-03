@@ -1,8 +1,8 @@
-import optimization.linear_programming.recovery.WitnessProgramBodyCode
-import optimization.linear_programming.recovery.WitnessProgramInput
-import optimization.linear_programming.recovery.MaskedProgram
-import optimization.linear_programming.recovery.WitnessSolve
-import optimization.linear_programming.recovery.WitnessTable
+import Optimization.LinearProgramming.Recovery.WitnessProgramBodyCode
+import Optimization.LinearProgramming.Recovery.WitnessProgramInput
+import Optimization.LinearProgramming.Recovery.MaskedProgram
+import Optimization.LinearProgramming.Recovery.WitnessSolve
+import Optimization.LinearProgramming.Recovery.WitnessTable
 
 /-! Read the support packet, form the marked equations, run the normal rectangular
 solver, and publish the vector into the ordinary scalar prefix. -/

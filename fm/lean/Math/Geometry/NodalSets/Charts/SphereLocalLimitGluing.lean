@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SupportedFiniteAtlasBounds
+import Geometry.NodalSets.Charts.SupportedFiniteAtlasBounds
 
 namespace OAI
 

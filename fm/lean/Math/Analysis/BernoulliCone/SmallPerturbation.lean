@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HarmonicWeakLaplacian
+import Analysis.BernoulliCone.HarmonicWeakLaplacian
 
 namespace OAI
 

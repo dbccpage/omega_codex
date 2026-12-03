@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchBadLocus
+import Computability.BorderVNP.BranchBadLocus
 
 /-! # Common denominators and graph specialization in §9.2
 

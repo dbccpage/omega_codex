@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingPhysical
-import mathematical_physics.continuum_coulomb.quantum.QuantumExchangeRounding
-import mathematical_physics.continuum_coulomb.many_body.MediatorGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingPhysical
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumExchangeRounding
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorGraph
 
 namespace OAI
 

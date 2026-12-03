@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.NoStopCentral
-import number_theory.cubic_moment.estimates.LogPowerSaving
+import NumberTheory.CubicMoment.Decomposition.NoStopCentral
+import NumberTheory.CubicMoment.Estimates.LogPowerSaving
 
 namespace OAI
 

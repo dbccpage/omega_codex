@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCalendarStripHeader
-import hierarchy.ProtocolRAMPortPadding
-import hierarchy.ProbeStripPortDestination
-import hierarchy.ProtocolRAMNativeOccurrenceFormat
+import Hierarchy.ProtocolRAMCalendarStripHeader
+import Hierarchy.ProtocolRAMPortPadding
+import Hierarchy.ProbeStripPortDestination
+import Hierarchy.ProtocolRAMNativeOccurrenceFormat
 
 namespace OAI
 /-! # Compiling payload and purchased strips on the same physical occurrence board -/

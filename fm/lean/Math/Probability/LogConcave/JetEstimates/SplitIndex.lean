@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.SpatialTensor
+import Probability.LogConcave.Sampling.SpatialTensor
 
 namespace OAI
 

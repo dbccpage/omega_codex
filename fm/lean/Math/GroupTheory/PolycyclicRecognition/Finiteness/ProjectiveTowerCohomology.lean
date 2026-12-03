@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.IntegralProjectiveTower
-import group_theory.polycyclic_recognition.finiteness.ShiftedCompleteCohomologyAdditive
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegralProjectiveTower
+import GroupTheory.PolycyclicRecognition.Finiteness.ShiftedCompleteCohomologyAdditive
 
 namespace OAI
 

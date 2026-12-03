@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentStubNames
-import linear_algebra.spectral_books.planar_patch.TrivalentOpenContraction
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentStubNames
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenContraction
 
 /-! # Reading a boundary coordinate by its original stub name -/
 

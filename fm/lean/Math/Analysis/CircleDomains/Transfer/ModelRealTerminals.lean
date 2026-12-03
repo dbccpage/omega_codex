@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelRealSubfamily
-import analysis.circle_domains.transfer.TerminalTransfer
+import Analysis.CircleDomains.Transfer.ModelRealSubfamily
+import Analysis.CircleDomains.Transfer.TerminalTransfer
 
 namespace OAI
 

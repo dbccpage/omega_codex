@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkHalfLogBudgetComparison
-import number_theory.ostmann.arithmetic.MovingPatternKernelCost
+import NumberTheory.Ostmann.Arithmetic.BulkHalfLogBudgetComparison
+import NumberTheory.Ostmann.Arithmetic.MovingPatternKernelCost
 
 namespace OAI
 

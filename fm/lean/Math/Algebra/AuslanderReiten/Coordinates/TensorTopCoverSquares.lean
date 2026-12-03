@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.TensorTopNaturality
-import algebra.auslander_reiten.cones.BimoduleTwoConeExact
-import algebra.auslander_reiten.cones.TwoConeExtensionDiagrams
+import Algebra.AuslanderReiten.Coordinates.TensorTopNaturality
+import Algebra.AuslanderReiten.Cones.BimoduleTwoConeExact
+import Algebra.AuslanderReiten.Cones.TwoConeExtensionDiagrams
 
 namespace OAI
 

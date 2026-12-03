@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.ZeroExpression
-import number_theory.ordinary_correlations.high_trace.GapPathCode
-import number_theory.ordinary_correlations.high_trace.FarBlockPair
-import number_theory.ordinary_correlations.high_trace.VerticesInBlock
-import number_theory.ordinary_correlations.high_trace.Expression
+import NumberTheory.OrdinaryCorrelations.HighTrace.ZeroExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapPathCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.FarBlockPair
+import NumberTheory.OrdinaryCorrelations.HighTrace.VerticesInBlock
+import NumberTheory.OrdinaryCorrelations.HighTrace.Expression
 
 namespace OAI
 

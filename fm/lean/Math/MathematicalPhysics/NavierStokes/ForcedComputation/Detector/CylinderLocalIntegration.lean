@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderCompactCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderCompactCalculus
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

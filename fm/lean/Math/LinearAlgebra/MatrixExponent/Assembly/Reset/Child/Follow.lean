@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.assembly.reset.child.Width
-import linear_algebra.matrix_exponent.assembly.group.Model
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.assembly.reset.Routes
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.mixer.Choice
-import linear_algebra.matrix_exponent.assembly.mixer.Apply
-import linear_algebra.matrix_exponent.assembly.history.Reads
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
-import linear_algebra.matrix_exponent.assembly.group.ChildPaths
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Width
+import LinearAlgebra.MatrixExponent.Assembly.Group.Model
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Routes
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Mixer.Choice
+import LinearAlgebra.MatrixExponent.Assembly.Mixer.Apply
+import LinearAlgebra.MatrixExponent.Assembly.History.Reads
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+import LinearAlgebra.MatrixExponent.Assembly.Group.ChildPaths
 
 /-! # Addressing the hardware attached to each parent host -/
 

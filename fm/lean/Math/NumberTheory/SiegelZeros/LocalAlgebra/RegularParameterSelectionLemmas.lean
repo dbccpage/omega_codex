@@ -6,13 +6,13 @@ import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 import Mathlib.RingTheory.Regular.RegularSequence
-import number_theory.siegel_zeros.entire_functions.RegularSequenceHomZero
-import number_theory.siegel_zeros.local_algebra.PolynomialLocalRegularParameters
-import number_theory.siegel_zeros.local_algebra.RegularParameterSelection
-import number_theory.siegel_zeros.local_algebra.RegularPrefixLocalization
-import number_theory.siegel_zeros.structure.FinsuppCandidates
-import number_theory.siegel_zeros.structure.IteratedKoszulExactness
-import number_theory.siegel_zeros.structure.KoszulDualInitial
+import NumberTheory.SiegelZeros.EntireFunctions.RegularSequenceHomZero
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialLocalRegularParameters
+import NumberTheory.SiegelZeros.LocalAlgebra.RegularParameterSelection
+import NumberTheory.SiegelZeros.LocalAlgebra.RegularPrefixLocalization
+import NumberTheory.SiegelZeros.Structure.FinsuppCandidates
+import NumberTheory.SiegelZeros.Structure.IteratedKoszulExactness
+import NumberTheory.SiegelZeros.Structure.KoszulDualInitial
 
 namespace OAI
 

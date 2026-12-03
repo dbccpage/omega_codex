@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicQuadraticPotential
+import Geometry.RCD.Harmonic.HarmonicQuadraticPotential
 
 namespace OAI
 

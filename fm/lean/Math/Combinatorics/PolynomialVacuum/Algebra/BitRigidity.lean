@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.BitRigidityTarget
-import combinatorics.polynomial_vacuum.algebra.TripleBitRigidity
+import Combinatorics.PolynomialVacuum.Algebra.BitRigidityTarget
+import Combinatorics.PolynomialVacuum.Algebra.TripleBitRigidity
 
 namespace OAI
 

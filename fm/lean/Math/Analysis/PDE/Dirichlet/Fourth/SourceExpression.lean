@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.fourth.SourceJet
+import Analysis.PDE.Dirichlet.Fourth.SourceJet
 
 /-! An explicit lower-jet expression for the twice differentiated source. -/
 noncomputable section

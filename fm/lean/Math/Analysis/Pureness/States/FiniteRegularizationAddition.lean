@@ -1,4 +1,4 @@
-import analysis.pureness.operators.FiniteDimensionRegularization
+import Analysis.Pureness.Operators.FiniteDimensionRegularization
 
 namespace OAI
 noncomputable section

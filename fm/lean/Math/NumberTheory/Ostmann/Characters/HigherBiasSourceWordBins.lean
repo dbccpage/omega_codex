@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Data.Int.Interval
-import number_theory.ostmann.characters.HigherBiasSourceWordDefs
+import NumberTheory.Ostmann.Characters.HigherBiasSourceWordDefs
 
 namespace OAI
 

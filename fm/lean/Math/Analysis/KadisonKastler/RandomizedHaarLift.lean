@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.FreeHaarTwists
-import analysis.kadison_kastler.UltrapowerExpectation
-import analysis.kadison_kastler.RecoveryWeakLimit
-import analysis.kadison_kastler.AmplificationPartition
-import analysis.kadison_kastler.RecoveryRowNormalization
+import Analysis.KadisonKastler.FreeHaarTwists
+import Analysis.KadisonKastler.UltrapowerExpectation
+import Analysis.KadisonKastler.RecoveryWeakLimit
+import Analysis.KadisonKastler.AmplificationPartition
+import Analysis.KadisonKastler.RecoveryRowNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.CosetRectangles
+import Algebra.OddKaplansky.CosetRectangles
 
 namespace OAI
 

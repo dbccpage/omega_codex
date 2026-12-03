@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import Mathlib.Analysis.SpecialFunctions.Exp
-import linear_algebra.spectral_books.fermion.Fermion
+import LinearAlgebra.SpectralBooks.Fermion.Fermion
 import Mathlib.Tactic
 
 /-! # Finite fermionic energy states and their partition function

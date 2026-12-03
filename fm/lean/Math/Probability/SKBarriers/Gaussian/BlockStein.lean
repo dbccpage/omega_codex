@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyPrefix
-import probability.sk_barriers.gaussian.MeanStein
+import Probability.SKBarriers.Hierarchy.HierarchyPrefix
+import Probability.SKBarriers.Gaussian.MeanStein
 
 namespace OAI
 

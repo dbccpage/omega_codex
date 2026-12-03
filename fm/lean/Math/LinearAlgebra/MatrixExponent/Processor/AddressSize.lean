@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.processor.Skip
-import linear_algebra.matrix_exponent.processor.DispatchSize
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.processor.Guard
-import linear_algebra.matrix_exponent.processor.Capacity
+import LinearAlgebra.MatrixExponent.Processor.Skip
+import LinearAlgebra.MatrixExponent.Processor.DispatchSize
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Processor.Guard
+import LinearAlgebra.MatrixExponent.Processor.Capacity
 
 /-!
 # Numbering encoded records

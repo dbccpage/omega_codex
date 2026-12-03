@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AuxiliaryPowerSeparation
-import number_theory.joint_dickman.amplification.BinCofactorBound
+import NumberTheory.JointDickman.Amplification.AuxiliaryPowerSeparation
+import NumberTheory.JointDickman.Amplification.BinCofactorBound
 
 namespace OAI
 

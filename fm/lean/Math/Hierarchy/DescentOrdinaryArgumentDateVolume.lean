@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalDateFactors
+import Hierarchy.DescentOriginalDateFactors
 
 namespace OAI
 /-! # One scale for the entire true ordinary registered entry and its two shared controls -/

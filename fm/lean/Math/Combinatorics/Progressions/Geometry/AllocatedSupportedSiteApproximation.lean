@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedPlateauSiteApproximation
-import combinatorics.progressions.estimates.SitePlateauCutoff
+import Combinatorics.Progressions.Estimates.AllocatedPlateauSiteApproximation
+import Combinatorics.Progressions.Estimates.SitePlateauCutoff
 
 namespace OAI
 

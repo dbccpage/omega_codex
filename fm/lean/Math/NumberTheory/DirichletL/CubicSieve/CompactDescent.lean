@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.Smoothed
-import number_theory.dirichlet_l.cubic_sieve.DescentEnergy
+import NumberTheory.DirichletL.CubicSieve.Smoothed
+import NumberTheory.DirichletL.CubicSieve.DescentEnergy
 
 namespace OAI
 

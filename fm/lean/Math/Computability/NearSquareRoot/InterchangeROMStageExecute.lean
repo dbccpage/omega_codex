@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageRows
-import computability.near_square_root.InterchangeROMStageQuote
+import Computability.NearSquareRoot.InterchangeROMStageRows
+import Computability.NearSquareRoot.InterchangeROMStageQuote
 
 /-! # Physical execution of the numbered sparse movement banks -/
 

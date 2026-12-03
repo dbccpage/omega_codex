@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_move.LocalOperators
-import mathematical_physics.peps_move.UnitaryCovariance
+import MathematicalPhysics.PEPSMove.LocalOperators
+import MathematicalPhysics.PEPSMove.UnitaryCovariance
 
 namespace OAI
 

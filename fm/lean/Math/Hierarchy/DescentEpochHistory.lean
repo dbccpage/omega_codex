@@ -1,6 +1,6 @@
-import hierarchy.DescentOrderedReentryBasic
-import hierarchy.DescentInstalledEpoch
-import hierarchy.DescentWholeGrain
+import Hierarchy.DescentOrderedReentryBasic
+import Hierarchy.DescentInstalledEpoch
+import Hierarchy.DescentWholeGrain
 
 namespace OAI
 /-! # Repeated physical subrounds and configured reset on every reachable history -/

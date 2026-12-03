@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingInternalHaarError
+import NumberTheory.Ostmann.Arithmetic.MovingInternalHaarError
 
 namespace OAI
 

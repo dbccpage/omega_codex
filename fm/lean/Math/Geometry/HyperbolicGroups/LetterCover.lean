@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.LiftedBasis
+import Geometry.HyperbolicGroups.LiftedBasis
 
 namespace OAI
 

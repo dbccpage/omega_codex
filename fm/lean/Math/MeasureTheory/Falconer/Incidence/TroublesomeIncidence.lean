@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.TroublesomeCovers
-import measure_theory.falconer.incidence.RadialIncidenceBound
+import MeasureTheory.Falconer.Geometry.TroublesomeCovers
+import MeasureTheory.Falconer.Incidence.RadialIncidenceBound
 
 namespace OAI
 

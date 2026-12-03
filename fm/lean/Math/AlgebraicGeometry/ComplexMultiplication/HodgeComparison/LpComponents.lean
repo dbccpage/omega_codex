@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpCoefficients
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpCoefficients
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Lp Components -/

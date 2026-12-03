@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.c_star_algebras.FourEdgeGroupSurgery
-import analysis.jiang_su.absorption.RealUnitaryFlow
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CStarAlgebras.FourEdgeGroupSurgery
+import Analysis.JiangSu.Absorption.RealUnitaryFlow
 
 namespace OAI
 

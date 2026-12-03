@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.VoltagePrismGluing
-import geometry.hyperbolic_groups.VoltageFacePrisms
-import geometry.hyperbolic_groups.VoltageTriangleContraction
-import geometry.hyperbolic_groups.PolygonTriangleCochains
-import geometry.hyperbolic_groups.PolygonTriangles
+import Geometry.HyperbolicGroups.VoltagePrismGluing
+import Geometry.HyperbolicGroups.VoltageFacePrisms
+import Geometry.HyperbolicGroups.VoltageTriangleContraction
+import Geometry.HyperbolicGroups.PolygonTriangleCochains
+import Geometry.HyperbolicGroups.PolygonTriangles
 
 namespace OAI
 

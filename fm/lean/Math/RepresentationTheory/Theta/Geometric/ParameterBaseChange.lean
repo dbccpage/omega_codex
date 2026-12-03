@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.affine.BaseChangeCoordinates
-import representation_theory.theta.geometric.affine.Dominance
+import RepresentationTheory.Theta.Geometric.Affine.BaseChangeCoordinates
+import RepresentationTheory.Theta.Geometric.Affine.Dominance
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! # Parameter Base Change -/

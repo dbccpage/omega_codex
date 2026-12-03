@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeDirectedIntervalInit
-import computability.border_vnp.CubeDirectedIntervalPass
+import Computability.BorderVNP.CubeDirectedIntervalInit
+import Computability.BorderVNP.CubeDirectedIntervalPass
 
 /-! # Setting up and running the directed interval pass on the real public frame -/
 

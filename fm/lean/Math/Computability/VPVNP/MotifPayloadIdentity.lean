@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifPayload
+import Computability.VPVNP.MotifPayload
 
 /-!
 # Contraction of a single grouped payload

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedIssuedAmount
-import hierarchy.DescentNamedOperandWordRoom
-import hierarchy.DescentDatedFreshDigits
+import Hierarchy.DescentNamedIssuedAmount
+import Hierarchy.DescentNamedOperandWordRoom
+import Hierarchy.DescentDatedFreshDigits
 
 namespace OAI
 /-! # Public and rotor fields of any ordinal receipt on the same named reset -/

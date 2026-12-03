@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.TiltedRelativeEntropy
+import Probability.InvariantIsing.Core.TiltedRelativeEntropy
 import Mathlib.Probability.Moments.SubGaussian
 
 namespace OAI

@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileScaleInduction
+import MeasureTheory.Falconer.Recursion.ProfileScaleInduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTLogPartition
-import number_theory.two_point.short_intervals.MRTExtractionErrors
+import NumberTheory.TwoPoint.ShortIntervals.MRTLogPartition
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtractionErrors
 
 namespace OAI
 

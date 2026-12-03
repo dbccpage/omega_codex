@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedRelativeClassDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedRelativeClassDetection
 
 /-! # Rigidified Product Class Multiplication -/
 

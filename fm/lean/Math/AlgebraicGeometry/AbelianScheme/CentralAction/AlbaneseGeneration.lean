@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.AlbaneseCoordinates
-import algebraic_geometry.abelian_scheme.central_action.ProductGeneration
+import AlgebraicGeometry.AbelianScheme.CentralAction.AlbaneseCoordinates
+import AlgebraicGeometry.AbelianScheme.CentralAction.ProductGeneration
 
 /-! # Albanese Generation -/
 

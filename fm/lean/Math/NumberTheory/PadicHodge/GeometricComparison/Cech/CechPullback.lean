@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.FamilyRefinement
-import number_theory.padic_hodge.geometric_comparison.cech.Refinement
-import number_theory.padic_hodge.geometric_comparison.cech.ImageNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.FamilyRefinement
+import NumberTheory.PadicHodge.GeometricComparison.Cech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.Cech.ImageNaturality
 
 /-! # Cech Pullback -/
 

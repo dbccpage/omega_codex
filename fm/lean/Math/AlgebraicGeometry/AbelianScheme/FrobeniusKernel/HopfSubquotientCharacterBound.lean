@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SubgroupCharacterBound
-import algebraic_geometry.group_schemes.LikeCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DiagonalizableSubgroup
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SubgroupCharacterBound
+import AlgebraicGeometry.GroupSchemes.LikeCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DiagonalizableSubgroup
 
 /-! # Hopf Subquotient Character Bound -/
 

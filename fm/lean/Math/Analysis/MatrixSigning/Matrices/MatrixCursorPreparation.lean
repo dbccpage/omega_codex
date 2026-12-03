@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.BinaryToUnary
-import analysis.matrix_signing.matrices.DenseMatrixSerialization
+import Analysis.MatrixSigning.Machines.BinaryToUnary
+import Analysis.MatrixSigning.Matrices.DenseMatrixSerialization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundBinaryRowNames
+import SetTheory.PartitionPrinciple.Forcing.GroundBinaryRowNames
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import analysis.coulomb_transport.ExistenceFromLocalGeometry
-import analysis.coulomb_transport.FiveComponentGeometry
-import analysis.coulomb_transport.CommonBranches
-import analysis.coulomb_transport.ComponentRegions
-import analysis.coulomb_transport.ContactSelection
-import analysis.coulomb_transport.FiveComponentGlobal
-import analysis.coulomb_transport.CoulombSupportSeparated
+import Analysis.CoulombTransport.ExistenceFromLocalGeometry
+import Analysis.CoulombTransport.FiveComponentGeometry
+import Analysis.CoulombTransport.CommonBranches
+import Analysis.CoulombTransport.ComponentRegions
+import Analysis.CoulombTransport.ContactSelection
+import Analysis.CoulombTransport.FiveComponentGlobal
+import Analysis.CoulombTransport.CoulombSupportSeparated
 
 namespace OAI
 

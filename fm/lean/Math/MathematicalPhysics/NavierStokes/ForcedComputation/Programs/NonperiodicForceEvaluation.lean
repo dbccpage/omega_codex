@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NonperiodicResidual
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NonperiodicResidual
 
 namespace OAI
 

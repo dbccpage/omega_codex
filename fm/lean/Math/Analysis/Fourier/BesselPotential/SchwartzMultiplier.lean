@@ -1,4 +1,4 @@
-import analysis.fourier.wave.AngularTransform
+import Analysis.Fourier.Wave.AngularTransform
 import Mathlib.Analysis.Distribution.FourierMultiplier
 
 open OAI.Analysis.Fourier.Wave

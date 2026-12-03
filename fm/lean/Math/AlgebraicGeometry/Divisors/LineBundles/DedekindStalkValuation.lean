@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.normal.LocalValuation
+import AlgebraicGeometry.Divisors.LineBundles.Normal.LocalValuation
 
 /-! # Dedekind Stalk Valuation -/
 

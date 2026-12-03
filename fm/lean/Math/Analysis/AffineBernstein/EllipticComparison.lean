@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LocalMaximumHessian
+import Analysis.AffineBernstein.LocalMaximumHessian
 
 namespace OAI
 

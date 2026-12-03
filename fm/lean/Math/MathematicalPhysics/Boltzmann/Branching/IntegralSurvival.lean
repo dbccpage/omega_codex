@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.jets.ColdGaussianFamily
+import MathematicalPhysics.Boltzmann.Jets.ColdGaussianFamily
 
 namespace OAI
 

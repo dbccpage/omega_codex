@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.single.RowZeroCoordinates
-import number_theory.padic_hodge.integral_comparison.functor.SingleTotal
+import NumberTheory.PadicHodge.IntegralComparison.Single.RowZeroCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleTotal
 
 /-! # Column Zero Coordinates -/
 

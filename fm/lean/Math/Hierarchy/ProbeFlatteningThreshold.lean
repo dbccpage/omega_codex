@@ -1,4 +1,4 @@
-import hierarchy.ProbeDiscrepancy
+import Hierarchy.ProbeDiscrepancy
 
 namespace OAI
 /-! # Positive discrepancy threshold at a fixed physical radius -/

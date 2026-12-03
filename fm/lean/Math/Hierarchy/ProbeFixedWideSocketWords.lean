@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSignedSocket
-import hierarchy.TaggedWideSelectedSocket
+import Hierarchy.ProbeFixedWideSignedSocket
+import Hierarchy.TaggedWideSelectedSocket
 
 namespace OAI
 /-! # Each native signed key field is exactly the selected original chord bucket -/

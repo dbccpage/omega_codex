@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialCellVariation
-import number_theory.ostmann.zero_density.ReciprocalProgressionVariation
+import NumberTheory.Ostmann.Characters.PolynomialCellVariation
+import NumberTheory.Ostmann.ZeroDensity.ReciprocalProgressionVariation
 
 namespace OAI
 

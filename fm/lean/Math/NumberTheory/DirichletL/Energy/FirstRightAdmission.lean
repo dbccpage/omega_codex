@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.FirstLiveAdmission
-import number_theory.dirichlet_l.moments.FirstMixedRightTransport
+import NumberTheory.DirichletL.Energy.FirstLiveAdmission
+import NumberTheory.DirichletL.Moments.FirstMixedRightTransport
 
 namespace OAI
 

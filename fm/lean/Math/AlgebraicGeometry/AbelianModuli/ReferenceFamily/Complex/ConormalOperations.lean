@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslatedConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslatedConormal
 
 /-! # Conormal Operations -/
 

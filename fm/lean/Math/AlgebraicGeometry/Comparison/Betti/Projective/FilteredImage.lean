@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.FilteredNormalization
-import algebraic_geometry.comparison.betti.projective.HolomorphicHodgeImage
-import algebraic_geometry.comparison.betti.projective.HolomorphicFilteredImage
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredNormalization
+import AlgebraicGeometry.Comparison.Betti.Projective.HolomorphicHodgeImage
+import AlgebraicGeometry.Comparison.Betti.Projective.HolomorphicFilteredImage
 
 /-! # Filtered Image -/
 

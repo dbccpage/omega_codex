@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalScalarTwist
-import group_theory.polycyclic_recognition.algebra.RationalOrientationExtension
+import GroupTheory.PolycyclicRecognition.Algebra.RationalScalarTwist
+import GroupTheory.PolycyclicRecognition.Algebra.RationalOrientationExtension
 
 namespace OAI
 

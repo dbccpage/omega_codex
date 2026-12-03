@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorRecordRefreshAllocation
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorRecordRefreshAllocation
 
 /-!
 # Packed suballocations of the descriptor tables

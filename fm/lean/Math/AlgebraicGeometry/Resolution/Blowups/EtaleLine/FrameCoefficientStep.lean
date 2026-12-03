@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.retracted.FrameCenterPermissibility
-import algebraic_geometry.resolution.blowups.etale_line.FrameCenterSmooth
-import algebraic_geometry.resolution.blowups.etale_line.RatioRetraction
-import algebraic_geometry.resolution.blowups.smooth.BlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Retracted.FrameCenterPermissibility
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.FrameCenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RatioRetraction
+import AlgebraicGeometry.Resolution.Blowups.Smooth.BlowupChart
 
 /-! # Frame Coefficient Step -/
 

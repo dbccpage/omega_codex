@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.IncidencePlanSpec
-import algorithms.subexponential_sat.subexp.ConstructivePacking
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.IncidencePlanSpec
+import Algorithms.SubexponentialSAT.Subexp.ConstructivePacking
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.NativeIntegerChartNiltest
+import Combinatorics.Progressions.Nilpotent.NativeIntegerChartNiltest
 
 namespace OAI
 

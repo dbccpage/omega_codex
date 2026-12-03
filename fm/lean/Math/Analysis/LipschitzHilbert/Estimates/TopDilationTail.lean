@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.MixedTopTail
+import Analysis.LipschitzHilbert.Estimates.MixedTopTail
 
 namespace OAI
 

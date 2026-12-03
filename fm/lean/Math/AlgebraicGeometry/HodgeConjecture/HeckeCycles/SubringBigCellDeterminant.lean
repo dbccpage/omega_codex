@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.MatrixPivot
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.MatrixPivot
 
 /-! # Subring Big Cell Determinant -/
 

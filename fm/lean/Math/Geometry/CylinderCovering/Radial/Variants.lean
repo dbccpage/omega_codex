@@ -1,14 +1,14 @@
-import geometry.cylinder_covering.radial.VariantsDefinitions
-import geometry.cylinder_covering.radial.VariantsCore
-import geometry.cylinder_covering.footprints.PhysicalConvergence
-import geometry.cylinder_covering.physical.Finite
-import geometry.cylinder_covering.barycentric.Finite
-import geometry.cylinder_covering.caps.FiniteTheorem
-import geometry.cylinder_covering.caps.FiniteShape
-import geometry.cylinder_covering.caps.Geometry
-import geometry.cylinder_covering.physical.Coverage
-import geometry.cylinder_covering.footprints.QuadraticPhysicalFootprints
-import geometry.cylinder_covering.footprints.Polygon
+import Geometry.CylinderCovering.Radial.VariantsDefinitions
+import Geometry.CylinderCovering.Radial.VariantsCore
+import Geometry.CylinderCovering.Footprints.PhysicalConvergence
+import Geometry.CylinderCovering.Physical.Finite
+import Geometry.CylinderCovering.Barycentric.Finite
+import Geometry.CylinderCovering.Caps.FiniteTheorem
+import Geometry.CylinderCovering.Caps.FiniteShape
+import Geometry.CylinderCovering.Caps.Geometry
+import Geometry.CylinderCovering.Physical.Coverage
+import Geometry.CylinderCovering.Footprints.QuadraticPhysicalFootprints
+import Geometry.CylinderCovering.Footprints.Polygon
 
 namespace OAI
 

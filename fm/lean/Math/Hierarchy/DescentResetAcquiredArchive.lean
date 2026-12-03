@@ -1,6 +1,6 @@
-import hierarchy.DescentResetArchiveCertificate
-import hierarchy.DescentResetReachedNodeMetadata
-import hierarchy.DescentPostedOrdinalSpanSource
+import Hierarchy.DescentResetArchiveCertificate
+import Hierarchy.DescentResetReachedNodeMetadata
+import Hierarchy.DescentPostedOrdinalSpanSource
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.DatePorts

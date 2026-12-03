@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryStageBoundedResources
-import three_flat.ram.HistoryStageBatchResources
-import three_flat.ram.HistoryPartyPairExec
+import ThreeFlat.RAM.HistoryStageBoundedResources
+import ThreeFlat.RAM.HistoryStageBatchResources
+import ThreeFlat.RAM.HistoryPartyPairExec
 
 namespace OAI
 /-! # Static resources of bounded joins and party pairs -/

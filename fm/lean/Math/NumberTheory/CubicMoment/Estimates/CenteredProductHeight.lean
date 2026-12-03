@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CenteredProductMellin
-import number_theory.cubic_moment.estimates.TypeIProductFourier
+import NumberTheory.CubicMoment.Estimates.CenteredProductMellin
+import NumberTheory.CubicMoment.Estimates.TypeIProductFourier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentWholeItems
-import hierarchy.DescentPackingOrdinals
+import Hierarchy.DescentWholeItems
+import Hierarchy.DescentPackingOrdinals
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Algebra.BigOperators.Fin
 

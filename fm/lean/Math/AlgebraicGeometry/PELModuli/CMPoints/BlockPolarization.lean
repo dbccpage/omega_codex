@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.ConjugateProjectors
-import algebraic_geometry.pel_moduli.cm_points.CharacterRetracts
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
+import AlgebraicGeometry.PELModuli.CMPoints.ConjugateProjectors
+import AlgebraicGeometry.PELModuli.CMPoints.CharacterRetracts
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
 
 /-! # Block Polarization -/
 

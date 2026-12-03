@@ -1,6 +1,6 @@
-import hierarchy.DescentSharedSelectedColumns
-import hierarchy.DescentExteriorLookup
-import hierarchy.DescentColonyLayout
+import Hierarchy.DescentSharedSelectedColumns
+import Hierarchy.DescentExteriorLookup
+import Hierarchy.DescentColonyLayout
 
 namespace OAI
 /-! # Original donor-group rank, original low block, and zero-group flag -/

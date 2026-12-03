@@ -1,4 +1,4 @@
-import group_theory.kervaire.BoundaryFlow
+import GroupTheory.Kervaire.BoundaryFlow
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.DerivedCountShift
-import algebra.finitistic.bar.DirectSumCoproduct
+import Algebra.Finitistic.Bar.DerivedCountShift
+import Algebra.Finitistic.Bar.DirectSumCoproduct
 import Mathlib.LinearAlgebra.DirectSum.Basis
 import Mathlib.Algebra.Homology.HomotopyCategory.KProjective
 

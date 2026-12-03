@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.FrozenBandBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FrozenBandBound
 
 namespace OAI
 

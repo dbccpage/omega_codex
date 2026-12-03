@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.IntegralDeformation
-import algebraic_geometry.divisors.line_bundles.punctured.ProductCharts
-import algebraic_geometry.divisors.line_bundles.scheme.GradedOpenClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.IntegralDeformation
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.ProductCharts
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedOpenClass
 
 /-! # Punctured Class -/
 

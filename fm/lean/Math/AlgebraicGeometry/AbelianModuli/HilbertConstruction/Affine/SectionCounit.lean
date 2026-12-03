@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionAdjunction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionAdjunction
 
 /-! # Section Counit -/
 

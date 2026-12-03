@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairs
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionBifunctor
-import number_theory.padic_hodge.geometric_comparison.section.GeometricRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairs
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.Section.GeometricRestriction
 
 /-! # Open Pairs -/
 

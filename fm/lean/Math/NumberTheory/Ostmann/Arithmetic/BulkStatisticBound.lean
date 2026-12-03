@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.SymmetrizedPairBound
+import NumberTheory.Ostmann.Arithmetic.SymmetrizedPairBound
 
 namespace OAI
 

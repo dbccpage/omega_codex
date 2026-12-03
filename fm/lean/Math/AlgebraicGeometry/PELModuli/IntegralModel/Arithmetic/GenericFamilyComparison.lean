@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FineComparison
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.AddedGenericFamily
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ReferencePrimeFrame
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.FieldExtensionReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FineComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.AddedGenericFamily
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ReferencePrimeFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.FieldExtensionReduced
 
 /-! # Generic Family Comparison -/
 

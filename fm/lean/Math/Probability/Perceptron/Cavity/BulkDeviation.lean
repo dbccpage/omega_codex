@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkThermal
+import Probability.Perceptron.Cavity.BulkThermal
 
 namespace OAI
 

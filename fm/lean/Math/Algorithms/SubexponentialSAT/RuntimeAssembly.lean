@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Computation
-import algorithms.subexponential_sat.ExponentArithmetic
-import algorithms.subexponential_sat.SmallInputs
-import algorithms.subexponential_sat.MonomialCount
-import algorithms.subexponential_sat.CosetCardinality
-import algorithms.subexponential_sat.Interfaces
-import algorithms.subexponential_sat.SymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Computation
+import Algorithms.SubexponentialSAT.ExponentArithmetic
+import Algorithms.SubexponentialSAT.SmallInputs
+import Algorithms.SubexponentialSAT.MonomialCount
+import Algorithms.SubexponentialSAT.CosetCardinality
+import Algorithms.SubexponentialSAT.Interfaces
+import Algorithms.SubexponentialSAT.SymbolicCost
 
 namespace OAI.Algorithms
 

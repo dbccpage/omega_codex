@@ -1,4 +1,4 @@
-import computability.vpvnp.PermanentCoefficient
+import Computability.VPVNP.PermanentCoefficient
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Algebra.CharP.Basic
 import Mathlib.LinearAlgebra.Matrix.Notation

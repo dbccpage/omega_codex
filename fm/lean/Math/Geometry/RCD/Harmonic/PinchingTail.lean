@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.PinchingEnvelope
+import Geometry.RCD.Harmonic.PinchingEnvelope
 
 namespace OAI
 

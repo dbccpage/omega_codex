@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentTaskDirectoryRoom
+import Computability.BorderVNP.FragmentTaskDirectoryRoom
 
 /-! # Typed input fields and numerical room on each native stable-bucket return -/
 

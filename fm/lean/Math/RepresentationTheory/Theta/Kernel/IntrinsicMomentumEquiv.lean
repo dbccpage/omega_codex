@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicDualMomentum
+import RepresentationTheory.Theta.Kernel.IntrinsicDualMomentum
 
 /-! # Intrinsic Momentum Equiv -/
 

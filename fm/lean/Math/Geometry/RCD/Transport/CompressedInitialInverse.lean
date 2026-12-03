@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PairedInitialUniqueness
-import geometry.rcd.heat.ConditionalPairInverse
+import Geometry.RCD.Transport.PairedInitialUniqueness
+import Geometry.RCD.Heat.ConditionalPairInverse
 
 namespace OAI
 

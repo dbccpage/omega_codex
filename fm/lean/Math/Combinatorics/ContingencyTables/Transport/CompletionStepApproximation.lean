@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.TranslatedCompletionCounts
-import combinatorics.contingency_tables.transport.RationalWalkApproximation
+import Combinatorics.ContingencyTables.Transport.TranslatedCompletionCounts
+import Combinatorics.ContingencyTables.Transport.RationalWalkApproximation
 
 namespace OAI
 

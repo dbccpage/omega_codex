@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ScalarPositiveLimit
+import Analysis.KadisonKastler.ScalarPositiveLimit
 
 namespace OAI
 

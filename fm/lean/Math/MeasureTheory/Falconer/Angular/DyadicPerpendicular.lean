@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.ChartSymbolControl
-import measure_theory.falconer.angular.PerpendicularCrossTerm
-import measure_theory.falconer.angular.DyadicCapTerms
+import MeasureTheory.Falconer.Fourier.ChartSymbolControl
+import MeasureTheory.Falconer.Angular.PerpendicularCrossTerm
+import MeasureTheory.Falconer.Angular.DyadicCapTerms
 
 namespace OAI
 

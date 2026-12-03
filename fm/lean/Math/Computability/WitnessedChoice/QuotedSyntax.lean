@@ -1,4 +1,4 @@
-import computability.witnessed_choice.Syntax
+import Computability.WitnessedChoice.Syntax
 
 namespace OAI
 

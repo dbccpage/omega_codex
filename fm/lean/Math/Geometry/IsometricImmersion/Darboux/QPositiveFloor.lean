@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.coordinates.ActualShearHyperbolicity
-import geometry.isometric_immersion.darboux.QHighEquation
-import geometry.isometric_immersion.calculus.MetricInverseJetBounds
-import geometry.isometric_immersion.immersions.BoundedHeightClasses
+import Geometry.IsometricImmersion.Coordinates.ActualShearHyperbolicity
+import Geometry.IsometricImmersion.Darboux.QHighEquation
+import Geometry.IsometricImmersion.Calculus.MetricInverseJetBounds
+import Geometry.IsometricImmersion.Immersions.BoundedHeightClasses
 
 namespace OAI
 

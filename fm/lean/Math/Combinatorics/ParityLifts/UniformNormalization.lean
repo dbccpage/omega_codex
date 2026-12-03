@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformETH
+import Combinatorics.ParityLifts.UniformETH
 
 namespace OAI
 

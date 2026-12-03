@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicTensorComplexCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComplexTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicTensorComplexCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComplexTransition
 
 /-! # Source Components -/
 

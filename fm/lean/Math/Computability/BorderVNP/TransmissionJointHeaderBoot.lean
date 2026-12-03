@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionJointHeader
-import computability.border_vnp.TransmissionSiteOperands
+import Computability.BorderVNP.TransmissionJointHeader
+import Computability.BorderVNP.TransmissionSiteOperands
 
 /-! # Copying the canonical common header after the complete physical packet startup -/
 

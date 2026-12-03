@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.EnergyLimits
+import Analysis.MumfordShah.EnergyLimits
 
 namespace OAI
 

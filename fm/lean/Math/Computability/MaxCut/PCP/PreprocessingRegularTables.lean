@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.ExpanderFamily
+import Computability.MaxCut.PCP.ExpanderFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ComplexPartialProfiles
-import number_theory.two_point.bounds.QuantitativeTupleBins
-import number_theory.two_point.bounds.WeightedShiftAverage
+import NumberTheory.TwoPoint.Bounds.ComplexPartialProfiles
+import NumberTheory.TwoPoint.Bounds.QuantitativeTupleBins
+import NumberTheory.TwoPoint.Bounds.WeightedShiftAverage
 
 namespace OAI
 

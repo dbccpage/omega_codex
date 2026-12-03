@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkDemands
-import three_flat.diagonal.CompressorOwnerRows
-import three_flat.diagonal.ShrinkLayout
-import three_flat.diagonal.HistoryContraction
+import ThreeFlat.Diagonal.ShrinkDemands
+import ThreeFlat.Diagonal.CompressorOwnerRows
+import ThreeFlat.Diagonal.ShrinkLayout
+import ThreeFlat.Diagonal.HistoryContraction
 
 namespace OAI
 /-! # Reading shrinking demand words from the old half-indices at one owner -/

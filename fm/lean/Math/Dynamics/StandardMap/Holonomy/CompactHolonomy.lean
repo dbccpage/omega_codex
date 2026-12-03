@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.entropy.PhysicalVolume
-import dynamics.standard_map.holonomy.FinePlaqueParameters
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Entropy.PhysicalVolume
+import Dynamics.StandardMap.Holonomy.FinePlaqueParameters
 
 namespace OAI
 

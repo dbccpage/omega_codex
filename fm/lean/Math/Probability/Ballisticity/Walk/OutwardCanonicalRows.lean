@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.entropy.BufferCostBounds
-import probability.ballisticity.entropy.CanonicalLogExcess
+import Probability.Ballisticity.Entropy.BufferCostBounds
+import Probability.Ballisticity.Entropy.CanonicalLogExcess
 
 namespace OAI
 

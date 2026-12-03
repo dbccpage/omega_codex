@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionPairRows
-import computability.near_square_root.KernelPassMixPhysical
+import Computability.NearSquareRoot.PrecisionPairRows
+import Computability.NearSquareRoot.KernelPassMixPhysical
 
 /-! # A direct two-bit normalized Walsh pass on consecutive records
 

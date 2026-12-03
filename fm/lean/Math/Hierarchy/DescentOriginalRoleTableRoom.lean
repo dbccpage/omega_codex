@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalRoleWordBits
-import hierarchy.DescentTerminalRawRoleRoom
-import hierarchy.DescentChosenExteriorHeadWidths
-import hierarchy.DescentChosenGrainRoom
+import Hierarchy.DescentOriginalRoleWordBits
+import Hierarchy.DescentTerminalRawRoleRoom
+import Hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentChosenGrainRoom
 
 namespace OAI
 /-! # The role dictionary between the last dated register and the exterior replay -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingWireChecks
+import Computability.BorderVNP.RoutingWireChecks
 
 /-! # Native success and soundness at the logical message coordinates
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLongPrefixes
+import Analysis.LipschitzHilbert.Trees.SourceLongPrefixes
 
 namespace OAI
 

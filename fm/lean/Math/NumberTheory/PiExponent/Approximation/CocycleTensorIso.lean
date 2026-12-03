@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.CocycleTensor
+import NumberTheory.PiExponent.Approximation.CocycleTensor
 
 namespace OAI
 

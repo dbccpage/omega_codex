@@ -1,5 +1,5 @@
-import probability.sle.gauge.StoppedSplicePassage
-import probability.sle.geometry.FirstHeightBounded
+import Probability.SLE.Gauge.StoppedSplicePassage
+import Probability.SLE.Geometry.FirstHeightBounded
 
 namespace OAI
 

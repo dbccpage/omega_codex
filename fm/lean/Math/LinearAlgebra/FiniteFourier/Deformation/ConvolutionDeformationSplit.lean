@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformation
-import linear_algebra.finite_fourier.deformation.ConvolutionJetRoots
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformation
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionJetRoots
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 import Mathlib.LinearAlgebra.Vandermonde
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 

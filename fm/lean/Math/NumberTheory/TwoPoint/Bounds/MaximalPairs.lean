@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.QuotientLines
+import NumberTheory.TwoPoint.Bounds.QuotientLines
 import Mathlib.Data.Finset.Max
 
 namespace OAI

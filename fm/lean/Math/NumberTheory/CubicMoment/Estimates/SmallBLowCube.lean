@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBLowLogSaving
-import number_theory.cubic_moment.estimates.HeightCubeMass
+import NumberTheory.CubicMoment.Estimates.SmallBLowLogSaving
+import NumberTheory.CubicMoment.Estimates.HeightCubeMass
 
 namespace OAI
 

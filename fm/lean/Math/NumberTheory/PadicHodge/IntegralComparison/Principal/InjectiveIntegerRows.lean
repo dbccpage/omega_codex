@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.InjectiveIntegerCoordinates
-import number_theory.padic_hodge.integral_comparison.FlasqueOrderedRows
+import NumberTheory.PadicHodge.IntegralComparison.Principal.InjectiveIntegerCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueOrderedRows
 
 /-! # Injective Integer Rows -/
 

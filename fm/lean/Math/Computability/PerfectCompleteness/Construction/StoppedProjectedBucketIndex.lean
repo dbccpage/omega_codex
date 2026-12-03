@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.CanonicalUpperDirectionSplit
-import computability.perfect_completeness.foundations.StoppedProjectedExperiment
+import Computability.PerfectCompleteness.Decoding.CanonicalUpperDirectionSplit
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedExperiment
 
 namespace OAI
 

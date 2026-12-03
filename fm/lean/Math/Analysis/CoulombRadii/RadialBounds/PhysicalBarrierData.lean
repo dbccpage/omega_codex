@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.radial_bounds.PhysicalShellError
-import analysis.coulomb_radii.propagation.InitialMesh
-import analysis.coulomb_radii.packets.PhysicalRetainedDatum
+import Analysis.CoulombRadii.RadialBounds.PhysicalShellError
+import Analysis.CoulombRadii.Propagation.InitialMesh
+import Analysis.CoulombRadii.Packets.PhysicalRetainedDatum
 
 namespace OAI
 

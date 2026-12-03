@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DependentPatchValue
+import Combinatorics.Progressions.Estimates.DependentPatchValue
 
 namespace OAI
 

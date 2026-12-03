@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.foulkes_sixth.InvariantPolarization
-import representation_theory.foulkes_sixth.Collision
+import RepresentationTheory.FoulkesSixth.InvariantPolarization
+import RepresentationTheory.FoulkesSixth.Collision
 
 namespace OAI
 

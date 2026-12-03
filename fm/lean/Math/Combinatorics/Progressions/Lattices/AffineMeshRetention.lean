@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.PhysicalBoundaryLabels
-import combinatorics.progressions.estimates.RealFiniteZeroExtension
-import combinatorics.progressions.estimates.WeightedSmoothSampledError
-import combinatorics.progressions.probability.LargeDivisorPairProbability
-import combinatorics.progressions.probability.RelativeFullSliceLaw
+import Combinatorics.Progressions.Estimates.PhysicalBoundaryLabels
+import Combinatorics.Progressions.Estimates.RealFiniteZeroExtension
+import Combinatorics.Progressions.Estimates.WeightedSmoothSampledError
+import Combinatorics.Progressions.Probability.LargeDivisorPairProbability
+import Combinatorics.Progressions.Probability.RelativeFullSliceLaw
 
 namespace OAI
 

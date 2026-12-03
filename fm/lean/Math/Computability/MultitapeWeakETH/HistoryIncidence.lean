@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.HistoryLayout
+import Computability.MultitapeWeakETH.HistoryLayout
 
 /-! # Recovering the input incidence and size of every selected pass -/
 

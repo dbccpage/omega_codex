@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.WeightedRawPairing
+import Geometry.TamingCompatibility.DifferentialForms.WeightedRawPairing
 
 namespace OAI
 

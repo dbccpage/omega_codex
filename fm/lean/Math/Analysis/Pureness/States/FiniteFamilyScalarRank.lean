@@ -1,6 +1,6 @@
-import analysis.pureness.states.FiniteFamilyNuclearTrace
-import analysis.pureness.quasitrace.QuasitraceScaledRank
-import analysis.pureness.completion.CompletedSharedTrace
+import Analysis.Pureness.States.FiniteFamilyNuclearTrace
+import Analysis.Pureness.Quasitrace.QuasitraceScaledRank
+import Analysis.Pureness.Completion.CompletedSharedTrace
 
 namespace OAI
 noncomputable section

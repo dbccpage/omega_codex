@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcResize
+import Combinatorics.PolynomialVacuum.Cylinder.ArcResize
 
 namespace OAI
 

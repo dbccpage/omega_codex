@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionDeterminant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionDeterminant
 import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 
 /-! # Matrix Reflection Embedding -/

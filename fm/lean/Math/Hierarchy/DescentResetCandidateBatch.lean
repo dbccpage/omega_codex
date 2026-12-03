@@ -1,6 +1,6 @@
-import hierarchy.DescentCandidateMaskRAM
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentCandidateMaskRAM
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Sharing the candidate dictionary and gather scratch across the whole public schedule -/

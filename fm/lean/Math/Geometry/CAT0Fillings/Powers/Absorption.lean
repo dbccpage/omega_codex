@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slices.NormalBudget
-import geometry.cat0_fillings.powers.Potential
+import Geometry.CAT0Fillings.Slices.NormalBudget
+import Geometry.CAT0Fillings.Powers.Potential
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ProjectiveBaseChange
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.ComplexMultiplication.ProjectiveBaseChange
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 
 /-! # Projective Presentation Comparison -/
 

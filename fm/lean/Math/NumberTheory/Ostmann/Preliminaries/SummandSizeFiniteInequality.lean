@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.NaturalPrimeSupportSieve
-import number_theory.ostmann.preliminaries.ReciprocalSupportCauchy
+import NumberTheory.Ostmann.Supply.NaturalPrimeSupportSieve
+import NumberTheory.Ostmann.Preliminaries.ReciprocalSupportCauchy
 
 namespace OAI
 

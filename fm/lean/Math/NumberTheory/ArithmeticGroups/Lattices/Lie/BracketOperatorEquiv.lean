@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
-import number_theory.arithmetic_groups.lattices.lie.BracketStabilizer
-import number_theory.arithmetic_groups.lattices.MinkowskiSelfAdjointRealization
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.Lie.BracketStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.MinkowskiSelfAdjointRealization
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
 
 /-! # Bracket Operator Equiv -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionBudget
 
 namespace OAI
 

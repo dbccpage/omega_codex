@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedPeriodCoarse
-import number_theory.joint_dickman.amplification.SingularTailRate
+import NumberTheory.JointDickman.Amplification.WeightedPeriodCoarse
+import NumberTheory.JointDickman.Amplification.SingularTailRate
 
 namespace OAI
 

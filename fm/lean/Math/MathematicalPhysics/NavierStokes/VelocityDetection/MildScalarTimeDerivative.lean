@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.MildScalarSupportedData
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceHeatExtension
+import MathematicalPhysics.NavierStokes.VelocityDetection.MildScalarSupportedData
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceHeatExtension
 
 namespace OAI
 

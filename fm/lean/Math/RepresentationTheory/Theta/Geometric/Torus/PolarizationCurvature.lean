@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.PolarizationCurvature
-import representation_theory.theta.geometric.torus.RealManifold
-import analysis.differential_forms.manifold.ChartEquiv
-import analysis.differential_forms.manifold.CovectorAction
+import RepresentationTheory.Theta.Geometric.PolarizationCurvature
+import RepresentationTheory.Theta.Geometric.Torus.RealManifold
+import Analysis.DifferentialForms.Manifold.ChartEquiv
+import Analysis.DifferentialForms.Manifold.CovectorAction
 
 /-! # Polarization Curvature -/
 

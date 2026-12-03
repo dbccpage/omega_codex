@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.ReductionCupCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.UniformTopProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.ReductionCupCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.UniformTopProduct
 
 /-! # Positive Product Nonvanishing -/
 

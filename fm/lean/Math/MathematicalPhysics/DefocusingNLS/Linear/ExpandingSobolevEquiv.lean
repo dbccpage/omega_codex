@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSobolevComparison
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSobolevComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSignedSiteFee
-import hierarchy.TaggedWideSiteCost
+import Hierarchy.TaggedWideSignedSiteFee
+import Hierarchy.TaggedWideSiteCost
 
 namespace OAI
 /-! # Summing the genuine cubic-log packet charge over original sites and dates -/

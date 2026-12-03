@@ -1,4 +1,4 @@
-import dynamics.standard_map.RemainderLaws
+import Dynamics.StandardMap.RemainderLaws
 
 namespace OAI
 

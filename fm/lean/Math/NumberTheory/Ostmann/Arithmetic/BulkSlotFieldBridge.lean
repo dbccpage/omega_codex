@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFieldDiagram
-import number_theory.ostmann.construction.SpectatorBulkComparison
+import NumberTheory.Ostmann.Arithmetic.MovingFieldDiagram
+import NumberTheory.Ostmann.Construction.SpectatorBulkComparison
 
 namespace OAI
 

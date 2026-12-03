@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.PullbackRegularLimit
+import MathematicalPhysics.Boltzmann.Branching.PullbackRegularLimit
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 namespace OAI

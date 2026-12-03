@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.BlockProduct
+import Probability.ThorpRouting.Casimir.BlockProduct
 
 namespace OAI
 

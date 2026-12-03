@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.CoordinateDerivation
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.CoordinateDerivation
 
 /-! # Primitive -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.FiniteStoppedLaw
-import probability.sle.StoppedKernels
+import Probability.SLE.FiniteStoppedLaw
+import Probability.SLE.StoppedKernels
 
 namespace OAI
 

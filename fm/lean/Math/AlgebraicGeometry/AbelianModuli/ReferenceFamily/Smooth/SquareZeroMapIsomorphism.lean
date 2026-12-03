@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.SquareZeroAlgebraComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.SquareZeroAlgebraComparison
 
 /-! # Square Zero Map Isomorphism -/
 

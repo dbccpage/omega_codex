@@ -1,4 +1,4 @@
-import geometry.translative_covering.SlotGeometry
+import Geometry.TranslativeCovering.SlotGeometry
 
 namespace OAI
 

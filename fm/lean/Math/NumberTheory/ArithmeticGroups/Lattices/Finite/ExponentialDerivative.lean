@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.NilpotentExponentialPolynomial
+import NumberTheory.ArithmeticGroups.Lattices.NilpotentExponentialPolynomial
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 
 /-! # Exponential Derivative -/

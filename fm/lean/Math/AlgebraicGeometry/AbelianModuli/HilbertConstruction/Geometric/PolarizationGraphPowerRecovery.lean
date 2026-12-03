@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.GraphPowerUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.AdditionEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.GraphPowerUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.AdditionEuler
 
 /-! # Polarization Graph Power Recovery -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszMixedConvolution
+import NumberTheory.TwoPoint.Halasz.HalaszMixedConvolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ResolvedBoolean
+import GroupTheory.SimpleAmenable.PolygonGeometry.ResolvedBoolean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellFragments
+import Computability.BorderVNP.CellFragments
 
 /-! # Branching, private allocation, and record loops for sparse generator programs -/
 

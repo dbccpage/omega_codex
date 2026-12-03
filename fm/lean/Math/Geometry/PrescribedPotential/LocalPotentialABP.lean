@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.ComplexContactDeterminant
-import geometry.prescribed_potential.ContactSetABP
-import geometry.prescribed_potential.QuadraticContact
+import Geometry.PrescribedPotential.ComplexContactDeterminant
+import Geometry.PrescribedPotential.ContactSetABP
+import Geometry.PrescribedPotential.QuadraticContact
 
 namespace OAI
 

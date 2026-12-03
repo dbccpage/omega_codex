@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.BoundedChartEnergy
-import analysis.hodge_theory.decomposition.SmoothEnergyLocalization
-import analysis.hodge_theory.decomposition.VectorEnergyLocalization
+import Analysis.HodgeTheory.Decomposition.BoundedChartEnergy
+import Analysis.HodgeTheory.Decomposition.SmoothEnergyLocalization
+import Analysis.HodgeTheory.Decomposition.VectorEnergyLocalization
 
 /-! # Energy Localization Pair -/
 

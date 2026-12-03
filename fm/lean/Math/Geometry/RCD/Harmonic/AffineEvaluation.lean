@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.HarmonicMeanValueInput
-import geometry.rcd.harmonic.LocalConstantHarmonic
-import geometry.rcd.harmonic.ColumnRepresentatives
-import geometry.rcd.coordinates.AffineFitPerturbation
+import Geometry.RCD.Harmonic.HarmonicMeanValueInput
+import Geometry.RCD.Harmonic.LocalConstantHarmonic
+import Geometry.RCD.Harmonic.ColumnRepresentatives
+import Geometry.RCD.Coordinates.AffineFitPerturbation
 
 namespace OAI
 

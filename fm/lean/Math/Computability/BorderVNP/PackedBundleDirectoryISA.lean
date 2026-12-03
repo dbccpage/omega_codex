@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleCopy
-import computability.border_vnp.PackedBottomBundleHeader
+import Computability.BorderVNP.PackedBundleCopy
+import Computability.BorderVNP.PackedBottomBundleHeader
 
 /-! # Compacting the live sorted six-word bundle directory
 

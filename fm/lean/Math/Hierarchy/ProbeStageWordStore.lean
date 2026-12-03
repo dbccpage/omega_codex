@@ -1,8 +1,8 @@
-import three_flat.ram.PrefixExpressionScan
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.AdmissionHeader
-import three_flat.ram.PhysicalExactRun
-import three_flat.ram.CountedProcedure
+import ThreeFlat.RAM.PrefixExpressionScan
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.AdmissionHeader
+import ThreeFlat.RAM.PhysicalExactRun
+import ThreeFlat.RAM.CountedProcedure
 
 namespace OAI
 /-! # One native read-modify-write expression and a descending counter -/

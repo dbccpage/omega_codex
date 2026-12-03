@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakRadialCancellation
-import geometry.rcd.sobolev.SobolevLevelChain
+import Geometry.RCD.Sobolev.WeakRadialCancellation
+import Geometry.RCD.Sobolev.SobolevLevelChain
 
 namespace OAI
 

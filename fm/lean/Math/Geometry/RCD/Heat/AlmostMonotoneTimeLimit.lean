@@ -1,4 +1,4 @@
-import geometry.rcd.heat.TimeLowerEnvelope
+import Geometry.RCD.Heat.TimeLowerEnvelope
 
 namespace OAI
 

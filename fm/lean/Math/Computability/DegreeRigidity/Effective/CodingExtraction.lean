@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.CodingSplitSearch
-import computability.degree_rigidity.effective.RecursiveInfiniteSubset
+import Computability.DegreeRigidity.Effective.CodingSplitSearch
+import Computability.DegreeRigidity.Effective.RecursiveInfiniteSubset
 
 namespace OAI
 

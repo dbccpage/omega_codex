@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.SimpleArcLength
-import analysis.circle_domains.topology.DyadicOpenCover
+import Analysis.CircleDomains.Modulus.SimpleArcLength
+import Analysis.CircleDomains.Topology.DyadicOpenCover
 import Mathlib.Topology.UniformSpace.Compact
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedFamilyWitnesses
-import number_theory.two_point.bounds.ForcedSingletonDifference
+import NumberTheory.TwoPoint.Walks.ProhibitedFamilyWitnesses
+import NumberTheory.TwoPoint.Bounds.ForcedSingletonDifference
 
 namespace OAI
 

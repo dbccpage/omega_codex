@@ -1,9 +1,9 @@
-import geometry.nodal_sets.charts.SphereHessianDifferenceCoercivity
-import geometry.nodal_sets.elliptic.RealDivergenceEnergyAE
-import geometry.nodal_sets.elliptic.RealLocalWeakDifferenceBound
-import geometry.nodal_sets.elliptic.RealLocalizedDifferenceIdentity
-import geometry.nodal_sets.elliptic.RealSquareDifferenceEnergy
-import geometry.nodal_sets.spectral.SphereEigenSquareDifferenceTest
+import Geometry.NodalSets.Charts.SphereHessianDifferenceCoercivity
+import Geometry.NodalSets.Elliptic.RealDivergenceEnergyAE
+import Geometry.NodalSets.Elliptic.RealLocalWeakDifferenceBound
+import Geometry.NodalSets.Elliptic.RealLocalizedDifferenceIdentity
+import Geometry.NodalSets.Elliptic.RealSquareDifferenceEnergy
+import Geometry.NodalSets.Spectral.SphereEigenSquareDifferenceTest
 
 namespace OAI
 

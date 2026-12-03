@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.DivisorPolarization
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.InverseIdentification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.DivisorPolarization
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.InverseIdentification
 
 /-! # Translation Divisor Polarization -/
 

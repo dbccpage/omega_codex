@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.ConeTotalEdgeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConeTotalEdgeCoordinates
 
 /-! # Total Typed Global Edge -/
 

@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.CutSums
+import Combinatorics.SparsestCut.CutSums
 
 namespace OAI
 

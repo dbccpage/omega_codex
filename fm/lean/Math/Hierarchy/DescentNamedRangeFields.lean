@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedBankRangeAmount
-import hierarchy.DescentPostedRelaySpans
-import hierarchy.DescentPostedUnoccupiedSpans
-import hierarchy.DescentOccupiedResetRoleCases
-import hierarchy.DescentRegisteredBankEmpty
-import hierarchy.DescentPublicRowsOfOrigins
+import Hierarchy.DescentNamedBankRangeAmount
+import Hierarchy.DescentPostedRelaySpans
+import Hierarchy.DescentPostedUnoccupiedSpans
+import Hierarchy.DescentOccupiedResetRoleCases
+import Hierarchy.DescentRegisteredBankEmpty
+import Hierarchy.DescentPublicRowsOfOrigins
 
 namespace OAI
 /-! # Physical range fields across an original reset date -/

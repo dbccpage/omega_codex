@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalTreeEmission
+import Computability.QuantumFactoring.PhysicalTreeEmission
 
 namespace OAI
 

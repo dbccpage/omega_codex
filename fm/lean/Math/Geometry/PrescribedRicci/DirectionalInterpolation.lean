@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.LpPowerBounds
-import geometry.prescribed_ricci.PowerIntegration
+import Geometry.PrescribedRicci.LpPowerBounds
+import Geometry.PrescribedRicci.PowerIntegration
 
 namespace OAI
 

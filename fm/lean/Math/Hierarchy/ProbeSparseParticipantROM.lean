@@ -1,7 +1,7 @@
-import hierarchy.ProbeSparseParticipantSheet
-import hierarchy.TaggedWideROMRead
-import hierarchy.ProtocolRAMRowChoiceFits
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProbeSparseParticipantSheet
+import Hierarchy.TaggedWideROMRead
+import Hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # RAM input pages for the original sparse elected-site scatter -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NormalHomologyQuotient
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalHomologyQuotient
 
 namespace OAI
 

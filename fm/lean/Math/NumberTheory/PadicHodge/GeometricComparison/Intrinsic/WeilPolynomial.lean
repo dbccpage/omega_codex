@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SpecialFiberProjectivity
-import number_theory.padic_hodge.geometric_comparison.integral.Shared
+import NumberTheory.PadicHodge.GeometricComparison.SpecialFiberProjectivity
+import NumberTheory.PadicHodge.GeometricComparison.Integral.Shared
 
 /-! # Weil Polynomial -/
 

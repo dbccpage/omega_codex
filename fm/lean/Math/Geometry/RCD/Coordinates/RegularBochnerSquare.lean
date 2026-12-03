@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularSquareLaplacian
-import geometry.rcd.coordinates.RegularBochnerMeasureLaplacian
-import geometry.rcd.sobolev.BochnerMeasureProductLocal
+import Geometry.RCD.Coordinates.RegularSquareLaplacian
+import Geometry.RCD.Coordinates.RegularBochnerMeasureLaplacian
+import Geometry.RCD.Sobolev.BochnerMeasureProductLocal
 
 namespace OAI
 

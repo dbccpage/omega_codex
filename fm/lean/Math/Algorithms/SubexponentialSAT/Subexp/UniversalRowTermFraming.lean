@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.UniversalRowProgram
-import algorithms.subexponential_sat.subexp.MatrixProgramSupport
-import algorithms.subexponential_sat.subexp.TupleProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSupport
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import computability.depth_three.TapeInputBlockLoop
-import computability.depth_three.LanguageInputBlockLists
+import Computability.DepthThree.TapeInputBlockLoop
+import Computability.DepthThree.LanguageInputBlockLists
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.NormalSupportTransport
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonSimilarity.Representation.NormalSupportTransport
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

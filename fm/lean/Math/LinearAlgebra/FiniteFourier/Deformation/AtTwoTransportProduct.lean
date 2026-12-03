@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationBlock
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationBlock
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Multiplication under a change of specialized block coordinates -/

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlCampaignDriver
+import Optimization.LinearProgramming.PriceGame.ControlCampaignDriver
 
 /-! # Statewise score guards for a campaign with a bounded physical multiplier -/
 namespace OAI

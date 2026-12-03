@@ -1,4 +1,4 @@
-import computability.vpvnp.ParseHistogram
+import Computability.VPVNP.ParseHistogram
 
 /-!
 # Preorder records for a coefficient query

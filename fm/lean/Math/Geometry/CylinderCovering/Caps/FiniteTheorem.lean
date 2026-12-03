@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.caps.FiniteGeometry
-import geometry.cylinder_covering.caps.FiniteProperties
-import geometry.cylinder_covering.caps.FiniteLimit
-import geometry.cylinder_covering.caps.FiniteAsymptotics
-import geometry.cylinder_covering.caps.CapRegularity
+import Geometry.CylinderCovering.Caps.FiniteGeometry
+import Geometry.CylinderCovering.Caps.FiniteProperties
+import Geometry.CylinderCovering.Caps.FiniteLimit
+import Geometry.CylinderCovering.Caps.FiniteAsymptotics
+import Geometry.CylinderCovering.Caps.CapRegularity
 
 namespace OAI
 

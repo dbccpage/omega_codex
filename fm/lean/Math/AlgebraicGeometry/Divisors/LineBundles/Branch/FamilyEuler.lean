@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.branch.Diagonal
-import algebraic_geometry.divisors.line_bundles.periodic.ProductLength
+import AlgebraicGeometry.Divisors.LineBundles.Branch.Diagonal
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.ProductLength
 
 /-! # Family Euler -/
 

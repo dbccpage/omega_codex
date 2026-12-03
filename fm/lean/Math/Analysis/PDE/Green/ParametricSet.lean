@@ -1,4 +1,4 @@
-import analysis.pde.green.ParametricIntegral
+import Analysis.PDE.Green.ParametricIntegral
 
 /-! Smooth set integrals over a measurable subset of a fixed compact set.
 No null-boundary assumption or artificial extension across the compact set is

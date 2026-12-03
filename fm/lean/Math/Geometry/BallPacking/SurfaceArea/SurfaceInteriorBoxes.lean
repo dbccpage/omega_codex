@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.annuli.AnnularChartNormalization
-import geometry.ball_packing.surface_area.AnnularSecondPositivity
+import Geometry.BallPacking.Annuli.AnnularChartNormalization
+import Geometry.BallPacking.SurfaceArea.AnnularSecondPositivity
 
 namespace OAI
 

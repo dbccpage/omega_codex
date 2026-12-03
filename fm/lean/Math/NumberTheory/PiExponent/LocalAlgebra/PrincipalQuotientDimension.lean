@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
-import number_theory.pi_exponent.local_algebra.ClosedPointLocalDimension
+import NumberTheory.PiExponent.LocalAlgebra.ClosedPointLocalDimension
 
 namespace OAI
 

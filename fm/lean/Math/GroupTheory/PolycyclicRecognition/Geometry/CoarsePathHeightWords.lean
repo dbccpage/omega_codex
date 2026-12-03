@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CoarsePathWords
-import group_theory.polycyclic_recognition.analysis.SupportTemplates
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathWords
+import GroupTheory.PolycyclicRecognition.Analysis.SupportTemplates
 
 namespace OAI
 

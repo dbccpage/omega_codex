@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialSlicedTargetReal
-import combinatorics.progressions.lattices.CRTInactiveDensityGoodPrimeDeletion
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialSlicedTargetReal
+import Combinatorics.Progressions.Lattices.CRTInactiveDensityGoodPrimeDeletion
 
 namespace OAI
 

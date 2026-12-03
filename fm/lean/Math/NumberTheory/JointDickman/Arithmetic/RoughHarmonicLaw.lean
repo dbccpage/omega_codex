@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.HarmonicSummation
-import number_theory.joint_dickman.arithmetic.RoughAuxiliaryExpansion
+import NumberTheory.JointDickman.Arithmetic.HarmonicSummation
+import NumberTheory.JointDickman.Arithmetic.RoughAuxiliaryExpansion
 
 namespace OAI
 

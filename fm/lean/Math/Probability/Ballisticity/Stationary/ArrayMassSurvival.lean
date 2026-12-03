@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayProfileConsistency
-import probability.ballisticity.walk.ArrayCostGrowth
-import probability.ballisticity.estimates.ClassMoment
+import Probability.Ballisticity.Stationary.ArrayProfileConsistency
+import Probability.Ballisticity.Walk.ArrayCostGrowth
+import Probability.Ballisticity.Estimates.ClassMoment
 
 namespace OAI
 

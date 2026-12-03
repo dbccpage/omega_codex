@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FlowNeighborhoods
+import GroupTheory.PolycyclicRecognition.Geometry.FlowNeighborhoods
 import Mathlib.Analysis.Calculus.Rademacher
 import Mathlib.MeasureTheory.Group.Measure
 

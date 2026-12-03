@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Geometry
+import Probability.GaussianReplacement.Geometry
 
 namespace OAI
 

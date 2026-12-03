@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionBoxes
-import number_theory.ostmann.arithmetic.MixedCellIntegralFreezingMass
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionBoxes
+import NumberTheory.Ostmann.Arithmetic.MixedCellIntegralFreezingMass
 
 namespace OAI
 

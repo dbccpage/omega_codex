@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupCoefficientConormalNaturality
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualConstantLiftPullback
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualMapReductionSquare
-import algebraic_geometry.abelian_moduli.reference_family.constructed.IdentityConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupCoefficientConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualConstantLiftPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualMapReductionSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.IdentityConormal
 
 /-! # Constructed Conormal Deformed Naturality -/
 

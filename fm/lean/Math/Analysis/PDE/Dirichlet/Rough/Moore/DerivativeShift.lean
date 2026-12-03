@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.C2HolderPeriodicDerivative
+import Analysis.PDE.Dirichlet.C2HolderPeriodicDerivative
 
 noncomputable section
 open Set Module

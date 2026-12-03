@@ -1,11 +1,11 @@
-import hierarchy.DescentDatedOrdinaryRasterExtent
-import hierarchy.DescentDatedMaterialExtent
-import hierarchy.DescentOrdinaryVenueExtent
-import hierarchy.DescentNamedDonorCode
-import hierarchy.DescentIssuedDonorSpan
-import hierarchy.DescentDatedOrdinaryOutput
-import hierarchy.DescentDatedPriorOperand
-import hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentDatedOrdinaryRasterExtent
+import Hierarchy.DescentDatedMaterialExtent
+import Hierarchy.DescentOrdinaryVenueExtent
+import Hierarchy.DescentNamedDonorCode
+import Hierarchy.DescentIssuedDonorSpan
+import Hierarchy.DescentDatedOrdinaryOutput
+import Hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentDatedOrdinaryCountRoof
 
 namespace OAI
 /-! # Public addresses for the original seed-named ordinary date, independent of the chosen cuts -/

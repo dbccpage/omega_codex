@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkSiteLocatorFootprint
-import computability.vpvnp.PairShrinkRoleChildReads
-import computability.vpvnp.PairRefreshVertexInputWrites
-import computability.vpvnp.PairTraversalScanDirectory
+import Computability.VPVNP.PairShrinkSiteLocatorFootprint
+import Computability.VPVNP.PairShrinkRoleChildReads
+import Computability.VPVNP.PairRefreshVertexInputWrites
+import Computability.VPVNP.PairTraversalScanDirectory
 
 /-!
 # External probes at the start of a physical shrinking visit

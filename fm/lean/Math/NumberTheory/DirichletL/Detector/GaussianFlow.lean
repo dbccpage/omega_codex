@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GaussianSummation
+import NumberTheory.DirichletL.Detector.GaussianSummation
 
 namespace OAI
 

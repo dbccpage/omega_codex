@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.Homomorphism
-import algebraic_geometry.picard.theta_construction.InfinitesimalKernel
-import algebraic_geometry.picard.theta_construction.IntegralDualPointSeparation
-import representation_theory.theta.geometric.dual.PicardInjectivity
+import AlgebraicGeometry.Picard.ThetaConstruction.Homomorphism
+import AlgebraicGeometry.Picard.ThetaConstruction.InfinitesimalKernel
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualPointSeparation
+import RepresentationTheory.Theta.Geometric.Dual.PicardInjectivity
 
 /-! # Dual Injectivity -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterFoldBounds
-import computability.vpvnp.PrimedCounterChronologySlots
-import computability.vpvnp.PrimedCounterSiteLoop
+import Computability.VPVNP.PrimedCounterFoldBounds
+import Computability.VPVNP.PrimedCounterChronologySlots
+import Computability.VPVNP.PrimedCounterSiteLoop
 
 /-!
 # One logical transition per scheduled parser call

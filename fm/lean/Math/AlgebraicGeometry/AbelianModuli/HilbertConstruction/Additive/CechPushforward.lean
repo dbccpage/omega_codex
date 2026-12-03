@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.Differential
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.PushforwardFactors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.Differential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.PushforwardFactors
 
 /-! # Cech Pushforward -/
 

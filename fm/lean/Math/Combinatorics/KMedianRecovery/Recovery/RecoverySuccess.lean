@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.sampling.ZeroFairSuccess
-import combinatorics.k_median_recovery.recovery.RecoveryFeasible
+import Combinatorics.KMedianRecovery.Sampling.ZeroFairSuccess
+import Combinatorics.KMedianRecovery.Recovery.RecoveryFeasible
 
 namespace OAI
 

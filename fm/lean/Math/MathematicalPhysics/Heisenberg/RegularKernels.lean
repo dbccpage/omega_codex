@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SparseEnergy
+import MathematicalPhysics.Heisenberg.SparseEnergy
 
 namespace OAI
 

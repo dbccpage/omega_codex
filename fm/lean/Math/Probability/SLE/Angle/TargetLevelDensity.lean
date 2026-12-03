@@ -1,6 +1,6 @@
-import probability.sle.angle.TargetLevelTime
-import probability.sle.angle.TargetDiskRadius
-import probability.sle.loewner.CanonicalRadiusKernel
+import Probability.SLE.Angle.TargetLevelTime
+import Probability.SLE.Angle.TargetDiskRadius
+import Probability.SLE.Loewner.CanonicalRadiusKernel
 
 namespace OAI
 

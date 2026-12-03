@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPreparedScale
-import hierarchy.DescentPhysicalResetAtlas
+import Hierarchy.DescentResetPreparedScale
+import Hierarchy.DescentPhysicalResetAtlas
 
 namespace OAI
 /-! All signed rows, repeats, paid reservations, and root plans of the actual dated atlas. -/

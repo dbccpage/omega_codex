@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialRestriction
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorSymmetrization
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialRestriction
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorSymmetrization
 
 namespace OAI
 

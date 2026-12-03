@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SurfaceBarrier
-import geometry.relativity.cks.SurfaceParameter
+import Geometry.Relativity.CKS.SurfaceBarrier
+import Geometry.Relativity.CKS.SurfaceParameter
 
 namespace OAI
 

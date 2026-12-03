@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.CenteredGaussProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.CenteredGaussProgram
 
 namespace OAI
 

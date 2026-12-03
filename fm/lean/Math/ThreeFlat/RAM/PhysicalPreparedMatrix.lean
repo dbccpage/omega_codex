@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalPreparedValue
-import three_flat.diagonal.NetworkDiagonal
+import ThreeFlat.RAM.PhysicalPreparedValue
+import ThreeFlat.Diagonal.NetworkDiagonal
 
 namespace OAI
 /-! # The concrete H register-machine value is the approximating matrix entry -/

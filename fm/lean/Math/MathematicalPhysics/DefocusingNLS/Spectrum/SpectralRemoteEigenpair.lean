@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteEulerState
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteEulerState
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedMatrixPorts
-import hierarchy.DescentNamedOriginalRootBanks
-import hierarchy.DescentCalendarCapturedRoots
-import hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentNamedMatrixPorts
+import Hierarchy.DescentNamedOriginalRootBanks
+import Hierarchy.DescentCalendarCapturedRoots
+import Hierarchy.DescentNamedResetRootPagesFit
 
 namespace OAI
 /-! # The unpadded prior roster at the actual classified successor memory -/

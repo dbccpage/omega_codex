@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CountableFreshMoment
+import Probability.Perceptron.Cavity.CountableFreshMoment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.BlockIntervalLengths
-import measure_theory.falconer.recursion.ProfileChordBounds
-import measure_theory.falconer.recursion.ProfileGainAccounting
+import MeasureTheory.Falconer.Incidence.BlockIntervalLengths
+import MeasureTheory.Falconer.Recursion.ProfileChordBounds
+import MeasureTheory.Falconer.Recursion.ProfileGainAccounting
 
 namespace OAI
 

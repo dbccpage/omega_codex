@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Models
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Models
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-! # Locus -/

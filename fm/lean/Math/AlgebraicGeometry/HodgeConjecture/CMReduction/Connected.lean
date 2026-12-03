@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.PowerImage
-import algebraic_topology.cohomology.singular.ChartLocalContractible
+import AlgebraicGeometry.AbelianVariety.PowerImage
+import AlgebraicTopology.Cohomology.Singular.ChartLocalContractible
 
 /-! # Connected -/
 

@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.CylinderSystem
+import Analysis.FiniteFactor.OrbitSampling.CylinderSystem
 
 namespace OAI
 

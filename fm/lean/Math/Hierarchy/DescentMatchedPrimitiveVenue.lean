@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalResetMeasures
-import hierarchy.DescentNamedVenueRootPacket
-import hierarchy.DescentScheduledReachedVenue
+import Hierarchy.DescentOriginalResetMeasures
+import Hierarchy.DescentNamedVenueRootPacket
+import Hierarchy.DescentScheduledReachedVenue
 
 namespace OAI
 /-! Primitive venue fields of a registered measured reset. -/

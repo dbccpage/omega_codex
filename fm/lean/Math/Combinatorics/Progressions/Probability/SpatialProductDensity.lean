@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.SlicedProductBudget
+import Combinatorics.Progressions.Dynamics.SlicedProductBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.Averaging
-import analysis.laughlin_gap.Creation
+import Analysis.LaughlinGap.Averaging
+import Analysis.LaughlinGap.Creation
 
 namespace OAI
 

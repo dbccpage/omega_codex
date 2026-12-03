@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingReducedOuterFactor
-import number_theory.ostmann.zero_density.PageResidueReduction
+import NumberTheory.Ostmann.Arithmetic.MovingReducedOuterFactor
+import NumberTheory.Ostmann.ZeroDensity.PageResidueReduction
 
 namespace OAI
 

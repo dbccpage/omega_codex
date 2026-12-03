@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FilledPEL
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.IntegralLattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralBlockLattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitVectorEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FilledPEL
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.IntegralLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralBlockLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitVectorEvaluation
 
 /-! # Local Blocks -/
 

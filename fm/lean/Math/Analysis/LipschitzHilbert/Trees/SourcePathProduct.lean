@@ -1,9 +1,9 @@
-import analysis.lipschitz_hilbert.trees.SourceNodeRatio
-import analysis.lipschitz_hilbert.trees.SourceCellMarking
-import analysis.lipschitz_hilbert.estimates.MarkedCost
-import analysis.lipschitz_hilbert.trees.UnaryRunResidual
-import analysis.lipschitz_hilbert.trees.UnaryPartitionSum
-import analysis.lipschitz_hilbert.trees.UnarySegmentEstimate
+import Analysis.LipschitzHilbert.Trees.SourceNodeRatio
+import Analysis.LipschitzHilbert.Trees.SourceCellMarking
+import Analysis.LipschitzHilbert.Estimates.MarkedCost
+import Analysis.LipschitzHilbert.Trees.UnaryRunResidual
+import Analysis.LipschitzHilbert.Trees.UnaryPartitionSum
+import Analysis.LipschitzHilbert.Trees.UnarySegmentEstimate
 
 namespace OAI
 

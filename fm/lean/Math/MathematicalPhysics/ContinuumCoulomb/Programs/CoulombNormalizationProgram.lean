@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombNormalizationError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombNormalizationError
 
 namespace OAI
 

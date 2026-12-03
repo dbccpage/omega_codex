@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.SerreVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.SerreVanishing
 
 /-! # Power Serre Vanishing Step -/
 

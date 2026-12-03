@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.numerics.RationalIntermediateBits
-import combinatorics.edit_approximation.numerics.VectorOptimizerWork
+import Combinatorics.EditApproximation.Numerics.RationalIntermediateBits
+import Combinatorics.EditApproximation.Numerics.VectorOptimizerWork
 
 namespace OAI
 

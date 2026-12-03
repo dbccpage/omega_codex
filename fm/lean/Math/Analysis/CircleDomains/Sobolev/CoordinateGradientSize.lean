@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.SphericalGradientEnergyNorm
-import analysis.circle_domains.selection.PhysicalRealCoordinate
-import analysis.circle_domains.modulus.CostPerturbation
-import analysis.circle_domains.probability.BandMeasure
+import Analysis.CircleDomains.Sobolev.SphericalGradientEnergyNorm
+import Analysis.CircleDomains.Selection.PhysicalRealCoordinate
+import Analysis.CircleDomains.Modulus.CostPerturbation
+import Analysis.CircleDomains.Probability.BandMeasure
 
 namespace OAI
 

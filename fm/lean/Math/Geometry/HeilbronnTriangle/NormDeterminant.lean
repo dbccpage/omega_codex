@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.NormPolynomial
+import Geometry.HeilbronnTriangle.NormPolynomial
 
 namespace OAI
 

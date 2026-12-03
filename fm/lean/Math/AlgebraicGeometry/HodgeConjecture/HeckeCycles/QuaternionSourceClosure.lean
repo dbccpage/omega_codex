@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.AdelicClosure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.AdelicClosure
 
 /-! # Quaternion Source Closure -/
 

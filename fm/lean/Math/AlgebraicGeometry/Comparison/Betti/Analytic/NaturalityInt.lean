@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.analytic.RealizationNaturality
-import algebraic_geometry.comparison.betti.algebraic.ExtensionNaturality
-import algebraic_geometry.comparison.betti.ExtensionCoherence
+import AlgebraicGeometry.Comparison.Betti.Analytic.RealizationNaturality
+import AlgebraicGeometry.Comparison.Betti.Algebraic.ExtensionNaturality
+import AlgebraicGeometry.Comparison.Betti.ExtensionCoherence
 
 /-! # Naturality Int -/
 

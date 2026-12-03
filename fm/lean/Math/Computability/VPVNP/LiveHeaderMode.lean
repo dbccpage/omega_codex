@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderBits
-import computability.vpvnp.PrimedInputRAMFlowComplete
+import Computability.VPVNP.LiveHeaderBits
+import Computability.VPVNP.PrimedInputRAMFlowComplete
 
 /-!
 # The native live-mode dispatch of Section 14.1

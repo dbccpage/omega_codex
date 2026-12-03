@@ -1,5 +1,5 @@
-import geometry.rcd.metric.NearbySmallBallMass
-import geometry.rcd.harmonic.DefectSegment
+import Geometry.RCD.Metric.NearbySmallBallMass
+import Geometry.RCD.Harmonic.DefectSegment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.PinnedBlocks
+import Probability.ClassicalON.PinnedBlocks
 
 namespace OAI
 

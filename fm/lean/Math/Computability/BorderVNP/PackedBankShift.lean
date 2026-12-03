@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseFactorCode
-import computability.border_vnp.PackedBankRecords
+import Computability.BorderVNP.CellSparseFactorCode
+import Computability.BorderVNP.PackedBankRecords
 
 /-! # Relocation and ties to the owning cell's physical assignment bank
 

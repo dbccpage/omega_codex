@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.BooleanInputLogBudget
-import combinatorics.progressions.estimates.ActiveProfileNoise
+import Combinatorics.Progressions.Dynamics.BooleanInputLogBudget
+import Combinatorics.Progressions.Estimates.ActiveProfileNoise
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeCutoffSquare
+import Geometry.TamingCompatibility.Hodge.HodgeCutoffSquare
 
 namespace OAI
 

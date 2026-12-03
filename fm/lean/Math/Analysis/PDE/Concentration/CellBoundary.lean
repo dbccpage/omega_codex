@@ -1,4 +1,4 @@
-import analysis.pde.concentration.input.Integrability
+import Analysis.PDE.Concentration.Input.Integrability
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 noncomputable section

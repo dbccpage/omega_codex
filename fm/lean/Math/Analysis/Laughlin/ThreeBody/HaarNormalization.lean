@@ -1,5 +1,5 @@
-import analysis.laughlin.three_body.HaarBlocks
-import analysis.laughlin.three_body.PhysicalTrace
+import Analysis.Laughlin.ThreeBody.HaarBlocks
+import Analysis.Laughlin.ThreeBody.PhysicalTrace
 
 namespace OAI
 

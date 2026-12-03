@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SmoothAnnularWeights
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularWeights
 
 namespace OAI
 

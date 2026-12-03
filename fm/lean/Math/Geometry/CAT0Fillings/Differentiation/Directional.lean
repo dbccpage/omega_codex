@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.CurveSpeed
+import Geometry.CAT0Fillings.Differentiation.CurveSpeed
 
 namespace OAI
 

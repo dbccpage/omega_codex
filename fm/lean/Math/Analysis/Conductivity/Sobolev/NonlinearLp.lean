@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.MatrixFiniteLaminate
+import Analysis.Conductivity.Variational.MatrixFiniteLaminate
 
 namespace OAI
 

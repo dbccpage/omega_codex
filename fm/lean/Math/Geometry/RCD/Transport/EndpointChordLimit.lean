@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakInverseDensity
+import Geometry.RCD.Sobolev.WeakInverseDensity
 
 namespace OAI
 

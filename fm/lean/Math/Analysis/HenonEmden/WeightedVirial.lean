@@ -1,4 +1,4 @@
-import analysis.henon_emden.CutoffSmooth
+import Analysis.HenonEmden.CutoffSmooth
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.EndpointGNS
-import analysis.commutator.FreeBlockTensor4
-import analysis.commutator.FreeSymmetry13
-import analysis.commutator.TensorMultiplicity
+import Analysis.Commutator.EndpointGNS
+import Analysis.Commutator.FreeBlockTensor4
+import Analysis.Commutator.FreeSymmetry13
+import Analysis.Commutator.TensorMultiplicity
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCalendarStockActual
-import hierarchy.ProtocolRAMCalendarStockTrials
-import hierarchy.ProtocolRAMCalendarStripOrigin
-import hierarchy.ProtocolRAMCalendarEconomicPrices
-import hierarchy.ProtocolRAMCalendarThresholdFit
+import Hierarchy.ProtocolRAMCalendarStockActual
+import Hierarchy.ProtocolRAMCalendarStockTrials
+import Hierarchy.ProtocolRAMCalendarStripOrigin
+import Hierarchy.ProtocolRAMCalendarEconomicPrices
+import Hierarchy.ProtocolRAMCalendarThresholdFit
 
 namespace OAI
 /-! # The true zero reserve, stock pointers and signed threshold of the strip chart -/

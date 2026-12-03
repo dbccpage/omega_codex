@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.FixedProjective
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericFamilyComparison
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerEmbedding
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FineBaseChange
-import arithmetic_geometry.models.spreading_out.GenericFaithfulness
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.FixedProjective
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericFamilyComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FineBaseChange
+import ArithmeticGeometry.Models.SpreadingOut.GenericFaithfulness
 
 /-! # Smooth Projective Fine Spread -/
 

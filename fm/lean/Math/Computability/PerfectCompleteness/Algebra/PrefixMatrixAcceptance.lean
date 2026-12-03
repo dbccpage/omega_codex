@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.PreliminaryMatrixAcceptance
-import computability.perfect_completeness.foundations.PrefixTests
-import computability.perfect_completeness.machines.StoppedOwnInputGeometry
+import Computability.PerfectCompleteness.Algebra.PreliminaryMatrixAcceptance
+import Computability.PerfectCompleteness.Foundations.PrefixTests
+import Computability.PerfectCompleteness.Machines.StoppedOwnInputGeometry
 
 namespace OAI
 

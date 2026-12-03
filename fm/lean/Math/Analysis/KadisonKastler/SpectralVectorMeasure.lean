@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PublishedRegularDiagonal
+import Analysis.KadisonKastler.PublishedRegularDiagonal
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 namespace OAI

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalInitialGridWords
-import computability.border_vnp.DiagonalInitialSiteWords
-import computability.border_vnp.DiagonalPowerTransport
-import computability.border_vnp.PackedGridPlacement
+import Computability.BorderVNP.DiagonalInitialGridWords
+import Computability.BorderVNP.DiagonalInitialSiteWords
+import Computability.BorderVNP.DiagonalPowerTransport
+import Computability.BorderVNP.PackedGridPlacement
 
 /-! # The tagged grid chosen by the ordered route placement
 

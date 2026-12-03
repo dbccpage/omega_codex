@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Variational
+import MathematicalPhysics.Elasticity.Variational
 
 namespace OAI
 

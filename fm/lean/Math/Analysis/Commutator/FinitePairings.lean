@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CoefficientForm
+import Analysis.Commutator.CoefficientForm
 
 namespace OAI
 

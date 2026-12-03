@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeHostScatterTeamClock
-import computability.border_vnp.CubePhysicalPadding
-import computability.border_vnp.PackedCellAddresses
+import Computability.BorderVNP.CubeHostScatterTeamClock
+import Computability.BorderVNP.CubePhysicalPadding
+import Computability.BorderVNP.PackedCellAddresses
 
 /-! # Charging true cell inputs to the checked group schedule
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshSelectedMeaning
-import computability.near_square_root.PrecisionButterflyArray
-import computability.near_square_root.PrecisionButterflyStrong
+import Computability.NearSquareRoot.PhysicalWalshSelectedMeaning
+import Computability.NearSquareRoot.PrecisionButterflyArray
+import Computability.NearSquareRoot.PrecisionButterflyStrong
 
 /-! # Ordinal coordinates of the physical odd Walsh pass -/
 

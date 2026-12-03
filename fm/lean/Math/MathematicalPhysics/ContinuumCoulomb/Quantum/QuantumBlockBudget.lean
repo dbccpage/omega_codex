@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBlockCoefficientBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBlockCoefficientBounds
 
 namespace OAI
 

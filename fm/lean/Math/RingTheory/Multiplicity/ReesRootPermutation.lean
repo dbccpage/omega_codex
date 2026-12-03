@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ReesUlrichCech
-import ring_theory.multiplicity.RootPermutation
+import RingTheory.Multiplicity.ReesUlrichCech
+import RingTheory.Multiplicity.RootPermutation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.Interpolation
-import combinatorics.polynomial_vacuum.algebra.NodeFactors
+import Combinatorics.PolynomialVacuum.Algebra.Interpolation
+import Combinatorics.PolynomialVacuum.Algebra.NodeFactors
 
 namespace OAI
 

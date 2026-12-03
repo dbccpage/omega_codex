@@ -1,4 +1,4 @@
-import combinatorics.boolean_functions.Grouping
+import Combinatorics.BooleanFunctions.Grouping
 
 namespace OAI
 

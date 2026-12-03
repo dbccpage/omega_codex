@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PolarizedIsoCanonicalPairing
-import algebraic_geometry.isogenies.neighbor_counting.BlockPairingBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.PolarizedIsoCanonicalPairing
+import AlgebraicGeometry.Isogenies.NeighborCounting.BlockPairingBaseChange
 
 /-! # Polarized Block Pairing Iso -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanHaarConjugation
-import group_theory.polycyclic_recognition.analysis.FixedSlicePacking
+import GroupTheory.PolycyclicRecognition.Geometry.CartanHaarConjugation
+import GroupTheory.PolycyclicRecognition.Analysis.FixedSlicePacking
 
 namespace OAI
 

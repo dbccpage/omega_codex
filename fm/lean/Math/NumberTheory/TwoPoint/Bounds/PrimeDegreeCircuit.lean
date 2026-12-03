@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.DegreeThresholdCircuit
-import number_theory.two_point.bounds.PrimeLiteralEncoding
-import number_theory.two_point.bounds.PaddingActiveState
+import NumberTheory.TwoPoint.Bounds.DegreeThresholdCircuit
+import NumberTheory.TwoPoint.Bounds.PrimeLiteralEncoding
+import NumberTheory.TwoPoint.Bounds.PaddingActiveState
 
 namespace OAI
 

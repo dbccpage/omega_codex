@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFiniteReplicaCovariance
+import Probability.InvariantIsing.Cavity.CavityFiniteReplicaCovariance
 
 namespace OAI
 

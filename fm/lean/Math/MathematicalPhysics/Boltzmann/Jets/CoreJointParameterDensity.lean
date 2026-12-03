@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.CoreDensityTranslation
-import mathematical_physics.boltzmann.branching.RescaledParameterSlab
+import MathematicalPhysics.Boltzmann.Jets.CoreDensityTranslation
+import MathematicalPhysics.Boltzmann.Branching.RescaledParameterSlab
 
 namespace OAI
 

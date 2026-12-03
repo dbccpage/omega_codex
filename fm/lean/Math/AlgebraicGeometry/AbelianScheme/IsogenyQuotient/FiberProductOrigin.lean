@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BilinearProducts
-import algebraic_geometry.picard.poincare_bundle.bilinear.TransportComposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BilinearProducts
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.TransportComposition
 
 /-! # Fiber Product Origin -/
 

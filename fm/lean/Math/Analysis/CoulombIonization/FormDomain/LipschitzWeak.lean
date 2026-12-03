@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.WeightedVariance
-import analysis.coulomb_ionization.form_domain.WeakProduct
+import Analysis.CoulombIonization.Variational.WeightedVariance
+import Analysis.CoulombIonization.FormDomain.WeakProduct
 
 namespace OAI
 

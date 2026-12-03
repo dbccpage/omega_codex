@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CutoffDifferenceEnergy
+import Geometry.RCD.Sobolev.CutoffDifferenceEnergy
 
 namespace OAI
 

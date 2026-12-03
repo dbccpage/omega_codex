@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Classification
+import Probability.ThorpShuffle.Classification
 
 namespace OAI
 

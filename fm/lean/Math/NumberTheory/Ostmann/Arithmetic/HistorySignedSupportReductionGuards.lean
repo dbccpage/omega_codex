@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedDecodeSupportedIntegral
-import number_theory.ostmann.arithmetic.HistorySupportReduction
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeSupportedIntegral
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReduction
 
 namespace OAI
 

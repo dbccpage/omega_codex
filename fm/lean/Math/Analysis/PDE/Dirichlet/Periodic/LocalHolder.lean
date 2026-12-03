@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.SchauderAbsorption
-import analysis.normed.function.holder.banach.Construct
+import Analysis.PDE.Dirichlet.Periodic.SchauderAbsorption
+import Analysis.Normed.Function.Holder.Banach.Construct
 
 open Set Metric Module
 open scoped BoundedContinuousFunction

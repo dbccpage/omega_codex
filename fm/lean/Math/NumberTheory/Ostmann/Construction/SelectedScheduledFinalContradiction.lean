@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedScheduledDiagonal
-import number_theory.ostmann.arithmetic.MovingSelectedInitialContradiction
-import number_theory.ostmann.construction.ScheduledFinalTemplate
+import NumberTheory.Ostmann.Construction.SelectedScheduledDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedInitialContradiction
+import NumberTheory.Ostmann.Construction.ScheduledFinalTemplate
 
 namespace OAI
 

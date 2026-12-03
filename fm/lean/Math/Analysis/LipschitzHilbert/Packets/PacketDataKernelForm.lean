@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataCrossProductForm
-import analysis.lipschitz_hilbert.packets.PacketConvolution
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossProductForm
+import Analysis.LipschitzHilbert.Packets.PacketConvolution
 
 namespace OAI
 

@@ -3,8 +3,8 @@ import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Tactic.Ring
-import algebraic_geometry.plane_curves.Automorphic
-import algebraic_geometry.plane_curves.Intervals
+import AlgebraicGeometry.PlaneCurves.Automorphic
+import AlgebraicGeometry.PlaneCurves.Intervals
 
 namespace OAI
 

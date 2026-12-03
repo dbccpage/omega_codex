@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteFrameBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteFrameBounds
 
 namespace OAI
 

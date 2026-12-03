@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.Model
+import MathematicalPhysics.NavierStokes.ShearFlows.Model
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

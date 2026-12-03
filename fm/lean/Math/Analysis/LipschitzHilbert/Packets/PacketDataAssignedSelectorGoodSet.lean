@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSupportedAssignedConcentration
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedMaskRemoval
-import analysis.lipschitz_hilbert.estimates.PopularCountDiscard
-import analysis.lipschitz_hilbert.estimates.TopAreaDiscard
+import Analysis.LipschitzHilbert.Packets.PacketDataSupportedAssignedConcentration
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedMaskRemoval
+import Analysis.LipschitzHilbert.Estimates.PopularCountDiscard
+import Analysis.LipschitzHilbert.Estimates.TopAreaDiscard
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ScheduledPhysicalEpochStack
-import combinatorics.progressions.lattices.PrimeCoordinateCells
-import combinatorics.progressions.linear.UniformControlledFrameVisit
+import Combinatorics.Progressions.Dynamics.ScheduledPhysicalEpochStack
+import Combinatorics.Progressions.Lattices.PrimeCoordinateCells
+import Combinatorics.Progressions.Linear.UniformControlledFrameVisit
 
 namespace OAI
 

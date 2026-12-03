@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CyclicCorner
-import analysis.commutator.ReducingRepresentation
+import Analysis.Commutator.CyclicCorner
+import Analysis.Commutator.ReducingRepresentation
 
 namespace OAI
 

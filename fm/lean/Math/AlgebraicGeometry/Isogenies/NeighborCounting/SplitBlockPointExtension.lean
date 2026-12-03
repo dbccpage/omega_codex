@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.ParameterEnumeration
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockGroups
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.ParameterEnumeration
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockGroups
 
 /-! # Split Block Point Extension -/
 

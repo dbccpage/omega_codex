@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkHiddenRows
+import Computability.VPVNP.PairShrinkHiddenRows
 
 /-!
 # Sizes of the selected shrinking hidden rows

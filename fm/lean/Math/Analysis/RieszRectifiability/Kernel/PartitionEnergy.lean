@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.RestrictedCellEnergy
+import Analysis.RieszRectifiability.Nets.RestrictedCellEnergy
 
 namespace OAI
 

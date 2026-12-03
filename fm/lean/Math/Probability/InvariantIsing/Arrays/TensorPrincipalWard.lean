@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorPrincipalObservables
-import probability.invariant_ising.arrays.TensorWardMeasurability
-import probability.invariant_ising.arrays.CountableWardFunctional
+import Probability.InvariantIsing.Arrays.TensorPrincipalObservables
+import Probability.InvariantIsing.Arrays.TensorWardMeasurability
+import Probability.InvariantIsing.Arrays.CountableWardFunctional
 
 namespace OAI
 

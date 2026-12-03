@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetAlign
+import Computability.NearSquareRoot.CommonAlphabetAlign
 
 /-! # Exact logical checkpoints of the folded-distance machine -/
 

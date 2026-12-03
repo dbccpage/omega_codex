@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.binary.FractionAllocation
-import combinatorics.edit_approximation.binary.BinaryFixedDenominator
-import combinatorics.edit_approximation.binary.BinaryCeilingWork
-import combinatorics.edit_approximation.coarse.CoarseDenominatorArithmetic
-import combinatorics.edit_approximation.probability.FiniteEnumerationWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.FractionAllocation
+import Combinatorics.EditApproximation.Binary.BinaryFixedDenominator
+import Combinatorics.EditApproximation.Binary.BinaryCeilingWork
+import Combinatorics.EditApproximation.Coarse.CoarseDenominatorArithmetic
+import Combinatorics.EditApproximation.Probability.FiniteEnumerationWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

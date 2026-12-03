@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.GeometricQuadraticMass
+import Geometry.TamingCompatibility.Functional.GeometricQuadraticMass
 
 namespace OAI
 

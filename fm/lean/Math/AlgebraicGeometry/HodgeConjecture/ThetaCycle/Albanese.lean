@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
-import algebraic_geometry.hodge_conjecture.theta_cycle.Denominators
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Denominators
 
 /-! # Albanese -/
 

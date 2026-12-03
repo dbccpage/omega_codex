@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.Model
+import Analysis.HyperbolicCones.Model
 
 namespace OAI
 

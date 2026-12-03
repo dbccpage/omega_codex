@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedComparisonScale
-import combinatorics.progressions.probability.AllocatedSpatialMixture
+import Combinatorics.Progressions.Estimates.AllocatedComparisonScale
+import Combinatorics.Progressions.Probability.AllocatedSpatialMixture
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopFamily
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopFamily
 
 namespace OAI
 

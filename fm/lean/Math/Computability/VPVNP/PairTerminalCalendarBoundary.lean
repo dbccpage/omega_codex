@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTerminalSelectedReady
-import computability.vpvnp.CompressorCurrentResident
+import Computability.VPVNP.PairTerminalSelectedReady
+import Computability.VPVNP.CompressorCurrentResident
 
 /-!
 # The terminal bootstrap and prefix from the completed calendar boundary

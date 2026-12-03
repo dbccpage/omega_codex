@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.ProgressivePrimitive
-import probability.free_ising.gibbs.CovarianceCriticalEnergy
-import probability.free_ising.martingales.TransformL2
+import Probability.FreeIsing.Estimates.ProgressivePrimitive
+import Probability.FreeIsing.Gibbs.CovarianceCriticalEnergy
+import Probability.FreeIsing.Martingales.TransformL2
 
 namespace OAI
 

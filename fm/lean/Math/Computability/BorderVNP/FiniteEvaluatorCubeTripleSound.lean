@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeTriple
-import computability.border_vnp.CubeISAOwnedStrictSideInverse
+import Computability.BorderVNP.FiniteEvaluatorCubeTriple
+import Computability.BorderVNP.CubeISAOwnedStrictSideInverse
 
 /-! # Inverting an arbitrary successful native triple-directory role
 

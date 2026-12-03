@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.DescentEquations
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.DescentEquations
 
 /-! # Cech Cocycle -/
 

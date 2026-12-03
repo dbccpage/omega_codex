@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.Admissibility
-import mathematical_physics.boltzmann.collision.CollisionMeasure
+import MathematicalPhysics.Boltzmann.Admissibility
+import MathematicalPhysics.Boltzmann.Collision.CollisionMeasure
 
 namespace OAI
 

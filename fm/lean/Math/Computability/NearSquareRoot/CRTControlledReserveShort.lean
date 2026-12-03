@@ -1,8 +1,8 @@
-import computability.near_square_root.CRTPositionShort
-import computability.near_square_root.CRTPositionDescriptorEval
-import computability.near_square_root.CRTControlledReserveShortTape
-import computability.integer_multiplication.strip.Header
-import computability.near_square_root.CRTControlledSizes
+import Computability.NearSquareRoot.CRTPositionShort
+import Computability.NearSquareRoot.CRTPositionDescriptorEval
+import Computability.NearSquareRoot.CRTControlledReserveShortTape
+import Computability.IntegerMultiplication.Strip.Header
+import Computability.NearSquareRoot.CRTControlledSizes
 
 /-! # Canonical short matching factors
 

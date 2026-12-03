@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SubmersivePolynomialImage
-import group_theory.polycyclic_recognition.analysis.SequenceConvergingPolynomialImage
+import GroupTheory.PolycyclicRecognition.Analysis.SubmersivePolynomialImage
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceConvergingPolynomialImage
 
 namespace OAI
 

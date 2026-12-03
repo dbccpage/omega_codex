@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ThinPairCoordinates
+import Geometry.SurfaceImmersion.Atlas.ThinPairCoordinates
 
 namespace OAI
 

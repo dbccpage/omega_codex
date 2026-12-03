@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.PolynomialFunctional
+import NumberTheory.Ostmann.Supply.PolynomialFunctional
 
 namespace OAI
 

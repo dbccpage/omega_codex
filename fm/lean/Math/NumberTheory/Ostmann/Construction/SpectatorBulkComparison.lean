@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ArrangementBulkComparison
-import number_theory.ostmann.characters.QuartetTreeSmallParameters
-import number_theory.ostmann.construction.SpectatorProductNorm
+import NumberTheory.Ostmann.Construction.ArrangementBulkComparison
+import NumberTheory.Ostmann.Characters.QuartetTreeSmallParameters
+import NumberTheory.Ostmann.Construction.SpectatorProductNorm
 
 namespace OAI
 

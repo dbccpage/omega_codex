@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialDyadicAssemblyLive
-import number_theory.dirichlet_l.inversion.InitialRetainedSupport
+import NumberTheory.DirichletL.Inversion.InitialDyadicAssemblyLive
+import NumberTheory.DirichletL.Inversion.InitialRetainedSupport
 
 namespace OAI
 

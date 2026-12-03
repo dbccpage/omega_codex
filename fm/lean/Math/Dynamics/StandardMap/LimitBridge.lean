@@ -1,4 +1,4 @@
-import dynamics.standard_map.LimitMoments
+import Dynamics.StandardMap.LimitMoments
 
 namespace OAI
 

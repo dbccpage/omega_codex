@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Surjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Surjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismScalars
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Isogeny -/

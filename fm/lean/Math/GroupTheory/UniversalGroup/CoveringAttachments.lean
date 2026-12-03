@@ -1,4 +1,4 @@
-import group_theory.universal_group.PathExtensions
+import GroupTheory.UniversalGroup.PathExtensions
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.RealEndProtrusion
-import analysis.circle_domains.selection.RealAnchorRetention
-import analysis.circle_domains.transfer.SourceAnchor
-import analysis.circle_domains.selection.ProtrusionProjection
+import Analysis.CircleDomains.Selection.RealEndProtrusion
+import Analysis.CircleDomains.Selection.RealAnchorRetention
+import Analysis.CircleDomains.Transfer.SourceAnchor
+import Analysis.CircleDomains.Selection.ProtrusionProjection
 
 namespace OAI
 

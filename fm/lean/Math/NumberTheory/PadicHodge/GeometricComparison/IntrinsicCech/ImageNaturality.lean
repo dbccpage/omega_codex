@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Image
-import number_theory.padic_hodge.geometric_comparison.cech.ImageNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Image
+import NumberTheory.PadicHodge.GeometricComparison.Cech.ImageNaturality
 
 /-! # Image Naturality -/
 

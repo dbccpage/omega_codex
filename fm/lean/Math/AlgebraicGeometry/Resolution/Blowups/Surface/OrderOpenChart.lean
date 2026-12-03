@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.SurfaceOrderTree
-import algebraic_geometry.resolution.blowups.AdaptedDerivativeNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SurfaceOrderTree
+import AlgebraicGeometry.Resolution.Blowups.AdaptedDerivativeNeighborhood
 
 /-! # Order Open Chart -/
 

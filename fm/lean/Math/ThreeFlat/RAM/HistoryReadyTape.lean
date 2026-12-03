@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryCommandLink
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.HistoryCommandLink
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # Executing a regular list of native seven-word rows from memory -/

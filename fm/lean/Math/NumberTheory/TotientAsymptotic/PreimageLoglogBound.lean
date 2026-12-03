@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TotientPreimageBound
+import NumberTheory.TotientAsymptotic.TotientPreimageBound
 
 namespace OAI
 

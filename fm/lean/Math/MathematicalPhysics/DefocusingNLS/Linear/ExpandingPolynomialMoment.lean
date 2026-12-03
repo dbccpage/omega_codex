@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPolynomial
-import mathematical_physics.defocusing_nls.linear.LatticeMomentAlgebra
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPolynomial
+import MathematicalPhysics.DefocusingNLS.Linear.LatticeMomentAlgebra
 
 namespace OAI
 

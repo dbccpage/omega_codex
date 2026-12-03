@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMRunEquiv
+import Computability.VPVNP.PrimedInputRAMRunEquiv
 
 /-!
 # Native path correspondence for the physical primed input passes

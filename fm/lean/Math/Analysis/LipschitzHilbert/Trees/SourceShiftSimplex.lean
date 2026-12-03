@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.GaussianPhaseDamping
+import Analysis.LipschitzHilbert.Phase.GaussianPhaseDamping
 
 namespace OAI
 

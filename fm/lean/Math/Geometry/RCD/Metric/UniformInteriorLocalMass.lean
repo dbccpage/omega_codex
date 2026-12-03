@@ -1,8 +1,8 @@
-import geometry.rcd.transport.MeasuredTransportData
-import geometry.rcd.transport.PointedGeodesicBall
-import geometry.rcd.transport.UniformEndpointCompression
-import geometry.rcd.coordinates.NormalizedPlanLocalMass
-import geometry.rcd.transport.PointedLocalPlanSupport
+import Geometry.RCD.Transport.MeasuredTransportData
+import Geometry.RCD.Transport.PointedGeodesicBall
+import Geometry.RCD.Transport.UniformEndpointCompression
+import Geometry.RCD.Coordinates.NormalizedPlanLocalMass
+import Geometry.RCD.Transport.PointedLocalPlanSupport
 
 namespace OAI
 

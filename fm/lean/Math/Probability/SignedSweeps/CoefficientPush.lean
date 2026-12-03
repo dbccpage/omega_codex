@@ -1,5 +1,5 @@
-import probability.signed_sweeps.CoefficientAlgebra
-import probability.signed_sweeps.SignedBlockTrace
+import Probability.SignedSweeps.CoefficientAlgebra
+import Probability.SignedSweeps.SignedBlockTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.UniformDirichletBasepoint
-import number_theory.ostmann.dirichlet.GrowthIntegral
+import NumberTheory.Jacobsthal.Primes.UniformDirichletBasepoint
+import NumberTheory.Ostmann.Dirichlet.GrowthIntegral
 
 namespace OAI
 

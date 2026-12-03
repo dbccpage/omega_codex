@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedMergedPacket
-import computability.border_vnp.PackedBankSortedCell
+import Computability.BorderVNP.PackedInheritedMergedPacket
+import Computability.BorderVNP.PackedBankSortedCell
 
 /-! # The checked merged packet is the actual sparse owner-sorted cell directory
 

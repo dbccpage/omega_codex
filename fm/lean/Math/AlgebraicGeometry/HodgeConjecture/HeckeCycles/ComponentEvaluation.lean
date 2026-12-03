@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComponentOrdinaryPoint
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.EvaluationData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RestrictedPlace
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComponentOrdinaryPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.EvaluationData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RestrictedPlace
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
 
 /-! # Component Evaluation -/
 

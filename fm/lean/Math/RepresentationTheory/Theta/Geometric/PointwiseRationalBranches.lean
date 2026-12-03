@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.active.CosetFiberBranch
-import representation_theory.theta.geometric.GenericClearedBranchTargets
+import RepresentationTheory.Theta.Geometric.Active.CosetFiberBranch
+import RepresentationTheory.Theta.Geometric.GenericClearedBranchTargets
 
 /-! # Pointwise Rational Branches -/
 

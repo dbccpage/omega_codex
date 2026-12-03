@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.UniformElimination
-import analysis.matrix_signing.optimization.PivotWitnessMachine
+import Analysis.MatrixSigning.Matrices.UniformElimination
+import Analysis.MatrixSigning.Optimization.PivotWitnessMachine
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.routing.Partitions
+import LinearAlgebra.MatrixExponent.Routing.Partitions
 import Mathlib.LinearAlgebra.Projection
-import linear_algebra.matrix_exponent.routing.GeometryJets
+import LinearAlgebra.MatrixExponent.Routing.GeometryJets
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import linear_algebra.matrix_exponent.routing.Packets
+import LinearAlgebra.MatrixExponent.Routing.Packets
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.GroupTheory.Coset.Basic
 import Mathlib.Algebra.Module.Submodule.Union

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.harmonic.GeneralizedGramSpectrum
+import Probability.CriticalPercolation.Harmonic.GeneralizedGramSpectrum
 
 namespace OAI
 

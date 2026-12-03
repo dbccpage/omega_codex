@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.FrameSectionTranspose
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.SectionContraction
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenMapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.FrameSectionTranspose
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.SectionContraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenMapGluing
 
 /-! # Frame Transpose Detection -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientAction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IsogenyPolarizationUniqueness
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientAction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IsogenyPolarizationUniqueness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
 
 /-! # Isogeny Complement -/
 

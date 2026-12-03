@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.NormalModulus
+import Analysis.BoundedHochschild.NormalModulus
 
 namespace OAI
 

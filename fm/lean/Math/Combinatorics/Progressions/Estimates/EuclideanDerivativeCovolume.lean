@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.EuclideanBallVolumeBound
-import combinatorics.progressions.lattices.EuclideanDerivativeLattice
+import Combinatorics.Progressions.Estimates.EuclideanBallVolumeBound
+import Combinatorics.Progressions.Lattices.EuclideanDerivativeLattice
 
 namespace OAI
 

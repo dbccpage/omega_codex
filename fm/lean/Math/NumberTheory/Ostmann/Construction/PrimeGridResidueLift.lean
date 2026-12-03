@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeGridSupport
-import number_theory.ostmann.arithmetic.BulkResidueCRT
+import NumberTheory.Ostmann.Construction.PrimeGridSupport
+import NumberTheory.Ostmann.Arithmetic.BulkResidueCRT
 
 namespace OAI
 

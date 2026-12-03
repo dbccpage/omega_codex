@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourSpinCertificate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourSpinCertificate
 
 namespace OAI
 

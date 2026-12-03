@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometrySignedPlacements
-import computability.border_vnp.PackedReportPrivateSlotBound
+import Computability.BorderVNP.CellPacketGeometrySignedPlacements
+import Computability.BorderVNP.PackedReportPrivateSlotBound
 
 /-! # The numerical slot of a signed template reference at its native receiving cell -/
 

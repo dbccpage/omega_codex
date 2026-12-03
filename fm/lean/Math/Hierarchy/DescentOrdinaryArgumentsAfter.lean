@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryArgumentsBefore
-import hierarchy.DescentOrdinaryFinalReads
-import hierarchy.DescentDatedOrdinaryNodeBanks
+import Hierarchy.DescentOrdinaryArgumentsBefore
+import Hierarchy.DescentOrdinaryFinalReads
+import Hierarchy.DescentDatedOrdinaryNodeBanks
 
 namespace OAI
 /-! # Publish the ordinary completed operand state after the funded venue -/

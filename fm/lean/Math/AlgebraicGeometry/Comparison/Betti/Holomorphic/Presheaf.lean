@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.HolomorphicPullback
-import algebraic_geometry.comparison.betti.complex.Transpose
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HolomorphicPullback
+import AlgebraicGeometry.Comparison.Betti.Complex.Transpose
 
 /-! # Presheaf -/
 

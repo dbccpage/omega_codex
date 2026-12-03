@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedReferenceGeometry
-import analysis.lipschitz_hilbert.trees.SourceRecenteredTreeData
-import analysis.lipschitz_hilbert.trees.SourceReferenceOrdinaryTree
+import Analysis.LipschitzHilbert.Trees.SourceSelectedReferenceGeometry
+import Analysis.LipschitzHilbert.Trees.SourceRecenteredTreeData
+import Analysis.LipschitzHilbert.Trees.SourceReferenceOrdinaryTree
 
 namespace OAI
 

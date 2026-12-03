@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.BiquadraticGoodPrimeUnramified
+import NumberTheory.Jacobsthal.Siegel.BiquadraticGoodPrimeUnramified
 
 namespace OAI
 

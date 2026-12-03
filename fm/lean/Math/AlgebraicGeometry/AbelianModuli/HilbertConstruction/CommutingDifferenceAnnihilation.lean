@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismOrbitPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismOrbitPolynomial
 
 /-! # Commuting Difference Annihilation -/
 

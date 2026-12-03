@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.FilteredSections
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredSections
 
 /-! # Pushforward Coefficient Injective -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.FactorCorner
-import analysis.commutator.DyadicDimensionAdd
-import analysis.commutator.DyadicDimensionComparison
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.DyadicDimensionAdd
+import Analysis.Commutator.DyadicDimensionComparison
 
 namespace OAI
 

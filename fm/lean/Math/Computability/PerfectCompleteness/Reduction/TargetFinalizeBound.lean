@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.TargetFinalizeMachine
+import Computability.PerfectCompleteness.Machines.TargetFinalizeMachine
 
 namespace OAI
 

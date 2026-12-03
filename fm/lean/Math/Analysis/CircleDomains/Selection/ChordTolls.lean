@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.CrossingChords
+import Analysis.CircleDomains.Selection.CrossingChords
 
 namespace OAI
 

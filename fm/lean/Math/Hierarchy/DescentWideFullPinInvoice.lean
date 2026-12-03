@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalCandidateType
-import hierarchy.DescentTerminalAppendixNumbers
-import hierarchy.DescentExteriorPinTypes
-import hierarchy.DescentExteriorShelfNumbers
+import Hierarchy.DescentTerminalCandidateType
+import Hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentExteriorPinTypes
+import Hierarchy.DescentExteriorShelfNumbers
 
 namespace OAI
 /-! # Number of inputs on the original exterior, chip and paid-row candidate -/

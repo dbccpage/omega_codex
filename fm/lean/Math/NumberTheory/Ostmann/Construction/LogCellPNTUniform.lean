@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.LogCellPNT
+import NumberTheory.Ostmann.Construction.LogCellPNT
 
 namespace OAI
 

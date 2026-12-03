@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.AmbientChartBudget
-import measure_theory.falconer.estimates.QuadraticBudget
-import measure_theory.falconer.angular.SphereOffPole
+import MeasureTheory.Falconer.Geometry.AmbientChartBudget
+import MeasureTheory.Falconer.Estimates.QuadraticBudget
+import MeasureTheory.Falconer.Angular.SphereOffPole
 
 namespace OAI
 

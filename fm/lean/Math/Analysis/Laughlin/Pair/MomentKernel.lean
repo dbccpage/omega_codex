@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.Moment
+import Analysis.Laughlin.Pair.Moment
 
 namespace OAI
 

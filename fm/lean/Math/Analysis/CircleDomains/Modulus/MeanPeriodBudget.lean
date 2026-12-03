@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.PerturbedMeanBands
-import analysis.circle_domains.transfer.LogarithmicCutCharts
-import analysis.circle_domains.modulus.PeriodBandBudget
-import analysis.circle_domains.selection.LiftedMeanBands
+import Analysis.CircleDomains.Selection.PerturbedMeanBands
+import Analysis.CircleDomains.Transfer.LogarithmicCutCharts
+import Analysis.CircleDomains.Modulus.PeriodBandBudget
+import Analysis.CircleDomains.Selection.LiftedMeanBands
 
 namespace OAI
 

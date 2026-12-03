@@ -1,9 +1,9 @@
-import optimization.linear_programming.elimination.UniformRowBasis
-import optimization.linear_programming.elimination.UniformInverseVector
-import optimization.linear_programming.elimination.Augmented
-import optimization.linear_programming.elimination.SolveEquiv
-import optimization.linear_programming.geometry.GramEncoding
-import optimization.linear_programming.elimination.UniformValues
+import Optimization.LinearProgramming.Elimination.UniformRowBasis
+import Optimization.LinearProgramming.Elimination.UniformInverseVector
+import Optimization.LinearProgramming.Elimination.Augmented
+import Optimization.LinearProgramming.Elimination.SolveEquiv
+import Optimization.LinearProgramming.Geometry.GramEncoding
+import Optimization.LinearProgramming.Elimination.UniformValues
 
 /-! One fixed program for arbitrary rectangular systems. The ordinary tape consists of the
 right-hand side, followed by the columns of the input matrix. The first returned flag is one

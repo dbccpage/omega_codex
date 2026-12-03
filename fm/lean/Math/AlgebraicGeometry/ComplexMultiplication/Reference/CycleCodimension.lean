@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.SupportCodimension
-import algebra.foundations.PolynomialCatenaryT
-import algebraic_geometry.cycle_class.geometric.DimensionCycles
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
+import Algebra.Foundations.PolynomialCatenaryT
+import AlgebraicGeometry.CycleClass.Geometric.DimensionCycles
 
 /-! # Cycle Codimension -/
 

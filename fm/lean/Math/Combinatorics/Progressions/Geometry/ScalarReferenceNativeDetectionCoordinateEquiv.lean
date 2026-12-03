@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Option
-import combinatorics.progressions.estimates.AllocatedZeroLayerFixedCenterExcess
-import combinatorics.progressions.estimates.SampledNativeDetectionEmptyTags
-import combinatorics.progressions.lattices.SelectedResidueScalarReindex
+import Combinatorics.Progressions.Estimates.AllocatedZeroLayerFixedCenterExcess
+import Combinatorics.Progressions.Estimates.SampledNativeDetectionEmptyTags
+import Combinatorics.Progressions.Lattices.SelectedResidueScalarReindex
 
 namespace OAI
 

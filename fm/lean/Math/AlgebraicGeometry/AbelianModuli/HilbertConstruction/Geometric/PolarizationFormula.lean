@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BiextensionPoincarePoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BiextensionPoincarePoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Polarization Formula -/
 

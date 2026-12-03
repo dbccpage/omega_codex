@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.PrefixPreparationCells
-import combinatorics.low_space_subset_sum.storage.LeafArraysCells
-import combinatorics.low_space_subset_sum.storage.StoredCoordinateCells
-import combinatorics.low_space_subset_sum.representation.RepresentationStoredPreparation
+import Combinatorics.LowSpaceSubsetSum.Storage.PrefixPreparationCells
+import Combinatorics.LowSpaceSubsetSum.Storage.LeafArraysCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredCoordinateCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStoredPreparation
 
 namespace OAI
 

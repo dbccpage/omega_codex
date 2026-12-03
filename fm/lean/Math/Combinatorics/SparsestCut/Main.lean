@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.Logarithms
+import Combinatorics.SparsestCut.Logarithms
 
 namespace OAI
 

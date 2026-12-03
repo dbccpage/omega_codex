@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.TranslationKernelEtale
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.UnramifiedGroupExponent
-import algebraic_geometry.picard.homomorphisms.UnbundledBaseChangePoints
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
-import algebraic_geometry.picard.theta_construction.RelativeSpecialization
-import algebraic_geometry.picard.theta_construction.NoetherianSpecializationClosed
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.TranslationKernelEtale
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.UnramifiedGroupExponent
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeSpecialization
+import AlgebraicGeometry.Picard.ThetaConstruction.NoetherianSpecializationClosed
 
 /-! # Translation Kernel Finite -/
 

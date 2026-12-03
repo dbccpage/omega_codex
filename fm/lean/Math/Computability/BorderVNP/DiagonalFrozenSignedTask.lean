@@ -1,11 +1,11 @@
-import computability.border_vnp.RoutingISASignedPhysicalRoomStartup
-import computability.border_vnp.DiagonalCommonRouteHeader
-import computability.border_vnp.DiagonalReservedGeometryClock
-import computability.border_vnp.DiagonalExternalFreeGroups
-import computability.border_vnp.DiagonalFixedSignedSites
-import computability.border_vnp.DiagonalTallySignedHeaderRoom
-import computability.border_vnp.RoutingISASignedReaderRoom
-import computability.border_vnp.TransmissionChosenPhysical
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomStartup
+import Computability.BorderVNP.DiagonalCommonRouteHeader
+import Computability.BorderVNP.DiagonalReservedGeometryClock
+import Computability.BorderVNP.DiagonalExternalFreeGroups
+import Computability.BorderVNP.DiagonalFixedSignedSites
+import Computability.BorderVNP.DiagonalTallySignedHeaderRoom
+import Computability.BorderVNP.RoutingISASignedReaderRoom
+import Computability.BorderVNP.TransmissionChosenPhysical
 
 /-! # The signed task on the frozen geometry and the chosen reader's actual banks -/
 

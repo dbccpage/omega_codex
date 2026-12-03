@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ObservationConditioning
-import analysis.irrational_rotation.couplings.ProductCouplingCircle
+import Analysis.IrrationalRotation.Analysis.ObservationConditioning
+import Analysis.IrrationalRotation.Couplings.ProductCouplingCircle
 
 namespace OAI
 

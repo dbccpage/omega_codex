@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.CayleySpectral
+import Computability.MaxCut.PCP.CayleySpectral
 
 namespace OAI
 

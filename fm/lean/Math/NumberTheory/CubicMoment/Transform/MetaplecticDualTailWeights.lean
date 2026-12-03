@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticCompletedLow
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletedLow
 
 namespace OAI
 

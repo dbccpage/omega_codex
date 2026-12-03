@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.ExpanderBound
+import Computability.VertexCover.Machines.ExpanderBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.PoweringMasterState
-import computability.bin_packing.pcp.PreprocessingRegularSoundness
+import Computability.BinPacking.Computation.PoweringMasterState
+import Computability.BinPacking.PCP.PreprocessingRegularSoundness
 
 namespace OAI
 

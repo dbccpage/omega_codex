@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.BoundedGeometry
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.BoundedGeometry
 import Mathlib.Topology.MetricSpace.Basic
 import Mathlib.Algebra.Order.Floor.Semiring
 

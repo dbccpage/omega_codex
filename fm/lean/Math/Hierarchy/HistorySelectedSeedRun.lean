@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedSeedProgram
-import three_flat.ram.HistoryInitialRetained
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.HistorySelectedSeedProgram
+import ThreeFlat.RAM.HistoryInitialRetained
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Execution of the addressed three-job receiver seed -/

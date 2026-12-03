@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Inclusion
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Inclusion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Ambient Comparison -/
 

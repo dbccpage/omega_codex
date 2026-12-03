@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.BrownianBridgeSignal
-import probability.strong_rayleigh.IndependentConditioning
-import probability.strong_rayleigh.ObservationHistory
+import Probability.StrongRayleigh.BrownianBridgeSignal
+import Probability.StrongRayleigh.IndependentConditioning
+import Probability.StrongRayleigh.ObservationHistory
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBankExecution
-import three_flat.diagonal.TraceWordTests
+import ThreeFlat.Diagonal.TraceBankExecution
+import ThreeFlat.Diagonal.TraceWordTests
 import Mathlib.Tactic.DeriveFintype
 
 namespace OAI

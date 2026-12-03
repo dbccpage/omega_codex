@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GeneratorsBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.DegreeCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GeneratorsBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.DegreeCokernel
 
 /-! # Degree Matrices -/
 

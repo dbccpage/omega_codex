@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
-import analysis.circle_domains.sobolev.PositiveMollification
-import analysis.kls.sobolev.SobolevApproximation
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.PositiveMollification
+import Analysis.KLS.Sobolev.SobolevApproximation
 
 namespace OAI
 

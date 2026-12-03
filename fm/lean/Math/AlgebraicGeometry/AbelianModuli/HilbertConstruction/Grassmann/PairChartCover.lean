@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ChartCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.OpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ChartCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.OpenCover
 
 /-! # Pair Chart Cover -/
 

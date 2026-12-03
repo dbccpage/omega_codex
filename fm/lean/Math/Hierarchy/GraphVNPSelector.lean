@@ -1,4 +1,4 @@
-import hierarchy.GraphVNPPolynomial
+import Hierarchy.GraphVNPPolynomial
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 namespace OAI

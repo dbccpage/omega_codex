@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.BilateralBetaWitnesses
-import analysis.riesz_rectifiability.foundations.CappedLowerSupportTubes
-import analysis.riesz_rectifiability.flatness.LocalFlatBallTransfer
-import analysis.riesz_rectifiability.limits.CompactSupportApproximants
+import Analysis.RieszRectifiability.Flatness.BilateralBetaWitnesses
+import Analysis.RieszRectifiability.Foundations.CappedLowerSupportTubes
+import Analysis.RieszRectifiability.Flatness.LocalFlatBallTransfer
+import Analysis.RieszRectifiability.Limits.CompactSupportApproximants
 
 namespace OAI
 

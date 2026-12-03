@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.VaughanDyadic
-import number_theory.egyptian_fractions.HyperbolaTypeII
+import NumberTheory.EgyptianFractions.VaughanDyadic
+import NumberTheory.EgyptianFractions.HyperbolaTypeII
 
 namespace OAI
 noncomputable section

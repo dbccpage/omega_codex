@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.UnitCompositionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.EqualityAndPullbackValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.UnitCompositionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.EqualityAndPullbackValues
 
 /-! # Section Pullback Composition -/
 

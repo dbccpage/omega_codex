@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterCompletedLogDerivative
+import NumberTheory.Ostmann.Characters.CharacterCompletedLogDerivative
 
 namespace OAI
 

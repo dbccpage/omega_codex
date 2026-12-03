@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RationalTagConstraintSpaces
+import Combinatorics.Progressions.Estimates.RationalTagConstraintSpaces
 
 namespace OAI
 

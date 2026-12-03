@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.Padding
-import combinatorics.contingency_tables.sampling.ResidualMixture
+import Combinatorics.ContingencyTables.Sampling.Padding
+import Combinatorics.ContingencyTables.Sampling.ResidualMixture
 import Mathlib.Tactic.NormNum
 
 namespace OAI

@@ -1,9 +1,9 @@
-import geometry.surface_immersion.atlas.FiniteAtlasIncrement
-import geometry.surface_immersion.atlas.GridAtlasMetric
-import geometry.surface_immersion.correction.ChartedAdjustedMean
-import geometry.surface_immersion.atlas.TensorPlaneWeight
-import geometry.surface_immersion.correction.TensorAtlasMean
-import geometry.surface_immersion.correction.ChartedAtlasQuadraticResidual
+import Geometry.SurfaceImmersion.Atlas.FiniteAtlasIncrement
+import Geometry.SurfaceImmersion.Atlas.GridAtlasMetric
+import Geometry.SurfaceImmersion.Correction.ChartedAdjustedMean
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneWeight
+import Geometry.SurfaceImmersion.Correction.TensorAtlasMean
+import Geometry.SurfaceImmersion.Correction.ChartedAtlasQuadraticResidual
 
 namespace OAI
 

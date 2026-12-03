@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteScalarBurst
+import Computability.BorderVNP.FiniteScalarBurst
 
 /-! # Reconstructing a checked cell weight at a fetched private opcode
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BochnerQuadraticBound
+import Geometry.RCD.Sobolev.BochnerQuadraticBound
 
 namespace OAI
 

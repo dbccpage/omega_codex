@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.RationalCreatedGram
-import analysis.laughlin_gap.RationalFourComputable
+import Analysis.LaughlinGap.RationalCreatedGram
+import Analysis.LaughlinGap.RationalFourComputable
 
 namespace OAI
 

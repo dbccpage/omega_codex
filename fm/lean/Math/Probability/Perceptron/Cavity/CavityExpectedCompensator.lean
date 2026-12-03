@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityCompensator
+import Probability.Perceptron.Cavity.CavityCompensator
 
 namespace OAI
 

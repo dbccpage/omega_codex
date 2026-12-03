@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedEndpointTest
-import probability.invariant_ising.magnetic.RestrictedBlockOverlap
+import Probability.InvariantIsing.Magnetic.RestrictedEndpointTest
+import Probability.InvariantIsing.Magnetic.RestrictedBlockOverlap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.deletion.SelectedDeletionPMF
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionPMF
 
 namespace OAI
 

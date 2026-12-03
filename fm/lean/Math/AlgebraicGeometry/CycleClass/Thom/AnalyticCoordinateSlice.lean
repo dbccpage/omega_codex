@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
 
 /-! # Analytic Coordinate Slice -/
 

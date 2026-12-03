@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryRaySeparation
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryRaySeparation
 
 namespace OAI
 

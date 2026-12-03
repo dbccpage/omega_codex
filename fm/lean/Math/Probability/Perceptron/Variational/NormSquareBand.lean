@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.sphere.SphereIsometryMap
-import probability.perceptron.pressure.FiniteTerminal
+import Probability.Perceptron.Sphere.SphereIsometryMap
+import Probability.Perceptron.Pressure.FiniteTerminal
 
 namespace OAI
 

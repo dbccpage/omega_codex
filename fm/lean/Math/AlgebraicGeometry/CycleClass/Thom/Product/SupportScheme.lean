@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.ProductIntegral
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProductIntegral
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
 
 /-! # Support Scheme -/

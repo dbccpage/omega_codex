@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.ImageArea
-import geometry.cannon.beltrami.MultiplyLp
+import Geometry.Cannon.Conformal.ImageArea
+import Geometry.Cannon.Beltrami.MultiplyLp
 
 namespace OAI
 

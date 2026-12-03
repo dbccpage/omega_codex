@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanActionCoefficients
-import group_theory.polycyclic_recognition.algebra.PolynomialEnvelopes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActionCoefficients
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialEnvelopes
 
 namespace OAI
 

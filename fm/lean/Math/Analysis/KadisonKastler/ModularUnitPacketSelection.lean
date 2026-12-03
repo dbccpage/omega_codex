@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularPacketSelection
+import Analysis.KadisonKastler.ModularPacketSelection
 
 namespace OAI
 

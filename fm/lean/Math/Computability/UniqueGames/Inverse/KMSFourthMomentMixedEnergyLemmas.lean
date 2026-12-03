@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.LinearAlgebra.Dimension.Free
-import computability.unique_games.inverse.KMSAffineRestrictionPresentationLemmas
-import computability.unique_games.inverse.KMSAnalyticBlockFrequenciesLemmas
-import computability.unique_games.inverse.KMSAnalyticHybridCoordinatesRankLemmas
-import computability.unique_games.inverse.KMSKernelOrbitsFourierLemmas
+import Computability.UniqueGames.Inverse.KMSAffineRestrictionPresentationLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticBlockFrequenciesLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridCoordinatesRankLemmas
+import Computability.UniqueGames.Inverse.KMSKernelOrbitsFourierLemmas
 
 namespace OAI
 

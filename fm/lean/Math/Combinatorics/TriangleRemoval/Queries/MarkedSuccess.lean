@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.MarkedDemand
-import combinatorics.triangle_removal.probability.ProductPMFMeanProduct
+import Combinatorics.TriangleRemoval.Queries.MarkedDemand
+import Combinatorics.TriangleRemoval.Probability.ProductPMFMeanProduct
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CubicPairCoordinateTest
+import Combinatorics.Progressions.Geometry.CubicPairCoordinateTest
 
 namespace OAI
 

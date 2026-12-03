@@ -1,6 +1,6 @@
-import probability.sle.loewner.SlitChartBoundaryBasics
-import probability.sle.loewner.InverseDirichletEnergy
-import probability.sle.DyadicStrips
+import Probability.SLE.Loewner.SlitChartBoundaryBasics
+import Probability.SLE.Loewner.InverseDirichletEnergy
+import Probability.SLE.DyadicStrips
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamBurstProbeGeometry
-import computability.border_vnp.TeamMemoryCallback
-import computability.border_vnp.TeamRAM
+import Computability.BorderVNP.TeamBurstProbeGeometry
+import Computability.BorderVNP.TeamMemoryCallback
+import Computability.BorderVNP.TeamRAM
 import Mathlib.Data.List.Forall2
 
 /-! # From physical callback rows to the chronological team transcript

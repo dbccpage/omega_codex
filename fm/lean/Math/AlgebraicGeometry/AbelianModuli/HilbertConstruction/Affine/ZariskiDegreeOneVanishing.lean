@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FiniteCohomologyKillingCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyDimensionShift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FiniteCohomologyKillingCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyDimensionShift
 
 /-! # Zariski Degree One Vanishing -/
 

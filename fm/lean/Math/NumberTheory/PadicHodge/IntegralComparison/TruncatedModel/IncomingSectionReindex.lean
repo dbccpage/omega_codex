@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.IncomingReindex
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingSectionHomotopy
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalOpensIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.IncomingReindex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingSectionHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalOpensIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalCoefficientNaturality
 
 /-! # Incoming Section Reindex -/
 

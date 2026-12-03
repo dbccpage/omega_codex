@@ -1,5 +1,5 @@
-import information_theory.entanglement.Coherence
-import information_theory.entanglement.PowersStormer
+import InformationTheory.Entanglement.Coherence
+import InformationTheory.Entanglement.PowersStormer
 
 namespace OAI
 

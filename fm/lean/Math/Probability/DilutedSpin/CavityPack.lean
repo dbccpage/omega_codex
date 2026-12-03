@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavityMaskEnergy
-import probability.diluted_spin.TowerArraySplit
+import Probability.DilutedSpin.CavityMaskEnergy
+import Probability.DilutedSpin.TowerArraySplit
 
 namespace OAI
 

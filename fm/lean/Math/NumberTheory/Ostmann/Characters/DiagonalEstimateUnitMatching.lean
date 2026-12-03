@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateActualPairs
-import number_theory.ostmann.characters.DiagonalEstimateSupportPrimes
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitEnergy
+import NumberTheory.Ostmann.Characters.DiagonalEstimateActualPairs
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportPrimes
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitEnergy
 
 namespace OAI
 

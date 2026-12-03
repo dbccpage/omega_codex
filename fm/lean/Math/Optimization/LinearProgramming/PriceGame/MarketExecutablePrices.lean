@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.MarketExistence
+import Optimization.LinearProgramming.PriceGame.MarketExistence
 import Mathlib.Data.List.MinMax
 
 namespace OAI

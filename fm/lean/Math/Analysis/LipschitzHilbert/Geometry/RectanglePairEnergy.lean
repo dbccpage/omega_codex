@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SelectedFarOverlap
+import Analysis.LipschitzHilbert.Geometry.SelectedFarOverlap
 
 namespace OAI
 

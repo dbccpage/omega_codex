@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.Basic
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.Basic
 
 namespace OAI
 

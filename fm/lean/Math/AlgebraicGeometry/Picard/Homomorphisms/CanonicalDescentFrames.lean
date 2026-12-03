@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.LineKernelCocycle
+import AlgebraicGeometry.Picard.Homomorphisms.LineKernelCocycle
 
 /-! # Canonical Descent Frames -/
 

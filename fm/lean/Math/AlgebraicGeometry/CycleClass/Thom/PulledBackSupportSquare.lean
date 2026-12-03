@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ImageIntersectionTo
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionTo
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Pulled Back Support Square -/
 

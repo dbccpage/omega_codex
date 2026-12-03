@@ -1,6 +1,6 @@
-import combinatorics.crossing.ReconnectedPaths
-import combinatorics.crossing.CutVertexAvoidance
-import combinatorics.crossing.ReconnectionVertexAvoidance
+import Combinatorics.Crossing.ReconnectedPaths
+import Combinatorics.Crossing.CutVertexAvoidance
+import Combinatorics.Crossing.ReconnectionVertexAvoidance
 
 namespace OAI
 

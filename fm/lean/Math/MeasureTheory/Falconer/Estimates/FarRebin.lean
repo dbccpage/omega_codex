@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.FarCellGeometry
-import measure_theory.falconer.recursion.DisplacementDepth
+import MeasureTheory.Falconer.Geometry.FarCellGeometry
+import MeasureTheory.Falconer.Recursion.DisplacementDepth
 
 namespace OAI
 

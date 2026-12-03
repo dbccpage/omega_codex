@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConstructedNormalizerAveraging
+import Analysis.KadisonKastler.ConstructedNormalizerAveraging
 
 namespace OAI
 

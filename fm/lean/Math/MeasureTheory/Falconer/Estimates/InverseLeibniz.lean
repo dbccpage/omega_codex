@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularOperatorTerms
+import MeasureTheory.Falconer.Angular.AngularOperatorTerms
 import Mathlib.Algebra.Order.BigOperators.Group.List
 
 namespace OAI

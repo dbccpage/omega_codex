@@ -1,5 +1,5 @@
 import Mathlib
-import computability.interspersed.Storage
+import Computability.Interspersed.Storage
 
 namespace OAI
 

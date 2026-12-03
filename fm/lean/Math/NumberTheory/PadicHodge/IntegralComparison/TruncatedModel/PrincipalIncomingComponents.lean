@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalIncomingBase
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFixedComponents
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalIncomingBase
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFixedComponents
 
 /-! # Principal Incoming Components -/
 

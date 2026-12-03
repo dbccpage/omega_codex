@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.FiniteProjectionPotential
+import MeasureTheory.Falconer.Recursion.FiniteProjectionPotential
 
 namespace OAI
 

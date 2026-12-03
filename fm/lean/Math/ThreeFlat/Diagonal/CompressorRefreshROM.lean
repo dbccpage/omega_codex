@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorNativeRefresh
+import ThreeFlat.Diagonal.CompressorNativeRefresh
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

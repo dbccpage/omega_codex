@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamPrivateMeterCall
+import Computability.BorderVNP.TeamPrivateMeterCall
 
 /-! # Physical time for the trusted private clock, including resetting and cleaning its tape -/
 

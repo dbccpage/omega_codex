@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.PeriodSpace
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodSpace
 import Mathlib.Analysis.Calculus.MeanValue
 
 /-! # Primitive Eq -/

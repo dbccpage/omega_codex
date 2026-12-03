@@ -1,5 +1,5 @@
-import probability.sle.loewner.UnivalentRadialDerivative
-import probability.sle.multipoint.MultipointGeometry
+import Probability.SLE.Loewner.UnivalentRadialDerivative
+import Probability.SLE.Multipoint.MultipointGeometry
 
 namespace OAI
 

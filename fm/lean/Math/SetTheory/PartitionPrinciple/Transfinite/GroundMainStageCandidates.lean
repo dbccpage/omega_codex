@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.BoundedMeetOrderCodes
-import set_theory.partition_principle.definability.GroundPowerImageGraphs
-import set_theory.partition_principle.definability.StrictLexHeightFormulas
+import SetTheory.PartitionPrinciple.Definability.BoundedMeetOrderCodes
+import SetTheory.PartitionPrinciple.Definability.GroundPowerImageGraphs
+import SetTheory.PartitionPrinciple.Definability.StrictLexHeightFormulas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialPoincare
-import algebraic_geometry.crystalline.cohomology.pd.FormSurjective
-import algebraic_geometry.crystalline.cohomology.base.IdealQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialPoincare
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormSurjective
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IdealQuotient
 import Mathlib.RingTheory.DividedPowers.SubDPIdeal
 
 /-! # Quotient Polynomial Eq -/

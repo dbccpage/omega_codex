@@ -1,5 +1,5 @@
-import information_theory.entanglement.TestedQuantumConsumer
-import information_theory.entanglement.PurificationExpansion
+import InformationTheory.Entanglement.TestedQuantumConsumer
+import InformationTheory.Entanglement.PurificationExpansion
 
 namespace OAI
 

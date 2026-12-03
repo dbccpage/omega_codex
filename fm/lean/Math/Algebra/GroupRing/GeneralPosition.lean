@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.CayleyFurther
+import Algebra.GroupRing.CayleyFurther
 
 namespace OAI
 

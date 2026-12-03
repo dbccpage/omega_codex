@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNativeDemandPacket
-import computability.border_vnp.CubeDirectedIntervalNative
+import Computability.BorderVNP.PackedNativeDemandPacket
+import Computability.BorderVNP.CubeDirectedIntervalNative
 
 /-! # Physical directed interval reads on the same history-only packet -/
 

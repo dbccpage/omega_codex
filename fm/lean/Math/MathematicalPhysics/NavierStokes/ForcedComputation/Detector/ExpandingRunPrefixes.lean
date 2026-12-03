@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingRecorderSupport
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingRecorderSupport
 
 namespace OAI
 

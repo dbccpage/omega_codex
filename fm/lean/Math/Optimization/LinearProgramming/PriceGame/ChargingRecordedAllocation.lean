@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ChargingExpertsAllocation
-import optimization.linear_programming.price_game.TrialExecutionAssembleFacts
-import optimization.linear_programming.price_game.StatesReachable
-import optimization.linear_programming.price_game.ChargingSkeleton
+import Optimization.LinearProgramming.PriceGame.ChargingExpertsAllocation
+import Optimization.LinearProgramming.PriceGame.TrialExecutionAssembleFacts
+import Optimization.LinearProgramming.PriceGame.StatesReachable
+import Optimization.LinearProgramming.PriceGame.ChargingSkeleton
 
 /-! # Charging the exact gain carried by a completed probe event -/
 

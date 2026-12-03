@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseBooleanStep
-import combinatorics.contingency_tables.dense.DenseFiniteWalk
-import combinatorics.contingency_tables.machines.FiniteWordWalk
+import Combinatorics.ContingencyTables.Dense.DenseBooleanStep
+import Combinatorics.ContingencyTables.Dense.DenseFiniteWalk
+import Combinatorics.ContingencyTables.Machines.FiniteWordWalk
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixRotationBounds
+import Analysis.FreeEntropy.MatrixRotationBounds
 
 namespace OAI
 

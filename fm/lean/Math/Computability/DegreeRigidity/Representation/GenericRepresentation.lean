@@ -1,8 +1,8 @@
-import computability.degree_rigidity.representation.PairGenericSelection
-import computability.degree_rigidity.representation.CommonIdealSelection
-import computability.degree_rigidity.set_models.ContinuousCode
-import computability.degree_rigidity.representation.RepresentationEndgame
-import computability.degree_rigidity.representation.CoverageMain
+import Computability.DegreeRigidity.Representation.PairGenericSelection
+import Computability.DegreeRigidity.Representation.CommonIdealSelection
+import Computability.DegreeRigidity.SetModels.ContinuousCode
+import Computability.DegreeRigidity.Representation.RepresentationEndgame
+import Computability.DegreeRigidity.Representation.CoverageMain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.BalancedTensorCompleteAction
-import algebra.auslander_reiten.tensor.BalancedTensorNativeEvaluation
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCompleteAction
+import Algebra.AuslanderReiten.Tensor.BalancedTensorNativeEvaluation
 
 namespace OAI
 

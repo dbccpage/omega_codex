@@ -1,5 +1,5 @@
-import computability.integer_multiplication.lea.Output
-import computability.integer_multiplication.brief.Launch
+import Computability.IntegerMultiplication.Lea.Output
+import Computability.IntegerMultiplication.Brief.Launch
 
 namespace OAI
 namespace Computability

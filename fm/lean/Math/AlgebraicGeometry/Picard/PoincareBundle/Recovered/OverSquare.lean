@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.recovered.OverDescent
-import algebraic_geometry.picard.poincare_bundle.recovered.SquareDescent
-import algebraic_geometry.picard.poincare_bundle.DescentSquareIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OverDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.SquareDescent
+import AlgebraicGeometry.Picard.PoincareBundle.DescentSquareIsomorphisms
 
 /-! # Over Square -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.BlockKernelExhaustion
-import algebraic_geometry.isogenies.neighbor_counting.FrobeniusKernelExhaustion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.BlockKernelExhaustion
+import AlgebraicGeometry.Isogenies.NeighborCounting.FrobeniusKernelExhaustion
 
 /-! # Frobenius Mixed Kernel -/
 

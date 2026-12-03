@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.SignedFaces
-import number_theory.padic_hodge.integral_comparison.cech.FiniteTupleConcatenation
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.SignedFaces
+import NumberTheory.PadicHodge.IntegralComparison.Cech.FiniteTupleConcatenation
 
 /-! # Homotopy -/
 

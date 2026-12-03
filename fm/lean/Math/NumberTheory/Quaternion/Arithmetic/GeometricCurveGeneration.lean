@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.PolynomialAdditiveCurves
-import number_theory.arithmetic_groups.lattices.GeometricIrreducibility
+import NumberTheory.Quaternion.Arithmetic.PolynomialAdditiveCurves
+import NumberTheory.ArithmeticGroups.Lattices.GeometricIrreducibility
 
 /-! # Geometric Curve Generation -/
 

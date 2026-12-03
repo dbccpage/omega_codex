@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestPhysicalCompletion
-import combinatorics.contingency_tables.rooted.ForestLiteralCount
+import Combinatorics.ContingencyTables.Rooted.ForestPhysicalCompletion
+import Combinatorics.ContingencyTables.Rooted.ForestLiteralCount
 
 namespace OAI
 

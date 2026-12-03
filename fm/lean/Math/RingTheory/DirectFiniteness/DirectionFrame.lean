@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ShortIndependence
+import RingTheory.DirectFiniteness.ShortIndependence
 
 namespace OAI
 

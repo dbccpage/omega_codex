@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSeedResourceRate
-import computability.border_vnp.PackedTailCapacity
-import computability.border_vnp.DiagonalTallySidecar
+import Computability.BorderVNP.PackedSeedResourceRate
+import Computability.BorderVNP.PackedTailCapacity
+import Computability.BorderVNP.DiagonalTallySidecar
 
 /-! # Literal space for the full original private site tape
 

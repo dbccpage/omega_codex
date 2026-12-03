@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Prod
-import computability.perfect_completeness.foundations.TerminalCalls
-import computability.perfect_completeness.sampling.SamplerCompositionLaws
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Foundations.TerminalCalls
+import Computability.PerfectCompleteness.Sampling.SamplerCompositionLaws
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramSourceNative
-import algorithms.subexponential_sat.sqrt_log.LeafProgramSourceCost
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramNativeCost
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramOutputSize
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramSourceNative
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramSourceCost
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramNativeCost
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramOutputSize
 
 namespace OAI.Algorithms
 

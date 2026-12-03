@@ -1,4 +1,4 @@
-import measure_theory.self_similar.Windows
+import MeasureTheory.SelfSimilar.Windows
 
 namespace OAI
 

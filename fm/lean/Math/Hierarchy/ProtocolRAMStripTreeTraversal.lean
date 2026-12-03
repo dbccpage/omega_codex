@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStripNativeCost
-import hierarchy.ProtocolRAMCataloguePaidSupport
-import hierarchy.ProbeStripBroadcastTree
+import Hierarchy.ProtocolRAMStripNativeCost
+import Hierarchy.ProtocolRAMCataloguePaidSupport
+import Hierarchy.ProbeStripBroadcastTree
 
 namespace OAI
 /-! # Native broadcast over the horizontal and radial links of the real strip -/

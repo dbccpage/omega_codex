@@ -1,4 +1,4 @@
-import computability.bin_packing.packing.PairExpressionCompiler
+import Computability.BinPacking.Packing.PairExpressionCompiler
 
 namespace OAI
 

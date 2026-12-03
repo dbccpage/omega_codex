@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CoreFrequencyCuts
-import analysis.kadison_kastler.RegularCoreHilbertSum
+import Analysis.KadisonKastler.CoreFrequencyCuts
+import Analysis.KadisonKastler.RegularCoreHilbertSum
 
 namespace OAI
 

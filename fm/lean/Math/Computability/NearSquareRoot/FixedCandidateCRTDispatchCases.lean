@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTDirectory
-import computability.near_square_root.FixedCandidateCRTNative
+import Computability.NearSquareRoot.FixedCandidateCRTDirectory
+import Computability.NearSquareRoot.FixedCandidateCRTNative
 
 /-! # Coverage, size and effective native-seed bounds for active CRT batches -/
 

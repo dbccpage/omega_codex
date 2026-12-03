@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideHost
-import hierarchy.TaggedPruneNetwork
+import Hierarchy.TaggedWideHost
+import Hierarchy.TaggedPruneNetwork
 
 namespace OAI
 /-! # Pruning the shared physical batch host after closing its sockets -/

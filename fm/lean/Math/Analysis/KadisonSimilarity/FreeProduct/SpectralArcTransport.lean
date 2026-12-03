@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.ConcreteDihedralSpectralArc
+import Analysis.KadisonSimilarity.FreeProduct.ConcreteDihedralSpectralArc
 
 namespace OAI
 

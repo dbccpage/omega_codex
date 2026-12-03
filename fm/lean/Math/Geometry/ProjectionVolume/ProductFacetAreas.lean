@@ -1,6 +1,6 @@
-import geometry.projection_volume.FacetAreas
-import geometry.projection_volume.ProductVolumeGeneral
-import geometry.projection_volume.ProductProjection
+import Geometry.ProjectionVolume.FacetAreas
+import Geometry.ProjectionVolume.ProductVolumeGeneral
+import Geometry.ProjectionVolume.ProductProjection
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 namespace OAI

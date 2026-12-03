@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterSupergroups
-import hierarchy.ProbeActualGroups
-import hierarchy.ProbeStageWidthRatio
+import Hierarchy.TaggedShorterSupergroups
+import Hierarchy.ProbeActualGroups
+import Hierarchy.ProbeStageWidthRatio
 
 namespace OAI
 /-! # Next-fit directory for every group of the installed nine-digit template -/

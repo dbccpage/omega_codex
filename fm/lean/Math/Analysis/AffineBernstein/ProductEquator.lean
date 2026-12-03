@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.SphereIsometry
+import Analysis.AffineBernstein.SphereIsometry
 
 namespace OAI
 

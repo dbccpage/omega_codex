@@ -1,5 +1,5 @@
-import hierarchy.ProbeBallPrices
-import hierarchy.ProbeReplacementLedger
+import Hierarchy.ProbeBallPrices
+import Hierarchy.ProbeReplacementLedger
 
 namespace OAI
 /-! # Ordinary inventory and cash roles in a physical column test -/

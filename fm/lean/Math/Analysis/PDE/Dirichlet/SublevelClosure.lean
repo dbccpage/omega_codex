@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.boundary.Normal
-import analysis.pde.dirichlet.DataGradient
-import analysis.pde.dirichlet.PositiveDeterminant
-import analysis.pde.dirichlet.NormalBounded
+import Analysis.PDE.Dirichlet.Boundary.Normal
+import Analysis.PDE.Dirichlet.DataGradient
+import Analysis.PDE.Dirichlet.PositiveDeterminant
+import Analysis.PDE.Dirichlet.NormalBounded
 
 open Set Filter
 open scoped Topology ComplexOrder

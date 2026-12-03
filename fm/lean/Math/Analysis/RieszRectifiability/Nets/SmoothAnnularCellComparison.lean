@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SmoothAnnularWeights
-import analysis.riesz_rectifiability.foundations.AnnularAverageComparison
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularWeights
+import Analysis.RieszRectifiability.Foundations.AnnularAverageComparison
 
 namespace OAI
 

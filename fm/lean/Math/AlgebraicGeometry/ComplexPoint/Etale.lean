@@ -14,14 +14,14 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.AffineSpace
-import algebraic_geometry.complex_point.Localization
-import algebraic_geometry.complex_point.StandardEtale
+import AlgebraicGeometry.ComplexPoint.AffineSpace
+import AlgebraicGeometry.ComplexPoint.Localization
+import AlgebraicGeometry.ComplexPoint.StandardEtale
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
-import category_theory.concrete_category.Notation
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.RingTheory.Unramified.LocalStructure
 

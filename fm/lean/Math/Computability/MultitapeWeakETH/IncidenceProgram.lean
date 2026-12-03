@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.InitialIncidence
-import computability.integer_multiplication.carry.Figure
+import Computability.MultitapeWeakETH.InitialIncidence
+import Computability.IntegerMultiplication.Carry.Figure
 
 /-! # Uniform bit programs for all six initial graph columns -/
 

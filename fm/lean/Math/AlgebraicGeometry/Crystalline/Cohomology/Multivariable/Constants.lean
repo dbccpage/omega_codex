@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.Primitive
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Primitive
 
 /-! # Constants -/
 

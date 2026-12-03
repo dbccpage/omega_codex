@@ -1,5 +1,5 @@
-import probability.gamma_passage.CrossingChain
-import probability.gamma_passage.GoodSiteBlocks
+import Probability.GammaPassage.CrossingChain
+import Probability.GammaPassage.GoodSiteBlocks
 
 namespace OAI
 

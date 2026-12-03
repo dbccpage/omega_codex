@@ -1,11 +1,11 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer.recursion.MinimalDescriptorLength
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.graphs.SuffixDescendants
-import measure_theory.falconer_completion.recursion.ListSourceSymbol
-import measure_theory.falconer_completion.recursion.RecursiveEnvironment
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Graphs.SuffixDescendants
+import MeasureTheory.FalconerCompletion.Recursion.ListSourceSymbol
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveEnvironment
 
 namespace OAI
 

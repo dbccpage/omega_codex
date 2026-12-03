@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenAntichainStages
-import computability.degree_rigidity.representation.SourceTDependentChoice
+import Computability.DegreeRigidity.CohenForcing.CohenAntichainStages
+import Computability.DegreeRigidity.Representation.SourceTDependentChoice
 
 namespace OAI
 

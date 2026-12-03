@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTrackedPowerRead
+import Computability.BorderVNP.DiagonalTrackedPowerRead
 
 /-! # Reading the retained power bit at its actual subdivision endpoint -/
 

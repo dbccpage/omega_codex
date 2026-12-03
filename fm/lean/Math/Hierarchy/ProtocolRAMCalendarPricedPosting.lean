@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarEventPrices
-import hierarchy.ProtocolRAMReportedChargeKeys
+import Hierarchy.ProtocolRAMCalendarEventPrices
+import Hierarchy.ProtocolRAMReportedChargeKeys
 
 namespace OAI
 /-! # True per-event financial reports on the installed, stamped and seeded calendar -/

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorNativeLocatedRuns
-import computability.vpvnp.LiveCompressedPairDescriptorRoom
-import computability.vpvnp.FixedPaperPairRuns
+import Computability.VPVNP.CompressorNativeLocatedRuns
+import Computability.VPVNP.LiveCompressedPairDescriptorRoom
+import Computability.VPVNP.FixedPaperPairRuns
 
 /-! # The descriptor passes of the fixed paper program
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.NearbyEndpointPlan
-import geometry.rcd.coordinates.RegularMovingVolume
+import Geometry.RCD.Transport.NearbyEndpointPlan
+import Geometry.RCD.Coordinates.RegularMovingVolume
 
 namespace OAI
 

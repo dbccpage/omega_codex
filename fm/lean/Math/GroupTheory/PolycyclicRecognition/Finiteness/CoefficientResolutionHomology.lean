@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.RationalAcyclicKernelHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalAcyclicKernelHomology
 
 namespace OAI
 

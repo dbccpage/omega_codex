@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGoodPatternAggregationFamily
-import number_theory.ostmann.arithmetic.HistoryBulkGoodPatternPrincipalFrame
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGoodPatternAggregationFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGoodPatternPrincipalFrame
 
 namespace OAI
 

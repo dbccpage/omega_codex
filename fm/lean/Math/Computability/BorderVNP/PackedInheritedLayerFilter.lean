@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedRowNames
+import Computability.BorderVNP.PackedInheritedRowNames
 
 /-! # Stable filtering of the inherited-layer rectangle at a real site
 

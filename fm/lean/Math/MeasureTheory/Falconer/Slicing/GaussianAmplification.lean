@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianDamping
+import MeasureTheory.Falconer.Slicing.GaussianDamping
 
 namespace OAI
 

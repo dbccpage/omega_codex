@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortLayerRowsPorts
-import computability.vpvnp.RAMTapeSortRowModel
+import Computability.VPVNP.RAMTapeSortLayerRowsPorts
+import Computability.VPVNP.RAMTapeSortRowModel
 
 /-!
 # Installing a record comparison in the row traversal

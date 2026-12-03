@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Prod
-import combinatorics.progressions.estimates.FiniteBiasedSlice
+import Combinatorics.Progressions.Estimates.FiniteBiasedSlice
 
 namespace OAI
 

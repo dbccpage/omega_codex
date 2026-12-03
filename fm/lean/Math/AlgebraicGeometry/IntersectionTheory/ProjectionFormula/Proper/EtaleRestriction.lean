@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.StalkNeighborhood
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.StalkNeighborhood
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import Mathlib.RingTheory.Etale.Field
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.jet_estimates.PolySmooth
-import probability.log_concave.sampling.NormalizedTensor
-import probability.log_concave.jet_estimates.ContractLeftSplit
+import Probability.LogConcave.JetEstimates.PolySmooth
+import Probability.LogConcave.Sampling.NormalizedTensor
+import Probability.LogConcave.JetEstimates.ContractLeftSplit
 
 namespace OAI
 

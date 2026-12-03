@@ -1,4 +1,4 @@
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.UniversalMachine
 
 /-!
 # Recognizing the program prefix

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ScalarEquicontinuousHolomorphy
-import analysis.symmetric_domains.PrimeZeroLocusMaximum
+import Analysis.SymmetricDomains.ScalarEquicontinuousHolomorphy
+import Analysis.SymmetricDomains.PrimeZeroLocusMaximum
 
 namespace OAI
 

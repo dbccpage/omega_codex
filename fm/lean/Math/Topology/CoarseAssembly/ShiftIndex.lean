@@ -1,4 +1,4 @@
-import topology.coarse_assembly.NegativeProjection
+import Topology.CoarseAssembly.NegativeProjection
 
 namespace OAI
 

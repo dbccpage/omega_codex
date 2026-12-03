@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
-import algebraic_geometry.intersection_theory.projection_formula.FiltrationBaseLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FiltrationBaseLength
 import Mathlib.RingTheory.QuotSMulTop
 
 /-! # Parameter Quotient -/

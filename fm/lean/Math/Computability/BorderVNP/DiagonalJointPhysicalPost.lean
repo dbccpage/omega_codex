@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.DiagonalUniformPostReceipt
-import computability.border_vnp.DiagonalSupportedVisitFinish
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalUniformPostReceipt
+import Computability.BorderVNP.DiagonalSupportedVisitFinish
 
 /-! # The all-team clock from a physical receipt on each returning owned finish -/
 

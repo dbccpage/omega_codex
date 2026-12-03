@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorSaturation
+import NumberTheory.DirichletL.Hecke.DetectorSaturation
 
 namespace OAI
 

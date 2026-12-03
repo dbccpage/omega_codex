@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.cone.MovedProperPosition
-import algebraic_geometry.intersection_theory.projection_formula.IndependentTupleOrbit
-import algebraic_geometry.intersection_theory.projection_formula.cone.CoordinateChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.MovedProperPosition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IndependentTupleOrbit
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.CoordinateChange
 
 /-! # Moving Position -/
 

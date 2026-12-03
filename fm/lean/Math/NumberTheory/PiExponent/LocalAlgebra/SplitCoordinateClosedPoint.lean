@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.polynomials.CoefficientLocalizationMaximal
-import number_theory.pi_exponent.polynomials.PolynomialCoefficientLocalization
-import number_theory.pi_exponent.polynomials.RationalResidueCoefficientField
+import NumberTheory.PiExponent.Polynomials.CoefficientLocalizationMaximal
+import NumberTheory.PiExponent.Polynomials.PolynomialCoefficientLocalization
+import NumberTheory.PiExponent.Polynomials.RationalResidueCoefficientField
 
 namespace OAI
 

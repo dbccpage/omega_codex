@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonEnergyError
-import geometry.rcd.coordinates.WeightedBilinearMeasure
+import Geometry.RCD.Sobolev.PoissonEnergyError
+import Geometry.RCD.Coordinates.WeightedBilinearMeasure
 
 namespace OAI
 

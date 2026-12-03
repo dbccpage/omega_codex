@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.RepeatedSelectedOccurrence
-import number_theory.jacobsthal.estimates.SourceRepeatedRates
-import number_theory.jacobsthal.probability.UncappedCompactEvent
+import NumberTheory.Jacobsthal.Estimates.RepeatedSelectedOccurrence
+import NumberTheory.Jacobsthal.Estimates.SourceRepeatedRates
+import NumberTheory.Jacobsthal.Probability.UncappedCompactEvent
 
 namespace OAI
 

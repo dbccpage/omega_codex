@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeBulk
-import number_theory.ostmann.arithmetic.MovingPatternBulkMean
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeBulk
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkMean
 
 namespace OAI
 

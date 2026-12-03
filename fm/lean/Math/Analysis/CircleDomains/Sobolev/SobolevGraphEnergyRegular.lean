@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevGraphEnergy
+import Analysis.CircleDomains.Sobolev.SobolevGraphEnergy
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

@@ -1,8 +1,8 @@
-import computability.degree_rigidity.cohen_forcing.CohenWordCodeGraph
-import computability.degree_rigidity.cohen_forcing.InternalCohenFilters
-import computability.degree_rigidity.set_models.ModelArithmeticComprehension
-import computability.degree_rigidity.computability.ArithmeticOracles
-import computability.degree_rigidity.effective.EffectiveCohen
+import Computability.DegreeRigidity.CohenForcing.CohenWordCodeGraph
+import Computability.DegreeRigidity.CohenForcing.InternalCohenFilters
+import Computability.DegreeRigidity.SetModels.ModelArithmeticComprehension
+import Computability.DegreeRigidity.Computability.ArithmeticOracles
+import Computability.DegreeRigidity.Effective.EffectiveCohen
 
 namespace OAI
 

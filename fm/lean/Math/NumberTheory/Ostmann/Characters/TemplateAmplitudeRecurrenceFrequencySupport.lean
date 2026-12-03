@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceFrequencySum
-import number_theory.ostmann.construction.JoinedRemaining
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceFrequencySum
+import NumberTheory.Ostmann.Construction.JoinedRemaining
 
 namespace OAI
 

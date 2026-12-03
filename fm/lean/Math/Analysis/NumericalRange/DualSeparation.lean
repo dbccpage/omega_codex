@@ -1,4 +1,4 @@
-import analysis.numerical_range.MetricFeasibility
+import Analysis.NumericalRange.MetricFeasibility
 
 namespace OAI
 

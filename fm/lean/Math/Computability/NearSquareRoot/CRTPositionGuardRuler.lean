@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledSizes
-import computability.integer_multiplication.carry.Figure
+import Computability.NearSquareRoot.CRTControlledSizes
+import Computability.IntegerMultiplication.Carry.Figure
 
 /-! # Charged unary parameters for the guarded position permutation -/
 

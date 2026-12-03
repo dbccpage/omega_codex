@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.ProjectiveCoordinateAcyclicity
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateFiniteValues
-import number_theory.pi_exponent.geometry.ProjectiveFrameNaturality
+import NumberTheory.PiExponent.Cohomology.ProjectiveCoordinateAcyclicity
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateFiniteValues
+import NumberTheory.PiExponent.Geometry.ProjectiveFrameNaturality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.rational.ProEtaleCoefficients
-import number_theory.padic_hodge.geometric_comparison.ContinuousDenominators
+import NumberTheory.PadicHodge.GeometricComparison.Rational.ProEtaleCoefficients
+import NumberTheory.PadicHodge.GeometricComparison.ContinuousDenominators
 
 /-! # Coefficient Exactness -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductSliceLinear
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductSliceLinear
 
 /-! # Cube Product Right Slice -/
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.CutNaturality
+import RingTheory.BassTrace.CutNaturality
 
 namespace OAI
 

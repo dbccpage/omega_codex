@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireChosenPackets
-import hierarchy.ProbeNativePacketRows
+import Hierarchy.TaggedWireChosenPackets
+import Hierarchy.ProbeNativePacketRows
 
 namespace OAI
 /-! # The signed packet chosen at one measured candidate row -/

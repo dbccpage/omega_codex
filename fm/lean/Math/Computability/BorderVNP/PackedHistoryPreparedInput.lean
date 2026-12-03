@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionJointHeaderBoot
-import computability.border_vnp.TransmissionPinsComplete
+import Computability.BorderVNP.TransmissionJointHeaderBoot
+import Computability.BorderVNP.TransmissionPinsComplete
 
 /-! # Geometry input survives the substituted-index choices at evaluation startup
 

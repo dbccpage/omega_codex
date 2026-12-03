@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationRouteWord
-import computability.vpvnp.CursorRouting
+import Computability.VPVNP.PairSimulationRouteWord
+import Computability.VPVNP.CursorRouting
 
 /-!
 # Computing the successor mask and the inactive-send flag

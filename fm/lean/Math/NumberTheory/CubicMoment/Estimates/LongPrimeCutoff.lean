@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LongPrimeWeights
-import number_theory.cubic_moment.estimates.PrimeExclusionLog
+import NumberTheory.CubicMoment.Estimates.LongPrimeWeights
+import NumberTheory.CubicMoment.Estimates.PrimeExclusionLog
 
 namespace OAI
 

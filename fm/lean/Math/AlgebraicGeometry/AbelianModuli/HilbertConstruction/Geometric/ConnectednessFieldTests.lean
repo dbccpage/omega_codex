@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.PropertyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.PropertyComparison
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Connectedness Field Tests -/

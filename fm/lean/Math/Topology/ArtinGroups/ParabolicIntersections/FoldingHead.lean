@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.FoldingSimpleGcd
-import topology.artin_groups.parabolic_intersections.PositiveHeadProduct
+import Topology.ArtinGroups.ParabolicIntersections.FoldingSimpleGcd
+import Topology.ArtinGroups.ParabolicIntersections.PositiveHeadProduct
 
 namespace OAI
 

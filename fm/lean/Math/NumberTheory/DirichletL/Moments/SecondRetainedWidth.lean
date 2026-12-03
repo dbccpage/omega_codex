@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondRadicalBudget
-import number_theory.dirichlet_l.moments.SectorLocalization
+import NumberTheory.DirichletL.Moments.SecondRadicalBudget
+import NumberTheory.DirichletL.Moments.SectorLocalization
 
 namespace OAI
 

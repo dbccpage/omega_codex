@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.FiberDegree
-import algebraic_geometry.intersection_theory.projection_formula.finite.EtaleSupportPoints
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardCoefficientCongruence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.FiberDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.EtaleSupportPoints
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardCoefficientCongruence
 
 /-! # Fiber Cycle -/
 

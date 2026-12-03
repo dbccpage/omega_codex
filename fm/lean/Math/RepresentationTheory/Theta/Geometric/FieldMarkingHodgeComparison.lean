@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.FieldMarkingCoordinateChange
-import representation_theory.theta.geometric.MarkedPolarizationIsometry
-import algebraic_geometry.abelian_moduli.reference_family.CMTypeHodgeCriterion
-import algebraic_geometry.abelian_moduli.reference_family.CompactHodgeParts
+import RepresentationTheory.Theta.Geometric.FieldMarkingCoordinateChange
+import RepresentationTheory.Theta.Geometric.MarkedPolarizationIsometry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CMTypeHodgeCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CompactHodgeParts
 
 /-! # Field Marking Hodge Comparison -/
 

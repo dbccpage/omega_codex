@@ -1,5 +1,5 @@
-import analysis.laughlin.polynomial.OscillatorPolynomial
-import analysis.laughlin.three_body.IntegerPolynomial
+import Analysis.Laughlin.Polynomial.OscillatorPolynomial
+import Analysis.Laughlin.ThreeBody.IntegerPolynomial
 
 namespace OAI
 

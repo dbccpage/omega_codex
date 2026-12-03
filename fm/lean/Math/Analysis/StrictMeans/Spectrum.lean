@@ -1,4 +1,4 @@
-import analysis.strict_means.UniformMeans
+import Analysis.StrictMeans.UniformMeans
 
 namespace OAI
 

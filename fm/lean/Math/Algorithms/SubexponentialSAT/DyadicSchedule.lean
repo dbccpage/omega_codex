@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SparsificationBudgetProgram
-import algorithms.subexponential_sat.SubexpSmallInputs
-import algorithms.subexponential_sat.subexp.TailInterval
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SparsificationBudgetProgram
+import Algorithms.SubexponentialSAT.SubexpSmallInputs
+import Algorithms.SubexponentialSAT.Subexp.TailInterval
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.reference.Symmetry
-import algebraic_geometry.picard.poincare_bundle.TorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.Symmetry
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionPairing
 
 /-! # Pairing Independence -/
 

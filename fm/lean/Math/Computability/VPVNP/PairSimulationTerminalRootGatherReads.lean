@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalRootGatherLayout
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairSimulationTerminalRootGatherLayout
+import Computability.VPVNP.CompressorSourceTransport
 
 /-! # External read addresses of the terminal endpoint gather -/
 

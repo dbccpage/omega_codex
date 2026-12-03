@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundSymmetricPowerSet
+import SetTheory.PartitionPrinciple.Forcing.GroundSymmetricPowerSet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCompiledGuardedDirectory
-import computability.border_vnp.CubePhysicalNumberedReadback
+import Computability.BorderVNP.DiagonalCompiledGuardedDirectory
+import Computability.BorderVNP.CubePhysicalNumberedReadback
 
 /-! # The exact packet underlying the concrete signed directory -/
 

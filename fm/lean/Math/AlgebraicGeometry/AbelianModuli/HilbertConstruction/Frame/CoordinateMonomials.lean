@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.CoordinateExponents
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantFrameLinearMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.CoordinateExponents
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantFrameLinearMap
 
 /-! # Coordinate Monomials -/
 

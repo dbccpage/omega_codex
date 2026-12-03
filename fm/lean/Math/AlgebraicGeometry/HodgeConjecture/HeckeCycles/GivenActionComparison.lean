@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GivenRealization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FamilyConcreteOrdinaryFormulas
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferencePolynomialTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.Comparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GivenRealization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FamilyConcreteOrdinaryFormulas
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferencePolynomialTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.Comparison
 
 /-! # Given Action Comparison -/
 

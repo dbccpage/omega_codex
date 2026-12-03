@@ -3,10 +3,10 @@ import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Logic.Function.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.games.FinishBoundsLemmas
-import computability.unique_games.games.ProductTarget
-import computability.unique_games.repetition.AnalyticRateLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
+import Computability.UniqueGames.Games.ProductTarget
+import Computability.UniqueGames.Repetition.AnalyticRateLemmas
 
 namespace OAI
 

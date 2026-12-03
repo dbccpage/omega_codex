@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.CompleteTailExt
-import algebra.auslander_reiten.complete.CompleteTailEndpoint
+import Algebra.AuslanderReiten.Complete.CompleteTailExt
+import Algebra.AuslanderReiten.Complete.CompleteTailEndpoint
 
 namespace OAI
 

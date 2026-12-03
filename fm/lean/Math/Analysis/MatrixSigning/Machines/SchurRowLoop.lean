@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.SchurColumnLoop
+import Analysis.MatrixSigning.Machines.SchurColumnLoop
 
 namespace OAI
 

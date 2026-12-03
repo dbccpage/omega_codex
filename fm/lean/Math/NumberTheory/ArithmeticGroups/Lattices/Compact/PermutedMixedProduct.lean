@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.compact.UpperPermutationConjugates
-import number_theory.arithmetic_groups.lattices.QRPositiveUnit
+import NumberTheory.ArithmeticGroups.Lattices.Compact.UpperPermutationConjugates
+import NumberTheory.ArithmeticGroups.Lattices.QRPositiveUnit
 
 /-! # Permuted Mixed Product -/
 

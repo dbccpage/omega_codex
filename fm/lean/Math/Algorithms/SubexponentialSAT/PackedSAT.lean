@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.FactorReduction
-import algorithms.subexponential_sat.ChunkPartition
-import algorithms.subexponential_sat.Incidence
-import algorithms.subexponential_sat.Layout
-import algorithms.subexponential_sat.Counting
-import algorithms.subexponential_sat.Interfaces
-import algorithms.subexponential_sat.Sparsify
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.FactorReduction
+import Algorithms.SubexponentialSAT.ChunkPartition
+import Algorithms.SubexponentialSAT.Incidence
+import Algorithms.SubexponentialSAT.Layout
+import Algorithms.SubexponentialSAT.Counting
+import Algorithms.SubexponentialSAT.Interfaces
+import Algorithms.SubexponentialSAT.Sparsify
 
 namespace OAI.Algorithms
 

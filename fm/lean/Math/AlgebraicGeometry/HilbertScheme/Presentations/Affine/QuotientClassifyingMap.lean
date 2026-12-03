@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.QuotientClassifyingCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.QuotientClassifyingCharts
 
 /-! # Quotient Classifying Map -/
 

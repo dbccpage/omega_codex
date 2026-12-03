@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.EndpointTubeGain
-import measure_theory.falconer.angular.BadDirectionSelection
-import measure_theory.falconer.incidence.PowerIncidenceMass
+import MeasureTheory.Falconer.Radial.EndpointTubeGain
+import MeasureTheory.Falconer.Angular.BadDirectionSelection
+import MeasureTheory.Falconer.Incidence.PowerIncidenceMass
 
 namespace OAI
 

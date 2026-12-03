@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.CycleCompactPerturbation
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.CycleCompactPerturbation
 import Mathlib.Algebra.Star.BigOperators
 
 namespace OAI

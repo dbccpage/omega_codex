@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ScalarLatePrimeCutoffPowerBudget
+import Combinatorics.Progressions.Lattices.ScalarLatePrimeCutoffPowerBudget
 
 namespace OAI
 

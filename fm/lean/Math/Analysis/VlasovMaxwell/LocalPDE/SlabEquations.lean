@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.ParticleC1
-import analysis.vlasov_maxwell.regularity.SlabL2
+import Analysis.VlasovMaxwell.Regularity.ParticleC1
+import Analysis.VlasovMaxwell.Regularity.SlabL2
 
 namespace OAI
 

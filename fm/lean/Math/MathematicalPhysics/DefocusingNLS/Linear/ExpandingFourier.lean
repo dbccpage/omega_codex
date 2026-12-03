@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightProduct
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightAddition
-import mathematical_physics.defocusing_nls.linear.FourierAbsolute
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightProduct
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightAddition
+import MathematicalPhysics.DefocusingNLS.Linear.FourierAbsolute
 
 namespace OAI
 

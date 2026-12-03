@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaIntegerBox
-import number_theory.cubic_gram.Coordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaIntegerBox
+import NumberTheory.CubicGram.Coordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.rational_hitting.DenseRecords
+import Computability.RationalHitting.DenseRecords
 
 namespace OAI
 

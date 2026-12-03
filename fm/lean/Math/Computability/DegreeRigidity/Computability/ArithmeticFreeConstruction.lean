@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.BindCanonicalArithmetic
-import computability.degree_rigidity.constructibility.SingleRealConstruction
+import Computability.DegreeRigidity.SetModels.BindCanonicalArithmetic
+import Computability.DegreeRigidity.Constructibility.SingleRealConstruction
 
 namespace OAI
 

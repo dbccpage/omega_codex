@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.Bilinear
-import algebraic_geometry.intersection_theory.projection_formula.CycleSupport
-import algebraic_geometry.intersection_theory.projection_formula.Symmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Bilinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Symmetry
 
 /-! # Supported Cycle -/
 

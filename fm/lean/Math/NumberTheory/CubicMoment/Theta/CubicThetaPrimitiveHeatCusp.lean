@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimitiveHeat
-import number_theory.cubic_moment.theta.CubicThetaPrimitiveZeroRows
-import number_theory.cubic_moment.theta.CubicThetaNonzeroRowHeat
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimitiveHeat
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimitiveZeroRows
+import NumberTheory.CubicMoment.Theta.CubicThetaNonzeroRowHeat
 
 namespace OAI
 

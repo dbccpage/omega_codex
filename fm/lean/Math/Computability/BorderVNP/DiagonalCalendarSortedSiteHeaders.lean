@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarIssuedOriginal
-import computability.border_vnp.DiagonalCalendarReturnedBundleWords
-import computability.border_vnp.PackedBundleHeaderAxis
-import computability.border_vnp.PackedBundleHeaderCableTransport
-import computability.border_vnp.PackedFrozenRoutingNames
+import Computability.BorderVNP.DiagonalCalendarIssuedOriginal
+import Computability.BorderVNP.DiagonalCalendarReturnedBundleWords
+import Computability.BorderVNP.PackedBundleHeaderAxis
+import Computability.BorderVNP.PackedBundleHeaderCableTransport
+import Computability.BorderVNP.PackedFrozenRoutingNames
 
 /-! # Original bundle-sort RAM at the actual named sites and receiving banks -/
 

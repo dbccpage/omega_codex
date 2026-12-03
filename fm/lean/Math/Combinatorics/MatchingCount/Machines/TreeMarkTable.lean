@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeProbe
-import combinatorics.matching_count.sampling.TreeNumericMarking
+import Combinatorics.MatchingCount.Sampling.TreeProbe
+import Combinatorics.MatchingCount.Sampling.TreeNumericMarking
 
 namespace OAI
 

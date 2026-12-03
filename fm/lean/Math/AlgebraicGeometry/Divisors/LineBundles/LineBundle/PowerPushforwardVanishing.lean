@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.CyclePower
-import algebraic_geometry.divisors.line_bundles.DimensionPushforwardBound
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.CyclePower
+import AlgebraicGeometry.Divisors.LineBundles.DimensionPushforwardBound
 
 /-! # Power Pushforward Vanishing -/
 

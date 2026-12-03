@@ -1,6 +1,6 @@
-import hierarchy.DescentFrontOriginalBounds
-import hierarchy.DescentPeerCatalogFits
-import hierarchy.DescentCanonicalFrontSources
+import Hierarchy.DescentFrontOriginalBounds
+import Hierarchy.DescentPeerCatalogFits
+import Hierarchy.DescentCanonicalFrontSources
 
 namespace OAI
 /-! # Static fit of the original reset scans from the measured predecessor's bank layout -/

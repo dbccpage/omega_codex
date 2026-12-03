@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicGramEnergyDefect
+import Geometry.RCD.Sobolev.HarmonicGramEnergyDefect
 
 namespace OAI
 

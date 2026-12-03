@@ -1,5 +1,5 @@
-import algebraic_geometry.commuting_derivations.ExtendedLocalization
-import algebraic_geometry.commuting_derivations.LocalizedPartials
+import AlgebraicGeometry.CommutingDerivations.ExtendedLocalization
+import AlgebraicGeometry.CommutingDerivations.LocalizedPartials
 
 namespace OAI
 

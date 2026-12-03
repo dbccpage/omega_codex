@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicImaginaryComparison
-import representation_theory.theta.kernel.IntrinsicSplitTensor
+import RepresentationTheory.Theta.Kernel.IntrinsicImaginaryComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitTensor
 
 /-! # Intrinsic Jacobi Comparison -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.PolynomialPatchWeightedChartNiltest
+import Combinatorics.Progressions.Nilpotent.PolynomialPatchWeightedChartNiltest
 
 namespace OAI
 

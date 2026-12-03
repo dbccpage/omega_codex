@@ -1,7 +1,7 @@
 import Mathlib.Basic.Real.Basic
 import Mathlib.Logic.Embedding.Basic
-import computability.bin_packing.packing.GoodAnchorBound
-import computability.bin_packing.packing.PackingCoordinates
+import Computability.BinPacking.Packing.GoodAnchorBound
+import Computability.BinPacking.Packing.PackingCoordinates
 
 namespace OAI
 

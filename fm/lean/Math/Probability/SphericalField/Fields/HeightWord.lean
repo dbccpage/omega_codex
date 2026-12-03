@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.fields.HeightPartition
+import Probability.SphericalField.Fields.HeightPartition
 
 namespace OAI
 

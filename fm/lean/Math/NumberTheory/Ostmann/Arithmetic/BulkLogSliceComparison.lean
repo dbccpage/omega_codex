@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkLogContinuity
-import number_theory.ostmann.arithmetic.RealBulkPrimeComparison
-import number_theory.ostmann.construction.PrimeLogCellMeasure
+import NumberTheory.Ostmann.Arithmetic.BulkLogContinuity
+import NumberTheory.Ostmann.Arithmetic.RealBulkPrimeComparison
+import NumberTheory.Ostmann.Construction.PrimeLogCellMeasure
 
 namespace OAI
 

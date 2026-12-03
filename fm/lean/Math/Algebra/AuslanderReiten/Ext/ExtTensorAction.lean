@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ExtKunnethClass
-import algebra.auslander_reiten.tensor.ExternalTensorCubicExt
-import algebra.auslander_reiten.ext.TensorExtCoefficients
+import Algebra.AuslanderReiten.Ext.ExtKunnethClass
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCubicExt
+import Algebra.AuslanderReiten.Ext.TensorExtCoefficients
 
 namespace OAI
 

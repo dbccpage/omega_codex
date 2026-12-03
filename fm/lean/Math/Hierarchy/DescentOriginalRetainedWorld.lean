@@ -1,4 +1,4 @@
-import hierarchy.DescentArchiveWorldShape
+import Hierarchy.DescentArchiveWorldShape
 
 namespace OAI
 /-! # A retained bit description with the shape of all its recipe fields -/

@@ -1,4 +1,4 @@
-import group_theory.kervaire.MixingOperators
+import GroupTheory.Kervaire.MixingOperators
 
 namespace OAI
 

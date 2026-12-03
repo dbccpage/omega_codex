@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.DescendedHolomorphicClass
-import algebraic_geometry.abelian_moduli.reference_family.reference.DolbeaultSurjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DescendedHolomorphicClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DolbeaultSurjection
 
 /-! # Descended Holomorphic Universality -/
 

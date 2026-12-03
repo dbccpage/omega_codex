@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripHeader
-import hierarchy.ProtocolRAMStripColumnPrograms
+import Hierarchy.ProtocolRAMCalendarStripHeader
+import Hierarchy.ProtocolRAMStripColumnPrograms
 
 namespace OAI
 /-! # Native address banks for the two strip programs -/

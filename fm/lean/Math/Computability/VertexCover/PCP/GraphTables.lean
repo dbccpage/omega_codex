@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.ConstraintGraph
-import computability.vertex_cover.encoding.GameEncoding
+import Computability.VertexCover.PCP.ConstraintGraph
+import Computability.VertexCover.Encoding.GameEncoding
 
 namespace OAI
 

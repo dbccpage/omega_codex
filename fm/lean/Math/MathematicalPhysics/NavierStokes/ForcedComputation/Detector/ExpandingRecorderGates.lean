@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingFiniteGraph
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateMotion
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingFiniteGraph
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateMotion
 
 namespace OAI
 

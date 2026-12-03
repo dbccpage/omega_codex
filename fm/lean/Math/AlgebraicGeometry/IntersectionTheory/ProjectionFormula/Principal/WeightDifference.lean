@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.GlobalWeightDivisorOrder
-import algebraic_geometry.intersection_theory.projection_formula.support.LocalFraction
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicDivisorRatio
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalWeightDivisorOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.LocalFraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicDivisorRatio
 
 /-! # Weight Difference -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentCableBlockNumber
-import hierarchy.DescentIssuedCommonChart
-import hierarchy.DescentOrdinaryNamedModel
+import Hierarchy.DescentCableBlockNumber
+import Hierarchy.DescentIssuedCommonChart
+import Hierarchy.DescentOrdinaryNamedModel
 
 namespace OAI
 /-! A public block's edge and low ordinal through the native cable cut followed by

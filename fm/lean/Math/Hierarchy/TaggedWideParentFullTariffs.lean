@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideParentTariffs
-import hierarchy.TaggedWideParentFullCPUs
-import hierarchy.TaggedWideMaskWord
+import Hierarchy.TaggedWideParentTariffs
+import Hierarchy.TaggedWideParentFullCPUs
+import Hierarchy.TaggedWideMaskWord
 
 namespace OAI
 /-! # Charges and paid column widths on the genuine appended overflow gate -/

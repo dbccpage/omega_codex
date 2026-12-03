@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerMixedRecovery
-import geometry.rcd.sobolev.WeightedGammaGradientBound
+import Geometry.RCD.Sobolev.BochnerMixedRecovery
+import Geometry.RCD.Sobolev.WeightedGammaGradientBound
 
 namespace OAI
 

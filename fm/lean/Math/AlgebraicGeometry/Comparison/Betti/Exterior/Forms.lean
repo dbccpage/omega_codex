@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.SheafFormsAdapter
-import algebraic_geometry.crystalline.cohomology.FormsEquivalenceD
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import NumberTheory.PadicHodge.GeometricComparison.SheafFormsAdapter
+import AlgebraicGeometry.Crystalline.Cohomology.FormsEquivalenceD
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Forms -/

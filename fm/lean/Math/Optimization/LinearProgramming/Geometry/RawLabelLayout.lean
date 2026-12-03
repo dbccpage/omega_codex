@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.LabelBuffers
-import optimization.linear_programming.geometry.UniformGramInput
-import optimization.linear_programming.ram.UniformFootprint
+import Optimization.LinearProgramming.Geometry.LabelBuffers
+import Optimization.LinearProgramming.Geometry.UniformGramInput
+import Optimization.LinearProgramming.RAM.UniformFootprint
 
 /-! Compute disjoint locations for ordinary, unpadded `[D,E,price]` input from `[r,s,n,i]`. -/
 namespace OAI

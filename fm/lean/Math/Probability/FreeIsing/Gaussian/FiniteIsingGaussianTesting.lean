@@ -1,5 +1,5 @@
-import probability.free_ising.ising.GaussianPosterior
-import probability.free_ising.posterior.GaussianTesting
+import Probability.FreeIsing.Ising.GaussianPosterior
+import Probability.FreeIsing.Posterior.GaussianTesting
 
 namespace OAI
 

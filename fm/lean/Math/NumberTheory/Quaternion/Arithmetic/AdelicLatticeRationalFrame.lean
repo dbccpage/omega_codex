@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.AdelicLatticeMatrixChange
-import number_theory.quaternion.arithmetic.FiniteSpecialLinearCorrection
+import NumberTheory.Quaternion.Arithmetic.AdelicLatticeMatrixChange
+import NumberTheory.Quaternion.Arithmetic.FiniteSpecialLinearCorrection
 
 /-! # Adelic Lattice Rational Frame -/
 

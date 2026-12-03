@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Freeze
+import Analysis.PDE.Schauder.Calculus.Schauder.Freeze
 
 /-! A common coefficient-freezing radius for an entire bounded Hölder family. -/
 

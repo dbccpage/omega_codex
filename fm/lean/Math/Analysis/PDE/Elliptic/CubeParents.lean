@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.CubeGeometry
+import Analysis.PDE.Elliptic.CubeGeometry
 
 open Set BoxIntegral
 noncomputable section

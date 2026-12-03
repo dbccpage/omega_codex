@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.InvariantGroupEmbedding
+import Analysis.KadisonKastler.InvariantGroupEmbedding
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.complexity.GuardMachineBase
-import combinatorics.matching_count.machines.PhysicalPost
+import Combinatorics.MatchingCount.Complexity.GuardMachineBase
+import Combinatorics.MatchingCount.Machines.PhysicalPost
 
 namespace OAI
 

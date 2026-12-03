@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.RelativeFramePatching
-import geometry.surface_immersion.atlas.NormalDefectCoordinates
-import geometry.surface_immersion.whitney.NormalizedFramedAxis
+import Geometry.SurfaceImmersion.Whitney.RelativeFramePatching
+import Geometry.SurfaceImmersion.Atlas.NormalDefectCoordinates
+import Geometry.SurfaceImmersion.Whitney.NormalizedFramedAxis
 
 namespace OAI
 

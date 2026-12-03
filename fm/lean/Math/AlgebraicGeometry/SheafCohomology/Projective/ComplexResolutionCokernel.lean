@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ComplexMinimalResolution
-import algebraic_geometry.sheaf_cohomology.projective.CokernelSyzygySequence
-import algebraic_geometry.sheaf_cohomology.projective.CoherentQuotientFiniteType
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexMinimalResolution
+import AlgebraicGeometry.SheafCohomology.Projective.CokernelSyzygySequence
+import AlgebraicGeometry.SheafCohomology.Projective.CoherentQuotientFiniteType
 
 /-! # Complex Resolution Cokernel -/
 

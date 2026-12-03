@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstMixedNormalization
-import number_theory.dirichlet_l.moments.FirstMixedRoot
+import NumberTheory.DirichletL.Moments.FirstMixedNormalization
+import NumberTheory.DirichletL.Moments.FirstMixedRoot
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeQueryTuple
+import LinearAlgebra.FiniteFourier.PrimeQueryTuple
 
 /-! # Product of the prime-tensor query multipliers -/
 

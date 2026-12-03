@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitRandomRestriction
+import NumberTheory.TwoPoint.Circuits.CircuitRandomRestriction
 
 namespace OAI
 

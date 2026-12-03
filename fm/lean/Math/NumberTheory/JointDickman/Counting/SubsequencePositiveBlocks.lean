@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.PositiveBlockEnergy
+import NumberTheory.JointDickman.Counting.PositiveBlockEnergy
 
 namespace OAI
 

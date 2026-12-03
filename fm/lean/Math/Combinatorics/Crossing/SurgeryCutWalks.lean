@@ -1,6 +1,6 @@
-import combinatorics.crossing.CrossingSurgeryGraph
-import combinatorics.crossing.CrossingCutWalks
-import combinatorics.crossing.GraphWalkRealizationLaws
+import Combinatorics.Crossing.CrossingSurgeryGraph
+import Combinatorics.Crossing.CrossingCutWalks
+import Combinatorics.Crossing.GraphWalkRealizationLaws
 
 namespace OAI
 

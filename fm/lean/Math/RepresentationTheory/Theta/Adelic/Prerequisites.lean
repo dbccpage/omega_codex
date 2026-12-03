@@ -1,13 +1,13 @@
-import geometry.complex_ball.ArithmeticQuotientEquationsData
-import geometry.complex_ball.CotangentBundle
-import representation_theory.theta.Definitions
-import representation_theory.weil.local.Formulas
-import representation_theory.weil.unitary_splitting.DualPairSplitting
-import representation_theory.weil.adelic_splitting.No
-import topology.pontryagin.CharacterExtension
-import number_theory.adeles.RelativeModulus
-import lie_theory.semisimple.CharacterTrivialityEq
-import group_theory.linear_groups.SpecialLinearPerfect
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
+import Geometry.ComplexBall.CotangentBundle
+import RepresentationTheory.Theta.Definitions
+import RepresentationTheory.Weil.Local.Formulas
+import RepresentationTheory.Weil.UnitarySplitting.DualPairSplitting
+import RepresentationTheory.Weil.AdelicSplitting.No
+import Topology.Pontryagin.CharacterExtension
+import NumberTheory.Adeles.RelativeModulus
+import LieTheory.Semisimple.CharacterTrivialityEq
+import GroupTheory.LinearGroups.SpecialLinearPerfect
 
 /-! # Prerequisites -/
 

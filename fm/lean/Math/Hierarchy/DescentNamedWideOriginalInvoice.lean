@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedVerdictPrice
-import hierarchy.DescentWideSeedOriginalInvoice
+import Hierarchy.DescentNamedVerdictPrice
+import Hierarchy.DescentWideSeedOriginalInvoice
 
 namespace OAI
 /-! The shared profile chart on the actual issued named epoch tree has the paid original header. -/

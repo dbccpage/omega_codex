@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.CompletionStepApproximation
+import Combinatorics.ContingencyTables.Transport.CompletionStepApproximation
 import Mathlib.Algebra.Order.Field.Basic
 
 namespace OAI

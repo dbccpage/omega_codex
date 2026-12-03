@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.RoundingCoordinateHeight
-import combinatorics.k_median.sparse.SparseIterationHeight
+import Combinatorics.KMedian.Process.RoundingCoordinateHeight
+import Combinatorics.KMedian.Sparse.SparseIterationHeight
 
 namespace OAI
 

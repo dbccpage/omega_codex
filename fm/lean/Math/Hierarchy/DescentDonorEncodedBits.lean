@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorShapeFields
-import hierarchy.DescentPackedDonorEncoding
+import Hierarchy.DescentDonorShapeFields
+import Hierarchy.DescentPackedDonorEncoding
 
 namespace OAI
 /-! # Bit width of the packed original donor array -/

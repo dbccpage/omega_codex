@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.preparation.CoupledReindex
-import combinatorics.k_median.preparation.CoupledWeights
-import combinatorics.k_median.preparation.PreparationStars
-import combinatorics.k_median.sparse.SparseCoupledPreparation
+import Combinatorics.KMedian.Preparation.CoupledReindex
+import Combinatorics.KMedian.Preparation.CoupledWeights
+import Combinatorics.KMedian.Preparation.PreparationStars
+import Combinatorics.KMedian.Sparse.SparseCoupledPreparation
 
 namespace OAI
 

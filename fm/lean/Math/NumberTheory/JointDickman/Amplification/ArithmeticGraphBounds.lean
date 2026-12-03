@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ArithmeticGraphKernel
+import NumberTheory.JointDickman.Probability.ArithmeticGraphKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentBadBaseCost
+import Hierarchy.DescentBadBaseCost
 
 namespace OAI
 /-! # Pay the actual mass on the union of affected source and destination bases -/

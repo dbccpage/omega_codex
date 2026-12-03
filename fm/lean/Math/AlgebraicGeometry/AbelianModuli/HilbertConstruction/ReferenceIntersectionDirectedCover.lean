@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReferenceIntersectionPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReferenceIntersectionPullbacks
 import Mathlib.AlgebraicGeometry.Cover.Directed
 
 /-! # Reference Intersection Directed Cover -/

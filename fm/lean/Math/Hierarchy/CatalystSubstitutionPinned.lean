@@ -1,7 +1,7 @@
-import hierarchy.Catalyst
-import three_flat.bit_network.PinMap
-import three_flat.FlipPins
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
+import Hierarchy.Catalyst
+import ThreeFlat.BitNetwork.PinMap
+import ThreeFlat.FlipPins
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
 
 namespace OAI
 /-! # Substitution with fixed Boolean data

@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.ChainDual
-import algebraic_topology.cohomology.singular.Representatives
-import algebraic_topology.cohomology.singular.ChainRepresentatives
-import algebraic_topology.cohomology.singular.Evaluation
+import AlgebraicTopology.Cohomology.Singular.ChainDual
+import AlgebraicTopology.Cohomology.Singular.Representatives
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
+import AlgebraicTopology.Cohomology.Singular.Evaluation
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Universal Coefficient -/

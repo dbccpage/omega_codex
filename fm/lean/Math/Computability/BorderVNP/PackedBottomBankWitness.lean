@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomGridBank
-import computability.border_vnp.PackedBottomGridRepeat
+import Computability.BorderVNP.PackedBottomGridBank
+import Computability.BorderVNP.PackedBottomGridRepeat
 
 /-! # Free original wire choices and forced auxiliary bits at the bottom
 

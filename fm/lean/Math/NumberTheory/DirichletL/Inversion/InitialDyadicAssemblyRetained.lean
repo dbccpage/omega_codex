@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialDyadicAssemblySourceCaps
-import number_theory.dirichlet_l.inversion.InitialDyadicAssemblyWindows
+import NumberTheory.DirichletL.Inversion.InitialDyadicAssemblySourceCaps
+import NumberTheory.DirichletL.Inversion.InitialDyadicAssemblyWindows
 
 namespace OAI
 

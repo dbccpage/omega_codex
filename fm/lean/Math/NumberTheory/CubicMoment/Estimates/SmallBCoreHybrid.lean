@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBCoreOrdinary
-import number_theory.cubic_moment.estimates.CoreHybridScale
+import NumberTheory.CubicMoment.Estimates.SmallBCoreOrdinary
+import NumberTheory.CubicMoment.Estimates.CoreHybridScale
 
 namespace OAI
 

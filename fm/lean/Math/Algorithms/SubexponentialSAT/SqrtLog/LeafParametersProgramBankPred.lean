@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramBankUnary
-import algorithms.subexponential_sat.CounterPredProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramBankUnary
+import Algorithms.SubexponentialSAT.CounterPredProgram
 
 namespace OAI.Algorithms
 

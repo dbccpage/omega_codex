@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceEnergy
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceEnergy
 
 namespace OAI
 

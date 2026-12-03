@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CanonicalAffineEnergy
-import number_theory.joint_dickman.counting.TwistedExceptionalEnergy
-import number_theory.joint_dickman.analysis.MellinFrequencyTail
+import NumberTheory.JointDickman.Counting.CanonicalAffineEnergy
+import NumberTheory.JointDickman.Counting.TwistedExceptionalEnergy
+import NumberTheory.JointDickman.Analysis.MellinFrequencyTail
 
 namespace OAI
 

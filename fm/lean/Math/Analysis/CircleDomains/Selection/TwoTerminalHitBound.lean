@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.SquareVisitTolls
+import Analysis.CircleDomains.Selection.SquareVisitTolls
 
 namespace OAI
 

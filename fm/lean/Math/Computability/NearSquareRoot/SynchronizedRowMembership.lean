@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedBoxPlanDepth
+import Computability.NearSquareRoot.SynchronizedBoxPlanDepth
 
 /-! # Provenance and kind of each nonidle scheduled instruction -/
 

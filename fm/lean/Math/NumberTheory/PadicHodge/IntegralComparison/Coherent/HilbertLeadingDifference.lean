@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.coherent.EulerHilbert
-import number_theory.padic_hodge.integral_comparison.OrbitLeadingCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.EulerHilbert
+import NumberTheory.PadicHodge.IntegralComparison.OrbitLeadingCoefficient
 
 /-! # Hilbert Leading Difference -/
 

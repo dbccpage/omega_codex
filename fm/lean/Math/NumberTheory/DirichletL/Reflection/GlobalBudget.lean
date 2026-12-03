@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.FullBudget
-import number_theory.dirichlet_l.reflection.GlobalEnergy
+import NumberTheory.DirichletL.Reflection.FullBudget
+import NumberTheory.DirichletL.Reflection.GlobalEnergy
 
 namespace OAI
 

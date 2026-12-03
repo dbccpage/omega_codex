@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ComparisonEquivalenceBudget
-import combinatorics.progressions.estimates.VerticalTranslations
+import Combinatorics.Progressions.Dynamics.ComparisonEquivalenceBudget
+import Combinatorics.Progressions.Estimates.VerticalTranslations
 
 namespace OAI
 

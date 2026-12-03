@@ -1,5 +1,5 @@
-import analysis.mass_action.AffineApproximation
-import analysis.mass_action.FixedMinimum
+import Analysis.MassAction.AffineApproximation
+import Analysis.MassAction.FixedMinimum
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.estimates.LogDenominatorWeights
-import number_theory.cubic_moment.angular.AngularCoordinateWeightedTuple
-import number_theory.cubic_moment.angular.AngularPrimeCoordinateCollection
-import number_theory.cubic_moment.estimates.NormalizedCoordinateTuple
-import number_theory.cubic_moment.estimates.PrimeLogReplacement
+import NumberTheory.CubicMoment.Estimates.LogDenominatorWeights
+import NumberTheory.CubicMoment.Angular.AngularCoordinateWeightedTuple
+import NumberTheory.CubicMoment.Angular.AngularPrimeCoordinateCollection
+import NumberTheory.CubicMoment.Estimates.NormalizedCoordinateTuple
+import NumberTheory.CubicMoment.Estimates.PrimeLogReplacement
 
 namespace OAI
 

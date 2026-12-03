@@ -1,4 +1,4 @@
-import computability.fourier_circuit.MonomialTools
+import Computability.FourierCircuit.MonomialTools
 
 namespace OAI
 

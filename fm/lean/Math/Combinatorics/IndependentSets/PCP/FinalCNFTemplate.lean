@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.VerifierCNF
+import Combinatorics.IndependentSets.PCP.VerifierCNF
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.HomeomorphSheaf
-import algebraic_geometry.sheaf_cohomology.cech.FlasqueExact
+import NumberTheory.PadicHodge.GeometricComparison.HomeomorphSheaf
+import AlgebraicGeometry.SheafCohomology.Cech.FlasqueExact
 import Mathlib.Topology.Category.TopCat.ULift
 
 /-! # Large Flasque -/

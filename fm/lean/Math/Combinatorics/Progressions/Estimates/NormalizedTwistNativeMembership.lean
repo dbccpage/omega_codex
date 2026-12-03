@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.MeasureDegreeZeroTwistTransfer
+import Combinatorics.Progressions.Polynomial.MeasureDegreeZeroTwistTransfer
 
 namespace OAI
 

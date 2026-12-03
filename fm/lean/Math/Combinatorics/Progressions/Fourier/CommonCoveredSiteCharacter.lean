@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CocycleHorizontalNormalization
-import combinatorics.progressions.estimates.LinearQuotientCoverAverage
-import combinatorics.progressions.lattices.NormalizedLatticeSheet
+import Combinatorics.Progressions.Estimates.CocycleHorizontalNormalization
+import Combinatorics.Progressions.Estimates.LinearQuotientCoverAverage
+import Combinatorics.Progressions.Lattices.NormalizedLatticeSheet
 
 namespace OAI
 

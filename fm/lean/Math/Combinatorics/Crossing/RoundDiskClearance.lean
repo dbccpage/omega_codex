@@ -1,5 +1,5 @@
-import combinatorics.crossing.OffsetVectors
-import combinatorics.crossing.FiniteSeparation
+import Combinatorics.Crossing.OffsetVectors
+import Combinatorics.Crossing.FiniteSeparation
 import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 namespace OAI

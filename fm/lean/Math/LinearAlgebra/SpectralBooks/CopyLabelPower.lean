@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.CopyLabelTensor
-import linear_algebra.spectral_books.Prices
+import LinearAlgebra.SpectralBooks.CopyLabelTensor
+import LinearAlgebra.SpectralBooks.Prices
 
 /-! # Copying a coefficient label in a tensor power
 

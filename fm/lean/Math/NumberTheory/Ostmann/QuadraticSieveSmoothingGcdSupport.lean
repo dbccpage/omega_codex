@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveLargeGcdBasic
+import NumberTheory.Ostmann.QuadraticSieveLargeGcdBasic
 
 namespace OAI
 

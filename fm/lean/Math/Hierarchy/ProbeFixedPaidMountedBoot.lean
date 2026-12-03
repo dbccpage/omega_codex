@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPaidMounted
-import hierarchy.ProtocolRAMCatalystPaidPairBoot
-import hierarchy.ProbeFixedCatalystHeaders
-import hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeFixedPaidMounted
+import Hierarchy.ProtocolRAMCatalystPaidPairBoot
+import Hierarchy.ProbeFixedCatalystHeaders
+import Hierarchy.ProbeFixedFailureWords
 
 namespace OAI
 /-! # Mount all original paid slices on the actual charged master tape and booted calendar -/

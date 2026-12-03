@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.complex.DiskGenerator
-import algebraic_geometry.divisor_class.chern.rational.ChainRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.Complex.DiskGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ChainRepresentatives
 
 /-! # Disk Generator -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Memory bounds for the finite native neighbor rank expression -/

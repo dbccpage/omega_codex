@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafKernels
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafKernels
 
 /-! # Kernel Sections -/
 

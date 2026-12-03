@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FailedRowCutoff
-import number_theory.totient_asymptotic.FordDimensionScale
+import NumberTheory.TotientAsymptotic.FailedRowCutoff
+import NumberTheory.TotientAsymptotic.FordDimensionScale
 
 namespace OAI
 

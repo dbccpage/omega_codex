@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.walls.WallSurfaceMomentInverse
-import analysis.conductivity.walls.CriticalWallTensor
-import analysis.conductivity.walls.WallHalfspaceIntegral
+import Analysis.Conductivity.Walls.WallSurfaceMomentInverse
+import Analysis.Conductivity.Walls.CriticalWallTensor
+import Analysis.Conductivity.Walls.WallHalfspaceIntegral
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryOccurrenceLevels
-import number_theory.ostmann.arithmetic.HistoryRepeatedRenamingBasic
-import number_theory.ostmann.construction.CanonicalSourceLabels
+import NumberTheory.Ostmann.Arithmetic.HistoryOccurrenceLevels
+import NumberTheory.Ostmann.Arithmetic.HistoryRepeatedRenamingBasic
+import NumberTheory.Ostmann.Construction.CanonicalSourceLabels
 
 namespace OAI
 

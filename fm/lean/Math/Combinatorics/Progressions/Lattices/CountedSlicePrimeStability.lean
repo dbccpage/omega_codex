@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueSliceUpperFailure
+import Combinatorics.Progressions.Lattices.ResidueSliceUpperFailure
 
 namespace OAI
 

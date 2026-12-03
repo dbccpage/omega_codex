@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ForwardConeTransport
+import MathematicalPhysics.DefocusingNLS.Certificates.ForwardConeTransport
 
 namespace OAI
 

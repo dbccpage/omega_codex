@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SheafSubdivisionCochain
+import AlgebraicTopology.Singular.SheafSubdivisionCochain
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Analysis.Normed.Group.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas

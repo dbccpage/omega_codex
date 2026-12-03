@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedSievedModel
-import number_theory.cubic_moment.decomposition.StoppedCubeMass
+import NumberTheory.CubicMoment.Decomposition.StoppedSievedModel
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeMass
 
 namespace OAI
 

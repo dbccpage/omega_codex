@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactSourceInputCorrectness
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactSourceInputCorrectness
 
 namespace OAI
 

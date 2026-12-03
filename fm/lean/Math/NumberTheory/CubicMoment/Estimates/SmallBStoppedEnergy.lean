@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RoughDivisorBounds
-import number_theory.cubic_moment.estimates.QuantitativeNoncube
+import NumberTheory.CubicMoment.Estimates.RoughDivisorBounds
+import NumberTheory.CubicMoment.Estimates.QuantitativeNoncube
 
 namespace OAI
 

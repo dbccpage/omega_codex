@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.FiniteL1Tree
-import combinatorics.binary_edit.FiniteWordDetection
-import combinatorics.binary_edit.FiniteTreeCostTheorem
+import Combinatorics.BinaryEdit.FiniteL1Tree
+import Combinatorics.BinaryEdit.FiniteWordDetection
+import Combinatorics.BinaryEdit.FiniteTreeCostTheorem
 
 namespace OAI
 

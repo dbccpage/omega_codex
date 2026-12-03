@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralBranchCloseness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBranchCloseness
 
 namespace OAI
 

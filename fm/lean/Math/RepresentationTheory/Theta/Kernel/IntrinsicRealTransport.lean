@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicPhaseTransport
+import RepresentationTheory.Theta.Kernel.IntrinsicPhaseTransport
 
 /-! # Intrinsic Real Transport -/
 

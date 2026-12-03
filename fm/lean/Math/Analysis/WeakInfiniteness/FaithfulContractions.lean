@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.ExactHereditary
-import analysis.weak_infiniteness.NormKernelWitness
-import analysis.weak_infiniteness.ProductRepresentation
-import analysis.weak_infiniteness.UniversalGroupEmbedding
+import Analysis.WeakInfiniteness.ExactHereditary
+import Analysis.WeakInfiniteness.NormKernelWitness
+import Analysis.WeakInfiniteness.ProductRepresentation
+import Analysis.WeakInfiniteness.UniversalGroupEmbedding
 
 namespace OAI
 

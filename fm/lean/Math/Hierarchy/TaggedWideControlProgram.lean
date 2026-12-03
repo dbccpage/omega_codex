@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlGateEval
-import hierarchy.ProtocolRAMMachine
+import Hierarchy.TaggedWideControlGateEval
+import Hierarchy.ProtocolRAMMachine
 
 namespace OAI
 /-! # Mounting an actual native procedure on one binary control gate -/

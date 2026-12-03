@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.Local
-import algebraic_geometry.formal_geometry.completion.affine.ProEtaleRepresentation
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.Local
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.ProEtaleRepresentation
 
 /-! # Slice -/
 

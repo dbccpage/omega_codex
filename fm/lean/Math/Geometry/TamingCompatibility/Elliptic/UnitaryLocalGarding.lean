@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.LocalMatrixGarding
+import Geometry.TamingCompatibility.Elliptic.LocalMatrixGarding
 
 namespace OAI
 

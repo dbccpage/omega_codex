@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.OrbitHeightComparison
-import probability.critical_percolation.modular.RandomTiltedTransport
+import Probability.BenjaminiSchramm.OrbitHeightComparison
+import Probability.CriticalPercolation.Modular.RandomTiltedTransport
 
 namespace OAI
 

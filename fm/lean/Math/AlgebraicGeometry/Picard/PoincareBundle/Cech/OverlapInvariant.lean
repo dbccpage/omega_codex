@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.cech.OverlapExtension
-import algebraic_geometry.picard.poincare_bundle.EqualizerTargetChange
-import algebraic_geometry.picard.poincare_bundle.EqualizerCongr
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.OverlapExtension
+import AlgebraicGeometry.Picard.PoincareBundle.EqualizerTargetChange
+import AlgebraicGeometry.Picard.PoincareBundle.EqualizerCongr
 
 /-! # Overlap Invariant -/
 

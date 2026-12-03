@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.PowerSeriesThreeFactors
-import combinatorics.chromatic.graded_algebra.QuantumTorusSignFactors
+import Combinatorics.Chromatic.Walls.PowerSeriesThreeFactors
+import Combinatorics.Chromatic.GradedAlgebra.QuantumTorusSignFactors
 
 namespace OAI
 

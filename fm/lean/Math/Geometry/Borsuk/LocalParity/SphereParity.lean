@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.local_parity.RegularModel
-import geometry.borsuk.local_parity.SphereNullPatch
-import geometry.borsuk.local_parity.SphereBlock
+import Geometry.Borsuk.LocalParity.RegularModel
+import Geometry.Borsuk.LocalParity.SphereNullPatch
+import Geometry.Borsuk.LocalParity.SphereBlock
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.wl_identification.TapeCompiler
+import Computability.WLIdentification.TapeCompiler
 
 namespace OAI
 

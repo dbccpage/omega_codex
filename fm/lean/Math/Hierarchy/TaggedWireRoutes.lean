@@ -1,6 +1,6 @@
-import hierarchy.ProbeFinalRoutes
-import linear_algebra.spectral_books.port_graph.PortChordWidths
-import linear_algebra.spectral_books.WireTransport
+import Hierarchy.ProbeFinalRoutes
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
+import LinearAlgebra.SpectralBooks.WireTransport
 
 namespace OAI
 /-! # Realizing commodity wires on walks in the emitted physical edge table -/

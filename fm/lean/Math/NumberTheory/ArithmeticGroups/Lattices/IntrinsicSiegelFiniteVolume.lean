@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.split.SiegelFiniteVolume
-import number_theory.arithmetic_groups.lattices.CompactFactorFiniteVolume
-import number_theory.arithmetic_groups.lattices.compact.FilteredProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Split.SiegelFiniteVolume
+import NumberTheory.ArithmeticGroups.Lattices.CompactFactorFiniteVolume
+import NumberTheory.ArithmeticGroups.Lattices.Compact.FilteredProductCoordinates
 
 /-! # Intrinsic Siegel Finite Volume -/
 

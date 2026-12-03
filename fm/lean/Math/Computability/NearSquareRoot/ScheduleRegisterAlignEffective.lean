@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleRegisterAlignEffectiveStreams
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveStreams
 
 /-! # Effective alignment of flat binary table addresses
 

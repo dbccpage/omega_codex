@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.TubeDirectionRobustness
+import MeasureTheory.Falconer.Angular.TubeDirectionRobustness
 
 namespace OAI
 

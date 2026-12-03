@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.UnitEndPullback
-import arithmetic_geometry.ordinary_locus.openness.ModuleIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.UnitEndPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleIso
 import Mathlib.AlgebraicGeometry.ResidueField
 
 /-! # Unit End Iso -/

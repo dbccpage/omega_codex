@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.PowerOrder
-import algebraic_geometry.resolution.blowups.etale.ClosedOrder
-import algebraic_geometry.resolution.blowups.etale.CoordinateHypersurfaceMap
+import AlgebraicGeometry.Resolution.Blowups.Etale.PowerOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.ClosedOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateHypersurfaceMap
 import Mathlib.RingTheory.LocalProperties.Reduced
 
 /-! # Coordinate Center Reduced -/

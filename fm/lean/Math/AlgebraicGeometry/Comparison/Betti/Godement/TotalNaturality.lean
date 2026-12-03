@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.godement.Bicomplex
+import AlgebraicGeometry.Comparison.Betti.Godement.Bicomplex
 
 /-! # Total Naturality -/
 

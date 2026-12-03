@@ -1,4 +1,4 @@
-import linear_algebra.matrix_state.HilbertSchmidt
+import LinearAlgebra.MatrixState.HilbertSchmidt
 
 namespace OAI
 

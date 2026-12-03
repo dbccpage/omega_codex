@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshTableChart
-import three_flat.diagonal.PhysicalRefreshAtWidthCost
+import ThreeFlat.Diagonal.PhysicalRefreshTableChart
+import ThreeFlat.Diagonal.PhysicalRefreshAtWidthCost
 
 namespace OAI
 /-! # The measured width and resource bill of the installed refresh table -/

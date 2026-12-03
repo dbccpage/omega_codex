@@ -1,6 +1,6 @@
-import hierarchy.DescentWideHostArithmetic
-import hierarchy.DescentEarlyMatrixBudget
-import hierarchy.DescentTerminalScheduleScale
+import Hierarchy.DescentWideHostArithmetic
+import Hierarchy.DescentEarlyMatrixBudget
+import Hierarchy.DescentTerminalScheduleScale
 
 namespace OAI
 /-! # The external ISA, census observations and executable text at the original word price -/

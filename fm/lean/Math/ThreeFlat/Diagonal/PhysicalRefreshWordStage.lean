@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshIssuedValue
-import three_flat.diagonal.PhysicalRefreshIssuedType
+import ThreeFlat.Diagonal.PhysicalRefreshIssuedValue
+import ThreeFlat.Diagonal.PhysicalRefreshIssuedType
 
 namespace OAI
 /-! # The installed word stage of a physical refresh and its parent slot -/

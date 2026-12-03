@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.Moments
-import number_theory.dirichlet_l.prime_rows.CanonicalRayCube
+import NumberTheory.DirichletL.PrimeRows.Moments
+import NumberTheory.DirichletL.PrimeRows.CanonicalRayCube
 
 namespace OAI
 

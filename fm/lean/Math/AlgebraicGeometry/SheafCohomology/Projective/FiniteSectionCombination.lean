@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.CoproductTotal
+import AlgebraicGeometry.SheafCohomology.Projective.CoproductTotal
 import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-! # Finite Section Combination -/

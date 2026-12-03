@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatTimeContinuity
-import geometry.rcd.heat.KernelHeatGeneratorDerivative
+import Geometry.RCD.Heat.HeatTimeContinuity
+import Geometry.RCD.Heat.KernelHeatGeneratorDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CollarVelocityMean
+import Geometry.SurfaceImmersion.Whitney.CollarVelocityMean
 
 namespace OAI
 

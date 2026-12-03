@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CommonEigenvectors
-import group_theory.polycyclic_recognition.algebra.InvariantSubspaceDeterminant
+import GroupTheory.PolycyclicRecognition.Algebra.CommonEigenvectors
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantSubspaceDeterminant
 
 namespace OAI
 

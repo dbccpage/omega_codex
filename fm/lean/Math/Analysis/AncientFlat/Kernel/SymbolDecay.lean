@@ -1,5 +1,5 @@
-import analysis.ancient_flat.kernel.SymbolJets
-import analysis.ancient_flat.kernel.BilapNorm
+import Analysis.AncientFlat.Kernel.SymbolJets
+import Analysis.AncientFlat.Kernel.BilapNorm
 
 namespace OAI
 noncomputable section

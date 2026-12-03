@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.PullHomNormalization
-import algebraic_geometry.abelian_scheme.central_action.LineEndRigidity
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullHomNormalization
+import AlgebraicGeometry.AbelianScheme.CentralAction.LineEndRigidity
 import Mathlib.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 
 /-! # Line Pull Hom -/

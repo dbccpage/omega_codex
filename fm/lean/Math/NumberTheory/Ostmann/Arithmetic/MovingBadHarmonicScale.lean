@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingBadHarmonicBudget
+import NumberTheory.Ostmann.Arithmetic.MovingBadHarmonicBudget
 
 namespace OAI
 

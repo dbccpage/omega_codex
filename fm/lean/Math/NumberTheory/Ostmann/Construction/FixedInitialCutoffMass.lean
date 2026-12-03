@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialBalancedCellWeights
+import NumberTheory.Ostmann.Construction.InitialBalancedCellWeights
 
 namespace OAI
 

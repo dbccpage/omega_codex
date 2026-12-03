@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairCursorStartup
-import computability.vpvnp.LiveCompressedPairFrames
-import computability.vpvnp.LiveCompressedPairMemory
+import Computability.VPVNP.LiveCompressedPairCursorStartup
+import Computability.VPVNP.LiveCompressedPairFrames
+import Computability.VPVNP.LiveCompressedPairMemory
 
 /-!
 # Joining descriptor choices and per-terminal branch data in the real pair table

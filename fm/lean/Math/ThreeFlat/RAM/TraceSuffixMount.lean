@@ -1,5 +1,5 @@
-import three_flat.ram.TraceSuffixPrepared
-import three_flat.ram.TickMountedPins
+import ThreeFlat.RAM.TraceSuffixPrepared
+import ThreeFlat.RAM.TickMountedPins
 
 namespace OAI
 /-! # Recovering all suffix operands from the original physical tick pins

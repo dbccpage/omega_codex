@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierProfileGram
-import number_theory.cubic_moment.theta.CubicThetaRadialMeanIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierProfileGram
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialMeanIntegral
 
 namespace OAI
 

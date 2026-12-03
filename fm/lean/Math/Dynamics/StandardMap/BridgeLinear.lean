@@ -1,4 +1,4 @@
-import dynamics.standard_map.SegmentObservations
+import Dynamics.StandardMap.SegmentObservations
 
 namespace OAI
 

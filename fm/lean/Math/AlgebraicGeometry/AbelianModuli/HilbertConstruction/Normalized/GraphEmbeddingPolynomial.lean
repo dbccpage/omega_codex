@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.EmbeddingIntrinsic
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.EmbeddingIntrinsic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingBundle
 
 /-! # Graph Embedding Polynomial -/
 

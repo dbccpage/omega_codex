@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedApproachTransfer
-import probability.sle.gauge.PrescribedCanonicalTests
+import Probability.SLE.Gauge.PrescribedApproachTransfer
+import Probability.SLE.Gauge.PrescribedCanonicalTests
 
 namespace OAI
 

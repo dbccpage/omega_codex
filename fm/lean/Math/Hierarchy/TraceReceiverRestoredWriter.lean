@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalProcedure
-import three_flat.ram.ContractionMemory
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.RAM.PhysicalProcedure
+import ThreeFlat.RAM.ContractionMemory
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # Sequencing the native restored-roster pass with its dependent terminal writers -/

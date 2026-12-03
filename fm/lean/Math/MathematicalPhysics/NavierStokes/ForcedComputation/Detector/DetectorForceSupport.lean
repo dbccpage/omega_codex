@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorFluid
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularForce
-import mathematical_physics.navier_stokes.forced_computation.programs.StartupEffective
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorFluid
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularForce
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StartupEffective
 
 namespace OAI
 

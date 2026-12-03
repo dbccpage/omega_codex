@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.LaurentCompletionFaithful
+import Combinatorics.Chromatic.Walls.LaurentCompletionFaithful
 
 namespace OAI
 

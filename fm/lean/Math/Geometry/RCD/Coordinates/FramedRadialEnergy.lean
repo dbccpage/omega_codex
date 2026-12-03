@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ActualRadialEnergy
+import Geometry.RCD.Sobolev.ActualRadialEnergy
 
 namespace OAI
 

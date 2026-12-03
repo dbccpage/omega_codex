@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyPullbackIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.LineBundleEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.LineBundleEuler
 
 /-! # Euler Pullback Iso -/
 

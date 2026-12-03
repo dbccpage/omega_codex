@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.NoncomparableSphereKernel
+import MeasureTheory.Falconer.Angular.NoncomparableSphereKernel
 
 namespace OAI
 

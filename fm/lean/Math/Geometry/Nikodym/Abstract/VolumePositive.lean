@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.Volume
-import geometry.nikodym.MetricMaximal
+import Geometry.Nikodym.Abstract.Volume
+import Geometry.Nikodym.MetricMaximal
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 import Mathlib.MeasureTheory.Measure.OpenPos
 

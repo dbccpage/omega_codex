@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.ConstituentSignedSupportedPair
-import number_theory.ostmann.arithmetic.RangedPairUniformDecay
-import number_theory.ostmann.construction.HarmonicPriorAtomDecay
-import number_theory.ostmann.construction.ConstituentGuardCost
+import NumberTheory.Ostmann.Construction.ConstituentSignedSupportedPair
+import NumberTheory.Ostmann.Arithmetic.RangedPairUniformDecay
+import NumberTheory.Ostmann.Construction.HarmonicPriorAtomDecay
+import NumberTheory.Ostmann.Construction.ConstituentGuardCost
 
 namespace OAI
 

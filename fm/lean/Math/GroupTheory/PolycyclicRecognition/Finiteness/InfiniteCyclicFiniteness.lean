@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.InfiniteCyclicResolution
+import GroupTheory.PolycyclicRecognition.Finiteness.InfiniteCyclicResolution
 
 namespace OAI
 

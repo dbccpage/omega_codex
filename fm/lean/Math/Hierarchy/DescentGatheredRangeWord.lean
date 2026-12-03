@@ -1,15 +1,15 @@
-import hierarchy.DescentDatedOrdinaryRangeExit
-import hierarchy.DescentRegisterArchiveValues
-import hierarchy.DescentOrdinarySlotMeaning
-import hierarchy.DescentSlotAbsentRange
-import hierarchy.DescentUnusedOperandHosts
-import hierarchy.DescentVacantOrdinaryPayload
-import hierarchy.DescentOrdinaryRangeAcquisition
-import hierarchy.DescentReachedOrdinaryRange
-import hierarchy.DescentRegisteredRangeWord
-import hierarchy.DescentNodeCellRoleCount
-import hierarchy.DescentOrdinaryIssuedRange
-import hierarchy.DescentOrdinaryWrittenRangeColumn
+import Hierarchy.DescentDatedOrdinaryRangeExit
+import Hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentOrdinarySlotMeaning
+import Hierarchy.DescentSlotAbsentRange
+import Hierarchy.DescentUnusedOperandHosts
+import Hierarchy.DescentVacantOrdinaryPayload
+import Hierarchy.DescentOrdinaryRangeAcquisition
+import Hierarchy.DescentReachedOrdinaryRange
+import Hierarchy.DescentRegisteredRangeWord
+import Hierarchy.DescentNodeCellRoleCount
+import Hierarchy.DescentOrdinaryIssuedRange
+import Hierarchy.DescentOrdinaryWrittenRangeColumn
 
 namespace OAI
 /-! # Ordinary gathered span digits at the actual predecessor RAM -/

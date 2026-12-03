@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.SectionCoefficientIdeal
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffinePoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SectionCoefficientIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffinePoints
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.SeparatedBands
-import number_theory.totient_asymptotic.MassMajorant
-import number_theory.totient_asymptotic.NormalityAlignment
+import NumberTheory.TotientAsymptotic.SeparatedBands
+import NumberTheory.TotientAsymptotic.MassMajorant
+import NumberTheory.TotientAsymptotic.NormalityAlignment
 
 namespace OAI
 

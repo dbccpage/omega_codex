@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialAmplitudeErrorBudget
-import number_theory.ostmann.construction.SupportedHalfInitialAmplitude
+import NumberTheory.Ostmann.Construction.InitialAmplitudeErrorBudget
+import NumberTheory.Ostmann.Construction.SupportedHalfInitialAmplitude
 
 namespace OAI
 

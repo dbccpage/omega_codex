@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.ArithmeticPredicates
-import computability.quantum_factoring.AIGNetworkEmission
-import computability.quantum_factoring.AIGNetworkProcedure
-import computability.quantum_factoring.NativeAIGBinaryInputs
+import Computability.QuantumFactoring.ArithmeticPredicates
+import Computability.QuantumFactoring.AIGNetworkEmission
+import Computability.QuantumFactoring.AIGNetworkProcedure
+import Computability.QuantumFactoring.NativeAIGBinaryInputs
 
 namespace OAI
 

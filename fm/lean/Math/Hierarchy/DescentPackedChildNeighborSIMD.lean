@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedChildNeighborIssued
-import hierarchy.DescentPackedHostLookup
+import Hierarchy.DescentPackedChildNeighborIssued
+import Hierarchy.DescentPackedHostLookup
 
 namespace OAI
 /-! # Packed lookup in a measured, host-dependent short neighbor directory -/

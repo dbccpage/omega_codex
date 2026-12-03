@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.taylor.ActualUniformTaylorRich
-import geometry.isometric_immersion.comparison.ActualClassComparisonSourceBound
-import geometry.isometric_immersion.comparison.ActualClassComparisonGradient
+import Geometry.IsometricImmersion.Taylor.ActualUniformTaylorRich
+import Geometry.IsometricImmersion.Comparison.ActualClassComparisonSourceBound
+import Geometry.IsometricImmersion.Comparison.ActualClassComparisonGradient
 
 namespace OAI
 

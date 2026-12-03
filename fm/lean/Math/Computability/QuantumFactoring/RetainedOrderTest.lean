@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetainedOrderFilter
-import computability.quantum_factoring.RetrospectiveSlots
+import Computability.QuantumFactoring.RetainedOrderFilter
+import Computability.QuantumFactoring.RetrospectiveSlots
 
 namespace OAI
 

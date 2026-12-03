@@ -1,6 +1,6 @@
-import computability.vpvnp.Classes
-import computability.vpvnp.ParseEvents
-import computability.vpvnp.ParseGrammar
+import Computability.VPVNP.Classes
+import Computability.VPVNP.ParseEvents
+import Computability.VPVNP.ParseGrammar
 
 /-! # Weights of the interval events in an ordered parse
 

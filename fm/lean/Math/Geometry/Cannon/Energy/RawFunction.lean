@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.energy.PathCosts
-import geometry.cannon.scalar_limits.LocalOscillation
+import Geometry.Cannon.Energy.PathCosts
+import Geometry.Cannon.ScalarLimits.LocalOscillation
 
 namespace OAI
 

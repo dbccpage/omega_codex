@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.MomentEnergy
+import NumberTheory.Ostmann.QuadraticCenter.MomentEnergy
 
 namespace OAI
 

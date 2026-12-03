@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.TracialGNSCorners
-import analysis.commutator.VectorFreeGeneration
+import Analysis.Commutator.TracialGNSCorners
+import Analysis.Commutator.VectorFreeGeneration
 
 namespace OAI
 

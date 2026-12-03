@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import number_theory.ostmann.quadratic.CommonCenterLiftBounds
+import NumberTheory.Ostmann.Quadratic.CommonCenterLiftBounds
 
 namespace OAI
 

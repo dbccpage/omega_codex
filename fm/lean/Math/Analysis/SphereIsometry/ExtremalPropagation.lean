@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.ReturnMap
-import analysis.sphere_isometry.PositiveConvexFace
+import Analysis.SphereIsometry.ReturnMap
+import Analysis.SphereIsometry.PositiveConvexFace
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Topology.Constructions
 

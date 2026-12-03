@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeMonomialFactors
-import linear_algebra.finite_fourier.PrimeClockShift
-import linear_algebra.finite_fourier.PrimePredictor
+import LinearAlgebra.FiniteFourier.PrimeMonomialFactors
+import LinearAlgebra.FiniteFourier.PrimeClockShift
+import LinearAlgebra.FiniteFourier.PrimePredictor
 
 /-! # Matrix evaluation of a bounded-degree polynomial
 

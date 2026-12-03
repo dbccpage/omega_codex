@@ -1,5 +1,5 @@
-import probability.sle.mass.WeightedLevelMoments
-import probability.sle.multipoint.NearDiagonalKernel
+import Probability.SLE.Mass.WeightedLevelMoments
+import Probability.SLE.Multipoint.NearDiagonalKernel
 
 namespace OAI
 

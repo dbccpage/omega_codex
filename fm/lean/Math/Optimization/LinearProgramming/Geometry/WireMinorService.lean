@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.WirePredicates
-import optimization.linear_programming.geometry.BorderServiceRuns
+import Optimization.LinearProgramming.Geometry.WirePredicates
+import Optimization.LinearProgramming.Geometry.BorderServiceRuns
 
 /-! Converting actual physical packets into the chronological typed history consumed
 by the independently specified persistent online-compression machine. -/

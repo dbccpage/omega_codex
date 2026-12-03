@@ -1,4 +1,4 @@
-import analysis.fourier.wave.Basic
+import Analysis.Fourier.Wave.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 
 open OAI.Analysis.Fourier.Wave

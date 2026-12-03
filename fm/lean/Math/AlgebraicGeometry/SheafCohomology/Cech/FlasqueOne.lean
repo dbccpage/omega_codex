@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.cech.GlobalSections
-import algebraic_geometry.sheaf_cohomology.cech.DerivedGlobalSections
+import AlgebraicGeometry.SheafCohomology.Cech.GlobalSections
+import AlgebraicGeometry.SheafCohomology.Cech.DerivedGlobalSections
 
 /-! # Flasque One -/
 

@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.LongTrajectories
+import Dynamics.TriangleBilliards.LongTrajectories
 
 namespace OAI
 

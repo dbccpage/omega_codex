@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.BalancedWeightedTuple
-import number_theory.cubic_moment.estimates.ShortTuplePartition
-import number_theory.cubic_moment.estimates.PartitionMoment
+import NumberTheory.CubicMoment.Estimates.BalancedWeightedTuple
+import NumberTheory.CubicMoment.Estimates.ShortTuplePartition
+import NumberTheory.CubicMoment.Estimates.PartitionMoment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.SumFiltrationIntersection
-import analysis.hodge_theory.decomposition.Core
+import AlgebraicGeometry.ComplexMultiplication.SumFiltrationIntersection
+import Analysis.HodgeTheory.Decomposition.Core
 
 /-! # Filtration Intersection -/
 

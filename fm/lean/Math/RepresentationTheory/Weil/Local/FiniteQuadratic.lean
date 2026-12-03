@@ -1,4 +1,4 @@
-import representation_theory.weil.local.Gaussian
+import RepresentationTheory.Weil.Local.Gaussian
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 import Mathlib.NumberTheory.GaussSum
 

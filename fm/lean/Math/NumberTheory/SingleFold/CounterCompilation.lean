@@ -1,4 +1,4 @@
-import number_theory.single_fold.CounterBounds
+import NumberTheory.SingleFold.CounterBounds
 
 namespace OAI
 

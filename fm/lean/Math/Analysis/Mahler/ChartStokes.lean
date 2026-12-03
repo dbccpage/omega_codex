@@ -1,5 +1,5 @@
-import analysis.mahler.FormStokes
-import analysis.mahler.DCForms
+import Analysis.Mahler.FormStokes
+import Analysis.Mahler.DCForms
 import Mathlib.MeasureTheory.Integral.DivergenceTheorem
 
 namespace OAI

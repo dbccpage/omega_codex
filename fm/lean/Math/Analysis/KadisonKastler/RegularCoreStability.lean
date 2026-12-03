@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.RegularCoreDescent
-import analysis.kadison_kastler.AmenableMatrixStability
-import analysis.kadison_kastler.FullMatrixInjectivity
-import analysis.kadison_kastler.CornerFactorStructure
+import Analysis.KadisonKastler.RegularCoreDescent
+import Analysis.KadisonKastler.AmenableMatrixStability
+import Analysis.KadisonKastler.FullMatrixInjectivity
+import Analysis.KadisonKastler.CornerFactorStructure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialBaseSpace
-import analysis.kadison_similarity.representation.AdjointCommutators
+import Analysis.KadisonSimilarity.Tracial.TracialBaseSpace
+import Analysis.KadisonSimilarity.Representation.AdjointCommutators
 
 namespace OAI
 

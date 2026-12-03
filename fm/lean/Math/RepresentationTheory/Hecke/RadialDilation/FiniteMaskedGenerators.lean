@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteConjugation
-import representation_theory.hecke.radial_dilation.FiniteIntegralGenerators
+import RepresentationTheory.Hecke.RadialDilation.FiniteConjugation
+import RepresentationTheory.Hecke.RadialDilation.FiniteIntegralGenerators
 
 /-! # Finite Masked Generators -/
 

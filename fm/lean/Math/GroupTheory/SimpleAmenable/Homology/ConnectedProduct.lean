@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.TensorSplit
-import group_theory.simple_amenable.simplicial.SimplicialAugment
+import GroupTheory.SimpleAmenable.Homology.TensorSplit
+import GroupTheory.SimpleAmenable.Simplicial.SimplicialAugment
 
 namespace OAI
 

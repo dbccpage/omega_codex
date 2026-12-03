@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionDataWriter
+import Computability.BorderVNP.TransmissionDataWriter
 
 /-! # A native delivery-record write -/
 

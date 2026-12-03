@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualContact
-import geometry.hyperbolic_groups.RelativeWeights
+import Geometry.HyperbolicGroups.ActualContact
+import Geometry.HyperbolicGroups.RelativeWeights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.WeightedGram
+import Algebra.OddKaplansky.WeightedGram
 
 namespace OAI
 

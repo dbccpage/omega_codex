@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpectralModeScaling
-import mathematical_physics.defocusing_nls.profile.RadialSpectralEnergyPositive
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralModeScaling
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralEnergyPositive
 
 namespace OAI
 

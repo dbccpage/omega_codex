@@ -1,6 +1,6 @@
-import geometry.einstein_four.TraceAction
-import geometry.einstein_four.BianchiSlices
-import geometry.einstein_four.TraceDecomposition
+import Geometry.EinsteinFour.TraceAction
+import Geometry.EinsteinFour.BianchiSlices
+import Geometry.EinsteinFour.TraceDecomposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingPeriodicEnergy
-import number_theory.joint_dickman.counting.BlockCutNorm
+import NumberTheory.JointDickman.Counting.CountingPeriodicEnergy
+import NumberTheory.JointDickman.Counting.BlockCutNorm
 
 namespace OAI
 

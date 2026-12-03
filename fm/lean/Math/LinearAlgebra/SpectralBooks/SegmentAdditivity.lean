@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Increment
+import LinearAlgebra.SpectralBooks.Increment
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Algebra.Group.Pointwise.Finset.Basic
 import Mathlib.Tactic

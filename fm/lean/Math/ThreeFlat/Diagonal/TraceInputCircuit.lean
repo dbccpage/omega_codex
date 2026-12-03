@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceInputSlots
-import three_flat.diagonal.TraceCanonical
-import three_flat.diagonal.TraceSlotFormat
+import ThreeFlat.Diagonal.TraceInputSlots
+import ThreeFlat.Diagonal.TraceCanonical
+import ThreeFlat.Diagonal.TraceSlotFormat
 
 namespace OAI
 /-! # Header and native probe fields on the first comparator layer -/

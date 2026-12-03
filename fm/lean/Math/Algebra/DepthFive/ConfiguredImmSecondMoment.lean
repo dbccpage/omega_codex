@@ -1,7 +1,7 @@
-import algebra.depth_five.ImmSecondMomentParameters
-import algebra.depth_five.ActualRelaxedWeightBound
-import algebra.depth_five.ActualImmRank
-import algebra.depth_five.ActualSecondMomentParameters
+import Algebra.DepthFive.ImmSecondMomentParameters
+import Algebra.DepthFive.ActualRelaxedWeightBound
+import Algebra.DepthFive.ActualImmRank
+import Algebra.DepthFive.ActualSecondMomentParameters
 
 namespace OAI
 

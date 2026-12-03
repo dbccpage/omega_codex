@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.Quad
+import Geometry.Cannon.Modulus.Quad
 
 namespace OAI
 

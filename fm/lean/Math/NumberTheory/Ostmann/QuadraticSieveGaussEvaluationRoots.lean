@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-import number_theory.ostmann.QuadraticSieveGaussEvaluationParameters
+import NumberTheory.Ostmann.QuadraticSieveGaussEvaluationParameters
 
 namespace OAI
 

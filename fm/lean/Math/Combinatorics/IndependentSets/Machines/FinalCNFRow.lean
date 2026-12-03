@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.FinalCNFRowTrace
-import combinatorics.independent_sets.pcp.FinalCNFTableAdapter
+import Combinatorics.IndependentSets.Machines.FinalCNFRowTrace
+import Combinatorics.IndependentSets.PCP.FinalCNFTableAdapter
 
 namespace OAI
 

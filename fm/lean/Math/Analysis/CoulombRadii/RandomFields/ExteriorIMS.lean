@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.screening.OutCap
-import analysis.coulomb_radii.field_analysis.SortedObservable
-import analysis.coulomb_radii.spectral_theory.SectorBottomBridge
+import Analysis.CoulombRadii.Screening.OutCap
+import Analysis.CoulombRadii.FieldAnalysis.SortedObservable
+import Analysis.CoulombRadii.SpectralTheory.SectorBottomBridge
 
 namespace OAI
 

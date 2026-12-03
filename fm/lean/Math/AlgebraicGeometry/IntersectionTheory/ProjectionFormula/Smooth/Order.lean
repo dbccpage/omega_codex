@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkFiber
-import algebraic_geometry.intersection_theory.projection_formula.flat.Order
-import algebraic_geometry.intersection_theory.projection_formula.divisor.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Order
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.DivisorRestriction
 import Mathlib.RingTheory.KrullDimension.Field
 
 /-! # Order -/

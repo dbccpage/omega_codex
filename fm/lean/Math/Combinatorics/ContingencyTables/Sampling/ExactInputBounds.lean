@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ExactGateCost
-import combinatorics.contingency_tables.sampling.ExactPrintCost
-import combinatorics.contingency_tables.sampling.FirstPaperInputWordBudget
+import Combinatorics.ContingencyTables.Sampling.ExactGateCost
+import Combinatorics.ContingencyTables.Sampling.ExactPrintCost
+import Combinatorics.ContingencyTables.Sampling.FirstPaperInputWordBudget
 
 namespace OAI
 

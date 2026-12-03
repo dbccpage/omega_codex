@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateArenaLiteral
-import computability.near_square_root.FixedLayerEffectivePlans
-import computability.near_square_root.FixedLayerClock
+import Computability.NearSquareRoot.FixedCandidateArenaLiteral
+import Computability.NearSquareRoot.FixedLayerEffectivePlans
+import Computability.NearSquareRoot.FixedLayerClock
 
 /-! # Compiling the physical permutation and Walsh rows on every parameter tuple -/
 

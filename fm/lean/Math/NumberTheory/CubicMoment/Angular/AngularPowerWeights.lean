@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularLogarithmicLattice
+import NumberTheory.CubicMoment.Angular.AngularLogarithmicLattice
 
 namespace OAI
 

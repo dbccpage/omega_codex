@@ -1,4 +1,4 @@
-import computability.type_system.Basic
+import Computability.TypeSystem.Basic
 
 namespace OAI
 

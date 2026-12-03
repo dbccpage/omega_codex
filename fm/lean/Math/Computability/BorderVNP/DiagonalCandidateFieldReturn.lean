@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # Retaining a candidate's actual return at its physical processor fields -/
 

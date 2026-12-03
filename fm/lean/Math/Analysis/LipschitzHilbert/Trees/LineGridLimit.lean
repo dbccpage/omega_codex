@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.LineGridBMO
+import Analysis.LipschitzHilbert.Trees.LineGridBMO
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

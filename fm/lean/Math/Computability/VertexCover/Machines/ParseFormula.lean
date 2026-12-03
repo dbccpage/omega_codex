@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.Soundness
-import computability.vertex_cover.machines.ParseSize
+import Computability.VertexCover.Reduction.Soundness
+import Computability.VertexCover.Machines.ParseSize
 
 namespace OAI
 

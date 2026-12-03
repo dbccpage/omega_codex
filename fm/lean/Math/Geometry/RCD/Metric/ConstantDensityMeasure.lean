@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MetricLimitConstantDensity
+import Geometry.RCD.Metric.MetricLimitConstantDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedMaterialExtent
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentPrivateInstalledWidth
+import Hierarchy.DescentDatedMaterialExtent
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentPrivateInstalledWidth
 
 namespace OAI
 /-! The original ordinary date determines both pitches and every donor source-table width. -/

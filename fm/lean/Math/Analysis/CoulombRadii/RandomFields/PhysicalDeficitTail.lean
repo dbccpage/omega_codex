@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationAnnulusTail
-import analysis.coulomb_radii.random_fields.CoreGap
+import Analysis.CoulombRadii.RandomFields.ObservationAnnulusTail
+import Analysis.CoulombRadii.RandomFields.CoreGap
 
 namespace OAI
 

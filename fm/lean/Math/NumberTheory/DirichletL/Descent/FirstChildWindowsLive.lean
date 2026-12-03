@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstChildWindowsCells
+import NumberTheory.DirichletL.Descent.FirstChildWindowsCells
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedSlicedDiscreteIdeal
-import combinatorics.progressions.geometry.AllocatedSlicedSupportedSite
-import combinatorics.progressions.probability.AllocatedGlobalMaskedDensity
+import Combinatorics.Progressions.Estimates.AllocatedSlicedDiscreteIdeal
+import Combinatorics.Progressions.Geometry.AllocatedSlicedSupportedSite
+import Combinatorics.Progressions.Probability.AllocatedGlobalMaskedDensity
 
 namespace OAI
 

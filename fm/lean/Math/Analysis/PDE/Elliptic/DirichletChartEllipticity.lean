@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.EuclideanChartEquation
-import analysis.pde.elliptic.boundary.chart.Constants
+import Analysis.PDE.Schauder.Dirichlet.EuclideanChartEquation
+import Analysis.PDE.Elliptic.Boundary.Chart.Constants
 
 open InnerProductSpace
 noncomputable section

@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.VariableEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.LocalizationDenominatorImage
-import algebraic_geometry.hilbert_scheme.presentations.ZeroScalarLocalization
-import algebraic_geometry.hilbert_scheme.presentations.graded.ModuleRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.VariableEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalizationDenominatorImage
+import AlgebraicGeometry.HilbertScheme.Presentations.ZeroScalarLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ModuleRestriction
 import Mathlib.Data.Finset.Preimage
 
 /-! # Embedded Module Charts -/

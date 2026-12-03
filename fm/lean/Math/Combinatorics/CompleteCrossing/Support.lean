@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Polynomials
+import Combinatorics.CompleteCrossing.Polynomials
 import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 namespace OAI

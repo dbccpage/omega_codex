@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.HighSamples
+import Combinatorics.Ryser.LineCover.HighSamples
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 

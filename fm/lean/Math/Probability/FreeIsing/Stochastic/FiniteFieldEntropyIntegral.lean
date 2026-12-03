@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.FiniteFieldEntropyExpectation
-import probability.free_ising.posterior.LipschitzObservationDerivative
+import Probability.FreeIsing.Conditioning.FiniteFieldEntropyExpectation
+import Probability.FreeIsing.Posterior.LipschitzObservationDerivative
 
 namespace OAI
 

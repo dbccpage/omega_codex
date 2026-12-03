@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded.InitialGenerators
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Existence
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.InitialGenerators
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Existence
 
 /-! # Generator Function -/
 

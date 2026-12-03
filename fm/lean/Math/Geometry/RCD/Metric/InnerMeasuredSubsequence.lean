@@ -1,4 +1,4 @@
-import geometry.rcd.metric.InnerMeasuredApproximation
+import Geometry.RCD.Metric.InnerMeasuredApproximation
 
 namespace OAI
 

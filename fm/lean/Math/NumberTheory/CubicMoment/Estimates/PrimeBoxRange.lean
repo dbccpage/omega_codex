@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.OrdinaryGroupRange
+import NumberTheory.CubicMoment.Estimates.OrdinaryGroupRange
 
 namespace OAI
 

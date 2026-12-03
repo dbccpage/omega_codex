@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.FiniteMemory
+import Computability.VertexCover.Machines.FiniteMemory
 
 namespace OAI
 

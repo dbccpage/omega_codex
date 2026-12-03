@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.CriticalInput
-import analysis.fourier.restriction.LocalError
+import Analysis.Fourier.Restriction.CriticalInput
+import Analysis.Fourier.Restriction.LocalError
 
 open OAI.Analysis.Fourier.Wave
 

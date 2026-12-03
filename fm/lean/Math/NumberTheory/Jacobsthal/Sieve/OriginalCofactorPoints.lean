@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.NonstructuredCounts
-import number_theory.jacobsthal.partitions.SourceLabelCount
-import number_theory.jacobsthal.paths.ActualSampleWitness
+import NumberTheory.Jacobsthal.Estimates.NonstructuredCounts
+import NumberTheory.Jacobsthal.Partitions.SourceLabelCount
+import NumberTheory.Jacobsthal.Paths.ActualSampleWitness
 
 namespace OAI
 

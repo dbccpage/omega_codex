@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassRectBank
+import Computability.NearSquareRoot.KernelPassRectBank
 
 /-! # Finite sums and dyadic scalar multiples of restricted plans -/
 

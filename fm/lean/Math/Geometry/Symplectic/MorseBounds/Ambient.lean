@@ -1,5 +1,5 @@
-import geometry.symplectic.morse_bounds.ProductForm
-import geometry.symplectic.morse_bounds.SphereHamiltonian
+import Geometry.Symplectic.MorseBounds.ProductForm
+import Geometry.Symplectic.MorseBounds.SphereHamiltonian
 
 namespace OAI
 

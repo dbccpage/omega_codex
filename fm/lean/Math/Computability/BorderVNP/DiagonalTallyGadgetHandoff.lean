@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyGadgetReadback
+import Computability.BorderVNP.DiagonalTallyGadgetReadback
 
 /-! # Raw gadget IDs on the actual returned route and owned-row history -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.LogarithmicIdeal
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicIdeal
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Logarithmic Transform -/
 

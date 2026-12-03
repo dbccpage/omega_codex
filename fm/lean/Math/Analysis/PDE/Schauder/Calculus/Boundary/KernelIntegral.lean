@@ -1,4 +1,4 @@
-import analysis.pde.green.ParametricIntegral
+import Analysis.PDE.Green.ParametricIntegral
 
 /-! Differentiating smooth compact kernels against a merely continuous weight.+No derivative of the weight is required. -/
 

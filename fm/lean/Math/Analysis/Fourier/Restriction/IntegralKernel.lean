@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Schur
+import Analysis.Fourier.Restriction.Schur
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

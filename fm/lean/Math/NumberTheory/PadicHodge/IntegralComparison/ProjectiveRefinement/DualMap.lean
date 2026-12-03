@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NegativeResolutionDualInvariance
-import number_theory.padic_hodge.integral_comparison.projective.NegativeRefinement
+import NumberTheory.PadicHodge.IntegralComparison.NegativeResolutionDualInvariance
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativeRefinement
 
 /-! # Dual Map -/
 

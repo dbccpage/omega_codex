@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FrameCoordinatePullback
-import algebraic_geometry.quotients.finite_descent.ProjectiveCoordinatesApp
+import ArithmeticGeometry.OrdinaryLocus.Openness.FrameCoordinatePullback
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCoordinatesApp
 
 /-! # Projective Coordinate Ratios -/
 

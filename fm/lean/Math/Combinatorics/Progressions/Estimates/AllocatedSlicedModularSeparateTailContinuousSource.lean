@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ActualSlicedForecastLateData
+import Combinatorics.Progressions.Sampling.ActualSlicedForecastLateData
 
 namespace OAI
 

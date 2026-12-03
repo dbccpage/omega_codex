@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshPrice
-import hierarchy.DescentPackedWalshNumerator
+import Hierarchy.DescentPackedWalshPrice
+import Hierarchy.DescentPackedWalshNumerator
 
 namespace OAI
 /-! # Bit cost of the complete pair of transforms and their shared initialized tables -/

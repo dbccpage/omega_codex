@@ -1,5 +1,5 @@
-import geometry.rcd.heat.SlowHeatGrowth
-import geometry.rcd.coordinates.SymmetricDomination
+import Geometry.RCD.Heat.SlowHeatGrowth
+import Geometry.RCD.Coordinates.SymmetricDomination
 
 namespace OAI
 

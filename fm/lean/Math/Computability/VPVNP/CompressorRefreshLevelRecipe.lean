@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorTermWorkerRecipe
-import computability.vpvnp.CompressorRecordRefreshAllocation
-import computability.vpvnp.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.CompressorTermWorkerRecipe
+import Computability.VPVNP.CompressorRecordRefreshAllocation
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
 
 /-!
 # Online row planners for a complete degree refresh

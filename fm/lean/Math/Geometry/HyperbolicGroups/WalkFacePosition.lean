@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeFrozenTarget
-import geometry.hyperbolic_groups.WalkRawPosition
+import Geometry.HyperbolicGroups.ConeFrozenTarget
+import Geometry.HyperbolicGroups.WalkRawPosition
 
 namespace OAI
 

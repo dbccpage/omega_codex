@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.FormRestriction
-import algebraic_geometry.comparison.betti.algebraic.ExtensionNaturality
+import AlgebraicGeometry.Comparison.Betti.Algebraic.FormRestriction
+import AlgebraicGeometry.Comparison.Betti.Algebraic.ExtensionNaturality
 
 /-! # Open Nat Complex -/
 

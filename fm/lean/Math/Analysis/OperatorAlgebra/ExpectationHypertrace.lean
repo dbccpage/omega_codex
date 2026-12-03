@@ -1,6 +1,6 @@
-import analysis.modular_theory.CommutantExpectation
-import analysis.nuclearity.CPFaithfulRestriction
-import analysis.tracial_splitting.ChallengeDefinitions
+import Analysis.ModularTheory.CommutantExpectation
+import Analysis.Nuclearity.CPFaithfulRestriction
+import Analysis.TracialSplitting.ChallengeDefinitions
 
 namespace OAI
 

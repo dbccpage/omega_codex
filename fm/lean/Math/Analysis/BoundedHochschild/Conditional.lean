@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.PublishedInputs
-import analysis.tracial_cohomology.Vanishing
+import Analysis.BoundedHochschild.PublishedInputs
+import Analysis.TracialCohomology.Vanishing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalGraphEquiv
-import computability.degree_rigidity.cohen_forcing.CohenGroundPoset
+import Computability.DegreeRigidity.SetModels.InternalGraphEquiv
+import Computability.DegreeRigidity.CohenForcing.CohenGroundPoset
 
 namespace OAI
 

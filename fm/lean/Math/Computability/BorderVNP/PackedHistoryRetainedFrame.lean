@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryNode
+import Computability.BorderVNP.PackedHistoryNode
 
 /-! # Sharing the physical pass between the successor directory and retained records
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.transcript.protocol.HistorySpec
-import linear_algebra.matrix_exponent.transcript.protocol.StringOrder
-import linear_algebra.matrix_exponent.transcript.protocol.Physical
-import linear_algebra.matrix_exponent.transcript.protocol.Names
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.HistorySpec
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.StringOrder
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Physical
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Names
 
 /-! # Charging the original ordinal of every declared message -/
 

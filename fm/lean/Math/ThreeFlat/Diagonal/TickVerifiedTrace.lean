@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickInstalledTrace
-import three_flat.ram.TickFuel
+import ThreeFlat.Diagonal.TickInstalledTrace
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # The installed diagonal trace at the actual common native time bound -/

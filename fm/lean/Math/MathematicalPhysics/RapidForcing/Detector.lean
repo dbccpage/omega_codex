@@ -1,6 +1,6 @@
-import mathematical_physics.rapid_forcing.ParticlePaths
-import mathematical_physics.rapid_forcing.MachineRun
-import mathematical_physics.rapid_forcing.Flow
+import MathematicalPhysics.RapidForcing.ParticlePaths
+import MathematicalPhysics.RapidForcing.MachineRun
+import MathematicalPhysics.RapidForcing.Flow
 
 namespace OAI
 

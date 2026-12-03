@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteWeightedHolder
+import Analysis.MarkovType.FiniteWeightedHolder
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Data.Fintype.Card
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.GibbsOpenPos
-import probability.log_concave.sampling.InnerBasisCoordinate
+import Probability.LogConcave.Analysis.GibbsOpenPos
+import Probability.LogConcave.Sampling.InnerBasisCoordinate
 
 namespace OAI
 

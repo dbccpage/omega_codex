@@ -1,5 +1,5 @@
-import probability.signed_sweeps.MomentMonotonicity
-import probability.signed_sweeps.Irreducibility
+import Probability.SignedSweeps.MomentMonotonicity
+import Probability.SignedSweeps.Irreducibility
 
 namespace OAI
 

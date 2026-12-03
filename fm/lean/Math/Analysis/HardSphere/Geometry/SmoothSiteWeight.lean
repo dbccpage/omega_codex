@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GroundPositionLaw
-import analysis.hard_sphere.geometry.RadiusLaw
+import Analysis.HardSphere.Geometry.GroundPositionLaw
+import Analysis.HardSphere.Geometry.RadiusLaw
 
 namespace OAI
 

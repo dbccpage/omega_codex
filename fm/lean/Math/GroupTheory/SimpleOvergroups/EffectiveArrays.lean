@@ -1,9 +1,9 @@
 import Mathlib
-import computability.finite_compiler.Effectivity
-import computability.finite_compiler.Selectors
-import group_theory.boone_higman.Basic
-import group_theory.simple_overgroups.ArrayNames
-import group_theory.simple_overgroups.CanonicalNames
+import Computability.FiniteCompiler.Effectivity
+import Computability.FiniteCompiler.Selectors
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.SimpleOvergroups.ArrayNames
+import GroupTheory.SimpleOvergroups.CanonicalNames
 
 namespace OAI
 

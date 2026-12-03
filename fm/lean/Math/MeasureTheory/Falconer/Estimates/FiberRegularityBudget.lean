@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.GeometricRegularFiber
-import measure_theory.falconer.geometry.ProjectionPowerBudget
+import MeasureTheory.Falconer.Estimates.GeometricRegularFiber
+import MeasureTheory.Falconer.Geometry.ProjectionPowerBudget
 
 namespace OAI
 

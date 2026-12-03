@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformBridge
+import Combinatorics.ParityLifts.UniformBridge
 
 namespace OAI
 

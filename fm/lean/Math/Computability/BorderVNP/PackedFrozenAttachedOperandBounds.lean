@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSignedOperandBounds
-import computability.border_vnp.PackedTerminalSignedHosts
-import computability.border_vnp.DiagonalSignedCountWordRoom
+import Computability.BorderVNP.PackedFrozenSignedOperandBounds
+import Computability.BorderVNP.PackedTerminalSignedHosts
+import Computability.BorderVNP.DiagonalSignedCountWordRoom
 
 /-! # Address and record bounds on the attached hosts of the signed terminal emitter -/
 

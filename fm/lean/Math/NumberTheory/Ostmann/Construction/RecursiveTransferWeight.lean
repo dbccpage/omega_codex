@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.TransferHistoryEnergy
-import number_theory.ostmann.construction.TransferredPivotSubstitution
-import number_theory.ostmann.construction.HistorySmoothBound
+import NumberTheory.Ostmann.Construction.TransferHistoryEnergy
+import NumberTheory.Ostmann.Construction.TransferredPivotSubstitution
+import NumberTheory.Ostmann.Construction.HistorySmoothBound
 
 namespace OAI
 

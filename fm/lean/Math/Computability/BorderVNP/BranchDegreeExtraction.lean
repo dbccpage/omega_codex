@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchDegreeGraph
+import Computability.BorderVNP.BranchDegreeGraph
 
 /-! # Extracting a bounded separating equation from a monic relation
 

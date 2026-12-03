@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.ComplexMaps
-import algebraic_geometry.hilbert_scheme.presentations.finite.HomologySequences
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.ComplexMaps
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.HomologySequences
 
 /-! # Complex Sequences -/
 

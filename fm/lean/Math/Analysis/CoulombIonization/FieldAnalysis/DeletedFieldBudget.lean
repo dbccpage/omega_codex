@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CutOuterLaw
-import analysis.coulomb_ionization.field_analysis.OuterFieldMaximum
-import analysis.coulomb_ionization.variational.WeightedCauchy
+import Analysis.CoulombIonization.Localization.CutOuterLaw
+import Analysis.CoulombIonization.FieldAnalysis.OuterFieldMaximum
+import Analysis.CoulombIonization.Variational.WeightedCauchy
 
 namespace OAI
 

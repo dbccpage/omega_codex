@@ -1,5 +1,5 @@
-import probability.switch_chain.PairEqualityUnordered
-import probability.switch_chain.UnorderedPairSums
+import Probability.SwitchChain.PairEqualityUnordered
+import Probability.SwitchChain.UnorderedPairSums
 
 namespace OAI
 

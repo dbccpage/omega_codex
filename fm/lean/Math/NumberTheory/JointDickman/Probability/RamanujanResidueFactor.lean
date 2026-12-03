@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RamanujanVanishing
+import NumberTheory.JointDickman.Amplification.RamanujanVanishing
 
 namespace OAI
 

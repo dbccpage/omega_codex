@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatMassSmoothing
-import geometry.rcd.heat.HeatPointEvaluation
-import geometry.rcd.heat.HeatInwardDecay
+import Geometry.RCD.Heat.HeatMassSmoothing
+import Geometry.RCD.Heat.HeatPointEvaluation
+import Geometry.RCD.Heat.HeatInwardDecay
 
 namespace OAI
 

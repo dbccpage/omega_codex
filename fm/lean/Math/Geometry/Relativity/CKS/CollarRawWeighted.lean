@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarMomentumWeighted
-import geometry.relativity.cks.CollarRawCompact
+import Geometry.Relativity.CKS.CollarMomentumWeighted
+import Geometry.Relativity.CKS.CollarRawCompact
 
 namespace OAI
 

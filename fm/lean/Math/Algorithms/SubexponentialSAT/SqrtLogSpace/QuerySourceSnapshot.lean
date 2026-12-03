@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryReadyConstruction
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorHead
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReadyConstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorHead
 
 /-! A proof-only native source snapshot retains the actual readiness words.
 It does not clear the running machine. The loader starts from the same native

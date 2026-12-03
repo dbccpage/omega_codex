@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.InteriorPointwiseFields
-import analysis.pde.schauder.calculus.interior.LocalJet
-import analysis.pde.dirichlet.periodic.chart.LocalizationUniformInterior
+import Analysis.PDE.Dirichlet.InteriorPointwiseFields
+import Analysis.PDE.Schauder.Calculus.Interior.LocalJet
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationUniformInterior
 
 open Set Metric InnerProductSpace
 open scoped Matrix.Norms.Elementwise

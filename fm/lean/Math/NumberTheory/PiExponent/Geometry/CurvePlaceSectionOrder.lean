@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.CurvePlaceCenterStalk
-import number_theory.pi_exponent.geometry.CurvePlaceSectionDivisor
-import number_theory.pi_exponent.local_algebra.LocalPullbackSectionOrder
+import NumberTheory.PiExponent.Geometry.CurvePlaceCenterStalk
+import NumberTheory.PiExponent.Geometry.CurvePlaceSectionDivisor
+import NumberTheory.PiExponent.LocalAlgebra.LocalPullbackSectionOrder
 
 namespace OAI
 

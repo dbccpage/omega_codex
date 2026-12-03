@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ScalarEnergyMeasure
+import Analysis.CircleDomains.Sobolev.ScalarEnergyMeasure
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

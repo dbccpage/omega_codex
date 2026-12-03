@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.fibers.FiberProductCoordinates
-import algebra.auslander_reiten.fibers.FiberDiagonalGenerator
+import Algebra.AuslanderReiten.Fibers.FiberProductCoordinates
+import Algebra.AuslanderReiten.Fibers.FiberDiagonalGenerator
 
 namespace OAI
 

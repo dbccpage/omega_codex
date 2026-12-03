@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.ScaledSpatialInverse
+import Analysis.CoulombIonization.Variational.ScaledSpatialInverse
 
 namespace OAI
 

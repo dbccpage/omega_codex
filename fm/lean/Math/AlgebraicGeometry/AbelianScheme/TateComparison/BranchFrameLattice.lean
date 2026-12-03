@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ConcreteBranchLatticeEquiv
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyFrameTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConcreteBranchLatticeEquiv
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyFrameTransport
 
 /-! # Branch Frame Lattice -/
 

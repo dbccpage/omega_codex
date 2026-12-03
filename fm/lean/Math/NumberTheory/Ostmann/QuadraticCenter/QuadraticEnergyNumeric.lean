@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.QuadraticEnergyNumericScales
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyNumericScales
 
 namespace OAI
 

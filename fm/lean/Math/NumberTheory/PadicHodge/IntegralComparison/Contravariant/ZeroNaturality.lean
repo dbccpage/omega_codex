@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionZero
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionCycleMaps
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionCycleMaps
 
 /-! # Zero Naturality -/
 

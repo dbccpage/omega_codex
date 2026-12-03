@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.CoordinatePartialJets
-import geometry.nodal_sets.elliptic.PolynomialEvaluation
-import geometry.nodal_sets.elliptic.RealIntervalL2Embedding
+import Geometry.NodalSets.Elliptic.CoordinatePartialJets
+import Geometry.NodalSets.Elliptic.PolynomialEvaluation
+import Geometry.NodalSets.Elliptic.RealIntervalL2Embedding
 
 namespace OAI
 

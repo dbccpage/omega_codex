@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.JointFixedSubalgebra
-import group_theory.polycyclic_recognition.algebra.FactorExtensionMap
-import group_theory.polycyclic_recognition.algebra.GroupExtensionFactorSystem
+import GroupTheory.PolycyclicRecognition.Lattices.JointFixedSubalgebra
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionMap
+import GroupTheory.PolycyclicRecognition.Algebra.GroupExtensionFactorSystem
 
 namespace OAI
 

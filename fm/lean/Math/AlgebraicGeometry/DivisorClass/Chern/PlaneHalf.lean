@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.OrthantSphereEquator
-import algebraic_geometry.cycle_class.geometric.SimplexFillings
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSphereEquator
+import AlgebraicGeometry.CycleClass.Geometric.SimplexFillings
 
 /-! # Plane Half -/
 

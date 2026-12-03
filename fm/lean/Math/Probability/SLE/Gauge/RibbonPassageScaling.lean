@@ -1,4 +1,4 @@
-import probability.sle.gauge.UniformFrontPassage
+import Probability.SLE.Gauge.UniformFrontPassage
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 namespace OAI

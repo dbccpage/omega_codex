@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.regularity.FamilyDifferentiation
+import Probability.SKSupport.Regularity.FamilyDifferentiation
 
 namespace OAI
 

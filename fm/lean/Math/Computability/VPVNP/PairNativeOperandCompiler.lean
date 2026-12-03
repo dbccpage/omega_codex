@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeOperandArithmetic
-import computability.vpvnp.PairNativeOperandLog
+import Computability.VPVNP.PairNativeOperandArithmetic
+import Computability.VPVNP.PairNativeOperandLog
 
 /-! # Compiling public expressions to native instructions within a pair burst -/
 

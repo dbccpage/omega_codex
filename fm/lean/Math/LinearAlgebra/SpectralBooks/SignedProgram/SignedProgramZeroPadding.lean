@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramOrder
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramOrder
 
 /-! # Checking unused one-hot cells -/
 

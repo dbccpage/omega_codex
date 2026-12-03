@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicBarrierTest
+import Geometry.RCD.Sobolev.HarmonicBarrierTest
 
 namespace OAI
 

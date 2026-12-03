@@ -1,11 +1,11 @@
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.branching.AlmostEverywhereGrowth
-import mathematical_physics.boltzmann.branching.ChartPointLift
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
-import mathematical_physics.boltzmann.branching.LargeOutput
-import mathematical_physics.boltzmann.branching.ReferenceGrowthBlocks
-import mathematical_physics.boltzmann.branching.ReferenceBranchingHistories
-import mathematical_physics.boltzmann.branching.SmallFirstGain
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Branching.AlmostEverywhereGrowth
+import MathematicalPhysics.Boltzmann.Branching.ChartPointLift
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Branching.LargeOutput
+import MathematicalPhysics.Boltzmann.Branching.ReferenceGrowthBlocks
+import MathematicalPhysics.Boltzmann.Branching.ReferenceBranchingHistories
+import MathematicalPhysics.Boltzmann.Branching.SmallFirstGain
 
 namespace OAI
 

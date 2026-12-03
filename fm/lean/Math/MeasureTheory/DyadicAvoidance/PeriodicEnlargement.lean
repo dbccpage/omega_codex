@@ -1,4 +1,4 @@
-import measure_theory.dyadic_avoidance.ExceptionalCenters
+import MeasureTheory.DyadicAvoidance.ExceptionalCenters
 
 namespace OAI
 

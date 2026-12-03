@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.ConnectedTower
-import algebraic_geometry.group_schemes.SplitAlgebra
+import AlgebraicGeometry.GroupSchemes.ConnectedTower
+import AlgebraicGeometry.GroupSchemes.SplitAlgebra
 
 /-! # Prime Dichotomy -/
 

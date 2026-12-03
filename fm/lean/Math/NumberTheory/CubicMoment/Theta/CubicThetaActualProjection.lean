@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaActualCuspCoefficients
-import number_theory.cubic_gram.IntegerBasis
+import NumberTheory.CubicMoment.Theta.CubicThetaActualCuspCoefficients
+import NumberTheory.CubicGram.IntegerBasis
 
 namespace OAI
 

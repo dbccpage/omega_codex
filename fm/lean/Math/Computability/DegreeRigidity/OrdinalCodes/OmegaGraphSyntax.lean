@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OmegaStageSyntax
+import Computability.DegreeRigidity.OrdinalCodes.OmegaStageSyntax
 
 namespace OAI
 

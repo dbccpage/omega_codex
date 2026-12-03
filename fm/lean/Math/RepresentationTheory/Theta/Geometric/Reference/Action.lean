@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference_fiber.Tangent
-import representation_theory.theta.geometric.torus.Manifold
-import number_theory.arithmetic_groups.Trace
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.Tangent
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
+import NumberTheory.ArithmeticGroups.Trace
 
 /-! # Action -/
 

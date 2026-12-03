@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.IntervalCuts
+import NumberTheory.Jacobsthal.Partitions.IntervalCuts
 
 namespace OAI
 

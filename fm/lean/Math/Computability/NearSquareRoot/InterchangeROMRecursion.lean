@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMDriver
-import computability.near_square_root.InterchangeBQuestMixedResolve
-import computability.near_square_root.InterchangeProgram
+import Computability.NearSquareRoot.InterchangeROMDriver
+import Computability.NearSquareRoot.InterchangeBQuestMixedResolve
+import Computability.NearSquareRoot.InterchangeProgram
 
 /-!
 # Closing a selected recursive interchange controller

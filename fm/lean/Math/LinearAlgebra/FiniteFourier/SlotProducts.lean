@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.SlotMatrix
-import linear_algebra.finite_fourier.WeightedCoefficients
+import LinearAlgebra.FiniteFourier.SlotMatrix
+import LinearAlgebra.FiniteFourier.WeightedCoefficients
 import Mathlib.Data.Fintype.Sort
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 

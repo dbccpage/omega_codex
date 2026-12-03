@@ -1,6 +1,6 @@
-import three_flat.diagonal.TracePairInputs
-import three_flat.diagonal.TraceProgramText
-import three_flat.diagonal.TraceDecodeShape
+import ThreeFlat.Diagonal.TracePairInputs
+import ThreeFlat.Diagonal.TraceProgramText
+import ThreeFlat.Diagonal.TraceDecodeShape
 
 namespace OAI
 /-! # A two-row circuit for one shape with operands supplied in program text -/

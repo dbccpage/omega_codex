@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRebitSoundness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRebitSoundness
 
 namespace OAI
 

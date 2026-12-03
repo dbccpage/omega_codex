@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.NilpotentCyclicDuality
-import group_theory.polycyclic_recognition.finiteness.LatticeTopHomologyInjection
-import group_theory.polycyclic_recognition.finiteness.LatticeKernelHomologyFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.NilpotentCyclicDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.LatticeTopHomologyInjection
+import GroupTheory.PolycyclicRecognition.Finiteness.LatticeKernelHomologyFiniteness
 
 namespace OAI
 

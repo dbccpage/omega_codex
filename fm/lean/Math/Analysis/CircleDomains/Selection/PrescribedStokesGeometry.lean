@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MaskedStokesGeometry
+import Analysis.CircleDomains.Rigidity.MaskedStokesGeometry
 
 namespace OAI
 

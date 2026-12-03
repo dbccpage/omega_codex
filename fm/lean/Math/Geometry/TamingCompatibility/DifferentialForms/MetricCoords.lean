@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Space
-import geometry.taming_compatibility.elliptic.BilinearCoercivePos
+import Geometry.TamingCompatibility.DifferentialForms.Space
+import Geometry.TamingCompatibility.Elliptic.BilinearCoercivePos
 
 namespace OAI
 

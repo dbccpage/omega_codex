@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.FreeGroupScalarProduct
-import analysis.pureness.operators.UnitaryGroupGeneratedAlgebra
+import Analysis.Pureness.GroupAlgebra.FreeGroupScalarProduct
+import Analysis.Pureness.Operators.UnitaryGroupGeneratedAlgebra
 
 namespace OAI
 noncomputable section

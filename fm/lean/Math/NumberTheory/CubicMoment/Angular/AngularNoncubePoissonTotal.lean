@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.NoncubePoissonTotal
-import number_theory.cubic_moment.angular.AngularNoncubePoissonDyadic
-import number_theory.cubic_moment.angular.AngularHeightPoissonTail
+import NumberTheory.CubicMoment.Estimates.NoncubePoissonTotal
+import NumberTheory.CubicMoment.Angular.AngularNoncubePoissonDyadic
+import NumberTheory.CubicMoment.Angular.AngularHeightPoissonTail
 
 namespace OAI
 

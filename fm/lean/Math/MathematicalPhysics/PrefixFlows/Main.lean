@@ -1,16 +1,16 @@
-import computability.interspersed.Machines
-import computability.interspersed.Stacks
-import mathematical_physics.prefix_flows.Model
-import mathematical_physics.prefix_flows.Effective
-import mathematical_physics.prefix_flows.Loading
-import computability.interspersed.Rules
-import computability.interspersed.Execution
-import computability.interspersed.Storage
-import computability.interspersed.Erasure
-import computability.interspersed.Simulation
-import analysis.prefix_radix.Codes
-import analysis.prefix_radix.Intervals
-import analysis.prefix_radix.Affine
-import analysis.prefix_radix.OddDigits
+import Computability.Interspersed.Machines
+import Computability.Interspersed.Stacks
+import MathematicalPhysics.PrefixFlows.Model
+import MathematicalPhysics.PrefixFlows.Effective
+import MathematicalPhysics.PrefixFlows.Loading
+import Computability.Interspersed.Rules
+import Computability.Interspersed.Execution
+import Computability.Interspersed.Storage
+import Computability.Interspersed.Erasure
+import Computability.Interspersed.Simulation
+import Analysis.PrefixRadix.Codes
+import Analysis.PrefixRadix.Intervals
+import Analysis.PrefixRadix.Affine
+import Analysis.PrefixRadix.OddDigits
 
 /-! Interspersed-history simulation, radix rectangles and periodic force specifications. -/

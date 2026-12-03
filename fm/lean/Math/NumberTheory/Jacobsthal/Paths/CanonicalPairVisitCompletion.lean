@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.CanonicalPairVisitLaw
+import NumberTheory.Jacobsthal.Probability.CanonicalPairVisitLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Convex.Basic
 import Mathlib.Data.Finset.Max
-import number_theory.ostmann.characters.HistoryArchimedeanVariationBoundary
+import NumberTheory.Ostmann.Characters.HistoryArchimedeanVariationBoundary
 
 namespace OAI
 

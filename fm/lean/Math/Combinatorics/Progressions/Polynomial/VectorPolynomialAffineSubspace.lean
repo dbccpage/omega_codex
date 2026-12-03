@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.LayerSamplingRankAffine
+import Combinatorics.Progressions.Lattices.LayerSamplingRankAffine
 
 namespace OAI
 

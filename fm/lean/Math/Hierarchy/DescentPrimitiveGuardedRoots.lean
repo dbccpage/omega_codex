@@ -1,6 +1,6 @@
-import hierarchy.DescentPrimitivePreparedGuards
-import hierarchy.DescentPhysicalRootBook
-import hierarchy.DescentInstalledRotorRoleRun
+import Hierarchy.DescentPrimitivePreparedGuards
+import Hierarchy.DescentPhysicalRootBook
+import Hierarchy.DescentInstalledRotorRoleRun
 
 namespace OAI
 /-! # The common attained depth in the actual prepared primitive role packets -/

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.SourceSupportedSelectorWindowPredictor
-import analysis.lipschitz_hilbert.trees.SourceBlockException
-import analysis.lipschitz_hilbert.phase.SourceEmptyPrediction
+import Analysis.LipschitzHilbert.Phase.SourceSupportedSelectorWindowPredictor
+import Analysis.LipschitzHilbert.Trees.SourceBlockException
+import Analysis.LipschitzHilbert.Phase.SourceEmptyPrediction
 
 namespace OAI
 

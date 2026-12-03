@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.LocallyGoodNashBoundary
-import analysis.symmetric_domains.InteriorBallsSmallSlope
+import Analysis.SymmetricDomains.LocallyGoodNashBoundary
+import Analysis.SymmetricDomains.InteriorBallsSmallSlope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.PrimeFlats
-import linear_algebra.spectral_books.GaussianNumeric
+import Hierarchy.PrimeFlats
+import LinearAlgebra.SpectralBooks.GaussianNumeric
 
 namespace OAI
 namespace LinearAlgebra.SpectralBooks

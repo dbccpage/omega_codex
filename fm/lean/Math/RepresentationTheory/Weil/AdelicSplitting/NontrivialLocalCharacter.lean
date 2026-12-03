@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.CorrectedNormalizationAnalysis
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacters
-import representation_theory.weil.adelic_splitting.FieldTransport
-import representation_theory.weil.adelic_splitting.Assembly
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalizationAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacters
+import RepresentationTheory.Weil.AdelicSplitting.FieldTransport
+import RepresentationTheory.Weil.AdelicSplitting.Assembly
 
 /-! # Nontrivial Local Character -/
 

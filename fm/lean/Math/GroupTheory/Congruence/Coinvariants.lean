@@ -1,5 +1,5 @@
-import combinatorics.coboundary.Cosets
-import group_theory.congruence.Transfer
+import Combinatorics.Coboundary.Cosets
+import GroupTheory.Congruence.Transfer
 
 namespace OAI
 

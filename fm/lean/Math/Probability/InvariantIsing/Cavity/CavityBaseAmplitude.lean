@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRotationArray
-import probability.invariant_ising.arrays.TensorLimitingGG
+import Probability.InvariantIsing.Cavity.CavityRotationArray
+import Probability.InvariantIsing.Arrays.TensorLimitingGG
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.KernelUnramified
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.DiagonalPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.EqualDimensionEtaleSchemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.KernelUnramified
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.DiagonalPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EqualDimensionEtaleSchemes
 
 /-! # Isogeny Etale -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.RetainedSmallSphere
-import measure_theory.falconer.fourier.JetStateFarRemainder
+import MeasureTheory.Falconer.Angular.RetainedSmallSphere
+import MeasureTheory.Falconer.Fourier.JetStateFarRemainder
 
 namespace OAI
 

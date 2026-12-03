@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.NatComparisonExt
-import algebra.auslander_reiten.resolutions.MapResolutionExtComparison
+import Algebra.AuslanderReiten.Ext.NatComparisonExt
+import Algebra.AuslanderReiten.Resolutions.MapResolutionExtComparison
 
 namespace OAI
 

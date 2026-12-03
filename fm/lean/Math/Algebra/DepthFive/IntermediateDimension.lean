@@ -1,5 +1,5 @@
-import algebra.depth_five.DimensionCorrection
-import algebra.depth_five.DegreeDiscrepancy
+import Algebra.DepthFive.DimensionCorrection
+import Algebra.DepthFive.DegreeDiscrepancy
 
 namespace OAI
 

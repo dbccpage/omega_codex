@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularLocalizedPackets
-import analysis.kadison_kastler.ScalarPacketCompression
+import Analysis.KadisonKastler.ModularLocalizedPackets
+import Analysis.KadisonKastler.ScalarPacketCompression
 
 namespace OAI
 

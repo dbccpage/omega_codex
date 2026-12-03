@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.Prim
-import geometry.convex.general_mahler.Compare
-import geometry.convex.general_mahler.MatrixDeriv
+import Geometry.Convex.GeneralMahler.Prim
+import Geometry.Convex.GeneralMahler.Compare
+import Geometry.Convex.GeneralMahler.MatrixDeriv
 
 namespace OAI
 /-! Forms on the Hermite coefficients. D and sigma in paper §04. -/

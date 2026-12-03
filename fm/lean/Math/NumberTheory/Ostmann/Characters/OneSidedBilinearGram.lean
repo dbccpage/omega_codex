@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.OneSidedBilinearCauchy
+import NumberTheory.Ostmann.Characters.OneSidedBilinearCauchy
 
 namespace OAI
 

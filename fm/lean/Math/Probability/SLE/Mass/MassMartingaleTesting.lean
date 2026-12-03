@@ -1,4 +1,4 @@
-import probability.sle.mass.MassUniquenessSeparation
+import Probability.SLE.Mass.MassUniquenessSeparation
 import Mathlib.Probability.Martingale.Basic
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationDescriptorRows
+import Computability.VPVNP.PairSimulationDescriptorRows
 
 /-!
 # Executing a descriptor row from its represented preimage list

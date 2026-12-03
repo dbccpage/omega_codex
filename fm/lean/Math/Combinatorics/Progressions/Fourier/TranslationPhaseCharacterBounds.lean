@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.TranslationPhaseQuotient
+import Combinatorics.Progressions.Polynomial.TranslationPhaseQuotient
 
 namespace OAI
 

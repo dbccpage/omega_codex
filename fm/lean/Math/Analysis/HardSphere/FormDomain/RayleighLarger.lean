@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.RmsPermuteFunBosonic
-import analysis.hard_sphere.collisions.IntegrableCompInsertNth
+import Analysis.HardSphere.FormDomain.RmsPermuteFunBosonic
+import Analysis.HardSphere.Collisions.IntegrableCompInsertNth
 
 namespace OAI
 

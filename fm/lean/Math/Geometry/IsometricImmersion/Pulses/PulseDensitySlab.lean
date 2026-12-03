@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.PulseFirstJetControl
-import geometry.isometric_immersion.pulses.PulseSecondXi
+import Geometry.IsometricImmersion.Pulses.PulseFirstJetControl
+import Geometry.IsometricImmersion.Pulses.PulseSecondXi
 
 namespace OAI
 

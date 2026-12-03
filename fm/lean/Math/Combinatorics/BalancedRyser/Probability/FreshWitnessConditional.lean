@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.FreshWitnessCounting
+import Combinatorics.BalancedRyser.Probability.FreshWitnessCounting
 
 namespace OAI
 

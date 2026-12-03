@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.SectionCycleSum
-import algebraic_geometry.divisors.line_bundles.finite.PrimeImagePoint
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SectionCycleSum
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PrimeImagePoint
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
 
 /-! # Section Supported Cycle -/
 

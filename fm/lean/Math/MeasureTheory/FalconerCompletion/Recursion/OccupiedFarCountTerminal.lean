@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.graphs.PairAmbientGoodRadialIffDistanceGood
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Graphs.PairAmbientGoodRadialIffDistanceGood
 
 namespace OAI
 

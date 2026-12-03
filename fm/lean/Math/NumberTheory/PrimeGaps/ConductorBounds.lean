@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.DyadicMeans
+import NumberTheory.PrimeGaps.DyadicMeans
 
 namespace OAI
 

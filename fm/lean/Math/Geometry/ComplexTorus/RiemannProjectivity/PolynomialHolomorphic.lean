@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.SmoothLocal
-import geometry.complex_torus.riemann_projectivity.IdentityEq
-import algebraic_geometry.complex_points.analytic.PolynomialDerivative
+import Geometry.ComplexTorus.RiemannProjectivity.SmoothLocal
+import Geometry.ComplexTorus.RiemannProjectivity.IdentityEq
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialDerivative
 import Mathlib.Algebra.MvPolynomial.Funext
 
 /-! # Polynomial Holomorphic -/

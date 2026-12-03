@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.MatrixVelocitySpace
-import number_theory.duke_prime_degree.geometry.MatrixPowerApproximation
+import NumberTheory.DukePrimeDegree.Dynamics.MatrixVelocitySpace
+import NumberTheory.DukePrimeDegree.Geometry.MatrixPowerApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NegativeTwistPowerInclusion
-import number_theory.padic_hodge.integral_comparison.RestrictedUnitFrame
+import NumberTheory.PadicHodge.IntegralComparison.NegativeTwistPowerInclusion
+import NumberTheory.PadicHodge.IntegralComparison.RestrictedUnitFrame
 
 /-! # Negative Twist Frame Normalization -/
 

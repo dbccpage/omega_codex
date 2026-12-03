@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SmallMeanCoordinateConstruction
-import analysis.circle_domains.topology.GatedMeanCollar
-import analysis.circle_domains.selection.MeanCircuitExclusion
+import Analysis.CircleDomains.Selection.SmallMeanCoordinateConstruction
+import Analysis.CircleDomains.Topology.GatedMeanCollar
+import Analysis.CircleDomains.Selection.MeanCircuitExclusion
 
 namespace OAI
 

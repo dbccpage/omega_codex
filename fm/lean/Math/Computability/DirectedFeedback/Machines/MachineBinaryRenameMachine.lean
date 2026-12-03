@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineBinaryLiteralMachine
-import computability.directed_feedback.machines.MachineBinaryTokenMachine
+import Computability.DirectedFeedback.Machines.MachineBinaryLiteralMachine
+import Computability.DirectedFeedback.Machines.MachineBinaryTokenMachine
 
 namespace OAI
 

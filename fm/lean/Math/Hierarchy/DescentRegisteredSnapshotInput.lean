@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentRegisteredSnapshotDirectory
-import hierarchy.DescentScheduledPaddedReceipt
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentRegisteredSnapshotDirectory
+import Hierarchy.DescentScheduledPaddedReceipt
 
 namespace OAI
 /-! # Source of the graph and population on the snapshot census's actual padded input -/

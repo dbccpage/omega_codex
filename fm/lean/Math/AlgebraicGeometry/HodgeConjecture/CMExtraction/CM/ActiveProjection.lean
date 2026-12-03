@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.ActivePlace
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.ActivePlace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneUnitary
 
 /-! # Active Projection -/
 

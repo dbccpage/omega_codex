@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.GeometricEuler
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportEuler
-import algebraic_geometry.intersection_theory.projection_formula.affine.Prime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.GeometricEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.Prime
 
 /-! # Higher Euler -/
 

@@ -1,5 +1,5 @@
-import three_flat.ram.TickGreedyNat
-import three_flat.ram.TickGreedySweep
+import ThreeFlat.RAM.TickGreedyNat
+import ThreeFlat.RAM.TickGreedySweep
 
 namespace OAI
 /-! # Native array assignment to the diagonal's scheduled groups and slots -/

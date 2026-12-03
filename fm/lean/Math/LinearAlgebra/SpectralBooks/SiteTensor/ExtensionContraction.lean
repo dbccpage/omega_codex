@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.site_tensor.ExtensionGenerator
-import linear_algebra.spectral_books.site_tensor.ExtensionMatrix
-import linear_algebra.spectral_books.site_tensor.ExtensionPower
-import linear_algebra.spectral_books.RawPriceTransport
+import LinearAlgebra.SpectralBooks.SiteTensor.ExtensionGenerator
+import LinearAlgebra.SpectralBooks.SiteTensor.ExtensionMatrix
+import LinearAlgebra.SpectralBooks.SiteTensor.ExtensionPower
+import LinearAlgebra.SpectralBooks.RawPriceTransport
 
 /-! # Contraction prices for the two wires through the new party
 

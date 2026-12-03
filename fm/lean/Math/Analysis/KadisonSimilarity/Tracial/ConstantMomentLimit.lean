@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.DenseMomentExtension
-import analysis.kadison_similarity.tracial.QuotientMomentLimit
+import Analysis.KadisonSimilarity.Tracial.DenseMomentExtension
+import Analysis.KadisonSimilarity.Tracial.QuotientMomentLimit
 
 namespace OAI
 

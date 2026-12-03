@@ -1,7 +1,7 @@
-import computability.integer_multiplication.toom.Evaluate
-import computability.integer_multiplication.carry.Shrink
-import computability.integer_multiplication.code.Padding
-import computability.integer_multiplication.code.Repeat
+import Computability.IntegerMultiplication.Toom.Evaluate
+import Computability.IntegerMultiplication.Carry.Shrink
+import Computability.IntegerMultiplication.Code.Padding
+import Computability.IntegerMultiplication.Code.Repeat
 import Mathlib.Algebra.Order.Floor.Div
 import Mathlib.Tactic
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryPairEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.QueryEmittedSourceTarget
-import algorithms.subexponential_sat.sqrt_log_space.QueryHeadSourceCoverage
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedFactorFields
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryPairEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryEmittedSourceTarget
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryHeadSourceCoverage
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedFactorFields
 
 /-! The actual addressed source, generated ring and complete native factor
 inventory instantiate the signed pair target. There is no independently

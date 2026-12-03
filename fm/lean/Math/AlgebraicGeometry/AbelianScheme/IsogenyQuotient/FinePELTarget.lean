@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.Models
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.Isotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Markings
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Models
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.Isotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Markings
 
 /-! # Fine PEL Target -/
 

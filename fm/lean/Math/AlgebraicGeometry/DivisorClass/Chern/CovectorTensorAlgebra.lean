@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.positive.MetricTrace
-import algebraic_geometry.divisor_class.chern.line.TensorMetricTest
+import AlgebraicGeometry.DivisorClass.Chern.Positive.MetricTrace
+import AlgebraicGeometry.DivisorClass.Chern.Line.TensorMetricTest
 
 /-! # Covector Tensor Algebra -/
 

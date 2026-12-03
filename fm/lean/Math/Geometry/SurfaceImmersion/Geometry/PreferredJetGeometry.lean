@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.ConstructedSurfaceLoop
-import geometry.surface_immersion.geometry.ProjectedFrameConstruction
-import geometry.surface_immersion.geometry.MetricAcceleration
+import Geometry.SurfaceImmersion.Primitive.ConstructedSurfaceLoop
+import Geometry.SurfaceImmersion.Geometry.ProjectedFrameConstruction
+import Geometry.SurfaceImmersion.Geometry.MetricAcceleration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.MixedBoxStepDrop
+import Combinatorics.Progressions.Geometry.MixedBoxStepDrop
 
 namespace OAI
 

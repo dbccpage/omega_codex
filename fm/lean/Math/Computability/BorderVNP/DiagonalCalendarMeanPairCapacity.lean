@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalSignedCoreMeanPairCapacity
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalSignedCoreMeanPairCapacity
 
 /-! # The ordered-pair capacity on the selected native report roster -/
 

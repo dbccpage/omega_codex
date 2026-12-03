@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.rectangular.ASI
+import LinearAlgebra.MatrixMultiplication.Rectangular.ASI
 
 namespace OAI
 

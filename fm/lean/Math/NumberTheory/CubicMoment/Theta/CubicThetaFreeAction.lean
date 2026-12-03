@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaEllipticTrace
-import number_theory.cubic_moment.theta.CubicThetaPrincipalTrace
-import number_theory.cubic_moment.theta.CubicThetaQuotient
+import NumberTheory.CubicMoment.Theta.CubicThetaEllipticTrace
+import NumberTheory.CubicMoment.Theta.CubicThetaPrincipalTrace
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotient
 import Mathlib.Topology.Covering.Quotient
 
 namespace OAI

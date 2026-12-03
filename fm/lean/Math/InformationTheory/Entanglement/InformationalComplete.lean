@@ -1,4 +1,4 @@
-import information_theory.entanglement.EveBlocks
+import InformationTheory.Entanglement.EveBlocks
 
 namespace OAI
 

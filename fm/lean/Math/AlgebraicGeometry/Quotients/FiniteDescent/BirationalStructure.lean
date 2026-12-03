@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.GenericLift
-import algebraic_geometry.quotients.finite_descent.NormalSectionsIn
-import algebraic_geometry.quotients.finite_descent.RelativeStructure
+import AlgebraicGeometry.Quotients.FiniteDescent.GenericLift
+import AlgebraicGeometry.Quotients.FiniteDescent.NormalSectionsIn
+import AlgebraicGeometry.Quotients.FiniteDescent.RelativeStructure
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 
 /-! # Birational Structure -/

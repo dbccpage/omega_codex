@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedOuterSiteFieldRows
-import computability.border_vnp.PackedHistoryPrivateNamedRows
-import computability.border_vnp.PackedHistoryNormalizedCompilation
+import Computability.BorderVNP.PackedOuterSiteFieldRows
+import Computability.BorderVNP.PackedHistoryPrivateNamedRows
+import Computability.BorderVNP.PackedHistoryNormalizedCompilation
 
 /-! # The compiled outer epoch supplies its complete physical row receipt
 

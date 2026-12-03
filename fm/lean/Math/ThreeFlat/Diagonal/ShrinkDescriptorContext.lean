@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkDescriptorPublication
-import three_flat.diagonal.CompressorIncidentResident
-import three_flat.diagonal.SlotImageViews
+import ThreeFlat.Diagonal.ShrinkDescriptorPublication
+import ThreeFlat.Diagonal.CompressorIncidentResident
+import ThreeFlat.Diagonal.SlotImageViews
 
 namespace OAI
 /-! # The physical tables available to each shrinking-stage metadata row -/

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRawVoronoi
-import number_theory.cubic_moment.transform.MetaplecticLowPowers
-import number_theory.cubic_moment.estimates.GammaQuotientGrowth
+import NumberTheory.CubicMoment.Theta.CubicThetaRawVoronoi
+import NumberTheory.CubicMoment.Transform.MetaplecticLowPowers
+import NumberTheory.CubicMoment.Estimates.GammaQuotientGrowth
 
 namespace OAI
 

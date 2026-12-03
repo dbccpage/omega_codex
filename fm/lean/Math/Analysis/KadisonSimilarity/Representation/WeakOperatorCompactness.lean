@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.WeakOperatorLimits
+import Analysis.KadisonSimilarity.Representation.WeakOperatorLimits
 import Mathlib.Topology.MetricSpace.ProperSpace.Real
 
 namespace OAI

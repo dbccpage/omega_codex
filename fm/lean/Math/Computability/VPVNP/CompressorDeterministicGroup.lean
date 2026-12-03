@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorPassIntervalData
-import computability.vpvnp.CompressorSourceGroups
-import computability.vpvnp.CompressorIntervalCost
+import Computability.VPVNP.CompressorPassIntervalData
+import Computability.VPVNP.CompressorSourceGroups
+import Computability.VPVNP.CompressorIntervalCost
 
 /-! # Executing a deterministic group of source packets
 

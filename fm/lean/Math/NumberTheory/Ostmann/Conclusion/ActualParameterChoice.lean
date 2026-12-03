@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.ParameterChoice
+import NumberTheory.Ostmann.Conclusion.ParameterChoice
 
 namespace OAI
 

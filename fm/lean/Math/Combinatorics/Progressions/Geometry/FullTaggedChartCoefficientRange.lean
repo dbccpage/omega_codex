@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.estimates.RationalTaggedConstraintHistory
+import Combinatorics.Progressions.Estimates.RationalTaggedConstraintHistory
 
 namespace OAI
 

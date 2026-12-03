@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.FockSeries
+import Probability.SKGap.Localization.FockSeries
 
 namespace OAI
 

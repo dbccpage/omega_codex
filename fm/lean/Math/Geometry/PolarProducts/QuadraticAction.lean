@@ -1,4 +1,4 @@
-import geometry.polar_products.FourierPaths
+import Geometry.PolarProducts.FourierPaths
 
 namespace OAI
 

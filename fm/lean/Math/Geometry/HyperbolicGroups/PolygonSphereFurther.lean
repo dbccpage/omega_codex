@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.IndexedFace
-import geometry.hyperbolic_groups.PolygonSphere
+import Geometry.HyperbolicGroups.IndexedFace
+import Geometry.HyperbolicGroups.PolygonSphere
 
 namespace OAI
 

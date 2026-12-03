@@ -1,4 +1,4 @@
-import analysis.allen_cahn.RelativeDerivatives
+import Analysis.AllenCahn.RelativeDerivatives
 
 namespace OAI
 

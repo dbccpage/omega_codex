@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageChoiceAgreement
-import hierarchy.ProbeStageEndpointAgreement
+import Hierarchy.ProbeStageChoiceAgreement
+import Hierarchy.ProbeStageEndpointAgreement
 
 namespace OAI
 /-! # Original-input causality of one native CT allocator row -/

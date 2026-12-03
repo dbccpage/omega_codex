@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineTrial
-import combinatorics.matching_count.algorithm.OnlineRequestLaw
-import combinatorics.matching_count.probability.OnlineLayerLaw
+import Combinatorics.MatchingCount.Algorithm.OnlineTrial
+import Combinatorics.MatchingCount.Algorithm.OnlineRequestLaw
+import Combinatorics.MatchingCount.Probability.OnlineLayerLaw
 
 namespace OAI
 

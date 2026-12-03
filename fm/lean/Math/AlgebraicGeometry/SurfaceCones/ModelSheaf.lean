@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CMReflexivity
+import AlgebraicGeometry.SurfaceCones.CMReflexivity
 
 namespace OAI
 

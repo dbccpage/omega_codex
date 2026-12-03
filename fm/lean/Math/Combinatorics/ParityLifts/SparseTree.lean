@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SparseStep
+import Combinatorics.ParityLifts.SparseStep
 
 namespace OAI
 

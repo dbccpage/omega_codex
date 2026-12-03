@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ReversedConvergence
+import Combinatorics.StripMass.ReversedConvergence
 
 namespace OAI
 

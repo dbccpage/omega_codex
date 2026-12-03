@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAConstants
-import computability.border_vnp.DiagonalTallyPacketEvidence
+import Computability.BorderVNP.RoutingISAConstants
+import Computability.BorderVNP.DiagonalTallyPacketEvidence
 
 /-! # The cube recipe and table-position literals used by the signed evaluator
 

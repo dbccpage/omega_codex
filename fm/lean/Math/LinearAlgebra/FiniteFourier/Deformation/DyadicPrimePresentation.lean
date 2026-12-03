@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.DyadicPrimeOrbit
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationBlock
-import linear_algebra.finite_fourier.PrimeAxisUnit
+import LinearAlgebra.FiniteFourier.DyadicPrimeOrbit
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationBlock
+import LinearAlgebra.FiniteFourier.PrimeAxisUnit
 import Mathlib.LinearAlgebra.Basis.SMul
 
 /-! # The binomial presentation of the prime cyclotomic factor

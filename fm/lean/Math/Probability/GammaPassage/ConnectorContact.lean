@@ -1,5 +1,5 @@
-import probability.first_passage.SupportContactEstimate
-import probability.gamma_passage.MeanNorm
+import Probability.FirstPassage.SupportContactEstimate
+import Probability.GammaPassage.MeanNorm
 
 namespace OAI
 

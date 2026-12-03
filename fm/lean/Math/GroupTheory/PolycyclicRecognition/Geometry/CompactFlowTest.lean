@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FlowDerivativeIntegral
+import GroupTheory.PolycyclicRecognition.Geometry.FlowDerivativeIntegral
 
 namespace OAI
 

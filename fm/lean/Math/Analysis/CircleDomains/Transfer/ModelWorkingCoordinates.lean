@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ComplexLocalScalarWitness
-import analysis.circle_domains.sobolev.ModelScalarEnergy
+import Analysis.CircleDomains.Sobolev.ComplexLocalScalarWitness
+import Analysis.CircleDomains.Sobolev.ModelScalarEnergy
 
 namespace OAI
 

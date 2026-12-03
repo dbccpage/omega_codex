@@ -1,4 +1,4 @@
-import analysis.pde.wave_equation.Formula
+import Analysis.PDE.WaveEquation.Formula
 
 open OAI.Analysis.Fourier.Wave
 

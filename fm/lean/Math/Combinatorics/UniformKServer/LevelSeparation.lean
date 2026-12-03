@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelMap
+import Combinatorics.UniformKServer.LevelMap
 
 namespace OAI
 

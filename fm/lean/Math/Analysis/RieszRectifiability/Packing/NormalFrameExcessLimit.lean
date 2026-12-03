@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LeastSquaredExcess
-import analysis.riesz_rectifiability.limits.MovingAffineGraphLimit
+import Analysis.RieszRectifiability.Kernel.LeastSquaredExcess
+import Analysis.RieszRectifiability.Limits.MovingAffineGraphLimit
 
 namespace OAI
 

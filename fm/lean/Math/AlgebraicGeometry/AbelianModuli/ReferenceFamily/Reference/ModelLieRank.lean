@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.TangentSignature
-import algebraic_geometry.abelian_moduli.reference_family.reference.ModelDerivative
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Lie
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TangentSignature
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ModelDerivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Lie
 
 /-! # Model Lie Rank -/
 

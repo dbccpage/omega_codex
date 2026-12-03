@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalSlots
-import number_theory.dirichlet_l.moments.AllocatedCenteredCapped
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalSlots
+import NumberTheory.DirichletL.Moments.AllocatedCenteredCapped
 
 namespace OAI
 noncomputable section

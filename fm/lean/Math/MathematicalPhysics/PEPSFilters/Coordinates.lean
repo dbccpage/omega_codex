@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_filters.PinnedEntropy
+import MathematicalPhysics.PEPSFilters.PinnedEntropy
 
 namespace OAI
 

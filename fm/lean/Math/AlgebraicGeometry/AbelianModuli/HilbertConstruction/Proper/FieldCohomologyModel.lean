@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiniteCechModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiniteCechModel
 
 /-! # Field Cohomology Model -/
 

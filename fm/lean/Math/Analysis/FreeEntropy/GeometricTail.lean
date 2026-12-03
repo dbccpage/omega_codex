@@ -1,4 +1,4 @@
-import analysis.free_entropy.WickCoefficients
+import Analysis.FreeEntropy.WickCoefficients
 
 namespace OAI
 

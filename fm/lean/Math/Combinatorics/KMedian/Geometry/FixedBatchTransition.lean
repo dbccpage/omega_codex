@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalPotential
-import combinatorics.k_median.geometry.MomentAnalysis
+import Combinatorics.KMedian.Process.PhysicalPotential
+import Combinatorics.KMedian.Geometry.MomentAnalysis
 
 namespace OAI
 

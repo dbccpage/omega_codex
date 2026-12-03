@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.FiniteEnergySchur
-import analysis.lipschitz_hilbert.estimates.PolynomialEnvelope
+import Analysis.LipschitzHilbert.Estimates.FiniteEnergySchur
+import Analysis.LipschitzHilbert.Estimates.PolynomialEnvelope
 
 namespace OAI
 

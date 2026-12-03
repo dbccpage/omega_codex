@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ShortRosterValidity
-import combinatorics.uniform_k_server.RosterTails
+import Combinatorics.UniformKServer.ShortRosterValidity
+import Combinatorics.UniformKServer.RosterTails
 
 namespace OAI
 

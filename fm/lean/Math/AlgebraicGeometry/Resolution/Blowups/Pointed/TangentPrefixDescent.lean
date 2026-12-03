@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.pointed.TangentPrefixCenters
-import algebraic_geometry.resolution.blowups.pointed.TangentPrefixTail
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonCoherence
+import AlgebraicGeometry.Resolution.Blowups.Pointed.TangentPrefixCenters
+import AlgebraicGeometry.Resolution.Blowups.Pointed.TangentPrefixTail
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonCoherence
 
 /-! # Tangent Prefix Descent -/
 

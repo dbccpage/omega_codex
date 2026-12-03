@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CofactorShellDecay
+import NumberTheory.TotientAsymptotic.CofactorShellDecay
 
 namespace OAI
 

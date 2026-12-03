@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.JointModelCount
-import number_theory.jacobsthal.sieve.OddEulerCorrection
+import NumberTheory.Jacobsthal.Estimates.JointModelCount
+import NumberTheory.Jacobsthal.Sieve.OddEulerCorrection
 
 namespace OAI
 

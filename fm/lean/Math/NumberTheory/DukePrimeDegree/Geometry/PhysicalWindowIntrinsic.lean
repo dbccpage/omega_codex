@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.PhysicalWindowProduct
-import number_theory.duke_prime_degree.geometry.PhysicalWindowRebase
-import number_theory.duke_prime_degree.geometry.NextProductRegularity
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalWindowProduct
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalWindowRebase
+import NumberTheory.DukePrimeDegree.Geometry.NextProductRegularity
 
 namespace OAI
 

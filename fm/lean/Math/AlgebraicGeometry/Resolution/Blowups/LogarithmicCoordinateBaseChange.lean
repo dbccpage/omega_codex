@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.LogarithmicCoordinateGenerators
-import algebraic_geometry.resolution.blowups.etale.RelativePartialBaseChange
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicCoordinateGenerators
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativePartialBaseChange
 
 /-! # Logarithmic Coordinate Base Change -/
 

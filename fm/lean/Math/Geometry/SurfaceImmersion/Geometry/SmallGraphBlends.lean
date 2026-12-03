@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.GraphBlendBounds
+import Geometry.SurfaceImmersion.Geometry.GraphBlendBounds
 
 namespace OAI
 

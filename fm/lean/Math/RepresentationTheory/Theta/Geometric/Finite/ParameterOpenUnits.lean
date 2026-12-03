@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ParameterOpenCharts
-import representation_theory.theta.geometric.finite.AffineChartUnits
+import RepresentationTheory.Theta.Geometric.ParameterOpenCharts
+import RepresentationTheory.Theta.Geometric.Finite.AffineChartUnits
 
 /-! # Parameter Open Units -/
 

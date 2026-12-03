@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.InnerCostEnvelope
+import Optimization.LinearProgramming.Compression.InnerCostEnvelope
 import Mathlib.Tactic.GCongr
 
 /-! A polynomial time bound for recovery calls with a fixed polynomial budget

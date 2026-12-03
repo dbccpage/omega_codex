@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianLocalBand
-import measure_theory.falconer.slicing.GaussianSliceMean
-import measure_theory.falconer.slicing.GaussianRowDimension
+import MeasureTheory.Falconer.Slicing.GaussianLocalBand
+import MeasureTheory.Falconer.Slicing.GaussianSliceMean
+import MeasureTheory.Falconer.Slicing.GaussianRowDimension
 
 namespace OAI
 

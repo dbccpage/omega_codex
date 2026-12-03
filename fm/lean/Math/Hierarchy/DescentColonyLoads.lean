@@ -1,6 +1,6 @@
-import hierarchy.DescentColonyLayout
-import hierarchy.DescentColonyOrigins
-import hierarchy.DescentBaseOverload
+import Hierarchy.DescentColonyLayout
+import Hierarchy.DescentColonyOrigins
+import Hierarchy.DescentBaseOverload
 
 namespace OAI
 /-! # Reading actual dyadic loads through the selected invertible layout -/

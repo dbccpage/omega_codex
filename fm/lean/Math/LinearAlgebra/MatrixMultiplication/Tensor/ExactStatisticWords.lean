@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.LeafVolumes
-import linear_algebra.matrix_multiplication.recovery.InheritedMasks
+import LinearAlgebra.MatrixMultiplication.Tensor.LeafVolumes
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMasks
 
 namespace OAI
 

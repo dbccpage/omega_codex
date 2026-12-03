@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.footprints.PhysicalConvergenceDefinitions
-import geometry.cylinder_covering.footprints.Projection
-import geometry.cylinder_covering.footprints.Convergence
+import Geometry.CylinderCovering.Footprints.PhysicalConvergenceDefinitions
+import Geometry.CylinderCovering.Footprints.Projection
+import Geometry.CylinderCovering.Footprints.Convergence
 
 namespace OAI
 

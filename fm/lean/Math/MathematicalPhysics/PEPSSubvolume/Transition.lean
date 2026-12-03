@@ -1,8 +1,8 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.MixedKernel
-import mathematical_physics.peps_subvolume.UnitaryVariation
-import mathematical_physics.peps_subvolume.TraceFunctionals
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.MixedKernel
+import MathematicalPhysics.PEPSSubvolume.UnitaryVariation
+import MathematicalPhysics.PEPSSubvolume.TraceFunctionals
 
 namespace OAI
 

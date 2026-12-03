@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryParentShelf
+import Hierarchy.DescentOrdinaryParentShelf
 
 namespace OAI
 /-! The signed parent table and its incidence indices come from one immutable original row file. -/

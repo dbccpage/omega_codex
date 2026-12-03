@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 
 /-! # Composition of additive operations on borrowed registers
 

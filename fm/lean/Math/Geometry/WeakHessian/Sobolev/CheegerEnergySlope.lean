@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.calculus.ELpNormSq
-import geometry.weak_hessian.sobolev.CheegerEnergyCongrAe
-import geometry.weak_hessian.local_bounds.L2SlopeGraph
+import Geometry.WeakHessian.Calculus.ELpNormSq
+import Geometry.WeakHessian.Sobolev.CheegerEnergyCongrAe
+import Geometry.WeakHessian.LocalBounds.L2SlopeGraph
 
 namespace OAI
 

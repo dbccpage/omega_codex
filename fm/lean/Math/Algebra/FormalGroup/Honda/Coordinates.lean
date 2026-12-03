@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Recurrence
+import Algebra.FormalGroup.Honda.Recurrence
 
 namespace OAI
 

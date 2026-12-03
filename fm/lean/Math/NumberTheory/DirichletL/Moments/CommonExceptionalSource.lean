@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.ExceptionalAsymmetricSource
-import number_theory.dirichlet_l.moments.CommonExceptionalMass
-import number_theory.dirichlet_l.moments.CommonExceptionalGates
+import NumberTheory.DirichletL.Moments.ExceptionalAsymmetricSource
+import NumberTheory.DirichletL.Moments.CommonExceptionalMass
+import NumberTheory.DirichletL.Moments.CommonExceptionalGates
 
 namespace OAI
 

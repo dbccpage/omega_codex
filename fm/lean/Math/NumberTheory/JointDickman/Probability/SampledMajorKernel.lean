@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.SampledKernelInversion
-import number_theory.joint_dickman.probability.ResidueAverageMass
-import number_theory.joint_dickman.amplification.SingularSeriesTruncation
+import NumberTheory.JointDickman.Probability.SampledKernelInversion
+import NumberTheory.JointDickman.Probability.ResidueAverageMass
+import NumberTheory.JointDickman.Amplification.SingularSeriesTruncation
 
 namespace OAI
 

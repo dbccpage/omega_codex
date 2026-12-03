@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterHistorySort
-import hierarchy.TaggedShorterPullCost
+import Hierarchy.TaggedShorterHistorySort
+import Hierarchy.TaggedShorterPullCost
 
 namespace OAI
 /-! # Cell count of the complete sorted history audit -/

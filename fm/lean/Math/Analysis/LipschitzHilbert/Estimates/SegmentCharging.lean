@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.MarkedShells
+import Analysis.LipschitzHilbert.Estimates.MarkedShells
 
 namespace OAI
 

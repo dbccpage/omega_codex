@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentDatedAddressBook
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentDatedAddressBook
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 /-! # Public register addresses and memory along a sequence of native dates -/

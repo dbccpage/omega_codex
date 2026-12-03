@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.TarskiQueryCharpoly
-import analysis.symmetric_domains.PolynomialSignSetFinite
+import Analysis.SymmetricDomains.TarskiQueryCharpoly
+import Analysis.SymmetricDomains.PolynomialSignSetFinite
 
 namespace OAI
 

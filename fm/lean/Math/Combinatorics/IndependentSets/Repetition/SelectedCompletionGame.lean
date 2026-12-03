@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.KernelSampling
-import combinatorics.independent_sets.repetition.RevealFactorization
+import Combinatorics.IndependentSets.Repetition.KernelSampling
+import Combinatorics.IndependentSets.Repetition.RevealFactorization
 
 namespace OAI
 

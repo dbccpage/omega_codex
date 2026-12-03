@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.InjectiveHomCohomology
-import algebraic_geometry.comparison.betti.HomCocycleClasses
-import algebraic_geometry.comparison.betti.SingleCocycleFunctor
+import AlgebraicGeometry.Comparison.Betti.InjectiveHomCohomology
+import AlgebraicGeometry.Comparison.Betti.HomCocycleClasses
+import AlgebraicGeometry.Comparison.Betti.SingleCocycleFunctor
 
 /-! # Injective Cocycle Normalization -/
 

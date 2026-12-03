@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.weak.Cover
+import Analysis.FourierLLogL.Weak.Cover
 
 noncomputable section
 open MeasureTheory Filter Set Function

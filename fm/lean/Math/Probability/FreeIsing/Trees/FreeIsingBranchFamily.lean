@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.BroadcastFamilyConditional
-import probability.free_ising.estimates.FreeIsingMeasure
-import probability.free_ising.estimates.FreeLawStationarity
+import Probability.FreeIsing.Conditioning.BroadcastFamilyConditional
+import Probability.FreeIsing.Estimates.FreeIsingMeasure
+import Probability.FreeIsing.Estimates.FreeLawStationarity
 
 namespace OAI
 

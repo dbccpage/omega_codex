@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherCharacterDecorrelation
-import number_theory.ostmann.quadratic_center.HarmonicQuadraticSmallness
-import number_theory.ostmann.characters.TailCharacterBias
+import NumberTheory.Ostmann.Characters.HigherCharacterDecorrelation
+import NumberTheory.Ostmann.QuadraticCenter.HarmonicQuadraticSmallness
+import NumberTheory.Ostmann.Characters.TailCharacterBias
 
 namespace OAI
 

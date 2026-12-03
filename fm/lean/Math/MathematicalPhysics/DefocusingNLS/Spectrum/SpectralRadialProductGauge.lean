@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeGaugeAlgebra
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeGaugeAlgebra
 
 namespace OAI
 

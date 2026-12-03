@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerDispatch
-import computability.near_square_root.FixedLayerSetup
-import computability.near_square_root.FixedLayerPlan
+import Computability.NearSquareRoot.FixedLayerDispatch
+import Computability.NearSquareRoot.FixedLayerSetup
+import Computability.NearSquareRoot.FixedLayerPlan
 
 /-! # Physical execution of an entire generated Fourier or adjoint word
 

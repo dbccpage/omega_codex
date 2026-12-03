@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.RefinedCoefficient
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralSource
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Cover
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.CoefficientTotal
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairProducts
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.RefinedCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralSource
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Cover
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.CoefficientTotal
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairProducts
 
 /-! # Coefficient Refinement -/
 

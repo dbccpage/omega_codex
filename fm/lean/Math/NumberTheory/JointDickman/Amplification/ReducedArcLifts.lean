@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.RamanujanResidueFactor
+import NumberTheory.JointDickman.Probability.RamanujanResidueFactor
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

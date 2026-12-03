@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundStageTwoActionInputs
-import set_theory.partition_principle.forcing.GroundStageTwoNameGraphs
+import SetTheory.PartitionPrinciple.Forcing.GroundStageTwoActionInputs
+import SetTheory.PartitionPrinciple.Forcing.GroundStageTwoNameGraphs
 
 namespace OAI
 

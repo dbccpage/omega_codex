@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.SpatialProductState
-import analysis.kadison_kastler.SpatialProductCyclic
-import analysis.kadison_kastler.TwoFrequencyCoreFactor
-import analysis.kadison_kastler.PublishedModularSpectral
-import analysis.kadison_kastler.PublishedModularCoreType
-import analysis.kadison_kastler.TwoRatioParameters
+import Analysis.KadisonKastler.SpatialProductState
+import Analysis.KadisonKastler.SpatialProductCyclic
+import Analysis.KadisonKastler.TwoFrequencyCoreFactor
+import Analysis.KadisonKastler.PublishedModularSpectral
+import Analysis.KadisonKastler.PublishedModularCoreType
+import Analysis.KadisonKastler.TwoRatioParameters
 
 namespace OAI
 

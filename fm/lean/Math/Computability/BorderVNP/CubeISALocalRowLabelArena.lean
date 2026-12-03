@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowLabelPrefix
-import computability.border_vnp.CubeISALocalRowPinnedBoot
+import Computability.BorderVNP.CubeISALocalRowLabelPrefix
+import Computability.BorderVNP.CubeISALocalRowPinnedBoot
 
 /-! # The label and interval passes in the pinned cube arena
 

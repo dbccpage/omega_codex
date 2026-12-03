@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.LiftedDeck
-import topology.artin_groups.harmonic.RestrictedArtinHomSpherical
-import topology.artin_groups.harmonic.TopBlockMatchingKey
+import Topology.ArtinGroups.Harmonic.LiftedDeck
+import Topology.ArtinGroups.Harmonic.RestrictedArtinHomSpherical
+import Topology.ArtinGroups.Harmonic.TopBlockMatchingKey
 
 namespace OAI
 

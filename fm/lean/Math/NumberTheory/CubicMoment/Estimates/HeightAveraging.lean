@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.StructuredHeightContinuity
+import NumberTheory.CubicMoment.Estimates.StructuredHeightContinuity
 
 namespace OAI
 

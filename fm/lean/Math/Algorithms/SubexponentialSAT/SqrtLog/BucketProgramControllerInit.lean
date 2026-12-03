@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramEnumeration
-import algorithms.subexponential_sat.WorkspaceCleanupProgram
-import algorithms.subexponential_sat.ProgramFrames
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramEnumeration
+import Algorithms.SubexponentialSAT.WorkspaceCleanupProgram
+import Algorithms.SubexponentialSAT.ProgramFrames
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

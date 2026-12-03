@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalImageMass
-import probability.sle.loewner.StoppedInversePaths
+import Probability.SLE.Mass.CanonicalImageMass
+import Probability.SLE.Loewner.StoppedInversePaths
 
 namespace OAI
 

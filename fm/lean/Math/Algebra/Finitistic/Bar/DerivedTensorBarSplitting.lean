@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.DerivedBarCoproduct
-import algebra.finitistic.bar.BalancedTensorFunctor
+import Algebra.Finitistic.Bar.DerivedBarCoproduct
+import Algebra.Finitistic.Bar.BalancedTensorFunctor
 import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
 
 namespace OAI

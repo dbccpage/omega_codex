@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OppositePurity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OppositePurity
 
 /-! # Comparison Conclusion -/
 

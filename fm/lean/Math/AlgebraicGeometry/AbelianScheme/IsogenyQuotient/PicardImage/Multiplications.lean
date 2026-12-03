@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.HorizontalAssociativity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.VerticalAssociativity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.LeftUnitLaws
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.RightUnitLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.HorizontalAssociativity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.VerticalAssociativity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.LeftUnitLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.RightUnitLaws
 
 /-! # Multiplications -/
 

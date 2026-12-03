@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Initial
-import topology.artin_groups.harmonic.PositiveEarlierLinkUpper
+import Topology.ArtinGroups.Harmonic.Initial
+import Topology.ArtinGroups.Harmonic.PositiveEarlierLinkUpper
 
 namespace OAI
 

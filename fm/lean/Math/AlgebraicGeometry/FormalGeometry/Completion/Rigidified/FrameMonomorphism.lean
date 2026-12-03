@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NormalizedFrameClassification
-import algebraic_geometry.formal_geometry.completion.ConstantFamilyFrameRigidity
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedFrameClassification
+import AlgebraicGeometry.FormalGeometry.Completion.ConstantFamilyFrameRigidity
 
 /-! # Frame Monomorphism -/
 

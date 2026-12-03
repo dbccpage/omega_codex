@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.TracialFiniteness
-import analysis.irrational_rotation.analysis.ClosedRangeTransport
+import Analysis.IrrationalRotation.Operators.TracialFiniteness
+import Analysis.IrrationalRotation.Analysis.ClosedRangeTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.CardTreeVerticesLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.CardTreeVerticesLe
 
 namespace OAI
 

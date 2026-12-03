@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.Contraction
-import algebraic_geometry.picard.poincare_bundle.bilinear.PullbackNaturality
-import algebraic_geometry.picard.poincare_bundle.tensor.LeftUnitPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Contraction
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.PullbackNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LeftUnitPullback
 
 /-! # Contraction Pullback -/
 

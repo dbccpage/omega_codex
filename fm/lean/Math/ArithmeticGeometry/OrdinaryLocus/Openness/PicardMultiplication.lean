@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.CubicalAlgebra
-import arithmetic_geometry.ordinary_locus.openness.Multiplication
+import ArithmeticGeometry.OrdinaryLocus.Openness.CubicalAlgebra
+import ArithmeticGeometry.OrdinaryLocus.Openness.Multiplication
 
 /-! # Picard Multiplication -/
 

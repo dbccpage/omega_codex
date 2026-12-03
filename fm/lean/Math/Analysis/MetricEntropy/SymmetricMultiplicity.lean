@@ -1,4 +1,4 @@
-import analysis.metric_entropy.SymmetricIndex
+import Analysis.MetricEntropy.SymmetricIndex
 import Mathlib.GroupTheory.Perm.DomMulAct
 import Mathlib.GroupTheory.GroupAction.Quotient
 import Mathlib.Data.Nat.Prime.Factorial

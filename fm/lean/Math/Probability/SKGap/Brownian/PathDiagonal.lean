@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.localization.TruncationGoodSet
-import probability.sk_gap.stability.StabilityMatrix
-import probability.sk_gap.localization.RealQuadratic
-import probability.sk_gap.matrix.OpNormDiagonal
+import Probability.SKGap.Localization.TruncationGoodSet
+import Probability.SKGap.Stability.StabilityMatrix
+import Probability.SKGap.Localization.RealQuadratic
+import Probability.SKGap.Matrix.OpNormDiagonal
 
 namespace OAI
 

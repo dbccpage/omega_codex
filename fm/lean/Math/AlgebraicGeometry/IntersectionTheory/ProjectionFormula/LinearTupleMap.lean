@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormBasis
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormBasis
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeSupport
 import Mathlib.LinearAlgebra.Basis.Basic
 
 /-! # Linear Tuple Map -/

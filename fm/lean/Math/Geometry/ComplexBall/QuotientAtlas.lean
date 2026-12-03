@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientBoostBall
-import geometry.complex_ball.LocalLifts
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
+import Geometry.ComplexBall.LocalLifts
 
 /-! # Quotient Atlas -/
 

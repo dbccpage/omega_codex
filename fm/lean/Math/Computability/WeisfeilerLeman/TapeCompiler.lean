@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Sweep
+import Computability.WeisfeilerLeman.Sweep
 
 namespace OAI
 

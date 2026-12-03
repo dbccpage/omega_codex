@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceMaskResidueTest
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorGiantIndependence
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceMaskResidueTest
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorGiantIndependence
 
 namespace OAI
 

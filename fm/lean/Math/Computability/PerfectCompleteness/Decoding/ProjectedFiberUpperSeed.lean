@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.ProjectedFiberSquare
+import Computability.PerfectCompleteness.Foundations.ProjectedFiberSquare
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedLongGridCoordinates
+import Combinatorics.Progressions.Sampling.AllocatedLongGridCoordinates
 
 namespace OAI
 

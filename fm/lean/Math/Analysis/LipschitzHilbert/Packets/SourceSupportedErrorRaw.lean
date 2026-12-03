@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedLabeledGeometry
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationErrorRaw
-import analysis.lipschitz_hilbert.packets.SourceSupportedErrorSynthesis
-import analysis.lipschitz_hilbert.trees.SourceSlottedConcentration
-import analysis.lipschitz_hilbert.trees.SourceLabeledRawEnvelope
+import Analysis.LipschitzHilbert.Packets.SourceSupportedLabeledGeometry
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationErrorRaw
+import Analysis.LipschitzHilbert.Packets.SourceSupportedErrorSynthesis
+import Analysis.LipschitzHilbert.Trees.SourceSlottedConcentration
+import Analysis.LipschitzHilbert.Trees.SourceLabeledRawEnvelope
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.nikodym.riemannian.Coordinates
-import geometry.nikodym.riemannian.Restriction
-import geometry.nikodym.riemannian.Uniform
+import Geometry.Nikodym.Riemannian.Coordinates
+import Geometry.Nikodym.Riemannian.Restriction
+import Geometry.Nikodym.Riemannian.Uniform
 
 noncomputable section
 open Set Metric

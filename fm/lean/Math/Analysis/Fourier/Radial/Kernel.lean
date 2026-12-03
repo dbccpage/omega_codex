@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.EuclideanMaximal
+import Analysis.Fourier.SquareFunction.EuclideanMaximal
 
 /-! Domination of radial decreasing kernels by the actual ball maximal function.
 Writing a radial kernel as an integral of balls makes the domination a Tonelli

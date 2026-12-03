@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ThreePrimeLocalDensity
-import number_theory.egyptian_fractions.ThreePrimeSingularSeries
+import NumberTheory.EgyptianFractions.ThreePrimeLocalDensity
+import NumberTheory.EgyptianFractions.ThreePrimeSingularSeries
 
 namespace OAI
 noncomputable section

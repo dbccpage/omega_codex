@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalRoutedReportCutDecoder
-import computability.border_vnp.DiagonalRoutedIssuedInputs
-import computability.border_vnp.DiagonalPrefixFinishRun
-import computability.border_vnp.DiagonalProducedRoster
+import Computability.BorderVNP.DiagonalRoutedReportCutDecoder
+import Computability.BorderVNP.DiagonalRoutedIssuedInputs
+import Computability.BorderVNP.DiagonalPrefixFinishRun
+import Computability.BorderVNP.DiagonalProducedRoster
 
 /-! # The real sparse roster from the bare routed tuple on a supported team -/
 

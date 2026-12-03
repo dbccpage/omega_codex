@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PlainEnergy
-import number_theory.dirichlet_l.moments.Cauchy
+import NumberTheory.DirichletL.Moments.PlainEnergy
+import NumberTheory.DirichletL.Moments.Cauchy
 
 namespace OAI
 

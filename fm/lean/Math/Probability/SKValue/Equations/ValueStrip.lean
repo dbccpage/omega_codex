@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.GradientErrorConstant
-import probability.sk_value.processes.ValueEulerOneStep
+import Probability.SKValue.Equations.GradientErrorConstant
+import Probability.SKValue.Processes.ValueEulerOneStep
 
 namespace OAI
 

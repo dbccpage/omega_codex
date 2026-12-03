@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.MixedGlobalExtension
-import algebraic_geometry.seshadri.sheaves.TensorAssocPure
-import algebraic_geometry.seshadri.sheaves.TensorPowerPure
-import algebraic_geometry.seshadri.sheaves.TensorSectionOpen
-import algebraic_geometry.seshadri.sheaves.TensorOpenSection
+import AlgebraicGeometry.Seshadri.Cohomology.MixedGlobalExtension
+import AlgebraicGeometry.Seshadri.Sheaves.TensorAssocPure
+import AlgebraicGeometry.Seshadri.Sheaves.TensorPowerPure
+import AlgebraicGeometry.Seshadri.Sheaves.TensorSectionOpen
+import AlgebraicGeometry.Seshadri.Sheaves.TensorOpenSection
 
 namespace OAI
 

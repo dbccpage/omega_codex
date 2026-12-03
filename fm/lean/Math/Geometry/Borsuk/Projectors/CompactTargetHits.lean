@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.FibreContinuity
-import geometry.borsuk.projectors.FiniteOpenGlue
+import Geometry.Borsuk.MatrixGeometry.FibreContinuity
+import Geometry.Borsuk.Projectors.FiniteOpenGlue
 
 namespace OAI
 

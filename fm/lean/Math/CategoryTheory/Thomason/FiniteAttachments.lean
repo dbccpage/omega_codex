@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SieveAttachments
+import CategoryTheory.Thomason.SieveAttachments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternTemplateEnumeration
-import number_theory.ostmann.arithmetic.MovingMaskedMultiplierReindex
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTemplateEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingMaskedMultiplierReindex
 
 namespace OAI
 

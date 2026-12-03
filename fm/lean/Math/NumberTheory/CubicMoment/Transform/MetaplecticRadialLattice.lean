@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularUniformPoisson
-import number_theory.cubic_moment.estimates.RadialCubing
+import NumberTheory.CubicMoment.Angular.AngularUniformPoisson
+import NumberTheory.CubicMoment.Estimates.RadialCubing
 
 namespace OAI
 

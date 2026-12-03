@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientEvaluation
-import representation_theory.hecke.radial_dilation.FiniteSchur
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientEvaluation
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
 
 /-! # Coefficient Padic -/
 

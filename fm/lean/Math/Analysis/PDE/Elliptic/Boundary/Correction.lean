@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.LogFieldHolder
-import analysis.pde.elliptic.HessianNorm
+import Analysis.PDE.Elliptic.Boundary.LogFieldHolder
+import Analysis.PDE.Elliptic.HessianNorm
 
 /-! The lower-order term in a tangent-field normal derivative is genuinely
 Lipschitz under the already available C² bounds. -/

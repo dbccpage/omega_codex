@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorComparison
-import probability.invariant_ising.haar.HaarVariance
+import Probability.InvariantIsing.Arrays.NSpinTensorComparison
+import Probability.InvariantIsing.Haar.HaarVariance
 
 namespace OAI
 

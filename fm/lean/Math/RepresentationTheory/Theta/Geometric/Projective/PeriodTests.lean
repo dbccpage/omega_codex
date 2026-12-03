@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.GlobalPeriodComparison
-import representation_theory.theta.geometric.period.TestDensity
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.IntrinsicForms
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GlobalPeriodComparison
+import RepresentationTheory.Theta.Geometric.Period.TestDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.IntrinsicForms
 
 /-! # Period Tests -/
 

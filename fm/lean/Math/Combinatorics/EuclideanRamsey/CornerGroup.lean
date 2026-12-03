@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.PathSynchronization
+import Combinatorics.EuclideanRamsey.PathSynchronization
 
 namespace OAI
 

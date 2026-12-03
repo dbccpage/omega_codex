@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.UniformLayers
+import Combinatorics.CycleDecomposition.UniformLayers
 
 namespace OAI
 

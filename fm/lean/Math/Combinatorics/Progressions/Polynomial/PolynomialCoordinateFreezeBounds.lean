@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SymbolCoordinateFreezeBounds
+import Combinatorics.Progressions.Geometry.SymbolCoordinateFreezeBounds
 
 namespace OAI
 

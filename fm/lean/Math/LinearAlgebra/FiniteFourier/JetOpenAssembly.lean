@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ConvolutionJetCyclotomic
+import LinearAlgebra.FiniteFourier.ConvolutionJetCyclotomic
 
 /-! # Assembling the open convolutions for a family of jet products
 

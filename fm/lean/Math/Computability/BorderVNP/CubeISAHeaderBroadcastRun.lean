@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAHeaderBroadcast
+import Computability.BorderVNP.CubeISAHeaderBroadcast
 
 /-! # Physical execution of the compact cube header parser
 

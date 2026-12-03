@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.analytic.TaylorCoefficients
+import AlgebraicGeometry.Seshadri.Analytic.TaylorCoefficients
 
 namespace OAI
 

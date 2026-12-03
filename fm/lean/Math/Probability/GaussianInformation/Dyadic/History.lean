@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.TranscriptLaw
+import Probability.GaussianInformation.Dyadic.TranscriptLaw
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

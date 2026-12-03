@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechOne
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralGlobalLevel
-import algebraic_geometry.crystalline.cohomology.cech.TotalQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechOne
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralGlobalLevel
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalQuasiIso
 
 /-! # Cech Quasi Iso -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.CellSparseSemantics
 import Mathlib.Data.List.GetD
 
 /-! # Signs of true private factor observations -/

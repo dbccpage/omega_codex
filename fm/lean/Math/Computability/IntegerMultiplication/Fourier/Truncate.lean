@@ -1,6 +1,6 @@
-import computability.integer_multiplication.fourier.Nearest
-import computability.integer_multiplication.fourier.Bounds
-import computability.integer_multiplication.fourier.Residual
+import Computability.IntegerMultiplication.Fourier.Nearest
+import Computability.IntegerMultiplication.Fourier.Bounds
+import Computability.IntegerMultiplication.Fourier.Residual
 
 namespace OAI
 namespace Computability

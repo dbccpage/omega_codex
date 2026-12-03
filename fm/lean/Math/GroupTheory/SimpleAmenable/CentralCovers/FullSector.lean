@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.CoordinateWindowBase
-import group_theory.simple_amenable.central_covers.FullSectorCompatibility
-import group_theory.simple_amenable.polygon_geometry.WindowSubfamilies
-import group_theory.simple_amenable.central_covers.SmallFamilyGlobal
-import group_theory.simple_amenable.polygon_geometry.SmallControlCalculus
+import GroupTheory.SimpleAmenable.CentralCovers.CoordinateWindowBase
+import GroupTheory.SimpleAmenable.CentralCovers.FullSectorCompatibility
+import GroupTheory.SimpleAmenable.PolygonGeometry.WindowSubfamilies
+import GroupTheory.SimpleAmenable.CentralCovers.SmallFamilyGlobal
+import GroupTheory.SimpleAmenable.PolygonGeometry.SmallControlCalculus
 
 namespace OAI
 

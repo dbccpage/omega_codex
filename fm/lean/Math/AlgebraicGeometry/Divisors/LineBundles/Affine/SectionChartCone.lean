@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.SchemeSection
-import algebraic_geometry.divisors.line_bundles.section.OpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SchemeSection
+import AlgebraicGeometry.Divisors.LineBundles.Section.OpenRestriction
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
 /-! # Section Chart Cone -/

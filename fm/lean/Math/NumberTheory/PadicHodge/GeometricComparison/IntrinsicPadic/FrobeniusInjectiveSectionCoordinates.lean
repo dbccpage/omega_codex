@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionComplexRestriction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusInjectiveSectionMap
-import number_theory.padic_hodge.geometric_comparison.level_zero.BoundedOpenFrobenius
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionComplexRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusInjectiveSectionMap
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.BoundedOpenFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechTotal
 
 /-! # Frobenius Injective Section Coordinates -/
 

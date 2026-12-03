@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupport
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupport
 import Mathlib.Data.Fintype.Sort
 import Mathlib.Order.Hom.Set
 

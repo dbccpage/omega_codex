@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.Instance
-import combinatorics.k_median.sparse.SparseDeletion
-import combinatorics.k_median.reduction.RadiusPacking
+import Combinatorics.KMedian.Instance
+import Combinatorics.KMedian.Sparse.SparseDeletion
+import Combinatorics.KMedian.Reduction.RadiusPacking
 
 namespace OAI
 

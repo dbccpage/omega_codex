@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.clusters.ClusterUpdate
-import probability.critical_percolation.clusters.Earlier
-import probability.critical_percolation.graph_geometry.ExpectedResidualAlt
+import Probability.CriticalPercolation.Clusters.ClusterUpdate
+import Probability.CriticalPercolation.Clusters.Earlier
+import Probability.CriticalPercolation.GraphGeometry.ExpectedResidualAlt
 
 namespace OAI
 

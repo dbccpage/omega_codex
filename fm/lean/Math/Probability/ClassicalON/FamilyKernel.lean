@@ -1,4 +1,4 @@
-import probability.classical_on.ObservableBounds
+import Probability.ClassicalON.ObservableBounds
 
 namespace OAI
 

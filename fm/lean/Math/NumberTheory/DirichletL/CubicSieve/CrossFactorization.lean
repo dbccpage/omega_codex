@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.mellin.UniformKernelBounds
-import number_theory.dirichlet_l.quadratic_sieve.FiniteOperator
+import NumberTheory.DirichletL.Mellin.UniformKernelBounds
+import NumberTheory.DirichletL.QuadraticSieve.FiniteOperator
 
 namespace OAI
 

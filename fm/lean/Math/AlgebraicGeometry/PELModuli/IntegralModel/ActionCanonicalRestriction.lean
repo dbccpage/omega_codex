@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.IntegralActionBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.IntegralActionBaseChange
 
 /-! # Action Canonical Restriction -/
 

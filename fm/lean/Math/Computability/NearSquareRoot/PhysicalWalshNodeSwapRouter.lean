@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeSwapBits
-import computability.near_square_root.PhysicalWalshElementaryPrefix
+import Computability.NearSquareRoot.PhysicalWalshNodeSwapBits
+import Computability.NearSquareRoot.PhysicalWalshElementaryPrefix
 
 /-! # Assembling physical interchanges of whole Walsh slots -/
 

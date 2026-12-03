@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PointGroups
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PointGroups
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 
 /-! # Geometric Configuration -/

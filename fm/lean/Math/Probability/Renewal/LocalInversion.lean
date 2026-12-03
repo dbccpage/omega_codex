@@ -1,5 +1,5 @@
-import probability.renewal.Centered
-import probability.renewal.GaussianCore
+import Probability.Renewal.Centered
+import Probability.Renewal.GaussianCore
 
 namespace OAI
 

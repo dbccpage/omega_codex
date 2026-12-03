@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassConstruction
-import probability.sle.mass.RawMassFunctional
+import Probability.SLE.Mass.CanonicalMassConstruction
+import Probability.SLE.Mass.RawMassFunctional
 
 namespace OAI
 

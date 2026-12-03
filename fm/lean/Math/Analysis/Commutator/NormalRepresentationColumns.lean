@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.BiprodLinkColumn
-import analysis.commutator.NormalRepresentationLinks
-import analysis.commutator.OperatorAmplification
-import analysis.commutator.StandardTrace
+import Analysis.Commutator.BiprodLinkColumn
+import Analysis.Commutator.NormalRepresentationLinks
+import Analysis.Commutator.OperatorAmplification
+import Analysis.Commutator.StandardTrace
 
 namespace OAI
 

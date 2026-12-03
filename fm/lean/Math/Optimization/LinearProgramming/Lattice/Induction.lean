@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.Radix
+import Optimization.LinearProgramming.Lattice.Radix
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

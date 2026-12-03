@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.immersions.HeightNumericParameters
-import geometry.isometric_immersion.energy.DirectedParameterChoice
-import geometry.isometric_immersion.energy.PatchDirectedCoercivity
+import Geometry.IsometricImmersion.Immersions.HeightNumericParameters
+import Geometry.IsometricImmersion.Energy.DirectedParameterChoice
+import Geometry.IsometricImmersion.Energy.PatchDirectedCoercivity
 
 namespace OAI
 

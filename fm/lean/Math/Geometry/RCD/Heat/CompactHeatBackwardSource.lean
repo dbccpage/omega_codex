@@ -1,6 +1,6 @@
-import geometry.rcd.metric.CompactFactorScaledSource
-import geometry.rcd.heat.CompactHeatScalingDensity
-import geometry.rcd.harmonic.QuadraticRadialGrowth
+import Geometry.RCD.Metric.CompactFactorScaledSource
+import Geometry.RCD.Heat.CompactHeatScalingDensity
+import Geometry.RCD.Harmonic.QuadraticRadialGrowth
 
 namespace OAI
 

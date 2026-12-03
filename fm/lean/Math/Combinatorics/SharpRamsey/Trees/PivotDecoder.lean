@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.PivotBanks
+import Combinatorics.SharpRamsey.Trees.PivotBanks
 
 namespace OAI
 

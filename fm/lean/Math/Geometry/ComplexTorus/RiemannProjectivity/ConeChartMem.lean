@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.ConeChartBy
+import Geometry.ComplexTorus.RiemannProjectivity.ConeChartBy
 import Mathlib.RingTheory.LocalProperties.Reduced
 
 /-! # Cone Chart Mem -/

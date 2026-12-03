@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GeneratingHolomorphicTransitions
-import algebraic_geometry.divisor_class.chern.holomorphic.Singular
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingHolomorphicTransitions
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Singular
 
 /-! # Generating Comparison Cover -/
 

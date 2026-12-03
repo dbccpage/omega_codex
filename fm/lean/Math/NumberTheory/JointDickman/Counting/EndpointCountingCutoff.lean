@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingShift
+import NumberTheory.JointDickman.Counting.CountingShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.FactorSections
-import algebraic_topology.de_rham.comparison.SmoothCech
+import AlgebraicGeometry.Comparison.Betti.Cech.FactorSections
+import AlgebraicTopology.DeRham.Comparison.SmoothCech
 
 /-! # Intersections -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.variational.CoordinateLattice
+import Analysis.PDE.Variational.CoordinateLattice
 
 open Set Filter _root_.MeasureTheory
 open scoped ContDiff Topology

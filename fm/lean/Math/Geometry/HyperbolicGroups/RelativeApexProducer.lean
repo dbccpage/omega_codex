@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeApexProducer
-import geometry.hyperbolic_groups.RelativeFanLink
+import Geometry.HyperbolicGroups.ConeApexProducer
+import Geometry.HyperbolicGroups.RelativeFanLink
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cocycles.ReversedCocycleMap
+import Algebra.AuslanderReiten.Cocycles.ReversedCocycleMap
 
 namespace OAI
 

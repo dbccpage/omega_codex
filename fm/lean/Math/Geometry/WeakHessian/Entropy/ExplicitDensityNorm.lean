@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.DensityCurve
+import Geometry.WeakHessian.Entropy.DensityCurve
 
 namespace OAI
 

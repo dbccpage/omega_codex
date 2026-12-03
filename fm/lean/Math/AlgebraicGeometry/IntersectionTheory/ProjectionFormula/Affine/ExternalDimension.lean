@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.DiagonalLocalization
-import algebraic_geometry.intersection_theory.projection_formula.tensor.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.DiagonalLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.ProductDimension
 import Mathlib.RingTheory.Localization.Submodule
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 

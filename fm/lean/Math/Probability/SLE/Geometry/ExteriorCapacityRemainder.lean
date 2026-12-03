@@ -1,5 +1,5 @@
-import probability.sle.geometry.ExteriorHerglotzPositive
-import probability.sle.geometry.DiskKernelRemainder
+import Probability.SLE.Geometry.ExteriorHerglotzPositive
+import Probability.SLE.Geometry.DiskKernelRemainder
 
 namespace OAI
 

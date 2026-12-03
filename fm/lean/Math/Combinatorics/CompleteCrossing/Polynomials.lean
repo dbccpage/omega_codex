@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Interpolation
+import Combinatorics.CompleteCrossing.Interpolation
 import Mathlib.Algebra.BigOperators.Associated
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.MvPolynomial.Funext

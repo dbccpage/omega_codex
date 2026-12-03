@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarFieldJets
-import geometry.relativity.cks.CKSFoliationLeading
+import Geometry.Relativity.CKS.CollarFieldJets
+import Geometry.Relativity.CKS.CKSFoliationLeading
 
 namespace OAI
 

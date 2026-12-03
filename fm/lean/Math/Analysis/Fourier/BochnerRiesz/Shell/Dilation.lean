@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.FixedLocalMaximal
-import analysis.fourier.bochner_riesz.ProjectionDilation
+import Analysis.Fourier.BochnerRiesz.FixedLocalMaximal
+import Analysis.Fourier.BochnerRiesz.ProjectionDilation
 
 open OAI.Analysis.Fourier.Wave
 

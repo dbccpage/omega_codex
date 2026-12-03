@@ -1,5 +1,5 @@
-import probability.sle.loewner.RawForwardHeight
-import probability.sle.geometry.ComplexLipschitzExtension
+import Probability.SLE.Loewner.RawForwardHeight
+import Probability.SLE.Geometry.ComplexLipschitzExtension
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroSections
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechFinite
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechFinite
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 
 /-! # Section Finiteness -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.CyclicNiltestDetection
+import Combinatorics.Progressions.Nilpotent.CyclicNiltestDetection
 
 namespace OAI
 

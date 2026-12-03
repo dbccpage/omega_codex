@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.Models
-import algebraic_geometry.abelian_moduli.reference_family.Groups
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Models
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyRealization
 import Mathlib.Topology.Covering.Basic
 
 /-! # Component Uniformization -/

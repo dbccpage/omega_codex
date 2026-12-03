@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.OperatorQuenched
-import probability.sk_gap.matrix.FixedNormRecipeEvent
+import Probability.SKGap.Localization.OperatorQuenched
+import Probability.SKGap.Matrix.FixedNormRecipeEvent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.BoundedLossTerms
+import NumberTheory.Jacobsthal.Estimates.BoundedLossTerms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLogMass
+import Analysis.LipschitzHilbert.Trees.SourceLogMass
 
 namespace OAI
 

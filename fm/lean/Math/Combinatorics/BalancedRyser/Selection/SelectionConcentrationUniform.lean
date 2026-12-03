@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionFirstAbort
-import combinatorics.balanced_ryser.selection.SelectionSourceConcentration
+import Combinatorics.BalancedRyser.Selection.SelectionFirstAbort
+import Combinatorics.BalancedRyser.Selection.SelectionSourceConcentration
 
 namespace OAI
 

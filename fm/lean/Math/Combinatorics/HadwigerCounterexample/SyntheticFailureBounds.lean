@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ZeroDiscrepancyPrediction
+import Combinatorics.HadwigerCounterexample.ZeroDiscrepancyPrediction
 
 namespace OAI
 

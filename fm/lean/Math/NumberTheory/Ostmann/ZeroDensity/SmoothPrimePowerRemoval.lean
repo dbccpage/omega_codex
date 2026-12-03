@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.Chebyshev
-import number_theory.ostmann.construction.SmoothPrimeMeanTest
+import NumberTheory.Ostmann.Construction.SmoothPrimeMeanTest
 
 namespace OAI
 

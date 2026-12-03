@@ -1,6 +1,6 @@
-import hierarchy.DescentPaidResidentCount
-import hierarchy.DescentOrdinaryActorInputs
-import hierarchy.DescentOrdinaryParticleReceipt
+import Hierarchy.DescentPaidResidentCount
+import Hierarchy.DescentOrdinaryActorInputs
+import Hierarchy.DescentOrdinaryParticleReceipt
 
 namespace OAI
 /-! # True per-receiver record lengths, including coalesced hubs and renamed sites -/

@@ -1,4 +1,4 @@
-import hierarchy.ProbeCatalystArchiveRows
+import Hierarchy.ProbeCatalystArchiveRows
 
 namespace OAI
 /-! # The decoded physical catalyst role of a positive signed occurrence -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.SmoothFrames
+import AlgebraicGeometry.Crystalline.Cohomology.SmoothFrames
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-! # Affine Frame Cover -/

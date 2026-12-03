@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarPrefixNonconcentration
+import MeasureTheory.Falconer.Estimates.ScalarPrefixNonconcentration
 
 namespace OAI
 

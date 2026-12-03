@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.ContinuousCross
-import probability.free_ising.brownian.ContinuousSpatialIntegral
-import probability.free_ising.brownian.GlobalCompensator
-import probability.free_ising.martingales.SpatialCompensator
+import Probability.FreeIsing.Brownian.ContinuousCross
+import Probability.FreeIsing.Brownian.ContinuousSpatialIntegral
+import Probability.FreeIsing.Brownian.GlobalCompensator
+import Probability.FreeIsing.Martingales.SpatialCompensator
 
 namespace OAI
 

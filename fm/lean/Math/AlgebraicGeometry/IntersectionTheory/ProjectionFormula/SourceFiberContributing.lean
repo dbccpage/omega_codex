@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SourceFamilyFiberCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.SourceHorizontalCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SourceFamilyFiberCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SourceHorizontalCycle
 
 /-! # Source Fiber Contributing -/
 

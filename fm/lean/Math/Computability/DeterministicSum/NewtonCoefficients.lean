@@ -1,7 +1,7 @@
 import Mathlib
-import computability.deterministic_sum.TensorEncoding
-import computability.deterministic_sum.NewtonCommands
-import computability.deterministic_sum.PolynomialBounds
+import Computability.DeterministicSum.TensorEncoding
+import Computability.DeterministicSum.NewtonCommands
+import Computability.DeterministicSum.PolynomialBounds
 
 namespace OAI
 

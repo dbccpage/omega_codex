@@ -1,6 +1,6 @@
-import probability.matroid_secretary.secretary.Assembly
-import probability.matroid_secretary.secretary.Seed
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Secretary.Assembly
+import Probability.MatroidSecretary.Secretary.Seed
+import Probability.MatroidProphet.Main
 
 namespace OAI
 

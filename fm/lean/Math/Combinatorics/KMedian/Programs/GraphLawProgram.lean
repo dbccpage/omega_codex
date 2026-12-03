@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.programs.GraphRunProgram
-import combinatorics.k_median.programs.CardinalRoundProgram
+import Combinatorics.KMedian.Programs.GraphRunProgram
+import Combinatorics.KMedian.Programs.CardinalRoundProgram
 
 namespace OAI
 

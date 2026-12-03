@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCellTransport
-import group_theory.polycyclic_recognition.geometry.CartanActualProbeProfiles
-import group_theory.polycyclic_recognition.analysis.CellProfileRestriction
-import group_theory.polycyclic_recognition.analysis.AffineSheetAgreement
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellTransport
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualProbeProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.CellProfileRestriction
+import GroupTheory.PolycyclicRecognition.Analysis.AffineSheetAgreement
 
 namespace OAI
 

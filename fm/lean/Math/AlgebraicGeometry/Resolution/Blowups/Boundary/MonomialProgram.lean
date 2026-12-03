@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.CompatibleMonomialSequence
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Global.CompatibleMonomialSequence
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
 
 /-! # Monomial Program -/
 

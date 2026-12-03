@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportWrites
+import Computability.BorderVNP.DiagonalTallyReportWrites
 
 /-! # Recovering all private bundle inputs through the native chronological writes -/
 

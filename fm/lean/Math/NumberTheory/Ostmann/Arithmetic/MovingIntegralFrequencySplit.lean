@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPrimeLineGate
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeLineGate
 
 namespace OAI
 

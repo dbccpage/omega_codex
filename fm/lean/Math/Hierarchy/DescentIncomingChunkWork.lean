@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! # Cost of a dense or partially filled packed group row -/

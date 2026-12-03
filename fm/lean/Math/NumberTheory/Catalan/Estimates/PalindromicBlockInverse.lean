@@ -2,8 +2,8 @@ import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import number_theory.catalan.arithmetic.OddPrimeEvenStartingZero
-import number_theory.catalan.estimates.PalindromicReversalMultiplicities
+import NumberTheory.Catalan.Arithmetic.OddPrimeEvenStartingZero
+import NumberTheory.Catalan.Estimates.PalindromicReversalMultiplicities
 
 namespace OAI
 

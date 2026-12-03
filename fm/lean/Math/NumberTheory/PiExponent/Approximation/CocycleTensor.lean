@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.ModuleLinePowerLaws
-import number_theory.pi_exponent.geometry.LineBundleGluingTransitions
+import NumberTheory.PiExponent.Approximation.ModuleLinePowerLaws
+import NumberTheory.PiExponent.Geometry.LineBundleGluingTransitions
 
 namespace OAI
 

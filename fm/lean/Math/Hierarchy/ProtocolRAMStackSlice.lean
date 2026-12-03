@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMControl
-import hierarchy.ProtocolRAMScalarCounts
+import Hierarchy.ProtocolRAMControl
+import Hierarchy.ProtocolRAMScalarCounts
 
 namespace OAI
 /-! # Short-key slice lookup following the actual adaptive descriptor program -/

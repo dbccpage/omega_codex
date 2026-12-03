@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.coordinate.CenterBlowup
-import algebraic_geometry.resolution.blowups.coordinate.Hypersurface
-import algebraic_geometry.resolution.blowups.HypersurfaceChart
-import algebraic_geometry.resolution.blowups.etale.BlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Hypersurface
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceChart
+import AlgebraicGeometry.Resolution.Blowups.Etale.BlowupChart
 
 /-! # Transformed Coordinate Hypersurface -/
 

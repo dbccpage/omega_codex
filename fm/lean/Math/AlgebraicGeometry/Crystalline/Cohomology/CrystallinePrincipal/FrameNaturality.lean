@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.FrameMaps
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.FrameMaps
 
 /-! # Frame Naturality -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockedBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockedBounds
 
 namespace OAI
 

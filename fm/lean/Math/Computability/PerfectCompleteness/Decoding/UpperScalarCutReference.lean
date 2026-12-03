@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.UpperScalarCutLaw
-import computability.perfect_completeness.sampling.NumberedUniformCut
+import Computability.PerfectCompleteness.Decoding.UpperScalarCutLaw
+import Computability.PerfectCompleteness.Sampling.NumberedUniformCut
 
 namespace OAI
 

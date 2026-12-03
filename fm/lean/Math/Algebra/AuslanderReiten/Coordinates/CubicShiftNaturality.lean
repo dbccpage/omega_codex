@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.IteratedCubicCoordinates
-import algebra.auslander_reiten.coordinates.GradedConjugate
-import algebra.auslander_reiten.coordinates.ShiftedCoordinateProducts
+import Algebra.AuslanderReiten.Coordinates.IteratedCubicCoordinates
+import Algebra.AuslanderReiten.Coordinates.GradedConjugate
+import Algebra.AuslanderReiten.Coordinates.ShiftedCoordinateProducts
 
 namespace OAI
 

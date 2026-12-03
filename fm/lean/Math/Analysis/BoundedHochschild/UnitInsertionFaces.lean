@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CentralHomotopy
+import Analysis.BoundedHochschild.CentralHomotopy
 
 namespace OAI
 

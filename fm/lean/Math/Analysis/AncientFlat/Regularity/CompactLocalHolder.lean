@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.CompactHolder
+import Analysis.AncientFlat.Regularity.CompactHolder
 
 namespace OAI
 noncomputable section

@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.FiniteTrialLaw
-import combinatorics.matching_count.algorithm.OutputLengthBound
-import combinatorics.matching_count.algorithm.OnlineStage
-import combinatorics.matching_count.probability.OnlineLawBridge
-import combinatorics.matching_count.algorithm.OnlineLaw
+import Combinatorics.MatchingCount.Algorithm.FiniteTrialLaw
+import Combinatorics.MatchingCount.Algorithm.OutputLengthBound
+import Combinatorics.MatchingCount.Algorithm.OnlineStage
+import Combinatorics.MatchingCount.Probability.OnlineLawBridge
+import Combinatorics.MatchingCount.Algorithm.OnlineLaw
 
 namespace OAI
 

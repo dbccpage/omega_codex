@@ -1,5 +1,5 @@
-import probability.free_ising.trees.CoupledPathProducts
-import probability.free_ising.trees.PathVariance
+import Probability.FreeIsing.Trees.CoupledPathProducts
+import Probability.FreeIsing.Trees.PathVariance
 
 namespace OAI
 

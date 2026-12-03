@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.ProbePositiveWordInitial
-import topology.artin_groups.complexes.PositiveWordActionTest
-import topology.artin_groups.harmonic.FusionZeroLabel
+import Topology.ArtinGroups.Harmonic.ProbePositiveWordInitial
+import Topology.ArtinGroups.Complexes.PositiveWordActionTest
+import Topology.ArtinGroups.Harmonic.FusionZeroLabel
 
 namespace OAI
 

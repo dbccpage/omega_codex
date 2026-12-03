@@ -1,4 +1,4 @@
-import group_theory.universal_group.MatrixDiagrams
+import GroupTheory.UniversalGroup.MatrixDiagrams
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaExteriorIntegral
-import number_theory.cubic_moment.theta.CubicThetaEnergyIntegralIdentities
+import NumberTheory.CubicMoment.Theta.CubicThetaExteriorIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyIntegralIdentities
 
 namespace OAI
 

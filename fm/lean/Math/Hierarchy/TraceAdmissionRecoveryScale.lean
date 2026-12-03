@@ -1,6 +1,6 @@
-import hierarchy.TraceAdmissionRecovery
-import three_flat.diagonal.TraceNodeBankScale
-import hierarchy.TraceSeedVisit
+import Hierarchy.TraceAdmissionRecovery
+import ThreeFlat.Diagonal.TraceNodeBankScale
+import Hierarchy.TraceSeedVisit
 
 namespace OAI
 /-! # Uniform scalar room for the observed seed and every selected archive -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevLinePayment
+import Analysis.CircleDomains.Sobolev.SobolevLinePayment
 
 namespace OAI
 

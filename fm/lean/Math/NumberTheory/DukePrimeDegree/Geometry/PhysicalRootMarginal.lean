@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.ShiftedRootWindowLeaf
-import number_theory.duke_prime_degree.geometry.PhysicalPrefixMeasure
+import NumberTheory.DukePrimeDegree.Geometry.ShiftedRootWindowLeaf
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalPrefixMeasure
 
 namespace OAI
 

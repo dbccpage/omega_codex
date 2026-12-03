@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.RectangleMeasurability
+import Analysis.CircleDomains.Probability.RectangleMeasurability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingDirectSuccess
-import combinatorics.contingency_tables.counting.CountingBranchMachine
+import Combinatorics.ContingencyTables.Counting.CountingDirectSuccess
+import Combinatorics.ContingencyTables.Counting.CountingBranchMachine
 
 namespace OAI
 

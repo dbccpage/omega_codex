@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FiniteGaussianMaximum
+import Probability.InvariantIsing.Core.FiniteGaussianMaximum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.BooleanExpressionCoverage
-import computability.degree_rigidity.set_models.InternalBooleanIntermediate
+import Computability.DegreeRigidity.Syntax.BooleanExpressionCoverage
+import Computability.DegreeRigidity.SetModels.InternalBooleanIntermediate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.UnramifiedFiberStalk
-import algebraic_geometry.picard.theta_construction.LocalOpenIdentity
-import representation_theory.theta.geometric.MonoResidueFields
+import AlgebraicGeometry.Picard.ThetaConstruction.UnramifiedFiberStalk
+import AlgebraicGeometry.Picard.ThetaConstruction.LocalOpenIdentity
+import RepresentationTheory.Theta.Geometric.MonoResidueFields
 
 /-! # Local Group Fiber Unramified -/
 

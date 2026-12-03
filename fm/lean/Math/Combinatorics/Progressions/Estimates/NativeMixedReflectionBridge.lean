@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CyclicMixedReflection
-import combinatorics.progressions.estimates.MixedPermutationTensor
+import Combinatorics.Progressions.Estimates.CyclicMixedReflection
+import Combinatorics.Progressions.Estimates.MixedPermutationTensor
 
 namespace OAI
 

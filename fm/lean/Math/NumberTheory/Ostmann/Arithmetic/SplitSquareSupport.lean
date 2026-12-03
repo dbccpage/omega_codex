@@ -1,7 +1,7 @@
 import Mathlib.Data.Nat.ModEq
 import Mathlib.Tactic.Group
-import number_theory.ostmann.arithmetic.SimultaneousSquares
-import number_theory.ostmann.arithmetic.ReducedFrequencySum
+import NumberTheory.Ostmann.Arithmetic.SimultaneousSquares
+import NumberTheory.Ostmann.Arithmetic.ReducedFrequencySum
 
 namespace OAI
 

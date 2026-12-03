@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.open.InternalHom
-import number_theory.padic_hodge.integral_comparison.affine.InternalHomComplex
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import NumberTheory.PadicHodge.IntegralComparison.Open.InternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.InternalHomComplex
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 
 /-! # Internal Hom -/
 

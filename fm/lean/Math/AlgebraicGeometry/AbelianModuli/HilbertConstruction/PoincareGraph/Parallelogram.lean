@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MultiplicativeBilinearParallelogram
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.PowerIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicativeBilinearParallelogram
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.PowerIsomorphism
 
 /-! # Parallelogram -/
 

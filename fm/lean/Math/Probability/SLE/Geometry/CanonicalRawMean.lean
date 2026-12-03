@@ -1,5 +1,5 @@
-import probability.sle.geometry.CanonicalRawTerminal
-import probability.sle.mass.RestartRandomMassTesting
+import Probability.SLE.Geometry.CanonicalRawTerminal
+import Probability.SLE.Mass.RestartRandomMassTesting
 
 namespace OAI
 

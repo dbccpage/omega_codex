@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.PairLie
-import analysis.laughlin_fock.RowTraces
+import Analysis.LaughlinFock.PairLie
+import Analysis.LaughlinFock.RowTraces
 
 namespace OAI
 

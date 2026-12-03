@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.ModularRows
+import Combinatorics.LowSpaceSubsetSum.Streams.ModularRows
 import Mathlib.Data.List.FinRange
 import Mathlib.Logic.Equiv.Fin.Rotate
 import Mathlib.Data.List.Rotate

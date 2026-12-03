@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.FreshGate
+import Combinatorics.StripMass.FreshGate
 
 namespace OAI
 

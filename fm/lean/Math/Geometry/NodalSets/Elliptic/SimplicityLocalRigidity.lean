@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import geometry.nodal_sets.elliptic.SimplicityCoordinateEnergy
+import Geometry.NodalSets.Elliptic.SimplicityCoordinateEnergy
 
 namespace OAI
 

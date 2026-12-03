@@ -1,5 +1,5 @@
-import computability.vpvnp.ChoiceWitness
-import computability.vpvnp.CutSchedule
+import Computability.VPVNP.ChoiceWitness
+import Computability.VPVNP.CutSchedule
 import Mathlib.SetTheory.Cardinal.Finite
 
 /-!

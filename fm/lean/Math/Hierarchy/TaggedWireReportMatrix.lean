@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireReportAction
-import hierarchy.ProtocolRAMCalendarPaidReporter
+import Hierarchy.TaggedWireReportAction
+import Hierarchy.ProtocolRAMCalendarPaidReporter
 
 namespace OAI
 /-! # Reading the terminal matrix receipt from the native paid reporter -/

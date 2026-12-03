@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.PrincipalFrameComplex
-import number_theory.padic_hodge.integral_comparison.truncated.ChartDeRham
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalFrameComplex
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.ChartDeRham
 
 /-! # Frame Complex Symbols -/
 

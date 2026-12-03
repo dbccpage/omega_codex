@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineCloudCount
-import computability.unique_games.machines.MachineControlLemmas
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineCloudCount
+import Computability.UniqueGames.Machines.MachineControlLemmas
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineLemmas
 
 namespace OAI
 

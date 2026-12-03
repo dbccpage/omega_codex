@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityRotationArray
+import Probability.InvariantIsing.Cavity.CavityRotationArray
 
 namespace OAI
 

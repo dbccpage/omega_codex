@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RelativeRetainedCubeSource
+import Combinatorics.Progressions.Estimates.RelativeRetainedCubeSource
 
 namespace OAI
 

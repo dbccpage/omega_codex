@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.Cutoff
+import Probability.SKValue.Equations.Cutoff
 
 namespace OAI
 

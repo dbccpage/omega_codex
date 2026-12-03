@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EndomorphismComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import algebraic_geometry.abelian_scheme.HomExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EndomorphismComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import AlgebraicGeometry.AbelianScheme.HomExtension
 
 /-! # Extending Endomorphisms -/
 

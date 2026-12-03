@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFrequencyModulus
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyModulus
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

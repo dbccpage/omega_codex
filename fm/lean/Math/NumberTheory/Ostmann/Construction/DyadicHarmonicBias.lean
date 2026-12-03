@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.ClosedQuadraticBand
+import NumberTheory.Ostmann.QuadraticCenter.ClosedQuadraticBand
 
 namespace OAI
 

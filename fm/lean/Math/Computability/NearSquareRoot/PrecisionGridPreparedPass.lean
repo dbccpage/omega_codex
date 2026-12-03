@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridBlockPass
-import computability.near_square_root.PrecisionPreparedPacket
+import Computability.NearSquareRoot.PrecisionGridBlockPass
+import Computability.NearSquareRoot.PrecisionPreparedPacket
 
 /-! # The synchronized phase layer from an ordinary setup header
 

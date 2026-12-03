@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsShrinkHistoryTrace
+import Computability.VPVNP.CompressorRecordsShrinkHistoryTrace
 
 /-! # External read and write addresses of the selected shrinking rows -/
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.EnvelopeNestedDomainsLemmas
+import Geometry.NodalSets.Elliptic.EnvelopeNestedDomainsLemmas
 
 namespace OAI
 

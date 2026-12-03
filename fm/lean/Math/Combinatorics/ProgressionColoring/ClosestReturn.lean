@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.Dichotomy
-import combinatorics.progression_coloring.FiniteGaps
-import combinatorics.progression_coloring.ClosestReturnEstimates
+import Combinatorics.ProgressionColoring.Dichotomy
+import Combinatorics.ProgressionColoring.FiniteGaps
+import Combinatorics.ProgressionColoring.ClosestReturnEstimates
 
 namespace OAI
 

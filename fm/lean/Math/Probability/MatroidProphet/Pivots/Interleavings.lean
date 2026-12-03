@@ -1,5 +1,5 @@
-import probability.matroid_prophet.pivots.Greedy
-import probability.matroid_prophet.pivots.Count
+import Probability.MatroidProphet.Pivots.Greedy
+import Probability.MatroidProphet.Pivots.Count
 
 namespace OAI
 

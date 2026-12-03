@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.VectorNormalizedEnergy
-import analysis.riesz_rectifiability.kernel.WeightedCentering
+import Analysis.RieszRectifiability.Kernel.VectorNormalizedEnergy
+import Analysis.RieszRectifiability.Kernel.WeightedCentering
 
 namespace OAI
 

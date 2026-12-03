@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConversePlanEvaluation
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConversePlanReinsert
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConversePlanEvaluation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConversePlanReinsert
 
 namespace OAI
 

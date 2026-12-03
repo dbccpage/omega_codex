@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationBlock
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationBlock
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Presentation of the nonscalar factor on a prime axis

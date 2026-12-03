@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RareRowDecay
+import NumberTheory.TwoPoint.Bounds.RareRowDecay
 
 namespace OAI
 

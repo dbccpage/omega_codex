@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.TwistedCurveTensor
-import geometry.split_tangent.PositiveCoverLift
-import geometry.split_tangent.OpenPositiveLeaves
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.TwistedCurveTensor
+import Geometry.SplitTangent.PositiveCoverLift
+import Geometry.SplitTangent.OpenPositiveLeaves
 
 namespace OAI
 

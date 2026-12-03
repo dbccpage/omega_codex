@@ -1,7 +1,7 @@
-import measure_theory.falconer.recursion.BranchValidity
-import measure_theory.falconer.angular.SourceAngularReduction
-import measure_theory.falconer.recursion.SourcePrefixReduction
-import measure_theory.falconer.recursion.SourceSuffixReduction
+import MeasureTheory.Falconer.Recursion.BranchValidity
+import MeasureTheory.Falconer.Angular.SourceAngularReduction
+import MeasureTheory.Falconer.Recursion.SourcePrefixReduction
+import MeasureTheory.Falconer.Recursion.SourceSuffixReduction
 
 namespace OAI
 

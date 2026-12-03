@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RelativeInjectionBounds
+import Combinatorics.HadwigerCounterexample.RelativeInjectionBounds
 
 namespace OAI
 

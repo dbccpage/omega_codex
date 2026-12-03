@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialMetric
-import geometry.surface_immersion.geometry.ScaledInitialMap
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialMetric
+import Geometry.SurfaceImmersion.Geometry.ScaledInitialMap
 
 namespace OAI
 

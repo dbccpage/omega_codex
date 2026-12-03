@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Edges
-import number_theory.padic_hodge.integral_comparison.TotalComponentMap
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Edges
+import NumberTheory.PadicHodge.IntegralComparison.TotalComponentMap
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulHomotopy
 
 /-! # Components -/
 

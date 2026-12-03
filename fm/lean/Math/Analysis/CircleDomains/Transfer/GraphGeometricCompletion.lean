@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.GraphFillingDisks
-import analysis.circle_domains.transfer.GeometricCompletion
+import Analysis.CircleDomains.Topology.GraphFillingDisks
+import Analysis.CircleDomains.Transfer.GeometricCompletion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.FinalExchange
-import combinatorics.polynomial_vacuum.algebra.QuotientRigidity
+import Combinatorics.PolynomialVacuum.Algebra.FinalExchange
+import Combinatorics.PolynomialVacuum.Algebra.QuotientRigidity
 
 namespace OAI
 

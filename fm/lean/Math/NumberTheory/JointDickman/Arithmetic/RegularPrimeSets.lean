@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.CoefficientSieveMajorant
-import number_theory.joint_dickman.amplification.ParameterEstimates
+import NumberTheory.JointDickman.Arithmetic.CoefficientSieveMajorant
+import NumberTheory.JointDickman.Amplification.ParameterEstimates
 
 namespace OAI
 

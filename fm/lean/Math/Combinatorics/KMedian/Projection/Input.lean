@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.hardness.ProjectionInput
-import combinatorics.k_median.hardness.Sampling
-import combinatorics.k_median.projection.Repeat
+import Combinatorics.KMedian.Hardness.ProjectionInput
+import Combinatorics.KMedian.Hardness.Sampling
+import Combinatorics.KMedian.Projection.Repeat
 
 namespace OAI
 

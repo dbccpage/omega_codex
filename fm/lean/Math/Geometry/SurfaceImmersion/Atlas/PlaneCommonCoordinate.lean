@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PlaneCurveGraph
+import Geometry.SurfaceImmersion.Geometry.PlaneCurveGraph
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketShear
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
-import analysis.lipschitz_hilbert.trees.SourceLabeledRawEnvelope
+import Analysis.LipschitzHilbert.Packets.SourcePacketShear
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceLabeledRawEnvelope
 
 namespace OAI
 

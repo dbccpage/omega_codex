@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.CycleTests
-import geometry.periodic_tiling.SeedSymbols
+import Geometry.PeriodicTiling.CycleTests
+import Geometry.PeriodicTiling.SeedSymbols
 import Mathlib.Data.Finset.Union
 import Mathlib.Tactic.FinCases
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_value.evolution.GridConvergence
-import probability.sk_value.equations.ShortStripClose
-import probability.sk_value.evolution.DerivativeLimit
-import probability.sk_value.gaussian.ProfileSplit
+import Probability.SKValue.Evolution.GridConvergence
+import Probability.SKValue.Equations.ShortStripClose
+import Probability.SKValue.Evolution.DerivativeLimit
+import Probability.SKValue.Gaussian.ProfileSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ComparisonTensorIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ComparisonTensorIso
 
 /-! # Tensor Projection -/
 

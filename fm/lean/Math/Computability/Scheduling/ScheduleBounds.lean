@@ -1,4 +1,4 @@
-import computability.scheduling.MatrixCosts
+import Computability.Scheduling.MatrixCosts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ModelChartOpen
-import analysis.symmetric_domains.AffineProductCoordinates
+import Analysis.SymmetricDomains.ModelChartOpen
+import Analysis.SymmetricDomains.AffineProductCoordinates
 
 namespace OAI
 

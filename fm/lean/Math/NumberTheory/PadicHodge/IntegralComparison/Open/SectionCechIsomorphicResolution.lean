@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.open.SectionCechIsomorphicSource
-import number_theory.padic_hodge.integral_comparison.open.CechMapQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionCechIsomorphicSource
+import NumberTheory.PadicHodge.IntegralComparison.Open.CechMapQuasiIso
 
 /-! # Section Cech Isomorphic Resolution -/
 

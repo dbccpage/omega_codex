@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesBounds
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesValues
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesSetup
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesInitial
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesBounds
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesValues
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesSetup
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesInitial
 
 namespace OAI.Algorithms
 

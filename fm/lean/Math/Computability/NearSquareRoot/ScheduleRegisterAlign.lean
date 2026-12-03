@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterLookup
-import computability.near_square_root.ScheduleRegisterDivide
-import computability.near_square_root.KernelSelectorAlign
+import Computability.NearSquareRoot.ScheduleRegisterLookup
+import Computability.NearSquareRoot.ScheduleRegisterDivide
+import Computability.NearSquareRoot.KernelSelectorAlign
 
 /-! # Common-register access to an arity-dependent set of address slots -/
 

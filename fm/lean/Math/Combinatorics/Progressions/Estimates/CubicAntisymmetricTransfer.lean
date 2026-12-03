@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.NativeBinaryAssignments
-import combinatorics.progressions.geometry.ComparisonProductMetric
-import combinatorics.progressions.geometry.MissingCoordinateErrorAbsorption
-import combinatorics.progressions.geometry.NativeCoordinatePairs
-import combinatorics.progressions.polynomial.BoundedRootDegreeEquivalence
+import Combinatorics.Progressions.Estimates.NativeBinaryAssignments
+import Combinatorics.Progressions.Geometry.ComparisonProductMetric
+import Combinatorics.Progressions.Geometry.MissingCoordinateErrorAbsorption
+import Combinatorics.Progressions.Geometry.NativeCoordinatePairs
+import Combinatorics.Progressions.Polynomial.BoundedRootDegreeEquivalence
 
 namespace OAI
 

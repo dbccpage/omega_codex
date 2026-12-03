@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.GaussianBackward
-import probability.perceptron.variational.StationaryExistence
-import probability.perceptron.variational.AmplitudeConvex
+import Probability.Perceptron.Variational.GaussianBackward
+import Probability.Perceptron.Variational.StationaryExistence
+import Probability.Perceptron.Variational.AmplitudeConvex
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPreflightPolynomial
-import hierarchy.DescentTerminalPointerChosenBounds
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentTerminalPreflightPolynomial
+import Hierarchy.DescentTerminalPointerChosenBounds
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # The terminal scan rate omits the tail-group exponent at the actual named epoch -/

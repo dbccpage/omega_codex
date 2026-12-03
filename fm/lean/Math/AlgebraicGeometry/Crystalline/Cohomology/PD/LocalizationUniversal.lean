@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.Localization
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Localization
 
 /-! # Localization Universal -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.FinalStageBounds
+import SetTheory.PartitionPrinciple.Transfinite.FinalStageBounds
 
 namespace OAI
 

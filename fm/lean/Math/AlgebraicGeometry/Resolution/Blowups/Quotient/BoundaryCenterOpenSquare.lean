@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.quotient.ModeledBoundaryCenterLift
+import AlgebraicGeometry.Resolution.Blowups.Quotient.ModeledBoundaryCenterLift
 
 /-! # Boundary Center Open Square -/
 

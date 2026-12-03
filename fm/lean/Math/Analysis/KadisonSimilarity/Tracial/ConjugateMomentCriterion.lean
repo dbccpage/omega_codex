@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.EvenAlternatingWords
-import analysis.kadison_similarity.tracial.TracialMomentContinuity
+import Analysis.KadisonSimilarity.FreeProduct.EvenAlternatingWords
+import Analysis.KadisonSimilarity.Tracial.TracialMomentContinuity
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

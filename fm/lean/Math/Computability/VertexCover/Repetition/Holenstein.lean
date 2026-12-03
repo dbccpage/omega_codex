@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.repetition.SelectedProfileBudget
-import computability.vertex_cover.repetition.SelectedCompletionGame
-import computability.vertex_cover.repetition.LocalSimulation
-import computability.vertex_cover.repetition.AlphabetBudget
-import computability.vertex_cover.repetition.SelectionSequence
+import Computability.VertexCover.Repetition.SelectedProfileBudget
+import Computability.VertexCover.Repetition.SelectedCompletionGame
+import Computability.VertexCover.Repetition.LocalSimulation
+import Computability.VertexCover.Repetition.AlphabetBudget
+import Computability.VertexCover.Repetition.SelectionSequence
 
 namespace OAI
 

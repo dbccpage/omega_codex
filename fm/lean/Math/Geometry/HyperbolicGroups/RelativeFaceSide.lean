@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.FrozenFaceSide
-import geometry.hyperbolic_groups.RelativeMultiplicity
-import geometry.hyperbolic_groups.RelativeFrozenSide
+import Geometry.HyperbolicGroups.FrozenFaceSide
+import Geometry.HyperbolicGroups.RelativeMultiplicity
+import Geometry.HyperbolicGroups.RelativeFrozenSide
 
 namespace OAI
 

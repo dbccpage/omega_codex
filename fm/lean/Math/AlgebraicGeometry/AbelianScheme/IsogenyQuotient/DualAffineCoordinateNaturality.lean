@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AffinePresentationChange
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslationAffineChart
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AffinePresentationChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslationAffineChart
 
 /-! # Dual Affine Coordinate Naturality -/
 

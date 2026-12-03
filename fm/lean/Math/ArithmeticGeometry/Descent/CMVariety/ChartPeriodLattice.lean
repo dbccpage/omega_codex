@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ChartEndomorphismDerivative
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialLocal
+import ArithmeticGeometry.Descent.CMVariety.ChartEndomorphismDerivative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialLocal
 import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-! # Chart Period Lattice -/

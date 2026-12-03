@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.IteratedSubdivision
-import algebraic_geometry.cycle_class.geometric.SubdivisionOperator
+import AlgebraicGeometry.CycleClass.Geometric.IteratedSubdivision
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionOperator
 
 /-! # Subdivision Smallness -/
 

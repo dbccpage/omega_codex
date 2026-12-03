@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeBaseCompression
-import analysis.commutator.TracialVectorSubalgebra
+import Analysis.Commutator.FreeBaseCompression
+import Analysis.Commutator.TracialVectorSubalgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.uniform.MatchingCarrierCommonProgram
-import algebraic_geometry.resolution.blowups.integral.AmbientCarrierRefinement
+import AlgebraicGeometry.Resolution.Blowups.Uniform.MatchingCarrierCommonProgram
+import AlgebraicGeometry.Resolution.Blowups.Integral.AmbientCarrierRefinement
 
 /-! # Pointed Carrier Common Program -/
 

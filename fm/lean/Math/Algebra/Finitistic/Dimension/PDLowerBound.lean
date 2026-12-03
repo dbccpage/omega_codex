@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDDetection
+import Algebra.Finitistic.Dimension.PDDetection
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Refinement
+import GroupTheory.ArtinCAT0.Refinement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.SectionLie
-import algebraic_geometry.pel_moduli.integral_model.TangentPointCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.SectionLie
+import AlgebraicGeometry.PELModuli.IntegralModel.TangentPointCoefficients
 
 /-! # Affine Lie Naturality -/
 

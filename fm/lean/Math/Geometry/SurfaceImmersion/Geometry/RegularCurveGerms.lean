@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapAxisCurve
-import geometry.surface_immersion.atlas.SurfaceCurveCoordinates
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisCurve
+import Geometry.SurfaceImmersion.Atlas.SurfaceCurveCoordinates
 
 namespace OAI
 

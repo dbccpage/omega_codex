@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.KernelVolume
+import Probability.GaussianReplacement.KernelVolume
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.BallMean
-import algebraic_geometry.divisor_class.chern.HilbertMeanSquareBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BallMean
+import AlgebraicGeometry.DivisorClass.Chern.HilbertMeanSquareBound
 
 /-! # Ball Point Bound -/
 

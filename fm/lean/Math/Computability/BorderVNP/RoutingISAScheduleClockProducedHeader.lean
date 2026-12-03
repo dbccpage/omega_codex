@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentRowsSparsePatch
-import computability.border_vnp.RoutingISAScheduleClockNativeInput
+import Computability.BorderVNP.FragmentRowsSparsePatch
+import Computability.BorderVNP.RoutingISAScheduleClockNativeInput
 
 /-! # Control and width words retained by the actual supplemental writer -/
 

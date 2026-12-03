@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.base_change.ScalarExtensionComplete
-import algebra.auslander_reiten.base_change.ScalarExtensionExt
-import algebra.auslander_reiten.base_change.ScalarExtensionDescent
-import algebra.auslander_reiten.base_change.ScalarExtensionStructure
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionComplete
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionExt
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionDescent
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionStructure
 import Mathlib.RingTheory.TensorProduct.Finite
 
 namespace OAI

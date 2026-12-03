@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatKernel
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatKernel
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 

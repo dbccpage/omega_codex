@@ -1,4 +1,4 @@
-import hierarchy.ProbeStagePorts
+import Hierarchy.ProbeStagePorts
 
 namespace OAI
 /-! # The unique actual tile at a sampler-selected input socket -/

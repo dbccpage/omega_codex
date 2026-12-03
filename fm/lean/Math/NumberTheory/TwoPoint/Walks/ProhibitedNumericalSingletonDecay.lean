@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedSingletonDecay
-import number_theory.two_point.bounds.NumericalTupleLabels
+import NumberTheory.TwoPoint.Walks.ProhibitedSingletonDecay
+import NumberTheory.TwoPoint.Bounds.NumericalTupleLabels
 
 namespace OAI
 

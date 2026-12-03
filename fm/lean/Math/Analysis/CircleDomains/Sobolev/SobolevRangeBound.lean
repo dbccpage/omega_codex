@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.BoundedSobolevChain
-import analysis.circle_domains.sobolev.ZeroWeakGradient
+import Analysis.CircleDomains.Sobolev.BoundedSobolevChain
+import Analysis.CircleDomains.Sobolev.ZeroWeakGradient
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 

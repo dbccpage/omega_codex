@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalHessian
-import geometry.prescribed_potential.HessianCommutator
-import geometry.prescribed_potential.RegularityCutoffs
+import Geometry.PrescribedPotential.GlobalHessian
+import Geometry.PrescribedPotential.HessianCommutator
+import Geometry.PrescribedPotential.RegularityCutoffs
 
 namespace OAI
 

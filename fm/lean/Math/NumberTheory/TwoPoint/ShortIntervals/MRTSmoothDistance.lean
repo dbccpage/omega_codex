@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTSmoothEuler
-import number_theory.two_point.bounds.PrimeReciprocalTheorem
+import NumberTheory.TwoPoint.ShortIntervals.MRTSmoothEuler
+import NumberTheory.TwoPoint.Bounds.PrimeReciprocalTheorem
 import Mathlib.Analysis.PSeries
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FreeBlockTensor
+import Analysis.Commutator.FreeBlockTensor
 
 namespace OAI
 

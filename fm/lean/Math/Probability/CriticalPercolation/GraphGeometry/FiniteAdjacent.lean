@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.exploration.IncidenceDegree
-import probability.critical_percolation.exploration.IncidenceIdentity
-import probability.critical_percolation.exploration.QueryBand
-import probability.critical_percolation.exploration.QueryNormalized
-import probability.critical_percolation.modular.CappedDiscrepancy
+import Probability.CriticalPercolation.Exploration.IncidenceDegree
+import Probability.CriticalPercolation.Exploration.IncidenceIdentity
+import Probability.CriticalPercolation.Exploration.QueryBand
+import Probability.CriticalPercolation.Exploration.QueryNormalized
+import Probability.CriticalPercolation.Modular.CappedDiscrepancy
 
 namespace OAI
 

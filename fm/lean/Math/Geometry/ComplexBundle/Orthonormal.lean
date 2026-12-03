@@ -1,4 +1,4 @@
-import geometry.complex_bundle.LineStage
+import Geometry.ComplexBundle.LineStage
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJoinedPrivateBank
-import computability.border_vnp.DiagonalPositiveExteriorPin
+import Computability.BorderVNP.DiagonalJoinedPrivateBank
+import Computability.BorderVNP.DiagonalPositiveExteriorPin
 
 /-! # Reordering the actual exterior, joint preparations, cell banks and subtotal guesses -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineInitialLaw
-import combinatorics.matching_count.complexity.OnlineInitialCost
-import combinatorics.matching_count.algorithm.OnlineHistorySize
+import Combinatorics.MatchingCount.Algorithm.OnlineInitialLaw
+import Combinatorics.MatchingCount.Complexity.OnlineInitialCost
+import Combinatorics.MatchingCount.Algorithm.OnlineHistorySize
 
 namespace OAI
 

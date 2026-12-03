@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialTestNorm
-import measure_theory.falconer.graphs.FiberTrace
+import MeasureTheory.Falconer.Radial.RadialTestNorm
+import MeasureTheory.Falconer.Graphs.FiberTrace
 
 namespace OAI
 

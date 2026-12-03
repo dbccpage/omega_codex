@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CechLowDegreeDifferentials
-import algebraic_geometry.quotients.finite_descent.OpenCechShortComplex
-import algebraic_geometry.quotients.finite_descent.BaseModule
+import AlgebraicGeometry.Quotients.FiniteDescent.CechLowDegreeDifferentials
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenCechShortComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseModule
 
 /-! # Cech Short -/
 

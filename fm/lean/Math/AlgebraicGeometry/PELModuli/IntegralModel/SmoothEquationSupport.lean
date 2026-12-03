@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.PullbackEquationProjection
-import algebraic_geometry.albanese.construction.ReducedFactor
+import AlgebraicGeometry.PELModuli.IntegralModel.PullbackEquationProjection
+import AlgebraicGeometry.Albanese.Construction.ReducedFactor
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-! # Smooth Equation Support -/

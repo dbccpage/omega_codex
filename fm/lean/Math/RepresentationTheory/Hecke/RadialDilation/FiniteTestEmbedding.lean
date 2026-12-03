@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.Mem
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Hecke.RadialDilation.Mem
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 
 /-! # Finite Test Embedding -/

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.PrincipalLogPower
+import NumberTheory.Jacobsthal.Estimates.PrincipalLogPower
 
 namespace OAI
 

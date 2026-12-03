@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularLimitQuadraticMidpoint
-import geometry.rcd.transport.LocalQuadraticMidpointGeometry
+import Geometry.RCD.Coordinates.RegularLimitQuadraticMidpoint
+import Geometry.RCD.Transport.LocalQuadraticMidpointGeometry
 
 namespace OAI
 

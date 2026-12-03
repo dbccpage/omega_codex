@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.RationalTreeLeaves
-import number_theory.ostmann.characters.FieldPairMoment
+import NumberTheory.Ostmann.Tree.RationalTreeLeaves
+import NumberTheory.Ostmann.Characters.FieldPairMoment
 
 namespace OAI
 

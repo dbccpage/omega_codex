@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterSharedArenaFields
+import Computability.BorderVNP.CubeScatterSharedArenaFields
 
 /-! # The real shared-range writer from scheduled rows and published data demands -/
 

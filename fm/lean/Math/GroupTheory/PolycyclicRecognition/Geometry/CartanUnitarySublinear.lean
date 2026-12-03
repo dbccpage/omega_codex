@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCocycleWordGrowth
-import group_theory.polycyclic_recognition.algebra.ConstructedNilpotentPublishedInputs
-import group_theory.polycyclic_recognition.geometry.IntrinsicTriangularRealization
-import group_theory.polycyclic_recognition.algebra.GeodesicWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCocycleWordGrowth
+import GroupTheory.PolycyclicRecognition.Algebra.ConstructedNilpotentPublishedInputs
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicTriangularRealization
+import GroupTheory.PolycyclicRecognition.Algebra.GeodesicWords
 
 namespace OAI
 

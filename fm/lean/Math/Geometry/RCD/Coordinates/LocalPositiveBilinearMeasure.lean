@@ -1,4 +1,4 @@
-import geometry.rcd.metric.LocalSignedMeasureOrder
+import Geometry.RCD.Metric.LocalSignedMeasureOrder
 
 namespace OAI
 

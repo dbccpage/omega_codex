@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.FiberTangentialDerivative
+import Analysis.Conductivity.Variational.FiberTangentialDerivative
 
 namespace OAI
 

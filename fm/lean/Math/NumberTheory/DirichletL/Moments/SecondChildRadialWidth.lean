@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalFamily
-import number_theory.dirichlet_l.moments.SecondDyadicRowSupport
-import number_theory.dirichlet_l.moments.SecondWidthDrop
+import NumberTheory.DirichletL.Moments.SecondExceptionalFamily
+import NumberTheory.DirichletL.Moments.SecondDyadicRowSupport
+import NumberTheory.DirichletL.Moments.SecondWidthDrop
 
 namespace OAI
 

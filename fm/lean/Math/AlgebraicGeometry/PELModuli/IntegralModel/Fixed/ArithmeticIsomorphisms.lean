@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.CoefficientModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Isomorphisms
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.CoefficientSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.CoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Isomorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.CoefficientSpecialization
 
 /-! # Arithmetic Isomorphisms -/
 

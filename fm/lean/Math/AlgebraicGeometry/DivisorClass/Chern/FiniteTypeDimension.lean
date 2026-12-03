@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.IntegralDimension
+import AlgebraicGeometry.DivisorClass.Chern.IntegralDimension
 import Mathlib.RingTheory.NoetherNormalization
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.KrullDimension.Field

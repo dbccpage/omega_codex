@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.SourceKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.FlatCartierEmbeddingIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.SourceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.FlatCartierEmbeddingIso
 
 /-! # Source Cartier Iso -/
 

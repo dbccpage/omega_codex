@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ComplexAdjointKernel
-import group_theory.polycyclic_recognition.algebra.ComplexMatrixExtension
-import group_theory.polycyclic_recognition.geometry.ComplexWeightLift
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexAdjointKernel
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexMatrixExtension
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexWeightLift
 
 namespace OAI
 

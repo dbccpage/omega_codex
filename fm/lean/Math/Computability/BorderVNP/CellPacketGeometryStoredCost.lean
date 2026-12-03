@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryRecordPositions
+import Computability.BorderVNP.CellPacketGeometryRecordPositions
 
 /-! # Public gate and word costs of the frozen row decoder -/
 

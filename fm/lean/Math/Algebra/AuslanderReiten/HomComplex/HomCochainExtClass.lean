@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.HomCochainExt
+import Algebra.AuslanderReiten.HomComplex.HomCochainExt
 
 namespace OAI
 

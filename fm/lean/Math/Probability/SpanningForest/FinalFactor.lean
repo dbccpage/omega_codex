@@ -1,9 +1,9 @@
-import probability.spanning_forest.AllPairWiener
-import probability.spanning_forest.GraphTreePosteriorEquiv
-import probability.spanning_forest.CanonicalBrownianSampler
-import probability.spanning_forest.GraphFUSFLaw
-import probability.spanning_forest.FUSFPosteriorResponse
-import probability.spanning_forest.AllPairPosteriorDrift
+import Probability.SpanningForest.AllPairWiener
+import Probability.SpanningForest.GraphTreePosteriorEquiv
+import Probability.SpanningForest.CanonicalBrownianSampler
+import Probability.SpanningForest.GraphFUSFLaw
+import Probability.SpanningForest.FUSFPosteriorResponse
+import Probability.SpanningForest.AllPairPosteriorDrift
 
 namespace OAI
 

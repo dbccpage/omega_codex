@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.LaunchNoise
+import Combinatorics.TreewidthL1.LaunchNoise
 
 namespace OAI
 

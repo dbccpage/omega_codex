@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MinimizingCoordinateLimit
-import analysis.biholder_transport.regularity.ParametricActive
+import Analysis.BiholderTransport.Geodesics.MinimizingCoordinateLimit
+import Analysis.BiholderTransport.Regularity.ParametricActive
 
 namespace OAI
 

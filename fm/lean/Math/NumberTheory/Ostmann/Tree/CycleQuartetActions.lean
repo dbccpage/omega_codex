@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.CycleQuartetActionsCoordinates
+import NumberTheory.Ostmann.Tree.CycleQuartetActionsCoordinates
 
 namespace OAI
 

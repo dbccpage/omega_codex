@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ComplexAction
-import analysis.differential_forms.manifold.BidegreeInvariant
+import Analysis.DifferentialForms.Manifold.ComplexAction
+import Analysis.DifferentialForms.Manifold.BidegreeInvariant
 
 /-! # Covector Action -/
 

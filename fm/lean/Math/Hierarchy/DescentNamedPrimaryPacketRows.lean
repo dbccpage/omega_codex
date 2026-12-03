@@ -1,7 +1,7 @@
-import hierarchy.DescentIssuedRangeRequests
-import hierarchy.DescentNamedPrimaryShape
-import hierarchy.DescentRegisteredWindowSelectors
-import hierarchy.DescentCalendarRetainedSensors
+import Hierarchy.DescentIssuedRangeRequests
+import Hierarchy.DescentNamedPrimaryShape
+import Hierarchy.DescentRegisteredWindowSelectors
+import Hierarchy.DescentCalendarRetainedSensors
 
 namespace OAI
 /-! # Measured primary selectors on the same original reset request panel -/

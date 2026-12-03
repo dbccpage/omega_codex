@@ -1,7 +1,7 @@
-import analysis.pde.schauder.calculus.deformation.Hessian
-import analysis.pde.schauder.calculus.periodic.DeformationOperator
-import analysis.pde.schauder.calculus.PhysicalPushback
-import analysis.pde.dirichlet.PositiveOpen
+import Analysis.PDE.Schauder.Calculus.Deformation.Hessian
+import Analysis.PDE.Schauder.Calculus.Periodic.DeformationOperator
+import Analysis.PDE.Schauder.Calculus.PhysicalPushback
+import Analysis.PDE.Dirichlet.PositiveOpen
 
 open Set Metric Module
 open scoped ContDiff ComplexOrder Matrix.Norms.Elementwise

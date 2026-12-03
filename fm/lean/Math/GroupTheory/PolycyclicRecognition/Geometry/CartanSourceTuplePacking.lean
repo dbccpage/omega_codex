@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorHaarInvariance
-import group_theory.polycyclic_recognition.analysis.TupleFixedSlicePacking
-import group_theory.polycyclic_recognition.analysis.NormalizedTuplePacking
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHaarInvariance
+import GroupTheory.PolycyclicRecognition.Analysis.TupleFixedSlicePacking
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedTuplePacking
 
 namespace OAI
 

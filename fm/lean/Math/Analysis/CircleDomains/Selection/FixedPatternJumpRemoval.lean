@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.JumpChainEdges
-import analysis.circle_domains.topology.FiniteJumpCompactness
+import Analysis.CircleDomains.Selection.JumpChainEdges
+import Analysis.CircleDomains.Topology.FiniteJumpCompactness
 
 namespace OAI
 

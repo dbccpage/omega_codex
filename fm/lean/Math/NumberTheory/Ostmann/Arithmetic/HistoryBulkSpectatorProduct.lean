@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorProductBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorProductBounds
 
 namespace OAI
 

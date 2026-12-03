@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.PeakSupport
+import Topology.ArtinGroups.Harmonic.PeakSupport
 
 namespace OAI
 

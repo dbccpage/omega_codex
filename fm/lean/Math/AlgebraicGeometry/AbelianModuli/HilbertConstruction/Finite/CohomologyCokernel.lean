@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.FiniteExact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.FiniteExact
 
 /-! # Cohomology Cokernel -/
 

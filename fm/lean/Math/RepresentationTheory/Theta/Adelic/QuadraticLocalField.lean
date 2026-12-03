@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.QuadraticNormCharacter
+import RepresentationTheory.Theta.Adelic.QuadraticNormCharacter
 import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 import Mathlib.Algebra.QuadraticAlgebra.NormDeterminant
 

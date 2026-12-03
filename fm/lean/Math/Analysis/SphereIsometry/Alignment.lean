@@ -1,7 +1,7 @@
-import analysis.sphere_isometry.AlignmentSet
-import analysis.sphere_isometry.ReturnMapEstimate
-import analysis.sphere_isometry.ReturnMapFixedPoint
-import analysis.sphere_isometry.AlignedConfiguration
+import Analysis.SphereIsometry.AlignmentSet
+import Analysis.SphereIsometry.ReturnMapEstimate
+import Analysis.SphereIsometry.ReturnMapFixedPoint
+import Analysis.SphereIsometry.AlignedConfiguration
 
 namespace OAI
 

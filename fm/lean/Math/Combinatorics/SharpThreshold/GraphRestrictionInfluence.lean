@@ -1,7 +1,7 @@
-import combinatorics.sharp_threshold.RestrictionInfluence
-import combinatorics.sharp_threshold.InfluenceReindex
-import combinatorics.sharp_threshold.BlockRestrictionSymmetry
-import combinatorics.sharp_threshold.BlockSymmetry
+import Combinatorics.SharpThreshold.RestrictionInfluence
+import Combinatorics.SharpThreshold.InfluenceReindex
+import Combinatorics.SharpThreshold.BlockRestrictionSymmetry
+import Combinatorics.SharpThreshold.BlockSymmetry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszLogWeightCost
-import number_theory.two_point.halasz.HalaszSelectedDoubleMoment
+import NumberTheory.TwoPoint.Halasz.HalaszLogWeightCost
+import NumberTheory.TwoPoint.Halasz.HalaszSelectedDoubleMoment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.uniform.BoundaryC2
-import analysis.pde.dirichlet.LogData
+import Analysis.PDE.Dirichlet.Uniform.BoundaryC2
+import Analysis.PDE.Dirichlet.LogData
 
 open Set
 open scoped Topology Matrix ComplexOrder

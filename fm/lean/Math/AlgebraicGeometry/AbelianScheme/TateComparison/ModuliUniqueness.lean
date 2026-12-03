@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELCoherence
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELCoherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
 
 /-! # Moduli Uniqueness -/
 

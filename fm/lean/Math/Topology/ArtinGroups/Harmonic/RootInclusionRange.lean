@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.ArtinActionWordArtin
-import topology.artin_groups.realizations.WeightedReflectedHigh
-import topology.artin_groups.harmonic.RootExtension
-import topology.artin_groups.harmonic.CanonicalLowSupport
+import Topology.ArtinGroups.Harmonic.ArtinActionWordArtin
+import Topology.ArtinGroups.Realizations.WeightedReflectedHigh
+import Topology.ArtinGroups.Harmonic.RootExtension
+import Topology.ArtinGroups.Harmonic.CanonicalLowSupport
 
 namespace OAI
 

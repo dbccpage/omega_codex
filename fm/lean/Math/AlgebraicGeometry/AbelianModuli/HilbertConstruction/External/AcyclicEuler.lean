@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.SectionDimensions
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.AcyclicTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyEulerCharacteristic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.SectionDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.AcyclicTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyEulerCharacteristic
 
 /-! # Acyclic Euler -/
 

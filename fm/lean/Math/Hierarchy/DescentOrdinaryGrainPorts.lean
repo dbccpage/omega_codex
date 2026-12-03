@@ -1,5 +1,5 @@
-import hierarchy.DescentParallelIncidentPosition
-import hierarchy.DescentPackedOperandPublic
+import Hierarchy.DescentParallelIncidentPosition
+import Hierarchy.DescentPackedOperandPublic
 
 namespace OAI
 /-! # A complete bijection from signed normalized-parent offsets to real local ports -/

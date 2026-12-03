@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.AuxiliaryJointMeasurable
+import Combinatorics.IndependentSets.Reduction.AuxiliaryJointMeasurable
 
 namespace OAI
 

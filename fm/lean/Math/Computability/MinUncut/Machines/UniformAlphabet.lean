@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformAlgebra
-import computability.min_uncut.estimates.Bridge
-import computability.min_uncut.search.UniformQuantifier
+import Computability.MinUncut.Estimates.UniformAlgebra
+import Computability.MinUncut.Estimates.Bridge
+import Computability.MinUncut.Search.UniformQuantifier
 
 namespace OAI
 

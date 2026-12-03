@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SmallProxyCacheFrame
-import optimization.linear_programming.compression.CallableReentrantProxy
-import optimization.linear_programming.ram.CallableOddBlock
+import Optimization.LinearProgramming.Compression.SmallProxyCacheFrame
+import Optimization.LinearProgramming.Compression.CallableReentrantProxy
+import Optimization.LinearProgramming.RAM.CallableOddBlock
 
 /-! Invoke the numerical branch directly from the permanent logarithm cache
 and the current query row. The dirty native bank obeys one common footprint

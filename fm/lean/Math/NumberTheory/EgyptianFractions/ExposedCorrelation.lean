@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RandomProductFourier
-import number_theory.egyptian_fractions.ReducedCharacter
+import NumberTheory.EgyptianFractions.RandomProductFourier
+import NumberTheory.EgyptianFractions.ReducedCharacter
 
 namespace OAI
 noncomputable section

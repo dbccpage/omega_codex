@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ColonRestriction
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ColonRestriction
 
 /-! # Quotient Kernel -/
 

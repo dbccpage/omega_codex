@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.PrimitiveAverages
-import analysis.bounded_hochschild.RareScales
+import Analysis.BoundedHochschild.PrimitiveAverages
+import Analysis.BoundedHochschild.RareScales
 
 namespace OAI
 

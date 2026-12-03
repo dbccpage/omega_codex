@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixCornerAutomorphism
+import Analysis.KadisonKastler.MatrixCornerAutomorphism
 
 namespace OAI
 

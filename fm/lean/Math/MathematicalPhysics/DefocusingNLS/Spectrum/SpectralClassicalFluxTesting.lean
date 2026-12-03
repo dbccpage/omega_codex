@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeClassicalFlux
-import mathematical_physics.defocusing_nls.spectrum.SpectralAngularComplexIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeClassicalFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAngularComplexIntegral
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv

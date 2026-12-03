@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MonoidalTensorNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MonoidalTensorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Addition
 
 /-! # Map Section Factorization -/
 

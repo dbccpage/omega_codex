@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemotePowerBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteLeadingSkew
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemotePowerBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteLeadingSkew
 
 namespace OAI
 

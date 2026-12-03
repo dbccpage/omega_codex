@@ -1,4 +1,4 @@
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.UniversalMachine
 
 /-!
 # Scanning the input tape of the universal coefficient machine

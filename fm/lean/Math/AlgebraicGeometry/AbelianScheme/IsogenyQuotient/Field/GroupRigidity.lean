@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
-import algebraic_geometry.picard.homomorphisms.GroupDescent
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
+import AlgebraicGeometry.Picard.Homomorphisms.GroupDescent
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
 
 /-! # Group Rigidity -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.FixedSlicePacking
-import group_theory.polycyclic_recognition.analysis.BasedImagePaths
-import group_theory.polycyclic_recognition.analysis.ProbeCellVolume
+import GroupTheory.PolycyclicRecognition.Analysis.FixedSlicePacking
+import GroupTheory.PolycyclicRecognition.Analysis.BasedImagePaths
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeCellVolume
 
 namespace OAI
 

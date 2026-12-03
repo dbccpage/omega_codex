@@ -1,8 +1,8 @@
-import geometry.nodal_sets.elliptic.CompactSmoothExtension
-import geometry.nodal_sets.elliptic.PartialJetGerm
-import geometry.nodal_sets.elliptic.RealCompactTestDerivative
-import geometry.nodal_sets.elliptic.RealFiniteJetSquare
-import geometry.nodal_sets.elliptic.RealSmoothCutoffJetBound
+import Geometry.NodalSets.Elliptic.CompactSmoothExtension
+import Geometry.NodalSets.Elliptic.PartialJetGerm
+import Geometry.NodalSets.Elliptic.RealCompactTestDerivative
+import Geometry.NodalSets.Elliptic.RealFiniteJetSquare
+import Geometry.NodalSets.Elliptic.RealSmoothCutoffJetBound
 
 namespace OAI
 

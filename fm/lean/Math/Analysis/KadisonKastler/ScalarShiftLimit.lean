@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarPullbackWeakGraph
-import analysis.kadison_kastler.ScalarShiftCesaro
+import Analysis.KadisonKastler.ScalarPullbackWeakGraph
+import Analysis.KadisonKastler.ScalarShiftCesaro
 
 namespace OAI
 

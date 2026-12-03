@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.RadiusRoster
-import combinatorics.uniform_k_server.PiFirstHit
-import combinatorics.uniform_k_server.TierRadius
+import Combinatorics.UniformKServer.RadiusRoster
+import Combinatorics.UniformKServer.PiFirstHit
+import Combinatorics.UniformKServer.TierRadius
 
 namespace OAI
 

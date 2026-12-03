@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveSource
-import number_theory.dirichlet_l.descent.FirstOriginalProfileAssembly
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveSource
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileAssembly
 
 namespace OAI
 

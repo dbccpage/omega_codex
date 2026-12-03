@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.OperatorMeanFieldReduction
-import probability.benjamini_schramm.RadiusTransfer
+import Probability.BenjaminiSchramm.OperatorMeanFieldReduction
+import Probability.BenjaminiSchramm.RadiusTransfer
 
 namespace OAI
 

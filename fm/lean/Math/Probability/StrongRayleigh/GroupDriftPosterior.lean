@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.GroupDrift
-import probability.strong_rayleigh.PosteriorLimit
+import Probability.StrongRayleigh.GroupDrift
+import Probability.StrongRayleigh.PosteriorLimit
 
 namespace OAI
 

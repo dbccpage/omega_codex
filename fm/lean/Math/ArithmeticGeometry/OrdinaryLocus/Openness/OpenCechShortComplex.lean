@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenCechCohomology
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechCohomology
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Open Cech Short Complex -/

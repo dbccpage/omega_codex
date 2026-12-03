@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.Transform
-import linear_algebra.finite_fourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.Transform
+import LinearAlgebra.FiniteFourier.CircuitReindex
 import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 

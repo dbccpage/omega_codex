@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorPassIntervalData
-import computability.vpvnp.CompressorExecutionTrace
+import Computability.VPVNP.CompressorPassIntervalData
+import Computability.VPVNP.CompressorExecutionTrace
 
 /-! # Prepending the four deterministic cursor rows to selected compressor traces
 

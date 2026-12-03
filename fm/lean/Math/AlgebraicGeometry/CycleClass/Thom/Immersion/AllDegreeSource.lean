@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueDerivedComparison
-import algebraic_geometry.cycle_class.thom.immersion.SourceSheaf
-import algebraic_geometry.cycle_class.thom.immersion.ShiftSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueDerivedComparison
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SourceSheaf
+import AlgebraicGeometry.CycleClass.Thom.Immersion.ShiftSections
 
 /-! # All Degree Source -/
 

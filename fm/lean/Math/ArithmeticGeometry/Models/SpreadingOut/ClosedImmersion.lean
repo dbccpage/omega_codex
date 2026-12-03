@@ -1,7 +1,7 @@
-import arithmetic_geometry.models.spreading_out.Fg
-import arithmetic_geometry.models.spreading_out.SchematicClosure
-import arithmetic_geometry.models.Foundations
-import arithmetic_geometry.models.ModelFiniteness
+import ArithmeticGeometry.Models.SpreadingOut.Fg
+import ArithmeticGeometry.Models.SpreadingOut.SchematicClosure
+import ArithmeticGeometry.Models.Foundations
+import ArithmeticGeometry.Models.ModelFiniteness
 
 /-! # Closed Immersion -/
 

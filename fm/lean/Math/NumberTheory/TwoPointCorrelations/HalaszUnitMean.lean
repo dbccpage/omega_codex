@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszPrimePowerLogBound
-import number_theory.two_point_correlations.HalaszUnitEuler
+import NumberTheory.TwoPointCorrelations.HalaszPrimePowerLogBound
+import NumberTheory.TwoPointCorrelations.HalaszUnitEuler
 
 namespace OAI
 

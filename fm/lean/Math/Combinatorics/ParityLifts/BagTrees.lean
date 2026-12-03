@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.Witnesses
+import Combinatorics.ParityLifts.Witnesses
 
 namespace OAI
 

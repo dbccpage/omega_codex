@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

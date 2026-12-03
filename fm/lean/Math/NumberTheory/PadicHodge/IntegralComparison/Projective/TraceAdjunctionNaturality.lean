@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.functor.TraceTransport
-import number_theory.padic_hodge.integral_comparison.projective.PureFactorizationTrace
-import number_theory.padic_hodge.integral_comparison.projective.PureTrace
-import number_theory.padic_hodge.integral_comparison.projective_refinement.DualMap
-import number_theory.padic_hodge.integral_comparison.projective_refinement.FixedMap
+import NumberTheory.PadicHodge.IntegralComparison.Functor.TraceTransport
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PureFactorizationTrace
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PureTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.DualMap
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.FixedMap
 
 /-! # Trace Adjunction Naturality -/
 

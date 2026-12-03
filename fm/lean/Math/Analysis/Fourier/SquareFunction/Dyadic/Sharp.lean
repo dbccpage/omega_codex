@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.dyadic.GoodLambda
-import analysis.fourier.square_function.dyadic.Boxes
+import Analysis.Fourier.SquareFunction.Dyadic.GoodLambda
+import Analysis.Fourier.SquareFunction.Dyadic.Boxes
 
 /-! Finite-level dyadic sharp-function estimates, with the root-average term
 kept explicitly for subsequent passage to the whole space. -/

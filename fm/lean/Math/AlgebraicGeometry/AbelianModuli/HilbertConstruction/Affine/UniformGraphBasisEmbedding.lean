@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.BasisEmbeddingFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.UniformGraphPowerGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldSectionIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphPowerEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.BasisEmbeddingFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.UniformGraphPowerGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldSectionIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphPowerEmbedding
 
 /-! # Uniform Graph Basis Embedding -/
 

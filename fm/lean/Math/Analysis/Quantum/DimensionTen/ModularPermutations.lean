@@ -1,7 +1,7 @@
-import analysis.quantum.dimension_ten.FrobeniusRoots
-import analysis.quantum.dimension_ten.Mod131Result
-import analysis.quantum.dimension_ten.Mod139Result
-import analysis.quantum.dimension_ten.RootPermutation
+import Analysis.Quantum.DimensionTen.FrobeniusRoots
+import Analysis.Quantum.DimensionTen.Mod131Result
+import Analysis.Quantum.DimensionTen.Mod139Result
+import Analysis.Quantum.DimensionTen.RootPermutation
 
 namespace OAI
 

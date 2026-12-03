@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedPreviousPitch
-import hierarchy.DescentDatePortArchivePitchRoom
+import Hierarchy.DescentSeedPreviousPitch
+import Hierarchy.DescentDatePortArchivePitchRoom
 
 namespace OAI
 /-! # The two packed buses of the selected initial physical register -/

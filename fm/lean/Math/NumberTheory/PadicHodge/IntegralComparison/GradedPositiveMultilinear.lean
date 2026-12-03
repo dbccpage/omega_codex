@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.GradedPositiveProduct
-import number_theory.padic_hodge.integral_comparison.MultilinearSpanningNonzero
+import NumberTheory.PadicHodge.IntegralComparison.GradedPositiveProduct
+import NumberTheory.PadicHodge.IntegralComparison.MultilinearSpanningNonzero
 
 /-! # Graded Positive Multilinear -/
 

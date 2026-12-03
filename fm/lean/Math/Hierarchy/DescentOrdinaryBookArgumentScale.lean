@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBookMouthRate
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentArgumentUnitScale
+import Hierarchy.DescentOrdinaryBookMouthRate
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentArgumentUnitScale
 
 namespace OAI
 /-! # The full argument width purchased by the actual ticket and prior register header -/

@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedDiskConditional
-import probability.sle.geometry.ExtendedDiskAngle
+import Probability.SLE.Gauge.PrescribedDiskConditional
+import Probability.SLE.Geometry.ExtendedDiskAngle
 
 namespace OAI
 

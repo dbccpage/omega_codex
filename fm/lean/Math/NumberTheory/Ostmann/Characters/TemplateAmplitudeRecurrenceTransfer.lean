@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceOffDiagonalBounds
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceOffDiagonalBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.diluted_spin.MeasurableProjector
-import probability.diluted_spin.ParameterRate
-import probability.diluted_spin.RootProjectionShiftError
+import Probability.DilutedSpin.MeasurableProjector
+import Probability.DilutedSpin.ParameterRate
+import Probability.DilutedSpin.RootProjectionShiftError
 
 namespace OAI
 

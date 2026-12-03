@@ -1,4 +1,4 @@
-import computability.vpvnp.AffinePinQuery
+import Computability.VPVNP.AffinePinQuery
 
 /-! # Bounded native evaluation of an affine coefficient over the advised field -/
 

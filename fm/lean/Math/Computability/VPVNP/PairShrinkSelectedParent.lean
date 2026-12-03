@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkSelectedOccurrence
-import computability.vpvnp.PairShrinkRoleParent
-import computability.vpvnp.PairVertexRoleNativeLeaf
+import Computability.VPVNP.PairShrinkSelectedOccurrence
+import Computability.VPVNP.PairShrinkRoleParent
+import Computability.VPVNP.PairVertexRoleNativeLeaf
 
 /-! # The prepared parent packet at each selected shrinking row -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.triangle_removal.process.LookupGraph
-import combinatorics.triangle_removal.process.NonrootForest
-import combinatorics.triangle_removal.process.PathPattern
-import combinatorics.triangle_removal.process.ValidIndexedAttachments
-import combinatorics.triangle_removal.coupling.OrderedSuffix
+import Combinatorics.TriangleRemoval.Process.LookupGraph
+import Combinatorics.TriangleRemoval.Process.NonrootForest
+import Combinatorics.TriangleRemoval.Process.PathPattern
+import Combinatorics.TriangleRemoval.Process.ValidIndexedAttachments
+import Combinatorics.TriangleRemoval.Coupling.OrderedSuffix
 
 namespace OAI
 

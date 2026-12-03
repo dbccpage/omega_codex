@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.SphericalCommonExtension
-import topology.artin_groups.parabolic_intersections.PointedSphericalNoChain
-import topology.artin_groups.parabolic_intersections.ProperPositiveSupport
-import topology.artin_groups.harmonic.UnfoldedInclusionRange
+import Topology.ArtinGroups.ParabolicIntersections.SphericalCommonExtension
+import Topology.ArtinGroups.ParabolicIntersections.PointedSphericalNoChain
+import Topology.ArtinGroups.ParabolicIntersections.ProperPositiveSupport
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusionRange
 
 namespace OAI
 

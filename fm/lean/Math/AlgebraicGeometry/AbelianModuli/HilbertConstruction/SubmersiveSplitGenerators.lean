@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubmersiveSplitEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubmersiveSplitEvaluation
 import Mathlib.RingTheory.Extension.Generators
 
 /-! # Submersive Split Generators -/

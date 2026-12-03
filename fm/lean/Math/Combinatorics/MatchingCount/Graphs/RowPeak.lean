@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.RatWeight
+import Combinatorics.MatchingCount.Graphs.RatWeight
 
 namespace OAI
 

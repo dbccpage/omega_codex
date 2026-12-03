@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentDatedOverlapAperture
 
 namespace OAI
 /-! # Repack the retained ordinary profile before staging the current matcher -/

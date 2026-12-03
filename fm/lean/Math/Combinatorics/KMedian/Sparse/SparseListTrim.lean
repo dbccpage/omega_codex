@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.geometry.TrimIntegerLaw
-import combinatorics.k_median.sparse.SparseMap
-import combinatorics.k_median.geometry.SortedListEncoding
-import combinatorics.k_median.programs.PivotListProgram
+import Combinatorics.KMedian.Geometry.TrimIntegerLaw
+import Combinatorics.KMedian.Sparse.SparseMap
+import Combinatorics.KMedian.Geometry.SortedListEncoding
+import Combinatorics.KMedian.Programs.PivotListProgram
 
 namespace OAI
 

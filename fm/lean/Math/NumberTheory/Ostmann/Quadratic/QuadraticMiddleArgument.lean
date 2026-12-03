@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticEvenFourier
-import number_theory.ostmann.quadratic.QuadraticSecondScale
+import NumberTheory.Ostmann.Quadratic.QuadraticEvenFourier
+import NumberTheory.Ostmann.Quadratic.QuadraticSecondScale
 
 namespace OAI
 

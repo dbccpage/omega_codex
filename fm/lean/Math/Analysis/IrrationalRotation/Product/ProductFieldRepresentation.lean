@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ProductFactorStructure
-import analysis.irrational_rotation.product.ProductProjectionFields
-import analysis.irrational_rotation.product.ProductFactorSource
+import Analysis.IrrationalRotation.Model.ProductFactorStructure
+import Analysis.IrrationalRotation.Product.ProductProjectionFields
+import Analysis.IrrationalRotation.Product.ProductFactorSource
 
 namespace OAI
 

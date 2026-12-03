@@ -1,5 +1,5 @@
-import hierarchy.DescentResetResidentSplits
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentResetResidentSplits
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Issue the reset's complete per-suffix split pass on the newly repacked field bank -/

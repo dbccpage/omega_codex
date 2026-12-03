@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.rational.PeriodEq
-import representation_theory.theta.geometric.AwayLattice
-import representation_theory.theta.geometric.torus.Hom
+import RepresentationTheory.Theta.Geometric.Rational.PeriodEq
+import RepresentationTheory.Theta.Geometric.AwayLattice
+import RepresentationTheory.Theta.Geometric.Torus.Hom
 
 /-! # Period CM -/
 

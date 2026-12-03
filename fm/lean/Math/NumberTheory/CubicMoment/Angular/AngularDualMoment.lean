@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeDualMoment
-import number_theory.cubic_moment.angular.AngularTruncatedDual
+import NumberTheory.CubicMoment.Estimates.HeckeDualMoment
+import NumberTheory.CubicMoment.Angular.AngularTruncatedDual
 
 namespace OAI
 

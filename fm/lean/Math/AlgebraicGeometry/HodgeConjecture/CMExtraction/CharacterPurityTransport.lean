@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.ExtremeSlopesGeometricForced
-import algebraic_geometry.hodge_conjecture.cm_extraction.SameTestProjector
+import NumberTheory.PadicHodge.ExtremeSlopesGeometricForced
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SameTestProjector
 
 /-! # Character Purity Transport -/
 

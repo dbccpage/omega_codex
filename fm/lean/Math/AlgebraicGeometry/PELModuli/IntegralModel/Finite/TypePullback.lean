@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
-import algebraic_geometry.sheaf_cohomology.projective.Invertible
-import algebraic_geometry.quotients.finite_descent.OpenPullbackIs
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.Invertible
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenPullbackIs
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
 
 /-! # Type Pullback -/

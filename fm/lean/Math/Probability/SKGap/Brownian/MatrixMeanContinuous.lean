@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.GeneralTemplateRegularity
-import probability.sk_gap.gaussian.GaussianProductPower
+import Probability.SKGap.Localization.GeneralTemplateRegularity
+import Probability.SKGap.Gaussian.GaussianProductPower
 
 namespace OAI
 

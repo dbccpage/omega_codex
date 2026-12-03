@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.UniversalRowMismatchProgram
-import algorithms.subexponential_sat.subexp.MatrixInputTypes
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowMismatchProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixInputTypes
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Refinement
+import Combinatorics.VariableWL.Refinement
 
 namespace OAI
 

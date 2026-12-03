@@ -1,4 +1,4 @@
-import probability.cube_shuffle.ButterflyCycles
+import Probability.CubeShuffle.ButterflyCycles
 
 namespace OAI
 

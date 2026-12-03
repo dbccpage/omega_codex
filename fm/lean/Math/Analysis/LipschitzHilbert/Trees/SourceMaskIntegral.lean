@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MaskNormalization
-import analysis.lipschitz_hilbert.estimates.PopularTopCountPowers
+import Analysis.LipschitzHilbert.Estimates.MaskNormalization
+import Analysis.LipschitzHilbert.Estimates.PopularTopCountPowers
 
 namespace OAI
 

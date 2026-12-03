@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ResultantNormRigidity
+import NumberTheory.PadicHodge.IntegralComparison.ResultantNormRigidity
 import Mathlib.NumberTheory.Padics.RingHoms
 
 /-! # Natural Resultant Rigidity -/

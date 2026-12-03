@@ -1,5 +1,5 @@
-import probability.sle.gauge.UniformRibbonStep
-import probability.sle.gauge.RandomPassageBounds
+import Probability.SLE.Gauge.UniformRibbonStep
+import Probability.SLE.Gauge.RandomPassageBounds
 
 namespace OAI
 

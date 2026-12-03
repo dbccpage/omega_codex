@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestLevel
-import representation_theory.theta.geometric.intrinsic.RationalExponential
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.MarkedAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestLevel
+import RepresentationTheory.Theta.Geometric.Intrinsic.RationalExponential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.MarkedAction
 
 /-! # Test Level Exponential -/
 

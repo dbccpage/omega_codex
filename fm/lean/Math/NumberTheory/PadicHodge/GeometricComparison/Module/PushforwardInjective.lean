@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.module.SheafLocalExactness
+import NumberTheory.PadicHodge.GeometricComparison.Module.SheafLocalExactness
 import Mathlib.CategoryTheory.Sites.Pullback
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 

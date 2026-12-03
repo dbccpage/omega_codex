@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideDataWorkspace
-import hierarchy.TaggedWideStagePool
-import hierarchy.TaggedWireRoleRoomBudget
-import hierarchy.TaggedWireArchiveAperture
+import Hierarchy.TaggedWideDataWorkspace
+import Hierarchy.TaggedWideStagePool
+import Hierarchy.TaggedWireRoleRoomBudget
+import Hierarchy.TaggedWireArchiveAperture
 
 namespace OAI
 /-! # Width of the actual common data workspace on the physical board -/

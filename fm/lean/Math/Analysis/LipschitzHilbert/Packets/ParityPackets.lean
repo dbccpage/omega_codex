@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ParityPartialSums
-import analysis.lipschitz_hilbert.fourier.GeneralAnnularVariation
+import Analysis.LipschitzHilbert.Estimates.ParityPartialSums
+import Analysis.LipschitzHilbert.Fourier.GeneralAnnularVariation
 
 namespace OAI
 

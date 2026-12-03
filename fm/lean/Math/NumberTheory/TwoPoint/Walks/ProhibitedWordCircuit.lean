@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.ProhibitedCircuitBounds
-import number_theory.two_point.circuits.CircuitBooleanOps
-import number_theory.two_point.walks.ProhibitedDensity
-import number_theory.two_point.bounds.PrimeLiteralEncoding
+import NumberTheory.TwoPoint.Walks.ProhibitedCircuitBounds
+import NumberTheory.TwoPoint.Circuits.CircuitBooleanOps
+import NumberTheory.TwoPoint.Walks.ProhibitedDensity
+import NumberTheory.TwoPoint.Bounds.PrimeLiteralEncoding
 
 namespace OAI
 

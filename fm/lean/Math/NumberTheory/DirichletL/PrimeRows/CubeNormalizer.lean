@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.PrincipalNormalized
+import NumberTheory.DirichletL.Detector.PrincipalNormalized
 
 namespace OAI
 

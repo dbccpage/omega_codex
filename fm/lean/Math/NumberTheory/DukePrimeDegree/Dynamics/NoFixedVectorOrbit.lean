@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RootVectorDensity
-import number_theory.duke_prime_degree.geometry.RationalFixedVectors
-import number_theory.duke_prime_degree.dynamics.OrbitRationality
+import NumberTheory.DukePrimeDegree.Geometry.RootVectorDensity
+import NumberTheory.DukePrimeDegree.Geometry.RationalFixedVectors
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitRationality
 
 namespace OAI
 

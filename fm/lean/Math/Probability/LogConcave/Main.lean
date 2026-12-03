@@ -1,18 +1,18 @@
 import Mathlib
-import probability.log_concave.jet_estimates.ClosedWireLintegralBound
-import probability.log_concave.jet_estimates.Reindex
-import probability.log_concave.lower_bounds.HardEigenOutput
-import probability.log_concave.oracle_programs.NoisyCenterSquaredError
-import probability.log_concave.sampling.MatrixColor
-import probability.log_concave.oracle_programs.DampingCoefficient
-import probability.log_concave.sampling.HarmonicMeanTaylorRms
-import probability.log_concave.dynamics.StationaryIntegral
-import probability.log_concave.numerics.TaylorRemainderRms
-import probability.log_concave.oracle_programs.ShiftInvariant
-import probability.log_concave.oracle_programs.MeanTreeBase
-import probability.log_concave.oracle_programs.PairDistBounds
-import probability.log_concave.oracle_programs.SampleCorrect
-import probability.log_concave.sampling.MixingEnvelope
+import Probability.LogConcave.JetEstimates.ClosedWireLintegralBound
+import Probability.LogConcave.JetEstimates.Reindex
+import Probability.LogConcave.LowerBounds.HardEigenOutput
+import Probability.LogConcave.OraclePrograms.NoisyCenterSquaredError
+import Probability.LogConcave.Sampling.MatrixColor
+import Probability.LogConcave.OraclePrograms.DampingCoefficient
+import Probability.LogConcave.Sampling.HarmonicMeanTaylorRms
+import Probability.LogConcave.Dynamics.StationaryIntegral
+import Probability.LogConcave.Numerics.TaylorRemainderRms
+import Probability.LogConcave.OraclePrograms.ShiftInvariant
+import Probability.LogConcave.OraclePrograms.MeanTreeBase
+import Probability.LogConcave.OraclePrograms.PairDistBounds
+import Probability.LogConcave.OraclePrograms.SampleCorrect
+import Probability.LogConcave.Sampling.MixingEnvelope
 
 namespace OAI
 

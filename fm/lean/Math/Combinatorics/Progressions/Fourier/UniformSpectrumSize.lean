@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.UniformScaledRetainedCharacters
+import Combinatorics.Progressions.Fourier.UniformScaledRetainedCharacters
 
 namespace OAI
 

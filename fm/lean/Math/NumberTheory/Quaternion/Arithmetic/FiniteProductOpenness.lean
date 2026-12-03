@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.BlockAssembly
-import number_theory.quaternion.arithmetic.PrimeBlockArithmeticOpenness
+import NumberTheory.Quaternion.Arithmetic.BlockAssembly
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockArithmeticOpenness
 
 /-! # Finite Product Openness -/
 

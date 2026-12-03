@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.SheafSections
+import AlgebraicTopology.Cohomology.Singular.SheafSections
 import Mathlib.Topology.Sheaves.Stalks
 
 /-! # Sheaf Gluing -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.Support
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Support
 
 /-! # Point Support -/
 

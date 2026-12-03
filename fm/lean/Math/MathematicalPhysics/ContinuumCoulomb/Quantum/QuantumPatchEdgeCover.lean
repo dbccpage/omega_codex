@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPatchPhysical
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellRouteCatalog
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPatchPhysical
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellRouteCatalog
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialMetricForcing
+import Geometry.SurfaceImmersion.Correction.PolynomialMetricForcing
 
 namespace OAI
 

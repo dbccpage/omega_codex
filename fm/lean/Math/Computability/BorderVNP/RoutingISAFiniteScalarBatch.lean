@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAFiniteScalarRow
-import computability.border_vnp.RoutingISAAddressProof
-import computability.border_vnp.FiniteDiagonalUnitTraceProduct
+import Computability.BorderVNP.RoutingISAFiniteScalarRow
+import Computability.BorderVNP.RoutingISAAddressProof
+import Computability.BorderVNP.FiniteDiagonalUnitTraceProduct
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Chronological finite-field scalar calls after the owned cell validators

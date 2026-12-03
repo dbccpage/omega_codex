@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.InflatedConjugacy
-import analysis.kadison_kastler.FiniteFactorApplication
+import Analysis.KadisonKastler.InflatedConjugacy
+import Analysis.KadisonKastler.FiniteFactorApplication
 
 namespace OAI
 

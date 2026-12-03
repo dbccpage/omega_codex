@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.SpectralGroupIdentification
-import probability.invariant_ising.spectral.SpectralReconstruction
-import probability.invariant_ising.arrays.ReplicaProductRoots
+import Probability.InvariantIsing.Spectral.SpectralGroupIdentification
+import Probability.InvariantIsing.Spectral.SpectralReconstruction
+import Probability.InvariantIsing.Arrays.ReplicaProductRoots
 
 namespace OAI
 

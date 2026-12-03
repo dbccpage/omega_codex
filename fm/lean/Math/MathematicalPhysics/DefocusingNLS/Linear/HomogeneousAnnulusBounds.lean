@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousAnnulusScaling
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousAnnulusScaling
 
 namespace OAI
 

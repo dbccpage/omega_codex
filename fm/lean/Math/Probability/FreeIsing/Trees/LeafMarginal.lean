@@ -1,5 +1,5 @@
-import probability.free_ising.energy.FiniteLeafCovariance
-import probability.free_ising.gibbs.LeafMessage
+import Probability.FreeIsing.Energy.FiniteLeafCovariance
+import Probability.FreeIsing.Gibbs.LeafMessage
 
 namespace OAI
 

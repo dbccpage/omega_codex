@@ -1,5 +1,5 @@
-import hierarchy.TaggedSliceData
-import hierarchy.CorrectionFrame
+import Hierarchy.TaggedSliceData
+import Hierarchy.CorrectionFrame
 
 namespace OAI
 /-! # Product identities for payload slices of independent tagged records -/

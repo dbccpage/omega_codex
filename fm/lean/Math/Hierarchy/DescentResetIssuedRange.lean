@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTerminalRegisterLayout
-import hierarchy.DescentRangeRegisterRAM
-import hierarchy.DescentTerminalResetDatedFields
+import Hierarchy.DescentResetTerminalRegisterLayout
+import Hierarchy.DescentRangeRegisterRAM
+import Hierarchy.DescentTerminalResetDatedFields
 
 namespace OAI
 /-! # The literal scalar register after the final scatter at a reset date -/

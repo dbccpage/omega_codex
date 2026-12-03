@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.LocalOrthogonality
+import Analysis.LipschitzEquivalence.LocalOrthogonality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.CoupledIsometry
-import analysis.laughlin.spin.Basis
+import Analysis.Laughlin.Pair.CoupledIsometry
+import Analysis.Laughlin.Spin.Basis
 
 namespace OAI
 

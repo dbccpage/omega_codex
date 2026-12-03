@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import combinatorics.progressions.estimates.SquarefreeAdaptedLieAlgebra
+import Combinatorics.Progressions.Estimates.SquarefreeAdaptedLieAlgebra
 
 namespace OAI
 

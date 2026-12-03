@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.MultimodularEndFaces
-import analysis.tracial_cohomology.NormalReduction
+import Analysis.BoundedHochschild.MultimodularEndFaces
+import Analysis.TracialCohomology.NormalReduction
 
 namespace OAI
 

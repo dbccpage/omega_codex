@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayObservation
-import probability.free_ising.estimates.ProgressivePrimitiveFubini
+import Probability.FreeIsing.Brownian.ArrayObservation
+import Probability.FreeIsing.Estimates.ProgressivePrimitiveFubini
 
 namespace OAI
 

@@ -8,8 +8,8 @@ import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 import Mathlib.Geometry.Manifold.VectorBundle.Tangent
 import Mathlib.Topology.Instances.Rat
 import Mathlib.Topology.MetricSpace.IsometricSMul
-import combinatorics.progressions.estimates.RiemannianLipschitz
-import combinatorics.progressions.nilpotent.BCHChartCutoffSmooth
+import Combinatorics.Progressions.Estimates.RiemannianLipschitz
+import Combinatorics.Progressions.Nilpotent.BCHChartCutoffSmooth
 
 namespace OAI
 

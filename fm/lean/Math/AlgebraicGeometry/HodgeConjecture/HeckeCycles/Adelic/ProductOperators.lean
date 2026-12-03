@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.RealOperators
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.FiniteOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.RealOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.FiniteOperators
 
 /-! # Product Operators -/
 

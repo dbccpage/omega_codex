@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOrdinaryVenueModel
-import hierarchy.DescentNamedOrdinaryVenue
-import hierarchy.DescentDatedPublicOrdinary
+import Hierarchy.DescentDatedOrdinaryVenueModel
+import Hierarchy.DescentNamedOrdinaryVenue
+import Hierarchy.DescentDatedPublicOrdinary
 
 namespace OAI
 /-! # Addresses and programs for ordinary return depend only on their original date -/

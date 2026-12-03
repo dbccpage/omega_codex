@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedRootRoom
-import hierarchy.DescentPreparedRootInputs
-import hierarchy.DescentOperandPreparedPackets
+import Hierarchy.DescentIssuedRootRoom
+import Hierarchy.DescentPreparedRootInputs
+import Hierarchy.DescentOperandPreparedPackets
 
 namespace OAI
 /-! # Address checks for the literal prior reset packet columns -/

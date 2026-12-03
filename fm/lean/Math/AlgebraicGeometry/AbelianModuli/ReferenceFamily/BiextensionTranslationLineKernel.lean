@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.InfinitesimalTranslation
-import algebraic_geometry.abelian_moduli.reference_family.dual.TestLineTriviality
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterLineKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.InfinitesimalTranslation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TestLineTriviality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterLineKernel
 
 /-! # Biextension Translation Line Kernel -/
 

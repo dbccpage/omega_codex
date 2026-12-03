@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedOneElectronGap
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedComplement
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedOneElectronGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedComplement
 
 namespace OAI
 

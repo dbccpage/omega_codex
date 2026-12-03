@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.Cuntz
+import Analysis.Pureness.Stabilization.Cuntz
 
 namespace OAI
 noncomputable section

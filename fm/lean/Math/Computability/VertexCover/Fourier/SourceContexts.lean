@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.ClauseVerifier
+import Computability.VertexCover.PCP.ClauseVerifier
 
 namespace OAI
 

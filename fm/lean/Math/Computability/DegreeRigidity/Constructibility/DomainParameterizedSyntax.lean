@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.HierarchyCertificatePower
-import computability.degree_rigidity.representation.AmbientDegreeSyntax
+import Computability.DegreeRigidity.Constructibility.HierarchyCertificatePower
+import Computability.DegreeRigidity.Representation.AmbientDegreeSyntax
 
 namespace OAI
 

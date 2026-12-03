@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothImageScalar
-import analysis.circle_domains.topology.ConformalSphericalMetric
+import Analysis.CircleDomains.Sobolev.SmoothImageScalar
+import Analysis.CircleDomains.Topology.ConformalSphericalMetric
 
 namespace OAI
 

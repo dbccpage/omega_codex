@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeRectangleWeights
+import LinearAlgebra.FiniteFourier.PrimeRectangleWeights
 
 /-! # Incidence costs of free rectangles
 

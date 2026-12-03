@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.FieldCoordinates
-import representation_theory.weil.unitary_splitting.FrameTransport
+import RepresentationTheory.Weil.UnitarySplitting.FieldCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.FrameTransport
 
 /-! # Archimedean Quadratic -/
 

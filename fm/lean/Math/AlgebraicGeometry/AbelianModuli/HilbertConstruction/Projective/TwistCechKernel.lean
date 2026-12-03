@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TwistTupleCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.AllPairCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TwistTupleCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.AllPairCompatibility
 
 /-! # Twist Cech Kernel -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.ArbitraryRealJunta
+import Combinatorics.IndependentSets.Reduction.ArbitraryRealJunta
 
 namespace OAI
 

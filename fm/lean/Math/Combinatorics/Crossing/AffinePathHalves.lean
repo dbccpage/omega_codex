@@ -1,4 +1,4 @@
-import combinatorics.crossing.IntervalSegments
+import Combinatorics.Crossing.IntervalSegments
 import Mathlib.Tactic.Ring
 
 namespace OAI

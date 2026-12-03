@@ -1,4 +1,4 @@
-import topology.coarse_assembly.BinaryHilbertSum
+import Topology.CoarseAssembly.BinaryHilbertSum
 import Mathlib.Algebra.Star.StarProjection
 import Mathlib.Tactic.NoncommRing
 

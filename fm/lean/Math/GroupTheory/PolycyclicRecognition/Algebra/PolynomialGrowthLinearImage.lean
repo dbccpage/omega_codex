@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.RegularWalkHarmonic
+import GroupTheory.PolycyclicRecognition.Analysis.RegularWalkHarmonic
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 namespace OAI

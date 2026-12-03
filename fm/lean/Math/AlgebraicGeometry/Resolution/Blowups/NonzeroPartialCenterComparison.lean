@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NonzeroPartialHomogenizedComparison
-import algebraic_geometry.resolution.blowups.CenterPreservingComparison
+import AlgebraicGeometry.Resolution.Blowups.NonzeroPartialHomogenizedComparison
+import AlgebraicGeometry.Resolution.Blowups.CenterPreservingComparison
 
 /-! # Nonzero Partial Center Comparison -/
 

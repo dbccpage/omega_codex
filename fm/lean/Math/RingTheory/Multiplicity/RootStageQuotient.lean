@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.PerfectionAcyclicity
-import ring_theory.multiplicity.ScalarQuotientTransport
+import RingTheory.Multiplicity.PerfectionAcyclicity
+import RingTheory.Multiplicity.ScalarQuotientTransport
 
 namespace OAI
 

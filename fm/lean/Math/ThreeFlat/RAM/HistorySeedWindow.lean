@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInitialImage
-import three_flat.ram.HistoryNodeAddress
+import ThreeFlat.RAM.HistoryInitialImage
+import ThreeFlat.RAM.HistoryNodeAddress
 
 namespace OAI
 /-! # Seed workspace, chronological row addresses and the frame of one native publication -/

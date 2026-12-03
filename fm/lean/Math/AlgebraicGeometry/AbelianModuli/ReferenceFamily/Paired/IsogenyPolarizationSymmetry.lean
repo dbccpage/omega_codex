@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.GroupObjects
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.GroupObjects
 
 /-! # Isogeny Polarization Symmetry -/
 

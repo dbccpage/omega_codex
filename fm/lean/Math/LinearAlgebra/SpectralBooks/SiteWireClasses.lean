@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.MaskDiagonalPrice
-import linear_algebra.spectral_books.SiteRankFunctional
-import linear_algebra.spectral_books.WireProduct
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+import LinearAlgebra.SpectralBooks.SiteRankFunctional
+import LinearAlgebra.SpectralBooks.WireProduct
 
 /-! # Three-site wire classes as partial diagonals -/
 

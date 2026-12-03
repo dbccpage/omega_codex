@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.RationalCoordinates
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
 
 /-! # Real Structure -/
 

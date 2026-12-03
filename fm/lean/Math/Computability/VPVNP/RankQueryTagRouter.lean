@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackEngineSpec
-import computability.vpvnp.RAMTapeUnaryWordValue
+import Computability.VPVNP.RankQueryStackEngineSpec
+import Computability.VPVNP.RAMTapeUnaryWordValue
 
 /-! # Fixed finite control for the low bits of a descriptor tag
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelISAEdge
-import computability.border_vnp.CubeMeanRows
+import Computability.BorderVNP.CubeLabelISAEdge
+import Computability.BorderVNP.CubeMeanRows
 
 /-! # Identifying native cable contributions with the public mean numerators -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.SectionValueChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.LineBundleEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.FrameOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.SectionValueChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.LineBundleEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.FrameOpenCover
 
 /-! # Framed Evaluation Comparison -/
 

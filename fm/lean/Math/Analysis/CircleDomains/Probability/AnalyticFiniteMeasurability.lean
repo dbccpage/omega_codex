@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.AnalyticWordBranch
+import Analysis.CircleDomains.Selection.AnalyticWordBranch
 
 namespace OAI
 

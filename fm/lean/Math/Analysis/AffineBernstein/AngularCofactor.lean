@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.AngularCalculus
-import analysis.affine_bernstein.CofactorCodazzi
+import Analysis.AffineBernstein.AngularCalculus
+import Analysis.AffineBernstein.CofactorCodazzi
 
 namespace OAI
 

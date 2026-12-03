@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayRows
+import Computability.VPVNP.MacaulayRows
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

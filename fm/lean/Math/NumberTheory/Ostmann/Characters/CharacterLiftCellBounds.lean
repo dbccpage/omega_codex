@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterFullPrimeCells
+import NumberTheory.Ostmann.Characters.CharacterFullPrimeCells
 
 namespace OAI
 

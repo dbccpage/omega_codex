@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Consecutive immutable native output arenas -/

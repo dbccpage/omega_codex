@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDyadicDilation
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicDilation
 
 namespace OAI
 

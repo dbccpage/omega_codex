@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarSpill
-import hierarchy.TaggedWireRoleSides
-import hierarchy.TaggedWireTurnStartRead
-import hierarchy.ProtocolRAMDateSpillTurns
+import Hierarchy.TaggedWideCalendarSpill
+import Hierarchy.TaggedWireRoleSides
+import Hierarchy.TaggedWireTurnStartRead
+import Hierarchy.ProtocolRAMDateSpillTurns
 
 namespace OAI
 /-! # Both signed role and absolute bit-offset fields of the dated turn compiler -/

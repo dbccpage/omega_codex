@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.dirichlet.MovingBarriers
-import analysis.fourier.wave_packets.PaddedTrivialization
-import analysis.pde.concentration.ActualEnergy
+import Analysis.Fourier.WavePackets.Dirichlet.MovingBarriers
+import Analysis.Fourier.WavePackets.PaddedTrivialization
+import Analysis.PDE.Concentration.ActualEnergy
 
 noncomputable section
 open Set Metric Module

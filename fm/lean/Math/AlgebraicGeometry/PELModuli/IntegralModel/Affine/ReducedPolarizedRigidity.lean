@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.StratumRigidity
-import algebraic_geometry.pel_moduli.integral_model.affine.PolarizationEmbedding
-import algebraic_geometry.pel_moduli.integral_model.finite.OpenPolarizedRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.StratumRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.PolarizationEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.OpenPolarizedRigidity
 
 /-! # Reduced Polarized Rigidity -/
 

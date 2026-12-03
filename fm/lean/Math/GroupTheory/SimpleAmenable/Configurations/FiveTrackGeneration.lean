@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.BooleanCoordinateGeneration
-import group_theory.simple_amenable.central_covers.ConditionalBooleanGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.BooleanCoordinateGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.ConditionalBooleanGeneration
 
 namespace OAI
 

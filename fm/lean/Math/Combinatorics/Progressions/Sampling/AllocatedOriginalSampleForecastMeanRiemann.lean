@@ -1,6 +1,6 @@
-import combinatorics.progressions.probability.GenericProbabilityProductMapIntegral
-import combinatorics.progressions.probability.GenericSampleExpectation
-import combinatorics.progressions.sampling.AllocatedOriginalSampleForecastAtom
+import Combinatorics.Progressions.Probability.GenericProbabilityProductMapIntegral
+import Combinatorics.Progressions.Probability.GenericSampleExpectation
+import Combinatorics.Progressions.Sampling.AllocatedOriginalSampleForecastAtom
 
 namespace OAI
 

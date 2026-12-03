@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ZeroUnbalancedOriginalDeleted
-import number_theory.dirichlet_l.energy.ReferenceDeletionEnergy
+import NumberTheory.DirichletL.Energy.ZeroUnbalancedOriginalDeleted
+import NumberTheory.DirichletL.Energy.ReferenceDeletionEnergy
 
 namespace OAI
 

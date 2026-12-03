@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.Model
-import mathematical_physics.navier_stokes.balanced_transport.RationalAlgorithms
+import MathematicalPhysics.NavierStokes.BalancedTransport.Model
+import MathematicalPhysics.NavierStokes.BalancedTransport.RationalAlgorithms
 
 namespace OAI
 

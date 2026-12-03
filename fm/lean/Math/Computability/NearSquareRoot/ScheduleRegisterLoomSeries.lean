@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleRegisterLoomColumn
+import Computability.NearSquareRoot.ScheduleRegisterLoomColumn
 
 /-!
 # A fixed-register builder for varying finite P192 series

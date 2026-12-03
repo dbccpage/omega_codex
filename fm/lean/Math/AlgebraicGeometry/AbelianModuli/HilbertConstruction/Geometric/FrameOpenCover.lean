@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.ResidueField
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Polynomials
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.IndexedProjectiveFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Polynomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.IndexedProjectiveFrames
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.AlgebraicGeometry.AffineScheme
 

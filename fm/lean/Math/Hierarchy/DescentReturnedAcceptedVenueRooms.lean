@@ -1,5 +1,5 @@
-import hierarchy.DescentAcceptedRegisteredVenue
-import hierarchy.DescentNamedPositiveVenueRooms
+import Hierarchy.DescentAcceptedRegisteredVenue
+import Hierarchy.DescentNamedPositiveVenueRooms
 
 namespace OAI
 /-! # Accepted ballots return the full successor venue on the original machine with its attained dated ceilings -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalFiberIsoTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareLine
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionFactor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalFiberIsoTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareLine
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionFactor
 
 /-! # Symmetry Fibers -/
 

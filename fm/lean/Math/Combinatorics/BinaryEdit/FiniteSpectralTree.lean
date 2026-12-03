@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.SparseActivity
-import combinatorics.binary_edit.FiniteActivityBridge
+import Combinatorics.BinaryEdit.SparseActivity
+import Combinatorics.BinaryEdit.FiniteActivityBridge
 
 namespace OAI
 

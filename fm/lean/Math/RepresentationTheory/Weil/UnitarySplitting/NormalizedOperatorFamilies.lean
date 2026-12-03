@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.PositiveCommutation
+import RepresentationTheory.Weil.UnitarySplitting.PositiveCommutation
 
 /-! # Normalized Operator Families -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.StableSubgroup
-import algebraic_geometry.abelian_moduli.reference_family.TorsionSubgroupStability
-import algebraic_geometry.abelian_scheme.torsion_quotient.RepresentabilityAnd
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StableSubgroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionSubgroupStability
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.RepresentabilityAnd
 
 /-! # Stable Unmarked Subgroups -/
 

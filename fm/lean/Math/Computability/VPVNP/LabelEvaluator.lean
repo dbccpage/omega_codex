@@ -1,8 +1,8 @@
-import computability.vpvnp.EffectiveNullstellensatz
-import computability.vpvnp.ScalarDescent
-import computability.vpvnp.SliceEvaluator
-import computability.vpvnp.SliceField
-import computability.vpvnp.SliceGeometry
+import Computability.VPVNP.EffectiveNullstellensatz
+import Computability.VPVNP.ScalarDescent
+import Computability.VPVNP.SliceEvaluator
+import Computability.VPVNP.SliceField
+import Computability.VPVNP.SliceGeometry
 
 /-!
 # Algebraic descent and the matrix-path identity for the label evaluator

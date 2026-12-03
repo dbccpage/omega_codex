@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ParameterAttenuationConsequences
-import analysis.irrational_rotation.analysis.ConvolutionUniformConstant
+import Analysis.IrrationalRotation.Analysis.ParameterAttenuationConsequences
+import Analysis.IrrationalRotation.Analysis.ConvolutionUniformConstant
 
 namespace OAI
 

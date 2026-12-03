@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.BoundedQueryTemplates
-import combinatorics.hadwiger_counterexample.GramConditionedLaws
+import Combinatorics.HadwigerCounterexample.BoundedQueryTemplates
+import Combinatorics.HadwigerCounterexample.GramConditionedLaws
 
 namespace OAI
 

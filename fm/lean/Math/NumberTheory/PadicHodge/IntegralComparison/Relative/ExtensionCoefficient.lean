@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.CoefficientTotal
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientTotal
-import number_theory.padic_hodge.integral_comparison.finite.TotalCoefficientSquare
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Finite.TotalCoefficientSquare
 
 /-! # Extension Coefficient -/
 

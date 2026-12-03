@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.DisjointProjectiveBlocks
-import algebraic_geometry.intersection_theory.projection_formula.EmbeddedFundamentalSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DisjointProjectiveBlocks
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.EmbeddedFundamentalSupport
 
 /-! # Block Supports -/
 

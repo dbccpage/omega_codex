@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.bfss.ClosedProfiles
-import mathematical_physics.bfss.SobolevGraphs
-import mathematical_physics.bfss.LocalL2
+import MathematicalPhysics.BFSS.ClosedProfiles
+import MathematicalPhysics.BFSS.SobolevGraphs
+import MathematicalPhysics.BFSS.LocalL2
 
 namespace OAI
 

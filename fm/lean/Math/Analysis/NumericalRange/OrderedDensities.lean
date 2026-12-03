@@ -1,4 +1,4 @@
-import analysis.numerical_range.PositiveDensity
+import Analysis.NumericalRange.PositiveDensity
 
 namespace OAI
 

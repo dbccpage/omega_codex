@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCubeL2EmbeddingLemmas
-import geometry.nodal_sets.elliptic.RealMeanSquareDecomposition
+import Geometry.NodalSets.Elliptic.RealCubeL2EmbeddingLemmas
+import Geometry.NodalSets.Elliptic.RealMeanSquareDecomposition
 
 namespace OAI
 

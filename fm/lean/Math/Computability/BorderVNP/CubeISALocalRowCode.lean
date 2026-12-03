@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISALocalRowScan
-import computability.border_vnp.CubeISADeclaredRowFrame
-import computability.border_vnp.CubeISAOwnedRowSetupPacket
+import Computability.BorderVNP.CubeISALocalRowScan
+import Computability.BorderVNP.CubeISADeclaredRowFrame
+import Computability.BorderVNP.CubeISAOwnedRowSetupPacket
 
 /-! # Native per-role verification of the cube declaration
 

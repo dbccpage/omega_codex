@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ParisiHankelDerivative
+import Probability.ParisiFinite.ParisiHankelDerivative
 
 namespace OAI
 

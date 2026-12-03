@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.FrameFirst
+import Optimization.LinearProgramming.RAM.FrameFirst
 
 /-! The first feasibility call of Corollary 1.2, from the ordinary optimization input. -/
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialDrivingTip
-import probability.sle.MomentGauge
+import Probability.SLE.Loewner.InitialDrivingTip
+import Probability.SLE.MomentGauge
 
 namespace OAI
 

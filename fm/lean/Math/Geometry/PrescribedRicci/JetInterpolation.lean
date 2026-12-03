@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.DirectionalInterpolation
+import Geometry.PrescribedRicci.DirectionalInterpolation
 
 namespace OAI
 

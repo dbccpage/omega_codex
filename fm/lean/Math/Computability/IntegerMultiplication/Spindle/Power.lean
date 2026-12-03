@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Breeze
+import Computability.IntegerMultiplication.Strip.Breeze
 
 namespace OAI
 namespace Computability

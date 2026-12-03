@@ -1,4 +1,4 @@
-import linear_algebra.moore.Basic
+import LinearAlgebra.Moore.Basic
 
 /-! Normalization of the Pfaffian on a standard symplectic matrix. -/
 

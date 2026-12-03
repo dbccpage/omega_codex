@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.ArrayFiltrationIntegral
-import probability.free_ising.brownian.IntegralHorizon
-import probability.free_ising.martingales.SpatialLimit
+import Probability.FreeIsing.Brownian.ArrayFiltrationIntegral
+import Probability.FreeIsing.Brownian.IntegralHorizon
+import Probability.FreeIsing.Martingales.SpatialLimit
 
 namespace OAI
 

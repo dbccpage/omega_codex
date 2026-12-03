@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.Conjugation
+import Probability.SKGap.Localization.Conjugation
 
 namespace OAI
 

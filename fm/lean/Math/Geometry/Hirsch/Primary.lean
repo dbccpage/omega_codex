@@ -1,4 +1,4 @@
-import geometry.hirsch.Multiscale
+import Geometry.Hirsch.Multiscale
 
 noncomputable section
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IntegralSpectralAvoidance
-import representation_theory.theta.adelic.IntegralModulus
+import RepresentationTheory.Theta.Adelic.IntegralSpectralAvoidance
+import RepresentationTheory.Theta.Adelic.IntegralModulus
 
 /-! # Integral Unitary Factorization -/
 

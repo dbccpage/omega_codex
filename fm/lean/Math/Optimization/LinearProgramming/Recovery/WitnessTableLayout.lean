@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PairBuilderHeaders
-import optimization.linear_programming.geometry.UniformTable
+import Optimization.LinearProgramming.Recovery.PairBuilderHeaders
+import Optimization.LinearProgramming.Geometry.UniformTable
 
 /-! Input and output tapes of the solver for a masked system with its marked
 first coordinate fixed to one. The stored tableau has the right-hand side first. -/

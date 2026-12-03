@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ScalarBridge
-import combinatorics.strip_mass.RightStieltjes
+import Combinatorics.StripMass.ScalarBridge
+import Combinatorics.StripMass.RightStieltjes
 
 namespace OAI
 

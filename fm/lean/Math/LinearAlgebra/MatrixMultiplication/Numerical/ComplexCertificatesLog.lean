@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.numerical.ComplexRationalLogCertificate
-import linear_algebra.matrix_multiplication.numerical.ComplexLogThreeCertificate
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexRationalLogCertificate
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexLogThreeCertificate
 
 namespace OAI
 

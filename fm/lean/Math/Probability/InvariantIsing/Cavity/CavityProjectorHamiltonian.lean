@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityProjectorTensor
+import Probability.InvariantIsing.Cavity.CavityProjectorTensor
 
 namespace OAI
 

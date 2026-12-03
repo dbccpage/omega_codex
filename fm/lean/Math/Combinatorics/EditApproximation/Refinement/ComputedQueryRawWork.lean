@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryTableWork
-import combinatorics.edit_approximation.refinement.ComputedQueryNormalizationBudget
-import combinatorics.edit_approximation.refinement.ComputedQueryExecution
+import Combinatorics.EditApproximation.Refinement.ComputedQueryTableWork
+import Combinatorics.EditApproximation.Refinement.ComputedQueryNormalizationBudget
+import Combinatorics.EditApproximation.Refinement.ComputedQueryExecution
 
 namespace OAI
 

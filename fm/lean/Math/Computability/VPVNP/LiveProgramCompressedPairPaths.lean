@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveNativePairContinuation
-import computability.vpvnp.LiveProgramCaps
-import computability.vpvnp.LiveDeterministicReachable
-import computability.vpvnp.PairSimulationSelectorReindex
+import Computability.VPVNP.LiveNativePairContinuation
+import Computability.VPVNP.LiveProgramCaps
+import Computability.VPVNP.LiveDeterministicReachable
+import Computability.VPVNP.PairSimulationSelectorReindex
 
 /-!
 # Relocating the compressed pair's complete native paths into the live table

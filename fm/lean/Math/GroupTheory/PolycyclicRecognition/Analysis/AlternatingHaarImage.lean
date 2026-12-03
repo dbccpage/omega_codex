@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.RescaledAlternatingEndpoints
-import group_theory.polycyclic_recognition.analysis.RescaledTupleVolume
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledAlternatingEndpoints
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledTupleVolume
 
 namespace OAI
 

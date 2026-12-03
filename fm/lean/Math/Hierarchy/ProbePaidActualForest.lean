@@ -1,6 +1,6 @@
-import hierarchy.ProbePaidStripTree
-import hierarchy.ProbePaidPayloadHoriz
-import hierarchy.ProbePaidTreeArchive
+import Hierarchy.ProbePaidStripTree
+import Hierarchy.ProbePaidPayloadHoriz
+import Hierarchy.ProbePaidTreeArchive
 
 namespace OAI
 /-! # Checking tree congestion against original core-edge IDs at the permanent checkout -/

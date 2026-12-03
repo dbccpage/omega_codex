@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTDyadicMeanSquare
-import number_theory.two_point.short_intervals.MRTRamareIdentity
+import NumberTheory.TwoPoint.ShortIntervals.MRTDyadicMeanSquare
+import NumberTheory.TwoPoint.ShortIntervals.MRTRamareIdentity
 
 namespace OAI
 

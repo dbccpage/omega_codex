@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.KroneckerRank
-import three_flat.RankError
-import three_flat.diagonal.DefectBudget
+import LinearAlgebra.SpectralBooks.KroneckerRank
+import ThreeFlat.RankError
+import ThreeFlat.Diagonal.DefectBudget
 
 namespace OAI
 /-! # Rank loss in the block replacement of a catalytic computation

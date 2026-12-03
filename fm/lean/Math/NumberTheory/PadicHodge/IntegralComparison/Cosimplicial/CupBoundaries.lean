@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.CupDegrees
-import number_theory.padic_hodge.integral_comparison.additive.CohomologyRepresentatives
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.CupDegrees
+import NumberTheory.PadicHodge.IntegralComparison.Additive.CohomologyRepresentatives
 
 /-! # Cup Boundaries -/
 

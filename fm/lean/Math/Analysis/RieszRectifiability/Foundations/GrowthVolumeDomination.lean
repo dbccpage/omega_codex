@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.PlanarPullbackMeasure
-import analysis.riesz_rectifiability.foundations.ClosedBallMeasureComparison
+import Analysis.RieszRectifiability.Foundations.PlanarPullbackMeasure
+import Analysis.RieszRectifiability.Foundations.ClosedBallMeasureComparison
 
 namespace OAI
 

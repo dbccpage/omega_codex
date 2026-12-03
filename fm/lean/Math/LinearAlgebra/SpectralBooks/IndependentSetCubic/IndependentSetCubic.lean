@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.independent_set_cubic.IndependentSetCubicShape
-import linear_algebra.spectral_books.independent_set_graph.IndependentSetPolynomial
+import LinearAlgebra.SpectralBooks.IndependentSetCubic.IndependentSetCubicShape
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetPolynomial
 
 /-! # The cubic projection for homogeneous independent-set polynomials
 

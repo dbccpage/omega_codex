@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublicReplay
-import computability.border_vnp.DiagonalSpecializedStep
+import Computability.BorderVNP.DiagonalPublicReplay
+import Computability.BorderVNP.DiagonalSpecializedStep
 
 /-! # Exact finite-field expansion over fixed reference-field histories -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveFieldExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuotientCoefficientMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfulScalarExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveFieldExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuotientCoefficientMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfulScalarExactness
 
 /-! # Finite Projective Exactness -/
 

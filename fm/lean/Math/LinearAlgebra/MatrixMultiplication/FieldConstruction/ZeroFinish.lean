@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_construction.ZeroWords
-import linear_algebra.matrix_multiplication.field_history.Tensors
-import linear_algebra.matrix_multiplication.field_parameters.HalfComplement
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWZeroGeometry
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ZeroWords
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Tensors
+import LinearAlgebra.MatrixMultiplication.FieldParameters.HalfComplement
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWZeroGeometry
 
 namespace OAI
 

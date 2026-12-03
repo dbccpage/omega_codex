@@ -1,15 +1,15 @@
 import Mathlib
-import measure_theory.falconer.estimates.ActualFarBuffer
-import measure_theory.falconer.geometry.BinBands
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.BranchTransitions
-import measure_theory.falconer.recursion.InteriorPolicy
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.angular.PowerDivCap
-import measure_theory.falconer_completion.recursion.OccupiedDescendantPath
-import measure_theory.falconer_completion.recursion.RecursiveUnit
-import measure_theory.falconer_completion.shells.PrefixHighShell
+import MeasureTheory.Falconer.Estimates.ActualFarBuffer
+import MeasureTheory.Falconer.Geometry.BinBands
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.BranchTransitions
+import MeasureTheory.Falconer.Recursion.InteriorPolicy
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Angular.PowerDivCap
+import MeasureTheory.FalconerCompletion.Recursion.OccupiedDescendantPath
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveUnit
+import MeasureTheory.FalconerCompletion.Shells.PrefixHighShell
 
 namespace OAI
 

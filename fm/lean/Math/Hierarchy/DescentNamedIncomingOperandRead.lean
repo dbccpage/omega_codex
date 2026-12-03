@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRetainedControlsRead
-import hierarchy.DescentIssuedCarriedIndex
+import Hierarchy.DescentNamedRetainedControlsRead
+import Hierarchy.DescentIssuedCarriedIndex
 
 namespace OAI
 /-! # The measured retained hub and fee at each original incoming operand -/

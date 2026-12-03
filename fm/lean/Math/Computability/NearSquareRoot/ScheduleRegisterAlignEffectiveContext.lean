@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterDivide
-import computability.near_square_root.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.ScheduleRegisterDivide
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
 
 /-! # Iterated finite syntax contexts in the address-alignment compiler -/
 

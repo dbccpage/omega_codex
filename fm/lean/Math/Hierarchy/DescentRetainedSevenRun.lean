@@ -1,4 +1,4 @@
-import hierarchy.DescentRetainedSeven
+import Hierarchy.DescentRetainedSeven
 
 namespace OAI
 namespace Hierarchy.DescentRetainedSeven.Chart

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramArrays
-import algorithms.subexponential_sat.sqrt_log.LayoutScalarEmitter
-import algorithms.subexponential_sat.subexp.MatrixParityProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramArrays
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutScalarEmitter
+import Algorithms.SubexponentialSAT.Subexp.MatrixParityProgram
 
 namespace OAI.Algorithms
 

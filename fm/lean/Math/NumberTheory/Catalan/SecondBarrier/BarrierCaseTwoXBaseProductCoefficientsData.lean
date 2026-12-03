@@ -2,7 +2,7 @@ import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Data.List.GetD
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.IntervalCases
-import number_theory.catalan.energy.BarrierFractionAlgebra
+import NumberTheory.Catalan.Energy.BarrierFractionAlgebra
 
 namespace OAI
 

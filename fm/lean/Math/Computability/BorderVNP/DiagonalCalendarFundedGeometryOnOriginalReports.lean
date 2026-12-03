@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalAttainedReportOperands
-import computability.border_vnp.DiagonalCheckedFieldNativeWriter
-import computability.border_vnp.DiagonalCalendarRegisteredReportTaskImageOnOriginalReports
-import computability.border_vnp.DiagonalCalendarCandidateOnOriginalReports
+import Computability.BorderVNP.DiagonalAttainedReportOperands
+import Computability.BorderVNP.DiagonalCheckedFieldNativeWriter
+import Computability.BorderVNP.DiagonalCalendarRegisteredReportTaskImageOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarCandidateOnOriginalReports
 
 /-! # Sparse report geometry on the original submitted family -/
 

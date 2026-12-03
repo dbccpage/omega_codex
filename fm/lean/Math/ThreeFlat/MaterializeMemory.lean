@@ -1,5 +1,5 @@
-import three_flat.MaterializeCells
-import three_flat.ram.ContractionMemory
+import ThreeFlat.MaterializeCells
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Installing the addressed rows in the evaluator's RAM

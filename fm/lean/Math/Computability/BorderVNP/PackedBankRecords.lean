@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankRecordWords
+import Computability.BorderVNP.PackedBankRecordWords
 
 /-! # Origin and terminal descriptors assembled from the public words
 

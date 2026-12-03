@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDivisorDyadic
-import number_theory.ostmann.QuadraticSieveMellinSeparationSelection
+import NumberTheory.Ostmann.QuadraticSieveDivisorDyadic
+import NumberTheory.Ostmann.QuadraticSieveMellinSeparationSelection
 
 namespace OAI
 

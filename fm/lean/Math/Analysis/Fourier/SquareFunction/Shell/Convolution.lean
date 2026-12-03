@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.shell.Kernel
-import analysis.fourier.square_function.VectorConvolution
+import Analysis.Fourier.SquareFunction.Shell.Kernel
+import Analysis.Fourier.SquareFunction.VectorConvolution
 
 open OAI.Analysis.Fourier.Wave
 

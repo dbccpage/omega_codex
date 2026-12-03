@@ -1,9 +1,9 @@
-import combinatorics.contingency_tables.transport.NestedProductSignature
-import combinatorics.contingency_tables.transport.ScalarPenalty
-import combinatorics.contingency_tables.transport.BalancedFamily
-import combinatorics.contingency_tables.transport.IntegerBoxTruncation
-import combinatorics.contingency_tables.transport.SliceFactorial
-import combinatorics.contingency_tables.transport.HardZeroTransport
+import Combinatorics.ContingencyTables.Transport.NestedProductSignature
+import Combinatorics.ContingencyTables.Transport.ScalarPenalty
+import Combinatorics.ContingencyTables.Transport.BalancedFamily
+import Combinatorics.ContingencyTables.Transport.IntegerBoxTruncation
+import Combinatorics.ContingencyTables.Transport.SliceFactorial
+import Combinatorics.ContingencyTables.Transport.HardZeroTransport
 
 namespace OAI
 

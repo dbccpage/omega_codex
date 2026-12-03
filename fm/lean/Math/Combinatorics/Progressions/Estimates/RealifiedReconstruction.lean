@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.BCHSmoothPartitionBudget
-import combinatorics.progressions.polynomial.WeightedPolynomialPotentialExtension
+import Combinatorics.Progressions.Nilpotent.BCHSmoothPartitionBudget
+import Combinatorics.Progressions.Polynomial.WeightedPolynomialPotentialExtension
 
 namespace OAI
 

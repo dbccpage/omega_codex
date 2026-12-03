@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.RationalFractions
-import algebraic_geometry.intersection_theory.projection_formula.projection.FiniteProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.RationalFractions
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.FiniteProjective
 
 /-! # Local Coordinates -/
 

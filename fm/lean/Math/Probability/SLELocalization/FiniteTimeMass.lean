@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle_localization.FiniteClock
-import probability.sle_localization.PhysicalPast
-import probability.sle.ClippedCoordinates
+import Probability.SLELocalization.FiniteClock
+import Probability.SLELocalization.PhysicalPast
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.frame.OpenSectionNaturality
-import number_theory.padic_hodge.geometric_comparison.ConstantComplexEvaluated
-import number_theory.padic_hodge.integral_comparison.truncated_model.SectionBifunctor
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCone
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenSectionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ConstantComplexEvaluated
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SectionBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCone
 
 /-! # Frame Diagonal Map -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.ProjectionDensity
-import measure_theory.falconer.graphs.FiberTrace
+import MeasureTheory.Falconer.Radial.ProjectionDensity
+import MeasureTheory.Falconer.Graphs.FiberTrace
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 
 namespace OAI

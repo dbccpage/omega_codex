@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueSlabs
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentVenueSlabs
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! Execution and memory bounds for rectangular banks of packed rows. -/

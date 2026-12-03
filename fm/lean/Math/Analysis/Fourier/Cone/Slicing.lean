@@ -1,4 +1,4 @@
-import analysis.fourier.cone.Measure
+import Analysis.Fourier.Cone.Measure
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryResidueUnits
-import number_theory.ostmann.tree.Diagram
+import NumberTheory.Ostmann.Arithmetic.HistoryResidueUnits
+import NumberTheory.Ostmann.Tree.Diagram
 
 namespace OAI
 

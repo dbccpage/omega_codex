@@ -1,4 +1,4 @@
-import probability.entangled_games.SpectralEntropy
+import Probability.EntangledGames.SpectralEntropy
 
 namespace OAI
 

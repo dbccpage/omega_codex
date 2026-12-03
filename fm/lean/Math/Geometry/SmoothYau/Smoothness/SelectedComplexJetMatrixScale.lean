@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.sphere_metric.ComplexRealResponse
+import Geometry.SmoothYau.SphereMetric.ComplexRealResponse
 
 namespace OAI
 

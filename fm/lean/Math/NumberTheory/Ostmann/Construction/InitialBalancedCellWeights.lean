@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SupportedInitialLogSum
-import number_theory.ostmann.construction.InitialHalfListWeights
+import NumberTheory.Ostmann.Construction.SupportedInitialLogSum
+import NumberTheory.Ostmann.Construction.InitialHalfListWeights
 
 namespace OAI
 

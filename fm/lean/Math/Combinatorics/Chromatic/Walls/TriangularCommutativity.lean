@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.SectionGenericPerturbation
-import combinatorics.chromatic.walls.TriangularLinearSection
+import Combinatorics.Chromatic.Walls.SectionGenericPerturbation
+import Combinatorics.Chromatic.Walls.TriangularLinearSection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedLowerProgram
-import computability.near_square_root.SynchronizedScheduleSemantics
+import Computability.NearSquareRoot.SynchronizedLowerProgram
+import Computability.NearSquareRoot.SynchronizedScheduleSemantics
 
 /-! # Preparing parallel short-transform instructions from unary radix exponents
 

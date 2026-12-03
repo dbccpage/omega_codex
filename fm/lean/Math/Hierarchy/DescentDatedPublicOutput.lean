@@ -1,6 +1,6 @@
-import hierarchy.DescentNextSignedAll
-import hierarchy.DescentOperandCandidatePages
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentNextSignedAll
+import Hierarchy.DescentOperandCandidatePages
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Actual public signed-token publication and normalized candidate result pages -/

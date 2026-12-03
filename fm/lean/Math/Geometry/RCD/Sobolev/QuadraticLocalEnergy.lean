@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.QuadraticGradientComparison
+import Geometry.RCD.Sobolev.QuadraticGradientComparison
 
 namespace OAI
 

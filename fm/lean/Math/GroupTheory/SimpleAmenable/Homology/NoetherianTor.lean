@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.PolygonCoefficientFinite
+import GroupTheory.SimpleAmenable.Homology.PolygonCoefficientFinite
 
 namespace OAI
 

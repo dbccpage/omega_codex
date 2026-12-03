@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.QuantumEventMultiplier
-import analysis.coulomb_ionization.form_domain.LipschitzResidualBase
+import Analysis.CoulombIonization.Fermionic.QuantumEventMultiplier
+import Analysis.CoulombIonization.FormDomain.LipschitzResidualBase
 
 namespace OAI
 

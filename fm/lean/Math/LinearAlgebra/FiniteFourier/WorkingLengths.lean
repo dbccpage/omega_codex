@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.WorkingPrimes
+import LinearAlgebra.FiniteFourier.WorkingPrimes
 import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import Mathlib.Data.Nat.GCD.BigOperators
 import Mathlib.Tactic

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternGiantVariation
-import number_theory.ostmann.arithmetic.MovingArithmeticSumRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantVariation
+import NumberTheory.Ostmann.Arithmetic.MovingArithmeticSumRate
 
 namespace OAI
 

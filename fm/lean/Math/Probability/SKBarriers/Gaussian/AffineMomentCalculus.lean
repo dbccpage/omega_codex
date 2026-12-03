@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.calculus.ParameterSpace
-import probability.sk_barriers.scalar.ThermalMoments
+import Probability.SKBarriers.Calculus.ParameterSpace
+import Probability.SKBarriers.Scalar.ThermalMoments
 
 namespace OAI
 

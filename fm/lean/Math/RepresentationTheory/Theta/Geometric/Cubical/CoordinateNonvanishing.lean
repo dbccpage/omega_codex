@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.cubical.Arguments
+import RepresentationTheory.Theta.Geometric.Cubical.Arguments
 
 /-! # Coordinate Nonvanishing -/
 

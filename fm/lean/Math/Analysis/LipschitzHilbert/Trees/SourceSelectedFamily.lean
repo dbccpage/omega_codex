@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceLabeledPacketRestriction
-import analysis.lipschitz_hilbert.trees.SourceSlopeLabels
-import analysis.lipschitz_hilbert.phase.SourceAngularOrdinaryTree
+import Analysis.LipschitzHilbert.Packets.SourceLabeledPacketRestriction
+import Analysis.LipschitzHilbert.Trees.SourceSlopeLabels
+import Analysis.LipschitzHilbert.Phase.SourceAngularOrdinaryTree
 
 namespace OAI
 

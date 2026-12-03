@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.MultiplicationCoverRefinement
-import number_theory.padic_hodge.integral_comparison.MultiplicationCocycleEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicationCoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicationCocycleEvaluation
 
 /-! # Multiplication Refinement Evaluation -/
 

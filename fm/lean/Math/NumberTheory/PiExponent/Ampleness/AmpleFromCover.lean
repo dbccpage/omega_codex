@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AmpleProjectiveSections
-import number_theory.pi_exponent.approximation.TensorSectionOpen
+import NumberTheory.PiExponent.Ampleness.AmpleProjectiveSections
+import NumberTheory.PiExponent.Approximation.TensorSectionOpen
 
 namespace OAI
 

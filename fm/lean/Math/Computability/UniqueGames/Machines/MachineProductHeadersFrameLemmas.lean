@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineProductFieldLemmas
-import computability.unique_games.machines.MachineProductProgram
+import Computability.UniqueGames.Machines.MachineProductFieldLemmas
+import Computability.UniqueGames.Machines.MachineProductProgram
 
 namespace OAI
 

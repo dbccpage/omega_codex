@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.DescentReindexing
+import AlgebraicGeometry.Picard.PoincareBundle.DescentReindexing
 import Mathlib.CategoryTheory.Comma.Over.Basic
 
 /-! # Underlying Descent -/

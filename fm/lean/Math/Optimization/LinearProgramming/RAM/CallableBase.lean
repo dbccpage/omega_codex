@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Relocatable structured fragments use their real RAM instructions at every call site.
 The same simulation lemma applies at any address in a larger program. -/

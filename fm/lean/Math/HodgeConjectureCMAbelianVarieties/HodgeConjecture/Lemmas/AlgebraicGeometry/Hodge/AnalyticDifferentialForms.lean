@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.hodge.AnalyticDifferentialForms
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicGeometry.Hodge.AnalyticDifferentialForms
 
 namespace OAI.AlgebraicGeometry.Hodge.AnalyticDifferentialLt
 

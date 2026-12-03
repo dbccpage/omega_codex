@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.PaddingSpec
-import combinatorics.k_median.amplification.RegularGraphLaws
-import combinatorics.k_median.machines.LocalSpec
+import Combinatorics.KMedian.Amplification.PaddingSpec
+import Combinatorics.KMedian.Amplification.RegularGraphLaws
+import Combinatorics.KMedian.Machines.LocalSpec
 
 namespace OAI
 

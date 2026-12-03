@@ -1,8 +1,8 @@
-import number_theory.egyptian_fractions.Defs
-import number_theory.egyptian_fractions.MarkerCoverage
-import number_theory.egyptian_fractions.PrescribedInversion
-import number_theory.egyptian_fractions.PrescribedAnalysis
-import number_theory.egyptian_fractions.UpperSlope
+import NumberTheory.EgyptianFractions.Defs
+import NumberTheory.EgyptianFractions.MarkerCoverage
+import NumberTheory.EgyptianFractions.PrescribedInversion
+import NumberTheory.EgyptianFractions.PrescribedAnalysis
+import NumberTheory.EgyptianFractions.UpperSlope
 
 namespace OAI
 noncomputable section

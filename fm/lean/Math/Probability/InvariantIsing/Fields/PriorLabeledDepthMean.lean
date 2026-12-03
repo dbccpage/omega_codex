@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorLabeledDepthPair
-import probability.invariant_ising.cavity.CavityRootedDepthMean
-import probability.invariant_ising.cavity.CavityLabeledModelSpinMean
+import Probability.InvariantIsing.Fields.PriorLabeledDepthPair
+import Probability.InvariantIsing.Cavity.CavityRootedDepthMean
+import Probability.InvariantIsing.Cavity.CavityLabeledModelSpinMean
 
 namespace OAI
 

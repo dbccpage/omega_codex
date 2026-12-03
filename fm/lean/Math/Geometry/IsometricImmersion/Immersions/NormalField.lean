@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.curvature.GaussFormula
+import Geometry.IsometricImmersion.Curvature.GaussFormula
 import Mathlib.LinearAlgebra.CrossProduct
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 

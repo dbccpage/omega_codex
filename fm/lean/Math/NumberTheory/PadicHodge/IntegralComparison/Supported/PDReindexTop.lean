@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.supported.PDFrameIso
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientProducts
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTop
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PDFrameIso
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientProducts
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTop
 
 /-! # PD Reindex Top -/
 

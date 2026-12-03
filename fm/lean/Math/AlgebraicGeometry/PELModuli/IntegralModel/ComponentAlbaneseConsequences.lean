@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.ConcreteComplexAlbaneseFibers
-import algebraic_geometry.pel_moduli.integral_model.Total
-import algebraic_geometry.pel_moduli.integral_model.GenerationFromAlbanese
-import algebraic_geometry.abelian_variety.PowerImage
-import algebraic_topology.cohomology.singular.ChartLocalContractible
+import AlgebraicGeometry.PELModuli.IntegralModel.ConcreteComplexAlbaneseFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.Total
+import AlgebraicGeometry.PELModuli.IntegralModel.GenerationFromAlbanese
+import AlgebraicGeometry.AbelianVariety.PowerImage
+import AlgebraicTopology.Cohomology.Singular.ChartLocalContractible
 
 /-! # Component Albanese Consequences -/
 

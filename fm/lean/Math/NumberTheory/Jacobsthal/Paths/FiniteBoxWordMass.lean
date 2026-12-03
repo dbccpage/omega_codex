@@ -1,9 +1,9 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.CanonicalCorrectionSum
-import number_theory.jacobsthal.partitions.TwoSingletonBins
-import number_theory.jacobsthal.primes.StoppedReferencePrimes
-import number_theory.jacobsthal.probability.PaperTagEventInclusion
+import NumberTheory.Jacobsthal.Estimates.CanonicalCorrectionSum
+import NumberTheory.Jacobsthal.Partitions.TwoSingletonBins
+import NumberTheory.Jacobsthal.Primes.StoppedReferencePrimes
+import NumberTheory.Jacobsthal.Probability.PaperTagEventInclusion
 
 namespace OAI
 

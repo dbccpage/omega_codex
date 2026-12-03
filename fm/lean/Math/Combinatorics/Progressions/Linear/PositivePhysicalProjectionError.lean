@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalRowsSiteReconstruction
+import Combinatorics.Progressions.Estimates.PhysicalRowsSiteReconstruction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.pinned_distances.ProductFormula
+import Geometry.PinnedDistances.ProductFormula
 
 namespace OAI
 

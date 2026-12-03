@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.FactorVerifier
+import Computability.QuantumFactoring.FactorVerifier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SmallCoefficientIdentityCycle
-import group_theory.polycyclic_recognition.finiteness.ProjectiveTowerDimension
+import GroupTheory.PolycyclicRecognition.Algebra.SmallCoefficientIdentityCycle
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveTowerDimension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorEncodedBits
-import hierarchy.DescentOrdinaryBornChart
+import Hierarchy.DescentDonorEncodedBits
+import Hierarchy.DescentOrdinaryBornChart
 
 namespace OAI
 /-! # Reading the measured donor from the packed original chip -/

@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.DecayBounds
+import MathematicalPhysics.AlternatingFlow.DecayBounds
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import representation_theory.theta.CompletionAnalysis
-import representation_theory.theta.adelic.LatticeIdentification
-import representation_theory.theta.adelic.GaussianProduct
-import representation_theory.theta.adelic.GeometricFrameSmoothness
-import representation_theory.theta.adelic.TensorSmoothness
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.CompletionAnalysis
+import RepresentationTheory.Theta.Adelic.LatticeIdentification
+import RepresentationTheory.Theta.Adelic.GaussianProduct
+import RepresentationTheory.Theta.Adelic.GeometricFrameSmoothness
+import RepresentationTheory.Theta.Adelic.TensorSmoothness
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Intrinsic Regularity -/
 

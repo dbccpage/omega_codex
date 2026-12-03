@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.RecursiveSuffixEmbedding
+import Algebra.Finitistic.Bar.RecursiveSuffixEmbedding
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

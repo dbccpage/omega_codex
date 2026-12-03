@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FamilyGroupPointClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphHilbertBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FamilyGroupPointClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphHilbertBaseChange
 
 /-! # Group Object Classifier -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.HarmonicEnergyTailBound
-import geometry.rcd.sobolev.BoundedPositiveTail
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Sobolev.HarmonicEnergyTailBound
+import Geometry.RCD.Sobolev.BoundedPositiveTail
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

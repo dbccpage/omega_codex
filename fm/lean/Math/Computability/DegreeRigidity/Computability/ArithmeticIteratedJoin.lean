@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticJoinSections
+import Computability.DegreeRigidity.Computability.ArithmeticJoinSections
 
 namespace OAI
 

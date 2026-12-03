@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ParametrizedGeneratorSchemes
-import group_theory.polycyclic_recognition.algebra.BoundedGeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.ParametrizedGeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedGeneratorSchemes
 
 namespace OAI
 

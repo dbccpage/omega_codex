@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.posterior.GOEObservation
+import Probability.SKGap.Posterior.GOEObservation
 
 namespace OAI
 

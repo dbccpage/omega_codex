@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealEulerFactorBounds
-import number_theory.cubic_moment.estimates.PublishedAngularHecke
+import NumberTheory.CubicMoment.Estimates.IdealEulerFactorBounds
+import NumberTheory.CubicMoment.Estimates.PublishedAngularHecke
 
 namespace OAI
 

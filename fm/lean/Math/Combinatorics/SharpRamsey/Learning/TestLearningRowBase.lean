@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.TestPointMoments
+import Combinatorics.SharpRamsey.Entropy.TestPointMoments
 
 namespace OAI
 

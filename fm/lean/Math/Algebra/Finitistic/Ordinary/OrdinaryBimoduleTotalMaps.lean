@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleTotalForget
-import algebra.finitistic.ordinary.OrdinaryTensorTotalFunctor
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTotalForget
+import Algebra.Finitistic.Ordinary.OrdinaryTensorTotalFunctor
 
 namespace OAI
 noncomputable section

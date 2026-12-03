@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PhysicalCoordinateLines
+import Analysis.CircleDomains.Sobolev.PhysicalCoordinateLines
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

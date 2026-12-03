@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.games.Value
-import computability.vertex_cover.games.TotalVariation
-import computability.vertex_cover.games.Mixture
+import Computability.VertexCover.Games.Value
+import Computability.VertexCover.Games.TotalVariation
+import Computability.VertexCover.Games.Mixture
 
 namespace OAI
 

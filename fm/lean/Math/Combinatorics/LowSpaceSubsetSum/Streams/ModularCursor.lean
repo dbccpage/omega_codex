@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.CyclicCursor
-import combinatorics.low_space_subset_sum.streams.BinaryPivot
+import Combinatorics.LowSpaceSubsetSum.Streams.CyclicCursor
+import Combinatorics.LowSpaceSubsetSum.Streams.BinaryPivot
 
 namespace OAI
 

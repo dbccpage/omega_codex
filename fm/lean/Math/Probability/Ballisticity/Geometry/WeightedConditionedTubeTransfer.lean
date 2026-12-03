@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.RecordPrefixControl
+import Probability.Ballisticity.Estimates.RecordPrefixControl
 
 namespace OAI
 

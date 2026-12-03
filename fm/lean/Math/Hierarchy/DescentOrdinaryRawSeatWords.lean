@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorChipLookup
-import hierarchy.DescentDonorTerrain
+import Hierarchy.DescentDonorChipLookup
+import Hierarchy.DescentDonorTerrain
 
 namespace OAI
 /-! # Actual rooted endpoints for the absorbed original and both demand arms -/

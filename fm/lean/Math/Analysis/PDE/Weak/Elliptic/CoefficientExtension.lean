@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.InteriorH2
+import Analysis.PDE.Weak.Elliptic.InteriorH2
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

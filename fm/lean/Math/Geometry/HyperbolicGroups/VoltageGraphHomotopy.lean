@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronVoltage
-import geometry.hyperbolic_groups.EdgeContraction
-import geometry.hyperbolic_groups.VoltageEdges
+import Geometry.HyperbolicGroups.FinitePolyhedronVoltage
+import Geometry.HyperbolicGroups.EdgeContraction
+import Geometry.HyperbolicGroups.VoltageEdges
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGroupProjectionUniform
+import Probability.InvariantIsing.Cavity.CavityGroupProjectionUniform
 
 namespace OAI
 

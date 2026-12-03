@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexRatedSelection
-import computability.vpvnp.LiveSelectedTerminalFrame
-import computability.vpvnp.PairTerminalQuietHandoff
+import Computability.VPVNP.PairVertexRatedSelection
+import Computability.VPVNP.LiveSelectedTerminalFrame
+import Computability.VPVNP.PairTerminalQuietHandoff
 
 /-! # Physical frame of the rated terminal vertex execution -/
 

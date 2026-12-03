@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorResidentGeometry
-import computability.vpvnp.CompressorResidentPacketGroup
-import computability.vpvnp.CompressorPublishedHeadWindows
+import Computability.VPVNP.CompressorResidentGeometry
+import Computability.VPVNP.CompressorResidentPacketGroup
+import Computability.VPVNP.CompressorPublishedHeadWindows
 
 /-! # Resident rows at an actual selected shrinking level
 

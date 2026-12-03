@@ -1,4 +1,4 @@
-import analysis.markov_type.JConvexitySquareAverage
+import Analysis.MarkovType.JConvexitySquareAverage
 import Mathlib.Analysis.Normed.Lp.lpSpace
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 import Mathlib.Topology.Algebra.InfiniteSum.Ring

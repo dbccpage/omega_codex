@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.OneDimensionalBox
+import Combinatorics.Progressions.Geometry.OneDimensionalBox
 
 namespace OAI
 

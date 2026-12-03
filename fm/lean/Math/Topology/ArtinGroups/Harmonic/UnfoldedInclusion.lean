@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionQuiverSimpleEdge
-import topology.artin_groups.coxeter.OrdinaryCoxeterMatrix
-import topology.artin_groups.harmonic.UnfoldedColorOrthogonal
-import topology.artin_groups.coxeter.WordProdEquiv
+import Topology.ArtinGroups.Harmonic.FusionQuiverSimpleEdge
+import Topology.ArtinGroups.Coxeter.OrdinaryCoxeterMatrix
+import Topology.ArtinGroups.Harmonic.UnfoldedColorOrthogonal
+import Topology.ArtinGroups.Coxeter.WordProdEquiv
 
 namespace OAI
 

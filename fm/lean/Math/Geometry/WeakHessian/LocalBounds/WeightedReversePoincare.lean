@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatVariance
+import Geometry.WeakHessian.HeatFlow.WeightedHeatVariance
 
 namespace OAI
 

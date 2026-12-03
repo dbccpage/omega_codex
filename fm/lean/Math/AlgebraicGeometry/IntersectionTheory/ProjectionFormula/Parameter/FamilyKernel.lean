@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.FamilyChart
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.SectionKernel
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.FamilyChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.SectionKernel
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterRestriction
 
 /-! # Family Kernel -/
 

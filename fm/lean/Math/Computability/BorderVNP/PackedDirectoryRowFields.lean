@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeLabelProducerVolumes
-import computability.border_vnp.PackedDirectoryOccupiedRoom
-import computability.border_vnp.TransmissionDataAddresses
-import computability.border_vnp.TransmissionSourceRegion
+import Computability.BorderVNP.CubeLabelProducerVolumes
+import Computability.BorderVNP.PackedDirectoryOccupiedRoom
+import Computability.BorderVNP.TransmissionDataAddresses
+import Computability.BorderVNP.TransmissionSourceRegion
 
 /-! # Word range of the seven fields of every populated delivery row -/
 

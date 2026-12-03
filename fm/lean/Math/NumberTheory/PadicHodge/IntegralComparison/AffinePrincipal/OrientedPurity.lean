@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.Cohomology
-import number_theory.padic_hodge.integral_comparison.PurityBaseChangeIdeals
-import number_theory.padic_hodge.integral_comparison.affine_principal.Augmentation
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Cohomology
+import NumberTheory.PadicHodge.IntegralComparison.PurityBaseChangeIdeals
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Augmentation
 
 /-! # Oriented Purity -/
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.GuardedCoding
-import computability.degree_rigidity.cohen_forcing.CohenColumns
-import computability.degree_rigidity.syntax.BoundedDecoding
+import Computability.DegreeRigidity.Effective.GuardedCoding
+import Computability.DegreeRigidity.CohenForcing.CohenColumns
+import Computability.DegreeRigidity.Syntax.BoundedDecoding
 
 namespace OAI
 

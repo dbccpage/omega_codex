@@ -1,5 +1,5 @@
-import probability.free_ising.energy.FiniteIsingEnergyLimit
-import probability.free_ising.gibbs.CovarianceStrictConvergence
+import Probability.FreeIsing.Energy.FiniteIsingEnergyLimit
+import Probability.FreeIsing.Gibbs.CovarianceStrictConvergence
 
 namespace OAI
 

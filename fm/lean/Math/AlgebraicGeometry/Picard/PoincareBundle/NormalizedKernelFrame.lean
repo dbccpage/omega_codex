@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.FamilyKernel
-import algebraic_geometry.picard.poincare_bundle.FamilyZeroRestriction
-import algebraic_geometry.pel_moduli.integral_model.picard.RigidifiedUniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.FamilyKernel
+import AlgebraicGeometry.Picard.PoincareBundle.FamilyZeroRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.RigidifiedUniqueness
 
 /-! # Normalized Kernel Frame -/
 

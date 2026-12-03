@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassComputablePacked
+import Computability.NearSquareRoot.KernelPassComputablePacked
 
 /-! # Completeness of the numerical template enumeration -/
 

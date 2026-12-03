@@ -1,7 +1,7 @@
-import computability.vpvnp.EvaluatorTallyLoop
-import computability.vpvnp.EvaluatorRoutine
-import computability.vpvnp.EvaluatorDigitRepeat
-import computability.vpvnp.StructuredStackRuns
+import Computability.VPVNP.EvaluatorTallyLoop
+import Computability.VPVNP.EvaluatorRoutine
+import Computability.VPVNP.EvaluatorDigitRepeat
+import Computability.VPVNP.StructuredStackRuns
 
 /-! # Chronological semantics of a unary evaluator scan
 

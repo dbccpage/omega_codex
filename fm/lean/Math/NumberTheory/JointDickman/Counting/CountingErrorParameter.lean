@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.CountingEntryVariation
-import number_theory.joint_dickman.probability.RampedKernelVariation
-import number_theory.joint_dickman.counting.CountingArithmeticMean
-import number_theory.joint_dickman.counting.CountingSiteTest
+import NumberTheory.JointDickman.Counting.CountingEntryVariation
+import NumberTheory.JointDickman.Probability.RampedKernelVariation
+import NumberTheory.JointDickman.Counting.CountingArithmeticMean
+import NumberTheory.JointDickman.Counting.CountingSiteTest
 
 namespace OAI
 

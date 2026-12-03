@@ -1,5 +1,5 @@
-import group_theory.thompson.AnalyticTube
-import group_theory.thompson.AnalyticCutoffs
+import GroupTheory.Thompson.AnalyticTube
+import GroupTheory.Thompson.AnalyticCutoffs
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring

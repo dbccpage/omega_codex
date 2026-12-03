@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Orthogonality
+import Analysis.DiamondDistortion.Orthogonality
 
 namespace OAI
 

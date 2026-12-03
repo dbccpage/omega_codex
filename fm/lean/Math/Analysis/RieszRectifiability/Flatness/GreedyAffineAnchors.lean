@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LeastSquaredExcess
-import analysis.riesz_rectifiability.kernel.OrderedSpanConditioning
+import Analysis.RieszRectifiability.Kernel.LeastSquaredExcess
+import Analysis.RieszRectifiability.Kernel.OrderedSpanConditioning
 
 namespace OAI
 

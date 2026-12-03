@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.CanonicalKeyShapeMachineLemmas
-import computability.perfect_completeness.sampling.MetadataFreeSampler
+import Computability.PerfectCompleteness.Machines.CanonicalKeyShapeMachineLemmas
+import Computability.PerfectCompleteness.Sampling.MetadataFreeSampler
 
 namespace OAI
 

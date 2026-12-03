@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOrdinaryUniformAxes
-import hierarchy.DescentProfiledOrdinaryBookRooms
-import hierarchy.DescentUniformPrimitiveAperture
+import Hierarchy.DescentProfiledOrdinaryUniformAxes
+import Hierarchy.DescentProfiledOrdinaryBookRooms
+import Hierarchy.DescentUniformPrimitiveAperture
 
 namespace OAI
 /-! # One primitive address exponent for every pair of cofinality parameters -/

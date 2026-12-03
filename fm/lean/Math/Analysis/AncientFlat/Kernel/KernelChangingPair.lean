@@ -1,5 +1,5 @@
-import analysis.ancient_flat.kernel.ClassicalBase
-import analysis.ancient_flat.evolution.ChangingPair
+import Analysis.AncientFlat.Kernel.ClassicalBase
+import Analysis.AncientFlat.Evolution.ChangingPair
 
 namespace OAI
 noncomputable section

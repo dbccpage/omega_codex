@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.TelescopeClasses
-import topology.homotopy.CubicalSpheres
+import Geometry.NearbyLagrangian.TelescopeClasses
+import Topology.Homotopy.CubicalSpheres
 
 namespace OAI
 

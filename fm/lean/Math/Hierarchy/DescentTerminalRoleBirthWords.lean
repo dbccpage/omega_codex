@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRoleWords
+import Hierarchy.DescentTerminalRoleWords
 
 namespace OAI
 /-! # Native role and slice columns from an authentic scalar birth header -/

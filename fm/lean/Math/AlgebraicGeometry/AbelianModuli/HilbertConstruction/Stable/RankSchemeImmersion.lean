@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.RankAmbientPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.RankAmbientPullback
 
 /-! # Rank Scheme Immersion -/
 

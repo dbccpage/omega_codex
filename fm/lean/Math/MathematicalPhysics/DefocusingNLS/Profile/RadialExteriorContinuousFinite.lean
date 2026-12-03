@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorFiniteContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorFiniteContinuity
 import Mathlib.Topology.Sequences
 
 namespace OAI

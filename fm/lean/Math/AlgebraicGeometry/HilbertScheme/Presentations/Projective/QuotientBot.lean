@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ProjectiveCoefficientMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ProjectiveCoefficientMap
 
 /-! # Quotient Bot -/
 

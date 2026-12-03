@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.CopyRound
-import combinatorics.k_median.process.CountGeometry
-import combinatorics.k_median.process.UnbalancedActions
+import Combinatorics.KMedian.Process.CopyRound
+import Combinatorics.KMedian.Process.CountGeometry
+import Combinatorics.KMedian.Process.UnbalancedActions
 
 namespace OAI
 

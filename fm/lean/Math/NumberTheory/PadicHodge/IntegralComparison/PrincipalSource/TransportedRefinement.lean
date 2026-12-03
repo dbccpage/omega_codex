@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.CanonicalRefinement
-import number_theory.padic_hodge.integral_comparison.principal_source.Intrinsic
-import number_theory.padic_hodge.integral_comparison.presheaf.CoverCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CanonicalRefinement
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.Intrinsic
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CoverCoefficients
 
 /-! # Transported Refinement -/
 

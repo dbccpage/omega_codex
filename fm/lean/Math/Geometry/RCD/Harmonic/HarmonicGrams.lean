@@ -1,4 +1,4 @@
-import analysis.rcd_heat.ExistingAnalytic
+import Analysis.RCDHeat.ExistingAnalytic
 import Mathlib.Analysis.InnerProductSpace.Positive
 
 namespace OAI

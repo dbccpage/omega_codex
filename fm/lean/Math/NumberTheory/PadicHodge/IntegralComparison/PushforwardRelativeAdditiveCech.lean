@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.PushforwardRelativeCechRefinement
-import number_theory.padic_hodge.integral_comparison.open.CoverRefinementQuasiIso
-import number_theory.padic_hodge.integral_comparison.additive.AugmentedCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.PushforwardRelativeCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Open.CoverRefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Additive.AugmentedCechRefinement
 
 /-! # Pushforward Relative Additive Cech -/
 

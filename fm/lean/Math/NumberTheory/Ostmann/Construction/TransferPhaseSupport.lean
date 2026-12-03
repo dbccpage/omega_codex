@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Associated
-import number_theory.ostmann.construction.TransferCopiedSupport
+import NumberTheory.Ostmann.Construction.TransferCopiedSupport
 
 namespace OAI
 

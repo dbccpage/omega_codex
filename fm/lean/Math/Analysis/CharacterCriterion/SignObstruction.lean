@@ -1,4 +1,4 @@
-import analysis.character_criterion.Fullness
+import Analysis.CharacterCriterion.Fullness
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import three_flat.diagonal.PhysicalNodeChargeFits
-import three_flat.diagonal.TickTotalBudget
-import three_flat.diagonal.NavigationCursorPairSpace
-import three_flat.diagonal.AlignedHShape
-import three_flat.diagonal.InitialSeedVisit
-import three_flat.diagonal.PhysicalNodeArchiveStored
-import three_flat.diagonal.PhysicalNodeClosedMounts
-import three_flat.diagonal.NavigationRootPublication
+import ThreeFlat.Diagonal.PhysicalNodeChargeFits
+import ThreeFlat.Diagonal.TickTotalBudget
+import ThreeFlat.Diagonal.NavigationCursorPairSpace
+import ThreeFlat.Diagonal.AlignedHShape
+import ThreeFlat.Diagonal.InitialSeedVisit
+import ThreeFlat.Diagonal.PhysicalNodeArchiveStored
+import ThreeFlat.Diagonal.PhysicalNodeClosedMounts
+import ThreeFlat.Diagonal.NavigationRootPublication
 
 namespace OAI
 /-! # Successive native passes of the chronological tick navigator -/

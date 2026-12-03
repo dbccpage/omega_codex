@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnFragmentScan
+import Computability.BorderVNP.PackedSewnFragmentScan
 
 /-! # Exact chronological image of the sparse physical coalescing circuit -/
 

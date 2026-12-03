@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalSelectedLookupSites
 
 /-! # The label used by the returned sites on the selected writer frame -/
 

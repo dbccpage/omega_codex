@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.GrothendieckUltrapower
-import analysis.kadison_similarity.free_product.TracialSymmetryDilation
+import Analysis.KadisonSimilarity.Derivation.GrothendieckUltrapower
+import Analysis.KadisonSimilarity.FreeProduct.TracialSymmetryDilation
 
 namespace OAI
 

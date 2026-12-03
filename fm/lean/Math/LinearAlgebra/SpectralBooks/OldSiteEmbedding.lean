@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.ContractionPrice
-import linear_algebra.spectral_books.ScalarRestriction
+import LinearAlgebra.SpectralBooks.ContractionPrice
+import LinearAlgebra.SpectralBooks.ScalarRestriction
 
 /-! # Adjoining an unoccupied tensor site
 

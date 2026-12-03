@@ -1,4 +1,4 @@
-import hierarchy.DescentWalshPhysical
+import Hierarchy.DescentWalshPhysical
 import Mathlib.Data.Fin.Basic
 import Mathlib.Data.Int.Cast.Lemmas
 import Mathlib.Tactic

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.DoubleLocusImmersion
-import geometry.surface_immersion.geometry.PairedMapDerivatives
+import Geometry.SurfaceImmersion.Whitney.DoubleLocusImmersion
+import Geometry.SurfaceImmersion.Geometry.PairedMapDerivatives
 
 namespace OAI
 

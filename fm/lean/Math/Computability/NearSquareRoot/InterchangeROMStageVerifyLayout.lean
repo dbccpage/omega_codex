@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageVerifyTemplate
-import computability.near_square_root.InterchangeROMStageMoves
-import computability.near_square_root.InterchangeCompiledPivot
+import Computability.NearSquareRoot.InterchangeROMStageVerifyTemplate
+import Computability.NearSquareRoot.InterchangeROMStageMoves
+import Computability.NearSquareRoot.InterchangeCompiledPivot
 
 /-! # Native coordinate and word semantics of selected template chart slots -/
 

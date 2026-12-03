@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.normal.RestrictionOpenDivisor
-import algebraic_geometry.divisors.line_bundles.point.SupportRegularFunction
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueSupport
+import AlgebraicGeometry.Divisors.LineBundles.Normal.RestrictionOpenDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueSupport
 
 /-! # Cartier Open Point -/
 

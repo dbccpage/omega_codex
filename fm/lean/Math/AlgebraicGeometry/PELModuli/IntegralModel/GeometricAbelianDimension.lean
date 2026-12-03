@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.IntegralDimension
-import algebraic_geometry.pel_moduli.integral_model.SmoothRelativeDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import ArithmeticGeometry.OrdinaryLocus.Openness.IntegralDimension
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothRelativeDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Geometric Abelian Dimension -/
 

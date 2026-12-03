@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMPaidWidthCore
 
 namespace OAI
 /-! # Upper frame for the paid-width sparse scatter and its original scratch tape -/

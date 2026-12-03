@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.Prod
-import computability.bin_packing.inventory.InventoryScores
+import Computability.BinPacking.Inventory.InventoryScores
 
 namespace OAI
 

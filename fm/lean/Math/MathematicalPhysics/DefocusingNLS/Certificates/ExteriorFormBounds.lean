@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorImaginaryProjection
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorImaginaryProjection
 
 namespace OAI
 

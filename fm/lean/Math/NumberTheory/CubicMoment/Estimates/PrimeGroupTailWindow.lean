@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.HeightEndpointRegularity
-import number_theory.cubic_moment.estimates.DyadicWeightIntegral
-import number_theory.cubic_moment.estimates.BilinearHeightTail
+import NumberTheory.CubicMoment.Estimates.HeightEndpointRegularity
+import NumberTheory.CubicMoment.Estimates.DyadicWeightIntegral
+import NumberTheory.CubicMoment.Estimates.BilinearHeightTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetCanvasIngress
+import Hierarchy.DescentResetCanvasIngress
 
 namespace OAI
 namespace Hierarchy.DescentResetCanvasIngress.Layout

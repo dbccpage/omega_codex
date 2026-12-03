@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.supported.SectionsLeftExact
-import algebraic_geometry.divisor_class.chern.ThomCupForgetUnit
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SectionsLeftExact
+import AlgebraicGeometry.DivisorClass.Chern.ThomCupForgetUnit
 
 /-! # Cochain Unit -/
 

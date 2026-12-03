@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.PrincipalTaylorCoefficients
-import analysis.circle_domains.reflection.HolomorphicCircleBessel
+import Analysis.CircleDomains.Uniformization.PrincipalTaylorCoefficients
+import Analysis.CircleDomains.Reflection.HolomorphicCircleBessel
 
 namespace OAI
 

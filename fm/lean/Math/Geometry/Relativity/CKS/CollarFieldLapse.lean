@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarLapseRealization
-import geometry.relativity.cks.CollarFieldExpansion
+import Geometry.Relativity.CKS.CollarLapseRealization
+import Geometry.Relativity.CKS.CollarFieldExpansion
 
 namespace OAI
 

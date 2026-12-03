@@ -1,6 +1,6 @@
-import hierarchy.DescentParallelIncidentPosition
-import hierarchy.DescentPackedOperandStreamSerial
-import hierarchy.DescentHaloPairRanks
+import Hierarchy.DescentParallelIncidentPosition
+import Hierarchy.DescentPackedOperandStreamSerial
+import Hierarchy.DescentHaloPairRanks
 
 namespace OAI
 /-! # Streamed source-grouped rank within the entire real two-sided panel -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ScalarDeleteContinuation
+import Combinatorics.StripMass.ScalarDeleteContinuation
 
 namespace OAI
 

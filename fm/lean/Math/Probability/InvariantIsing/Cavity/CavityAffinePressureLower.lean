@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityAffineMinimumLower
-import probability.invariant_ising.cavity.CavityOrientedFamily
-import probability.invariant_ising.cavity.CavityTensorPressureMean
-import probability.invariant_ising.arrays.TensorEnvelopeLower
+import Probability.InvariantIsing.Cavity.CavityAffineMinimumLower
+import Probability.InvariantIsing.Cavity.CavityOrientedFamily
+import Probability.InvariantIsing.Cavity.CavityTensorPressureMean
+import Probability.InvariantIsing.Arrays.TensorEnvelopeLower
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.OscillatorHighestNormalization
-import analysis.laughlin.spin.ScaleLimit
+import Analysis.Laughlin.Spin.OscillatorHighestNormalization
+import Analysis.Laughlin.Spin.ScaleLimit
 
 namespace OAI
 

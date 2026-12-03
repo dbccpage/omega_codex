@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.CohenDisjointPrefixPair
-import computability.degree_rigidity.representation.IteratedGenericCommonIdeal
-import computability.degree_rigidity.cohen_forcing.InternalCohenOddHits
-import computability.degree_rigidity.representation.OriginalRealCohenFactorization
+import Computability.DegreeRigidity.CohenForcing.CohenDisjointPrefixPair
+import Computability.DegreeRigidity.Representation.IteratedGenericCommonIdeal
+import Computability.DegreeRigidity.CohenForcing.InternalCohenOddHits
+import Computability.DegreeRigidity.Representation.OriginalRealCohenFactorization
 
 namespace OAI
 

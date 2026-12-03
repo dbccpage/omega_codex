@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.marked_tensor.MatrixIdeals
+import Algebra.MarkedTensor.MatrixIdeals
 
 namespace OAI
 

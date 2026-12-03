@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.LiftedCompressionFormulas
+import SetTheory.PartitionPrinciple.Definability.LiftedCompressionFormulas
 
 namespace OAI
 

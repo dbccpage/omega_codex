@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.SliceThreeTubeMass
-import measure_theory.falconer.estimates.EndpointCountBudget
+import MeasureTheory.Falconer.Slicing.SliceThreeTubeMass
+import MeasureTheory.Falconer.Estimates.EndpointCountBudget
 
 namespace OAI
 

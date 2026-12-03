@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedLocalRecords
-import hierarchy.DescentOrdinaryReceivedRaw
+import Hierarchy.DescentDatedSignedLocalRecords
+import Hierarchy.DescentOrdinaryReceivedRaw
 
 namespace OAI
 /-! The mixed remote comparison fields are read through the authentic old

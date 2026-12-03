@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.perfect_completeness.machines.StatementCircuit
+import Computability.PerfectCompleteness.Machines.StatementCircuit
 
 namespace OAI
 

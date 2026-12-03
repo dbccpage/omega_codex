@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SparseIntegerExpansion
-import number_theory.ostmann.characters.CharacterPrimeMean
-import number_theory.ostmann.supply.NonnegativeSparseWeight
+import NumberTheory.Ostmann.Characters.SparseIntegerExpansion
+import NumberTheory.Ostmann.Characters.CharacterPrimeMean
+import NumberTheory.Ostmann.Supply.NonnegativeSparseWeight
 
 namespace OAI
 

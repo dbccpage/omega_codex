@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ChargingTransferScores
-import optimization.linear_programming.price_game.StatesReachable
+import Optimization.LinearProgramming.PriceGame.ChargingTransferScores
+import Optimization.LinearProgramming.PriceGame.StatesReachable
 
 /-! # The same absolute expert on each possible state
 

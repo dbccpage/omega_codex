@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.StayUntil
+import Probability.Ballisticity.Estimates.StayUntil
 
 namespace OAI
 

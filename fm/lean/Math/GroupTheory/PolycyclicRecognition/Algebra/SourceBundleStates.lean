@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.HaarPrefixCoordinates
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Analysis.HaarPrefixCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.IsometryCompression
-import analysis.commutator.OperatorAmplification
+import Analysis.Commutator.IsometryCompression
+import Analysis.Commutator.OperatorAmplification
 
 namespace OAI
 

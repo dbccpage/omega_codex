@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.AdditiveCechCoverCongr
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechCoverCongr
 import Mathlib.Topology.Sheaves.Functors
 
 /-! # Additive Cech Image -/

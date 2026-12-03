@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.IntegerMedian
+import Probability.Ballisticity.Estimates.IntegerMedian
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactRowBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactRowBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.CurvatureDomination
-import algebraic_geometry.divisor_class.chern.ConnectionChartDerivative
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CurvatureDomination
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionChartDerivative
 
 /-! # Two Form Point Coordinates -/
 

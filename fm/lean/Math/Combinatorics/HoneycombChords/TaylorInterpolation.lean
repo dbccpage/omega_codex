@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.TranslatedJets
+import Combinatorics.HoneycombChords.TranslatedJets
 
 namespace OAI
 

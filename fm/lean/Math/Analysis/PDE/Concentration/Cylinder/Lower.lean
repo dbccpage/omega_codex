@@ -1,6 +1,6 @@
-import analysis.pde.concentration.EscapeFunction
-import analysis.pde.concentration.OuterTrace
-import analysis.pde.concentration.LocalCylinder
+import Analysis.PDE.Concentration.EscapeFunction
+import Analysis.PDE.Concentration.OuterTrace
+import Analysis.PDE.Concentration.LocalCylinder
 
 namespace OAI.Analysis.PDE.Concentration
 

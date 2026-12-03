@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteWorkBurst
-import computability.border_vnp.TeamEventRecords
-import computability.border_vnp.TeamSiteChunk
+import Computability.BorderVNP.TeamSiteWorkBurst
+import Computability.BorderVNP.TeamEventRecords
+import Computability.BorderVNP.TeamSiteChunk
 
 /-! # Exact replay of every successful adaptive processor callback
 

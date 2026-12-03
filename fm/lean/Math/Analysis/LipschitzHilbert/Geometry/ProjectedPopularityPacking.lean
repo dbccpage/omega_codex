@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.RectangleProjection
+import Analysis.LipschitzHilbert.Geometry.RectangleProjection
 
 namespace OAI
 

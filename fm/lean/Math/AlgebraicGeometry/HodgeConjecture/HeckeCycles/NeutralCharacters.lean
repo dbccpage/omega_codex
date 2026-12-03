@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.GroupHomExt
-import algebraic_geometry.hodge_conjecture.hecke_cycles.MultiplicativeGeometricTorsion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.GroupHomExt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.MultiplicativeGeometricTorsion
 
 /-! # Neutral Characters -/
 

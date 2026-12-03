@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.EmpiricalConditionalData
-import probability.sk_gap.gaussian.ConditionalUniformTail
+import Probability.SKGap.Localization.EmpiricalConditionalData
+import Probability.SKGap.Gaussian.ConditionalUniformTail
 
 namespace OAI
 

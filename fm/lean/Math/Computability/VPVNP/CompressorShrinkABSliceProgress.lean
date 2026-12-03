@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSliceIndexedStarts
+import Computability.VPVNP.CompressorSliceIndexedStarts
 
 /-!
 # Local progress of the transposed AB scans

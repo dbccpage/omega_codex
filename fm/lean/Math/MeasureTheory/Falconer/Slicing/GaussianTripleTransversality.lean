@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.SliceTripleStability
-import measure_theory.falconer.slicing.GaussianRowDimension
+import MeasureTheory.Falconer.Slicing.SliceTripleStability
+import MeasureTheory.Falconer.Slicing.GaussianRowDimension
 
 namespace OAI
 

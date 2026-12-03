@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactKernelFactor
-import geometry.rcd.heat.CanonicalStrictPositivity
+import Geometry.RCD.Heat.CompactKernelFactor
+import Geometry.RCD.Heat.CanonicalStrictPositivity
 
 namespace OAI
 

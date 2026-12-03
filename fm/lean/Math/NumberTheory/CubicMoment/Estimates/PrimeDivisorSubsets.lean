@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GramStructuredRows
+import NumberTheory.CubicMoment.Estimates.GramStructuredRows
 
 namespace OAI
 

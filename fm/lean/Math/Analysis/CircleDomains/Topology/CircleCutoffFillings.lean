@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CircleFilledEnergy
+import Analysis.CircleDomains.Sobolev.CircleFilledEnergy
 
 namespace OAI
 

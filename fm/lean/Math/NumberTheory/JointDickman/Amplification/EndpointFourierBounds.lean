@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.FiniteAdditiveOrthogonality
-import number_theory.joint_dickman.probability.SignedSplitProduct
-import number_theory.joint_dickman.counting.CoefficientMoments
+import NumberTheory.JointDickman.Amplification.FiniteAdditiveOrthogonality
+import NumberTheory.JointDickman.Probability.SignedSplitProduct
+import NumberTheory.JointDickman.Counting.CoefficientMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.supported.CycleLift
-import algebraic_geometry.cycle_class.thom.section.ClosedSupport
-import algebraic_geometry.cycle_class.thom.normalization.Principal
+import AlgebraicGeometry.CycleClass.Thom.Supported.CycleLift
+import AlgebraicGeometry.CycleClass.Thom.Section.ClosedSupport
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Principal
 
 /-! # Principal -/
 

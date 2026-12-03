@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ResidueQuotientMean
-import number_theory.joint_dickman.probability.ConsecutiveSiteMean
+import NumberTheory.JointDickman.Probability.ResidueQuotientMean
+import NumberTheory.JointDickman.Probability.ConsecutiveSiteMean
 
 namespace OAI
 

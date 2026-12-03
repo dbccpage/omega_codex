@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.packing.Delivery
-import linear_algebra.matrix_exponent.packing.ResetLocation
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.assembly.reset.child.Width
-import linear_algebra.matrix_exponent.packing.HostReset
+import LinearAlgebra.MatrixExponent.Packing.Delivery
+import LinearAlgebra.MatrixExponent.Packing.ResetLocation
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Width
+import LinearAlgebra.MatrixExponent.Packing.HostReset
 
 /-!
 # A reset route determined by the names at one base

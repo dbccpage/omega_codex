@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentTaskDirectoryFields
+import Computability.BorderVNP.FragmentTaskDirectoryFields
 
 /-! # Typed task-builder windows at the actual returned stable bucket memory -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyKernelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyKernelRecovery
 
 /-! # Projected Family Graph Recovery -/
 

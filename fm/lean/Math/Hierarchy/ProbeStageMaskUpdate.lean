@@ -1,5 +1,5 @@
-import hierarchy.ProbeMaskLoop
-import hierarchy.ProbeStageMask
+import Hierarchy.ProbeMaskLoop
+import Hierarchy.ProbeStageMask
 
 namespace OAI
 /-! # Native scatter of newly forbidden colors into mutable mask words -/

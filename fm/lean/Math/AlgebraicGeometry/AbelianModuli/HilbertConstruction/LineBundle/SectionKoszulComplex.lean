@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionKoszulStep
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionKoszulStep
 import Mathlib.Algebra.Homology.Single
 
 /-! # Section Koszul Complex -/

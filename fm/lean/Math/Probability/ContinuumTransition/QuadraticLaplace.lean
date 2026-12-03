@@ -1,4 +1,4 @@
-import probability.continuum_transition.QuadraticGrand
+import Probability.ContinuumTransition.QuadraticGrand
 
 namespace OAI
 

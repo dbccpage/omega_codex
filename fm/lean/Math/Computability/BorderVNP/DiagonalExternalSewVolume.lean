@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalSew
-import computability.border_vnp.DiagonalExternalSewIntervals
-import computability.border_vnp.ShortenEpochLocalRecords
+import Computability.BorderVNP.DiagonalExternalSew
+import Computability.BorderVNP.DiagonalExternalSewIntervals
+import Computability.BorderVNP.ShortenEpochLocalRecords
 
 /-! # Record and wire costs of exterior interval sewing
 

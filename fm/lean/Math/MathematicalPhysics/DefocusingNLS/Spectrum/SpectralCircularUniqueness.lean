@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialCorrection
-import mathematical_physics.defocusing_nls.profile.RadialExteriorFreeUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialCorrection
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorFreeUniqueness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.Asymptotic
+import Computability.NearSquareRoot.Asymptotic
 
 /-! # Time and scratch radius for a short-word call -/
 

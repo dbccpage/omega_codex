@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.IsolatedPairDimension
-import algebraic_geometry.intersection_theory.projection_formula.GeometricSupportLocalization
-import algebraic_geometry.intersection_theory.projection_formula.local.PrimeComponent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IsolatedPairDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricSupportLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.PrimeComponent
 
 /-! # Isolated Geometric Components -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedFreshHeaders
-import hierarchy.DescentMatchedFreshPanelsAt
-import hierarchy.DescentIssuedResetShape
+import Hierarchy.DescentNamedFreshHeaders
+import Hierarchy.DescentMatchedFreshPanelsAt
+import Hierarchy.DescentIssuedResetShape
 
 namespace OAI
 /-! The four reached operand headers at every newly installed chronological reset node. -/

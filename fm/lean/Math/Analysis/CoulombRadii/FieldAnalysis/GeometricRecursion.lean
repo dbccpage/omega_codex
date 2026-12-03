@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.screening.ScreenRecurrence
+import Analysis.CoulombRadii.Screening.ScreenRecurrence
 
 namespace OAI
 

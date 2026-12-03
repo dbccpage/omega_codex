@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.PoincarePointCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.TestFamilyPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.PoincarePointCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.TestFamilyPullback
 
 /-! # Field Specialization -/
 

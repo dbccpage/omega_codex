@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.NonfloorDyadic
+import NumberTheory.DirichletL.PrimeRows.NonfloorDyadic
 
 namespace OAI
 

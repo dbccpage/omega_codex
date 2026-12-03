@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedPolynomialBounds
-import number_theory.joint_dickman.arithmetic.SmoothArithmeticMassBound
+import NumberTheory.JointDickman.Amplification.WeightedPolynomialBounds
+import NumberTheory.JointDickman.Arithmetic.SmoothArithmeticMassBound
 
 namespace OAI
 

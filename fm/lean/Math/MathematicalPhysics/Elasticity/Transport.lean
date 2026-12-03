@@ -1,6 +1,6 @@
-import mathematical_physics.elasticity.TransportAlgebra
-import mathematical_physics.elasticity.Homotopy
-import mathematical_physics.elasticity.Extension
+import MathematicalPhysics.Elasticity.TransportAlgebra
+import MathematicalPhysics.Elasticity.Homotopy
+import MathematicalPhysics.Elasticity.Extension
 
 namespace OAI
 

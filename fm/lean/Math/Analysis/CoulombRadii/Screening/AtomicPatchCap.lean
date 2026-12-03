@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.ScreenBox
+import Analysis.CoulombRadii.Packets.ScreenBox
 
 namespace OAI
 

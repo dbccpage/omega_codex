@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.rational.SphereAssembly
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SphereAssembly
 
 /-! # Sphere Assembly Chains -/
 

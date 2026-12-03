@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalProgramComparisonRegret
-import combinatorics.edit_approximation.refinement.PhysicalSubtreeGeneric
-import combinatorics.edit_approximation.refinement.PhysicalSubtreePrediction
+import Combinatorics.EditApproximation.Refinement.PhysicalProgramComparisonRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtreeGeneric
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtreePrediction
 
 namespace OAI
 

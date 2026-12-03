@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueEntryVerifier
+import Computability.BorderVNP.ResidueEntryVerifier
 
 /-!
 # Canonical binary encoding of an arbitrary matrix scalar

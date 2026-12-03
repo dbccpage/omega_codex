@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FiniteHarmonicSubsequence
-import geometry.rcd.harmonic.BoundedHarmonicCompactness
+import Geometry.RCD.Harmonic.FiniteHarmonicSubsequence
+import Geometry.RCD.Harmonic.BoundedHarmonicCompactness
 
 namespace OAI
 

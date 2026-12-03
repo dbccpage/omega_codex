@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.FrameScalarRescaling
-import algebraic_geometry.hilbert_scheme.presentations.FrameAtPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameScalarRescaling
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameAtPoint
 
 /-! # Frame Rescaling Pullback -/
 

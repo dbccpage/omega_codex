@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleIso
 
 /-! # Module Iso Neighborhood -/
 

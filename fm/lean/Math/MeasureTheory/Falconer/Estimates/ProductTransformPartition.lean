@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphFourTransformExpansion
-import measure_theory.falconer.graphs.ProductGraphIndices
-import measure_theory.falconer.angular.AngularTransformSplitting
+import MeasureTheory.Falconer.Graphs.GraphFourTransformExpansion
+import MeasureTheory.Falconer.Graphs.ProductGraphIndices
+import MeasureTheory.Falconer.Angular.AngularTransformSplitting
 
 namespace OAI
 

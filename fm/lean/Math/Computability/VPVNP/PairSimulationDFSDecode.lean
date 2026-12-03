@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationDFSHooks
+import Computability.VPVNP.PairSimulationDFSHooks
 
 /-!
 # Exact-use decoding of linked depth-first calls

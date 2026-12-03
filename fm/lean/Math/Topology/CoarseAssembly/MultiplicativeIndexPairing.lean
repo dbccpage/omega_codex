@@ -1,5 +1,5 @@
-import topology.coarse_assembly.EssentialToeplitzIndex
-import topology.coarse_assembly.UnitaryHomotopyIndex
+import Topology.CoarseAssembly.EssentialToeplitzIndex
+import Topology.CoarseAssembly.UnitaryHomotopyIndex
 
 namespace OAI
 

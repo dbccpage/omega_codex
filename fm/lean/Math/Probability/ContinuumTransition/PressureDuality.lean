@@ -1,4 +1,4 @@
-import probability.continuum_transition.ThermodynamicExtension
+import Probability.ContinuumTransition.ThermodynamicExtension
 
 namespace OAI
 

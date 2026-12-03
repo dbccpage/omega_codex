@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterContinuation
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterContinuation
 
 namespace OAI
 

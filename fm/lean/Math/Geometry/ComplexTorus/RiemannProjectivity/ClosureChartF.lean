@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.AffineImageAlgebraEq
-import geometry.complex_torus.riemann_projectivity.SmoothChart
-import geometry.complex_torus.riemann_projectivity.ExactProjective
-import algebraic_geometry.foundations.scheme.ProjectiveChart
+import Geometry.ComplexTorus.RiemannProjectivity.AffineImageAlgebraEq
+import Geometry.ComplexTorus.RiemannProjectivity.SmoothChart
+import Geometry.ComplexTorus.RiemannProjectivity.ExactProjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
 import Mathlib.AlgebraicGeometry.Limits
 
 /-! # Closure Chart F -/

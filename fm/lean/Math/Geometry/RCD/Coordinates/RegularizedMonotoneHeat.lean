@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.harmonic.HarmonicOperatorEvolution
-import geometry.rcd.coordinates.WeightedInverse
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Harmonic.HarmonicOperatorEvolution
+import Geometry.RCD.Coordinates.WeightedInverse
 
 namespace OAI
 

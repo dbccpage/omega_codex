@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.CompactMultiplierDerivativeShift
-import measure_theory.falconer_completion.sphere.SphereLPolynomial2
+import MeasureTheory.FalconerCompletion.Angular.CompactMultiplierDerivativeShift
+import MeasureTheory.FalconerCompletion.Sphere.SphereLPolynomial2
 
 namespace OAI
 

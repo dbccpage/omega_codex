@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothSmallCech
-import algebraic_topology.cohomology.singular.ManifoldSmoothSections
-import algebraic_topology.de_rham.comparison.CechDoubleComplexFunctor
-import algebraic_topology.de_rham.comparison.DoubleComplexAugmentation
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSmallCech
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSections
+import AlgebraicTopology.DeRham.Comparison.CechDoubleComplexFunctor
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexAugmentation
 
 /-! # Smooth Cech Double Complex -/
 

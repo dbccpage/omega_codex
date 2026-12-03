@@ -1,4 +1,4 @@
-import probability.classical_on.DyadicModes
+import Probability.ClassicalON.DyadicModes
 
 namespace OAI
 

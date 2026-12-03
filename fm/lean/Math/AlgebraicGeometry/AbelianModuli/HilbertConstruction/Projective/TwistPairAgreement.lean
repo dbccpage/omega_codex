@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PowerFrameChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PowerFrameRestrictions
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.PairCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PowerFrameChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PowerFrameRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.PairCompatibility
 
 /-! # Twist Pair Agreement -/
 

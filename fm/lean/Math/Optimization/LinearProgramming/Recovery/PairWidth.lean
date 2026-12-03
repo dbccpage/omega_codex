@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
-import optimization.linear_programming.geometry.ResidualBitsCommon
-import optimization.linear_programming.recovery.PairBuilderBounds
-import optimization.linear_programming.recovery.PairWidthAlgebra
+import Optimization.LinearProgramming.Geometry.ResidualBitsCommon
+import Optimization.LinearProgramming.Recovery.PairBuilderBounds
+import Optimization.LinearProgramming.Recovery.PairWidthAlgebra
 
 /-! A closed register-width polynomial for both row-basis calls and the
 intervening residual projector in the recovery pair builder. -/

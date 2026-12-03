@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.search.BudgetedPreparedBucket
-import combinatorics.low_space_subset_sum.search.BudgetedResidueLoop
-import combinatorics.low_space_subset_sum.representation.RepresentationSchedule
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPreparedBucket
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedResidueLoop
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSchedule
 
 namespace OAI
 

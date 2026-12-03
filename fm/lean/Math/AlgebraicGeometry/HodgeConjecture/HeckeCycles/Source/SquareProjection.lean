@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeSquare
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeSquare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Square Projection -/
 

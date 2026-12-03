@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.L1TruncationCauchy
+import MathematicalPhysics.Boltzmann.Compactness.L1TruncationCauchy
 
 namespace OAI
 

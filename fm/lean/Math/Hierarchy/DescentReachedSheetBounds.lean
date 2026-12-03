@@ -1,5 +1,5 @@
-import hierarchy.DescentDyadicSheetEnd
-import hierarchy.DescentDatedResetVenueRun
+import Hierarchy.DescentDyadicSheetEnd
+import Hierarchy.DescentDatedResetVenueRun
 
 namespace OAI
 /-! # All dyadically addressed original slabs end inside the actual next phase -/

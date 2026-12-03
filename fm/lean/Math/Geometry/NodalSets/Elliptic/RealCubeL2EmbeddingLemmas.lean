@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealFinCubeFubini
+import Geometry.NodalSets.Elliptic.RealFinCubeFubini
 
 namespace OAI
 

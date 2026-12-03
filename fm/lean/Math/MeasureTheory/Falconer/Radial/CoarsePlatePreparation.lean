@@ -1,7 +1,7 @@
-import measure_theory.falconer.radial.CoarsePlatePositive
-import measure_theory.falconer.radial.CoarsePlateCells
-import measure_theory.falconer.radial.CoarsePlateDirections
-import measure_theory.falconer.radial.CoarsePlateSymmetry
+import MeasureTheory.Falconer.Radial.CoarsePlatePositive
+import MeasureTheory.Falconer.Radial.CoarsePlateCells
+import MeasureTheory.Falconer.Radial.CoarsePlateDirections
+import MeasureTheory.Falconer.Radial.CoarsePlateSymmetry
 
 namespace OAI
 

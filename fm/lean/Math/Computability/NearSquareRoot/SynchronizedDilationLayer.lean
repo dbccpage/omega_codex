@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedDilationPairs
-import computability.near_square_root.SynchronizedPrimitive
-import computability.near_square_root.SynchronizedShortTransform
+import Computability.NearSquareRoot.SynchronizedDilationPairs
+import Computability.NearSquareRoot.SynchronizedPrimitive
+import Computability.NearSquareRoot.SynchronizedShortTransform
 
 /-! # Primitive matching for the calibrated dilation
 

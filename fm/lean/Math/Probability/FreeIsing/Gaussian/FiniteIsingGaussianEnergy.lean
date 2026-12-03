@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.FiniteIsingZeroField
-import probability.free_ising.gaussian.FiniteIsingGaussianTesting
-import probability.free_ising.posterior.GaussianEnergy
+import Probability.FreeIsing.Estimates.FiniteIsingZeroField
+import Probability.FreeIsing.Gaussian.FiniteIsingGaussianTesting
+import Probability.FreeIsing.Posterior.GaussianEnergy
 
 namespace OAI
 

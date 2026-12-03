@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.AffineIsoEvaluation
-import algebraic_geometry.comparison.betti.algebraic.Sheaves
+import AlgebraicGeometry.Comparison.Betti.Open.AffineIsoEvaluation
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Sheaves
 
 /-! # Evaluation Naturality -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.ChartGeneratorComparison
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartGeneratorComparison
 import Mathlib.Tactic.Ring
 
 /-! # Divided Comparison Congruence -/

@@ -1,4 +1,4 @@
-import analysis.modular_theory.FourierTranslation
+import Analysis.ModularTheory.FourierTranslation
 
 namespace OAI
 

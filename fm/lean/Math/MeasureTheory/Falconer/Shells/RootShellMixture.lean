@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.RootShellData
-import measure_theory.falconer.shells.ShellMultipliers
-import measure_theory.falconer.estimates.SpatialPhasedDistanceForm
+import MeasureTheory.Falconer.Shells.RootShellData
+import MeasureTheory.Falconer.Shells.ShellMultipliers
+import MeasureTheory.Falconer.Estimates.SpatialPhasedDistanceForm
 
 namespace OAI
 

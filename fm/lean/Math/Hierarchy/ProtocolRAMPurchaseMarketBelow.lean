@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseMarketImage
-import hierarchy.ProtocolRAMPurchaseTapeAgree
-import hierarchy.ProtocolRAMPurchaseGateAgree
+import Hierarchy.ProtocolRAMPurchaseMarketImage
+import Hierarchy.ProtocolRAMPurchaseTapeAgree
+import Hierarchy.ProtocolRAMPurchaseGateAgree
 
 namespace OAI
 /-! # A frozen purchase pass cannot read future selector pages -/

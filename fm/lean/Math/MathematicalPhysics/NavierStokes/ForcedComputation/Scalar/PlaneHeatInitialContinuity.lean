@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatSmoothing
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatOperator
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetCurves
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatSmoothing
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatOperator
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetCurves
 import Mathlib.Topology.UniformSpace.UniformApproximation
 
 namespace OAI

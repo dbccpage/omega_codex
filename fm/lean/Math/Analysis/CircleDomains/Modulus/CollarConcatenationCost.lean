@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.AllowedCollarConcatenation
-import analysis.circle_domains.selection.CountableConcatenationTolls
-import analysis.circle_domains.modulus.PositivePhysicalCost
+import Analysis.CircleDomains.Topology.AllowedCollarConcatenation
+import Analysis.CircleDomains.Selection.CountableConcatenationTolls
+import Analysis.CircleDomains.Modulus.PositivePhysicalCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveConeOrthogonality
-import analysis.kadison_kastler.ProjectionPinchedState
+import Analysis.KadisonKastler.PositiveConeOrthogonality
+import Analysis.KadisonKastler.ProjectionPinchedState
 
 namespace OAI
 

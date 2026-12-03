@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.TrialHitMeasure
+import Analysis.HardSphere.Bridges.TrialHitMeasure
 
 namespace OAI
 

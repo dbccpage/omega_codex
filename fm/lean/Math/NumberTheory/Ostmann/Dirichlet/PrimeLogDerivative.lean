@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.PrimePowerRemainder
-import number_theory.ostmann.dirichlet.RealLogDerivativeUpper
+import NumberTheory.Ostmann.Dirichlet.PrimePowerRemainder
+import NumberTheory.Ostmann.Dirichlet.RealLogDerivativeUpper
 
 namespace OAI
 

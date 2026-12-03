@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeBlockWords
-import analysis.commutator.FreeWordTensor
+import Analysis.Commutator.FreeBlockWords
+import Analysis.Commutator.FreeWordTensor
 
 namespace OAI
 

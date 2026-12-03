@@ -1,9 +1,9 @@
 import Mathlib
-import probability.perceptron.control.FreshControl
-import probability.perceptron.cavity.BulkCompactGG
-import probability.perceptron.cavity.BulkRestorationLimit
-import probability.perceptron.variational.LabelProfilePairReference
-import probability.perceptron.interpolation.GibbsArrayGeometry
+import Probability.Perceptron.Control.FreshControl
+import Probability.Perceptron.Cavity.BulkCompactGG
+import Probability.Perceptron.Cavity.BulkRestorationLimit
+import Probability.Perceptron.Variational.LabelProfilePairReference
+import Probability.Perceptron.Interpolation.GibbsArrayGeometry
 
 namespace OAI
 

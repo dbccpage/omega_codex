@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.Presentation
-import optimization.linear_programming.elimination.Solve
+import Optimization.LinearProgramming.Recovery.Presentation
+import Optimization.LinearProgramming.Elimination.Solve
 
 namespace OAI
 namespace Optimization

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.IncompatibleMassBounds
+import Combinatorics.HadwigerCounterexample.IncompatibleMassBounds
 
 namespace OAI
 

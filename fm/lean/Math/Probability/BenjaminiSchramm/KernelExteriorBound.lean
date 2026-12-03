@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ExteriorContact
-import probability.benjamini_schramm.BoundaryMultiplicity
+import Probability.BenjaminiSchramm.ExteriorContact
+import Probability.BenjaminiSchramm.BoundaryMultiplicity
 
 namespace OAI
 

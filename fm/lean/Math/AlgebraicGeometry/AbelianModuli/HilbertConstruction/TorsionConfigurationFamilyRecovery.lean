@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.TorsionConfigurationLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedCoordinateRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.TorsionConfigurationLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedCoordinateRecovery
 
 /-! # Torsion Configuration Family Recovery -/
 

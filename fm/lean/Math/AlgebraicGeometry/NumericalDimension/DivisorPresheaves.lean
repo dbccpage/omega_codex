@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.AmpleGeneration
-import algebraic_geometry.numerical_dimension.LocalKltMembers
+import AlgebraicGeometry.NumericalDimension.AmpleGeneration
+import AlgebraicGeometry.NumericalDimension.LocalKltMembers
 
 namespace OAI
 

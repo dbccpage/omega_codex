@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.CutoffEnergy
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairSmooth
-import algebraic_geometry.divisor_class.chern.projective.GluedIntegration
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CutoffEnergy
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GluedIntegration
 
 /-! # Cutoff Integrability -/
 

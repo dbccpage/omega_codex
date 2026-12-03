@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedFundedScale
-import hierarchy.DescentRecordedRotorBatchRoom
+import Hierarchy.DescentNamedFundedScale
+import Hierarchy.DescentRecordedRotorBatchRoom
 
 namespace OAI
 /-! # The reset output word bound from the public date and fixed menu -/

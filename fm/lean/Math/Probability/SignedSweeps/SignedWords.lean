@@ -1,4 +1,4 @@
-import probability.signed_sweeps.EquivSign
+import Probability.SignedSweeps.EquivSign
 
 namespace OAI
 

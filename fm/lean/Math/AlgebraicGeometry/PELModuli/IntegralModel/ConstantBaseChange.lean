@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.ConstantSectionsOn
-import algebraic_geometry.abelian_moduli.reference_family.geometric.Splitting
-import algebraic_geometry.abelian_scheme.torsion_quotient.EmbeddingParametersIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConstantSectionsOn
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.Splitting
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.EmbeddingParametersIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
 
 /-! # Constant Base Change -/
 

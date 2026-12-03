@@ -1,4 +1,4 @@
-import analysis.henon_emden.WeakForm
+import Analysis.HenonEmden.WeakForm
 
 namespace OAI
 

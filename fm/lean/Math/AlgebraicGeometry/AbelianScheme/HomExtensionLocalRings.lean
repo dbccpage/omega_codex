@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.SmoothLocalDomain
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
-import algebraic_geometry.foundations.scheme.LocalDomainComponents
+import AlgebraicGeometry.Foundations.Scheme.SmoothLocalDomain
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
+import AlgebraicGeometry.Foundations.Scheme.LocalDomainComponents
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 import Mathlib.AlgebraicGeometry.Geometrically.Irreducible
 import Mathlib.AlgebraicGeometry.Morphisms.Proper

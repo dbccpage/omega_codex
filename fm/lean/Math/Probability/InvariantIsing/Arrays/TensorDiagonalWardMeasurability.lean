@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorWardMeasurability
+import Probability.InvariantIsing.Arrays.TensorWardMeasurability
 
 namespace OAI
 

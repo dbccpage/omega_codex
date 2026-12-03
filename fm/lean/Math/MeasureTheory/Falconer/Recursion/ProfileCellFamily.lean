@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfilePrefix
-import measure_theory.falconer.recursion.ProfileRestriction
+import MeasureTheory.Falconer.Recursion.ProfilePrefix
+import MeasureTheory.Falconer.Recursion.ProfileRestriction
 
 namespace OAI
 

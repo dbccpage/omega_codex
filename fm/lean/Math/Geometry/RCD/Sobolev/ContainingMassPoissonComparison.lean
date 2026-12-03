@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.ContainingMassCutoffDifference
-import geometry.rcd.sobolev.ContainingMassCutoffErrors
-import geometry.rcd.sobolev.PoissonStrongComparison
-import geometry.rcd.sobolev.EnergyGapLimit
+import Geometry.RCD.Sobolev.ContainingMassCutoffDifference
+import Geometry.RCD.Sobolev.ContainingMassCutoffErrors
+import Geometry.RCD.Sobolev.PoissonStrongComparison
+import Geometry.RCD.Sobolev.EnergyGapLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCochainHomotopy
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainHomotopy
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # Relative Cochain Endomorphism -/
 

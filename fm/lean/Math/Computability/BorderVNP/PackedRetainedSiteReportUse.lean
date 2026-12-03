@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRetainedReportUse
+import Computability.BorderVNP.PackedRetainedReportUse
 
 /-! # Retained report uses with site-dependent assignments
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorGreedyColumns
+import ThreeFlat.Diagonal.CompressorGreedyColumns
 
 namespace OAI
 /-! # Each real color or tag row selects the prescribed least free value -/

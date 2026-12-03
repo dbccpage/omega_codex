@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredResetHeaders
-import hierarchy.DescentOriginalFreshHeader
-import hierarchy.DescentOriginalFreshHost
-import hierarchy.DescentNamedFreshMenus
-import hierarchy.DescentOriginalFreshInputs
+import Hierarchy.DescentRegisteredResetHeaders
+import Hierarchy.DescentOriginalFreshHeader
+import Hierarchy.DescentOriginalFreshHost
+import Hierarchy.DescentNamedFreshMenus
+import Hierarchy.DescentOriginalFreshInputs
 
 namespace OAI
 /-! # The four registered header words of every live fresh reset argument -/

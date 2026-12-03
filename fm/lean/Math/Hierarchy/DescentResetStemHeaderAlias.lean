@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemHeaders
+import Hierarchy.DescentResetStemHeaders
 
 namespace OAI
 /-! # A runtime optional actor pointer for the alternate packed reset header -/

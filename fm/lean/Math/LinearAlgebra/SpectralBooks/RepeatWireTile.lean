@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.WireIdentity
+import LinearAlgebra.SpectralBooks.WireIdentity
 
 namespace OAI
 /-! # Repetition of a finite wire tile

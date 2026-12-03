@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.FiniteGeneratingSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.SpecGlobalSectionIdentities
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.IsoImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.FiniteGeneratingSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SpecGlobalSectionIdentities
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.IsoImage
 
 /-! # Finite Generating Sections -/
 

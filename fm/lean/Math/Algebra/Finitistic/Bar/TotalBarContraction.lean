@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.TotalBar
-import algebra.finitistic.bar.TotalAdditive
+import Algebra.Finitistic.Bar.TotalBar
+import Algebra.Finitistic.Bar.TotalAdditive
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits CategoryTheory.Preadditive

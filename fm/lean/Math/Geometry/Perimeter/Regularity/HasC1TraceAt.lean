@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.TendstoWeightedHalfspaceBlowup
+import Geometry.Perimeter.Regularity.TendstoWeightedHalfspaceBlowup
 
 namespace OAI
 

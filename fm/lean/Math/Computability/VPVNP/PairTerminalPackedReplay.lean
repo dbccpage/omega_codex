@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTerminalPackedPrefix
-import computability.vpvnp.PairTerminalPreludeBudget
-import computability.vpvnp.PairTerminalBootstrapReplay
-import computability.vpvnp.PairTraversalLowReplay
+import Computability.VPVNP.PairTerminalPackedPrefix
+import Computability.VPVNP.PairTerminalPreludeBudget
+import Computability.VPVNP.PairTerminalBootstrapReplay
+import Computability.VPVNP.PairTraversalLowReplay
 
 /-!
 # Low words throughout the physical deterministic terminal prefix

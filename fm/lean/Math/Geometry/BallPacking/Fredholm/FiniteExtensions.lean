@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.holder.MarkedFrame
+import Geometry.BallPacking.Holder.MarkedFrame
 
 namespace OAI
 

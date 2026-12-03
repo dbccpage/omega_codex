@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.representations.IsotypicProjectionMoment
-import probability.binary_sweep.tensor_bounds.SignedBlocks
-import probability.binary_sweep.finite_laws.PiCentrality
+import Probability.BinarySweep.Representations.IsotypicProjectionMoment
+import Probability.BinarySweep.TensorBounds.SignedBlocks
+import Probability.BinarySweep.FiniteLaws.PiCentrality
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateValidityAssembly
-import combinatorics.balanced_ryser.candidates.OppositeTail
-import combinatorics.balanced_ryser.probability.ProbabilityPerturbation
+import Combinatorics.BalancedRyser.Candidates.CandidateValidityAssembly
+import Combinatorics.BalancedRyser.Candidates.OppositeTail
+import Combinatorics.BalancedRyser.Probability.ProbabilityPerturbation
 
 namespace OAI
 

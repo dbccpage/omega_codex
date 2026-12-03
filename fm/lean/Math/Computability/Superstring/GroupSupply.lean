@@ -1,4 +1,4 @@
-import computability.superstring.DistributeCode
+import Computability.Superstring.DistributeCode
 
 namespace OAI
 

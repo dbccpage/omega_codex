@@ -1,8 +1,8 @@
-import hierarchy.DescentCompactVenuePeerRead
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentResetStemRackGeometry
-import hierarchy.DescentStageVenuePeers
-import hierarchy.DescentResetHubRectangle
+import Hierarchy.DescentCompactVenuePeerRead
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentResetStemRackGeometry
+import Hierarchy.DescentStageVenuePeers
+import Hierarchy.DescentResetHubRectangle
 
 namespace OAI
 /-! # The reset's real sorted three-port receiver directory and hub bits -/

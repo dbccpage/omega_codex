@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarFieldBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarFieldBounds
 
 namespace OAI
 

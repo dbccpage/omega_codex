@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeSpec
-import computability.near_square_root.PhysicalWalshLaneIndex
+import Computability.NearSquareRoot.PhysicalWalshNodeSpec
+import Computability.NearSquareRoot.PhysicalWalshLaneIndex
 
 /-! # Address-ordered tape input and output of a recursive Walsh template
 

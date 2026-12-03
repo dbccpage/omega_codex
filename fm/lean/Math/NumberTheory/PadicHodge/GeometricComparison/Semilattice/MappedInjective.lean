@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.MappedChartTotal
-import number_theory.padic_hodge.integral_comparison.ExactInjectiveResolution
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.MappedChartTotal
+import NumberTheory.PadicHodge.IntegralComparison.ExactInjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionHomotopy
 
 /-! # Mapped Injective -/
 

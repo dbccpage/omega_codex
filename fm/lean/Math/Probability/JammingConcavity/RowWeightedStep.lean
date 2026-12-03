@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowSmoothApproxFinite
+import Probability.JammingConcavity.RowSmoothApproxFinite
 
 namespace OAI
 

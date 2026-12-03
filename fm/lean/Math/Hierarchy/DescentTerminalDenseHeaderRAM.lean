@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalBankRead
-import hierarchy.DescentTerminalScanReads
-import hierarchy.DescentTerminalDenseHeader
-import hierarchy.DescentTerminalHeaderPrefixRAM
+import Hierarchy.DescentTerminalBankRead
+import Hierarchy.DescentTerminalScanReads
+import Hierarchy.DescentTerminalDenseHeader
+import Hierarchy.DescentTerminalHeaderPrefixRAM
 
 namespace OAI
 /-! # Physical quotient, remainder, and clipped-format columns of the dense terminal tape -/

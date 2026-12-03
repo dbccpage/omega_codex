@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachinePaddedOverlay
+import Computability.MinUncut.Machines.MachinePaddedOverlay
 
 namespace OAI
 

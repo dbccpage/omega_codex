@@ -1,4 +1,4 @@
-import analysis.numerical_range.DomainCalculus
+import Analysis.NumericalRange.DomainCalculus
 
 namespace OAI
 

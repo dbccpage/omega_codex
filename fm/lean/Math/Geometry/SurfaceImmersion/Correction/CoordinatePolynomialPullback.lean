@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.JetPullbackExpressions
-import geometry.surface_immersion.atlas.LowJetCoordinateChange
+import Geometry.SurfaceImmersion.Geometry.JetPullbackExpressions
+import Geometry.SurfaceImmersion.Atlas.LowJetCoordinateChange
 
 namespace OAI
 

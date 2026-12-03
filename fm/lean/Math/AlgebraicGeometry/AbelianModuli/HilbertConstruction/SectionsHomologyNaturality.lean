@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicResolutionCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.ResolutionCycleMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.SpecifiedCyclesNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicResolutionCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ResolutionCycleMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SpecifiedCyclesNaturality
 
 /-! # Sections Homology Naturality -/
 

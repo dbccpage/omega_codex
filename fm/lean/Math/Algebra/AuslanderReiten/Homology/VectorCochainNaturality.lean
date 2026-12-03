@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.VectorCochainKunneth
+import Algebra.AuslanderReiten.Homology.VectorCochainKunneth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.QuotientSectionVolume
-import group_theory.polycyclic_recognition.algebra.SubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientSectionVolume
+import GroupTheory.PolycyclicRecognition.Algebra.SubexponentialOperations
 
 namespace OAI
 

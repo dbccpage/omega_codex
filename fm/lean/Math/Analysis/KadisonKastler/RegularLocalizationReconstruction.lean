@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularIntervalAverages
+import Analysis.KadisonKastler.RegularIntervalAverages
 
 namespace OAI
 

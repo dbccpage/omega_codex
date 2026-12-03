@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenIsomorphismGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenIsomorphismGluing
 
 /-! # End Recovery -/
 

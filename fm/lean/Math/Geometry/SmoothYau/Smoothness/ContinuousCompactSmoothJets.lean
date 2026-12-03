@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ChartTensorCoordLocal1
+import Geometry.SmoothYau.Smoothness.ChartTensorCoordLocal1
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryArgumentClippedFrame
-import hierarchy.DescentRegisteredOrdinaryHeld
+import Hierarchy.DescentOrdinaryArgumentClippedFrame
+import Hierarchy.DescentRegisteredOrdinaryHeld
 
 namespace OAI
 /-! # The donor and peer registers survive the genuine numbered ordinary material, mark and signed scans -/

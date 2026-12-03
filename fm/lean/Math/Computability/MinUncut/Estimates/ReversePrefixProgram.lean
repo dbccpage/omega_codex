@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.search.BlockEnumeration
+import Computability.MinUncut.Search.BlockEnumeration
 
 namespace OAI
 

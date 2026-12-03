@@ -1,5 +1,5 @@
-import analysis.mahler.SpecialSourceMass
-import analysis.mahler.HomogeneousTwoFlux
+import Analysis.Mahler.SpecialSourceMass
+import Analysis.Mahler.HomogeneousTwoFlux
 
 namespace OAI
 

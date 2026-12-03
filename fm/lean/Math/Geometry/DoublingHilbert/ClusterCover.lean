@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.doubling_hilbert.IntrinsicCovers
-import geometry.doubling_hilbert.CompactUnion
-import geometry.doubling_hilbert.ClusterScales
+import Geometry.DoublingHilbert.IntrinsicCovers
+import Geometry.DoublingHilbert.CompactUnion
+import Geometry.DoublingHilbert.ClusterScales
 
 namespace OAI
 

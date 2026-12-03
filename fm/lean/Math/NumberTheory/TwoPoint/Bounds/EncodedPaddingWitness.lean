@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.EncodedWitnessProbability
-import number_theory.two_point.bounds.PaddingWitnessProbability
+import NumberTheory.TwoPoint.Bounds.EncodedWitnessProbability
+import NumberTheory.TwoPoint.Bounds.PaddingWitnessProbability
 
 namespace OAI
 

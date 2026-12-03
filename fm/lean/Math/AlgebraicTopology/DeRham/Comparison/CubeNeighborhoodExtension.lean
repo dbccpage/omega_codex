@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.StokesF
+import AlgebraicTopology.DeRham.Comparison.StokesF
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace

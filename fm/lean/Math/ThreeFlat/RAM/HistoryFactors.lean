@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryFactorScan
-import three_flat.ram.HistoryFactorLibrary
-import three_flat.ram.ContractionLookup
+import ThreeFlat.RAM.HistoryFactorScan
+import ThreeFlat.RAM.HistoryFactorLibrary
+import ThreeFlat.RAM.ContractionLookup
 
 namespace OAI
 /-! # Four-word trivalent factor descriptors with a shared coefficient library -/

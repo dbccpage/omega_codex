@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatBE
-import geometry.weak_hessian.heat_flow.WeightedHeatGammaContinuity
-import geometry.weak_hessian.heat_flow.WeightedHeatCurvatureContinuity
+import Geometry.WeakHessian.HeatFlow.WeightedHeatBE
+import Geometry.WeakHessian.HeatFlow.WeightedHeatGammaContinuity
+import Geometry.WeakHessian.HeatFlow.WeightedHeatCurvatureContinuity
 
 namespace OAI
 

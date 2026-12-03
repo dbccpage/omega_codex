@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SupportProgram
-import algorithms.subexponential_sat.sqrt_log.SquarefreeMaskDecode
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SupportProgram
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeMaskDecode
 
 namespace OAI.Algorithms
 

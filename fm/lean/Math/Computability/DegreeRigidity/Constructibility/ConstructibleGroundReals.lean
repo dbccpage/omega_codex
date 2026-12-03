@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.ConstructibleSeparation
-import computability.degree_rigidity.set_models.ModelReals
+import Computability.DegreeRigidity.Constructibility.ConstructibleSeparation
+import Computability.DegreeRigidity.SetModels.ModelReals
 
 namespace OAI
 

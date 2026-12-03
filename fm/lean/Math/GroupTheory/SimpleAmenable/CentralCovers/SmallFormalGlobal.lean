@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.LocalAtomComparison
-import group_theory.simple_amenable.central_covers.FullAlphabetGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.LocalAtomComparison
+import GroupTheory.SimpleAmenable.CentralCovers.FullAlphabetGeneration
 
 namespace OAI
 

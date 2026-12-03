@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-import number_theory.ostmann.dirichlet.PrimeSeriesDefinitions
-import number_theory.ostmann.preliminaries.DivisorLog
+import NumberTheory.Ostmann.Dirichlet.PrimeSeriesDefinitions
+import NumberTheory.Ostmann.Preliminaries.DivisorLog
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPortPaddingCore
+import Hierarchy.ProtocolRAMPortPaddingCore
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

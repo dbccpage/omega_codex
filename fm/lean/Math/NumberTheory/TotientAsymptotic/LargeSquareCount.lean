@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PreimageLoglogBound
+import NumberTheory.TotientAsymptotic.PreimageLoglogBound
 import Mathlib.Analysis.PSeries
 
 namespace OAI

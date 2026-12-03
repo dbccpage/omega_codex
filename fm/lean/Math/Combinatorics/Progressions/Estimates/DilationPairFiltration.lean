@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Lie.Prod
-import combinatorics.progressions.geometry.DilationPairCoordinates
-import combinatorics.progressions.nilpotent.BCHSubgroupGridExistence
+import Combinatorics.Progressions.Geometry.DilationPairCoordinates
+import Combinatorics.Progressions.Nilpotent.BCHSubgroupGridExistence
 
 namespace OAI
 

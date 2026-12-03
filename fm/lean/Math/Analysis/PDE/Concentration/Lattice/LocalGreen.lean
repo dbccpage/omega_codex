@@ -1,4 +1,4 @@
-import analysis.pde.concentration.lattice.Localized
+import Analysis.PDE.Concentration.Lattice.Localized
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

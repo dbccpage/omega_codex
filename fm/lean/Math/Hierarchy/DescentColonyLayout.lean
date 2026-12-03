@@ -1,5 +1,5 @@
-import hierarchy.DescentColonies
-import hierarchy.DescentLinearLayouts
+import Hierarchy.DescentColonies
+import Hierarchy.DescentLinearLayouts
 
 namespace OAI
 /-! # Binary linear layouts of the actual contiguous block addresses -/

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.BlockPacking
-import algorithms.subexponential_sat.DirectSums
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.BlockPacking
+import Algorithms.SubexponentialSAT.DirectSums
 
 namespace OAI.Algorithms
 

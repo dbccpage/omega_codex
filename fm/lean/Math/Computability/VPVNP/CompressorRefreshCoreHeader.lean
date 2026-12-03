@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshTraversalHeaders
-import computability.vpvnp.CompressorRefreshStageSupport
-import computability.vpvnp.CompressorGreedyPlannerFootprint
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.CompressorRefreshStageSupport
+import Computability.VPVNP.CompressorGreedyPlannerFootprint
 
 /-!
 # Current header readback for the native refresh

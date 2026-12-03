@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.BandDiagonalBasicL1
-import analysis.lipschitz_hilbert.phase.DiagonalAmplitudeReconstruction
-import analysis.lipschitz_hilbert.estimates.AmplitudeMatrixNormalization
-import analysis.lipschitz_hilbert.estimates.AmplitudeTailCost
+import Analysis.LipschitzHilbert.Phase.BandDiagonalBasicL1
+import Analysis.LipschitzHilbert.Phase.DiagonalAmplitudeReconstruction
+import Analysis.LipschitzHilbert.Estimates.AmplitudeMatrixNormalization
+import Analysis.LipschitzHilbert.Estimates.AmplitudeTailCost
 
 namespace OAI
 

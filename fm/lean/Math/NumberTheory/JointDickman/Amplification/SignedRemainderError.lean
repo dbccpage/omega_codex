@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RemainderPushforward
+import NumberTheory.JointDickman.Amplification.RemainderPushforward
 
 namespace OAI
 

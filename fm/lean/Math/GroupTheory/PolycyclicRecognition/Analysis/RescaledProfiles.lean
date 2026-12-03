@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RescaledChartDistances
-import group_theory.polycyclic_recognition.analysis.ProfileCompactness
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledChartDistances
+import GroupTheory.PolycyclicRecognition.Analysis.ProfileCompactness
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.FactorRecovery
-import probability.free_ising.estimates.UniformSampler
-import probability.free_ising.factors.ContinuousRecovery
-import probability.free_ising.spins.Recovery
+import Probability.FreeIsing.Conditioning.FactorRecovery
+import Probability.FreeIsing.Estimates.UniformSampler
+import Probability.FreeIsing.Factors.ContinuousRecovery
+import Probability.FreeIsing.Spins.Recovery
 
 namespace OAI
 

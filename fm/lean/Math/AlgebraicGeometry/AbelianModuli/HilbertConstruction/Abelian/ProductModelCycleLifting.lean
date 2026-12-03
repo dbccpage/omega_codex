@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.StructureModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.CechMorphismDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ModelComparisonDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ModelAxisCycleLifting
-import algebraic_geometry.quotients.finite_descent.ModelOrdinaryBaseChange
-import algebraic_geometry.picard.poincare_bundle.AbelianGeometricIntegrality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.StructureModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.CechMorphismDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ModelComparisonDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ModelAxisCycleLifting
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelOrdinaryBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.AbelianGeometricIntegrality
 
 /-! # Product Model Cycle Lifting -/
 

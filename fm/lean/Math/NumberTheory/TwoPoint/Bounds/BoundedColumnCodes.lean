@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ColumnDecoderAsymptotics
+import NumberTheory.TwoPoint.Walks.ColumnDecoderAsymptotics
 
 namespace OAI
 

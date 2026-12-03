@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt.MultivariableTower
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.PolynomialPoincare
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.MultivariableTower
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.PolynomialPoincare
 
 /-! # Multivariable Operators -/
 

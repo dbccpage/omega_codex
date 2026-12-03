@@ -1,4 +1,4 @@
-import representation_theory.saxl.BandMatrices
+import RepresentationTheory.Saxl.BandMatrices
 
 namespace OAI
 

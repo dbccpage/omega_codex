@@ -1,11 +1,11 @@
-import number_theory.ostmann.construction.SelectedInitialAmplitude
-import number_theory.ostmann.construction.SelectedInitialPrimeLower
-import number_theory.ostmann.construction.SelectedEndpointGiant
-import number_theory.ostmann.construction.ConstructedInitialNongiantPriors
-import number_theory.ostmann.construction.InitialAmbientPrimeRange
-import number_theory.ostmann.construction.InitialTailEndpoint
-import number_theory.ostmann.construction.TailCutoffHarmonicMass
-import number_theory.ostmann.construction.InitialFrozenAmplitude
+import NumberTheory.Ostmann.Construction.SelectedInitialAmplitude
+import NumberTheory.Ostmann.Construction.SelectedInitialPrimeLower
+import NumberTheory.Ostmann.Construction.SelectedEndpointGiant
+import NumberTheory.Ostmann.Construction.ConstructedInitialNongiantPriors
+import NumberTheory.Ostmann.Construction.InitialAmbientPrimeRange
+import NumberTheory.Ostmann.Construction.InitialTailEndpoint
+import NumberTheory.Ostmann.Construction.TailCutoffHarmonicMass
+import NumberTheory.Ostmann.Construction.InitialFrozenAmplitude
 
 namespace OAI
 

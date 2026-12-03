@@ -1,5 +1,5 @@
-import hierarchy.DescentContactOutputOperands
-import hierarchy.DescentContactCatalog
+import Hierarchy.DescentContactOutputOperands
+import Hierarchy.DescentContactCatalog
 
 namespace OAI
 /-! # The original socket tally and the three selected first-live joint operands -/

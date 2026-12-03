@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ClassicalTensor
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ClassicalTensor
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkSlotOrdinals
-import computability.vpvnp.CompressorSlotCoreAccess
-import computability.vpvnp.CompressorScriptWindow
-import computability.vpvnp.CompressorSourceScanned
-import computability.vpvnp.CompressorShrinkPreparationAccess
+import Computability.VPVNP.CompressorShrinkSlotOrdinals
+import Computability.VPVNP.CompressorSlotCoreAccess
+import Computability.VPVNP.CompressorScriptWindow
+import Computability.VPVNP.CompressorSourceScanned
+import Computability.VPVNP.CompressorShrinkPreparationAccess
 
 /-!
 # Checked online packets for a shrinking slot window

@@ -1,9 +1,9 @@
-import hierarchy.TraceNativeScale
-import three_flat.diagonal.TraceBitAddresses
-import three_flat.diagonal.TracePortCardinality
-import three_flat.ram.FixedTraceImage
-import three_flat.ram.FixedTraceProgram
-import three_flat.ram.HistoryCompiledRows
+import Hierarchy.TraceNativeScale
+import ThreeFlat.Diagonal.TraceBitAddresses
+import ThreeFlat.Diagonal.TracePortCardinality
+import ThreeFlat.RAM.FixedTraceImage
+import ThreeFlat.RAM.FixedTraceProgram
+import ThreeFlat.RAM.HistoryCompiledRows
 
 namespace OAI
 /-! # The structural word vector for local reads of one verifier row -/

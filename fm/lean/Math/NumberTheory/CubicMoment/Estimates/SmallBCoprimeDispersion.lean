@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBPoissonTotal
-import number_theory.cubic_moment.estimates.CoprimePoissonSeries
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonTotal
+import NumberTheory.CubicMoment.Estimates.CoprimePoissonSeries
 
 namespace OAI
 

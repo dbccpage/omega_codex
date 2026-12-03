@@ -1,5 +1,5 @@
-import geometry.relativity.cks.MixedMassCompact
-import geometry.relativity.cks.CKSTensorJet
+import Geometry.Relativity.CKS.MixedMassCompact
+import Geometry.Relativity.CKS.CKSTensorJet
 
 namespace OAI
 

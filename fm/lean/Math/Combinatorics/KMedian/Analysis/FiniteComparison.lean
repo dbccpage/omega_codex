@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.analysis.RowComparison
-import combinatorics.k_median.analysis.QuadraticEnvelopes
-import combinatorics.k_median.analysis.ComparisonCertificates
-import combinatorics.k_median.analysis.NormalizedTransfer
+import Combinatorics.KMedian.Analysis.RowComparison
+import Combinatorics.KMedian.Analysis.QuadraticEnvelopes
+import Combinatorics.KMedian.Analysis.ComparisonCertificates
+import Combinatorics.KMedian.Analysis.NormalizedTransfer
 
 namespace OAI
 

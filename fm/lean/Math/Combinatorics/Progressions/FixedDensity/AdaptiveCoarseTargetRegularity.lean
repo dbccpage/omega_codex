@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.CoarseTargetRegularity
+import Combinatorics.Progressions.FixedDensity.CoarseTargetRegularity
 
 namespace OAI
 

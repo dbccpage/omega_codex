@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.central_action.ComparisonRestriction
-import algebraic_geometry.abelian_scheme.central_action.OpenLineOverlap
-import algebraic_geometry.abelian_scheme.central_action.PullHomDescended
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.AbelianScheme.CentralAction.ComparisonRestriction
+import AlgebraicGeometry.AbelianScheme.CentralAction.OpenLineOverlap
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullHomDescended
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Local Descent -/
 

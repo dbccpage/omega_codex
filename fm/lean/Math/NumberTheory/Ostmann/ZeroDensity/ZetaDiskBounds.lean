@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RegularizedZeta
-import number_theory.ostmann.zero_density.CharacterLocalZeroCount
+import NumberTheory.Ostmann.ZeroDensity.RegularizedZeta
+import NumberTheory.Ostmann.ZeroDensity.CharacterLocalZeroCount
 
 namespace OAI
 

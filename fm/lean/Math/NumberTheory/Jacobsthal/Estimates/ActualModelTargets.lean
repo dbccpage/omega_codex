@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.jacobsthal.partitions.EffectiveCommonInterval
-import number_theory.jacobsthal.sieve.ResidueProjection
-import number_theory.jacobsthal.sieve.ResidueTailUpper
+import NumberTheory.Jacobsthal.Partitions.EffectiveCommonInterval
+import NumberTheory.Jacobsthal.Sieve.ResidueProjection
+import NumberTheory.Jacobsthal.Sieve.ResidueTailUpper
 
 namespace OAI
 

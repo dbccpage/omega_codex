@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.FlatTermination
+import Combinatorics.UniformKServer.FlatTermination
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.ExpectedFullPotential
-import analysis.coulomb_ionization.variational.IntegrableCutTower
+import Analysis.CoulombIonization.Variational.ExpectedFullPotential
+import Analysis.CoulombIonization.Variational.IntegrableCutTower
 
 namespace OAI
 

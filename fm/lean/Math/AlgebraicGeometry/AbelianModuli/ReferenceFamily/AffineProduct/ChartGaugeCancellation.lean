@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.AlgebraAutomorphisms
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.DerivationLaws
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorDerivationGauges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.AlgebraAutomorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.DerivationLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorDerivationGauges
 
 /-! # Chart Gauge Cancellation -/
 

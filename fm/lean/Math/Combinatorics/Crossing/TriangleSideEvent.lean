@@ -1,5 +1,5 @@
-import combinatorics.crossing.SegmentSides
-import combinatorics.crossing.AffineSideEvents
+import Combinatorics.Crossing.SegmentSides
+import Combinatorics.Crossing.AffineSideEvents
 
 namespace OAI
 

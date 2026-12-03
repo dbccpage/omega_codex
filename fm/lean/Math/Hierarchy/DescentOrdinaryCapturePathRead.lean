@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryCapturePathMeaning
-import hierarchy.DescentOrdinaryRetainedPaths
+import Hierarchy.DescentOrdinaryCapturePathMeaning
+import Hierarchy.DescentOrdinaryRetainedPaths
 
 namespace OAI
 /-! # Recover the true rooted walks directly from the preceding native donor words -/

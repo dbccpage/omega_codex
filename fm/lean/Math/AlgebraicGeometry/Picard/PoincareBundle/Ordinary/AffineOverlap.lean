@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.OverlapPullback
-import algebraic_geometry.picard.poincare_bundle.ordinary.AffineDescent
-import algebraic_geometry.picard.poincare_bundle.affine.CechPullback
-import algebraic_geometry.picard.poincare_bundle.geometric.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.OverlapPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.AffineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CechPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechInvariant
 
 /-! # Affine Overlap -/
 

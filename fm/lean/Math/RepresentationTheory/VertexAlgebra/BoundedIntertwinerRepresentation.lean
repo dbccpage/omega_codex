@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.BoundedIntertwinerCore
+import RepresentationTheory.VertexAlgebra.BoundedIntertwinerCore
 
 namespace OAI
 

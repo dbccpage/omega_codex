@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressionTemplates
-import computability.vpvnp.JointLabelEvaluator
-import computability.vpvnp.EvaluatorAdviceBounds
+import Computability.VPVNP.CompressionTemplates
+import Computability.VPVNP.JointLabelEvaluator
+import Computability.VPVNP.EvaluatorAdviceBounds
 
 /-!
 # A common finite algebra for the grammar and both compressor templates

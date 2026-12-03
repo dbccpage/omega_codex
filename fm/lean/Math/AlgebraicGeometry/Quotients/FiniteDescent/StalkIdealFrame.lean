@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.StalkIdealIs
-import algebraic_geometry.quotients.finite_descent.SectionDivisionNe
+import AlgebraicGeometry.Quotients.FiniteDescent.StalkIdealIs
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionDivisionNe
 
 /-! # Stalk Ideal Frame -/
 

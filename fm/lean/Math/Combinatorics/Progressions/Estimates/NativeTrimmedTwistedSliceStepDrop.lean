@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.NativeTwistedSliceBudget
-import combinatorics.progressions.lattices.NativePairAffineCellStepDrop
+import Combinatorics.Progressions.Dynamics.NativeTwistedSliceBudget
+import Combinatorics.Progressions.Lattices.NativePairAffineCellStepDrop
 
 namespace OAI
 

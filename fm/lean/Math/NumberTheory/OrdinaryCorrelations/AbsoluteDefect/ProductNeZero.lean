@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.Avoids
-import number_theory.ordinary_correlations.absolute_defect.MassNonneg
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Avoids
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MassNonneg
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.boundary.DifferentiatedEquation
-import analysis.pde.dirichlet.CoordinateTransport
-import analysis.pde.dirichlet.Translation
+import Analysis.PDE.Dirichlet.Rough.Boundary.DifferentiatedEquation
+import Analysis.PDE.Dirichlet.CoordinateTransport
+import Analysis.PDE.Dirichlet.Translation
 
 noncomputable section
 open Set

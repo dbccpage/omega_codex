@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryBoxVolume
-import computability.border_vnp.CellPacketGeometryHistoryLiteralFits
-import computability.border_vnp.PackedBankPacketFields
+import Computability.BorderVNP.PackedHistoryBoxVolume
+import Computability.BorderVNP.CellPacketGeometryHistoryLiteralFits
+import Computability.BorderVNP.PackedBankPacketFields
 
 /-! # Numerical literals of the signed processor's public terminal boxes -/
 

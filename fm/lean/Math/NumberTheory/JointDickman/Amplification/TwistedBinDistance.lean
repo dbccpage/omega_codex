@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.TwistedBinInterpolants
-import number_theory.joint_dickman.counting.ComplexShortIntervalConsequences
+import NumberTheory.JointDickman.Amplification.TwistedBinInterpolants
+import NumberTheory.JointDickman.Counting.ComplexShortIntervalConsequences
 
 namespace OAI
 

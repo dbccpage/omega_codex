@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.AntiTestEnergy
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.ChartField
+import AlgebraicGeometry.DivisorClass.Chern.Line.AntiTestEnergy
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.ChartField
 
 /-! # Anti Test Energy -/
 

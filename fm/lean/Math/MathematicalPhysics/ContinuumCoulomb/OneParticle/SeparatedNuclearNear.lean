@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.NuclearPacking
-import mathematical_physics.continuum_coulomb.nuclei.NuclearNearEstimate
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearPacking
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearNearEstimate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedPayeeRun
-import hierarchy.DescentFundedSetup
+import Hierarchy.DescentFundedPayeeRun
+import Hierarchy.DescentFundedSetup
 
 namespace OAI
 /-! # Building the charged atlas inputs from the previous paid and signed arrays -/

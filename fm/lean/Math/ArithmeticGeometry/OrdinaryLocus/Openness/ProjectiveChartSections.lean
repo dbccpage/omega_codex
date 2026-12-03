@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveChartFunctions
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveCoordinateRatios
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveChartFunctions
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveCoordinateRatios
 
 /-! # Projective Chart Sections -/
 

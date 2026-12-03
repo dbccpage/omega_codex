@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.RawTrialDecoder
-import computability.quantum_factoring.RecoveryPolynomial
-import computability.quantum_factoring.TrialNetworkPolynomial
+import Computability.QuantumFactoring.RawTrialDecoder
+import Computability.QuantumFactoring.RecoveryPolynomial
+import Computability.QuantumFactoring.TrialNetworkPolynomial
 
 namespace OAI
 

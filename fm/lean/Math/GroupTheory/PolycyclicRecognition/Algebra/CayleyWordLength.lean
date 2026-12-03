@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CayleyWordBallAlgebra
+import GroupTheory.PolycyclicRecognition.Analysis.CayleyWordBallAlgebra
 import Mathlib.Algebra.Group.Subgroup.Lattice
 import Mathlib.Algebra.Order.Group.MinMax
 import Mathlib.Basic.Real.Basic

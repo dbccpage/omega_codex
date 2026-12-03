@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalSharedBits
-import computability.vpvnp.PairTraversalControllerMemory
-import computability.vpvnp.PairSimulationTerminalProgram
+import Computability.VPVNP.PairTerminalSharedBits
+import Computability.VPVNP.PairTraversalControllerMemory
+import Computability.VPVNP.PairSimulationTerminalProgram
 
 /-!
 # Readback at the actual entry of the terminal vertex phase

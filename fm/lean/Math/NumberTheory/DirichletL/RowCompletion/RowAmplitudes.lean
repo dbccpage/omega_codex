@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.ResidualEquivalence
+import NumberTheory.DirichletL.GaussSum.ResidualEquivalence
 
 namespace OAI
 

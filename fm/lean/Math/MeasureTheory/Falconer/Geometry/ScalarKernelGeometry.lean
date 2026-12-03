@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarCollisionKernel
-import measure_theory.falconer.measures.ScalarProductBalls
+import MeasureTheory.Falconer.Estimates.ScalarCollisionKernel
+import MeasureTheory.Falconer.Measures.ScalarProductBalls
 
 namespace OAI
 

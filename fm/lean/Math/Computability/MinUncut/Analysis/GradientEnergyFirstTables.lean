@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.ActualBoxBound
+import Computability.MinUncut.Estimates.ActualBoxBound
 
 namespace OAI
 

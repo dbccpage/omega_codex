@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedOpeningReadback
-import computability.border_vnp.DiagonalCalendarLookupReportTests
+import Computability.BorderVNP.DiagonalSelectedOpeningReadback
+import Computability.BorderVNP.DiagonalCalendarLookupReportTests
 
 /-! # Opening the recorded report at its original calendar site -/
 

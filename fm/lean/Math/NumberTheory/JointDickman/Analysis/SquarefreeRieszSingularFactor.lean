@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeSingularFactor
+import NumberTheory.JointDickman.Arithmetic.SquarefreeSingularFactor
 
 namespace OAI
 

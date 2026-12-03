@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RestoredMetricTensor
+import Geometry.SurfaceImmersion.Geometry.RestoredMetricTensor
 
 namespace OAI
 

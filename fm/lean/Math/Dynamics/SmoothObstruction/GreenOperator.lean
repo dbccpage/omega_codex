@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.SpectralBins
+import Dynamics.SmoothObstruction.SpectralBins
 
 namespace OAI
 

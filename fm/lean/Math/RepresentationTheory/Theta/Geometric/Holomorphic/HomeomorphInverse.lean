@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.holomorphic.CriticalImage
-import representation_theory.theta.geometric.ContinuousAnalyticRemovable
+import RepresentationTheory.Theta.Geometric.Holomorphic.CriticalImage
+import RepresentationTheory.Theta.Geometric.ContinuousAnalyticRemovable
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 
 /-! # Homeomorph Inverse -/

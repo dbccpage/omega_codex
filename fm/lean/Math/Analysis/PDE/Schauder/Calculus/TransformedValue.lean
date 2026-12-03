@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.TransformedBackground
-import analysis.pde.schauder.calculus.HolderPeriodicity
+import Analysis.PDE.Schauder.Calculus.TransformedBackground
+import Analysis.PDE.Schauder.Calculus.HolderPeriodicity
 
 open Set Module
 open scoped Matrix.Norms.Elementwise

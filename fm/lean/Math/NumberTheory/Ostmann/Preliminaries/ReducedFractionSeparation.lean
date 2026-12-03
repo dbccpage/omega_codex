@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.PublishedAdditiveSieve
-import number_theory.ostmann.preliminaries.CircleSeparatedPoints
+import NumberTheory.Ostmann.Preliminaries.PublishedAdditiveSieve
+import NumberTheory.Ostmann.Preliminaries.CircleSeparatedPoints
 
 namespace OAI
 

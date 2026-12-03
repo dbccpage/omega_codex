@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.character.Dots
-import linear_algebra.tensor_spectrum.CharacterPower
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.Dots
+import LinearAlgebra.TensorSpectrum.CharacterPower
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

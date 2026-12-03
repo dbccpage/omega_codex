@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsPrime
+import NumberTheory.DirichletL.Detector.HighRowsPrime
 
 namespace OAI
 

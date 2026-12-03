@@ -1,4 +1,4 @@
-import probability.sle.MomentGauge
+import Probability.SLE.MomentGauge
 import Mathlib.Data.Finset.Sort
 import Mathlib.Data.Prod.Lex
 

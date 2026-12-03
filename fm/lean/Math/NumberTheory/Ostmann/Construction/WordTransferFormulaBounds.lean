@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordTransferCounts
+import NumberTheory.Ostmann.Construction.WordTransferCounts
 
 namespace OAI
 

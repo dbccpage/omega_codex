@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateNativeDate
-import hierarchy.DescentPackedCounterFrame
+import Hierarchy.DescentPrivateNativeDate
+import Hierarchy.DescentPackedCounterFrame
 
 namespace OAI
 /-! # Fixed running time of the path charge opcode on arbitrary data -/

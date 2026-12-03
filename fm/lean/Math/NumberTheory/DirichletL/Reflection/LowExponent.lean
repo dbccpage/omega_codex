@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.reflection.LowWidth
-import number_theory.dirichlet_l.reflection.SurvivingGate
-import number_theory.dirichlet_l.reflection.RetainedCaps
-import number_theory.dirichlet_l.detector.LowReflectedLength
+import NumberTheory.DirichletL.Reflection.LowWidth
+import NumberTheory.DirichletL.Reflection.SurvivingGate
+import NumberTheory.DirichletL.Reflection.RetainedCaps
+import NumberTheory.DirichletL.Detector.LowReflectedLength
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialLong
-import number_theory.cubic_moment.theta.CubicThetaRadialNegativeLong
-import number_theory.cubic_moment.theta.CubicThetaCompletedMean
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialLong
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialNegativeLong
+import NumberTheory.CubicMoment.Theta.CubicThetaCompletedMean
 
 namespace OAI
 

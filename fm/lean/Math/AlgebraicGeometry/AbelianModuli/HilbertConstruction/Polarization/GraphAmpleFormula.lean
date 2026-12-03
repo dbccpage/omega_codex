@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.AntiDiagonalFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.ClassMonoid
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.InverseIdentification
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.AmpleLineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.AntiDiagonalFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.ClassMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.InverseIdentification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.AmpleLineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.BaseChange
 
 /-! # Graph Ample Formula -/
 

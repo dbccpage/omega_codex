@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.StaircaseWedge
+import Analysis.CircleDomains.Selection.StaircaseWedge
 import Mathlib.Probability.ConditionalProbability
 import Mathlib.Probability.Independence.Basic
 import Mathlib.MeasureTheory.Integral.Pi

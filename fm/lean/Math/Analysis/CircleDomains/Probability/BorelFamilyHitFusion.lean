@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.ClosedSubsetHitFusion
-import analysis.circle_domains.probability.ProbabilityMixtureMap
-import analysis.circle_domains.probability.PublishedProbabilityTopology
+import Analysis.CircleDomains.Probability.ClosedSubsetHitFusion
+import Analysis.CircleDomains.Probability.ProbabilityMixtureMap
+import Analysis.CircleDomains.Probability.PublishedProbabilityTopology
 
 namespace OAI
 

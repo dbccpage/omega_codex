@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.CartierEulerDifference
-import number_theory.pi_exponent.cohomology.LineCohomologyDimension
-import number_theory.pi_exponent.cohomology.ProjectiveEmbeddingCohomologyBound
+import NumberTheory.PiExponent.Cohomology.CartierEulerDifference
+import NumberTheory.PiExponent.Cohomology.LineCohomologyDimension
+import NumberTheory.PiExponent.Cohomology.ProjectiveEmbeddingCohomologyBound
 
 namespace OAI
 

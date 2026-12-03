@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.RetainedPhysicalCRT
-import combinatorics.progressions.linear.StableCountedKernel
+import Combinatorics.Progressions.Lattices.RetainedPhysicalCRT
+import Combinatorics.Progressions.Linear.StableCountedKernel
 
 namespace OAI
 

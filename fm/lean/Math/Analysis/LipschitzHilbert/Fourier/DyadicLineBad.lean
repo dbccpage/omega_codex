@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.DyadicLineCover
-import analysis.lipschitz_hilbert.fourier.DyadicLineMaximal
+import Analysis.LipschitzHilbert.Geometry.DyadicLineCover
+import Analysis.LipschitzHilbert.Fourier.DyadicLineMaximal
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Integral.Prod
 

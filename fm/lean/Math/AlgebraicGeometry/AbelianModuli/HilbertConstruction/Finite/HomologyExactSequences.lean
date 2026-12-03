@@ -6,7 +6,7 @@ Authors: AINTLIB ModularCurves project
 ForMathlib (OURS, not vendored): upstream candidate.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.FiniteExact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.FiniteExact
 import Mathlib.Algebra.Homology.HomologySequence
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MetricDefinitions
+import Analysis.BiholderTransport.Regularity.MetricDefinitions
 
 namespace OAI
 

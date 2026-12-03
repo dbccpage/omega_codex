@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.CubicCoverDefinitions
-import geometry.cylinder_covering.angular.CubicArea
+import Geometry.CylinderCovering.Angular.CubicCoverDefinitions
+import Geometry.CylinderCovering.Angular.CubicArea
 
 namespace OAI
 

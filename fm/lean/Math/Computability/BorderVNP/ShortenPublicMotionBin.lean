@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicMovedBin
+import Computability.BorderVNP.ShortenPublicMovedBin
 
 /-!
 # Dispatching the selected whole-pack motion for each charged cable

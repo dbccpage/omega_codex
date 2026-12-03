@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.Gradient
-import linear_algebra.moore.Square
+import Analysis.PDE.Dirichlet.Gradient
+import LinearAlgebra.Moore.Square
 
 open Set
 open scoped Matrix ComplexOrder

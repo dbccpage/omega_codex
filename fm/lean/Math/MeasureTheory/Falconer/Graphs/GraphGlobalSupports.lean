@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphGlobalChart
-import measure_theory.falconer.graphs.GraphSignSupports
-import measure_theory.falconer.graphs.GraphChartRegularity
+import MeasureTheory.Falconer.Graphs.GraphGlobalChart
+import MeasureTheory.Falconer.Graphs.GraphSignSupports
+import MeasureTheory.Falconer.Graphs.GraphChartRegularity
 
 namespace OAI
 

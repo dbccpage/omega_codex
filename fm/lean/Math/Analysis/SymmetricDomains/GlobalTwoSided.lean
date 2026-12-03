@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.symmetric_domains.CocompactScaling
-import analysis.symmetric_domains.LocalInverseSupportScaled
-import analysis.symmetric_domains.ScaledLocal
-import analysis.symmetric_domains.NormalizedLocalInverse
-import analysis.symmetric_domains.CompactSupportRates
+import Analysis.SymmetricDomains.CocompactScaling
+import Analysis.SymmetricDomains.LocalInverseSupportScaled
+import Analysis.SymmetricDomains.ScaledLocal
+import Analysis.SymmetricDomains.NormalizedLocalInverse
+import Analysis.SymmetricDomains.CompactSupportRates
 
 namespace OAI
 

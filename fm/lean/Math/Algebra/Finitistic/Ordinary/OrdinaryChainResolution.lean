@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryChainAlgebra
-import algebra.finitistic.tensor.IdempotentTensor
+import Algebra.Finitistic.Ordinary.OrdinaryChainAlgebra
+import Algebra.Finitistic.Tensor.IdempotentTensor
 import Mathlib.Algebra.Module.Projective
 
 namespace OAI

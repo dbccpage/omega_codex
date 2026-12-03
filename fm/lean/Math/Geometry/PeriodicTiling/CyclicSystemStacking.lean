@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.CyclicStack
-import geometry.periodic_tiling.FullDifferencePartition
+import Geometry.PeriodicTiling.CyclicStack
+import Geometry.PeriodicTiling.FullDifferencePartition
 
 namespace OAI
 

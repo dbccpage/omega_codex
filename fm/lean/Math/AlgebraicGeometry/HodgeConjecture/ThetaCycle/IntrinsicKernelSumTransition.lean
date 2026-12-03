@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumTrace
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumTrace
 
 /-! # Intrinsic Kernel Sum Transition -/
 

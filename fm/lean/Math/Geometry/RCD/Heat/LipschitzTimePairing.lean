@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactTimePairing
+import Geometry.RCD.Heat.CompactTimePairing
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 
 namespace OAI

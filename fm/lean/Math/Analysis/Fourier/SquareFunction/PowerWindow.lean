@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.CombiningConstants
+import Analysis.Fourier.SquareFunction.CombiningConstants
 
 /-! The frequency-shell kernel may have different spatial-decay and
 small-parameter exponents. A power reparametrization preserves the

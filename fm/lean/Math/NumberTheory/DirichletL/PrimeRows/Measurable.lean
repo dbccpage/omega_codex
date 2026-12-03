@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.WeightedTuple
+import NumberTheory.DirichletL.PrimeRows.WeightedTuple
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

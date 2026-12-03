@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityPrimeBlock
+import NumberTheory.Ostmann.ZeroDensity.DensityPrimeBlock
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.wl_identification.FinitePresentation
+import Computability.WLIdentification.FinitePresentation
 
 namespace OAI
 

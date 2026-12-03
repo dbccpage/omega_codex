@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ResidualExpressions
-import mathematical_physics.navier_stokes.forced_computation.programs.ForceGerm
-import mathematical_physics.navier_stokes.forced_computation.programs.StationaryBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ResidualExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ForceGerm
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StationaryBounds
 
 namespace OAI
 

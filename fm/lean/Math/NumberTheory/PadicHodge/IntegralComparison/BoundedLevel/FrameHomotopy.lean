@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameMap
-import number_theory.padic_hodge.integral_comparison.bounded_level.Resolution
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Injective
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Injective
 
 /-! # Frame Homotopy -/
 

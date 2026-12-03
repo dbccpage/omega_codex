@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorBatch
+import Computability.BorderVNP.CellSparseExteriorBatch
 
 /-! # Physical operands and publication for one genuine owned RLE task row -/
 

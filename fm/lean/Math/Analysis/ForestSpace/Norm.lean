@@ -1,4 +1,4 @@
-import analysis.forest_space.Paired
+import Analysis.ForestSpace.Paired
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.dune.Mask
-import computability.integer_multiplication.wave.Reel
+import Computability.IntegerMultiplication.Dune.Mask
+import Computability.IntegerMultiplication.Wave.Reel
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketFlowMachineOutput
-import optimization.linear_programming.price_game.MarketFlowMachineAllocationSpec
-import optimization.linear_programming.price_game.MarketAugmentMachineEncoding
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineOutput
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineAllocationSpec
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineEncoding
 
 /-! Reading the real final packed transshipment state produces the public
 market output in expert-major ordering. -/

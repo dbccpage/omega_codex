@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRowArena
-import hierarchy.DescentTerminalRowOwner
+import Hierarchy.DescentTerminalRowArena
+import Hierarchy.DescentTerminalRowOwner
 
 namespace OAI
 /-! # Site owners from the actual six-column book, mounted markers and paid-row cursors -/

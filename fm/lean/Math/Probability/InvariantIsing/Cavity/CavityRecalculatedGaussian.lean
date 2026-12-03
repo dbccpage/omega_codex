@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRecalculatedLabels
-import probability.invariant_ising.cavity.CavityGroupBlockGaussian
+import Probability.InvariantIsing.Cavity.CavityRecalculatedLabels
+import Probability.InvariantIsing.Cavity.CavityGroupBlockGaussian
 
 namespace OAI
 

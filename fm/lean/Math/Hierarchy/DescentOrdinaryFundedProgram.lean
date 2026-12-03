@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryProgramBlocks
-import hierarchy.DescentOrdinaryVenueCalendarRead
-import hierarchy.DescentDatedOrdinaryFundedRaster
+import Hierarchy.DescentOrdinaryProgramBlocks
+import Hierarchy.DescentOrdinaryVenueCalendarRead
+import Hierarchy.DescentDatedOrdinaryFundedRaster
 
 namespace OAI
 /-! # Printed funded census at the public ordinary date -/

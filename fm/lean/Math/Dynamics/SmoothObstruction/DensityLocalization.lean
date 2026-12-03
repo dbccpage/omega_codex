@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.Selection
-import dynamics.smooth_obstruction.GlobalSwitching
+import Dynamics.SmoothObstruction.Selection
+import Dynamics.SmoothObstruction.GlobalSwitching
 
 namespace OAI
 

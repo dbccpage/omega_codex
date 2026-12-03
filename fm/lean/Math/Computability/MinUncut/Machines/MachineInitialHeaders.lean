@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.RawInitialPredicate
+import Computability.MinUncut.PCP.RawInitialPredicate
 
 namespace OAI
 

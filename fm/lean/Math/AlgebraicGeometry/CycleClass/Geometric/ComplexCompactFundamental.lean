@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ManifoldCompactSupport
-import algebraic_geometry.cycle_class.geometric.ComplexCoordinateComparison
+import AlgebraicGeometry.CycleClass.Geometric.ManifoldCompactSupport
+import AlgebraicGeometry.CycleClass.Geometric.ComplexCoordinateComparison
 
 /-! # Complex Compact Fundamental -/
 

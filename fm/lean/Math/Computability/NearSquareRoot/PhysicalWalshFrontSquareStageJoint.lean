@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshFrontSquareNativeJoint
-import computability.near_square_root.PhysicalWalshCompileInteriorNativeTotal
-import computability.near_square_root.PhysicalWalshCompileInteriorNativeSquare
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareNativeJoint
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorNativeTotal
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorNativeSquare
 
 /-! # Sharp and total execution of the same compiled front XOR -/
 

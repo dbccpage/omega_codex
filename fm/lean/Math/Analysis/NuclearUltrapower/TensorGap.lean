@@ -1,6 +1,6 @@
-import analysis.nuclear_ultrapower.HilbertSchmidt
-import analysis.nuclear_ultrapower.VariableUltraproduct
-import analysis.nuclear_ultrapower.Laplacian
+import Analysis.NuclearUltrapower.HilbertSchmidt
+import Analysis.NuclearUltrapower.VariableUltraproduct
+import Analysis.NuclearUltrapower.Laplacian
 
 namespace OAI
 

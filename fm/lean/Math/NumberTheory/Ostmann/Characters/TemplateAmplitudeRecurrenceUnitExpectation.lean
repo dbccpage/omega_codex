@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceShellSource
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitExtracted
-import number_theory.ostmann.construction.JoinedRemaining
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceShellSource
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitExtracted
+import NumberTheory.Ostmann.Construction.JoinedRemaining
 
 namespace OAI
 

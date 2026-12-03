@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineOverlayTable
+import Computability.MinUncut.Machines.MachineOverlayTable
 
 namespace OAI
 

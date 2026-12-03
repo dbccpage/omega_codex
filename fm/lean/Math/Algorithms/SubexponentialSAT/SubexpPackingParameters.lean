@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ChunkPartition
-import algorithms.subexponential_sat.ParameterOrder
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ChunkPartition
+import Algorithms.SubexponentialSAT.ParameterOrder
 
 namespace OAI.Algorithms
 

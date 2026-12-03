@@ -1,4 +1,4 @@
-import topology.coarse_assembly.BilateralShift
+import Topology.CoarseAssembly.BilateralShift
 import Mathlib.Topology.DenseEmbedding
 
 namespace OAI

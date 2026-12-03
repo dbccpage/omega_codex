@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.reference.IsotropicAmpleDescent
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilData
-import algebraic_geometry.picard.poincare_bundle.PolarizationTorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.IsotropicAmpleDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilData
+import AlgebraicGeometry.Picard.PoincareBundle.PolarizationTorsionPairing
 
 /-! # Weil Ample Line Descent -/
 

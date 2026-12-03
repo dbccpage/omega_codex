@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Jacobian
-import geometry.cat0_fillings.prism.TimeCoordinate
-import geometry.cat0_fillings.slicing.EuclideanSplit
+import Geometry.CAT0Fillings.Charts.Jacobian
+import Geometry.CAT0Fillings.Prism.TimeCoordinate
+import Geometry.CAT0Fillings.Slicing.EuclideanSplit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSparsifyNodeTerminal
-import algorithms.subexponential_sat.ExecBranchController
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSparsifyNodeTerminal
+import Algorithms.SubexponentialSAT.ExecBranchController
 
 namespace OAI.Algorithms
 

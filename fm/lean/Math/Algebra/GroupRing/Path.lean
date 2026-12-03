@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.AlgebraicPictures
+import Algebra.GroupRing.AlgebraicPictures
 
 namespace OAI
 

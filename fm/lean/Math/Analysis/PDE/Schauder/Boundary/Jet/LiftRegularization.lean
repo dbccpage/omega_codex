@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Mollification
-import analysis.normed.function.holder.Banach
+import Analysis.PDE.Schauder.Calculus.Schauder.Mollification
+import Analysis.Normed.Function.Holder.Banach
 
 noncomputable section
 open _root_.MeasureTheory Set Metric

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitBlocks
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
 
 /-! # Frame Block Coordinates -/
 

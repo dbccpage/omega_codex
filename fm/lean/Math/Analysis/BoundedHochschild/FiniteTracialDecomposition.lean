@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.NormalTraceFaithfulness
-import analysis.bounded_hochschild.CenterAveragingReduction
+import Analysis.BoundedHochschild.NormalTraceFaithfulness
+import Analysis.BoundedHochschild.CenterAveragingReduction
 
 namespace OAI
 

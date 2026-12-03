@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.CechAxisFunctional
+import RepresentationTheory.Theta.Geometric.CechAxisFunctional
 
 /-! # Trivial Family Section Rank -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootTwist
+import RingTheory.Multiplicity.RootTwist
 
 namespace OAI
 

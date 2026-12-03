@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianSingularLowerMean
-import probability.invariant_ising.gaussian.GaussianTranspose
-import probability.invariant_ising.gaussian.GaussianPatternAspect
+import Probability.InvariantIsing.Gaussian.GaussianSingularLowerMean
+import Probability.InvariantIsing.Gaussian.GaussianTranspose
+import Probability.InvariantIsing.Gaussian.GaussianPatternAspect
 
 namespace OAI
 

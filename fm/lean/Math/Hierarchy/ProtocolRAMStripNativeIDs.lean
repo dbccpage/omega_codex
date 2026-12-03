@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStripColumnPrograms
-import hierarchy.ProtocolRAMStripPhysicalStep
-import hierarchy.ProtocolRAMBoughtEventColumn
-import hierarchy.ProbeStripPortGeometry
+import Hierarchy.ProtocolRAMStripColumnPrograms
+import Hierarchy.ProtocolRAMStripPhysicalStep
+import Hierarchy.ProtocolRAMBoughtEventColumn
+import Hierarchy.ProbeStripPortGeometry
 
 namespace OAI
 /-! # Original-ball edge programs for both geometries of the actual strip chart -/

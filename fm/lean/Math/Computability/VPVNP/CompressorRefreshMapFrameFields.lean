@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRefreshOperandInputs
+import Computability.VPVNP.CompressorRefreshOperandInputs
 import Mathlib.Data.LawfulXor.Basic
 
 /-!

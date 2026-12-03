@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.RecordPacket
-import number_theory.ordinary_correlations.high_trace.ExceptionalCodeSlot
-import number_theory.ordinary_correlations.high_trace.NormalizedFiberWeight
-import number_theory.ordinary_correlations.high_trace.ChargePivotAbsorption
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordPacket
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExceptionalCodeSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.NormalizedFiberWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.ChargePivotAbsorption
 
 namespace OAI
 

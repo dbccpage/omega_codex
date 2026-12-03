@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.Tensor
+import Analysis.CoulombIonization.ThomasFermi.Tensor
 
 namespace OAI
 

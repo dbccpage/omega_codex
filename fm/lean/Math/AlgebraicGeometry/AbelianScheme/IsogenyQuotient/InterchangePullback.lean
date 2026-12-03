@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.QuadrilinearCompositionPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.QuadrilinearCompositionPullback
 
 /-! # Interchange Pullback -/
 

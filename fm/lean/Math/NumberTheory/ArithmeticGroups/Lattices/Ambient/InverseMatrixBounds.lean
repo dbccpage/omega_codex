@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.IntrinsicMatrixKANBounds
-import number_theory.arithmetic_groups.lattices.ambient.SiegelBracketFiniteness
+import NumberTheory.ArithmeticGroups.Lattices.IntrinsicMatrixKANBounds
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.SiegelBracketFiniteness
 
 /-! # Inverse Matrix Bounds -/
 

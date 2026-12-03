@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTSweep
-import computability.near_square_root.SynchronizedPermutationSweepEffective
+import Computability.NearSquareRoot.FixedCandidateCRTSweep
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffective
 
 /-! # Compiling the complete ordered CRT sweep from a varying physical stage program -/
 

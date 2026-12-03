@@ -1,8 +1,8 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.TaylorCompletion
-import algebra.algebraic_obstruction.FlatDescent
-import algebra.algebraic_obstruction.AlgebraicGerms
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.TaylorCompletion
+import Algebra.AlgebraicObstruction.FlatDescent
+import Algebra.AlgebraicObstruction.AlgebraicGerms
 
 namespace OAI
 

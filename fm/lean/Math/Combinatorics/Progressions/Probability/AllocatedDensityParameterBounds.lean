@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedPartitionedProfileJet
-import combinatorics.progressions.estimates.AllocatedRefinedLongJetComparison
-import combinatorics.progressions.linear.AllocatedFixedKernelReplacement
-import combinatorics.progressions.linear.KernelComparisonScales
+import Combinatorics.Progressions.Estimates.AllocatedPartitionedProfileJet
+import Combinatorics.Progressions.Estimates.AllocatedRefinedLongJetComparison
+import Combinatorics.Progressions.Linear.AllocatedFixedKernelReplacement
+import Combinatorics.Progressions.Linear.KernelComparisonScales
 
 namespace OAI
 

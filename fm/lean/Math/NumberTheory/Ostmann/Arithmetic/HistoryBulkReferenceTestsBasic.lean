@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationBlocks
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationBlocks
 
 namespace OAI
 

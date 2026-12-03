@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.GeometricTorCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.GeometricSupportLocalization
-import algebraic_geometry.intersection_theory.projection_formula.tor.Support
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricTorCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricSupportLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Support
 
 /-! # Total Tor Coefficient -/
 

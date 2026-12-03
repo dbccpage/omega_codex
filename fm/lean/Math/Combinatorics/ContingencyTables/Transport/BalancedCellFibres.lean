@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.PhysicalLargeProfiles
+import Combinatorics.ContingencyTables.Sampling.PhysicalLargeProfiles
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

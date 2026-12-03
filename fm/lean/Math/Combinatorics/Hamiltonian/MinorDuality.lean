@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Contraction
+import Combinatorics.Hamiltonian.Contraction
 
 namespace OAI
 

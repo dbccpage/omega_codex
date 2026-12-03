@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleInputNaturality
+import Algebra.Finitistic.Bimodule.BimoduleInputNaturality
 
 namespace OAI
 noncomputable section

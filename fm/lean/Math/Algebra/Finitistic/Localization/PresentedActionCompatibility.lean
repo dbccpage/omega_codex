@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.EvaluationLinear
+import Algebra.Finitistic.Localization.EvaluationLinear
 
 namespace OAI
 noncomputable section

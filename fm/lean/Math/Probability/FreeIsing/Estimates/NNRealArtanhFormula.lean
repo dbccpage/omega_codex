@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.UniformGrid
-import probability.free_ising.martingales.ArtanhMartingaleFormula
-import probability.free_ising.martingales.InnovationMartingale
+import Probability.FreeIsing.Brownian.UniformGrid
+import Probability.FreeIsing.Martingales.ArtanhMartingaleFormula
+import Probability.FreeIsing.Martingales.InnovationMartingale
 
 namespace OAI
 

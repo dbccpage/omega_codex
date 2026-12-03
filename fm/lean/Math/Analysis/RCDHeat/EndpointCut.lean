@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.ForkPlans
-import analysis.rcd_heat.Noncrossing
+import Analysis.RCDHeat.ForkPlans
+import Analysis.RCDHeat.Noncrossing
 
 namespace OAI
 

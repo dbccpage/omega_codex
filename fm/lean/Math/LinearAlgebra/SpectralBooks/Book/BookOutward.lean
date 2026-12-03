@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.BookCornerIncrement
-import linear_algebra.spectral_books.book.BookFacetPrice
-import linear_algebra.spectral_books.book.BookTangentMarginal
+import LinearAlgebra.SpectralBooks.BookCornerIncrement
+import LinearAlgebra.SpectralBooks.Book.BookFacetPrice
+import LinearAlgebra.SpectralBooks.Book.BookTangentMarginal
 
 /-! # The outward sphere comparison from the doubled cubes
 

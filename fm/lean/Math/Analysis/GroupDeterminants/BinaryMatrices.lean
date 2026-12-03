@@ -1,4 +1,4 @@
-import analysis.group_determinants.LampDenominators
+import Analysis.GroupDeterminants.LampDenominators
 
 namespace OAI
 

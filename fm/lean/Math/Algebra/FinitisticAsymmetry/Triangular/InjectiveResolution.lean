@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.triangular.InjectiveCorners
+import Algebra.FinitisticAsymmetry.Triangular.InjectiveCorners
 
 namespace OAI
 

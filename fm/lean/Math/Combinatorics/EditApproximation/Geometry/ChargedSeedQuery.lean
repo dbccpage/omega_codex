@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ChargedPhysicalRequest
-import combinatorics.edit_approximation.refinement.PhysicalMedianQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.ChargedPhysicalRequest
+import Combinatorics.EditApproximation.Refinement.PhysicalMedianQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.RigidityOverClosed
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.IsomorphismPullbackFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldExtensionReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.RigidityOverClosed
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.IsomorphismPullbackFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldExtensionReflection
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Rigidity Over Field -/

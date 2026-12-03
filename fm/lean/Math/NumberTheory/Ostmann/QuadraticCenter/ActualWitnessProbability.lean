@@ -1,8 +1,8 @@
-import number_theory.ostmann.quadratic_center.ActualArrayMean
-import number_theory.ostmann.quadratic_center.ActualWitnessMoments
-import number_theory.ostmann.quadratic_center.WitnessAuxiliaryData
-import number_theory.ostmann.quadratic_center.WitnessProbabilityFinite
-import number_theory.ostmann.quadratic_center.WitnessProbabilityScales
+import NumberTheory.Ostmann.QuadraticCenter.ActualArrayMean
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMoments
+import NumberTheory.Ostmann.QuadraticCenter.WitnessAuxiliaryData
+import NumberTheory.Ostmann.QuadraticCenter.WitnessProbabilityFinite
+import NumberTheory.Ostmann.QuadraticCenter.WitnessProbabilityScales
 
 namespace OAI
 

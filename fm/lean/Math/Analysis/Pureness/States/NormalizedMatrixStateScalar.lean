@@ -1,5 +1,5 @@
-import analysis.pureness.states.ScalarMatrixEmbedding
-import analysis.pureness.states.NormalizedMatrixStateDiagonal
+import Analysis.Pureness.States.ScalarMatrixEmbedding
+import Analysis.Pureness.States.NormalizedMatrixStateDiagonal
 
 namespace OAI
 noncomputable section

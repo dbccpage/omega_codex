@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshNodeSwapRouter
-import computability.near_square_root.PhysicalWalshSwapUpper
-import computability.near_square_root.PhysicalWalshFrontClock
-import computability.near_square_root.PhysicalWalshNodeRouterRate
+import Computability.NearSquareRoot.PhysicalWalshNodeSwapRouter
+import Computability.NearSquareRoot.PhysicalWalshSwapUpper
+import Computability.NearSquareRoot.PhysicalWalshFrontClock
+import Computability.NearSquareRoot.PhysicalWalshNodeRouterRate
 
 /-! # Packed Walsh routing with one fixed three-slot gate -/
 

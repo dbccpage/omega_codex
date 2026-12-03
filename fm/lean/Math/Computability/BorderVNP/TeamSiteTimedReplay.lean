@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedMacro
+import Computability.BorderVNP.TeamSiteTimedMacro
 
 /-! # Exact RAM path spellings for the fixed timed private table -/
 

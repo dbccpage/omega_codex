@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PathVariation
+import Analysis.CircleDomains.Modulus.PathVariation
 import Mathlib.MeasureTheory.Measure.Stieltjes
 
 namespace OAI

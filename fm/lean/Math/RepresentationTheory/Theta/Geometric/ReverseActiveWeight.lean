@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.Hecke
+import RepresentationTheory.Theta.Geometric.Intrinsic.Hecke
 
 /-! # Reverse Active Weight -/
 

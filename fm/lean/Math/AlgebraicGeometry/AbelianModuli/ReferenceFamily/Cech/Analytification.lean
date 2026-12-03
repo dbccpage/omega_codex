@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CechClasses
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CechBoundaryReflection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CechClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CechBoundaryReflection
 
 /-! # Analytification -/
 

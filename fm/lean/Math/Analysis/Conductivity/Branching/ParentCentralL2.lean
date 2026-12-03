@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.flux.CentralDistribution
-import analysis.conductivity.geometry.SmoothCollarTrace
-import analysis.conductivity.branching.AttachedEndLinear
-import analysis.conductivity.sobolev.LpExtension
+import Analysis.Conductivity.Flux.CentralDistribution
+import Analysis.Conductivity.Geometry.SmoothCollarTrace
+import Analysis.Conductivity.Branching.AttachedEndLinear
+import Analysis.Conductivity.Sobolev.LpExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.clique_free.SplittingLoss
+import Combinatorics.CliqueFree.SplittingLoss
 
 namespace OAI
 

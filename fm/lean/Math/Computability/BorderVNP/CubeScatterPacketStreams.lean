@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterSingletonRun
-import computability.border_vnp.CubeISAOwnedScatterRealization
+import Computability.BorderVNP.CubeScatterSingletonRun
+import Computability.BorderVNP.CubeISAOwnedScatterRealization
 
 /-! # The actual per-packet words shared by both incident groups
 

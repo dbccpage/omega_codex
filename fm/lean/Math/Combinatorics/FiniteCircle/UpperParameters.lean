@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.HistogramEmbedding
+import Combinatorics.FiniteCircle.HistogramEmbedding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveGroupContraction
-import computability.vpvnp.LiveHeaderPhysical
+import Computability.VPVNP.LiveGroupContraction
+import Computability.VPVNP.LiveHeaderPhysical
 
 /-!
 # Canonical incoming cuts in the live group count

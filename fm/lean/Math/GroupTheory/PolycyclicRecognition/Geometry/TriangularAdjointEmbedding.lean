@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.InvariantTriangularBasis
-import group_theory.polycyclic_recognition.geometry.TriangularMatrixLieAlgebra
-import group_theory.polycyclic_recognition.geometry.TriangularHeight
+import GroupTheory.PolycyclicRecognition.Geometry.InvariantTriangularBasis
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularMatrixLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularHeight
 import Mathlib.LinearAlgebra.Matrix.StdBasis
 import Mathlib.Data.Fin.Rev
 

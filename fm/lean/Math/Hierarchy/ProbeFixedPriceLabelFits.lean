@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStripTreeFinalFits
-import hierarchy.ProbeFixedDiagnosticOriginal
-import hierarchy.ProbeFixedOriginalSocketBounds
-import hierarchy.ProbeFixedPaidEconomicRows
+import Hierarchy.ProtocolRAMStripTreeFinalFits
+import Hierarchy.ProbeFixedDiagnosticOriginal
+import Hierarchy.ProbeFixedOriginalSocketBounds
+import Hierarchy.ProbeFixedPaidEconomicRows
 
 namespace OAI
 /-! # Source bounds for the actual attempt's archived length label -/

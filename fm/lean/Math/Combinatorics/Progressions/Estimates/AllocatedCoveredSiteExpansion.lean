@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Set
-import combinatorics.progressions.geometry.RestrictedComplexChartSupport
-import combinatorics.progressions.probability.AllocatedLongIntegralMass
+import Combinatorics.Progressions.Geometry.RestrictedComplexChartSupport
+import Combinatorics.Progressions.Probability.AllocatedLongIntegralMass
 
 namespace OAI
 

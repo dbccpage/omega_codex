@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillDates
-import hierarchy.ProbeFixedWideSpillMiddleBounds
-import hierarchy.ProbeFixedWideDatedSheetFits
+import Hierarchy.ProbeFixedWideSpillDates
+import Hierarchy.ProbeFixedWideSpillMiddleBounds
+import Hierarchy.ProbeFixedWideDatedSheetFits
 
 namespace OAI
 /-! # The three dated spill-role sheets fit above their original rank tapes -/

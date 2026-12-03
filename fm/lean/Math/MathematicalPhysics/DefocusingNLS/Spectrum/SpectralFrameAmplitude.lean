@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBStateFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBStateFlux
 
 namespace OAI
 

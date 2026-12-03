@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
-import algebraic_geometry.cycle_class.thom.HolomorphicHomeomorph
-import algebraic_geometry.complex_points.analytic.AffineSchemePointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
+import AlgebraicGeometry.CycleClass.Thom.HolomorphicHomeomorph
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineSchemePointTopology
 
 /-! # Smooth Affine Global Coordinates -/
 

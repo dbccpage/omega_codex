@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.FixedDomainLiteralPacking
-import geometry.nodal_sets.hausdorff.LiteralNodalCertificate
-import geometry.nodal_sets.hausdorff.PlacedNodalCertificate
+import Geometry.NodalSets.Elliptic.FixedDomainLiteralPacking
+import Geometry.NodalSets.Hausdorff.LiteralNodalCertificate
+import Geometry.NodalSets.Hausdorff.PlacedNodalCertificate
 
 namespace OAI
 

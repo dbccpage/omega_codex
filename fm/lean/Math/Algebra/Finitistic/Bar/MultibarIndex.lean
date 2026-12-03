@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.MultibarBlocks
+import Algebra.Finitistic.Bar.MultibarBlocks
 
 namespace OAI
 namespace DerivedBar.Multibar

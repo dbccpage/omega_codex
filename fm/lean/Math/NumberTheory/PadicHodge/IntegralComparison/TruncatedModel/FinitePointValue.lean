@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FinitePointValueData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FinitePointValueData
 
 /-! # Finite Point Value -/
 

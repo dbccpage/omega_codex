@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.SmallExtension
+import Algebra.FormalGroup.Honda.SmallExtension
 
 namespace OAI
 

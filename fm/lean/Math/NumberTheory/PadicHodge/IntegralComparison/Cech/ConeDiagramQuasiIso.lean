@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.ComplexDiagramNaturality
-import algebraic_geometry.crystalline.cohomology.cech.TotalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexDiagramNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalQuasiIso
 
 /-! # Cone Diagram Quasi Iso -/
 

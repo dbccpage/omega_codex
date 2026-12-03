@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeAffineStage
-import linear_algebra.finite_fourier.PrimeOrdinaryPencil
-import linear_algebra.finite_fourier.PrimeWindowRepair
+import LinearAlgebra.FiniteFourier.PrimeAffineStage
+import LinearAlgebra.FiniteFourier.PrimeOrdinaryPencil
+import LinearAlgebra.FiniteFourier.PrimeWindowRepair
 
 /-! # Repair with ordinary query-pencil stages
 

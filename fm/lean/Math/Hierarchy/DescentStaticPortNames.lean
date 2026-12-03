@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStaticPorts
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.ProtocolRAMStaticPorts
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Physical instruction-table size for literal address scaling -/

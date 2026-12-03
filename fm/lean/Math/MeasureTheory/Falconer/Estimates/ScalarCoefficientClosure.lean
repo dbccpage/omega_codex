@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarCoefficientMul
-import measure_theory.falconer.estimates.ScalarCoefficientNeg
+import MeasureTheory.Falconer.Estimates.ScalarCoefficientMul
+import MeasureTheory.Falconer.Estimates.ScalarCoefficientNeg
 
 namespace OAI
 

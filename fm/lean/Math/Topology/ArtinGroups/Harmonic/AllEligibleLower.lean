@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.EarlierLower
-import topology.artin_groups.realizations.NerveOrderRetractionEquiv
+import Topology.ArtinGroups.Harmonic.EarlierLower
+import Topology.ArtinGroups.Realizations.NerveOrderRetractionEquiv
 
 namespace OAI
 

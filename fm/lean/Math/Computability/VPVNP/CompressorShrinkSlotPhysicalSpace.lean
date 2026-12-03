@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockLevelFit
-import computability.vpvnp.CompressorShrinkAllocatedTables
-import computability.vpvnp.CompressorSlotCoreAccess
+import Computability.VPVNP.CompressorBlockLevelFit
+import Computability.VPVNP.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorSlotCoreAccess
 
 /-! # Word and incidence capacity for a physical shrinking slot workspace
 

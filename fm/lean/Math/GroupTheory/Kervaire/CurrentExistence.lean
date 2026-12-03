@@ -1,4 +1,4 @@
-import group_theory.kervaire.IncidenceDegree
+import GroupTheory.Kervaire.IncidenceDegree
 
 namespace OAI
 

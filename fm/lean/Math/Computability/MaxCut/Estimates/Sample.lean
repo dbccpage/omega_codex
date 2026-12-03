@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.arithmetic.GridWeight
+import Computability.MaxCut.Arithmetic.GridWeight
 
 namespace OAI
 

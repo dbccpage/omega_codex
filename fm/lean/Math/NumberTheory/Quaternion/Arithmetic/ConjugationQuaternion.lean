@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.Norm
-import number_theory.quaternion.arithmetic.OrthogonalVector
+import NumberTheory.Quaternion.Arithmetic.Norm
+import NumberTheory.Quaternion.Arithmetic.OrthogonalVector
 
 /-! # Conjugation Quaternion -/
 

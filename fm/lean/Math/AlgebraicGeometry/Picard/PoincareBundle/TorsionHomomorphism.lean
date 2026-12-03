@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.TorsionPairing
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Uniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Uniqueness
 
 /-! # Torsion Homomorphism -/
 

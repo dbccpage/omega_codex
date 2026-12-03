@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RootHopf
+import NumberTheory.DukePrimeDegree.Dynamics.RootHopf
 import Mathlib.Probability.Kernel.MeasurableIntegral
 
 namespace OAI

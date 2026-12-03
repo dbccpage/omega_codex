@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalMergedPrint
-import hierarchy.DescentTerminalPackedLeaves
-import hierarchy.DescentTerminalLeafPlan
-import hierarchy.DescentTerminalLeafHeap
+import Hierarchy.DescentTerminalMergedPrint
+import Hierarchy.DescentTerminalPackedLeaves
+import Hierarchy.DescentTerminalLeafPlan
+import Hierarchy.DescentTerminalLeafHeap
 
 namespace OAI
 /-! # Native checked packed-event updates without a word clock per small operand -/

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CompactStationaryAmplitude
+import MeasureTheory.Falconer.Angular.CompactStationaryAmplitude
 
 namespace OAI
 

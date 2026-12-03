@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockHeadSequence
-import computability.vpvnp.CompressorBlockMetadataWindows
+import Computability.VPVNP.CompressorBlockHeadSequence
+import Computability.VPVNP.CompressorBlockMetadataWindows
 
 /-! # The three terminal DFS publication windows of a shrink
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FactorCorner
-import analysis.commutator.PartialIsometryOrder
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.PartialIsometryOrder
 
 namespace OAI
 

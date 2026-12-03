@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.FormsScalarMap
-import number_theory.padic_hodge.geometric_comparison.OpenSectionPullback
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.FormsScalarMap
+import NumberTheory.PadicHodge.GeometricComparison.OpenSectionPullback
 
 /-! # Forms Scalar Open Map -/
 

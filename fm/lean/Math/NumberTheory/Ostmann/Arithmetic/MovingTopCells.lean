@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSupportCells
+import NumberTheory.Ostmann.Arithmetic.MovingSupportCells
 
 namespace OAI
 

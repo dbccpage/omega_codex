@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedFragmentPublication
-import computability.border_vnp.DiagonalPublishedHostCables
+import Computability.BorderVNP.DiagonalSignedFragmentPublication
+import Computability.BorderVNP.DiagonalPublishedHostCables
 
 /-! # Cable, supply and bank addresses in the returned signed report memory -/
 

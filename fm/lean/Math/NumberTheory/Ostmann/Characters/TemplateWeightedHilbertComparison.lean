@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.FactorialContradictionHilbert
-import number_theory.ostmann.characters.TemplateWeightedHilbert
+import NumberTheory.Ostmann.Characters.FactorialContradictionHilbert
+import NumberTheory.Ostmann.Characters.TemplateWeightedHilbert
 
 namespace OAI
 

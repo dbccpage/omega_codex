@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.PolynomialHeat
+import Probability.JammingConcavity.PolynomialHeat
 
 namespace OAI
 

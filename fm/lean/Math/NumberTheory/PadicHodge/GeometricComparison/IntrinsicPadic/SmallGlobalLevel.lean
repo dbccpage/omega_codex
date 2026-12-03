@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineRestrictionExt
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallReductionCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineRestrictionExt
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallReductionCoordinates
 
 /-! # Small Global Level -/
 

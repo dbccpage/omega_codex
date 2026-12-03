@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkFacePosition
-import geometry.hyperbolic_groups.RelativeApexLocal
+import Geometry.HyperbolicGroups.WalkFacePosition
+import Geometry.HyperbolicGroups.RelativeApexLocal
 
 namespace OAI
 

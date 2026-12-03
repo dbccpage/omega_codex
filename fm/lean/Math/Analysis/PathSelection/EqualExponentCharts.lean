@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.InverseEstimates
+import Analysis.PathSelection.InverseEstimates
 
 namespace OAI
 

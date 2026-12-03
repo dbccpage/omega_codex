@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveWeightedSmoothingNorm
+import NumberTheory.Ostmann.QuadraticSieveWeightedSmoothingNorm
 
 namespace OAI
 

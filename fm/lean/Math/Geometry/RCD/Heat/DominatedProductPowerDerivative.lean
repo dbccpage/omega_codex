@@ -1,4 +1,4 @@
-import geometry.rcd.heat.BoundedProductPowerRate
+import Geometry.RCD.Heat.BoundedProductPowerRate
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.IntegralRestrictedImageFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FromAffineSectionNeighborhoods
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.IntegralRestrictedImageFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FromAffineSectionNeighborhoods
 
 /-! # Integral Image Finite Type -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.TableValue
-import combinatorics.k_median_recovery.branching.CategoricalTable
+import Combinatorics.KMedianRecovery.Recovery.TableValue
+import Combinatorics.KMedianRecovery.Branching.CategoricalTable
 
 namespace OAI
 

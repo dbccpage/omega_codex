@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_overgroups.ActionCorner
-import group_theory.simple_overgroups.RingModel
-import group_theory.simple_overgroups.SourceRingReduction
+import GroupTheory.SimpleOvergroups.ActionCorner
+import GroupTheory.SimpleOvergroups.RingModel
+import GroupTheory.SimpleOvergroups.SourceRingReduction
 
 namespace OAI
 

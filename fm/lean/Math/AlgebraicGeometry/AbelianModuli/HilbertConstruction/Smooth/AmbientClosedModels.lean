@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AmbientFunctorModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AffineFunctorModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AmbientFunctorModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AffineFunctorModels
 
 /-! # Ambient Closed Models -/
 

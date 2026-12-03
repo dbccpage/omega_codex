@@ -1,5 +1,5 @@
-import combinatorics.crossing.FinitePolygonalComposition
-import combinatorics.crossing.TrackEndpointConnections
+import Combinatorics.Crossing.FinitePolygonalComposition
+import Combinatorics.Crossing.TrackEndpointConnections
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveLocalGroupCount
-import computability.vpvnp.LiveLinkedEvaluatorPhysical
-import computability.vpvnp.LiveOutsideTailCount
+import Computability.VPVNP.LiveLocalGroupCount
+import Computability.VPVNP.LiveLinkedEvaluatorPhysical
+import Computability.VPVNP.LiveOutsideTailCount
 
 /-!
 # Local evaluator multiplicity from the physical header memory

@@ -1,4 +1,4 @@
-import analysis.littlewood.Averages
+import Analysis.Littlewood.Averages
 
 namespace OAI
 

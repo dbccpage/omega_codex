@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.ProhibitedCircuit
-import number_theory.two_point.bounds.UniformResidues
-import number_theory.two_point.bounds.IndependentSampling
-import number_theory.two_point.bounds.CrudeWordCounting
+import NumberTheory.TwoPoint.Walks.ProhibitedCircuit
+import NumberTheory.TwoPoint.Bounds.UniformResidues
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
+import NumberTheory.TwoPoint.Bounds.CrudeWordCounting
 
 namespace OAI
 

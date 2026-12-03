@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedLayerWalshTemplateAt
-import computability.near_square_root.PhysicalWalshPlanTotal
+import Computability.NearSquareRoot.FixedLayerWalshTemplateAt
+import Computability.NearSquareRoot.PhysicalWalshPlanTotal
 
 /-! # Input envelopes and sharp traces for actual Walsh tickets -/
 

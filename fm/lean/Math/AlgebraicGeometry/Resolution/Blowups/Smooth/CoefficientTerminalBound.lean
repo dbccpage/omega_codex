@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.ClosedPointChartTransport
-import algebraic_geometry.resolution.blowups.relative.CoefficientIdeal
-import algebraic_geometry.resolution.blowups.DifferentialLocalBound
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ClosedPointChartTransport
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.DifferentialLocalBound
 
 /-! # Coefficient Terminal Bound -/
 

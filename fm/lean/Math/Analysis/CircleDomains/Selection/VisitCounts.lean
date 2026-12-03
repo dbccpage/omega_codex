@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.ConfigurationNorm
+import Analysis.CircleDomains.Modulus.ConfigurationNorm
 import Mathlib.Topology.Maps.Proper.Basic
 
 namespace OAI

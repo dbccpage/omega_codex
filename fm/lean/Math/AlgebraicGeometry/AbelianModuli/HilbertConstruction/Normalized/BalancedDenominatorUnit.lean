@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.MonomialChartFractions
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameChartNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.BalancedDenominatorIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.MonomialChartFractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameChartNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.BalancedDenominatorIdentity
 
 /-! # Balanced Denominator Unit -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.HarmonicLoss
-import computability.max_cut.games.GenericPolynomial
+import Computability.MaxCut.Games.HarmonicLoss
+import Computability.MaxCut.Games.GenericPolynomial
 
 namespace OAI
 

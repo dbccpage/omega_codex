@@ -1,4 +1,4 @@
-import analysis.factor_generation.LaurentMoments
+import Analysis.FactorGeneration.LaurentMoments
 
 namespace OAI
 

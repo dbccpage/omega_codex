@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideMountedBill
-import hierarchy.TaggedWideControl
-import hierarchy.TaggedGapScale
-import hierarchy.TaggedWideReadoutParts
+import Hierarchy.TaggedWideMountedBill
+import Hierarchy.TaggedWideControl
+import Hierarchy.TaggedGapScale
+import Hierarchy.TaggedWideReadoutParts
 
 namespace OAI
 /-! # The two real RAM text sizes pay for the control circuits on their true tape lengths -/

@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.WaveIntervals
+import Analysis.Triangular.Certificate.WaveIntervals
 
 namespace OAI
 

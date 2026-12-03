@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
 import Mathlib.LinearAlgebra.Matrix.Rank
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.ProperTransfer
+import CategoryTheory.Thomason.ProperTransfer
 
 namespace OAI
 

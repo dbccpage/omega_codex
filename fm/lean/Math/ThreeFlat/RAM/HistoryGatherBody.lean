@@ -1,12 +1,12 @@
-import three_flat.ram.HistoryGatherGeometry
-import three_flat.diagonal.ShrinkDemandCD
-import three_flat.ram.HistoryScopeReaders
-import three_flat.diagonal.RefreshPartyWidthNative
-import three_flat.ram.WordQuotients
-import three_flat.ram.HistoryPartyPair
-import three_flat.ram.HistoryNodePorts
-import three_flat.ram.HistoryPortCatalogue
-import three_flat.diagonal.RefreshPartyWidth
+import ThreeFlat.RAM.HistoryGatherGeometry
+import ThreeFlat.Diagonal.ShrinkDemandCD
+import ThreeFlat.RAM.HistoryScopeReaders
+import ThreeFlat.Diagonal.RefreshPartyWidthNative
+import ThreeFlat.RAM.WordQuotients
+import ThreeFlat.RAM.HistoryPartyPair
+import ThreeFlat.RAM.HistoryNodePorts
+import ThreeFlat.RAM.HistoryPortCatalogue
+import ThreeFlat.Diagonal.RefreshPartyWidth
 
 namespace OAI
 /-! # Emitting the true old and new address of every bit of a selected party -/

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.GeneratingGeometry
+import Geometry.NearbyLagrangian.GeneratingGeometry
 
 namespace OAI
 

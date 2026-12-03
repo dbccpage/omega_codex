@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorPerturbationCost
-import probability.invariant_ising.fields.PriorZeroFieldPressure
+import Probability.InvariantIsing.Fields.SpinPriorPerturbationCost
+import Probability.InvariantIsing.Fields.PriorZeroFieldPressure
 
 namespace OAI
 

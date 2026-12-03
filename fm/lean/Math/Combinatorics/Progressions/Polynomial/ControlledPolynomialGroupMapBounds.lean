@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RefilteredPolynomialProjection
+import Combinatorics.Progressions.Polynomial.RefilteredPolynomialProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.ClosedTopology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ClosedTopology
 import Mathlib.RingTheory.Ideal.Maximal
 
 /-! # Open Cover -/

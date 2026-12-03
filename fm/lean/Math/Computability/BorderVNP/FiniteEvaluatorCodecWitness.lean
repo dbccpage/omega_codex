@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCellsCubeNative
+import Computability.BorderVNP.FiniteEvaluatorCellsCubeNative
 
 /-! # Report-dependent field descriptions for a single fixed physical decoder
 

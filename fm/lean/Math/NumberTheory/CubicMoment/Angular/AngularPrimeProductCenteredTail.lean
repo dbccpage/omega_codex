@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeProductMellinTail
-import number_theory.cubic_moment.estimates.MellinComplement
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductMellinTail
+import NumberTheory.CubicMoment.Estimates.MellinComplement
 
 namespace OAI
 

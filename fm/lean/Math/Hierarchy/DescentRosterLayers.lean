@@ -1,6 +1,6 @@
-import hierarchy.DescentColonyDynamicSplit
-import hierarchy.DescentColonyLayerRAM
-import hierarchy.DescentColonyCandidateHardware
+import Hierarchy.DescentColonyDynamicSplit
+import Hierarchy.DescentColonyLayerRAM
+import Hierarchy.DescentColonyCandidateHardware
 
 namespace OAI
 /-! # Executing all split layers using stored neighbor ordinals -/

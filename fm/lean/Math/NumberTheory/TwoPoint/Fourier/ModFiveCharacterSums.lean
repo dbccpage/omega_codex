@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveLFunctions
+import NumberTheory.TwoPoint.Fourier.ModFiveLFunctions
 import Mathlib.NumberTheory.LSeries.SumCoeff
 
 namespace OAI

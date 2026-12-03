@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.TangentBasePoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentBasePoint
 
 /-! # Base Tangent Tests -/
 

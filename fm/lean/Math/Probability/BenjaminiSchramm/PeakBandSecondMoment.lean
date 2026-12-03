@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakBandTransport
-import probability.benjamini_schramm.LayerProfileAtRate
+import Probability.BenjaminiSchramm.PeakBandTransport
+import Probability.BenjaminiSchramm.LayerProfileAtRate
 
 namespace OAI
 

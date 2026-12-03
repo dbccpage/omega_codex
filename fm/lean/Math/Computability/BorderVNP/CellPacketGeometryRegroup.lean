@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryTotals
-import computability.border_vnp.CellPacketGeometryFixedReferences
+import Computability.BorderVNP.CellPacketGeometryTotals
+import Computability.BorderVNP.CellPacketGeometryFixedReferences
 
 /-! # The true site-major directory after stable sorting the record section -/
 

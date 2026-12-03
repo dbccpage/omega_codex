@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.LocalDualLocalInverse
+import AlgebraicGeometry.CycleClass.Thom.LocalDualLocalInverse
 
 /-! # Single Chart Complex Manifold -/
 

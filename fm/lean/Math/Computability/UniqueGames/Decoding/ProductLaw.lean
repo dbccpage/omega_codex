@@ -1,5 +1,5 @@
-import computability.unique_games.foundations.Conditioning
-import computability.unique_games.soundness.ConditionalReindex
+import Computability.UniqueGames.Foundations.Conditioning
+import Computability.UniqueGames.Soundness.ConditionalReindex
 
 namespace OAI
 

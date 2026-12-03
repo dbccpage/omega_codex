@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RecordMedianSlope
-import probability.ballisticity.walk.RecordLinearPath
+import Probability.Ballisticity.Estimates.RecordMedianSlope
+import Probability.Ballisticity.Walk.RecordLinearPath
 
 namespace OAI
 

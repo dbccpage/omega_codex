@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.AllocatedNaturalSource
-import number_theory.dirichlet_l.moments.CommonMaskChildCapacity
-import number_theory.dirichlet_l.moments.CommonRawScale
-import number_theory.dirichlet_l.moments.LiveCapacity
+import NumberTheory.DirichletL.Moments.AllocatedNaturalSource
+import NumberTheory.DirichletL.Moments.CommonMaskChildCapacity
+import NumberTheory.DirichletL.Moments.CommonRawScale
+import NumberTheory.DirichletL.Moments.LiveCapacity
 
 namespace OAI
 

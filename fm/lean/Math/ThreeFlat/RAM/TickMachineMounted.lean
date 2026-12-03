@@ -1,7 +1,7 @@
-import three_flat.ram.TickMachine
-import three_flat.ram.TickPhysicalABI
-import three_flat.ram.TickFrontMounted
-import three_flat.ram.TickFuel
+import ThreeFlat.RAM.TickMachine
+import ThreeFlat.RAM.TickPhysicalABI
+import ThreeFlat.RAM.TickFrontMounted
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # The mounted front in the linked physical tick machine -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.godement.Functor
-import algebraic_geometry.comparison.betti.PushforwardStalk
+import AlgebraicGeometry.Comparison.Betti.Godement.Functor
+import AlgebraicGeometry.Comparison.Betti.PushforwardStalk
 
 /-! # Pushforward Unit -/
 

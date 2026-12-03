@@ -1,9 +1,9 @@
-import information_theory.boolean_noise.CurvatureCertificates
-import information_theory.boolean_noise.InverseScalars
-import information_theory.boolean_noise.SmallCurvatureAux
-import information_theory.boolean_noise.MediumCurvature
-import information_theory.boolean_noise.LargeCurvature
-import information_theory.boolean_noise.InverseRegularity
+import InformationTheory.BooleanNoise.CurvatureCertificates
+import InformationTheory.BooleanNoise.InverseScalars
+import InformationTheory.BooleanNoise.SmallCurvatureAux
+import InformationTheory.BooleanNoise.MediumCurvature
+import InformationTheory.BooleanNoise.LargeCurvature
+import InformationTheory.BooleanNoise.InverseRegularity
 
 namespace OAI
 

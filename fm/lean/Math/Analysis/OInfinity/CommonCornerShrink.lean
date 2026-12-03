@@ -1,6 +1,6 @@
-import analysis.o_infinity.CanonicalShift
-import analysis.o_infinity.ZeroUnitCompletion
-import analysis.o_infinity.NegativeComparison
+import Analysis.OInfinity.CanonicalShift
+import Analysis.OInfinity.ZeroUnitCompletion
+import Analysis.OInfinity.NegativeComparison
 
 namespace OAI
 

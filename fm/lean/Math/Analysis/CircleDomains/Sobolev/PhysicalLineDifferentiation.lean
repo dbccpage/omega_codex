@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PhysicalLineFubini
+import Analysis.CircleDomains.Probability.PhysicalLineFubini
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.ReductionKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ReductionKernel
 
 /-! # Kernel Nilpotence -/
 

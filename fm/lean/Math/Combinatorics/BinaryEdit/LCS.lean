@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.Model
-import combinatorics.tree_edit.Alignments
-import combinatorics.binary_edit.LCSCore
+import Combinatorics.BinaryEdit.Model
+import Combinatorics.TreeEdit.Alignments
+import Combinatorics.BinaryEdit.LCSCore
 import Mathlib.Data.List.NodupEquivFin
 
 namespace OAI

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStageThreeSuccessorLaws
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageThreeSuccessorLaws
 
 namespace OAI
 

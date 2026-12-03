@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkMarkedPairLimit
+import Probability.Perceptron.Cavity.BulkMarkedPairLimit
 
 namespace OAI
 

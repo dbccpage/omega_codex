@@ -1,4 +1,4 @@
-import analysis.lp_dimension.Model
+import Analysis.LpDimension.Model
 
 namespace OAI
 

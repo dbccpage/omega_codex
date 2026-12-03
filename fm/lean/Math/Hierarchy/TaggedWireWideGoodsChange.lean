@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFixedGoodsChange
-import hierarchy.TaggedWireDatedLedger
+import Hierarchy.TaggedWireFixedGoodsChange
+import Hierarchy.TaggedWireDatedLedger
 
 namespace OAI
 /-! # Chronological input and output widths at the actual signed checkout -/

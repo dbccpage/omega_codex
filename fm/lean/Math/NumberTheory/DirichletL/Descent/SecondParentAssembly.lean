@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondSourceAttachment
+import NumberTheory.DirichletL.Descent.SecondSourceAttachment
 
 namespace OAI
 

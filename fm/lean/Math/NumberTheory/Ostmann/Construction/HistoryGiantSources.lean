@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TreeAncestorScheme
+import NumberTheory.Ostmann.Characters.TreeAncestorScheme
 
 namespace OAI
 

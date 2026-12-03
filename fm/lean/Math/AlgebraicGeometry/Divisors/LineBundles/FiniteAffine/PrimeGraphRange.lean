@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.AffineGraphRange
-import algebraic_geometry.cycle_class.thom.open.PrimeRegularRange
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphImageRestriction
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.AffineGraphRange
+import AlgebraicGeometry.CycleClass.Thom.Open.PrimeRegularRange
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphImageRestriction
 
 /-! # Prime Graph Range -/
 

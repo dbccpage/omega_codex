@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.LocalGeodesicDistance
+import Geometry.HyperbolicGroups.LocalGeodesicDistance
 
 namespace OAI
 

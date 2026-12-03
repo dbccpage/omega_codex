@@ -1,18 +1,18 @@
 import Mathlib
-import combinatorics.matching_count.sampling.Sewn
-import combinatorics.matching_count.sampling.FiniteSampler
-import combinatorics.matching_count.sampling.FiniteSampler2
-import combinatorics.matching_count.sampling.FiniteSampler3
-import combinatorics.matching_count.sampling.FiniteSampler4
-import combinatorics.matching_count.algorithm.GuardBudget
-import combinatorics.matching_count.machines.ProgramComposition
-import combinatorics.matching_count.graphs.Output
-import combinatorics.matching_count.arithmetic.TreeDivision
-import combinatorics.matching_count.machines.TreeLanguage
-import combinatorics.matching_count.sampling.TreeUnitCorrect
-import combinatorics.matching_count.tapes.RandomReservoir
-import combinatorics.matching_count.complexity.PhysicalCost
-import combinatorics.matching_count.probability.MainLaw
+import Combinatorics.MatchingCount.Sampling.Sewn
+import Combinatorics.MatchingCount.Sampling.FiniteSampler
+import Combinatorics.MatchingCount.Sampling.FiniteSampler2
+import Combinatorics.MatchingCount.Sampling.FiniteSampler3
+import Combinatorics.MatchingCount.Sampling.FiniteSampler4
+import Combinatorics.MatchingCount.Algorithm.GuardBudget
+import Combinatorics.MatchingCount.Machines.ProgramComposition
+import Combinatorics.MatchingCount.Graphs.Output
+import Combinatorics.MatchingCount.Arithmetic.TreeDivision
+import Combinatorics.MatchingCount.Machines.TreeLanguage
+import Combinatorics.MatchingCount.Sampling.TreeUnitCorrect
+import Combinatorics.MatchingCount.Tapes.RandomReservoir
+import Combinatorics.MatchingCount.Complexity.PhysicalCost
+import Combinatorics.MatchingCount.Probability.MainLaw
 
 namespace OAI
 

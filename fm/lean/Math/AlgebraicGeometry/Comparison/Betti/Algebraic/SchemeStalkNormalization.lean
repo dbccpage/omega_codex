@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.SchemeStalkPullback
-import algebraic_geometry.comparison.betti.closed_immersion.Kernel
-import algebraic_geometry.comparison.betti.RingKernelEquivTransport
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SchemeStalkPullback
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.Kernel
+import AlgebraicGeometry.Comparison.Betti.RingKernelEquivTransport
 
 /-! # Scheme Stalk Normalization -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentVenueQuantityState
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentVenueQuantityState
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Total execution of the reset funding bank conversion before the next stage -/

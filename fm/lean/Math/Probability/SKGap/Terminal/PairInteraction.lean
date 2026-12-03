@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.Magnetization
-import probability.sk_gap.localization.Invert
+import Probability.SKGap.Localization.Magnetization
+import Probability.SKGap.Localization.Invert
 
 namespace OAI
 

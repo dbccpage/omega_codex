@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.IsoGlobalGauge
-import representation_theory.theta.geometric.QuotientPullback
-import representation_theory.theta.geometric.AlgebraicTranslation
+import RepresentationTheory.Theta.Geometric.IsoGlobalGauge
+import RepresentationTheory.Theta.Geometric.QuotientPullback
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
 
 /-! # Iso Gauge -/
 

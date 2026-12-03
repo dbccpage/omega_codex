@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.CompactKernelRecovery
-import algebraic_geometry.isogenies.neighbor_counting.ProjectorLevels
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsIntrinsicFamily
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactKernelRecovery
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProjectorLevels
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsIntrinsicFamily
 
 /-! # All Kernel Components -/
 

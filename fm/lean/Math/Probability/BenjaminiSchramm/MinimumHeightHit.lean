@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SlabLastMaximum
-import probability.benjamini_schramm.NormalizedHalfspace
+import Probability.BenjaminiSchramm.SlabLastMaximum
+import Probability.BenjaminiSchramm.NormalizedHalfspace
 
 namespace OAI
 

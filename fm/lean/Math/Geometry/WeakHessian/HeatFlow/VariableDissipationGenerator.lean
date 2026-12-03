@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.ResolventGraphConvergence
-import geometry.weak_hessian.local_bounds.VariableDissipationTest
-import geometry.weak_hessian.local_bounds.VariableDuhamelClosure
+import Geometry.WeakHessian.HeatFlow.ResolventGraphConvergence
+import Geometry.WeakHessian.LocalBounds.VariableDissipationTest
+import Geometry.WeakHessian.LocalBounds.VariableDuhamelClosure
 
 namespace OAI
 

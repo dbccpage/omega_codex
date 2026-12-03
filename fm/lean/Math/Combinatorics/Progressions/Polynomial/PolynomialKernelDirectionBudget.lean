@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.CurrentLayerBudget
-import combinatorics.progressions.estimates.FormalHorizontalReabsorption
-import combinatorics.progressions.estimates.FormalLinearLiftReabsorption
+import Combinatorics.Progressions.Dynamics.CurrentLayerBudget
+import Combinatorics.Progressions.Estimates.FormalHorizontalReabsorption
+import Combinatorics.Progressions.Estimates.FormalLinearLiftReabsorption
 
 namespace OAI
 

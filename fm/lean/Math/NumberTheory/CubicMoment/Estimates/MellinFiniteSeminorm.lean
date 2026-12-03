@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinWeightFamily
+import NumberTheory.CubicMoment.Estimates.MellinWeightFamily
 
 namespace OAI
 

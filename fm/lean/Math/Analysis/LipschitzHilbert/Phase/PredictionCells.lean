@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.PredictionNormalization
-import analysis.lipschitz_hilbert.estimates.NestedAverage
+import Analysis.LipschitzHilbert.Phase.PredictionNormalization
+import Analysis.LipschitzHilbert.Estimates.NestedAverage
 
 namespace OAI
 

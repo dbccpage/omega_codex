@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleNative
-import algorithms.subexponential_sat.sqrt_log_space.SignatureRescanBridge
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleNative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureRescanBridge
 
 /-! Actual state refinements for the fixed attained-signature controller.
 Each lemma follows concrete commands already installed in the native ABI. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.Lagrangian
-import analysis.matrix_signing.matrices.InnerRight
+import Analysis.MatrixSigning.Potential.Lagrangian
+import Analysis.MatrixSigning.Matrices.InnerRight
 
 namespace OAI
 

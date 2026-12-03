@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.PosetTransport
-import group_theory.finite_type.TwistedBrinBasisGroundMatching
+import GroupTheory.FiniteType.PosetTransport
+import GroupTheory.FiniteType.TwistedBrinBasisGroundMatching
 
 namespace OAI
 

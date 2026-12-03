@@ -1,4 +1,4 @@
-import hierarchy.DescentSelectedMatchBoard
+import Hierarchy.DescentSelectedMatchBoard
 
 namespace OAI
 /-! The native depot fields of a selected matching board. -/

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.processes.StripPaths
-import probability.sk_value.processes.DiffusionGradientCondExp
-import probability.sk_value.processes.TerminalCondExp
+import Probability.SKValue.Processes.StripPaths
+import Probability.SKValue.Processes.DiffusionGradientCondExp
+import Probability.SKValue.Processes.TerminalCondExp
 
 namespace OAI
 

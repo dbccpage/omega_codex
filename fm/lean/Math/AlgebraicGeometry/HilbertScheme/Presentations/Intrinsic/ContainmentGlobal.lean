@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ContainmentChartOverlaps
-import algebraic_geometry.hilbert_scheme.presentations.closed.SubschemeDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ContainmentChartOverlaps
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.SubschemeDescent
 
 /-! # Containment Global -/
 

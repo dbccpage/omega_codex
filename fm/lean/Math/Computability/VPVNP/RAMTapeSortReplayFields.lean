@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortReplaySlot
-import computability.vpvnp.RAMTapeSortScheduleFields
-import computability.vpvnp.RAMTapeBoundaryDecision
+import Computability.VPVNP.RAMTapeSortReplaySlot
+import Computability.VPVNP.RAMTapeSortScheduleFields
+import Computability.VPVNP.RAMTapeBoundaryDecision
 
 /-! # Physical exchange fields as streams of five-word sorting records -/
 

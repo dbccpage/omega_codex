@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
-import group_theory.polycyclic_recognition.geometry.WeightedBoxVolume
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedBoxVolume
 
 namespace OAI
 

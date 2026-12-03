@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.QuadraticFrequencyCoordinates
+import Combinatorics.Progressions.Fourier.QuadraticFrequencyCoordinates
 
 namespace OAI
 

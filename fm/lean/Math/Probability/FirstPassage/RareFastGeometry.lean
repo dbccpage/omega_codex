@@ -1,5 +1,5 @@
-import probability.first_passage.HighDensityOriented
-import probability.first_passage.LocalizedEvents
+import Probability.FirstPassage.HighDensityOriented
+import Probability.FirstPassage.LocalizedEvents
 
 namespace OAI
 

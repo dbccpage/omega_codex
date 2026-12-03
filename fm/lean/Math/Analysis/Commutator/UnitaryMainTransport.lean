@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CommutatorPerturbation
-import analysis.commutator.EquivariantBicommutant
+import Analysis.Commutator.CommutatorPerturbation
+import Analysis.Commutator.EquivariantBicommutant
 
 namespace OAI
 

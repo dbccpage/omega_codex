@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MatrixBlockGroups
+import Analysis.BoundedHochschild.MatrixBlockGroups
 
 namespace OAI
 

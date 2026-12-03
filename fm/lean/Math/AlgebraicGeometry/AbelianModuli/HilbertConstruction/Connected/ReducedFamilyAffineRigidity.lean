@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.ReducedFiberConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.ReducedFiberConstants
 
 /-! # Reduced Family Affine Rigidity -/
 

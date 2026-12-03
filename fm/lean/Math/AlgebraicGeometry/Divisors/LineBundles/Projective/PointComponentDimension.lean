@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.CodimensionPointClass
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponents
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CodimensionPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponents
 
 /-! # Point Component Dimension -/
 

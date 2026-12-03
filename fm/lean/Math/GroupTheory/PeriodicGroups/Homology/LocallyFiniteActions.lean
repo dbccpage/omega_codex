@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.frames.ElementaryFrames
+import GroupTheory.PeriodicGroups.Frames.ElementaryFrames
 
 namespace OAI
 

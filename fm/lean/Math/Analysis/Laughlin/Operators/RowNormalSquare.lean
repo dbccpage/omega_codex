@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.NormalSquare
+import Analysis.Laughlin.Fock.NormalSquare
 
 namespace OAI
 

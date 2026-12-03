@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankSiteProof
+import Computability.BorderVNP.PackedBankSiteProof
 
 /-! # Locality of the complete native profile packets
 

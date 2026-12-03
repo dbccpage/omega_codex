@@ -1,7 +1,7 @@
-import analysis.triangular.energy.GaussianPoisson
-import analysis.triangular.energy.Schwartz
-import analysis.triangular.energy.Lattice
-import analysis.triangular.energy.Definitions
+import Analysis.Triangular.Energy.GaussianPoisson
+import Analysis.Triangular.Energy.Schwartz
+import Analysis.Triangular.Energy.Lattice
+import Analysis.Triangular.Energy.Definitions
 
 namespace OAI
 

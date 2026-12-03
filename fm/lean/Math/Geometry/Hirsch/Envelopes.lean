@@ -1,4 +1,4 @@
-import geometry.hirsch.Plate
+import Geometry.Hirsch.Plate
 
 noncomputable section
 

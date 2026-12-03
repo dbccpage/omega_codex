@@ -1,6 +1,6 @@
-import analysis.laughlin.fock.SpectralDistance
-import analysis.laughlin.polynomial.PhysicalLaughlinKernel
-import analysis.laughlin.tensor.KernelReadout
+import Analysis.Laughlin.Fock.SpectralDistance
+import Analysis.Laughlin.Polynomial.PhysicalLaughlinKernel
+import Analysis.Laughlin.Tensor.KernelReadout
 
 namespace OAI
 

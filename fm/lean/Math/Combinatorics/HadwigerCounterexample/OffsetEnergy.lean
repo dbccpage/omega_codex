@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.OffsetRecords
+import Combinatorics.HadwigerCounterexample.OffsetRecords
 
 namespace OAI
 

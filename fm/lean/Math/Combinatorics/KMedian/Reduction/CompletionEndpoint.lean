@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.StateInvariants
-import combinatorics.k_median.geometry.GreedyCompletion
+import Combinatorics.KMedian.Process.StateInvariants
+import Combinatorics.KMedian.Geometry.GreedyCompletion
 
 namespace OAI
 

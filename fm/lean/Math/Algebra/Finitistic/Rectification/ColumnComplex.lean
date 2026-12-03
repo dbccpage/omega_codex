@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.InducedColumns
+import Algebra.Finitistic.Rectification.InducedColumns
 import Mathlib.Algebra.Category.ModuleCat.Limits
 import Mathlib.Algebra.Homology.Homotopy
 import Mathlib.Algebra.Homology.HomologicalComplexLimits

@@ -1,10 +1,10 @@
-import hierarchy.DescentPrimitivePaletteLabels
-import hierarchy.DescentSelectedRotor
-import hierarchy.DescentLaneGates
-import hierarchy.DescentHubSeedHistory
-import hierarchy.DescentTrunkBitHistory
-import hierarchy.DescentGadgetHistory
-import hierarchy.DescentRecipeNodeTypes
+import Hierarchy.DescentPrimitivePaletteLabels
+import Hierarchy.DescentSelectedRotor
+import Hierarchy.DescentLaneGates
+import Hierarchy.DescentHubSeedHistory
+import Hierarchy.DescentTrunkBitHistory
+import Hierarchy.DescentGadgetHistory
+import Hierarchy.DescentRecipeNodeTypes
 
 namespace OAI
 /-! # The original coefficient dictionary and a scalar encoding of a bit history -/

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrefixProjection
-import number_theory.totient_asymptotic.MassUpper
+import NumberTheory.TotientAsymptotic.PrefixProjection
+import NumberTheory.TotientAsymptotic.MassUpper
 
 namespace OAI
 

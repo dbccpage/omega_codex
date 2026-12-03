@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.Basic
-import analysis.laughlin.four_body.HaarAllowance
+import Analysis.Laughlin.FourBody.Basic
+import Analysis.Laughlin.FourBody.HaarAllowance
 
 namespace OAI
 

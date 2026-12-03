@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledFlatGate
-import computability.near_square_root.CRTPositionShort
+import Computability.NearSquareRoot.CRTControlledFlatGate
+import Computability.NearSquareRoot.CRTPositionShort
 
 /-! # Sequential address transpositions on a flat record stream -/
 

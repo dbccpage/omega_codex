@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.ReciprocalDifferences
+import NumberTheory.ShortEgyptian.ReciprocalDifferences
 
 namespace OAI
 

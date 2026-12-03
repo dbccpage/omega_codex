@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.Endpoint
-import analysis.crouzeix.Iteration
-import analysis.crouzeix.Realization
+import Analysis.Crouzeix.Endpoint
+import Analysis.Crouzeix.Iteration
+import Analysis.Crouzeix.Realization
 
 namespace OAI
 

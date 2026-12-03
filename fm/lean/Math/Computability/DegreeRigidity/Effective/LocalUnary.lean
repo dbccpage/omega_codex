@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.LocalCoding
-import computability.degree_rigidity.set_models.FixedArithmetic
+import Computability.DegreeRigidity.Effective.LocalCoding
+import Computability.DegreeRigidity.SetModels.FixedArithmetic
 
 namespace OAI
 

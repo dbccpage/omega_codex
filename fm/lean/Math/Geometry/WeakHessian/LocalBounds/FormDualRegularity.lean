@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.FormGeneratorSymmetric
+import Geometry.WeakHessian.HeatFlow.FormGeneratorSymmetric
 
 namespace OAI
 

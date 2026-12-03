@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineCopy
-import computability.max_cut.machines.Machine
-import computability.max_cut.machines.MachineFieldTemplate
+import Computability.MaxCut.Machines.MachineCopy
+import Computability.MaxCut.Machines.Machine
+import Computability.MaxCut.Machines.MachineFieldTemplate
 
 namespace OAI
 

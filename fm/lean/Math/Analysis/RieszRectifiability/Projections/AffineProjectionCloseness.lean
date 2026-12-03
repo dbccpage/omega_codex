@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionOperatorCloseness
+import Analysis.RieszRectifiability.Projections.ProjectionOperatorCloseness
 
 namespace OAI
 

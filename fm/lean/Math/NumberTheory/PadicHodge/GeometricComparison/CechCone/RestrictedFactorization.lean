@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Realization
-import number_theory.padic_hodge.geometric_comparison.semilattice.MappedChartNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Realization
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.MappedChartNaturality
 
 /-! # Restricted Factorization -/
 

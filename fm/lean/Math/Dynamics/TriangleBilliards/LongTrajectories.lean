@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.ClearanceSmoothing
+import Dynamics.TriangleBilliards.ClearanceSmoothing
 
 namespace OAI
 

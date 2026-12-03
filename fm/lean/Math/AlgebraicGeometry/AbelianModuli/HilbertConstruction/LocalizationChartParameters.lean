@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.OverlapDeterminants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.OverlapDeterminants
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Localization Chart Parameters -/

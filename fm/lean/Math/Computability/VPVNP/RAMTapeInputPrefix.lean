@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeInputPorts
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.RAMTapeInputPorts
+import Computability.VPVNP.UniversalMachine
 
 /-!
 # Extracting the literal self-delimiting table prefix

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeDigitDecomposition
+import NumberTheory.JointDickman.Arithmetic.PrimeDigitDecomposition
 
 namespace OAI
 

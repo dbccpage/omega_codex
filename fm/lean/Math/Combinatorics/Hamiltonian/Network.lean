@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Model
+import Combinatorics.Hamiltonian.Model
 
 namespace OAI
 

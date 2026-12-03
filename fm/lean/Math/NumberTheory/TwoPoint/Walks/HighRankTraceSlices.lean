@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ProhibitedHighRankDecay
+import NumberTheory.TwoPoint.Walks.ProhibitedHighRankDecay
 
 namespace OAI
 

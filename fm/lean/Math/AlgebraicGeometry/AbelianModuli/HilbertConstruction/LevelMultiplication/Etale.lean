@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EqualDimensionEtaleSchemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Finite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EqualDimensionEtaleSchemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Finite
 
 /-! # Etale -/
 

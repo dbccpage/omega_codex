@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DyadicMellinTail
+import NumberTheory.CubicMoment.Estimates.DyadicMellinTail
 
 namespace OAI
 

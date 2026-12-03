@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.JetVelocityCoordinates
-import geometry.surface_immersion.primitive.VelocityCoordinateData
-import geometry.surface_immersion.primitive.LocalPeriodicExpansionInit
+import Geometry.SurfaceImmersion.Primitive.JetVelocityCoordinates
+import Geometry.SurfaceImmersion.Primitive.VelocityCoordinateData
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicExpansionInit
 
 namespace OAI
 

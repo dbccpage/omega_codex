@@ -1,5 +1,5 @@
-import hierarchy.DescentFixedResetDate
-import hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentFixedResetDate
+import Hierarchy.DescentNamedResetOutput
 
 namespace OAI
 /-! # The published reset reuses precisely the signed banks written by ingress -/

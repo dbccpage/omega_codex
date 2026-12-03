@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.HigherBiasSourceCellSumsDepth
-import number_theory.ostmann.characters.HigherBiasSourceGoodCells
-import number_theory.ostmann.characters.HigherBiasSourceTargetCellsGrid
-import number_theory.ostmann.characters.HigherBiasSourceTargetsShell
+import NumberTheory.Ostmann.Characters.HigherBiasSourceCellSumsDepth
+import NumberTheory.Ostmann.Characters.HigherBiasSourceGoodCells
+import NumberTheory.Ostmann.Characters.HigherBiasSourceTargetCellsGrid
+import NumberTheory.Ostmann.Characters.HigherBiasSourceTargetsShell
 
 namespace OAI
 

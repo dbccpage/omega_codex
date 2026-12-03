@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATypedTaskOwnership
-import computability.border_vnp.RoutingISATypedTeam
-import computability.border_vnp.CellPacketGeometryPhysical
+import Computability.BorderVNP.RoutingISATypedTaskOwnership
+import Computability.BorderVNP.RoutingISATypedTeam
+import Computability.BorderVNP.CellPacketGeometryPhysical
 
 /-! # Typed packet rows from sorted descriptor markers and external bit banks -/
 

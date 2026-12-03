@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPieceBudget
-import computability.near_square_root.PhysicalWalshRoundedCommand
+import Computability.NearSquareRoot.PhysicalWalshPieceBudget
+import Computability.NearSquareRoot.PhysicalWalshRoundedCommand
 
 /-! # Closed piece rates for the generated sweep command -/
 

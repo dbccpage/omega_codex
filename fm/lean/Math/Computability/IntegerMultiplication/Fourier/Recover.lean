@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Mixer
+import Computability.IntegerMultiplication.Fourier.Mixer
 
 namespace OAI
 namespace Computability

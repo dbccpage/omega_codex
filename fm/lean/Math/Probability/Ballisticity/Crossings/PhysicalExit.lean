@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonOccupationBound
+import Probability.Ballisticity.Estimates.CommonOccupationBound
 
 namespace OAI
 

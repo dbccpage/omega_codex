@@ -1,4 +1,4 @@
-import geometry.arnold.Homotopy
+import Geometry.Arnold.Homotopy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.axis.HalfAmbientChains
-import algebraic_geometry.divisor_class.chern.SphereAssemblyChains
-import algebraic_geometry.divisor_class.chern.ProductHalfBoundary
-import algebraic_geometry.divisor_class.chern.ProductSecondMayerVietoris
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfAmbientChains
+import AlgebraicGeometry.DivisorClass.Chern.SphereAssemblyChains
+import AlgebraicGeometry.DivisorClass.Chern.ProductHalfBoundary
+import AlgebraicGeometry.DivisorClass.Chern.ProductSecondMayerVietoris
 
 /-! # Product Double Boundary -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamContractionPaths
+import Computability.BorderVNP.TeamContractionPaths
 
 /-! # Weight-preserving reindexing of the capped RAM paths by team histories
 

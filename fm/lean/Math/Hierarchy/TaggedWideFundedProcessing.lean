@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideTerminalROM
-import hierarchy.ProbeFixedWideDated
-import hierarchy.TaggedWideROMRead
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.TaggedWideTerminalROM
+import Hierarchy.ProbeFixedWideDated
+import Hierarchy.TaggedWideROMRead
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # The checkout and site ROM read at each processing snapshot -/

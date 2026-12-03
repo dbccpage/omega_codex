@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.EvalStep
+import Probability.SKFluctuations.EvalStep
 
 namespace OAI
 

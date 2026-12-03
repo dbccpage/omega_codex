@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.OffsetSuffix
-import combinatorics.uniform_k_server.EpochTape
-import combinatorics.uniform_k_server.ControllerGroups
+import Combinatorics.UniformKServer.OffsetSuffix
+import Combinatorics.UniformKServer.EpochTape
+import Combinatorics.UniformKServer.ControllerGroups
 
 namespace OAI
 

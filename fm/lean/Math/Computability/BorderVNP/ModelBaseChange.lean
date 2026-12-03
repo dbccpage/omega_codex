@@ -1,4 +1,4 @@
-import computability.border_vnp.ModelExtension
+import Computability.BorderVNP.ModelExtension
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.Algebra.Algebra.ZMod
 import Mathlib.Algebra.Field.ZMod

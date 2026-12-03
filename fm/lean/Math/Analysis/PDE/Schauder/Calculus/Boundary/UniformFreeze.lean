@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.Freeze
+import Analysis.PDE.Schauder.Calculus.Boundary.Freeze
 
 /-! Uniform coefficient freezing directly at the absorption threshold. -/
 

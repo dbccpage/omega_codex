@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ValueCoverage
+import NumberTheory.TotientAsymptotic.ValueCoverage
 
 namespace OAI
 

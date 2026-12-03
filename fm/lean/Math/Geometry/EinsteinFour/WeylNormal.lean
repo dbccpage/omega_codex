@@ -1,6 +1,6 @@
-import geometry.einstein_four.AngularCurvature
-import geometry.einstein_four.AngularDerivativeMoments
-import geometry.einstein_four.WeylDerivative
+import Geometry.EinsteinFour.AngularCurvature
+import Geometry.EinsteinFour.AngularDerivativeMoments
+import Geometry.EinsteinFour.WeylDerivative
 import Mathlib.Analysis.Matrix.Normed
 
 namespace OAI

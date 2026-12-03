@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.TaggedWidePlacement
-import hierarchy.ProtocolRAMStripForestHeaderWork
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.ProtocolRAMStripForestHeaderWork
 
 namespace OAI
 /-! # Height-independent native work of every paid strip operand -/

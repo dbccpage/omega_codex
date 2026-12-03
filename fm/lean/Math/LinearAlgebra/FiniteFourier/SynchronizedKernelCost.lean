@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.LayerSynchronization
-import linear_algebra.finite_fourier.CircuitParallel
-import linear_algebra.finite_fourier.SynchronizedKernel
-import linear_algebra.finite_fourier.prime_fourier_sectors.FourierSectorGenerators
+import LinearAlgebra.FiniteFourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.SynchronizedKernel
+import LinearAlgebra.FiniteFourier.PrimeFourierSectors.FourierSectorGenerators
 
 /-! # Circuit cost of synchronized local kernel words
 

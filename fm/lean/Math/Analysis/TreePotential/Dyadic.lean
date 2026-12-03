@@ -1,4 +1,4 @@
-import analysis.tree_potential.TailEstimates
+import Analysis.TreePotential.TailEstimates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentRetainedHomeMask
-import hierarchy.DescentOrdinaryFinalLaw
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentRetainedHomeMask
+import Hierarchy.DescentOrdinaryFinalLaw
 
 namespace OAI
 /-! # The three repeated slice digits survive the two chronological gate transfers -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterSlotLayout
+import Computability.NearSquareRoot.ScheduleInterpreterSlotLayout
 
 /-! # Blank symbols on the scheduler's work, clock, and output tapes -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.OneDimensionOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.ModelPositiveCohomology
-import algebraic_geometry.quotients.finite_descent.ProjectiveCechAt
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.OneDimensionOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.ModelPositiveCohomology
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCechAt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Structure Open -/

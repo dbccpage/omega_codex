@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import combinatorics.progressions.estimates.CanonicalCubeMinorThreshold
-import combinatorics.progressions.probability.JointBooleanCutoffLaw
+import Combinatorics.Progressions.Estimates.CanonicalCubeMinorThreshold
+import Combinatorics.Progressions.Probability.JointBooleanCutoffLaw
 
 namespace OAI
 

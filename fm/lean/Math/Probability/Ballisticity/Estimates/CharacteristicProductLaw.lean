@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.JointMeshPhase
+import Probability.Ballisticity.Estimates.JointMeshPhase
 
 namespace OAI
 

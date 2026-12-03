@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamilyWitness
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferencePermutation
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagPrincipal
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamilyWitness
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferencePermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagPrincipal
 
 namespace OAI
 

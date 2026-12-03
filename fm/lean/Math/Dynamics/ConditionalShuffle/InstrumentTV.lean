@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.Ranks
+import Dynamics.ConditionalShuffle.Ranks
 
 namespace OAI
 

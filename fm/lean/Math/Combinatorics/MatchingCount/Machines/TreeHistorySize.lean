@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.EmpiricalDenom
-import combinatorics.matching_count.algorithm.TreeScalingCorrect
+import Combinatorics.MatchingCount.Algorithm.EmpiricalDenom
+import Combinatorics.MatchingCount.Algorithm.TreeScalingCorrect
 
 namespace OAI
 

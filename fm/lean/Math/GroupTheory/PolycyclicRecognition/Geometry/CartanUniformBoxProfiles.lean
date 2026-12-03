@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanChainCompactProfiles
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCompact
+import GroupTheory.PolycyclicRecognition.Geometry.CartanChainCompactProfiles
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCompact
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.catalan.finite_matrices.FixedGaussianMinusStep1
+import NumberTheory.Catalan.FiniteMatrices.FixedGaussianMinusStep1
 
 namespace OAI
 

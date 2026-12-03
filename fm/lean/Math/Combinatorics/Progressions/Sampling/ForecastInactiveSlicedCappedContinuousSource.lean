@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.ForecastInactiveCharacterSite
-import combinatorics.progressions.sampling.ForecastInactiveSlicedFixedGridCap
-import combinatorics.progressions.sampling.ForecastInactiveSlicedFixedScalarCapBudget
+import Combinatorics.Progressions.Fourier.ForecastInactiveCharacterSite
+import Combinatorics.Progressions.Sampling.ForecastInactiveSlicedFixedGridCap
+import Combinatorics.Progressions.Sampling.ForecastInactiveSlicedFixedScalarCapBudget
 
 namespace OAI
 

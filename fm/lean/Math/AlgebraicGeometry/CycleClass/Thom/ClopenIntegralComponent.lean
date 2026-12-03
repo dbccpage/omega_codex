@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ProjectiveComponentDimension
+import AlgebraicGeometry.CycleClass.Geometric.ProjectiveComponentDimension
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Clopen Integral Component -/

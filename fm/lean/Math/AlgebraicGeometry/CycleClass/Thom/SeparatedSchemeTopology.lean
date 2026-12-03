@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.integral.SchemeProper
-import algebraic_geometry.cycle_class.thom.scheme.PointProduct
+import AlgebraicGeometry.CycleClass.Thom.Integral.SchemeProper
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PointProduct
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.Topology.Metrizable.Urysohn
 

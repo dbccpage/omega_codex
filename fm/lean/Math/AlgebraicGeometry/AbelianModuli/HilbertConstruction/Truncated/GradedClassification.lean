@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.IncidenceLifting
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GradedParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.IncidenceLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GradedParameters
 
 /-! # Graded Classification -/
 

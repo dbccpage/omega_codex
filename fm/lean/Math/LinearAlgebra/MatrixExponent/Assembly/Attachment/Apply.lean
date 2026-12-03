@@ -1,16 +1,16 @@
-import linear_algebra.matrix_exponent.assembly.freeze_input.Retain
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.history.BoardPush
-import linear_algebra.matrix_exponent.assembly.attachment.Factor
-import linear_algebra.matrix_exponent.assembly.attachment.ShortNet
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.batch_descent.Sweep
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.assembly.terminal.OuterRows
-import linear_algebra.matrix_exponent.assembly.terminal.Outer
-import linear_algebra.matrix_exponent.assembly.terminal.ContractRates
-import linear_algebra.matrix_exponent.assembly.template.Issue
-import linear_algebra.matrix_exponent.batch_descent.trail.TraceNet
+import LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Factor
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.ShortNet
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.OuterRows
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.Outer
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
+import LinearAlgebra.MatrixExponent.Assembly.Template.Issue
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.TraceNet
 
 /-! # Fetching ordered labels after changing the host and block sets -/
 

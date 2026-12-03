@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifPackedTile
-import three_flat.diagonal.HistogramPortKernel
+import ThreeFlat.Diagonal.MotifPackedTile
+import ThreeFlat.Diagonal.HistogramPortKernel
 
 namespace OAI
 /-! # Trivalent realization of the histogram kernel's base tile product

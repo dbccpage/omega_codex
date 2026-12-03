@@ -1,4 +1,4 @@
-import geometry.projection_bodies.RankContinuity
+import Geometry.ProjectionBodies.RankContinuity
 
 namespace OAI
 

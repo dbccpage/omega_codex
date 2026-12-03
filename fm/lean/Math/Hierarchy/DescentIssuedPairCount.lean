@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchStageReturn
-import hierarchy.DescentOrdinaryCountScan
+import Hierarchy.DescentPackedMatchStageReturn
+import Hierarchy.DescentOrdinaryCountScan
 
 namespace OAI
 /-! # The measured packed matching table gives the selector's true pair count -/

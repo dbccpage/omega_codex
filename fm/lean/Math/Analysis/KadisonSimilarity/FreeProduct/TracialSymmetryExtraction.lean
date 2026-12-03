@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.TracialSymmetryDilation
-import analysis.kadison_similarity.tracial.FullColumnTheorem
-import analysis.kadison_similarity.similarity.CompletelyBounded
+import Analysis.KadisonSimilarity.FreeProduct.TracialSymmetryDilation
+import Analysis.KadisonSimilarity.Tracial.FullColumnTheorem
+import Analysis.KadisonSimilarity.Similarity.CompletelyBounded
 
 namespace OAI
 

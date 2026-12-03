@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ExchangeDeterminants
+import MathematicalPhysics.Heisenberg.ExchangeDeterminants
 
 namespace OAI
 

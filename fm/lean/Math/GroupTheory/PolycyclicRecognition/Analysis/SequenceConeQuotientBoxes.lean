@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ZeroWidthQuotientBoxes
-import group_theory.polycyclic_recognition.analysis.SequenceQuotientVolume
+import GroupTheory.PolycyclicRecognition.Analysis.ZeroWidthQuotientBoxes
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceQuotientVolume
 
 namespace OAI
 

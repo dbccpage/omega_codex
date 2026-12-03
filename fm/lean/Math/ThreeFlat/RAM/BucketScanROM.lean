@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryRowLoop
+import ThreeFlat.RAM.HistoryRowLoop
 import Mathlib.Data.Fin.Tuple.Basic
-import three_flat.ram.NativeOpRows
+import ThreeFlat.RAM.NativeOpRows
 
 namespace OAI
 /-! # Native table for scanning compact bucket rows -/

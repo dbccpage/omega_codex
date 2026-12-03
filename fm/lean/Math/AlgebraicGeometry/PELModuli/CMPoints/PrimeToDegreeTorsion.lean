@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Prime To Degree Torsion -/
 

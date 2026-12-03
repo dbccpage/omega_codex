@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.geometric.Point
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Point
 import Mathlib.AlgebraicGeometry.Sites.Proetale
 
 /-! # Point Topology -/

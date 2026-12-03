@@ -1,5 +1,5 @@
-import group_theory.boone_higman.ActionEnvelope
-import group_theory.boone_higman.Diagrams
+import GroupTheory.BooneHigman.ActionEnvelope
+import GroupTheory.BooneHigman.Diagrams
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.SpatialCellL2
-import analysis.pde.concentration.lattice.Smoothing
+import Analysis.PDE.Concentration.SpatialCellL2
+import Analysis.PDE.Concentration.Lattice.Smoothing
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import combinatorics.tree_edit.FiniteTree
-import combinatorics.tree_edit.WordOperations
+import Combinatorics.TreeEdit.FiniteTree
+import Combinatorics.TreeEdit.WordOperations
 
 namespace OAI
 

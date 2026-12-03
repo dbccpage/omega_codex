@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.CoordinateSpace
+import Analysis.DiamondDistortion.CoordinateSpace
 
 namespace OAI
 

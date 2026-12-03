@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CyclicProductDetection
+import Combinatorics.Progressions.Estimates.CyclicProductDetection
 
 namespace OAI
 

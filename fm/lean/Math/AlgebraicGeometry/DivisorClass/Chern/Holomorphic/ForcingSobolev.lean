@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.projective.LowerCoefficient
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Localization
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiOneSourcePair
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Schwartz
-import algebraic_geometry.divisor_class.chern.SchwartzSobolevLp
+import AlgebraicGeometry.DivisorClass.Chern.Projective.LowerCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Localization
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiOneSourcePair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Schwartz
+import AlgebraicGeometry.DivisorClass.Chern.SchwartzSobolevLp
 
 /-! # Forcing Sobolev -/
 

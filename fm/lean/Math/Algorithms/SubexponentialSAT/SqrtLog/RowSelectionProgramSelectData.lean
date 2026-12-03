@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.RowSelection
-import algorithms.subexponential_sat.sqrt_log.RowSelectionCost
-import algorithms.subexponential_sat.sqrt_log.BinaryArgminRecords
-import algorithms.subexponential_sat.SubexpLiftRing
-import algorithms.subexponential_sat.ProgramEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.RowSelection
+import Algorithms.SubexponentialSAT.SqrtLog.RowSelectionCost
+import Algorithms.SubexponentialSAT.SqrtLog.BinaryArgminRecords
+import Algorithms.SubexponentialSAT.SubexpLiftRing
+import Algorithms.SubexponentialSAT.ProgramEncoding
 
 namespace OAI.Algorithms
 

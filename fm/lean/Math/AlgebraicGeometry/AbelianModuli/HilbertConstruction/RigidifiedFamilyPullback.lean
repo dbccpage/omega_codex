@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedLineCanonicalComparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedLineCanonicalComparisons
 
 /-! # Rigidified Family Pullback -/
 

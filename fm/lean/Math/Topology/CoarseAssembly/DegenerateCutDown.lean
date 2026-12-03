@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RawCycleIndex
+import Topology.CoarseAssembly.RawCycleIndex
 
 namespace OAI
 

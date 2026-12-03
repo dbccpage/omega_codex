@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.many_body.FockSlaterTensor
-import mathematical_physics.continuum_coulomb.many_body.FockTensorCompression
-import mathematical_physics.continuum_coulomb.many_body.FockCoefficientNorm
-import mathematical_physics.continuum_coulomb.one_particle.MixedSlater
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockSlaterTensor
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockTensorCompression
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockCoefficientNorm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.MixedSlater
 
 namespace OAI
 

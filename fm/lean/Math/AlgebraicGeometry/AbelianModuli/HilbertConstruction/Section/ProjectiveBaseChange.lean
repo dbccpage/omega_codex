@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ChartArbitraryPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.CoefficientNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.BaseMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ChartArbitraryPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.CoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.BaseMaps
 
 /-! # Projective Base Change -/
 

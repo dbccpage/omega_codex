@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapBasisExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapBasisExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Powers
 
 /-! # Map Local Factor -/
 

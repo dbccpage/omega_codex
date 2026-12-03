@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationStalkFields
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationStalkFields
 
 /-! # Normalization Norm -/
 

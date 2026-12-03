@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPublishedBasepointComparison
-import group_theory.polycyclic_recognition.geometry.UniformBasepointHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPublishedBasepointComparison
+import GroupTheory.PolycyclicRecognition.Geometry.UniformBasepointHeight
 
 namespace OAI
 

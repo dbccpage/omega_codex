@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverVisitArithmetic
-import hierarchy.TraceFactorWork
-import three_flat.diagonal.PhysicalVisitRates
-import three_flat.diagonal.PhysicalRefreshLocalPrices
-import three_flat.diagonal.PhysicalTreeFee
+import Hierarchy.TraceReceiverVisitArithmetic
+import Hierarchy.TraceFactorWork
+import ThreeFlat.Diagonal.PhysicalVisitRates
+import ThreeFlat.Diagonal.PhysicalRefreshLocalPrices
+import ThreeFlat.Diagonal.PhysicalTreeFee
 
 namespace OAI
 /-! # The assigned chronological stage clock fits the registered finite tariff -/

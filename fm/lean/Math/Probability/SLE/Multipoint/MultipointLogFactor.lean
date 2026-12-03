@@ -1,4 +1,4 @@
-import probability.sle.ClippedCoordinates
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.TensorAssociativity
+import AlgebraicGeometry.Picard.Homomorphisms.TensorAssociativity
 
 /-! # Tensor Pullback -/
 

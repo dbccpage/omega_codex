@@ -1,4 +1,4 @@
-import optimization.linear_programming.primal_dual.CallSegmentsRoute
+import Optimization.LinearProgramming.PrimalDual.CallSegmentsRoute
 
 namespace OAI
 namespace Optimization

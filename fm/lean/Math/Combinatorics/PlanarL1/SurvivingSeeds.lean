@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.ScaleHistory
+import Combinatorics.PlanarL1.ScaleHistory
 
 namespace OAI
 

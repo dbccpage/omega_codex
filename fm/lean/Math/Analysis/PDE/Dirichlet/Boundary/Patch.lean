@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.LocalBarrier
-import analysis.pde.dirichlet.boundary.Slope
+import Analysis.PDE.Dirichlet.LocalBarrier
+import Analysis.PDE.Dirichlet.Boundary.Slope
 
 open Set Filter Metric
 open scoped Topology ComplexOrder

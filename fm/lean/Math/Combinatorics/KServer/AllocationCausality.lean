@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.AllocationMovement
-import combinatorics.k_server.Hierarchy
+import Combinatorics.KServer.AllocationMovement
+import Combinatorics.KServer.Hierarchy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DirichletCharacter.GaussSum
 import Mathlib.NumberTheory.MulChar.Lemmas
-import number_theory.ostmann.characters.AdditiveFourier
+import NumberTheory.Ostmann.Characters.AdditiveFourier
 
 namespace OAI
 

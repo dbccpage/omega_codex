@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatEquation
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatTimeContinuity
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatSmoothing
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatEquation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatTimeContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatSmoothing
 
 namespace OAI
 

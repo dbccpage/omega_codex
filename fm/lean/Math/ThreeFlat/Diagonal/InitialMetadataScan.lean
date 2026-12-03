@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationArchive
-import three_flat.ram.HeaderScanLayout
+import ThreeFlat.Diagonal.NavigationArchive
+import ThreeFlat.RAM.HeaderScanLayout
 
 namespace OAI
 /-! # Native seed metadata: bounded indexed scans and preservation of all other words -/

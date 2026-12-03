@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorStirring
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorStirring
 
 namespace OAI
 

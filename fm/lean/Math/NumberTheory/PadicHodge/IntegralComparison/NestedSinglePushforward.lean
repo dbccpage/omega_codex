@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.reference.SinglePushforward
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenScalar
+import NumberTheory.PadicHodge.IntegralComparison.Reference.SinglePushforward
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenScalar
 
 /-! # Nested Single Pushforward -/
 

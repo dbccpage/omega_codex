@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMTapeWordSimple
-import computability.vpvnp.RAMTapeWordMul
-import computability.vpvnp.RAMTapeDivision
-import computability.vpvnp.RAMTapeWordShift
-import computability.vpvnp.RAMTapeStackLift
+import Computability.VPVNP.RAMTapeWordSimple
+import Computability.VPVNP.RAMTapeWordMul
+import Computability.VPVNP.RAMTapeDivision
+import Computability.VPVNP.RAMTapeWordShift
+import Computability.VPVNP.RAMTapeStackLift
 
 /-!
 # Finite stack routines for every binary word instruction

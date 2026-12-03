@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DivisorDispersion
+import NumberTheory.CubicMoment.Estimates.DivisorDispersion
 
 namespace OAI
 

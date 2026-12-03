@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryDirectory
+import Computability.BorderVNP.CellPacketGeometryDirectory
 
 /-! # Simultaneous physical public-word and descriptor arrays
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ExpectedFromBicentralizer
-import analysis.kadison_kastler.CanonicalPositiveCone
-import analysis.kadison_kastler.ConstructedModularData
-import analysis.kadison_kastler.HilbertConjugation
+import Analysis.KadisonKastler.ExpectedFromBicentralizer
+import Analysis.KadisonKastler.CanonicalPositiveCone
+import Analysis.KadisonKastler.ConstructedModularData
+import Analysis.KadisonKastler.HilbertConjugation
 
 namespace OAI
 

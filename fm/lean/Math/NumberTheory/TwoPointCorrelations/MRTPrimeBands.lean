@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.PrimeReciprocalTheorem
-import number_theory.two_point_correlations.MRTTypicalFactors
+import NumberTheory.TwoPointCorrelations.PrimeReciprocalTheorem
+import NumberTheory.TwoPointCorrelations.MRTTypicalFactors
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.random_sat.ClauseProcess
+import Probability.RandomSAT.ClauseProcess
 
 namespace OAI
 

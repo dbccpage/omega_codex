@@ -1,4 +1,4 @@
-import computability.bin_packing.games.AlphabetBudget
+import Computability.BinPacking.Games.AlphabetBudget
 
 namespace OAI
 

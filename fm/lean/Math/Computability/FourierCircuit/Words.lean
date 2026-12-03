@@ -1,4 +1,4 @@
-import computability.fourier_circuit.Core
+import Computability.FourierCircuit.Core
 
 namespace OAI
 

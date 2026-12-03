@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.AlphaEmptyLinear
-import combinatorics.uniform_k_server.AlphaFiniteInput
+import Combinatorics.UniformKServer.AlphaEmptyLinear
+import Combinatorics.UniformKServer.AlphaFiniteInput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniformLog
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniformLog
 
 namespace OAI
 

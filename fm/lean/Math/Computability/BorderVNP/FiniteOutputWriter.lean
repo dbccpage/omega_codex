@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteOutput
-import computability.border_vnp.TeamSignedControl
+import Computability.BorderVNP.FiniteOutput
+import Computability.BorderVNP.TeamSignedControl
 
 /-!
 # Writing finite-field values in the literal universal machine

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.EtaleLift
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Identity
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.EtaleLift
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Identity
 
 /-! # Closed Point -/
 

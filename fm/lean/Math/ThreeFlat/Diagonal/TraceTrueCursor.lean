@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePairLeaf
-import three_flat.diagonal.LaneCursorTrace
+import ThreeFlat.Diagonal.TracePairLeaf
+import ThreeFlat.Diagonal.LaneCursorTrace
 
 namespace OAI
 /-! # Cursor contraction after specializing all public H input coordinates -/

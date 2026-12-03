@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedRegisteredOperandRows
-import hierarchy.DescentPointerDigitHeader
+import Hierarchy.DescentSeedRegisteredOperandRows
+import Hierarchy.DescentPointerDigitHeader
 
 namespace OAI
 /-! # All seven genuine seed columns, including empty hosts and out-of-arity slots -/

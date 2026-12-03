@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTwistLowerBound
-import topology.artin_groups.complexes.ReducedNoTopDivisor
-import topology.artin_groups.complexes.OutsideCap
+import Topology.ArtinGroups.Complexes.PositiveTwistLowerBound
+import Topology.ArtinGroups.Complexes.ReducedNoTopDivisor
+import Topology.ArtinGroups.Complexes.OutsideCap
 
 namespace OAI
 

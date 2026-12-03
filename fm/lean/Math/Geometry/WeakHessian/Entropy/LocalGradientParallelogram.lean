@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.Minimal
-import geometry.weak_hessian.entropy.PolarAddFourParallelograms
+import Geometry.WeakHessian.Sobolev.Minimal
+import Geometry.WeakHessian.Entropy.PolarAddFourParallelograms
 
 namespace OAI
 

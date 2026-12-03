@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalGaussian
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealGaussianCovariance
-import representation_theory.weil.local.FieldOscillator
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalGaussian
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealGaussianCovariance
+import RepresentationTheory.Weil.Local.FieldOscillator
 
 /-! # Rational Real Operator -/
 

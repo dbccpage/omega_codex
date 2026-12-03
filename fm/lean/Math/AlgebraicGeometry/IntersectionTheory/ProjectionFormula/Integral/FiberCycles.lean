@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.FiberGrading
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Cycle
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardComposition
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.FiberGrading
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Cycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardComposition
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
 
 /-! # Fiber Cycles -/
 

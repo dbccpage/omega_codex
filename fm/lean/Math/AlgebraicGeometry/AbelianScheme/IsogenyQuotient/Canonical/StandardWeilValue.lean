@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafSectionComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAdapter
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafSectionComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAdapter
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilData
 
 /-! # Standard Weil Value -/
 

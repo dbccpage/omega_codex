@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedSlicedCoarseSource
-import combinatorics.progressions.geometry.AllocatedSiteSpatialPrimitiveBudget
+import Combinatorics.Progressions.Estimates.AllocatedSlicedCoarseSource
+import Combinatorics.Progressions.Geometry.AllocatedSiteSpatialPrimitiveBudget
 
 namespace OAI
 

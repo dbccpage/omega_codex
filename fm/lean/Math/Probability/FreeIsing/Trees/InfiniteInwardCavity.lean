@@ -1,5 +1,5 @@
-import probability.free_ising.trees.InfiniteConeCavity
-import probability.free_ising.trees.InwardCutFields
+import Probability.FreeIsing.Trees.InfiniteConeCavity
+import Probability.FreeIsing.Trees.InwardCutFields
 
 namespace OAI
 

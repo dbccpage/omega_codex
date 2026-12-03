@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FiniteImageNeighborhood
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteImageNeighborhood
 import Mathlib.AlgebraicGeometry.Group.Abelian
 
 /-! # Rigidity -/

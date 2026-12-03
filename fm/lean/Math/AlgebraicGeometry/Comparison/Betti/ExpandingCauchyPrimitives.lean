@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.CauchyHolomorphicLocus
+import AlgebraicGeometry.Comparison.Betti.CauchyHolomorphicLocus
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-! # Expanding Cauchy Primitives -/

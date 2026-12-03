@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionFactorialApplication
-import combinatorics.contingency_tables.transport.AffinePenalty
+import Combinatorics.ContingencyTables.Counting.CompanionFactorialApplication
+import Combinatorics.ContingencyTables.Transport.AffinePenalty
 
 namespace OAI
 

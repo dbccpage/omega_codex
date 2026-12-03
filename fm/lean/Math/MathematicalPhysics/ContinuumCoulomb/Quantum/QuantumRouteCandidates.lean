@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellRouteSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellRouteSupport
 
 namespace OAI
 

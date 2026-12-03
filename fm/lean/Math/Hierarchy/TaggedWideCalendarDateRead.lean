@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarPassiveRead
-import hierarchy.TaggedWideCalendarGatherRead
+import Hierarchy.TaggedWideCalendarPassiveRead
+import Hierarchy.TaggedWideCalendarGatherRead
 
 namespace OAI
 /-! # Dated matrix coefficients on the actual native branch selector -/

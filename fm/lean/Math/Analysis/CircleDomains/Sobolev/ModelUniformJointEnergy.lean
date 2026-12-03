@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ModelUniformRowEnergy
+import Analysis.CircleDomains.Sobolev.ModelUniformRowEnergy
 
 namespace OAI
 

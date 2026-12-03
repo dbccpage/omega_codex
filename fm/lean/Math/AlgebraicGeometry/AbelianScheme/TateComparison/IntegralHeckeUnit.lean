@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeEndPoints
-import algebraic_geometry.abelian_scheme.tate_comparison.IdentityCorrespondence
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeEndPoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.IdentityCorrespondence
 
 /-! # Integral Hecke Unit -/
 

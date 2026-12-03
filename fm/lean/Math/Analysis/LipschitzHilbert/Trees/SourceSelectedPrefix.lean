@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceVectorEnvelope
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeMaximal
+import Analysis.LipschitzHilbert.Trees.SourceVectorEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeMaximal
 
 namespace OAI
 

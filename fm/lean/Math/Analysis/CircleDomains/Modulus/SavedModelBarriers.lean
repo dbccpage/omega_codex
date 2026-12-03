@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.SmallModelBarrier
-import analysis.circle_domains.topology.CompactScalarModelFromCircle
-import analysis.circle_domains.modulus.PersistentSavedBarriers
+import Analysis.CircleDomains.Modulus.SmallModelBarrier
+import Analysis.CircleDomains.Topology.CompactScalarModelFromCircle
+import Analysis.CircleDomains.Modulus.PersistentSavedBarriers
 
 namespace OAI
 

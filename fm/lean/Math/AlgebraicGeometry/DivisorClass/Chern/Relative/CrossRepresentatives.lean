@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.TensorArbitraryRepresentatives
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossNonvanishing
-import algebraic_geometry.divisor_class.chern.singular.CrossBoundary
+import AlgebraicGeometry.DivisorClass.Chern.TensorArbitraryRepresentatives
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossNonvanishing
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CrossBoundary
 
 /-! # Cross Representatives -/
 

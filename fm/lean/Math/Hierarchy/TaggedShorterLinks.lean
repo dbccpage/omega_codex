@@ -1,6 +1,6 @@
-import three_flat.routing.SpillSlots
-import three_flat.routing.CallBatches
-import three_flat.routing.BatchEndpointLinks
+import ThreeFlat.Routing.SpillSlots
+import ThreeFlat.Routing.CallBatches
+import ThreeFlat.Routing.BatchEndpointLinks
 
 namespace OAI
 /-! # Labelled link occurrences through a compaction board

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.ValueQueryRealization
-import analysis.matrix_signing.complexity.PolynomialOptimize
+import Analysis.MatrixSigning.Realization.ValueQueryRealization
+import Analysis.MatrixSigning.Complexity.PolynomialOptimize
 
 namespace OAI
 

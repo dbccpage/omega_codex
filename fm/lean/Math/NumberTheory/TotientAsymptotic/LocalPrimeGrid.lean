@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalCoordinateBounds
-import number_theory.totient_asymptotic.HeadLimitedPrimeMass
+import NumberTheory.TotientAsymptotic.LocalCoordinateBounds
+import NumberTheory.TotientAsymptotic.HeadLimitedPrimeMass
 
 namespace OAI
 

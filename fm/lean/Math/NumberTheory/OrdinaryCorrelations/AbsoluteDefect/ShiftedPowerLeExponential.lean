@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.ArithmeticPositiveGenerating
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ArithmeticPositiveGenerating
 
 namespace OAI
 

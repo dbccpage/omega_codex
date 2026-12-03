@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPairedTransform
-import number_theory.ostmann.characters.NormalizedResidueFamily
-import number_theory.ostmann.arithmetic.MovingSumFactors
+import NumberTheory.Ostmann.Arithmetic.MovingPairedTransform
+import NumberTheory.Ostmann.Characters.NormalizedResidueFamily
+import NumberTheory.Ostmann.Arithmetic.MovingSumFactors
 
 namespace OAI
 

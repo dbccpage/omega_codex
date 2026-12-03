@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ShearingKappa
-import number_theory.duke_prime_degree.dynamics.ShearingScale
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingKappa
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingScale
 
 namespace OAI
 

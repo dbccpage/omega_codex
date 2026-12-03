@@ -1,4 +1,4 @@
-import analysis.mahler.WedgeDecomposition
+import Analysis.Mahler.WedgeDecomposition
 
 namespace OAI
 

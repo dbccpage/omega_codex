@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingLeftoverEmitter
-import algorithms.subexponential_sat.subexp.SelectorMapProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingLeftoverEmitter
+import Algorithms.SubexponentialSAT.Subexp.SelectorMapProgram
 
 namespace OAI.Algorithms
 

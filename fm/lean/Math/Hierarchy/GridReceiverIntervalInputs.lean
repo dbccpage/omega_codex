@@ -1,7 +1,7 @@
-import hierarchy.GridChosenReceiverPrefix
-import hierarchy.GridReceiverIntervalSchedule
-import hierarchy.GridReceiverBanks
-import hierarchy.GridPinResourceFiber
+import Hierarchy.GridChosenReceiverPrefix
+import Hierarchy.GridReceiverIntervalSchedule
+import Hierarchy.GridReceiverBanks
+import Hierarchy.GridPinResourceFiber
 
 namespace OAI
 /-! # The four interval-scan tables after the receiver's native root election -/

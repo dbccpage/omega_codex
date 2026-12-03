@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverFrameProducts
+import Computability.BorderVNP.CoverFrameProducts
 
 /-!
 # Pulling finite configuration bins back through tile charts

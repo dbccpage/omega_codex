@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.PrincipalPhysicalRemainder
-import number_theory.dirichlet_l.detector.PrincipalResidueActual
-import number_theory.dirichlet_l.detector.RayPoolThresholds
+import NumberTheory.DirichletL.Detector.PrincipalPhysicalRemainder
+import NumberTheory.DirichletL.Detector.PrincipalResidueActual
+import NumberTheory.DirichletL.Detector.RayPoolThresholds
 
 namespace OAI
 

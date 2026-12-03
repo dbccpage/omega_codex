@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.Discretization
+import Combinatorics.EuclideanRamsey.Discretization
 
 namespace OAI
 

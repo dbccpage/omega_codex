@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.QuotientParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.MultiplicationLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.QuotientParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.MultiplicationLocus
 
 /-! # Graded Parameters -/
 

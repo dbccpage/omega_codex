@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexComposition
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexComposition
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexRestriction
 
 /-! # Presheaf Section Composition -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.CutoffJet
-import analysis.pde.dirichlet.ComparisonLocal
+import Analysis.PDE.Nonlinear.CutoffJet
+import Analysis.PDE.Dirichlet.ComparisonLocal
 
 /-! Local C²,α data admit compactly supported extensions with genuine Hölder jets. -/
 

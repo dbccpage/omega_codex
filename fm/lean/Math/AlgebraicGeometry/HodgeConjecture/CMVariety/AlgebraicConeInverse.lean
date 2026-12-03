@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusManifold
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import geometry.complex_torus.riemann_projectivity.BranchCoefficientsAt
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusManifold
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import Geometry.ComplexTorus.RiemannProjectivity.BranchCoefficientsAt
 
 /-! # Algebraic Cone Inverse -/
 

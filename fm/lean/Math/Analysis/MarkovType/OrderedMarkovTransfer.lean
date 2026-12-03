@@ -1,5 +1,5 @@
-import analysis.markov_type.OddEdgeTransfer
-import analysis.markov_type.OrderedCoordinates
+import Analysis.MarkovType.OddEdgeTransfer
+import Analysis.MarkovType.OrderedCoordinates
 
 namespace OAI
 

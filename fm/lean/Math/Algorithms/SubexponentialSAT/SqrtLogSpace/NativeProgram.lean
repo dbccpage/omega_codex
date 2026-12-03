@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.ABI
-import algorithms.subexponential_sat.CounterForPrograms
-import algorithms.subexponential_sat.Encoding
-import algorithms.subexponential_sat.ListRegisterProgram
-import algorithms.subexponential_sat.FrontendProgram
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ABI
+import Algorithms.SubexponentialSAT.CounterForPrograms
+import Algorithms.SubexponentialSAT.Encoding
+import Algorithms.SubexponentialSAT.ListRegisterProgram
+import Algorithms.SubexponentialSAT.FrontendProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 /-! Actual finite count-word positivity suffix. The counting body is integrated
 separately; this suffix never interprets the least significant bit as SAT. -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSubdivisionGateRows
-import computability.border_vnp.PackedInheritedLayerEmit
-import computability.border_vnp.PackedInheritedEndpointViews
+import Computability.BorderVNP.PackedSubdivisionGateRows
+import Computability.BorderVNP.PackedInheritedLayerEmit
+import Computability.BorderVNP.PackedInheritedEndpointViews
 
 /-! # Sparse final incidence bindings from the physical cell and site directories
 

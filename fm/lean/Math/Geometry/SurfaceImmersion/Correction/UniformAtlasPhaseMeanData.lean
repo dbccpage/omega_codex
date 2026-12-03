@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformInputAtlasMeanData
-import geometry.immersion.closed_surface.PhaseWeights
+import Geometry.SurfaceImmersion.Correction.UniformInputAtlasMeanData
+import Geometry.Immersion.ClosedSurface.PhaseWeights
 
 namespace OAI
 

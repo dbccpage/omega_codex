@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPointC1TraceIntegral
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHeckePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPointC1TraceIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHeckePairing
 
 namespace OAI
 

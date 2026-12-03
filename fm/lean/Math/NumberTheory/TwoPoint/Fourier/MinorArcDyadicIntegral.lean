@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcLogSaving
+import NumberTheory.TwoPoint.Fourier.MinorArcLogSaving
 
 namespace OAI
 

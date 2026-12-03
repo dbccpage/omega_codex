@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.FactorizationAlgebra
+import ArithmeticGeometry.Models.SpreadingOut.FactorizationAlgebra
 
 /-! # Factorization Points -/
 

@@ -1,5 +1,5 @@
-import analysis.hot_spots.Riemann
-import analysis.hot_spots.Trace
+import Analysis.HotSpots.Riemann
+import Analysis.HotSpots.Trace
 
 namespace OAI
 

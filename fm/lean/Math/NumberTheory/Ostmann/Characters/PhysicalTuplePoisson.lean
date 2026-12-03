@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AmplifiedCharacterPoisson
-import number_theory.ostmann.construction.PrimeTupleTranslation
+import NumberTheory.Ostmann.Characters.AmplifiedCharacterPoisson
+import NumberTheory.Ostmann.Construction.PrimeTupleTranslation
 
 namespace OAI
 

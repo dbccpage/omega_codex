@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.CyclicCoordinates
-import geometry.periodic_tiling.ShiftMultiplicity
+import Geometry.PeriodicTiling.CyclicCoordinates
+import Geometry.PeriodicTiling.ShiftMultiplicity
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Lean.Elab.Tactic.Omega

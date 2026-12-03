@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.potentials.CovectorFlow
-import geometry.weak_mtw.potentials.IntermediateCovectors
-import geometry.weak_mtw.potentials.ChartForwardLipschitz
+import Geometry.WeakMTW.Potentials.CovectorFlow
+import Geometry.WeakMTW.Potentials.IntermediateCovectors
+import Geometry.WeakMTW.Potentials.ChartForwardLipschitz
 
 namespace OAI
 

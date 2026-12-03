@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ScaledModelC1Limit
+import Analysis.SymmetricDomains.ScaledModelC1Limit
 
 namespace OAI
 

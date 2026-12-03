@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterTrialPrefix
-import computability.border_vnp.CubeScatterVisits
-import computability.border_vnp.CubeISAOwnedSingleRowModel
+import Computability.BorderVNP.CubeScatterTrialPrefix
+import Computability.BorderVNP.CubeScatterVisits
+import Computability.BorderVNP.CubeISAOwnedSingleRowModel
 
 /-! # Feeding native singleton trials from their ordered row interval -/
 

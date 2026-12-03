@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.Banach
+import Analysis.Normed.Function.Holder.Banach
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 
 open Set Filter

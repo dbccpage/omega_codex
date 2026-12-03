@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.Chunk
+import Combinatorics.Ryser.Selection.Chunk
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Union

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.AtlasPrimitiveLocalErrorBound
-import geometry.surface_immersion.primitive.SupportedPrimitiveExpansion
-import geometry.surface_immersion.primitive.AtlasPrimitiveMapBound
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveLocalErrorBound
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitiveExpansion
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveMapBound
 
 namespace OAI
 

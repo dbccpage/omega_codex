@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.ThreeCuts
+import Combinatorics.Hamiltonian.ThreeCuts
 
 namespace OAI
 

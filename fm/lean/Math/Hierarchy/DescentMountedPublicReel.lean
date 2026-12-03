@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicEarlyReel
-import hierarchy.DescentLowCountBook
-import hierarchy.DescentRoleMountSpan
+import Hierarchy.DescentPublicEarlyReel
+import Hierarchy.DescentLowCountBook
+import Hierarchy.DescentRoleMountSpan
 
 namespace OAI
 /-! # Running the count copy, role installation and exterior replay on one memory -/

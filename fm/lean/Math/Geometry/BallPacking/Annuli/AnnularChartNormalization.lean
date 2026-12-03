@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.QuadricNormalizedCycle
+import Geometry.BallPacking.Annuli.QuadricNormalizedCycle
 
 namespace OAI
 

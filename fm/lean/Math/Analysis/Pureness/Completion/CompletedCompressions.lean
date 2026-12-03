@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CornerCompletion
-import analysis.pureness.completion.CornerCompression
+import Analysis.Pureness.Completion.CornerCompletion
+import Analysis.Pureness.Completion.CornerCompression
 import Mathlib.Tactic.NoncommRing
 
 namespace OAI

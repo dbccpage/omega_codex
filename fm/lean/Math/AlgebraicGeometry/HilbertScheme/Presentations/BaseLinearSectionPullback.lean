@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.SectionPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.SectionPullback
 
 /-! # Base Linear Section Pullback -/
 

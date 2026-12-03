@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Recurrence
+import Combinatorics.HalvingLines.Recurrence
 
 namespace OAI
 

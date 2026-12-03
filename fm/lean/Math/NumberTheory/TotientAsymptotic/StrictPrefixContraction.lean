@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SimplexScaling
-import number_theory.totient_asymptotic.PrefixCoordinates
+import NumberTheory.TotientAsymptotic.SimplexScaling
+import NumberTheory.TotientAsymptotic.PrefixCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.screening.SharpThinScreening
+import Analysis.CoulombRadii.Screening.SharpThinScreening
 
 namespace OAI
 

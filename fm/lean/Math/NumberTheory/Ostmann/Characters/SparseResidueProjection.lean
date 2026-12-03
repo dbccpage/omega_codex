@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.CenteredSupportProjection
-import number_theory.ostmann.characters.SparseTransformSpectrum
+import NumberTheory.Ostmann.Supply.CenteredSupportProjection
+import NumberTheory.Ostmann.Characters.SparseTransformSpectrum
 
 namespace OAI
 

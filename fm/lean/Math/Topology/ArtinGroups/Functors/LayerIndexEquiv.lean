@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModelEquivalence
-import topology.artin_groups.functors.HomDualSupportedCycles
-import topology.artin_groups.functors.ColorPacketPerm
+import Topology.ArtinGroups.Complexes.MinimalModelEquivalence
+import Topology.ArtinGroups.Functors.HomDualSupportedCycles
+import Topology.ArtinGroups.Functors.ColorPacketPerm
 
 namespace OAI
 

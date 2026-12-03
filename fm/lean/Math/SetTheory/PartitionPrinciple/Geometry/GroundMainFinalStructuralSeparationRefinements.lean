@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalStructuralRectangleRefinements
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalStructuralRectangleRefinements
 
 namespace OAI
 

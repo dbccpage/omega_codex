@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.FiniteFactorSymmetrization
-import analysis.kadison_similarity.representation.FiniteAmplificationReduction
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorSymmetrization
+import Analysis.KadisonSimilarity.Representation.FiniteAmplificationReduction
 
 namespace OAI
 

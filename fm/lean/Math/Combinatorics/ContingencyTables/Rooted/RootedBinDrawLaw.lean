@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedBinFramesProgram
-import combinatorics.contingency_tables.counting.CompanionOracleDraw
+import Combinatorics.ContingencyTables.Rooted.RootedBinFramesProgram
+import Combinatorics.ContingencyTables.Counting.CompanionOracleDraw
 
 namespace OAI
 

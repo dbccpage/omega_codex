@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FunctionUnitarity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TraceCovariance
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OscillatorHomAssembly
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FunctionUnitarity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TraceCovariance
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OscillatorHomAssembly
 
 /-! # Oscillator -/
 

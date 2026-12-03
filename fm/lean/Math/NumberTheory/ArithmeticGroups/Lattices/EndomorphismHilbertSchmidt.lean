@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.bilinear.HilbertSchmidt
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.HilbertSchmidt
 import Mathlib.Analysis.Normed.Operator.Mul
 
 /-! # Endomorphism Hilbert Schmidt -/

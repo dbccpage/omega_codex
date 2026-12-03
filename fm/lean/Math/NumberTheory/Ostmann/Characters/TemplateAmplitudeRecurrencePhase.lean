@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateHistoryUnaryNorm
-import number_theory.ostmann.characters.TemplateInitialUnary
-import number_theory.ostmann.characters.TemplatePhaseRowNorm
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryNorm
+import NumberTheory.Ostmann.Characters.TemplateInitialUnary
+import NumberTheory.Ostmann.Characters.TemplatePhaseRowNorm
 
 namespace OAI
 

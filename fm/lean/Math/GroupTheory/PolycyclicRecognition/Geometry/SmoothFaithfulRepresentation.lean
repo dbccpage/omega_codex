@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SmoothManifoldImmersionCancellation
-import group_theory.polycyclic_recognition.geometry.AutomaticSmoothAlgebraHom
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothManifoldImmersionCancellation
+import GroupTheory.PolycyclicRecognition.Geometry.AutomaticSmoothAlgebraHom
 
 namespace OAI
 

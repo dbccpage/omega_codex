@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FreeSection
-import number_theory.padic_hodge.integral_comparison.free.YonedaEvaluationQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FreeSection
+import NumberTheory.PadicHodge.IntegralComparison.Free.YonedaEvaluationQuasiIso
 
 /-! # Free Evaluation -/
 

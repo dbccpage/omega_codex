@@ -1,4 +1,4 @@
-import hierarchy.ProbeOuterMesh
+import Hierarchy.ProbeOuterMesh
 
 namespace OAI
 /-! # Uniform mesh size and total nominal outer control allowance -/

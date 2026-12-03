@@ -1,5 +1,5 @@
-import hierarchy.ProbePaidActualForest
-import hierarchy.ProbeFixedOriginalPrice
+import Hierarchy.ProbePaidActualForest
+import Hierarchy.ProbeFixedOriginalPrice
 
 namespace OAI
 /-! # The native tree walk's exact charge on its original dense core IDs -/

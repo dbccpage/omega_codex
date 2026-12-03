@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.compact.Adjoint
+import AlgebraicGeometry.DivisorClass.Chern.Compact.Adjoint
 
 /-! # Compact Operator Lp Pair -/
 

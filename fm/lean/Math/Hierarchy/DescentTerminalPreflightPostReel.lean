@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPreflightControls
-import hierarchy.DescentTerminalPreflightReelFrame
+import Hierarchy.DescentTerminalPreflightControls
+import Hierarchy.DescentTerminalPreflightReelFrame
 
 namespace OAI
 /-! # The original acquired site directory after the final exterior reel -/

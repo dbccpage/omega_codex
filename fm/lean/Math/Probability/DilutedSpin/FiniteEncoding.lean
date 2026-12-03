@@ -1,6 +1,6 @@
-import probability.diluted_spin.MeasureHierarchy
-import probability.diluted_spin.QTopologyBound
-import probability.diluted_spin.RegularBadMass
+import Probability.DilutedSpin.MeasureHierarchy
+import Probability.DilutedSpin.QTopologyBound
+import Probability.DilutedSpin.RegularBadMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.PolynomialSheafResolution
-import algebraic_geometry.crystalline.cohomology.module.LargeLimitReflection
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Module.LargeLimitReflection
 import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 import Mathlib.CategoryTheory.Adjunction.Limits
 

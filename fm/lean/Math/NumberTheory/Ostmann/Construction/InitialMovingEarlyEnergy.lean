@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingEarlyCost
-import number_theory.ostmann.arithmetic.MovingCompactLeaf
+import NumberTheory.Ostmann.Construction.InitialMovingEarlyCost
+import NumberTheory.Ostmann.Arithmetic.MovingCompactLeaf
 
 namespace OAI
 

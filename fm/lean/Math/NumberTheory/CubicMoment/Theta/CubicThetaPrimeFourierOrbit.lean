@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveInteriorSource
-import number_theory.cubic_moment.theta.CubicThetaPositiveSourceScaling
-import number_theory.cubic_moment.theta.CubicThetaPositiveSquareSource
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveInteriorSource
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveSourceScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveSquareSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.Gap
+import Computability.MinUncut.PCP.Gap
 
 namespace OAI
 

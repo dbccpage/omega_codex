@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.BoundaryTelescoping
+import Analysis.LipschitzHilbert.Trees.BoundaryTelescoping
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Analysis.SpecificLimits.Basic

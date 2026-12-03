@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.ActualComparisonObstructionInterface
-import number_theory.ostmann.conclusion.ActualComparisonProviders
+import NumberTheory.Ostmann.Conclusion.ActualComparisonObstructionInterface
+import NumberTheory.Ostmann.Conclusion.ActualComparisonProviders
 
 namespace OAI
 

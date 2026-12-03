@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.StructureAntilinearCovector
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
-import algebraic_geometry.abelian_moduli.reference_family.StructureComplexScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureAntilinearCovector
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureComplexScalars
 
 /-! # Scheme Structure Bound -/
 

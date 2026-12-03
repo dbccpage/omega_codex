@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.TranslationMajorCorrelationDecomposition
+import Combinatorics.Progressions.Estimates.TranslationMajorCorrelationDecomposition
 
 namespace OAI
 

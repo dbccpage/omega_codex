@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkGraph
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.ShrinkGraph
+import ThreeFlat.Diagonal.CompressorWordEncoding
 
 namespace OAI
 /-! # The tag-XOR row emitted for an unused shrinking slot -/

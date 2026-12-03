@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.HypersurfaceDimension
-import algebraic_geometry.resolution.blowups.smooth.TransformedCoordinateHypersurface
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceDimension
+import AlgebraicGeometry.Resolution.Blowups.Smooth.TransformedCoordinateHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
 
 /-! # Hypersurface Dimension -/
 

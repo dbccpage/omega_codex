@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RepresentativeWindowPatch
-import combinatorics.progressions.estimates.ScalarDominatedSlack
-import combinatorics.progressions.geometry.SupportedTriangularSum
+import Combinatorics.Progressions.Estimates.RepresentativeWindowPatch
+import Combinatorics.Progressions.Estimates.ScalarDominatedSlack
+import Combinatorics.Progressions.Geometry.SupportedTriangularSum
 
 namespace OAI
 

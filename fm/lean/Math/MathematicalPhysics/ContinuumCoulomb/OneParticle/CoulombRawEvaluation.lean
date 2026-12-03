@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombEvaluationParameters
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombEvaluationParameters
 
 namespace OAI
 

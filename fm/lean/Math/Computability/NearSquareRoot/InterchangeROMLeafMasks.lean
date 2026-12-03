@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMLeafMasksNative
-import computability.near_square_root.InterchangeROMLeafMasksBank
+import Computability.NearSquareRoot.InterchangeROMLeafMasksNative
+import Computability.NearSquareRoot.InterchangeROMLeafMasksBank
 
 /-! # The fixed leaf mask-bank compiler on mixed-radix request headers -/
 

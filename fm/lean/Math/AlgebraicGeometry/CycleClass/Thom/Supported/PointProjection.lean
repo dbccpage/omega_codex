@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.CompactFiberSlant
-import algebraic_geometry.hodge_conjecture.degree_two.CompactExteriorCup
+import AlgebraicGeometry.CycleClass.Thom.CompactFiberSlant
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactExteriorCup
 
 /-! # Point Projection -/
 

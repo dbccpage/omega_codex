@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.PulledGradientNorm
+import Geometry.SmoothYau.Geometry.PulledGradientNorm
 
 namespace OAI
 

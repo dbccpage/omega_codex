@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NonunitalFiberCenter
-import analysis.kadison_similarity.representation.CommonFiberFactors
+import Analysis.KadisonKastler.NonunitalFiberCenter
+import Analysis.KadisonSimilarity.Representation.CommonFiberFactors
 
 namespace OAI
 

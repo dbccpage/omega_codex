@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.CompressionDomains
-import combinatorics.low_space_subset_sum.compression.BudgetedCompressionTrial
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionDomains
+import Combinatorics.LowSpaceSubsetSum.Compression.BudgetedCompressionTrial
 
 namespace OAI
 

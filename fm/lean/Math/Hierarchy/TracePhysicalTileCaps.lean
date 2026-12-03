@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalLocalTariff
+import ThreeFlat.Diagonal.PhysicalLocalTariff
 
 namespace OAI
 /-! # Cofinal word bounds for the two finite physical tile menus -/

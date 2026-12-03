@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.TerminalEntropy
-import combinatorics.sharp_ramsey.parameters.TerminalGain
+import Combinatorics.SharpRamsey.Entropy.TerminalEntropy
+import Combinatorics.SharpRamsey.Parameters.TerminalGain
 
 namespace OAI
 

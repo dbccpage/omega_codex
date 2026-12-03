@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.Equivalence
+import AlgebraicTopology.IntegralHomology.Equivalence
 import Mathlib.Analysis.Complex.Convex
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FullPrimeConvolution
-import number_theory.cubic_moment.estimates.StructuredMeanValue
-import number_theory.cubic_moment.estimates.StructuredCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.FullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.StructuredMeanValue
+import NumberTheory.CubicMoment.Estimates.StructuredCoefficientEnergy
 
 namespace OAI
 

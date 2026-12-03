@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.geometry.ChamberPoint
-import topology.artin_groups.geometry.FiniteHalfspaceBoundaryStep
+import Topology.ArtinGroups.Geometry.ChamberPoint
+import Topology.ArtinGroups.Geometry.FiniteHalfspaceBoundaryStep
 
 namespace OAI
 

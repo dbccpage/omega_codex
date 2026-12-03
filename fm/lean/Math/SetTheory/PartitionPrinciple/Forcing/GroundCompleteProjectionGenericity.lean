@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.CountableFormulaFamilies
-import set_theory.partition_principle.geometry.CompleteProjectionPredensity
-import set_theory.partition_principle.geometry.GroundPresentedPreimages
+import SetTheory.PartitionPrinciple.Definability.CountableFormulaFamilies
+import SetTheory.PartitionPrinciple.Geometry.CompleteProjectionPredensity
+import SetTheory.PartitionPrinciple.Geometry.GroundPresentedPreimages
 
 namespace OAI
 

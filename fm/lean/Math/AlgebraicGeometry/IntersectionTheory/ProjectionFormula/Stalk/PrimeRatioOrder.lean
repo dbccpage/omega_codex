@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeOrder
-import algebraic_geometry.intersection_theory.projection_formula.CanonicalSurfaceReciprocity
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicDivisorRatio
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CanonicalSurfaceReciprocity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicDivisorRatio
 
 /-! # Prime Ratio Order -/
 

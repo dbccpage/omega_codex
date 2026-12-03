@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ReferenceSection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ReferenceSection
 
 /-! # Generic Regular Representative -/
 

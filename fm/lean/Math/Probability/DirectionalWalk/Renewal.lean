@@ -1,4 +1,4 @@
-import probability.directional_walk.Axis
+import Probability.DirectionalWalk.Axis
 
 namespace OAI
 

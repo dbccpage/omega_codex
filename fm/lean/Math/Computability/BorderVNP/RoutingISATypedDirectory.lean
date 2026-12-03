@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACompactPacket
+import Computability.BorderVNP.RoutingISACompactPacket
 
 /-!
 # Product of private sparse-packet cell values at the assigned directory rows

@@ -1,5 +1,5 @@
-import probability.gamma_passage.TiltDensity
-import probability.gamma_passage.MGF
+import Probability.GammaPassage.TiltDensity
+import Probability.GammaPassage.MGF
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 

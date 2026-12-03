@@ -1,4 +1,4 @@
-import analysis.modular_recovery.Centralizer
+import Analysis.ModularRecovery.Centralizer
 
 namespace OAI
 

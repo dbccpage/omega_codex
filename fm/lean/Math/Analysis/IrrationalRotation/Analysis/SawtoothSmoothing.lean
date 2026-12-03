@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.SawtoothSmoothing
+import Analysis.IrrationalRotation.Model.SawtoothSmoothing
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic

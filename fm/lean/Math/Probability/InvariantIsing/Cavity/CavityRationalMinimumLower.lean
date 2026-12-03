@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRationalLabelIdentities
-import probability.invariant_ising.cavity.CavityRationalAuxiliary
-import probability.invariant_ising.cavity.CavityWindowMinimumLower
+import Probability.InvariantIsing.Cavity.CavityRationalLabelIdentities
+import Probability.InvariantIsing.Cavity.CavityRationalAuxiliary
+import Probability.InvariantIsing.Cavity.CavityWindowMinimumLower
 
 namespace OAI
 

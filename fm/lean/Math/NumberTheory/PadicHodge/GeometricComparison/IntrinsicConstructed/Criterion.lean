@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.NaturalityCriterion
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.Admissibility
-import number_theory.padic_hodge.geometric_comparison.ForAdmissibleMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.NaturalityCriterion
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.Admissibility
+import NumberTheory.PadicHodge.GeometricComparison.ForAdmissibleMap
 
 /-! # Criterion -/
 

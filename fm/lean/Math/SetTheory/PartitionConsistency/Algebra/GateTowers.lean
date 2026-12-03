@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.DirectLimits
+import SetTheory.PartitionConsistency.Algebra.DirectLimits
 
 namespace OAI
 

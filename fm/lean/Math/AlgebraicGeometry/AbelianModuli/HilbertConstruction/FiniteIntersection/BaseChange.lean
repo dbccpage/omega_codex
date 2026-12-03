@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.Functor
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.Functor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Base Change -/
 

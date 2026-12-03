@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.PositiveOpen
-import analysis.calculus.coefficients.Cofactor
+import Analysis.PDE.Dirichlet.PositiveOpen
+import Analysis.Calculus.Coefficients.Cofactor
 import Mathlib.Topology.ContinuousMap.Bounded.Basic
 
 open Set Filter Module Metric

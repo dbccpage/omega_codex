@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightCarrier
-import topology.artin_groups.harmonic.FiniteChainEnum
+import Topology.ArtinGroups.Realizations.WeightCarrier
+import Topology.ArtinGroups.Harmonic.FiniteChainEnum
 
 namespace OAI
 

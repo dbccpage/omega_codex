@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.PrimitiveRules
-import combinatorics.uniform_k_server.RawWords
+import Combinatorics.UniformKServer.PrimitiveRules
+import Combinatorics.UniformKServer.RawWords
 
 namespace OAI
 

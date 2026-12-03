@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVirtualActiveChecks
-import computability.vpvnp.PairVirtualCursorLeafExact
-import computability.vpvnp.PairVirtualRefreshChecks
-import computability.vpvnp.PairVirtualShrinkRows
+import Computability.VPVNP.PairVirtualActiveChecks
+import Computability.VPVNP.PairVirtualCursorLeafExact
+import Computability.VPVNP.PairVirtualRefreshChecks
+import Computability.VPVNP.PairVirtualShrinkRows
 
 /-! # All selected virtual-pair vertex calls on the installed program -/
 

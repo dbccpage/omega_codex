@@ -1,4 +1,4 @@
-import probability.sat_variance.MarkovReplacement
+import Probability.SATVariance.MarkovReplacement
 
 namespace OAI
 

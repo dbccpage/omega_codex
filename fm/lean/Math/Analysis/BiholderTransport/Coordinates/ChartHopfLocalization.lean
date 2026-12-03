@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.HopfApproximation
+import Analysis.BiholderTransport.Regularity.HopfApproximation
 
 namespace OAI
 

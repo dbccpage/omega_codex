@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteBoundaryGeometry
+import Geometry.SurfaceImmersion.Geometry.FiniteBoundaryGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.CenteredAffineCoefficient
-import combinatorics.progressions.lattices.IntegerAffineSubstitution
+import Combinatorics.Progressions.Lattices.CenteredAffineCoefficient
+import Combinatorics.Progressions.Lattices.IntegerAffineSubstitution
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.process.TaperGraph
-import combinatorics.k_median.reduction.DeletionGeometry
-import combinatorics.k_median.rounding.RationalTaperData
-import combinatorics.k_median.sparse.SparseEnumeratedGraphReal
+import Combinatorics.KMedian.Process.TaperGraph
+import Combinatorics.KMedian.Reduction.DeletionGeometry
+import Combinatorics.KMedian.Rounding.RationalTaperData
+import Combinatorics.KMedian.Sparse.SparseEnumeratedGraphReal
 
 namespace OAI
 

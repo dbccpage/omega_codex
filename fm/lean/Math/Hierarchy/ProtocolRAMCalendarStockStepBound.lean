@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarBuyMask
+import Hierarchy.ProtocolRAMCalendarBuyMask
 
 namespace OAI
 /-! # Stock caps at the output of the priced native attempt -/

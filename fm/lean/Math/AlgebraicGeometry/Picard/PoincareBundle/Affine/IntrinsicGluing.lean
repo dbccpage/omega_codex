@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.poincare_bundle.affine.CechCoordinates
-import algebraic_geometry.picard.poincare_bundle.geometric.DescentEquations
-import algebraic_geometry.picard.poincare_bundle.geometric.CechCocycle
-import algebraic_geometry.picard.poincare_bundle.affine.IntrinsicComparison
-import algebraic_geometry.picard.poincare_bundle.intrinsic.EndpointTransport
-import algebraic_geometry.picard.poincare_bundle.intrinsic.TripleCondition
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CechCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.DescentEquations
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.IntrinsicComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.EndpointTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.TripleCondition
 
 /-! # Intrinsic Gluing -/
 

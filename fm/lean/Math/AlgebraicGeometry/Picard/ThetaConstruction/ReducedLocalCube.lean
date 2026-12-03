@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeCubeClasses
-import algebraic_geometry.picard.theta_construction.ReducedLocalGeometricTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeCubeClasses
+import AlgebraicGeometry.Picard.ThetaConstruction.ReducedLocalGeometricTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
 
 /-! # Reduced Local Cube -/
 

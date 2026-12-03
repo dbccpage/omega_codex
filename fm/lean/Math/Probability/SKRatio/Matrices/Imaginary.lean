@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.LinSub
+import Probability.SKRatio.Matrices.LinSub
 
 namespace OAI
 

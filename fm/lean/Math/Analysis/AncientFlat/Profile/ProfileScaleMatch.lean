@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.ProfileFamilies
+import Analysis.AncientFlat.Profile.ProfileFamilies
 
 namespace OAI
 noncomputable section

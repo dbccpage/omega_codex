@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugeLocalOpen
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugeGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugeLocalOpen
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugeGluing
 
 /-! # Chart Gauge Glued Open -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDivisorSplit
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorSplit
 
 namespace OAI
 

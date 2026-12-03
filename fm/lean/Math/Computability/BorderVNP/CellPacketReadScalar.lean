@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketReader
+import Computability.BorderVNP.CellPacketReader
 
 /-! # Reading the actual binary word framing of a sparse packet -/
 

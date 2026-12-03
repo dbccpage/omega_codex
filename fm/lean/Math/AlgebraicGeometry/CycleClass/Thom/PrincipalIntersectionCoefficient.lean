@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.RegularOrder
-import algebraic_geometry.cycle_class.thom.local.PrincipalIntersection
-import algebraic_geometry.cycle_class.thom.relative.SupportCodimension
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RegularOrder
+import AlgebraicGeometry.CycleClass.Thom.Local.PrincipalIntersection
+import AlgebraicGeometry.CycleClass.Thom.Relative.SupportCodimension
 
 /-! # Principal Intersection Coefficient -/
 

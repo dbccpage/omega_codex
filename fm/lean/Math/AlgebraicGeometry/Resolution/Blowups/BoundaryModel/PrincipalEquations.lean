@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary_model.EquationCongruence
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.TransformRegularElements
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.EquationCongruence
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.TransformRegularElements
 
 /-! # Principal Equations -/
 

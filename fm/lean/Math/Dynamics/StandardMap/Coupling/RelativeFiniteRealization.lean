@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.towers.ScaledFiniteCoupling
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Towers.ScaledFiniteCoupling
 
 namespace OAI
 

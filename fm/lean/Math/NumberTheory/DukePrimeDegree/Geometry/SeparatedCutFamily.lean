@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.SeparatedControlledCuts
-import number_theory.duke_prime_degree.geometry.ExponentialCutSize
+import NumberTheory.DukePrimeDegree.Geometry.SeparatedControlledCuts
+import NumberTheory.DukePrimeDegree.Geometry.ExponentialCutSize
 
 namespace OAI
 

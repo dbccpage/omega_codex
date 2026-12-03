@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.Summation
-import analysis.fourier.square_function.EnvelopeLp
+import Analysis.Fourier.SquareFunction.Summation
+import Analysis.Fourier.SquareFunction.EnvelopeLp
 
 /-! Passage from finite vector estimates to the square function over all
 dyadic scales, without an a priori finiteness assumption. -/

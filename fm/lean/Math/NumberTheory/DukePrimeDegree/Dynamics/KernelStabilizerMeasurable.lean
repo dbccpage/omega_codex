@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.InvariantMeasureGroup
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantMeasureGroup
 import Mathlib.Probability.Kernel.Composition.MapComap
 import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
 

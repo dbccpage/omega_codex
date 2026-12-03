@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import combinatorics.progressions.estimates.RationalRowReduction
+import Combinatorics.Progressions.Estimates.RationalRowReduction
 
 namespace OAI
 

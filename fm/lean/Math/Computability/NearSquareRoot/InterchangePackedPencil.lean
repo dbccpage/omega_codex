@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStageRoute
-import computability.near_square_root.KernelSwapRepair
+import Computability.NearSquareRoot.InterchangeStageRoute
+import Computability.NearSquareRoot.KernelSwapRepair
 
 /-!
 # The shared bank program for a packed binary pencil

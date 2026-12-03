@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.pair_merge.Block11
+import Analysis.MutuallyUnbiased.PairMerge.Block11
 
 namespace OAI
 

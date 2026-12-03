@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedHeaderRoom
-import hierarchy.DescentTerminalHeaderSourceWords
+import Hierarchy.DescentTerminalPlacedHeaderRoom
+import Hierarchy.DescentTerminalHeaderSourceWords
 
 namespace OAI
 /-! # Strong input fit for the two authentic draft scatters -/

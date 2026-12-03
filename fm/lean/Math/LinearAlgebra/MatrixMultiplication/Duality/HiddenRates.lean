@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.duality.LawEntropy
-import linear_algebra.matrix_multiplication.completion.CenterLaw
-import linear_algebra.matrix_multiplication.duality.CompletionLaws
-import linear_algebra.matrix_multiplication.duality.HiddenCounts
+import LinearAlgebra.MatrixMultiplication.Duality.LawEntropy
+import LinearAlgebra.MatrixMultiplication.Completion.CenterLaw
+import LinearAlgebra.MatrixMultiplication.Duality.CompletionLaws
+import LinearAlgebra.MatrixMultiplication.Duality.HiddenCounts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.FourierBump
-import analysis.fourier.restriction.WeightedKernel
+import Analysis.Fourier.Restriction.FourierBump
+import Analysis.Fourier.Restriction.WeightedKernel
 
 open OAI.Analysis.Fourier.Wave
 

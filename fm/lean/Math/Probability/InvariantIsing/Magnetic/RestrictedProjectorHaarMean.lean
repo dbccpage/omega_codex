@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedProjectorCoefficientError
-import probability.invariant_ising.cavity.CavityProjectorHaarMean
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorCoefficientError
+import Probability.InvariantIsing.Cavity.CavityProjectorHaarMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.ReserveAtom
+import GroupTheory.SimpleAmenable.Configurations.ReserveAtom
 
 namespace OAI
 

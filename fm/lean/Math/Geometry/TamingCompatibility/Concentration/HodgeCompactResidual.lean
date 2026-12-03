@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.GaugeOrthogonal
-import geometry.taming_compatibility.differential_forms.Regular
-import geometry.taming_compatibility.hodge.HodgeCompactExtension
+import Geometry.TamingCompatibility.Functional.GaugeOrthogonal
+import Geometry.TamingCompatibility.DifferentialForms.Regular
+import Geometry.TamingCompatibility.Hodge.HodgeCompactExtension
 
 namespace OAI
 

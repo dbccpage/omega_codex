@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.MomentInjective
-import algebraic_geometry.divisors.line_bundles.projective_chow.MomentClosed
-import algebraic_geometry.divisors.line_bundles.ChowLocalization
-import algebraic_geometry.divisors.line_bundles.DimensionChowTransportLaws
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowOpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.MomentInjective
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.MomentClosed
+import AlgebraicGeometry.Divisors.LineBundles.ChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChowTransportLaws
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowOpenSquare
 
 /-! # Affine Compactification Chow -/
 

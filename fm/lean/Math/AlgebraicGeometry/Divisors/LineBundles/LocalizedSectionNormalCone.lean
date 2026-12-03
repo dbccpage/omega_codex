@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.section.Localization
-import algebraic_geometry.divisors.line_bundles.section.NormalConeEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Section.Localization
+import AlgebraicGeometry.Divisors.LineBundles.Section.NormalConeEquiv
 
 /-! # Localized Section Normal Cone -/
 

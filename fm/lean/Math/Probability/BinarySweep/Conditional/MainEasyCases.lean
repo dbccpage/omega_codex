@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.MomentBounds
-import probability.binary_sweep.trajectories.PathExtension
+import Probability.BinarySweep.FiniteLaws.MomentBounds
+import Probability.BinarySweep.Trajectories.PathExtension
 
 namespace OAI
 

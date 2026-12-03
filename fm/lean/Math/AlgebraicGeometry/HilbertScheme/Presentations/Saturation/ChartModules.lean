@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.saturation.VariablePowers
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
-import algebraic_geometry.hilbert_scheme.presentations.EventualDegreeFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.VariablePowers
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualDegreeFlatness
 
 /-! # Chart Modules -/
 

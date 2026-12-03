@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.ConcreteBetaTransfer
-import algebra.auslander_reiten.coordinates.NormalizedBranchValue
-import algebra.auslander_reiten.evaluation.ConcreteFreeValue
+import Algebra.AuslanderReiten.Evaluation.ConcreteBetaTransfer
+import Algebra.AuslanderReiten.Coordinates.NormalizedBranchValue
+import Algebra.AuslanderReiten.Evaluation.ConcreteFreeValue
 
 namespace OAI
 

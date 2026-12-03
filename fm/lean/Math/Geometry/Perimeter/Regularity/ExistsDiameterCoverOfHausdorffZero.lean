@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.VectorEnergy
-import geometry.perimeter.regularity.ExistsCompactTraceOnBounded
+import Geometry.Perimeter.Regularity.VectorEnergy
+import Geometry.Perimeter.Regularity.ExistsCompactTraceOnBounded
 
 namespace OAI
 

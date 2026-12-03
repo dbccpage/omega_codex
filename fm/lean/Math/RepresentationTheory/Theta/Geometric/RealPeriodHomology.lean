@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.RealPeriodCoe
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyNaturality
+import RepresentationTheory.Theta.Geometric.RealPeriodCoe
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyNaturality
 
 /-! # Real Period Homology -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.AssignmentCons
-import number_theory.ostmann.construction.TemplateReinsert
-import number_theory.ostmann.construction.WeightEquiv
+import NumberTheory.Ostmann.Construction.AssignmentCons
+import NumberTheory.Ostmann.Construction.TemplateReinsert
+import NumberTheory.Ostmann.Construction.WeightEquiv
 
 namespace OAI
 

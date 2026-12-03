@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMVectorROMTable
+import Hierarchy.ProtocolRAMVectorROMTable
 
 namespace OAI
 /-! # Uniform bounds on initialized price ROMs, including the unused cell addresses -/

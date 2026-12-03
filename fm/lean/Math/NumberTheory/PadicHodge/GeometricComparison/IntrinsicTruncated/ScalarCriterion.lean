@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftTopEdge
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.TraceEquiv
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.TraceCyclic
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftTopEdge
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.TraceEquiv
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.TraceCyclic
 
 /-! # Scalar Criterion -/
 

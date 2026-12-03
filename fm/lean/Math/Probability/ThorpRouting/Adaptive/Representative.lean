@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.adaptive.ShapePartitionEquiv
+import Probability.ThorpRouting.Adaptive.ShapePartitionEquiv
 
 namespace OAI
 

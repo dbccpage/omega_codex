@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.BranchLift
-import representation_theory.theta.geometric.period.AlgebraicTrace
+import RepresentationTheory.Theta.Geometric.Projective.BranchLift
+import RepresentationTheory.Theta.Geometric.Period.AlgebraicTrace
 
 /-! # Continuous Branch Trace -/
 

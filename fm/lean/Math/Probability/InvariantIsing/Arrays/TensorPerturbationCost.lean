@@ -1,7 +1,7 @@
-import probability.invariant_ising.arrays.TensorGaussianMean
-import probability.invariant_ising.arrays.NSpinTensorFlatMean
-import probability.invariant_ising.arrays.TensorProfiles
-import probability.invariant_ising.arrays.PerturbationWeights
+import Probability.InvariantIsing.Arrays.TensorGaussianMean
+import Probability.InvariantIsing.Arrays.NSpinTensorFlatMean
+import Probability.InvariantIsing.Arrays.TensorProfiles
+import Probability.InvariantIsing.Arrays.PerturbationWeights
 
 namespace OAI
 

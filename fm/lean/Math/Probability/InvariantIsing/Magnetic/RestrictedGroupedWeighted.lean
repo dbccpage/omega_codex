@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedGroupedCutoff
-import probability.invariant_ising.magnetic.RestrictedRotationCutoffWeight
+import Probability.InvariantIsing.Magnetic.RestrictedGroupedCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedRotationCutoffWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.radial_transition.UniformConstants
+import Probability.RadialTransition.UniformConstants
 
 namespace OAI
 

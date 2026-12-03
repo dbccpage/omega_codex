@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointReaderValue
-import computability.border_vnp.DiagonalJointExterior
+import Computability.BorderVNP.DiagonalJointReaderValue
+import Computability.BorderVNP.DiagonalJointExterior
 
 /-! # The accepted native path fiber and its signed prime-field column -/
 

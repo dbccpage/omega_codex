@@ -1,4 +1,4 @@
-import combinatorics.crossing.VertexSpokeBounds
+import Combinatorics.Crossing.VertexSpokeBounds
 
 namespace OAI
 

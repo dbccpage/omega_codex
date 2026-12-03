@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.RecursiveSuffixTotal
+import Algebra.Finitistic.Bar.RecursiveSuffixTotal
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

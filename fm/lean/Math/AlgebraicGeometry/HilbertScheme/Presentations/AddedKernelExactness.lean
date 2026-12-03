@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.AddedKernelDifferential
-import algebraic_geometry.hilbert_scheme.presentations.AddedKernelDegrees
-import algebraic_geometry.hilbert_scheme.presentations.linear.FormLocalizedCech
-import algebraic_geometry.hilbert_scheme.presentations.cech.ExactLeft
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedKernelDifferential
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedKernelDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.FormLocalizedCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.ExactLeft
 
 /-! # Added Kernel Exactness -/
 

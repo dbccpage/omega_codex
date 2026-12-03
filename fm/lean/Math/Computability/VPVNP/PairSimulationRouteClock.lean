@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMApplications
-import computability.vpvnp.CursorFieldOffsets
+import Computability.VPVNP.RAMApplications
+import Computability.VPVNP.CursorFieldOffsets
 
 /-!
 # Clock for the native cursor routing checks

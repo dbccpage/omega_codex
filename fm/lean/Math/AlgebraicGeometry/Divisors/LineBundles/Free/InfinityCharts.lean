@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveInfinityChart
-import algebraic_geometry.divisors.line_bundles.augmented.BasisSourceCharts
-import algebraic_geometry.divisors.line_bundles.global.DeformationProperties
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveInfinityChart
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.BasisSourceCharts
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationProperties
 
 /-! # Infinity Charts -/
 

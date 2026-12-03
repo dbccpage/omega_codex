@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.ClosedImmersion
-import algebraic_geometry.resolution.blowups.global_blowup.MapControlledIdeal
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.ClosedImmersion
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapControlledIdeal
 
 /-! # Specified Map -/
 

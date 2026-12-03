@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.KillingBracketCartanRealization
-import number_theory.arithmetic_groups.lattices.VolumeNormalizedCoordinates
-import number_theory.arithmetic_groups.lattices.VolumeBracketActionOrbit
+import NumberTheory.ArithmeticGroups.Lattices.KillingBracketCartanRealization
+import NumberTheory.ArithmeticGroups.Lattices.VolumeNormalizedCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.VolumeBracketActionOrbit
 
 /-! # Self Adjoint Bracket Realization -/
 

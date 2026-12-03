@@ -1,4 +1,4 @@
-import geometry.rcd.heat.SpaceTimeSlopeRate
+import Geometry.RCD.Heat.SpaceTimeSlopeRate
 
 namespace OAI
 

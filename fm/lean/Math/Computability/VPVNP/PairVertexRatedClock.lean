@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexSelectedClock
-import computability.vpvnp.PairVertexOrdinalLiveCosts
-import computability.vpvnp.LiveVirtualPairCursorBoundary
+import Computability.VPVNP.PairVertexSelectedClock
+import Computability.VPVNP.PairVertexOrdinalLiveCosts
+import Computability.VPVNP.LiveVirtualPairCursorBoundary
 
 /-! # A single length threshold for the native selected root and its jobs -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Total
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.AugmentationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Total
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.AugmentationNaturality
 
 /-! # Total Source Naturality -/
 

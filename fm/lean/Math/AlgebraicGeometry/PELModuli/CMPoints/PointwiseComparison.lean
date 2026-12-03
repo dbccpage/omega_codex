@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicCoefficientComparison
-import algebraic_geometry.abelian_moduli.reference_family.complex.FiberBallPoint
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicCoefficientComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.FiberBallPoint
 
 /-! # Pointwise Comparison -/
 

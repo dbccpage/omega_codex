@@ -1,4 +1,4 @@
-import category_theory.globular.Realization
+import CategoryTheory.Globular.Realization
 
 namespace OAI
 

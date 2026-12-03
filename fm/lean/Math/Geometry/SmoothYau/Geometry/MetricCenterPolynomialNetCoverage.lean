@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.NormalCoordinateMap
-import geometry.smooth_yau.smoothness.NormalInverseVecNorm
-import geometry.smooth_yau.sphere_metric.CompactThreePolynomialNet
+import Geometry.SmoothYau.Smoothness.NormalCoordinateMap
+import Geometry.SmoothYau.Smoothness.NormalInverseVecNorm
+import Geometry.SmoothYau.SphereMetric.CompactThreePolynomialNet
 
 namespace OAI
 

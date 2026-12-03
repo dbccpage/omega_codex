@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.FiniteLaplaceDensity
+import NumberTheory.Ostmann.ZeroDensity.FiniteLaplaceDensity
 
 namespace OAI
 

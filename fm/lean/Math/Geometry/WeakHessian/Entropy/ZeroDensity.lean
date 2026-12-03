@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CompContDiff2
-import geometry.weak_hessian.entropy.TruncatedLog
-import geometry.weak_hessian.transport.IntegrableEvalBounded
-import geometry.weak_hessian.transport.VariationQuotient
-import geometry.weak_hessian.entropy.MulLogFenchel
-import geometry.weak_hessian.entropy.ScalarEntropyLog
+import Geometry.WeakHessian.Sobolev.CompContDiff2
+import Geometry.WeakHessian.Entropy.TruncatedLog
+import Geometry.WeakHessian.Transport.IntegrableEvalBounded
+import Geometry.WeakHessian.Transport.VariationQuotient
+import Geometry.WeakHessian.Entropy.MulLogFenchel
+import Geometry.WeakHessian.Entropy.ScalarEntropyLog
 
 namespace OAI
 

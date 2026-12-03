@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.TensorIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.ModuleTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.PushforwardComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.TensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.ModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.PushforwardComplex
 
 /-! # Cech Tensor Comparison -/
 

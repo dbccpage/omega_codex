@@ -1,6 +1,6 @@
-import analysis.pde.schauder.dirichlet.PathThirdGlobal
-import analysis.pde.dirichlet.path.ThirdLimit
-import analysis.pde.dirichlet.closed.HigherRegularity
+import Analysis.PDE.Schauder.Dirichlet.PathThirdGlobal
+import Analysis.PDE.Dirichlet.Path.ThirdLimit
+import Analysis.PDE.Dirichlet.Closed.HigherRegularity
 
 open Set Module Filter
 open scoped Topology

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.DensityPath
+import Analysis.PDE.Dirichlet.DensityPath
 
 noncomputable section
 namespace OAI.Analysis.PDE.Dirichlet

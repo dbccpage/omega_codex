@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseAccuracy
-import combinatorics.edit_approximation.coarse.CoarseSampling
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseAccuracy
+import Combinatorics.EditApproximation.Coarse.CoarseSampling
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

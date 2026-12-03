@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingCanonicalWeights
-import number_theory.ostmann.arithmetic.RootMeshIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingCanonicalWeights
+import NumberTheory.Ostmann.Arithmetic.RootMeshIntegral
 
 namespace OAI
 

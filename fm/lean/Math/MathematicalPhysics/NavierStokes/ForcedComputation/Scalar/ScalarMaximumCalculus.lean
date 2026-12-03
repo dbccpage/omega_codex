@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusScalarInput
-import analysis.affine_bernstein.LocalMaximumSecond
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusScalarInput
+import Analysis.AffineBernstein.LocalMaximumSecond
 
 namespace OAI
 

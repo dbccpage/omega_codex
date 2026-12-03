@@ -1,4 +1,4 @@
-import hierarchy.DescentFallbackOperandBranch
+import Hierarchy.DescentFallbackOperandBranch
 
 namespace OAI
 /-! # Query and segment bounds for the two registered faces of a relay -/

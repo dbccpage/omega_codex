@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.dynamics.RootOrbitRebase
-import number_theory.duke_prime_degree.dynamics.CompactFlowReturns
-import number_theory.duke_prime_degree.dynamics.DiagonalFlowMaximal
-import number_theory.duke_prime_degree.dynamics.ShearingCollision
+import NumberTheory.DukePrimeDegree.Dynamics.RootOrbitRebase
+import NumberTheory.DukePrimeDegree.Dynamics.CompactFlowReturns
+import NumberTheory.DukePrimeDegree.Dynamics.DiagonalFlowMaximal
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingCollision
 
 namespace OAI
 

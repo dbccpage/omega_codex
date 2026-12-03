@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ProductCoupling
-import analysis.irrational_rotation.model.PrefixDomination
+import Analysis.IrrationalRotation.Model.ProductCoupling
+import Analysis.IrrationalRotation.Model.PrefixDomination
 
 namespace OAI
 

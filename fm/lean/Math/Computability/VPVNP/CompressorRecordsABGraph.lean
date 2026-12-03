@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsABScan
-import computability.vpvnp.CompressorRecordsBundleLists
+import Computability.VPVNP.CompressorRecordsABScan
+import Computability.VPVNP.CompressorRecordsBundleLists
 
 /-!
 # AB rows in the mathematical motif numbering

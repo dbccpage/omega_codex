@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalFrozenRosterRAM
+import Hierarchy.DescentTerminalFrozenRosterRAM
 
 namespace OAI
 /-! # The same stable cohort census feeds the local scalar arity and the pin lookup -/

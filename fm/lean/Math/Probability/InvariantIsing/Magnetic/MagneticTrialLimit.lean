@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticEntropySequence
-import probability.invariant_ising.magnetic.MagneticVariationalBounds
-import probability.invariant_ising.fields.FieldPairingContinuity
-import probability.invariant_ising.spectral.SpectralPathLimit
+import Probability.InvariantIsing.Magnetic.MagneticEntropySequence
+import Probability.InvariantIsing.Magnetic.MagneticVariationalBounds
+import Probability.InvariantIsing.Fields.FieldPairingContinuity
+import Probability.InvariantIsing.Spectral.SpectralPathLimit
 
 namespace OAI
 

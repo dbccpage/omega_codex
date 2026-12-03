@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.CompanionControl
+import AlgebraicGeometry.Resolution.Blowups.CompanionControl
 
 /-! # Residual Control -/
 

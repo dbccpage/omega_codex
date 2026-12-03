@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.component.CenterOverlap
-import algebraic_geometry.resolution.blowups.finite.OpenIdealSheafUniqueness
-import algebraic_geometry.resolution.blowups.affine.IdealSheafIdentification
-import algebraic_geometry.resolution.blowups.affine.IdealChartDescent
+import AlgebraicGeometry.Resolution.Blowups.Component.CenterOverlap
+import AlgebraicGeometry.Resolution.Blowups.Finite.OpenIdealSheafUniqueness
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealSheafIdentification
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealChartDescent
 
 /-! # Component Gluing -/
 

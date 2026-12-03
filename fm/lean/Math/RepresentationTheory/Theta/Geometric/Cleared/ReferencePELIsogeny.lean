@@ -1,9 +1,9 @@
-import representation_theory.theta.geometric.PrescribedRationalIsogeny
-import representation_theory.theta.geometric.rational.ClearedPeriods
-import representation_theory.theta.geometric.cleared.ReferenceLevel
-import representation_theory.theta.geometric.reference.IsogenyConstruction
-import representation_theory.theta.geometric.reference.ModuliPoints
-import representation_theory.theta.geometric.rational.Polarization
+import RepresentationTheory.Theta.Geometric.PrescribedRationalIsogeny
+import RepresentationTheory.Theta.Geometric.Rational.ClearedPeriods
+import RepresentationTheory.Theta.Geometric.Cleared.ReferenceLevel
+import RepresentationTheory.Theta.Geometric.Reference.IsogenyConstruction
+import RepresentationTheory.Theta.Geometric.Reference.ModuliPoints
+import RepresentationTheory.Theta.Geometric.Rational.Polarization
 
 /-! # Reference PEL Isogeny -/
 

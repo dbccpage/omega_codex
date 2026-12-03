@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.CanonicalAffineFrame
+import AlgebraicGeometry.SheafCohomology.Projective.CanonicalAffineFrame
 
 /-! # Restrict Free Sections -/
 

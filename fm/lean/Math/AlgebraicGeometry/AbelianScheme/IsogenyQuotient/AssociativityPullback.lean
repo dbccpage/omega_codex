@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TrilinearPullbackDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TrilinearPullbackDetection
 
 /-! # Associativity Pullback -/
 

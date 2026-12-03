@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.Moments
+import Probability.FreeIsing.Gaussian.Moments
 
 namespace OAI
 

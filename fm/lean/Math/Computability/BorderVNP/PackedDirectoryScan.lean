@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectoryLoop
-import computability.border_vnp.PackedDirectoryFit
+import Computability.BorderVNP.PackedDirectoryLoop
+import Computability.BorderVNP.PackedDirectoryFit
 
 /-! # Sparse native traversal of all Section 7.3 delivery records -/
 

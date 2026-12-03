@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.BaseChangeNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.BaseChangeNaturality
 import Mathlib.RingTheory.Ideal.Operations
 
 /-! # Multiplication Range -/

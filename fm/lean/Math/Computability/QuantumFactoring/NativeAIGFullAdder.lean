@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGBoolean
+import Computability.QuantumFactoring.NativeAIGBoolean
 
 namespace OAI
 

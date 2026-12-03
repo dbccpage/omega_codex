@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LocalSignedMeasureOrder
-import geometry.rcd.sobolev.SignedTestFunctional
+import Geometry.RCD.Metric.LocalSignedMeasureOrder
+import Geometry.RCD.Sobolev.SignedTestFunctional
 
 namespace OAI
 

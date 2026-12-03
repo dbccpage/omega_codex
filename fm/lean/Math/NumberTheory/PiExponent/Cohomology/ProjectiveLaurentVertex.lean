@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.cohomology.ProjectiveMonomialCech
+import NumberTheory.PiExponent.Cohomology.ProjectiveMonomialCech
 
 namespace OAI
 

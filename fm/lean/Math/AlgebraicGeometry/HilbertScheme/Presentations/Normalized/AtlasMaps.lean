@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.Overlap
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.Overlap
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Atlas Maps -/

@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorArrayLaw
-import probability.invariant_ising.spectral.SpectralPartition
-import probability.invariant_ising.spectral.SpectralTemperature
+import Probability.InvariantIsing.Arrays.TensorArrayLaw
+import Probability.InvariantIsing.Spectral.SpectralPartition
+import Probability.InvariantIsing.Spectral.SpectralTemperature
 
 namespace OAI
 

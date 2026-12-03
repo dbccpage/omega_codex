@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Projectivity
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Bounds
-import number_theory.padic_hodge.integral_comparison.intrinsic.TopFormTraceData
-import number_theory.padic_hodge.integral_comparison.witt.QuotientInjective
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Projectivity
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Bounds
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TopFormTraceData
+import NumberTheory.PadicHodge.IntegralComparison.Witt.QuotientInjective
 
 /-! # Connected -/
 

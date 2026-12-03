@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.CommonNormalizedProjections
+import MeasureTheory.Falconer.Geometry.CommonNormalizedProjections
 
 namespace OAI
 

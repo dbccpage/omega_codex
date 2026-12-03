@@ -1,6 +1,6 @@
-import number_theory.ostmann.dirichlet.ContourEdgeSelection
-import number_theory.ostmann.dirichlet.ContourPolynomialBudget
-import number_theory.ostmann.dirichlet.ContourSeparatedBound
+import NumberTheory.Ostmann.Dirichlet.ContourEdgeSelection
+import NumberTheory.Ostmann.Dirichlet.ContourPolynomialBudget
+import NumberTheory.Ostmann.Dirichlet.ContourSeparatedBound
 
 namespace OAI
 

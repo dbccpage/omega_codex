@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.fields.CoupledDual
-import probability.spherical_field.quantiles.Entropy
+import Probability.SphericalField.Fields.CoupledDual
+import Probability.SphericalField.Quantiles.Entropy
 
 namespace OAI
 

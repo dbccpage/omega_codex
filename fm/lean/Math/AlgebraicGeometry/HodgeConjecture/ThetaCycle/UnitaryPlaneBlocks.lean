@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SplitUnitaryPlane
-import representation_theory.theta.adelic.BallNatural
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SplitUnitaryPlane
+import RepresentationTheory.Theta.Adelic.BallNatural
 
 /-! # Unitary Plane Blocks -/
 

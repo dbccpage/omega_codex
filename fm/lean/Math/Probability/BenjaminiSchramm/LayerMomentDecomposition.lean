@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.BlockExposure
+import Probability.BenjaminiSchramm.BlockExposure
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

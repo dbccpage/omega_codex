@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorLevelCounts
-import computability.vpvnp.CompressorTermRecordScan
+import Computability.VPVNP.CompressorLevelCounts
+import Computability.VPVNP.CompressorTermRecordScan
 
 /-!
 # Native term rows for the selected shrinking and refresh levels

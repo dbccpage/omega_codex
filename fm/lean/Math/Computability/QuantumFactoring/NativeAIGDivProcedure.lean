@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.EmissionFurther2
-import computability.quantum_factoring.NativeAIGDivOperations
+import Computability.QuantumFactoring.EmissionFurther2
+import Computability.QuantumFactoring.NativeAIGDivOperations
 
 namespace OAI
 

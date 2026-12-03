@@ -1,6 +1,6 @@
-import analysis.planar_packing.Theta
-import analysis.planar_packing.FourierPairSupport
-import analysis.planar_packing.HexLattice
+import Analysis.PlanarPacking.Theta
+import Analysis.PlanarPacking.FourierPairSupport
+import Analysis.PlanarPacking.HexLattice
 
 namespace OAI
 

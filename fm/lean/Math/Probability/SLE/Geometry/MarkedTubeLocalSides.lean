@@ -1,5 +1,5 @@
-import probability.sle.geometry.MarkedRouteSides
-import probability.sle.geometry.LocalCrosscutSides
+import Probability.SLE.Geometry.MarkedRouteSides
+import Probability.SLE.Geometry.LocalCrosscutSides
 
 namespace OAI
 

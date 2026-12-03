@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialComplete
+import Combinatorics.SharpRamsey.Spatial.SpatialComplete
 
 namespace OAI
 

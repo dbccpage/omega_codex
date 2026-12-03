@@ -1,6 +1,6 @@
-import hierarchy.DiscrepancyPaddedCap
-import hierarchy.ProtocolRAMMenuAlphabetWords
-import hierarchy.ProbeHistogramNative
+import Hierarchy.DiscrepancyPaddedCap
+import Hierarchy.ProtocolRAMMenuAlphabetWords
+import Hierarchy.ProbeHistogramNative
 
 namespace OAI
 /-! # Finite recommended packet codes and positivity of the alphabet word at their native addresses -/

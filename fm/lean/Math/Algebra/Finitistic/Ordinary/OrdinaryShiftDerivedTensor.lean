@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleDerivedTensor
-import algebra.finitistic.ordinary.OrdinaryRightProjective
-import algebra.finitistic.ordinary.OrdinaryShiftSign
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleDerivedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryRightProjective
+import Algebra.Finitistic.Ordinary.OrdinaryShiftSign
 
 namespace OAI
 noncomputable section

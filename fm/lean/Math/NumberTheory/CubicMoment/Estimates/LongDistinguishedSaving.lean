@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LongDistinguishedPrime
-import number_theory.cubic_moment.estimates.PrimeExclusionLog
-import number_theory.cubic_moment.estimates.LongPrimePowers
+import NumberTheory.CubicMoment.Estimates.LongDistinguishedPrime
+import NumberTheory.CubicMoment.Estimates.PrimeExclusionLog
+import NumberTheory.CubicMoment.Estimates.LongPrimePowers
 
 namespace OAI
 

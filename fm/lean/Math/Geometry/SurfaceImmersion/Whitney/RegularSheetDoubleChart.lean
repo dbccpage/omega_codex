@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.DoubleCurveVelocities
-import geometry.surface_immersion.geometry.SurfaceRegularLocus
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveVelocities
+import Geometry.SurfaceImmersion.Geometry.SurfaceRegularLocus
 
 namespace OAI
 

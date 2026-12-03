@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeCacheProgram
-import computability.vpvnp.CursorDescriptorWords
+import Computability.VPVNP.PairNativeCacheProgram
+import Computability.VPVNP.CursorDescriptorWords
 
 /-!
 # Clock for the native operand-cache initialization

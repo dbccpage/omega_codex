@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.ContinuousPolynomialSupport
-import combinatorics.progressions.polynomial.IntegerPolynomialSupport
+import Combinatorics.Progressions.Polynomial.ContinuousPolynomialSupport
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialSupport
 
 namespace OAI
 

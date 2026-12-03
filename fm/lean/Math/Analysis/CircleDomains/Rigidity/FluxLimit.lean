@@ -1,4 +1,4 @@
-import analysis.circle_domains.LengthArea
+import Analysis.CircleDomains.LengthArea
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.NonpositiveBakryLedoux
-import geometry.rcd.heat.BakryLedouxScalarBochner
+import Geometry.RCD.Heat.NonpositiveBakryLedoux
+import Geometry.RCD.Heat.BakryLedouxScalarBochner
 
 namespace OAI
 

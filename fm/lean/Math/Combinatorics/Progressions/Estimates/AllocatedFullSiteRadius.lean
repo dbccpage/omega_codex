@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedSiteTermSupport
+import Combinatorics.Progressions.Geometry.AllocatedSiteTermSupport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.EntropyRestriction
-import computability.multitape_weak_eth.Grouping
-import computability.vpvnp.WireGeodesic
-import linear_algebra.matrix_multiplication.entropy.ConditionalContinuity
+import Computability.MultitapeWeakETH.EntropyRestriction
+import Computability.MultitapeWeakETH.Grouping
+import Computability.VPVNP.WireGeodesic
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalContinuity
 
 /-! # Paired-terminal entropy comparison at spectral wire distances -/
 

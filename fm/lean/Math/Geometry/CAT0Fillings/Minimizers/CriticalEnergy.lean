@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.minimizers.WeakSequence
+import Geometry.CAT0Fillings.Minimizers.WeakSequence
 
 namespace OAI
 

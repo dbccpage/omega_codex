@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.calculus.ParameterGrowth
-import probability.sk_barriers.calculus.ParameterWeakGrowth
-import probability.sk_barriers.gaussian.LocalMarginal
+import Probability.SKBarriers.Calculus.ParameterGrowth
+import Probability.SKBarriers.Calculus.ParameterWeakGrowth
+import Probability.SKBarriers.Gaussian.LocalMarginal
 
 namespace OAI
 

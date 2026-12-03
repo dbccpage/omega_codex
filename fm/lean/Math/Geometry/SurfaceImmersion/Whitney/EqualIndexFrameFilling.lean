@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.NormalizeFrameColumn
-import geometry.surface_immersion.whitney.ShiftedRotationFilling
+import Geometry.SurfaceImmersion.Geometry.NormalizeFrameColumn
+import Geometry.SurfaceImmersion.Whitney.ShiftedRotationFilling
 
 namespace OAI
 

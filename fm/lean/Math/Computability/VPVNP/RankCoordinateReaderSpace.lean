@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateEvaluator
-import computability.vpvnp.EvaluatorCallbackSafety
+import Computability.VPVNP.RankCoordinateEvaluator
+import Computability.VPVNP.EvaluatorCallbackSafety
 
 /-! # Preserving the space bound of the evaluator's scalar reader
 

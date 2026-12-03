@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.NaturalTransport
+import Computability.DirectedFeedback.Games.NaturalTransport
 
 namespace OAI
 

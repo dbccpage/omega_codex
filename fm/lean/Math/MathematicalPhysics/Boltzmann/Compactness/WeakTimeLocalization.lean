@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.CompactParameterConvergence
-import mathematical_physics.boltzmann.collision.GaussianLocalExistence
-import mathematical_physics.boltzmann.compactness.StrongMassClip
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Branching.CompactParameterConvergence
+import MathematicalPhysics.Boltzmann.Collision.GaussianLocalExistence
+import MathematicalPhysics.Boltzmann.Compactness.StrongMassClip
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 namespace OAI

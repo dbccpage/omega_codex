@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.FastCoupling
-import analysis.laughlin_gap.RationalFourCertificate
+import Analysis.LaughlinGap.FastCoupling
+import Analysis.LaughlinGap.RationalFourCertificate
 
 namespace OAI
 

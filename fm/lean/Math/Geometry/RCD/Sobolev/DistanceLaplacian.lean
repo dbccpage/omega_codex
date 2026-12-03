@@ -1,6 +1,6 @@
-import geometry.rcd.metric.SquaredDistanceFunctionalBound
-import geometry.rcd.metric.BoundedPositiveMeasure
-import geometry.rcd.sobolev.DistanceLaplacianInput
+import Geometry.RCD.Metric.SquaredDistanceFunctionalBound
+import Geometry.RCD.Metric.BoundedPositiveMeasure
+import Geometry.RCD.Sobolev.DistanceLaplacianInput
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCutoffReferenceEnvelope
-import combinatorics.progressions.fourier.AllocatedCutoffFourierBudget
+import Combinatorics.Progressions.Estimates.AllocatedCutoffReferenceEnvelope
+import Combinatorics.Progressions.Fourier.AllocatedCutoffFourierBudget
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.Dual
-import combinatorics.k_median_recovery.recovery.ClassSlotsMem
-import combinatorics.k_median_recovery.geometry.MetricArrays
+import Combinatorics.KMedianRecovery.Strictness.Dual
+import Combinatorics.KMedianRecovery.Recovery.ClassSlotsMem
+import Combinatorics.KMedianRecovery.Geometry.MetricArrays
 
 namespace OAI
 

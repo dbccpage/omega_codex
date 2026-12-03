@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.search.ArithmeticTactic
-import computability.min_uncut.graphs.DemandStageEffectivity
-import computability.min_uncut.estimates.UniformEquationOutput
+import Computability.MinUncut.Search.ArithmeticTactic
+import Computability.MinUncut.Graphs.DemandStageEffectivity
+import Computability.MinUncut.Estimates.UniformEquationOutput
 
 namespace OAI
 

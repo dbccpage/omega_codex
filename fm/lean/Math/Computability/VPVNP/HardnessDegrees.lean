@@ -1,5 +1,5 @@
-import computability.vpvnp.CircuitGrammar
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.CircuitGrammar
+import Computability.VPVNP.PolynomialBounds
 
 /-!
 # Assembling the homogeneous parse layers

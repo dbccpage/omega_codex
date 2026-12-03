@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothMeanCoordinateConstruction
-import analysis.circle_domains.modulus.SmallMeanBudget
+import Analysis.CircleDomains.Sobolev.SmoothMeanCoordinateConstruction
+import Analysis.CircleDomains.Modulus.SmallMeanBudget
 
 namespace OAI
 

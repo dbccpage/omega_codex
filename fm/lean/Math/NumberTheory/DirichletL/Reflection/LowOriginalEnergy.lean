@@ -1,10 +1,10 @@
-import number_theory.dirichlet_l.reflection.LowCompletedRows
-import number_theory.dirichlet_l.reflection.LowPunctureLists
-import number_theory.dirichlet_l.reflection.CompletedAggregation
-import number_theory.dirichlet_l.reflection.CompletedCanonicalEnergy
-import number_theory.dirichlet_l.reflection.PunctureAbsorption
-import number_theory.dirichlet_l.reflection.CompletedFiberSource
-import number_theory.dirichlet_l.reflection.CanonicalCellArithmetic
+import NumberTheory.DirichletL.Reflection.LowCompletedRows
+import NumberTheory.DirichletL.Reflection.LowPunctureLists
+import NumberTheory.DirichletL.Reflection.CompletedAggregation
+import NumberTheory.DirichletL.Reflection.CompletedCanonicalEnergy
+import NumberTheory.DirichletL.Reflection.PunctureAbsorption
+import NumberTheory.DirichletL.Reflection.CompletedFiberSource
+import NumberTheory.DirichletL.Reflection.CanonicalCellArithmetic
 
 namespace OAI
 

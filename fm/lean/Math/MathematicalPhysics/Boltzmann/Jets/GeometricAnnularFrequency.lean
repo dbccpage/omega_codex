@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.branching.CharacteristicCutoffGeometry
-import mathematical_physics.boltzmann.branching.DampedLocalBeamBlock
-import mathematical_physics.boltzmann.branching.LargeOutput
-import mathematical_physics.boltzmann.branching.SmallFirstGain
-import mathematical_physics.boltzmann.compactness.LocalBeamBlock
-import mathematical_physics.boltzmann.jets.BeamNormalOutgoing
-import mathematical_physics.boltzmann.jets.GeometricDampedRetention
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicCutoffGeometry
+import MathematicalPhysics.Boltzmann.Branching.DampedLocalBeamBlock
+import MathematicalPhysics.Boltzmann.Branching.LargeOutput
+import MathematicalPhysics.Boltzmann.Branching.SmallFirstGain
+import MathematicalPhysics.Boltzmann.Compactness.LocalBeamBlock
+import MathematicalPhysics.Boltzmann.Jets.BeamNormalOutgoing
+import MathematicalPhysics.Boltzmann.Jets.GeometricDampedRetention
 
 namespace OAI
 

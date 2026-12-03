@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszWeightedMeanSquare
+import NumberTheory.TwoPoint.Halasz.HalaszWeightedMeanSquare
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

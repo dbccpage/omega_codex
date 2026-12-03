@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.OldSiteEmbedding
-import linear_algebra.spectral_books.ContractNonzero
+import LinearAlgebra.SpectralBooks.OldSiteEmbedding
+import LinearAlgebra.SpectralBooks.ContractNonzero
 
 /-! # The old price of an embedded tensor factor
 

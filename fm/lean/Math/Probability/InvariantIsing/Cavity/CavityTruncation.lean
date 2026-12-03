@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPerturbationRates
-import probability.invariant_ising.cavity.CavityPerturbationKernel
+import Probability.InvariantIsing.Cavity.CavityPerturbationRates
+import Probability.InvariantIsing.Cavity.CavityPerturbationKernel
 
 namespace OAI
 

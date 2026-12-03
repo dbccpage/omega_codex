@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.Descent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Etale
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Dimension
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELAction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.Descent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Etale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Dimension
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELAction
 
 /-! # Etale Group -/
 

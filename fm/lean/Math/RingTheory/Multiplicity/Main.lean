@@ -1,1 +1,1 @@
-import ring_theory.multiplicity.DuttaDomain
+import RingTheory.Multiplicity.DuttaDomain

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticUnitSmoothBound
-import number_theory.ostmann.quadratic.QuadraticVaryingBilinear
+import NumberTheory.Ostmann.Quadratic.QuadraticUnitSmoothBound
+import NumberTheory.Ostmann.Quadratic.QuadraticVaryingBilinear
 
 namespace OAI
 

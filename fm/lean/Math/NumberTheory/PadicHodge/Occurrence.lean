@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.OccurrenceRadial
-import number_theory.padic_hodge.Theta
-import representation_theory.hecke.Occurrence
+import NumberTheory.PadicHodge.OccurrenceRadial
+import NumberTheory.PadicHodge.Theta
+import RepresentationTheory.Hecke.Occurrence
 
 /-! # Occurrence -/
 

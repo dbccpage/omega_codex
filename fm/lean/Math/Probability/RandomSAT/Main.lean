@@ -1,4 +1,4 @@
-import probability.random_sat.Convergence
+import Probability.RandomSAT.Convergence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPublicImageRate
-import hierarchy.DescentTerminalPublicRowRates
-import hierarchy.DescentTerminalRangeCalibration
+import Hierarchy.DescentTerminalPublicImageRate
+import Hierarchy.DescentTerminalPublicRowRates
+import Hierarchy.DescentTerminalRangeCalibration
 
 namespace OAI
 /-! # The contiguous original terminal advice at the common dated entry -/

@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.TerminalColumns
-import computability.vpvnp.PairVertexLevelSchedule
-import computability.vpvnp.PairTerminalPrefixBudget
+import Computability.MultitapeWeakETH.TerminalColumns
+import Computability.VPVNP.PairVertexLevelSchedule
+import Computability.VPVNP.PairTerminalPrefixBudget
 
 /-! # The terminal directory on the sparse-volume grid -/
 

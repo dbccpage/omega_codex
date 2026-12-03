@@ -1,4 +1,4 @@
-import analysis.group_determinants.BinaryMatrices
+import Analysis.GroupDeterminants.BinaryMatrices
 
 namespace OAI
 

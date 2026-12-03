@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCombiningConcentration
-import computability.border_vnp.PackedProfiles
-import computability.border_vnp.ShortenEpochConcentration
+import Computability.BorderVNP.ShortenCombiningConcentration
+import Computability.BorderVNP.PackedProfiles
+import Computability.BorderVNP.ShortenEpochConcentration
 
 /-!
 # Choosing whole-pack motions from actual sorted bin populations

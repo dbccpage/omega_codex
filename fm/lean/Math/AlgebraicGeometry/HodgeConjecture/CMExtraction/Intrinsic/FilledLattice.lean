@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.LatticeSplit
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ResidualCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.AffineCoordinateCompatibility
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitVectorEvaluation
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralBlockLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.LatticeSplit
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ResidualCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AffineCoordinateCompatibility
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitVectorEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralBlockLattice
 
 /-! # Filled Lattice -/
 

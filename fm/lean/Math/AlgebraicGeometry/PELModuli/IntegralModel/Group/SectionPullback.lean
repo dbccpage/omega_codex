@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.family.PointEq
-import algebraic_geometry.pel_moduli.integral_model.LevelSections
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointEq
+import AlgebraicGeometry.PELModuli.IntegralModel.LevelSections
 
 /-! # Section Pullback -/
 

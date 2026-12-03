@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.CommonMeasure
-import number_theory.dirichlet_l.inversion.TerminalWidths
-import number_theory.dirichlet_l.inversion.KernelSourceUniform
+import NumberTheory.DirichletL.Reflection.CommonMeasure
+import NumberTheory.DirichletL.Inversion.TerminalWidths
+import NumberTheory.DirichletL.Inversion.KernelSourceUniform
 
 namespace OAI
 

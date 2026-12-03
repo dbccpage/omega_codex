@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedTrunkSector
-import hierarchy.DescentReachedMixedHeaders
-import hierarchy.DescentPhysicalSheetEntryFrame
+import Hierarchy.DescentNamedTrunkSector
+import Hierarchy.DescentReachedMixedHeaders
+import Hierarchy.DescentPhysicalSheetEntryFrame
 
 namespace OAI
 /-! # Stem, trunk, contact and private rows at the entered rank sheet -/

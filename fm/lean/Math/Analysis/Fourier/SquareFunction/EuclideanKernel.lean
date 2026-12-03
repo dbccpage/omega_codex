@@ -1,4 +1,4 @@
-import analysis.fourier.radial.Kernel
+import Analysis.Fourier.Radial.Kernel
 
 open OAI.Analysis.Fourier.Wave
 

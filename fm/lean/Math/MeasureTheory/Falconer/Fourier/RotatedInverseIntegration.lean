@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RotatedInverseExpansion
-import measure_theory.falconer.estimates.RotatedWeightedInverse
-import measure_theory.falconer.fourier.InverseClassIntegration
+import MeasureTheory.Falconer.Estimates.RotatedInverseExpansion
+import MeasureTheory.Falconer.Estimates.RotatedWeightedInverse
+import MeasureTheory.Falconer.Fourier.InverseClassIntegration
 
 namespace OAI
 

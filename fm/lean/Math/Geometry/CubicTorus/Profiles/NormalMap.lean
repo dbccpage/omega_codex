@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.TransverseTorus
+import Geometry.CubicTorus.Profiles.TransverseTorus
 
 namespace OAI
 

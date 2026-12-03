@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedIntegralReplacementPlainPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedIntegralReplacementPlainPrime
 
 namespace OAI
 

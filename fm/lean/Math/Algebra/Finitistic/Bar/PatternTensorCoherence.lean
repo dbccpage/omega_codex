@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.MultibarBlocks
-import algebra.finitistic.bar.TwoSidedBarFunctor
+import Algebra.Finitistic.Bar.MultibarBlocks
+import Algebra.Finitistic.Bar.TwoSidedBarFunctor
 
 namespace OAI
 open CategoryTheory TensorProduct

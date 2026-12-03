@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.MetricHexagon
+import Geometry.HyperbolicGroups.MetricHexagon
 
 namespace OAI
 

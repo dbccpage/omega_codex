@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.SameChernHomogeneity
-import algebraic_geometry.picard.theta_construction.RelativeTranslationClasses
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
+import AlgebraicGeometry.Picard.ThetaConstruction.SameChernHomogeneity
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeTranslationClasses
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
 
 /-! # Same Chern Translation Stabilizer -/
 

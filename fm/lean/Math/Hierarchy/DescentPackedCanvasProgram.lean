@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedCanvasRoom
-import hierarchy.DescentPackedFlowPublication
-import hierarchy.DescentPackedCanvasMasks
-import hierarchy.DescentPackedRectanglePublication
+import Hierarchy.DescentPackedCanvasRoom
+import Hierarchy.DescentPackedFlowPublication
+import Hierarchy.DescentPackedCanvasMasks
+import Hierarchy.DescentPackedRectanglePublication
 
 namespace OAI
 /-! # The public native program and exact clock at the allocated reset dates -/

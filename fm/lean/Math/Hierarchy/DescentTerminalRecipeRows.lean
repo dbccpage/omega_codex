@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBinFormat
-import hierarchy.DescentKernelHistory
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentTerminalBinFormat
+import Hierarchy.DescentKernelHistory
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # The port and table positions of a surviving occurrence

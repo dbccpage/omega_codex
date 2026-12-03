@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.SignWireNumericService
-import optimization.linear_programming.compression.SignWireRowWindow
-import optimization.linear_programming.compression.SignWireResidentData
-import optimization.linear_programming.compression.SymbolicCacheFrame
+import Optimization.LinearProgramming.Compression.SignWireNumericService
+import Optimization.LinearProgramming.Compression.SignWireRowWindow
+import Optimization.LinearProgramming.Compression.SignWireResidentData
+import Optimization.LinearProgramming.Compression.SymbolicCacheFrame
 
 /-! Construct the numeric service's input predicate from a persistent allocated
 cache and the physical VM header, before seeing any of the adaptive row's signs. -/

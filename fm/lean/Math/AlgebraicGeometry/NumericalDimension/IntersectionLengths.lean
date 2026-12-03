@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.NormalizationStalks
+import AlgebraicGeometry.NumericalDimension.NormalizationStalks
 
 namespace OAI
 

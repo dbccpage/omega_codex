@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.OriginFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.OriginFrames
 
 /-! # Axis Frames -/
 

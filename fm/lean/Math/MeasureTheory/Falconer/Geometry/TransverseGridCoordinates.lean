@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.GridCount
+import MeasureTheory.Falconer.Incidence.GridCount
 import Mathlib.Analysis.Normed.Operator.Basic
 
 namespace OAI

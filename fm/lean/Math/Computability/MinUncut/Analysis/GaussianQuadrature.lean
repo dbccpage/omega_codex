@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussianRounding
-import computability.min_uncut.encoding.ArbitraryProductWeights
+import Computability.MinUncut.Analysis.GaussianRounding
+import Computability.MinUncut.Encoding.ArbitraryProductWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.OccurrenceQueue
+import Computability.QuantumFactoring.OccurrenceQueue
 
 namespace OAI
 

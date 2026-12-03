@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.Pullback
+import Probability.FreeIsing.Conditioning.Pullback
 
 namespace OAI
 

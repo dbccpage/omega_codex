@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndScalars
 
 /-! # End Transfer -/
 

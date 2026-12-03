@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.ActionPenalty
+import Analysis.LiebThirring.ActionPenalty
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireInstalls
-import hierarchy.ProbeStripOccupancy
-import hierarchy.ProbeSelectedPacketWidths
+import Hierarchy.TaggedWireInstalls
+import Hierarchy.ProbeStripOccupancy
+import Hierarchy.ProbeSelectedPacketWidths
 
 namespace OAI
 /-! # The signed packet followed by its physical stock, radius, and tree turns -/

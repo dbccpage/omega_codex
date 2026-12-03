@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.DualFamilyMorphism
-import algebraic_geometry.pel_moduli.integral_model.finite.Actions
+import AlgebraicGeometry.PELModuli.IntegralModel.DualFamilyMorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.Actions
 
 /-! # Rosati Additive Dual Criterion -/
 

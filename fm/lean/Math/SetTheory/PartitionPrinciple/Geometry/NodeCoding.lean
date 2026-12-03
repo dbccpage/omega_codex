@@ -1,5 +1,5 @@
 import Lean.Elab.Tactic.Omega
-import set_theory.partition_principle.transfinite.CoherentTower
+import SetTheory.PartitionPrinciple.Transfinite.CoherentTower
 
 namespace OAI
 

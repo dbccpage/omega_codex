@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleScheduledSuffix
-import computability.vpvnp.PairShrinkRoleParsed
+import Computability.VPVNP.PairShrinkRoleScheduledSuffix
+import Computability.VPVNP.PairShrinkRoleParsed
 
 /-!
 # Typed resident actions for the parsed raw field lists

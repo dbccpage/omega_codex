@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.Norm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.Norm
 import Mathlib.RingTheory.LocalRing.Length
 
 /-! # Semilocal Norm -/

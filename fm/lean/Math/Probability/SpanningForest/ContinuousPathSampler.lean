@@ -1,5 +1,5 @@
-import probability.spanning_forest.ContinuousPathLaw
-import probability.spanning_forest.PicardNonnegativeSampler
+import Probability.SpanningForest.ContinuousPathLaw
+import Probability.SpanningForest.PicardNonnegativeSampler
 
 namespace OAI
 

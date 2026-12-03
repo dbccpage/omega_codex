@@ -1,4 +1,4 @@
-import dynamics.three_torus.FlatPackets
+import Dynamics.ThreeTorus.FlatPackets
 
 namespace OAI
 

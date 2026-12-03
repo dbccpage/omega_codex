@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.ClosedImmersionSerreTransfer
-import number_theory.pi_exponent.approximation.ProjectionFormula
-import number_theory.pi_exponent.approximation.SerreAssembly
+import NumberTheory.PiExponent.Approximation.ClosedImmersionSerreTransfer
+import NumberTheory.PiExponent.Approximation.ProjectionFormula
+import NumberTheory.PiExponent.Approximation.SerreAssembly
 
 namespace OAI
 

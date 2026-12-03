@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.FreeSplit
-import number_theory.ordinary_correlations.high_trace.CorruptWitness
-import number_theory.ordinary_correlations.high_trace.DivisorPath
-import number_theory.ordinary_correlations.high_trace.DisconnectedErrorSum
-import number_theory.ordinary_correlations.high_trace.PackedGapPrefactorMonoPath
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeSplit
+import NumberTheory.OrdinaryCorrelations.HighTrace.CorruptWitness
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorPath
+import NumberTheory.OrdinaryCorrelations.HighTrace.DisconnectedErrorSum
+import NumberTheory.OrdinaryCorrelations.HighTrace.PackedGapPrefactorMonoPath
 
 namespace OAI
 

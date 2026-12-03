@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.coefficient.SheafComparison
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.SheafComparison
 import Mathlib.Algebra.Module.LinearMap.Rat
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

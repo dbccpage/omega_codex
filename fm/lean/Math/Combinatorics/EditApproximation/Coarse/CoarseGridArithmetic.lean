@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryFixedDenominator
-import combinatorics.edit_approximation.binary.BinaryFiniteLoops
-import combinatorics.edit_approximation.coarse.CoarsePrecision
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryFixedDenominator
+import Combinatorics.EditApproximation.Binary.BinaryFiniteLoops
+import Combinatorics.EditApproximation.Coarse.CoarsePrecision
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

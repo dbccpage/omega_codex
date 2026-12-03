@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.RankLimit
+import LinearAlgebra.SpectralBooks.RankLimit
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-! # Polynomial factors in tensor-power rank bounds -/

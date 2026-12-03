@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.CoordinateDerivatives
+import Geometry.IsometricImmersion.Calculus.CoordinateDerivatives
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Tactic.FieldSimp

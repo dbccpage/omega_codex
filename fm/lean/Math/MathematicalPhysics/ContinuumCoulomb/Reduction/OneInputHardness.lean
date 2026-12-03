@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.TwoInputsHardness
-import mathematical_physics.continuum_coulomb.nuclei.FlowUniform
+import MathematicalPhysics.ContinuumCoulomb.Reduction.TwoInputsHardness
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowUniform
 
 namespace OAI
 

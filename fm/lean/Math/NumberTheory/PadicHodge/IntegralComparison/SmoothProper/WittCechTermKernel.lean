@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCoefficientKernel
-import number_theory.padic_hodge.integral_comparison.module.ProductScalarKernel
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechTransition
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCoefficientKernel
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductScalarKernel
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechTransition
 
 /-! # Witt Cech Term Kernel -/
 

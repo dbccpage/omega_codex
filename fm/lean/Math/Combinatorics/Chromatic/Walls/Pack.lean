@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Split
+import Combinatorics.Chromatic.Shuffle.Split
 
 namespace OAI
 

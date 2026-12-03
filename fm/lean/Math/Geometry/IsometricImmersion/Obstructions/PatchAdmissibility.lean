@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.darboux.ActualDriftEquation
-import geometry.isometric_immersion.darboux.DarbouxEquation
-import geometry.isometric_immersion.flows.FlowJointSmooth
+import Geometry.IsometricImmersion.Darboux.ActualDriftEquation
+import Geometry.IsometricImmersion.Darboux.DarbouxEquation
+import Geometry.IsometricImmersion.Flows.FlowJointSmooth
 
 namespace OAI
 

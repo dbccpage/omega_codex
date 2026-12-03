@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.nilpotent.Rows
+import Geometry.CylinderCovering.Nilpotent.Rows
 
 namespace OAI
 

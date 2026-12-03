@@ -1,5 +1,5 @@
-import geometry.einstein_four.HighestMinusForm
-import geometry.einstein_four.HighestSquare
+import Geometry.EinsteinFour.HighestMinusForm
+import Geometry.EinsteinFour.HighestSquare
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTSampling
+import NumberTheory.TwoPointCorrelations.MRTSampling
 
 namespace OAI
 

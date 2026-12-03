@@ -1,4 +1,4 @@
-import algebra.depth_five.Pairings
+import Algebra.DepthFive.Pairings
 
 namespace OAI
 

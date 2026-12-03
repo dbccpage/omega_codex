@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameEvaluation
-import algebraic_geometry.picard.theta_construction.PeriodModel
-import algebraic_geometry.picard.theta_construction.PolarizationFactor
-import representation_theory.theta.geometric.QuotientIndexedFrames
-import representation_theory.theta.geometric.GaugeOpens
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameEvaluation
+import AlgebraicGeometry.Picard.ThetaConstruction.PeriodModel
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizationFactor
+import RepresentationTheory.Theta.Geometric.QuotientIndexedFrames
+import RepresentationTheory.Theta.Geometric.GaugeOpens
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChernComparison
 
 /-! # Chern Frames -/
 

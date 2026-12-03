@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.GeneratingLineBundle
-import algebraic_geometry.divisor_class.chern.regular.LineFrameTransition
-import algebraic_geometry.divisor_class.chern.MixedAnalyticFrames
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingLineBundle
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineFrameTransition
+import AlgebraicGeometry.DivisorClass.Chern.MixedAnalyticFrames
 
 /-! # Frame Analytic Transitions -/
 

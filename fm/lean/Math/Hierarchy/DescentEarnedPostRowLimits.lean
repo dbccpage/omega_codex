@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedEarnedShellChipPrice
-import hierarchy.DescentNamedCountedPostPrice
+import Hierarchy.DescentNamedEarnedShellChipPrice
+import Hierarchy.DescentNamedCountedPostPrice
 
 namespace OAI
 /-! # The original shell row operands in the accrued preflight return -/

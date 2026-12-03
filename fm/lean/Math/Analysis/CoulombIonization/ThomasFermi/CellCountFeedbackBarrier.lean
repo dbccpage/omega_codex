@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.CellBudgetNormalizationBarrier
+import Analysis.CoulombIonization.RadialBounds.CellBudgetNormalizationBarrier
 
 namespace OAI
 

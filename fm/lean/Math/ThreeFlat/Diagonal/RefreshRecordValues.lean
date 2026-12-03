@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshKernelRecords
-import three_flat.diagonal.RefreshStageDirectory
+import ThreeFlat.Diagonal.RefreshKernelRecords
+import ThreeFlat.Diagonal.RefreshStageDirectory
 
 namespace OAI
 /-! # Physical meanings of the retained local refresh records -/

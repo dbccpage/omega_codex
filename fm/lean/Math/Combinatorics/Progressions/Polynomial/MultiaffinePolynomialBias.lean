@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MultiaffineBias
-import combinatorics.progressions.estimates.MultiaffineOptionExpansion
+import Combinatorics.Progressions.Estimates.MultiaffineBias
+import Combinatorics.Progressions.Estimates.MultiaffineOptionExpansion
 
 namespace OAI
 

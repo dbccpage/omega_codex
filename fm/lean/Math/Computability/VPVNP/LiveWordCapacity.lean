@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveProgramLayout
-import computability.vpvnp.CursorBounds
-import computability.vpvnp.LogBounds
-import computability.vpvnp.RAMSiteBounds
+import Computability.VPVNP.LiveProgramLayout
+import Computability.VPVNP.CursorBounds
+import Computability.VPVNP.LogBounds
+import Computability.VPVNP.RAMSiteBounds
 
 /-!
 # Word capacity for the live processor's public operand expressions

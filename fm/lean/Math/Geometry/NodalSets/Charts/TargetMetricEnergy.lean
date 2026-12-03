@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.TargetAmbientMeasure
+import Geometry.NodalSets.Elliptic.TargetAmbientMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStarsNative
-import computability.near_square_root.InterchangeROMRecursionThick
+import Computability.NearSquareRoot.InterchangeROMStarsNative
+import Computability.NearSquareRoot.InterchangeROMRecursionThick
 
 /-! # Uniform polynomial for the full-volume batch prelude -/
 

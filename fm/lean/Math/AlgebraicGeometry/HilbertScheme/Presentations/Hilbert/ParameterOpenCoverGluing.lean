@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ArbitraryPolynomialParameterUniqueness
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.FamilyDescentUniqueness
+import AlgebraicGeometry.HilbertScheme.Presentations.ArbitraryPolynomialParameterUniqueness
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.FamilyDescentUniqueness
 
 /-! # Parameter Open Cover Gluing -/
 

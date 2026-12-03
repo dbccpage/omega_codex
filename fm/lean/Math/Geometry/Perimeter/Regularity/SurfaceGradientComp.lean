@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.GeometricHausdorff
+import Geometry.Perimeter.Regularity.GeometricHausdorff
 
 namespace OAI
 

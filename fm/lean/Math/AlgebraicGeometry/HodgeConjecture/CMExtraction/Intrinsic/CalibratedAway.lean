@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.RationalScalar
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ProjectiveAway
-import algebraic_geometry.hodge_conjecture.cm_extraction.DenseAwayFixed
-import algebraic_geometry.hodge_conjecture.cm_extraction.Commutators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.RationalScalar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ProjectiveAway
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DenseAwayFixed
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Commutators
 
 /-! # Calibrated Away -/
 

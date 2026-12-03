@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HorizontalUniformPositivity
+import MathematicalPhysics.DefocusingNLS.Certificates.HorizontalUniformPositivity
 
 namespace OAI
 

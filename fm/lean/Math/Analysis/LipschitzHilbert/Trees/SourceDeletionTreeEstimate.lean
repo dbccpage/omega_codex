@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeForestIntegral
-import analysis.lipschitz_hilbert.packets.SourceSizeOnePacket
+import Analysis.LipschitzHilbert.Trees.SourceTreeForestIntegral
+import Analysis.LipschitzHilbert.Packets.SourceSizeOnePacket
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralContinuousWeight
-import mathematical_physics.defocusing_nls.spectrum.SpectralSmoothCutoff
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralContinuousWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSmoothCutoff
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

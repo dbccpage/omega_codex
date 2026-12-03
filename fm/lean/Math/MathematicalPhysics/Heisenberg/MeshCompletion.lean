@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.MeshCutProduct
+import MathematicalPhysics.Heisenberg.MeshCutProduct
 
 namespace OAI
 

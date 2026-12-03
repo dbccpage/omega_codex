@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Localization
-import algebraic_geometry.divisors.line_bundles.QuotientLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Localization
+import AlgebraicGeometry.Divisors.LineBundles.QuotientLocalization
 
 /-! # Special Fiber Localization -/
 

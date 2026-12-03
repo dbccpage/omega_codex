@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Principal
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Topology
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Principal
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Topology
 import Mathlib.CategoryTheory.Sites.CoverPreserving
 import Mathlib.CategoryTheory.Sites.CoverLifting
 

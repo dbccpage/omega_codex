@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionOracleRational
-import combinatorics.contingency_tables.counting.CompanionOracleBudget
-import combinatorics.contingency_tables.transport.RationalWalks
+import Combinatorics.ContingencyTables.Counting.CompanionOracleRational
+import Combinatorics.ContingencyTables.Counting.CompanionOracleBudget
+import Combinatorics.ContingencyTables.Transport.RationalWalks
 
 namespace OAI
 

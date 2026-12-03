@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveSeed
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveSeed
 
 /-! # Explicit dimensions at a variable-reserve Fourier pass -/
 

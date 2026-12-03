@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.InnerRAMAdapter
+import Optimization.LinearProgramming.Compression.InnerRAMAdapter
 
 /-! Recover the canonical finite request position and specialize the inner bit machine
 and its reachable-call guarantee to the exact stored magnitude vector. -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorPhysicalRangePrefix
-import hierarchy.DescentCableBlockNumber
+import Hierarchy.DescentRotorPhysicalRangePrefix
+import Hierarchy.DescentCableBlockNumber
 
 namespace OAI
 /-! # Physical edge and block of each flattened private rotor argument -/

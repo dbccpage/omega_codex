@@ -1,6 +1,6 @@
-import measure_theory.kakeya.log.SmoothingSlabs
-import analysis.fourier.bochner_riesz.AllTime
-import analysis.fourier.bochner_riesz.shell.Bound
+import MeasureTheory.Kakeya.Log.SmoothingSlabs
+import Analysis.Fourier.BochnerRiesz.AllTime
+import Analysis.Fourier.BochnerRiesz.Shell.Bound
 
 open OAI.Analysis.Fourier.Wave
 

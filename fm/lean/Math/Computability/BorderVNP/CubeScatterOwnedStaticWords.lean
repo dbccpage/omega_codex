@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterReturnedOwnedDirectory
-import computability.border_vnp.FiniteEvaluatorCubeTraversalLow
-import computability.border_vnp.CubeRouteDataLayouts
+import Computability.BorderVNP.CubeScatterReturnedOwnedDirectory
+import Computability.BorderVNP.FiniteEvaluatorCubeTraversalLow
+import Computability.BorderVNP.CubeRouteDataLayouts
 
 /-! # Transporting all earlier geometry and public table words to the physical host scatter -/
 

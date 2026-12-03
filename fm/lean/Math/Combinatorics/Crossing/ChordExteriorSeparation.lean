@@ -1,6 +1,6 @@
-import combinatorics.crossing.TrackChordSeparation
-import combinatorics.crossing.ConnectorOtherDisks
-import combinatorics.crossing.ShiftedTrackDisks
+import Combinatorics.Crossing.TrackChordSeparation
+import Combinatorics.Crossing.ConnectorOtherDisks
+import Combinatorics.Crossing.ShiftedTrackDisks
 
 namespace OAI
 

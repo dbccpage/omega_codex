@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SelectedLevelPresentation
-import analysis.circle_domains.probability.CountableLawRestriction
-import analysis.circle_domains.selection.MappedGenericLevels
+import Analysis.CircleDomains.Selection.SelectedLevelPresentation
+import Analysis.CircleDomains.Probability.CountableLawRestriction
+import Analysis.CircleDomains.Selection.MappedGenericLevels
 
 namespace OAI
 

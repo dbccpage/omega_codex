@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.RetardedMomentumForce
+import Analysis.VlasovMaxwell.Retarded.RetardedMomentumForce
 
 namespace OAI
 

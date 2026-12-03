@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.brownian.PathAgreement
+import Probability.SKGap.Brownian.PathAgreement
 
 namespace OAI
 

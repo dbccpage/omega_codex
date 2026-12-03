@@ -1,5 +1,5 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.MixedThreeJets
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.MixedThreeJets
 
 namespace OAI
 

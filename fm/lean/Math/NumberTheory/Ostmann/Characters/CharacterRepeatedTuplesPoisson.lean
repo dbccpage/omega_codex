@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterInitialPhase
-import number_theory.ostmann.characters.CharacterRepeatedTuplesDefs
+import NumberTheory.Ostmann.Characters.CharacterInitialPhase
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesDefs
 
 namespace OAI
 

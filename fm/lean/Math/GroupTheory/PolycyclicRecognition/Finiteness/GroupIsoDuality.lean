@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.GroupIsoFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.GroupIsoFiniteness
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 namespace OAI

@@ -1,4 +1,4 @@
-import representation_theory.hecke.BlockCharacters
+import RepresentationTheory.Hecke.BlockCharacters
 
 /-! # Split Residue Characters -/
 

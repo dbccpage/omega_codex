@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelEffectiveFamilyFold
-import computability.near_square_root.KernelEffectiveFamilyMapping
-import computability.near_square_root.KernelEffectiveFamilyTally
-import computability.near_square_root.PhysicalWalshChildLanes
+import Computability.NearSquareRoot.KernelEffectiveFamilyFold
+import Computability.NearSquareRoot.KernelEffectiveFamilyMapping
+import Computability.NearSquareRoot.KernelEffectiveFamilyTally
+import Computability.NearSquareRoot.PhysicalWalshChildLanes
 
 /-! # Compiling lists of a varying finite number of lane queries -/
 

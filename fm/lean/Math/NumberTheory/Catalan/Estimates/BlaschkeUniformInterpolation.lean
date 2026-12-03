@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Complex.AbsMax
-import number_theory.catalan.analysis.BlaschkeCauchyAnalytic
-import number_theory.catalan.analysis.BlaschkeDensityLogDerivative
-import number_theory.catalan.analysis.CauchyLocalLogBound
+import NumberTheory.Catalan.Analysis.BlaschkeCauchyAnalytic
+import NumberTheory.Catalan.Analysis.BlaschkeDensityLogDerivative
+import NumberTheory.Catalan.Analysis.CauchyLocalLogBound
 
 namespace OAI
 

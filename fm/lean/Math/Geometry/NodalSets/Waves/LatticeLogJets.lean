@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.LocalLogJetBounds
+import Geometry.NodalSets.Elliptic.LocalLogJetBounds
 
 namespace OAI
 

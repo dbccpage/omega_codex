@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.NormalBaseChange
+import AlgebraicGeometry.SectionFields.NormalBaseChange
 
 namespace OAI
 

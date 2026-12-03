@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import representation_theory.hecke.radial_dilation.SplitLinearTopology
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.SplitLinearTopology
 
 /-! # Prime Chart -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FixedTensorAbsorption
+import Analysis.KadisonKastler.FixedTensorAbsorption
 
 namespace OAI
 

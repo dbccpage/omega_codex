@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CStarAlgebraNorm
-import analysis.pureness.completion.NonUnitalCStarCompletion
+import Analysis.Pureness.Completion.CStarAlgebraNorm
+import Analysis.Pureness.Completion.NonUnitalCStarCompletion
 
 namespace OAI
 noncomputable section

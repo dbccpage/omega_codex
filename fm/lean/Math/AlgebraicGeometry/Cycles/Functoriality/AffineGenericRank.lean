@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.ResidueDegree
+import AlgebraicGeometry.Cycles.Functoriality.ResidueDegree
 import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-! # Affine Generic Rank -/

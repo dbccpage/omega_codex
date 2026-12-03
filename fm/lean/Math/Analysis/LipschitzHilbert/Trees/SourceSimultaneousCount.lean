@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SimultaneousCountPowers
-import analysis.lipschitz_hilbert.trees.SourceCountParameters
+import Analysis.LipschitzHilbert.Estimates.SimultaneousCountPowers
+import Analysis.LipschitzHilbert.Trees.SourceCountParameters
 
 namespace OAI
 

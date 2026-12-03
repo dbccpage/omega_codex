@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.DetectedTranslationLogCoordinates
+import Combinatorics.Progressions.Geometry.DetectedTranslationLogCoordinates
 
 namespace OAI
 

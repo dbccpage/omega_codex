@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateExposure
-import combinatorics.balanced_ryser.candidates.CandidateWitnessProbability
-import combinatorics.balanced_ryser.probability.FreshTupleWitness
+import Combinatorics.BalancedRyser.Candidates.CandidateExposure
+import Combinatorics.BalancedRyser.Candidates.CandidateWitnessProbability
+import Combinatorics.BalancedRyser.Probability.FreshTupleWitness
 
 namespace OAI
 

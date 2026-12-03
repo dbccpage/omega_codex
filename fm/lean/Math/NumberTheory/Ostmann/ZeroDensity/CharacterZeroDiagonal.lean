@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterLiteralDiagonal
+import NumberTheory.Ostmann.Characters.CharacterLiteralDiagonal
 
 namespace OAI
 

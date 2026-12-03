@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LipschitzMetricTransfer
+import Geometry.RCD.Sobolev.LipschitzMetricTransfer
 import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
 import Mathlib.Topology.Sequences
 

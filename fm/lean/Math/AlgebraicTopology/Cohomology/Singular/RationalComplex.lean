@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.RationalInjection
-import algebraic_topology.cohomology.singular.Chains
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.RationalInjection
+import AlgebraicTopology.Cohomology.Singular.Chains
+import AlgebraicTopology.Cohomology.Singular.Functor
 
 /-! # Rational Complex -/
 

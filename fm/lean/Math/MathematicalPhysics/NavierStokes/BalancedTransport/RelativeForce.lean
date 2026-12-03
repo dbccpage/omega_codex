@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.balanced_transport.EffectiveArithmetic
-import mathematical_physics.navier_stokes.balanced_transport.ResidualRegularity
-import mathematical_physics.navier_stokes.balanced_transport.OracleComputability
+import MathematicalPhysics.NavierStokes.BalancedTransport.EffectiveArithmetic
+import MathematicalPhysics.NavierStokes.BalancedTransport.ResidualRegularity
+import MathematicalPhysics.NavierStokes.BalancedTransport.OracleComputability
 
 namespace OAI
 

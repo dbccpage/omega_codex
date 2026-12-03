@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.affine.CanonicalGluing
-import algebraic_geometry.picard.poincare_bundle.PullbackCongrPaths
-import algebraic_geometry.picard.poincare_bundle.cech.MateNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CanonicalGluing
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackCongrPaths
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.MateNormalization
 
 /-! # Canonical Gluing Standard -/
 

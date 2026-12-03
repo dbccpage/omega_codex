@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.RotatedDensityPower
-import analysis.coulomb_radii.field_analysis.CoulombBilinear
+import Analysis.CoulombRadii.FieldAnalysis.RotatedDensityPower
+import Analysis.CoulombRadii.FieldAnalysis.CoulombBilinear
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalStructuralCompression
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalStructuralCompression
 
 namespace OAI
 

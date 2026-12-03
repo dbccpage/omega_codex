@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedDilationPairs
+import Computability.NearSquareRoot.SynchronizedDilationPairs
 import Mathlib.LinearAlgebra.Matrix.Reindex
 
 /-! # Explicit phase and Walsh matrices in the doubled physical layout -/

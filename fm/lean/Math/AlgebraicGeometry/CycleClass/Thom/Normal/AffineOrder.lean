@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.NormalizedBranchOrder
+import AlgebraicGeometry.CycleClass.Thom.NormalizedBranchOrder
 
 /-! # Affine Order -/
 

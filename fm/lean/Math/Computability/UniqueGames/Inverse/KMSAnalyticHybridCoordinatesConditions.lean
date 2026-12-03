@@ -1,5 +1,5 @@
-import computability.unique_games.analysis.Identities
-import computability.unique_games.inverse.KMSAffineRestrictionComplementLemmas
+import Computability.UniqueGames.Analysis.Identities
+import Computability.UniqueGames.Inverse.KMSAffineRestrictionComplementLemmas
 
 namespace OAI
 

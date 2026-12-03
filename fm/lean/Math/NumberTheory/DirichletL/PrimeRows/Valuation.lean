@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsPrime
-import number_theory.dirichlet_l.hecke.InverseAmplificationRows
+import NumberTheory.DirichletL.Detector.HighRowsPrime
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRows
 
 namespace OAI
 

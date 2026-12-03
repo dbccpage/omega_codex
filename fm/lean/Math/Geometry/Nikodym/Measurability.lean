@@ -1,5 +1,5 @@
-import geometry.nikodym.Definitions
-import measure_theory.kakeya.Measurability
+import Geometry.Nikodym.Definitions
+import MeasureTheory.Kakeya.Measurability
 
 open OAI.Analysis.Fourier.Wave
 

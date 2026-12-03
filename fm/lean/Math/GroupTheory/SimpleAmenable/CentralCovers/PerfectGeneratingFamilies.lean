@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FiniteCentralKernel
-import group_theory.simple_amenable.polygon_geometry.TranslationLifts
+import GroupTheory.SimpleAmenable.CentralCovers.FiniteCentralKernel
+import GroupTheory.SimpleAmenable.PolygonGeometry.TranslationLifts
 
 namespace OAI
 

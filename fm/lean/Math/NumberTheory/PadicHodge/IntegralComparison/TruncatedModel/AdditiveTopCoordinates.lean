@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCoefficient
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTop
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientHomologyNaturality
-import number_theory.padic_hodge.integral_comparison.functor.MappedSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTop
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientHomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Functor.MappedSingleCoordinates
 
 /-! # Additive Top Coordinates -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorEvaluatorInput
+import Computability.VPVNP.CompressorEvaluatorInput
 
 /-!
 # Uniform compilation of the joint label evaluator

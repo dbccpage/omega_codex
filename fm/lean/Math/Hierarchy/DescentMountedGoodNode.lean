@@ -1,6 +1,6 @@
-import hierarchy.DescentInstalledRotorLayers
-import hierarchy.DescentRotorPhysicalMaps
-import hierarchy.DescentBatchedNodeOrder
+import Hierarchy.DescentInstalledRotorLayers
+import Hierarchy.DescentRotorPhysicalMaps
+import Hierarchy.DescentBatchedNodeOrder
 
 namespace OAI
 /-! # The original local ordinal in a mounted rotor cell -/

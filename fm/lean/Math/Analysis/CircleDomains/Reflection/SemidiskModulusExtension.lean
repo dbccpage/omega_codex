@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.SemidiskLogarithm
+import Analysis.CircleDomains.Reflection.SemidiskLogarithm
 
 namespace OAI
 

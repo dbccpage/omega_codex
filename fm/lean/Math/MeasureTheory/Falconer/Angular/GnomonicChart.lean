@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereRotations
-import measure_theory.falconer.fourier.ChartDerivatives
+import MeasureTheory.Falconer.Angular.SphereRotations
+import MeasureTheory.Falconer.Fourier.ChartDerivatives
 
 namespace OAI
 

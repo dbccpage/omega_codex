@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.PhysicalCubeMatrix
+import Combinatorics.Progressions.Linear.PhysicalCubeMatrix
 
 namespace OAI
 

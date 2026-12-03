@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GlobalCoordinateValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.FromSectionValue
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GlobalCoordinateValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.FromSectionValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Coordinate Nonvanishing -/
 

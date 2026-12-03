@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.VertexDecomposition
+import Algebra.Finitistic.Rectification.VertexDecomposition
 import Mathlib.LinearAlgebra.Pi
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.Moore
+import Analysis.PDE.Dirichlet.Rough.Moore
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise ComplexOrder

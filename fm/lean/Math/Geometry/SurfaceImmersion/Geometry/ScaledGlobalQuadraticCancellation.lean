@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.OverlapQuadraticCancellation
-import geometry.surface_immersion.correction.PolynomialSolveFactors
+import Geometry.SurfaceImmersion.Geometry.OverlapQuadraticCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialSolveFactors
 
 namespace OAI
 

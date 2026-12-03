@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedConstructedSpatialIdeal
+import Combinatorics.Progressions.Geometry.AllocatedConstructedSpatialIdeal
 
 namespace OAI
 

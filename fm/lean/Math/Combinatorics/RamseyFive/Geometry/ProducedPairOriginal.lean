@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.FiniteNodeCost
-import combinatorics.ramsey_five.geometry.AmbientOriginalDomination
-import combinatorics.ramsey_five.entropy.OptionEventBounds
+import Combinatorics.RamseyFive.Entropy.FiniteNodeCost
+import Combinatorics.RamseyFive.Geometry.AmbientOriginalDomination
+import Combinatorics.RamseyFive.Entropy.OptionEventBounds
 
 namespace OAI
 

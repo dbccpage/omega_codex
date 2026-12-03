@@ -1,7 +1,7 @@
-import hierarchy.DescentWalshWordBounds
-import hierarchy.DescentWalshPrecisionNumbers
-import hierarchy.DescentMeasuredWeights
-import hierarchy.DescentPackedWalshPrice
+import Hierarchy.DescentWalshWordBounds
+import Hierarchy.DescentWalshPrecisionNumbers
+import Hierarchy.DescentMeasuredWeights
+import Hierarchy.DescentPackedWalshPrice
 
 namespace OAI
 /-! # One short precision covers each original measurement and its weighted correlations -/

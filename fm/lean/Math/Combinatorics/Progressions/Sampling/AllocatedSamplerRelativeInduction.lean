@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RelativePatchWeightDescent
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Estimates.RelativePatchWeightDescent
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.FiniteProbability
+import Combinatorics.GraphThreshold.FiniteProbability
 import Mathlib.Tactic
 
 namespace OAI

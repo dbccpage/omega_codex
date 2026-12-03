@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.TreeReductionData
+import Combinatorics.GraphThreshold.TreeReductionData
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Tactic
 

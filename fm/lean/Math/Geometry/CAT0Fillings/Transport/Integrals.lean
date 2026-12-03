@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.transport.RadialMoments
+import Geometry.CAT0Fillings.Transport.RadialMoments
 
 namespace OAI
 

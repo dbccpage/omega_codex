@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.Projectivity
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
-import number_theory.padic_hodge.integral_comparison.Cohomology
-import number_theory.padic_hodge.integral_comparison.frobenius.Geometry
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
-import number_theory.padic_hodge.integral_comparison.global.CrystallineFrobenius
+import NumberTheory.PadicHodge.IntegralComparison.Projectivity
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.Cohomology
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.Geometry
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
+import NumberTheory.PadicHodge.IntegralComparison.Global.CrystallineFrobenius
 
 /-! # Interfaces -/
 

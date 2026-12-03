@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineCloudPrefix
-import computability.min_uncut.pcp.ExpanderRowControl
+import Computability.MinUncut.Machines.MachineCloudPrefix
+import Computability.MinUncut.PCP.ExpanderRowControl
 
 namespace OAI
 

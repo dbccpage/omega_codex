@@ -1,5 +1,5 @@
-import representation_theory.weil.local.QuarterTurnKernel
-import representation_theory.weil.local.NonarchimedeanLevi
+import RepresentationTheory.Weil.Local.QuarterTurnKernel
+import RepresentationTheory.Weil.Local.NonarchimedeanLevi
 
 /-! # Nonarchimedean Square Minus One -/
 

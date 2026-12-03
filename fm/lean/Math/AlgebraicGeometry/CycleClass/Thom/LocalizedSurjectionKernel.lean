@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SurjectiveLocalRingMap
+import AlgebraicGeometry.CycleClass.Thom.SurjectiveLocalRingMap
 import Mathlib.RingTheory.Localization.Ideal
 
 /-! # Localized Surjection Kernel -/

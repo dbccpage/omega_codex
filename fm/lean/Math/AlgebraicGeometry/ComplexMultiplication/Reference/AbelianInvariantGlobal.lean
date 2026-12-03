@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.AbelianInvariantSmooth
-import algebraic_geometry.complex_multiplication.reference_smooth.Local
+import AlgebraicGeometry.ComplexMultiplication.Reference.AbelianInvariantSmooth
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Local
 
 /-! # Abelian Invariant Global -/
 

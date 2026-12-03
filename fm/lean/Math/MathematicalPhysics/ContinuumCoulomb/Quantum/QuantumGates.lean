@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumVerifier
-import mathematical_physics.continuum_coulomb.many_body.SpinMatrixNorm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumVerifier
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SpinMatrixNorm
 
 namespace OAI
 

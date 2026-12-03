@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartOpenMap
-import geometry.nodal_sets.charts.SphereSimplicityEnergy
-import geometry.nodal_sets.elliptic.SimplicityLocalRigidity
+import Geometry.NodalSets.Charts.SphereChartOpenMap
+import Geometry.NodalSets.Charts.SphereSimplicityEnergy
+import Geometry.NodalSets.Elliptic.SimplicityLocalRigidity
 
 namespace OAI
 

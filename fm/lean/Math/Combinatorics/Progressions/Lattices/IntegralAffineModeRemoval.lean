@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NormalizedIntegerDual
+import Combinatorics.Progressions.Lattices.NormalizedIntegerDual
 
 namespace OAI
 

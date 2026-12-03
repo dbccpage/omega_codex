@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.AnnularCutoffEnergy
-import geometry.cannon.beltrami.DirichletPullback
+import Geometry.Cannon.Modulus.AnnularCutoffEnergy
+import Geometry.Cannon.Beltrami.DirichletPullback
 
 namespace OAI
 

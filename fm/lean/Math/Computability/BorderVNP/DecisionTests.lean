@@ -1,4 +1,4 @@
-import computability.vpvnp.ProjectionClosure
+import Computability.VPVNP.ProjectionClosure
 
 /-! # Prenex algebraic tests with unrestricted Boolean combinations
 

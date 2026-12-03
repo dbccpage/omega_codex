@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ShortTimeParameters
+import Analysis.LipschitzHilbert.Estimates.ShortTimeParameters
 
 namespace OAI
 

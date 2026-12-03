@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ScalarSetupProgram
-import algorithms.subexponential_sat.subexp.CoefficientSearchGeneration
-import algorithms.subexponential_sat.subexp.CoefficientSearchCallback
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ScalarSetupProgram
+import Algorithms.SubexponentialSAT.Subexp.CoefficientSearchGeneration
+import Algorithms.SubexponentialSAT.Subexp.CoefficientSearchCallback
 
 namespace OAI.Algorithms
 

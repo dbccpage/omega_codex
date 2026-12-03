@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotRowCorrectness
-import analysis.matrix_signing.matrices.PivotDecisionMachine
-import analysis.matrix_signing.matrices.UniformEliminationHeight
+import Analysis.MatrixSigning.Matrices.PivotRowCorrectness
+import Analysis.MatrixSigning.Matrices.PivotDecisionMachine
+import Analysis.MatrixSigning.Matrices.UniformEliminationHeight
 
 namespace OAI
 

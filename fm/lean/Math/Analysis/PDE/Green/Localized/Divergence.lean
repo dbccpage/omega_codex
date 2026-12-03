@@ -1,5 +1,5 @@
-import analysis.pde.green.EuclideanCell
-import analysis.pde.green.SmallFlux
+import Analysis.PDE.Green.EuclideanCell
+import Analysis.PDE.Green.SmallFlux
 
 /-! Localized Green infrastructure. Regularity of the defining function is
 needed only where the flux is active; it may be degenerate away from the

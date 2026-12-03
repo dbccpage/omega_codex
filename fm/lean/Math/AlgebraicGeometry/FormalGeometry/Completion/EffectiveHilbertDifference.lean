@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.LineBundleHilbertLeading
-import algebraic_geometry.formal_geometry.completion.HilbertCokernel
-import algebraic_geometry.formal_geometry.completion.ClosedMorphismReflection
+import AlgebraicGeometry.FormalGeometry.Completion.LineBundleHilbertLeading
+import AlgebraicGeometry.FormalGeometry.Completion.HilbertCokernel
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedMorphismReflection
 
 /-! # Effective Hilbert Difference -/
 

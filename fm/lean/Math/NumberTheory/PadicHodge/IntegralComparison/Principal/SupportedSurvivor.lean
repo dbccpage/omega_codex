@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.ModuleHomology
-import number_theory.padic_hodge.integral_comparison.closed.SupportedSurvivor
-import number_theory.padic_hodge.integral_comparison.supported.ConcentrationForget
-import number_theory.padic_hodge.integral_comparison.principal_point.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.Closed.SupportedSurvivor
+import NumberTheory.PadicHodge.IntegralComparison.Supported.ConcentrationForget
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Fraction
 
 /-! # Supported Survivor -/
 

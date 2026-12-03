@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchChartIndependent
+import Computability.BorderVNP.BranchChartIndependent
 import Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
 
 /-! # Base change of graph relations

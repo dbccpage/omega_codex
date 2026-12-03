@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshFrontDispatch
-import computability.near_square_root.PhysicalWalshFrontSelectorNamed
-import computability.near_square_root.PhysicalWalshCompileXorPacket
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshFrontDispatch
+import Computability.NearSquareRoot.PhysicalWalshFrontSelectorNamed
+import Computability.NearSquareRoot.PhysicalWalshCompileXorPacket
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Emitting the live threshold branch around named front gates -/
 

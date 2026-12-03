@@ -1,5 +1,5 @@
-import computability.integer_multiplication.brief.Curve
-import computability.integer_multiplication.star.Disk
+import Computability.IntegerMultiplication.Brief.Curve
+import Computability.IntegerMultiplication.Star.Disk
 
 namespace OAI
 namespace Computability

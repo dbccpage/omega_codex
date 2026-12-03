@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.RectangularGridCharacter
-import combinatorics.progressions.lattices.LatticeHyperplaneBasis
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Lattices.LatticeHyperplaneBasis
 
 namespace OAI
 

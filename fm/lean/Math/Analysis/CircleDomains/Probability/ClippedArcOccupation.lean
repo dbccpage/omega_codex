@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.SimpleArcOccupation
-import analysis.circle_domains.topology.RectifiableSubarcs
-import analysis.circle_domains.probability.PathPortionMeasure
+import Analysis.CircleDomains.Probability.SimpleArcOccupation
+import Analysis.CircleDomains.Topology.RectifiableSubarcs
+import Analysis.CircleDomains.Probability.PathPortionMeasure
 
 namespace OAI
 

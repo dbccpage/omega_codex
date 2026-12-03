@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedCountAreaRate
-import hierarchy.DescentReachedCountPages
+import Hierarchy.DescentReachedCountAreaRate
+import Hierarchy.DescentReachedCountPages
 
 namespace OAI
 /-! # Space for the measured count pages -/

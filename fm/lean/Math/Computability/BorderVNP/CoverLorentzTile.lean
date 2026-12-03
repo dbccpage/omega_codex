@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzFrames
-import computability.border_vnp.CoverHeckeCorrespondenceDomain
+import Computability.BorderVNP.CoverLorentzFrames
+import Computability.BorderVNP.CoverHeckeCorrespondenceDomain
 import Mathlib.Data.Prod.Lex
 
 /-!

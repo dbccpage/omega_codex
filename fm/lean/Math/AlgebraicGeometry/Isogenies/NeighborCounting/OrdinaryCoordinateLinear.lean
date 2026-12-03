@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedOrdinaryCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.GroupProductCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.FiniteFlatKernels
-import algebraic_geometry.isogenies.neighbor_counting.StandardResidueSplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedOrdinaryCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupProductCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.FiniteFlatKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.StandardResidueSplitting
 
 /-! # Ordinary Coordinate Linear -/
 

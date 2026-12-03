@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineExtOne
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineExtOne
 import Mathlib.Algebra.Category.Grp.Biproducts
 
 /-! # Additive Cech -/

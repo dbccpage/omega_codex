@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.BivariateMonomialIndex
+import NumberTheory.Jacobsthal.Estimates.BivariateMonomialIndex
 
 namespace OAI
 

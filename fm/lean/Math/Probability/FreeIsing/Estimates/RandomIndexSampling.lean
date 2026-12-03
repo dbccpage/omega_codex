@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.FairSpin
+import Probability.FreeIsing.Estimates.FairSpin
 
 namespace OAI
 

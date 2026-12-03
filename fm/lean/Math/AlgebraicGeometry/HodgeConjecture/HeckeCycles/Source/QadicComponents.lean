@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicPlace
-import representation_theory.theta.adelic.SpecialUnitary
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicPlace
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
 
 /-! # Qadic Components -/
 

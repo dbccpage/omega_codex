@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedPrefixReceipt
+import Computability.BorderVNP.DiagonalIssuedPrefixReceipt
 
 /-! # Native sparse source and its held placement on one returned report prefix -/
 

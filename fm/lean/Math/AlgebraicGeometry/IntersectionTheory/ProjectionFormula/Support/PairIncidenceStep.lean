@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.PairBase
-import algebraic_geometry.intersection_theory.projection_formula.IncidenceDimensionStep
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.PairBase
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IncidenceDimensionStep
 
 /-! # Pair Incidence Step -/
 

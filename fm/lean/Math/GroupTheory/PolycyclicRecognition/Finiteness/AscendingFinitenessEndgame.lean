@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AscendingExtensionDimension
-import group_theory.polycyclic_recognition.algebra.PolycyclicExtensionDimension
+import GroupTheory.PolycyclicRecognition.Algebra.AscendingExtensionDimension
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicExtensionDimension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.StereographicDerivativeBound
-import analysis.circle_domains.modulus.LinearChartWeight
+import Analysis.CircleDomains.Sobolev.StereographicDerivativeBound
+import Analysis.CircleDomains.Modulus.LinearChartWeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ExpectedModularPreparation
-import analysis.kadison_kastler.PreparedRightGraphRows
-import analysis.kadison_kastler.VectorStateTracialRepresentation
+import Analysis.KadisonKastler.ExpectedModularPreparation
+import Analysis.KadisonKastler.PreparedRightGraphRows
+import Analysis.KadisonKastler.VectorStateTracialRepresentation
 
 namespace OAI
 

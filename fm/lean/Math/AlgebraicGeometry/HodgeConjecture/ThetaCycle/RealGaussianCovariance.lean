@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.JacobiDisplacement
-import algebraic_geometry.hodge_conjecture.theta_cycle.JacobiBlockAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.JacobiDisplacement
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.JacobiBlockAction
 
 /-! # Real Gaussian Covariance -/
 

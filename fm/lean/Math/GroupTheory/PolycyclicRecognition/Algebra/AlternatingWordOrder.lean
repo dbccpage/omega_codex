@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.BundleParameterCharts
-import group_theory.polycyclic_recognition.algebra.GroupedGoodWords
+import GroupTheory.PolycyclicRecognition.Algebra.BundleParameterCharts
+import GroupTheory.PolycyclicRecognition.Algebra.GroupedGoodWords
 
 namespace OAI
 

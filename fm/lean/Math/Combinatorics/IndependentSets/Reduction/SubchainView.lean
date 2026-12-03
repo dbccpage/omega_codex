@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.OccurrenceTuple
+import Combinatorics.IndependentSets.Reduction.OccurrenceTuple
 
 namespace OAI
 

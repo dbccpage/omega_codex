@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.PhaseWeights
+import Geometry.Immersion.ClosedSurface.PhaseWeights
 
 namespace OAI
 

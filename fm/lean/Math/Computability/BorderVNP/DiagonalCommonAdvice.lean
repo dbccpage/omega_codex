@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCommonBranch
-import computability.border_vnp.CubeTableSpecialization
+import Computability.BorderVNP.DiagonalCommonBranch
+import Computability.BorderVNP.CubeTableSpecialization
 
 /-! # Joint finite table, chart and advice bounds before the live pin choice -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ResidueProducts
+import NumberTheory.CubicMoment.Estimates.ResidueProducts
 
 namespace OAI
 

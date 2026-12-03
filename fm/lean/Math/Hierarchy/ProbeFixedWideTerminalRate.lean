@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideTerminal
-import hierarchy.TaggedWireFixedTurnClock
-import hierarchy.ProbeSiteAddress
+import Hierarchy.ProbeFixedWideTerminal
+import Hierarchy.TaggedWireFixedTurnClock
+import Hierarchy.ProbeSiteAddress
 
 namespace OAI
 /-! # A uniform native clock and address bounds for the physical turn shelf -/

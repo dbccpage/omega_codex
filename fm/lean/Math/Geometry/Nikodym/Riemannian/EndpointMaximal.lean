@@ -1,6 +1,6 @@
-import geometry.nikodym.riemannian.TubeMeasure
-import geometry.nikodym.EndpointMeasurability
-import geometry.nikodym.abstract.VolumePositive
+import Geometry.Nikodym.Riemannian.TubeMeasure
+import Geometry.Nikodym.EndpointMeasurability
+import Geometry.Nikodym.Abstract.VolumePositive
 
 noncomputable section
 open Set Metric _root_.MeasureTheory Manifold Bundle

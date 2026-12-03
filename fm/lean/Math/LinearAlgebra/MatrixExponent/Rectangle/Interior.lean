@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.rectangle.interior.Convert
-import linear_algebra.matrix_exponent.rectangle.interior.Fill
-import linear_algebra.matrix_exponent.Rectangle
-import linear_algebra.matrix_exponent.rectangle.folding.Swap
+import LinearAlgebra.MatrixExponent.Rectangle.Interior.Convert
+import LinearAlgebra.MatrixExponent.Rectangle.Interior.Fill
+import LinearAlgebra.MatrixExponent.Rectangle
+import LinearAlgebra.MatrixExponent.Rectangle.Folding.Swap
 
 section
 /-!

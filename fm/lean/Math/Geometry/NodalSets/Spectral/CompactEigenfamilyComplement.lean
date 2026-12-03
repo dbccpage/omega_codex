@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.CompactPositiveInvariantMax
+import Geometry.NodalSets.Spectral.CompactPositiveInvariantMax
 
 namespace OAI
 

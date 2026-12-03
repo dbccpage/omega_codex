@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.dictionary.InverseRawInputBound
-import number_theory.dirichlet_l.dictionary.InverseRawInitialEnergy
-import number_theory.dirichlet_l.dictionary.InverseRawInput
-import number_theory.dirichlet_l.dictionary.InverseRawRealRadial
-import number_theory.dirichlet_l.dictionary.InverseRawCompact
+import NumberTheory.DirichletL.Dictionary.InverseRawInputBound
+import NumberTheory.DirichletL.Dictionary.InverseRawInitialEnergy
+import NumberTheory.DirichletL.Dictionary.InverseRawInput
+import NumberTheory.DirichletL.Dictionary.InverseRawRealRadial
+import NumberTheory.DirichletL.Dictionary.InverseRawCompact
 
 namespace OAI
 

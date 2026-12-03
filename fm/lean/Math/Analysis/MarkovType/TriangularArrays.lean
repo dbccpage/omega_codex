@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteAnnihilator
-import analysis.markov_type.FiniteGoldstine
+import Analysis.MarkovType.FiniteAnnihilator
+import Analysis.MarkovType.FiniteGoldstine
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Set.Finite.Range
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs

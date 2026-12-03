@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.CandidatePhysicalOrdinaryBudget
-import combinatorics.progressions.lattices.AllocatedAffinePhysicalBoundsSuccessor
+import Combinatorics.Progressions.Dynamics.CandidatePhysicalOrdinaryBudget
+import Combinatorics.Progressions.Lattices.AllocatedAffinePhysicalBoundsSuccessor
 
 namespace OAI
 

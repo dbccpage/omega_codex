@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceCriterion
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceBounds
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpDominated
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceCriterion
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceBounds
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpDominated
 
 /-! # Difference Convergence -/
 

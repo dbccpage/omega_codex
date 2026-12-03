@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.ProfileEmpiricalIncidence
-import combinatorics.balanced_ryser.probability.NearCoverVisibility
-import combinatorics.balanced_ryser.selection.ProfileOccupancy2
+import Combinatorics.BalancedRyser.Incidence.ProfileEmpiricalIncidence
+import Combinatorics.BalancedRyser.Probability.NearCoverVisibility
+import Combinatorics.BalancedRyser.Selection.ProfileOccupancy2
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.QuarterPencilGeometry
-import measure_theory.falconer.estimates.CoarsePlanarRounding
+import MeasureTheory.Falconer.Incidence.QuarterPencilGeometry
+import MeasureTheory.Falconer.Estimates.CoarsePlanarRounding
 
 namespace OAI
 

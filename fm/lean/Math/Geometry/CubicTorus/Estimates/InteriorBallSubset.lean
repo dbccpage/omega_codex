@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.L2ReplacementBallBound
+import Geometry.CubicTorus.Estimates.L2ReplacementBallBound
 
 namespace OAI
 

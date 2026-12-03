@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.ProjectiveComplexes
+import Algebra.Finitistic.Localization.ProjectiveComplexes
 
 namespace OAI
 noncomputable section

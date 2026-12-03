@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFanoutPorts
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFanoutPorts
 
 namespace OAI
 

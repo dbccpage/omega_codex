@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorSlotLevelRun
-import computability.vpvnp.ShrinkStatePass
-import computability.vpvnp.CompressorRecordIncidenceLayout
-import computability.vpvnp.BitSlotXor
+import Computability.VPVNP.CompressorSlotLevelRun
+import Computability.VPVNP.ShrinkStatePass
+import Computability.VPVNP.CompressorRecordIncidenceLayout
+import Computability.VPVNP.BitSlotXor
 
 /-!
 # Passing the sorted shrinking graph to the next compressor state

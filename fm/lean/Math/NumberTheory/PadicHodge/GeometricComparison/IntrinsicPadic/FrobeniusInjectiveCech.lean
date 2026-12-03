@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveCechLevel
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplexNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusInjectiveSectionCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveCechLevel
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplexNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusInjectiveSectionCoordinates
 
 /-! # Frobenius Injective Cech -/
 

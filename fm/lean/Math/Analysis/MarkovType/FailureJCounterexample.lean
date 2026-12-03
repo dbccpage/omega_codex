@@ -1,5 +1,5 @@
-import analysis.markov_type.FailureJTriangular
-import analysis.markov_type.TriangularRepresentability
+import Analysis.MarkovType.FailureJTriangular
+import Analysis.MarkovType.TriangularRepresentability
 
 namespace OAI
 

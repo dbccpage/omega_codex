@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.NonpRegrade
+import Combinatorics.Chromatic.GradedAlgebra.NonpRegrade
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.Tangential
-import analysis.pde.dirichlet.boundary.Taylor
+import Analysis.PDE.Dirichlet.Boundary.Tangential
+import Analysis.PDE.Dirichlet.Boundary.Taylor
 
 open Set Metric
 

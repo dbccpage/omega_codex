@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.MeshMain
-import topology.artin_groups.parabolic_intersections.SphericalMesh
+import Topology.ArtinGroups.ParabolicIntersections.MeshMain
+import Topology.ArtinGroups.ParabolicIntersections.SphericalMesh
 
 namespace OAI
 

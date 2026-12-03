@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.Cover
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Cover
 
 /-! # Open Sheafification -/
 

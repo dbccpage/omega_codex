@@ -1,7 +1,7 @@
-import hierarchy.DescentResetScalarChart
-import hierarchy.DescentResetStencilComputed
-import hierarchy.DescentResetDatedSplits
-import hierarchy.DescentResetChannelSubwords
+import Hierarchy.DescentResetScalarChart
+import Hierarchy.DescentResetStencilComputed
+import Hierarchy.DescentResetDatedSplits
+import Hierarchy.DescentResetChannelSubwords
 
 namespace OAI
 /-! # Every address after the old GL word bank has been split to the selected lane size -/

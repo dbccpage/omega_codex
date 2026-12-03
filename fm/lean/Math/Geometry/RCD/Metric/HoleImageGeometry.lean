@@ -1,5 +1,5 @@
-import geometry.rcd.metric.HoleBallVolumeCover
-import geometry.rcd.sobolev.FiniteDisjointIntegral
+import Geometry.RCD.Metric.HoleBallVolumeCover
+import Geometry.RCD.Sobolev.FiniteDisjointIntegral
 
 namespace OAI
 

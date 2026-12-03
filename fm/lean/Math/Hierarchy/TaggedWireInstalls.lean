@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireChosenPackets
-import hierarchy.TaggedWireChordRouter
+import Hierarchy.TaggedWireChosenPackets
+import Hierarchy.TaggedWireChordRouter
 
 namespace OAI
 /-! # Routed installation of the generated role and selector widths -/

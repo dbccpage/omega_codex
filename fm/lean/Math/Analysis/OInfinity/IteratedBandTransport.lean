@@ -1,4 +1,4 @@
-import analysis.o_infinity.CocycleCancellation
+import Analysis.OInfinity.CocycleCancellation
 
 namespace OAI
 

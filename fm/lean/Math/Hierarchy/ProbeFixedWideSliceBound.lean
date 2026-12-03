@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMPaidWidthCore
 
 namespace OAI
 /-! # Size of a scratch vector reused by serial paid-width scans -/

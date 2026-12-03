@@ -1,4 +1,4 @@
-import hierarchy.ProbePayloadFabric
+import Hierarchy.ProbePayloadFabric
 
 namespace OAI
 /-! # The fixed identifications of a CT fabric form a matching on position occurrences -/

@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.TensorFoundations
+import Analysis.WeakInfiniteness.TensorFoundations
 
 namespace OAI
 

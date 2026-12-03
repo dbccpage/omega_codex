@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.routing.Round
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.routing.control.Decor
-import linear_algebra.matrix_exponent.routing.uniform.System
-import linear_algebra.matrix_exponent.spectral.Placements
-import linear_algebra.matrix_exponent.routing.GeometryPrices
+import LinearAlgebra.MatrixExponent.Routing.Round
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Routing.Control.Decor
+import LinearAlgebra.MatrixExponent.Routing.Uniform.System
+import LinearAlgebra.MatrixExponent.Spectral.Placements
+import LinearAlgebra.MatrixExponent.Routing.GeometryPrices
 
 /-!
 # Uniform intervention depth and batch size

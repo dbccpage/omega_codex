@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.HodgeBasis
-import algebraic_geometry.abelian_variety.CharacterBasis
-import algebraic_geometry.abelian_variety.ExteriorCohomologyComplexCup
+import AlgebraicGeometry.AbelianVariety.HodgeBasis
+import AlgebraicGeometry.AbelianVariety.CharacterBasis
+import AlgebraicGeometry.AbelianVariety.ExteriorCohomologyComplexCup
 
 /-! # Hodge Characters -/
 

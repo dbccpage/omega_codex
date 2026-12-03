@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondSourceRemainder
-import number_theory.dirichlet_l.moments.SecondFrozenLiveSource
+import NumberTheory.DirichletL.Moments.SecondSourceRemainder
+import NumberTheory.DirichletL.Moments.SecondFrozenLiveSource
 
 namespace OAI
 

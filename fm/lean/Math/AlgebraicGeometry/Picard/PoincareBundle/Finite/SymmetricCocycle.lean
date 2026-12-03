@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.symmetric.CocycleCoalgebra
-import algebraic_geometry.picard.poincare_bundle.finite.CoalgebraGroupLike
-import algebraic_geometry.picard.poincare_bundle.TwistedGroupLikeUnit
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.CocycleCoalgebra
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.CoalgebraGroupLike
+import AlgebraicGeometry.Picard.PoincareBundle.TwistedGroupLikeUnit
 
 /-! # Symmetric Cocycle -/
 

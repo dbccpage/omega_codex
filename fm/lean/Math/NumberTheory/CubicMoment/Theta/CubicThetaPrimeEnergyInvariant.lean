@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeSectionEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeSectionEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedEarlyRotation
-import hierarchy.DescentChronologicalWordReads
+import Hierarchy.DescentNamedEarlyRotation
+import Hierarchy.DescentChronologicalWordReads
 
 namespace OAI
 /-! # The observed count tape and early cumulative matrix in the very same public RAM -/

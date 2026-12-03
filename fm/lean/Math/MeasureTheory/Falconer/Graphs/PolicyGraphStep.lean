@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.PolicyGraphError
-import measure_theory.falconer.estimates.FarEnvelope
+import MeasureTheory.Falconer.Graphs.PolicyGraphError
+import MeasureTheory.Falconer.Estimates.FarEnvelope
 
 namespace OAI
 

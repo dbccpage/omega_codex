@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.BettiConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BettiConjugation
 
 /-! # Betti Conjugation Involution -/
 

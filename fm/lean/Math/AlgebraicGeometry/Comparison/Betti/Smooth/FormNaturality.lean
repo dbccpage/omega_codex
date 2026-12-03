@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.smooth.FormRealization
-import algebraic_geometry.comparison.betti.RegularSmoothness
+import AlgebraicGeometry.Comparison.Betti.Smooth.FormRealization
+import AlgebraicGeometry.Comparison.Betti.RegularSmoothness
 
 /-! # Form Naturality -/
 

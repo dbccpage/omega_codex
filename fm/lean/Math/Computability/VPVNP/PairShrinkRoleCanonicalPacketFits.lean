@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleCanonicalData
-import computability.vpvnp.PairTreeDecoder
+import Computability.VPVNP.PairShrinkRoleCanonicalData
+import Computability.VPVNP.PairTreeDecoder
 
 /-! # Private argument bounds for the children of a canonical shrinking row -/
 

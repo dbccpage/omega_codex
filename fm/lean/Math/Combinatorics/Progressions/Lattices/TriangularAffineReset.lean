@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.SeparatedPositiveSum
-import combinatorics.progressions.fourier.AffineTorusDensityIncrement
-import combinatorics.progressions.polynomial.LowestPolynomialLayer
+import Combinatorics.Progressions.Estimates.SeparatedPositiveSum
+import Combinatorics.Progressions.Fourier.AffineTorusDensityIncrement
+import Combinatorics.Progressions.Polynomial.LowestPolynomialLayer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSpectralLocalization
-import mathematical_physics.defocusing_nls.profile.RadialMatchingParameterLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSpectralLocalization
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchingParameterLimit
 import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
 
 namespace OAI

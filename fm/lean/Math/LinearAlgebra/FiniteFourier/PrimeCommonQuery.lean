@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeCommonCoordinates
-import linear_algebra.finite_fourier.PrimeSpectrumQueries
+import LinearAlgebra.FiniteFourier.PrimeCommonCoordinates
+import LinearAlgebra.FiniteFourier.PrimeSpectrumQueries
 
 /-! # Every ordinary query power is the common kernel in label coordinates -/
 

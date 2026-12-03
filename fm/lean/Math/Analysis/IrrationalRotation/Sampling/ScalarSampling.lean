@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ScalarSampling
+import Analysis.IrrationalRotation.Model.ScalarSampling
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Tactic

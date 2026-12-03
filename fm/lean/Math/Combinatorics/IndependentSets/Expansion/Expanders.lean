@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Walsh2
-import combinatorics.independent_sets.expansion.CayleyTailCount
-import combinatorics.independent_sets.expansion.CayleySpectral
+import Combinatorics.IndependentSets.Fourier.Walsh2
+import Combinatorics.IndependentSets.Expansion.CayleyTailCount
+import Combinatorics.IndependentSets.Expansion.CayleySpectral
 
 namespace OAI
 

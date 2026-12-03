@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISABroadcastModel
-import computability.border_vnp.RoutingISAPartnerLoop
-import computability.border_vnp.RoutingISAPaddingScan
+import Computability.BorderVNP.RoutingISABroadcastModel
+import Computability.BorderVNP.RoutingISAPartnerLoop
+import Computability.BorderVNP.RoutingISAPaddingScan
 
 /-! # Memory conditions for incident padding and unit-branch scans -/
 

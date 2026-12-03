@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.TangentKernel
-import number_theory.quaternion.arithmetic.CompactFactorProjection
+import NumberTheory.Quaternion.Arithmetic.TangentKernel
+import NumberTheory.Quaternion.Arithmetic.CompactFactorProjection
 
 /-! # Nonzero Tangent Projection -/
 

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.PhysicalHistory
+import Computability.MultitapeWeakETH.PhysicalHistory
 
 /-! # Concatenating local witnesses into a single timely path -/
 

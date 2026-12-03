@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.AffineClassifier
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineGluingRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.AffineClassifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineGluingRecognition
 
 /-! # Classifying Map -/
 

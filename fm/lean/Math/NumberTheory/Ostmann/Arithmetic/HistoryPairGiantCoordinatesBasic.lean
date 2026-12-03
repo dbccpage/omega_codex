@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryActiveCoordinates
-import number_theory.ostmann.arithmetic.HistoryPairPattern
+import NumberTheory.Ostmann.Arithmetic.HistoryActiveCoordinates
+import NumberTheory.Ostmann.Arithmetic.HistoryPairPattern
 
 namespace OAI
 

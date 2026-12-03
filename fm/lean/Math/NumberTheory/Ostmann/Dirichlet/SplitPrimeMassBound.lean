@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.SplitPrimeSeries
+import NumberTheory.Ostmann.Dirichlet.SplitPrimeSeries
 
 namespace OAI
 

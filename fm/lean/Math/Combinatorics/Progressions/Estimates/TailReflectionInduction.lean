@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.BoxCornerMean
+import Combinatorics.Progressions.Geometry.BoxCornerMean
 
 namespace OAI
 

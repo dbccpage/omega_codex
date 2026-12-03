@@ -1,4 +1,4 @@
-import lie_theory.semisimple.Integration
+import LieTheory.Semisimple.Integration
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import Mathlib.Geometry.Manifold.BumpFunction

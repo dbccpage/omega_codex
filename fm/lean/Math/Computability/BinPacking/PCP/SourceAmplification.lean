@@ -1,6 +1,6 @@
-import computability.bin_packing.games.Holenstein
-import computability.bin_packing.games.RepetitionUpper
-import computability.bin_packing.pcp.NormalizationEmitMachine
+import Computability.BinPacking.Games.Holenstein
+import Computability.BinPacking.Games.RepetitionUpper
+import Computability.BinPacking.PCP.NormalizationEmitMachine
 
 namespace OAI
 

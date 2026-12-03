@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageCompactDistinct
-import hierarchy.ProbeStagePhysicalOrdinal
+import Hierarchy.ProbeStageCompactDistinct
+import Hierarchy.ProbeStagePhysicalOrdinal
 
 namespace OAI
 /-! # The literal six writes that prepare a saturation scatter -/

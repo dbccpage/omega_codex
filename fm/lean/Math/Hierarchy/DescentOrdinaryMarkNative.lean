@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryMarkPhase
-import hierarchy.DescentResetStemProjectExprTariff
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentOrdinaryMarkPhase
+import Hierarchy.DescentResetStemProjectExprTariff
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # The original mark publisher as a paid chronological RAM phase -/

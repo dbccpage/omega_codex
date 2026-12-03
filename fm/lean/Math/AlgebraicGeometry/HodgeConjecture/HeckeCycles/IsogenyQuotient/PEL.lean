@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELFamily
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.DualPoincare
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.DualMaps
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PolarizationCancellation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELFamily
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.DualPoincare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.DualMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PolarizationCancellation
 
 /-! # PEL -/
 

@@ -1,5 +1,5 @@
-import probability.spanning_forest.GraphFUSFLaw
-import probability.spanning_forest.EquivariantFUSFKernel
+import Probability.SpanningForest.GraphFUSFLaw
+import Probability.SpanningForest.EquivariantFUSFKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightedCompact
+import Dynamics.StandardMap.WeightedCompact
 
 namespace OAI
 

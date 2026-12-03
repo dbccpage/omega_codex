@@ -1,5 +1,5 @@
-import hierarchy.ProbePaidStripHits
-import hierarchy.ProtocolRAMStripTreeTraversal
+import Hierarchy.ProbePaidStripHits
+import Hierarchy.ProtocolRAMStripTreeTraversal
 
 namespace OAI
 /-! # Exact archive occupancy of the original strip broadcast tree -/

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalPairDictionary
-import number_theory.dirichlet_l.moments.CommonExceptionalWindow
-import number_theory.dirichlet_l.moments.ExceptionalWindowHeight
+import NumberTheory.DirichletL.Moments.SecondExceptionalPairDictionary
+import NumberTheory.DirichletL.Moments.CommonExceptionalWindow
+import NumberTheory.DirichletL.Moments.ExceptionalWindowHeight
 
 namespace OAI
 

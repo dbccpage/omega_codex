@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.Append
-import probability.sk_gap.localization.NoiseSplit
+import Probability.SKGap.Localization.Append
+import Probability.SKGap.Localization.NoiseSplit
 
 namespace OAI
 

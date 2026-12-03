@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.IngressCore
+import Optimization.LinearProgramming.Compression.IngressCore
 
 /-! Native forward copy of the unread suffix after the first four address registers
 have been released as scratch. Its destination lies above the entire original tape. -/

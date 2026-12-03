@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkFrequencyFactor
-import number_theory.ostmann.construction.PrimeGridResidueLift
+import NumberTheory.Ostmann.Arithmetic.BulkFrequencyFactor
+import NumberTheory.Ostmann.Construction.PrimeGridResidueLift
 
 namespace OAI
 

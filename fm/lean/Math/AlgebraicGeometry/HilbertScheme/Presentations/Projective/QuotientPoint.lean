@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.Point
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Point
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialCoordinates
 
 /-! # Quotient Point -/
 

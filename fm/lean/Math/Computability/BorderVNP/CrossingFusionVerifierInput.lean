@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingFusionWitnesses
+import Computability.BorderVNP.CrossingFusionWitnesses
 
 /-!
 # Bit blocks of the full side verifier

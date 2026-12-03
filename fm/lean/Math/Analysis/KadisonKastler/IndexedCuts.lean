@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeCuts
+import Analysis.KadisonKastler.FreeCuts
 
 namespace OAI
 

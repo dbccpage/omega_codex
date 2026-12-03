@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.SectionResolutionTotal
-import algebraic_geometry.comparison.betti.cech.FunctorAdditive
-import algebraic_geometry.sheaf_cohomology.cech.HorizontalComparison
+import AlgebraicGeometry.Comparison.Betti.SectionResolutionTotal
+import AlgebraicGeometry.Comparison.Betti.Cech.FunctorAdditive
+import AlgebraicGeometry.SheafCohomology.Cech.HorizontalComparison
 
 /-! # Flasque Cech Total -/
 

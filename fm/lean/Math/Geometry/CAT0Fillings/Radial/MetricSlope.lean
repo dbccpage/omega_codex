@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.radial.MetricDerivative
-import geometry.cat0_fillings.radial.UniformSlope
+import Geometry.CAT0Fillings.Radial.MetricDerivative
+import Geometry.CAT0Fillings.Radial.UniformSlope
 
 namespace OAI
 

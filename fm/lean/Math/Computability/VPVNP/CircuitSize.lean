@@ -1,5 +1,5 @@
-import computability.vpvnp.CircuitComposition
-import computability.vpvnp.CircuitDescent
+import Computability.VPVNP.CircuitComposition
+import Computability.VPVNP.CircuitDescent
 import Mathlib.Data.Nat.Find
 
 /-!

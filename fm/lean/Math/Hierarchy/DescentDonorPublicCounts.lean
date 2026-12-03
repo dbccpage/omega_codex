@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentPublicDegreeNumbers
 
 namespace OAI
 namespace Hierarchy.DescentRawCablePanel

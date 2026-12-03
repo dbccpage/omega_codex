@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripMenuDebitFields
-import hierarchy.ProbePhysicalCatalogue
+import Hierarchy.ProbeStripMenuDebitFields
+import Hierarchy.ProbePhysicalCatalogue
 
 namespace OAI
 /-! # Fixed numerical bounds for the two original finite packet menus -/

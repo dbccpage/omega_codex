@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetMachine
+import Computability.NearSquareRoot.CommonAlphabetMachine
 
 /-! # Building a physical trace of a block sweep from its individual transitions -/
 

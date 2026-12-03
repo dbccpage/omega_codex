@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PointedHopfSlope
+import Geometry.RCD.Transport.PointedHopfSlope
 
 namespace OAI
 

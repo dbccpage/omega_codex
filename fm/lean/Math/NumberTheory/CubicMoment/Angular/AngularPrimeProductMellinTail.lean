@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.decomposition.PrimeProductMellinTail
-import number_theory.cubic_moment.angular.AngularPrimeProductCentered
-import number_theory.cubic_moment.decomposition.PrimeProductPolynomialBounds
-import number_theory.cubic_moment.estimates.ZeroMellinDecay
-import number_theory.cubic_moment.estimates.TwoRangeSignedTail
-import number_theory.cubic_moment.estimates.HeightAveraging
+import NumberTheory.CubicMoment.Decomposition.PrimeProductMellinTail
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductCentered
+import NumberTheory.CubicMoment.Decomposition.PrimeProductPolynomialBounds
+import NumberTheory.CubicMoment.Estimates.ZeroMellinDecay
+import NumberTheory.CubicMoment.Estimates.TwoRangeSignedTail
+import NumberTheory.CubicMoment.Estimates.HeightAveraging
 
 namespace OAI
 

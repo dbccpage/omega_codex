@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityMultivariateGaussian
-import probability.invariant_ising.cavity.CavityStepPrecision
+import Probability.InvariantIsing.Cavity.CavityMultivariateGaussian
+import Probability.InvariantIsing.Cavity.CavityStepPrecision
 
 namespace OAI
 

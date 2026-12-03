@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Basis.Prod
-import geometry.nodal_sets.elliptic.BasisDivergence
+import Geometry.NodalSets.Elliptic.BasisDivergence
 
 namespace OAI
 

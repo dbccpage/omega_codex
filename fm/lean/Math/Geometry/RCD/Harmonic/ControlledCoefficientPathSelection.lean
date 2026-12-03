@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.SobolevFramePathEnergy
-import geometry.rcd.harmonic.AffineVariationSelection
+import Geometry.RCD.Coordinates.SobolevFramePathEnergy
+import Geometry.RCD.Harmonic.AffineVariationSelection
 
 namespace OAI
 

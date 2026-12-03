@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.DomainCounts
+import Combinatorics.EditApproximation.Geometry.DomainCounts
 
 namespace OAI
 

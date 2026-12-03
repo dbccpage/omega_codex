@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.SteinbergWords
-import group_theory.finite_type.TorusAction
+import GroupTheory.FiniteType.SteinbergWords
+import GroupTheory.FiniteType.TorusAction
 
 namespace OAI
 

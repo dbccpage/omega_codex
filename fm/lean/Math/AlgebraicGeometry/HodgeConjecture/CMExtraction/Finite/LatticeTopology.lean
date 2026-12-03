@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.FiniteLattices
-import representation_theory.theta.adelic.CompactOpen
+import RepresentationTheory.Weil.AdelicSplitting.FiniteLattices
+import RepresentationTheory.Theta.Adelic.CompactOpen
 
 /-! # Lattice Topology -/
 

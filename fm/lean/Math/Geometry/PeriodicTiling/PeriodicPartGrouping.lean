@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.FiniteMasks
-import geometry.periodic_tiling.PlaneLattices
+import Geometry.PeriodicTiling.FiniteMasks
+import Geometry.PeriodicTiling.PlaneLattices
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 

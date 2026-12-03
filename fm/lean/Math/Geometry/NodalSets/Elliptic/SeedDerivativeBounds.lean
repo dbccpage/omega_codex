@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealPhaseJet
-import geometry.nodal_sets.elliptic.SeedJetLowerBound
-import geometry.nodal_sets.waves.ExponentialWaveBounds
+import Geometry.NodalSets.Elliptic.RealPhaseJet
+import Geometry.NodalSets.Elliptic.SeedJetLowerBound
+import Geometry.NodalSets.Waves.ExponentialWaveBounds
 
 namespace OAI
 

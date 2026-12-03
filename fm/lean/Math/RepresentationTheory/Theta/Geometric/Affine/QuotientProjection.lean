@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.affine.QuotientPoints
+import RepresentationTheory.Theta.Geometric.Affine.QuotientPoints
 
 /-! # Quotient Projection -/
 

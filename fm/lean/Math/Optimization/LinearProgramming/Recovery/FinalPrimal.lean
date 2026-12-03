@@ -1,8 +1,8 @@
-import optimization.linear_programming.recovery.FinalPrimalCode
-import optimization.linear_programming.recovery.PrimalTable
-import optimization.linear_programming.recovery.WitnessSolve
-import optimization.linear_programming.recovery.WitnessProgramInput
-import optimization.linear_programming.recovery.PublishOdd
+import Optimization.LinearProgramming.Recovery.FinalPrimalCode
+import Optimization.LinearProgramming.Recovery.PrimalTable
+import Optimization.LinearProgramming.Recovery.WitnessSolve
+import Optimization.LinearProgramming.Recovery.WitnessProgramInput
+import Optimization.LinearProgramming.Recovery.PublishOdd
 
 /-! The actual primal output branch assembles and solves the original inhomogeneous
 system and publishes the result in the public registers starting at zero. -/

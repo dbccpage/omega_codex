@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.local_parity.LocalModel
-import geometry.borsuk.matrix_geometry.BlockLine
-import geometry.borsuk.local_parity.LocalRegular
+import Geometry.Borsuk.LocalParity.LocalModel
+import Geometry.Borsuk.MatrixGeometry.BlockLine
+import Geometry.Borsuk.LocalParity.LocalRegular
 
 namespace OAI
 

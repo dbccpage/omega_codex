@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.open.SectionCechNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionCechNaturality
 
 /-! # Cech Map Quasi Iso -/
 

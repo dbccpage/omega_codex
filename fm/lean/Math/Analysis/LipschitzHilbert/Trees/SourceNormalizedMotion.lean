@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceNormalizedDecay
-import analysis.lipschitz_hilbert.phase.SourcePredictionMotion
-import analysis.lipschitz_hilbert.trees.SourcePhysicalPowerGain
+import Analysis.LipschitzHilbert.Trees.SourceNormalizedDecay
+import Analysis.LipschitzHilbert.Phase.SourcePredictionMotion
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalPowerGain
 
 namespace OAI
 

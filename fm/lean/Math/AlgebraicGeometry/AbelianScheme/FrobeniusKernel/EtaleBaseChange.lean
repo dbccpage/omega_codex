@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Etale
-import algebraic_geometry.picard.homomorphisms.Group
+import AlgebraicGeometry.Picard.Homomorphisms.Etale
+import AlgebraicGeometry.Picard.Homomorphisms.Group
 
 /-! # Etale Base Change -/
 

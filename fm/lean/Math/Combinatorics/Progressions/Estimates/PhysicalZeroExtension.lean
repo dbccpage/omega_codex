@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.PhysicalBoxControl
+import Combinatorics.Progressions.Geometry.PhysicalBoxControl
 
 namespace OAI
 

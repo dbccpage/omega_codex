@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.TemplateChaining
+import Probability.SKGap.Localization.TemplateChaining
 
 namespace OAI
 

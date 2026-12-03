@@ -1,5 +1,5 @@
-import geometry.nikodym.GeodesicMaximal
-import geometry.nikodym.SegmentGeodesic
+import Geometry.Nikodym.GeodesicMaximal
+import Geometry.Nikodym.SegmentGeodesic
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.DistinctProductCircuit
-import computability.quantum_factoring.FirstProperEmission
-import computability.quantum_factoring.TableArithmeticEmission
+import Computability.QuantumFactoring.DistinctProductCircuit
+import Computability.QuantumFactoring.FirstProperEmission
+import Computability.QuantumFactoring.TableArithmeticEmission
 
 namespace OAI
 

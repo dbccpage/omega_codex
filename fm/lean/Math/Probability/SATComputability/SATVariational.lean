@@ -1,9 +1,9 @@
-import probability.sat_computability.InterpolationUpper
-import probability.sat_computability.ReplicaPositivity
-import probability.sat_computability.RationalHierarchy
-import probability.sat_computability.RelaxedPressure
-import probability.sat_computability.ExponentContinuity
-import probability.diluted_spin.SymmetricTrialLower
+import Probability.SATComputability.InterpolationUpper
+import Probability.SATComputability.ReplicaPositivity
+import Probability.SATComputability.RationalHierarchy
+import Probability.SATComputability.RelaxedPressure
+import Probability.SATComputability.ExponentContinuity
+import Probability.DilutedSpin.SymmetricTrialLower
 
 namespace OAI
 

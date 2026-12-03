@@ -1,5 +1,5 @@
-import probability.sle.geometry.ActualExplicitTransfer
-import probability.sle.geometry.ActualWienerSupport
+import Probability.SLE.Geometry.ActualExplicitTransfer
+import Probability.SLE.Geometry.ActualWienerSupport
 
 namespace OAI
 

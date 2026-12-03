@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.ConstructedCapGradient
-import geometry.isometric_immersion.caps.UniformOriginalDataCapEstimate
+import Geometry.IsometricImmersion.Caps.ConstructedCapGradient
+import Geometry.IsometricImmersion.Caps.UniformOriginalDataCapEstimate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.PotentialDerivatives
-import analysis.pde.schauder.calculus.schauder.RegularizedMass
+import Analysis.PDE.Schauder.Calculus.Schauder.PotentialDerivatives
+import Analysis.PDE.Schauder.Calculus.Schauder.RegularizedMass
 
 /-! Twice integrating smooth kernels against compactly supported data by parts. -/
 

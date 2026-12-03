@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.ProjectiveTransport
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveTransport
 import Mathlib.AlgebraicGeometry.Properties
 
 /-! # Integral Projective -/

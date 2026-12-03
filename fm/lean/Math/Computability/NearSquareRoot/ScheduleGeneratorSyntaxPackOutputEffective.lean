@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPackOutput
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackOutput
 
 /-! # Primitive recursive packing of sparse compiler output -/
 

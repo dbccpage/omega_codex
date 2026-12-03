@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafIncidentMachine
+import Computability.VPVNP.PairSimulationLeafIncidentMachine
 
 /-!
 # The fixed instruction image and virtual clock of the incident loader

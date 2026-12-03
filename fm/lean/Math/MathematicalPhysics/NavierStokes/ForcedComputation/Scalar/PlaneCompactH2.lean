@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCompactC1L2
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneSobolevL2
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCompactC1L2
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneSobolevL2
 
 namespace OAI
 

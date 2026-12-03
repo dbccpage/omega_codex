@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightInclusion
-import topology.artin_groups.cancellation.SphericalPositiveCancelMonoid
-import topology.artin_groups.harmonic.PositiveDescentSet
-import topology.artin_groups.harmonic.LiftedDeck
+import Topology.ArtinGroups.Realizations.WeightInclusion
+import Topology.ArtinGroups.Cancellation.SphericalPositiveCancelMonoid
+import Topology.ArtinGroups.Harmonic.PositiveDescentSet
+import Topology.ArtinGroups.Harmonic.LiftedDeck
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.ComplexBlockCard
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FiberProjectivity
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexBlockCard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FiberProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
 
 /-! # Component Height Bound -/
 

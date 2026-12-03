@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.ApproximateLipschitz
-import analysis.coulomb_ionization.variational.BindingNuclearSum
-import analysis.coulomb_ionization.radial_bounds.BindingBounds
+import Analysis.CoulombIonization.FormDomain.ApproximateLipschitz
+import Analysis.CoulombIonization.Variational.BindingNuclearSum
+import Analysis.CoulombIonization.RadialBounds.BindingBounds
 
 namespace OAI
 

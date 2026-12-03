@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelNative
-import computability.border_vnp.CubeMeanPhysicalTables
+import Computability.BorderVNP.CubeLabelNative
+import Computability.BorderVNP.CubeMeanPhysicalTables
 
 /-! # Lemma 8.2 on the actual public memory of a packed network
 

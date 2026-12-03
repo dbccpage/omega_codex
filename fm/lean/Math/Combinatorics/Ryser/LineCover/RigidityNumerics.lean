@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.TailNumerics
+import Combinatorics.Ryser.LineCover.TailNumerics
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

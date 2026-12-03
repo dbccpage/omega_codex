@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.CoefficientIdeal
-import algebraic_geometry.resolution.blowups.relative.DifferentialBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBaseChange
 
 /-! # Coefficient Base Change -/
 

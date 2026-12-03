@@ -1,4 +1,4 @@
-import computability.vpvnp.ShiftedPairing
+import Computability.VPVNP.ShiftedPairing
 
 /-!
 # Support of maximal minors

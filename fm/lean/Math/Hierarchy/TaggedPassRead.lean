@@ -1,5 +1,5 @@
-import hierarchy.TaggedPassInputs
-import hierarchy.TaggedSweep
+import Hierarchy.TaggedPassInputs
+import Hierarchy.TaggedSweep
 
 namespace OAI
 /-! # Fixed rectangular scans in the physical digit pass

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BasisIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BasisIsomorphisms
 import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-! # Basis Gluing -/

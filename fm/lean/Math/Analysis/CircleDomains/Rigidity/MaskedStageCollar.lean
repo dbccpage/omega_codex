@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.JordanHoleSelection
-import analysis.circle_domains.rigidity.MaskedStageEnergy
-import analysis.circle_domains.topology.ExteriorSeparation
+import Analysis.CircleDomains.Topology.JordanHoleSelection
+import Analysis.CircleDomains.Rigidity.MaskedStageEnergy
+import Analysis.CircleDomains.Topology.ExteriorSeparation
 
 namespace OAI
 

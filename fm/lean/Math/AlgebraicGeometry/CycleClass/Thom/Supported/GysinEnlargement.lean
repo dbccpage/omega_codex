@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normal.GysinRestriction
-import algebraic_geometry.cycle_class.thom.intersection.Gysin
-import algebraic_geometry.cycle_class.thom.immersion.GlobalSourceNaturality
+import AlgebraicGeometry.CycleClass.Thom.Normal.GysinRestriction
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Gysin
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GlobalSourceNaturality
 
 /-! # Gysin Enlargement -/
 

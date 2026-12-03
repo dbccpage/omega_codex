@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealReconstructionHaar
-import representation_theory.weil.unitary_splitting.BilinearFourierCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.RealReconstructionHaar
+import RepresentationTheory.Weil.UnitarySplitting.BilinearFourierCoordinates
 
 /-! # Real Bilinear Fourier -/
 

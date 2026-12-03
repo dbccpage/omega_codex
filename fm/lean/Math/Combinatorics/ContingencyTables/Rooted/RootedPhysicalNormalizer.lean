@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedFactorialApplication
-import combinatorics.contingency_tables.counting.CompanionPhysicalNormalizer
+import Combinatorics.ContingencyTables.Rooted.RootedFactorialApplication
+import Combinatorics.ContingencyTables.Counting.CompanionPhysicalNormalizer
 
 namespace OAI
 

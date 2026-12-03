@@ -1,8 +1,8 @@
 import Mathlib.Logic.Equiv.Prod
-import computability.perfect_completeness.construction.HiddenBucketBias
-import computability.perfect_completeness.foundations.TerminalCalls
-import computability.perfect_completeness.sampling.CutSamplerRefinement
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Construction.HiddenBucketBias
+import Computability.PerfectCompleteness.Foundations.TerminalCalls
+import Computability.PerfectCompleteness.Sampling.CutSamplerRefinement
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

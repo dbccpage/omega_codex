@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingPublicTerminalBounds
-import combinatorics.contingency_tables.counting.CountingControlBounds
+import Combinatorics.ContingencyTables.Counting.CountingPublicTerminalBounds
+import Combinatorics.ContingencyTables.Counting.CountingControlBounds
 
 namespace OAI
 

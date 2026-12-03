@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialShearAffineExponential
+import Combinatorics.Progressions.Polynomial.PolynomialShearAffineExponential
 
 namespace OAI
 

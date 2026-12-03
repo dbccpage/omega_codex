@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedTerminalPointerPins
-import hierarchy.DescentTerminalPointerPages
+import Hierarchy.DescentNamedTerminalPointerPins
+import Hierarchy.DescentTerminalPointerPages
 
 namespace OAI
 /-! # Reading the genuine two shared exterior fields from the live terminal machine -/

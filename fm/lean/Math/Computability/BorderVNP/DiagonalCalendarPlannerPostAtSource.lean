@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarPhysicalPostOperands
-import computability.border_vnp.DiagonalCalendarArgumentBudget
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarIssuedArgumentAddresses
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.DiagonalWriterPostLayout
+import Computability.BorderVNP.DiagonalCalendarPhysicalPostOperands
+import Computability.BorderVNP.DiagonalCalendarArgumentBudget
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarIssuedArgumentAddresses
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalWriterPostLayout
 
 /-! # The planner post request at the actual startup, prefix and observed header -/
 

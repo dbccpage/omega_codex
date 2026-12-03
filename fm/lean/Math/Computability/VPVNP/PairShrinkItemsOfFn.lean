@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationResidentMapLoopExact
-import computability.vpvnp.PairSimulationShrinkGatherSource
+import Computability.VPVNP.PairSimulationResidentMapLoopExact
+import Computability.VPVNP.PairSimulationShrinkGatherSource
 
 /-!
 # Exact items in a finite resident map row

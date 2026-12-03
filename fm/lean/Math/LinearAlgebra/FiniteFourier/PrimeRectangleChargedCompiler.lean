@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.PrimeCommonCost
-import linear_algebra.finite_fourier.PrimeCommonCostRouting
-import linear_algebra.finite_fourier.PrimeRectangleTransfer
-import linear_algebra.finite_fourier.PrimeRectangleCharged
-import linear_algebra.finite_fourier.PrimeRoutedPieces
-import linear_algebra.finite_fourier.PrimeRoutedUniform
+import LinearAlgebra.FiniteFourier.PrimeCommonCost
+import LinearAlgebra.FiniteFourier.PrimeCommonCostRouting
+import LinearAlgebra.FiniteFourier.PrimeRectangleTransfer
+import LinearAlgebra.FiniteFourier.PrimeRectangleCharged
+import LinearAlgebra.FiniteFourier.PrimeRoutedPieces
+import LinearAlgebra.FiniteFourier.PrimeRoutedUniform
 
 /-! # Charged rectangles of the ordinary prime pencil
 

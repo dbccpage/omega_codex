@@ -1,5 +1,5 @@
-import hierarchy.DescentContactOutputPrice
-import hierarchy.DescentContactOutputFits
+import Hierarchy.DescentContactOutputPrice
+import Hierarchy.DescentContactOutputFits
 
 namespace OAI
 /-! # Bounded native contact date from the original typed fields and the actual preceding calendar -/

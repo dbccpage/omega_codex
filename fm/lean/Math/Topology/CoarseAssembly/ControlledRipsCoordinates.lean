@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ControlledRipsCycles
+import Topology.CoarseAssembly.ControlledRipsCycles
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedCanonicalLogCoefficients
-import probability.invariant_ising.cavity.CavityCompressionFactorBound
-import probability.invariant_ising.cavity.CavityActualErrorRates
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalLogCoefficients
+import Probability.InvariantIsing.Cavity.CavityCompressionFactorBound
+import Probability.InvariantIsing.Cavity.CavityActualErrorRates
 
 namespace OAI
 

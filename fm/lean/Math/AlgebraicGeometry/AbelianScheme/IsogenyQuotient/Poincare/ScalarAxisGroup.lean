@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.AxisFrameOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.AxisFrameOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarOrigin
 
 /-! # Scalar Axis Group -/
 

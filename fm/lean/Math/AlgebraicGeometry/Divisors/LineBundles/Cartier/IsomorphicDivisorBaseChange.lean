@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.relative.CartierBaseChange
-import algebraic_geometry.divisors.line_bundles.cartier.IdealPullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealPullbackIso
 
 /-! # Isomorphic Divisor Base Change -/
 

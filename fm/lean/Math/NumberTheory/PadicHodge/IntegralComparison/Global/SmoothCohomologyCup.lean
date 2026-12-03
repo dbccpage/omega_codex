@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ManifoldWedgeLeibniz
-import number_theory.padic_hodge.integral_comparison.cochain.CupNaturality
-import analysis.differential_forms.manifold.ClosedPullback
+import NumberTheory.PadicHodge.IntegralComparison.ManifoldWedgeLeibniz
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.CupNaturality
+import Analysis.DifferentialForms.Manifold.ClosedPullback
 
 /-! # Smooth Cohomology Cup -/
 

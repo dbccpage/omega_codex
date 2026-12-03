@@ -1,7 +1,7 @@
-import analysis.circle_domains.LengthArea
-import analysis.circle_domains.sobolev.SourceArea
-import analysis.circle_domains.sobolev.TargetArea
-import analysis.circle_domains.rigidity.FluxLimit
+import Analysis.CircleDomains.LengthArea
+import Analysis.CircleDomains.Sobolev.SourceArea
+import Analysis.CircleDomains.Sobolev.TargetArea
+import Analysis.CircleDomains.Rigidity.FluxLimit
 
 namespace OAI
 

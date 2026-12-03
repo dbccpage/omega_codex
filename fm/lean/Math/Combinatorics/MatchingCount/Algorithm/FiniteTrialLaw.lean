@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.FiniteStage
-import combinatorics.matching_count.algorithm.RationalScale
-import combinatorics.matching_count.algorithm.RationalStart
+import Combinatorics.MatchingCount.Algorithm.FiniteStage
+import Combinatorics.MatchingCount.Algorithm.RationalScale
+import Combinatorics.MatchingCount.Algorithm.RationalStart
 
 namespace OAI
 

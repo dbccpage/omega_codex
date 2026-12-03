@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRecordsCursorWords
-import computability.vpvnp.CompressorRecordsCursorScan
-import computability.vpvnp.CursorCompressionBudget
-import computability.vpvnp.PolynomialBounds
-import computability.vpvnp.RAMWordBounds
+import Computability.VPVNP.CompressorRecordsCursorWords
+import Computability.VPVNP.CompressorRecordsCursorScan
+import Computability.VPVNP.CursorCompressionBudget
+import Computability.VPVNP.PolynomialBounds
+import Computability.VPVNP.RAMWordBounds
 
 /-!
 # Word space for initializing the cursor records

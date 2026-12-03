@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.JointPivotProfileBudget
-import combinatorics.progressions.linear.KernelCoefficientDensity
-import combinatorics.progressions.sampling.CoefficientGridRate
+import Combinatorics.Progressions.Dynamics.JointPivotProfileBudget
+import Combinatorics.Progressions.Linear.KernelCoefficientDensity
+import Combinatorics.Progressions.Sampling.CoefficientGridRate
 
 namespace OAI
 

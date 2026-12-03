@@ -1,6 +1,6 @@
-import computability.integer_multiplication.carry.Many
-import computability.integer_multiplication.carry.Wide
-import computability.integer_multiplication.staff.Tabs
+import Computability.IntegerMultiplication.Carry.Many
+import Computability.IntegerMultiplication.Carry.Wide
+import Computability.IntegerMultiplication.Staff.Tabs
 
 namespace OAI
 namespace Computability

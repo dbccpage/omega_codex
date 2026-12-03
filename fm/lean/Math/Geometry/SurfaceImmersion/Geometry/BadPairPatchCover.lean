@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FinitePairPatchCover
-import geometry.surface_immersion.geometry.SurfaceRegularPairLocus
+import Geometry.SurfaceImmersion.Geometry.FinitePairPatchCover
+import Geometry.SurfaceImmersion.Geometry.SurfaceRegularPairLocus
 
 namespace OAI
 

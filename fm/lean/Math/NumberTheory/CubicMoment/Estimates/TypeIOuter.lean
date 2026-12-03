@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TypeIUniform
+import NumberTheory.CubicMoment.Estimates.TypeIUniform
 
 namespace OAI
 

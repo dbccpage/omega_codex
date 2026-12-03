@@ -1,6 +1,6 @@
-import probability.spanning_forest.CodedMatrixTree
-import probability.spanning_forest.MarkedGram
-import probability.spanning_forest.InclusionPolynomial
+import Probability.SpanningForest.CodedMatrixTree
+import Probability.SpanningForest.MarkedGram
+import Probability.SpanningForest.InclusionPolynomial
 
 namespace OAI
 

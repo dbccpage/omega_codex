@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Fractions
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Fractions
 
 /-! # Differential -/
 

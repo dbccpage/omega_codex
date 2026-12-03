@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.UpperLipschitzEnvelope
+import Analysis.RCDHeat.UpperLipschitzEnvelope
 
 namespace OAI
 

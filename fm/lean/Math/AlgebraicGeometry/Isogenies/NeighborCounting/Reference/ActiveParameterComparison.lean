@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActiveKernelImage
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActiveAmbientData
-import algebraic_geometry.isogenies.neighbor_counting.joint.ActiveAmbientFamilyImage
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActiveKernelImage
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActiveAmbientData
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.ActiveAmbientFamilyImage
 
 /-! # Active Parameter Comparison -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.RegularizedLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.RegularizedLimit
 
 /-! The point-mass coefficient in the distributional Newtonian Hessian. -/
 

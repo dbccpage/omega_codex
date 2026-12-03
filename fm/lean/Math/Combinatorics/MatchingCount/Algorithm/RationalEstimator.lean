@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.RationalObservables
-import combinatorics.matching_count.algorithm.RationalScale
+import Combinatorics.MatchingCount.Algorithm.RationalObservables
+import Combinatorics.MatchingCount.Algorithm.RationalScale
 
 namespace OAI
 

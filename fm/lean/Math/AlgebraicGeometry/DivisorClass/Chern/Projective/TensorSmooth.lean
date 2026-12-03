@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.TensorTransition
-import algebraic_geometry.divisor_class.chern.TensorMetricSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Projective.TensorTransition
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricSmooth
 
 /-! # Tensor Smooth -/
 

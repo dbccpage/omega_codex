@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.MultiplicityHaar
-import analysis.laughlin.four_body.TraceReadout
+import Analysis.Laughlin.FourBody.MultiplicityHaar
+import Analysis.Laughlin.FourBody.TraceReadout
 
 namespace OAI
 

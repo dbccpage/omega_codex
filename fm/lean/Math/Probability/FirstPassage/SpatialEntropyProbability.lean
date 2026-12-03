@@ -1,4 +1,4 @@
-import probability.first_passage.SpatialBadPathCover
+import Probability.FirstPassage.SpatialBadPathCover
 
 namespace OAI
 

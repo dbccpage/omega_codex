@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GridSplit
-import probability.binary_sweep.trajectories.EndpointEvents
+import Probability.BinarySweep.GridBounds.GridSplit
+import Probability.BinarySweep.Trajectories.EndpointEvents
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.BoundedFamilies
+import Analysis.Pureness.Stabilization.BoundedFamilies
 import Mathlib.Topology.Algebra.Order.LiminfLimsup
 
 namespace OAI

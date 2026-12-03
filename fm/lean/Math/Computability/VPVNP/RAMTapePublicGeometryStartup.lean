@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapePublicGeometryPorts
+import Computability.VPVNP.RAMTapePublicGeometryPorts
 
 /-!
 # Public-expression registers initialized from the original site tape

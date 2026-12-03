@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteSewnFieldStaging
-import computability.border_vnp.PackedBankInheritedSiteCharges
-import computability.border_vnp.PackedInheritedWorkSewnCapacity
-import computability.border_vnp.PackedBankFullProgramFields
-import computability.border_vnp.PackedHistorySewnTagModels
+import Computability.BorderVNP.FiniteSewnFieldStaging
+import Computability.BorderVNP.PackedBankInheritedSiteCharges
+import Computability.BorderVNP.PackedInheritedWorkSewnCapacity
+import Computability.BorderVNP.PackedBankFullProgramFields
+import Computability.BorderVNP.PackedHistorySewnTagModels
 
 /-! # Charges of the actual private program after exterior wiring -/
 

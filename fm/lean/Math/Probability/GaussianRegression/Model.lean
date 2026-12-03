@@ -1,4 +1,4 @@
-import probability.projection_moments.Model
+import Probability.ProjectionMoments.Model
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.StepEntropy
-import probability.perceptron.variational.AtomicPairVisitLaw
+import Probability.Perceptron.Variational.StepEntropy
+import Probability.Perceptron.Variational.AtomicPairVisitLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.SetPresentations
+import SetTheory.PartitionPrinciple.Definability.SetPresentations
 
 namespace OAI
 

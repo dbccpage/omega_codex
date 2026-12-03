@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.MedianMean
+import Probability.InvariantIsing.Haar.MedianMean
 
 namespace OAI
 

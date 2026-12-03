@@ -1,9 +1,9 @@
-import computability.vpvnp.LiveHeaderSchedule
-import computability.vpvnp.LiveHeaderDescriptors
-import computability.vpvnp.LiveHeaderBounded
-import computability.vpvnp.LiveHeaderAllocated
-import computability.vpvnp.LivePrimedGroupIndices
-import computability.vpvnp.LiveStageOperands
+import Computability.VPVNP.LiveHeaderSchedule
+import Computability.VPVNP.LiveHeaderDescriptors
+import Computability.VPVNP.LiveHeaderBounded
+import Computability.VPVNP.LiveHeaderAllocated
+import Computability.VPVNP.LivePrimedGroupIndices
+import Computability.VPVNP.LiveStageOperands
 
 /-!
 # The live group's native header program

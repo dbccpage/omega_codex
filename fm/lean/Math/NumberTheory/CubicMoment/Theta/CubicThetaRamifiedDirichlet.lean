@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedDenominator
-import number_theory.cubic_moment.theta.CubicThetaPrimeDirichlet
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedDenominator
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDirichlet
 
 namespace OAI
 

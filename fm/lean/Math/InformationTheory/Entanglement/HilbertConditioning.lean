@@ -1,6 +1,6 @@
-import information_theory.entanglement.FullQuantumConsumer
-import information_theory.entanglement.ConditionedLaw
-import information_theory.entanglement.HilbertLawScale
+import InformationTheory.Entanglement.FullQuantumConsumer
+import InformationTheory.Entanglement.ConditionedLaw
+import InformationTheory.Entanglement.HilbertLawScale
 
 namespace OAI
 

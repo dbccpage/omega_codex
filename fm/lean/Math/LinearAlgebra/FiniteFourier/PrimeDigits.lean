@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Cyclic
+import LinearAlgebra.FiniteFourier.Cyclic
 
 /-! # Tensor powers of a fixed prime Fourier kernel
 

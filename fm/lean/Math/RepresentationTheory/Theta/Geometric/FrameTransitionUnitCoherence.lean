@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.TransitionUnits
-import representation_theory.theta.geometric.OpenFrameScalars
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TransitionUnits
+import RepresentationTheory.Theta.Geometric.OpenFrameScalars
 
 /-! # Frame Transition Unit Coherence -/
 

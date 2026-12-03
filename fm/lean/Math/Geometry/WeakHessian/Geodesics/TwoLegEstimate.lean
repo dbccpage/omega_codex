@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.EntropyDensityBounds
+import Geometry.WeakHessian.Entropy.EntropyDensityBounds
 
 namespace OAI
 

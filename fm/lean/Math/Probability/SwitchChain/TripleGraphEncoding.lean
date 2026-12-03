@@ -1,4 +1,4 @@
-import probability.switch_chain.TripleMatrixEncoding
+import Probability.SwitchChain.TripleMatrixEncoding
 
 namespace OAI
 

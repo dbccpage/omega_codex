@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiIntegralAdditivity
-import geometry.rcd.transport.ReducedDyadicChord
+import Geometry.RCD.Transport.RenyiIntegralAdditivity
+import Geometry.RCD.Transport.ReducedDyadicChord
 
 namespace OAI
 

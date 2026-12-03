@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.CapHotTransportBalance
-import mathematical_physics.boltzmann.branching.RawPairCompactness
-import mathematical_physics.boltzmann.branching.TightCapFamily
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Approximation.CapHotTransportBalance
+import MathematicalPhysics.Boltzmann.Branching.RawPairCompactness
+import MathematicalPhysics.Boltzmann.Branching.TightCapFamily
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

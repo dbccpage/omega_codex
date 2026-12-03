@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitProjectionPairing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitProjectionPairing
 
 namespace OAI
 

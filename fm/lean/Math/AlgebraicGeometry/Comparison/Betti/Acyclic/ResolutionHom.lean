@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.acyclic.ResolutionCycles
+import AlgebraicGeometry.Comparison.Betti.Acyclic.ResolutionCycles
 
 /-! # Resolution Hom -/
 

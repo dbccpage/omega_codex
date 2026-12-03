@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.UniformLinearChartedMeanFamily
-import geometry.surface_immersion.atlas.AtlasPhaseStability
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Correction.UniformLinearChartedMeanFamily
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseStability
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

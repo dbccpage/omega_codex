@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ProductFactorDiameter
+import Geometry.RCD.Metric.ProductFactorDiameter
 
 namespace OAI
 

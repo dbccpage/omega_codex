@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianUnitMetric
-import geometry.taming_compatibility.differential_forms.HermitianCombinedForms
+import Geometry.TamingCompatibility.DifferentialForms.HermitianUnitMetric
+import Geometry.TamingCompatibility.DifferentialForms.HermitianCombinedForms
 
 namespace OAI
 

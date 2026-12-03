@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTableStageHeader
-import computability.near_square_root.CRTTablePackedSchedule
-import computability.integer_multiplication.carry.Small
+import Computability.NearSquareRoot.CRTTableStageHeader
+import Computability.NearSquareRoot.CRTTablePackedSchedule
+import Computability.IntegerMultiplication.Carry.Small
 
 /-! # Uniform generation of the full ordered stream of CRT stage headers -/
 

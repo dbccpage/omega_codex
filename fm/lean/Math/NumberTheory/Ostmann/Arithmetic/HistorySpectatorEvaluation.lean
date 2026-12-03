@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryFiniteFieldReversal
-import number_theory.ostmann.arithmetic.HistorySpectatorDenominator
-import number_theory.ostmann.construction.HistoryFactorization
+import NumberTheory.Ostmann.Arithmetic.HistoryFiniteFieldReversal
+import NumberTheory.Ostmann.Arithmetic.HistorySpectatorDenominator
+import NumberTheory.Ostmann.Construction.HistoryFactorization
 
 namespace OAI
 

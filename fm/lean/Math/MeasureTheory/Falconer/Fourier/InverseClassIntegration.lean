@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.InverseClassExpansion
-import measure_theory.falconer.angular.InverseSphereFubini
-import measure_theory.falconer.estimates.SpatialEndpointFamily
+import MeasureTheory.Falconer.Estimates.InverseClassExpansion
+import MeasureTheory.Falconer.Angular.InverseSphereFubini
+import MeasureTheory.Falconer.Estimates.SpatialEndpointFamily
 
 namespace OAI
 

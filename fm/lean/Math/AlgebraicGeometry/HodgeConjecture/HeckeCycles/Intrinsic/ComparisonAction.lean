@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseModel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Presentation
-import algebraic_geometry.abelian_scheme.tate_comparison.Cohomology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Presentation
+import AlgebraicGeometry.AbelianScheme.TateComparison.Cohomology
 
 /-! # Comparison Action -/
 

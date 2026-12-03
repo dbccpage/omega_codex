@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStageLedger
-import computability.near_square_root.InterchangeStageScript
+import Computability.NearSquareRoot.InterchangeStageLedger
+import Computability.NearSquareRoot.InterchangeStageScript
 
 /-!
 # Shared rectangle routing for one sum of address changes

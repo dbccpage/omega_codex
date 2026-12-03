@@ -1,4 +1,4 @@
-import analysis.product_spaces.Model
+import Analysis.ProductSpaces.Model
 
 namespace OAI
 

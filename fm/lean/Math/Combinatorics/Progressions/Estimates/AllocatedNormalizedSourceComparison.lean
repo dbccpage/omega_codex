@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedNormalizedConstructedMixture
+import Combinatorics.Progressions.Probability.AllocatedNormalizedConstructedMixture
 
 namespace OAI
 

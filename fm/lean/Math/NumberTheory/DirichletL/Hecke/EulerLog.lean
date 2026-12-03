@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Boundary
-import number_theory.dirichlet_l.LogarithmicControl
+import NumberTheory.DirichletL.Hecke.Boundary
+import NumberTheory.DirichletL.LogarithmicControl
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 

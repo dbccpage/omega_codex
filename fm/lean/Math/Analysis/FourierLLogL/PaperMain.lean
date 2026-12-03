@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.Main
+import Analysis.FourierLLogL.Main
 
 open MeasureTheory Filter
 open scoped BigOperators Topology

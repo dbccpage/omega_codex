@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.Prerequisites
-import representation_theory.theta.adelic.Prerequisites
+import RepresentationTheory.Hecke.RadialDilation.Prerequisites
+import RepresentationTheory.Theta.Adelic.Prerequisites
 
 /-! # Cotangent Bundle Transport -/
 

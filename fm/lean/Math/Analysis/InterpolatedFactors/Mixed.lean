@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Splitting
+import Analysis.InterpolatedFactors.Splitting
 
 namespace OAI
 

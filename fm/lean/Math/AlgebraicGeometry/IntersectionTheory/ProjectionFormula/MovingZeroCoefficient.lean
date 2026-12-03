@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.MovingSupport
-import algebraic_geometry.intersection_theory.projection_formula.projective.EndpointMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovingSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.EndpointMultiplicity
 
 /-! # Moving Zero Coefficient -/
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.hermite.Multi
+import Geometry.Convex.GeneralMahler.Hermite.Multi
 
 namespace OAI
 /-! Vanishing of all chaos coefficients implies vanishing a.e.; proof via

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.duality.WitnessEntropy
-import linear_algebra.matrix_multiplication.duality.ScriptIndependence
-import linear_algebra.matrix_multiplication.duality.TerminationIndependence
-import linear_algebra.matrix_multiplication.duality.InformationSchedule
+import LinearAlgebra.MatrixMultiplication.Duality.WitnessEntropy
+import LinearAlgebra.MatrixMultiplication.Duality.ScriptIndependence
+import LinearAlgebra.MatrixMultiplication.Duality.TerminationIndependence
+import LinearAlgebra.MatrixMultiplication.Duality.InformationSchedule
 
 namespace OAI
 

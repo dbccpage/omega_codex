@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryLocalSelectors
-import combinatorics.edit_approximation.queries.QueryRefinementGather
-import combinatorics.edit_approximation.queries.QueryRefinementFinish
+import Combinatorics.EditApproximation.Queries.QueryLocalSelectors
+import Combinatorics.EditApproximation.Queries.QueryRefinementGather
+import Combinatorics.EditApproximation.Queries.QueryRefinementFinish
 
 namespace OAI
 

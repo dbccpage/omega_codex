@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.FrameIntersectionCosts
-import combinatorics.hadwiger_counterexample.CellPruning
+import Combinatorics.HadwigerCounterexample.FrameIntersectionCosts
+import Combinatorics.HadwigerCounterexample.CellPruning
 
 namespace OAI
 

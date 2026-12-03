@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.ProjectiveEmbedding
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.ProjectiveEmbedding
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 
 /-! # Projectivity -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryRawOperandOrigin
-import hierarchy.DescentPrivateRawLabels
-import hierarchy.DescentDatedCableJobCatalog
-import hierarchy.DescentOrdinaryBornRoleNumerals
+import Hierarchy.DescentOrdinaryRawOperandOrigin
+import Hierarchy.DescentPrivateRawLabels
+import Hierarchy.DescentDatedCableJobCatalog
+import Hierarchy.DescentOrdinaryBornRoleNumerals
 
 namespace OAI
 /-! The original matched cable and typed selector of a newborn party's physical operand. -/

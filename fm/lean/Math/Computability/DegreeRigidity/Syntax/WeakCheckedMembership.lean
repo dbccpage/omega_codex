@@ -1,6 +1,6 @@
-import computability.degree_rigidity.syntax.CheckedMembershipSeparation
-import computability.degree_rigidity.syntax.WeakCheckedValue
-import computability.degree_rigidity.cohen_forcing.WeakForcingCode
+import Computability.DegreeRigidity.Syntax.CheckedMembershipSeparation
+import Computability.DegreeRigidity.Syntax.WeakCheckedValue
+import Computability.DegreeRigidity.CohenForcing.WeakForcingCode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.Semigroup
+import Probability.SphericalField.Heat.Semigroup
 
 namespace OAI
 

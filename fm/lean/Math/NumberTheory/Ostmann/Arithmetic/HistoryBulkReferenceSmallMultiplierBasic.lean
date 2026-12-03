@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallGiantTransportExtension
-import number_theory.ostmann.arithmetic.HistorySignedResidueWeightedAverages
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallGiantTransportExtension
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueWeightedAverages
 
 namespace OAI
 

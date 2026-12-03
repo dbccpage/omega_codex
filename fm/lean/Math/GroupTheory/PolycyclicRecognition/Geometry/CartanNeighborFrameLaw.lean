@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCellTransport
-import group_theory.polycyclic_recognition.geometry.CartanCellProbability
-import group_theory.polycyclic_recognition.analysis.CellProbabilityTransport
-import group_theory.polycyclic_recognition.geometry.CartanSampledProbeFrames
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellTransport
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellProbability
+import GroupTheory.PolycyclicRecognition.Analysis.CellProbabilityTransport
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSampledProbeFrames
 
 namespace OAI
 

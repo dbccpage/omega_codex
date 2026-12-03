@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ForwardDifference
+import NumberTheory.JointDickman.Amplification.ForwardDifference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ProductAlgebras
+import RingTheory.DirectFiniteness.ProductAlgebras
 
 namespace OAI
 

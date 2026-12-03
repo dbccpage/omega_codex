@@ -1,4 +1,4 @@
-import computability.integer_multiplication.dune.Gate
+import Computability.IntegerMultiplication.Dune.Gate
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SemifiniteFactor
+import Analysis.KadisonKastler.SemifiniteFactor
 
 namespace OAI
 

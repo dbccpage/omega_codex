@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.WeightedCoefficients
+import LinearAlgebra.FiniteFourier.WeightedCoefficients
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Algebra.Polynomial.Eval.Degree
 

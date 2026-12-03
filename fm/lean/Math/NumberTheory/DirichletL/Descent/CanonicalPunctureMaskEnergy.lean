@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CanonicalPunctureMask
+import NumberTheory.DirichletL.Descent.CanonicalPunctureMask
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PointModulePushforward
-import algebraic_geometry.comparison.betti.StalkPointModuleAdjunction
+import AlgebraicGeometry.Comparison.Betti.PointModulePushforward
+import AlgebraicGeometry.Comparison.Betti.StalkPointModuleAdjunction
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackContinuous
 
 /-! # Pullback Stalk -/

@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.Unpadding
-import analysis.fourier.wave_packets.rough.packet.GluedSlices
+import Analysis.Fourier.WavePackets.Rough.Packet.Unpadding
+import Analysis.Fourier.WavePackets.Rough.Packet.GluedSlices
 
 noncomputable section
 open Set Filter Module

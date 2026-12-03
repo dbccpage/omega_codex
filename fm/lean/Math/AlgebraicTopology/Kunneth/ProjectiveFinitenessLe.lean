@@ -1,7 +1,7 @@
-import algebraic_topology.kunneth.CapFinitenessOf
-import algebraic_topology.duality.poincare.Manifold
-import algebraic_geometry.betti.ProjectivePresentationCohomology
-import algebraic_topology.cohomology.singular.UniversalCoefficient
+import AlgebraicTopology.Kunneth.CapFinitenessOf
+import AlgebraicTopology.Duality.Poincare.Manifold
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Projective Finiteness Le -/

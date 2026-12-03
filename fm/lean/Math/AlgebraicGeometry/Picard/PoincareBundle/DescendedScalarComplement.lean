@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.PullbackCancellation
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.PullbackCancellation
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Descended Scalar Complement -/
 

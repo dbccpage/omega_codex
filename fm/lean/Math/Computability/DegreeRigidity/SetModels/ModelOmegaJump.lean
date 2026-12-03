@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.JumpIterationFormula
+import Computability.DegreeRigidity.Computability.JumpIterationFormula
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.OperationParameterNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackMonoidIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.OperationParameterNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackMonoidIso
 
 /-! # Monoid Hom Universal Morphism -/
 

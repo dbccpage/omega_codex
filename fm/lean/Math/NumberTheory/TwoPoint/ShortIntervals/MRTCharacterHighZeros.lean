@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTCharacterLogGrowth
-import number_theory.two_point.short_intervals.MRTPrincipalCorrection
-import number_theory.two_point.short_intervals.MRTCharacterPositivity
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterLogGrowth
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrincipalCorrection
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterPositivity
 import StrongPNT.Erdos970.PNT4_ZeroFreeRegion
 
 namespace OAI

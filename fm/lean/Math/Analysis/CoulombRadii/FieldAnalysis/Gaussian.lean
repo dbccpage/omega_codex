@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.CoulombKernelFiveHalvesIntegrable
+import Analysis.CoulombRadii.Packets.CoulombKernelFiveHalvesIntegrable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformCopy
-import optimization.linear_programming.geometry.UniformTable
+import Optimization.LinearProgramming.Geometry.UniformCopy
+import Optimization.LinearProgramming.Geometry.UniformTable
 import Mathlib.Data.Matrix.Mul
 
 /-! Compute the rational residual projector I−P by a uniform table pass. -/

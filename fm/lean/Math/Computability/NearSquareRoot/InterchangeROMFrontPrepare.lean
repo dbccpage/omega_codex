@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMFrontCost
-import computability.near_square_root.InterchangeROMExpose
+import Computability.NearSquareRoot.InterchangeROMFrontCost
+import Computability.NearSquareRoot.InterchangeROMExpose
 
 /-! # The two endpoint leaf calls in the shared physical prelude -/
 

@@ -1,5 +1,5 @@
-import analysis.hot_spots.Sobolev
-import analysis.hot_spots.DiskKernel
+import Analysis.HotSpots.Sobolev
+import Analysis.HotSpots.DiskKernel
 
 namespace OAI
 

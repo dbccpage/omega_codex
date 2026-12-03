@@ -1,5 +1,5 @@
-import probability.switch_chain.SliceOperatorComparison
-import probability.switch_chain.SliceFrameProjection
+import Probability.SwitchChain.SliceOperatorComparison
+import Probability.SwitchChain.SliceFrameProjection
 
 namespace OAI
 

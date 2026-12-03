@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantIndependentModulusBasic
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActualComparison
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantIndependentModulusBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActualComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.RestrictionFiber
-import algebraic_geometry.hodge_conjecture.cm_extraction.SubgroupPullbackCoherence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.RestrictionFiber
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SubgroupPullbackCoherence
 
 /-! # Restriction Subgroups -/
 

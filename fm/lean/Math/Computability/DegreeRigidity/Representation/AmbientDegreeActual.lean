@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.AmbientDegreeBinding
+import Computability.DegreeRigidity.Representation.AmbientDegreeBinding
 
 namespace OAI
 

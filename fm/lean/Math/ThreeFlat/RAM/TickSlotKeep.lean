@@ -1,4 +1,4 @@
-import three_flat.diagonal.TickScratchRegion
+import ThreeFlat.Diagonal.TickScratchRegion
 
 namespace OAI
 namespace ThreeFlat.RAM.TickTerminalRoot

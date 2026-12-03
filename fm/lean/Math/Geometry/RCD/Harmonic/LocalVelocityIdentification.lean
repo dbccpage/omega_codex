@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SobolevLevelChain
+import Geometry.RCD.Sobolev.SobolevLevelChain
 
 namespace OAI
 

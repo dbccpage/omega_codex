@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Full instruction text and execution time of the ordinary matcher -/

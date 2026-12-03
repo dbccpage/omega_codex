@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.TruncatedFunctorIso
-import number_theory.padic_hodge.geometric_comparison.de_rham.AdapterNaturality
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.AdapterNaturality
 
 /-! # Filtration Pullback -/
 

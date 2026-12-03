@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeDiagonalWordTotal
+import Analysis.KadisonKastler.FreeDiagonalWordTotal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldHeightBoundaryContinuity
-import probability.invariant_ising.magnetic.MagneticImplicitBias
-import probability.invariant_ising.magnetic.MagneticFieldLevels
+import Probability.InvariantIsing.Fields.FieldHeightBoundaryContinuity
+import Probability.InvariantIsing.Magnetic.MagneticImplicitBias
+import Probability.InvariantIsing.Magnetic.MagneticFieldLevels
 
 namespace OAI
 

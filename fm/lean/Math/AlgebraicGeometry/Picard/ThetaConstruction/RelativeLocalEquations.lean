@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeChartEquations
-import algebraic_geometry.picard.theta_construction.RelativeZeroScheme
-import representation_theory.theta.geometric.SubobjectPullbackPoints
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeChartEquations
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeZeroScheme
+import RepresentationTheory.Theta.Geometric.SubobjectPullbackPoints
 
 /-! # Relative Local Equations -/
 

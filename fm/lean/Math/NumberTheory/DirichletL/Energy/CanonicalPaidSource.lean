@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.CanonicalLiveCapacity
+import NumberTheory.DirichletL.Energy.CanonicalLiveCapacity
 
 namespace OAI
 

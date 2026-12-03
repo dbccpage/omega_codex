@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedProductPrefactorMasks
-import combinatorics.progressions.estimates.PreparedUniformEarlyRadiusWithCutoff
-import combinatorics.progressions.geometry.AllocatedRowSlicedIdealCoordinates
+import Combinatorics.Progressions.Estimates.AllocatedProductPrefactorMasks
+import Combinatorics.Progressions.Estimates.PreparedUniformEarlyRadiusWithCutoff
+import Combinatorics.Progressions.Geometry.AllocatedRowSlicedIdealCoordinates
 
 namespace OAI
 

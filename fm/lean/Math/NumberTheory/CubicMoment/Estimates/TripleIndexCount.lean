@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmoothPartitionCount
+import NumberTheory.CubicMoment.Estimates.SmoothPartitionCount
 import Mathlib.Order.Interval.Finset.Nat
 
 namespace OAI

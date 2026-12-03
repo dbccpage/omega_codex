@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereCapBox
-import measure_theory.falconer.estimates.RotatedLaws
+import MeasureTheory.Falconer.Angular.SphereCapBox
+import MeasureTheory.Falconer.Estimates.RotatedLaws
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 namespace OAI

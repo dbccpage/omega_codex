@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterRename
-import computability.vpvnp.PrimedStackRAMNodeRun
+import Computability.VPVNP.PrimedCounterRename
+import Computability.VPVNP.PrimedStackRAMNodeRun
 
 /-!
 # Administrative calls of the scheduled pair parser

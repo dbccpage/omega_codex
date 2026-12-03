@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterClockCost
-import hierarchy.TaggedShorterHistoryOrder
+import Hierarchy.TaggedShorterClockCost
+import Hierarchy.TaggedShorterHistoryOrder
 
 namespace OAI
 /-! # The bit cost of the fixed 72-label terminal CPU and its sorted record history -/

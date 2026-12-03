@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallBUnboundedTail
+import NumberTheory.CubicMoment.Estimates.SmallBUnboundedTail
 
 namespace OAI
 

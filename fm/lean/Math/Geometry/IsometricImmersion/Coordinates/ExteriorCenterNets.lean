@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.coordinates.ExteriorAnnuli
+import Geometry.IsometricImmersion.Coordinates.ExteriorAnnuli
 
 namespace OAI
 

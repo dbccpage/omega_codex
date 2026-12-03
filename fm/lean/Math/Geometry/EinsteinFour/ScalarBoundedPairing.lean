@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelContinuousEmbedding
+import Geometry.EinsteinFour.ScalarPoissonKernelContinuousEmbedding
 import Mathlib.Analysis.Normed.Operator.Banach
 
 namespace OAI

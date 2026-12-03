@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedCoefficientRemainder
+import Combinatorics.Progressions.Estimates.NormalizedCoefficientRemainder
 
 namespace OAI
 

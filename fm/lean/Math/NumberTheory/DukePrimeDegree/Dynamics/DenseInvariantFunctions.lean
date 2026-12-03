@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.MautnerLatticeL2
+import NumberTheory.DukePrimeDegree.Dynamics.MautnerLatticeL2
 
 namespace OAI
 

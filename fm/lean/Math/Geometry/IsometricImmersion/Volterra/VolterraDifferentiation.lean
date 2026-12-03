@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.curvature.CurvatureParameter
+import Geometry.IsometricImmersion.Curvature.CurvatureParameter
 
 namespace OAI
 

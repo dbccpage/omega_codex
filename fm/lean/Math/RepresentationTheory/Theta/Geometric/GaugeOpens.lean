@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.IsoGaugeCompatibility
+import RepresentationTheory.Theta.Geometric.IsoGaugeCompatibility
 
 /-! # Gauge Opens -/
 

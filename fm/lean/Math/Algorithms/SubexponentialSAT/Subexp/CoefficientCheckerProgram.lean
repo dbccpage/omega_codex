@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CoefficientPascalProgram
-import algorithms.subexponential_sat.subexp.BlockSearchPreparation
-import algorithms.subexponential_sat.ExecClauseCost
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CoefficientPascalProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPreparation
+import Algorithms.SubexponentialSAT.ExecClauseCost
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
 
 namespace OAI.Algorithms
 

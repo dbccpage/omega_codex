@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.BlockAlignment
+import Combinatorics.EditDistance.BlockAlignment
 
 namespace OAI
 

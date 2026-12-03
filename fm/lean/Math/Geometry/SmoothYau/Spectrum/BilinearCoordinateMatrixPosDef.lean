@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.geometry.CoordinateMetricFirstCoefficient
-import geometry.smooth_yau.smoothness.DistanceSquare
-import geometry.smooth_yau.smoothness.LinearMetricForm
-import geometry.smooth_yau.smoothness.NormIteratedFDerivCompLinear
+import Geometry.SmoothYau.Geometry.CoordinateMetricFirstCoefficient
+import Geometry.SmoothYau.Smoothness.DistanceSquare
+import Geometry.SmoothYau.Smoothness.LinearMetricForm
+import Geometry.SmoothYau.Smoothness.NormIteratedFDerivCompLinear
 
 namespace OAI
 

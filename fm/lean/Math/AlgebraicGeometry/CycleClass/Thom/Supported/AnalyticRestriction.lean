@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.supported.Map
-import algebraic_geometry.divisor_class.chern.SupportedDivisorSum
+import AlgebraicGeometry.CycleClass.Thom.Supported.Map
+import AlgebraicGeometry.DivisorClass.Chern.SupportedDivisorSum
 
 /-! # Analytic Restriction -/
 

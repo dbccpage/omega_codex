@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.PlaneChart
-import mathematical_physics.boltzmann.collision.AxialJointAnalytic
+import MathematicalPhysics.Boltzmann.Branching.PlaneChart
+import MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic
 
 namespace OAI
 

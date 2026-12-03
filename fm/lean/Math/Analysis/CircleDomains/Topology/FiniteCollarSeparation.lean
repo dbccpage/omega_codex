@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphericalCollarSplicing
-import analysis.circle_domains.selection.FirstEntryRestriction
+import Analysis.CircleDomains.Topology.SphericalCollarSplicing
+import Analysis.CircleDomains.Selection.FirstEntryRestriction
 
 namespace OAI
 

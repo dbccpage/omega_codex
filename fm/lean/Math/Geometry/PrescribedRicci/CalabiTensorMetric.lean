@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.ArrayWirtinger
-import geometry.prescribed_ricci.ChernConnection
+import Geometry.PrescribedRicci.ArrayWirtinger
+import Geometry.PrescribedRicci.ChernConnection
 
 namespace OAI
 

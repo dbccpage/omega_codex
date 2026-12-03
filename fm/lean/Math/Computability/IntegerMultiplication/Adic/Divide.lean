@@ -1,4 +1,4 @@
-import computability.integer_multiplication.adic.Finite
+import Computability.IntegerMultiplication.Adic.Finite
 
 namespace OAI
 namespace Computability

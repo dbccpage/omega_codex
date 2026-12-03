@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexHeckePointIndependence
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldCoverPointAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexHeckePointIndependence
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldCoverPointAction
 
 /-! # Hecke End Descent -/
 

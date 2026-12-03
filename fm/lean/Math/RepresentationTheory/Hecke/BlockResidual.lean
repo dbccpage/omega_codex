@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.RationalResidual
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoordinateDualHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.RationalResidual
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoordinateDualHecke
 
 /-! # Block Residual -/
 

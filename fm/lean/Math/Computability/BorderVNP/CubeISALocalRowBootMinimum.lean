@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowLabelBoot
-import computability.border_vnp.CubeISALengthScan
+import Computability.BorderVNP.CubeISALocalRowLabelBoot
+import Computability.BorderVNP.CubeISALengthScan
 
 /-! # Native least-coordinate check on the physical public declaration
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.Sum
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.Sum
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.IrreducibleDef
 

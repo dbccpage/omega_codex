@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.approximation.SectionZeroSupport
-import number_theory.pi_exponent.geometry.ReducedComponentStalk
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Approximation.SectionZeroSupport
+import NumberTheory.PiExponent.Geometry.ReducedComponentStalk
 
 namespace OAI
 

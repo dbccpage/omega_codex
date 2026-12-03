@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # The two cost columns and the final strict layout comparison -/

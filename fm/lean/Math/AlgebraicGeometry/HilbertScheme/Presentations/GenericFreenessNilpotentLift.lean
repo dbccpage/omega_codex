@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.NilpotentFreeLifting
-import algebraic_geometry.hilbert_scheme.presentations.principal.LocalizationFreeRefinement
+import AlgebraicGeometry.HilbertScheme.Presentations.NilpotentFreeLifting
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.LocalizationFreeRefinement
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Generic Freeness Nilpotent Lift -/

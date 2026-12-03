@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.AeAcRepresentativeMeasurable
-import geometry.weak_hessian.measure.AeDerivLevel
+import Geometry.WeakHessian.Sobolev.AeAcRepresentativeMeasurable
+import Geometry.WeakHessian.Measure.AeDerivLevel
 
 namespace OAI
 

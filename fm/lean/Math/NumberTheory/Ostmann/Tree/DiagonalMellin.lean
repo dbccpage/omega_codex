@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.AffinePairIdentity
-import number_theory.ostmann.tree.MellinTransform
-import number_theory.ostmann.tree.PairSpectrum
+import NumberTheory.Ostmann.Tree.AffinePairIdentity
+import NumberTheory.Ostmann.Tree.MellinTransform
+import NumberTheory.Ostmann.Tree.PairSpectrum
 
 namespace OAI
 

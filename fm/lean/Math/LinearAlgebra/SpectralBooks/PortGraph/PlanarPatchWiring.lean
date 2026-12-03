@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PortWiring
-import linear_algebra.spectral_books.planar_patch.PlanarPatchTriangulation
+import LinearAlgebra.SpectralBooks.PortWiring
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTriangulation
 
 /-! # Placing port equality checks on triangulation edges
 

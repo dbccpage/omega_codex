@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedArchivePrefix
-import hierarchy.DescentProfiledResetOperandPanels
-import hierarchy.DescentMatchedInheritedRoles
-import hierarchy.DescentProfiledOriginalMeasures
+import Hierarchy.DescentNamedArchivePrefix
+import Hierarchy.DescentProfiledResetOperandPanels
+import Hierarchy.DescentMatchedInheritedRoles
+import Hierarchy.DescentProfiledOriginalMeasures
 
 namespace OAI
 /-! # The inherited primitive source at an actual registered reset event -/

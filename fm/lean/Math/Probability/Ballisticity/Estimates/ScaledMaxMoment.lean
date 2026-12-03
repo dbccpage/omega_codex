@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.FullCapTransfer
+import Probability.Ballisticity.Estimates.FullCapTransfer
 
 namespace OAI
 

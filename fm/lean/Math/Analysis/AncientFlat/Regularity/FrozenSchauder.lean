@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.TimeRescaling
-import analysis.ancient_flat.regularity.ConstantSchauder
+import Analysis.AncientFlat.Evolution.TimeRescaling
+import Analysis.AncientFlat.Regularity.ConstantSchauder
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.WeightedChartRingEvaluation
-import number_theory.pi_exponent.polynomials.GlobalPolynomialCoefficientLaw
+import NumberTheory.PiExponent.LocalAlgebra.WeightedChartRingEvaluation
+import NumberTheory.PiExponent.Polynomials.GlobalPolynomialCoefficientLaw
 
 namespace OAI
 

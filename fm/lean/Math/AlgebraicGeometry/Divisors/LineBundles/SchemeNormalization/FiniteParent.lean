@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.Ambient
-import algebraic_geometry.divisors.line_bundles.finite.WholeSupport
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.Good
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.Ambient
+import AlgebraicGeometry.Divisors.LineBundles.Finite.WholeSupport
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.Good
 
 /-! # Finite Parent -/
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPhysicalBudget
-import number_theory.dirichlet_l.moments.SecondExceptionalPhysicalSaving
-import number_theory.dirichlet_l.moments.FirstCanonicalAllowance
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPhysicalBudget
+import NumberTheory.DirichletL.Moments.SecondExceptionalPhysicalSaving
+import NumberTheory.DirichletL.Moments.FirstCanonicalAllowance
 
 namespace OAI
 

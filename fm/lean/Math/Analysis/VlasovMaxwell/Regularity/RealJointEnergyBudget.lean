@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.PhysicalElectricKernel
-import analysis.vlasov_maxwell.population.LabelOccupationDurationMass
-import analysis.vlasov_maxwell.flow.PhaseAcceleration
+import Analysis.VlasovMaxwell.Retarded.PhysicalElectricKernel
+import Analysis.VlasovMaxwell.Population.LabelOccupationDurationMass
+import Analysis.VlasovMaxwell.Flow.PhaseAcceleration
 
 namespace OAI
 

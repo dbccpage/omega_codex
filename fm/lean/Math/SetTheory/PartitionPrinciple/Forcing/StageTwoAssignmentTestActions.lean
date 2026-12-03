@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundRefinementAssignmentImages
-import set_theory.partition_principle.geometry.GroundRefinementRawTestMonotonicity
+import SetTheory.PartitionPrinciple.Geometry.GroundRefinementAssignmentImages
+import SetTheory.PartitionPrinciple.Geometry.GroundRefinementRawTestMonotonicity
 
 namespace OAI
 

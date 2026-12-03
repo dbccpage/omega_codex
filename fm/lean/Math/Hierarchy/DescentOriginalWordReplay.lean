@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalMachineRatio
-import hierarchy.DescentSeedHeaderPhysicalFloor
-import hierarchy.DescentRegisteredSnapshotDirectory
-import hierarchy.DescentIssuedLastReset
-import hierarchy.DescentChosenGrainRoom
+import Hierarchy.DescentOriginalMachineRatio
+import Hierarchy.DescentSeedHeaderPhysicalFloor
+import Hierarchy.DescentRegisteredSnapshotDirectory
+import Hierarchy.DescentIssuedLastReset
+import Hierarchy.DescentChosenGrainRoom
 
 namespace OAI
 /-! # Last-date sources of the original paid census, including the private profile tape -/

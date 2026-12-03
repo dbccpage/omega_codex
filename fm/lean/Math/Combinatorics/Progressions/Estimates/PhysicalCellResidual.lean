@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.BoundedPrimeResidual
+import Combinatorics.Progressions.Lattices.BoundedPrimeResidual
 
 namespace OAI
 

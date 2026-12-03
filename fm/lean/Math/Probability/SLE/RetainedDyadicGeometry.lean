@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.RetainedSeedMoments
+import Probability.SLE.RetainedSeedMoments
 
 namespace OAI
 

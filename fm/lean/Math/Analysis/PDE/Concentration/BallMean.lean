@@ -1,4 +1,4 @@
-import analysis.pde.concentration.LocalSupermean
+import Analysis.PDE.Concentration.LocalSupermean
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 namespace OAI.Analysis.PDE.Concentration

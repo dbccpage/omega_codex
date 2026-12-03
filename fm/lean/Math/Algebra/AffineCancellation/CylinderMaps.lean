@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.CylinderShift
+import Algebra.AffineCancellation.CylinderShift
 
 namespace OAI
 

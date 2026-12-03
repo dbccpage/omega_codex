@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedRegisteredLivePointers
-import hierarchy.DescentDatedSeedSlotGeometry
-import hierarchy.DescentSeedNamedRange
-import hierarchy.DescentSeedRectangleOrder
+import Hierarchy.DescentSeedRegisteredLivePointers
+import Hierarchy.DescentDatedSeedSlotGeometry
+import Hierarchy.DescentSeedNamedRange
+import Hierarchy.DescentSeedRectangleOrder
 
 namespace OAI
 /-! # The three affine seed pages at original and unused operand slots -/

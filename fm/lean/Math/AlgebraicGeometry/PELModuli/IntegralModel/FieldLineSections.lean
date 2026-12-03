@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LineCechBaseChange
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import AlgebraicGeometry.PELModuli.IntegralModel.LineCechBaseChange
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Field Line Sections -/

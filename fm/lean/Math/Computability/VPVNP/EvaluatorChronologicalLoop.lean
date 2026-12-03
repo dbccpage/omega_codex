@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorDigitFetch
-import computability.vpvnp.EvaluatorTallySemantics
+import Computability.VPVNP.EvaluatorDigitFetch
+import Computability.VPVNP.EvaluatorTallySemantics
 
 /-! # Chronological traversal of the evaluator digit table
 

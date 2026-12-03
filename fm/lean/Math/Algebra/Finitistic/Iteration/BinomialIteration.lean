@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.Sigma
-import algebra.finitistic.iteration.BinomialIndex
-import algebra.finitistic.iteration.BinomialBiproduct
+import Algebra.Finitistic.Iteration.BinomialIndex
+import Algebra.Finitistic.Iteration.BinomialBiproduct
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits

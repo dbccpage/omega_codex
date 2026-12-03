@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.PublishedInputs
+import Combinatorics.EditApproximation.Geometry.PublishedInputs
 
 namespace OAI
 

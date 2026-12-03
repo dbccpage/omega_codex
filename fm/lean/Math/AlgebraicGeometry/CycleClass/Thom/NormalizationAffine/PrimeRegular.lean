@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.PrimeRegularRange
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Range
-import algebraic_geometry.cycle_class.thom.normalization_divisor.GraphOpen
+import AlgebraicGeometry.CycleClass.Thom.Open.PrimeRegularRange
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Range
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.GraphOpen
 
 /-! # Prime Regular -/
 

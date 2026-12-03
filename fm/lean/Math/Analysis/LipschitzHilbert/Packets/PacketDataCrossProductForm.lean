@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataCrossForm
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossForm
 
 namespace OAI
 

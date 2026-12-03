@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.OverlapCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.OverlapCriterion
 
 /-! # Open Overlap -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixUnitsExistence
-import analysis.kadison_kastler.JordanOrientation
+import Analysis.KadisonKastler.MatrixUnitsExistence
+import Analysis.KadisonKastler.JordanOrientation
 
 namespace OAI
 

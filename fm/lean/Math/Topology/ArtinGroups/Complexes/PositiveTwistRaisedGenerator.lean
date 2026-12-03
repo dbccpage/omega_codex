@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.ReducedAmplitudeTwistLevel
-import topology.artin_groups.quivers.TokenTestVector
-import topology.artin_groups.complexes.MinimalGeneratorDualCycle
-import topology.artin_groups.complexes.CoefficientTopDualRestrict
+import Topology.ArtinGroups.Complexes.ReducedAmplitudeTwistLevel
+import Topology.ArtinGroups.Quivers.TokenTestVector
+import Topology.ArtinGroups.Complexes.MinimalGeneratorDualCycle
+import Topology.ArtinGroups.Complexes.CoefficientTopDualRestrict
 
 namespace OAI
 

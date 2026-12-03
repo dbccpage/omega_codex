@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.LocalizationStalks
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.CycleClass.Thom.LocalizationStalks
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 
 /-! # Localization Rational Order -/
 

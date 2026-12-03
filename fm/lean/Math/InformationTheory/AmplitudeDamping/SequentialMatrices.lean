@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.CapacityConverse
+import InformationTheory.AmplitudeDamping.CapacityConverse
 
 namespace OAI
 

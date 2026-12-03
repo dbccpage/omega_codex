@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceStaticRecordWord
-import three_flat.diagonal.TraceBitRecordData
+import ThreeFlat.Diagonal.TraceStaticRecordWord
+import ThreeFlat.Diagonal.TraceBitRecordData
 
 namespace OAI
 /-! # Word safety after packing each input word into one low bit -/

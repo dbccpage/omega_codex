@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.PrefixCompletions
+import NumberTheory.Jacobsthal.Paths.PrefixCompletions
 
 namespace OAI
 

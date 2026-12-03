@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticRationalCover
-import probability.invariant_ising.fields.SpinCountMagnetization
-import probability.invariant_ising.fields.SpinGroupProjectionMoment
-import probability.invariant_ising.magnetic.MagneticGroupAverage
+import Probability.InvariantIsing.Magnetic.MagneticRationalCover
+import Probability.InvariantIsing.Fields.SpinCountMagnetization
+import Probability.InvariantIsing.Fields.SpinGroupProjectionMoment
+import Probability.InvariantIsing.Magnetic.MagneticGroupAverage
 
 namespace OAI
 

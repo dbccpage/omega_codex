@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorLocal
+import Computability.VPVNP.RAMProcessorLocal
 
 /-!
 # Complete private execution through the next external action

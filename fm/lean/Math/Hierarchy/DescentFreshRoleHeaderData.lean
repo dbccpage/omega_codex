@@ -1,6 +1,6 @@
-import hierarchy.DescentGadgetRolePorts
-import hierarchy.DescentSixPartyGadget
-import hierarchy.DescentBundleScalar
+import Hierarchy.DescentGadgetRolePorts
+import Hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentBundleScalar
 
 namespace OAI
 /-! # The cardinality and interval table of an original fresh role -/

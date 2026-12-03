@@ -1,5 +1,5 @@
-import number_theory.adeles.InfiniteNorm
-import number_theory.adeles.NormAlgebra
+import NumberTheory.Adeles.InfiniteNorm
+import NumberTheory.Adeles.NormAlgebra
 
 /-! # Infinite Principal -/
 

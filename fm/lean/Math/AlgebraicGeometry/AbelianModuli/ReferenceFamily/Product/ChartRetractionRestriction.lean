@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartMorphismCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductRetractionDifferences
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorMapCoordinateLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartMorphismCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductRetractionDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorMapCoordinateLaws
 
 /-! # Chart Retraction Restriction -/
 

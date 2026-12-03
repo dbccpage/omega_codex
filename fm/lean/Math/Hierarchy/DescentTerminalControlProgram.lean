@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalControlROM
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentTerminalControlROM
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # The two dynamic site-control columns and four public decoding multipliers -/

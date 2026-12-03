@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshCompileSwapKeys
-import computability.near_square_root.PhysicalWalshCompileSwapCodec
-import computability.near_square_root.PhysicalWalshCompileSwapStage
-import computability.near_square_root.PhysicalWalshCompileRectSpec
-import computability.near_square_root.PhysicalWalshSwapData
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapKeys
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapCodec
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapStage
+import Computability.NearSquareRoot.PhysicalWalshCompileRectSpec
+import Computability.NearSquareRoot.PhysicalWalshSwapData
 
 /-! # The generated high-field interchange on a padded Walsh row -/
 

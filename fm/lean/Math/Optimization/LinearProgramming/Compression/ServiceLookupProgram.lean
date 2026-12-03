@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceTableAddress
-import optimization.linear_programming.compression.ServiceTableScan
-import optimization.linear_programming.compression.ServiceStageSlotBlock
+import Optimization.LinearProgramming.Compression.ServiceTableAddress
+import Optimization.LinearProgramming.Compression.ServiceTableScan
+import Optimization.LinearProgramming.Compression.ServiceStageSlotBlock
 
 namespace OAI
 namespace Optimization

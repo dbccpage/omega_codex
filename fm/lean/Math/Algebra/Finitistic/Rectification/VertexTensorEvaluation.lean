@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.EvaluationModule
-import algebra.finitistic.tensor.IdempotentTensorMaps
+import Algebra.Finitistic.Localization.EvaluationModule
+import Algebra.Finitistic.Tensor.IdempotentTensorMaps
 
 namespace OAI
 noncomputable section

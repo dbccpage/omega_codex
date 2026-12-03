@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideInstalledLayout
+import Hierarchy.TaggedWideInstalledLayout
 
 namespace OAI
 /-! # Containment of the original tape in the paid parent program's finite header -/

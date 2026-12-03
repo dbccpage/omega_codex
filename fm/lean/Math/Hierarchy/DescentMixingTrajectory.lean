@@ -1,5 +1,5 @@
-import hierarchy.DescentConditionalRow
-import hierarchy.DescentMixingScores
+import Hierarchy.DescentConditionalRow
+import Hierarchy.DescentMixingScores
 
 namespace OAI
 /-! # Computing the combined exceptional-base estimator from its collision weights -/

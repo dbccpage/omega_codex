@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.UnitaryCompactAverage
-import group_theory.polycyclic_recognition.finiteness.ReducedCohomologyInput
+import GroupTheory.PolycyclicRecognition.Analysis.UnitaryCompactAverage
+import GroupTheory.PolycyclicRecognition.Finiteness.ReducedCohomologyInput
 
 namespace OAI
 

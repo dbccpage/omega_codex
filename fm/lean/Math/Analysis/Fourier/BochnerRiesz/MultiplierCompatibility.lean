@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.FourierCompatibility
-import analysis.fourier.wave.Multiplier
+import Analysis.Fourier.BochnerRiesz.FourierCompatibility
+import Analysis.Fourier.Wave.Multiplier
 
 open OAI.Analysis.Fourier.Wave
 

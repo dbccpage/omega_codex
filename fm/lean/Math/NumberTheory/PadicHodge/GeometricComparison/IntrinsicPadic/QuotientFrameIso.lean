@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.LocalQuotientMap
-import number_theory.padic_hodge.geometric_comparison.crystalline.ConjugateRingMap
-import number_theory.padic_hodge.geometric_comparison.AlgebraicConjugateByGenerators
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.LocalQuotientMap
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.ConjugateRingMap
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicConjugateByGenerators
 
 /-! # Quotient Frame Iso -/
 

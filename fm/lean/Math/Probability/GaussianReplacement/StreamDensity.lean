@@ -1,5 +1,5 @@
-import probability.gaussian_replacement.StreamGram
-import probability.gaussian_regression.Projection
+import Probability.GaussianReplacement.StreamGram
+import Probability.GaussianRegression.Projection
 
 namespace OAI
 

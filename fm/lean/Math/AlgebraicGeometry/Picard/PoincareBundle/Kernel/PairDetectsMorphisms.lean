@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.DescentObjectIso
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.DescentObjectIso
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.HasPullback
 
 /-! # Pair Detects Morphisms -/

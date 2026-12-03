@@ -1,4 +1,4 @@
-import representation_theory.hecke.DoubleCoset
+import RepresentationTheory.Hecke.DoubleCoset
 
 /-! # Dual -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_move.LogMoments
-import mathematical_physics.peps_move.EntropyHolder
+import MathematicalPhysics.PEPSMove.LogMoments
+import MathematicalPhysics.PEPSMove.EntropyHolder
 
 namespace OAI
 

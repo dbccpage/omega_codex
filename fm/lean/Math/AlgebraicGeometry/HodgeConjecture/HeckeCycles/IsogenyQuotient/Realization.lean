@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.Data
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.PolarizationUniqueness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.Data
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.PolarizationUniqueness
 
 /-! # Realization -/
 

@@ -1,4 +1,4 @@
-import analysis.pureness.operators.SelfCommutatorTrace
+import Analysis.Pureness.Operators.SelfCommutatorTrace
 import Mathlib.Analysis.LocallyConvex.Separation
 
 namespace OAI

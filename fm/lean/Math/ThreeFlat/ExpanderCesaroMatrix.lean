@@ -1,4 +1,4 @@
-import three_flat.ExpanderBasic
+import ThreeFlat.ExpanderBasic
 
 namespace OAI
 /-! # Lazy transition matrices and their Cesàro averages -/

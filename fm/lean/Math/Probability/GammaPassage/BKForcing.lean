@@ -1,4 +1,4 @@
-import probability.gamma_passage.BKRepeated
+import Probability.GammaPassage.BKRepeated
 
 namespace OAI
 

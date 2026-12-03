@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.TimeOneTails
-import analysis.ancient_flat.evolution.C0Ascoli
+import Analysis.AncientFlat.Evolution.TimeOneTails
+import Analysis.AncientFlat.Evolution.C0Ascoli
 
 namespace OAI
 noncomputable section

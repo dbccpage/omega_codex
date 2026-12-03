@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialSelectedPrior
-import number_theory.ostmann.arithmetic.MovingRecursiveTemplateCaps
+import NumberTheory.Ostmann.Construction.InitialSelectedPrior
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveTemplateCaps
 
 namespace OAI
 

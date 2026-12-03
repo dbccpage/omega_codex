@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SplitModuleKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SplitModuleKernel
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Split Module Coordinates -/

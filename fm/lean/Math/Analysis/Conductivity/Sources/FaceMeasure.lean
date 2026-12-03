@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.AngularMeasureExact
+import Analysis.Conductivity.Fourier.AngularMeasureExact
 
 namespace OAI
 

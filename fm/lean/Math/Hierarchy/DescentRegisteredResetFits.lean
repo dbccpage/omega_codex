@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentScheduledPaddedRun
-import hierarchy.DescentResetSlotIndex
-import hierarchy.DescentDatePortArchiveFits
-import hierarchy.DescentRegisteredVenueDegree
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentScheduledPaddedRun
+import Hierarchy.DescentResetSlotIndex
+import Hierarchy.DescentDatePortArchiveFits
+import Hierarchy.DescentRegisteredVenueDegree
 
 namespace OAI
 /-! # Admitting a reset at the actual sparse instruction of a registered chronology -/

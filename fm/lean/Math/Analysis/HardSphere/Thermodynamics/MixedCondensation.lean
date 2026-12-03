@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.density.DensityLinearity
-import analysis.hard_sphere.density.DensityBounds
-import analysis.hard_sphere.orbitals.OrbitalOperator
+import Analysis.HardSphere.Density.DensityLinearity
+import Analysis.HardSphere.Density.DensityBounds
+import Analysis.HardSphere.Orbitals.OrbitalOperator
 
 namespace OAI
 

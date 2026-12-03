@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Densities
+import Combinatorics.HalvingLines.Densities
 
 namespace OAI
 

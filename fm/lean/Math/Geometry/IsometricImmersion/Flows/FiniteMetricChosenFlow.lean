@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.FiniteCapPointwise
+import Geometry.IsometricImmersion.Caps.FiniteCapPointwise
 
 namespace OAI
 

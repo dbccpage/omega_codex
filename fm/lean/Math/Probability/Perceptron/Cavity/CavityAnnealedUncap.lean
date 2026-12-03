@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityMeanCap
+import Probability.Perceptron.Cavity.CavityMeanCap
 
 namespace OAI
 

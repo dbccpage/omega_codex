@@ -1,7 +1,7 @@
-import geometry.rcd.metric.InnerBallValueMoments
-import geometry.rcd.coordinates.NormalizedPairing
-import geometry.rcd.harmonic.LocalL2Restriction
-import geometry.rcd.harmonic.EuclideanHarmonicModel
+import Geometry.RCD.Metric.InnerBallValueMoments
+import Geometry.RCD.Coordinates.NormalizedPairing
+import Geometry.RCD.Harmonic.LocalL2Restriction
+import Geometry.RCD.Harmonic.EuclideanHarmonicModel
 
 namespace OAI
 

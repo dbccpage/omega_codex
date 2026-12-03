@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.FiniteWedgeCosts
+import Analysis.CircleDomains.Modulus.FiniteWedgeCosts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ConeProbeEndpoints
+import GroupTheory.PolycyclicRecognition.Analysis.ConeProbeEndpoints
 
 namespace OAI
 

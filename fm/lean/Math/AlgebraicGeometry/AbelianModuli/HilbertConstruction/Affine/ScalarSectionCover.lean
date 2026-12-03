@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoproductCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentEpimorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Coproducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoproductCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentEpimorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Coproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Scalar Section Cover -/
 

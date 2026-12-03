@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCircuitArray
-import three_flat.diagonal.LaneCursorLayout
+import ThreeFlat.Diagonal.TraceCircuitArray
+import ThreeFlat.Diagonal.LaneCursorLayout
 
 namespace OAI
 /-! # Physical comparison-row addresses for assembled trivalent verifiers -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeBottleneck
-import combinatorics.matching_count.sampling.TreeOptions
+import Combinatorics.MatchingCount.Machines.TreeBottleneck
+import Combinatorics.MatchingCount.Sampling.TreeOptions
 
 namespace OAI
 

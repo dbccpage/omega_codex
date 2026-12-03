@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryEtaleTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantGroupPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryEtaleTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantGroupPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Ordinary Reduced Point Count -/
 

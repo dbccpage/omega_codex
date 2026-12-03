@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.JoinedJunctionCost
-import analysis.circle_domains.modulus.InteriorPhysicalCost
+import Analysis.CircleDomains.Modulus.JoinedJunctionCost
+import Analysis.CircleDomains.Modulus.InteriorPhysicalCost
 
 namespace OAI
 

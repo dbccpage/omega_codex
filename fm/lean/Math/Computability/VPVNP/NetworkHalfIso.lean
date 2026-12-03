@@ -1,4 +1,4 @@
-import computability.vpvnp.NetworkIso
+import Computability.VPVNP.NetworkIso
 
 /-!
 # Half-wire coordinates under network relabelling

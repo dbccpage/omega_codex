@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.WholeCutReplayLemmas
-import computability.perfect_completeness.sampling.CutSamplerReplayGroupingTransport
+import Computability.PerfectCompleteness.Foundations.WholeCutReplayLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayGroupingTransport
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.ConstructionCapstone
-import algebraic_geometry.pel_moduli.integral_model.HodgeComparisonCapstone
-import algebraic_geometry.isogenies.neighbor_counting.EstablishedTorsionQuotient
-import algebraic_geometry.hodge_conjecture.cm_extraction.Mem
-import analysis.hodge_theory.decomposition.Constructions
+import AlgebraicGeometry.PELModuli.IntegralModel.ConstructionCapstone
+import AlgebraicGeometry.PELModuli.IntegralModel.HodgeComparisonCapstone
+import AlgebraicGeometry.Isogenies.NeighborCounting.EstablishedTorsionQuotient
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Mem
+import Analysis.HodgeTheory.Decomposition.Constructions
 
 /-! # Established Geometric -/
 

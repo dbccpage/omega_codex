@@ -1,4 +1,4 @@
-import analysis.pde.green.RegularBoundary
+import Analysis.PDE.Green.RegularBoundary
 
 /-! The second Green identity when the normal quadratic coefficient vanishes. -/
 

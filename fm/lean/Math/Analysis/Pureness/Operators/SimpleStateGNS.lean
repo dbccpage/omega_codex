@@ -1,5 +1,5 @@
-import analysis.pureness.states.NormalizedPositiveState
-import analysis.pureness.operators.SimpleCStarAlgebraic
+import Analysis.Pureness.States.NormalizedPositiveState
+import Analysis.Pureness.Operators.SimpleCStarAlgebraic
 import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.Analysis.CStarAlgebra.Hom

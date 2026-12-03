@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ActualProductEquation13
+import MeasureTheory.Falconer.Estimates.ActualProductEquation13
 
 namespace OAI
 

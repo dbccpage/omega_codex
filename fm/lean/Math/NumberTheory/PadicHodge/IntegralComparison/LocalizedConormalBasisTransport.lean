@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LocalizedConormalBases
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedConormalBases
 
 /-! # Localized Conormal Basis Transport -/
 

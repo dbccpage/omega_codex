@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.DynamicActionBound
+import Geometry.WeakHessian.Transport.DynamicActionBound
 
 namespace OAI
 

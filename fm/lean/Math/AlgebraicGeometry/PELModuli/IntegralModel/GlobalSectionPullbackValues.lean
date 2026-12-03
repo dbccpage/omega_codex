@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CechPullbackSectionNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.PELModuli.IntegralModel.CechPullbackSectionNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 
 /-! # Global Section Pullback Values -/
 

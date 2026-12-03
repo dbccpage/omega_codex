@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ModelLimit
-import analysis.affine_bernstein.SupportCoordinates
-import analysis.affine_bernstein.ThinSlices
+import Analysis.AffineBernstein.ModelLimit
+import Analysis.AffineBernstein.SupportCoordinates
+import Analysis.AffineBernstein.ThinSlices
 
 namespace OAI
 

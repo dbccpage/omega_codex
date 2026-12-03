@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.OptimumClusterSeparation
-import combinatorics.k_median_recovery.recovery.RecoveryTrialUniformExponential
-import combinatorics.k_median_recovery.recovery.AllBad
+import Combinatorics.KMedianRecovery.Geometry.OptimumClusterSeparation
+import Combinatorics.KMedianRecovery.Recovery.RecoveryTrialUniformExponential
+import Combinatorics.KMedianRecovery.Recovery.AllBad
 
 namespace OAI
 

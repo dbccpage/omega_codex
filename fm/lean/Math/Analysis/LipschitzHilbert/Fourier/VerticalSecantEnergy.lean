@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalConvolutionL2
+import Analysis.LipschitzHilbert.Fourier.VerticalConvolutionL2
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 

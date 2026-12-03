@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFiniteExistence
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarGreen
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFiniteExistence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarGreen
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.PrimeSupport
-import algebraic_geometry.cycle_class.thom.scheme.RegularPointCriterion
+import AlgebraicGeometry.CycleClass.Thom.Open.PrimeSupport
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RegularPointCriterion
 
 /-! # Prime Regular Range -/
 

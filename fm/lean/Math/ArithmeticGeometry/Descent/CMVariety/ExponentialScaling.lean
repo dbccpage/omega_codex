@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.LocalExponentialFamily
+import ArithmeticGeometry.Descent.CMVariety.LocalExponentialFamily
 import Mathlib.Analysis.SpecificLimits.Basic
 
 /-! # Exponential Scaling -/

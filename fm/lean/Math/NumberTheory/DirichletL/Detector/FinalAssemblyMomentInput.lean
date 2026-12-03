@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.FinalAssemblyData
-import number_theory.dirichlet_l.detector.FinalAssemblyMomentMono
+import NumberTheory.DirichletL.Detector.FinalAssemblyData
+import NumberTheory.DirichletL.Detector.FinalAssemblyMomentMono
 
 namespace OAI
 

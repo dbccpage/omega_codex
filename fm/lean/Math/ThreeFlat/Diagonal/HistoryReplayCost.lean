@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryAssembly
+import ThreeFlat.Diagonal.HistoryAssembly
 
 namespace OAI
 /-! # Path work of physically emitting every intermediate trivalent record

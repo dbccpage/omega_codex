@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.CMKnownResults
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_geometry.complex_multiplication.ExteriorSignReduction
-import algebraic_topology.products.CupCohomologyAlgebra
+import AlgebraicGeometry.ComplexMultiplication.CMKnownResults
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicGeometry.ComplexMultiplication.ExteriorSignReduction
+import AlgebraicTopology.Products.CupCohomologyAlgebra
 
 /-! # Known Exterior Cohomology -/
 

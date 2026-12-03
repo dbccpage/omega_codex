@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.GlobalParameterSum
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterDominance
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalParameterSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterDominance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterRestriction
 
 /-! # Global Weight Support -/
 

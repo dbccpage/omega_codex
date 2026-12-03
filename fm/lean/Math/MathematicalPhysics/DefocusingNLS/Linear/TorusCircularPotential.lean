@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.UnitTorusPolynomial
-import mathematical_physics.defocusing_nls.linear.TorusPrincipalPotential
-import mathematical_physics.defocusing_nls.linear.TorusConjugation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.UnitTorusPolynomial
+import MathematicalPhysics.DefocusingNLS.Linear.TorusPrincipalPotential
+import MathematicalPhysics.DefocusingNLS.Linear.TorusConjugation
 
 namespace OAI
 

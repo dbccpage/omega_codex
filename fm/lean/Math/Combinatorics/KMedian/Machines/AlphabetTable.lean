@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.machines.AlphabetIndex
-import combinatorics.k_median.machines.ListCompiler
-import combinatorics.k_median.machines.RectTables
+import Combinatorics.KMedian.Machines.AlphabetIndex
+import Combinatorics.KMedian.Machines.ListCompiler
+import Combinatorics.KMedian.Machines.RectTables
 
 namespace OAI
 

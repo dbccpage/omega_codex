@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.clusters.ClusterTail
-import probability.critical_percolation.criticality.ExhaustionEvents
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
-import probability.critical_percolation.product_measure.MonotoneIndicatorUpper
-import probability.critical_percolation.criticality.SharpnessPhi
+import Probability.CriticalPercolation.Clusters.ClusterTail
+import Probability.CriticalPercolation.Criticality.ExhaustionEvents
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
+import Probability.CriticalPercolation.ProductMeasure.MonotoneIndicatorUpper
+import Probability.CriticalPercolation.Criticality.SharpnessPhi
 
 namespace OAI
 

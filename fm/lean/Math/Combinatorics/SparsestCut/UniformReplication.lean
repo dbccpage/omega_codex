@@ -1,5 +1,5 @@
-import combinatorics.sparsest_cut.Replication
-import combinatorics.sparsest_cut.PositiveKernels
+import Combinatorics.SparsestCut.Replication
+import Combinatorics.SparsestCut.PositiveKernels
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.MeanDerivativeContinuous
-import probability.sk_value.equations.RawIncrement
+import Probability.SKValue.Evolution.MeanDerivativeContinuous
+import Probability.SKValue.Equations.RawIncrement
 
 namespace OAI
 

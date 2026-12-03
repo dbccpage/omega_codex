@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.HomogeneousLocalization
+import AlgebraicGeometry.Resolution.Blowups.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.HomogeneousLocalization
 
 /-! # Chart Lift -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NontrivialHomogeneousLineCohomology
-import algebraic_geometry.picard.theta_construction.FieldHomogeneityBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfulFlatCohomologyVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NontrivialHomogeneousLineCohomology
+import AlgebraicGeometry.Picard.ThetaConstruction.FieldHomogeneityBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfulFlatCohomologyVanishing
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Homogeneous Line Cohomology -/

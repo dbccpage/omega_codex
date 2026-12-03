@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicDualMomentum
-import representation_theory.theta.kernel.IntrinsicPositionProjection
+import RepresentationTheory.Theta.Kernel.IntrinsicDualMomentum
+import RepresentationTheory.Theta.Kernel.IntrinsicPositionProjection
 
 /-! # Intrinsic Momentum Projection -/
 

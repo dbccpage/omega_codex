@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.Marks
+import NumberTheory.DirichletL.Descent.Marks
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.LowFull
-import number_theory.dirichlet_l.reflection.ActualSizeCaps
+import NumberTheory.DirichletL.Reflection.LowFull
+import NumberTheory.DirichletL.Reflection.ActualSizeCaps
 
 namespace OAI
 

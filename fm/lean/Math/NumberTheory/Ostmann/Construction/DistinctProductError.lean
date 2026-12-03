@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import number_theory.ostmann.construction.DistinctTupleProducts
-import number_theory.ostmann.preliminaries.FallingFactorialError
+import NumberTheory.Ostmann.Construction.DistinctTupleProducts
+import NumberTheory.Ostmann.Preliminaries.FallingFactorialError
 
 namespace OAI
 

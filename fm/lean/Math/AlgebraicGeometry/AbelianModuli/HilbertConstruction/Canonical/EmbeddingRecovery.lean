@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresentationSourceTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresentationSourceTransport
 
 /-! # Embedding Recovery -/
 

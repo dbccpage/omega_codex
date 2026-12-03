@@ -1,5 +1,5 @@
-import probability.first_passage.Waypoints
-import probability.first_passage.ShapeProbability
+import Probability.FirstPassage.Waypoints
+import Probability.FirstPassage.ShapeProbability
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainInvariant
-import algorithms.subexponential_sat.SubexpLayoutPorts
-import algorithms.subexponential_sat.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainInvariant
+import Algorithms.SubexponentialSAT.SubexpLayoutPorts
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.OutCap
-import analysis.coulomb_radii.packets.AtomicMesh
+import Analysis.CoulombRadii.Screening.OutCap
+import Analysis.CoulombRadii.Packets.AtomicMesh
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.CanonicalSections
-import number_theory.padic_hodge.integral_comparison.CoefficientPresheafSections
-import number_theory.padic_hodge.integral_comparison.sheafified.SectionBijection
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexIso
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FormDescent
-import number_theory.padic_hodge.integral_comparison.bounded_frame.DeRhamSections
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.Cohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.CanonicalSections
+import NumberTheory.PadicHodge.IntegralComparison.CoefficientPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.SectionBijection
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexIso
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FormDescent
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.DeRhamSections
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.Cohomology
 
 /-! # Frame De Rham Iso -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.RegularProjectiveEvaluation
-import group_theory.polycyclic_recognition.algebra.CokernelHomModule
+import GroupTheory.PolycyclicRecognition.Finiteness.RegularProjectiveEvaluation
+import GroupTheory.PolycyclicRecognition.Algebra.CokernelHomModule
 
 namespace OAI
 

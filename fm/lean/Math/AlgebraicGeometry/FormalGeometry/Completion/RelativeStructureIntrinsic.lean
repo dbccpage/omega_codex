@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.RelativeStructureSections
+import AlgebraicGeometry.FormalGeometry.Completion.RelativeStructureSections
 
 /-! # Relative Structure Intrinsic -/
 

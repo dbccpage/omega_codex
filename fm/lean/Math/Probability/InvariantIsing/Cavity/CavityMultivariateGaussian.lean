@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianFactor
+import Probability.InvariantIsing.Cavity.CavityGaussianFactor
 import Mathlib.Probability.Distributions.Gaussian.Multivariate
 
 namespace OAI

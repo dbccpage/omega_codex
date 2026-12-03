@@ -1,4 +1,4 @@
-import algebra.determinantal.ConductorDuality
+import Algebra.Determinantal.ConductorDuality
 
 namespace OAI
 

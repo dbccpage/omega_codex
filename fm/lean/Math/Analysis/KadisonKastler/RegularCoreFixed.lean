@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreFields
+import Analysis.KadisonKastler.RegularCoreFields
 
 namespace OAI
 

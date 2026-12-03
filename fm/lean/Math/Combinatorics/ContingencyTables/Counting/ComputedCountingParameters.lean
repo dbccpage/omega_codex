@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.ComputedCompanionInstance
-import combinatorics.contingency_tables.rooted.RootedCountingAmplification
-import combinatorics.contingency_tables.counting.CountingTerminalSchedule
+import Combinatorics.ContingencyTables.Transport.ComputedCompanionInstance
+import Combinatorics.ContingencyTables.Rooted.RootedCountingAmplification
+import Combinatorics.ContingencyTables.Counting.CountingTerminalSchedule
 
 namespace OAI
 

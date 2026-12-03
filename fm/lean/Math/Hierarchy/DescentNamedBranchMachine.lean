@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedNormalizedChart
-import hierarchy.DescentDatedBranchEvents
+import Hierarchy.DescentNamedNormalizedChart
+import Hierarchy.DescentDatedBranchEvents
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

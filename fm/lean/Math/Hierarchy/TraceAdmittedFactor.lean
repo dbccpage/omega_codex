@@ -1,9 +1,9 @@
-import hierarchy.TraceReceiverPublishedWork
-import hierarchy.TraceFactorWork
-import hierarchy.TracePhysicalCharges
-import three_flat.diagonal.PhysicalArchiveRows
-import three_flat.diagonal.PhysicalProgramLength
-import three_flat.diagonal.PhysicalTreeResources
+import Hierarchy.TraceReceiverPublishedWork
+import Hierarchy.TraceFactorWork
+import Hierarchy.TracePhysicalCharges
+import ThreeFlat.Diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.PhysicalProgramLength
+import ThreeFlat.Diagonal.PhysicalTreeResources
 
 namespace OAI
 /-! # Charging the native evaluator of an admitted physical terminal factor -/

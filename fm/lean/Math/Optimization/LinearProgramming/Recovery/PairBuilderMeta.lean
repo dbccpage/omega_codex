@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.PairBuilderProgram
+import Optimization.LinearProgramming.Recovery.PairBuilderProgram
 
 /-! Framed header invariants for the three matrix workers and their two result orders. -/
 namespace OAI

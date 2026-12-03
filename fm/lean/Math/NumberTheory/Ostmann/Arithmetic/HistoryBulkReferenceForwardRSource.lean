@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceForwardR
-import number_theory.ostmann.arithmetic.HistoryPairBulkTransportAssigned
-import number_theory.ostmann.conclusion.BulkPositionPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceForwardR
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkTransportAssigned
+import NumberTheory.Ostmann.Conclusion.BulkPositionPermutation
 
 namespace OAI
 

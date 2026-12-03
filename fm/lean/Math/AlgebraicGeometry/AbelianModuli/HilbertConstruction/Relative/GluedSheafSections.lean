@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.SchemeGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.SchemeGluing
 import Mathlib.AlgebraicGeometry.Sites.BigZariski
 import Mathlib.CategoryTheory.Sites.Over
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundPairEmptyRefinementSystem
-import set_theory.partition_principle.geometry.GroundMainFinalRowOrdinaryZF
+import SetTheory.PartitionPrinciple.Definability.GroundPairEmptyRefinementSystem
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalRowOrdinaryZF
 
 namespace OAI
 

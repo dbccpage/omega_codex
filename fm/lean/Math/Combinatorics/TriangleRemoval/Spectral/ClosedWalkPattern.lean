@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.GraphEmbeddingsRestriction
-import combinatorics.triangle_removal.spectral.CountClosedWalk
+import Combinatorics.TriangleRemoval.Embeddings.GraphEmbeddingsRestriction
+import Combinatorics.TriangleRemoval.Spectral.CountClosedWalk
 
 namespace OAI
 

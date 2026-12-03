@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import combinatorics.progressions.estimates.AmplificationFinalCostGrowth
+import Combinatorics.Progressions.Estimates.AmplificationFinalCostGrowth
 
 namespace OAI
 

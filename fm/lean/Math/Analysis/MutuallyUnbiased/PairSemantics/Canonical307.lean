@@ -1,12 +1,12 @@
-import analysis.mutually_unbiased.pair_semantics.Permutations
-import analysis.mutually_unbiased.pair_semantics.Nodes2
-import analysis.mutually_unbiased.pair_semantics.Nodes6
-import analysis.mutually_unbiased.pair_semantics.Nodes44
-import analysis.mutually_unbiased.pair_semantics.Nodes45
-import analysis.mutually_unbiased.pair_semantics.Nodes46
-import analysis.mutually_unbiased.pair_semantics.Nodes48
-import analysis.mutually_unbiased.pair_semantics.Nodes49
-import analysis.mutually_unbiased.pair_semantics.Nodes50
+import Analysis.MutuallyUnbiased.PairSemantics.Permutations
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes2
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes6
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes44
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes45
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes46
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes48
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes49
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes50
 
 namespace OAI
 

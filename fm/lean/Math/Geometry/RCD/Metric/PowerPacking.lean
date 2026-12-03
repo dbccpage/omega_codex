@@ -1,5 +1,5 @@
-import geometry.rcd.metric.NearbySmallBallMass
-import geometry.rcd.coordinates.PatchCover
+import Geometry.RCD.Metric.NearbySmallBallMass
+import Geometry.RCD.Coordinates.PatchCover
 
 namespace OAI
 

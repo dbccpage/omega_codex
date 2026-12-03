@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedSignedCensusRAM
-import hierarchy.DescentPackedHubBroadcast
-import hierarchy.DescentPackedMatchChooserInput
+import Hierarchy.DescentPackedSignedCensusRAM
+import Hierarchy.DescentPackedHubBroadcast
+import Hierarchy.DescentPackedMatchChooserInput
 
 namespace OAI
 /-! # From the old graph words to the census of the ordinary chooser -/

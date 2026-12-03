@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.HomogeneousCritical
-import geometry.nearby_lagrangian.JetTopology
-import geometry.nearby_lagrangian.JetApproximation
+import Geometry.NearbyLagrangian.HomogeneousCritical
+import Geometry.NearbyLagrangian.JetTopology
+import Geometry.NearbyLagrangian.JetApproximation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverTaskShape
-import hierarchy.TraceReceiverMapProgram
-import three_flat.ram.TickTerminalRoot
+import Hierarchy.TraceReceiverTaskShape
+import Hierarchy.TraceReceiverMapProgram
+import ThreeFlat.RAM.TickTerminalRoot
 
 namespace OAI
 /-! # Native hardware of the per-root saved-map loop -/

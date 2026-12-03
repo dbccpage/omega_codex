@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.NonvanishingAddition
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ScalarSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.NonvanishingAddition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ScalarSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
 
 /-! # Linear Combination Nonvanishing -/
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleDivisorDimensionBase
-import number_theory.pi_exponent.local_algebra.IntegralAffineOpenDimension
-import number_theory.pi_exponent.local_algebra.PrincipalQuotientDimension
+import NumberTheory.PiExponent.Ampleness.AmpleDivisorDimensionBase
+import NumberTheory.PiExponent.LocalAlgebra.IntegralAffineOpenDimension
+import NumberTheory.PiExponent.LocalAlgebra.PrincipalQuotientDimension
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaComplexComponents
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DiagonalNormalization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.BallNormalization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaComplexComponents
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DiagonalNormalization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.BallNormalization
 
 /-! # Theta Compact Components -/
 

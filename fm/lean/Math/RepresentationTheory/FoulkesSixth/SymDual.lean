@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.SymTensors
+import RepresentationTheory.FoulkesSixth.SymTensors
 
 namespace OAI
 

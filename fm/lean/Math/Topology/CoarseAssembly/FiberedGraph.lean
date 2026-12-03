@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.CongruenceMaps
-import topology.coarse_assembly.LatticeCharge
-import topology.coarse_assembly.ChosenHolonomy
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.CongruenceMaps
+import Topology.CoarseAssembly.LatticeCharge
+import Topology.CoarseAssembly.ChosenHolonomy
 
 namespace OAI
 

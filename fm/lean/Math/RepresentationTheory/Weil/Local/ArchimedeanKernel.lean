@@ -1,7 +1,7 @@
-import representation_theory.weil.local.FieldOscillator
-import representation_theory.weil.local.ArchimedeanClassification
-import representation_theory.weil.local.RealBareKernel
-import representation_theory.weil.local.ComplexBareKernel
+import RepresentationTheory.Weil.Local.FieldOscillator
+import RepresentationTheory.Weil.Local.ArchimedeanClassification
+import RepresentationTheory.Weil.Local.RealBareKernel
+import RepresentationTheory.Weil.Local.ComplexBareKernel
 
 /-! # Archimedean Kernel -/
 

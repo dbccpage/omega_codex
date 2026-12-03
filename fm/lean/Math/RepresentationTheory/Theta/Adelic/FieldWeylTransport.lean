@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.WeylCoefficientTransport
-import representation_theory.weil.unitary_splitting.WeakWeylGaussian
-import representation_theory.weil.unitary_splitting.FieldCoordinates
-import representation_theory.weil.local.FieldFourier
+import RepresentationTheory.Weil.AdelicSplitting.WeylCoefficientTransport
+import RepresentationTheory.Weil.UnitarySplitting.WeakWeylGaussian
+import RepresentationTheory.Weil.UnitarySplitting.FieldCoordinates
+import RepresentationTheory.Weil.Local.FieldFourier
 
 /-! # Field Weyl Transport -/
 

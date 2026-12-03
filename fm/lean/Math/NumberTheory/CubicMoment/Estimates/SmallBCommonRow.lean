@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallBCommonScale
+import NumberTheory.CubicMoment.Estimates.SmallBCommonScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledOrdinaryFiber
-import algebraic_geometry.picard.homomorphisms.Polarizations
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledOrdinaryFiber
+import AlgebraicGeometry.Picard.Homomorphisms.Polarizations
 
 /-! # Theorem -/
 

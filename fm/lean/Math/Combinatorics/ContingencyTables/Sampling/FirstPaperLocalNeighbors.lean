@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.FirstPaperFeasibility
-import combinatorics.contingency_tables.transport.IntegerExchangeArithmetic
-import combinatorics.contingency_tables.sampling.SmallDefectLabels
-import combinatorics.contingency_tables.sampling.SmallRepairCandidates
+import Combinatorics.ContingencyTables.Sampling.FirstPaperFeasibility
+import Combinatorics.ContingencyTables.Transport.IntegerExchangeArithmetic
+import Combinatorics.ContingencyTables.Sampling.SmallDefectLabels
+import Combinatorics.ContingencyTables.Sampling.SmallRepairCandidates
 
 namespace OAI
 

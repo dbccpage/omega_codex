@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMGlobalSheafCycles
-import algebraic_geometry.complex_multiplication.reference.ClosedHolomorphicClasses
+import AlgebraicGeometry.ComplexMultiplication.CMGlobalSheafCycles
+import AlgebraicGeometry.ComplexMultiplication.Reference.ClosedHolomorphicClasses
 
 /-! # Closed Global Representatives -/
 

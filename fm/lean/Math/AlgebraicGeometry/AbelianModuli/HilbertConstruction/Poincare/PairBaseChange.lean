@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairNaturality
 
 /-! # Pair Base Change -/
 

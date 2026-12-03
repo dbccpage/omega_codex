@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.kernel.RussoRows
+import Probability.UnimodularPercolation.Kernel.RussoRows
 
 namespace OAI
 

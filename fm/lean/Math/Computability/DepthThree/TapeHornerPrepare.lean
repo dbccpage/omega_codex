@@ -1,5 +1,5 @@
-import computability.depth_three.TapeHornerLoop
-import computability.depth_three.TapeMultiply
+import Computability.DepthThree.TapeHornerLoop
+import Computability.DepthThree.TapeMultiply
 
 namespace OAI
 

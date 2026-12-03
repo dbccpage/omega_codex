@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.OpenProductRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.OpenProductRepresentation
 
 namespace OAI
 

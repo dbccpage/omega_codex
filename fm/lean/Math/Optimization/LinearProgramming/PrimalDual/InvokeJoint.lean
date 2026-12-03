@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.StageJoint
-import optimization.linear_programming.ram.FrameReady
+import Optimization.LinearProgramming.PrimalDual.StageJoint
+import Optimization.LinearProgramming.RAM.FrameReady
 
 namespace OAI
 namespace Optimization

@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.cylinder.StackEquiv
-import combinatorics.polynomial_vacuum.cylinder.ClosedDomain
-import combinatorics.polynomial_vacuum.pairing.StackReindex
+import Combinatorics.PolynomialVacuum.Cylinder.StackEquiv
+import Combinatorics.PolynomialVacuum.Cylinder.ClosedDomain
+import Combinatorics.PolynomialVacuum.Pairing.StackReindex
 
 namespace OAI
 

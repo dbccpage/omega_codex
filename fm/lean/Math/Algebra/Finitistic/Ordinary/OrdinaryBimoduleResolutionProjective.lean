@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryTensorBimoduleResolution
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorTerms
-import algebra.finitistic.ordinary.OrdinaryTensorTotalAcyclic
+import Algebra.Finitistic.Ordinary.OrdinaryTensorBimoduleResolution
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorTerms
+import Algebra.Finitistic.Ordinary.OrdinaryTensorTotalAcyclic
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanWeylCoefficients
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.adelic_splitting.RealNormalization
-import representation_theory.weil.adelic_splitting.ComplexNormalization
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeylCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.AdelicSplitting.RealNormalization
+import RepresentationTheory.Weil.AdelicSplitting.ComplexNormalization
 
 /-! # Corrected Weak Analysis -/
 

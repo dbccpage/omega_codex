@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalGraphDegree
-import combinatorics.contingency_tables.sampling.FirstPaperPhysicalVariance
+import Combinatorics.ContingencyTables.Sampling.PhysicalGraphDegree
+import Combinatorics.ContingencyTables.Sampling.FirstPaperPhysicalVariance
 
 namespace OAI
 

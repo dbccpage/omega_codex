@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedTypeIIIProjection
-import analysis.factor_generation.Supports
+import Analysis.KadisonKastler.PublishedTypeIIIProjection
+import Analysis.FactorGeneration.Supports
 
 namespace OAI
 

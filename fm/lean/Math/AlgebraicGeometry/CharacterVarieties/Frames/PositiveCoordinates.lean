@@ -1,7 +1,7 @@
-import algebraic_geometry.character_varieties.frames.MarkedFrames
-import algebraic_geometry.character_varieties.frames.SeamCoordinates
-import algebraic_geometry.character_varieties.frames.PortValues
-import algebraic_geometry.character_varieties.frames.SeamFactors
+import AlgebraicGeometry.CharacterVarieties.Frames.MarkedFrames
+import AlgebraicGeometry.CharacterVarieties.Frames.SeamCoordinates
+import AlgebraicGeometry.CharacterVarieties.Frames.PortValues
+import AlgebraicGeometry.CharacterVarieties.Frames.SeamFactors
 
 namespace OAI
 

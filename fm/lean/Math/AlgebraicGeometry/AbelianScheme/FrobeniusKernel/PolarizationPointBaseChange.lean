@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferenceBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualBaseChangeComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualityIntrinsicPointValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferenceBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualBaseChangeComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualityIntrinsicPointValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Polarization Point Base Change -/
 

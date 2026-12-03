@@ -1,4 +1,4 @@
-import computability.integer_multiplication.halo.Diagram
+import Computability.IntegerMultiplication.Halo.Diagram
 
 namespace OAI
 namespace Computability

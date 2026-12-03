@@ -1,4 +1,4 @@
-import hierarchy.DescentMeasuredFallbackLane
+import Hierarchy.DescentMeasuredFallbackLane
 
 namespace OAI
 /-! # Both operands at every level of the installed ordered tree -/

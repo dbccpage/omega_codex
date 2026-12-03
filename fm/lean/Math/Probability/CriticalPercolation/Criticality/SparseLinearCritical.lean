@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.BallCutGeometry
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.criticality.ClosedBoundedCuts
+import Probability.CriticalPercolation.GraphGeometry.BallCutGeometry
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.Criticality.ClosedBoundedCuts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.k_median_recovery.Model
+import Combinatorics.KMedianRecovery.Model
 
 namespace OAI
 

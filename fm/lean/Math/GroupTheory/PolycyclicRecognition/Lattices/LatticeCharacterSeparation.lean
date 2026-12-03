@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CompactCharacterSeparation
-import group_theory.polycyclic_recognition.algebra.InwardVectorCharacters
+import GroupTheory.PolycyclicRecognition.Analysis.CompactCharacterSeparation
+import GroupTheory.PolycyclicRecognition.Algebra.InwardVectorCharacters
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.open.WittFrameProjectionFlatness
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameFamily
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.BaseRing
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Products
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateReindex
+import NumberTheory.PadicHodge.IntegralComparison.Open.WittFrameProjectionFlatness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameFamily
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.BaseRing
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Products
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateReindex
 
 /-! # Witt Product Flatness -/
 

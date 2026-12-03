@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.InPoint
+import Geometry.Convex.GeneralMahler.InPoint
 
 namespace OAI
 /-! Uniform tail integral estimate over a spectral box. -/

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.siegel.DirichletRealZeroBoundProof
-import number_theory.ostmann.reuse.SiegelNearOne
+import NumberTheory.Jacobsthal.Siegel.DirichletRealZeroBoundProof
+import NumberTheory.Ostmann.Reuse.SiegelNearOne
 
 namespace OAI
 

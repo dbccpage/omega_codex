@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFixedCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.Incoming
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFactorization
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFixedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Incoming
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFactorization
 
 /-! # Principal Incoming Base -/
 

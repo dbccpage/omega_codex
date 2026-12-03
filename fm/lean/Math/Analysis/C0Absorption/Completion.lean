@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Norm
+import Analysis.C0Absorption.Norm
 
 namespace OAI
 

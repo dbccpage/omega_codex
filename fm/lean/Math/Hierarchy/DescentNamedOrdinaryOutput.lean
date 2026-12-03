@@ -1,9 +1,9 @@
-import hierarchy.DescentRegisteredOrdinaryMeterRoom
-import hierarchy.DescentRegisteredReturnedVenue
-import hierarchy.DescentDyadicHostDates
-import hierarchy.DescentChronologicalGrains
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentDonorCounterBetween
+import Hierarchy.DescentRegisteredOrdinaryMeterRoom
+import Hierarchy.DescentRegisteredReturnedVenue
+import Hierarchy.DescentDyadicHostDates
+import Hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentDonorCounterBetween
 
 namespace OAI
 /-! # Positive semantic readback for the reached, funded ordinary update -/

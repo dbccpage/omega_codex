@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPrivatePathRead
+import Computability.BorderVNP.DiagonalPrivatePathRead
 
 /-! # Recovering both routed endpoints at the original receiving team -/
 

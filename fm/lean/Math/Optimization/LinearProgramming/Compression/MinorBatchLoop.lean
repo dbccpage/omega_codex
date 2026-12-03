@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.MinorBatchHeader
-import optimization.linear_programming.compression.Elimination
-import optimization.linear_programming.compression.UniformBirdCellData
+import Optimization.LinearProgramming.Compression.MinorBatchHeader
+import Optimization.LinearProgramming.Compression.Elimination
+import Optimization.LinearProgramming.Compression.UniformBirdCellData
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 namespace OAI

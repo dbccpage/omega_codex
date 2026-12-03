@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SeparatedInverse
-import measure_theory.falconer.fourier.SymbolOrder
+import MeasureTheory.Falconer.Estimates.SeparatedInverse
+import MeasureTheory.Falconer.Fourier.SymbolOrder
 
 namespace OAI
 

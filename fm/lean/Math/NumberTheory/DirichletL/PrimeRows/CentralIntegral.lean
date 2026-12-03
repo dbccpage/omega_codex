@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.BufferedTransport
-import number_theory.dirichlet_l.prime_rows.BufferedJoins
-import number_theory.dirichlet_l.prime_rows.OriginalHeightTail
+import NumberTheory.DirichletL.PrimeRows.BufferedTransport
+import NumberTheory.DirichletL.PrimeRows.BufferedJoins
+import NumberTheory.DirichletL.PrimeRows.OriginalHeightTail
 
 namespace OAI
 

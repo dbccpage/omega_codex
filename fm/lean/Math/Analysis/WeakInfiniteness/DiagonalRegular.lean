@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.ReducedGroupAlgebra
-import analysis.weak_infiniteness.ScalarDiagonal
+import Analysis.WeakInfiniteness.ReducedGroupAlgebra
+import Analysis.WeakInfiniteness.ScalarDiagonal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorLocalScan
+import Computability.VPVNP.RAMProcessorLocalScan
 
 /-!
 # Exact native result at the external-action boundary

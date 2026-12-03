@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.FrozenPoisson
+import Geometry.PrescribedPotential.FrozenPoisson
 
 namespace OAI
 

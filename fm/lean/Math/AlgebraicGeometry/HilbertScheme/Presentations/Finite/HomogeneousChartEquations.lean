@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.IdealGenerators
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartEquationFiniteness
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.IdealGenerators
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartEquationFiniteness
 
 /-! # Homogeneous Chart Equations -/
 

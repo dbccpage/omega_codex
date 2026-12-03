@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProbeFixedCatalystBirth
 
 namespace OAI
 /-! # The three original outer socket banks in the physical calendar arena -/

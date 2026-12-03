@@ -1,5 +1,5 @@
-import three_flat.ram.ContractionSteps
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.ContractionSteps
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Reading a cell and multiplying its value in the encoded network -/

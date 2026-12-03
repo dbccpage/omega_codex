@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.UnitarySymplectic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.NormalizedSplittings
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Product
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TensorAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.UnitarySymplectic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.NormalizedSplittings
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Product
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TensorAction
 
 /-! # Field Action -/
 

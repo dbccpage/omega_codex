@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.SpecField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SpecField
 
 /-! # Fraction Field -/
 

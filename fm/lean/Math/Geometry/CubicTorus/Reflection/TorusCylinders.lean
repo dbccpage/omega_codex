@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.MinimizerAxialCenter
+import Geometry.CubicTorus.Reflection.MinimizerAxialCenter
 
 namespace OAI
 

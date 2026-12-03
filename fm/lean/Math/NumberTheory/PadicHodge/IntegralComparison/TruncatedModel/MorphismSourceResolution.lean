@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.RefinedSheafResolution
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.RefinedSheafResolution
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRefinement
 
 /-! # Morphism Source Resolution -/
 

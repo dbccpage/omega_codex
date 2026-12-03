@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledOriginalCourse
-import hierarchy.DescentProfiledOrdinaryArgumentTables
-import hierarchy.DescentProfiledResetTagSource
-import hierarchy.DescentOriginalTaggedArchivePrefix
-import hierarchy.DescentBoughtRoleRegister
+import Hierarchy.DescentProfiledOriginalCourse
+import Hierarchy.DescentProfiledOrdinaryArgumentTables
+import Hierarchy.DescentProfiledResetTagSource
+import Hierarchy.DescentOriginalTaggedArchivePrefix
+import Hierarchy.DescentBoughtRoleRegister
 
 namespace OAI
 /-! # The padded archive tags acquired from the actual ordinary and reset shelves on an earned cut -/

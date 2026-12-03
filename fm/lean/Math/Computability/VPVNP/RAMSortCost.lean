@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMSortCostLayout
-import computability.vpvnp.RAMSortCompareCost
-import computability.vpvnp.RAMSortDecodeCost
+import Computability.VPVNP.RAMSortCostLayout
+import Computability.VPVNP.RAMSortCompareCost
+import Computability.VPVNP.RAMSortDecodeCost
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 

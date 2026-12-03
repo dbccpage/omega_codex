@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonExceptionalCost
+import NumberTheory.DirichletL.Moments.CommonExceptionalCost
 
 namespace OAI
 

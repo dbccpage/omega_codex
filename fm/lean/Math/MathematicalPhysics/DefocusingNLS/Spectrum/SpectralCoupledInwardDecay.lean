@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoupledInwardMass
-import mathematical_physics.defocusing_nls.spectrum.SpectralMassDecay
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoupledInwardMass
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMassDecay
 
 namespace OAI
 

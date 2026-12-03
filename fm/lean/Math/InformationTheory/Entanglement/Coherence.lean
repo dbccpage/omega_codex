@@ -1,5 +1,5 @@
-import information_theory.entanglement.NormalizeRepresentation
-import information_theory.entanglement.SpectralWeights
+import InformationTheory.Entanglement.NormalizeRepresentation
+import InformationTheory.Entanglement.SpectralWeights
 
 namespace OAI
 

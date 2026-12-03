@@ -1,7 +1,7 @@
-import hierarchy.TraceArchivePlacement
-import three_flat.diagonal.TraceIterationLimits
-import hierarchy.TraceRetainedBounds
-import hierarchy.TraceDescriptorScan
+import Hierarchy.TraceArchivePlacement
+import ThreeFlat.Diagonal.TraceIterationLimits
+import Hierarchy.TraceRetainedBounds
+import Hierarchy.TraceDescriptorScan
 
 namespace OAI
 /-! # Relocating the native repeated-stage verifier inside a fixed trace sector -/

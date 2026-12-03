@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCandidateOpenedMemory
-import computability.border_vnp.DiagonalOwnedReportExtentRows
-import computability.border_vnp.FragmentTaskRetainedRanks
+import Computability.BorderVNP.DiagonalCandidateOpenedMemory
+import Computability.BorderVNP.DiagonalOwnedReportExtentRows
+import Computability.BorderVNP.FragmentTaskRetainedRanks
 
 /-! # Original descriptor ranks through an actual signed report return -/
 

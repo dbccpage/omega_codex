@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.SingularConstant
-import algebraic_geometry.complex_multiplication.reference_smooth.Hypercohomology
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularConstant
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Hypercohomology
 
 /-! # Comparison Hyper Square -/
 

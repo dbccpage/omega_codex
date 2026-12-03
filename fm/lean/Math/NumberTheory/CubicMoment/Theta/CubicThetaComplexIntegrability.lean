@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaComplexDensity
-import number_theory.cubic_moment.theta.CubicThetaCoordinateIntegrability
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexDensity
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateIntegrability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.Metric
-import representation_theory.theta.geometric.GaugeFirstJet
+import AlgebraicGeometry.Picard.ThetaConstruction.Metric
+import RepresentationTheory.Theta.Geometric.GaugeFirstJet
 
 /-! # Connection -/
 

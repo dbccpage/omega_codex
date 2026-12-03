@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.HermitianGaussianRegularization
-import representation_theory.weil.unitary_splitting.GaussianFormula
+import RepresentationTheory.Weil.UnitarySplitting.HermitianGaussianRegularization
+import RepresentationTheory.Weil.UnitarySplitting.GaussianFormula
 
 /-! # Gaussian Regularization -/
 

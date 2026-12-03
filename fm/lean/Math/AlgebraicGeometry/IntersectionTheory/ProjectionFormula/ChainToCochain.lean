@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.ComplexBounds
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.ComplexBounds
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 

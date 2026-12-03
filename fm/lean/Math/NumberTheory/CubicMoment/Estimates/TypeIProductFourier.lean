@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeIProductSupport
-import number_theory.cubic_moment.estimates.PrimeLowHeight
+import NumberTheory.CubicMoment.Estimates.TypeIProductSupport
+import NumberTheory.CubicMoment.Estimates.PrimeLowHeight
 
 namespace OAI
 

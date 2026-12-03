@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RegularQuotient
+import NumberTheory.TwoPoint.Bounds.RegularQuotient
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

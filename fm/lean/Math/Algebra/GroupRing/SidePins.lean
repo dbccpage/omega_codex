@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.PartitionEntropy
+import Algebra.GroupRing.PartitionEntropy
 
 namespace OAI
 

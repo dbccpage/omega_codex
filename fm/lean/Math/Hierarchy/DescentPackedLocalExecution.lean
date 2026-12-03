@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentPackedLookupHeader
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedLookupHeader
 
 namespace OAI
 /-! # Applying a finite local law to the reached packed rows of actual hosts -/

@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import combinatorics.progressions.geometry.UnitBoxAmplitude
+import Combinatorics.Progressions.Geometry.UnitBoxAmplitude
 
 namespace OAI
 

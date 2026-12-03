@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InductionAmbientQuotient
-import group_theory.polycyclic_recognition.finiteness.ShiftedCompleteCohomologyVanishing
+import GroupTheory.PolycyclicRecognition.Algebra.InductionAmbientQuotient
+import GroupTheory.PolycyclicRecognition.Finiteness.ShiftedCompleteCohomologyVanishing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InvariantFactor
-import group_theory.polycyclic_recognition.analysis.DenseInvariantMeasure
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantFactor
+import GroupTheory.PolycyclicRecognition.Analysis.DenseInvariantMeasure
 
 namespace OAI
 

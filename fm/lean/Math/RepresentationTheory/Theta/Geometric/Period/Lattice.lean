@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.CMComparison
-import representation_theory.theta.geometric.torus.Transport
+import RepresentationTheory.Theta.Geometric.Period.CMComparison
+import RepresentationTheory.Theta.Geometric.Torus.Transport
 
 /-! # Lattice -/
 

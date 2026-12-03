@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ComplexCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ComplexCoordinates
 
 /-! # Embedding Distinction -/
 

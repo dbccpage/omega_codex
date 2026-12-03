@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightIdentification
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamelRestart
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightIdentification
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamelRestart
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetControlRegisterWords
+import Hierarchy.DescentResetControlRegisterWords
 
 namespace OAI
 namespace Hierarchy.DescentResetControlRegisters.Chart

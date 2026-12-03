@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.ArithmeticReflectionApproximation
-import algebraic_geometry.abelian_moduli.reference_family.CMIntegralDenseCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.LatticeReflectionCongruence
-import algebraic_geometry.abelian_moduli.reference_family.MatrixFormScaling
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ArithmeticReflectionApproximation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CMIntegralDenseCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeReflectionCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MatrixFormScaling
 
 /-! # Dense Rational Lattice Reflections -/
 

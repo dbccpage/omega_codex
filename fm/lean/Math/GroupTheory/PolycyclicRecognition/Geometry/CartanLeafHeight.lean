@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanGlobalGeneratorWords
-import group_theory.polycyclic_recognition.geometry.BoundaryLeaf
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGlobalGeneratorWords
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryLeaf
 
 namespace OAI
 

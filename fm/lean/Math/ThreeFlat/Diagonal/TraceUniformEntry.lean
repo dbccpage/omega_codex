@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceHeader
-import three_flat.diagonal.TraceInitialCircuit
+import ThreeFlat.Diagonal.TraceHeader
+import ThreeFlat.Diagonal.TraceInitialCircuit
 
 namespace OAI
 /-! # Checking the initial native counter against the program stored in the input -/

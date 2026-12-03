@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.closed.PointQuotientSquare
-import number_theory.padic_hodge.integral_comparison.principal.ResolutionAugmentation
-import number_theory.padic_hodge.integral_comparison.NegativeAffineProjectivity
-import number_theory.padic_hodge.integral_comparison.projective.NegativeRefinement
-import number_theory.padic_hodge.integral_comparison.finite.MapPureTrace
+import NumberTheory.PadicHodge.IntegralComparison.Closed.PointQuotientSquare
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ResolutionAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.NegativeAffineProjectivity
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativeRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Finite.MapPureTrace
 
 /-! # Koszul Map -/
 

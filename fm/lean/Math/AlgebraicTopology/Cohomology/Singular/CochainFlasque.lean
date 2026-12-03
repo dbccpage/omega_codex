@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.SingularPresheaf
-import algebraic_topology.cohomology.singular.Formulas
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
+import AlgebraicTopology.Cohomology.Singular.Formulas
 import Mathlib.Topology.Sheaves.Flasque
 
 /-! # Cochain Flasque -/

@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.NormalizedWeylCoefficients
-import representation_theory.weil.adelic_splitting.CayleyMatrixBaseChange
+import RepresentationTheory.Weil.AdelicSplitting.NormalizedWeylCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.CayleyMatrixBaseChange
 
 /-! # Cayley Coefficient Fourier -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.TangentField
-import analysis.pde.elliptic.boundary.LocalExtension
+import Analysis.PDE.Elliptic.Boundary.TangentField
+import Analysis.PDE.Elliptic.Boundary.LocalExtension
 
 /-! Genuine globally C² test fields agreeing with the level-set tangent
 fields on a neighborhood; their bounds depend only on the defining data. -/

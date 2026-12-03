@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.NonunitalSpectralTools2
+import Analysis.WeakInfiniteness.NonunitalSpectralTools2
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.PolynomialRepresentation
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.TuplePackageAssembly
-import algebraic_geometry.hilbert_scheme.presentations.ExactSegrePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.PolynomialRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.TuplePackageAssembly
+import AlgebraicGeometry.HilbertScheme.Presentations.ExactSegrePresentation
 
 /-! # Hom -/
 

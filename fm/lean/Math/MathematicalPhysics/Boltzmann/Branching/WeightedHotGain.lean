@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.ClampedMildAE
-import mathematical_physics.boltzmann.branching.FlightMeasure
-import mathematical_physics.boltzmann.branching.WeightedHotRegularity
-import mathematical_physics.boltzmann.branching.WeightedJetStability
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.jets.PeriodicJetFamilies
+import MathematicalPhysics.Boltzmann.Branching.ClampedMildAE
+import MathematicalPhysics.Boltzmann.Branching.FlightMeasure
+import MathematicalPhysics.Boltzmann.Branching.WeightedHotRegularity
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetStability
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Jets.PeriodicJetFamilies
 
 namespace OAI
 

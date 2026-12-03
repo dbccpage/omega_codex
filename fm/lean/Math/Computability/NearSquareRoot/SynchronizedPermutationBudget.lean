@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledSizes
-import computability.near_square_root.SynchronizedPermutationBudgetShape
+import Computability.NearSquareRoot.CRTControlledSizes
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetShape
 
 /-! # Space and stage count for the global block-permutation slots
 

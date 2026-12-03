@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.LaminarCarleson
+import Analysis.LipschitzHilbert.Estimates.LaminarCarleson
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.SpecialFunctions.Exponential
 

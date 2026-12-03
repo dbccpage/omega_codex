@@ -1,12 +1,12 @@
-import hierarchy.TaggedWireEarnedTender
-import hierarchy.TaggedWidePlacement
-import hierarchy.TaggedWideStripParties
-import hierarchy.ProbeFixedStoredRoleWords
-import hierarchy.ProbeFixedPrintedRole
-import hierarchy.ProbeStripAccounts
-import hierarchy.ProtocolRAMBoughtLocations
-import hierarchy.ProbeFixedPacketAtom
-import hierarchy.ProbeSelectedPacketWidths
+import Hierarchy.TaggedWireEarnedTender
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.TaggedWideStripParties
+import Hierarchy.ProbeFixedStoredRoleWords
+import Hierarchy.ProbeFixedPrintedRole
+import Hierarchy.ProbeStripAccounts
+import Hierarchy.ProtocolRAMBoughtLocations
+import Hierarchy.ProbeFixedPacketAtom
+import Hierarchy.ProbeSelectedPacketWidths
 
 namespace OAI
 /-! # The installed strip selected by an original ballot row, before choosing its histogram -/

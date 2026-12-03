@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousPolynomialMatrix
-import algebraic_geometry.sheaf_cohomology.projective.GradedPieceFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousPolynomialMatrix
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPieceFiniteness
 
 /-! # Weighted Free Map Matrix -/
 

@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.calculus.AffineHessian
-import geometry.isometric_immersion.immersions.RankOneOrientation
-import geometry.isometric_immersion.curvature.NegativeCurvatureHeight
-import geometry.isometric_immersion.calculus.HessianCommutator
+import Geometry.IsometricImmersion.Calculus.AffineHessian
+import Geometry.IsometricImmersion.Immersions.RankOneOrientation
+import Geometry.IsometricImmersion.Curvature.NegativeCurvatureHeight
+import Geometry.IsometricImmersion.Calculus.HessianCommutator
 
 namespace OAI
 

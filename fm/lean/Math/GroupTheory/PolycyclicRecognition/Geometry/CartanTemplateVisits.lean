@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanHomKernel
-import group_theory.polycyclic_recognition.analysis.TemplateSupportDirections
-import group_theory.polycyclic_recognition.geometry.RootSwitchCurves
-import group_theory.polycyclic_recognition.analysis.SupportVisitPaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanHomKernel
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateSupportDirections
+import GroupTheory.PolycyclicRecognition.Geometry.RootSwitchCurves
+import GroupTheory.PolycyclicRecognition.Analysis.SupportVisitPaths
 
 namespace OAI
 

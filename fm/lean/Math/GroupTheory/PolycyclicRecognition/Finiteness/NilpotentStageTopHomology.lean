@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ExhaustionOrientation
-import group_theory.polycyclic_recognition.algebra.RankOneEndomorphisms
+import GroupTheory.PolycyclicRecognition.Algebra.ExhaustionOrientation
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneEndomorphisms
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.AnalyticSupport
-import geometry.prescribed_potential.AtlasLocalization
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedPotential.AnalyticSupport
+import Geometry.PrescribedPotential.AtlasLocalization
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

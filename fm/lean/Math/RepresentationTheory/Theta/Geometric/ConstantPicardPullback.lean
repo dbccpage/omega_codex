@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.picard.PicardPullback
-import representation_theory.theta.geometric.LineBundleFieldTriviality
+import RepresentationTheory.Theta.Geometric.Picard.PicardPullback
+import RepresentationTheory.Theta.Geometric.LineBundleFieldTriviality
 
 /-! # Constant Picard Pullback -/
 

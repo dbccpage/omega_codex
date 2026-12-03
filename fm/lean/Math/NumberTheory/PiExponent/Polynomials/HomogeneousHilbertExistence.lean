@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.Option
-import number_theory.pi_exponent.local_algebra.HilbertDenominatorReduction
-import number_theory.pi_exponent.local_algebra.HilbertZeroVariables
-import number_theory.pi_exponent.local_algebra.StabilizedColonPowers
-import number_theory.pi_exponent.polynomials.CoordinateQuotientGrading
+import NumberTheory.PiExponent.LocalAlgebra.HilbertDenominatorReduction
+import NumberTheory.PiExponent.LocalAlgebra.HilbertZeroVariables
+import NumberTheory.PiExponent.LocalAlgebra.StabilizedColonPowers
+import NumberTheory.PiExponent.Polynomials.CoordinateQuotientGrading
 
 namespace OAI
 

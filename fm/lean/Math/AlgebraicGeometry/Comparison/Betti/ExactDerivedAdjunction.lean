@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.complex.Adjunction
-import algebraic_geometry.comparison.betti.derived.ResolutionNaturality
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
+import AlgebraicGeometry.Comparison.Betti.Derived.ResolutionNaturality
 import Mathlib.CategoryTheory.Localization.Adjunction
 
 /-! # Exact Derived Adjunction -/

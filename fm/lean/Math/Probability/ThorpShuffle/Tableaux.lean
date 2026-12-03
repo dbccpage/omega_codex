@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Cyclic
+import Probability.ThorpShuffle.Cyclic
 
 namespace OAI
 

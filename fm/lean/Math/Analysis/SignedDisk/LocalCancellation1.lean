@@ -1,4 +1,4 @@
-import analysis.signed_disk.DiskKernels1
+import Analysis.SignedDisk.DiskKernels1
 
 namespace OAI
 

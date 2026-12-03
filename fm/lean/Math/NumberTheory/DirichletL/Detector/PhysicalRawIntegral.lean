@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RawNesting
-import number_theory.dirichlet_l.detector.RawNestedJoin
+import NumberTheory.DirichletL.Detector.RawNesting
+import NumberTheory.DirichletL.Detector.RawNestedJoin
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.LatticeSpacing
+import NumberTheory.Jacobsthal.Estimates.LatticeSpacing
 
 namespace OAI
 

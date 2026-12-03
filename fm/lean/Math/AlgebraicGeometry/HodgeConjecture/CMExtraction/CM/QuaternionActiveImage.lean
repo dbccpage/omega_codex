@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.ActiveProjection
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.QuaternionAdelicData
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.SplitImage
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.LocalHermitianMatrix
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.LocalSplitImage
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.ActiveProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.QuaternionAdelicData
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.SplitImage
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.LocalHermitianMatrix
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.LocalSplitImage
 
 /-! # Quaternion Active Image -/
 

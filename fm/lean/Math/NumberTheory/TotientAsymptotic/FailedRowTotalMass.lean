@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FailedRowTailBound
-import number_theory.totient_asymptotic.BoundedTotientMass
+import NumberTheory.TotientAsymptotic.FailedRowTailBound
+import NumberTheory.TotientAsymptotic.BoundedTotientMass
 
 namespace OAI
 

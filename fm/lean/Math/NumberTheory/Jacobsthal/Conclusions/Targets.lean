@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Data.Nat.Factors
 import Mathlib.Order.Filter.AtTopBot.Basic
-import number_theory.jacobsthal.Model
+import NumberTheory.Jacobsthal.Model
 
 namespace OAI
 

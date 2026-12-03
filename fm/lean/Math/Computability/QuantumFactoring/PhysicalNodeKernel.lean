@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalNodeLaunch
-import computability.quantum_factoring.PhysicalMachineMass
+import Computability.QuantumFactoring.PhysicalNodeLaunch
+import Computability.QuantumFactoring.PhysicalMachineMass
 
 namespace OAI
 

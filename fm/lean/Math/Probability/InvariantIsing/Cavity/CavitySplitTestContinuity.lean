@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpinSplitOverlap
-import probability.invariant_ising.cavity.CavityFullSiteIdentity
+import Probability.InvariantIsing.Cavity.CavitySpinSplitOverlap
+import Probability.InvariantIsing.Cavity.CavityFullSiteIdentity
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticMainReindex
+import NumberTheory.Ostmann.Quadratic.QuadraticMainReindex
 
 namespace OAI
 

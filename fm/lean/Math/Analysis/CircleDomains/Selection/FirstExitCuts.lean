@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ReversedTags
+import Analysis.CircleDomains.Selection.ReversedTags
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

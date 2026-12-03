@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.FreshObservedSandwichBarrier
+import Analysis.CoulombIonization.Localization.FreshObservedSandwichBarrier
 
 namespace OAI
 

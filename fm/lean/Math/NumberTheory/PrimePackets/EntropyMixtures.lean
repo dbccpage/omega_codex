@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.ShannonEntropy
+import NumberTheory.PrimePackets.ShannonEntropy
 
 namespace OAI
 

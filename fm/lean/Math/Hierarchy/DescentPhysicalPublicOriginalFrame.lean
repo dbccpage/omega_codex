@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalOriginalScalarFrame
+import Hierarchy.DescentPhysicalOriginalScalarFrame
 
 namespace OAI
 /-! # Coordinate and trunk reads at the entry to the physical stem-number pass -/

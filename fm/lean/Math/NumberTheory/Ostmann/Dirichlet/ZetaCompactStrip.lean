@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.CompactZeroFree
-import number_theory.ostmann.dirichlet.ZetaDisk
+import NumberTheory.Ostmann.Dirichlet.CompactZeroFree
+import NumberTheory.Ostmann.Dirichlet.ZetaDisk
 
 namespace OAI
 

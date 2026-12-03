@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PhysicalFieldCoarea
-import analysis.circle_domains.sobolev.SobolevLipschitzRepresentatives
-import analysis.circle_domains.sobolev.SobolevNullFibers
+import Analysis.CircleDomains.Sobolev.PhysicalFieldCoarea
+import Analysis.CircleDomains.Sobolev.SobolevLipschitzRepresentatives
+import Analysis.CircleDomains.Sobolev.SobolevNullFibers
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

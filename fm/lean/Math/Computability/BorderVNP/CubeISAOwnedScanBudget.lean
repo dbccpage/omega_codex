@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedPacketCount
-import computability.border_vnp.CubeISAOwnedSingletons
+import Computability.BorderVNP.CubeISAOwnedPacketCount
+import Computability.BorderVNP.CubeISAOwnedSingletons
 
 /-! # Charging the owned-row scanner to its physical packets and singleton bits
 

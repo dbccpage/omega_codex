@@ -1,4 +1,4 @@
-import analysis.daugavet.HeavyTails
+import Analysis.Daugavet.HeavyTails
 
 namespace OAI
 

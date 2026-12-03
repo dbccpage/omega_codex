@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HermitianMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HermitianMarking
 
 /-! # Hermitian Nondegenerate -/
 

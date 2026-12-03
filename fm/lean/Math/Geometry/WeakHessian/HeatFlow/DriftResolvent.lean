@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ReLp
-import geometry.weak_hessian.sobolev.GlobalCheegerEnergyReal
-import geometry.weak_hessian.calculus.NormLpSqIntegral
-import geometry.weak_hessian.sobolev.CompContDiff2
+import Geometry.WeakHessian.LocalBounds.ReLp
+import Geometry.WeakHessian.Sobolev.GlobalCheegerEnergyReal
+import Geometry.WeakHessian.Calculus.NormLpSqIntegral
+import Geometry.WeakHessian.Sobolev.CompContDiff2
 
 namespace OAI
 

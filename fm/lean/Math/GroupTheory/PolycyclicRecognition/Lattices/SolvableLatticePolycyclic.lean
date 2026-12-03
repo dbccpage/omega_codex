@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.ComplexWeightRange
-import group_theory.polycyclic_recognition.geometry.SolvableGroupLieAlgebra
-import group_theory.polycyclic_recognition.algebra.DiscreteLinearNilpotentKernel
-import group_theory.polycyclic_recognition.lattices.TriangulableLatticePolycyclic
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexWeightRange
+import GroupTheory.PolycyclicRecognition.Geometry.SolvableGroupLieAlgebra
+import GroupTheory.PolycyclicRecognition.Algebra.DiscreteLinearNilpotentKernel
+import GroupTheory.PolycyclicRecognition.Lattices.TriangulableLatticePolycyclic
 
 namespace OAI
 

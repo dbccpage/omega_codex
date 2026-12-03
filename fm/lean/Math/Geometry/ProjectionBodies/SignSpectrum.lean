@@ -1,4 +1,4 @@
-import geometry.projection_bodies.CosineSpectrum
+import Geometry.ProjectionBodies.CosineSpectrum
 
 namespace OAI
 

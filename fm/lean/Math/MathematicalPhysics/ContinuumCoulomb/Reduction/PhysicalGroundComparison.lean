@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ShiftedPhysicalForm
-import mathematical_physics.continuum_coulomb.one_particle.RayleighGround
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ShiftedPhysicalForm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RayleighGround
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteLocalOperators
-import representation_theory.hecke.radial_dilation.FiniteTestEmbedding
+import RepresentationTheory.Hecke.RadialDilation.FiniteLocalOperators
+import RepresentationTheory.Hecke.RadialDilation.FiniteTestEmbedding
 
 /-! # Tensor Action -/
 

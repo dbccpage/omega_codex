@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NormalizedSyzygyFunctor
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedSyzygyFunctor
 
 namespace OAI
 

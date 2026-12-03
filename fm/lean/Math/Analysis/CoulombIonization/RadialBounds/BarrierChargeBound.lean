@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.CorrectionPotentialSmallBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierTransferGlobal
-import analysis.coulomb_ionization.field_analysis.CorrectedFieldCharge
+import Analysis.CoulombIonization.RadialBounds.CorrectionPotentialSmallBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierTransferGlobal
+import Analysis.CoulombIonization.FieldAnalysis.CorrectedFieldCharge
 
 namespace OAI
 

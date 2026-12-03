@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.ImageCodimension
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.ImageCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Cycle -/
 

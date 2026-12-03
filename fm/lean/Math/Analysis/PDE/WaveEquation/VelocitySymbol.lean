@@ -1,5 +1,5 @@
-import analysis.pde.wave_equation.Dyadic
-import analysis.fourier.local_smoothing.DyadicSupport
+import Analysis.PDE.WaveEquation.Dyadic
+import Analysis.Fourier.LocalSmoothing.DyadicSupport
 
 open OAI.Analysis.Fourier.Wave
 

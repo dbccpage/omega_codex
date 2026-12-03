@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.WedgeSigns
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.WedgeSigns
 
 /-! # Leibniz -/
 

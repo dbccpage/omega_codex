@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Stem
+import Combinatorics.PlanarL1.Stem
 
 namespace OAI
 

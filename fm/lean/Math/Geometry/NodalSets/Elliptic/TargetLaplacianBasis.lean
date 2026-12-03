@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.TargetChartBasis
-import geometry.nodal_sets.elliptic.BasisLaplacianReindex
+import Geometry.NodalSets.Charts.TargetChartBasis
+import Geometry.NodalSets.Elliptic.BasisLaplacianReindex
 
 namespace OAI
 

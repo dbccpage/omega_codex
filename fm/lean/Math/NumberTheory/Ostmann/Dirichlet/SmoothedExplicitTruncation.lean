@@ -1,7 +1,7 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitAbsorption
-import number_theory.ostmann.dirichlet.SmoothedExplicitChosenEdges
-import number_theory.ostmann.dirichlet.SmoothedExplicitScale
-import number_theory.ostmann.dirichlet.SmoothedExplicitZeroSum
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitAbsorption
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitChosenEdges
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitScale
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitZeroSum
 
 namespace OAI
 

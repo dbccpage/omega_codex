@@ -1,5 +1,5 @@
-import analysis.o_infinity.NegativeCompletion
-import analysis.o_infinity.BinaryLeafRows
+import Analysis.OInfinity.NegativeCompletion
+import Analysis.OInfinity.BinaryLeafRows
 
 namespace OAI
 

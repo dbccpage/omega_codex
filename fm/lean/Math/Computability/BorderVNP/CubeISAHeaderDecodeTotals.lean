@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Native construction of the cube declaration's column totals
 

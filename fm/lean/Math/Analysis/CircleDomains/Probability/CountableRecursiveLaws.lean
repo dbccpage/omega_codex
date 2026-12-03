@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.RecursiveLawContacts
-import analysis.circle_domains.probability.CountableQuotientCodeLaws
+import Analysis.CircleDomains.Probability.RecursiveLawContacts
+import Analysis.CircleDomains.Probability.CountableQuotientCodeLaws
 
 namespace OAI
 

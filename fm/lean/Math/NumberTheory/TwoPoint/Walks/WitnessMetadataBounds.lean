@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SingletonFamily
-import number_theory.two_point.walks.WitnessSystemDecoding
+import NumberTheory.TwoPoint.Bounds.SingletonFamily
+import NumberTheory.TwoPoint.Walks.WitnessSystemDecoding
 
 namespace OAI
 

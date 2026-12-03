@@ -1,4 +1,4 @@
-import probability.continuum_transition.FiniteProduct
+import Probability.ContinuumTransition.FiniteProduct
 
 namespace OAI
 

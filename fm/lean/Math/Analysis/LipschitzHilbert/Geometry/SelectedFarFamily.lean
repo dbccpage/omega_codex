@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ComparableSelectedSlab
-import analysis.lipschitz_hilbert.geometry.LocalFarExclusion
-import analysis.lipschitz_hilbert.trees.StripMassOperations
+import Analysis.LipschitzHilbert.Estimates.ComparableSelectedSlab
+import Analysis.LipschitzHilbert.Geometry.LocalFarExclusion
+import Analysis.LipschitzHilbert.Trees.StripMassOperations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.CapFlowUniqueness
-import geometry.isometric_immersion.obstructions.PatchAdmissibility
+import Geometry.IsometricImmersion.Caps.CapFlowUniqueness
+import Geometry.IsometricImmersion.Obstructions.PatchAdmissibility
 
 namespace OAI
 

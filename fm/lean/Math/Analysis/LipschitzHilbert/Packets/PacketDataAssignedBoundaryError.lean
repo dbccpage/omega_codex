@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedBoundaryPrefix
-import analysis.lipschitz_hilbert.trees.SourceBoundaryIntegratedError
-import analysis.lipschitz_hilbert.packets.PacketDataPathRegularity
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedBoundaryPrefix
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryIntegratedError
+import Analysis.LipschitzHilbert.Packets.PacketDataPathRegularity
 
 namespace OAI
 

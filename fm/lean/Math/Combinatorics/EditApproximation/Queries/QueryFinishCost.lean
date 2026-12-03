@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryRefinementFinish
-import combinatorics.edit_approximation.binary.BinaryPreparedKernelWork
-import combinatorics.edit_approximation.binary.BinaryContinuationReadCosts
+import Combinatorics.EditApproximation.Queries.QueryRefinementFinish
+import Combinatorics.EditApproximation.Binary.BinaryPreparedKernelWork
+import Combinatorics.EditApproximation.Binary.BinaryContinuationReadCosts
 
 namespace OAI
 

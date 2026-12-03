@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedNarrowJointCollision
+import Combinatorics.Progressions.Estimates.AllocatedNarrowJointCollision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import model_theory.categoricity.Collapse
+import ModelTheory.Categoricity.Collapse
 
 namespace OAI
 

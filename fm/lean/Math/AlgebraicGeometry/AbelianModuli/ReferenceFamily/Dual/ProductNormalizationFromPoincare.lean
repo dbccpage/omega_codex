@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProductNormalizationFromPoincare
-import algebraic_geometry.abelian_moduli.reference_family.dual.RetractionIsoIdentification
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProductNormalizationFromPoincare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.RetractionIsoIdentification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductData
 
 /-! # Product Normalization From Poincare -/
 

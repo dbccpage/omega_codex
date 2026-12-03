@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalHistoryCompletion
-import combinatorics.k_median.rounding.RationalRoundParameters
+import Combinatorics.KMedian.Geometry.RationalHistoryCompletion
+import Combinatorics.KMedian.Rounding.RationalRoundParameters
 
 namespace OAI
 

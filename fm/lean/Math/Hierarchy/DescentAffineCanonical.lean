@@ -1,5 +1,5 @@
-import hierarchy.DescentAffineColors
-import hierarchy.DescentSparseStep
+import Hierarchy.DescentAffineColors
+import Hierarchy.DescentSparseStep
 
 namespace OAI
 /-! # The first affine color on the actual occupied colonies -/

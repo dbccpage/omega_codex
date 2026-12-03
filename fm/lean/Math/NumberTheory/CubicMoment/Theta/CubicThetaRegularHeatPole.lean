@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRegularHeatLow
-import number_theory.cubic_moment.theta.CubicThetaRegularHeatHigh
+import NumberTheory.CubicMoment.Theta.CubicThetaRegularHeatLow
+import NumberTheory.CubicMoment.Theta.CubicThetaRegularHeatHigh
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

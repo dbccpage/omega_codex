@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.LechTorsionOf
-import ring_theory.multiplicity.TorsionZeroStability
+import RingTheory.Multiplicity.LechTorsionOf
+import RingTheory.Multiplicity.TorsionZeroStability
 
 namespace OAI
 

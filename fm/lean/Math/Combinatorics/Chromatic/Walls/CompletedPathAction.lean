@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.PathOldTransport
-import combinatorics.chromatic.walls.GenericLineJoining
+import Combinatorics.Chromatic.Walls.PathOldTransport
+import Combinatorics.Chromatic.Walls.GenericLineJoining
 
 namespace OAI
 

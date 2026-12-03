@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.functors.Evaluation
+import Topology.ArtinGroups.Functors.Evaluation
 
 namespace OAI
 

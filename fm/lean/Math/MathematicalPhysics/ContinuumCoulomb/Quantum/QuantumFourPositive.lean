@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourGapCertificate
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourIsometry
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalInput
-import mathematical_physics.continuum_coulomb.quantum.QuantumOperatorQuadratic
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourGapCertificate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourIsometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalInput
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOperatorQuadratic
 
 namespace OAI
 

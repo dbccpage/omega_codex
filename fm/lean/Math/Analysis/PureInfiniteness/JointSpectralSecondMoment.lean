@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.JointSpectralPartition
-import analysis.pure_infiniteness.SpectralSecondMoment
+import Analysis.PureInfiniteness.JointSpectralPartition
+import Analysis.PureInfiniteness.SpectralSecondMoment
 
 namespace OAI
 

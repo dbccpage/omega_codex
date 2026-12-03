@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszSmoothSeries
+import NumberTheory.TwoPoint.Halasz.HalaszSmoothSeries
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.selection.RowReplacement
-import number_theory.siegel_zeros.selection.RowSpan
+import NumberTheory.SiegelZeros.Selection.RowReplacement
+import NumberTheory.SiegelZeros.Selection.RowSpan
 
 namespace OAI
 

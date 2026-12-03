@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SingularPeriodEquiv
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularPeriodEquiv
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
 
 /-! # Period Edges To -/
 

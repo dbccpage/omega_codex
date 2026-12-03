@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateOrbitNeighborhood
-import analysis.kadison_kastler.StateOrbitNorm
+import Analysis.KadisonKastler.StateOrbitNeighborhood
+import Analysis.KadisonKastler.StateOrbitNorm
 
 namespace OAI
 

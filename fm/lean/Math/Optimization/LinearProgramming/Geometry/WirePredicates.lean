@@ -1,5 +1,5 @@
-import optimization.linear_programming.contract.AppOracleMachine
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Contract.AppOracleMachine
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! Public predicates on the scalar wire history and the sealed minor indices. -/
 namespace OAI

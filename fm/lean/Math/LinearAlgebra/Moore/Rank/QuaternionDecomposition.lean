@@ -1,4 +1,4 @@
-import linear_algebra.moore.Form
+import LinearAlgebra.Moore.Form
 import Mathlib.Analysis.Matrix.Order
 
 /-! Positive quaternionic matrices are finite sums of quaternionic rank-one

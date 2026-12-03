@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.DeformationDiagram
-import algebraic_geometry.divisors.line_bundles.global.DeformationProperties
+import AlgebraicGeometry.Divisors.LineBundles.Open.DeformationDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationProperties
 
 /-! # Open Deformation Map -/
 

@@ -1,4 +1,4 @@
-import computability.matching_count.BinaryParser
+import Computability.MatchingCount.BinaryParser
 
 namespace OAI
 

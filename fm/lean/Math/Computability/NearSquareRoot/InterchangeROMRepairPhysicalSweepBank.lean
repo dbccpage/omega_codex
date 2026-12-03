@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalBounded
-import computability.near_square_root.InterchangeROMProgramEffective
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalBounded
+import Computability.NearSquareRoot.InterchangeROMProgramEffective
 
 /-! # Compiling the action of a spectral pass on every check lane
 

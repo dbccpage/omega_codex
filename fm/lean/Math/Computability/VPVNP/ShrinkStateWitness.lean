@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkMonomialWitness
-import computability.vpvnp.ShrinkStatePass
-import computability.vpvnp.NetworkMonomialIso
+import Computability.VPVNP.ShrinkMonomialWitness
+import Computability.VPVNP.ShrinkStatePass
+import Computability.VPVNP.NetworkMonomialIso
 
 /-!
 # Parameter witnesses of the shrinking pass on a compressor state

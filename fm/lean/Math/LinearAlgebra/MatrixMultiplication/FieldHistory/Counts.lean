@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.Schedule
-import linear_algebra.matrix_multiplication.field_construction.ShapeEncoding
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Schedule
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ShapeEncoding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.WeightedDistancePushforward
-import measure_theory.falconer.estimates.PositiveDistanceJetSupport
+import MeasureTheory.Falconer.Estimates.WeightedDistancePushforward
+import MeasureTheory.Falconer.Estimates.PositiveDistanceJetSupport
 
 namespace OAI
 

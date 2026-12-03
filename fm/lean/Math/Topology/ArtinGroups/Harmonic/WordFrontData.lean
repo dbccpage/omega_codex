@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.SimpleFrontLink
+import Topology.ArtinGroups.Harmonic.SimpleFrontLink
 
 namespace OAI
 

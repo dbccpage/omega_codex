@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTaggedStep
+import Computability.BorderVNP.DiagonalTaggedStep
 
 /-! # Reading the real public bits of a stored grouped network
 

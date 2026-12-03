@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereIndexedIntrinsic
-import geometry.nodal_sets.spectral.FiniteEigenframeSimplicity
+import Geometry.NodalSets.Charts.SphereIndexedIntrinsic
+import Geometry.NodalSets.Spectral.FiniteEigenframeSimplicity
 
 namespace OAI
 

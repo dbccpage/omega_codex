@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective_twist.IntersectionFrames
-import algebraic_geometry.comparison.betti.open.UnitFrame
-import algebraic_geometry.comparison.betti.holomorphic.StandardFunctionSheaf
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.IntersectionFrames
+import AlgebraicGeometry.Comparison.Betti.Open.UnitFrame
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StandardFunctionSheaf
 
 /-! # Section Coordinates -/
 

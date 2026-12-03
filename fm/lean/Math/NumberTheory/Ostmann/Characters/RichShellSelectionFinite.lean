@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Sort
-import number_theory.ostmann.characters.RichShellSelectionMass
+import NumberTheory.Ostmann.Characters.RichShellSelectionMass
 
 namespace OAI
 

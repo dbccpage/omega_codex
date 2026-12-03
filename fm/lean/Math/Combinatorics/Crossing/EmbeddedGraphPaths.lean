@@ -1,5 +1,5 @@
-import combinatorics.crossing.PolygonalArcInjective
-import combinatorics.crossing.FiniteAffineCover
+import Combinatorics.Crossing.PolygonalArcInjective
+import Combinatorics.Crossing.FiniteAffineCover
 import Mathlib.Combinatorics.SimpleGraph.Paths
 
 namespace OAI

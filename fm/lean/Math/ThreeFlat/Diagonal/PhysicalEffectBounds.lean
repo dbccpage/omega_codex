@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalTotals
+import ThreeFlat.Diagonal.PhysicalTotals
 
 namespace OAI
 /-! # Estimates for chronological lists of numerical stage effects -/

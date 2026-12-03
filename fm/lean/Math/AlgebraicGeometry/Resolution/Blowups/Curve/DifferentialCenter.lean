@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.LocalizedCenterSmoothness
-import algebraic_geometry.resolution.blowups.smooth.AlgebraReduced
-import algebraic_geometry.resolution.blowups.ZeroDimensionalHypersurfaceCenter
-import algebraic_geometry.resolution.blowups.HypersurfaceDimension
+import AlgebraicGeometry.Resolution.Blowups.LocalizedCenterSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AlgebraReduced
+import AlgebraicGeometry.Resolution.Blowups.ZeroDimensionalHypersurfaceCenter
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceDimension
 
 /-! # Differential Center -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.StalkToPointModule
-import algebraic_geometry.comparison.betti.PointModuleToStalk
+import AlgebraicGeometry.Comparison.Betti.StalkToPointModule
+import AlgebraicGeometry.Comparison.Betti.PointModuleToStalk
 
 /-! # Stalk Point Module Adjunction -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPacketDirectory
-import hierarchy.DescentDatedCompactPacketParent
-import hierarchy.DescentNamedSceneStemRoom
+import Hierarchy.DescentNamedPacketDirectory
+import Hierarchy.DescentDatedCompactPacketParent
+import Hierarchy.DescentNamedSceneStemRoom
 
 namespace OAI
 /-! # Parent packet identifiers read from the selected reset bitmap -/

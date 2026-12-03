@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedPressureIncrement
-import probability.invariant_ising.magnetic.RestrictedTreeLogIntegrability
+import Probability.InvariantIsing.Magnetic.RestrictedPressureIncrement
+import Probability.InvariantIsing.Magnetic.RestrictedTreeLogIntegrability
 
 namespace OAI
 

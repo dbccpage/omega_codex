@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.analysis.RepresentedInvariance
-import analysis.irrational_rotation.product.ProductFieldRepresentation
-import analysis.irrational_rotation.product.ProductPowerIdentity
-import analysis.irrational_rotation.rotation.WeightedOrbitInvariance
-import analysis.irrational_rotation.product.ProductCocycleInterchange
-import analysis.irrational_rotation.product.ProductPairRatios
+import Analysis.IrrationalRotation.Analysis.RepresentedInvariance
+import Analysis.IrrationalRotation.Product.ProductFieldRepresentation
+import Analysis.IrrationalRotation.Product.ProductPowerIdentity
+import Analysis.IrrationalRotation.Rotation.WeightedOrbitInvariance
+import Analysis.IrrationalRotation.Product.ProductCocycleInterchange
+import Analysis.IrrationalRotation.Product.ProductPairRatios
 
 namespace OAI
 

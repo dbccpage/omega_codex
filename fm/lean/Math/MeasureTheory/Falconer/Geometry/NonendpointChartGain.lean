@@ -1,9 +1,9 @@
-import measure_theory.falconer.angular.ControlledAngularGain
-import measure_theory.falconer.estimates.PlanarLossBudget
-import measure_theory.falconer.geometry.ActiveCoverScale
-import measure_theory.falconer.slicing.GaussianMomentScale
-import measure_theory.falconer.estimates.DyadicLossAbsorption
-import measure_theory.falconer.angular.OriginalDirectionChart
+import MeasureTheory.Falconer.Angular.ControlledAngularGain
+import MeasureTheory.Falconer.Estimates.PlanarLossBudget
+import MeasureTheory.Falconer.Geometry.ActiveCoverScale
+import MeasureTheory.Falconer.Slicing.GaussianMomentScale
+import MeasureTheory.Falconer.Estimates.DyadicLossAbsorption
+import MeasureTheory.Falconer.Angular.OriginalDirectionChart
 
 namespace OAI
 

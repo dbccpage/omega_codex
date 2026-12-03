@@ -1,6 +1,6 @@
-import topology.pontryagin.PositiveType
-import topology.pontryagin.UnitizationSpectrum
-import topology.pontryagin.FourierDense
+import Topology.Pontryagin.PositiveType
+import Topology.Pontryagin.UnitizationSpectrum
+import Topology.Pontryagin.FourierDense
 import Mathlib.Algebra.QuadraticDiscriminant
 
 /-! # Bochner -/

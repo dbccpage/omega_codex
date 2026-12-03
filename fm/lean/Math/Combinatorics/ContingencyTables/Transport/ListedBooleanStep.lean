@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.transport.WordCompletionStep
-import combinatorics.contingency_tables.transport.ListedKernelAccuracy
-import combinatorics.contingency_tables.sampling.ProfileTransitionSemantics
-import combinatorics.contingency_tables.machines.FiniteWordWalk
+import Combinatorics.ContingencyTables.Transport.WordCompletionStep
+import Combinatorics.ContingencyTables.Transport.ListedKernelAccuracy
+import Combinatorics.ContingencyTables.Sampling.ProfileTransitionSemantics
+import Combinatorics.ContingencyTables.Machines.FiniteWordWalk
 
 namespace OAI
 

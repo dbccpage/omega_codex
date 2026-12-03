@@ -1,4 +1,4 @@
-import geometry.relativity.cks.FoliationKoszul
+import Geometry.Relativity.CKS.FoliationKoszul
 
 namespace OAI
 

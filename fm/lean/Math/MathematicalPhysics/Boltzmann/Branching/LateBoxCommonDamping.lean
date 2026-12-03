@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.BoundedGeometricBlock
-import mathematical_physics.boltzmann.branching.DampedLateBoxPhysicalBlock
-import mathematical_physics.boltzmann.branching.LateBoxAccessMeasure
-import mathematical_physics.boltzmann.branching.ScaledBlockMass
+import MathematicalPhysics.Boltzmann.Branching.BoundedGeometricBlock
+import MathematicalPhysics.Boltzmann.Branching.DampedLateBoxPhysicalBlock
+import MathematicalPhysics.Boltzmann.Branching.LateBoxAccessMeasure
+import MathematicalPhysics.Boltzmann.Branching.ScaledBlockMass
 
 namespace OAI
 

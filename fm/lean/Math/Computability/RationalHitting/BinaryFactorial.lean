@@ -1,4 +1,4 @@
-import computability.rational_hitting.BinaryGcd
+import Computability.RationalHitting.BinaryGcd
 
 namespace OAI
 

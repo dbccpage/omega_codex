@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTQuadraticLower
+import NumberTheory.TwoPoint.ShortIntervals.MRTQuadraticLower
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Calculus.MeanValue
 

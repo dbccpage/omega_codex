@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.BranchAnalyticSuccessors
+import MeasureTheory.Falconer.Recursion.BranchAnalyticSuccessors
 
 namespace OAI
 

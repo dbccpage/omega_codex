@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTExtraFactorization
-import number_theory.two_point.short_intervals.MRTExtraBinCost
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraFactorization
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraBinCost
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.NonunitalColumn
-import analysis.weak_infiniteness.NonunitalRealization
+import Analysis.WeakInfiniteness.NonunitalColumn
+import Analysis.WeakInfiniteness.NonunitalRealization
 
 namespace OAI
 

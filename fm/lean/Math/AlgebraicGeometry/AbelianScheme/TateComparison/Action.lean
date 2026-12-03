@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ConcreteRationalHeckeAction
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeForms
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedFlagRealizations
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralUniversalMultiplication
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConcreteRationalHeckeAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeForms
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedFlagRealizations
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralUniversalMultiplication
 
 /-! # Action -/
 

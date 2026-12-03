@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.Coordinates
+import Geometry.TamingCompatibility.Charts.Coordinates
 
 namespace OAI
 

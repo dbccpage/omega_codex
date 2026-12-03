@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentPreparationProgramBoot
-import algorithms.subexponential_sat.sqrt_log.IdempotentPreparationProgramEncoded
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentPreparationProgramBoot
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentPreparationProgramEncoded
 
 namespace OAI.Algorithms
 

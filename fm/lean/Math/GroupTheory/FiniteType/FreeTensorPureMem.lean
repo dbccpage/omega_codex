@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.BasedComplex
-import group_theory.finite_type.FreeTensor
+import GroupTheory.FiniteType.BasedComplex
+import GroupTheory.FiniteType.FreeTensor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FiniteMarginals
-import probability.free_ising.estimates.LeafWeights
+import Probability.FreeIsing.Estimates.FiniteMarginals
+import Probability.FreeIsing.Estimates.LeafWeights
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.BarycentricSimplex
-import algebraic_geometry.cycle_class.geometric.SingularChainSupport
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.BarycentricSimplex
+import AlgebraicGeometry.CycleClass.Geometric.SingularChainSupport
 import Mathlib.Tactic.Ring
 
 /-! # Iterated Subdivision -/

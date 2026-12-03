@@ -1,4 +1,4 @@
-import analysis.lp_dimension.GlobalCutoff
+import Analysis.LpDimension.GlobalCutoff
 
 namespace OAI
 

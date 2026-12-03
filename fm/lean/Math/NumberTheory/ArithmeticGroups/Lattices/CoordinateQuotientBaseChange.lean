@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.GeneralVanishingBaseChange
+import NumberTheory.ArithmeticGroups.Lattices.GeneralVanishingBaseChange
 
 /-! # Coordinate Quotient Base Change -/
 

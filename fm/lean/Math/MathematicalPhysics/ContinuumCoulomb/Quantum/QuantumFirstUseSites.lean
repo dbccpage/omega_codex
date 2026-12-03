@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepCoverage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepCoverage
 
 namespace OAI
 

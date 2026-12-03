@@ -1,5 +1,5 @@
-import hierarchy.DescentContactLinks
-import hierarchy.DescentPackedWords
+import Hierarchy.DescentContactLinks
+import Hierarchy.DescentPackedWords
 import Mathlib.Data.Nat.Log
 import Mathlib.Data.Fintype.EquivFin
 

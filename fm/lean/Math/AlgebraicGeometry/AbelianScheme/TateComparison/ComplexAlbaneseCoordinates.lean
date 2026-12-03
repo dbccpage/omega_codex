@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseBaseChangeComp
-import algebraic_geometry.abelian_scheme.tate_comparison.ConcreteAlbaneseFactor
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseBaseChangeComp
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConcreteAlbaneseFactor
 
 /-! # Complex Albanese Coordinates -/
 

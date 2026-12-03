@@ -1,8 +1,8 @@
-import number_theory.ostmann.supply.BalancedProjectionBlocks
-import number_theory.ostmann.supply.LocalBlockConstant
-import number_theory.ostmann.supply.LocalKernelOperator
-import number_theory.ostmann.supply.ProjectionScalar
-import number_theory.ostmann.supply.RawBlockBounds
+import NumberTheory.Ostmann.Supply.BalancedProjectionBlocks
+import NumberTheory.Ostmann.Supply.LocalBlockConstant
+import NumberTheory.Ostmann.Supply.LocalKernelOperator
+import NumberTheory.Ostmann.Supply.ProjectionScalar
+import NumberTheory.Ostmann.Supply.RawBlockBounds
 
 namespace OAI
 

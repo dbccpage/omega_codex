@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PhysicalRealCoordinate
-import analysis.circle_domains.rigidity.ExactTraceSobolevError
+import Analysis.CircleDomains.Selection.PhysicalRealCoordinate
+import Analysis.CircleDomains.Rigidity.ExactTraceSobolevError
 
 namespace OAI
 

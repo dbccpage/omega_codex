@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.PhysicalEndDifferential
-import analysis.conductivity.variational.PhysicalEndLocalLipschitz
+import Analysis.Conductivity.Flux.PhysicalEndDifferential
+import Analysis.Conductivity.Variational.PhysicalEndLocalLipschitz
 
 namespace OAI
 

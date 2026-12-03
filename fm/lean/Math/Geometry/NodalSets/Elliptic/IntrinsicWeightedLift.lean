@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.IntrinsicChartTensor
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientBounds
-import geometry.nodal_sets.spectral.LiftedEigenfunction
+import Geometry.NodalSets.Charts.IntrinsicChartTensor
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientBounds
+import Geometry.NodalSets.Spectral.LiftedEigenfunction
 
 namespace OAI
 

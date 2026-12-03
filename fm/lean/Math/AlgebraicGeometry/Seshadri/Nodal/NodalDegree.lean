@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.FramedPullback
-import algebraic_geometry.seshadri.nodal.NodalCurveDegree
+import AlgebraicGeometry.Seshadri.Sheaves.FramedPullback
+import AlgebraicGeometry.Seshadri.Nodal.NodalCurveDegree
 
 namespace OAI
 

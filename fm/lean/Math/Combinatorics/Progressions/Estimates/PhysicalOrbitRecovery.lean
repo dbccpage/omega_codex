@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.EpochPhysicalRebase
+import Combinatorics.Progressions.Dynamics.EpochPhysicalRebase
 
 namespace OAI
 

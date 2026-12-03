@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.PathEquation
-import analysis.pde.dirichlet.boundary.UniformClassical
+import Analysis.PDE.Dirichlet.Fourth.PathEquation
+import Analysis.PDE.Dirichlet.Boundary.UniformClassical
 
 noncomputable section
 open Set Module

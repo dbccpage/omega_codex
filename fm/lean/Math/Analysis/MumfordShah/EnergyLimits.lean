@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.mumford_shah.TestablePotential
-import analysis.mumford_shah.Cutoffs
+import Analysis.MumfordShah.TestablePotential
+import Analysis.MumfordShah.Cutoffs
 
 namespace OAI
 

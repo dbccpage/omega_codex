@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.CompletionWeights
+import NumberTheory.Ostmann.Supply.CompletionWeights
 
 namespace OAI
 

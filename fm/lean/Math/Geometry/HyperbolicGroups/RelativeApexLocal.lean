@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkFanCorner
-import geometry.hyperbolic_groups.MacroRadialIndex
-import geometry.hyperbolic_groups.LetterNormalPicture
-import geometry.hyperbolic_groups.NormalFaceFilling
-import geometry.hyperbolic_groups.FrozenPrevious
+import Geometry.HyperbolicGroups.WalkFanCorner
+import Geometry.HyperbolicGroups.MacroRadialIndex
+import Geometry.HyperbolicGroups.LetterNormalPicture
+import Geometry.HyperbolicGroups.NormalFaceFilling
+import Geometry.HyperbolicGroups.FrozenPrevious
 
 namespace OAI
 

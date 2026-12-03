@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.open.SmoothForms
-import algebraic_geometry.comparison.betti.analytification.Base
-import algebraic_geometry.comparison.betti.sheaf.CochainPullback
-import analysis.differential_forms.manifold.SheafDeRham
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothForms
+import AlgebraicGeometry.Comparison.Betti.Analytification.Base
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CochainPullback
+import Analysis.DifferentialForms.Manifold.SheafDeRham
 import Mathlib.Topology.Sheaves.Functors
 
 /-! # Sheaf Map -/

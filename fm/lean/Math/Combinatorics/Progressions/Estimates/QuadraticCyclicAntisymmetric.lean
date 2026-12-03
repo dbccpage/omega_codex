@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.CyclicMixedReflection
-import combinatorics.progressions.estimates.NativeProductVerticalization
-import combinatorics.progressions.estimates.QuadraticAntisymmetricCorrelation
-import combinatorics.progressions.fourier.QuadraticLocalFrequency
-import combinatorics.progressions.polynomial.NativeZeroDegreeCorrelation
+import Combinatorics.Progressions.Estimates.CyclicMixedReflection
+import Combinatorics.Progressions.Estimates.NativeProductVerticalization
+import Combinatorics.Progressions.Estimates.QuadraticAntisymmetricCorrelation
+import Combinatorics.Progressions.Fourier.QuadraticLocalFrequency
+import Combinatorics.Progressions.Polynomial.NativeZeroDegreeCorrelation
 
 namespace OAI
 

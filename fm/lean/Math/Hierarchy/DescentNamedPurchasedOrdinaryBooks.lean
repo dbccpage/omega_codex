@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRegisteredArgumentCost
-import hierarchy.DescentRegisteredOrdinarySize
+import Hierarchy.DescentNamedRegisteredArgumentCost
+import Hierarchy.DescentRegisteredOrdinarySize
 
 namespace OAI
 /-! # The entire ordinary allocation on an original named cut is public -/

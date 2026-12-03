@@ -1,6 +1,6 @@
-import combinatorics.ryser.domination.Append
-import combinatorics.ryser.domination.Nonempty
-import combinatorics.ryser.domination.Counting
+import Combinatorics.Ryser.Domination.Append
+import Combinatorics.Ryser.Domination.Nonempty
+import Combinatorics.Ryser.Domination.Counting
 
 namespace OAI
 

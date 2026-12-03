@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicInteriorEnergy
+import Geometry.RCD.Sobolev.HarmonicInteriorEnergy
 
 namespace OAI
 

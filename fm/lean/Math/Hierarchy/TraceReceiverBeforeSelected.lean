@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverTaskReads
-import hierarchy.TraceResourceMount
-import three_flat.diagonal.HistoryPostorder
-import hierarchy.GridReceiverDirectoryROM
+import Hierarchy.TraceReceiverTaskReads
+import Hierarchy.TraceResourceMount
+import ThreeFlat.Diagonal.HistoryPostorder
+import Hierarchy.GridReceiverDirectoryROM
 
 namespace OAI
 /-! # S18 and the actual five-word tasks at the start of the terminal maps -/

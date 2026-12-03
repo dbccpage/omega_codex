@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.TupleBody
-import computability.directed_feedback.games.CompletedSampling
+import Computability.DirectedFeedback.Games.TupleBody
+import Computability.DirectedFeedback.Games.CompletedSampling
 
 namespace OAI
 

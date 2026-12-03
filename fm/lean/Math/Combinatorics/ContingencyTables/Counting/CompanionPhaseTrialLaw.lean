@@ -1,9 +1,9 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseTrialProgram
-import combinatorics.contingency_tables.counting.CompanionTrajectoryLaw
-import combinatorics.contingency_tables.counting.CompanionObservedUpdateLaw
-import combinatorics.contingency_tables.machines.FiniteEncodedBind
-import combinatorics.contingency_tables.rooted.RootedPhaseTrial
-import combinatorics.contingency_tables.rooted.RootedRestartAgreement
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseTrialProgram
+import Combinatorics.ContingencyTables.Counting.CompanionTrajectoryLaw
+import Combinatorics.ContingencyTables.Counting.CompanionObservedUpdateLaw
+import Combinatorics.ContingencyTables.Machines.FiniteEncodedBind
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseTrial
+import Combinatorics.ContingencyTables.Rooted.RootedRestartAgreement
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.ScalarModelConductivity
-import analysis.circle_domains.rigidity.ConductivityHeightLimit
-import analysis.circle_domains.uniformization.LimitHeightEquicontinuity
+import Analysis.CircleDomains.Rigidity.ScalarModelConductivity
+import Analysis.CircleDomains.Rigidity.ConductivityHeightLimit
+import Analysis.CircleDomains.Uniformization.LimitHeightEquicontinuity
 
 namespace OAI
 

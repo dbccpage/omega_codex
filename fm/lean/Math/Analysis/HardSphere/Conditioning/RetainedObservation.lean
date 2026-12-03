@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.SymmetricTag
+import Analysis.HardSphere.Conditioning.SymmetricTag
 
 namespace OAI
 

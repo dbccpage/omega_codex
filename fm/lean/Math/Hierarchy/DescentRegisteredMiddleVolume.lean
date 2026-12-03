@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredMiddleFactors
-import hierarchy.DescentArgumentRowVolume
+import Hierarchy.DescentRegisteredMiddleFactors
+import Hierarchy.DescentArgumentRowVolume
 
 namespace OAI
 /-! # Word-volume bound for the actual registered ingress, dictionaries, gather and resolver -/

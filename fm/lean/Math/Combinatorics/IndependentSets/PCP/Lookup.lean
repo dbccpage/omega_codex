@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineLookupCore
+import Combinatorics.IndependentSets.Machines.MachineLookupCore
 
 namespace OAI
 

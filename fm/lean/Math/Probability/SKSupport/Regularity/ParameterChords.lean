@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.control.ValueDifference
+import Probability.SKSupport.Control.ValueDifference
 
 namespace OAI
 

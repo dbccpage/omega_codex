@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomology
-import algebraic_geometry.cycle_class.geometric.ContractibleModel
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.ContractibleModel
 
 /-! # Point -/
 

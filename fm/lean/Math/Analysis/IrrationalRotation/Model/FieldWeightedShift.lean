@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.FieldDiagonal
+import Analysis.IrrationalRotation.Model.FieldDiagonal
 
 namespace OAI
 

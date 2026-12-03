@@ -1,4 +1,4 @@
-import geometry.rcd.heat.BoundedHeatSobolevData
+import Geometry.RCD.Heat.BoundedHeatSobolevData
 
 namespace OAI
 

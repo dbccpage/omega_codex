@@ -1,6 +1,6 @@
-import hierarchy.DescentFallbackPacket
-import hierarchy.DescentFallbackPeriodRun
-import hierarchy.DescentPackedIssuedBookRank
+import Hierarchy.DescentFallbackPacket
+import Hierarchy.DescentFallbackPeriodRun
+import Hierarchy.DescentPackedIssuedBookRank
 
 namespace OAI
 /-! # Packed window inputs from the previous signed wire, peer stencil and scalar census -/

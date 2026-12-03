@@ -1,5 +1,5 @@
-import computability.vpvnp.MotifEntry
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.MotifEntry
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Native comparison of the inner selector arrays

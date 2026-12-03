@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameFunctor
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameClosed
-import number_theory.padic_hodge.geometric_comparison.crystalline.OpenFactor
-import number_theory.padic_hodge.geometric_comparison.crystalline.ClosedRange
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameFunctor
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameClosed
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.OpenFactor
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.ClosedRange
 
 /-! # Open Factor -/
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.RegularCoreMonomials
-import analysis.kadison_kastler.RegularCoreCentralField
-import analysis.kadison_kastler.TrivialCoreCenter
-import analysis.kadison_kastler.FactorCornerCentralProjection
+import Analysis.KadisonKastler.RegularCoreMonomials
+import Analysis.KadisonKastler.RegularCoreCentralField
+import Analysis.KadisonKastler.TrivialCoreCenter
+import Analysis.KadisonKastler.FactorCornerCentralProjection
 
 namespace OAI
 

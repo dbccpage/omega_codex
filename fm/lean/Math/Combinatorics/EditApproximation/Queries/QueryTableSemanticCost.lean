@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryChargedTableCost
-import combinatorics.edit_approximation.queries.QueryChargedTableWidth
-import combinatorics.edit_approximation.queries.QueryBoundedSemanticCost
+import Combinatorics.EditApproximation.Queries.QueryChargedTableCost
+import Combinatorics.EditApproximation.Queries.QueryChargedTableWidth
+import Combinatorics.EditApproximation.Queries.QueryBoundedSemanticCost
 
 namespace OAI
 

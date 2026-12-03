@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientFrobenius
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientKernelFrobenius
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientFrobenius
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientKernelFrobenius
 
 /-! # Prescribed Quotient Point -/
 

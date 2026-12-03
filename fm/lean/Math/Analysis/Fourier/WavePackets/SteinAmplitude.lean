@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.ShellDerivatives
-import analysis.fourier.wave.Basic
+import Analysis.Fourier.WavePackets.ShellDerivatives
+import Analysis.Fourier.Wave.Basic
 
 open OAI.Analysis.Fourier.Wave
 

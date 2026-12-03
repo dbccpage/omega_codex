@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TracePhase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TracePhase
 
 /-! # Ring Symplectic Pairing -/
 

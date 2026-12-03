@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.HeadPartitionComparison
+import Combinatorics.HadwigerCounterexample.HeadPartitionComparison
 
 namespace OAI
 

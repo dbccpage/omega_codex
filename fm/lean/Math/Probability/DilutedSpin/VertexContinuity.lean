@@ -1,6 +1,6 @@
-import probability.diluted_spin.ConcreteSelection
-import probability.diluted_spin.DictionaryExtraction
-import probability.diluted_spin.ScheduledGeometry
+import Probability.DilutedSpin.ConcreteSelection
+import Probability.DilutedSpin.DictionaryExtraction
+import Probability.DilutedSpin.ScheduledGeometry
 
 namespace OAI
 

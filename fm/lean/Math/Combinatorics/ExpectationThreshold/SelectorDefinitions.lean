@@ -1,6 +1,6 @@
-import combinatorics.expectation_threshold.Basic
-import combinatorics.expectation_threshold.ProbabilityColors
-import combinatorics.expectation_threshold.SelectorTruncationDefinitions
+import Combinatorics.ExpectationThreshold.Basic
+import Combinatorics.ExpectationThreshold.ProbabilityColors
+import Combinatorics.ExpectationThreshold.SelectorTruncationDefinitions
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Finset.Lattice.Fold
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.simplex.Projection
+import Geometry.CylinderCovering.Simplex.Projection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.ShiftedObjectCoordinates
+import Algebra.AuslanderReiten.Coordinates.ShiftedObjectCoordinates
 import Mathlib.CategoryTheory.Shift.ShiftedHom
 
 namespace OAI

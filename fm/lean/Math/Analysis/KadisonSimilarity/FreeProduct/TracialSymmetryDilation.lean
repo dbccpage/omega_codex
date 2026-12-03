@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MatrixDilation
+import Analysis.BoundedHochschild.MatrixDilation
 
 namespace OAI
 

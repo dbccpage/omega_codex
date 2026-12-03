@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProjectionKernel
-import measure_theory.falconer.radial.ProjectionMoment
+import MeasureTheory.Falconer.Geometry.ProjectionKernel
+import MeasureTheory.Falconer.Radial.ProjectionMoment
 
 namespace OAI
 

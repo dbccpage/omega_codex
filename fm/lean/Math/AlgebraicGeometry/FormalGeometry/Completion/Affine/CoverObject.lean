@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.Slice
-import algebraic_geometry.formal_geometry.completion.pro_etale.AlgebraBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.Slice
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.AlgebraBaseChange
 
 /-! # Cover Object -/
 

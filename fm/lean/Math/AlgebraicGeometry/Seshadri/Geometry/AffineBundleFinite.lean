@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.AffineLineFinite
+import AlgebraicGeometry.Seshadri.Geometry.AffineLineFinite
 
 namespace OAI
 

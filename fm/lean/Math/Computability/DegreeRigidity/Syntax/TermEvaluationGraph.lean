@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.TermFormula
+import Computability.DegreeRigidity.Syntax.TermFormula
 
 namespace OAI
 

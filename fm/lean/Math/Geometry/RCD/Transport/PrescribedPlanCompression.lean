@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CompressedFiniteUnique
+import Geometry.RCD.Transport.CompressedFiniteUnique
 
 namespace OAI
 

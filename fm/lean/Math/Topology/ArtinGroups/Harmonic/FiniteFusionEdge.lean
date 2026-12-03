@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.HarmonicExtension
-import topology.artin_groups.harmonic.FusionFold
+import Topology.ArtinGroups.Harmonic.HarmonicExtension
+import Topology.ArtinGroups.Harmonic.FusionFold
 
 namespace OAI
 

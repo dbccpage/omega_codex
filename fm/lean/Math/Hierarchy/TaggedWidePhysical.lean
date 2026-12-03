@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideStep
-import hierarchy.TaggedWideDyadicMenu
-import hierarchy.TaggedWideElectrical
-import hierarchy.TaggedPruneCount
+import Hierarchy.TaggedWideStep
+import Hierarchy.TaggedWideDyadicMenu
+import Hierarchy.TaggedWideElectrical
+import Hierarchy.TaggedPruneCount
 
 namespace OAI
 /-! # Joining cofinal dyadic slot allocations to their routed physical host -/

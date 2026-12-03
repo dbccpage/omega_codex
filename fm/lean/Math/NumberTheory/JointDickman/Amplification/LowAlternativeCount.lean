@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LowAlternativePairs
+import NumberTheory.JointDickman.Amplification.LowAlternativePairs
 import Mathlib.Data.Finset.Sigma
 
 namespace OAI

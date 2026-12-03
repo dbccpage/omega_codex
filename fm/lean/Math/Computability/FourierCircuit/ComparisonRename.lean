@@ -1,4 +1,4 @@
-import computability.fourier_circuit.SlotAssembly
+import Computability.FourierCircuit.SlotAssembly
 
 namespace OAI
 

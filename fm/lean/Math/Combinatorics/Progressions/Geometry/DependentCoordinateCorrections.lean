@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.SparseGeneratorBudget
-import combinatorics.progressions.estimates.RealSubspaceIntersectionCorrections
-import combinatorics.progressions.linear.RealSparseFourProjection
+import Combinatorics.Progressions.Dynamics.SparseGeneratorBudget
+import Combinatorics.Progressions.Estimates.RealSubspaceIntersectionCorrections
+import Combinatorics.Progressions.Linear.RealSparseFourProjection
 
 namespace OAI
 

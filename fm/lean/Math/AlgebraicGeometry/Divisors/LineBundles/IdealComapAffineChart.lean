@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.closed.PullbackAffineKernel
+import AlgebraicGeometry.Divisors.LineBundles.Closed.PullbackAffineKernel
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-! # Ideal Comap Affine Chart -/

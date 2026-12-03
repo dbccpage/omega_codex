@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.ProjectedZeroTrace
-import analysis.circle_domains.sobolev.RetainedSobolevContinuations
-import analysis.circle_domains.topology.PrescribedPlaneCoordinate
+import Analysis.CircleDomains.Rigidity.ProjectedZeroTrace
+import Analysis.CircleDomains.Sobolev.RetainedSobolevContinuations
+import Analysis.CircleDomains.Topology.PrescribedPlaneCoordinate
 
 namespace OAI
 

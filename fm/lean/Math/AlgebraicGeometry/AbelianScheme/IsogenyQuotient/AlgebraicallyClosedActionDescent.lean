@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedHomDescent
-import algebraic_geometry.pel_moduli.integral_model.ActionBaseChangeComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedHomDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionBaseChangeComparison
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 
 /-! # Algebraically Closed Action Descent -/

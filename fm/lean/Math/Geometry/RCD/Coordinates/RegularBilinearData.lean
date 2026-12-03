@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.RegularNeighborhoodBilinear
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.RegularNeighborhoodBilinear
 
 namespace OAI
 

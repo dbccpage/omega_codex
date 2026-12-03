@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularSmoothShortFamily
-import number_theory.cubic_moment.estimates.AllShortNeighborhoods
+import NumberTheory.CubicMoment.Angular.AngularSmoothShortFamily
+import NumberTheory.CubicMoment.Estimates.AllShortNeighborhoods
 
 namespace OAI
 

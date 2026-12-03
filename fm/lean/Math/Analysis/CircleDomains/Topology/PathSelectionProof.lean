@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.BaireRightInverse
-import analysis.circle_domains.topology.PathSelectionInput
+import Analysis.CircleDomains.Selection.BaireRightInverse
+import Analysis.CircleDomains.Topology.PathSelectionInput
 
 namespace OAI
 

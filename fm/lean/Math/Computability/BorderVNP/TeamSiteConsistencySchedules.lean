@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteChunkJoint
+import Computability.BorderVNP.TeamSiteChunkJoint
 
 /-!
 # Finite schedule uniqueness and soundness

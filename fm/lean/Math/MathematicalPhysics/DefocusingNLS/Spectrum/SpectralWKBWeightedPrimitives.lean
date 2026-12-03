@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralIntegralGronwall
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralIntegralGronwall
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Pow
 

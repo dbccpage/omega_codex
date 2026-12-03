@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.BasisLocalDualRelations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.BasisLocalDualRelations
 
 /-! # Coefficient Dual Action -/
 

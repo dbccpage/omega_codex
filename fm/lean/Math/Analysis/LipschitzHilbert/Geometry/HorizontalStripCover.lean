@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.L2SpatialPartition
+import Analysis.LipschitzHilbert.Estimates.L2SpatialPartition
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Int.Interval
 

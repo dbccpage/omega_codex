@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.ThresholdFubini
+import NumberTheory.Jacobsthal.Analysis.ThresholdFubini
 
 namespace OAI
 

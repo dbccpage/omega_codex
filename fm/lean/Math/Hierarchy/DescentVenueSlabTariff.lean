@@ -1,6 +1,6 @@
-import hierarchy.DescentVenueSlabs
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentColumnHardware
+import Hierarchy.DescentVenueSlabs
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentColumnHardware
 
 namespace OAI
 /-! Native cost of changing the packing width of a rectangular bank. -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ZetaPerronScale
-import number_theory.joint_dickman.analysis.LaplaceMovingCutoff
+import NumberTheory.JointDickman.Analysis.ZetaPerronScale
+import NumberTheory.JointDickman.Analysis.LaplaceMovingCutoff
 
 namespace OAI
 

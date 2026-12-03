@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.boundary.WithExceptional
-import algebraic_geometry.resolution.blowups.boundary.PhaseLeaves
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.Boundary.WithExceptional
+import AlgebraicGeometry.Resolution.Blowups.Boundary.PhaseLeaves
 
 /-! # Unit Denominator Boundary Model -/
 

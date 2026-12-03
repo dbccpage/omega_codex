@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.FormRectangleSieve
+import NumberTheory.JointDickman.Arithmetic.FormRectangleSieve
 
 namespace OAI
 

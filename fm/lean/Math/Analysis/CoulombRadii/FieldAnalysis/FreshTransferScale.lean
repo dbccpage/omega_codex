@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.AtomicNear
-import analysis.coulomb_radii.field_analysis.FreshFieldTransfer
-import analysis.coulomb_radii.localization.AtomicRetainedGap
+import Analysis.CoulombRadii.FieldAnalysis.AtomicNear
+import Analysis.CoulombRadii.FieldAnalysis.FreshFieldTransfer
+import Analysis.CoulombRadii.Localization.AtomicRetainedGap
 
 namespace OAI
 

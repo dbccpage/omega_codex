@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.pullback.SquareComposition
-import representation_theory.theta.geometric.pullback.SquareNaturality
+import RepresentationTheory.Theta.Geometric.Pullback.SquareComposition
+import RepresentationTheory.Theta.Geometric.Pullback.SquareNaturality
 
 /-! # Pullback Composition -/
 

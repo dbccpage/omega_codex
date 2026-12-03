@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ActualHeatGrams
-import geometry.rcd.coordinates.MatrixNormConversion
+import Geometry.RCD.Heat.ActualHeatGrams
+import Geometry.RCD.Coordinates.MatrixNormConversion
 
 namespace OAI
 

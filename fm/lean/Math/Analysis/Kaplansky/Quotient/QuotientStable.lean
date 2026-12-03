@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.quotient.MatrixKernel
-import analysis.kaplansky.quotient.FiniteQuotient
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Quotient.MatrixKernel
+import Analysis.Kaplansky.Quotient.FiniteQuotient
 
 namespace OAI
 

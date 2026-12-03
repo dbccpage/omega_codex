@@ -1,4 +1,4 @@
-import optimization.linear_programming.farkas.Sparse
+import Optimization.LinearProgramming.Farkas.Sparse
 import Mathlib.Data.Matrix.Mul
 import Mathlib.LinearAlgebra.Matrix.DotProduct
 import Mathlib.Algebra.BigOperators.Fin

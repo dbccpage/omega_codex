@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactTransverseField
+import Analysis.CircleDomains.Topology.CompactTransverseField
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

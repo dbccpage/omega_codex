@@ -1,7 +1,7 @@
-import computability.near_square_root.BoundedIndexedSweep
-import computability.near_square_root.FixedCandidateAdmissible
-import computability.near_square_root.FixedCandidateInterface
-import computability.near_square_root.FixedLayerTickets
+import Computability.NearSquareRoot.BoundedIndexedSweep
+import Computability.NearSquareRoot.FixedCandidateAdmissible
+import Computability.NearSquareRoot.FixedCandidateInterface
+import Computability.NearSquareRoot.FixedLayerTickets
 
 /-! # Physical execution of the full chronological transform
 

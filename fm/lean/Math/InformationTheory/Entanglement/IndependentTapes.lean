@@ -1,4 +1,4 @@
-import information_theory.entanglement.KernelSampling
+import InformationTheory.Entanglement.KernelSampling
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.RankCoordinateOrdinal
-import computability.vpvnp.RankCoordinateRegisters
-import computability.vpvnp.SliceArithmeticCallClear
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RankCoordinateOrdinal
+import Computability.VPVNP.RankCoordinateRegisters
+import Computability.VPVNP.SliceArithmeticCallClear
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Returning an original greedy index as a binary word
 

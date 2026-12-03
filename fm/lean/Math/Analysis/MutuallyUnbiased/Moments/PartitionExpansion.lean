@@ -1,6 +1,6 @@
 import Mathlib.Basic.Complex.BigOperators
-import analysis.mutually_unbiased.moments.MomentSymmetry
-import analysis.mutually_unbiased.moments.EqualityPatterns
+import Analysis.MutuallyUnbiased.Moments.MomentSymmetry
+import Analysis.MutuallyUnbiased.Moments.EqualityPatterns
 
 namespace OAI
 

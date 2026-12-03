@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.WindowMeasures
+import Combinatorics.HalvingLines.WindowMeasures
 
 namespace OAI
 

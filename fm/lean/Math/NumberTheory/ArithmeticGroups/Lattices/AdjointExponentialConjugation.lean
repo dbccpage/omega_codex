@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.bilinear.DerivationExponential
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.DerivationExponential
 
 /-! # Adjoint Exponential Conjugation -/
 

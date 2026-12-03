@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.IntertwinerExtension
+import Analysis.KadisonSimilarity.Representation.IntertwinerExtension
 import Mathlib.Analysis.CStarAlgebra.Unitization
 
 namespace OAI

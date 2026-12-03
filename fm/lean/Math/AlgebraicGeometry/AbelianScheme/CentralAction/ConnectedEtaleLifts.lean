@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.EtaleEqualityIs
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.EtaleEqualityIs
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Connected Etale Lifts -/

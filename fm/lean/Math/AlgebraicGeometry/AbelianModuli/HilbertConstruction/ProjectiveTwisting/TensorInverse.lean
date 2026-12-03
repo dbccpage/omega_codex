@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative.ProjectiveTwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReciprocalFrameTensorIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConstructedCompatibleFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Negative.ProjectiveTwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReciprocalFrameTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstructedCompatibleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Tensor Inverse -/
 

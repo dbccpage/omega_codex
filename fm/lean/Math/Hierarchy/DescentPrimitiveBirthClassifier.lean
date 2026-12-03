@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitiveBirthDigits
-import hierarchy.DescentResetPrimitivePage
+import Hierarchy.DescentPrimitiveBirthDigits
+import Hierarchy.DescentResetPrimitivePage
 
 namespace OAI
 /-! # The retained span and receiver shape select actual relay, root and tap opcodes -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.HighRankEndpoints
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalMarginals
+import Combinatorics.SharpRamsey.Marking.HighRankEndpoints
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalMarginals
 
 namespace OAI
 

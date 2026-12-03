@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.LocalBranchJetBound
+import Analysis.BiholderTransport.CostGeometry.LocalBranchJetBound
 
 namespace OAI
 

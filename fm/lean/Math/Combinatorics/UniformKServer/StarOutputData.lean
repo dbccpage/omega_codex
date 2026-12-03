@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarFeasibilityParameters
-import combinatorics.uniform_k_server.AllocationOutputs
+import Combinatorics.UniformKServer.StarFeasibilityParameters
+import Combinatorics.UniformKServer.AllocationOutputs
 
 namespace OAI
 

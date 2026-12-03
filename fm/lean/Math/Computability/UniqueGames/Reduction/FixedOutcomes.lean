@@ -1,5 +1,5 @@
-import computability.unique_games.reduction.ExplicitLemmas
-import computability.unique_games.reduction.OutputTranslationsLemmas
+import Computability.UniqueGames.Reduction.ExplicitLemmas
+import Computability.UniqueGames.Reduction.OutputTranslationsLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.flows.Oscillation
+import Geometry.Cannon.Flows.Oscillation
 
 namespace OAI
 

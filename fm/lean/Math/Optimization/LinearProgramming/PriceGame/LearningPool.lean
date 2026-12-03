@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.LearningSkeleton
-import optimization.linear_programming.price_game.LearningSelections
-import optimization.linear_programming.price_game.LearningCatalog
-import optimization.linear_programming.price_game.Skeletons
+import Optimization.LinearProgramming.PriceGame.LearningSkeleton
+import Optimization.LinearProgramming.PriceGame.LearningSelections
+import Optimization.LinearProgramming.PriceGame.LearningCatalog
+import Optimization.LinearProgramming.PriceGame.Skeletons
 
 /-! # The public expert list for one trial of the price game -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.GeneratorSliceComponents
+import Computability.BorderVNP.GeneratorSliceComponents
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 

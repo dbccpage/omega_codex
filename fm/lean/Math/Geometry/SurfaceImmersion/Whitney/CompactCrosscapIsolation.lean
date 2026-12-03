@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactFixedJet
-import geometry.surface_immersion.whitney.CrosscapKernelCapture
+import Geometry.SurfaceImmersion.Geometry.CompactFixedJet
+import Geometry.SurfaceImmersion.Whitney.CrosscapKernelCapture
 
 namespace OAI
 

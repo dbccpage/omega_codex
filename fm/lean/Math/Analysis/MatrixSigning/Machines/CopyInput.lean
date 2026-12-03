@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.BinaryMachine
+import Analysis.MatrixSigning.Machines.BinaryMachine
 
 namespace OAI
 

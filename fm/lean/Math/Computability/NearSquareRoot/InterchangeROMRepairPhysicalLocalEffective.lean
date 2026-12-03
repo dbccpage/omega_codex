@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalBank
-import computability.near_square_root.InterchangeROMRepairPhysicalEffective
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalBank
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalEffective
 
 /-! # Effective generation of the five fixed-register bank commands -/
 

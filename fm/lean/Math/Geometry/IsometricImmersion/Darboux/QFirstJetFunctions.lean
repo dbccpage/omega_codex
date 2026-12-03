@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QMetricDensityDecomposition
-import geometry.isometric_immersion.calculus.SmoothMetricJet
+import Geometry.IsometricImmersion.Darboux.QMetricDensityDecomposition
+import Geometry.IsometricImmersion.Calculus.SmoothMetricJet
 
 namespace OAI
 

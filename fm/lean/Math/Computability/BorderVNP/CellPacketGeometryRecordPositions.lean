@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryRecordTags
+import Computability.BorderVNP.CellPacketGeometryRecordTags
 
 /-! # Positional public operands for every frozen sparse row constructor -/
 

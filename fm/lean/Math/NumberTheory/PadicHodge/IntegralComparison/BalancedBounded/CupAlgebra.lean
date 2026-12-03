@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.SmoothProperWittCup
-import number_theory.padic_hodge.integral_comparison.cosimplicial.Anticommutativity
-import number_theory.padic_hodge.integral_comparison.GradedCupTransport
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SmoothProperWittCup
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.Anticommutativity
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupTransport
 
 /-! # Cup Algebra -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnMap
-import hierarchy.ProtocolRAMVisitLive
+import Hierarchy.ProtocolRAMTurnMap
+import Hierarchy.ProtocolRAMVisitLive
 
 namespace OAI
 /-! # Endpoint arithmetic for actual live chronological occurrences -/

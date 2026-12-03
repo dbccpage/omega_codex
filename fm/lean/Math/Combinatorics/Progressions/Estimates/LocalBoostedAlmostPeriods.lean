@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.CrootSisaskSampleBudget
-import combinatorics.progressions.sampling.CyclicSamplingMoments
+import Combinatorics.Progressions.Dynamics.CrootSisaskSampleBudget
+import Combinatorics.Progressions.Sampling.CyclicSamplingMoments
 
 namespace OAI
 

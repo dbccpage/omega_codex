@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.UnitSquarePoincare
-import analysis.conductivity.walls.WallMomentIndependence
+import Analysis.Conductivity.Variational.UnitSquarePoincare
+import Analysis.Conductivity.Walls.WallMomentIndependence
 
 namespace OAI
 

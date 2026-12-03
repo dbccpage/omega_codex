@@ -1,4 +1,4 @@
-import analysis.daugavet.Slices
+import Analysis.Daugavet.Slices
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePathCore
-import hierarchy.TaggedWireHistogramBranches
+import Hierarchy.TaggedWirePathCore
+import Hierarchy.TaggedWireHistogramBranches
 
 namespace OAI
 /-! # Completing a chronological prefix with explicit histograms -/

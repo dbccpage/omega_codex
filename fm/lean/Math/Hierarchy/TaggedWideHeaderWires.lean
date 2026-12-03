@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireHeaderBit
-import hierarchy.TaggedWideControlBoard
-import hierarchy.ProtocolRAMCalendarBootPins
+import Hierarchy.TaggedWireHeaderBit
+import Hierarchy.TaggedWideControlBoard
+import Hierarchy.ProtocolRAMCalendarBootPins
 
 namespace OAI
 /-! # Original tag, chronological choice, and literal sockets of a native CPU header -/

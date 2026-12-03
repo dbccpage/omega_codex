@@ -1,4 +1,4 @@
-import analysis.littlewood.QuadraticTail
+import Analysis.Littlewood.QuadraticTail
 
 namespace OAI
 

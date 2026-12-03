@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.AssignedBadEvents
-import analysis.finite_factor.Convolution
+import Analysis.FiniteFactor.CrossedProduct.AssignedBadEvents
+import Analysis.FiniteFactor.Convolution
 
 namespace OAI
 

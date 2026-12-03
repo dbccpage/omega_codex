@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
-import algebraic_geometry.sheaf_cohomology.projective.OpenRestrictionComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
+import AlgebraicGeometry.SheafCohomology.Projective.OpenRestrictionComposition
 
 /-! # Generic Line Frame -/
 

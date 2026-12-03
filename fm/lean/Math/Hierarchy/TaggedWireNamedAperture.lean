@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireNamedPlaces
-import hierarchy.TaggedWideTraceBits
-import hierarchy.TaggedWireNativeSlot
-import hierarchy.TaggedWireChordRouter
+import Hierarchy.TaggedWireNamedPlaces
+import Hierarchy.TaggedWideTraceBits
+import Hierarchy.TaggedWireNativeSlot
+import Hierarchy.TaggedWireChordRouter
 
 namespace OAI
 /-! # Immutable site/port/bit apertures for the actual chronological edge rows -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexLocatedBody
+import Computability.VPVNP.PairVertexLocatedBody
 
 /-!
 # The actual PC and register placements of a selected nonleaf stage

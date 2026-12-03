@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertCanonicalRecovery
+import InformationTheory.Entanglement.HilbertCanonicalRecovery
 
 namespace OAI
 

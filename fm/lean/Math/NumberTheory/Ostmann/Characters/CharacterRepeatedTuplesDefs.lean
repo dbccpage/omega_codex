@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterRepeatedTuplesBasic
-import number_theory.ostmann.characters.CharacterRepeatedTuplesPrior
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesBasic
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesPrior
 
 namespace OAI
 

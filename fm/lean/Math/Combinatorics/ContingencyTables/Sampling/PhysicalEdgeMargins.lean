@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalRepairMargins
-import combinatorics.contingency_tables.sampling.PhysicalSmallGraph
+import Combinatorics.ContingencyTables.Sampling.PhysicalRepairMargins
+import Combinatorics.ContingencyTables.Sampling.PhysicalSmallGraph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.numerical_range.Convexity
+import Analysis.NumericalRange.Convexity
 
 namespace OAI
 

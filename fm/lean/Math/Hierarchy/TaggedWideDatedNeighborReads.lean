@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDatedAddresses
-import hierarchy.TaggedWideDatedRoleSheets
-import hierarchy.TaggedWirePacketNeighborMetadata
+import Hierarchy.TaggedWideDatedAddresses
+import Hierarchy.TaggedWideDatedRoleSheets
+import Hierarchy.TaggedWirePacketNeighborMetadata
 
 namespace OAI
 /-! # Read the two actual replay pages that serve the selected local installation gate -/

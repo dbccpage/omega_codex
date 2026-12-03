@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialConnectionBounds
-import geometry.surface_immersion.correction.UniformRealModeCoefficients
+import Geometry.SurfaceImmersion.Correction.PolynomialConnectionBounds
+import Geometry.SurfaceImmersion.Correction.UniformRealModeCoefficients
 
 namespace OAI
 

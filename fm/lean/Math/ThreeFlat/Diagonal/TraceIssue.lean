@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceIssueCore
+import ThreeFlat.Diagonal.TraceIssueCore
 
 namespace OAI
 /-! # Correctness and gate counts for the instruction-local checks -/

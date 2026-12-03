@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideSpillHopWords
-import hierarchy.TaggedWireTurnPhysical
-import hierarchy.TaggedWireTurnSparseMatrix
-import hierarchy.TaggedWireSpillMatrix
+import Hierarchy.TaggedWideSpillHopWords
+import Hierarchy.TaggedWireTurnPhysical
+import Hierarchy.TaggedWireTurnSparseMatrix
+import Hierarchy.TaggedWireSpillMatrix
 
 namespace OAI
 /-! # The physical turn comparator for a dated spill -/

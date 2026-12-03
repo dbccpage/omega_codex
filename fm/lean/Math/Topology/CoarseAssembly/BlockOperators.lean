@@ -1,4 +1,4 @@
-import topology.coarse_assembly.Definitions
+import Topology.CoarseAssembly.Definitions
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.Normed.Lp.lpSpace

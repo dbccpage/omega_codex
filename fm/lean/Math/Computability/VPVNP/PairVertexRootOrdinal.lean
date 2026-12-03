@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexSelectedPaths
-import computability.vpvnp.PairVertexFrameData
-import computability.vpvnp.PairTreeSelectedFrontier
+import Computability.VPVNP.PairVertexSelectedPaths
+import Computability.VPVNP.PairVertexFrameData
+import Computability.VPVNP.PairTreeSelectedFrontier
 
 /-! # An initialized physical root supplies the active ordinal worker -/
 

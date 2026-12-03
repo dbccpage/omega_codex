@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabels
-import linear_algebra.spectral_books.port_graph.MapLabelTestsIso
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecordIso
-import linear_algebra.spectral_books.decorated_maps.DecoratedMapClass
-import linear_algebra.spectral_books.port_graph.PortPatchContraction
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabels
+import LinearAlgebra.SpectralBooks.PortGraph.MapLabelTestsIso
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordIso
+import LinearAlgebra.SpectralBooks.DecoratedMaps.DecoratedMapClass
+import LinearAlgebra.SpectralBooks.PortGraph.PortPatchContraction
 
 /-! # Canonical old records and choices of replacement terms
 

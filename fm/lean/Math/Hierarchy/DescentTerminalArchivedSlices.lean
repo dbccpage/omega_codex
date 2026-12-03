@@ -1,5 +1,5 @@
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentTerminalSliceWordRead
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentTerminalSliceWordRead
 
 namespace OAI
 /-! The terminal slice reader on an occupied slot of the actual archived register. -/

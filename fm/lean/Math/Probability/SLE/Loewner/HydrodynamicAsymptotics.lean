@@ -1,4 +1,4 @@
-import probability.sle.loewner.HydrodynamicCoefficient
+import Probability.SLE.Loewner.HydrodynamicCoefficient
 
 namespace OAI
 

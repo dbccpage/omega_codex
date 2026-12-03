@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshStageNav
-import three_flat.ram.HeaderPipeline
+import ThreeFlat.Diagonal.RefreshStageNav
+import ThreeFlat.RAM.HeaderPipeline
 
 namespace OAI
 /-! # Native stage return values for the refresh header ABI -/

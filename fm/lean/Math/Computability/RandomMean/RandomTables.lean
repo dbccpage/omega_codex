@@ -1,4 +1,4 @@
-import computability.random_mean.Chunks
+import Computability.RandomMean.Chunks
 
 namespace OAI
 

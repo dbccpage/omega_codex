@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.IntegralTransport
-import probability.free_ising.posterior.FilteringRepresentationClosure
+import Probability.FreeIsing.Brownian.IntegralTransport
+import Probability.FreeIsing.Posterior.FilteringRepresentationClosure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.SetTheory.ZFC.Rank
-import set_theory.partition_principle.definability.SetPresentations
-import set_theory.partition_principle.forcing.GenericPartialFunctions
+import SetTheory.PartitionPrinciple.Definability.SetPresentations
+import SetTheory.PartitionPrinciple.Forcing.GenericPartialFunctions
 
 namespace OAI
 

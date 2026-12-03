@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.CompressionExternalTileOverlaps
+import SetTheory.PartitionPrinciple.Geometry.CompressionExternalTileOverlaps
 
 namespace OAI
 

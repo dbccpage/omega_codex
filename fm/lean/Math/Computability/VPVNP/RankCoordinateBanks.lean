@@ -1,4 +1,4 @@
-import computability.vpvnp.RankCoordinateOrdinal
+import Computability.VPVNP.RankCoordinateOrdinal
 
 /-!
 # Installing ordinal and scalar readers in disjoint auxiliary banks

@@ -1,4 +1,4 @@
-import probability.sle.mass.RadonTestMeasurability
+import Probability.SLE.Mass.RadonTestMeasurability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.SignCube
+import Analysis.DiamondDistortion.SignCube
 
 namespace OAI
 

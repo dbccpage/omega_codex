@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMCalendarMarketTypes
-import hierarchy.ProtocolRAMStripTableTypes
-import hierarchy.ProtocolRAMPurchaseStage
-import hierarchy.ProtocolRAMOccurrenceHeader
-import hierarchy.ProtocolRAMCalendarMesh
-import hierarchy.ProbeShapeMenus
+import Hierarchy.ProtocolRAMCalendarMarketTypes
+import Hierarchy.ProtocolRAMStripTableTypes
+import Hierarchy.ProtocolRAMPurchaseStage
+import Hierarchy.ProtocolRAMOccurrenceHeader
+import Hierarchy.ProtocolRAMCalendarMesh
+import Hierarchy.ProbeShapeMenus
 
 namespace OAI
 /-! # The public board dimensions and the native occurrence header of each strip -/

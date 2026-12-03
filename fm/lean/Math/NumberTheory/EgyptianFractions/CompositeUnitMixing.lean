@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.BilinearFourier
+import NumberTheory.EgyptianFractions.BilinearFourier
 
 namespace OAI
 noncomputable section

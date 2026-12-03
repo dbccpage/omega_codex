@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.ScalarStrictComparison
-import analysis.jiang_su.excision.ExcisionCoefficientAssembly
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.ScalarStrictComparison
+import Analysis.JiangSu.Excision.ExcisionCoefficientAssembly
 
 namespace OAI
 

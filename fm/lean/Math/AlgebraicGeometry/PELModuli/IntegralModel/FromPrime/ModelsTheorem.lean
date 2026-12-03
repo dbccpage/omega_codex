@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsAlbaneseData
-import algebraic_geometry.pel_moduli.integral_model.ComponentAlbaneseConsequences
-import algebraic_geometry.pel_moduli.integral_model.HodgeComparisonCapstone
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsAlbaneseData
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentAlbaneseConsequences
+import AlgebraicGeometry.PELModuli.IntegralModel.HodgeComparisonCapstone
 
 /-! # Models Theorem -/
 

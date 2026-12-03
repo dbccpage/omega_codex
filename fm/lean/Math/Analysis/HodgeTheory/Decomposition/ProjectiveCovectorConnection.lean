@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ProjectiveConnectionSmooth
-import analysis.hodge_theory.decomposition.CovectorConnectionTypes
-import analysis.hodge_theory.decomposition.EuclideanForms
+import Analysis.HodgeTheory.Decomposition.ProjectiveConnectionSmooth
+import Analysis.HodgeTheory.Decomposition.CovectorConnectionTypes
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
 
 /-! # Projective Covector Connection -/
 

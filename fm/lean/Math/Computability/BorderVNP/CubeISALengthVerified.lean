@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALengthImage
-import computability.border_vnp.CubeISALengthColumns
+import Computability.BorderVNP.CubeISALengthImage
+import Computability.BorderVNP.CubeISALengthColumns
 
 /-! # Distributed declaration checks with untrusted public totals
 

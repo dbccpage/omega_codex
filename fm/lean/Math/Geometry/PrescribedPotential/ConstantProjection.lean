@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalPartition
+import Geometry.PrescribedPotential.GlobalPartition
 
 namespace OAI
 

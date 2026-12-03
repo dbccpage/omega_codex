@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.BraidEndomorphisms
-import combinatorics.polynomial_vacuum.algebra.Unitary
+import Combinatorics.PolynomialVacuum.Algebra.BraidEndomorphisms
+import Combinatorics.PolynomialVacuum.Algebra.Unitary
 
 namespace OAI
 

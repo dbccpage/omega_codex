@@ -1,5 +1,5 @@
-import combinatorics.crossing.StageDegreeBound
-import combinatorics.crossing.DegreeCounting
+import Combinatorics.Crossing.StageDegreeBound
+import Combinatorics.Crossing.DegreeCounting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.LowerOnInterval
+import Probability.SKFluctuations.LowerOnInterval
 
 namespace OAI
 

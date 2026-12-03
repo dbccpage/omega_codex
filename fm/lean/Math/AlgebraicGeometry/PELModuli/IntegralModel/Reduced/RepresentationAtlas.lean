@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.OpenRepresentationLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.OpenRepresentationLifts
 import Mathlib.AlgebraicGeometry.Gluing
 import Mathlib.AlgebraicGeometry.Limits
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HomogeneityStability
-import analysis.kadison_kastler.RepresentedProductHomogeneity
+import Analysis.KadisonKastler.HomogeneityStability
+import Analysis.KadisonKastler.RepresentedProductHomogeneity
 
 namespace OAI
 

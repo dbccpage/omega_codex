@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularPolynomialStationarity
-import combinatorics.chromatic.graded_algebra.ElementaryExpressionBounds
+import Combinatorics.Chromatic.Walls.TriangularPolynomialStationarity
+import Combinatorics.Chromatic.GradedAlgebra.ElementaryExpressionBounds
 
 namespace OAI
 

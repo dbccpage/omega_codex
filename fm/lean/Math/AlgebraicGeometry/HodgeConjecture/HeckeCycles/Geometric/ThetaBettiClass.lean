@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaWitness
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaPureForms
-import algebraic_geometry.hodge_conjecture.cm_extraction.ComparisonIntrinsicClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Albanese
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaWitness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaPureForms
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ComparisonIntrinsicClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Albanese
 
 /-! # Theta Betti Class -/
 

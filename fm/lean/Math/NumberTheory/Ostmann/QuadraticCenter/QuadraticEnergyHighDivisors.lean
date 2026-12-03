@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.QuadraticEnergyDivisors
-import number_theory.ostmann.quadratic_center.QuadraticEnergyHighCorrelation
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyDivisors
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyHighCorrelation
 
 namespace OAI
 

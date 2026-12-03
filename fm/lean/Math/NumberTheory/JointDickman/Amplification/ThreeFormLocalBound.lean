@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AffineLocalFactors
+import NumberTheory.JointDickman.Amplification.AffineLocalFactors
 
 namespace OAI
 

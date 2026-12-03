@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.OriginalCutBucketReplacement
-import computability.perfect_completeness.foundations.HierarchicalAgreementMean
-import computability.perfect_completeness.foundations.OriginalExtraCutComparison
+import Computability.PerfectCompleteness.Construction.OriginalCutBucketReplacement
+import Computability.PerfectCompleteness.Foundations.HierarchicalAgreementMean
+import Computability.PerfectCompleteness.Foundations.OriginalExtraCutComparison
 
 namespace OAI
 

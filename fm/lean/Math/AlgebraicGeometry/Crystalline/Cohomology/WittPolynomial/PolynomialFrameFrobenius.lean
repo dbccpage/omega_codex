@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.FrameFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.FrameFrobenius
 
 /-! # Polynomial Frame Frobenius -/
 

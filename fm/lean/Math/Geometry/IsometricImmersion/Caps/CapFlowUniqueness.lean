@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.FlowTransport
-import geometry.isometric_immersion.metrics.MetricLocality
+import Geometry.IsometricImmersion.Flows.FlowTransport
+import Geometry.IsometricImmersion.Metrics.MetricLocality
 import Mathlib.Analysis.ODE.ExistUnique
 
 namespace OAI

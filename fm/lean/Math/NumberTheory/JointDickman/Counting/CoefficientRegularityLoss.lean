@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.TailViolationSum
+import NumberTheory.JointDickman.Amplification.TailViolationSum
 
 namespace OAI
 

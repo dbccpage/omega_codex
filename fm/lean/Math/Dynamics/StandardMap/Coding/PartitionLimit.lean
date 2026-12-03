@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.bernoulli.IntegerDynamics
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Bernoulli.IntegerDynamics
 
 namespace OAI
 

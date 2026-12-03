@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RectangleAffine
-import mathematical_physics.navier_stokes.forced_computation.programs.IntermediateObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RectangleAffine
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.IntermediateObservation
 
 namespace OAI
 

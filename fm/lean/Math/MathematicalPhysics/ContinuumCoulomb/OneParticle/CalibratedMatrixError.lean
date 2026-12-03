@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FockGraphEntries
-import mathematical_physics.continuum_coulomb.one_particle.ContactCalibratedGeometry
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockGraphEntries
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactCalibratedGeometry
 
 namespace OAI
 

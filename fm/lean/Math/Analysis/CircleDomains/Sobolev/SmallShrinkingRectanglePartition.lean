@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ShrinkingRectanglePartition
+import Analysis.CircleDomains.Sobolev.ShrinkingRectanglePartition
 
 namespace OAI
 

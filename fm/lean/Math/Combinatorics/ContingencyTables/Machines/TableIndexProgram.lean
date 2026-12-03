@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseTableCoordinates
-import combinatorics.contingency_tables.dense.GridIndexProgram
-import combinatorics.contingency_tables.transport.IndexedTableLaw
+import Combinatorics.ContingencyTables.Dense.DenseTableCoordinates
+import Combinatorics.ContingencyTables.Dense.GridIndexProgram
+import Combinatorics.ContingencyTables.Transport.IndexedTableLaw
 
 namespace OAI
 

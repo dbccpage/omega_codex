@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.hom_complex.FullHomShiftedHomotopy
-import algebra.auslander_reiten.hom_complex.FullHomComposition
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedHomotopy
+import Algebra.AuslanderReiten.HomComplex.FullHomComposition
 
 namespace OAI
 

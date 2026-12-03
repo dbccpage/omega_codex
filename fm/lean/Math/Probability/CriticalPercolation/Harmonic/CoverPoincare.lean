@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.harmonic.HarmonicFunctionSpace
-import probability.critical_percolation.harmonic.CayleyPoincare
-import probability.critical_percolation.growth.WordBallPacking
-import probability.critical_percolation.graph_geometry.FiniteCoverSums
-import probability.critical_percolation.harmonic.CayleyCaccioppoli
+import Probability.CriticalPercolation.Harmonic.HarmonicFunctionSpace
+import Probability.CriticalPercolation.Harmonic.CayleyPoincare
+import Probability.CriticalPercolation.Growth.WordBallPacking
+import Probability.CriticalPercolation.GraphGeometry.FiniteCoverSums
+import Probability.CriticalPercolation.Harmonic.CayleyCaccioppoli
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentPaddedResetCharges
-import hierarchy.DescentRegisteredWindow
-import hierarchy.DescentClosedReset
-import hierarchy.DescentDatePortArchiveDensity
-import hierarchy.DescentDatedArchiveWidths
+import Hierarchy.DescentPaddedResetCharges
+import Hierarchy.DescentRegisteredWindow
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentDatePortArchiveDensity
+import Hierarchy.DescentDatedArchiveWidths
 
 namespace OAI
 /-! The physical inputs of a dated reset bound. The world and port register may both

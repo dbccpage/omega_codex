@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.Polynomial
+import AlgebraicGeometry.Picard.Homomorphisms.Polynomial
 import Mathlib.Algebra.MvPolynomial.Expand
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Data.Fintype.Option

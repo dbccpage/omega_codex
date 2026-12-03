@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSelectedHistoryBoxRoster
-import computability.border_vnp.PackedBoxRosterSupport
-import computability.border_vnp.PackedTerminalDescriptionPayload
-import computability.border_vnp.PackedOriginalBoxResolution
+import Computability.BorderVNP.PackedSelectedHistoryBoxRoster
+import Computability.BorderVNP.PackedBoxRosterSupport
+import Computability.BorderVNP.PackedTerminalDescriptionPayload
+import Computability.BorderVNP.PackedOriginalBoxResolution
 
 /-! # Exact support of original-factor erasure in the selected physical history
 

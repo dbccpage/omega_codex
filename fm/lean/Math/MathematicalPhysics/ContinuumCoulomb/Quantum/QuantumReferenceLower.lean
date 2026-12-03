@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceFamily
 
 namespace OAI
 

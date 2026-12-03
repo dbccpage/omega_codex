@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ArchRoots
+import Combinatorics.StripMass.ArchRoots
 
 namespace OAI
 

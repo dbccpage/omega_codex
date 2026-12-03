@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.PeakExtension
-import probability.benjamini_schramm.LayerFrontierExpectation
-import probability.benjamini_schramm.LayerMomentCauchy
+import Probability.BenjaminiSchramm.PeakExtension
+import Probability.BenjaminiSchramm.LayerFrontierExpectation
+import Probability.BenjaminiSchramm.LayerMomentCauchy
 
 namespace OAI
 

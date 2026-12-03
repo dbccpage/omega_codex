@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderSolution
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarDerivativeBounds
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingMovingCutoff
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderSolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarDerivativeBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingMovingCutoff
 
 namespace OAI
 

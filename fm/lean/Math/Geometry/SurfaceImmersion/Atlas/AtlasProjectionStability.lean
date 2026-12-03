@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ProjectedNormalLocal
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Geometry.ProjectedNormalLocal
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

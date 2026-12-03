@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.WeightedZeroPartition
-import geometry.heilbronn_triangle.AuxiliaryAffineWeights
-import geometry.heilbronn_triangle.PrimitiveNormal
-import geometry.heilbronn_triangle.PlaneReduction
+import Geometry.HeilbronnTriangle.WeightedZeroPartition
+import Geometry.HeilbronnTriangle.AuxiliaryAffineWeights
+import Geometry.HeilbronnTriangle.PrimitiveNormal
+import Geometry.HeilbronnTriangle.PlaneReduction
 
 namespace OAI
 

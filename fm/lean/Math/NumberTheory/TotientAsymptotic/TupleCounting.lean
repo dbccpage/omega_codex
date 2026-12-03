@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionTuples
-import number_theory.totient_asymptotic.CollisionIndices
+import NumberTheory.TotientAsymptotic.CollisionTuples
+import NumberTheory.TotientAsymptotic.CollisionIndices
 
 namespace OAI
 

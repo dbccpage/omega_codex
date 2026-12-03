@@ -1,5 +1,5 @@
-import probability.matroid_secretary.pivots.MarkedPivotSpecification
-import probability.matroid_secretary.pivots.PivotOrderInvariance
+import Probability.MatroidSecretary.Pivots.MarkedPivotSpecification
+import Probability.MatroidSecretary.Pivots.PivotOrderInvariance
 
 namespace OAI
 

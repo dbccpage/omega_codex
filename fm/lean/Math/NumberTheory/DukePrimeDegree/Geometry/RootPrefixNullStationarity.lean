@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.RootPrefixFutureStationarity
-import number_theory.duke_prime_degree.geometry.RootPrefixTransverseProduct
-import number_theory.duke_prime_degree.entropy.CountableFutureMap
-import number_theory.duke_prime_degree.entropy.FutureRestrictionNull
+import NumberTheory.DukePrimeDegree.Entropy.RootPrefixFutureStationarity
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixTransverseProduct
+import NumberTheory.DukePrimeDegree.Entropy.CountableFutureMap
+import NumberTheory.DukePrimeDegree.Entropy.FutureRestrictionNull
 
 namespace OAI
 

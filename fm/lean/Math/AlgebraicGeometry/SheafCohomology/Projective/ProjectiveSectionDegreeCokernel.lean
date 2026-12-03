@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductPolynomialSections
-import algebraic_geometry.sheaf_cohomology.projective.PresentedTargetCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.PresentationSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductPolynomialSections
+import AlgebraicGeometry.SheafCohomology.Projective.PresentedTargetCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.PresentationSections
 
 /-! # Projective Section Degree Cokernel -/
 

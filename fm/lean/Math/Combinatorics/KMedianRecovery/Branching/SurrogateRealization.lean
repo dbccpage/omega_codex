@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.AssignmentChargesNonneg
+import Combinatorics.KMedianRecovery.Strictness.AssignmentChargesNonneg
 
 namespace OAI
 

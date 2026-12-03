@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.RationalGridMajorSet
+import Combinatorics.Progressions.Sampling.RationalGridMajorSet
 
 namespace OAI
 

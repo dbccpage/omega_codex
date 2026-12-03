@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootFiberConstancy
+import NumberTheory.DukePrimeDegree.Geometry.RootFiberConstancy
 
 namespace OAI
 

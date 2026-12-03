@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.LevelReductionFunctor
-import number_theory.padic_hodge.integral_comparison.crystalline.Isomorphism
-import number_theory.padic_hodge.integral_comparison.RingQuotientFactor
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LevelReductionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Isomorphism
+import NumberTheory.PadicHodge.IntegralComparison.RingQuotientFactor
 
 /-! # Reduction Characterization -/
 

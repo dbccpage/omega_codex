@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
 
 /-! # Total Transformation -/
 

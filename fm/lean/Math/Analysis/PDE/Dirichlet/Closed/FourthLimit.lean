@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.fourth.JetCompactness
-import analysis.pde.dirichlet.fourth.DerivativeLimit
-import analysis.pde.dirichlet.LocalSolutionLimit
-import analysis.normed.function.holder.banach.Construct
+import Analysis.PDE.Dirichlet.Fourth.JetCompactness
+import Analysis.PDE.Dirichlet.Fourth.DerivativeLimit
+import Analysis.PDE.Dirichlet.LocalSolutionLimit
+import Analysis.Normed.Function.Holder.Banach.Construct
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

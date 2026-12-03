@@ -1,6 +1,6 @@
-import geometry.rcd.metric.DiagonalMeasuredApproximation
-import geometry.rcd.metric.MeasurablePointedApproximation
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Metric.DiagonalMeasuredApproximation
+import Geometry.RCD.Metric.MeasurablePointedApproximation
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

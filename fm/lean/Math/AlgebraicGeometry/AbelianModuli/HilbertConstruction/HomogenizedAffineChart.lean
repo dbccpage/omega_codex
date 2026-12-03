@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.DehomogenizationKernel
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ChartPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.DehomogenizationKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ChartPresentation
 
 /-! # Homogenized Affine Chart -/
 

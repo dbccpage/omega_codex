@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.CovectorTransition
-import algebraic_geometry.divisor_class.chern.TensorMetricRe
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CovectorTransition
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricRe
 
 /-! # Weighted Transition -/
 

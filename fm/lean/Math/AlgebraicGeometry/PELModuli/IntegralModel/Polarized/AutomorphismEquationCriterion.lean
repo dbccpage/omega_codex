@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismFiberEquations
-import algebraic_geometry.pel_moduli.integral_model.SmoothEquationLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismFiberEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothEquationLocus
 
 /-! # Automorphism Equation Criterion -/
 

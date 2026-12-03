@@ -1,6 +1,6 @@
-import hierarchy.DescentEpochVoteHeader
-import hierarchy.DescentPackedEpochAdmission
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentEpochVoteHeader
+import Hierarchy.DescentPackedEpochAdmission
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Consecutive compact selector shelves share one fixed profile dictionary -/

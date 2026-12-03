@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.LittlewoodPaley
-import analysis.fourier.bochner_riesz.SquareEnergy
+import Analysis.Fourier.BochnerRiesz.LittlewoodPaley
+import Analysis.Fourier.BochnerRiesz.SquareEnergy
 
 open OAI.Analysis.Fourier.Wave
 

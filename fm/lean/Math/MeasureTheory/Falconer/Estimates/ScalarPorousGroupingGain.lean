@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ScalarGroupedHalfGain
-import measure_theory.falconer.estimates.ScalarReverseGroupedHalfGain
-import measure_theory.falconer.estimates.ScalarDenseGroup
+import MeasureTheory.Falconer.Estimates.ScalarGroupedHalfGain
+import MeasureTheory.Falconer.Estimates.ScalarReverseGroupedHalfGain
+import MeasureTheory.Falconer.Estimates.ScalarDenseGroup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.weak.Scalar
+import Analysis.PDE.Weak.Boundary.Weak.Scalar
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 
 /-! Reassembling scalar distributional derivatives into the actual

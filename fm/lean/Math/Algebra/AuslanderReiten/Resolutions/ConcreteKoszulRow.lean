@@ -1,11 +1,11 @@
-import algebra.auslander_reiten.coordinates.ConcreteCubicAction
-import algebra.auslander_reiten.evaluation.EvaluatedCoverStep
-import algebra.auslander_reiten.evaluation.EvaluatedConnectingCoordinates
-import algebra.auslander_reiten.coordinates.ShiftedBoundaryComponents
-import algebra.auslander_reiten.homology.TriangleConnectingProduct
-import algebra.auslander_reiten.hom_complex.FullHomProductReindex
-import algebra.auslander_reiten.coordinates.ConcreteCubicStepAction
-import algebra.auslander_reiten.coordinates.GradedRowCoordinates
+import Algebra.AuslanderReiten.Coordinates.ConcreteCubicAction
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCoverStep
+import Algebra.AuslanderReiten.Evaluation.EvaluatedConnectingCoordinates
+import Algebra.AuslanderReiten.Coordinates.ShiftedBoundaryComponents
+import Algebra.AuslanderReiten.Homology.TriangleConnectingProduct
+import Algebra.AuslanderReiten.HomComplex.FullHomProductReindex
+import Algebra.AuslanderReiten.Coordinates.ConcreteCubicStepAction
+import Algebra.AuslanderReiten.Coordinates.GradedRowCoordinates
 
 namespace OAI
 

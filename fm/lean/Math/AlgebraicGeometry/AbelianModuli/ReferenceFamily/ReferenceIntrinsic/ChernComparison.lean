@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.ChernIntegration
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Embedding
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveCurvatureIntegration
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.ChernIntegration
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Embedding
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveCurvatureIntegration
 
 /-! # Chern Comparison -/
 

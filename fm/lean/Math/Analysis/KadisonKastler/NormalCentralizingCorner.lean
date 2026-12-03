@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CoreFixedCornerObstruction
-import analysis.kadison_kastler.NormalCoreIsomorphism
-import analysis.kadison_kastler.FactorIsomorphism
+import Analysis.KadisonKastler.CoreFixedCornerObstruction
+import Analysis.KadisonKastler.NormalCoreIsomorphism
+import Analysis.KadisonKastler.FactorIsomorphism
 
 namespace OAI
 

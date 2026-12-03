@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ContDiffPartialIteratedFDeriv
-import geometry.smooth_yau.smoothness.MomentBesselLp
+import Geometry.SmoothYau.Smoothness.ContDiffPartialIteratedFDeriv
+import Geometry.SmoothYau.Smoothness.MomentBesselLp
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.Specialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
 import Mathlib.NumberTheory.NumberField.Basic
 
 /-! # Open -/

@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.WordDialogueDeployment
+import Optimization.LinearProgramming.OracleSpec.WordDialogueDeployment
 
 /-! Compose a finite native subdialogue inside another finite word dispatcher. The
 subroutine may rewrite outgoing packets and retain an arbitrary caller continuation. -/

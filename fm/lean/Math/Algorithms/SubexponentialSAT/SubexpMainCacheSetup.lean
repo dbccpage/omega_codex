@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticSelectorAdapter
-import algorithms.subexponential_sat.SubexpMainFieldCache
-import algorithms.subexponential_sat.SubexpLayoutPorts
-import algorithms.subexponential_sat.SubexpProcedureCompose
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticSelectorAdapter
+import Algorithms.SubexponentialSAT.SubexpMainFieldCache
+import Algorithms.SubexponentialSAT.SubexpLayoutPorts
+import Algorithms.SubexponentialSAT.SubexpProcedureCompose
 
 namespace OAI.Algorithms
 

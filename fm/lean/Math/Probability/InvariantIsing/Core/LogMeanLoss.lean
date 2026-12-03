@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedFieldOrder
+import Probability.InvariantIsing.Magnetic.RestrictedFieldOrder
 import Mathlib.Analysis.Convex.Integral
 
 namespace OAI

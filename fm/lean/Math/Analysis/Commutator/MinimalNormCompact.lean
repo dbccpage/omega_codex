@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BaireSmallPiece
-import analysis.commutator.MinimalOrbit
+import Analysis.Commutator.BaireSmallPiece
+import Analysis.Commutator.MinimalOrbit
 
 namespace OAI
 

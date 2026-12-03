@@ -1,4 +1,4 @@
-import analysis.o_infinity.FockReturn
+import Analysis.OInfinity.FockReturn
 
 namespace OAI
 

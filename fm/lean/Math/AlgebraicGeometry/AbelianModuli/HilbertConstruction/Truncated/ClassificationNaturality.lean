@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.RelationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.QuotientBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GradedRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ParameterNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.RelationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.QuotientBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GradedRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ParameterNaturality
 
 /-! # Classification Naturality -/
 

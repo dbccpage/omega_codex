@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.InnerSubalgebras
-import analysis.weak_infiniteness.OrthogonalPerturbation
+import Analysis.WeakInfiniteness.InnerSubalgebras
+import Analysis.WeakInfiniteness.OrthogonalPerturbation
 
 namespace OAI
 

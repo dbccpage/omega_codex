@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedScaledPenalty
-import combinatorics.contingency_tables.rooted.RootedCountIdentification
-import combinatorics.contingency_tables.rooted.ForestScaledIdentification
+import Combinatorics.ContingencyTables.Rooted.RootedScaledPenalty
+import Combinatorics.ContingencyTables.Rooted.RootedCountIdentification
+import Combinatorics.ContingencyTables.Rooted.ForestScaledIdentification
 
 namespace OAI
 

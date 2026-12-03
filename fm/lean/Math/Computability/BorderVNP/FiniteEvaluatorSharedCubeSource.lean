@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorSignedRouteInvalid
-import computability.border_vnp.FiniteEvaluatorSignedLookupWriter
-import computability.border_vnp.CubeRouteCompleteSchedule
+import Computability.BorderVNP.FiniteEvaluatorSignedRouteInvalid
+import Computability.BorderVNP.FiniteEvaluatorSignedLookupWriter
+import Computability.BorderVNP.CubeRouteCompleteSchedule
 
 /-! # Finite-field cube operands at the real public writer and transmission
 

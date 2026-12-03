@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.neutral.RowFiberPresentation
-import algebraic_geometry.picard.poincare_bundle.isotropic.OriginFrameComparison
-import algebraic_geometry.picard.poincare_bundle.subgroup.InducingProductPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.RowFiberPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.OriginFrameComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.InducingProductPresentation
 
 /-! # Neutral Product Comparison -/
 

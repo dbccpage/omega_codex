@@ -1,6 +1,6 @@
-import mathematical_physics.rapid_forcing.AnalyticResult
-import mathematical_physics.rapid_forcing.BoundsPrograms
-import mathematical_physics.rapid_forcing.EvaluatorPrograms
+import MathematicalPhysics.RapidForcing.AnalyticResult
+import MathematicalPhysics.RapidForcing.BoundsPrograms
+import MathematicalPhysics.RapidForcing.EvaluatorPrograms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanBallMeanDerivative
+import Geometry.RCD.Metric.EuclideanBallMeanDerivative
 
 namespace OAI
 

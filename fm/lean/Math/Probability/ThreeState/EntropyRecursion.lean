@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.Entropy
+import Probability.ThreeState.Entropy
 
 namespace OAI
 

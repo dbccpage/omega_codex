@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeFactorBands
-import number_theory.totient_fibers.FiniteFiber
+import NumberTheory.TotientAsymptotic.PrimeFactorBands
+import NumberTheory.TotientFibers.FiniteFiber
 import Mathlib.Data.Fin.Rev
 
 namespace OAI

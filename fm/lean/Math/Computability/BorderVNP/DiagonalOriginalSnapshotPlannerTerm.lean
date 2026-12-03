@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedSourceReadIssuance
+import Computability.BorderVNP.DiagonalSelectedSourceReadIssuance
 
 /-! # Reading a selected return at the planner layout -/
 

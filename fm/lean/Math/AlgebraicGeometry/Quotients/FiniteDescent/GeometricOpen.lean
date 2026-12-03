@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GeometricDense
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricDense
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Geometric Open -/

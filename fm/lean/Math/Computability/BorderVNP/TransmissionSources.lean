@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedDirectoryKeys
-import computability.border_vnp.TransmissionPinsComplete
-import computability.border_vnp.TransmissionPinsInput
-import computability.border_vnp.TransmissionReadback
+import Computability.BorderVNP.PackedDirectoryKeys
+import Computability.BorderVNP.TransmissionPinsComplete
+import Computability.BorderVNP.TransmissionPinsInput
+import Computability.BorderVNP.TransmissionReadback
 
 /-!
 # Literal and substituted-index sources in the seven-word delivery table

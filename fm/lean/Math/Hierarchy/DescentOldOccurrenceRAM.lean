@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSortRAM
-import hierarchy.DescentTerminalSortLex
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentTerminalSortRAM
+import Hierarchy.DescentTerminalSortLex
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # Form three measured old-edge keys and stably publish original edge IDs -/

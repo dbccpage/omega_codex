@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ChartCoefficientSections
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ChartCoefficientSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
 
 /-! # Section Coordinates -/
 

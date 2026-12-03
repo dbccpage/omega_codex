@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.CompactInput
-import analysis.fourier.bochner_riesz.UniformConvergence
+import Analysis.Fourier.BochnerRiesz.CompactInput
+import Analysis.Fourier.BochnerRiesz.UniformConvergence
 
 open OAI.Analysis.Fourier.Wave
 

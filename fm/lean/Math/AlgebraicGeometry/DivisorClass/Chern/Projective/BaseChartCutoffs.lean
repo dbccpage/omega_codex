@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.BaseSquarePartition
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BaseSquarePartition
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairSmooth
 
 /-! # Base Chart Cutoffs -/
 

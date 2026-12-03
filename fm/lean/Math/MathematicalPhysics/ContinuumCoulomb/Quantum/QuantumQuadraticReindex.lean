@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryEnumeration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryEnumeration
 
 namespace OAI
 

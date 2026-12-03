@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkStemTables
-import hierarchy.DescentResetStemProjected
+import Hierarchy.DescentResetTrunkStemTables
+import Hierarchy.DescentResetStemProjected
 
 namespace OAI
 /-! # Reuse the broadcast tables on the true projected signed-stem image -/

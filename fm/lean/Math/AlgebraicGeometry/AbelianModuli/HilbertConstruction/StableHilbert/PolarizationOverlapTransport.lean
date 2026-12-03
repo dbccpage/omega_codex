@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationChartMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.ExistentialComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationChartMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.ExistentialComposition
 
 /-! # Polarization Overlap Transport -/
 

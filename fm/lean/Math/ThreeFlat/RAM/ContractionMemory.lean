@@ -1,5 +1,5 @@
-import three_flat.BitNetwork
-import three_flat.ram.Weighted
+import ThreeFlat.BitNetwork
+import ThreeFlat.RAM.Weighted
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

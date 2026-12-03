@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.foundations.Taylor1Bound
-import probability.sk_support.regularity.BoundedSmoothFamily
+import Probability.SKSupport.Foundations.Taylor1Bound
+import Probability.SKSupport.Regularity.BoundedSmoothFamily
 
 namespace OAI
 

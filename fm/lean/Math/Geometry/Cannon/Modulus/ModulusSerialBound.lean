@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.ModulusEnergy
+import Geometry.Cannon.Modulus.ModulusEnergy
 
 namespace OAI
 

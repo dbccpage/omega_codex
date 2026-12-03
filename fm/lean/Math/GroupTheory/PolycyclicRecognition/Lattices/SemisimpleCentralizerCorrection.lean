@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.InnerTwistJordanFactor
+import GroupTheory.PolycyclicRecognition.Geometry.InnerTwistJordanFactor
 
 namespace OAI
 

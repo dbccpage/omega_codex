@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.SignedPairPushforward
-import number_theory.joint_dickman.arithmetic.PrimeProductGcdError
-import number_theory.joint_dickman.amplification.AmplificationWeightBound
-import number_theory.joint_dickman.amplification.AmplificationMultiplier
+import NumberTheory.JointDickman.Amplification.SignedPairPushforward
+import NumberTheory.JointDickman.Arithmetic.PrimeProductGcdError
+import NumberTheory.JointDickman.Amplification.AmplificationWeightBound
+import NumberTheory.JointDickman.Amplification.AmplificationMultiplier
 
 namespace OAI
 

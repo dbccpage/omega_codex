@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.RestrictedDivisorOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RestrictedDivisorOrder
 
 /-! # Sum Comparison -/
 

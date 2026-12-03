@@ -1,5 +1,5 @@
-import combinatorics.complete_crossing.Plane
-import combinatorics.crossing.FiniteAffineCover
+import Combinatorics.CompleteCrossing.Plane
+import Combinatorics.Crossing.FiniteAffineCover
 
 namespace OAI
 

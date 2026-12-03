@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.JetPolynomialLinear
-import geometry.surface_immersion.geometry.CovarianceRealOperator
+import Geometry.SurfaceImmersion.Correction.JetPolynomialLinear
+import Geometry.SurfaceImmersion.Geometry.CovarianceRealOperator
 
 namespace OAI
 

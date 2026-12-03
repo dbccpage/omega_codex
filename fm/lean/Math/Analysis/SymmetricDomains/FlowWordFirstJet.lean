@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FirstJetFlowMul
+import Analysis.SymmetricDomains.FirstJetFlowMul
 
 namespace OAI
 

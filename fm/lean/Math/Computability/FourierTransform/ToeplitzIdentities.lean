@@ -1,4 +1,4 @@
-import computability.fourier_transform.NewtonFactorization
+import Computability.FourierTransform.NewtonFactorization
 
 namespace OAI
 

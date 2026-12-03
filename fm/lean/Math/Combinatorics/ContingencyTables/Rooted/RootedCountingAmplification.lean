@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedCountingSchedule
-import combinatorics.contingency_tables.transport.FiniteMedianConfidence
+import Combinatorics.ContingencyTables.Rooted.RootedCountingSchedule
+import Combinatorics.ContingencyTables.Transport.FiniteMedianConfidence
 
 namespace OAI
 

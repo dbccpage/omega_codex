@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.ArithmeticEncodingSize
-import analysis.matrix_signing.realization.RawRationalMachine
+import Analysis.MatrixSigning.Arithmetic.ArithmeticEncodingSize
+import Analysis.MatrixSigning.Realization.RawRationalMachine
 
 namespace OAI
 

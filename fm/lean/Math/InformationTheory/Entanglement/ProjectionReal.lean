@@ -1,5 +1,5 @@
-import information_theory.entanglement.ProjectionMain
-import information_theory.entanglement.ChoiTransfer
+import InformationTheory.Entanglement.ProjectionMain
+import InformationTheory.Entanglement.ChoiTransfer
 
 namespace OAI
 

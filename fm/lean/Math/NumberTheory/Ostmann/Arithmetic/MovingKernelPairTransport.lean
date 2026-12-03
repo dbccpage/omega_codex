@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingKernelTransport
-import number_theory.ostmann.arithmetic.MovingKernelPair
+import NumberTheory.Ostmann.Arithmetic.MovingKernelTransport
+import NumberTheory.Ostmann.Arithmetic.MovingKernelPair
 
 namespace OAI
 

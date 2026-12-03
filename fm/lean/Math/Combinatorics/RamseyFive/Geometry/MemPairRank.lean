@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.LinearForm
+import Combinatorics.RamseyFive.Geometry.LinearForm
 
 namespace OAI
 

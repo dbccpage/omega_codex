@@ -1,8 +1,8 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.GroupAssignmentRetention
-import linear_algebra.matrix_fields.histories.CWShapePhysicalPermutation
-import linear_algebra.matrix_fields.parameters.GroupStatisticComplement
-import linear_algebra.matrix_fields.tensors.JointPopulationCWNonzero
+import LinearAlgebra.MatrixFields.Construction.GroupAssignmentRetention
+import LinearAlgebra.MatrixFields.Histories.CWShapePhysicalPermutation
+import LinearAlgebra.MatrixFields.Parameters.GroupStatisticComplement
+import LinearAlgebra.MatrixFields.Tensors.JointPopulationCWNonzero
 
 namespace OAI
 

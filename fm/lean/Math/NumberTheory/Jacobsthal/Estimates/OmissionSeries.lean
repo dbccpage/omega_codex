@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.ContinuousQRecurrence
+import NumberTheory.Jacobsthal.Analysis.ContinuousQRecurrence
 
 namespace OAI
 

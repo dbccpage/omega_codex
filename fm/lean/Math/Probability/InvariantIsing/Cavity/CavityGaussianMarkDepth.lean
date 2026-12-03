@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityMarkDepthLaw
-import probability.invariant_ising.cavity.CavityQuadraticReplica
+import Probability.InvariantIsing.Cavity.CavityMarkDepthLaw
+import Probability.InvariantIsing.Cavity.CavityQuadraticReplica
 
 namespace OAI
 

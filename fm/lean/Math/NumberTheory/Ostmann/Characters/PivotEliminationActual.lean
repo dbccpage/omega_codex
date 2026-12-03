@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PivotEliminationActualSupport
+import NumberTheory.Ostmann.Characters.PivotEliminationActualSupport
 
 namespace OAI
 

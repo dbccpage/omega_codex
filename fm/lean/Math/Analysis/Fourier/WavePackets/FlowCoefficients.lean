@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.CombinedJet
-import analysis.pde.dirichlet.rough.parameter.GeometricFamilies
+import Analysis.Fourier.WavePackets.CombinedJet
+import Analysis.PDE.Dirichlet.Rough.Parameter.GeometricFamilies
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

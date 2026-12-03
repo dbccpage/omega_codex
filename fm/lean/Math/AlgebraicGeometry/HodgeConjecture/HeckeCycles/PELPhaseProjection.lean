@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ActiveFiniteMatrix
-import algebraic_geometry.hodge_conjecture.hecke_cycles.MatrixFixedCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ActiveFiniteMatrix
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.MatrixFixedCoordinates
 
 /-! # PEL Phase Projection -/
 

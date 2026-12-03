@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.BoundaryC2
-import analysis.pde.dirichlet.periodic.LogData
+import Analysis.PDE.Dirichlet.Periodic.BoundaryC2
+import Analysis.PDE.Dirichlet.Periodic.LogData
 
 open Set Module
 open scoped Matrix ComplexOrder

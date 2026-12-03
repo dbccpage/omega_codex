@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.InwardGaussianCutChannels
-import probability.free_ising.trees.SelectedInwardPathAttenuation
+import Probability.FreeIsing.Gaussian.InwardGaussianCutChannels
+import Probability.FreeIsing.Trees.SelectedInwardPathAttenuation
 
 namespace OAI
 

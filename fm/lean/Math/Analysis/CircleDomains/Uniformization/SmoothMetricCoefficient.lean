@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.MetricBeltramiLinear
+import Analysis.CircleDomains.Uniformization.MetricBeltramiLinear
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 namespace OAI

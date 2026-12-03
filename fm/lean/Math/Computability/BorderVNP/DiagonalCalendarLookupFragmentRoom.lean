@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalCalendarLookupReportTests
-import computability.border_vnp.DiagonalCalendarLookupFragmentGeometry
-import computability.border_vnp.DiagonalOriginalReportFrameTerm
-import computability.border_vnp.DiagonalReportOpeningDomainTerm
-import computability.border_vnp.DiagonalSelectedLookupFrameFields
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalCalendarLookupReportTests
+import Computability.BorderVNP.DiagonalCalendarLookupFragmentGeometry
+import Computability.BorderVNP.DiagonalOriginalReportFrameTerm
+import Computability.BorderVNP.DiagonalReportOpeningDomainTerm
+import Computability.BorderVNP.DiagonalSelectedLookupFrameFields
 
 /-! # The fragment directory on the attained lookup of the calendar -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphNonedgeIntegralErrors
+import MeasureTheory.Falconer.Graphs.GraphNonedgeIntegralErrors
 
 namespace OAI
 

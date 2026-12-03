@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.SubchartCechAugmentation
-import number_theory.padic_hodge.geometric_comparison.module.HomotopyTotalEdge
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Total
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.SubchartCechAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.Module.HomotopyTotalEdge
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Total
 
 /-! # Subchart Module Cech Total -/
 

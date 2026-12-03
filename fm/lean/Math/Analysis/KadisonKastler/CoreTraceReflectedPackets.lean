@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FourierReflectedConjugation
-import analysis.kadison_kastler.CoreTraceScalarGauge
+import Analysis.KadisonKastler.FourierReflectedConjugation
+import Analysis.KadisonKastler.CoreTraceScalarGauge
 
 namespace OAI
 

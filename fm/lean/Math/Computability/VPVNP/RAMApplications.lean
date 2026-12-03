@@ -1,6 +1,6 @@
-import computability.vpvnp.CursorBounds
-import computability.vpvnp.RAMSortAddressBounds
-import computability.vpvnp.RAMValidatorPaths
+import Computability.VPVNP.CursorBounds
+import Computability.VPVNP.RAMSortAddressBounds
+import Computability.VPVNP.RAMValidatorPaths
 
 /-!
 # The live and virtual applications of the RAM transcript lemma

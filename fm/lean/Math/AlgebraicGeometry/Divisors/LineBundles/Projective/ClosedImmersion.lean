@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.projective.MapChartPullback
-import algebraic_geometry.divisors.line_bundles.graded.SurjectiveChart
-import algebraic_geometry.divisors.line_bundles.global.SpecialFiber
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MapChartPullback
+import AlgebraicGeometry.Divisors.LineBundles.Graded.SurjectiveChart
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecialFiber
 
 /-! # Closed Immersion -/
 

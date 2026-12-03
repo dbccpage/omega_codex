@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderLocalEnergyInput
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneTestIntegral
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderLocalEnergyInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneTestIntegral
 
 namespace OAI
 

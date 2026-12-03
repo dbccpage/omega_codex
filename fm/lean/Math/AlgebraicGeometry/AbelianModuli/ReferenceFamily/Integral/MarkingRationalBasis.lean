@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalPeriods
-import algebraic_geometry.abelian_moduli.reference_family.LatticePeriodEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticePeriodEvaluation
 
 /-! # Marking Rational Basis -/
 

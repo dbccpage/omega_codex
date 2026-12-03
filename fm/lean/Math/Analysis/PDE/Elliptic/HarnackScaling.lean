@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.WeakHarnack
+import Analysis.PDE.Elliptic.WeakHarnack
 
 open Set BoxIntegral _root_.MeasureTheory
 open scoped ENNReal

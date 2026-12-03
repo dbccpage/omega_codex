@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexImage
+import Computability.VPVNP.PairVertexImage
 
 /-!
 # Sequencing native vertex segments

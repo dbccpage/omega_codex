@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.NonfloorIntegral
-import number_theory.dirichlet_l.prime_rows.CubeNormalizer
+import NumberTheory.DirichletL.PrimeRows.NonfloorIntegral
+import NumberTheory.DirichletL.PrimeRows.CubeNormalizer
 
 namespace OAI
 

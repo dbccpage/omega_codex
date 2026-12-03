@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CompactCollarJet
-import geometry.surface_immersion.whitney.CrosscapAxisCurve
+import Geometry.SurfaceImmersion.Whitney.CompactCollarJet
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisCurve
 
 namespace OAI
 

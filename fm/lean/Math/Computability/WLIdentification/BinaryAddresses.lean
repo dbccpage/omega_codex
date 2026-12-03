@@ -1,4 +1,4 @@
-import computability.wl_identification.CircuitReduction
+import Computability.WLIdentification.CircuitReduction
 
 namespace OAI
 

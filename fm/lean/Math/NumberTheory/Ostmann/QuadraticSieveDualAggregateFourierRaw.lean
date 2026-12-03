@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateFourierDivisors
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateFourierDivisors
 
 namespace OAI
 

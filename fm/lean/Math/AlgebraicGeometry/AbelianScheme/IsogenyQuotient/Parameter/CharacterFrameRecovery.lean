@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CharacterLineRecovery
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterSection
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterizedCharacterProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CharacterLineRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterSection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterizedCharacterProducts
 
 /-! # Character Frame Recovery -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CompactDepthReductionRegular
-import analysis.conductivity.geometry.RegularPatch
+import Analysis.Conductivity.Variational.CompactDepthReductionRegular
+import Analysis.Conductivity.Geometry.RegularPatch
 
 namespace OAI
 

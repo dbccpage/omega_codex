@@ -1,5 +1,5 @@
-import category_theory.thick_closure.CyclicTriangle
-import category_theory.thick_closure.PeriodicDual
+import CategoryTheory.ThickClosure.CyclicTriangle
+import CategoryTheory.ThickClosure.PeriodicDual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCurveBoxPole
-import computability.border_vnp.BranchCurveBoxEliminants
+import Computability.BorderVNP.BranchCurveBoxPole
+import Computability.BorderVNP.BranchCurveBoxEliminants
 
 /-!
 # The pole cutoff for the completed arithmetic branch

@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatScalingData
-import geometry.rcd.heat.CanonicalCompactEndpoints
-import geometry.rcd.coordinates.ScalingDualPotential
-import geometry.rcd.metric.ScalingLogDensityLimit
+import Geometry.RCD.Heat.CompactHeatScalingData
+import Geometry.RCD.Heat.CanonicalCompactEndpoints
+import Geometry.RCD.Coordinates.ScalingDualPotential
+import Geometry.RCD.Metric.ScalingLogDensityLimit
 
 namespace OAI
 

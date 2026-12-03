@@ -1,5 +1,5 @@
-import analysis.planar_packing.Envelopes
-import analysis.planar_packing.AtomTail
+import Analysis.PlanarPacking.Envelopes
+import Analysis.PlanarPacking.AtomTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.GenericSmoothness
+import AlgebraicGeometry.Seshadri.Bertini.GenericSmoothness
 
 namespace OAI
 

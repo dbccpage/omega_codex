@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundFlatCopyGraphs
-import set_theory.partition_principle.definability.IndexedMixedOperationLiftCodes
+import SetTheory.PartitionPrinciple.Definability.GroundFlatCopyGraphs
+import SetTheory.PartitionPrinciple.Definability.IndexedMixedOperationLiftCodes
 
 namespace OAI
 

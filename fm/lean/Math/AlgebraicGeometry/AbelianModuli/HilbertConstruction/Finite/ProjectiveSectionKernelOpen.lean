@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.KernelDimensionCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveKernelOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KernelDimensionCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveKernelOpen
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Projective Section Kernel Open -/

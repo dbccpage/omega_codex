@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RepresentationKernelAdjoint
-import group_theory.polycyclic_recognition.geometry.IntrinsicCanonicalHeight
+import GroupTheory.PolycyclicRecognition.Geometry.RepresentationKernelAdjoint
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicCanonicalHeight
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Topology.Algebra.Group.Units
 

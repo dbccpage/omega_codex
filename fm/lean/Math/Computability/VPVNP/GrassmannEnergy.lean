@@ -1,7 +1,7 @@
-import computability.vpvnp.GrassmannSeeds
-import computability.vpvnp.OrbitAverage
-import computability.vpvnp.SubspaceOrbits
-import computability.vpvnp.GrassmannGeometry
+import Computability.VPVNP.GrassmannSeeds
+import Computability.VPVNP.OrbitAverage
+import Computability.VPVNP.SubspaceOrbits
+import Computability.VPVNP.GrassmannGeometry
 
 /-!
 # Averaging the quadrilateral inequality on the binary Grassmannian

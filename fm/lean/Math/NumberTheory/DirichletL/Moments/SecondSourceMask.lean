@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondSectorColumns
-import number_theory.dirichlet_l.moments.AmplificationLiveMask
+import NumberTheory.DirichletL.Moments.SecondSectorColumns
+import NumberTheory.DirichletL.Moments.AmplificationLiveMask
 
 namespace OAI
 

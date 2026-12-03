@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereChartVolume
+import Geometry.NodalSets.Charts.SphereChartVolume
 
 namespace OAI
 

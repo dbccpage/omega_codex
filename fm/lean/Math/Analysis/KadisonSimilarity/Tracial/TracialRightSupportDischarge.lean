@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.PolarPartialIsometry
-import analysis.kadison_similarity.representation.SpectralRoundingDischarge
-import analysis.kadison_similarity.free_product.TracialPropagationEndgame
+import Analysis.KadisonSimilarity.Representation.PolarPartialIsometry
+import Analysis.KadisonSimilarity.Representation.SpectralRoundingDischarge
+import Analysis.KadisonSimilarity.FreeProduct.TracialPropagationEndgame
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Max
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
 
 namespace OAI
 

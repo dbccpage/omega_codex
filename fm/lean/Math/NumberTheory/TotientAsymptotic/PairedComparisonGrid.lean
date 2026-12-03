@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionGrid
-import number_theory.totient_asymptotic.NormalizedComparison
+import NumberTheory.TotientAsymptotic.CollisionGrid
+import NumberTheory.TotientAsymptotic.NormalizedComparison
 
 namespace OAI
 

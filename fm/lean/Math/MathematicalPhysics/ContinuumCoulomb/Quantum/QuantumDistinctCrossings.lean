@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPairDedup
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPairDedup
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathTable
 
 namespace OAI
 

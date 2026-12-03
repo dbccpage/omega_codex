@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.PhysicalJetTentKernel
+import Combinatorics.Progressions.Linear.PhysicalJetTentKernel
 
 namespace OAI
 

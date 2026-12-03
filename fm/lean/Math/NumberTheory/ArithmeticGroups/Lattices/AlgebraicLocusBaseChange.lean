@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.finite.AlgebraicLocus
+import NumberTheory.ArithmeticGroups.Lattices.Finite.AlgebraicLocus
 
 /-! # Algebraic Locus Base Change -/
 

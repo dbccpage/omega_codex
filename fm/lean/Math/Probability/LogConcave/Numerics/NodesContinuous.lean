@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.ReanchorWeight
-import probability.log_concave.sampling.ProbabilityTransportTrajectory
+import Probability.LogConcave.Numerics.ReanchorWeight
+import Probability.LogConcave.Sampling.ProbabilityTransportTrajectory
 
 namespace OAI
 

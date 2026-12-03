@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.NonarchimedeanFourier
-import representation_theory.weil.adelic_splitting.CompactApproximation
-import representation_theory.weil.adelic_splitting.OneCoordinate
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanFourier
+import RepresentationTheory.Weil.AdelicSplitting.CompactApproximation
+import RepresentationTheory.Weil.AdelicSplitting.OneCoordinate
 
 /-! # Nonarchimedean Reference -/
 

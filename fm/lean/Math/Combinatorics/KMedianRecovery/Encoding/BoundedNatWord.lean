@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RawSlices
-import combinatorics.k_median_recovery.recovery.RawUnary
+import Combinatorics.KMedianRecovery.Recovery.RawSlices
+import Combinatorics.KMedianRecovery.Recovery.RawUnary
 
 namespace OAI
 

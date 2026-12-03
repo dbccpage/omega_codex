@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.ZeroGraphFieldBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.GraphFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.ParameterPointMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.ZeroGraphFieldBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.GraphFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.ParameterPointMap
 
 /-! # Zero Graph Universal Bound -/
 

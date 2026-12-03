@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.Endpoint
-import linear_algebra.finite_fourier.Geometry
-import linear_algebra.spectral_books.site_tensor.TensorGrouping
+import LinearAlgebra.FiniteFourier.Endpoint
+import LinearAlgebra.FiniteFourier.Geometry
+import LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 /-! # Spectral placement of a controlled phase

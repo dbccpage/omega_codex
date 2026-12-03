@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingDrift
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingConcentrationFamily
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingDrift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingConcentrationFamily
 
 namespace OAI
 

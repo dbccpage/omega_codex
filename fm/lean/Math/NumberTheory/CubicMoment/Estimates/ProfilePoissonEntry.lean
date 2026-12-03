@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PoissonProfileBudget
-import number_theory.cubic_moment.estimates.PoissonEntryDecay
+import NumberTheory.CubicMoment.Estimates.PoissonProfileBudget
+import NumberTheory.CubicMoment.Estimates.PoissonEntryDecay
 
 namespace OAI
 noncomputable section

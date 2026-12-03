@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CorrectedWeakAnalysis
-import representation_theory.weil.unitary_splitting.WeakGaussianLinearity
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedWeakAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.WeakGaussianLinearity
 
 /-! # Archimedean Weak Linearity -/
 

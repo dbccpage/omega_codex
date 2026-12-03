@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.ZMod.UnitsCyclic
-import number_theory.ostmann.arithmetic.CRTResidueAverage
+import NumberTheory.Ostmann.Arithmetic.CRTResidueAverage
 
 namespace OAI
 

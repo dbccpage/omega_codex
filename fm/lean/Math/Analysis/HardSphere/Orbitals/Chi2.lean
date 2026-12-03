@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.Chi
-import analysis.hard_sphere.geometry.LabelLift
+import Analysis.HardSphere.Orbitals.Chi
+import Analysis.HardSphere.Geometry.LabelLift
 
 namespace OAI
 

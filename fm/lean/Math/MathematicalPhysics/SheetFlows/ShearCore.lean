@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.Localization
+import MathematicalPhysics.SheetFlows.Localization
 
 namespace OAI
 

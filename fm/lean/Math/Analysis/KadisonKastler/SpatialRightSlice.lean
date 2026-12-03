@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialSlice
-import analysis.kadison_kastler.ProductStateIrreducible
+import Analysis.KadisonKastler.SpatialSlice
+import Analysis.KadisonKastler.ProductStateIrreducible
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 
 namespace OAI

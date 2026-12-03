@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideCountedPrefix
-import hierarchy.TaggedWideProgramRates
-import hierarchy.TaggedWideInstalledLayout
-import hierarchy.ProbeFixedWideTerminalText
+import Hierarchy.ProbeFixedWideCountedPrefix
+import Hierarchy.TaggedWideProgramRates
+import Hierarchy.TaggedWideInstalledLayout
+import Hierarchy.ProbeFixedWideTerminalText
 
 namespace OAI
 /-! # Admissible instruction set of the two authentic installed controllers -/

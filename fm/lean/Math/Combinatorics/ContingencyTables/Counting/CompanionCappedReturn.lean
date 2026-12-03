@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionTraceWords
+import Combinatorics.ContingencyTables.Counting.CompanionTraceWords
 
 namespace OAI
 

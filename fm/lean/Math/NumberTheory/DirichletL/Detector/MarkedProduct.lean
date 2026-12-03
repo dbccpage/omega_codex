@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.MarkedLocal
-import number_theory.dirichlet_l.detector.SourceExclusions
+import NumberTheory.DirichletL.Detector.MarkedLocal
+import NumberTheory.DirichletL.Detector.SourceExclusions
 
 namespace OAI
 

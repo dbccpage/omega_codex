@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.SheafCoefficients
+import NumberTheory.PadicHodge.PeriodInvariants.SheafCoefficients
 import Mathlib.Algebra.Category.Grp.ZModuleEquivalence
 import Mathlib.Topology.Sheaves.Flasque
 

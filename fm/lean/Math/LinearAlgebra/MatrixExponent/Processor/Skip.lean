@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.processor.DispatchSize
-import linear_algebra.matrix_exponent.processor.vector.Cases
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Processor.DispatchSize
+import LinearAlgebra.MatrixExponent.Processor.Vector.Cases
 
 /-! # Numbering a pair's virtual bits by whole channels -/
 

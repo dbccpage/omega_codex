@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorEquivalenceCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.RelationCechSequence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorEquivalenceCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.RelationCechSequence
 
 /-! # Twisted Relation Cech -/
 

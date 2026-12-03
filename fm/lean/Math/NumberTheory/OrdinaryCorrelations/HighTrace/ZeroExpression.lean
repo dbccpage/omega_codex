@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.SquarefreeExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.SquarefreeExpression
 
 namespace OAI
 

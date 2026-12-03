@@ -1,6 +1,6 @@
-import analysis.pde.energy.rank.energy.Moments
-import linear_algebra.moore.rank.mixed.SegmentIntegral
-import analysis.pde.energy.rank.energy.Scalar
+import Analysis.PDE.Energy.Rank.Energy.Moments
+import LinearAlgebra.Moore.Rank.Mixed.SegmentIntegral
+import Analysis.PDE.Energy.Rank.Energy.Scalar
 
 noncomputable section
 namespace OAI.Analysis.PDE.Energy

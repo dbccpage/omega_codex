@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CornerPolarAlgebra
-import analysis.commutator.PolarSupport
-import analysis.commutator.TracialL2Tools
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.CornerPolarAlgebra
+import Analysis.Commutator.PolarSupport
+import Analysis.Commutator.TracialL2Tools
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

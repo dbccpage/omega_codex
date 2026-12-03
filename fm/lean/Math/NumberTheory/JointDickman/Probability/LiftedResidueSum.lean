@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ReducedArcLifts
+import NumberTheory.JointDickman.Amplification.ReducedArcLifts
 
 namespace OAI
 

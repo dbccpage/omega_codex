@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.ResamplingLaw
+import Analysis.FiniteFactor.CrossedProduct.ResamplingLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairScalarClassification
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairReducedObject
-import algebraic_geometry.pel_moduli.integral_model.FineDataReduction
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairScalarClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairReducedObject
+import AlgebraicGeometry.PELModuli.IntegralModel.FineDataReduction
 
 /-! # Reduced Classification -/
 

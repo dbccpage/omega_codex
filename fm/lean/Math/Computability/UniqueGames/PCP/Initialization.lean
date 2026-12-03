@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.DriverLemmas
+import Computability.UniqueGames.PCP.DriverLemmas
 
 namespace OAI
 

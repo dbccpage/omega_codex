@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.CylinderCompletedGreen
-import analysis.conductivity.fourier.CylinderPoissonTrace
+import Analysis.Conductivity.Flux.CylinderCompletedGreen
+import Analysis.Conductivity.Fourier.CylinderPoissonTrace
 
 namespace OAI
 

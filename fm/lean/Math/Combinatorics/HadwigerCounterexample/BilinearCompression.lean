@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PrimalSpaceCompression
+import Combinatorics.HadwigerCounterexample.PrimalSpaceCompression
 
 namespace OAI
 

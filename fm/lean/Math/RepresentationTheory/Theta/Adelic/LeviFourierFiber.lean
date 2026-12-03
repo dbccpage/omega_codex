@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.WeylFourier
+import RepresentationTheory.Weil.AdelicSplitting.WeylFourier
 
 /-! # Levi Fourier Fiber -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentWalshInteger
+import Hierarchy.DescentWalshInteger
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

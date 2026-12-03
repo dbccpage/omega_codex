@@ -1,4 +1,4 @@
-import dynamics.three_torus.Preparation
+import Dynamics.ThreeTorus.Preparation
 
 namespace OAI
 

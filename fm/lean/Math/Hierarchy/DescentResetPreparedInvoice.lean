@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRootROMPrice
-import hierarchy.DescentResetSignedPagePrice
-import hierarchy.DescentResetIssuedCatalogPrice
+import Hierarchy.DescentResetRootROMPrice
+import Hierarchy.DescentResetSignedPagePrice
+import Hierarchy.DescentResetIssuedCatalogPrice
 
 namespace OAI
 /-! The entire issued root program has three traffic terms: host rows, packed groups,

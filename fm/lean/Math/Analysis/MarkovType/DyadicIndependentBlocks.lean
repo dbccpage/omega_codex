@@ -1,5 +1,5 @@
-import analysis.markov_type.DyadicBlockCoordinates
-import analysis.markov_type.FiniteDyadicMartingale
+import Analysis.MarkovType.DyadicBlockCoordinates
+import Analysis.MarkovType.FiniteDyadicMartingale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.mass.LevelConditionalMean
+import Probability.SLE.Mass.LevelConditionalMean
 
 namespace OAI
 

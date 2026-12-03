@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPreparedPacket
-import computability.border_vnp.PackedFrozenDirectoryPublication
+import Computability.BorderVNP.DiagonalCalendarPreparedPacket
+import Computability.BorderVNP.PackedFrozenDirectoryPublication
 
 /-! # The routing image and signed controls at the installed publication addresses -/
 

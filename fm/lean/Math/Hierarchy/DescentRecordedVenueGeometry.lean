@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedVenueReturn
-import hierarchy.DescentResetVenueRoster
-import hierarchy.DescentResetVenueActorRead
-import hierarchy.DescentResetVenueSigned
+import Hierarchy.DescentDatedVenueReturn
+import Hierarchy.DescentResetVenueRoster
+import Hierarchy.DescentResetVenueActorRead
+import Hierarchy.DescentResetVenueSigned
 
 namespace OAI
 /-! # A recorded reset's original sparse census, actor occupancy and three physical neighbors -/

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CompressedInitialInverse
+import Geometry.RCD.Transport.CompressedInitialInverse
 
 namespace OAI
 

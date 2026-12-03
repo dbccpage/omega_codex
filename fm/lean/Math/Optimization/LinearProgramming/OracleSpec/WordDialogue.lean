@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.DialogueProof
+import Optimization.LinearProgramming.OracleSpec.DialogueProof
 
 /-! An adaptive finite bit-machine driver for arbitrary reply words and arbitrary final
 output words. Query, reply and output lengths all appear in the execution bound. -/

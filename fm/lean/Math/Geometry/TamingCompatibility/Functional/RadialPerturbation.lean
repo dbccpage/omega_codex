@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RadialNorm
-import geometry.taming_compatibility.differential_forms.TwoDirection
+import Geometry.TamingCompatibility.Functional.RadialNorm
+import Geometry.TamingCompatibility.DifferentialForms.TwoDirection
 
 namespace OAI
 

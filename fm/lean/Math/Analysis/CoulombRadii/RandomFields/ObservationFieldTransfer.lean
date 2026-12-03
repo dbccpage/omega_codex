@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationPatchScale
-import analysis.coulomb_radii.field_analysis.FreshTransferScale
+import Analysis.CoulombRadii.RandomFields.ObservationPatchScale
+import Analysis.CoulombRadii.FieldAnalysis.FreshTransferScale
 
 namespace OAI
 

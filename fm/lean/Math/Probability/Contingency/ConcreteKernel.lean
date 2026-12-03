@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.Completions
+import Probability.Contingency.Completions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationLineSymmetry
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
-import algebraic_geometry.quotients.finite_descent.LineRigidificationAt
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationLineSymmetry
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.Quotients.FiniteDescent.LineRigidificationAt
 
 /-! # Diagonal Line Symmetry -/
 

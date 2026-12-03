@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GenericComponents
-import algebraic_geometry.abelian_scheme.tate_comparison.ComponentConstantFactorization
+import AlgebraicGeometry.AbelianScheme.TateComparison.GenericComponents
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComponentConstantFactorization
 
 /-! # Hecke Normalization Defect -/
 

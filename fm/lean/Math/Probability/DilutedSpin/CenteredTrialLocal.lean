@@ -1,6 +1,6 @@
-import probability.diluted_spin.CenteredPressure
-import probability.diluted_spin.PressureLiminf
-import probability.diluted_spin.RealEncoding
+import Probability.DilutedSpin.CenteredPressure
+import Probability.DilutedSpin.PressureLiminf
+import Probability.DilutedSpin.RealEncoding
 
 namespace OAI
 

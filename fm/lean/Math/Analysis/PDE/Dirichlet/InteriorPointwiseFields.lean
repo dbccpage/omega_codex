@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.EuclideanChartEquation
-import analysis.pde.nonlinear.Average
+import Analysis.PDE.Schauder.Dirichlet.EuclideanChartEquation
+import Analysis.PDE.Nonlinear.Average
 
 open Set Metric
 open scoped Matrix.Norms.Elementwise

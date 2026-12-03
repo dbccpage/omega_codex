@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FreeMatrixFactorAction
-import analysis.kadison_similarity.free_product.GeneratedWordDensity
+import Analysis.KadisonSimilarity.FreeProduct.FreeMatrixFactorAction
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedWordDensity
 
 namespace OAI
 

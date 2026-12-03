@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.FormalSections
-import representation_theory.restricted_tilting.FormalLineContinuity
+import RepresentationTheory.RestrictedTilting.FormalSections
+import RepresentationTheory.RestrictedTilting.FormalLineContinuity
 
 namespace OAI
 

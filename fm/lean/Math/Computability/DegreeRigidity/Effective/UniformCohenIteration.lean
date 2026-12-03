@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformCohenJump
-import computability.degree_rigidity.effective.UniformJumpSimulation
+import Computability.DegreeRigidity.Effective.UniformCohenJump
+import Computability.DegreeRigidity.Effective.UniformJumpSimulation
 
 namespace OAI
 

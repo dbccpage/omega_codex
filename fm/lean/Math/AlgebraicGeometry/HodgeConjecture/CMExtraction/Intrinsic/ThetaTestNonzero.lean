@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SphericalTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.ThetaObservedNonzero
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NonzeroTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SphericalTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ThetaObservedNonzero
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NonzeroTest
 
 /-! # Theta Test Nonzero -/
 

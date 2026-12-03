@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ThinCellNormalized
+import NumberTheory.CubicMoment.Estimates.ThinCellNormalized
 
 namespace OAI
 

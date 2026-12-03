@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarHarmonicLocalization
-import probability.sle.geometry.ExtendedStopLocalization
+import Probability.SLE.Stochastic.PlanarHarmonicLocalization
+import Probability.SLE.Geometry.ExtendedStopLocalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.Image
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.Image
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.Image
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.Image
 
 /-! # Abelian Image -/
 

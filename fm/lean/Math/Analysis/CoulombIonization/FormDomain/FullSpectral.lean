@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CoulombCoercivity
-import analysis.coulomb_ionization.form_domain.ShiftedFormBottom
-import analysis.coulomb_ionization.form_domain.TrialSmoothTest
+import Analysis.CoulombIonization.FormDomain.CoulombCoercivity
+import Analysis.CoulombIonization.FormDomain.ShiftedFormBottom
+import Analysis.CoulombIonization.FormDomain.TrialSmoothTest
 
 namespace OAI
 

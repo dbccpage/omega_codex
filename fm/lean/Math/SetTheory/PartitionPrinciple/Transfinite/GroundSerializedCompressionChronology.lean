@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundChronologyWitnessSelection
-import set_theory.partition_principle.forcing.GroundRankedCompressionFieldsTransport
+import SetTheory.PartitionPrinciple.Forcing.GroundChronologyWitnessSelection
+import SetTheory.PartitionPrinciple.Forcing.GroundRankedCompressionFieldsTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstMixedCommonRadius
-import number_theory.dirichlet_l.moments.FirstExceptionalChildPaid
+import NumberTheory.DirichletL.Moments.FirstMixedCommonRadius
+import NumberTheory.DirichletL.Moments.FirstExceptionalChildPaid
 
 namespace OAI
 

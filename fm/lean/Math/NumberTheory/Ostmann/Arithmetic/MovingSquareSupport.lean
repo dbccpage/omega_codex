@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPairwiseSupport
-import number_theory.ostmann.arithmetic.MovingOccurrenceUnits
+import NumberTheory.Ostmann.Arithmetic.MovingPairwiseSupport
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceUnits
 
 namespace OAI
 

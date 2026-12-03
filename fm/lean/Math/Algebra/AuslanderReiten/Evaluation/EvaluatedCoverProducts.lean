@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.resolutions.FiniteCoverTransport
-import algebra.auslander_reiten.resolutions.EvaluatedOrdinaryResolution
-import algebra.auslander_reiten.evaluation.EvaluatedCubicCover
-import algebra.auslander_reiten.coordinates.FiniteExtSourceCoordinates
+import Algebra.AuslanderReiten.Resolutions.FiniteCoverTransport
+import Algebra.AuslanderReiten.Resolutions.EvaluatedOrdinaryResolution
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCubicCover
+import Algebra.AuslanderReiten.Coordinates.FiniteExtSourceCoordinates
 
 namespace OAI
 

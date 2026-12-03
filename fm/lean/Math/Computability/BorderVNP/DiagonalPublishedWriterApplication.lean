@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedPostAtGuess
-import computability.border_vnp.DiagonalRegisteredWriterFacts
+import Computability.BorderVNP.DiagonalPublishedPostAtGuess
+import Computability.BorderVNP.DiagonalRegisteredWriterFacts
 
 /-! # Applying the published-writer constructor to its recorded physical operands -/
 

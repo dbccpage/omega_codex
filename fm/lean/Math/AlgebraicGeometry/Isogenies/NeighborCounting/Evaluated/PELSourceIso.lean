@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActionTowerIso
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PairingSourceMaps
-import algebraic_geometry.isogenies.neighbor_counting.IteratedActionFamilyIso
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionTowerIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PairingSourceMaps
+import AlgebraicGeometry.Isogenies.NeighborCounting.IteratedActionFamilyIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
 
 /-! # PEL Source Iso -/
 

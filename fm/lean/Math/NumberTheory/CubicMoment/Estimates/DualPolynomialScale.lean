@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeDualContour
+import NumberTheory.CubicMoment.Estimates.HeckeDualContour
 
 namespace OAI
 

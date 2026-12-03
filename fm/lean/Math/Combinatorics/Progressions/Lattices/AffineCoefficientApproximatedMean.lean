@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.AnchoredCoefficientFourierNormalization
+import Combinatorics.Progressions.Fourier.AnchoredCoefficientFourierNormalization
 
 namespace OAI
 

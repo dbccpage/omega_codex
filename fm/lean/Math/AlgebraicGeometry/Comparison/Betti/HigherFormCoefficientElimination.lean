@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ContractionCauchyPrimitive
-import algebraic_geometry.comparison.betti.open.DolbeaultCorrection
+import AlgebraicGeometry.Comparison.Betti.ContractionCauchyPrimitive
+import AlgebraicGeometry.Comparison.Betti.Open.DolbeaultCorrection
 
 /-! # Higher Form Coefficient Elimination -/
 

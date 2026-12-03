@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.MetricQuadraticError
-import geometry.rcd.coordinates.BoundedLocalCoordinates
-import geometry.rcd.harmonic.HarmonicQuadraticPotential
+import Geometry.RCD.Harmonic.MetricQuadraticError
+import Geometry.RCD.Coordinates.BoundedLocalCoordinates
+import Geometry.RCD.Harmonic.HarmonicQuadraticPotential
 
 namespace OAI
 

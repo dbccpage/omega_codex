@@ -1,4 +1,4 @@
-import analysis.quasitrace.Order
+import Analysis.Quasitrace.Order
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 import Mathlib.Logic.Equiv.Fin.Basic

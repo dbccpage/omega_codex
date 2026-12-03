@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPaidHeaderRAM
-import hierarchy.DescentTerminalScatterColumns
+import Hierarchy.DescentTerminalPaidHeaderRAM
+import Hierarchy.DescentTerminalScatterColumns
 
 namespace OAI
 /-! # Exactly one issued event per actual paid port row, with gaps and table rows inactive -/

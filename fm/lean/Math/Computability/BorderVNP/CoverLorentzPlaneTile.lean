@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzPolygon
-import computability.border_vnp.CoverLorentzTile
+import Computability.BorderVNP.CoverLorentzPolygon
+import Computability.BorderVNP.CoverLorentzTile
 import Mathlib.Analysis.Complex.UpperHalfPlane.Measure
 
 /-!

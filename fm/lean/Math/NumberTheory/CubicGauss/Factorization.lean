@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.HeckeIdeals
-import number_theory.cubic_gram.PrimeFactors
+import NumberTheory.CubicGauss.HeckeIdeals
+import NumberTheory.CubicGram.PrimeFactors
 
 namespace OAI
 

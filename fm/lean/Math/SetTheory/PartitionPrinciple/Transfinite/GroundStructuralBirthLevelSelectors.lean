@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStructuralForcingHistoryConstruction
+import SetTheory.PartitionPrinciple.Forcing.GroundStructuralForcingHistoryConstruction
 
 namespace OAI
 

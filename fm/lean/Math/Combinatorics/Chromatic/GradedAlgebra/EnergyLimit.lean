@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.CountSumDimension
-import combinatorics.chromatic.walls.StringPositiveFactor
-import combinatorics.chromatic.walls.CountEmbedding
+import Combinatorics.Chromatic.Walls.CountSumDimension
+import Combinatorics.Chromatic.Walls.StringPositiveFactor
+import Combinatorics.Chromatic.Walls.CountEmbedding
 
 namespace OAI
 

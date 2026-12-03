@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPhysicalEndpointCover
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellRouteSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPhysicalEndpointCover
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellRouteSupport
 
 namespace OAI
 

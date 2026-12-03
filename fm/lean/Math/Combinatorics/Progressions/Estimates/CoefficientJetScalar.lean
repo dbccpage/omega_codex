@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.IntegerMatrixRealDensity
-import combinatorics.progressions.probability.SigmaFiniteProductMeasure
-import combinatorics.progressions.sampling.LayerSamplerWitnessScale
+import Combinatorics.Progressions.Lattices.IntegerMatrixRealDensity
+import Combinatorics.Progressions.Probability.SigmaFiniteProductMeasure
+import Combinatorics.Progressions.Sampling.LayerSamplerWitnessScale
 
 namespace OAI
 

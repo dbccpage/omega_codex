@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.Charts
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Charts
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 

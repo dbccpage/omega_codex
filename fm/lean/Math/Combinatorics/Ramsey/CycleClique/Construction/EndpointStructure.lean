@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.EndpointDegreeCover
-import combinatorics.ramsey.cycle_clique.construction.EndpointAllowedAttachment
+import Combinatorics.Ramsey.CycleClique.Construction.EndpointDegreeCover
+import Combinatorics.Ramsey.CycleClique.Construction.EndpointAllowedAttachment
 
 namespace OAI
 

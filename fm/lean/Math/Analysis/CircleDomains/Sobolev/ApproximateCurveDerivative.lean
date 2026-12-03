@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CurveLowerDistance
-import analysis.circle_domains.sobolev.LineDerivativeLocality
+import Analysis.CircleDomains.Topology.CurveLowerDistance
+import Analysis.CircleDomains.Sobolev.LineDerivativeLocality
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.MeasureTheory.Function.Jacobian
 

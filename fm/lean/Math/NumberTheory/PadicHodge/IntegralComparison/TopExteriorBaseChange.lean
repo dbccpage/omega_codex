@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.ExteriorPowerBaseChange
-import number_theory.padic_hodge.integral_comparison.TopExteriorCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ExteriorPowerBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorCoordinates
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Top Exterior Base Change -/

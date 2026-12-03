@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.Model
-import analysis.nuclear_ultrapower.HilbertTensor
+import Analysis.NuclearUltrapower.Model
+import Analysis.NuclearUltrapower.HilbertTensor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.GenericFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.GenericFlatness
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.Algebra.Module.FinitePresentation
 

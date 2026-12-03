@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTTypicalCoarse
+import NumberTheory.TwoPointCorrelations.MRTTypicalCoarse
 
 namespace OAI
 

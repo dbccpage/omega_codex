@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.ClosedDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardCohomologyFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ZariskiVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyEulerCharacteristic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.ClosedDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardCohomologyFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ZariskiVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyEulerCharacteristic
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Coherent Support Cohomology -/

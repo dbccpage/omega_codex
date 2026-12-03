@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.ConsecutiveBlockPrior
-import probability.invariant_ising.fields.SpinGroupSlice
-import probability.invariant_ising.magnetic.RestrictedPressure
+import Probability.InvariantIsing.Cavity.ConsecutiveBlockPrior
+import Probability.InvariantIsing.Fields.SpinGroupSlice
+import Probability.InvariantIsing.Magnetic.RestrictedPressure
 
 namespace OAI
 

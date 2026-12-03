@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeDirectedIntervalKernel
+import Computability.BorderVNP.CubeDirectedIntervalKernel
 
 /-! # Native scan of all processed cable descriptors in their public row order -/
 

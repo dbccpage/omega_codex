@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBinaryRequest
-import computability.near_square_root.InterchangeBQuestLocal
+import Computability.NearSquareRoot.InterchangeROMBinaryRequest
+import Computability.NearSquareRoot.InterchangeBQuestLocal
 
 /-! # The fixed programs around the selected native radix command
 

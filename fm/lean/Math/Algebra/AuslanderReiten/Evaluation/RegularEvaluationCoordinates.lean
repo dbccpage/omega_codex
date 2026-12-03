@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.RegularEndpointFactor
-import algebra.auslander_reiten.tensor.EnvelopingBalancedEquiv
+import Algebra.AuslanderReiten.Evaluation.RegularEndpointFactor
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedEquiv
 
 namespace OAI
 

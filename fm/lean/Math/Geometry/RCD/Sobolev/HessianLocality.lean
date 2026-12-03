@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.WeakRadialCancellation
-import geometry.rcd.sobolev.SupportedEnergyLocality
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Sobolev.WeakRadialCancellation
+import Geometry.RCD.Sobolev.SupportedEnergyLocality
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

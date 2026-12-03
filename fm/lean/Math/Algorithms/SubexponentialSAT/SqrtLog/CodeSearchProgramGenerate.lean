@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramDepth
-import algorithms.subexponential_sat.ArithmeticExpressionSupport
-import algorithms.subexponential_sat.SubexpSetupFrames
-import algorithms.subexponential_sat.subexp.SequentialProgram
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramDepth
+import Algorithms.SubexponentialSAT.ArithmeticExpressionSupport
+import Algorithms.SubexponentialSAT.SubexpSetupFrames
+import Algorithms.SubexponentialSAT.Subexp.SequentialProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

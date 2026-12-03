@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PureCommutingCompression
-import analysis.kadison_kastler.IsometricCompressionState
+import Analysis.KadisonKastler.PureCommutingCompression
+import Analysis.KadisonKastler.IsometricCompressionState
 
 namespace OAI
 

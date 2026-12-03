@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.BetaZ
-import number_theory.ordinary_correlations.high_trace.Avg
-import number_theory.ordinary_correlations.high_trace.PrimeSystem
-import number_theory.ordinary_correlations.high_trace.VertexWeight
-import number_theory.ordinary_correlations.high_trace.KappaPos
+import NumberTheory.OrdinaryCorrelations.HighTrace.BetaZ
+import NumberTheory.OrdinaryCorrelations.HighTrace.Avg
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.KappaPos
 
 namespace OAI
 

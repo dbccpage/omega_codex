@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
-import algebraic_geometry.picard.poincare_bundle.geometric.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.PullHom
 
 /-! # Module Pullback Coherence -/
 

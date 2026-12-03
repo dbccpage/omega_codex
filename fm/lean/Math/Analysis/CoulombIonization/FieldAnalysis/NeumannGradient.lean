@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.NeumannCube
-import analysis.coulomb_ionization.field_analysis.NeumannSine
+import Analysis.CoulombIonization.FieldAnalysis.NeumannCube
+import Analysis.CoulombIonization.FieldAnalysis.NeumannSine
 
 namespace OAI
 

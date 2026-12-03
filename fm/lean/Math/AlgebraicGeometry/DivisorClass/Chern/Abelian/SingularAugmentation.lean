@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.singular.CechSheafification
-import algebraic_geometry.divisor_class.chern.rational.SheafAugmentation
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CechSheafification
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SheafAugmentation
 
 /-! # Singular Augmentation -/
 

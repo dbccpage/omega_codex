@@ -1,5 +1,5 @@
-import hierarchy.DescentGLScoreRAM
-import hierarchy.DescentWordProduct
+import Hierarchy.DescentGLScoreRAM
+import Hierarchy.DescentWordProduct
 
 namespace OAI
 /-! # Native correlation columns for a current load vector -/

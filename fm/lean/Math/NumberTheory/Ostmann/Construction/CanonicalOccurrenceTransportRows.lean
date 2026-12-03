@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryOccurrenceRows
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportRename
+import NumberTheory.Ostmann.Arithmetic.HistoryOccurrenceRows
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportRename
 
 namespace OAI
 

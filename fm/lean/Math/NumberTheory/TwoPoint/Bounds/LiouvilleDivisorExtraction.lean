@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QuantitativeDivisorBins
-import number_theory.two_point.bounds.DivisibilityPrefix
+import NumberTheory.TwoPoint.Bounds.QuantitativeDivisorBins
+import NumberTheory.TwoPoint.Bounds.DivisibilityPrefix
 
 namespace OAI
 

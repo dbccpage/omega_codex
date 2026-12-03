@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.SourceClassContact
-import measure_theory.falconer.recursion.UniformContactDepths
-import measure_theory.falconer.recursion.RoundedContactWidth
+import MeasureTheory.Falconer.Recursion.SourceClassContact
+import MeasureTheory.Falconer.Recursion.UniformContactDepths
+import MeasureTheory.Falconer.Recursion.RoundedContactWidth
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeStageCompactChoice
-import hierarchy.ProbeStageCompactEndpoint
-import hierarchy.ProbeStageCompactBody
-import hierarchy.ProbeStageCompactTransfer
+import Hierarchy.ProbeStageCompactChoice
+import Hierarchy.ProbeStageCompactEndpoint
+import Hierarchy.ProbeStageCompactBody
+import Hierarchy.ProbeStageCompactTransfer
 
 namespace OAI
 /-! # One actual counted allocator visit, with the complete external memory restored -/

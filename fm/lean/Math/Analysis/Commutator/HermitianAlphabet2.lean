@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixGNS
-import analysis.commutator.HermitianAlphabet
+import Analysis.Commutator.MatrixGNS
+import Analysis.Commutator.HermitianAlphabet
 
 namespace OAI
 

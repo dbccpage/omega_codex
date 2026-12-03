@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.DiameterTail
+import Analysis.HardSphere.Cutoffs.DiameterTail
 
 namespace OAI
 

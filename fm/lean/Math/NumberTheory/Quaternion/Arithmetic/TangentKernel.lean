@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.ExponentialTransport
-import number_theory.quaternion.arithmetic.RegularMatrixEmbedding
-import number_theory.quaternion.arithmetic.LocalSubgroup
+import NumberTheory.Quaternion.Arithmetic.ExponentialTransport
+import NumberTheory.Quaternion.Arithmetic.RegularMatrixEmbedding
+import NumberTheory.Quaternion.Arithmetic.LocalSubgroup
 
 /-! # Tangent Kernel -/
 

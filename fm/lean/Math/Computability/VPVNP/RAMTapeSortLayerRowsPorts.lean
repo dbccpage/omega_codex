@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortOffsets
-import computability.vpvnp.RAMTapeSortRowAddress
-import computability.vpvnp.RAMTapeSortRowPorts
+import Computability.VPVNP.RAMTapeSortOffsets
+import Computability.VPVNP.RAMTapeSortRowAddress
+import Computability.VPVNP.RAMTapeSortRowPorts
 
 /-!
 # Stack assignments inside a sorting layer

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.CommonIntegralModelEquivalences
-import combinatorics.progressions.estimates.ShiftedVerticalExpansion
-import combinatorics.progressions.geometry.BoxOverlapSize
-import combinatorics.progressions.nilpotent.StepOneGradedNiltestSplitting
+import Combinatorics.Progressions.Estimates.CommonIntegralModelEquivalences
+import Combinatorics.Progressions.Estimates.ShiftedVerticalExpansion
+import Combinatorics.Progressions.Geometry.BoxOverlapSize
+import Combinatorics.Progressions.Nilpotent.StepOneGradedNiltestSplitting
 
 namespace OAI
 

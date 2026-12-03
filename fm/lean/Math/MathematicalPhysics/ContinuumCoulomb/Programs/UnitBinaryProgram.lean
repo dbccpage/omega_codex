@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.UnitBinaryInclusion
-import mathematical_physics.continuum_coulomb.programs.SourcePrograms
-import mathematical_physics.continuum_coulomb.reduction.HardnessComposition
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.UnitBinaryInclusion
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourcePrograms
+import MathematicalPhysics.ContinuumCoulomb.Reduction.HardnessComposition
 
 namespace OAI
 

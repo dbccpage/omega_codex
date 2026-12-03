@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Roots
-import number_theory.siegel_zeros.structure.PrimeDegreeExistence
+import NumberTheory.SiegelZeros.Structure.PrimeDegreeExistence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.CompletionQuotientCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.CompletionQuotientCoordinates
 
 /-! # Completion Quotient Strictness -/
 

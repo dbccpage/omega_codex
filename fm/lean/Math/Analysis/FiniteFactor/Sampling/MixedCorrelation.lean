@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.IntegratedCorrelation
+import Analysis.FiniteFactor.Sampling.IntegratedCorrelation
 
 namespace OAI
 

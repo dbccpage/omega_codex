@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedCandidateCover
-import probability.sle.SausagePointBound
+import Probability.SLE.Gauge.PrescribedCandidateCover
+import Probability.SLE.SausagePointBound
 
 namespace OAI
 

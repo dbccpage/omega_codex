@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
-import algebraic_geometry.divisor_class.chern.holomorphic_line.HermitianPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.HermitianPair
 
 /-! # Section Pair -/
 

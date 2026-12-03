@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourAxis
-import mathematical_physics.continuum_coulomb.quantum.QuantumEightBasis
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourAxis
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEightBasis
 
 namespace OAI
 

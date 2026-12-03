@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.SectionUnit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.GlobalCoefficients
-import number_theory.padic_hodge.geometric_comparison.cech.CechSheaf
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.SectionUnit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.GlobalCoefficients
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechSheaf
 
 /-! # Global Section Functor -/
 

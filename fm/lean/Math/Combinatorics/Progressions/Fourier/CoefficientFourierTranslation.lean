@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Group.Integral
-import combinatorics.progressions.estimates.AllocatedFiberCap
+import Combinatorics.Progressions.Estimates.AllocatedFiberCap
 
 namespace OAI
 

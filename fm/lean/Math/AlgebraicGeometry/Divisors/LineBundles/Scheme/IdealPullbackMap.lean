@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.KernelSquare
-import algebraic_geometry.divisors.line_bundles.module.UnitAdjunction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.KernelSquare
+import AlgebraicGeometry.Divisors.LineBundles.Module.UnitAdjunction
 
 /-! # Ideal Pullback Map -/
 

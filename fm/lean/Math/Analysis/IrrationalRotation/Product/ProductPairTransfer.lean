@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.ProductPairRatios
-import analysis.irrational_rotation.sampling.ProductSamplingTrimming
-import analysis.irrational_rotation.operators.OperatorCompactTransfer
+import Analysis.IrrationalRotation.Product.ProductPairRatios
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTrimming
+import Analysis.IrrationalRotation.Operators.OperatorCompactTransfer
 
 namespace OAI
 

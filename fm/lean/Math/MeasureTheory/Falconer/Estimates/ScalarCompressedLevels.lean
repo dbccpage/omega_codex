@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarBunchTree
+import MeasureTheory.Falconer.Estimates.ScalarBunchTree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.GroupIso
-import algebraic_geometry.abelian_moduli.reference_family.UniversalLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.GroupIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniversalLevel
 
 /-! # Monomorphisms -/
 

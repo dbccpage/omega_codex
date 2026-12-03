@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.PivotFreshPair
-import combinatorics.sharp_ramsey.execution.ExecutedPotential
+import Combinatorics.SharpRamsey.Trees.PivotFreshPair
+import Combinatorics.SharpRamsey.Execution.ExecutedPotential
 
 namespace OAI
 

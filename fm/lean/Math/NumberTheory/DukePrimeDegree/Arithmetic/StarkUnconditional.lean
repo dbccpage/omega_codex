@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ClassFieldRealization
-import number_theory.duke_prime_degree.arithmetic.ExceptionalUniverse
+import NumberTheory.DukePrimeDegree.Arithmetic.ClassFieldRealization
+import NumberTheory.DukePrimeDegree.Arithmetic.ExceptionalUniverse
 
 namespace OAI
 

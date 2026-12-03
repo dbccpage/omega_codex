@@ -1,6 +1,6 @@
-import number_theory.catalan.analysis.RealPlaceLimsup
-import number_theory.catalan.arithmetic.FinitePlaceAssembly
-import number_theory.catalan.polynomial.Rationality
+import NumberTheory.Catalan.Analysis.RealPlaceLimsup
+import NumberTheory.Catalan.Arithmetic.FinitePlaceAssembly
+import NumberTheory.Catalan.Polynomial.Rationality
 
 namespace OAI
 

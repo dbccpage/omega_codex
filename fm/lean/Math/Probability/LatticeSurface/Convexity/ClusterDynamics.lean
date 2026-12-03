@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.convexity.ClusterDynamicsDefs
-import probability.lattice_surface.convexity.FiniteLevelBarrier
+import Probability.LatticeSurface.Convexity.ClusterDynamicsDefs
+import Probability.LatticeSurface.Convexity.FiniteLevelBarrier
 
 namespace OAI
 

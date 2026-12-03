@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.HeightEnergyJetBounds
-import geometry.isometric_immersion.curvature.CurvatureFirstBounds
+import Geometry.IsometricImmersion.Energy.HeightEnergyJetBounds
+import Geometry.IsometricImmersion.Curvature.CurvatureFirstBounds
 
 namespace OAI
 

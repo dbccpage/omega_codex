@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.install.Products
-import linear_algebra.matrix_exponent.routing.GeometryComparison
-import linear_algebra.matrix_exponent.routing.Fixed
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Install.Products
+import LinearAlgebra.MatrixExponent.Routing.GeometryComparison
+import LinearAlgebra.MatrixExponent.Routing.Fixed
 
 /-!
 # Binary presentations with named local ports

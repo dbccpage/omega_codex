@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ControlledBoundaryClass
-import topology.coarse_assembly.CayleyContinuity
-import topology.coarse_assembly.RelativeHomotopy
+import Topology.CoarseAssembly.ControlledBoundaryClass
+import Topology.CoarseAssembly.CayleyContinuity
+import Topology.CoarseAssembly.RelativeHomotopy
 
 namespace OAI
 

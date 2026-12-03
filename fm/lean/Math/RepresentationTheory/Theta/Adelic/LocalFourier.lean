@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FiniteCharacterNontrivial
-import representation_theory.weil.adelic_splitting.ArchimedeanFourierCovers
+import RepresentationTheory.Theta.Adelic.FiniteCharacterNontrivial
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanFourierCovers
 
 /-! # Local Fourier -/
 

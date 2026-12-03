@@ -1,6 +1,6 @@
-import probability.diluted_spin.MixedDeviation
-import probability.diluted_spin.RegularNodeEstimates
-import probability.diluted_spin.RootMarkerEstimate
+import Probability.DilutedSpin.MixedDeviation
+import Probability.DilutedSpin.RegularNodeEstimates
+import Probability.DilutedSpin.RootMarkerEstimate
 
 namespace OAI
 

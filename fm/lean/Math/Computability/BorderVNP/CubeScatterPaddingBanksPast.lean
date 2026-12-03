@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPaddingBanksSide
+import Computability.BorderVNP.CubeScatterPaddingBanksSide
 
 /-! # Direct chronological bank invariant on the actual returned native memory -/
 

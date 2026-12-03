@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairSourceTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairSourceTrace
 
 /-! # Regular Local Gysin Trace -/
 

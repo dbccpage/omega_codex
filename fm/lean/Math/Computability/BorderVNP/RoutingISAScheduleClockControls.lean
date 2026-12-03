@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAScheduleClockCube
-import computability.border_vnp.RoutingISAScheduleClockRawGroup
-import computability.border_vnp.FiniteEvaluatorCubeOpenSuffix
-import computability.border_vnp.CubeISALocalRowGroupLayout
+import Computability.BorderVNP.RoutingISAScheduleClockCube
+import Computability.BorderVNP.RoutingISAScheduleClockRawGroup
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenSuffix
+import Computability.BorderVNP.CubeISALocalRowGroupLayout
 
 /-! # The owned and control prefix at one returning processor
 

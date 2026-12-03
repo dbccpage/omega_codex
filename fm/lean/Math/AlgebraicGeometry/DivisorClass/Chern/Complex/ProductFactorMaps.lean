@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.complex.DiskProductGenerator
-import algebraic_geometry.divisor_class.chern.rational.DiskGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Complex.DiskProductGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Rational.DiskGenerator
 
 /-! # Product Factor Maps -/
 

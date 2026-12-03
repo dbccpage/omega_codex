@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.BoundaryRadialCoefficient
-import number_theory.jacobsthal.estimates.OmissionSeries
-import number_theory.jacobsthal.estimates.StandardBoundaryCoefficient
+import NumberTheory.Jacobsthal.Estimates.BoundaryRadialCoefficient
+import NumberTheory.Jacobsthal.Estimates.OmissionSeries
+import NumberTheory.Jacobsthal.Estimates.StandardBoundaryCoefficient
 
 namespace OAI
 

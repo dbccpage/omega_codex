@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.QuadraticMatrixCoordinates
-import representation_theory.weil.adelic_splitting.QuadraticGenerators
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticMatrixCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticGenerators
 
 /-! # Cayley Matrix Base Change -/
 

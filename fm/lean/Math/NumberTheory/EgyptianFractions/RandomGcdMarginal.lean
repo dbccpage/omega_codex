@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RandomGcdBound
-import number_theory.egyptian_fractions.SampleWordTransfer
+import NumberTheory.EgyptianFractions.RandomGcdBound
+import NumberTheory.EgyptianFractions.SampleWordTransfer
 
 namespace OAI
 open scoped BigOperators

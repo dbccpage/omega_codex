@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshKernel
-import three_flat.diagonal.HistoryContraction
+import ThreeFlat.Diagonal.RefreshKernel
+import ThreeFlat.Diagonal.HistoryContraction
 
 namespace OAI
 /-! # Local half-wire coordinates of the refresh history step -/

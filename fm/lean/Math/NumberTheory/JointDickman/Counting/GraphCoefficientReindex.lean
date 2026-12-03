@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GraphPairMass
+import NumberTheory.JointDickman.Amplification.GraphPairMass
 
 namespace OAI
 

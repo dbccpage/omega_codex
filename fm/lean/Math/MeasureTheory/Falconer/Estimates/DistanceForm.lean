@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularTransformSplitting
+import MeasureTheory.Falconer.Angular.AngularTransformSplitting
 
 namespace OAI
 

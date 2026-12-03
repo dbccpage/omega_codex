@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Isomorphisms
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Isomorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
 
 /-! # Generic Isomorphism -/
 

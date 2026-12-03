@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ManifoldPullback
-import analysis.differential_forms.manifold.TangentCoordinates
+import Analysis.DifferentialForms.Manifold.ManifoldPullback
+import Analysis.DifferentialForms.Manifold.TangentCoordinates
 
 /-! # Smooth Pullback Faithfulness -/
 

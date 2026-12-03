@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.pointed.SurfaceTangentBoundCover
-import algebraic_geometry.resolution.blowups.UnitCenterTerminalCharts
-import algebraic_geometry.resolution.blowups.surface.TangentCenter
-import algebraic_geometry.resolution.blowups.IdempotentQuotientCenter
+import AlgebraicGeometry.Resolution.Blowups.Pointed.SurfaceTangentBoundCover
+import AlgebraicGeometry.Resolution.Blowups.UnitCenterTerminalCharts
+import AlgebraicGeometry.Resolution.Blowups.Surface.TangentCenter
+import AlgebraicGeometry.Resolution.Blowups.IdempotentQuotientCenter
 
 /-! # Tangent Bound Cover -/
 

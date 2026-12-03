@@ -1,4 +1,4 @@
-import analysis.mahler.CovectorVolume
+import Analysis.Mahler.CovectorVolume
 
 namespace OAI
 

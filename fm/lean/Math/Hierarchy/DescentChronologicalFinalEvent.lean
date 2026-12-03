@@ -1,5 +1,5 @@
-import hierarchy.DescentChronologicalLastReset
-import hierarchy.DescentDatedBranchEvents
+import Hierarchy.DescentChronologicalLastReset
+import Hierarchy.DescentDatedBranchEvents
 
 namespace OAI
 /-! # The posted reset at the final cut of a recorded ballot -/

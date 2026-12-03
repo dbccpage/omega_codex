@@ -1,4 +1,4 @@
-import computability.fourier_transform.Cost
+import Computability.FourierTransform.Cost
 
 namespace OAI
 

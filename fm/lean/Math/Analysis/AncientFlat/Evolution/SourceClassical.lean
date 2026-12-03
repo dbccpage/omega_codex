@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.SourceDerivative
-import analysis.ancient_flat.regularity.GammaBoundedJets
+import Analysis.AncientFlat.Evolution.SourceDerivative
+import Analysis.AncientFlat.Regularity.GammaBoundedJets
 
 namespace OAI
 noncomputable section

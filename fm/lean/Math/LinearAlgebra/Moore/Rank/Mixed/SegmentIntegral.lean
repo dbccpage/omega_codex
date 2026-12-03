@@ -1,5 +1,5 @@
-import linear_algebra.moore.rank.mixed.Binomial
-import linear_algebra.moore.rank.BernsteinIntegral
+import LinearAlgebra.Moore.Rank.Mixed.Binomial
+import LinearAlgebra.Moore.Rank.BernsteinIntegral
 
 noncomputable section
 namespace OAI.LinearAlgebra.Moore

@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBundleFixedGather
+import Computability.VPVNP.CompressorBundleFixedGather
 
 /-!
 # Dense cursor order and physical addresses for the fixed-bank key gather

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePlacement
-import hierarchy.TaggedWirePaidRoleRead
-import hierarchy.TaggedWireRoleRoomShape
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.TaggedWirePaidRoleRead
+import Hierarchy.TaggedWireRoleRoomShape
 
 namespace OAI
 /-! # Original socket operands and bought-row numbering of the fixed wide placement -/

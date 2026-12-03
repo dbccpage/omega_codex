@@ -1,9 +1,9 @@
-import probability.free_ising.gaussian.FiniteGaussianPlanted
-import probability.free_ising.ising.GaussianPosterior
-import probability.free_ising.posterior.Limit
-import probability.free_ising.posterior.Symmetry
-import probability.free_ising.trees.ConnectedExhaustion
-import probability.free_ising.trees.GibbsField
+import Probability.FreeIsing.Gaussian.FiniteGaussianPlanted
+import Probability.FreeIsing.Ising.GaussianPosterior
+import Probability.FreeIsing.Posterior.Limit
+import Probability.FreeIsing.Posterior.Symmetry
+import Probability.FreeIsing.Trees.ConnectedExhaustion
+import Probability.FreeIsing.Trees.GibbsField
 
 namespace OAI
 

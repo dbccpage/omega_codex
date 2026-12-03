@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DescriptorInverseFactors
-import measure_theory.falconer.estimates.PatchedInverseFactors
+import MeasureTheory.Falconer.Estimates.DescriptorInverseFactors
+import MeasureTheory.Falconer.Estimates.PatchedInverseFactors
 
 namespace OAI
 

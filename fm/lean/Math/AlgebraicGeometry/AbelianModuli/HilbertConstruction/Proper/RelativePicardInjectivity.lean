@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.ClassIsoDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.BaseChangedSectionConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.ClassIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.BaseChangedSectionConstants
 
 /-! # Relative Picard Injectivity -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.NashCellIntrinsicRank
-import analysis.symmetric_domains.CoordinateDerivativeRank
+import Analysis.SymmetricDomains.NashCellIntrinsicRank
+import Analysis.SymmetricDomains.CoordinateDerivativeRank
 
 namespace OAI
 

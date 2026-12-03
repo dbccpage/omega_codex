@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonConcatenation
+import Probability.SLE.Gauge.RibbonConcatenation
 
 namespace OAI
 

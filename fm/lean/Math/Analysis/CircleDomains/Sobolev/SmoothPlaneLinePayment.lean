@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothLineOscillation
+import Analysis.CircleDomains.Sobolev.SmoothLineOscillation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.jacobian.HeadEstimates
+import Geometry.IntegralFillings.Jacobian.HeadEstimates
 
 namespace OAI
 

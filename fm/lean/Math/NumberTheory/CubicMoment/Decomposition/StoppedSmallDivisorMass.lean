@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorScale
-import number_theory.cubic_moment.estimates.PrimeSubsetNormTail
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorScale
+import NumberTheory.CubicMoment.Estimates.PrimeSubsetNormTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.RandomCodes
+import Combinatorics.FiniteCircle.RandomCodes
 
 namespace OAI
 

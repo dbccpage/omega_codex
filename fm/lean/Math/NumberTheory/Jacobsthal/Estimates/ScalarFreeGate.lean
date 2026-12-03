@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.ActualLossDensity
-import number_theory.jacobsthal.analysis.OmissionForceIntegral
+import NumberTheory.Jacobsthal.Analysis.ActualLossDensity
+import NumberTheory.Jacobsthal.Analysis.OmissionForceIntegral
 
 namespace OAI
 

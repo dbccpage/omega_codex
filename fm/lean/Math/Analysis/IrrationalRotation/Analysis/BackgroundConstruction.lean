@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleBackgroundCost
-import analysis.irrational_rotation.analysis.BackgroundTransfer
+import Analysis.IrrationalRotation.Rotation.CircleBackgroundCost
+import Analysis.IrrationalRotation.Analysis.BackgroundTransfer
 
 namespace OAI
 

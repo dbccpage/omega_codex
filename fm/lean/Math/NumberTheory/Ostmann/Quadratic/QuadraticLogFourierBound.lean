@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticLogNormBounds
+import NumberTheory.Ostmann.Quadratic.QuadraticLogNormBounds
 
 namespace OAI
 

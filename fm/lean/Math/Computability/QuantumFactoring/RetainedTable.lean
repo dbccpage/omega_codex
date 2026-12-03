@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.FlatLookupCircuit
-import computability.quantum_factoring.VerifiedTableOrder
-import computability.quantum_factoring.VerifiedTreeBounds
+import Computability.QuantumFactoring.FlatLookupCircuit
+import Computability.QuantumFactoring.VerifiedTableOrder
+import Computability.QuantumFactoring.VerifiedTreeBounds
 
 namespace OAI
 

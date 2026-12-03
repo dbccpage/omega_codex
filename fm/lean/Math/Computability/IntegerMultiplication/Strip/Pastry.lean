@@ -1,4 +1,4 @@
-import computability.integer_multiplication.haze.Paradigm
+import Computability.IntegerMultiplication.Haze.Paradigm
 
 namespace OAI
 namespace Computability

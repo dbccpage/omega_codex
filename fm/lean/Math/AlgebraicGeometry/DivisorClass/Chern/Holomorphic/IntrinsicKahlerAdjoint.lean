@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.GlobalCovariantAdjoint
-import algebraic_geometry.divisor_class.chern.projective_line.KahlerAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.GlobalCovariantAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.KahlerAdjoint
 
 /-! # Intrinsic Kahler Adjoint -/
 

@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.Bidegree
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin

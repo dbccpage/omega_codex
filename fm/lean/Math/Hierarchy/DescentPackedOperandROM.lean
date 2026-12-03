@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedOperandFields
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedOperandFields
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Installation and address space of the common ordinary operand tables -/

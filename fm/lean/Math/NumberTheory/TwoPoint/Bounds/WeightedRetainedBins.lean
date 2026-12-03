@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.CanonicalBinSummation
+import NumberTheory.TwoPoint.Walks.CanonicalBinSummation
 
 namespace OAI
 

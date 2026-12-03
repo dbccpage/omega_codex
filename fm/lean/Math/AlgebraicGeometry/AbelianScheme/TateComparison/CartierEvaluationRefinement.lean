@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CharacterCoverRefinement
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
+import AlgebraicGeometry.AbelianScheme.TateComparison.CharacterCoverRefinement
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
 
 /-! # Cartier Evaluation Refinement -/
 

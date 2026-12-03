@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalEmittedChipInputs
-import hierarchy.DescentTerminalEmittedShelfReads
-import hierarchy.DescentTerminalScatterColumns
+import Hierarchy.DescentTerminalEmittedChipInputs
+import Hierarchy.DescentTerminalEmittedShelfReads
+import Hierarchy.DescentTerminalScatterColumns
 
 namespace OAI
 /-! # Authentic graph-wired inputs of the terminal five-scan machine -/

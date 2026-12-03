@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibrationGraphBudget
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedBisectionLocation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibrationGraphBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedBisectionLocation
 
 namespace OAI
 

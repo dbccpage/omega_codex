@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NonNormalExtensionCount
-import number_theory.totient_asymptotic.TotientCountingEnvelope
+import NumberTheory.TotientAsymptotic.NonNormalExtensionCount
+import NumberTheory.TotientAsymptotic.TotientCountingEnvelope
 
 namespace OAI
 

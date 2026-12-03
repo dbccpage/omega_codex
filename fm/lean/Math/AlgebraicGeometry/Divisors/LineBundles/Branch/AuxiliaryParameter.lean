@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SurfaceProperCriterion
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceProperCriterion
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CStarCorner
-import analysis.kadison_similarity.tracial.TracialExpectations
+import Analysis.KadisonSimilarity.Representation.CStarCorner
+import Analysis.KadisonSimilarity.Tracial.TracialExpectations
 
 namespace OAI
 

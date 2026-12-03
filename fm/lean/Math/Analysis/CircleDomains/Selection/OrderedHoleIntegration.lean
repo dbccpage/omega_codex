@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.FilledGapIntegration
-import analysis.circle_domains.selection.FiniteGapGeometry
+import Analysis.CircleDomains.Transfer.FilledGapIntegration
+import Analysis.CircleDomains.Selection.FiniteGapGeometry
 
 namespace OAI
 

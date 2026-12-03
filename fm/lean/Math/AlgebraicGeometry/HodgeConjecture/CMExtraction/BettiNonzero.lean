@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaTestNonzero
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NonzeroClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaTestNonzero
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NonzeroClass
 
 /-! # Betti Nonzero -/
 

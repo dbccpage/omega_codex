@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarTapeSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarSelectorTransport
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenTapeGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarTapeSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarSelectorTransport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenTapeGeometry
 
 namespace OAI
 

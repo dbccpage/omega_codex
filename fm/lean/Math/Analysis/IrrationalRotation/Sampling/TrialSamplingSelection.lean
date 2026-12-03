@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.TrialSampling
-import analysis.irrational_rotation.sampling.NonresonantPhaseTrials
-import analysis.irrational_rotation.analysis.FiniteTestSelection
-import analysis.irrational_rotation.sampling.CircleSamplingLp
+import Analysis.IrrationalRotation.Model.TrialSampling
+import Analysis.IrrationalRotation.Sampling.NonresonantPhaseTrials
+import Analysis.IrrationalRotation.Analysis.FiniteTestSelection
+import Analysis.IrrationalRotation.Sampling.CircleSamplingLp
 
 namespace OAI
 

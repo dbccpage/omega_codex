@@ -1,7 +1,7 @@
-import hierarchy.ProbeStageHistory
-import hierarchy.ProbeStageLocations
-import hierarchy.ProbeStageTape
-import hierarchy.ProbeStagePrefixLoads
+import Hierarchy.ProbeStageHistory
+import Hierarchy.ProbeStageLocations
+import Hierarchy.ProbeStageTape
+import Hierarchy.ProbeStagePrefixLoads
 
 namespace OAI
 /-! # Contents of the two true mutable count and mask regions -/

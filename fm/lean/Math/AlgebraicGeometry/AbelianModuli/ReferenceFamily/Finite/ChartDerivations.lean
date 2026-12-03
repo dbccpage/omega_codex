@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ChartDerivationsLinear
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChartDerivationsLinear
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
 
 /-! # Chart Derivations -/
 

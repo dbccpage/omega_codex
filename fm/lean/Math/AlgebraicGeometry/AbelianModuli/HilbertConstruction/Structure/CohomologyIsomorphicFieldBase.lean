@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.IsomorphismCohomologyDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.IsomorphismCohomologyDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyPullbackIso
 
 /-! # Cohomology Isomorphic Field Base -/
 

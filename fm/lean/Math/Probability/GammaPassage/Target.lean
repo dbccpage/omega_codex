@@ -1,5 +1,5 @@
-import probability.gamma_passage.Environment
-import probability.first_passage.Target
+import Probability.GammaPassage.Environment
+import Probability.FirstPassage.Target
 import Mathlib.Analysis.Calculus.Deriv.Basic
 
 namespace OAI

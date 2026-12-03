@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialBranchFamilies
-import combinatorics.thin_trees.arithmetic.UnaryArithmetic
-import combinatorics.thin_trees.continuation.Interior
+import Analysis.MatrixSigning.Complexity.PolynomialBranchFamilies
+import Combinatorics.ThinTrees.Arithmetic.UnaryArithmetic
+import Combinatorics.ThinTrees.Continuation.Interior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ZeroReferencePower
-import number_theory.dirichlet_l.energy.LiveClippingDefect
+import NumberTheory.DirichletL.Energy.ZeroReferencePower
+import NumberTheory.DirichletL.Energy.LiveClippingDefect
 
 namespace OAI
 

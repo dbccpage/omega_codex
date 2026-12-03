@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentProgram
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedProgram
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadPrepareFootprint
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadPrepareFootprint
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
 
 /-! Every concrete source, factor, head, and preparation access avoids the
 retained selector bank768..831. The certificates concern reads as well as

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.FixedQuenchedKernel
+import Probability.Ballisticity.Walk.FixedQuenchedKernel
 
 namespace OAI
 

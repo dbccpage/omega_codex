@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.RationalConvolution
+import Combinatorics.EuclideanRamsey.RationalConvolution
 
 namespace OAI
 

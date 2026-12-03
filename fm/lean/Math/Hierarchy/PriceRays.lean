@@ -1,4 +1,4 @@
-import hierarchy.FlatPrices
+import Hierarchy.FlatPrices
 
 namespace OAI
 /-! # Convexity on lines and finite transport costs for placed tensors -/

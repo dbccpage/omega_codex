@@ -1,5 +1,5 @@
-import hierarchy.TaggedOracleCut
-import hierarchy.TaggedRadixSort
+import Hierarchy.TaggedOracleCut
+import Hierarchy.TaggedRadixSort
 
 namespace OAI
 /-! # The two-terminal tagged alignment shell

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketSources
-import computability.border_vnp.TransmissionHistoryReadback
-import computability.border_vnp.TransmissionSenderStable
+import Computability.BorderVNP.CellPacketSources
+import Computability.BorderVNP.TransmissionHistoryReadback
+import Computability.BorderVNP.TransmissionSenderStable
 
 /-! # Original-site bits in the cell initializer's physical RAM
 

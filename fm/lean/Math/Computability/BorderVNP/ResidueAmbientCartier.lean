@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueBox
+import Computability.BorderVNP.ResidueBox
 import Mathlib.FieldTheory.Perfect
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Tactic.Ring

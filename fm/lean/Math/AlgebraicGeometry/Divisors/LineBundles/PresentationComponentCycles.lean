@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.integral.PresentationCycleComparison
-import algebraic_geometry.divisors.line_bundles.projective.CodimensionSet
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PresentationCycleComparison
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CodimensionSet
 
 /-! # Presentation Component Cycles -/
 

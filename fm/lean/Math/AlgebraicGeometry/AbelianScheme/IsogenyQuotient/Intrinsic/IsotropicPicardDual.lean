@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsotropicPicardImage
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.Isotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsotropicPicardImage
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.Isotropy
 
 /-! # Isotropic Picard Dual -/
 

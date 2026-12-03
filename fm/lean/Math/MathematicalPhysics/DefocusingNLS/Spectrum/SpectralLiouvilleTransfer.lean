@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleResidualContinuity
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBTransfer
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBPhaseOrder
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleResidualContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBPhaseOrder
 
 namespace OAI
 

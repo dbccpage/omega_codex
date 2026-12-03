@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.CompletionTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CohomologyCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.CompletionTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CohomologyCokernel
 
 /-! # Finite Model -/
 

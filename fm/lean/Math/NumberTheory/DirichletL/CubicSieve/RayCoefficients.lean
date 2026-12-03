@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.FirstPassage
+import NumberTheory.DirichletL.CubicSieve.FirstPassage
 
 namespace OAI
 

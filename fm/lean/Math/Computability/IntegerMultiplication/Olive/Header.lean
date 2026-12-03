@@ -1,4 +1,4 @@
-import computability.integer_multiplication.olive.Static
+import Computability.IntegerMultiplication.Olive.Static
 
 namespace OAI
 namespace Computability

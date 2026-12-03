@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.AdditionPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.NormalizedGraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.AdditionPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.NormalizedGraphPolynomial
 
 /-! # Addition Euler -/
 

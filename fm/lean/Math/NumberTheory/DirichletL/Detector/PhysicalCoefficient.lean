@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.PhysicalFourier
+import NumberTheory.DirichletL.Detector.PhysicalFourier
 
 namespace OAI
 

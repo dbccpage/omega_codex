@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.RealJetEnergy
+import Geometry.PrescribedPotential.RealJetEnergy
 
 namespace OAI
 

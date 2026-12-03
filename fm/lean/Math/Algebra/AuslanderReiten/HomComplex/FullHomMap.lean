@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.FullHomFunctor
+import Algebra.AuslanderReiten.HomComplex.FullHomFunctor
 
 namespace OAI
 

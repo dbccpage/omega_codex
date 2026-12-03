@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.triangular.TriangularFunctor
+import Algebra.AuslanderReiten.Triangular.TriangularFunctor
 import Mathlib.Algebra.Module.Projective
 import Mathlib.RingTheory.Finiteness.Cardinality
 

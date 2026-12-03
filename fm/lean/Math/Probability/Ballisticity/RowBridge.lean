@@ -1,5 +1,5 @@
-import probability.ballisticity.Main
-import probability.directional_walk.Main
+import Probability.Ballisticity.Main
+import Probability.DirectionalWalk.Main
 
 namespace OAI
 

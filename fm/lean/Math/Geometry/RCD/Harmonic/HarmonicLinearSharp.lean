@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicLinearRecovery
-import geometry.rcd.sobolev.HarmonicEnergyTailSequence
-import geometry.rcd.sobolev.ScaledGammaExcess
+import Geometry.RCD.Harmonic.HarmonicLinearRecovery
+import Geometry.RCD.Sobolev.HarmonicEnergyTailSequence
+import Geometry.RCD.Sobolev.ScaledGammaExcess
 
 namespace OAI
 

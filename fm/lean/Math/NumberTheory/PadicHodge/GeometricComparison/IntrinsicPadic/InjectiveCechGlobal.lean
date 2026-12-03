@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameCechOne
-import number_theory.padic_hodge.geometric_comparison.bounded.FlasqueCechGlobal
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProductPreservation
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionComplexRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameCechOne
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.FlasqueCechGlobal
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProductPreservation
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionComplexRestriction
 
 /-! # Injective Cech Global -/
 

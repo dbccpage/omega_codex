@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.GroundAffineComplement
-import algebraic_geometry.quotients.finite_descent.SymmetricAffine
+import AlgebraicGeometry.FormalGeometry.Completion.GroundAffineComplement
+import AlgebraicGeometry.Quotients.FiniteDescent.SymmetricAffine
 
 /-! # Ground Symmetric Section -/
 

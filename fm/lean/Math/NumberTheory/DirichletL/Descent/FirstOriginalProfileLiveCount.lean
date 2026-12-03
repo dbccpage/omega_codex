@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLivePartition
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLivePartition
 
 namespace OAI
 

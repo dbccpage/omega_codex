@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLimitEmbedding
-import analysis.riesz_rectifiability.foundations.BoundedDisplacementConvexContraction
+import Analysis.RieszRectifiability.Restart.ActiveRegionLimitEmbedding
+import Analysis.RieszRectifiability.Foundations.BoundedDisplacementConvexContraction
 
 namespace OAI
 

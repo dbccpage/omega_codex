@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
 
 namespace OAI
 

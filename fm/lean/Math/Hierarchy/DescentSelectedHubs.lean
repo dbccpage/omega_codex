@@ -1,6 +1,6 @@
-import hierarchy.DescentStageMeasures
-import hierarchy.DescentHubCoalescence
-import hierarchy.DescentPackMass
+import Hierarchy.DescentStageMeasures
+import Hierarchy.DescentHubCoalescence
+import Hierarchy.DescentPackMass
 
 namespace OAI
 /-! # Hub marks on the actual selected, coalesced and unbundled graphs -/

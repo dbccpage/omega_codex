@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.HeckeFromOscillator
-import representation_theory.theta.adelic.SiegelBranchCocycle
-import representation_theory.theta.adelic.SiegelBranchData
+import RepresentationTheory.Theta.Adelic.HeckeFromOscillator
+import RepresentationTheory.Theta.Adelic.SiegelBranchCocycle
+import RepresentationTheory.Theta.Adelic.SiegelBranchData
 
 /-! # Siegel Branch From Oscillator -/
 

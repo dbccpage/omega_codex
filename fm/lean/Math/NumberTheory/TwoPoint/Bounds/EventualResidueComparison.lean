@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FiniteLawParameters
-import number_theory.two_point.bounds.ScalarComparison
+import NumberTheory.TwoPoint.Bounds.FiniteLawParameters
+import NumberTheory.TwoPoint.Bounds.ScalarComparison
 
 namespace OAI
 

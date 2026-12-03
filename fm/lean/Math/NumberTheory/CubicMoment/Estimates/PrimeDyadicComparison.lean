@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeDyadicReconstruction
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicReconstruction
 
 namespace OAI
 

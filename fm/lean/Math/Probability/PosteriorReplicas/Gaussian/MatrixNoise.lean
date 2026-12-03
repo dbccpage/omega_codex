@@ -1,4 +1,4 @@
-import probability.posterior_replicas.measures.DensityTools
+import Probability.PosteriorReplicas.Measures.DensityTools
 
 namespace OAI
 

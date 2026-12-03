@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusDiagonalCech
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusCechInjectiveHomotopy
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusInjectiveSectionMap
-import number_theory.padic_hodge.geometric_comparison.section.PullbackHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusDiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusCechInjectiveHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusInjectiveSectionMap
+import NumberTheory.PadicHodge.GeometricComparison.Section.PullbackHomotopy
 
 /-! # Frobenius Section Homotopy -/
 

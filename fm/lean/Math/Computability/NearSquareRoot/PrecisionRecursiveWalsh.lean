@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionNodeRecursion
+import Computability.NearSquareRoot.PrecisionNodeRecursion
 
 /-! # Accuracy of the executed recursive Walsh stages at the multiplication grid
 

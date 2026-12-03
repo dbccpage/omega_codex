@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.WeightedKernel
+import Analysis.Fourier.Restriction.WeightedKernel
 
 open OAI.Analysis.Fourier.Wave
 

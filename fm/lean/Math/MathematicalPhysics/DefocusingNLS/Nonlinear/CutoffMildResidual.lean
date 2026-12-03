@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffMildEquation
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamelLinear
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffMildEquation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamelLinear
 
 namespace OAI
 

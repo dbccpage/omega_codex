@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FractionalSlabGeometry
-import probability.benjamini_schramm.LayerFrontierLocalization
+import Probability.BenjaminiSchramm.FractionalSlabGeometry
+import Probability.BenjaminiSchramm.LayerFrontierLocalization
 
 namespace OAI
 

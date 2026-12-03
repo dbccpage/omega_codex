@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderComplete
-import computability.vpvnp.LiveNominationSweep
+import Computability.VPVNP.LiveHeaderComplete
+import Computability.VPVNP.LiveNominationSweep
 
 /-!
 # Memory passed from the live header into the nomination phase

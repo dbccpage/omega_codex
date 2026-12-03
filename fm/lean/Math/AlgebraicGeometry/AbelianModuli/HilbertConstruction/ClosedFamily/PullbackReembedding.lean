@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.PullbackRecoveryIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Reembedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.PullbackRecoveryIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Reembedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Pullback Reembedding -/
 

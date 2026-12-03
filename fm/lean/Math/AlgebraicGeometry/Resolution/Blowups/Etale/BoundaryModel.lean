@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.Monomial
+import AlgebraicGeometry.Resolution.Blowups.Etale.Monomial
 
 /-! # Boundary Model -/
 

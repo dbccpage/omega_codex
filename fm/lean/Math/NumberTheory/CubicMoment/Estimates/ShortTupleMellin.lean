@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FiniteMellinProduct
-import number_theory.cubic_moment.estimates.SmoothShortFamily
+import NumberTheory.CubicMoment.Estimates.FiniteMellinProduct
+import NumberTheory.CubicMoment.Estimates.SmoothShortFamily
 
 namespace OAI
 

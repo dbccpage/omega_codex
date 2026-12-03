@@ -1,5 +1,5 @@
-import analysis.integral_means.Model
-import analysis.integral_means.Koebe
+import Analysis.IntegralMeans.Model
+import Analysis.IntegralMeans.Koebe
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ConditionIdeals
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.IncidenceScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ConditionIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.IncidenceScheme
 
 /-! # Incidence Ideals -/
 

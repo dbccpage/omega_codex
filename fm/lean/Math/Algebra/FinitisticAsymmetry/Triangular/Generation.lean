@@ -1,9 +1,9 @@
 import Mathlib
-import algebra.finitistic_asymmetry.triangular.Augmentation
-import algebra.finitistic_asymmetry.derived.UpperTruncation
-import algebra.finitistic_asymmetry.derived.ExactExtension
-import algebra.finitistic_asymmetry.derived.ModuleGeneration
-import algebra.finitistic_asymmetry.triangular.InjectiveResolution
+import Algebra.FinitisticAsymmetry.Triangular.Augmentation
+import Algebra.FinitisticAsymmetry.Derived.UpperTruncation
+import Algebra.FinitisticAsymmetry.Derived.ExactExtension
+import Algebra.FinitisticAsymmetry.Derived.ModuleGeneration
+import Algebra.FinitisticAsymmetry.Triangular.InjectiveResolution
 
 namespace OAI
 

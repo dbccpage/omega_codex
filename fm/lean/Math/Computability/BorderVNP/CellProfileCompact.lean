@@ -1,5 +1,5 @@
-import computability.border_vnp.CellCompactSize
-import computability.border_vnp.CellProfileCost
+import Computability.BorderVNP.CellCompactSize
+import Computability.BorderVNP.CellProfileCost
 
 /-! # Public size of the serialized private profile generator
 

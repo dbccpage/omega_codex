@@ -1,5 +1,5 @@
-import probability.sat_computability.RestoredCandidates
-import probability.sat_computability.PoissonMaskCounts
+import Probability.SATComputability.RestoredCandidates
+import Probability.SATComputability.PoissonMaskCounts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.martingales.SpatialLimit
-import probability.free_ising.stochastic.IntegralAssociativityLimit
+import Probability.FreeIsing.Martingales.SpatialLimit
+import Probability.FreeIsing.Stochastic.IntegralAssociativityLimit
 
 namespace OAI
 

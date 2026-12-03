@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ChartPushforward
-import geometry.nodal_sets.charts.CommonInvariantCharts
+import Geometry.NodalSets.Charts.ChartPushforward
+import Geometry.NodalSets.Charts.CommonInvariantCharts
 
 namespace OAI
 

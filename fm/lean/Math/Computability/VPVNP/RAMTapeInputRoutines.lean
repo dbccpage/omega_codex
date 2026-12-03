@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeInputLength
-import computability.vpvnp.RAMTapeInputPrefix
-import computability.vpvnp.StructuredStackCall
+import Computability.VPVNP.RAMTapeInputLength
+import Computability.VPVNP.RAMTapeInputPrefix
+import Computability.VPVNP.StructuredStackCall
 
 /-! # Callable length and prefix passes of the physical input reader -/
 

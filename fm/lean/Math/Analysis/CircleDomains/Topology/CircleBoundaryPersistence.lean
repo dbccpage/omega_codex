@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.RoundBoundaryStability
-import analysis.circle_domains.topology.CircleFormBoundary
-import analysis.circle_domains.modulus.StokesBudget
+import Analysis.CircleDomains.Topology.RoundBoundaryStability
+import Analysis.CircleDomains.Topology.CircleFormBoundary
+import Analysis.CircleDomains.Modulus.StokesBudget
 
 namespace OAI
 

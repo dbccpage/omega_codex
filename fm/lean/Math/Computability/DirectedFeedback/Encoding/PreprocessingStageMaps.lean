@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineRegularExecutionBounds
+import Computability.DirectedFeedback.Machines.MachineRegularExecutionBounds
 
 namespace OAI
 

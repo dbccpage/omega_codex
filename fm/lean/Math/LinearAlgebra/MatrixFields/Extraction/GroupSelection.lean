@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.GroupDegreeEnvelope
-import linear_algebra.matrix_fields.construction.GroupNativeDegreeBound
+import LinearAlgebra.MatrixFields.Construction.GroupDegreeEnvelope
+import LinearAlgebra.MatrixFields.Construction.GroupNativeDegreeBound
 
 namespace OAI
 

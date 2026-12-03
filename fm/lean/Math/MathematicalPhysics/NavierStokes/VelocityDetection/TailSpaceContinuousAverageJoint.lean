@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceConvolveRescale
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceHeatDerivative
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceConvolveRescale
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceHeatDerivative
 
 namespace OAI
 

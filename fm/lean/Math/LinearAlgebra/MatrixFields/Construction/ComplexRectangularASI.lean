@@ -1,8 +1,8 @@
 import Mathlib
-import linear_algebra.matrix_fields.arithmetic.ComplexArithmeticExponent
-import linear_algebra.matrix_fields.arithmetic.ComplexArithmeticGrowth
-import linear_algebra.matrix_fields.entropy.ComplexAsymptoticRecurrence
-import linear_algebra.matrix_fields.entropy.ComplexPolynomialPowerGrowth
+import LinearAlgebra.MatrixFields.Arithmetic.ComplexArithmeticExponent
+import LinearAlgebra.MatrixFields.Arithmetic.ComplexArithmeticGrowth
+import LinearAlgebra.MatrixFields.Entropy.ComplexAsymptoticRecurrence
+import LinearAlgebra.MatrixFields.Entropy.ComplexPolynomialPowerGrowth
 
 namespace OAI
 

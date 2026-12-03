@@ -1,5 +1,5 @@
-import hierarchy.DescentResetParentOriginHosts
-import hierarchy.DescentContactCoordinateJoint
+import Hierarchy.DescentResetParentOriginHosts
+import Hierarchy.DescentContactCoordinateJoint
 
 namespace OAI
 /-! The joint of a current site shape and a strictly positive prior halo ordinal. -/

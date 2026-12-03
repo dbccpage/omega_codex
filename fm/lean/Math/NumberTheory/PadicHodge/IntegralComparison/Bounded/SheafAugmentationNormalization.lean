@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.AdjunctionAugmentationNormalization
-import number_theory.padic_hodge.integral_comparison.bounded.SheafAugmentationZero
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafAugmentationProduct
-import number_theory.padic_hodge.integral_comparison.crystalline.StructureDescent
+import NumberTheory.PadicHodge.IntegralComparison.AdjunctionAugmentationNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafAugmentationZero
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafAugmentationProduct
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.StructureDescent
 
 /-! # Sheaf Augmentation Normalization -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrobeniusFrameComplex
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralInjective
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrameFrobeniusCoefficientForms
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrobeniusFrameComplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralInjective
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrameFrobeniusCoefficientForms
 
 /-! # Frobenius Frame Source -/
 

@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.PermanentPairing
-import representation_theory.foulkes_howe.PairingLift
+import RepresentationTheory.FoulkesHowe.PermanentPairing
+import RepresentationTheory.FoulkesHowe.PairingLift
 
 namespace OAI
 

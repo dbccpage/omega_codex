@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CoordinateTreeTrace
+import Combinatorics.Progressions.Geometry.CoordinateTreeTrace
 
 namespace OAI
 

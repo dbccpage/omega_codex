@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.LogarithmicSimplexRecurrence
+import NumberTheory.JointDickman.Arithmetic.LogarithmicSimplexRecurrence
 
 namespace OAI
 

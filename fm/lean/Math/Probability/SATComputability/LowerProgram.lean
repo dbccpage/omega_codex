@@ -1,5 +1,5 @@
-import probability.sat_computability.FiniteEnumeration
-import probability.sat_computability.UpperCertificates
+import Probability.SATComputability.FiniteEnumeration
+import Probability.SATComputability.UpperCertificates
 
 namespace OAI
 

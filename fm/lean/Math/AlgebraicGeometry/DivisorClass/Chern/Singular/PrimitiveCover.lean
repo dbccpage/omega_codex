@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.Refinement
-import algebraic_topology.cohomology.singular.LocalPrimitives
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Refinement
+import AlgebraicTopology.Cohomology.Singular.LocalPrimitives
 
 /-! # Primitive Cover -/
 

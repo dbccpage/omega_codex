@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.ChernIntegration
-import algebraic_geometry.picard.theta_construction.EmbeddingOnModel
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveCurvatureIntegration
+import AlgebraicGeometry.Picard.ThetaConstruction.ChernIntegration
+import AlgebraicGeometry.Picard.ThetaConstruction.EmbeddingOnModel
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveCurvatureIntegration
 
 /-! # Intrinsic Chern Comparison -/
 

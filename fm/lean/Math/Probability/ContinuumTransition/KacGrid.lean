@@ -1,4 +1,4 @@
-import probability.continuum_transition.KacKernel
+import Probability.ContinuumTransition.KacKernel
 
 namespace OAI
 

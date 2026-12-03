@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.EqualRingImages
-import algebraic_geometry.divisors.line_bundles.ValuativeCenterPoint
+import AlgebraicGeometry.Divisors.LineBundles.EqualRingImages
+import AlgebraicGeometry.Divisors.LineBundles.ValuativeCenterPoint
 
 /-! # Separated Stalk Images -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ProfilePacking
-import measure_theory.falconer.graphs.GraphGeometry
-import measure_theory.falconer.radial.RadialContinuity
+import MeasureTheory.Falconer.Estimates.ProfilePacking
+import MeasureTheory.Falconer.Graphs.GraphGeometry
+import MeasureTheory.Falconer.Radial.RadialContinuity
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 namespace OAI

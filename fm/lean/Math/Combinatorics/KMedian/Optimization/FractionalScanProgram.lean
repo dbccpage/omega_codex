@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.FractionalInputProgram
-import combinatorics.k_median.geometry.RationalFractionalScan
-import combinatorics.k_median.programs.UnitScanProgram
+import Combinatorics.KMedian.Optimization.FractionalInputProgram
+import Combinatorics.KMedian.Geometry.RationalFractionalScan
+import Combinatorics.KMedian.Programs.UnitScanProgram
 
 namespace OAI
 

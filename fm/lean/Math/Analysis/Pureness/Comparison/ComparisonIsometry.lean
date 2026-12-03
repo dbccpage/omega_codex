@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.Comparison
-import analysis.pureness.comparison.FullnessFrame
+import Analysis.Pureness.Comparison.Comparison
+import Analysis.Pureness.Comparison.FullnessFrame
 
 namespace OAI
 open scoped CStarAlgebra

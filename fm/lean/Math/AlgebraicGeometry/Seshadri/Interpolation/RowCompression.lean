@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.CompressionRanks
+import AlgebraicGeometry.Seshadri.Interpolation.CompressionRanks
 
 namespace OAI
 

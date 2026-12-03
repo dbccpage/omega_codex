@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WitnessCover
-import number_theory.two_point.walks.WordBlockGeometry
+import NumberTheory.TwoPoint.Walks.WitnessCover
+import NumberTheory.TwoPoint.Walks.WordBlockGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ArithmeticInputs
+import NumberTheory.JointDickman.Amplification.ArithmeticInputs
 import PrimeNumberTheoremAnd.Erdos970.MertensClassical
 
 namespace OAI

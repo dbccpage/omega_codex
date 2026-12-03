@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFixedPhysical
-import mathematical_physics.defocusing_nls.linear.ExpandingReducedTransfer
-import mathematical_physics.defocusing_nls.linear.SobolevForcedEvaluation
-import mathematical_physics.defocusing_nls.linear.ExpandingProfilePropagator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFixedPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingReducedTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevForcedEvaluation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfilePropagator
 
 namespace OAI
 

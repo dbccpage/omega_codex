@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.StableRetainedAtom
+import Combinatorics.Progressions.Estimates.StableRetainedAtom
 
 namespace OAI
 

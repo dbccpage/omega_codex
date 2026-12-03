@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelComputableAddressXor
-import computability.near_square_root.KernelComputableSelector
-import computability.near_square_root.KernelScaleStream
+import Computability.NearSquareRoot.KernelComputableAddressXor
+import Computability.NearSquareRoot.KernelComputableSelector
+import Computability.NearSquareRoot.KernelScaleStream
 
 /-! # Arithmetic on the column and parity registers of a scale pass
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.SeriesApproximation
-import combinatorics.chromatic.quantum_torus.StringSumPush
-import combinatorics.chromatic.walls.WeightedCompletion
+import Combinatorics.Chromatic.GradedAlgebra.SeriesApproximation
+import Combinatorics.Chromatic.QuantumTorus.StringSumPush
+import Combinatorics.Chromatic.Walls.WeightedCompletion
 
 namespace OAI
 

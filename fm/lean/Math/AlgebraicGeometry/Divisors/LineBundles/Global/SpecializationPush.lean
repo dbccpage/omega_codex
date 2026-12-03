@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.CycleSpecialization
-import algebraic_geometry.divisors.line_bundles.closed.ImageRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.Global.CycleSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ImageRegularFunction
 
 /-! # Specialization Push -/
 

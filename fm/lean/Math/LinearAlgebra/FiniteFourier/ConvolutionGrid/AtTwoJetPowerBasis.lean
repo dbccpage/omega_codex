@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.JetOpenAssemblyCoordinates
-import linear_algebra.finite_fourier.JetOpenAssemblyLift
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyCoordinates
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyLift
 
 /-! # Power coordinates of a truncated monogenic jet algebra -/
 

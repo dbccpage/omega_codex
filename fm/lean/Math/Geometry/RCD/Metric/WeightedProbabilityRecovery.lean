@@ -1,4 +1,4 @@
-import geometry.rcd.transport.WeakGeodesicPlan
+import Geometry.RCD.Transport.WeakGeodesicPlan
 
 namespace OAI
 

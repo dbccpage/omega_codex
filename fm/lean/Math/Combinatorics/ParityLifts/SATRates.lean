@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SparsePost
+import Combinatorics.ParityLifts.SparsePost
 
 namespace OAI
 

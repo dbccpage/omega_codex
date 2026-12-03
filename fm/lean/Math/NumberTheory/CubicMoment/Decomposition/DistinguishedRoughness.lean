@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.RoughDivisorBounds
+import NumberTheory.CubicMoment.Estimates.RoughDivisorBounds
 
 namespace OAI
 

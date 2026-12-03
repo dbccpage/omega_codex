@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.QuadraticCost
+import Geometry.WeakHessian.Transport.QuadraticCost
 
 namespace OAI
 

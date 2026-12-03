@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.PositiveResidueProgression
-import number_theory.ostmann.characters.SchwartzWeightVariation
-import number_theory.ostmann.quadratic_center.WeightedQuadraticLift
+import NumberTheory.Ostmann.ZeroDensity.PositiveResidueProgression
+import NumberTheory.Ostmann.Characters.SchwartzWeightVariation
+import NumberTheory.Ostmann.QuadraticCenter.WeightedQuadraticLift
 
 namespace OAI
 

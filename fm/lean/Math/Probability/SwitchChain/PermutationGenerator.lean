@@ -1,4 +1,4 @@
-import probability.switch_chain.EnergyTransfer
+import Probability.SwitchChain.EnergyTransfer
 
 namespace OAI
 

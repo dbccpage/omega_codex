@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideTerminalReads
-import hierarchy.ProtocolRAMTurnLiveGeometry
+import Hierarchy.ProbeFixedWideTerminalReads
+import Hierarchy.ProtocolRAMTurnLiveGeometry
 
 namespace OAI
 /-! # The fixed shelf's five native words along the actual original occurrence walks -/

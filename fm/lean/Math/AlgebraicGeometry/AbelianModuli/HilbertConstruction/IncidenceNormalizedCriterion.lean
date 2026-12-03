@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceCondition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceCondition
 
 /-! # Incidence Normalized Criterion -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.TwoSideFullStage
+import Algebra.GroupRing.TwoSideFullStage
 
 namespace OAI
 

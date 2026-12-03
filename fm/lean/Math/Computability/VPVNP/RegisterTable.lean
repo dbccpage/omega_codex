@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeISADispatch
-import computability.vpvnp.UniversalCountStackBounds
+import Computability.VPVNP.RAMTapeISADispatch
+import Computability.VPVNP.UniversalCountStackBounds
 
 /-!
 # Fixed register instruction tables on binary stacks

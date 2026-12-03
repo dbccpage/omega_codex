@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.PointBundleClasses
-import representation_theory.theta.geometric.normalized.ParameterClassEquality
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import RepresentationTheory.Theta.Geometric.PointBundleClasses
+import RepresentationTheory.Theta.Geometric.Normalized.ParameterClassEquality
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 
 /-! # Point Picard Class Injectivity -/
 

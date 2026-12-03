@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPowerWords
-import computability.border_vnp.DiagonalPowerTransport
-import computability.border_vnp.ShortenCombiningStep
+import Computability.BorderVNP.DiagonalPowerWords
+import Computability.BorderVNP.DiagonalPowerTransport
+import Computability.BorderVNP.ShortenCombiningStep
 
 /-! # The parameter-ring identity and use-bit readback for simultaneous seed profiles -/
 

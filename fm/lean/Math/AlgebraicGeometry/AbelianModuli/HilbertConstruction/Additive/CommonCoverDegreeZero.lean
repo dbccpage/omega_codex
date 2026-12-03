@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.CommonCoverCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.DegreeZeroIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.CommonCoverCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.DegreeZeroIsomorphism
 
 /-! # Common Cover Degree Zero -/
 

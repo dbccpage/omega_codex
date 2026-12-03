@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log.LayoutProducedMatrix
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProducedMatrix
 
 /-! Concrete original-variable layouts with every produced integer row retained.
 The rank basis is used only to count attained signatures. -/

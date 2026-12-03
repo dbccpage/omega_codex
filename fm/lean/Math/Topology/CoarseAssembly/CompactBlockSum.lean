@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CountableHilbertSum
-import topology.coarse_assembly.CycleCompactPerturbation
+import Topology.CoarseAssembly.CountableHilbertSum
+import Topology.CoarseAssembly.CycleCompactPerturbation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ABPFirstCut
-import hierarchy.ABPFirstCutRegroup
-import hierarchy.SlotCoefficientClosure
+import Hierarchy.ABPFirstCut
+import Hierarchy.ABPFirstCutRegroup
+import Hierarchy.SlotCoefficientClosure
 
 namespace OAI
 /-! # First-cut rank bounds for degree-component border ABPs

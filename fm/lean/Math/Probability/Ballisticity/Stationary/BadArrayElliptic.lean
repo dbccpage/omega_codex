@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.stationary.StationaryWindowEntropy
+import Probability.Ballisticity.Stationary.StationaryWindowEntropy
 
 namespace OAI
 

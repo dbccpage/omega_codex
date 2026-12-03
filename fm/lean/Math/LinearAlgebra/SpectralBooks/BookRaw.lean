@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SiteRestrictionBridge
-import linear_algebra.spectral_books.site_tensor.Raw
+import LinearAlgebra.SpectralBooks.SiteRestrictionBridge
+import LinearAlgebra.SpectralBooks.SiteTensor.Raw
 
 /-! # Book-site coordinates as a finite tensor format -/
 

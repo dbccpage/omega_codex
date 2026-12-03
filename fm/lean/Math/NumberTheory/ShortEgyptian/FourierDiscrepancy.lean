@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.ParameterBounds
+import NumberTheory.ShortEgyptian.ParameterBounds
 
 namespace OAI
 

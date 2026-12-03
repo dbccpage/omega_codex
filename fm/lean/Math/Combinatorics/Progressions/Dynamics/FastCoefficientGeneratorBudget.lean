@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BoundedFastCoefficientGenerators
+import Combinatorics.Progressions.Estimates.BoundedFastCoefficientGenerators
 
 namespace OAI
 

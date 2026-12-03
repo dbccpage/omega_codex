@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.AngularCofactor
-import analysis.affine_bernstein.SmoothParameter
-import analysis.affine_bernstein.NewtonField
-import analysis.affine_bernstein.SphereTensorCalculus
+import Analysis.AffineBernstein.AngularCofactor
+import Analysis.AffineBernstein.SmoothParameter
+import Analysis.AffineBernstein.NewtonField
+import Analysis.AffineBernstein.SphereTensorCalculus
 
 namespace OAI
 

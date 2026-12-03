@@ -1,6 +1,6 @@
-import probability.sle.loewner.InitialDrivingLimit
-import probability.sle.loewner.FillEndpoint
-import probability.sle.loewner.InitialChartIdentities
+import Probability.SLE.Loewner.InitialDrivingLimit
+import Probability.SLE.Loewner.FillEndpoint
+import Probability.SLE.Loewner.InitialChartIdentities
 
 namespace OAI
 

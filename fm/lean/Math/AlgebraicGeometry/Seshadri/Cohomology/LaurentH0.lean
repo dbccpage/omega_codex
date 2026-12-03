@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.PolynomialLattices
+import AlgebraicGeometry.Seshadri.Geometry.PolynomialLattices
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.DVRPencilPoles
-import algebraic_geometry.intersection_theory.projection_formula.PositiveCycle
-import algebraic_geometry.intersection_theory.projection_formula.FunctionDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DVRPencilPoles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PositiveCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FunctionDivisor
 
 /-! # Scheme Pencil Poles -/
 

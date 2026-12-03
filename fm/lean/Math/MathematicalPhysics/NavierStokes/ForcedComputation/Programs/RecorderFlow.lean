@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteGeometry
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodicFlow
-import mathematical_physics.navier_stokes.shear_flows.Main
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteGeometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodicFlow
+import MathematicalPhysics.NavierStokes.ShearFlows.Main
 
 namespace OAI
 

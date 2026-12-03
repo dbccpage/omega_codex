@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticCoprimeJacobiPoisson
-import number_theory.ostmann.quadratic.QuadraticSmallPairTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimeJacobiPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallPairTransform
 
 namespace OAI
 

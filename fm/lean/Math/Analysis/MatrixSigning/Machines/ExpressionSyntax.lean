@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalExpressionHeight
-import analysis.matrix_signing.arithmetic.ArithmeticEncodingSize
+import Analysis.MatrixSigning.Arithmetic.RationalExpressionHeight
+import Analysis.MatrixSigning.Arithmetic.ArithmeticEncodingSize
 
 namespace OAI
 

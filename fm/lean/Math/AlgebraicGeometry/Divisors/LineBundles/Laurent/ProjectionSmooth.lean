@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.laurent.Smooth
-import algebraic_geometry.divisors.line_bundles.laurent.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.Smooth
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.FiberGenericPoint
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Projection Smooth -/

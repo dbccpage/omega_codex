@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.SimultaneousAffineEuler
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalWeight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SimultaneousAffineEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalWeight
 
 /-! # Affine Expansion -/
 

@@ -5,10 +5,10 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Algebra.Homology.Notation
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.derived_category.RightDerivedFunctorPlusNaturality
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.derived_category.RightDerivedFunctorPlusShift
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.Algebra.Homology.DerivedCategory.RightDerivedFunctorPlusNaturality
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.Algebra.Homology.DerivedCategory.RightDerivedFunctorPlusShift
 
 namespace OAI.Algebra.Homology.FunctorPlusShiftNaturality
 

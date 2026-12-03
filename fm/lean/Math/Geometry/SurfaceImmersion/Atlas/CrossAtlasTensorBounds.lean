@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CrossAtlasTensorTransition
-import geometry.surface_immersion.atlas.BundleAtlasBounds
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasTensorTransition
+import Geometry.SurfaceImmersion.Atlas.BundleAtlasBounds
 
 namespace OAI
 

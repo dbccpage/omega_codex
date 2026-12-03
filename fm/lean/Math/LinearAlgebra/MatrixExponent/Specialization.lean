@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.Weights
+import LinearAlgebra.MatrixExponent.Rectangle.Weights
 import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import Mathlib.RingTheory.Jacobson.Ring
 

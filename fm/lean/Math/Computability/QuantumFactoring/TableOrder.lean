@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.FlatVerifiedData
+import Computability.QuantumFactoring.FlatVerifiedData
 
 namespace OAI
 

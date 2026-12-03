@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.TorusPeriodChartSmoothness
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.Manifold
-import geometry.complex_torus.riemann_projectivity.ChartPeriodSmoothness
+import RepresentationTheory.Theta.Geometric.Torus.TorusPeriodChartSmoothness
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
+import Geometry.ComplexTorus.RiemannProjectivity.ChartPeriodSmoothness
 
 /-! # Torus Period Chart Algebra -/
 

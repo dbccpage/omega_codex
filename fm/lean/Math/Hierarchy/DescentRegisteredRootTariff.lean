@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredResetCharges
-import hierarchy.DescentResetSelectedRootBill
+import Hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentResetSelectedRootBill
 
 namespace OAI
 /-! The wrapped processor's roots charge at its actual predecessor register. -/

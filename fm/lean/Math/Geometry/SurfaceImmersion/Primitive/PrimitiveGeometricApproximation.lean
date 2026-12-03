@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PrimitiveMeanRealization
-import geometry.surface_immersion.primitive.PrimitiveMetric
-import geometry.surface_immersion.atlas.AtlasMetricJetMargins
+import Geometry.SurfaceImmersion.Correction.PrimitiveMeanRealization
+import Geometry.SurfaceImmersion.Primitive.PrimitiveMetric
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricJetMargins
 
 namespace OAI
 

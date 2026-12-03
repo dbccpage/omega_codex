@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # First Biextension Factor -/

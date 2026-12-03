@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.QuadraticCost
-import geometry.weak_hessian.calculus.NoncompactCost
+import Geometry.WeakHessian.LocalBounds.QuadraticCost
+import Geometry.WeakHessian.Calculus.NoncompactCost
 
 namespace OAI
 

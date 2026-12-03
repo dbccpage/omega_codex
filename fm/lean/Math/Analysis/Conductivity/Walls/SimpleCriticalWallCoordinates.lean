@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.walls.CriticalWallTensor
-import analysis.conductivity.variational.ParametricAxialNormalization
-import analysis.conductivity.fourier.PureModeWall
+import Analysis.Conductivity.Walls.CriticalWallTensor
+import Analysis.Conductivity.Variational.ParametricAxialNormalization
+import Analysis.Conductivity.Fourier.PureModeWall
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.Ambient
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedClassPullbackGenerator
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.Ambient
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedClassPullbackGenerator
 
 /-! # Open Pair Restriction -/
 

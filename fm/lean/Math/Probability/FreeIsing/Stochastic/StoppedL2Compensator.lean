@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.FiltrationSquare
-import probability.free_ising.estimates.ContinuousOptionalStopping
-import probability.free_ising.martingales.StrongMaximal
-import probability.free_ising.stochastic.StoppedBrownianIntegral
+import Probability.FreeIsing.Brownian.FiltrationSquare
+import Probability.FreeIsing.Estimates.ContinuousOptionalStopping
+import Probability.FreeIsing.Martingales.StrongMaximal
+import Probability.FreeIsing.Stochastic.StoppedBrownianIntegral
 
 namespace OAI
 

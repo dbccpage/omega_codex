@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.TransverseContainedCenterPivot
-import algebraic_geometry.resolution.blowups.ReplacedCenterCoordinateIndices
-import algebraic_geometry.resolution.blowups.etale.CoordinateReplacement
-import algebraic_geometry.resolution.blowups.etale.RelativePartialBaseChange
+import AlgebraicGeometry.Resolution.Blowups.TransverseContainedCenterPivot
+import AlgebraicGeometry.Resolution.Blowups.ReplacedCenterCoordinateIndices
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateReplacement
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativePartialBaseChange
 
 /-! # Transverse Contained Center Coordinates -/
 

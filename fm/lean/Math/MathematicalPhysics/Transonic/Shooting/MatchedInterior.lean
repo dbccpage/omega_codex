@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.EulerCoordinates
-import mathematical_physics.transonic.shooting.ODEGlue
+import MathematicalPhysics.Transonic.Shooting.EulerCoordinates
+import MathematicalPhysics.Transonic.Shooting.ODEGlue
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonStoppedMassTransport
+import Probability.SLE.Gauge.RibbonStoppedMassTransport
 
 namespace OAI
 

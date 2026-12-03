@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.UpperLowTail
+import NumberTheory.CubicMoment.Estimates.UpperLowTail
 
 namespace OAI
 

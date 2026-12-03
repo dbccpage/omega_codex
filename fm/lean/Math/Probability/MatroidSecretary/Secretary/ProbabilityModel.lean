@@ -1,4 +1,4 @@
-import probability.matroid_secretary.secretary.Model
+import Probability.MatroidSecretary.Secretary.Model
 import Mathlib.Probability.Distributions.Uniform
 
 namespace OAI

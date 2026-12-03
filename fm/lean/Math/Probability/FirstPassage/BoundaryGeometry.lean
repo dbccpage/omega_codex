@@ -1,4 +1,4 @@
-import probability.first_passage.ContourCounts
+import Probability.FirstPassage.ContourCounts
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Finset.Prod
 

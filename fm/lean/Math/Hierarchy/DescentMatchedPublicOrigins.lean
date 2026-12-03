@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchedPublicActor
-import hierarchy.DescentPublicRowsOfOrigins
+import Hierarchy.DescentMatchedPublicActor
+import Hierarchy.DescentPublicRowsOfOrigins
 
 namespace OAI
 /-! Public operand origins on the particular actor memory reached by the scheduled reset. -/

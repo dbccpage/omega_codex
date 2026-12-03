@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.PositivePotentialLinearization
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.SmoothPotentialDifference
-import geometry.prescribed_potential.VolumePath
-import geometry.prescribed_ricci.SmoothPositivePath
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.PositivePotentialLinearization
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.SmoothPotentialDifference
+import Geometry.PrescribedPotential.VolumePath
+import Geometry.PrescribedRicci.SmoothPositivePath
 
 namespace OAI
 

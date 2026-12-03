@@ -1,4 +1,4 @@
-import analysis.calculus.current.Kernel
+import Analysis.Calculus.Current.Kernel
 
 /-! Periodization of the source kernel on the fixed spatial torus of side 100.
 The compact cube represents the torus measure; no pointwise summation of a

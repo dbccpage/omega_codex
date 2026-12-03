@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.AbelianSpectralIndicators
-import analysis.commutator.StableGNSModule
-import analysis.commutator.StableSpectralUnitary
-import analysis.commutator.InfiniteSeparable
+import Analysis.Commutator.AbelianSpectralIndicators
+import Analysis.Commutator.StableGNSModule
+import Analysis.Commutator.StableSpectralUnitary
+import Analysis.Commutator.InfiniteSeparable
 
 namespace OAI
 

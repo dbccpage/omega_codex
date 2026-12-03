@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Projections
+import Analysis.SegmentLenses.Projections
 
 namespace OAI
 

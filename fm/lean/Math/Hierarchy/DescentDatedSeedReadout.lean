@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSeedStartup
-import hierarchy.DescentSeedNativeReadout
+import Hierarchy.DescentDatedSeedStartup
+import Hierarchy.DescentSeedNativeReadout
 
 namespace OAI
 

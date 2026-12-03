@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CentralProjectionComparison
-import analysis.kadison_kastler.ReducingRestriction
+import Analysis.KadisonKastler.CentralProjectionComparison
+import Analysis.KadisonKastler.ReducingRestriction
 
 namespace OAI
 

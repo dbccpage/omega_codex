@@ -1,4 +1,4 @@
-import hierarchy.DescentResetCompactParent
+import Hierarchy.DescentResetCompactParent
 
 namespace OAI
 /-! # Arithmetic coding of a reset-parent comparison and its measured zero bit -/

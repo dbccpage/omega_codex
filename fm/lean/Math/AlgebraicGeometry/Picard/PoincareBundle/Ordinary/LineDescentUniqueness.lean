@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.GlobalLineDescent
-import algebraic_geometry.picard.poincare_bundle.FaithfulPullback
-import algebraic_geometry.picard.poincare_bundle.cech.InvariantUniversal
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.GlobalLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.FaithfulPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.InvariantUniversal
 
 /-! # Line Descent Uniqueness -/
 

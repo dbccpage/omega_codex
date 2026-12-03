@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationTerminalLink
-import computability.vpvnp.LiveStageLinkRun
-import computability.vpvnp.LiveHeaderProtectedCore
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PairSimulationTerminalLink
+import Computability.VPVNP.LiveStageLinkRun
+import Computability.VPVNP.LiveHeaderProtectedCore
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Exact entry paths of the compressed-pair terminal controller

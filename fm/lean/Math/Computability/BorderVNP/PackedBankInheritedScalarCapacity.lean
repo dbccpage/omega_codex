@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedSiteCharges
-import computability.border_vnp.ShortenEpochRoundRecords
+import Computability.BorderVNP.PackedBankInheritedSiteCharges
+import Computability.BorderVNP.ShortenEpochRoundRecords
 
 /-! # Scalar capacities of retained site banks
 

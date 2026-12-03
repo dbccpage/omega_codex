@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.JumpSetFormula
+import Computability.DegreeRigidity.Computability.JumpSetFormula
 
 namespace OAI
 

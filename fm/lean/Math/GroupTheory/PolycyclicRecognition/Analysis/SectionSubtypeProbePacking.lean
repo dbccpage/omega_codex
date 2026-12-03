@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SectionProbePacking
-import group_theory.polycyclic_recognition.analysis.CompactProbeLift
+import GroupTheory.PolycyclicRecognition.Analysis.SectionProbePacking
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProbeLift
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.ryser.incidence.FourAnchorsGeometry
-import combinatorics.ryser.incidence.FourAnchorsLocal
-import combinatorics.ryser.incidence.FourAnchorsNumerics
+import Combinatorics.Ryser.Incidence.FourAnchorsGeometry
+import Combinatorics.Ryser.Incidence.FourAnchorsLocal
+import Combinatorics.Ryser.Incidence.FourAnchorsNumerics
 import Mathlib.Data.Finset.Max
 import Mathlib.Analysis.Real.Sqrt
 

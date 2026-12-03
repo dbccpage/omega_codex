@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.SortMath
-import combinatorics.k_median_recovery.recovery.DecisionOps
-import combinatorics.k_median_recovery.branching.CopyAge
+import Combinatorics.KMedianRecovery.Recovery.SortMath
+import Combinatorics.KMedianRecovery.Recovery.DecisionOps
+import Combinatorics.KMedianRecovery.Branching.CopyAge
 
 namespace OAI
 

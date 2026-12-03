@@ -1,4 +1,4 @@
-import probability.posterior_replicas.learners.CompletedKernelLaw
+import Probability.PosteriorReplicas.Learners.CompletedKernelLaw
 
 namespace OAI
 

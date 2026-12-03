@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularBochnerSquare
-import geometry.rcd.sobolev.HessianActionLocality
-import geometry.rcd.sobolev.BochnerDensityQuadratic
+import Geometry.RCD.Coordinates.RegularBochnerSquare
+import Geometry.RCD.Sobolev.HessianActionLocality
+import Geometry.RCD.Sobolev.BochnerDensityQuadratic
 
 namespace OAI
 

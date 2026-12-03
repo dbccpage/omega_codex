@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRepeat
-import combinatorics.independent_sets.machines.RawInitialMachineLoop
-import combinatorics.independent_sets.machines.FinalCNFLoop
-import combinatorics.independent_sets.machines.FinalCNFOutput
-import combinatorics.independent_sets.pcp.Redirect
+import Combinatorics.IndependentSets.Machines.MachineRepeat
+import Combinatorics.IndependentSets.Machines.RawInitialMachineLoop
+import Combinatorics.IndependentSets.Machines.FinalCNFLoop
+import Combinatorics.IndependentSets.Machines.FinalCNFOutput
+import Combinatorics.IndependentSets.PCP.Redirect
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.LogCosQuadratic
+import Geometry.RCD.Harmonic.LogCosQuadratic
 
 namespace OAI
 

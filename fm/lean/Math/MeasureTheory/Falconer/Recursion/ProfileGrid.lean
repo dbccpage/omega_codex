@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileInterpolation
+import MeasureTheory.Falconer.Recursion.ProfileInterpolation
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

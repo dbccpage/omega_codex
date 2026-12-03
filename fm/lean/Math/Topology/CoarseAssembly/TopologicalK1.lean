@@ -1,9 +1,9 @@
-import topology.coarse_assembly.Definitions
+import Topology.CoarseAssembly.Definitions
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.Topology.Algebra.Group.Units
 import Mathlib.Data.Matrix.Block
 import Mathlib.Analysis.CStarAlgebra.Unitization
-import topology.coarse_assembly.FredholmModule
+import Topology.CoarseAssembly.FredholmModule
 
 namespace OAI
 

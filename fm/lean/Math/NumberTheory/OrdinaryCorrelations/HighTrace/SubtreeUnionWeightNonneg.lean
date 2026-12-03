@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.ListLocalLeOne
-import number_theory.ordinary_correlations.high_trace.TreeOccurrences
+import NumberTheory.OrdinaryCorrelations.HighTrace.ListLocalLeOne
+import NumberTheory.OrdinaryCorrelations.HighTrace.TreeOccurrences
 
 namespace OAI
 

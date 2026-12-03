@@ -1,4 +1,4 @@
-import probability.sle.loewner.StoppedInverseTerminalUniqueness
+import Probability.SLE.Loewner.StoppedInverseTerminalUniqueness
 
 namespace OAI
 

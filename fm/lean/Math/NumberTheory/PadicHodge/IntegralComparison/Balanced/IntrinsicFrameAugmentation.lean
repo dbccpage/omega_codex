@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.FrameAugmentation
-import number_theory.padic_hodge.integral_comparison.frame_cech.IntrinsicTotalCoordinates
-import number_theory.padic_hodge.integral_comparison.lifted.AugmentationTransport
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.FrameAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.IntrinsicTotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.AugmentationTransport
 
 /-! # Intrinsic Frame Augmentation -/
 

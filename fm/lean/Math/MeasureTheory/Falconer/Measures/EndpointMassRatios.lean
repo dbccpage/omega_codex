@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.EndpointPowerAbsorption
+import MeasureTheory.Falconer.Estimates.EndpointPowerAbsorption
 
 namespace OAI
 

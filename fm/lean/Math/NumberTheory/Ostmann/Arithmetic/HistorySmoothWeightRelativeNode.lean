@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsGeometricSupport
-import number_theory.ostmann.arithmetic.HistorySmoothWeightBudget
-import number_theory.ostmann.arithmetic.HistorySmoothWeightLabels
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRelativePivot
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsGeometricSupport
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightBudget
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightLabels
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRelativePivot
 
 namespace OAI
 

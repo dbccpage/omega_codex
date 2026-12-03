@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LocalParameterIntegral
-import geometry.surface_immersion.geometry.JointCovarianceParameter
+import Geometry.SurfaceImmersion.Geometry.LocalParameterIntegral
+import Geometry.SurfaceImmersion.Geometry.JointCovarianceParameter
 
 namespace OAI
 

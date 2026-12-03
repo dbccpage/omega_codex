@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.OnlineTraverse
-import combinatorics.matching_count.tapes.OnlineWord
+import Combinatorics.MatchingCount.Machines.OnlineTraverse
+import Combinatorics.MatchingCount.Tapes.OnlineWord
 
 namespace OAI
 

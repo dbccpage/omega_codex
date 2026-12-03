@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
-import combinatorics.progressions.estimates.FiniteProductImageDecay
+import Combinatorics.Progressions.Estimates.FiniteProductImageDecay
 
 namespace OAI
 

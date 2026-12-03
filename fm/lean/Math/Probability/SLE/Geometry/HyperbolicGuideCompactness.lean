@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.AngularLaws
+import Probability.SLE.AngularLaws
 
 namespace OAI
 

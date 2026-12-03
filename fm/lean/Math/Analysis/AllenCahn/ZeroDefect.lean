@@ -1,9 +1,9 @@
-import analysis.allen_cahn.DefectDrift
-import analysis.allen_cahn.NormalMass
-import analysis.allen_cahn.EllipticRegularity
-import analysis.allen_cahn.DriftPropagation
-import analysis.allen_cahn.Eikonal
-import analysis.allen_cahn.EndpointSeparation
+import Analysis.AllenCahn.DefectDrift
+import Analysis.AllenCahn.NormalMass
+import Analysis.AllenCahn.EllipticRegularity
+import Analysis.AllenCahn.DriftPropagation
+import Analysis.AllenCahn.Eikonal
+import Analysis.AllenCahn.EndpointSeparation
 
 namespace OAI
 

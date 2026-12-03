@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.recursion.TensorCapCompact
-import measure_theory.falconer_completion.shells.PrefixCutoff
-import measure_theory.falconer_completion.shells.TransportedAngularField
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Recursion.TensorCapCompact
+import MeasureTheory.FalconerCompletion.Shells.PrefixCutoff
+import MeasureTheory.FalconerCompletion.Shells.TransportedAngularField
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GammaElementaryGrowth
+import NumberTheory.CubicMoment.Estimates.GammaElementaryGrowth
 
 namespace OAI
 

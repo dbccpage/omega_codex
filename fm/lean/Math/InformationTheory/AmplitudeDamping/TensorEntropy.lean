@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.OutputConvexity
+import InformationTheory.AmplitudeDamping.OutputConvexity
 
 namespace OAI
 

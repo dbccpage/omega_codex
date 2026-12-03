@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.PrincipalLocalCoefficients
-import representation_theory.theta.adelic.PrincipalDenominator
-import algebraic_geometry.hodge_conjecture.theta_cycle.RestrictedIntegralNeighborhoods
+import RepresentationTheory.Theta.Adelic.PrincipalLocalCoefficients
+import RepresentationTheory.Theta.Adelic.PrincipalDenominator
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RestrictedIntegralNeighborhoods
 
 /-! # Principal Finite Cofinal -/
 

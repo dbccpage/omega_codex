@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealFourierLp
-import representation_theory.weil.local.QuadraticIntertwiner
+import RepresentationTheory.Weil.Local.RealFourierLp
+import RepresentationTheory.Weil.Local.QuadraticIntertwiner
 
 /-! # Fourier Equivalence -/
 

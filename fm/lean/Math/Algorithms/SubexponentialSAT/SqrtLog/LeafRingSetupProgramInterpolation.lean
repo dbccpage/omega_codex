@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafRingSetupProgramNative
-import algorithms.subexponential_sat.sqrt_log.InterpolationCacheProgram
-import algorithms.subexponential_sat.sqrt_log.InterpolationCacheProgramCost
-import algorithms.subexponential_sat.sqrt_log.InterpolationCacheProgramLengths
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafRingSetupProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.InterpolationCacheProgram
+import Algorithms.SubexponentialSAT.SqrtLog.InterpolationCacheProgramCost
+import Algorithms.SubexponentialSAT.SqrtLog.InterpolationCacheProgramLengths
 
 namespace OAI.Algorithms
 

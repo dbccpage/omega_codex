@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentDiagonalMatching
-import number_theory.ostmann.construction.RetainedAdditiveMatching
+import NumberTheory.Ostmann.Construction.ConstituentDiagonalMatching
+import NumberTheory.Ostmann.Construction.RetainedAdditiveMatching
 
 namespace OAI
 

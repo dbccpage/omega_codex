@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorPending
+import Computability.VPVNP.RAMProcessorPending
 
 /-!
 # Splicing a permitted external probe into a completed call

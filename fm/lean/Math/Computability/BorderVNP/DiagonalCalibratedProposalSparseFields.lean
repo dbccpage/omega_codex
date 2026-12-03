@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedSparseProposalFields
-import computability.border_vnp.DiagonalSelectedReachedBudget
+import Computability.BorderVNP.DiagonalSelectedSparseProposalFields
+import Computability.BorderVNP.DiagonalSelectedReachedBudget
 
 /-! # Paid sparse rows for each original report proposal on a frozen signed execution -/
 

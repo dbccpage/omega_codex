@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityUniformMomentConstants
+import Probability.InvariantIsing.Cavity.CavityUniformMomentConstants
 
 namespace OAI
 

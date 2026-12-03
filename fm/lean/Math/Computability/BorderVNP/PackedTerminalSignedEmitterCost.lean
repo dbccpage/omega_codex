@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalSignedProducerCost
-import computability.border_vnp.PackedTerminalActualPacketCost
+import Computability.BorderVNP.PackedTerminalSignedProducerCost
+import Computability.BorderVNP.PackedTerminalActualPacketCost
 
 /-! # Full gate and output-bit count for the signed terminal packet -/
 

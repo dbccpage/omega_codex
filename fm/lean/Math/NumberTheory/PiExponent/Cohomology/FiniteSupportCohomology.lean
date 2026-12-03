@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.geometry.FiniteCurveZeros
+import NumberTheory.PiExponent.Geometry.FiniteCurveZeros
 
 namespace OAI
 

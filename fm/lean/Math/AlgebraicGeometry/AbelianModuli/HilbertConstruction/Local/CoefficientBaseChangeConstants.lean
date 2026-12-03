@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectiveGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectiveGlobalFunctions
 
 /-! # Coefficient Base Change Constants -/
 

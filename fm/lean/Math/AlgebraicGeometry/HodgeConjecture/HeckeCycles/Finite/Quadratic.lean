@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FiniteOscillator
-import representation_theory.hecke.radial_dilation.QuadraticCommutator
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FiniteOscillator
+import RepresentationTheory.Hecke.RadialDilation.QuadraticCommutator
 
 /-! # Quadratic -/
 

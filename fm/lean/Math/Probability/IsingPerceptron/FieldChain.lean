@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ising_perceptron.TimeIncrement
-import probability.ising_perceptron.VariationalDefs
+import Probability.IsingPerceptron.TimeIncrement
+import Probability.IsingPerceptron.VariationalDefs
 
 namespace OAI
 

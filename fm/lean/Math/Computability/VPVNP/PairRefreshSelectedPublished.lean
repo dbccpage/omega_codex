@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedRows
-import computability.vpvnp.PairRefreshHookFrozenSite
+import Computability.VPVNP.PairRefreshSelectedRows
+import Computability.VPVNP.PairRefreshHookFrozenSite
 
 /-! # Native refresh execution at every physical terminal vertex
 

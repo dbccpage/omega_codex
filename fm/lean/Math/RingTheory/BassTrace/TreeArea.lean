@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.TreeDeterminants
+import RingTheory.BassTrace.TreeDeterminants
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafSourceLoad
+import Computability.VPVNP.PairSimulationLeafSourceLoad
 
 /-!
 # Reading the auxiliary leaf's cached operands in private RAM

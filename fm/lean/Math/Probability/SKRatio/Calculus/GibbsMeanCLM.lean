@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.MeanMulVec
-import probability.sk_ratio.calculus.SignedVector
+import Probability.SKRatio.FiniteChain.MeanMulVec
+import Probability.SKRatio.Calculus.SignedVector
 
 namespace OAI
 

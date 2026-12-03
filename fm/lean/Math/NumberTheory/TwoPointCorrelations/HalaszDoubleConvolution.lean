@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszPrimeTruncation
-import number_theory.two_point_correlations.HalaszInnerApproximation
+import NumberTheory.TwoPointCorrelations.HalaszPrimeTruncation
+import NumberTheory.TwoPointCorrelations.HalaszInnerApproximation
 
 namespace OAI
 

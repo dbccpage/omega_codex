@@ -1,5 +1,5 @@
-import hierarchy.DescentCutAlignment
-import hierarchy.DescentMeasuredEpoch
+import Hierarchy.DescentCutAlignment
+import Hierarchy.DescentMeasuredEpoch
 
 namespace OAI
 /-! # Calendar grains attached to the actual chosen schedule and its per-profile splits -/

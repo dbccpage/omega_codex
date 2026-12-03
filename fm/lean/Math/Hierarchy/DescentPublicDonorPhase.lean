@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalEpochBits
-import hierarchy.DescentDonorPublicBanks
-import hierarchy.DescentPrivateDonorAllocation
-import hierarchy.DescentPrivateGatherPhase
+import Hierarchy.DescentTerminalEpochBits
+import Hierarchy.DescentDonorPublicBanks
+import Hierarchy.DescentPrivateDonorAllocation
+import Hierarchy.DescentPrivateGatherPhase
 
 namespace OAI
 /-! # Fixed native donor installation, geometry lookup and six-source gather at a public date -/

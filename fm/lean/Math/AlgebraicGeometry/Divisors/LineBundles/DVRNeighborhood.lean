@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.DVRMultiplicity
+import AlgebraicGeometry.Divisors.LineBundles.DVRMultiplicity
 
 /-! # DVR Neighborhood -/
 

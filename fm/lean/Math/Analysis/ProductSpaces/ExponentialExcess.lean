@@ -1,4 +1,4 @@
-import analysis.product_spaces.ExponentialMixture
+import Analysis.ProductSpaces.ExponentialMixture
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.StrideProductBounds
-import combinatorics.progressions.linear.MatrixCoordinateSlice
+import Combinatorics.Progressions.Estimates.StrideProductBounds
+import Combinatorics.Progressions.Linear.MatrixCoordinateSlice
 
 namespace OAI
 

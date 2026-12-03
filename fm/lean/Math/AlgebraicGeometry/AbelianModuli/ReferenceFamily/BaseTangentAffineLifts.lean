@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.CoefficientDerivationSection
-import algebraic_geometry.abelian_moduli.reference_family.dual.AlgebraLiftCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.CoefficientDerivationSection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AlgebraLiftCoefficientNaturality
 
 /-! # Base Tangent Affine Lifts -/
 

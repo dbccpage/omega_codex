@@ -1,5 +1,5 @@
-import geometry.rcd.heat.QuadraticHeatBochnerMass
-import geometry.rcd.metric.RadonDensityL2Bound
+import Geometry.RCD.Heat.QuadraticHeatBochnerMass
+import Geometry.RCD.Metric.RadonDensityL2Bound
 
 namespace OAI
 

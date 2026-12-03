@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFTupleInitialize
-import algorithms.subexponential_sat.ExecSunflowerCallback
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFTupleInitialize
+import Algorithms.SubexponentialSAT.ExecSunflowerCallback
 
 namespace OAI.Algorithms
 

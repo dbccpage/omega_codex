@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSiteExecution
-import computability.border_vnp.DiagonalSpecializedFlatReplay
-import computability.border_vnp.ShortenEpochRoundExecutionRecords
+import Computability.BorderVNP.DiagonalSiteExecution
+import Computability.BorderVNP.DiagonalSpecializedFlatReplay
+import Computability.BorderVNP.ShortenEpochRoundExecutionRecords
 
 /-! # Cross-field replay at the site epoch boundary
 

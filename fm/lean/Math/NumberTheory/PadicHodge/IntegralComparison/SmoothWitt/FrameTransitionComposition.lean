@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameTransition
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameTransition
 
 /-! # Frame Transition Composition -/
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.StackProperties
+import Combinatorics.PolynomialVacuum.Cylinder.StackProperties
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ReciprocalSampling
+import NumberTheory.TwoPoint.Bounds.ReciprocalSampling
 
 namespace OAI
 

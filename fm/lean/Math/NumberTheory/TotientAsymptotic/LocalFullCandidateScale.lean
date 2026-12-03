@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalFullCandidateCount
-import number_theory.totient_asymptotic.FullFiberValueCount
-import number_theory.totient_asymptotic.FordScaleUpper
+import NumberTheory.TotientAsymptotic.LocalFullCandidateCount
+import NumberTheory.TotientAsymptotic.FullFiberValueCount
+import NumberTheory.TotientAsymptotic.FordScaleUpper
 
 namespace OAI
 

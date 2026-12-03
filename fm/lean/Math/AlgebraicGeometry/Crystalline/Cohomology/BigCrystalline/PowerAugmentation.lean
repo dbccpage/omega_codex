@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PowerForms
-import algebraic_geometry.crystalline.cohomology.big_crystalline.RelativeAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PowerForms
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.RelativeAugmentation
 
 /-! # Power Augmentation -/
 

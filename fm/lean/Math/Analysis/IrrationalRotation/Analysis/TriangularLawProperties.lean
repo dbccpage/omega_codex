@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.TriangularLawMass
-import analysis.irrational_rotation.analysis.TriangularSecondMarginal
+import Analysis.IrrationalRotation.Analysis.TriangularLawMass
+import Analysis.IrrationalRotation.Analysis.TriangularSecondMarginal
 
 namespace OAI
 

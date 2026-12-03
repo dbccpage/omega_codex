@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorLocalResult
+import Computability.VPVNP.RAMProcessorLocalResult
 
 /-!
 # Bounds and emitted events of a private segment

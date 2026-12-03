@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantPhase
-import number_theory.ostmann.preliminaries.ResidueSupports
+import NumberTheory.Ostmann.Construction.GiantPhase
+import NumberTheory.Ostmann.Preliminaries.ResidueSupports
 
 namespace OAI
 

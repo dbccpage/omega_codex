@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorVector
+import Topology.ArtinGroups.Complexes.GeneratorVector
 
 namespace OAI
 

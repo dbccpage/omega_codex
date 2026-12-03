@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.StoredPartitionBlocks
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredPartitionBlocks
 
 namespace OAI
 

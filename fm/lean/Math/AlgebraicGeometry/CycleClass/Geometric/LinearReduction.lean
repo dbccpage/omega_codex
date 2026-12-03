@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
-import algebraic_geometry.cycle_class.geometric.DimensionIsomorphism
-import algebraic_topology.de_rham.comparison.ProjectiveRationalBettiIso
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
+import AlgebraicGeometry.CycleClass.Geometric.DimensionIsomorphism
+import AlgebraicTopology.DeRham.Comparison.ProjectiveRationalBettiIso
 
 /-! # Linear Reduction -/
 

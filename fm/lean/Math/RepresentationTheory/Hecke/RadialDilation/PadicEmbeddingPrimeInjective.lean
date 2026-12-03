@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.PadicEmbeddingMem
-import representation_theory.hecke.radial_dilation.NormalizedValuationEquality
+import RepresentationTheory.Hecke.RadialDilation.PadicEmbeddingMem
+import RepresentationTheory.Hecke.RadialDilation.NormalizedValuationEquality
 
 /-! # Padic Embedding Prime Injective -/
 

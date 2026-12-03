@@ -1,11 +1,11 @@
-import algebraic_geometry.resolution.blowups.PositiveDimensionHas
-import algebraic_geometry.resolution.blowups.IncidenceTraceExponents
-import algebraic_geometry.resolution.blowups.boundary.MonomialProgramNaturality
-import algebraic_geometry.resolution.blowups.boundary.MonomialProgram
-import algebraic_geometry.resolution.blowups.TraceCompanionResidualDrop
-import algebraic_geometry.resolution.blowups.TraceResidualTransport
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhoodBoundary
-import algebraic_geometry.resolution.blowups.global.DifferentialOrderBound
+import AlgebraicGeometry.Resolution.Blowups.PositiveDimensionHas
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceExponents
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialProgramNaturality
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialProgram
+import AlgebraicGeometry.Resolution.Blowups.TraceCompanionResidualDrop
+import AlgebraicGeometry.Resolution.Blowups.TraceResidualTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhoodBoundary
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialOrderBound
 
 /-! # Residual Finite -/
 

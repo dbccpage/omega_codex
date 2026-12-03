@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCutoffSubtype
-import probability.invariant_ising.cavity.CavitySpinSplit
+import Probability.InvariantIsing.Cavity.CavityCutoffSubtype
+import Probability.InvariantIsing.Cavity.CavitySpinSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SphericalBallArea
+import Analysis.CircleDomains.Sobolev.SphericalBallArea
 
 namespace OAI
 

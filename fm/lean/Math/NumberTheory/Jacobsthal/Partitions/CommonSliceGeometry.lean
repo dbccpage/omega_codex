@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.jacobsthal.estimates.HeightBlockCount
-import number_theory.jacobsthal.estimates.HypotheticalPairRows
+import NumberTheory.Jacobsthal.Estimates.HeightBlockCount
+import NumberTheory.Jacobsthal.Estimates.HypotheticalPairRows
 
 namespace OAI
 

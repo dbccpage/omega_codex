@@ -1,5 +1,5 @@
-import hierarchy.ProbePurchaseScale
-import hierarchy.ProbeAdvisedCost
+import Hierarchy.ProbePurchaseScale
+import Hierarchy.ProbeAdvisedCost
 
 namespace OAI
 /-! # The actual fee of each acquired CT probe is paid by its signed movement -/

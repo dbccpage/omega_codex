@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PivotFrequencyReindex
-import number_theory.ostmann.construction.RemainingOffDiagonal
+import NumberTheory.Ostmann.Construction.PivotFrequencyReindex
+import NumberTheory.Ostmann.Construction.RemainingOffDiagonal
 
 namespace OAI
 

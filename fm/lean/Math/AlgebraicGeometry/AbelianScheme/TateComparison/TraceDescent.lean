@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.LocalTrace
-import algebraic_geometry.abelian_scheme.tate_comparison.OverCoproduct
-import algebraic_geometry.abelian_scheme.tate_comparison.Etale
+import AlgebraicGeometry.AbelianScheme.TateComparison.LocalTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.OverCoproduct
+import AlgebraicGeometry.AbelianScheme.TateComparison.Etale
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Trace Descent -/

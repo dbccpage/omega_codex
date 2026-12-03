@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.GraphLimit
+import Geometry.HyperbolicGroups.GraphLimit
 
 namespace OAI
 

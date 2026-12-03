@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.MetricModel
+import Geometry.Immersion.ClosedSurface.MetricModel
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI

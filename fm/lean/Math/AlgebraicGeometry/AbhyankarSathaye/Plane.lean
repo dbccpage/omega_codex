@@ -1,4 +1,4 @@
-import algebraic_geometry.abhyankar_sathaye.Quotient
+import AlgebraicGeometry.AbhyankarSathaye.Quotient
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 

@@ -1,5 +1,5 @@
-import analysis.modular_theory.WeightClosed
-import analysis.modular_theory.TranslationWeight
+import Analysis.ModularTheory.WeightClosed
+import Analysis.ModularTheory.TranslationWeight
 
 namespace OAI
 

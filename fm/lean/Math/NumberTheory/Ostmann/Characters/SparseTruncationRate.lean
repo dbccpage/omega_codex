@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparseTensorPolynomial
+import NumberTheory.Ostmann.Characters.SparseTensorPolynomial
 
 namespace OAI
 

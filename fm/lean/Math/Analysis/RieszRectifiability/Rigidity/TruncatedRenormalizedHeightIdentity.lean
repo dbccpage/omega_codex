@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.SupportedFractionalCutoff
-import analysis.riesz_rectifiability.kernel.ComplexExteriorIntegrability
-import analysis.riesz_rectifiability.nets.RenormalizedCrossCancellation
+import Analysis.RieszRectifiability.Rigidity.SupportedFractionalCutoff
+import Analysis.RieszRectifiability.Kernel.ComplexExteriorIntegrability
+import Analysis.RieszRectifiability.Nets.RenormalizedCrossCancellation
 
 namespace OAI
 

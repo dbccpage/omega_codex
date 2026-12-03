@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.TotalInjectivity
-import analysis.biholder_transport.coordinates.CompactEventuallyFiberwise
+import Analysis.BiholderTransport.Coordinates.TotalInjectivity
+import Analysis.BiholderTransport.Coordinates.CompactEventuallyFiberwise
 
 namespace OAI
 

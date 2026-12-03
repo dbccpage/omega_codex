@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedFlatIdeals
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SaturationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.QuotientTwistingFrames
-import algebraic_geometry.hilbert_scheme.presentations.uniform.NoetherianFieldPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.saturation.CoefficientComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedFlatIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SaturationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.QuotientTwistingFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.NoetherianFieldPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.CoefficientComposition
 
 /-! # Saturated Coefficient Change -/
 

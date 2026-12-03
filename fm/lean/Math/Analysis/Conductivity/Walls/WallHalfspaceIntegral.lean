@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CompactRegularCorrection
-import analysis.conductivity.walls.WallHomogeneous
+import Analysis.Conductivity.Variational.CompactRegularCorrection
+import Analysis.Conductivity.Walls.WallHomogeneous
 
 namespace OAI
 

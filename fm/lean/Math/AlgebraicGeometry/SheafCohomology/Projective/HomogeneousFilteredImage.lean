@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialFilteredAlgebra
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialFilteredAlgebra
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-! # Homogeneous Filtered Image -/

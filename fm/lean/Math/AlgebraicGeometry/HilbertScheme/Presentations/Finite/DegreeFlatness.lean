@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.DegreeFlatnessLocal
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.GeneratorsBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.QuotientFinitePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.DegreeFlatnessLocal
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.GeneratorsBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.QuotientFinitePresentation
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Localization.BaseChange
 

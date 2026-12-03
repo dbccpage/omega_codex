@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.fields.HeightWord
+import Probability.SphericalField.Fields.HeightWord
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.HighNumerics
-import combinatorics.ramsey_five.trees.IntegerWindows
+import Combinatorics.RamseyFive.Marking.HighNumerics
+import Combinatorics.RamseyFive.Trees.IntegerWindows
 
 namespace OAI
 

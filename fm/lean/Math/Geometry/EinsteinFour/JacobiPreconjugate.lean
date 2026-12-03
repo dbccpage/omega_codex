@@ -1,6 +1,6 @@
-import geometry.einstein_four.JacobiMeshCoefficient
-import geometry.einstein_four.JacobiWronskian
-import geometry.einstein_four.JacobiDirichletPositivity
+import Geometry.EinsteinFour.JacobiMeshCoefficient
+import Geometry.EinsteinFour.JacobiWronskian
+import Geometry.EinsteinFour.JacobiDirichletPositivity
 
 namespace OAI
 

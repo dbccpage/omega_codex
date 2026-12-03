@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.ComplexPhaseCoordinates
+import RepresentationTheory.Theta.Adelic.ComplexPhaseCoordinates
 
 /-! # Orthonormal Tensor Form -/
 

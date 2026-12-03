@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalBinaryMass
-import combinatorics.edit_approximation.binary.BinaryBandCoordinates
-import combinatorics.edit_approximation.refinement.PhysicalWarmupQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalBinaryMass
+import Combinatorics.EditApproximation.Binary.BinaryBandCoordinates
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmupQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.MixedWordIdeal
-import group_theory.polycyclic_recognition.algebra.HomogeneousGenerators
+import GroupTheory.PolycyclicRecognition.Algebra.MixedWordIdeal
+import GroupTheory.PolycyclicRecognition.Algebra.HomogeneousGenerators
 
 namespace OAI
 

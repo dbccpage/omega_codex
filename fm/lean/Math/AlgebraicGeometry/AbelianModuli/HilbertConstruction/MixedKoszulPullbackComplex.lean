@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.KoszulStepPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedKoszulGeometricSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.KoszulStepPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedKoszulGeometricSupport
 
 /-! # Mixed Koszul Pullback Complex -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarVerdict
-import hierarchy.ProtocolRAMStockCommitDebit
+import Hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMStockCommitDebit
 
 namespace OAI
 /-! # Price labels and the stock seed retain each original cell before both writes -/

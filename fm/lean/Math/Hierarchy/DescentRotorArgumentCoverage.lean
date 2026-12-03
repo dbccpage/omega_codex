@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorPhysicalRangePrefix
-import hierarchy.DescentRotorPublicOperand
-import hierarchy.DescentProgramArgumentKeys
+import Hierarchy.DescentRotorPhysicalRangePrefix
+import Hierarchy.DescentRotorPublicOperand
+import Hierarchy.DescentProgramArgumentKeys
 
 namespace OAI
 /-! # Every active rotor operand has a private cable or a selected public socket -/

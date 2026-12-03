@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.MarkedCostHitReduction
+import NumberTheory.Jacobsthal.Probability.MarkedCostHitReduction
 
 namespace OAI
 

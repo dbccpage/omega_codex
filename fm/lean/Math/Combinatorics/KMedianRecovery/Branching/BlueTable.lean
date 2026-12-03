@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.FinSets
-import combinatorics.k_median_recovery.branching.BlueDPValue
-import combinatorics.k_median_recovery.encoding.WordSubsets
+import Combinatorics.KMedianRecovery.Encoding.FinSets
+import Combinatorics.KMedianRecovery.Branching.BlueDPValue
+import Combinatorics.KMedianRecovery.Encoding.WordSubsets
 
 namespace OAI
 

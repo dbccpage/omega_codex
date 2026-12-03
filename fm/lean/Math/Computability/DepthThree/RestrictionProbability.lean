@@ -1,5 +1,5 @@
-import computability.depth_three.FiniteProbability
-import computability.depth_three.ReversePathWeights
+import Computability.DepthThree.FiniteProbability
+import Computability.DepthThree.ReversePathWeights
 
 namespace OAI
 

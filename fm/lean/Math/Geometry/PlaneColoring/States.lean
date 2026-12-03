@@ -1,4 +1,4 @@
-import geometry.plane_coloring.BinaryPalettes
+import Geometry.PlaneColoring.BinaryPalettes
 
 namespace OAI
 

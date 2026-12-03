@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.FitAngles
+import Analysis.LienardCycles.FitAngles
 
 namespace OAI
 

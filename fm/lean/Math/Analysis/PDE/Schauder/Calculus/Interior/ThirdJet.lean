@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.ThirdTensor
-import analysis.normed.function.holder.C2HolderNorm
+import Analysis.PDE.Schauder.Calculus.Interior.ThirdTensor
+import Analysis.Normed.Function.Holder.C2HolderNorm
 
 noncomputable section
 open Set

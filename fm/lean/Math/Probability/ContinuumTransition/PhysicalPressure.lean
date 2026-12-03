@@ -1,4 +1,4 @@
-import probability.continuum_transition.LaplacePrinciple
+import Probability.ContinuumTransition.LaplacePrinciple
 
 namespace OAI
 

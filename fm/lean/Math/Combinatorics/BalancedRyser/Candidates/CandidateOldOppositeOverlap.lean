@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateConditionalMean
-import combinatorics.balanced_ryser.candidates.CandidateValidityWitness
+import Combinatorics.BalancedRyser.Candidates.CandidateConditionalMean
+import Combinatorics.BalancedRyser.Candidates.CandidateValidityWitness
 
 namespace OAI
 

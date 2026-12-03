@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SourceTDependentChoice
-import computability.degree_rigidity.set_models.CountableSetReal
+import Computability.DegreeRigidity.Representation.SourceTDependentChoice
+import Computability.DegreeRigidity.SetModels.CountableSetReal
 
 namespace OAI
 

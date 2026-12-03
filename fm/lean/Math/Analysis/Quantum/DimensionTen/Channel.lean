@@ -1,5 +1,5 @@
-import information_theory.dimension_ten.ChoiTransfer
-import analysis.quantum.ppt_square.OrderedChannel
+import InformationTheory.DimensionTen.ChoiTransfer
+import Analysis.Quantum.PPTSquare.OrderedChannel
 
 namespace OAI
 

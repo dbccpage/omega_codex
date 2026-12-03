@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LieRanks
-import algebraic_geometry.abelian_scheme.torsion_quotient.GroupTangentsEq
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRanks
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.GroupTangentsEq
 
 /-! # Dual Number Reduction -/
 

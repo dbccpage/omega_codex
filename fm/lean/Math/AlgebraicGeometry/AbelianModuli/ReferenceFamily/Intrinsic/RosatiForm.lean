@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarization.PeriodAdjoints
-import algebraic_geometry.abelian_moduli.reference_family.integral.RosatiExtension
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FieldMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.PeriodAdjoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.RosatiExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FieldMaps
 
 /-! # Rosati Form -/
 

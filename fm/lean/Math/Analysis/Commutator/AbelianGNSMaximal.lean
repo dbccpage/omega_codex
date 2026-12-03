@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.NormalGNS
-import analysis.commutator.TracialRightClosure
+import Analysis.Commutator.NormalGNS
+import Analysis.Commutator.TracialRightClosure
 
 namespace OAI
 

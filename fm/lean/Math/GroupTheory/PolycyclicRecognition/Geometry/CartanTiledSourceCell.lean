@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanTiledProbeChains
-import group_theory.polycyclic_recognition.geometry.ExponentialQuotientSection
-import group_theory.polycyclic_recognition.analysis.SectionProbeReparametrization
-import group_theory.polycyclic_recognition.analysis.KernelHaarTransport
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialQuotientSection
+import GroupTheory.PolycyclicRecognition.Analysis.SectionProbeReparametrization
+import GroupTheory.PolycyclicRecognition.Analysis.KernelHaarTransport
 
 namespace OAI
 

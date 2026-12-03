@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AssociativeParameterFactors
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AssociativeParameter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.GroupAssociativity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AssociativeParameterFactors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AssociativeParameter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.GroupAssociativity
 
 /-! # Horizontal Associativity -/
 

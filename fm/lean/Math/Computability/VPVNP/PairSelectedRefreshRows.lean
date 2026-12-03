@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSelectedNativeRoles
-import computability.vpvnp.PairVertexRatedRoles
+import Computability.VPVNP.PairSelectedNativeRoles
+import Computability.VPVNP.PairVertexRatedRoles
 
 /-! # Complete local refresh contracts on one selected branch -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.NullSequences
+import Analysis.LipschitzEquivalence.NullSequences
 
 namespace OAI
 

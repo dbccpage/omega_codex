@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitLogarithmicCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientUnitLogarithms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitLogarithmicCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientUnitLogarithms
 
 /-! # Unit Ratio Logarithms -/
 

@@ -1,4 +1,4 @@
-import analysis.brenier.NormalizedPaths
+import Analysis.Brenier.NormalizedPaths
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRoleShelfData
-import hierarchy.DescentTerminalScanReads
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentTerminalRoleShelfData
+import Hierarchy.DescentTerminalScanReads
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # One ordinary native fetch per counted home and old block for all combined role names -/

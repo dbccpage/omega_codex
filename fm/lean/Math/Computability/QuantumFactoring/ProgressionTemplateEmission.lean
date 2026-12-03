@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RationalTemplateEmission
+import Computability.QuantumFactoring.RationalTemplateEmission
 
 namespace OAI
 

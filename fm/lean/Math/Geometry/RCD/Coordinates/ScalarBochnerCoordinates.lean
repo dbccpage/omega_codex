@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.PublishedInputDischarge
-import geometry.rcd.sobolev.PoissonHessianFromScalar
-import geometry.rcd.sobolev.PoissonActionFromScalar
-import geometry.rcd.sobolev.PoissonGradientFromScalar
+import Geometry.RCD.Sobolev.PublishedInputDischarge
+import Geometry.RCD.Sobolev.PoissonHessianFromScalar
+import Geometry.RCD.Sobolev.PoissonActionFromScalar
+import Geometry.RCD.Sobolev.PoissonGradientFromScalar
 
 namespace OAI
 

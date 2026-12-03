@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ReachedStateRecursion
-import measure_theory.falconer.recursion.BranchErrorBounds
+import MeasureTheory.Falconer.Recursion.ReachedStateRecursion
+import MeasureTheory.Falconer.Recursion.BranchErrorBounds
 
 namespace OAI
 

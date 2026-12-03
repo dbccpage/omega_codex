@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.LossCertificates
+import Probability.GaussianPropeller.LossCertificates
 
 namespace OAI
 

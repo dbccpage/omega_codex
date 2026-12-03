@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.BinomialMomentAmplification
+import Combinatorics.Progressions.Polynomial.BinomialMomentAmplification
 
 namespace OAI
 

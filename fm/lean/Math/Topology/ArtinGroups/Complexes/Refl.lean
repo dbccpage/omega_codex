@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.ConeMap
-import topology.artin_groups.complexes.Identity
-import topology.artin_groups.complexes.Reindex
-import topology.artin_groups.quivers.Level
+import Topology.ArtinGroups.Complexes.ConeMap
+import Topology.ArtinGroups.Complexes.Identity
+import Topology.ArtinGroups.Complexes.Reindex
+import Topology.ArtinGroups.Quivers.Level
 
 namespace OAI
 

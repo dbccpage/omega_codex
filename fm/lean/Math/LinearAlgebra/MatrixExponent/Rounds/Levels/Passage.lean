@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.rounds.stack.Mates
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.rounds.Sweep
-import linear_algebra.matrix_exponent.rounds.Scale
-import linear_algebra.matrix_exponent.diagram.Canonical
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.rounds.levels.Log
-import linear_algebra.matrix_exponent.rounds.contraction.Access
+import LinearAlgebra.MatrixExponent.Rounds.Stack.Mates
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Rounds.Sweep
+import LinearAlgebra.MatrixExponent.Rounds.Scale
+import LinearAlgebra.MatrixExponent.Diagram.Canonical
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Log
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
 
 /-! # A short record at each station in an initial board -/
 

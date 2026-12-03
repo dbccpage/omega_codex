@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.FiniteActiveGrowth
-import analysis.biholder_transport.regularity.SecondFderivCompLinear
+import Analysis.BiholderTransport.Coordinates.FiniteActiveGrowth
+import Analysis.BiholderTransport.Regularity.SecondFderivCompLinear
 
 namespace OAI
 

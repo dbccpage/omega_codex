@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CostAssembly
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyCodeParameters
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyResidual
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyResidualEnumeration
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyBuckets
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyClosure
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssembly
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyCodeParameters
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyResidual
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyResidualEnumeration
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyBuckets
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyClosure
 
 namespace OAI.Algorithms
 

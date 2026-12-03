@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPreparedOwnedJoin
+import Computability.BorderVNP.DiagonalPreparedOwnedJoin
 
 /-! # The owned report table at the common address of the actual prepared prefix -/
 

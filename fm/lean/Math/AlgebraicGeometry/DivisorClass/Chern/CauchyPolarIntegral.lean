@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.CauchyPolarIntegrals
+import AlgebraicGeometry.DivisorClass.Chern.CauchyPolarIntegrals
 import Mathlib.MeasureTheory.Integral.Prod
 
 /-! # Cauchy Polar Integral -/

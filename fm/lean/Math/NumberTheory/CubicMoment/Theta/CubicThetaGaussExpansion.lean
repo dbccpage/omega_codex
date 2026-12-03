@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSieveProjection
-import number_theory.cubic_moment.theta.CubicThetaPrimaryIndex
+import NumberTheory.CubicMoment.Theta.CubicThetaSieveProjection
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryIndex
 
 namespace OAI
 

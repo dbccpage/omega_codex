@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EventualProjectiveTwistSections
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Existence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EventualProjectiveTwistSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Existence
 
 /-! # Polynomial -/
 

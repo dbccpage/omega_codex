@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.PatternFixedEventAveraging
-import combinatorics.balanced_ryser.probability.PatternTailAsymptotics
+import Combinatorics.BalancedRyser.Probability.PatternFixedEventAveraging
+import Combinatorics.BalancedRyser.Probability.PatternTailAsymptotics
 
 namespace OAI
 

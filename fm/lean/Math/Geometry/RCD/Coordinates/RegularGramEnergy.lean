@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.ScalarBochnerConstruction
-import geometry.rcd.coordinates.RegularCoreGradientProduct
-import geometry.rcd.sobolev.DenseCoreGradientBound
-import geometry.rcd.metric.ShiftedRadonSum
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Coordinates.RegularCoreGradientProduct
+import Geometry.RCD.Sobolev.DenseCoreGradientBound
+import Geometry.RCD.Metric.ShiftedRadonSum
 
 namespace OAI
 

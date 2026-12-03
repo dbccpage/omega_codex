@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryInitialBody
+import ThreeFlat.RAM.HistoryInitialBody
 
 namespace OAI
 /-! # Decoding a four-word S12 record at an absolute scan address -/

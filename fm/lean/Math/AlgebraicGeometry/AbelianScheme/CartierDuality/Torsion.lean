@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardKernelFiniteness
-import algebraic_geometry.abelian_scheme.cartier_duality.FrobeniusReduction
-import algebraic_geometry.abelian_scheme.cartier_duality.TorsionGeometry
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardKernelFiniteness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FrobeniusReduction
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TorsionGeometry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Torsion -/
 

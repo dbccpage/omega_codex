@@ -1,7 +1,7 @@
-import hierarchy.DescentResetMixedReadPitch
-import hierarchy.DescentOriginalMarkerTail
-import hierarchy.DescentResetSenderFieldWidth
-import hierarchy.DescentPhysicalResetSceneRead
+import Hierarchy.DescentResetMixedReadPitch
+import Hierarchy.DescentOriginalMarkerTail
+import Hierarchy.DescentResetSenderFieldWidth
+import Hierarchy.DescentPhysicalResetSceneRead
 
 namespace OAI
 /-! # Operand and address bounds for the original packet on the reached reset date -/

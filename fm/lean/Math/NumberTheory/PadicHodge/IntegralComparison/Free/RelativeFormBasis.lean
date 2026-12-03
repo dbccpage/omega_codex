@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.pd.FormBasisTransport
-import algebraic_geometry.crystalline.cohomology.free_relative.Envelope
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeForms
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormBasisTransport
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Envelope
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeForms
 
 /-! # Relative Form Basis -/
 

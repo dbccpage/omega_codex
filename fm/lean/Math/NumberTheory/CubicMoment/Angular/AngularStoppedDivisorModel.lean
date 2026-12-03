@@ -1,12 +1,12 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedCubeModel
-import number_theory.cubic_moment.angular.AngularStoppedDivisorCube
-import number_theory.cubic_moment.angular.AngularStoppedDivisorTotal
-import number_theory.cubic_moment.decomposition.StoppedDivisorModel
-import number_theory.cubic_moment.decomposition.StoppedDivisorTotal
-import number_theory.cubic_moment.decomposition.StoppedDivisorCube
-import number_theory.cubic_moment.estimates.DivisorPoissonSplit
-import number_theory.cubic_moment.decomposition.StoppedCubeModel
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedCubeModel
+import NumberTheory.CubicMoment.Angular.AngularStoppedDivisorCube
+import NumberTheory.CubicMoment.Angular.AngularStoppedDivisorTotal
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorModel
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorTotal
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorCube
+import NumberTheory.CubicMoment.Estimates.DivisorPoissonSplit
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeModel
 
 namespace OAI
 

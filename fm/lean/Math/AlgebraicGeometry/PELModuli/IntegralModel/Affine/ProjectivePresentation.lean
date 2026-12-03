@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
 
 /-! # Projective Presentation -/
 

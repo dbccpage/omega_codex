@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.RotatedActualInactive
-import measure_theory.falconer.angular.RotatedConeKernel
-import measure_theory.falconer.fourier.InheritedSymbolMeasurability
+import MeasureTheory.Falconer.Angular.RotatedActualInactive
+import MeasureTheory.Falconer.Angular.RotatedConeKernel
+import MeasureTheory.Falconer.Fourier.InheritedSymbolMeasurability
 
 namespace OAI
 

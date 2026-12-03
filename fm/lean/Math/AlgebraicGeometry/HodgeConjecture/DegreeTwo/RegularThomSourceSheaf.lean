@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RegularThomCupStalk
-import algebraic_geometry.hodge_conjecture.degree_two.LocalStalkQuasiIso
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSourceSheafComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSourceResolution
-import algebraic_geometry.hodge_conjecture.degree_two.RegularTopGysin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularThomCupStalk
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalStalkQuasiIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSourceSheafComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSourceResolution
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularTopGysin
 
 /-! # Regular Thom Source Sheaf -/
 

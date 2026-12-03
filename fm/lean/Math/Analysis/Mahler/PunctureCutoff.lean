@@ -1,5 +1,5 @@
-import analysis.mahler.RegularChartStokes
-import analysis.mahler.PuncturedBallStokes
+import Analysis.Mahler.RegularChartStokes
+import Analysis.Mahler.PuncturedBallStokes
 
 namespace OAI
 

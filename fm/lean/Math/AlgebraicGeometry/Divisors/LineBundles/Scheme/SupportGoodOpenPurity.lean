@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportNeighborhoodDetection
-import algebraic_geometry.cycle_class.thom.scheme.SmoothSupportOpen
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportRemoval
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportNeighborhoodDetection
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SmoothSupportOpen
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportRemoval
 
 /-! # Support Good Open Purity -/
 

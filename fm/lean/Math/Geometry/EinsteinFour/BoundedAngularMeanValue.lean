@@ -1,4 +1,4 @@
-import geometry.einstein_four.FiniteExceptionalMeanValue
+import Geometry.EinsteinFour.FiniteExceptionalMeanValue
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

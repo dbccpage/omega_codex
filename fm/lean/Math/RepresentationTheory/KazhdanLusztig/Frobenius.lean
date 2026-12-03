@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.Decomposition
+import RepresentationTheory.KazhdanLusztig.Decomposition
 
 namespace OAI
 

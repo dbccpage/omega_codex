@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsRamified
-import number_theory.dirichlet_l.detector.GlobalHolomorphic
+import NumberTheory.DirichletL.Detector.HighRowsRamified
+import NumberTheory.DirichletL.Detector.GlobalHolomorphic
 
 namespace OAI
 

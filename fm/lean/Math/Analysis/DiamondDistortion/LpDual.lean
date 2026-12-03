@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.GraphBounds
+import Analysis.DiamondDistortion.GraphBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialFamilies
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialFamilies
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.RingTheory.MvPolynomial.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas

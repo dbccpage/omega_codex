@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumComputedRoutingTable
-import computability.quantum_factoring.BitStackListIndex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumComputedRoutingTable
+import Computability.QuantumFactoring.BitStackListIndex
 
 namespace OAI
 

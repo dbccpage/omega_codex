@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsTateBlocks
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TateBlockBasis
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateFiniteness
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsTateBlocks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TateBlockBasis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateFiniteness
 
 /-! # Block Coordinates -/
 

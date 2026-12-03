@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.ActualBoxBound
-import computability.min_uncut.estimates.FourthTest
-import computability.min_uncut.estimates.TableLawPacking
+import Computability.MinUncut.Estimates.ActualBoxBound
+import Computability.MinUncut.Estimates.FourthTest
+import Computability.MinUncut.Estimates.TableLawPacking
 
 namespace OAI
 

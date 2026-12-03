@@ -1,5 +1,5 @@
-import hierarchy.TraceResourcePipeline
-import hierarchy.TraceRecordScale
+import Hierarchy.TraceResourcePipeline
+import Hierarchy.TraceRecordScale
 
 namespace OAI
 /-! # Charging the complete native resource registration at the grid scale -/

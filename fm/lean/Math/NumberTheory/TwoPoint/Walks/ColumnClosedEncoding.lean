@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.IntegerClosedCatalog
-import number_theory.two_point.bounds.TraceCatalogMaps
+import NumberTheory.TwoPoint.Bounds.IntegerClosedCatalog
+import NumberTheory.TwoPoint.Bounds.TraceCatalogMaps
 
 namespace OAI
 

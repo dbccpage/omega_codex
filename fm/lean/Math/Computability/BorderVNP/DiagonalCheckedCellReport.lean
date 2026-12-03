@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCellReportCountChoice
-import computability.border_vnp.PackedBottomFixedUseTape
-import computability.border_vnp.PackedFinalCellObservationTail
-import computability.border_vnp.PackedSupplementResources
-import computability.border_vnp.FiniteDiagonalCellTraceUnique
+import Computability.BorderVNP.DiagonalCellReportCountChoice
+import Computability.BorderVNP.PackedBottomFixedUseTape
+import Computability.BorderVNP.PackedFinalCellObservationTail
+import Computability.BorderVNP.PackedSupplementResources
+import Computability.BorderVNP.FiniteDiagonalCellTraceUnique
 
 /-! # Exact positive signed weight on the unique checked cell report bit string -/
 

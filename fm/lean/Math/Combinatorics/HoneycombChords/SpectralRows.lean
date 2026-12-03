@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.Reflection
-import combinatorics.honeycomb_chords.RowExchange
+import Combinatorics.HoneycombChords.Reflection
+import Combinatorics.HoneycombChords.RowExchange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.GeometricFiberFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.GeometricFiberFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Geometric Finiteness -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPoincareSections
-import number_theory.cubic_moment.theta.CubicThetaMobiusSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaPoincareSections
+import NumberTheory.CubicMoment.Theta.CubicThetaMobiusSmooth
 
 namespace OAI
 

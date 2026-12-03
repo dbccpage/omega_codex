@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.VonNeumannStrongClosure
+import Analysis.IrrationalRotation.Analysis.VonNeumannStrongClosure
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 
 namespace OAI

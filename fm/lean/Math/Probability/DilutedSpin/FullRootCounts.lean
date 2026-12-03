@@ -1,6 +1,6 @@
-import probability.diluted_spin.CompoundMoment
-import probability.diluted_spin.CompoundSuperposition
-import probability.diluted_spin.RandomInsertion
+import Probability.DilutedSpin.CompoundMoment
+import Probability.DilutedSpin.CompoundSuperposition
+import Probability.DilutedSpin.RandomInsertion
 
 namespace OAI
 

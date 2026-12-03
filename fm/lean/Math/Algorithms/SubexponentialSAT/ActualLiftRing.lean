@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.FiniteField
-import algorithms.subexponential_sat.LiftRing
-import algorithms.subexponential_sat.TableInterpolation
-import algorithms.subexponential_sat.LayoutSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.FiniteField
+import Algorithms.SubexponentialSAT.LiftRing
+import Algorithms.SubexponentialSAT.TableInterpolation
+import Algorithms.SubexponentialSAT.LayoutSpec
 
 namespace OAI.Algorithms
 

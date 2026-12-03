@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.ExtIsoFunctor
+import Algebra.AuslanderReiten.Ext.ExtIsoFunctor
 
 namespace OAI
 

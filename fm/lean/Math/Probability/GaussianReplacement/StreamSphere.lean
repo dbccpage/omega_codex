@@ -1,5 +1,5 @@
-import probability.gaussian_replacement.StreamVolume
-import probability.gaussian_regression.Sphere
+import Probability.GaussianReplacement.StreamVolume
+import Probability.GaussianRegression.Sphere
 
 namespace OAI
 

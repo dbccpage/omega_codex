@@ -1,13 +1,13 @@
 import Mathlib.Algebra.MvPolynomial.Division
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import Mathlib.Analysis.Calculus.MeanValue
-import combinatorics.progressions.estimates.ResidualErrorAllocation
-import combinatorics.progressions.geometry.OperatorCoordinateBound
-import combinatorics.progressions.lattices.AffineSliceC2Difference
-import combinatorics.progressions.linear.MatrixSupInverse
-import combinatorics.progressions.polynomial.PolynomialAnalyticDerivative
-import combinatorics.progressions.polynomial.PolynomialValueCoefficient
-import combinatorics.progressions.polynomial.RealPolynomialEvaluationMass
+import Combinatorics.Progressions.Estimates.ResidualErrorAllocation
+import Combinatorics.Progressions.Geometry.OperatorCoordinateBound
+import Combinatorics.Progressions.Lattices.AffineSliceC2Difference
+import Combinatorics.Progressions.Linear.MatrixSupInverse
+import Combinatorics.Progressions.Polynomial.PolynomialAnalyticDerivative
+import Combinatorics.Progressions.Polynomial.PolynomialValueCoefficient
+import Combinatorics.Progressions.Polynomial.RealPolynomialEvaluationMass
 
 namespace OAI
 

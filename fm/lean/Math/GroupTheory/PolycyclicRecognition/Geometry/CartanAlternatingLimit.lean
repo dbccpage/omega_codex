@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanAlternatingSchemes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanAlternatingSchemes
 
 namespace OAI
 

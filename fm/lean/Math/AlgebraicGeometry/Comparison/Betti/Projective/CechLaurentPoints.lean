@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.CoordinateEvaluation
-import algebraic_geometry.comparison.betti.laurent.MonomialEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.StandardCech
+import AlgebraicGeometry.Comparison.Betti.Projective.CoordinateEvaluation
+import AlgebraicGeometry.Comparison.Betti.Laurent.MonomialEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.StandardCech
 
 /-! # Cech Laurent Points -/
 

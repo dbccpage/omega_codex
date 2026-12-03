@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.EventualDiagonalLevel
-import geometry.rcd.coordinates.NormalizedL2ProductError
+import Geometry.RCD.Sobolev.EventualDiagonalLevel
+import Geometry.RCD.Coordinates.NormalizedL2ProductError
 
 namespace OAI
 

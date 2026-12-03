@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialGrowth
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialGrowth
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.Algebra.MvPolynomial.Funext
-import algebraic_geometry.foundations.scheme.HomogeneousEvalMap
+import AlgebraicGeometry.Foundations.Scheme.HomogeneousEvalMap
 
 /-! # Homogeneous Extension -/
 

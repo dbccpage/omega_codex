@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDirectoryBits
+import Computability.BorderVNP.PackedDirectoryBits
 
 /-! # Row-major candidate indices in the populated delivery table -/
 

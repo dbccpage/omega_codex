@@ -1,5 +1,5 @@
-import probability.gamma_passage.EndpointRecords
-import probability.gamma_passage.SpatialWitnesses
+import Probability.GammaPassage.EndpointRecords
+import Probability.GammaPassage.SpatialWitnesses
 
 namespace OAI
 

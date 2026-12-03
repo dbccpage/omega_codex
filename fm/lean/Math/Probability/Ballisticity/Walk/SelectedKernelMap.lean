@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.SelectedEndpointMoment
-import probability.ballisticity.walk.SelectedFiniteKernel
+import Probability.Ballisticity.Estimates.SelectedEndpointMoment
+import Probability.Ballisticity.Walk.SelectedFiniteKernel
 
 namespace OAI
 

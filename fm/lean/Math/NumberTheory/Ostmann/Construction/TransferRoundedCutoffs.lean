@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.AbsoluteValue.Basic
 import Mathlib.Data.Rat.Floor
-import number_theory.ostmann.construction.TransferGapRanges
+import NumberTheory.Ostmann.Construction.TransferGapRanges
 
 namespace OAI
 

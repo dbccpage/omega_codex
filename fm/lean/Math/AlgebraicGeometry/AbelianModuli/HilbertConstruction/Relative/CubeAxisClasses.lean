@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.CubeProducts
-import algebraic_geometry.quotients.finite_descent.ProductFamilyCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.CubeProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductFamilyCover
 
 /-! # Cube Axis Classes -/
 

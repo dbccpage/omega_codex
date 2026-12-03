@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.differential_forms.manifold.CochainAugmentation
+import Analysis.DifferentialForms.Manifold.CochainAugmentation
 
 /-! # Resolution Exact Image -/
 

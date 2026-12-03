@@ -1,4 +1,4 @@
-import dynamics.standard_map.GoodCount
+import Dynamics.StandardMap.GoodCount
 
 namespace OAI
 

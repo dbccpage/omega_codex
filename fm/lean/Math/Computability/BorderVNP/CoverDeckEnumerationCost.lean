@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckEnumeration
+import Computability.BorderVNP.CoverDeckEnumeration
 
 /-!
 # Operation count for listing quaternion tile addresses

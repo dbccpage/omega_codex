@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatGeneratorAmplitude
-import geometry.rcd.heat.BoundedHeatSobolevData
+import Geometry.RCD.Heat.HeatGeneratorAmplitude
+import Geometry.RCD.Heat.BoundedHeatSobolevData
 
 namespace OAI
 

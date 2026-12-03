@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PrincipalQuadrantGeometry
+import Analysis.CircleDomains.Selection.PrincipalQuadrantGeometry
 
 namespace OAI
 

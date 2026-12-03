@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicSpecialLinear
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QadicCompletionIntegers
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SplitIntegralLocal
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PlaceExclusion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicSpecialLinear
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QadicCompletionIntegers
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SplitIntegralLocal
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PlaceExclusion
 
 /-! # Qadic Integral -/
 

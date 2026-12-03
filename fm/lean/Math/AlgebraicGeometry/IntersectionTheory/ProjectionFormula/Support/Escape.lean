@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.CurveEscape
-import algebraic_geometry.intersection_theory.projection_formula.IntermediateSupports
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.CurveEscape
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntermediateSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeOrder
 
 /-! # Escape -/
 

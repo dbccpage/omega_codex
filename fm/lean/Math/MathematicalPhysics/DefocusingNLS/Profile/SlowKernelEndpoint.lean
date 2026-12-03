@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RegularizedSlowSolution
+import MathematicalPhysics.DefocusingNLS.Certificates.RegularizedSlowSolution
 import Mathlib.MeasureTheory.Integral.Asymptotics
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic

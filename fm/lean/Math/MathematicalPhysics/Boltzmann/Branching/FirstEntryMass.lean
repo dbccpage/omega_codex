@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.BoundedMeshStep
+import MathematicalPhysics.Boltzmann.Branching.BoundedMeshStep
 
 namespace OAI
 

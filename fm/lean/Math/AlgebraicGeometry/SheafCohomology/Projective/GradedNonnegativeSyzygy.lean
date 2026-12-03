@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedMinimalSyzygy
-import algebraic_geometry.sheaf_cohomology.projective.GradedModuleLowerBound
+import AlgebraicGeometry.SheafCohomology.Projective.GradedMinimalSyzygy
+import AlgebraicGeometry.SheafCohomology.Projective.GradedModuleLowerBound
 
 /-! # Graded Nonnegative Syzygy -/
 

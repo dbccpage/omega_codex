@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.RAM.Basic
 
 /-! The arithmetic oracle model for §9. The ordinary instructions are precisely the finite
 RAM instructions. An additional instruction sends a block of scalar registers, copies the

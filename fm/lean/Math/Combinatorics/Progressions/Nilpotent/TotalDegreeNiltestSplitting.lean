@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.TwoDownsetPrecision
-import combinatorics.progressions.polynomial.NativeTotalDegreeMultifiltration
+import Combinatorics.Progressions.Estimates.TwoDownsetPrecision
+import Combinatorics.Progressions.Polynomial.NativeTotalDegreeMultifiltration
 
 namespace OAI
 

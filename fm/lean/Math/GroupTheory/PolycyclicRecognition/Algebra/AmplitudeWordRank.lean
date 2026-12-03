@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ExpandedSchemeAmplitudes
-import group_theory.polycyclic_recognition.algebra.CoordinateSchemeSubmersion
-import group_theory.polycyclic_recognition.algebra.SurjectiveColumns
+import GroupTheory.PolycyclicRecognition.Algebra.ExpandedSchemeAmplitudes
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateSchemeSubmersion
+import GroupTheory.PolycyclicRecognition.Algebra.SurjectiveColumns
 
 namespace OAI
 

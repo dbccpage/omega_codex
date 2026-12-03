@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.WeakWeylGaussian
-import representation_theory.weil.unitary_splitting.HaarScaling
+import RepresentationTheory.Weil.UnitarySplitting.WeakWeylGaussian
+import RepresentationTheory.Weil.UnitarySplitting.HaarScaling
 
 /-! # Weak Gaussian Covariance -/
 

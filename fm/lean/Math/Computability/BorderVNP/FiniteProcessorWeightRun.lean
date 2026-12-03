@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorWeightPrivate
-import computability.border_vnp.TeamLink
+import Computability.BorderVNP.FiniteProcessorWeightPrivate
+import Computability.BorderVNP.TeamLink
 
 /-! # Exact field-valued private executions inside the physical validator
 

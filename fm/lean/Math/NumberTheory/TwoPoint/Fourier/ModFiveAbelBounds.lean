@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveCharacterSums
+import NumberTheory.TwoPoint.Fourier.ModFiveCharacterSums
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 

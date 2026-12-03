@@ -1,9 +1,9 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.SchwarzschildCKS
-import geometry.relativity.cks.SchwarzschildBoundary
-import geometry.relativity.cks.SourceReplacementDefinitions
-import geometry.relativity.cks.SchwarzschildConnectionDefinitions
-import geometry.relativity.cks.SchwarzschildSpacetimeDefinitions
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.SchwarzschildCKS
+import Geometry.Relativity.CKS.SchwarzschildBoundary
+import Geometry.Relativity.CKS.SourceReplacementDefinitions
+import Geometry.Relativity.CKS.SchwarzschildConnectionDefinitions
+import Geometry.Relativity.CKS.SchwarzschildSpacetimeDefinitions
 
 namespace OAI
 

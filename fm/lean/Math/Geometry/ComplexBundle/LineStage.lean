@@ -1,6 +1,6 @@
-import geometry.complex_bundle.Maps
-import geometry.complex_bundle.SmoothLine
-import geometry.complex_bundle.Tuples
+import Geometry.ComplexBundle.Maps
+import Geometry.ComplexBundle.SmoothLine
+import Geometry.ComplexBundle.Tuples
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.approximation.CoherentTwistPresentation
-import number_theory.pi_exponent.approximation.IntegralLineSections
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.cohomology.NakaiCohomology
-import number_theory.pi_exponent.cohomology.NakaiEulerGrowth
+import NumberTheory.PiExponent.Approximation.CoherentTwistPresentation
+import NumberTheory.PiExponent.Approximation.IntegralLineSections
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Cohomology.NakaiCohomology
+import NumberTheory.PiExponent.Cohomology.NakaiEulerGrowth
 
 namespace OAI
 

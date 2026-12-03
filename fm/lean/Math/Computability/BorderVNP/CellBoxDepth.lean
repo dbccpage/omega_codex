@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetSteps
-import computability.border_vnp.CellProfileDepth
+import Computability.BorderVNP.CellGadgetSteps
+import Computability.BorderVNP.CellProfileDepth
 
 /-! # Address and control depths of repeated one-copy tables -/
 

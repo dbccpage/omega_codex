@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshBeforeGroup
-import computability.vpvnp.CompressorNativePassRates
+import Computability.VPVNP.CompressorRefreshBeforeGroup
+import Computability.VPVNP.CompressorNativePassRates
 
 /-!
 # Communication cost of the entire refresh pass

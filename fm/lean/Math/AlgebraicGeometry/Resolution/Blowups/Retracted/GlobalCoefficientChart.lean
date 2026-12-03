@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.FamilyCharts
-import algebraic_geometry.resolution.blowups.retracted.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.FamilyCharts
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CoefficientStep
 
 /-! # Global Coefficient Chart -/
 

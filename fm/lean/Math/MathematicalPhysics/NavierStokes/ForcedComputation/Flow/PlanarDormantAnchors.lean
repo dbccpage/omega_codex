@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarBranchAnchors
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarActionUnique
-import mathematical_physics.navier_stokes.forced_computation.flow.SparseStageIntervals
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarInactive
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarBranchAnchors
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarActionUnique
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SparseStageIntervals
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarInactive
 
 namespace OAI
 

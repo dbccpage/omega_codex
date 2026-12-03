@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.banach.Maps
+import Analysis.Normed.Function.Holder.Banach.Maps
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 
 open scoped BoundedContinuousFunction

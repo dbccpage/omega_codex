@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.IceCurrent
+import Combinatorics.PolynomialVacuum.Cylinder.IceCurrent
 
 namespace OAI
 

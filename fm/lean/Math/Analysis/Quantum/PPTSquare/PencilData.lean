@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import analysis.quantum.ppt_square.Recurrence
+import Analysis.Quantum.PPTSquare.Recurrence
 
 namespace OAI
 

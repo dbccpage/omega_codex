@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryMountedBirth
-import hierarchy.DescentSelectedPaletteChipBits
+import Hierarchy.DescentOrdinaryMountedBirth
+import Hierarchy.DescentSelectedPaletteChipBits
 
 namespace OAI
 /-! # The mounted newborn chip has the original donor bits -/

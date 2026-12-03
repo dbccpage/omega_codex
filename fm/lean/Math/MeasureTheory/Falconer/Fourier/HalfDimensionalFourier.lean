@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.HalfDimensionalShell
-import measure_theory.falconer.recursion.FrequencyIntervals
-import measure_theory.falconer.geometry.FiniteScaleBall
+import MeasureTheory.Falconer.Shells.HalfDimensionalShell
+import MeasureTheory.Falconer.Recursion.FrequencyIntervals
+import MeasureTheory.Falconer.Geometry.FiniteScaleBall
 
 namespace OAI
 

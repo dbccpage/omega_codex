@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
-import linear_algebra.spectral_books.site_tensor.Diagonal
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
 
 namespace OAI
 /-! # Exact price of a product of finite equality wires at any placement -/

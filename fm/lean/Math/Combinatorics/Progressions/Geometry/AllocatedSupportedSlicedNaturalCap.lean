@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.AllocatedSlicedGridGeometryBudget
-import combinatorics.progressions.sampling.AllocatedSupportedSlicedInactiveGridSite
+import Combinatorics.Progressions.Sampling.AllocatedSlicedGridGeometryBudget
+import Combinatorics.Progressions.Sampling.AllocatedSupportedSlicedInactiveGridSite
 
 namespace OAI
 

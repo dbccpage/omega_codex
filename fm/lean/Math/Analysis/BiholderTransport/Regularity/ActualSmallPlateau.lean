@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.oscillation.ActualPlateaus
-import analysis.biholder_transport.regularity.ActualScaleSmallness
+import Analysis.BiholderTransport.Oscillation.ActualPlateaus
+import Analysis.BiholderTransport.Regularity.ActualScaleSmallness
 
 namespace OAI
 

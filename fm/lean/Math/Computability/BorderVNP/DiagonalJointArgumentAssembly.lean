@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointOwnedCableClock
-import computability.border_vnp.FiniteEvaluatorCubeOpenLayouts
+import Computability.BorderVNP.DiagonalJointOwnedCableClock
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenLayouts
 
 /-! # The complete argument charge on one actual supported team and pin -/
 

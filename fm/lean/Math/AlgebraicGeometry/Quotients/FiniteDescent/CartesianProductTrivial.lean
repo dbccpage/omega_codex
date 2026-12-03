@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProductConstantTrivial
-import algebraic_geometry.quotients.finite_descent.CartesianFamily
-import algebraic_geometry.quotients.finite_descent.RationalFiber
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductConstantTrivial
+import AlgebraicGeometry.Quotients.FiniteDescent.CartesianFamily
+import AlgebraicGeometry.Quotients.FiniteDescent.RationalFiber
 
 /-! # Cartesian Product Trivial -/
 

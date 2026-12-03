@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.BoundedPatchCauchy
-import geometry.isometric_immersion.calculus.ShearedMetricFiniteJets
-import geometry.isometric_immersion.estimates.FixedRadiusCutBounds
+import Geometry.IsometricImmersion.Caps.BoundedPatchCauchy
+import Geometry.IsometricImmersion.Calculus.ShearedMetricFiniteJets
+import Geometry.IsometricImmersion.Estimates.FixedRadiusCutBounds
 
 namespace OAI
 

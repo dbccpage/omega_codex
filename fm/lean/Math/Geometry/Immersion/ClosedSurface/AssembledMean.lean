@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.LocalMean
-import geometry.immersion.closed_surface.MeanSupport
+import Geometry.Immersion.ClosedSurface.LocalMean
+import Geometry.Immersion.ClosedSurface.MeanSupport
 
 namespace OAI
 

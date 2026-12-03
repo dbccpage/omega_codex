@@ -1,4 +1,4 @@
-import analysis.nodal_length.ChartTransfer
+import Analysis.NodalLength.ChartTransfer
 
 namespace OAI
 

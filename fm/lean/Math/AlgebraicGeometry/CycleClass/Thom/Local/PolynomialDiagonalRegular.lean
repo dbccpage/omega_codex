@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.local.PolynomialDiagonalIdeal
-import algebraic_geometry.cycle_class.thom.PolynomialTensorRegularSequence
+import AlgebraicGeometry.CycleClass.Thom.Local.PolynomialDiagonalIdeal
+import AlgebraicGeometry.CycleClass.Thom.PolynomialTensorRegularSequence
 import Mathlib.Data.List.FinRange
 
 /-! # Polynomial Diagonal Regular -/

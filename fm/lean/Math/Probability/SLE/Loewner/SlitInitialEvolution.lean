@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitClockRestriction
+import Probability.SLE.Loewner.SlitClockRestriction
 
 namespace OAI
 

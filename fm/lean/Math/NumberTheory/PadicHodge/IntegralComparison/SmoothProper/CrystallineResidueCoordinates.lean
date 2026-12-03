@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.InverseLimitCoordinates
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineResidueInjection
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.InverseLimitCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineResidueInjection
 
 /-! # Crystalline Residue Coordinates -/
 

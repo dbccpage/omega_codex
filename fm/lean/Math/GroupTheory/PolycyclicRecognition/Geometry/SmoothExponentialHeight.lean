@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBasisSection
-import group_theory.polycyclic_recognition.geometry.LocalParameterSmoothness
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBasisSection
+import GroupTheory.PolycyclicRecognition.Geometry.LocalParameterSmoothness
 
 namespace OAI
 

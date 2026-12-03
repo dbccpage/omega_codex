@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ParameterKernels
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsIntrinsicFamily
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsChoiceIsotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.BlockIntersection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelPoints
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitSubgroups
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ParameterKernels
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsIntrinsicFamily
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsChoiceIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.BlockIntersection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelPoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitSubgroups
 
 /-! # Kernel Blocks -/
 

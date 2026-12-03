@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.LongitudinalCrossTerm
-import measure_theory.falconer.fourier.ChartSymbolControl
+import MeasureTheory.Falconer.Angular.LongitudinalCrossTerm
+import MeasureTheory.Falconer.Fourier.ChartSymbolControl
 
 namespace OAI
 

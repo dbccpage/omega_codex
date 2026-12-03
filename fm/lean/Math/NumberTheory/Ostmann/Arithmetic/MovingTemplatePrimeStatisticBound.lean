@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingTemplatePrimeStatistic
+import NumberTheory.Ostmann.Arithmetic.MovingTemplatePrimeStatistic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianBox
-import measure_theory.falconer.slicing.GaussianRowMap
+import MeasureTheory.Falconer.Slicing.GaussianBox
+import MeasureTheory.Falconer.Slicing.GaussianRowMap
 
 namespace OAI
 

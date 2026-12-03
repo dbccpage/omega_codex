@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.OrdinaryTaylor
-import number_theory.pi_exponent.jets.PrimeTaylorCotangent
+import NumberTheory.PiExponent.Jets.OrdinaryTaylor
+import NumberTheory.PiExponent.Jets.PrimeTaylorCotangent
 
 namespace OAI
 

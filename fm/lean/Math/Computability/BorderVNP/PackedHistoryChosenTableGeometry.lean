@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryReservedPaths
-import computability.border_vnp.PackedHistoryBootPaths
-import computability.border_vnp.TransmissionChosenPhysical
+import Computability.BorderVNP.PackedHistoryReservedPaths
+import Computability.BorderVNP.PackedHistoryBootPaths
+import Computability.BorderVNP.TransmissionChosenPhysical
 
 /-! # The chosen timed processor starts its explicitly supplied geometry table
 

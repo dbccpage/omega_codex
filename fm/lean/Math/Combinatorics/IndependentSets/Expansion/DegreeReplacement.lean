@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.ConstraintGraph
-import combinatorics.independent_sets.expansion.PoweringWalks
+import Combinatorics.IndependentSets.PCP.ConstraintGraph
+import Combinatorics.IndependentSets.Expansion.PoweringWalks
 
 namespace OAI
 

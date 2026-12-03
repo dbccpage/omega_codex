@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.UnitLogarithms
-import algebraic_geometry.abelian_moduli.reference_family.family.FrameCoordinateUnits
-import algebraic_geometry.abelian_moduli.reference_family.family.AffineCoverIntersections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.UnitLogarithms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.FrameCoordinateUnits
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.AffineCoverIntersections
 
 /-! # Line Tangent Boundary -/
 

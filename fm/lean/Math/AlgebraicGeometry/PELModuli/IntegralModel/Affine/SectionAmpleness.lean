@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.AmpleSectionEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleSectionEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
 
 /-! # Section Ampleness -/
 

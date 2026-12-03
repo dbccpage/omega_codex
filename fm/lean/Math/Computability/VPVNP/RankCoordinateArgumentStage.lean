@@ -1,8 +1,8 @@
-import computability.vpvnp.RankCoordinateDynamic
-import computability.vpvnp.RankCoordinateRootInit
-import computability.vpvnp.RankCoordinateReplacement
-import computability.vpvnp.RankCoordinateTargetPorts
-import computability.vpvnp.RankCoordinateNativeReader
+import Computability.VPVNP.RankCoordinateDynamic
+import Computability.VPVNP.RankCoordinateRootInit
+import Computability.VPVNP.RankCoordinateReplacement
+import Computability.VPVNP.RankCoordinateTargetPorts
+import Computability.VPVNP.RankCoordinateNativeReader
 
 /-!
 # Installing the live Cramer query into its paired root banks

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.FactorNaturality
+import AlgebraicGeometry.Resolution.Blowups.Boundary.FactorNaturality
 import Mathlib.RingTheory.RingHom.Etale
 import Mathlib.RingTheory.Unramified.LocalRing
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ZeroDimensionalHypersurfaceCenter
-import algebraic_geometry.resolution.blowups.locally.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.IdempotentQuotientTransform
-import algebraic_geometry.resolution.blowups.TwoGeneratorBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.ZeroDimensionalHypersurfaceCenter
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.IdempotentQuotientTransform
+import AlgebraicGeometry.Resolution.Blowups.TwoGeneratorBlowupCover
 
 /-! # Zero Dimensional Hypersurface Step -/
 

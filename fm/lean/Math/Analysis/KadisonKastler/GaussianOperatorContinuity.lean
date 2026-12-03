@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GaussianStateDerivative
+import Analysis.KadisonKastler.GaussianStateDerivative
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

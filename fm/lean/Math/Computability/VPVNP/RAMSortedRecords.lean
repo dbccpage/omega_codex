@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMRecordBlocks
-import computability.vpvnp.RAMRecordIndex
-import computability.vpvnp.RAMRecordOrder
-import computability.vpvnp.RAMSortCorrect
-import computability.vpvnp.RAMSortPerm
+import Computability.VPVNP.RAMRecordBlocks
+import Computability.VPVNP.RAMRecordIndex
+import Computability.VPVNP.RAMRecordOrder
+import Computability.VPVNP.RAMSortCorrect
+import Computability.VPVNP.RAMSortPerm
 
 /-!
 # Checking the reads after the addressed Batcher sort

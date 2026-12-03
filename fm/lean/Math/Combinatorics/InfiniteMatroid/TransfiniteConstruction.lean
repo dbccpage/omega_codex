@@ -1,5 +1,5 @@
-import combinatorics.infinite_matroid.PrototypeExtension
-import combinatorics.infinite_matroid.Matroid
+import Combinatorics.InfiniteMatroid.PrototypeExtension
+import Combinatorics.InfiniteMatroid.Matroid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterScheduleRoles
-import number_theory.ostmann.construction.ActiveNonbulkCount
+import NumberTheory.Ostmann.Characters.CharacterScheduleRoles
+import NumberTheory.Ostmann.Construction.ActiveNonbulkCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.FixedQuadraticFamily
+import NumberTheory.Ostmann.QuadraticCenter.FixedQuadraticFamily
 
 namespace OAI
 

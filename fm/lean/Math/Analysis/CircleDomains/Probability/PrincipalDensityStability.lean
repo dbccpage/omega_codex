@@ -1,4 +1,4 @@
-import geometry.cannon.beltrami.TwoPointNormalize
+import Geometry.Cannon.Beltrami.TwoPointNormalize
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.CoreGeometry
-import analysis.circle_domains.topology.DiskRemainder
+import Analysis.CircleDomains.Transfer.CoreGeometry
+import Analysis.CircleDomains.Topology.DiskRemainder
 
 namespace OAI
 

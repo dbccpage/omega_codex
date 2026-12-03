@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.PacketRowPencils
-import measure_theory.falconer.measures.WideProductPower
+import MeasureTheory.Falconer.Incidence.PacketRowPencils
+import MeasureTheory.Falconer.Measures.WideProductPower
 
 namespace OAI
 

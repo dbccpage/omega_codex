@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedDiagramEvaluation
-import algebra.finitistic.selected.SelectedImageComparison
+import Algebra.Finitistic.Selected.SelectedDiagramEvaluation
+import Algebra.Finitistic.Selected.SelectedImageComparison
 
 namespace OAI
 noncomputable section

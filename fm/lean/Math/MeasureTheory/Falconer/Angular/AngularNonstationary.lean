@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularIntegrationByParts
-import measure_theory.falconer.angular.AngularTransportBounds
-import measure_theory.falconer.angular.SmoothInverseSine
+import MeasureTheory.Falconer.Angular.AngularIntegrationByParts
+import MeasureTheory.Falconer.Angular.AngularTransportBounds
+import MeasureTheory.Falconer.Angular.SmoothInverseSine
 
 namespace OAI
 

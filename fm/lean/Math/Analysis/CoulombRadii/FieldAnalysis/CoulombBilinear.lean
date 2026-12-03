@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.MeridianMap
-import analysis.coulomb_radii.field_analysis.Rotation
+import Analysis.CoulombRadii.FieldAnalysis.MeridianMap
+import Analysis.CoulombRadii.FieldAnalysis.Rotation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.EntropyPowerFirstVariation
+import Geometry.RCD.Heat.EntropyPowerFirstVariation
 
 namespace OAI
 

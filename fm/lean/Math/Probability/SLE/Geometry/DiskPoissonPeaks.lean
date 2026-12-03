@@ -1,4 +1,4 @@
-import probability.sle.geometry.ConformalDiskExit
+import Probability.SLE.Geometry.ConformalDiskExit
 import Mathlib.Analysis.Complex.Poisson
 
 namespace OAI

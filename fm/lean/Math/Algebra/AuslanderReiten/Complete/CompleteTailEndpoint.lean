@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.complete.CompleteTailFunctor
-import algebra.auslander_reiten.resolutions.ResolutionEndpointIso
-import algebra.auslander_reiten.resolutions.MapResolutionExtMk
+import Algebra.AuslanderReiten.Complete.CompleteTailFunctor
+import Algebra.AuslanderReiten.Resolutions.ResolutionEndpointIso
+import Algebra.AuslanderReiten.Resolutions.MapResolutionExtMk
 
 namespace OAI
 

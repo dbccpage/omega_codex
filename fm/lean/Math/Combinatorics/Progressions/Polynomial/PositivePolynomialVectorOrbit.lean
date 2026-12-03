@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.RealMultidegreeQuotientOrbit
-import combinatorics.progressions.estimates.VectorApproximationPrecomposition
-import combinatorics.progressions.nilpotent.CyclicNiltestApproximation
-import combinatorics.progressions.polynomial.ControlledPositivePolynomialDownsets
+import Combinatorics.Progressions.Estimates.RealMultidegreeQuotientOrbit
+import Combinatorics.Progressions.Estimates.VectorApproximationPrecomposition
+import Combinatorics.Progressions.Nilpotent.CyclicNiltestApproximation
+import Combinatorics.Progressions.Polynomial.ControlledPositivePolynomialDownsets
 
 namespace OAI
 

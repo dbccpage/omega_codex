@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.PresentedAlgebra
-import algebraic_geometry.foundations.scheme.StandardSmoothJacobian
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PresentedAlgebra
+import AlgebraicGeometry.Foundations.Scheme.StandardSmoothJacobian
 
 /-! # Presented Point Differential -/
 

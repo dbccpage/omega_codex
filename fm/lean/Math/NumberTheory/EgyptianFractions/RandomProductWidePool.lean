@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.RandomProductParameters
+import NumberTheory.EgyptianFractions.RandomProductParameters
 
 namespace OAI
 noncomputable section

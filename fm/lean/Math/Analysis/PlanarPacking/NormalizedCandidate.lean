@@ -1,6 +1,6 @@
-import analysis.planar_packing.Basic
-import analysis.planar_packing.Dilation
-import analysis.planar_packing.OriginPositive
+import Analysis.PlanarPacking.Basic
+import Analysis.PlanarPacking.Dilation
+import Analysis.PlanarPacking.OriginPositive
 
 namespace OAI
 

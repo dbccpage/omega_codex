@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.RawLevelNullTrace
-import analysis.circle_domains.modulus.FiniteLevelPayments
-import analysis.circle_domains.rigidity.TraceBandLevel
+import Analysis.CircleDomains.Rigidity.RawLevelNullTrace
+import Analysis.CircleDomains.Modulus.FiniteLevelPayments
+import Analysis.CircleDomains.Rigidity.TraceBandLevel
 
 namespace OAI
 

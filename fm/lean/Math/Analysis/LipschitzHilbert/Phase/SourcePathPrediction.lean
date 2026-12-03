@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePathIntegrand
-import analysis.lipschitz_hilbert.trees.SourceBlockPathMass
+import Analysis.LipschitzHilbert.Trees.SourcePathIntegrand
+import Analysis.LipschitzHilbert.Trees.SourceBlockPathMass
 
 namespace OAI
 

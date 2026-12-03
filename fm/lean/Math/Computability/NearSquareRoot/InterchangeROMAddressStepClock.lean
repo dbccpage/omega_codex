@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressStep
-import computability.near_square_root.InterchangeROMAddressMajorant
+import Computability.NearSquareRoot.InterchangeROMAddressStep
+import Computability.NearSquareRoot.InterchangeROMAddressMajorant
 
 /-! # A common, frozen local price for mixed address programs -/
 

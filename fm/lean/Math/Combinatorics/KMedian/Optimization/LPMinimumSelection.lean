@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.optimization.ComputedNearest
-import combinatorics.k_median.optimization.LPListFacts
+import Combinatorics.KMedian.Optimization.ComputedNearest
+import Combinatorics.KMedian.Optimization.LPListFacts
 
 namespace OAI
 

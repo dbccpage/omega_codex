@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialParameterContinuity
+import Combinatorics.Progressions.Polynomial.PolynomialParameterContinuity
 
 namespace OAI
 

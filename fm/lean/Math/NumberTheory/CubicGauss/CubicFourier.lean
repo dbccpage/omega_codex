@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.cubic_gauss.FiniteOperators
-import number_theory.cubic_gauss.Reciprocity
-import number_theory.cubic_gram.PeriodicPoisson
+import NumberTheory.CubicGauss.FiniteOperators
+import NumberTheory.CubicGauss.Reciprocity
+import NumberTheory.CubicGram.PeriodicPoisson
 
 namespace OAI
 

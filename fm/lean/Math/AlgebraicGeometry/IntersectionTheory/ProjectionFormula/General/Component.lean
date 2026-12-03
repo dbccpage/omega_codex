@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.SupportedCycle
-import algebraic_geometry.intersection_theory.projection_formula.IntersectionZero
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.SupportedCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntersectionZero
 
 /-! # Component -/
 

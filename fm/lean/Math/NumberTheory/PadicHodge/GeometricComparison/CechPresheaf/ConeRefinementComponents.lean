@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeRefinement
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeRefinement
 
 /-! # Cone Refinement Components -/
 

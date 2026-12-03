@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.ColoredDual
+import Combinatorics.Hamiltonian.ColoredDual
 
 namespace OAI
 

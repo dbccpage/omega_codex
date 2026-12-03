@@ -1,5 +1,5 @@
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The original selector seats fit every actual dated host and group rectangle -/

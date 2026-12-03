@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalNormalize
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalNormalize
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import geometry.nodal_sets.charts.AdaptedChartFamilyLemmas
+import Geometry.NodalSets.Charts.AdaptedChartFamilyLemmas
 
 namespace OAI
 

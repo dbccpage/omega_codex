@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.FixedStoppedUpperProbability
-import computability.perfect_completeness.reduction.FixedStoppedContradiction
-import computability.perfect_completeness.reduction.FixedStoppedPair
+import Computability.PerfectCompleteness.Decoding.FixedStoppedUpperProbability
+import Computability.PerfectCompleteness.Reduction.FixedStoppedContradiction
+import Computability.PerfectCompleteness.Reduction.FixedStoppedPair
 
 namespace OAI
 

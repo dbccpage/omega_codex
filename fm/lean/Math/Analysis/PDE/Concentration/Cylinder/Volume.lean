@@ -1,5 +1,5 @@
-import analysis.pde.concentration.cylinder.Coordinates
-import analysis.pde.concentration.PolarIntegral
+import Analysis.PDE.Concentration.Cylinder.Coordinates
+import Analysis.PDE.Concentration.PolarIntegral
 
 namespace OAI.Analysis.PDE.Concentration
 

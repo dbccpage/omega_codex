@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCup
-import algebraic_topology.products.CupCohomologyAlgebra
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCup
+import AlgebraicTopology.Products.CupCohomologyAlgebra
 
 /-! # Rational Cup Unit -/
 

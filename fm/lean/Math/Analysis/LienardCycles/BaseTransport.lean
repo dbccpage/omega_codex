@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.QuadraticSlices
+import Analysis.LienardCycles.QuadraticSlices
 
 namespace OAI
 

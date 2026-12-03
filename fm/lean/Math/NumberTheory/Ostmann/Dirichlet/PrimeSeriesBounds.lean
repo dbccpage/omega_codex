@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.PrimeLogDerivative
-import number_theory.ostmann.dirichlet.PrimeSeriesDefinitions
+import NumberTheory.Ostmann.Dirichlet.PrimeLogDerivative
+import NumberTheory.Ostmann.Dirichlet.PrimeSeriesDefinitions
 
 namespace OAI
 

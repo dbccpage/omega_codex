@@ -1,4 +1,4 @@
-import geometry.hirsch.Stock
+import Geometry.Hirsch.Stock
 
 noncomputable section
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularRay
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularRay
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 
 namespace OAI

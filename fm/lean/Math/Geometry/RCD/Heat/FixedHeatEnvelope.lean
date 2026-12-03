@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatEnvelope
+import Geometry.RCD.Heat.CompactHeatEnvelope
 
 namespace OAI
 

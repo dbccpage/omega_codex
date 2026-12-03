@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LocalizedLogSaving
-import number_theory.cubic_moment.estimates.ThinCellStoppedBilinear
+import NumberTheory.CubicMoment.Estimates.LocalizedLogSaving
+import NumberTheory.CubicMoment.Estimates.ThinCellStoppedBilinear
 
 namespace OAI
 

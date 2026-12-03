@@ -1,6 +1,6 @@
-import combinatorics.discrete_convexity.WeightedCover
-import combinatorics.discrete_convexity.FourierGlobalBound
-import combinatorics.discrete_convexity.SignedArrays
+import Combinatorics.DiscreteConvexity.WeightedCover
+import Combinatorics.DiscreteConvexity.FourierGlobalBound
+import Combinatorics.DiscreteConvexity.SignedArrays
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ReindexedGrading
-import algebraic_geometry.hilbert_scheme.presentations.cech.ExactLeft
+import AlgebraicGeometry.HilbertScheme.Presentations.ReindexedGrading
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.ExactLeft
 
 /-! # Shifted Cech -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.cm.PeriodTorus
-import analysis.differential_forms.manifold.Derivative
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodTorus
+import Analysis.DifferentialForms.Manifold.Derivative
 
 /-! # Period Real Torus -/
 

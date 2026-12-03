@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.MinorOrder
-import optimization.linear_programming.elimination.Basic
-import optimization.linear_programming.compression.ProxyOracle
-import optimization.linear_programming.compression.AdaptiveRequests
+import Optimization.LinearProgramming.Compression.MinorOrder
+import Optimization.LinearProgramming.Elimination.Basic
+import Optimization.LinearProgramming.Compression.ProxyOracle
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
 
 /-! The concrete determinant magnitudes, a proxy fixed independently of the order of requests,
 and simultaneous clipping and restart bounds on all transcripts for two rational matrices. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.SummandOperators
-import number_theory.padic_hodge.ExtremeSlopesNewtonSummands
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.SummandOperators
+import NumberTheory.PadicHodge.ExtremeSlopesNewtonSummands
 
 /-! # Purity -/
 

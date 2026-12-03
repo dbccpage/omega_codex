@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.SheafAugmentationZero
-import number_theory.padic_hodge.integral_comparison.bounded_open.Sheaves
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafAugmentationZero
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Sheaves
 
 /-! # Pullback Augmentation -/
 

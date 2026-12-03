@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.probability.Marking
-import combinatorics.matching_count.algorithm.RelabelWeights
-import combinatorics.matching_count.sampling.RelabelMarking
+import Combinatorics.MatchingCount.Probability.Marking
+import Combinatorics.MatchingCount.Algorithm.RelabelWeights
+import Combinatorics.MatchingCount.Sampling.RelabelMarking
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.CoordinateCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.LinearCoordinateChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.PointNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.CoordinateCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.LinearCoordinateChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.PointNormalization
 
 /-! # Embedding Coverage -/
 

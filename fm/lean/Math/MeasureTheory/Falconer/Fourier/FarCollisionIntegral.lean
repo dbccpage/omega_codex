@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.FarOriginalPartition
-import measure_theory.falconer.fourier.FarTestedIntegral
-import measure_theory.falconer.shells.FarPositiveSum
+import MeasureTheory.Falconer.Estimates.FarOriginalPartition
+import MeasureTheory.Falconer.Fourier.FarTestedIntegral
+import MeasureTheory.Falconer.Shells.FarPositiveSum
 
 namespace OAI
 

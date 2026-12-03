@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.transport.AeActionData
-import geometry.weak_hessian.local_bounds.BoundedMulLp
-import geometry.weak_hessian.local_bounds.MulBounded
-import geometry.weak_hessian.measure.AeMinimumDominated
+import Geometry.WeakHessian.Transport.AeActionData
+import Geometry.WeakHessian.LocalBounds.BoundedMulLp
+import Geometry.WeakHessian.LocalBounds.MulBounded
+import Geometry.WeakHessian.Measure.AeMinimumDominated
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.arithmetic.NaiveAlgorithm
+import LinearAlgebra.MatrixMultiplication.Arithmetic.NaiveAlgorithm
 
 /-! # Formal polynomial semantics for division-free arithmetic circuits
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.decoding.Training
-import combinatorics.ramsey_five.geometry.PeelingGeometry
-import combinatorics.ramsey_five.probability.UniformTails
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Decoding.Training
+import Combinatorics.RamseyFive.Geometry.PeelingGeometry
+import Combinatorics.RamseyFive.Probability.UniformTails
 
 namespace OAI
 

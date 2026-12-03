@@ -1,6 +1,6 @@
-import analysis.pureness.comparison.SpatialCompactTensor
-import analysis.pureness.comparison.MatrixUnitCorners
-import analysis.pureness.comparison.FaithfulGNS
+import Analysis.Pureness.Comparison.SpatialCompactTensor
+import Analysis.Pureness.Comparison.MatrixUnitCorners
+import Analysis.Pureness.Comparison.FaithfulGNS
 
 namespace OAI
 noncomputable section

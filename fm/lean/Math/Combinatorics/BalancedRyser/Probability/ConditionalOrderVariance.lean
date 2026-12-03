@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.PermutationSubsetLaw
-import combinatorics.balanced_ryser.probability.UncoveredSubsetVariance
+import Combinatorics.BalancedRyser.Probability.PermutationSubsetLaw
+import Combinatorics.BalancedRyser.Probability.UncoveredSubsetVariance
 
 namespace OAI
 

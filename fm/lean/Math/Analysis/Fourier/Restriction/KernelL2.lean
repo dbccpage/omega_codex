@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.GramKernel
+import Analysis.Fourier.Restriction.GramKernel
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

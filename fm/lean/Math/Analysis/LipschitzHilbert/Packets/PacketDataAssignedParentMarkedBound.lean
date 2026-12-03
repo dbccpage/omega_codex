@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataOriginalParentMarkedPath
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedVertexPath
+import Analysis.LipschitzHilbert.Packets.PacketDataOriginalParentMarkedPath
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedVertexPath
 
 namespace OAI
 

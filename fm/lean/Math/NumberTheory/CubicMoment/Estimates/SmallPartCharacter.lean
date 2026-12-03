@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmallPrimeParts
-import number_theory.cubic_moment.estimates.ResidueProducts
-import number_theory.cubic_moment.estimates.LogSmoothWeights
+import NumberTheory.CubicMoment.Estimates.SmallPrimeParts
+import NumberTheory.CubicMoment.Estimates.ResidueProducts
+import NumberTheory.CubicMoment.Estimates.LogSmoothWeights
 
 namespace OAI
 

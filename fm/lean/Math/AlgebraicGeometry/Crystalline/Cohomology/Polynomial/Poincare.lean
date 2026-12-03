@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialPoincare
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialPoincare
 
 /-! # Poincare -/
 

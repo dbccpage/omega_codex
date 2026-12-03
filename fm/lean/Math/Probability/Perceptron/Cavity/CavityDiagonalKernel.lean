@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityNormalizedIncrement
+import Probability.Perceptron.Cavity.CavityNormalizedIncrement
 
 namespace OAI
 

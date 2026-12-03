@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialFamily
-import linear_algebra.matrix_multiplication.field_construction.ConstructionLabels
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialFamily
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ConstructionLabels
 
 namespace OAI
 

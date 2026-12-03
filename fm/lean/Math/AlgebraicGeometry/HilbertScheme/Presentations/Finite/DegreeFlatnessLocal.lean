@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.PresentationLifts
-import algebraic_geometry.hilbert_scheme.presentations.projective.Flatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.PresentationLifts
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Flatness
 
 /-! # Degree Flatness Local -/
 

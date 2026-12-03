@@ -1,5 +1,5 @@
-import probability.matroid_secretary.weights.ZeroBenchmark
-import probability.matroid_secretary.secretary.Execution
+import Probability.MatroidSecretary.Weights.ZeroBenchmark
+import Probability.MatroidSecretary.Secretary.Execution
 
 namespace OAI
 

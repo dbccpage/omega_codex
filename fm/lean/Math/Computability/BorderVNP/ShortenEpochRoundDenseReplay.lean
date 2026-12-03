@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochRoundDenseRecords
-import computability.border_vnp.ShortenEpochRoundTrackedRecords
-import computability.border_vnp.PackedHistoryDenseProgram
+import Computability.BorderVNP.ShortenEpochRoundDenseRecords
+import Computability.BorderVNP.ShortenEpochRoundTrackedRecords
+import Computability.BorderVNP.PackedHistoryDenseProgram
 
 /-!
 # Replaying actual retained records through a publicly normalized program

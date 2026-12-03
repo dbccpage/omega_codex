@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ToInjective
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ToInjective
 
 /-! # To Injective Quasi Iso -/
 

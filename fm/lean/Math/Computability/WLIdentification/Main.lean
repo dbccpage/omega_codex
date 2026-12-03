@@ -1,4 +1,4 @@
-import computability.wl_identification.Hardness
+import Computability.WLIdentification.Hardness
 
 namespace OAI
 

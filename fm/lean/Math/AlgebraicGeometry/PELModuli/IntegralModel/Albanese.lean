@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.GeneratingWords
+import AlgebraicGeometry.Albanese.Construction.GeneratingWords
 import Lean.Util.CollectAxioms
 
 /-! # Albanese -/

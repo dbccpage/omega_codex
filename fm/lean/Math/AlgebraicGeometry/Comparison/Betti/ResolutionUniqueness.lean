@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ResolutionExactImage
+import AlgebraicGeometry.Comparison.Betti.ResolutionExactImage
 import Mathlib.CategoryTheory.Abelian.Injective.Ext
 import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
 

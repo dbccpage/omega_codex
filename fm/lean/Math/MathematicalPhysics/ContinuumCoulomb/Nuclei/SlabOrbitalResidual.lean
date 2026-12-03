@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedMomentTail
-import mathematical_physics.continuum_coulomb.nuclei.SlabInterior
-import mathematical_physics.continuum_coulomb.nuclei.SlabRegularity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedMomentTail
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabInterior
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabRegularity
 
 namespace OAI
 

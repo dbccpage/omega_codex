@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Matching
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryEq
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Matching
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryEq
 
 /-! # Descended Invariance -/
 

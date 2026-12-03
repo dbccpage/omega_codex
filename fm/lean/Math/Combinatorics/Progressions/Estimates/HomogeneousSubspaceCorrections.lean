@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RealSubspaceIntersectionCorrections
-import combinatorics.progressions.lattices.DerivativeLatticeDivision
-import combinatorics.progressions.polynomial.ControlledSubspaceCorrectionPolynomials
+import Combinatorics.Progressions.Estimates.RealSubspaceIntersectionCorrections
+import Combinatorics.Progressions.Lattices.DerivativeLatticeDivision
+import Combinatorics.Progressions.Polynomial.ControlledSubspaceCorrectionPolynomials
 
 namespace OAI
 

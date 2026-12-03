@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.Segments
+import Geometry.Convex.GeneralMahler.Linear.Segments
 
 namespace OAI
 /-! Positive endpoint functional Nu. -/

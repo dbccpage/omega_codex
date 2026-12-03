@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.LatticeHyperplaneBasis
+import Combinatorics.Progressions.Lattices.LatticeHyperplaneBasis
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.RelativeStructureIntrinsic
-import algebraic_geometry.formal_geometry.completion.BaseCechGlobalSections
-import algebraic_geometry.formal_geometry.completion.CochainScalarRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.RelativeStructureIntrinsic
+import AlgebraicGeometry.FormalGeometry.Completion.BaseCechGlobalSections
+import AlgebraicGeometry.FormalGeometry.Completion.CochainScalarRestriction
 
 /-! # Relative Cech Zero Cycles -/
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.TensorModelTopology
-import representation_theory.weil.unitary_splitting.QuadraticNorm
+import RepresentationTheory.Weil.UnitarySplitting.TensorModelTopology
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticNorm
 
 /-! # Tensor Frame Coordinates -/
 

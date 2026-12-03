@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ShiftedGradedCalculus
+import Combinatorics.Progressions.Estimates.ShiftedGradedCalculus
 
 namespace OAI
 

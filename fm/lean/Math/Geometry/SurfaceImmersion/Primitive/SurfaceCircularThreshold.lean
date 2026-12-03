@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.ActualFixedFrameLoop
-import geometry.surface_immersion.primitive.LocalCircularFamilyThreshold
+import Geometry.SurfaceImmersion.Primitive.ActualFixedFrameLoop
+import Geometry.SurfaceImmersion.Primitive.LocalCircularFamilyThreshold
 
 namespace OAI
 

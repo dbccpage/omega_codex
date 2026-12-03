@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.KanFibres
-import algebraic_geometry.crystalline.cohomology.SheafInjectives
-import number_theory.padic_hodge.integral_comparison.FlatModuleKanExtension
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.KanFibres
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.FlatModuleKanExtension
 
 /-! # Restriction Injectives -/
 

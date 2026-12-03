@@ -1,4 +1,4 @@
-import computability.star_height.Height
+import Computability.StarHeight.Height
 
 namespace OAI
 

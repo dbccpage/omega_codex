@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.LogDerivativeRight
-import number_theory.prime_gaps.PrincipalGrowth
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
+import NumberTheory.PrimeGaps.PrincipalGrowth
 
 namespace OAI
 

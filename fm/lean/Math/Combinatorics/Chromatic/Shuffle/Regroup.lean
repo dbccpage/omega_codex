@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Interaction
-import combinatorics.chromatic.shuffle.DimensionEquivS
+import Combinatorics.Chromatic.Shuffle.Interaction
+import Combinatorics.Chromatic.Shuffle.DimensionEquivS
 
 namespace OAI
 

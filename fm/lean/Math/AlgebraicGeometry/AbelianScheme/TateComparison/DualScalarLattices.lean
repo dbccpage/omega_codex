@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Local
+import AlgebraicGeometry.AbelianScheme.TateComparison.Local
 
 /-! # Dual Scalar Lattices -/
 

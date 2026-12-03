@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BlockData
-import algebraic_geometry.intersection_theory.projection_formula.projection.PointCongruence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BlockData
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.PointCongruence
 
 /-! # Block Support -/
 

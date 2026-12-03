@@ -1,6 +1,6 @@
-import algebra.finitistic.rectification.VertexProjectives
-import algebra.finitistic.encoding.QuadraticEncoding
-import algebra.finitistic.localization.TwoConeVerdier
+import Algebra.Finitistic.Rectification.VertexProjectives
+import Algebra.Finitistic.Encoding.QuadraticEncoding
+import Algebra.Finitistic.Localization.TwoConeVerdier
 
 namespace OAI
 noncomputable section

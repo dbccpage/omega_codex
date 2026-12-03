@@ -1,4 +1,4 @@
-import topology.coarse_assembly.BoundedFamilySubdivision
+import Topology.CoarseAssembly.BoundedFamilySubdivision
 
 namespace OAI
 

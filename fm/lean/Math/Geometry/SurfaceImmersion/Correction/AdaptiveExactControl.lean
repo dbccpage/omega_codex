@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AdaptiveExactCorrection
-import geometry.surface_immersion.correction.AtlasCorrectionBudget
+import Geometry.SurfaceImmersion.Correction.AdaptiveExactCorrection
+import Geometry.SurfaceImmersion.Correction.AtlasCorrectionBudget
 
 namespace OAI
 

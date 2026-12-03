@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.FilteredShellEndgame
-import measure_theory.falconer.shells.ShellSummability
+import MeasureTheory.Falconer.Shells.FilteredShellEndgame
+import MeasureTheory.Falconer.Shells.ShellSummability
 
 namespace OAI
 

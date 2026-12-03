@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.energy.RawFunction
-import geometry.cannon.energy.StripCrossing
-import geometry.cannon.modulus.ModulusEnergy
+import Geometry.Cannon.Energy.RawFunction
+import Geometry.Cannon.Energy.StripCrossing
+import Geometry.Cannon.Modulus.ModulusEnergy
 
 namespace OAI
 

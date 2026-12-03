@@ -1,5 +1,5 @@
-import geometry.rcd.transport.NearbyPlanCompression
-import geometry.rcd.coordinates.RegularQuadraticMidpoints
+import Geometry.RCD.Transport.NearbyPlanCompression
+import Geometry.RCD.Coordinates.RegularQuadraticMidpoints
 
 namespace OAI
 

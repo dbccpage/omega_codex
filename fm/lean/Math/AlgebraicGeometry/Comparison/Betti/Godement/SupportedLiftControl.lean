@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.godement.LocalSumIdentity
+import AlgebraicGeometry.Comparison.Betti.Godement.LocalSumIdentity
 
 /-! # Supported Lift Control -/
 

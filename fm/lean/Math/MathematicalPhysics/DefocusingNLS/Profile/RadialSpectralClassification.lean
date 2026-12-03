@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialStripClassification
-import mathematical_physics.defocusing_nls.profile.RadialSpectralConjugation
-import mathematical_physics.defocusing_nls.profile.RadialSpectralUpper
+import MathematicalPhysics.DefocusingNLS.Profile.RadialStripClassification
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralConjugation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralUpper
 
 namespace OAI
 

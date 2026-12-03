@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.GluedNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.GluedNaturality
 
 /-! # Glued Charts -/
 

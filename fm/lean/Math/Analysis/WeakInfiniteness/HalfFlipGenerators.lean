@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CentralOInfinityCopies
-import analysis.weak_infiniteness.HalfFlipCriterion
-import analysis.weak_infiniteness.TensorFlipEquivalence
+import Analysis.WeakInfiniteness.CentralOInfinityCopies
+import Analysis.WeakInfiniteness.HalfFlipCriterion
+import Analysis.WeakInfiniteness.TensorFlipEquivalence
 
 namespace OAI
 

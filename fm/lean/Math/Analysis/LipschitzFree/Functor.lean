@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.Evaluation
+import Analysis.LipschitzFree.Evaluation
 
 namespace OAI
 

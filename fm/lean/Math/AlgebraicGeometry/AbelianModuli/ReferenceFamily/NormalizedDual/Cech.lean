@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameDualCech
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.Transition
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.CoefficientReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameDualCech
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.Transition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.CoefficientReduction
 
 /-! # Cech -/
 

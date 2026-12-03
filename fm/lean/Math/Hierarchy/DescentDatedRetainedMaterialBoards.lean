@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMatchedPrefixBoards
-import hierarchy.DescentDatedMaterialSourceRun
+import Hierarchy.DescentDatedMatchedPrefixBoards
+import Hierarchy.DescentDatedMaterialSourceRun
 
 namespace OAI
 /-! # A single retained native material image supplies all raw and matched source rows -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.DatumIdentities
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PrincipalGeometricTheta
-import representation_theory.hecke.IntrinsicDatum
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.DatumIdentities
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PrincipalGeometricTheta
+import RepresentationTheory.Hecke.IntrinsicDatum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteCoordinates
 
 /-! # Level Projection -/
 

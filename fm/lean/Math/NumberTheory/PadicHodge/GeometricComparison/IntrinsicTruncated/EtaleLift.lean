@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Nilpotence
-import number_theory.padic_hodge.integral_comparison.intrinsic.FrobeniusShiftDegree
-import number_theory.padic_hodge.integral_comparison.finite_etale.SourceLift
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Nilpotence
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.FrobeniusShiftDegree
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SourceLift
 
 /-! # Etale Lift -/
 

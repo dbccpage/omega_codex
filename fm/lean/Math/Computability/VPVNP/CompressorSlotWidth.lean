@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotWidthScan
-import computability.vpvnp.CompressorSlotBaseLookup
-import computability.vpvnp.ShrinkPayload
+import Computability.VPVNP.CompressorSlotWidthScan
+import Computability.VPVNP.CompressorSlotBaseLookup
+import Computability.VPVNP.ShrinkPayload
 
 /-!
 # Width lookup on the sorted shrinking output

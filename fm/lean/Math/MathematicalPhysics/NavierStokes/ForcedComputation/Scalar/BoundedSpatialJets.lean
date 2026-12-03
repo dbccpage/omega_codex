@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedDerivativeGraph
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedDerivativeGraph
 import Mathlib.Analysis.Normed.Module.Multilinear.Curry
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 

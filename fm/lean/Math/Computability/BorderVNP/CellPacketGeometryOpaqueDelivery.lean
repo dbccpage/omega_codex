@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRoutingPlaced
-import computability.border_vnp.TransmissionReceivedPrivate
-import computability.border_vnp.CellPacketSiteTail
+import Computability.BorderVNP.PackedRoutingPlaced
+import Computability.BorderVNP.TransmissionReceivedPrivate
+import Computability.BorderVNP.CellPacketSiteTail
 
 /-! # The physical read address of an opaque cell-packet box
 

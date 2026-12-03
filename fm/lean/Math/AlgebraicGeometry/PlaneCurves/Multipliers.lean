@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
-import algebraic_geometry.plane_curves.Gluing
+import AlgebraicGeometry.PlaneCurves.Gluing
 
 namespace OAI
 

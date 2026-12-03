@@ -1,6 +1,6 @@
-import hierarchy.DescentBaseDepthRAM
-import hierarchy.DescentBaseDepthBill
-import hierarchy.DescentMeasuredPriming
+import Hierarchy.DescentBaseDepthRAM
+import Hierarchy.DescentBaseDepthBill
+import Hierarchy.DescentMeasuredPriming
 
 namespace OAI
 /-! # Computing and installing the resident depth lane from the preceding

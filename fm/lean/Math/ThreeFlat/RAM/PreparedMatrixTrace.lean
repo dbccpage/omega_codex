@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalPreparedMatrix
-import three_flat.diagonal.TracePreparedTape
-import three_flat.diagonal.NativeTrace
+import ThreeFlat.RAM.PhysicalPreparedMatrix
+import ThreeFlat.Diagonal.TracePreparedTape
+import ThreeFlat.Diagonal.NativeTrace
 
 namespace OAI
 /-! # Open paired trace of the real H evaluator has exactly its approximating-matrix coefficient -/

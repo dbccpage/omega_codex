@@ -1,4 +1,4 @@
-import number_theory.power_free.HilbertSimplex
+import NumberTheory.PowerFree.HilbertSimplex
 
 namespace OAI
 

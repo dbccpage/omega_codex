@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.ScalarDistributionalLimit
-import analysis.circle_domains.sobolev.ScalarWeakEnergy
+import Analysis.CircleDomains.Uniformization.ScalarDistributionalLimit
+import Analysis.CircleDomains.Sobolev.ScalarWeakEnergy
 
 namespace OAI
 

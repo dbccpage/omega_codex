@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedUnaryPages
-import hierarchy.DescentOrdinaryRoleRetile
+import Hierarchy.DescentPackedUnaryPages
+import Hierarchy.DescentOrdinaryRoleRetile
 
 namespace OAI
 /-! All occupied recipe nodes under the original positive role token convention. -/

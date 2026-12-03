@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.dyadic.Cover
-import analysis.fourier.wave.Basic
+import Analysis.Fourier.SquareFunction.Dyadic.Cover
+import Analysis.Fourier.Wave.Basic
 
 open OAI.Analysis.Fourier.Wave
 

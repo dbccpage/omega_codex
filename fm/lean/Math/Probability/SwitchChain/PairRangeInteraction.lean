@@ -1,5 +1,5 @@
-import probability.switch_chain.OrthogonalPairResampling
-import probability.switch_chain.ProjectionRangeInteraction
+import Probability.SwitchChain.OrthogonalPairResampling
+import Probability.SwitchChain.ProjectionRangeInteraction
 
 namespace OAI
 

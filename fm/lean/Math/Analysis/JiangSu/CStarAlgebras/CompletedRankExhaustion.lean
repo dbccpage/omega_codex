@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.matrix_algebras.CornerCompletion
-import analysis.jiang_su.c_star_algebras.CompletedRankClosure
-import analysis.jiang_su.comparison.CompletedRankComparison
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.MatrixAlgebras.CornerCompletion
+import Analysis.JiangSu.CStarAlgebras.CompletedRankClosure
+import Analysis.JiangSu.Comparison.CompletedRankComparison
 
 namespace OAI
 

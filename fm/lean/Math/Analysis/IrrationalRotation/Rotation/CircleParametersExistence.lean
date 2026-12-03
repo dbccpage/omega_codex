@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleParameterRecursion
-import analysis.irrational_rotation.sampling.CircleSamplingStageSupply
+import Analysis.IrrationalRotation.Rotation.CircleParameterRecursion
+import Analysis.IrrationalRotation.Sampling.CircleSamplingStageSupply
 
 namespace OAI
 

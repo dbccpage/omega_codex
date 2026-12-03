@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ComparisonEquivalenceBudget
-import combinatorics.progressions.dynamics.DilationBudgets
-import combinatorics.progressions.dynamics.MultilinearityBudgets
+import Combinatorics.Progressions.Dynamics.ComparisonEquivalenceBudget
+import Combinatorics.Progressions.Dynamics.DilationBudgets
+import Combinatorics.Progressions.Dynamics.MultilinearityBudgets
 
 namespace OAI
 

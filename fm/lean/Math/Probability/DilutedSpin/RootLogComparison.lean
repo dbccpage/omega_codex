@@ -1,5 +1,5 @@
-import probability.diluted_spin.FunctionalStability
-import probability.diluted_spin.SameInsertionAverage
+import Probability.DilutedSpin.FunctionalStability
+import Probability.DilutedSpin.SameInsertionAverage
 
 namespace OAI
 

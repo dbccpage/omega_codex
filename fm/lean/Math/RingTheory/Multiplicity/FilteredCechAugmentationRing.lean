@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TensorTotalHomologyProperty
+import RingTheory.Multiplicity.TensorTotalHomologyProperty
 
 namespace OAI
 

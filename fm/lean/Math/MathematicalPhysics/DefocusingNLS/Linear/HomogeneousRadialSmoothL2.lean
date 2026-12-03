@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialIdentification
-import mathematical_physics.defocusing_nls.linear.HomogeneousFastTail
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialIdentification
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFastTail
 
 namespace OAI
 

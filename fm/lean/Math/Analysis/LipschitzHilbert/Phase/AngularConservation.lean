@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularGrid
+import Analysis.LipschitzHilbert.Phase.AngularGrid
 
 namespace OAI
 

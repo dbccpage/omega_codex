@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryGeometryExecute
+import Computability.BorderVNP.PackedHistoryGeometryExecute
 
 /-! # Every substituted pin choice reaches the geometry table with its real copied profile
 

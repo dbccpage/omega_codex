@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsOnlineRun
-import computability.vpvnp.LiveDeterministicPaths
+import Computability.VPVNP.CompressorRecordsOnlineRun
+import Computability.VPVNP.LiveDeterministicPaths
 
 /-! # Recovering online calendar boundaries from arbitrary native branch tapes
 

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.CircleTruncation
-import analysis.irrational_rotation.rotation.CircleTruncationMass
-import analysis.irrational_rotation.rotation.CircleTruncationIntegral
-import analysis.irrational_rotation.rotation.ParameterPositiveDiagonal
+import Analysis.IrrationalRotation.Model.CircleTruncation
+import Analysis.IrrationalRotation.Rotation.CircleTruncationMass
+import Analysis.IrrationalRotation.Rotation.CircleTruncationIntegral
+import Analysis.IrrationalRotation.Rotation.ParameterPositiveDiagonal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldHeightSupport
-import probability.invariant_ising.fields.FieldVaryingContinuity
+import Probability.InvariantIsing.Fields.FieldHeightSupport
+import Probability.InvariantIsing.Fields.FieldVaryingContinuity
 
 namespace OAI
 

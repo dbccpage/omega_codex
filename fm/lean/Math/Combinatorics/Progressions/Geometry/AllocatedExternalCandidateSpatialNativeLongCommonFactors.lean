@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateTaggedPairLongUniformFactors
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateTaggedPairLongUniformFactors
 
 namespace OAI
 

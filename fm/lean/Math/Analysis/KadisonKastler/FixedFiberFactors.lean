@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.MeasurableFiberRepresentations
-import analysis.kadison_kastler.RepresentationCommutantInclusion
-import analysis.kadison_kastler.PublishedCentralDecomposition
-import analysis.kadison_similarity.representation.GlobalFiberRestriction
+import Analysis.KadisonKastler.MeasurableFiberRepresentations
+import Analysis.KadisonKastler.RepresentationCommutantInclusion
+import Analysis.KadisonKastler.PublishedCentralDecomposition
+import Analysis.KadisonSimilarity.Representation.GlobalFiberRestriction
 
 namespace OAI
 

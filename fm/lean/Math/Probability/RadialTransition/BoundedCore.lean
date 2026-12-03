@@ -1,4 +1,4 @@
-import probability.radial_transition.ShellGeometry
+import Probability.RadialTransition.ShellGeometry
 
 namespace OAI
 

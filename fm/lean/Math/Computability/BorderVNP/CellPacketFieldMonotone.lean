@@ -1,4 +1,4 @@
-import computability.border_vnp.CellDirectoryMerge
+import Computability.BorderVNP.CellDirectoryMerge
 
 /-! # Separate scalar bounds for local wire addresses and global gadget identifiers -/
 

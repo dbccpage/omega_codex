@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
-import group_theory.polycyclic_recognition.geometry.ConjugationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.ConjugationFlow
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 import Mathlib.Analysis.Calculus.Deriv.Mul

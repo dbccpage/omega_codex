@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.SupportedEnergyLocality
-import geometry.rcd.sobolev.BochnerMeasureIdentity
-import geometry.rcd.sobolev.SobolevTestFunctional
+import Geometry.RCD.Sobolev.SupportedEnergyLocality
+import Geometry.RCD.Sobolev.BochnerMeasureIdentity
+import Geometry.RCD.Sobolev.SobolevTestFunctional
 
 namespace OAI
 

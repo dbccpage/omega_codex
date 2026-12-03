@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedAveragedCoarseKernelComparison
+import Combinatorics.Progressions.Linear.AllocatedAveragedCoarseKernelComparison
 
 namespace OAI
 

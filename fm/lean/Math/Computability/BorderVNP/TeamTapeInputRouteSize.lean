@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputRoute
+import Computability.BorderVNP.TeamTapeInputRoute
 
 /-! # Decoding the public comparator suffix size on the saved literal
 

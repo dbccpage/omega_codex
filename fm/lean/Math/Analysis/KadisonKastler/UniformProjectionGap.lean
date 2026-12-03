@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PartitionProjectionGap
+import Analysis.KadisonKastler.PartitionProjectionGap
 
 namespace OAI
 

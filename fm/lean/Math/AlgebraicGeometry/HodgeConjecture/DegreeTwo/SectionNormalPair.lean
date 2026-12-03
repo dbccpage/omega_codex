@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.LocalParameterNormalPair
-import algebraic_geometry.hodge_conjecture.degree_two.AffineSectionCoordinates
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorSmooth
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalParameterNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AffineSectionCoordinates
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorSmooth
 
 /-! # Section Normal Pair -/
 

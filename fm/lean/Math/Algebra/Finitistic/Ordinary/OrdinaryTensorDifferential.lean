@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTensorBimoduleComparison
+import Algebra.Finitistic.Ordinary.OrdinaryTensorBimoduleComparison
 
 namespace OAI
 noncomputable section

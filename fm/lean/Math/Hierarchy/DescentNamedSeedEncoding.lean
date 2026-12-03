@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOriginalArchive
-import hierarchy.DescentSeedPrimitiveEncoding
+import Hierarchy.DescentNamedOriginalArchive
+import Hierarchy.DescentSeedPrimitiveEncoding
 
 namespace OAI
 /-! # The seed primitive dictionary in the original named coordinates -/

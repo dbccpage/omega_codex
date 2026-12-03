@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.MetricKernel
+import Combinatorics.SparsestCut.MetricKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSeedFrame
-import computability.border_vnp.PackedInheritedWorkBottomPrepPlan
-import computability.border_vnp.PackedHistorySeedExecution
+import Computability.BorderVNP.PackedFrozenSeedFrame
+import Computability.BorderVNP.PackedInheritedWorkBottomPrepPlan
+import Computability.BorderVNP.PackedHistorySeedExecution
 
 /-! # The augmented initializer of the actual accepted grouped-grid execution -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicResolutionDiagram
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionComplex
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicResolutionDiagram
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionComplex
 
 /-! # Section Bifunctor -/
 

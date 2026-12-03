@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.PlanarCoefficientBudget
-import analysis.lipschitz_hilbert.estimates.PlanarCoefficientNorm
-import analysis.lipschitz_hilbert.packets.LinePacketFamily
+import Analysis.LipschitzHilbert.Estimates.PlanarCoefficientBudget
+import Analysis.LipschitzHilbert.Estimates.PlanarCoefficientNorm
+import Analysis.LipschitzHilbert.Packets.LinePacketFamily
 
 namespace OAI
 

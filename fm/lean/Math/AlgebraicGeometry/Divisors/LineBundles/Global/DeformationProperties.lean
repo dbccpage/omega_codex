@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.QuotientFiber
-import algebraic_geometry.divisors.line_bundles.deformation.FiniteType
+import AlgebraicGeometry.Divisors.LineBundles.QuotientFiber
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.FiniteType
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.Topology.Sets.OpenCover
 

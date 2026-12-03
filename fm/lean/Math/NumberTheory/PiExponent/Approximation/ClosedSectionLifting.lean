@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.NakaiSectionLifting
-import number_theory.pi_exponent.approximation.ClosedThickeningSections
+import NumberTheory.PiExponent.Ampleness.NakaiSectionLifting
+import NumberTheory.PiExponent.Approximation.ClosedThickeningSections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.JetPrograms
+import MathematicalPhysics.AlternatingFlow.JetPrograms
 
 namespace OAI
 

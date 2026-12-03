@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FullMarkedNativeFactorization
-import combinatorics.progressions.polynomial.ControlledMarkedPolynomialFactorization
+import Combinatorics.Progressions.Estimates.FullMarkedNativeFactorization
+import Combinatorics.Progressions.Polynomial.ControlledMarkedPolynomialFactorization
 
 namespace OAI
 

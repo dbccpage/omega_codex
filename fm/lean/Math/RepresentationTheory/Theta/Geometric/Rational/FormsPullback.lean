@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.intrinsic.Action
-import algebraic_geometry.abelian_scheme.tate_comparison.FormsPrimitive
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseProjectivity
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalExtension
+import RepresentationTheory.Theta.Geometric.Intrinsic.Action
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormsPrimitive
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseProjectivity
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalExtension
 
 /-! # Forms Pullback -/
 

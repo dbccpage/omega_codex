@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.H1Neighborhood
-import analysis.pde.weak.elliptic.L2Differentiated
+import Analysis.PDE.Weak.Elliptic.H1Neighborhood
+import Analysis.PDE.Weak.Elliptic.L2Differentiated
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

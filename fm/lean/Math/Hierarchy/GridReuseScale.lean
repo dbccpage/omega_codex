@@ -1,5 +1,5 @@
-import hierarchy.GridDyadicScale
-import hierarchy.GridLensWeights
+import Hierarchy.GridDyadicScale
+import Hierarchy.GridLensWeights
 
 namespace OAI
 /-! # Uniform rescaling for reuse of a grid of arbitrary subpower side length -/

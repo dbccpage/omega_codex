@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.Principal
-import algebraic_geometry.intersection_theory.projection_formula.etale.StalkProperties
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.StalkProperties
 
 /-! # Stalk -/
 

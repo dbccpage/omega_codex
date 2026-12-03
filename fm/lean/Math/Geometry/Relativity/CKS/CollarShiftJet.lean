@@ -1,4 +1,4 @@
-import geometry.relativity.cks.MatrixThreeJets
+import Geometry.Relativity.CKS.MatrixThreeJets
 
 namespace OAI
 

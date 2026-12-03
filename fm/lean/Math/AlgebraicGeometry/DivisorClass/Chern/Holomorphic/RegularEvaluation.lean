@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Modules
-import algebraic_geometry.divisor_class.chern.AnalyticCover
-import algebraic_geometry.hodge_conjecture.cm_extraction.HolomorphicSections
-import algebraic_geometry.betti.ProjectiveCohomology
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Modules
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticCover
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HolomorphicSections
+import AlgebraicGeometry.Betti.ProjectiveCohomology
 
 /-! # Regular Evaluation -/
 

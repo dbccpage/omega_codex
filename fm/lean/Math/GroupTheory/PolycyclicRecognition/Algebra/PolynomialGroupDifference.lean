@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.PolynomialModelExponential
-import group_theory.polycyclic_recognition.algebra.DynkinFiniteDifference
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialModelExponential
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinFiniteDifference
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PetalComparisonTree
-import combinatorics.progressions.linear.AugmentedMatrixSection
+import Combinatorics.Progressions.Estimates.PetalComparisonTree
+import Combinatorics.Progressions.Linear.AugmentedMatrixSection
 
 namespace OAI
 

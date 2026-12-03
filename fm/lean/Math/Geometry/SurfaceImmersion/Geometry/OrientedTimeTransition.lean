@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TransverseReflection
+import Geometry.SurfaceImmersion.Geometry.TransverseReflection
 
 namespace OAI
 

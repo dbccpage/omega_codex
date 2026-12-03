@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeSorting
+import Computability.BorderVNP.TeamTapeSorting
 
 /-! # Checking two virtual sorting blocks on one processor
 

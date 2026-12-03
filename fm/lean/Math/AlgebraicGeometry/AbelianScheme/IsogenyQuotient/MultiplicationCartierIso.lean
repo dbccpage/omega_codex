@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CartierPicardRankIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CartierPicardRankIso
 
 /-! # Multiplication Cartier Iso -/
 

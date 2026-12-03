@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellChainGeometry
+import Analysis.RieszRectifiability.Nets.CellChainGeometry
 
 namespace OAI
 

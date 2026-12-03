@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.NeutralGroup
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.NeutralGroup
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Neutral Functor -/
 

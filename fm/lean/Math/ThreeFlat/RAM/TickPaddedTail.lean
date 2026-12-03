@@ -1,7 +1,7 @@
-import three_flat.ram.TickLUTSeed
-import three_flat.ram.HistoryPadROM
-import three_flat.ram.HistoryPadStores
-import three_flat.ram.TickFuel
+import ThreeFlat.RAM.TickLUTSeed
+import ThreeFlat.RAM.HistoryPadROM
+import ThreeFlat.RAM.HistoryPadStores
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # Finishing a genuine selected row stream at the fixed common slot shape -/

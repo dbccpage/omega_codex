@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.KernelDensity
+import Probability.SKGap.Localization.KernelDensity
 
 namespace OAI
 

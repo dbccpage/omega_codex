@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalRealOperator
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalOscillator
-import algebraic_geometry.hodge_conjecture.theta_cycle.FiniteCoverOperator
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalRealOperator
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalOscillator
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FiniteCoverOperator
 
 /-! # Rational Gaussian Covariance -/
 

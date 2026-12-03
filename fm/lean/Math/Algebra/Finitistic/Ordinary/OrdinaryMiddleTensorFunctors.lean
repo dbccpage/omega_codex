@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryAssociativityNaturality
-import algebra.finitistic.ordinary.OrdinaryFixedTensorFunctor
+import Algebra.Finitistic.Ordinary.OrdinaryAssociativityNaturality
+import Algebra.Finitistic.Ordinary.OrdinaryFixedTensorFunctor
 
 namespace OAI
 noncomputable section

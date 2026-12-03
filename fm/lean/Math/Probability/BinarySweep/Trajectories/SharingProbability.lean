@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.trajectories.SharingWitness
-import probability.binary_sweep.finite_laws.FiniteProductProbability
+import Probability.BinarySweep.Trajectories.SharingWitness
+import Probability.BinarySweep.FiniteLaws.FiniteProductProbability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyTestPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyTestPoints
 
 /-! # Family Pullback Iso -/
 

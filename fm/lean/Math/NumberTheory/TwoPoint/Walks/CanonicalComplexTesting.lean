@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ComplexBlockTesting
+import NumberTheory.TwoPoint.Bounds.ComplexBlockTesting
 
 namespace OAI
 

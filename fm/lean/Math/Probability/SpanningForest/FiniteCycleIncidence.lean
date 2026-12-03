@@ -1,4 +1,4 @@
-import probability.spanning_forest.AlgebraicCycleSpace
+import Probability.SpanningForest.AlgebraicCycleSpace
 
 namespace OAI
 

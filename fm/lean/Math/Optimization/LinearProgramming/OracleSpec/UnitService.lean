@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.IndexOrder
+import Optimization.LinearProgramming.OracleSpec.IndexOrder
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases

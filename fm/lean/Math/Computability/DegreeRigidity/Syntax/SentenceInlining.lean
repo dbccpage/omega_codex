@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.FiniteGraphSatisfaction
-import computability.degree_rigidity.set_models.ElementarySatisfaction
+import Computability.DegreeRigidity.Syntax.FiniteGraphSatisfaction
+import Computability.DegreeRigidity.SetModels.ElementarySatisfaction
 
 namespace OAI
 

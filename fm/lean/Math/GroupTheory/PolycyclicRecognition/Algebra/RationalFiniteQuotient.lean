@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalFiniteCoinvariants
-import group_theory.polycyclic_recognition.finiteness.RationalCoefficientDimensionBound
+import GroupTheory.PolycyclicRecognition.Algebra.RationalFiniteCoinvariants
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalCoefficientDimensionBound
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 
 namespace OAI

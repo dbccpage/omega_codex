@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.PolynomialGaussianTailTendsto
+import Geometry.SmoothYau.Estimates.PolynomialGaussianTailTendsto
 
 namespace OAI
 

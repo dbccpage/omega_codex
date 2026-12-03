@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PointedMatrixProduct
-import analysis.kadison_kastler.SpatialAssociatorTransport
+import Analysis.KadisonKastler.PointedMatrixProduct
+import Analysis.KadisonKastler.SpatialAssociatorTransport
 
 namespace OAI
 

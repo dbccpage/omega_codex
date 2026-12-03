@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.counting.MixerBalance
-import combinatorics.low_space_subset_sum.counting.Representatives
-import combinatorics.matching_psd.TableGeometry
+import Combinatorics.LowSpaceSubsetSum.Counting.MixerBalance
+import Combinatorics.LowSpaceSubsetSum.Counting.Representatives
+import Combinatorics.MatchingPSD.TableGeometry
 
 namespace OAI
 

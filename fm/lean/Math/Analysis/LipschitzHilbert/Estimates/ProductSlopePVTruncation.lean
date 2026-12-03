@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValue
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValue
 
 namespace OAI
 

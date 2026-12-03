@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameUnitCocycle
-import algebraic_geometry.abelian_moduli.reference_family.cech.Add
-import algebraic_geometry.abelian_moduli.reference_family.CommonLineFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameUnitCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Add
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CommonLineFrames
 
 /-! # Holomorphic Tensor -/
 

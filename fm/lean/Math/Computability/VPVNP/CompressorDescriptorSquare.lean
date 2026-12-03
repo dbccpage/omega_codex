@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.PairWorkspace
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.PairWorkspace
 
 /-!
 # Relative square arena for the complete descriptor and evaluation workspaces

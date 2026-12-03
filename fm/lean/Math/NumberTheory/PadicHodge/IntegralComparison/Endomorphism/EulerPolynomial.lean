@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.PullbackPowers
-import number_theory.padic_hodge.integral_comparison.MixedOrbitPolynomial
-import number_theory.padic_hodge.integral_comparison.coherent.TensorPowers
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.PullbackPowers
+import NumberTheory.PadicHodge.IntegralComparison.MixedOrbitPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.TensorPowers
 
 /-! # Euler Polynomial -/
 

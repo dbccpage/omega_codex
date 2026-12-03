@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.ProductPointCoordinates
-import number_theory.padic_hodge.integral_comparison.affine.OrientedPurityTransport
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ProductPointCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Affine.OrientedPurityTransport
 
 /-! # Product Point Scalar -/
 

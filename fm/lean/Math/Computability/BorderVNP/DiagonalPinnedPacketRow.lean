@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCompiledGuardedReadback
-import computability.border_vnp.DiagonalSignedPacketView
+import Computability.BorderVNP.DiagonalCompiledGuardedReadback
+import Computability.BorderVNP.DiagonalSignedPacketView
 
 /-! # Physical subtotals of the original packet decoded by the signed private guard -/
 

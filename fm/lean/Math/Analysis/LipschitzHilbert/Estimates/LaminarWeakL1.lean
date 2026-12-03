@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineNesting
+import Analysis.LipschitzHilbert.Fourier.DyadicLineNesting
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.MeasureTheory.Measure.Continuity
 import Mathlib.Data.Finset.Max

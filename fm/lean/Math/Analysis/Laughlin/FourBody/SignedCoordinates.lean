@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.CoefficientNorm
-import analysis.laughlin.three_body.RankTrace
+import Analysis.Laughlin.FourBody.CoefficientNorm
+import Analysis.Laughlin.ThreeBody.RankTrace
 
 namespace OAI
 

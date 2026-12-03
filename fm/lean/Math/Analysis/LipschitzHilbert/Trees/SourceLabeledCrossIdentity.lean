@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledCrossResidual
-import analysis.lipschitz_hilbert.trees.SourceLabeledStoppingVariation
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCrossResidual
+import Analysis.LipschitzHilbert.Trees.SourceLabeledStoppingVariation
 
 namespace OAI
 

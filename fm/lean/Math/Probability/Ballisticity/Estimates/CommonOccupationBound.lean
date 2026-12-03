@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.OccupationParameters
-import probability.ballisticity.estimates.OccupationAlgebra
-import probability.ballisticity.estimates.ObserverAlmostSure
+import Probability.Ballisticity.Estimates.OccupationParameters
+import Probability.Ballisticity.Estimates.OccupationAlgebra
+import Probability.Ballisticity.Estimates.ObserverAlmostSure
 
 namespace OAI
 

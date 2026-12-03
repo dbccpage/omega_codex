@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.gaussian.Integration
+import Probability.SphericalField.Gaussian.Integration
 
 namespace OAI
 

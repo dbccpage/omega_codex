@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalCalendarFinishSortShape
-import computability.border_vnp.DiagonalCalendarPostRate
-import computability.border_vnp.DiagonalDeployedFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalCalendarFinishSortShape
+import Computability.BorderVNP.DiagonalCalendarPostRate
+import Computability.BorderVNP.DiagonalDeployedFeasiblePost
 
 /-! # The scanner address and finish budgets of the installed calendar task -/
 

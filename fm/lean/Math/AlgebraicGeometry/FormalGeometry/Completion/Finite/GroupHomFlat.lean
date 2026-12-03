@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite.GenericFlatness
-import algebraic_geometry.formal_geometry.completion.FlatTranslation
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.GenericFlatness
+import AlgebraicGeometry.FormalGeometry.Completion.FlatTranslation
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Group Hom Flat -/

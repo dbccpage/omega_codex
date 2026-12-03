@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalAddressBanks
-import hierarchy.DescentTerminalEmitterSpace
-import hierarchy.DescentTerminalEmitterAllocation
-import hierarchy.DescentTerminalAddressInput
-import hierarchy.DescentTerminalEmitterSources
+import Hierarchy.DescentTerminalAddressBanks
+import Hierarchy.DescentTerminalEmitterSpace
+import Hierarchy.DescentTerminalEmitterAllocation
+import Hierarchy.DescentTerminalAddressInput
+import Hierarchy.DescentTerminalEmitterSources
 
 namespace OAI
 /-! # Terminal allocation with inherited physical banks and a single compact literal shelf -/

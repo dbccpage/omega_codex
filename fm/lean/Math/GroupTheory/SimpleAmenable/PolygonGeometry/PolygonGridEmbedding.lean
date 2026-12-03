@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.TupleChartDomain
-import group_theory.simple_amenable.configurations.PolygonGroupoid
-import group_theory.simple_amenable.configurations.PolygonTrackArea
+import GroupTheory.SimpleAmenable.PolygonGeometry.TupleChartDomain
+import GroupTheory.SimpleAmenable.Configurations.PolygonGroupoid
+import GroupTheory.SimpleAmenable.Configurations.PolygonTrackArea
 
 namespace OAI
 

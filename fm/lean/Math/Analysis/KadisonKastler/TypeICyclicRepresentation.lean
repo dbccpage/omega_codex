@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.PublishedTypeIInjectivity
-import analysis.kadison_kastler.ReducingRestriction
-import analysis.factor_generation.Subfactors
-import analysis.factor_generation.FiniteComparison
+import Analysis.KadisonKastler.PublishedTypeIInjectivity
+import Analysis.KadisonKastler.ReducingRestriction
+import Analysis.FactorGeneration.Subfactors
+import Analysis.FactorGeneration.FiniteComparison
 
 namespace OAI
 

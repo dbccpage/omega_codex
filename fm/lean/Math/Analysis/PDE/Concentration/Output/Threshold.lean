@@ -1,4 +1,4 @@
-import analysis.pde.concentration.ParameterStability
+import Analysis.PDE.Concentration.ParameterStability
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

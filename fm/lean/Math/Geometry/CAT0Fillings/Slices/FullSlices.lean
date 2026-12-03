@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slices.Limits
-import geometry.cat0_fillings.slices.NormalBudget
+import Geometry.CAT0Fillings.Slices.Limits
+import Geometry.CAT0Fillings.Slices.NormalBudget
 
 namespace OAI
 

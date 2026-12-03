@@ -1,5 +1,5 @@
-import probability.posterior_replicas.information.KLTools
-import probability.posterior_replicas.kernels.KernelPi
+import Probability.PosteriorReplicas.Information.KLTools
+import Probability.PosteriorReplicas.Kernels.KernelPi
 
 namespace OAI
 

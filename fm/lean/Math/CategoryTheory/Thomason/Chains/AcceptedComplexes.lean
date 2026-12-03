@@ -1,5 +1,5 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.Representation
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Representation
 
 namespace OAI
 

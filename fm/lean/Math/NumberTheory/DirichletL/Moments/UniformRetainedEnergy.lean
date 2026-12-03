@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.UniformReflectionChoices
-import number_theory.dirichlet_l.moments.RetainedComparisonEnergy
-import number_theory.dirichlet_l.moments.UniformReflectionApproximation
+import NumberTheory.DirichletL.Moments.UniformReflectionChoices
+import NumberTheory.DirichletL.Moments.RetainedComparisonEnergy
+import NumberTheory.DirichletL.Moments.UniformReflectionApproximation
 
 namespace OAI
 

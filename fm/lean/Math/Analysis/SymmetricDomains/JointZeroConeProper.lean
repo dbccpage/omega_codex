@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.CocompactChartDiscContinuity
-import analysis.symmetric_domains.LocallySmallSlopeGood
-import analysis.symmetric_domains.SliceApproachingGraphs
+import Analysis.SymmetricDomains.CocompactChartDiscContinuity
+import Analysis.SymmetricDomains.LocallySmallSlopeGood
+import Analysis.SymmetricDomains.SliceApproachingGraphs
 
 namespace OAI
 

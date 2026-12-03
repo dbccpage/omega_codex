@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.AdelicFlow
-import number_theory.prime_packets.AdelicHaarAveraging
+import NumberTheory.PrimePackets.AdelicFlow
+import NumberTheory.PrimePackets.AdelicHaarAveraging
 
 namespace OAI
 

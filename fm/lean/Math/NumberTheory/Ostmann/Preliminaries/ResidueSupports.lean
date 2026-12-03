@@ -1,4 +1,4 @@
-import number_theory.ostmann.Setup
+import NumberTheory.Ostmann.Setup
 
 namespace OAI
 

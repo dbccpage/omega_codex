@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.MainGuard
-import combinatorics.low_space_subset_sum.word.WordSeedModulusExecution
+import Combinatorics.LowSpaceSubsetSum.Search.MainGuard
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedModulusExecution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.PulseCapSeparation
-import geometry.isometric_immersion.darboux.QSegmentDomain
+import Geometry.IsometricImmersion.Caps.PulseCapSeparation
+import Geometry.IsometricImmersion.Darboux.QSegmentDomain
 
 namespace OAI
 

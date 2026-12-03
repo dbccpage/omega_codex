@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACallAccounting
-import computability.border_vnp.RoutingISACallProof
+import Computability.BorderVNP.RoutingISACallAccounting
+import Computability.BorderVNP.RoutingISACallProof
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 /-! # Summing the actual signed paths at owned cells

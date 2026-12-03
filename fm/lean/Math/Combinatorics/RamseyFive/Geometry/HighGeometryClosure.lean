@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.GeometryScaleOrientedLower
-import combinatorics.ramsey_five.geometry.CapturedGlobalRadialMoment
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.GeometryScaleOrientedLower
+import Combinatorics.RamseyFive.Geometry.CapturedGlobalRadialMoment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper.CompactStage
-import algebraic_geometry.hodge_conjecture.degree_two.CompactPointNaturality
+import AlgebraicGeometry.CycleClass.Thom.Proper.CompactStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactPointNaturality
 
 /-! # Compact Proper Cup -/
 

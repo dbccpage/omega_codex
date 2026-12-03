@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.FrameSections
-import number_theory.pi_exponent.approximation.SectionPowerOpens
-import number_theory.pi_exponent.approximation.TensorPure
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Approximation.FrameSections
+import NumberTheory.PiExponent.Approximation.SectionPowerOpens
+import NumberTheory.PiExponent.Approximation.TensorPure
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

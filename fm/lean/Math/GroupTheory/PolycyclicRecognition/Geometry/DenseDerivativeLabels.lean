@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.DenseConvexConstraints
-import group_theory.polycyclic_recognition.geometry.HorizontalDerivativeLabel
+import GroupTheory.PolycyclicRecognition.Analysis.DenseConvexConstraints
+import GroupTheory.PolycyclicRecognition.Geometry.HorizontalDerivativeLabel
 
 namespace OAI
 

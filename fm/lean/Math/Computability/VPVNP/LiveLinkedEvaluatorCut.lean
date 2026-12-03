@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderComplete
-import computability.vpvnp.LiveGroupModeInput
-import computability.vpvnp.LiveConfigGatherImage
+import Computability.VPVNP.LiveHeaderComplete
+import Computability.VPVNP.LiveGroupModeInput
+import Computability.VPVNP.LiveConfigGatherImage
 
 /-!
 # The two ordinary incident cuts of an evaluator tail group

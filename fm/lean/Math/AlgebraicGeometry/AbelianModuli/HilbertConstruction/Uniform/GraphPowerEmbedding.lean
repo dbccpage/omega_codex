@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphPowerBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.FactorizationBasisEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphPowerBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.FactorizationBasisEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
 
 /-! # Graph Power Embedding -/
 

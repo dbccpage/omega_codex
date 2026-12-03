@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVirtualRootBudget
-import computability.vpvnp.PairShrinkAdjacentRows
-import computability.vpvnp.PairShrinkSelectedOccurrence
-import computability.vpvnp.PairShrinkOldHalfAddresses
-import computability.vpvnp.PairShrinkCallCapacity
+import Computability.VPVNP.PairVirtualRootBudget
+import Computability.VPVNP.PairShrinkAdjacentRows
+import Computability.VPVNP.PairShrinkSelectedOccurrence
+import Computability.VPVNP.PairShrinkOldHalfAddresses
+import Computability.VPVNP.PairShrinkCallCapacity
 
 /-! # Physical row bounds for every selected virtual shrinking site
 

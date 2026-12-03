@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteTimedRowBudget
-import computability.border_vnp.TeamSiteTimedCoefficient
-import computability.border_vnp.TeamContractionInstalled
+import Computability.BorderVNP.TeamSiteTimedRowBudget
+import Computability.BorderVNP.TeamSiteTimedCoefficient
+import Computability.BorderVNP.TeamContractionInstalled
 
 /-! # Installing the timed row dictionary on the sewn physical words -/
 

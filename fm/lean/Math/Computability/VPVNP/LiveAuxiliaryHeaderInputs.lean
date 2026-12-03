@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveAuxiliaryHeaderSweep
+import Computability.VPVNP.LiveAuxiliaryHeaderSweep
 
 /-!
 # Linking the seven input arrays to the auxiliary coefficient machine

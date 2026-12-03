@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionComparison
 import Mathlib.Topology.Sheaves.Functors
 
 /-! # Section Modules -/

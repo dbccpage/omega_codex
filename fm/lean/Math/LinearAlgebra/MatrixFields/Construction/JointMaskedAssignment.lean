@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.JointExtraction
-import linear_algebra.matrix_fields.histories.InheritedMaskMargins
-import linear_algebra.matrix_fields.parameters.JointPopulation
+import LinearAlgebra.MatrixFields.Extraction.JointExtraction
+import LinearAlgebra.MatrixFields.Histories.InheritedMaskMargins
+import LinearAlgebra.MatrixFields.Parameters.JointPopulation
 
 namespace OAI
 

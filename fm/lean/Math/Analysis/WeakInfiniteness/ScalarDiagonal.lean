@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.FiniteGroupTensor
-import analysis.weak_infiniteness.FreeFiniteQuotients
-import analysis.weak_infiniteness.TensorDensity
+import Analysis.WeakInfiniteness.FiniteGroupTensor
+import Analysis.WeakInfiniteness.FreeFiniteQuotients
+import Analysis.WeakInfiniteness.TensorDensity
 
 namespace OAI
 

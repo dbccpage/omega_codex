@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorGrowingGeometricLimit
+import Probability.InvariantIsing.Arrays.TensorGrowingGeometricLimit
 
 namespace OAI
 

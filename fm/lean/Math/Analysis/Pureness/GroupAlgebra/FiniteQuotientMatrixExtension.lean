@@ -1,6 +1,6 @@
-import analysis.pureness.group_algebra.FiniteQuotientInclusions
-import analysis.pureness.states.QuotientMatrixCornerLift
-import analysis.pureness.projections.FiniteSpectralTwoQuasitrace
+import Analysis.Pureness.GroupAlgebra.FiniteQuotientInclusions
+import Analysis.Pureness.States.QuotientMatrixCornerLift
+import Analysis.Pureness.Projections.FiniteSpectralTwoQuasitrace
 
 namespace OAI
 noncomputable section

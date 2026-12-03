@@ -1,6 +1,6 @@
-import analysis.fourier.wave.AngularTransform
-import analysis.fourier.wave.Compatibility
-import analysis.fourier.wave.Continuity
+import Analysis.Fourier.Wave.AngularTransform
+import Analysis.Fourier.Wave.Compatibility
+import Analysis.Fourier.Wave.Continuity
 
 open _root_.MeasureTheory FourierTransform
 noncomputable section

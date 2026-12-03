@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPlacedWord
+import Computability.NearSquareRoot.SynchronizedPlacedWord
 
 /-! A bounded primitive word for an axis fiber pass in a full padded block.
 The placement acts only in primary coordinates of the physical axis, even

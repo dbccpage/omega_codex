@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombCalibration
-import mathematical_physics.continuum_coulomb.many_body.GramPenalty
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombCalibration
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.GramPenalty
 
 namespace OAI
 

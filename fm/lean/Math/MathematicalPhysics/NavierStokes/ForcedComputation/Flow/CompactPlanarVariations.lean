@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactPlanarFlow
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarReverseVariations
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactPlanarFlow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarReverseVariations
 
 namespace OAI
 

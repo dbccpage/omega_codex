@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.NeutralPatchFuturePair
+import NumberTheory.DukePrimeDegree.Entropy.NeutralPatchFuturePair
 
 namespace OAI
 

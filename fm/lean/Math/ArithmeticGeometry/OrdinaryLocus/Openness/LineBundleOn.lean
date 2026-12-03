@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorRestriction
 import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-! # Line Bundle On -/

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedDemandProgram
+import Combinatorics.ContingencyTables.Rooted.RootedDemandProgram
 
 namespace OAI
 

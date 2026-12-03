@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.complexes.FiniteSum
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Complexes.FiniteSum
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMEmit
-import hierarchy.TaggedPruning
-import linear_algebra.spectral_books.port_graph.PortChordWidths
+import Hierarchy.ProtocolRAMEmit
+import Hierarchy.TaggedPruning
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
 
 namespace OAI
 /-! # Integer pruning on the triple tables emitted by the protocol controller -/

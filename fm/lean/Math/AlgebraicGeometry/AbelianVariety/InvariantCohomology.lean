@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.AveragingDerivative
-import analysis.differential_forms.manifold.ManifoldDeRham
+import AlgebraicGeometry.AbelianVariety.AveragingDerivative
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
 
 /-! # Invariant Cohomology -/
 

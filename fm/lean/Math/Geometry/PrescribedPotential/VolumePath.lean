@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.SourceTarget
+import Geometry.PrescribedPotential.SourceTarget
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ProductPullback
-import algebraic_geometry.intersection_theory.projection_formula.smooth.CycleComponents
-import algebraic_geometry.intersection_theory.projection_formula.smooth.IntegralCycleDescent
-import algebraic_geometry.intersection_theory.projection_formula.ProductComponentFibers
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ProductPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.CycleComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.IntegralCycleDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductComponentFibers
 
 /-! # Product Cycle Descent -/
 

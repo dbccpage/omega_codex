@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.KernelHilbert
+import Analysis.Fourier.SquareFunction.KernelHilbert
 
 open OAI.Analysis.Fourier.Wave
 

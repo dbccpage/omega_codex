@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffResidualCoefficients
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffResidualCoefficients
 
 namespace OAI
 

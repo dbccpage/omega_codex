@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.GlobalFrameEvaluation
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterProducts
-import algebraic_geometry.picard.poincare_bundle.GlobalVerticalDescentCharacter
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.GlobalFrameEvaluation
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterProducts
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalVerticalDescentCharacter
 
 /-! # Global Frame Products -/
 

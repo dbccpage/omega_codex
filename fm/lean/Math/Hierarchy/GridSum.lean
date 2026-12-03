@@ -1,5 +1,5 @@
-import hierarchy.FlatPrices
-import linear_algebra.spectral_books.PriceOrdinary
+import Hierarchy.FlatPrices
+import LinearAlgebra.SpectralBooks.PriceOrdinary
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

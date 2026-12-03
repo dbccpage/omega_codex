@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RegularThomSourceSheaf
-import algebraic_geometry.hodge_conjecture.degree_two.ThomResolutionDiagram
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularThomSourceSheaf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomResolutionDiagram
 
 /-! # Regular Thom Source Sections -/
 

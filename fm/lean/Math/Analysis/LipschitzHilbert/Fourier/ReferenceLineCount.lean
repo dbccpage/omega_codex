@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularLineCounting
-import analysis.lipschitz_hilbert.estimates.ReferenceException
+import Analysis.LipschitzHilbert.Phase.AngularLineCounting
+import Analysis.LipschitzHilbert.Estimates.ReferenceException
 
 namespace OAI
 

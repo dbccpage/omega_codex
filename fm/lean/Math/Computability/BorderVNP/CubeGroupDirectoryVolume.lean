@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelProducerVolumes
-import computability.border_vnp.PackedCableColumns
+import Computability.BorderVNP.CubeLabelProducerVolumes
+import Computability.BorderVNP.PackedCableColumns
 
 /-! # Incoming width in the published seven-word delivery directory
 

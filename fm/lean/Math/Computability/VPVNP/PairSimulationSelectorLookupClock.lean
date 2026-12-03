@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationReadDecode
+import Computability.VPVNP.PairSimulationReadDecode
 
 /-!
 # Exact instruction counts for one selector lookup

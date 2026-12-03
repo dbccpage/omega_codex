@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.Call
-import optimization.linear_programming.ram.Footprint
-import optimization.linear_programming.primal_dual.Layout
-import optimization.linear_programming.Specification
+import Optimization.LinearProgramming.RAM.Call
+import Optimization.LinearProgramming.RAM.Footprint
+import Optimization.LinearProgramming.PrimalDual.Layout
+import Optimization.LinearProgramming.Specification
 
 /-! Subroutine calls during a single RAM execution.
 The host, original guest, and both installed address ranges precede the LP input. -/

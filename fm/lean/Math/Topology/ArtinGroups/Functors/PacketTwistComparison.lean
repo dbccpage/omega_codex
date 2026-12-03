@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.functors.PacketSwitchMatrix
-import topology.artin_groups.functors.ConeIndexEquiv
-import topology.artin_groups.complexes.ReindexConeIsomorphism
+import Topology.ArtinGroups.Functors.PacketSwitchMatrix
+import Topology.ArtinGroups.Functors.ConeIndexEquiv
+import Topology.ArtinGroups.Complexes.ReindexConeIsomorphism
 
 namespace OAI
 

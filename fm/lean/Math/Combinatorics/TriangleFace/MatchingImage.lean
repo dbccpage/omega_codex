@@ -1,5 +1,5 @@
-import combinatorics.triangle_face.Labels
-import combinatorics.triangle_face.AffineMaps
+import Combinatorics.TriangleFace.Labels
+import Combinatorics.TriangleFace.AffineMaps
 
 namespace OAI
 

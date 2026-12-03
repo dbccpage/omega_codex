@@ -1,6 +1,6 @@
-import analysis.sphere_isometry.BarycentricBasic
+import Analysis.SphereIsometry.BarycentricBasic
 import Mathlib.Data.Finset.Union
-import analysis.sphere_isometry.ProbabilitySimplex
+import Analysis.SphereIsometry.ProbabilitySimplex
 
 namespace OAI
 

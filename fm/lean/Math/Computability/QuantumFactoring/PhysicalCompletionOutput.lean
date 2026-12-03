@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.DyadicCompletion
+import Computability.QuantumFactoring.DyadicCompletion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanActualConjugation
-import group_theory.polycyclic_recognition.analysis.TemplateBoxEnvelopes
-import group_theory.polycyclic_recognition.analysis.TemplateSupportOrder
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualConjugation
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateBoxEnvelopes
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateSupportOrder
 
 namespace OAI
 

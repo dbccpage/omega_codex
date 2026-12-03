@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalConvolutionL1
-import analysis.lipschitz_hilbert.estimates.WeightedCauchySchwarz
+import Analysis.LipschitzHilbert.Fourier.VerticalConvolutionL1
+import Analysis.LipschitzHilbert.Estimates.WeightedCauchySchwarz
 
 namespace OAI
 

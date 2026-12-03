@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.ADGramSlices
+import Analysis.RieszRectifiability.Foundations.ADGramSlices
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib.Analysis.Analytic.Order
 import Mathlib.Tactic.Choose
 import Mathlib.Tactic.FieldSimp
-import algebraic_geometry.plane_curves.AnalyticScaling
-import algebraic_geometry.plane_curves.CoefficientSpaces
-import algebraic_geometry.plane_curves.MultiplierBundles
+import AlgebraicGeometry.PlaneCurves.AnalyticScaling
+import AlgebraicGeometry.PlaneCurves.CoefficientSpaces
+import AlgebraicGeometry.PlaneCurves.MultiplierBundles
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.Resolution
-import number_theory.padic_hodge.integral_comparison.koszul_point.ResolutionHomotopy
-import number_theory.padic_hodge.integral_comparison.koszul_point.HomCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul_point.ScalarAmbient
+import NumberTheory.PadicHodge.IntegralComparison.Principal.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.ResolutionHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.HomCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.ScalarAmbient
 
 /-! # Koszul -/
 

@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.Convexity
+import Analysis.DirectCrouzeix.Convexity
 
 namespace OAI
 

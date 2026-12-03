@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.sphere.layout.Encode
-import linear_algebra.matrix_exponent.sphere.surface.Pull
-import linear_algebra.matrix_exponent.sphere.private.Install
-import linear_algebra.matrix_exponent.sphere.layout.Trie
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+import LinearAlgebra.MatrixExponent.Sphere.Private.Install
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Trie
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-!

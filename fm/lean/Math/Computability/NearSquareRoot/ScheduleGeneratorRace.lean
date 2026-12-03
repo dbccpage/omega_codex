@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorCandidate
+import Computability.NearSquareRoot.ScheduleGeneratorCandidate
 
 /-! # A single literal multitape multiplier from effective staged candidates -/
 

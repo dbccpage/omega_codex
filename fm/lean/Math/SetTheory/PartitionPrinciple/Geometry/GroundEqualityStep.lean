@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.EqualityStepSyntax
+import SetTheory.PartitionPrinciple.Definability.EqualityStepSyntax
 
 namespace OAI
 

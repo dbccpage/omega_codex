@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LowAdditionGeometry
-import number_theory.joint_dickman.amplification.AdditionProgressionInterval
+import NumberTheory.JointDickman.Amplification.LowAdditionGeometry
+import NumberTheory.JointDickman.Amplification.AdditionProgressionInterval
 
 namespace OAI
 

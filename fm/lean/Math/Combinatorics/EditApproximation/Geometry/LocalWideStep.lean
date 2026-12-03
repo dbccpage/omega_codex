@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.GroupInputDependence
+import Combinatorics.EditApproximation.Geometry.GroupInputDependence
 
 namespace OAI
 

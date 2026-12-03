@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.descent.SecondCellParameters
-import number_theory.dirichlet_l.descent.SecondSharpPuncture
-import number_theory.dirichlet_l.descent.PrioritySourceBudget
-import number_theory.dirichlet_l.descent.SourceDepth
+import NumberTheory.DirichletL.Descent.SecondCellParameters
+import NumberTheory.DirichletL.Descent.SecondSharpPuncture
+import NumberTheory.DirichletL.Descent.PrioritySourceBudget
+import NumberTheory.DirichletL.Descent.SourceDepth
 
 namespace OAI
 

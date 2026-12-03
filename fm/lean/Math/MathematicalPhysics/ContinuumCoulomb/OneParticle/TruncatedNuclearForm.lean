@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.TransportedNearForm
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedNearForm
 
 namespace OAI
 

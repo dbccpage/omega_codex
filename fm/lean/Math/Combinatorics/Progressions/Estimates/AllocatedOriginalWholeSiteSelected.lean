@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedOriginalAmbientSelected
-import combinatorics.progressions.geometry.AllocatedSupportedBufferedPhysicalFactorization
+import Combinatorics.Progressions.Estimates.AllocatedOriginalAmbientSelected
+import Combinatorics.Progressions.Geometry.AllocatedSupportedBufferedPhysicalFactorization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RankPreparationProjectedAxisBudget
+import Combinatorics.Progressions.Linear.RankPreparationProjectedAxisBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.PrefixRootConditionals
-import number_theory.duke_prime_degree.geometry.ConjugationTransport
+import NumberTheory.DukePrimeDegree.Entropy.PrefixRootConditionals
+import NumberTheory.DukePrimeDegree.Geometry.ConjugationTransport
 
 namespace OAI
 

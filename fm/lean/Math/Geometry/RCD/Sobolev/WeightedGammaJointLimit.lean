@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeightedGammaL2Continuity
+import Geometry.RCD.Sobolev.WeightedGammaL2Continuity
 
 namespace OAI
 

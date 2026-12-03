@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.LocalInverse
-import measure_theory.falconer.angular.SphereStationaryAssembly
+import MeasureTheory.Falconer.Estimates.LocalInverse
+import MeasureTheory.Falconer.Angular.SphereStationaryAssembly
 
 namespace OAI
 

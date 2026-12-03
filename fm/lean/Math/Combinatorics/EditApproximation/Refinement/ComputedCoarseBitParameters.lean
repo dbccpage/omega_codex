@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseBitParameters
-import combinatorics.edit_approximation.refinement.ComputedCoarseBits
+import Combinatorics.EditApproximation.Coarse.CoarseBitParameters
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseBits
 
 namespace OAI
 

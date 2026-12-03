@@ -1,4 +1,4 @@
-import geometry.symplectic.morse_bounds.SphereCaps
+import Geometry.Symplectic.MorseBounds.SphereCaps
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.CompactMultiplierDerivativeBound2
-import measure_theory.falconer_completion.sphere.SphereChartAmplitudeDerivativeBound2
+import MeasureTheory.FalconerCompletion.Angular.CompactMultiplierDerivativeBound2
+import MeasureTheory.FalconerCompletion.Sphere.SphereChartAmplitudeDerivativeBound2
 
 namespace OAI
 

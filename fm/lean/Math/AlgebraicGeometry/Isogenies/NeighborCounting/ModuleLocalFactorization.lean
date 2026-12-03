@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.ModuleHomGluing
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModuleHomGluing
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.EpiMono
 import Mathlib.CategoryTheory.Limits.Constructions.EpiMono

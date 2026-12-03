@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalLeafDigits
-import hierarchy.DescentTerminalShelfControl
-import three_flat.routing.CallBatches
+import Hierarchy.DescentTerminalLeafDigits
+import Hierarchy.DescentTerminalShelfControl
+import ThreeFlat.Routing.CallBatches
 
 namespace OAI
 /-! # One lookup and one update for a whole short lane of local header fields -/

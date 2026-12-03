@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkCurrentResident
+import Computability.VPVNP.CompressorShrinkCurrentResident
 
 /-! # The shrinking directory produced by the selected native term and placement passes -/
 

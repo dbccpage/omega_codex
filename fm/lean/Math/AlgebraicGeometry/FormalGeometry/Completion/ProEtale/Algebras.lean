@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.CommBaseChange
-import algebraic_geometry.formal_geometry.completion.ProetalePullback
+import AlgebraicGeometry.FormalGeometry.Completion.CommBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.ProetalePullback
 import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-! # Algebras -/

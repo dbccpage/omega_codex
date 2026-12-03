@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.BoundedScalarFillings
+import Analysis.CircleDomains.Transfer.BoundedScalarFillings
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 namespace OAI

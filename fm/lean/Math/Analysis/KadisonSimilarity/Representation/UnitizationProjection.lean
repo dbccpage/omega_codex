@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.UnitalizedExtension
-import analysis.kadison_similarity.representation.ProjectionFieldReduction
+import Analysis.KadisonSimilarity.Representation.UnitalizedExtension
+import Analysis.KadisonSimilarity.Representation.ProjectionFieldReduction
 
 namespace OAI
 

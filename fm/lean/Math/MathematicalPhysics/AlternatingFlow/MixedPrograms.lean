@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.BaseNames
+import MathematicalPhysics.AlternatingFlow.BaseNames
 
 namespace OAI
 

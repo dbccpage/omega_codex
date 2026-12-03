@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CommonSemisimpleCentralizer
+import GroupTheory.PolycyclicRecognition.Algebra.CommonSemisimpleCentralizer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MinorProxyInputsStep
+import Optimization.LinearProgramming.Compression.MinorProxyInputsStep
 
 /-! Copy one computed logarithm numerator and its symbolic flag to stable output arrays. -/
 namespace OAI

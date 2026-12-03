@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.UniformWindowStability
+import NumberTheory.Ostmann.Preliminaries.UniformWindowStability
 
 namespace OAI
 

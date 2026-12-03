@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.Periodization
+import Analysis.FiniteFactor.Sampling.Periodization
 
 namespace OAI
 

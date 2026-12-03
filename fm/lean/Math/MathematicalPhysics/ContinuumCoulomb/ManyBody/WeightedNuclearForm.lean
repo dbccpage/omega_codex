@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.WeightedNuclearCross
-import mathematical_physics.continuum_coulomb.one_particle.BoundedFormCross
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.WeightedNuclearCross
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.BoundedFormCross
 
 namespace OAI
 

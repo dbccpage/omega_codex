@@ -1,7 +1,7 @@
-import hierarchy.DescentCommonHost
-import hierarchy.DescentInstalledRotorLayers
-import hierarchy.DescentRotorPhysicalMaps
-import hierarchy.DescentSparseWordOrder
+import Hierarchy.DescentCommonHost
+import Hierarchy.DescentInstalledRotorLayers
+import Hierarchy.DescentRotorPhysicalMaps
+import Hierarchy.DescentSparseWordOrder
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

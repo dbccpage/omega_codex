@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.NormalGNS
+import Analysis.Commutator.NormalGNS
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.product.ProductScaleConsequences
-import analysis.irrational_rotation.product.ProductScaleTailAttenuation
-import analysis.irrational_rotation.couplings.SourceCouplingMarginals
-import analysis.irrational_rotation.couplings.ProductConditionalEvents
-import analysis.irrational_rotation.product.ProductCircleConditioning
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Product.ProductScaleTailAttenuation
+import Analysis.IrrationalRotation.Couplings.SourceCouplingMarginals
+import Analysis.IrrationalRotation.Couplings.ProductConditionalEvents
+import Analysis.IrrationalRotation.Product.ProductCircleConditioning
 
 namespace OAI
 

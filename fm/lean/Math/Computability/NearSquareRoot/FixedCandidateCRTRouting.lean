@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableBoxRun
-import computability.near_square_root.FixedCandidateArrays
+import Computability.NearSquareRoot.CRTTableBoxRun
+import Computability.NearSquareRoot.FixedCandidateArrays
 
 /-! # The ordered physical address changes of both CRT stream passes -/
 

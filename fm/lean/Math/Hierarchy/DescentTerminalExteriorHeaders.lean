@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalFixedHeaders
-import hierarchy.DescentTerminalPublicGroup
-import three_flat.routing.CallBatches
+import Hierarchy.DescentTerminalFixedHeaders
+import Hierarchy.DescentTerminalPublicGroup
+import ThreeFlat.Routing.CallBatches
 
 namespace OAI
 /-! # Reached first-word and clipping controls of the sparse exterior group tape -/

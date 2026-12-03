@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.HeavyColumns
+import Probability.ThorpCompatibility.HeavyColumns
 
 namespace OAI
 

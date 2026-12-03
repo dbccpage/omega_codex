@@ -1,6 +1,6 @@
-import combinatorics.k_median_recovery.refined.Model
-import combinatorics.k_median_recovery.encoding.Reencode
-import combinatorics.k_median.binary.BooleanPolynomial
+import Combinatorics.KMedianRecovery.Refined.Model
+import Combinatorics.KMedianRecovery.Encoding.Reencode
+import Combinatorics.KMedian.Binary.BooleanPolynomial
 
 namespace OAI
 

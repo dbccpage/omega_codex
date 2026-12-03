@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixCornerFrames
-import analysis.kadison_similarity.tracial.TracialMatrixTower
+import Analysis.KadisonSimilarity.Tracial.MatrixCornerFrames
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixTower
 import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 import Mathlib.LinearAlgebra.Matrix.Trace
 

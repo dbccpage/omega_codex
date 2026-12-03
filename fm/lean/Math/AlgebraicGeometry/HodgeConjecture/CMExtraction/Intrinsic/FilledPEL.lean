@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayPadic
-import algebraic_geometry.hodge_conjecture.cm_extraction.LinearMapEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LinearMapEvaluation
 
 /-! # Filled PEL -/
 

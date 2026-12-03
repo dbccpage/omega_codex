@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.RadialSobolevTimeMeasurable
-import geometry.rcd.coordinates.IntervalVectorExtension
+import Geometry.RCD.Sobolev.RadialSobolevTimeMeasurable
+import Geometry.RCD.Coordinates.IntervalVectorExtension
 
 namespace OAI
 

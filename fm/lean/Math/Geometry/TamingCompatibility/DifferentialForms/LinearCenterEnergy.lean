@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ParameterEnergyJet
-import geometry.taming_compatibility.currents.LinearLocalDensity
+import Geometry.TamingCompatibility.DifferentialForms.ParameterEnergyJet
+import Geometry.TamingCompatibility.Currents.LinearLocalDensity
 
 namespace OAI
 

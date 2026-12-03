@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.CommonSelection
+import Combinatorics.MatchingPSD.CommonSelection
 
 namespace OAI
 

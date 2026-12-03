@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ThreeSelected
+import Combinatorics.RamseyFive.Geometry.ThreeSelected
 
 namespace OAI
 

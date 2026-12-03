@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.TreeBind
+import Combinatorics.TriangleRemoval.Queries.TreeBind
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialLinearMeanBudgets
-import geometry.surface_immersion.atlas.LinearPhaseCutoffBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialLinearMeanBudgets
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseCutoffBounds
 
 namespace OAI
 

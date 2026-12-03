@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.SchurOperands
+import Analysis.MatrixSigning.Machines.SchurOperands
 
 namespace OAI
 

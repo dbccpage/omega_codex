@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.affine.SupportPrime
-import algebraic_geometry.cycle_class.thom.product.SupportScheme
-import algebraic_geometry.cycle_class.thom.affine.ProductIs
-import algebraic_geometry.cycle_class.thom.tensor.ProductQuotientPrime
+import AlgebraicGeometry.CycleClass.Thom.Affine.SupportPrime
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportScheme
+import AlgebraicGeometry.CycleClass.Thom.Affine.ProductIs
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductQuotientPrime
 
 /-! # Pair Support Kernel -/
 

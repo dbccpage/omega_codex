@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCorrectedXiBounds
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesActual
-import number_theory.ostmann.arithmetic.HistorySelectedXiCenter
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCorrectedXiBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesActual
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedXiCenter
 
 namespace OAI
 

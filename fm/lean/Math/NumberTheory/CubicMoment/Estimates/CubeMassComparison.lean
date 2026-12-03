@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SquarefreeMassDensity
-import number_theory.cubic_moment.estimates.CubeModelOverlap
+import NumberTheory.CubicMoment.Estimates.SquarefreeMassDensity
+import NumberTheory.CubicMoment.Estimates.CubeModelOverlap
 
 namespace OAI
 

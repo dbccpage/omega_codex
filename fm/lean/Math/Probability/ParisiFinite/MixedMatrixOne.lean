@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ChildMomentLimit
+import Probability.ParisiFinite.ChildMomentLimit
 
 namespace OAI
 

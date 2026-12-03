@@ -1,5 +1,5 @@
-import computability.border_vnp.CellLocalSweepMeter
-import computability.border_vnp.CellLocalFragmentCost
+import Computability.BorderVNP.CellLocalSweepMeter
+import Computability.BorderVNP.CellLocalFragmentCost
 
 /-! # Charging a whole native sweep by its actual factor-printer invocations -/
 

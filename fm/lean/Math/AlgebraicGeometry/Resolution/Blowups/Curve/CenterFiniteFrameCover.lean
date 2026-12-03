@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.curve.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.Curve.CenterPointedFrame
 
 /-! # Center Finite Frame Cover -/
 

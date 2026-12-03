@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.MeshFinite
+import Analysis.TriangularHilbert.MeshFinite
 
 namespace OAI
 

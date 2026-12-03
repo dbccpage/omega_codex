@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BitStackTabulate
-import computability.quantum_factoring.NativeAIGAddWrapper
+import Computability.QuantumFactoring.BitStackTabulate
+import Computability.QuantumFactoring.NativeAIGAddWrapper
 
 namespace OAI
 

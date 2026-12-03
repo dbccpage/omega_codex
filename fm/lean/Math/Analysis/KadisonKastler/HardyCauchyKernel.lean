@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FourierIntegralL2
-import analysis.kadison_kastler.PoissonKernelContinuity
+import Analysis.KadisonKastler.FourierIntegralL2
+import Analysis.KadisonKastler.PoissonKernelContinuity
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

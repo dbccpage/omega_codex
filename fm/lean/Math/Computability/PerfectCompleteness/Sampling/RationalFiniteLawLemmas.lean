@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Data.Rat.BigOperators
 import Mathlib.Data.Rat.Cast.Order
-import computability.perfect_completeness.foundations.FiniteProduct
-import computability.perfect_completeness.reduction.CompletionSoundness
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Foundations.FiniteProduct
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

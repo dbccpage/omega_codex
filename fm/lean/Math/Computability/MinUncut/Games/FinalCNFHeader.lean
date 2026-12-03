@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.games.FinalCNFPattern
-import computability.min_uncut.machines.RawInitialMachineFinish
+import Computability.MinUncut.Games.FinalCNFPattern
+import Computability.MinUncut.Machines.RawInitialMachineFinish
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupWeightFrame
-import computability.border_vnp.CubeGroupWeightPass
+import Computability.BorderVNP.CubeGroupWeightFrame
+import Computability.BorderVNP.CubeGroupWeightPass
 
 /-! # Native sparse assembly of the actual team-weight vector -/
 

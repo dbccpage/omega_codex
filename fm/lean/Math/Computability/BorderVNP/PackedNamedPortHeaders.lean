@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkPortPath
-import computability.border_vnp.PackedSelectedPrivateFieldRows
-import computability.border_vnp.DiagonalEnrichedOriginalRowOuter
+import Computability.BorderVNP.PackedInheritedWorkPortPath
+import Computability.BorderVNP.PackedSelectedPrivateFieldRows
+import Computability.BorderVNP.DiagonalEnrichedOriginalRowOuter
 
 /-! # Grouped exterior-port headers in the named replay
 

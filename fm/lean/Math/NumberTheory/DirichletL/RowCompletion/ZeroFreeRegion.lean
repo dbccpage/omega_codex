@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.row_completion.BranchDecoding
+import NumberTheory.DirichletL.RowCompletion.BranchDecoding
 
 namespace OAI
 

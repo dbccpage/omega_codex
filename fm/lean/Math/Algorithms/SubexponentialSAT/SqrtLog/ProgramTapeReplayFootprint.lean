@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplay
-import algorithms.subexponential_sat.StackRoutines
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplay
+import Algorithms.SubexponentialSAT.StackRoutines
 
 namespace OAI.Algorithms
 

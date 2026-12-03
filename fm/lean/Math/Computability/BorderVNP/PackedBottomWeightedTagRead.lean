@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomWeightedFiber
-import computability.border_vnp.DiagonalTaggedProgramModels
+import Computability.BorderVNP.PackedBottomWeightedFiber
+import Computability.BorderVNP.DiagonalTaggedProgramModels
 
 /-! # The pointwise tagged read of an original weighted sparse box
 

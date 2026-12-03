@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.Functional
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.Functional
 
 /-! # Test Support -/
 

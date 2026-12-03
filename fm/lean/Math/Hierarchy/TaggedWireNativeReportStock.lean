@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFixedTerminalStock
-import hierarchy.TaggedWireNativeReport
-import hierarchy.ProbeFixedWireUsedAt
+import Hierarchy.TaggedWireFixedTerminalStock
+import Hierarchy.TaggedWireNativeReport
+import Hierarchy.ProbeFixedWireUsedAt
 
 namespace OAI
 /-! # Chronological terminal goods and reserve of the native selected report -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRationalCounts
-import probability.invariant_ising.cavity.CavityOrderedBase
+import Probability.InvariantIsing.Cavity.CavityRationalCounts
+import Probability.InvariantIsing.Cavity.CavityOrderedBase
 
 namespace OAI
 

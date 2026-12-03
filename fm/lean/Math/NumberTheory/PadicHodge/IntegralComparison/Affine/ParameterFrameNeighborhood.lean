@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.quotient.ParameterBasis
-import number_theory.padic_hodge.integral_comparison.DifferentialBasisLocalization
-import number_theory.padic_hodge.integral_comparison.intrinsic.SmoothClosedSections
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.ParameterBasis
+import NumberTheory.PadicHodge.IntegralComparison.DifferentialBasisLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SmoothClosedSections
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionRestriction
 
 /-! # Parameter Frame Neighborhood -/
 

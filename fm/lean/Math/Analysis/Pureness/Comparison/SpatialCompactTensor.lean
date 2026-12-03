@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.SpatialCompletion
-import analysis.pureness.stabilization.CompactDensity
+import Analysis.Pureness.Comparison.SpatialCompletion
+import Analysis.Pureness.Stabilization.CompactDensity
 
 namespace OAI
 noncomputable section

@@ -2,7 +2,7 @@ import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fin.Rev
 import Mathlib.Data.List.NodupEquivFin
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.local.LowReuseOrder
+import Combinatorics.BalancedRyser.Local.LowReuseOrder
 
 namespace OAI
 

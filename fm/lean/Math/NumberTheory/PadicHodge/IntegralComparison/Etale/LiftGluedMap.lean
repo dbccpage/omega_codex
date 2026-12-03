@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.LiftGlueData
+import NumberTheory.PadicHodge.IntegralComparison.Etale.LiftGlueData
 
 /-! # Lift Glued Map -/
 

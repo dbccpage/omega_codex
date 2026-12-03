@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PositiveSiegelFrame
-import algebraic_geometry.hodge_conjecture.theta_cycle.OscillatorPhaseOrder
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealGaussianAmplitude
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PositiveSiegelFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.OscillatorPhaseOrder
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealGaussianAmplitude
 
 /-! # Siegel Oscillator Graph -/
 

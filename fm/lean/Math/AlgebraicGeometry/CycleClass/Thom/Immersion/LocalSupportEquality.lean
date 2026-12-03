@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTopSupportNaturality
-import algebraic_geometry.cycle_class.thom.immersion.LocalSupportCup
-import algebraic_geometry.cycle_class.thom.immersion.SupportedSourceNaturality
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTopSupportNaturality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.LocalSupportCup
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedSourceNaturality
 
 /-! # Local Support Equality -/
 

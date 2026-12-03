@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.AdelicPairGroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.RealFaithful
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.AdelicPairGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.RealFaithful
 
 /-! # Pair Decomposition -/
 

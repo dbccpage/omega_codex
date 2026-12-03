@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.TrialBlowup
-import analysis.biholder_transport.contact.AEContacts
-import analysis.biholder_transport.contact.BranchContact
+import Analysis.BiholderTransport.Regularity.TrialBlowup
+import Analysis.BiholderTransport.Contact.AEContacts
+import Analysis.BiholderTransport.Contact.BranchContact
 
 namespace OAI
 

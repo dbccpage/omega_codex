@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MatchedRealMaskData
-import analysis.circle_domains.topology.FiniteBalloonAvoidance
+import Analysis.CircleDomains.Rigidity.MatchedRealMaskData
+import Analysis.CircleDomains.Topology.FiniteBalloonAvoidance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.oracle_programs.CenteringMeanCircuitFull
-import probability.log_concave.sampling.NumericalScalars
+import Probability.LogConcave.OraclePrograms.CenteringMeanCircuitFull
+import Probability.LogConcave.Sampling.NumericalScalars
 
 namespace OAI
 

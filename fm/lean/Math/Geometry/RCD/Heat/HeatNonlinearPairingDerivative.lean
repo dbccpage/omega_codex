@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.NonlinearPairingVariation
-import geometry.rcd.heat.HeatScalarLaplacianPairing
+import Geometry.RCD.Harmonic.NonlinearPairingVariation
+import Geometry.RCD.Heat.HeatScalarLaplacianPairing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ActualRotationLieAlgebra
-import group_theory.polycyclic_recognition.geometry.SmoothRotationalTwistLift
-import group_theory.polycyclic_recognition.geometry.SmoothLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.ActualRotationLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothRotationalTwistLift
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothLieDifferential
 
 namespace OAI
 

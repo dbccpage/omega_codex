@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarIssuedSourceSlots
-import computability.border_vnp.DiagonalCalendarPlannerReportRankInputs
+import Computability.BorderVNP.DiagonalCalendarIssuedSourceSlots
+import Computability.BorderVNP.DiagonalCalendarPlannerReportRankInputs
 
 /-! # Original source slots on the installed planner report -/
 

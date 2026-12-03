@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.EvaluatedMiddleNaturality
-import algebra.auslander_reiten.evaluation.EvaluatedQuotientCubic
+import Algebra.AuslanderReiten.Evaluation.EvaluatedMiddleNaturality
+import Algebra.AuslanderReiten.Evaluation.EvaluatedQuotientCubic
 
 namespace OAI
 

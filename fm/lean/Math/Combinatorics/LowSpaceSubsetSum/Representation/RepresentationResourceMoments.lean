@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationMasks
-import combinatorics.low_space_subset_sum.streams.ResidueFilters
-import combinatorics.low_space_subset_sum.counting.Entropy
-import combinatorics.low_space_subset_sum.counting.ResidueMatchAccounting
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationMasks
+import Combinatorics.LowSpaceSubsetSum.Streams.ResidueFilters
+import Combinatorics.LowSpaceSubsetSum.Counting.Entropy
+import Combinatorics.LowSpaceSubsetSum.Counting.ResidueMatchAccounting
 
 namespace OAI
 

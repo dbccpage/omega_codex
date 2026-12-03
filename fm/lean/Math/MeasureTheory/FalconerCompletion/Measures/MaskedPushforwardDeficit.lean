@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.FourierPolynomialSmoothing
-import measure_theory.falconer_completion.measures.Ambient2
+import MeasureTheory.FalconerCompletion.Fourier.FourierPolynomialSmoothing
+import MeasureTheory.FalconerCompletion.Measures.Ambient2
 
 namespace OAI
 

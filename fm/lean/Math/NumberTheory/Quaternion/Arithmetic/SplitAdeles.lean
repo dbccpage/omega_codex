@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.SplitPolynomialHom
+import NumberTheory.Quaternion.Arithmetic.SplitPolynomialHom
 
 /-! # Split Adeles -/
 

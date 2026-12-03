@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.RealFourier
+import RepresentationTheory.Weil.UnitarySplitting.RealFourier
 
 /-! # Schwartz Tensor -/
 

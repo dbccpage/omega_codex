@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Rails
+import Computability.IntegerMultiplication.Strip.Rails
 
 namespace OAI
 namespace Computability

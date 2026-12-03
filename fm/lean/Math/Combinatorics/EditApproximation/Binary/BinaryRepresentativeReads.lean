@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryLocalRepresentativeWork
-import combinatorics.edit_approximation.binary.BinaryReadComposition
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryLocalRepresentativeWork
+import Combinatorics.EditApproximation.Binary.BinaryReadComposition
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryFiniteColumnComplex
+import Algebra.Finitistic.Ordinary.OrdinaryFiniteColumnComplex
 
 namespace OAI
 noncomputable section

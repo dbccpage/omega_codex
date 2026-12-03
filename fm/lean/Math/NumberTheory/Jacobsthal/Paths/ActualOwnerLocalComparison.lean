@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.jacobsthal.partitions.FullHypotheticalBinLower
-import number_theory.jacobsthal.partitions.OriginalBinWeightRange
+import NumberTheory.Jacobsthal.Partitions.FullHypotheticalBinLower
+import NumberTheory.Jacobsthal.Partitions.OriginalBinWeightRange
 
 namespace OAI
 

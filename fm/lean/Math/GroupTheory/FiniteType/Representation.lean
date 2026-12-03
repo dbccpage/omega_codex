@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ProductCoefficient
+import GroupTheory.FiniteType.ProductCoefficient
 
 namespace OAI
 

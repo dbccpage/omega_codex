@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFIntervalConvergence
-import probability.sk_barriers.parisi.CDFUniformAverage
-import probability.sk_barriers.gaussian.BoundedProduct
+import Probability.SKBarriers.Parisi.CDFIntervalConvergence
+import Probability.SKBarriers.Parisi.CDFUniformAverage
+import Probability.SKBarriers.Gaussian.BoundedProduct
 
 namespace OAI
 

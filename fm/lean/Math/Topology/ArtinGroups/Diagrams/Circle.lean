@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.QuantumNumber
-import topology.artin_groups.diagrams.Relation
+import Topology.ArtinGroups.Harmonic.QuantumNumber
+import Topology.ArtinGroups.Diagrams.Relation
 
 namespace OAI
 

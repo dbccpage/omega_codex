@@ -1,4 +1,4 @@
-import computability.border_vnp.Model
+import Computability.BorderVNP.Model
 
 /-!
 # Linear operations on degree components

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPlanAlphabetEmit
-import algorithms.subexponential_sat.ProgramFrames
-import algorithms.subexponential_sat.SubexpNormalizeProgram
-import algorithms.subexponential_sat.subexp.CollisionStreamProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPlanAlphabetEmit
+import Algorithms.SubexponentialSAT.ProgramFrames
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.Subexp.CollisionStreamProgram
 
 namespace OAI.Algorithms
 

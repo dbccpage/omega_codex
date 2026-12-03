@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenSourceIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenSourceIso
 
 /-! # Polarized -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.WeakChangeVariables
+import Analysis.CoulombIonization.FormDomain.WeakChangeVariables
 
 namespace OAI
 

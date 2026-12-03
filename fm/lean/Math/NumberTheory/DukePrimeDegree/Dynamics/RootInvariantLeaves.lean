@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootTranslateLeaves
-import number_theory.duke_prime_degree.dynamics.RootOrbitRebase
+import NumberTheory.DukePrimeDegree.Geometry.RootTranslateLeaves
+import NumberTheory.DukePrimeDegree.Dynamics.RootOrbitRebase
 
 namespace OAI
 

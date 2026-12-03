@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_points.AffineDensity
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.ComplexPoints.AffineDensity
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 import Mathlib.Topology.Irreducible
 

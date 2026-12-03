@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeValue
-import computability.border_vnp.DiagonalNativeUnitWiring
-import computability.border_vnp.RoutingISAExtendedFrame
+import Computability.BorderVNP.DiagonalNativeValue
+import Computability.BorderVNP.DiagonalNativeUnitWiring
+import Computability.BorderVNP.RoutingISAExtendedFrame
 
 /-! # Joining the actual startup, broadcast and unit selector
 

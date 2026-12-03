@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelSheafComparison
-import number_theory.padic_hodge.integral_comparison.presheaf.ComplexBasisExtension
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelSheafComparison
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ComplexBasisExtension
 
 /-! # Affine Sheaf -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.Delta
-import probability.critical_percolation.product_measure.BitMeasure
+import Probability.CriticalPercolation.ProductMeasure.Delta
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
 
 namespace OAI
 

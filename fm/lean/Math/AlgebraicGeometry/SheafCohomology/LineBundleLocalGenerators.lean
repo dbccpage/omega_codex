@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.SectionFrames
+import AlgebraicGeometry.SheafCohomology.SectionFrames
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
 import Mathlib.CategoryTheory.Sites.Spaces
 

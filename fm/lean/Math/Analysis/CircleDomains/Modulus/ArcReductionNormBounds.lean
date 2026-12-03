@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactArcReduction
-import analysis.circle_domains.selection.UncountableHitTail
+import Analysis.CircleDomains.Topology.CompactArcReduction
+import Analysis.CircleDomains.Selection.UncountableHitTail
 
 namespace OAI
 

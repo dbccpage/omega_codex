@@ -1,9 +1,9 @@
-import information_theory.boolean_noise.Basic
-import information_theory.boolean_noise.PairEntropy
-import information_theory.boolean_noise.EntropySeries
-import information_theory.boolean_noise.InverseScalars
-import information_theory.boolean_noise.InverseRegularity
-import information_theory.boolean_noise.LShape
+import InformationTheory.BooleanNoise.Basic
+import InformationTheory.BooleanNoise.PairEntropy
+import InformationTheory.BooleanNoise.EntropySeries
+import InformationTheory.BooleanNoise.InverseScalars
+import InformationTheory.BooleanNoise.InverseRegularity
+import InformationTheory.BooleanNoise.LShape
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 import Mathlib.Topology.Algebra.InfiniteSum.Ring
 import Mathlib.Tactic

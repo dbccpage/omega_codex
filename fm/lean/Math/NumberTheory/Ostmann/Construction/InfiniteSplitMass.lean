@@ -1,7 +1,7 @@
-import number_theory.ostmann.zero_density.UnsignedPrimeTail
-import number_theory.ostmann.quadratic_center.PrimeDivisorMass
-import number_theory.ostmann.quadratic_sieve.JacobiPrimeSeries
-import number_theory.ostmann.quadratic.QuadraticSplitMass
+import NumberTheory.Ostmann.ZeroDensity.UnsignedPrimeTail
+import NumberTheory.Ostmann.QuadraticCenter.PrimeDivisorMass
+import NumberTheory.Ostmann.QuadraticSieve.JacobiPrimeSeries
+import NumberTheory.Ostmann.Quadratic.QuadraticSplitMass
 
 namespace OAI
 

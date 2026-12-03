@@ -1,8 +1,8 @@
-import computability.near_square_root.WalshPadding
-import computability.near_square_root.BoundedProgram
-import computability.integer_multiplication.code.Dup
-import computability.integer_multiplication.code.Iter
-import computability.integer_multiplication.dusk.Nerve
+import Computability.NearSquareRoot.WalshPadding
+import Computability.NearSquareRoot.BoundedProgram
+import Computability.IntegerMultiplication.Code.Dup
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.IntegerMultiplication.Dusk.Nerve
 
 /-! # Appending and discarding the padded spectator records
 

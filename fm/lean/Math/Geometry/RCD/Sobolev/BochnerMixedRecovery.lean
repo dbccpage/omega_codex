@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerMixedTerm
-import geometry.rcd.sobolev.GammaL2Bound
+import Geometry.RCD.Sobolev.BochnerMixedTerm
+import Geometry.RCD.Sobolev.GammaL2Bound
 
 namespace OAI
 

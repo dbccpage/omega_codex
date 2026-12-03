@@ -1,4 +1,4 @@
-import combinatorics.clique_free.IndependentSet
+import Combinatorics.CliqueFree.IndependentSet
 
 namespace OAI
 

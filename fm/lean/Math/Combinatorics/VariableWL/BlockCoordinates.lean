@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.BlockImages
+import Combinatorics.VariableWL.BlockImages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.superstring.BlockClose
+import Computability.Superstring.BlockClose
 
 namespace OAI
 

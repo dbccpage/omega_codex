@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternFinite
-import number_theory.ostmann.arithmetic.MovingInternalProductError
+import NumberTheory.Ostmann.Arithmetic.MovingPatternFinite
+import NumberTheory.Ostmann.Arithmetic.MovingInternalProductError
 
 namespace OAI
 

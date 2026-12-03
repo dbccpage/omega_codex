@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.MultiplicationCoverCharacter
-import algebraic_geometry.formal_geometry.completion.geometric.IntegralConnected
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicationCoverCharacter
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.IntegralConnected
 
 /-! # Torsion Scheme Character -/
 

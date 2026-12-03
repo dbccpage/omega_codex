@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicRadialEquation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicRadialEquation
 
 namespace OAI
 

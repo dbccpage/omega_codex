@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Surjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Surjectivity
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.Over
 

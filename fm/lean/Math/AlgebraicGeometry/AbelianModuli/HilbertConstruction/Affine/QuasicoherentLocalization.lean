@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.IsoImage
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.ModuleSquares
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.IsoImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.ModuleSquares
 
 /-! # Quasicoherent Localization -/
 

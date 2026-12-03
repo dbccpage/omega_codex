@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.LineBases
+import AlgebraicGeometry.PlaneCurves.LineBases
 
 namespace OAI
 

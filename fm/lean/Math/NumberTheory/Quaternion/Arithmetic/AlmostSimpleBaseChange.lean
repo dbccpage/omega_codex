@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.GeometricPointTopology
-import number_theory.quaternion.arithmetic.AlgebraicHypotheses
+import NumberTheory.Quaternion.Arithmetic.GeometricPointTopology
+import NumberTheory.Quaternion.Arithmetic.AlgebraicHypotheses
 
 /-! # Almost Simple Base Change -/
 

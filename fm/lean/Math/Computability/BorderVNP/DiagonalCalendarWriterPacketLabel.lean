@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
 
 /-! # Native writer labels of the selected history packet -/
 

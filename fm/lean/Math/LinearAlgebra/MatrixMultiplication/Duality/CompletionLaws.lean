@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.completion.ColorLaws
-import linear_algebra.matrix_multiplication.tensor.BaseTensorBudgets
-import linear_algebra.matrix_multiplication.duality.WitnessArithmetic
+import LinearAlgebra.MatrixMultiplication.Completion.ColorLaws
+import LinearAlgebra.MatrixMultiplication.Tensor.BaseTensorBudgets
+import LinearAlgebra.MatrixMultiplication.Duality.WitnessArithmetic
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

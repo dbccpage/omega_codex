@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataUniformBoundedSize
-import analysis.lipschitz_hilbert.packets.PacketDataCappedRemovalStep
-import analysis.lipschitz_hilbert.trees.SourceCappedStepArithmetic
+import Analysis.LipschitzHilbert.Packets.PacketDataUniformBoundedSize
+import Analysis.LipschitzHilbert.Packets.PacketDataCappedRemovalStep
+import Analysis.LipschitzHilbert.Trees.SourceCappedStepArithmetic
 
 namespace OAI
 

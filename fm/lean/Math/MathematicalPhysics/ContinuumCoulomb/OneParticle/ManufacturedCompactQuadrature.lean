@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceExceptionalVolume
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceExceptionalVolume
 
 namespace OAI
 

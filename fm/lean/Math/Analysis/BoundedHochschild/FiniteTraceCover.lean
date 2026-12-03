@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.NormalOperators
-import analysis.bounded_hochschild.PrimitiveAverages
-import analysis.bounded_hochschild.CentralProjectionSuprema
+import Analysis.BoundedHochschild.NormalOperators
+import Analysis.BoundedHochschild.PrimitiveAverages
+import Analysis.BoundedHochschild.CentralProjectionSuprema
 
 namespace OAI
 

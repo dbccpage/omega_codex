@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupCoefficientConormal
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftConormalNaturality
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientMapSquares
-import algebraic_geometry.abelian_moduli.reference_family.GroupLiftOpenCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupCoefficientConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientMapSquares
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupLiftOpenCoordinates
 
 /-! # Group Coefficient Conormal Naturality -/
 

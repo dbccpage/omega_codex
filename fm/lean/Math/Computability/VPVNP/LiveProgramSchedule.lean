@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveProgramRouting
+import Computability.VPVNP.LiveProgramRouting
 
 /-!
 # Mode-dependent stage schedules of the native live group

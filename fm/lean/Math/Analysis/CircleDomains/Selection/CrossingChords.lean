@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RoundDiskSlices
-import analysis.circle_domains.selection.FiniteLineGaps
+import Analysis.CircleDomains.Topology.RoundDiskSlices
+import Analysis.CircleDomains.Selection.FiniteLineGaps
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.BridgeStrongRegular
-import analysis.hard_sphere.bridges.BridgeWindow
+import Analysis.HardSphere.Bridges.BridgeStrongRegular
+import Analysis.HardSphere.Bridges.BridgeWindow
 
 namespace OAI
 

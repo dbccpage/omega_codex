@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningComplexNegative
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningForbiddenFarIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningComplexNegative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningForbiddenFarIntegral
 
 namespace OAI
 

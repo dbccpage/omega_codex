@@ -1,5 +1,5 @@
-import algebraic_topology.products.CapBoundary
-import algebraic_topology.kunneth.CohomologyTensorNe
+import AlgebraicTopology.Products.CapBoundary
+import AlgebraicTopology.Kunneth.CohomologyTensorNe
 
 /-! # Alexander Whitney -/
 

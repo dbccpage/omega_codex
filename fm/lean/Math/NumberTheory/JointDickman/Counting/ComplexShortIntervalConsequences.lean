@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.PublishedInputs
+import NumberTheory.JointDickman.Amplification.PublishedInputs
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Tactic
 

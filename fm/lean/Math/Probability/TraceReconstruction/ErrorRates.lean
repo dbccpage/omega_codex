@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.LayoutRates
+import Probability.TraceReconstruction.LayoutRates
 
 namespace OAI
 

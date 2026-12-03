@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineFixedDivMod
+import Computability.MaxCut.Machines.MachineFixedDivMod
 
 namespace OAI
 

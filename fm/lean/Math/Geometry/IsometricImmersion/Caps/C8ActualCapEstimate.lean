@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.UniformOriginalDataCapEstimate
-import geometry.isometric_immersion.calculus.CoordinateJetNorm
+import Geometry.IsometricImmersion.Caps.UniformOriginalDataCapEstimate
+import Geometry.IsometricImmersion.Calculus.CoordinateJetNorm
 
 namespace OAI
 

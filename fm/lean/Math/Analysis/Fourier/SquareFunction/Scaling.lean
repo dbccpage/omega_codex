@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.square.L2
+import Analysis.Fourier.SquareFunction.Square.L2
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

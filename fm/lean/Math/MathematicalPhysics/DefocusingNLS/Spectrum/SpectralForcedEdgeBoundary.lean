@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcedClosedBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcedClosedBoundary
 
 namespace OAI
 

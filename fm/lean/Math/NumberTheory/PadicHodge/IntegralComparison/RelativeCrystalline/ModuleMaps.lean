@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.FormComplex
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.FormComplex
 
 /-! # Module Maps -/
 

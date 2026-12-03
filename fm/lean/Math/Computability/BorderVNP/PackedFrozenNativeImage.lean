@@ -1,10 +1,10 @@
-import computability.border_vnp.PackedFrozenNodeEnumeration
-import computability.border_vnp.PackedFrozenNativeReturn
-import computability.border_vnp.PackedFrozenNamedEmitReadback
-import computability.border_vnp.PackedFrozenMeasuredFixed
-import computability.border_vnp.PackedFrozenFixedInstall
-import computability.border_vnp.PackedNamedResultPresence
-import computability.border_vnp.PackedInheritedWorkReceipt
+import Computability.BorderVNP.PackedFrozenNodeEnumeration
+import Computability.BorderVNP.PackedFrozenNativeReturn
+import Computability.BorderVNP.PackedFrozenNamedEmitReadback
+import Computability.BorderVNP.PackedFrozenMeasuredFixed
+import Computability.BorderVNP.PackedFrozenFixedInstall
+import Computability.BorderVNP.PackedNamedResultPresence
+import Computability.BorderVNP.PackedInheritedWorkReceipt
 
 /-! # Complete record readback on the genuine selected, measured inner node -/
 

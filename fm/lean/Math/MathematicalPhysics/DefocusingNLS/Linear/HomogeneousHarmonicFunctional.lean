@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicTransport
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicCompleteness
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicTransport
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicCompleteness
 
 namespace OAI
 

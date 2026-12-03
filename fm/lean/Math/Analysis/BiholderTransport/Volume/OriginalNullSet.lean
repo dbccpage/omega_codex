@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.ChartLipschitz
-import analysis.biholder_transport.volume.EuclideanVolumeFactorNe
-import analysis.biholder_transport.coordinates.ChartAlexandrov
+import Analysis.BiholderTransport.Geodesics.ChartLipschitz
+import Analysis.BiholderTransport.Volume.EuclideanVolumeFactorNe
+import Analysis.BiholderTransport.Coordinates.ChartAlexandrov
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedReturnPopulation
-import hierarchy.DescentDateBillVolume
+import Hierarchy.DescentSignedReturnPopulation
+import Hierarchy.DescentDateBillVolume
 
 namespace OAI
 /-! # Charging each successor rectangle to its original host and group counts -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_boundary.ModeledNormalChart
-import algebraic_geometry.resolution.blowups.affine.BoundaryAtlas
-import algebraic_geometry.resolution.blowups.global.HomogenizationRestriction
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.ModeledNormalChart
+import AlgebraicGeometry.Resolution.Blowups.Affine.BoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizationRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
 
 /-! # Normal Chart Intrinsic Data -/
 

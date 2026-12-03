@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.KoszulPowerGrowth
+import RingTheory.Multiplicity.KoszulPowerGrowth
 
 namespace OAI
 

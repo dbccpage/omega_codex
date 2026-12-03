@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteMeasurableAverage
-import probability.invariant_ising.cavity.CavitySelectedRestrictedAverage
+import Probability.InvariantIsing.Cavity.CavityFiniteMeasurableAverage
+import Probability.InvariantIsing.Cavity.CavitySelectedRestrictedAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.planar_packing.MomentRecurrence
-import analysis.planar_packing.Grid
+import Analysis.PlanarPacking.MomentRecurrence
+import Analysis.PlanarPacking.Grid
 
 namespace OAI
 

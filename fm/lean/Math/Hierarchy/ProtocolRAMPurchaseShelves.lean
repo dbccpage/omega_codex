@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseShelfBanks
-import hierarchy.ProtocolRAMPurchaseFrozenLayout
+import Hierarchy.ProtocolRAMPurchaseShelfBanks
+import Hierarchy.ProtocolRAMPurchaseFrozenLayout
 
 namespace OAI
 /-! # A frozen purchase sweep at caller-specified addresses -/

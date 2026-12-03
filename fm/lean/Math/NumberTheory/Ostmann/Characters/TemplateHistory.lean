@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryReconstruction
-import number_theory.ostmann.characters.TemplateSchedule
+import NumberTheory.Ostmann.Characters.HistoryReconstruction
+import NumberTheory.Ostmann.Characters.TemplateSchedule
 
 namespace OAI
 

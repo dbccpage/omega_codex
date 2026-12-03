@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorDiagonalWardCorrectionBound
-import probability.invariant_ising.arrays.TensorWardReplica
+import Probability.InvariantIsing.Arrays.TensorDiagonalWardCorrectionBound
+import Probability.InvariantIsing.Arrays.TensorWardReplica
 
 namespace OAI
 

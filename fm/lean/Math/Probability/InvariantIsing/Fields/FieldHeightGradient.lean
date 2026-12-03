@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldHeightCone
-import probability.invariant_ising.fields.FieldFiniteDirections
+import Probability.InvariantIsing.Fields.FieldHeightCone
+import Probability.InvariantIsing.Fields.FieldFiniteDirections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderScalarStages
+import Computability.VPVNP.LiveHeaderScalarStages
 
 /-!
 # Protected addresses in arbitrary scalar-stage calls

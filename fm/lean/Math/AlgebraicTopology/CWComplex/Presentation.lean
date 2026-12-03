@@ -1,5 +1,5 @@
-import algebraic_topology.cw_complex.CoverTopology
-import group_theory.presentation.KernelCycles
+import AlgebraicTopology.CWComplex.CoverTopology
+import GroupTheory.Presentation.KernelCycles
 
 namespace OAI
 

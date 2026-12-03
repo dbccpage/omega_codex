@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.NoiseReplicaPairData
-import probability.ising_perceptron.SamplingIndependent
+import Probability.InvariantIsing.Fields.NoiseReplicaPairData
+import Probability.IsingPerceptron.SamplingIndependent
 
 namespace OAI
 

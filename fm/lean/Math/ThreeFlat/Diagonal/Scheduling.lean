@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.vnp.TeamBlockHandoff
+import LinearAlgebra.SpectralBooks.VNP.TeamBlockHandoff
 
 namespace OAI
 /-! # Packing the cells in the rank diagonal

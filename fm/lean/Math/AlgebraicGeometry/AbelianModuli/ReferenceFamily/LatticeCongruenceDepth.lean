@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDenominators
-import algebraic_geometry.abelian_moduli.reference_family.MatrixToLatticeCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDenominators
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MatrixToLatticeCongruence
 
 /-! # Lattice Congruence Depth -/
 

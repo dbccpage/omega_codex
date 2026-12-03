@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalBundledFieldSize
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentPrivateShapeNumbers
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalBundledFieldSize
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Ordinary terminal calendar and the primitive alphabet on the normalized branch -/

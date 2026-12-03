@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TableauBoundary
-import combinatorics.k_median.cook_levin.TableauCorrect
-import combinatorics.k_median.cook_levin.TableauRun
+import Combinatorics.KMedian.CookLevin.TableauBoundary
+import Combinatorics.KMedian.CookLevin.TableauCorrect
+import Combinatorics.KMedian.CookLevin.TableauRun
 
 namespace OAI
 

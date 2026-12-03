@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.BallLocalRecovery
-import algebraic_geometry.abelian_moduli.reference_family.real.BallPELHeckeQuotients
-import algebraic_geometry.abelian_moduli.reference_family.real.BallPELOrigin
-import algebraic_geometry.abelian_moduli.reference_family.reference.PointTopology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallLocalRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallPELHeckeQuotients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallPELOrigin
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PointTopology
 
 /-! # Ball Smoothness -/
 

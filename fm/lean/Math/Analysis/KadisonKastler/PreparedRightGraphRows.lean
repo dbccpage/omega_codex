@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PreparedGraphRows
-import analysis.kadison_kastler.IncreasingMatrixPreparation
+import Analysis.KadisonKastler.PreparedGraphRows
+import Analysis.KadisonKastler.IncreasingMatrixPreparation
 
 namespace OAI
 

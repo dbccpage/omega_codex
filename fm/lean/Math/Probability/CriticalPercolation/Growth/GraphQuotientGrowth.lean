@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_topology.GraphGeneratingNeighborhood
+import Probability.CriticalPercolation.GraphTopology.GraphGeneratingNeighborhood
 
 namespace OAI
 

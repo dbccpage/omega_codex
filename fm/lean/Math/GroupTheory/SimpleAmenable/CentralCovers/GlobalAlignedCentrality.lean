@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PrimitiveCentralLaws
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveCentralLaws
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.GaloisDiscrete
-import number_theory.padic_hodge.Arithmetic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GaloisDiscrete
+import NumberTheory.PadicHodge.Arithmetic
 
 /-! # Closure Splitting -/
 

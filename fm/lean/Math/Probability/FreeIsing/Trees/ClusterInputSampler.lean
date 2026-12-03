@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FairSpin
-import probability.free_ising.estimates.IndependentLabelSampler
+import Probability.FreeIsing.Estimates.FairSpin
+import Probability.FreeIsing.Estimates.IndependentLabelSampler
 
 namespace OAI
 

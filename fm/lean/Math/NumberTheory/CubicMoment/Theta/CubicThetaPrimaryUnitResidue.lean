@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedPrimaryResidue
-import number_theory.cubic_moment.theta.CubicThetaRamifiedContraction
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedPrimaryResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedContraction
 
 namespace OAI
 

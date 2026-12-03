@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.MeasureFamilyCompactLocalization
-import analysis.circle_domains.probability.MeasureFamilyIncreasing
-import analysis.circle_domains.probability.CompactFiniteMeasureBorel
+import Analysis.CircleDomains.Probability.MeasureFamilyCompactLocalization
+import Analysis.CircleDomains.Probability.MeasureFamilyIncreasing
+import Analysis.CircleDomains.Probability.CompactFiniteMeasureBorel
 
 namespace OAI
 

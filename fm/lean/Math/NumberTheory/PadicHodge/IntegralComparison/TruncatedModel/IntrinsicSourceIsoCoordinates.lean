@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SourceExactIsoCoordinates
-import number_theory.padic_hodge.integral_comparison.witt.IntrinsicCechCoefficientComposite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SourceExactIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.IntrinsicCechCoefficientComposite
 
 /-! # Intrinsic Source Iso Coordinates -/
 

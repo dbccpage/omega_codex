@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.PureProductSplit
+import Combinatorics.Chromatic.QuantumTorus.PureProductSplit
 
 namespace OAI
 

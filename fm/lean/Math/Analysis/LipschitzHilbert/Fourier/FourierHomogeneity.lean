@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SequenceNorms
+import Analysis.LipschitzHilbert.Estimates.SequenceNorms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticUniformRadialInverse
-import number_theory.cubic_moment.estimates.GammaQuotientGrowth
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformRadialInverse
+import NumberTheory.CubicMoment.Estimates.GammaQuotientGrowth
 
 namespace OAI
 

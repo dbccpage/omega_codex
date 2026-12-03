@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.AscendingNilpotentUnion
-import group_theory.polycyclic_recognition.algebra.VirtualNilpotentStableBase
-import group_theory.polycyclic_recognition.algebra.CyclicJoinDimension
+import GroupTheory.PolycyclicRecognition.Algebra.AscendingNilpotentUnion
+import GroupTheory.PolycyclicRecognition.Algebra.VirtualNilpotentStableBase
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicJoinDimension
 
 namespace OAI
 

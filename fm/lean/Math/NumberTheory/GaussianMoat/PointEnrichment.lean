@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.FreshEntropy
+import NumberTheory.GaussianMoat.FreshEntropy
 
 namespace OAI
 

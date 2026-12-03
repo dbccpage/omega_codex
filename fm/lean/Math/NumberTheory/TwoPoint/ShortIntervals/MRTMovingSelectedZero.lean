@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMovingZeroTerms
+import NumberTheory.TwoPoint.ShortIntervals.MRTMovingZeroTerms
 
 namespace OAI
 

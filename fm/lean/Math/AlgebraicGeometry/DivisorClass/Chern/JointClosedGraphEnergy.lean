@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.HilbertTripleSq
+import AlgebraicGeometry.DivisorClass.Chern.HilbertTripleSq
 import Mathlib.Topology.Algebra.Module.LinearPMap
 
 /-! # Joint Closed Graph Energy -/

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCollarDecay
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCollarDecay
 
 namespace OAI
 

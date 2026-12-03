@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilshadowWeightAction
-import group_theory.polycyclic_recognition.algebra.FaithfulTruncatedEnveloping
+import GroupTheory.PolycyclicRecognition.Lattices.NilshadowWeightAction
+import GroupTheory.PolycyclicRecognition.Algebra.FaithfulTruncatedEnveloping
 
 namespace OAI
 

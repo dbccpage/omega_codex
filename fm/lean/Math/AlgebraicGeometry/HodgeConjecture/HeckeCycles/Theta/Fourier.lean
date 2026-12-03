@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FourierSeriesUniqueness
-import representation_theory.theta.geometric.LinearTheta
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
-import representation_theory.theta.FiniteSupport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FourierSeriesUniqueness
+import RepresentationTheory.Theta.Geometric.LinearTheta
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
+import RepresentationTheory.Theta.FiniteSupport
 
 /-! # Fourier -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.PrimePowerGaussSums
+import NumberTheory.DirichletL.Eisenstein.PrimePowerGaussSums
 
 namespace OAI
 

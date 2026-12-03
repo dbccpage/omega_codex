@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.SectionGluing
-import algebraic_geometry.cycle_class.geometric.StratumLayerNormalPair
-import algebraic_geometry.complex_points.analytic.StratumDimensionBounds
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SectionGluing
+import AlgebraicGeometry.CycleClass.Geometric.StratumLayerNormalPair
+import AlgebraicGeometry.ComplexPoints.Analytic.StratumDimensionBounds
 
 /-! # Reference Stratification -/
 

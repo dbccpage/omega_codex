@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.SpectralFourth
-import number_theory.ostmann.tree.SpectralGaussBound
+import NumberTheory.Ostmann.Tree.SpectralFourth
+import NumberTheory.Ostmann.Tree.SpectralGaussBound
 
 namespace OAI
 

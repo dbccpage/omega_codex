@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaClosedOperator
+import Analysis.KadisonKastler.TomitaClosedOperator
 
 namespace OAI
 

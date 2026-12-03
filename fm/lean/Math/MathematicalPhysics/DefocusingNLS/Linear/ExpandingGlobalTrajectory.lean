@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingBlowupTransfer
-import mathematical_physics.defocusing_nls.linear.ExpandingInitialData
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingBlowupTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingInitialData
 
 namespace OAI
 

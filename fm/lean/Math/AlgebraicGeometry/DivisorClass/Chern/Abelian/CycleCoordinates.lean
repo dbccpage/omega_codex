@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.PositiveCycleHomology
+import AlgebraicGeometry.SheafCohomology.Cech.PositiveCycleHomology
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexCohomology
 
 /-! # Cycle Coordinates -/

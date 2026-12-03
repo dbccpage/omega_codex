@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.PuncturedMarks
-import number_theory.dirichlet_l.reflection.SlotCoefficients
-import number_theory.dirichlet_l.reflection.MarkedTuples
+import NumberTheory.DirichletL.Reflection.PuncturedMarks
+import NumberTheory.DirichletL.Reflection.SlotCoefficients
+import NumberTheory.DirichletL.Reflection.MarkedTuples
 
 namespace OAI
 

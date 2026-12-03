@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.unitarizability.ScaledObstruction
-import analysis.unitarizability.UniverseTransport
+import Analysis.Unitarizability.ScaledObstruction
+import Analysis.Unitarizability.UniverseTransport
 
 namespace OAI
 

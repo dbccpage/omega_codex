@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeDamping
-import number_theory.joint_dickman.analysis.ZetaContourBounds
+import NumberTheory.JointDickman.Arithmetic.PrimeDamping
+import NumberTheory.JointDickman.Analysis.ZetaContourBounds
 
 namespace OAI
 

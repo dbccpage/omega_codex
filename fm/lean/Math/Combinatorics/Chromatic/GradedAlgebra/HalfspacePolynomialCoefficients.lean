@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.PureActualCoefficients
-import combinatorics.chromatic.quantum_torus.MutatedSystemIdentification
+import Combinatorics.Chromatic.Walls.PureActualCoefficients
+import Combinatorics.Chromatic.QuantumTorus.MutatedSystemIdentification
 
 namespace OAI
 

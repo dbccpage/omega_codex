@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.recorder_flows.Effective
+import MathematicalPhysics.RecorderFlows.Effective
 
 namespace OAI
 

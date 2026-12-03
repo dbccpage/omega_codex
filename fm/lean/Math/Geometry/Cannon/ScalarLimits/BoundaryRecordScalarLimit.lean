@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.scalar_limits.InteriorScalar
-import geometry.cannon.boundary.BoundaryBasedRay
+import Geometry.Cannon.ScalarLimits.InteriorScalar
+import Geometry.Cannon.Boundary.BoundaryBasedRay
 
 namespace OAI
 

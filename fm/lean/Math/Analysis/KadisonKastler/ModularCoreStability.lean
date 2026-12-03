@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.ModularGraphAction
-import analysis.kadison_kastler.CompleteMapTensorGap
-import analysis.kadison_kastler.MatrixNearInclusion
-import analysis.kadison_kastler.RegularTensorConjugation
-import analysis.kadison_kastler.RegularCoreModulus
-import analysis.kadison_kastler.RealNestDistanceConstruction
+import Analysis.KadisonKastler.ModularGraphAction
+import Analysis.KadisonKastler.CompleteMapTensorGap
+import Analysis.KadisonKastler.MatrixNearInclusion
+import Analysis.KadisonKastler.RegularTensorConjugation
+import Analysis.KadisonKastler.RegularCoreModulus
+import Analysis.KadisonKastler.RealNestDistanceConstruction
 
 namespace OAI
 

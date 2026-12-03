@@ -1,4 +1,4 @@
-import representation_theory.saxl.BandGlue
+import RepresentationTheory.Saxl.BandGlue
 
 namespace OAI
 

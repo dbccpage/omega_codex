@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.AngleIntegral
+import Geometry.Convex.GeneralMahler.AngleIntegral
 
 namespace OAI
 /-! A Brouwer inward estimate using spectral boxes directly for the transform B

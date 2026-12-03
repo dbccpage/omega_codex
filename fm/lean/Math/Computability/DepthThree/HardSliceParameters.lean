@@ -1,7 +1,7 @@
-import computability.depth_three.LanguageParameterBounds
-import computability.depth_three.SparseTailBounds
-import computability.depth_three.HardSliceMoment
-import computability.depth_three.HardSliceProbability
+import Computability.DepthThree.LanguageParameterBounds
+import Computability.DepthThree.SparseTailBounds
+import Computability.DepthThree.HardSliceMoment
+import Computability.DepthThree.HardSliceProbability
 
 namespace OAI
 

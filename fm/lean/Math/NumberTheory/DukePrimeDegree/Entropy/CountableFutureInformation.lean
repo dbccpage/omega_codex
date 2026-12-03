@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.CountableFutureSigma
-import number_theory.duke_prime_degree.entropy.InfiniteLabelProbability
-import number_theory.duke_prime_degree.entropy.ConditionalInformation
+import NumberTheory.DukePrimeDegree.Entropy.CountableFutureSigma
+import NumberTheory.DukePrimeDegree.Entropy.InfiniteLabelProbability
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalInformation
 
 namespace OAI
 

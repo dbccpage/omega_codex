@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.FirstCupPolynomial
-import combinatorics.polynomial_vacuum.algebra.FirstCupNodeAssembly
+import Combinatorics.PolynomialVacuum.Algebra.FirstCupPolynomial
+import Combinatorics.PolynomialVacuum.Algebra.FirstCupNodeAssembly
 
 namespace OAI
 

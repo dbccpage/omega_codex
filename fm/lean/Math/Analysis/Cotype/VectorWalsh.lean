@@ -1,4 +1,4 @@
-import analysis.cotype.ScalarWalsh
+import Analysis.Cotype.ScalarWalsh
 import Mathlib.Analysis.Normed.Lp.PiLp
 
 namespace OAI

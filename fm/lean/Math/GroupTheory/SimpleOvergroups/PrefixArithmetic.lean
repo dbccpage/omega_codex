@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.boone_higman.ActionEnvelope
-import group_theory.finite_type.BinaryPrefixOperators
-import group_theory.finite_type.TwistedBrin
+import GroupTheory.BooneHigman.ActionEnvelope
+import GroupTheory.FiniteType.BinaryPrefixOperators
+import GroupTheory.FiniteType.TwistedBrin
 
 namespace OAI
 

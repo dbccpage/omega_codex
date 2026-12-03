@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.ObservedDesignationWeights
-import number_theory.two_point.bounds.CommonResidueLift
-import number_theory.two_point.bounds.PrimeFamilyWeights
-import number_theory.two_point.walks.ColumnHarmonicSum
+import NumberTheory.TwoPoint.Bounds.ObservedDesignationWeights
+import NumberTheory.TwoPoint.Bounds.CommonResidueLift
+import NumberTheory.TwoPoint.Bounds.PrimeFamilyWeights
+import NumberTheory.TwoPoint.Walks.ColumnHarmonicSum
 
 namespace OAI
 

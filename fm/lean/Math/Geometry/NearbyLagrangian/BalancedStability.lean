@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.BalancedCoordinates
+import Geometry.NearbyLagrangian.BalancedCoordinates
 
 namespace OAI
 

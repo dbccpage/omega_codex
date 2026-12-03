@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAdjacentCnot
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAdjacentCnot
 
 namespace OAI
 

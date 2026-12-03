@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankWeightedHistory
-import computability.border_vnp.PackedBankPublicSubdivisionEpoch
-import computability.border_vnp.PackedBankEpochFactors
-import computability.border_vnp.PackedBankPublicCell
+import Computability.BorderVNP.PackedBankWeightedHistory
+import Computability.BorderVNP.PackedBankPublicSubdivisionEpoch
+import Computability.BorderVNP.PackedBankEpochFactors
+import Computability.BorderVNP.PackedBankPublicCell
 
 /-! # Public descriptor capacity through the actual enriched outer history
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.FourierCutoff
+import Geometry.TamingCompatibility.Functional.FourierCutoff
 
 namespace OAI
 

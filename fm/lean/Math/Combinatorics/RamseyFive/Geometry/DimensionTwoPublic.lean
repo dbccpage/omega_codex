@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.decoding.PublicTraining
-import combinatorics.ramsey_five.geometry.DimensionThreeProcedure
-import combinatorics.ramsey_five.geometry.PublicDecoder
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Decoding.PublicTraining
+import Combinatorics.RamseyFive.Geometry.DimensionThreeProcedure
+import Combinatorics.RamseyFive.Geometry.PublicDecoder
 
 namespace OAI
 

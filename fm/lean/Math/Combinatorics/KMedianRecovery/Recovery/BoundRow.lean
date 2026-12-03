@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.InitialState
-import combinatorics.k_median_recovery.recovery.BoundedMinimizingExtreme
+import Combinatorics.KMedianRecovery.Recovery.InitialState
+import Combinatorics.KMedianRecovery.Recovery.BoundedMinimizingExtreme
 
 namespace OAI
 

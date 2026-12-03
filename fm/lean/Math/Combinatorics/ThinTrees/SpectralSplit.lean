@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Blocks
+import Combinatorics.ThinTrees.Blocks
 
 namespace OAI
 

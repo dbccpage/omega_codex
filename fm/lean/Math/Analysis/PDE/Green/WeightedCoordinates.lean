@@ -1,5 +1,5 @@
-import analysis.pde.green.WeightedFlux
-import analysis.pde.green.CellGreen
+import Analysis.PDE.Green.WeightedFlux
+import Analysis.PDE.Green.CellGreen
 
 /-! Weighted small-flux estimates in volume-preserving coordinates. -/
 

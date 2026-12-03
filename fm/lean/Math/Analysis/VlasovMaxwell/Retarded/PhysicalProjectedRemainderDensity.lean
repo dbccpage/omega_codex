@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.PhysicalGeometryCutoffDensity
+import Analysis.VlasovMaxwell.Geometry.PhysicalGeometryCutoffDensity
 
 namespace OAI
 

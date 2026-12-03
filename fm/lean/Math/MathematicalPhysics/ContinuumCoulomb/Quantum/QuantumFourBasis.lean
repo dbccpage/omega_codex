@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePauli
-import mathematical_physics.continuum_coulomb.quantum.QuantumRectangularOperator
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePauli
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRectangularOperator
 
 namespace OAI
 

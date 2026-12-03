@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateArrays
-import computability.near_square_root.PrecisionEffectiveTemplate
+import Computability.NearSquareRoot.FixedCandidateArrays
+import Computability.NearSquareRoot.PrecisionEffectiveTemplate
 
 /-! # A computable input-length guard for the selected Walsh precision -/
 

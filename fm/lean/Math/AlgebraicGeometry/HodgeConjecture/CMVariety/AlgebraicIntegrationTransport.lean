@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicBetti
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import geometry.complex_torus.riemann_projectivity.BettiTransportTop
-import geometry.complex_torus.riemann_projectivity.FormTransportIff
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicBetti
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import Geometry.ComplexTorus.RiemannProjectivity.BettiTransportTop
+import Geometry.ComplexTorus.RiemannProjectivity.FormTransportIff
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Algebraic Integration Transport -/
 

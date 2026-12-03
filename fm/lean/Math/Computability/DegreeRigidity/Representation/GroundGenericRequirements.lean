@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.CountableGroundGeneric
+import Computability.DegreeRigidity.Representation.CountableGroundGeneric
 
 namespace OAI
 

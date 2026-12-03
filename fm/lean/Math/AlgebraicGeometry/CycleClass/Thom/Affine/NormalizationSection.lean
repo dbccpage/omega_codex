@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.normalization.SectionSupported
-import algebraic_geometry.cycle_class.thom.normalization.SectionCommonBoundary
-import algebraic_geometry.cycle_class.thom.normalization_affine.PrincipalCoefficients
-import algebraic_geometry.cycle_class.thom.BoundedAffineNormalizationGraph
+import AlgebraicGeometry.CycleClass.Thom.Normalization.SectionSupported
+import AlgebraicGeometry.CycleClass.Thom.Normalization.SectionCommonBoundary
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.PrincipalCoefficients
+import AlgebraicGeometry.CycleClass.Thom.BoundedAffineNormalizationGraph
 
 /-! # Normalization Section -/
 

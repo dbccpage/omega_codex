@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.DepthSlotCodes
-import set_theory.partition_principle.definability.FiniteWordMapCodes
+import SetTheory.PartitionPrinciple.Definability.DepthSlotCodes
+import SetTheory.PartitionPrinciple.Definability.FiniteWordMapCodes
 
 namespace OAI
 

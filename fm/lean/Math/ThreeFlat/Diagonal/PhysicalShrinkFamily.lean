@@ -1,9 +1,9 @@
-import three_flat.diagonal.PhysicalStageBinary
-import three_flat.diagonal.CompressorDenseMotifs
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.PhysicalRecordAlphabet
-import three_flat.diagonal.PhysicalShrinkCopies
-import three_flat.diagonal.PhysicalStateWidth
+import ThreeFlat.Diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.CompressorDenseMotifs
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.PhysicalRecordAlphabet
+import ThreeFlat.Diagonal.PhysicalShrinkCopies
+import ThreeFlat.Diagonal.PhysicalStateWidth
 
 namespace OAI
 /-! # The branch register of the actual binary shrinking move

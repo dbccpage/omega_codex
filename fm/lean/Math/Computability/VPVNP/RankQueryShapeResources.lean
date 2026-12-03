@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryConcreteResources
+import Computability.VPVNP.RankQueryConcreteResources
 
 /-! # Choosing one bit width for both matrix orientations and all Schur roots -/
 

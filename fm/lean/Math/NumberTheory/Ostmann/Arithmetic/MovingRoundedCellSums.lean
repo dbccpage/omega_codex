@@ -1,5 +1,5 @@
 import Mathlib.Data.List.Forall2
-import number_theory.ostmann.arithmetic.MovingCompensationTargets
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationTargets
 
 namespace OAI
 

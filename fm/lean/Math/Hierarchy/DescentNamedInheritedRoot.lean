@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedPreviousPrimitivePacket
+import Hierarchy.DescentNamedPreviousPrimitivePacket
 
 namespace OAI
 /-! # The attained root pass and its original retained-role packet -/

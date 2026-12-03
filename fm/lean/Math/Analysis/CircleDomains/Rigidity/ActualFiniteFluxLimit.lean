@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.ActualFiniteCircleFlux
-import analysis.circle_domains.rigidity.FiniteInnerFluxLimit
-import analysis.circle_domains.topology.FiniteTailDiskSeparation
-import analysis.circle_domains.sobolev.ClosedDiskIntegral
+import Analysis.CircleDomains.Rigidity.ActualFiniteCircleFlux
+import Analysis.CircleDomains.Rigidity.FiniteInnerFluxLimit
+import Analysis.CircleDomains.Topology.FiniteTailDiskSeparation
+import Analysis.CircleDomains.Sobolev.ClosedDiskIntegral
 
 namespace OAI
 

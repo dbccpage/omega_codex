@@ -1,5 +1,5 @@
-import representation_theory.weil.local.GeneralFresnelPairing
-import representation_theory.weil.local.GaussianDeterminantSquare
+import RepresentationTheory.Weil.Local.GeneralFresnelPairing
+import RepresentationTheory.Weil.Local.GaussianDeterminantSquare
 
 /-! # General Gaussian Coefficient -/
 

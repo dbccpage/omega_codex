@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowPeriodSupport
+import NumberTheory.DirichletL.Detector.LowPeriodSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.product_spaces.PathMoments
+import Analysis.ProductSpaces.PathMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityProductDisorder
+import Probability.InvariantIsing.Cavity.CavityProductDisorder
 
 namespace OAI
 

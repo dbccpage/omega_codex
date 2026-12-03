@@ -1,6 +1,6 @@
-import hierarchy.ProbeNativeRoleAddress
-import hierarchy.ProbeNativeActivePorts
-import hierarchy.ProtocolRAMNativeOccurrenceFormat
+import Hierarchy.ProbeNativeRoleAddress
+import Hierarchy.ProbeNativeActivePorts
+import Hierarchy.ProtocolRAMNativeOccurrenceFormat
 
 namespace OAI
 /-! # Reading aggregate repair funding from the physical occurrence header

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightExprBound
-import number_theory.ostmann.arithmetic.HistorySymbolicStep
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightExprBound
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicStep
 
 namespace OAI
 

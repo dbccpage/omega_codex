@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexRootFields
+import Computability.VPVNP.PairVertexRootFields
 
 /-! # Physical inputs of the terminal root at one ordinal -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdempotentSheafSummands
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Kernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdempotentSheafSummands
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Kernels
 
 /-! # Idempotent Sheaf Quasicoherence -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.SingleRow
-import computability.min_uncut.games.JointInner
+import Computability.MinUncut.Estimates.SingleRow
+import Computability.MinUncut.Games.JointInner
 
 namespace OAI
 

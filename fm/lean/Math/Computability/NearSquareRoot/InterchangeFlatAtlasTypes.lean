@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeOpcodeTypes
+import Computability.NearSquareRoot.InterchangeOpcodeTypes
 
 /-! # Flat storage of chart words and rectangular incidences -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SourceArea
+import Analysis.CircleDomains.Sobolev.SourceArea
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

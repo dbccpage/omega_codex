@@ -1,5 +1,5 @@
-import information_theory.entanglement.HilbertMeasureEmbedding
-import information_theory.entanglement.CQVariation
+import InformationTheory.Entanglement.HilbertMeasureEmbedding
+import InformationTheory.Entanglement.CQVariation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.Epochs
-import combinatorics.uniform_k_server.DomainTransport
-import combinatorics.uniform_k_server.SideParameters
-import combinatorics.uniform_k_server.SideStability
+import Combinatorics.UniformKServer.Epochs
+import Combinatorics.UniformKServer.DomainTransport
+import Combinatorics.UniformKServer.SideParameters
+import Combinatorics.UniformKServer.SideStability
 
 namespace OAI
 

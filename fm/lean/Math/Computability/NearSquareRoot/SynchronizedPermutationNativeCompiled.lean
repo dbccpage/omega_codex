@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPermutationNativeEnvelope
-import computability.near_square_root.SynchronizedPermutationNativeFrame
-import computability.near_square_root.CRTControlledEffectiveMaskRows
-import computability.near_square_root.SynchronizedPermutationSweepMask
+import Computability.NearSquareRoot.SynchronizedPermutationNativeEnvelope
+import Computability.NearSquareRoot.SynchronizedPermutationNativeFrame
+import Computability.NearSquareRoot.CRTControlledEffectiveMaskRows
+import Computability.NearSquareRoot.SynchronizedPermutationSweepMask
 
 /-! # One generated native switch program with total and fast executions -/
 

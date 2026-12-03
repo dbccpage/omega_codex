@@ -1,7 +1,7 @@
-import number_theory.ostmann.zero_density.DensityActualBlock
-import number_theory.ostmann.zero_density.DensityDetectorBlocks
-import number_theory.ostmann.zero_density.DensityDetectorDyadicCover
-import number_theory.ostmann.zero_density.DensityFiniteBlockSquare
+import NumberTheory.Ostmann.ZeroDensity.DensityActualBlock
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorBlocks
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorDyadicCover
+import NumberTheory.Ostmann.ZeroDensity.DensityFiniteBlockSquare
 
 namespace OAI
 

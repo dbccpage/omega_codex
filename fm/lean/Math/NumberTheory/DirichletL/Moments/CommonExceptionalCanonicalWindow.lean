@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.CommonWindowColumn
-import number_theory.dirichlet_l.moments.ExceptionalHeight
-import number_theory.dirichlet_l.moments.LogDyadic
-import number_theory.dirichlet_l.moments.CommonExceptionalCanonical
+import NumberTheory.DirichletL.Moments.CommonWindowColumn
+import NumberTheory.DirichletL.Moments.ExceptionalHeight
+import NumberTheory.DirichletL.Moments.LogDyadic
+import NumberTheory.DirichletL.Moments.CommonExceptionalCanonical
 
 namespace OAI
 

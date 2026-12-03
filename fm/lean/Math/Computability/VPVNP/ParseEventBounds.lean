@@ -1,4 +1,4 @@
-import computability.vpvnp.ParseIncidenceDefs
+import Computability.VPVNP.ParseIncidenceDefs
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Sum

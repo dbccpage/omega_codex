@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.MinorKeys
-import optimization.linear_programming.elimination.Basic
+import Optimization.LinearProgramming.Geometry.MinorKeys
+import Optimization.LinearProgramming.Elimination.Basic
 
 /-! Checked canonical indices of nonzero primal prefix minors. This procedure reads
 only a sorted key and the original matrix, independently of pivot rounding and Gram computations. -/

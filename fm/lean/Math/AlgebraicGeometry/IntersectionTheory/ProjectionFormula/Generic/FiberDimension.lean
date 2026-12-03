@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.DivisorDimension
-import algebraic_geometry.intersection_theory.projection_formula.divisor.ImageDimension
-import algebraic_geometry.intersection_theory.projection_formula.CurveLocalRings
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.DivisorDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.ImageDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveLocalRings
 
 /-! # Fiber Dimension -/
 

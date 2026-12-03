@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.local_algebra.PointIdealGenerators
+import AlgebraicGeometry.Seshadri.LocalAlgebra.PointIdealGenerators
 
 namespace OAI
 

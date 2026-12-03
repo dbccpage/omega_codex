@@ -1,4 +1,4 @@
-import three_flat.ram.CountedProcedure
+import ThreeFlat.RAM.CountedProcedure
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

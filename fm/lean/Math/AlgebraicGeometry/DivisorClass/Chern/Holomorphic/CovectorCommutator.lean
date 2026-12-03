@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OneCovectorCurvature
-import algebraic_geometry.divisor_class.chern.projective.ConnectionCurvature
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorCurvature
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ConnectionCurvature
 
 /-! # Covector Commutator -/
 

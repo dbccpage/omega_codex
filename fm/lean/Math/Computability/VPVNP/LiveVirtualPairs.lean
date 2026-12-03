@@ -1,7 +1,7 @@
-import computability.vpvnp.FixedProgramModelData
-import computability.vpvnp.PaperPairParameters
-import computability.vpvnp.PairRAMDegreeBudget
-import computability.vpvnp.PrimedCounterTranscriptCountParameters
+import Computability.VPVNP.FixedProgramModelData
+import Computability.VPVNP.PaperPairParameters
+import Computability.VPVNP.PairRAMDegreeBudget
+import Computability.VPVNP.PrimedCounterTranscriptCountParameters
 
 /-!
 # The concrete auxiliary pair data of the fixed diagonal program

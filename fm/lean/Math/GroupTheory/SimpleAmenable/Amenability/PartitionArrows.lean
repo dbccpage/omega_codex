@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.BarrierCells
+import GroupTheory.SimpleAmenable.Amenability.BarrierCells
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialExpectationFaithful
-import analysis.pureness.tensor.SpatialTensorContinuousLegs
+import Analysis.Pureness.Tensor.SpatialExpectationFaithful
+import Analysis.Pureness.Tensor.SpatialTensorContinuousLegs
 
 namespace OAI
 noncomputable section

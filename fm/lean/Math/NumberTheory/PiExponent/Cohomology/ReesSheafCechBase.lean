@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.ampleness.ExceptionalTypedTransport
-import number_theory.pi_exponent.ampleness.ReesFiniteCover
-import number_theory.pi_exponent.ampleness.ReesFixedFrames
-import number_theory.pi_exponent.ampleness.ReesFixedPower
-import number_theory.pi_exponent.cohomology.CechHigher
+import NumberTheory.PiExponent.Ampleness.ExceptionalTypedTransport
+import NumberTheory.PiExponent.Ampleness.ReesFiniteCover
+import NumberTheory.PiExponent.Ampleness.ReesFixedFrames
+import NumberTheory.PiExponent.Ampleness.ReesFixedPower
+import NumberTheory.PiExponent.Cohomology.CechHigher
 
 namespace OAI
 

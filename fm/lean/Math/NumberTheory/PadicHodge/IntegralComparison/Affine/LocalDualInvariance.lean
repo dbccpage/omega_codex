@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.LocalQuasiIso
-import number_theory.padic_hodge.integral_comparison.affine.ResolutionDualInvariance
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ResolutionDualInvariance
 
 /-! # Local Dual Invariance -/
 

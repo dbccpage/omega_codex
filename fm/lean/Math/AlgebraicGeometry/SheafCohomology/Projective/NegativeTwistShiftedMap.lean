@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftedMapSections
-import algebraic_geometry.sheaf_cohomology.projective.FramedMapGeneratorCoefficient
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialSectionProductDegree
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftedMapSections
+import AlgebraicGeometry.SheafCohomology.Projective.FramedMapGeneratorCoefficient
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialSectionProductDegree
 
 /-! # Negative Twist Shifted Map -/
 

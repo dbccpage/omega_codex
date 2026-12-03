@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexSelectedReport
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairVertexSelectedReport
+import Computability.VPVNP.CompressorSourceTransport
 
 /-! # A common cost bound for the installed terminal roles -/
 

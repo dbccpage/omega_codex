@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FlowEntryProgram
-import combinatorics.contingency_tables.transport.EdmondsKarpAlgorithm
+import Combinatorics.ContingencyTables.Machines.FlowEntryProgram
+import Combinatorics.ContingencyTables.Transport.EdmondsKarpAlgorithm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldOverlapIncrement
-import probability.invariant_ising.fields.FieldHeightRegularization
+import Probability.InvariantIsing.Fields.FieldOverlapIncrement
+import Probability.InvariantIsing.Fields.FieldHeightRegularization
 
 namespace OAI
 

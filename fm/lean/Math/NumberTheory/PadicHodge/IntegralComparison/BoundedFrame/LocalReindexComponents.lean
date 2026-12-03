@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.LocalReindexSteps
-import number_theory.padic_hodge.integral_comparison.cochain.FunctorInverseCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.LocalReindexSteps
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.FunctorInverseCoordinates
 
 /-! # Local Reindex Components -/
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedParentPhysicalPlane
-import analysis.lipschitz_hilbert.trees.SourceVertexPlaneParameters
-import analysis.lipschitz_hilbert.trees.SourceSharedGoodPath
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedParentPhysicalPlane
+import Analysis.LipschitzHilbert.Trees.SourceVertexPlaneParameters
+import Analysis.LipschitzHilbert.Trees.SourceSharedGoodPath
 
 namespace OAI
 

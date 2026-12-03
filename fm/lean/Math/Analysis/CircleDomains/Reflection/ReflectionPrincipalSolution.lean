@@ -1,6 +1,6 @@
-import analysis.circle_domains.reflection.PrincipalComplexCoefficientData
-import analysis.circle_domains.reflection.CompactReflectionCoefficient
-import analysis.circle_domains.reflection.PrincipalComplexPhysical
+import Analysis.CircleDomains.Reflection.PrincipalComplexCoefficientData
+import Analysis.CircleDomains.Reflection.CompactReflectionCoefficient
+import Analysis.CircleDomains.Reflection.PrincipalComplexPhysical
 
 namespace OAI
 

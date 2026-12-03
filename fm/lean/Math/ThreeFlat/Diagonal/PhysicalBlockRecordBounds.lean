@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalBlockSchedule
-import three_flat.diagonal.PhysicalRecordAlphabet
-import three_flat.diagonal.PhysicalShrinkCopies
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.PhysicalRecordAlphabet
+import ThreeFlat.Diagonal.PhysicalShrinkCopies
 
 namespace OAI
 /-! # Public alphabet and copy bounds for the repeated physical program -/

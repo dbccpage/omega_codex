@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedCanonicalFront
-import hierarchy.DescentResetRankFunctions
-import hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentDatedCanonicalFront
+import Hierarchy.DescentResetRankFunctions
+import Hierarchy.DescentResetMiddleCalendar
 
 namespace OAI
 /-! # Physical field widths for the reset's relative endpoint and census tables -/

@@ -1,4 +1,4 @@
-import computability.mean_payoff.FiniteBox
+import Computability.MeanPayoff.FiniteBox
 
 namespace OAI
 

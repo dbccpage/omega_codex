@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RelationPresentation
-import computability.degree_rigidity.computability.OracleJump
+import Computability.DegreeRigidity.SetModels.RelationPresentation
+import Computability.DegreeRigidity.Computability.OracleJump
 
 namespace OAI
 

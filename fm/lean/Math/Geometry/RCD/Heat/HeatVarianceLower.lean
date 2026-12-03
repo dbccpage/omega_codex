@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatVarianceContinuity
-import geometry.rcd.sobolev.VarianceLowerBound
+import Geometry.RCD.Heat.HeatVarianceContinuity
+import Geometry.RCD.Sobolev.VarianceLowerBound
 
 namespace OAI
 

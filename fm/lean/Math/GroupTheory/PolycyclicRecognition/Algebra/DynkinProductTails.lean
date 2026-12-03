@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DynkinSummableProducts
-import group_theory.polycyclic_recognition.geometry.BoundaryLimits
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinSummableProducts
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryLimits
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 import Mathlib.Topology.MetricSpace.Sequences
 

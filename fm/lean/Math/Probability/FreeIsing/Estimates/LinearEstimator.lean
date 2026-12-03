@@ -1,4 +1,4 @@
-import probability.free_ising.critical.Information
+import Probability.FreeIsing.Critical.Information
 
 namespace OAI
 

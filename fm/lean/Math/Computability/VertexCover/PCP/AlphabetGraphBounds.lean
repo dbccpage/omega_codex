@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetGraph
+import Computability.VertexCover.PCP.AlphabetGraph
 
 namespace OAI
 

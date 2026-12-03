@@ -1,4 +1,4 @@
-import analysis.naimark.Extension
+import Analysis.Naimark.Extension
 
 namespace OAI
 

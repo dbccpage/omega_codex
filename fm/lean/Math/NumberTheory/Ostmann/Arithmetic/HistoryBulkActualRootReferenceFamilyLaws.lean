@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamilySymbolic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamilySymbolic
 
 namespace OAI
 

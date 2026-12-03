@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.TurnMin
-import combinatorics.polynomial_vacuum.cylinder.Indicator
+import Combinatorics.PolynomialVacuum.Cylinder.TurnMin
+import Combinatorics.PolynomialVacuum.Cylinder.Indicator
 
 namespace OAI
 

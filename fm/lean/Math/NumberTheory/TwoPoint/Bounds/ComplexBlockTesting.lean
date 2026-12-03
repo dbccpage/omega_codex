@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RetainedComplexRows
-import number_theory.two_point.bounds.ActualBilinearTesting
+import NumberTheory.TwoPoint.Walks.RetainedComplexRows
+import NumberTheory.TwoPoint.Bounds.ActualBilinearTesting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConstructedStateCocycle
+import Analysis.KadisonKastler.ConstructedStateCocycle
 
 namespace OAI
 

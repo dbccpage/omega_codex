@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.PositionReindex
-import representation_theory.hecke.radial_dilation.PrimeHeisenberg
-import representation_theory.hecke.radial_dilation.FiniteLocalOperators
-import representation_theory.hecke.radial_dilation.TensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
+import RepresentationTheory.Hecke.RadialDilation.PrimeHeisenberg
+import RepresentationTheory.Hecke.RadialDilation.FiniteLocalOperators
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
 
 /-! # Indexed Prime Chart -/
 

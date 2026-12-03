@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.MarkedLocalObservableMetric
+import Combinatorics.Progressions.Geometry.MarkedLocalObservableMetric
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.Piecewise
-import geometry.weak_hessian.sobolev.AddConst
-import geometry.weak_hessian.local_bounds.TriangularFold
+import Geometry.WeakHessian.Sobolev.Piecewise
+import Geometry.WeakHessian.Sobolev.AddConst
+import Geometry.WeakHessian.LocalBounds.TriangularFold
 
 namespace OAI
 

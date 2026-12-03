@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBundleRoutingReturn
-import computability.border_vnp.PackedBundleHeaderFit
-import computability.border_vnp.PackedSparseArgumentControls
+import Computability.BorderVNP.PackedBundleRoutingReturn
+import Computability.BorderVNP.PackedBundleHeaderFit
+import Computability.BorderVNP.PackedSparseArgumentControls
 
 /-! # The marked bundle sort in the signed joint geometry return
 

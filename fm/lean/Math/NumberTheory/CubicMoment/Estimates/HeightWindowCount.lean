@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SharpHeightPartition
+import NumberTheory.CubicMoment.Estimates.SharpHeightPartition
 
 namespace OAI
 

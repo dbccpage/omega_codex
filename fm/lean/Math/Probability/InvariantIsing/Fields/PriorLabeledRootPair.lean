@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityLabeledRoot
-import probability.invariant_ising.cavity.CavityRootedSpinTestTransport
-import probability.invariant_ising.cavity.CavityPosteriorPair
+import Probability.InvariantIsing.Cavity.CavityLabeledRoot
+import Probability.InvariantIsing.Cavity.CavityRootedSpinTestTransport
+import Probability.InvariantIsing.Cavity.CavityPosteriorPair
 
 namespace OAI
 

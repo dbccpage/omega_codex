@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeProduct
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeProduct
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeNaturality
 
 /-! # Transported Cone -/
 

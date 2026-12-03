@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPrivateTerms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPrivateTerms
 
 namespace OAI
 

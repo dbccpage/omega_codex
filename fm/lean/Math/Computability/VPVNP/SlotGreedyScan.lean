@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotGraph
+import Computability.VPVNP.SlotGraph
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.Option
 import Mathlib.Data.Fintype.Prod

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantIntegerReferenceBasic
-import number_theory.ostmann.arithmetic.HistoryBulkGiantIntegerReferenceSource
-import number_theory.ostmann.arithmetic.HistorySelectedJointIntegralBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantIntegerReferenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantIntegerReferenceSource
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedJointIntegralBounds
 
 namespace OAI
 

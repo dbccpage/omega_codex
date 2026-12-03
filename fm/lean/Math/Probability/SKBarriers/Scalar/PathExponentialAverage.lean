@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyPathLaw
-import probability.sk_barriers.gaussian.ExponentialAverage
+import Probability.SKBarriers.Hierarchy.HierarchyPathLaw
+import Probability.SKBarriers.Gaussian.ExponentialAverage
 
 namespace OAI
 

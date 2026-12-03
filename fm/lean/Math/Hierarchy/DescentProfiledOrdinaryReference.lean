@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledOrdinaryEntry
-import hierarchy.DescentProfiledOrdinaryBookRooms
-import hierarchy.DescentRegisteredReferenceAddress
-import hierarchy.DescentRegisteredOrdinaryResultRoom
+import Hierarchy.DescentProfiledOrdinaryEntry
+import Hierarchy.DescentProfiledOrdinaryBookRooms
+import Hierarchy.DescentRegisteredReferenceAddress
+import Hierarchy.DescentRegisteredOrdinaryResultRoom
 
 namespace OAI
 /-! The native origin, reference, and mouth banks on the original offered cut have one address exponent. -/

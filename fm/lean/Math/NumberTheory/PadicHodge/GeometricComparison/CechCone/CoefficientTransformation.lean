@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientNaturality
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientTransformation
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientTransformation
 
 /-! # Coefficient Transformation -/
 

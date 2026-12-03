@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeHistorySize
-import combinatorics.matching_count.graphs.OnlineGraphInvariant
-import combinatorics.matching_count.complexity.OnlineStageCost
+import Combinatorics.MatchingCount.Machines.TreeHistorySize
+import Combinatorics.MatchingCount.Graphs.OnlineGraphInvariant
+import Combinatorics.MatchingCount.Complexity.OnlineStageCost
 
 namespace OAI
 

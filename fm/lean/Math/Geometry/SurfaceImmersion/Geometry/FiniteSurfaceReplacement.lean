@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SurfaceCrosscapPreparation
-import geometry.surface_immersion.correction.FiniteCorrectionGerms
+import Geometry.SurfaceImmersion.Whitney.SurfaceCrosscapPreparation
+import Geometry.SurfaceImmersion.Correction.FiniteCorrectionGerms
 
 namespace OAI
 

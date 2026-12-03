@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.CellwisePairDeletion
-import measure_theory.falconer.estimates.TroublesomePair
+import MeasureTheory.Falconer.Estimates.CellwisePairDeletion
+import MeasureTheory.Falconer.Estimates.TroublesomePair
 
 namespace OAI
 

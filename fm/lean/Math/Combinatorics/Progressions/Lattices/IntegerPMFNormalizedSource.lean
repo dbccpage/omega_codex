@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientSliceEmbedding
-import combinatorics.progressions.lattices.IntegerRowInterpolationMixture
+import Combinatorics.Progressions.Estimates.CoefficientSliceEmbedding
+import Combinatorics.Progressions.Lattices.IntegerRowInterpolationMixture
 
 namespace OAI
 

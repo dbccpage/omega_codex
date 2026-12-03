@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.BinaryExchangeProgram
-import combinatorics.contingency_tables.dense.DenseIntegerProgram
-import combinatorics.contingency_tables.counting.CompanionFactorialApplication
+import Combinatorics.ContingencyTables.Machines.BinaryExchangeProgram
+import Combinatorics.ContingencyTables.Dense.DenseIntegerProgram
+import Combinatorics.ContingencyTables.Counting.CompanionFactorialApplication
 
 namespace OAI
 

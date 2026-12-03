@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TensorQuadrilinear
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TensorTriplePullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TensorQuadrilinear
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TensorTriplePullback
 
 /-! # Tensor Four Pullback -/
 

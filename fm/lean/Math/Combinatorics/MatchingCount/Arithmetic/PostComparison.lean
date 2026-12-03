@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.tapes.StackWords
-import combinatorics.matching_count.tapes.FixedEncoding
-import combinatorics.matching_count.arithmetic.BinaryCompare
+import Combinatorics.MatchingCount.Tapes.StackWords
+import Combinatorics.MatchingCount.Tapes.FixedEncoding
+import Combinatorics.MatchingCount.Arithmetic.BinaryCompare
 
 namespace OAI
 

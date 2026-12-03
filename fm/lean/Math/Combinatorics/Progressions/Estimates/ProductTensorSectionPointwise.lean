@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ProductTupleSupport
-import combinatorics.progressions.linear.ProductANOVASectionNormalizedBound
+import Combinatorics.Progressions.Geometry.ProductTupleSupport
+import Combinatorics.Progressions.Linear.ProductANOVASectionNormalizedBound
 
 namespace OAI
 

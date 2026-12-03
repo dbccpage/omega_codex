@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularTableRuntime
-import combinatorics.independent_sets.machines.MachinePaddingCertificate
+import Combinatorics.IndependentSets.Machines.MachineRegularTableRuntime
+import Combinatorics.IndependentSets.Machines.MachinePaddingCertificate
 
 namespace OAI
 

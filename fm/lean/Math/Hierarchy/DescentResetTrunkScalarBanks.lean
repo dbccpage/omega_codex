@@ -1,4 +1,4 @@
-import hierarchy.DescentResetTrunkPhases
+import Hierarchy.DescentResetTrunkPhases
 
 namespace OAI
 /-! # Numeric read bounds for the three geometric trunk descriptors -/

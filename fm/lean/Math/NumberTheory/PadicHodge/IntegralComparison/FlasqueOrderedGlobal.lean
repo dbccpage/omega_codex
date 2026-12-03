@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.CechTopConeCoordinates
-import number_theory.padic_hodge.integral_comparison.presheaf.OrdinaryOrderedEdge
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalProjectionQuasiIso
-import number_theory.padic_hodge.integral_comparison.ordered.EdgeCoefficientHomology
+import NumberTheory.PadicHodge.GeometricComparison.CechTopConeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrdinaryOrderedEdge
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalProjectionQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.EdgeCoefficientHomology
 
 /-! # Flasque Ordered Global -/
 

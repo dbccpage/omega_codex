@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CosUnitQuadraticGap
-import geometry.smooth_yau.estimates.GeneratedCutoffWaveEndpointRatio
+import Geometry.SmoothYau.Estimates.CosUnitQuadraticGap
+import Geometry.SmoothYau.Estimates.GeneratedCutoffWaveEndpointRatio
 
 namespace OAI
 

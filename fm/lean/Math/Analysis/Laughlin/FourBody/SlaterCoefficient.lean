@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.SlaterRadical
+import Analysis.Laughlin.FourBody.SlaterRadical
 
 namespace OAI
 

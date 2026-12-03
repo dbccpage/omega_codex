@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.programs.RationalExponentialProgram
-import mathematical_physics.continuum_coulomb.programs.PiProgram
-import mathematical_physics.continuum_coulomb.programs.PlanarForcingProgram
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatKernel
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalExponentialProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.PiProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.PlanarForcingProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatKernel
 
 namespace OAI
 

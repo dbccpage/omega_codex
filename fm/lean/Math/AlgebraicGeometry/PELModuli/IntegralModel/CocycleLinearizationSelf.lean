@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.DescentCocycleChange
-import algebraic_geometry.picard.poincare_bundle.PullHom
+import AlgebraicGeometry.PELModuli.IntegralModel.DescentCocycleChange
+import AlgebraicGeometry.Picard.PoincareBundle.PullHom
 
 /-! # Cocycle Linearization Self -/
 

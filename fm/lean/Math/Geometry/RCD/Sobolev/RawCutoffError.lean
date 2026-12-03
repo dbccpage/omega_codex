@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianCutoffError
+import Geometry.RCD.Heat.GaussianCutoffError
 
 namespace OAI
 

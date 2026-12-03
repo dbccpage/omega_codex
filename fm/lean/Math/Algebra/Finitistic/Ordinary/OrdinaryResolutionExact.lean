@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryResolutionComplex
+import Algebra.Finitistic.Ordinary.OrdinaryResolutionComplex
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.Single
 

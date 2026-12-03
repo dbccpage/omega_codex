@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralAlbaneseTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralAlbaneseTrace
 
 /-! # Central Marking Family -/
 

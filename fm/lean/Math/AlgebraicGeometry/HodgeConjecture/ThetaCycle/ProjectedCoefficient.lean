@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.UniformTotalJets
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalGraphSlots
-import algebraic_geometry.hodge_conjecture.theta_cycle.ParameterHalfDet
-import algebraic_geometry.hodge_conjecture.theta_cycle.BilinearEvaluation
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.UniformTotalJets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalGraphSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ParameterHalfDet
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BilinearEvaluation
 
 /-! # Projected Coefficient -/
 

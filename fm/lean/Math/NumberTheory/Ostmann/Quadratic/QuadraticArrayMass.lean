@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PositiveQuadraticUniformBound
-import number_theory.ostmann.quadratic_center.RootNormalizedCoefficient
+import NumberTheory.Ostmann.QuadraticCenter.PositiveQuadraticUniformBound
+import NumberTheory.Ostmann.QuadraticCenter.RootNormalizedCoefficient
 
 namespace OAI
 

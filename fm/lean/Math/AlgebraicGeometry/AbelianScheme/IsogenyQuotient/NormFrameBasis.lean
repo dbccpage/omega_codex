@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LocalNormSections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LocalNormSections
 
 /-! # Norm Frame Basis -/
 

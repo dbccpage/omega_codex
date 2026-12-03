@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SquareBasisGeometry
+import Combinatorics.Progressions.Linear.SquareBasisGeometry
 
 namespace OAI
 

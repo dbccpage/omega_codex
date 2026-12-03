@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.MomentumEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.MomentumEquiv
 
 /-! # Trace Phase -/
 

@@ -1,7 +1,7 @@
-import analysis.operator_algebra.IsometricCornerOperators
-import analysis.character_criterion.FactorIndependence
-import analysis.modular_recovery.PositiveKernels
-import analysis.pure_infiniteness.TwoMatrixNuclear
+import Analysis.OperatorAlgebra.IsometricCornerOperators
+import Analysis.CharacterCriterion.FactorIndependence
+import Analysis.ModularRecovery.PositiveKernels
+import Analysis.PureInfiniteness.TwoMatrixNuclear
 
 namespace OAI
 

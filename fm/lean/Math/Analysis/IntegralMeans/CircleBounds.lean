@@ -1,4 +1,4 @@
-import analysis.integral_means.Moments
+import Analysis.IntegralMeans.Moments
 
 namespace OAI
 

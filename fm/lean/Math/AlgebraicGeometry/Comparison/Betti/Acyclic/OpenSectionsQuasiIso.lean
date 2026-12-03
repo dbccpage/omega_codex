@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.godement.TotalOpenSections
+import AlgebraicGeometry.Comparison.Betti.Godement.TotalOpenSections
 
 /-! # Open Sections Quasi Iso -/
 

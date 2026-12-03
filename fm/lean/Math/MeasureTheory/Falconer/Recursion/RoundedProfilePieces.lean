@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.RelativeGridError
-import measure_theory.falconer.recursion.ProfileCellFamily
+import MeasureTheory.Falconer.Geometry.RelativeGridError
+import MeasureTheory.Falconer.Recursion.ProfileCellFamily
 
 namespace OAI
 

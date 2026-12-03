@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedEndpointTube
-import geometry.weak_hessian.local_bounds.BoundedRnRestriction
-import geometry.weak_hessian.calculus.DominatedCompactRerouting
+import Geometry.WeakHessian.LocalBounds.BoundedEndpointTube
+import Geometry.WeakHessian.LocalBounds.BoundedRnRestriction
+import Geometry.WeakHessian.Calculus.DominatedCompactRerouting
 
 namespace OAI
 

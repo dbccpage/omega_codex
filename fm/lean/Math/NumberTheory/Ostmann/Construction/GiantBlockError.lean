@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GiantPositiveMean
+import NumberTheory.Ostmann.Construction.GiantPositiveMean
 
 namespace OAI
 

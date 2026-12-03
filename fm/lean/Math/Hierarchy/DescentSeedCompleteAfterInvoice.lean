@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedCompleteAfterAt
-import hierarchy.DescentSeedNativeInvoice
+import Hierarchy.DescentSeedCompleteAfterAt
+import Hierarchy.DescentSeedNativeInvoice
 
 namespace OAI
 /-! # The two separately scheduled startup programs in the final host price -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.RealVector
+import Analysis.MatrixSigning.Optimization.RealVector
 
 namespace OAI
 

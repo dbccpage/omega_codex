@@ -1,6 +1,6 @@
-import three_flat.ram.ExpressionDynamicPublic
-import three_flat.ram.FixedTraceProgram
-import three_flat.ram.TraceRawOverlay
+import ThreeFlat.RAM.ExpressionDynamicPublic
+import ThreeFlat.RAM.FixedTraceProgram
+import ThreeFlat.RAM.TraceRawOverlay
 
 namespace OAI
 /-! # Computing selected H-trace source records directly from the physical template -/

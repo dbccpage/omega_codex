@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.HomogeneousGradedProjectionFrequency
+import Combinatorics.Progressions.Fourier.HomogeneousGradedProjectionFrequency
 
 namespace OAI
 

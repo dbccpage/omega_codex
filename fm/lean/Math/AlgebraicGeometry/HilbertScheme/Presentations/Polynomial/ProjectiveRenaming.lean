@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.GradedRenaming
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ProjectiveCoefficientMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.GradedRenaming
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ProjectiveCoefficientMap
 
 /-! # Projective Renaming -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.classification.CompactQuotientProper
+import Probability.CriticalPercolation.Classification.CompactQuotientProper
 
 namespace OAI
 

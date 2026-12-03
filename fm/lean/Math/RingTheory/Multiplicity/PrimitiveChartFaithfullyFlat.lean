@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechHomogeneousEval
+import RingTheory.Multiplicity.LechHomogeneousEval
 
 namespace OAI
 

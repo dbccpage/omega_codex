@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.variational.CorrectionDensity
-import analysis.coulomb_radii.random_fields.ConditionalDensity
+import Analysis.CoulombRadii.Variational.CorrectionDensity
+import Analysis.CoulombRadii.RandomFields.ConditionalDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.FiniteHistoryAdditive
-import combinatorics.balanced_ryser.selection.SelectionHistory
-import combinatorics.balanced_ryser.selection.SelectionProcessOccupancy
+import Combinatorics.BalancedRyser.Probability.FiniteHistoryAdditive
+import Combinatorics.BalancedRyser.Selection.SelectionHistory
+import Combinatorics.BalancedRyser.Selection.SelectionProcessOccupancy
 
 namespace OAI
 

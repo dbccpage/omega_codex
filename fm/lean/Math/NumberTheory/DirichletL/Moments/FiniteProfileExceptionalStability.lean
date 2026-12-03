@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPair
-import number_theory.dirichlet_l.moments.AllocatedNaturalSource
-import number_theory.dirichlet_l.dictionary.InverseUniformScale
-import number_theory.dirichlet_l.moments.ReflectedAnnuli
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPair
+import NumberTheory.DirichletL.Moments.AllocatedNaturalSource
+import NumberTheory.DirichletL.Dictionary.InverseUniformScale
+import NumberTheory.DirichletL.Moments.ReflectedAnnuli
 
 namespace OAI
 

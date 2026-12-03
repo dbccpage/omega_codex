@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PlaneOperators
+import RingTheory.DirectFiniteness.PlaneOperators
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.ActionCanonicalRestriction
-import algebraic_geometry.pel_moduli.integral_model.open.ActionMatchingCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ReducedFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionCanonicalRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.ActionMatchingCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ReducedFibers
 
 /-! # Action Functor Descent -/
 

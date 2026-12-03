@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FactorExtensionMap
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionMap
 
 namespace OAI
 

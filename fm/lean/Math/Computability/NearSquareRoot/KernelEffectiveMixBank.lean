@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelEffectiveMixBankCompile
-import computability.near_square_root.KernelEffectiveFamilyIterate
-import computability.near_square_root.KernelEffectiveFamilyMapping
+import Computability.NearSquareRoot.KernelEffectiveMixBankCompile
+import Computability.NearSquareRoot.KernelEffectiveFamilyIterate
+import Computability.NearSquareRoot.KernelEffectiveFamilyMapping
 
 /-! # Effective bank-level mixing for variable instruction dimensions
 

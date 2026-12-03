@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.InitialRowForcing
-import set_theory.partition_principle.transfinite.FinalInsertionStages
+import SetTheory.PartitionPrinciple.Forcing.InitialRowForcing
+import SetTheory.PartitionPrinciple.Transfinite.FinalInsertionStages
 
 namespace OAI
 

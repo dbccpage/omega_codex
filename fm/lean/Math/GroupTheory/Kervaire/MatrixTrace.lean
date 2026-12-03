@@ -1,4 +1,4 @@
-import group_theory.kervaire.RegularOperators
+import GroupTheory.Kervaire.RegularOperators
 
 namespace OAI
 

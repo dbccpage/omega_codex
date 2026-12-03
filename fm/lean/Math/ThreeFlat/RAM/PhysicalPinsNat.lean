@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsExpr
+import ThreeFlat.RAM.PhysicalPinsExpr
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Data.Nat.Bitwise
 

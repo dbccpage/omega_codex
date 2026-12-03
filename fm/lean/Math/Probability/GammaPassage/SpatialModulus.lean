@@ -1,6 +1,6 @@
-import probability.gamma_passage.CoordinateTails
-import probability.gamma_passage.EnvironmentScaling
-import probability.first_passage.SpatialModulus
+import Probability.GammaPassage.CoordinateTails
+import Probability.GammaPassage.EnvironmentScaling
+import Probability.FirstPassage.SpatialModulus
 
 namespace OAI
 

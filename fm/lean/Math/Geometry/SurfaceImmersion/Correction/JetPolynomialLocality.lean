@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.LowJetCoordinateChange
-import geometry.surface_immersion.correction.JetPolynomialAlgebra
+import Geometry.SurfaceImmersion.Atlas.LowJetCoordinateChange
+import Geometry.SurfaceImmersion.Correction.JetPolynomialAlgebra
 
 namespace OAI
 

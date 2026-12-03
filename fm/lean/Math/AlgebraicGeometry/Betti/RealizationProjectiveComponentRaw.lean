@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.ProjectiveComponent
-import analysis.differential_forms.manifold.Algebra
-import analysis.differential_forms.manifold.ExteriorCovectorEquivalence
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveComponent
+import Analysis.DifferentialForms.Manifold.Algebra
+import Analysis.DifferentialForms.Manifold.ExteriorCovectorEquivalence
 
 /-! # Realization Projective Component Raw -/
 

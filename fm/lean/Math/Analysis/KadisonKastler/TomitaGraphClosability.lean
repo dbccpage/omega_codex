@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RescaledTomitaGraph
-import analysis.kadison_kastler.ConjugateRightAlgebra
-import analysis.factor_generation.HilbertLimits
+import Analysis.KadisonKastler.RescaledTomitaGraph
+import Analysis.KadisonKastler.ConjugateRightAlgebra
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

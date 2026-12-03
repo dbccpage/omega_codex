@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ConcentratingProbability
-import geometry.rcd.transport.AsymmetricMidpointCapacity
+import Geometry.RCD.Metric.ConcentratingProbability
+import Geometry.RCD.Transport.AsymmetricMidpointCapacity
 
 namespace OAI
 

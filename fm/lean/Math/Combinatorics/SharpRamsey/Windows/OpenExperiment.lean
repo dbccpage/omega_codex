@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.PreparedMixture
-import combinatorics.sharp_ramsey.windows.UniformOpen
-import combinatorics.sharp_ramsey.windows.UniformMovement
-import combinatorics.sharp_ramsey.selection.FilteredPredeletion
-import combinatorics.sharp_ramsey.exposure.ZeroExposure
+import Combinatorics.SharpRamsey.Exposure.PreparedMixture
+import Combinatorics.SharpRamsey.Windows.UniformOpen
+import Combinatorics.SharpRamsey.Windows.UniformMovement
+import Combinatorics.SharpRamsey.Selection.FilteredPredeletion
+import Combinatorics.SharpRamsey.Exposure.ZeroExposure
 
 namespace OAI
 

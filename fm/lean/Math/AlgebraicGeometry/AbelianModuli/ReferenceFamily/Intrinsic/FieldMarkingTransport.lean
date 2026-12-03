@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.RealPeriodChanges
-import algebraic_geometry.abelian_moduli.reference_family.CMTypeHodgeCriterion
-import algebraic_geometry.abelian_moduli.reference_family.CompactHodgeParts
-import representation_theory.theta.geometric.MarkedPolarizationIsometry
-import representation_theory.theta.geometric.EmbeddedNormalizedTransport
-import representation_theory.theta.geometric.StandardComplexCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.RealPeriodChanges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CMTypeHodgeCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CompactHodgeParts
+import RepresentationTheory.Theta.Geometric.MarkedPolarizationIsometry
+import RepresentationTheory.Theta.Geometric.EmbeddedNormalizedTransport
+import RepresentationTheory.Theta.Geometric.StandardComplexCoordinates
 
 /-! # Field Marking Transport -/
 

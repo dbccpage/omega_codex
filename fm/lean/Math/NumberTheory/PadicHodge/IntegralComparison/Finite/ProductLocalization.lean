@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.module.ProductScalarKernel
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductScalarKernel
 import Mathlib.Algebra.Module.LocalizedModule.Away
 import Mathlib.Data.Fintype.Order
 

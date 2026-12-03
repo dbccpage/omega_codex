@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.geometry.HoneycombLocalFlow
-import combinatorics.polynomial_vacuum.cylinder.OpenIce
+import Combinatorics.PolynomialVacuum.Geometry.HoneycombLocalFlow
+import Combinatorics.PolynomialVacuum.Cylinder.OpenIce
 
 namespace OAI
 

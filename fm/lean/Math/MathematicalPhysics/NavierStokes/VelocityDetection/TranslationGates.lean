@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.SmoothProfiles
-import mathematical_physics.navier_stokes.velocity_detection.SpatialCalculusPartialDComm
+import MathematicalPhysics.NavierStokes.VelocityDetection.SmoothProfiles
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialCalculusPartialDComm
 
 namespace OAI
 

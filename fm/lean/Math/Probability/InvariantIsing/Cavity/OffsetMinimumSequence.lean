@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.OffsetEnvelopeLower
+import Probability.InvariantIsing.Cavity.OffsetEnvelopeLower
 
 namespace OAI
 

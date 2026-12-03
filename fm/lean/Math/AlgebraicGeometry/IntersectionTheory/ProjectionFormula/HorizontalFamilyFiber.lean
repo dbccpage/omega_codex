@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.GlobalWeightDivisorOrder
-import algebraic_geometry.intersection_theory.projection_formula.PositiveCycle
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalWeightDivisorOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PositiveCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
 
 /-! # Horizontal Family Fiber -/
 

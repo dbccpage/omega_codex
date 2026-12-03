@@ -1,4 +1,4 @@
-import probability.gamma_passage.FiniteEdgeTilt
+import Probability.GammaPassage.FiniteEdgeTilt
 
 namespace OAI
 

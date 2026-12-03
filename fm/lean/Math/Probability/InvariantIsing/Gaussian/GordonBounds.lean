@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GordonWeights
+import Probability.InvariantIsing.Gaussian.GordonWeights
 
 namespace OAI
 

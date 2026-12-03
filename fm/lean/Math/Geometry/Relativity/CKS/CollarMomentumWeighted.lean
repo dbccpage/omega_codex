@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarMomentumNormalization
+import Geometry.Relativity.CKS.CollarMomentumNormalization
 
 namespace OAI
 

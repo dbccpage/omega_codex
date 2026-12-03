@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.LipschitzMollifier
-import analysis.coulomb_ionization.thomas_fermi.TFNonradialOscillation
-import analysis.coulomb_ionization.field_analysis.BarrierWeakMaxBarrier
+import Analysis.CoulombIonization.Localization.LipschitzMollifier
+import Analysis.CoulombIonization.ThomasFermi.TFNonradialOscillation
+import Analysis.CoulombIonization.FieldAnalysis.BarrierWeakMaxBarrier
 
 namespace OAI
 

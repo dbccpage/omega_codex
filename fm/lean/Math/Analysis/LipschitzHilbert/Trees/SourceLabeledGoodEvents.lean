@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledGoodQuantities
-import analysis.lipschitz_hilbert.trees.SourceLabeledVariationSplit
-import analysis.lipschitz_hilbert.trees.SourceBadEventUnion
+import Analysis.LipschitzHilbert.Trees.SourceLabeledGoodQuantities
+import Analysis.LipschitzHilbert.Trees.SourceLabeledVariationSplit
+import Analysis.LipschitzHilbert.Trees.SourceBadEventUnion
 
 namespace OAI
 

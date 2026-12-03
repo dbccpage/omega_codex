@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OddSignSwitch
-import algebraic_geometry.complex_multiplication.EmbeddingHodgeType
+import AlgebraicGeometry.ComplexMultiplication.OddSignSwitch
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingHodgeType
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 
 /-! # Type Hodge Structure -/

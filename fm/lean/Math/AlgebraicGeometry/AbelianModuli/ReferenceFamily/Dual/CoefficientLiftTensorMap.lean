@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.Derivation
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorReductionEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Derivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorReductionEquiv
 
 /-! # Coefficient Lift Tensor Map -/
 

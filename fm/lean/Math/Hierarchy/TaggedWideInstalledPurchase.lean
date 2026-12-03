@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideInstalledBanks
-import hierarchy.TaggedWideNativeMenu
+import Hierarchy.TaggedWideInstalledBanks
+import Hierarchy.TaggedWideNativeMenu
 
 namespace OAI
 /-! # The installed dyadic cut on the aligned public terminal rows -/

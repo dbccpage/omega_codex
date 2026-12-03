@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.ParkedTransport
+import Combinatorics.UniformKServer.ParkedTransport
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import computability.vpvnp.PairSelectedShrinkRows
-import computability.vpvnp.PairVirtualShrinkPhysics
-import computability.vpvnp.PairVirtualShrinkLevelChecks
-import computability.vpvnp.PairVirtualShrinkSiteData
-import computability.vpvnp.PairVirtualPhysicalMapData
-import computability.vpvnp.PairVertexShrinkAtSite
-import computability.vpvnp.PairVirtualRootBudget
+import Computability.VPVNP.PairSelectedShrinkRows
+import Computability.VPVNP.PairVirtualShrinkPhysics
+import Computability.VPVNP.PairVirtualShrinkLevelChecks
+import Computability.VPVNP.PairVirtualShrinkSiteData
+import Computability.VPVNP.PairVirtualPhysicalMapData
+import Computability.VPVNP.PairVertexShrinkAtSite
+import Computability.VPVNP.PairVirtualRootBudget
 
 /-! # Native shrinking rows of the selected virtual pair
 

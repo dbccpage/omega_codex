@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientSupport
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientSupport
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 
 namespace OAI

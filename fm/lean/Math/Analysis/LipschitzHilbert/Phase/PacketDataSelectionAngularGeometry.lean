@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceSelectionAngularGeometry
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedBoxSeparation
+import Analysis.LipschitzHilbert.Phase.SourceSelectionAngularGeometry
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedBoxSeparation
 
 namespace OAI
 

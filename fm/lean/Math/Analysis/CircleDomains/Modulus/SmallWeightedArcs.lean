@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.AffineRectifiableLength
+import Analysis.CircleDomains.Modulus.AffineRectifiableLength
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.MeasureTheory.Measure.WithDensity
 

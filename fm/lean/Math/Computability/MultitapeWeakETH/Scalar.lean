@@ -1,4 +1,4 @@
-import combinatorics.k_median.expanders.ExpanderFamily
+import Combinatorics.KMedian.Expanders.ExpanderFamily
 
 /-! # A scalar expander on a padded dyadic vertex set -/
 

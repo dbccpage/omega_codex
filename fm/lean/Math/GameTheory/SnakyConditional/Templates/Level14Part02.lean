@@ -1,5 +1,5 @@
-import game_theory.snaky_conditional.templates.Level13Part02
-import game_theory.snaky_conditional.templates.Level13Part03
+import GameTheory.SnakyConditional.Templates.Level13Part02
+import GameTheory.SnakyConditional.Templates.Level13Part03
 
 namespace OAI
 

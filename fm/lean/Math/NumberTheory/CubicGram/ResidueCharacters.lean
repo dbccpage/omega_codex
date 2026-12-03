@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.IntegerBasis
+import NumberTheory.CubicGram.IntegerBasis
 
 namespace OAI
 

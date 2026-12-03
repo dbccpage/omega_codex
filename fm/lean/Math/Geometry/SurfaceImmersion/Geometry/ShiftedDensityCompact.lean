@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.BlendedDensityCompact
+import Geometry.SurfaceImmersion.Geometry.BlendedDensityCompact
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.Algebraization
-import algebraic_geometry.abelian_moduli.reference_family.integral.FunctorAction
-import representation_theory.theta.geometric.AbelianScheme
-import algebraic_geometry.abelian_moduli.reference_family.complex.ComplexLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Algebraization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.FunctorAction
+import RepresentationTheory.Theta.Geometric.AbelianScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ComplexLevel
 
 /-! # Algebraic Model -/
 

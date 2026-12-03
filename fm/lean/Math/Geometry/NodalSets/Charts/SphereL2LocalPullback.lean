@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartEnergyBounds
-import geometry.nodal_sets.charts.SphereWeightedChartL2
+import Geometry.NodalSets.Charts.SphereChartEnergyBounds
+import Geometry.NodalSets.Charts.SphereWeightedChartL2
 
 namespace OAI
 

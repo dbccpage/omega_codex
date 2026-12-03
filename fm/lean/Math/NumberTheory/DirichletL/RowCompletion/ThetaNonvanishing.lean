@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.MobiusEulerCorrection
+import NumberTheory.DirichletL.Hecke.MobiusEulerCorrection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.GroupMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.GroupMaps
 
 /-! # Group Isomorphisms -/
 

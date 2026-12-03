@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.JetStateFarExpansion
-import measure_theory.falconer.fourier.StationaryScales
-import measure_theory.falconer.angular.SphereFrequency
-import measure_theory.falconer.angular.AngularStationaryRadialError
+import MeasureTheory.Falconer.Fourier.JetStateFarExpansion
+import MeasureTheory.Falconer.Fourier.StationaryScales
+import MeasureTheory.Falconer.Angular.SphereFrequency
+import MeasureTheory.Falconer.Angular.AngularStationaryRadialError
 
 namespace OAI
 

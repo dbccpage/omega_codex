@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.CosetExteriorCap
+import Topology.ArtinGroups.Harmonic.CosetExteriorCap
 
 namespace OAI
 

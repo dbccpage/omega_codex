@@ -1,4 +1,4 @@
-import analysis.o_infinity.FiniteRowCompletion
+import Analysis.OInfinity.FiniteRowCompletion
 
 namespace OAI
 

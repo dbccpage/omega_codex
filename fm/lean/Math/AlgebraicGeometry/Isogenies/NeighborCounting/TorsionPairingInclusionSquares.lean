@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.TorsionPairingPullbackRestriction
+import AlgebraicGeometry.Isogenies.NeighborCounting.TorsionPairingPullbackRestriction
 
 /-! # Torsion Pairing Inclusion Squares -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadianFourierLocalization
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierLocalization
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

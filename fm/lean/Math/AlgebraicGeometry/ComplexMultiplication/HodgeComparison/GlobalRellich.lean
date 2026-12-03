@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartLpPushforward
-import algebraic_geometry.complex_multiplication.hodge_comparison.FiniteMetricCutoffs
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartLpPushforward
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.FiniteMetricCutoffs
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLocalization
 
 /-! # Global Rellich -/
 

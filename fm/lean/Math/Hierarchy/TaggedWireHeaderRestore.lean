@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireTapeMemory
+import Hierarchy.TaggedWireTapeMemory
 
 namespace OAI
 /-! # Every assignment of private word pages comes from its literal binary header -/

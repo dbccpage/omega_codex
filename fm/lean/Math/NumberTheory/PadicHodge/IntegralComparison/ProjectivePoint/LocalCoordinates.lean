@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalClass
-import number_theory.padic_hodge.integral_comparison.supported.CechHomotopyEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalClass
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechHomotopyEquivalence
 
 /-! # Local Coordinates -/
 

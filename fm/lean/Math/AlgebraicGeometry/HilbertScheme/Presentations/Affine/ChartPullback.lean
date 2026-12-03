@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ChartCoefficientMap
+import AlgebraicGeometry.HilbertScheme.Presentations.ChartCoefficientMap
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.Algebra.Category.Ring.Constructions
 

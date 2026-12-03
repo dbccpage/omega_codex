@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveVariation
+import Analysis.LienardCycles.PositiveVariation
 
 namespace OAI
 

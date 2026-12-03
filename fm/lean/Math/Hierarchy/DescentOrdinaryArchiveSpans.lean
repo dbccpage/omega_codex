@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOrdinaryRangeExit
-import hierarchy.DescentReachedIssuedHeaders
-import hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentDatedOrdinaryRangeExit
+import Hierarchy.DescentReachedIssuedHeaders
+import Hierarchy.DescentRegisterArchiveValues
 
 namespace OAI
 /-! # The three archived range digits after an ordinary date -/

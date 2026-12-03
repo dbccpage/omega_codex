@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.NestedCoordinates
+import NumberTheory.Jacobsthal.Partitions.NestedCoordinates
 
 namespace OAI
 

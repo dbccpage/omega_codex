@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.SpectralSplitting
-import analysis.pureness.comparison.ScalarCorners
+import Analysis.Pureness.Comparison.SpectralSplitting
+import Analysis.Pureness.Comparison.ScalarCorners
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic
 import Mathlib.LinearAlgebra.Complex.Module
 

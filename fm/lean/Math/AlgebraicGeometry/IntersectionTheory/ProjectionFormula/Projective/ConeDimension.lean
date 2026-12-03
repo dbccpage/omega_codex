@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.cone.SmoothPullback
-import algebraic_geometry.intersection_theory.projection_formula.Grading
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.SmoothPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Cone Dimension -/
 

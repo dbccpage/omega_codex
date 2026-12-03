@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSpinEvaluation
+import Probability.InvariantIsing.Fields.FieldSpinEvaluation
 
 namespace OAI
 

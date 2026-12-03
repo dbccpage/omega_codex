@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshXorGateCommand
+import Computability.NearSquareRoot.PhysicalWalshXorGateCommand
 
 /-! # Totality of the emitted XOR instruction forest
 

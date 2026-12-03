@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleOrderedHaarRigidity
-import analysis.irrational_rotation.analysis.RationalGraphTrimming
+import Analysis.IrrationalRotation.Rotation.CircleOrderedHaarRigidity
+import Analysis.IrrationalRotation.Analysis.RationalGraphTrimming
 
 namespace OAI
 

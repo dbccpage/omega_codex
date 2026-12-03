@@ -1,5 +1,5 @@
-import probability.sle.stochastic.ProgressiveRandomTime
-import probability.sle.stochastic.ShiftedStoppingFiltration
+import Probability.SLE.Stochastic.ProgressiveRandomTime
+import Probability.SLE.Stochastic.ShiftedStoppingFiltration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.PositiveHighParameters
-import number_theory.dirichlet_l.energy.NaturalSourceAdmission
-import number_theory.dirichlet_l.energy.OriginalProfileControl
+import NumberTheory.DirichletL.Energy.PositiveHighParameters
+import NumberTheory.DirichletL.Energy.NaturalSourceAdmission
+import NumberTheory.DirichletL.Energy.OriginalProfileControl
 
 namespace OAI
 

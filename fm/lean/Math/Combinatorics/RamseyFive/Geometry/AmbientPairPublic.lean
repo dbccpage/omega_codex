@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.LocalNodeLaw
-import combinatorics.ramsey_five.entropy.UniversalFreshCost
+import Combinatorics.RamseyFive.Entropy.LocalNodeLaw
+import Combinatorics.RamseyFive.Entropy.UniversalFreshCost
 
 namespace OAI
 

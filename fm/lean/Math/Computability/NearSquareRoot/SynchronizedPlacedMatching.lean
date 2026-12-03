@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPlacedWord
-import computability.near_square_root.SynchronizedBlockSlots
+import Computability.NearSquareRoot.SynchronizedPlacedWord
+import Computability.NearSquareRoot.SynchronizedBlockSlots
 
 /-! # Placed butterflies on a completed physical matching
 

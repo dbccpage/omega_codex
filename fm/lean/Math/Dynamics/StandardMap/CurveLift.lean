@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveCompose
+import Dynamics.StandardMap.CurveCompose
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFieldInverse
-import probability.invariant_ising.fields.FieldRealVariance
+import Probability.InvariantIsing.Magnetic.MagneticFieldInverse
+import Probability.InvariantIsing.Fields.FieldRealVariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualMaps
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualPoincare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualPoincare
 
 /-! # Dual Iso -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.ScaledCubeProductMeasure
+import Combinatorics.Progressions.Probability.ScaledCubeProductMeasure
 
 namespace OAI
 

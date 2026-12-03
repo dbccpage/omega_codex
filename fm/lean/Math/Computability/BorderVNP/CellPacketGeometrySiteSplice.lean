@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometrySiteSort
-import computability.border_vnp.CellPacketGeometrySitePrefix
+import Computability.BorderVNP.CellPacketGeometrySiteSort
+import Computability.BorderVNP.CellPacketGeometrySitePrefix
 
 /-! # Physical correctness of the stable site-sort inside the public word stream -/
 

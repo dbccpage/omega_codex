@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGateUnitary
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGateUnitary
 
 namespace OAI
 

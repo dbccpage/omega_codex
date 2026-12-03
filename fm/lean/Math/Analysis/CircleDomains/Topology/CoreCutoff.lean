@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmallEnergyCore
+import Analysis.CircleDomains.Sobolev.SmallEnergyCore
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 namespace OAI

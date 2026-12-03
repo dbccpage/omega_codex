@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTreePrice
-import hierarchy.DescentOutputSlots
-import hierarchy.DescentRouterSlots
+import Hierarchy.DescentResetTreePrice
+import Hierarchy.DescentOutputSlots
+import Hierarchy.DescentRouterSlots
 
 namespace OAI
 /-! # Real dyadic base names and common physical contacts of a selected reset -/

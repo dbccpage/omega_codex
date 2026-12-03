@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import combinatorics.progressions.lattices.PositivePartitionIntegerExpansion
+import Combinatorics.Progressions.Lattices.PositivePartitionIntegerExpansion
 
 namespace OAI
 

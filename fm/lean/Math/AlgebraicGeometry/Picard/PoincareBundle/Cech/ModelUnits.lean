@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.ExtensionUnits
-import algebraic_geometry.picard.poincare_bundle.cech.ModuleModels
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.ExtensionUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.ModuleModels
 
 /-! # Model Units -/
 

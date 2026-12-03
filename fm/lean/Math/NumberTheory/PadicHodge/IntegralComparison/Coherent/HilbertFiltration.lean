@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.coherent.KTheory
-import algebraic_geometry.formal_geometry.completion.IntegralProjectiveNumerics
-import algebraic_geometry.formal_geometry.completion.RegularTensorSection
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialLeadingDegreeDrop
-import algebraic_geometry.sheaf_cohomology.projective.FiniteGlobalGenerators
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.KTheory
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralProjectiveNumerics
+import AlgebraicGeometry.FormalGeometry.Completion.RegularTensorSection
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialLeadingDegreeDrop
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteGlobalGenerators
 
 /-! # Hilbert Filtration -/
 

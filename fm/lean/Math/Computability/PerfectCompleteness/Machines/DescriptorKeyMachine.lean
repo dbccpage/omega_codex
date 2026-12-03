@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.CanonicalKeyMachine
+import Computability.PerfectCompleteness.Machines.CanonicalKeyMachine
 
 namespace OAI
 

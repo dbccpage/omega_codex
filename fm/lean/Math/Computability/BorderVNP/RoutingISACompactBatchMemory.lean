@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACompactBatchModel
-import computability.border_vnp.RoutingISACompactWriteBurst
+import Computability.BorderVNP.RoutingISACompactBatchModel
+import Computability.BorderVNP.RoutingISACompactWriteBurst
 
 /-!
 # Preservation of live data across a batch of compact cell writers

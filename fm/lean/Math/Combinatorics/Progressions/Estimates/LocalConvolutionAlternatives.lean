@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.BohrLocalMomentAlternatives
+import Combinatorics.Progressions.Fourier.BohrLocalMomentAlternatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.GraphRingMap
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.CycleClass.Thom.Affine.GraphRingMap
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Graph Scheme -/

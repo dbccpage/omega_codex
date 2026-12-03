@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.AnnihilatorKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.KernelSections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.AnnihilatorKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.KernelSections
 
 /-! # Annihilator Sections -/
 

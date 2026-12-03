@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalLemma
-import combinatorics.balanced_ryser.probability.CylinderConditioning
+import Combinatorics.BalancedRyser.Local.LocalLemma
+import Combinatorics.BalancedRyser.Probability.CylinderConditioning
 
 namespace OAI
 

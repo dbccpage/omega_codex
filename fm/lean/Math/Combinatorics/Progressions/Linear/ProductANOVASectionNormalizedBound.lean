@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProductDependsOnMix
-import combinatorics.progressions.estimates.ProductTensorGroupedBound
+import Combinatorics.Progressions.Estimates.ProductDependsOnMix
+import Combinatorics.Progressions.Estimates.ProductTensorGroupedBound
 
 namespace OAI
 

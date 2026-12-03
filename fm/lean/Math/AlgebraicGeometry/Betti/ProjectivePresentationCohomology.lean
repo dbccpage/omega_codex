@@ -1,5 +1,5 @@
-import algebraic_geometry.betti.ProjectiveComponents
-import algebraic_topology.de_rham.comparison.RationalHodgeClasses
+import AlgebraicGeometry.Betti.ProjectiveComponents
+import AlgebraicTopology.DeRham.Comparison.RationalHodgeClasses
 
 /-! # Projective Presentation Cohomology -/
 

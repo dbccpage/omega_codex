@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SignWireHighShell
-import optimization.linear_programming.compression.SignWireWindow
+import Optimization.LinearProgramming.Compression.SignWireHighShell
+import Optimization.LinearProgramming.Compression.SignWireWindow
 
 /-! The physical return ports share their window-frame certificate between
 rational and general ordered-field numerical callbacks. -/

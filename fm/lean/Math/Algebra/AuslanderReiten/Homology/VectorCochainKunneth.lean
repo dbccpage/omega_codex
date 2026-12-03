@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.homology.VectorCochainSplitting
-import algebra.auslander_reiten.homology.CochainNatTensorSigns
-import algebra.auslander_reiten.homology.BifunctorHomotopyEquiv
+import Algebra.AuslanderReiten.Homology.VectorCochainSplitting
+import Algebra.AuslanderReiten.Homology.CochainNatTensorSigns
+import Algebra.AuslanderReiten.Homology.BifunctorHomotopyEquiv
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.Algebra.Category.ModuleCat.Products
 

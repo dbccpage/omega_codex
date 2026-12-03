@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CechRefinement
-import number_theory.padic_hodge.integral_comparison.balanced.FrameRefinement
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.FrameRefinement
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CechCup
 
 /-! # Frame Refinement -/
 

@@ -1,4 +1,4 @@
-import game_theory.snaky_conditional.Model
+import GameTheory.SnakyConditional.Model
 
 namespace OAI
 

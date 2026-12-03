@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedRegroup
-import hierarchy.DescentPackedPrivateAccumulator
+import Hierarchy.DescentPackedRegroup
+import Hierarchy.DescentPackedPrivateAccumulator
 
 namespace OAI
 /-! # The private counter reads the producer's wider register format without changing lane order -/

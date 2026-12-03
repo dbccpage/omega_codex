@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitPolynomialMean
+import NumberTheory.TwoPoint.Circuits.CircuitPolynomialMean
 import Mathlib.Data.Finset.SymmDiff
 
 namespace OAI

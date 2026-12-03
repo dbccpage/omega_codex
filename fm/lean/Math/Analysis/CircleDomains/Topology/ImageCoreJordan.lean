@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ImageCoreBoundary
-import analysis.circle_domains.topology.JordanCoreRecognition
-import analysis.circle_domains.modulus.NormalizedMetricUniformization
+import Analysis.CircleDomains.Topology.ImageCoreBoundary
+import Analysis.CircleDomains.Topology.JordanCoreRecognition
+import Analysis.CircleDomains.Modulus.NormalizedMetricUniformization
 
 namespace OAI
 

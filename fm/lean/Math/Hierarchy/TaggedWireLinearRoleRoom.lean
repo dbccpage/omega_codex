@@ -1,10 +1,10 @@
-import hierarchy.TaggedWireRoleRoomShape
-import hierarchy.TaggedWirePublicCount
-import hierarchy.ProtocolRAMCoreCatalogueRowBudget
-import hierarchy.ProtocolRAMPurchaseFrozenCount
-import hierarchy.ProbeStageRecordSpace
-import hierarchy.ProbeStageAddress
-import hierarchy.ProbeCommodityBounds
+import Hierarchy.TaggedWireRoleRoomShape
+import Hierarchy.TaggedWirePublicCount
+import Hierarchy.ProtocolRAMCoreCatalogueRowBudget
+import Hierarchy.ProtocolRAMPurchaseFrozenCount
+import Hierarchy.ProbeStageRecordSpace
+import Hierarchy.ProbeStageAddress
+import Hierarchy.ProbeCommodityBounds
 
 namespace OAI
 /-! # Linear native address space for the complete signed turn directory -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.HomogeneousQuotientSymbolLiftBounds
+import Combinatorics.Progressions.Estimates.HomogeneousQuotientSymbolLiftBounds
 
 namespace OAI
 

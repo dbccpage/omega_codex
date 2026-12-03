@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.RegisterControl
-import combinatorics.matching_count.tapes.TreeAddBits
+import Combinatorics.MatchingCount.Machines.RegisterControl
+import Combinatorics.MatchingCount.Tapes.TreeAddBits
 
 namespace OAI
 

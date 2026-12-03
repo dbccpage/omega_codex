@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.BarCasimir
-import algebra.auslander_reiten.modules.TwistedBimodule
+import Algebra.AuslanderReiten.Bar.BarCasimir
+import Algebra.AuslanderReiten.Modules.TwistedBimodule
 
 namespace OAI
 

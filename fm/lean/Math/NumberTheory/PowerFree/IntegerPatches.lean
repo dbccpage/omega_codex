@@ -1,4 +1,4 @@
-import number_theory.power_free.PointInterpolation
+import NumberTheory.PowerFree.PointInterpolation
 
 namespace OAI
 

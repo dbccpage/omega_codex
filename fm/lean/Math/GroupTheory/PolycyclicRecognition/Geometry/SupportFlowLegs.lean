@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CoarseFlowBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CoarseFlowBounds
 import Mathlib.Analysis.Convex.Basic
 
 namespace OAI

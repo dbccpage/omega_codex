@@ -1,6 +1,6 @@
-import combinatorics.crossing.FiniteDiskCollar
-import combinatorics.crossing.PathEndpointNeighborhoods
-import combinatorics.crossing.PolygonalBoundaryReplacement
+import Combinatorics.Crossing.FiniteDiskCollar
+import Combinatorics.Crossing.PathEndpointNeighborhoods
+import Combinatorics.Crossing.PolygonalBoundaryReplacement
 
 namespace OAI
 

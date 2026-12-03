@@ -1,6 +1,6 @@
-import category_theory.thomason.gray.SingularCylinderEquivalence
-import category_theory.thomason.simplicial.ConstructedPosetCosieves
-import category_theory.thomason.simplicial.SingularCounitSurjectivity
+import CategoryTheory.Thomason.Gray.SingularCylinderEquivalence
+import CategoryTheory.Thomason.Simplicial.ConstructedPosetCosieves
+import CategoryTheory.Thomason.Simplicial.SingularCounitSurjectivity
 
 namespace OAI
 

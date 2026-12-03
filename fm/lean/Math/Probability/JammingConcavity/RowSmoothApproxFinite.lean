@@ -1,6 +1,6 @@
 import Mathlib
-import probability.jamming_concavity.RowFiniteDiagonalRowDirectionPairingTendsto
-import probability.jamming_concavity.RowProfileAnalytic
+import Probability.JammingConcavity.RowFiniteDiagonalRowDirectionPairingTendsto
+import Probability.JammingConcavity.RowProfileAnalytic
 
 namespace OAI
 

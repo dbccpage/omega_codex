@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.LocalPrescribedGeometry
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.LocalPrescribedGeometry
 
 namespace OAI
 

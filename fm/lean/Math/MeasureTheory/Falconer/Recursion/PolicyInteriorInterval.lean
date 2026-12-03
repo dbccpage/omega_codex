@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.InteriorPolicy
+import MeasureTheory.Falconer.Recursion.InteriorPolicy
 
 namespace OAI
 

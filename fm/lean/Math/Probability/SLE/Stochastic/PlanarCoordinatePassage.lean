@@ -1,6 +1,6 @@
-import probability.sle.gauge.ActualSequencePassageRegions
-import probability.sle.gauge.RibbonLimitSplice
-import probability.sle.stochastic.PlanarPassageNeighborhood
+import Probability.SLE.Gauge.ActualSequencePassageRegions
+import Probability.SLE.Gauge.RibbonLimitSplice
+import Probability.SLE.Stochastic.PlanarPassageNeighborhood
 
 namespace OAI
 

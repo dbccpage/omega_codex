@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.PivotPrefixRAM
-import optimization.linear_programming.geometry.MarkedSegments
-import optimization.linear_programming.geometry.OracleUnique
+import Optimization.LinearProgramming.Geometry.PivotPrefixRAM
+import Optimization.LinearProgramming.Geometry.MarkedSegments
+import Optimization.LinearProgramming.Geometry.OracleUnique
 
 /-! Each physical query in the prefix inherits the batch's memory certificate. The
 existing quantitative and mathematical proof is reused with marked control operations. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.CoordinateExtension
+import Topology.ArtinGroups.Geometry.CoordinateExtension
 
 namespace OAI
 

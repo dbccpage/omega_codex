@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.MixedOutputGrid
+import Combinatorics.Progressions.Sampling.MixedOutputGrid
 
 namespace OAI
 

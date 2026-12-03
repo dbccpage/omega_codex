@@ -1,10 +1,10 @@
-import linear_algebra.finite_fourier.SlotMatrix
-import linear_algebra.finite_fourier.Geometry
-import linear_algebra.finite_fourier.TransferParameters
-import linear_algebra.finite_fourier.feedback.WalkCount
-import linear_algebra.finite_fourier.FeedbackWeightedTransfer
-import linear_algebra.finite_fourier.FeedbackStateCompression
-import linear_algebra.finite_fourier.FeedbackBorder
+import LinearAlgebra.FiniteFourier.SlotMatrix
+import LinearAlgebra.FiniteFourier.Geometry
+import LinearAlgebra.FiniteFourier.TransferParameters
+import LinearAlgebra.FiniteFourier.Feedback.WalkCount
+import LinearAlgebra.FiniteFourier.FeedbackWeightedTransfer
+import LinearAlgebra.FiniteFourier.FeedbackStateCompression
+import LinearAlgebra.FiniteFourier.FeedbackBorder
 
 /-!
 # Comparing the delay coefficients with a thin Fourier rectangle

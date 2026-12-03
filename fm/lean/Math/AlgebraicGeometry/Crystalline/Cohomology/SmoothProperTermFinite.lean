@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.ProperOrdinaryFormFiniteness
-import algebraic_geometry.crystalline.cohomology.ProperCoherentAdd
-import algebraic_geometry.crystalline.cohomology.ConnectiveHypercohomology
-import number_theory.padic_hodge.integral_comparison.ext.ModuleFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.ProperOrdinaryFormFiniteness
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCoherentAdd
+import AlgebraicGeometry.Crystalline.Cohomology.ConnectiveHypercohomology
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ModuleFunctor
 
 /-! # Smooth Proper Term Finite -/
 

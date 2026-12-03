@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateNormalizationPower
-import number_theory.ostmann.characters.HigherBiasSourceScaleCutoff
+import NumberTheory.Ostmann.Characters.DiagonalEstimateNormalizationPower
+import NumberTheory.Ostmann.Characters.HigherBiasSourceScaleCutoff
 
 namespace OAI
 

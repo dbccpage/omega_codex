@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.FlatTorusPDE
-import analysis.conductivity.fourier.AngularPeriodization
+import Analysis.Conductivity.Geometry.FlatTorusPDE
+import Analysis.Conductivity.Fourier.AngularPeriodization
 
 namespace OAI
 

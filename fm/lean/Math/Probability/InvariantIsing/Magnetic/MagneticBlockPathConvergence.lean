@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticBlockPath
+import Probability.InvariantIsing.Magnetic.MagneticBlockPath
 
 namespace OAI
 

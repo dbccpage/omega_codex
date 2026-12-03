@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.QuadraticDifferential
+import MeasureTheory.Falconer.Estimates.QuadraticDifferential
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import Mathlib.MeasureTheory.Function.Jacobian
 

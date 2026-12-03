@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.DecoderComparison
+import NumberTheory.TwoPoint.Bounds.DecoderComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellLoopIteration
+import Computability.BorderVNP.CellLoopIteration
 
 /-! # The physical sparse repeat instruction -/
 

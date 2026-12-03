@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.HeckeFactors
-import number_theory.prime_packets.FunctionalEquation
+import NumberTheory.DukePrimeDegree.Arithmetic.HeckeFactors
+import NumberTheory.PrimePackets.FunctionalEquation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineGenericPointCount
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationDifferential
-import arithmetic_geometry.ordinary_locus.openness.InseparableDegreeBound
-import arithmetic_geometry.ordinary_locus.openness.OpenChartDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineGenericPointCount
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationDifferential
+import ArithmeticGeometry.OrdinaryLocus.Openness.InseparableDegreeBound
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenChartDimension
 
 /-! # Affine Multiplication Bound -/
 

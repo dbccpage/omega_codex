@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.SyntaxSort
-import computability.multitape_weak_eth.FrameProgram
-import computability.multitape_weak_eth.GridProgram
-import algorithms.subexponential_sat.sqrt_log_space.CountDFS
+import Computability.MultitapeWeakETH.SyntaxSort
+import Computability.MultitapeWeakETH.FrameProgram
+import Computability.MultitapeWeakETH.GridProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CountDFS
 
 /-! # Compiling the sparse traversal's retained formula into grid input -/
 

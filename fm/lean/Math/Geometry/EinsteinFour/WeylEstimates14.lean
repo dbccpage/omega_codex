@@ -1,4 +1,4 @@
-import geometry.einstein_four.GeodesicGeometry13
+import Geometry.EinsteinFour.GeodesicGeometry13
 import Mathlib.Topology.Sequences
 
 namespace OAI

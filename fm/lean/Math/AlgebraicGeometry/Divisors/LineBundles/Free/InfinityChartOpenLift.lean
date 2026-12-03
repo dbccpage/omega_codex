@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveInfinityChart
-import algebraic_geometry.divisors.line_bundles.open.RelativeBaseChangeChart
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveInfinityChart
+import AlgebraicGeometry.Divisors.LineBundles.Open.RelativeBaseChangeChart
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackIso
 
 /-! # Infinity Chart Open Lift -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.WeightedCollarAvoidance
-import analysis.circle_domains.selection.GateForbiddenSet
+import Analysis.CircleDomains.Modulus.WeightedCollarAvoidance
+import Analysis.CircleDomains.Selection.GateForbiddenSet
 
 namespace OAI
 

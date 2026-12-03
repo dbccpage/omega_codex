@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ForwardConeMonotonicity
+import MathematicalPhysics.DefocusingNLS.Certificates.ForwardConeMonotonicity
 
 namespace OAI
 

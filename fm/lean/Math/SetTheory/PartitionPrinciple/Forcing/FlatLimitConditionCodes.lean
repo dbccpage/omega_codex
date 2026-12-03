@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.AssignmentNestedSplices
+import SetTheory.PartitionPrinciple.Geometry.AssignmentNestedSplices
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedPrivateInput
+import Hierarchy.DescentPackedPrivateInput
 
 namespace OAI
 /-! # Unique physical roots in the shared host, coarse group and relative family ticket grid -/

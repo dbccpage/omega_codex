@@ -1,4 +1,4 @@
-import analysis.calculus.current.Wave
+import Analysis.Calculus.Current.Wave
 
 /-! Phase-independent Gaussian amplitude bounds for the actual wave current. -/
 

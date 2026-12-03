@@ -1,5 +1,5 @@
-import measure_theory.kakeya.Geometry
-import analysis.fourier.restriction.Basic
+import MeasureTheory.Kakeya.Geometry
+import Analysis.Fourier.Restriction.Basic
 
 open OAI.Analysis.Fourier.Wave
 

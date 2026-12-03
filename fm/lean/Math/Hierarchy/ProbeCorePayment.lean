@@ -1,5 +1,5 @@
-import hierarchy.ProbeOuterLedger
-import hierarchy.ProbeParameters
+import Hierarchy.ProbeOuterLedger
+import Hierarchy.ProbeParameters
 
 namespace OAI
 /-! # The actual initial bill for the scale-t tile bank -/

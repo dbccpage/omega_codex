@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Duality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Superlattice
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ElementaryUniqueness
+import AlgebraicGeometry.AbelianScheme.TateComparison.Duality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Superlattice
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ElementaryUniqueness
 
 /-! # Relative Position From Kernel -/
 

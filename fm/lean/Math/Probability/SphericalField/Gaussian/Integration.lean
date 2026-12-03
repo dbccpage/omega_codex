@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.WeightedTotal
+import Probability.SphericalField.Poisson.WeightedTotal
 
 namespace OAI
 

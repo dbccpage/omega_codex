@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ProductBase
-import analysis.irrational_rotation.product.ProductErgodicity
+import Analysis.IrrationalRotation.Model.ProductBase
+import Analysis.IrrationalRotation.Product.ProductErgodicity
 
 namespace OAI
 

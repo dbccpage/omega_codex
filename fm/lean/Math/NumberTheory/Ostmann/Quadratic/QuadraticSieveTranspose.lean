@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_sieve.PublishedQuadraticSieve
+import NumberTheory.Ostmann.QuadraticSieve.PublishedQuadraticSieve
 
 namespace OAI
 

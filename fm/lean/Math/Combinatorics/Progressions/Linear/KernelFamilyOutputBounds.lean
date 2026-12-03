@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.InactiveShortLogBounds
+import Combinatorics.Progressions.Estimates.InactiveShortLogBounds
 
 namespace OAI
 

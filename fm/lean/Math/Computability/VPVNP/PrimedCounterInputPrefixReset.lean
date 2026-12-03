@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMOpcodeExecutionTable
+import Computability.VPVNP.PrimedInputRAMOpcodeExecutionTable
 
 /-!
 # Private register reset before the embedded input body

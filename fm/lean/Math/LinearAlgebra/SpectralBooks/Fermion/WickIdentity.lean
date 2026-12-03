@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.fermion.FermionLaurent
-import linear_algebra.spectral_books.fermion.WickClearTerm
-import linear_algebra.spectral_books.fermion.WickCommutator
-import linear_algebra.spectral_books.fermion.WickSum
+import LinearAlgebra.SpectralBooks.Fermion.FermionLaurent
+import LinearAlgebra.SpectralBooks.Fermion.WickClearTerm
+import LinearAlgebra.SpectralBooks.Fermion.WickCommutator
+import LinearAlgebra.SpectralBooks.Fermion.WickSum
 
 /-! # The integral shifted coefficient identity
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDateApertures
-import hierarchy.TaggedWideOverlapRead
+import Hierarchy.TaggedWideDateApertures
+import Hierarchy.TaggedWideOverlapRead
 
 namespace OAI
 /-! # Dated aperture and signed overlap readback -/

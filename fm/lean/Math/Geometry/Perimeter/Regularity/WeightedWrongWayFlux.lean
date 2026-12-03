@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.ActualFluxWindowLimit
+import Geometry.Perimeter.Regularity.ActualFluxWindowLimit
 
 namespace OAI
 

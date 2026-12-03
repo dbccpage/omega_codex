@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.processes.CrossMeshComparison
-import probability.sk_value.variation.WeightedMoments
+import Probability.SKValue.Processes.CrossMeshComparison
+import Probability.SKValue.Variation.WeightedMoments
 
 namespace OAI
 

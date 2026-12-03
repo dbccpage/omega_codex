@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.ProductCoordinateReplacement
-import combinatorics.hadwiger_counterexample.MixerConditions
+import Combinatorics.HadwigerCounterexample.ProductCoordinateReplacement
+import Combinatorics.HadwigerCounterexample.MixerConditions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.JetStateSpatialShell
+import MeasureTheory.Falconer.Fourier.JetStateSpatialShell
 
 namespace OAI
 

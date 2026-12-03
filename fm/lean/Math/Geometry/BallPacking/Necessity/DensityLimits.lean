@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.Properness
+import Geometry.BallPacking.Necessity.Properness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateBicentralizerClosure
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.StateBicentralizerClosure
+import Analysis.FactorGeneration.Bicommutant
 
 namespace OAI
 

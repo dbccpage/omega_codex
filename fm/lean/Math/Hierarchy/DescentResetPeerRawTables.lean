@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPrivatePeerChip
-import hierarchy.DescentResetStemPeerChip
-import hierarchy.DescentResetTrunkChip
+import Hierarchy.DescentResetPrivatePeerChip
+import Hierarchy.DescentResetStemPeerChip
+import Hierarchy.DescentResetTrunkChip
 
 namespace OAI
 /-! # Static peer evidence tables for both stems, the trunk and private devices -/

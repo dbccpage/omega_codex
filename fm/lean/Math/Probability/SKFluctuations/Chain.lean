@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.CumulativeIncrements
+import Probability.SKFluctuations.CumulativeIncrements
 
 namespace OAI
 

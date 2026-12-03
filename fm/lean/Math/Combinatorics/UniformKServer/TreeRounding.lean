@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.BalancedStar
+import Combinatorics.UniformKServer.BalancedStar
 
 namespace OAI
 

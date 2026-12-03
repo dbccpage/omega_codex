@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeBitRectangles
-import linear_algebra.finite_fourier.PrimeRoutingPolynomial
+import LinearAlgebra.FiniteFourier.PrimeBitRectangles
+import LinearAlgebra.FiniteFourier.PrimeRoutingPolynomial
 
 /-! # Distance weights of the prime Fourier rectangles
 

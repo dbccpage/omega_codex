@@ -1,5 +1,5 @@
-import probability.signed_sweeps.EncounterGraph
-import probability.signed_sweeps.SubsetLaw
+import Probability.SignedSweeps.EncounterGraph
+import Probability.SignedSweeps.SubsetLaw
 
 namespace OAI
 

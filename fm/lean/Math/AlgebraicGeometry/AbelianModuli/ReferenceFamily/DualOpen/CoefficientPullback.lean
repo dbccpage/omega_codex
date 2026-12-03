@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.CoefficientNaturality
-import representation_theory.theta.geometric.dual.OpenRegularValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.CoefficientNaturality
+import RepresentationTheory.Theta.Geometric.Dual.OpenRegularValues
 
 /-! # Coefficient Pullback -/
 

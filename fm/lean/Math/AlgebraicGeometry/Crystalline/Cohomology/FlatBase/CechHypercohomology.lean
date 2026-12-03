@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.CechTotalAcyclic
-import algebraic_geometry.crystalline.cohomology.SectionHypercohomologyInv
-import number_theory.padic_hodge.geometric_comparison.DerivedQuasiHom
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.CechTotalAcyclic
+import AlgebraicGeometry.Crystalline.Cohomology.SectionHypercohomologyInv
+import NumberTheory.PadicHodge.GeometricComparison.DerivedQuasiHom
 
 /-! # Cech Hypercohomology -/
 

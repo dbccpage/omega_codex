@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.rearrangement.Inverse
+import Geometry.CAT0Fillings.Rearrangement.Inverse
 
 namespace OAI
 

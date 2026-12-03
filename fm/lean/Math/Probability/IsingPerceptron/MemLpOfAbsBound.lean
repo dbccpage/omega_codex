@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.EnrichedFieldCap
+import Probability.IsingPerceptron.EnrichedFieldCap
 
 namespace OAI
 

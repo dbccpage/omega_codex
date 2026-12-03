@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.BinaryLowerRankFamily
+import Combinatorics.Progressions.Linear.BinaryLowerRankFamily
 
 namespace OAI
 

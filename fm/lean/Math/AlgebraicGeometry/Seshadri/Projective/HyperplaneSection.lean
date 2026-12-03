@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.SectionMaps
-import algebraic_geometry.seshadri.divisors.LinearSections
+import AlgebraicGeometry.Seshadri.Projective.SectionMaps
+import AlgebraicGeometry.Seshadri.Divisors.LinearSections
 
 namespace OAI
 

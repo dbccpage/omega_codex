@@ -1,5 +1,5 @@
-import computability.vpvnp.CircuitGrammarSpan
-import computability.vpvnp.ParseGrammar
+import Computability.VPVNP.CircuitGrammarSpan
+import Computability.VPVNP.ParseGrammar
 
 /-!
 # Graded parse labels for exact circuits

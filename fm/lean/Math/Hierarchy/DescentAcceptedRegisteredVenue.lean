@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredAcceptedDonor
-import hierarchy.DescentNamedRegisteredBoardVenue
+import Hierarchy.DescentRegisteredAcceptedDonor
+import Hierarchy.DescentNamedRegisteredBoardVenue
 
 namespace OAI
 /-! # Accepted ballots return the actual full successor venue on the original registered machine -/

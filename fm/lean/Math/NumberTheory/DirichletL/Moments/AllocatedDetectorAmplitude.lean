@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AllocatedDetectorCapped
-import number_theory.dirichlet_l.moments.EligibleEnergy
+import NumberTheory.DirichletL.Moments.AllocatedDetectorCapped
+import NumberTheory.DirichletL.Moments.EligibleEnergy
 
 namespace OAI
 

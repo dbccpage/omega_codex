@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.Basic
+import Topology.ArtinGroups.ParabolicIntersections.Basic
 import Mathlib.Topology.MetricSpace.Isometry
 
 namespace OAI

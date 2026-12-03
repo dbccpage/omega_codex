@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.radial_bounds.SpatialAnnulus
-import analysis.coulomb_radii.random_fields.PhysicalLikelihoodBridge
-import analysis.coulomb_radii.random_fields.PosteriorShellError
+import Analysis.CoulombRadii.RadialBounds.SpatialAnnulus
+import Analysis.CoulombRadii.RandomFields.PhysicalLikelihoodBridge
+import Analysis.CoulombRadii.RandomFields.PosteriorShellError
 
 namespace OAI
 

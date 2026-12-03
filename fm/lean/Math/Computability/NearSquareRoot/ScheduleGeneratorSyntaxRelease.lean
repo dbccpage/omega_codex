@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxEntry
-import computability.near_square_root.CommonRegisters
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxEntry
+import Computability.NearSquareRoot.CommonRegisters
 
 /-! # Bounded execution of the numerically generated P192 machine
 

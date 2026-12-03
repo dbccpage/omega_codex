@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarNormalizedCoefficients
-import probability.invariant_ising.cavity.CavityHaarCutoffComparison
-import probability.invariant_ising.cavity.CavityTestLimit
+import Probability.InvariantIsing.Cavity.CavityHaarNormalizedCoefficients
+import Probability.InvariantIsing.Cavity.CavityHaarCutoffComparison
+import Probability.InvariantIsing.Cavity.CavityTestLimit
 
 namespace OAI
 

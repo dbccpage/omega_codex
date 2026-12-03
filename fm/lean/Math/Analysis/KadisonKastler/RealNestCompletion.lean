@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteNestCompletion
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonKastler.FiniteNestCompletion
+import Analysis.FactorGeneration.OperatorLimits
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

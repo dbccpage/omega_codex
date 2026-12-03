@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CoordinateBasis
-import algebraic_geometry.hilbert_scheme.presentations.RelationsBaseChangeMap
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.SubmoduleExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CoordinateBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.RelationsBaseChangeMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.SubmoduleExtension
 
 /-! # Degree Coordinate Relations -/
 

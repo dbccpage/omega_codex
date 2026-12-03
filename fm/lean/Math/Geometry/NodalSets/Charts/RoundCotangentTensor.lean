@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.PositiveMetric
-import geometry.nodal_sets.elliptic.IntrinsicRoundReference
+import Geometry.NodalSets.Charts.PositiveMetric
+import Geometry.NodalSets.Elliptic.IntrinsicRoundReference
 
 namespace OAI
 

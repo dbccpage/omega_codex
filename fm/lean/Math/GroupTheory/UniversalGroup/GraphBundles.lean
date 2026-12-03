@@ -1,4 +1,4 @@
-import group_theory.universal_group.SphereHomotopies
+import GroupTheory.UniversalGroup.SphereHomotopies
 
 namespace OAI
 

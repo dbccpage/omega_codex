@@ -1,5 +1,5 @@
-import representation_theory.weil.local.ReflectionAlgebra
-import representation_theory.weil.local.RealWeyl
+import RepresentationTheory.Weil.Local.ReflectionAlgebra
+import RepresentationTheory.Weil.Local.RealWeyl
 
 /-! # Real Reflection Lift -/
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentMatcherRatePolynomials
-import hierarchy.DescentDateBillVolume
-import hierarchy.DescentPackedCensusIngressBill
-import hierarchy.DescentPackedLayoutFinish
-import hierarchy.DescentDatedImage
-import hierarchy.DescentPackedPhaseFootprint
+import Hierarchy.DescentMatcherRatePolynomials
+import Hierarchy.DescentDateBillVolume
+import Hierarchy.DescentPackedCensusIngressBill
+import Hierarchy.DescentPackedLayoutFinish
+import Hierarchy.DescentDatedImage
+import Hierarchy.DescentPackedPhaseFootprint
 
 namespace OAI
 /-! # Bit cost of the installed chooser, six births, selected layout and saved rotation -/

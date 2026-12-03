@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.JordanCircularizationStep
-import analysis.circle_domains.uniformization.PrincipalComposition
+import Analysis.CircleDomains.Uniformization.JordanCircularizationStep
+import Analysis.CircleDomains.Uniformization.PrincipalComposition
 
 namespace OAI
 

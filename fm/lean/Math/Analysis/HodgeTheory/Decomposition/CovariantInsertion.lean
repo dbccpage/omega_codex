@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CovectorConnection
-import analysis.hodge_theory.decomposition.ContractionAlgebra
+import Analysis.HodgeTheory.Decomposition.CovectorConnection
+import Analysis.HodgeTheory.Decomposition.ContractionAlgebra
 
 /-! # Covariant Insertion -/
 

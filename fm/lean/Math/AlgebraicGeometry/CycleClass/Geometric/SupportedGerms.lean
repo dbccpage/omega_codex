@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
-import algebraic_geometry.cycle_class.geometric.SupportStalkVanishes
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Geometric.SupportStalkVanishes
 
 /-! # Supported Germs -/
 

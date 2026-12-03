@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.Sphere
-import geometry.cannon.beltrami.MultiplyLp
+import Geometry.Cannon.Conformal.Sphere
+import Geometry.Cannon.Beltrami.MultiplyLp
 
 namespace OAI
 

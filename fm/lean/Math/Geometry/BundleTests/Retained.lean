@@ -1,4 +1,4 @@
-import geometry.bundle_tests.Normalized
+import Geometry.BundleTests.Normalized
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Prod

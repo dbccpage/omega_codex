@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongCoefficientProducts
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongSobolev
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferentiateFluxEquation
-import algebraic_geometry.complex_multiplication.hodge_comparison.Smooth
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongCoefficientProducts
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongSobolev
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferentiateFluxEquation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Smooth
 
 /-! # Elliptic Regularity -/
 

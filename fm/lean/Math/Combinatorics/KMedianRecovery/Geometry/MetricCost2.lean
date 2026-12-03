@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.RationalBest
-import combinatorics.k_median_recovery.branching.CompletionFairCorrect
+import Combinatorics.KMedianRecovery.Encoding.RationalBest
+import Combinatorics.KMedianRecovery.Branching.CompletionFairCorrect
 
 namespace OAI
 

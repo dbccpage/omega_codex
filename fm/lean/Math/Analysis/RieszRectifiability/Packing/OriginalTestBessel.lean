@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.OriginalDyadicTests
-import analysis.riesz_rectifiability.packing.ADTestFamilyBessel
+import Analysis.RieszRectifiability.Foundations.OriginalDyadicTests
+import Analysis.RieszRectifiability.Packing.ADTestFamilyBessel
 
 namespace OAI
 

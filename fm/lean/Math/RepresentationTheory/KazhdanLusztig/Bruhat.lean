@@ -1,5 +1,5 @@
-import representation_theory.kazhdan_lusztig.Model
-import representation_theory.kazhdan_lusztig.Coxeter
+import RepresentationTheory.KazhdanLusztig.Model
+import RepresentationTheory.KazhdanLusztig.Coxeter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentContactOutputCasts
-import hierarchy.DescentContactOutputRead
+import Hierarchy.DescentContactOutputCasts
+import Hierarchy.DescentContactOutputRead
 
 namespace OAI
 /-! # The selector consumes the five attained fields of the sparse donor rectangle -/

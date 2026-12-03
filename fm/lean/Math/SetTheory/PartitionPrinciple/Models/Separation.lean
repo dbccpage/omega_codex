@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.PartitionPrincipleFormula
-import set_theory.partition_principle.models.GroundMainFinalPartitionModel
+import SetTheory.PartitionPrinciple.Definability.PartitionPrincipleFormula
+import SetTheory.PartitionPrinciple.Models.GroundMainFinalPartitionModel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorLabeled
-import probability.invariant_ising.arrays.TensorLeafCoefficients
+import Probability.InvariantIsing.Arrays.NSpinTensorLabeled
+import Probability.InvariantIsing.Arrays.TensorLeafCoefficients
 
 namespace OAI
 

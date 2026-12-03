@@ -1,7 +1,7 @@
-import analysis.coulomb_transport.AtomlessTransport
-import analysis.coulomb_transport.PartitionTransport
-import analysis.coulomb_transport.CompactPartition
-import analysis.coulomb_transport.PartitionLabel
+import Analysis.CoulombTransport.AtomlessTransport
+import Analysis.CoulombTransport.PartitionTransport
+import Analysis.CoulombTransport.CompactPartition
+import Analysis.CoulombTransport.PartitionLabel
 
 namespace OAI
 

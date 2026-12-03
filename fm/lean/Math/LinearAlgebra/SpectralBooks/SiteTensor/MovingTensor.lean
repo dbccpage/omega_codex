@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.MarkedRelocation
-import linear_algebra.spectral_books.Prices
+import LinearAlgebra.SpectralBooks.MarkedRelocation
+import LinearAlgebra.SpectralBooks.Prices
 
 /-! # Fixed movable indices in an exterior splitting tree
 

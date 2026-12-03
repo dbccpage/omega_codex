@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.ShortPacketBoxes
-import analysis.lipschitz_hilbert.packets.BoxPacketVariation
-import analysis.lipschitz_hilbert.geometry.TransverseBoxDecay
-import analysis.lipschitz_hilbert.estimates.TileLatticeEnvelope
+import Analysis.LipschitzHilbert.Packets.ShortPacketBoxes
+import Analysis.LipschitzHilbert.Packets.BoxPacketVariation
+import Analysis.LipschitzHilbert.Geometry.TransverseBoxDecay
+import Analysis.LipschitzHilbert.Estimates.TileLatticeEnvelope
 
 namespace OAI
 

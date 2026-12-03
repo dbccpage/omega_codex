@@ -1,6 +1,6 @@
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Ring
-import three_flat.diagonal.DefectBudget
+import ThreeFlat.Diagonal.DefectBudget
 
 namespace OAI
 /-! # The time and space reserved for the diagonal tick template -/

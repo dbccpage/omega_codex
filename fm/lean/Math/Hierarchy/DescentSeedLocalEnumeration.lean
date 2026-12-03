@@ -1,5 +1,5 @@
-import hierarchy.DescentNodeLocalEnumeration
-import hierarchy.DescentOriginalSeedArchive
+import Hierarchy.DescentNodeLocalEnumeration
+import Hierarchy.DescentOriginalSeedArchive
 
 namespace OAI
 /-! The original finite scalar enumeration at every site of the input archive. -/

@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.SmoothFlatOrder
-import geometry.perimeter.regularity.SetIntegralSubLeSymmDiff
+import Geometry.Perimeter.Regularity.SmoothFlatOrder
+import Geometry.Perimeter.Regularity.SetIntegralSubLeSymmDiff
 
 namespace OAI
 

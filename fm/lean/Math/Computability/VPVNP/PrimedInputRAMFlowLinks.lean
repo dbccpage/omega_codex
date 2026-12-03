@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMFlowRun
+import Computability.VPVNP.PrimedInputRAMFlowRun
 
 /-!
 # Linked conditionals and loop tests of the private RAM

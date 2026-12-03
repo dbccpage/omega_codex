@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.LastEntryLaw
-import analysis.circle_domains.selection.FinitePointAvoidance
+import Analysis.CircleDomains.Probability.LastEntryLaw
+import Analysis.CircleDomains.Selection.FinitePointAvoidance
 
 namespace OAI
 

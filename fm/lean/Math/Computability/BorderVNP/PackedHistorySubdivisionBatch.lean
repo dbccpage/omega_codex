@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistorySubdivisionFrame
-import computability.border_vnp.PackedHistoryDenseReady
-import computability.border_vnp.ShortenDenseExecution
+import Computability.BorderVNP.PackedHistorySubdivisionFrame
+import Computability.BorderVNP.PackedHistoryDenseReady
+import Computability.BorderVNP.ShortenDenseExecution
 
 /-! # Subdivided child directories at the input of a normalized epoch -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomNativeNames
-import computability.border_vnp.PackedRetainedWork
-import computability.border_vnp.PackedInheritedMergeRows
+import Computability.BorderVNP.PackedBottomNativeNames
+import Computability.BorderVNP.PackedRetainedWork
+import Computability.BorderVNP.PackedInheritedMergeRows
 
 /-! # Physical offsets and retained prefixes of bottom report operands
 

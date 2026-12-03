@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.nilpotent.RateCost
-import geometry.cylinder_covering.nilpotent.GridBridge
-import geometry.cylinder_covering.nilpotent.GridConvergence
-import geometry.cylinder_covering.nilpotent.RetainedArea
-import geometry.cylinder_covering.convexity.FiniteLatticeNeighborhood
+import Geometry.CylinderCovering.Nilpotent.RateCost
+import Geometry.CylinderCovering.Nilpotent.GridBridge
+import Geometry.CylinderCovering.Nilpotent.GridConvergence
+import Geometry.CylinderCovering.Nilpotent.RetainedArea
+import Geometry.CylinderCovering.Convexity.FiniteLatticeNeighborhood
 
 namespace OAI
 

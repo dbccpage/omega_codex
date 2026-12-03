@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import combinatorics.progressions.estimates.FiniteFiberVolumeBound
-import combinatorics.progressions.geometry.ScalarCubeCoordinates
+import Combinatorics.Progressions.Estimates.FiniteFiberVolumeBound
+import Combinatorics.Progressions.Geometry.ScalarCubeCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.complex_ball.ArithmeticQuotientSplitUnitary
-import number_theory.arithmetic_groups.Lattice
-import number_theory.arithmetic_groups.lattices.IntegralLattice
+import Geometry.ComplexBall.ArithmeticQuotientSplitUnitary
+import NumberTheory.ArithmeticGroups.Lattice
+import NumberTheory.ArithmeticGroups.Lattices.IntegralLattice
 
 /-! # Integral Lattice -/
 

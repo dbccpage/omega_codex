@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.TraceDesignations
+import NumberTheory.TwoPoint.Bounds.TraceDesignations
 
 namespace OAI
 

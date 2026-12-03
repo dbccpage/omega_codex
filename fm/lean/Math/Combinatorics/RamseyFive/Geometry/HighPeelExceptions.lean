@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.HyperplaneHigh
+import Combinatorics.RamseyFive.Geometry.HyperplaneHigh
 
 namespace OAI
 

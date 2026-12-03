@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FilledPhase
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ActiveResidualProjection
-import algebraic_geometry.hodge_conjecture.cm_extraction.SymplecticConjugateVector
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FilledPhase
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ActiveResidualProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SymplecticConjugateVector
 
 /-! # Away PEL Vector -/
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashInputProgramLookup
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramSemantics
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramReset
-import algorithms.subexponential_sat.subexp.BlockSearchPreparation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashInputProgramLookup
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramReset
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPreparation
 
 namespace OAI.Algorithms
 

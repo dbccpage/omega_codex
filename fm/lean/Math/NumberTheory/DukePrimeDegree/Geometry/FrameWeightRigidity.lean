@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.PluckerCovariance
+import NumberTheory.DukePrimeDegree.Geometry.PluckerCovariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.mass.WeightedCompactMass
-import probability.sle.mass.MassCompensatorRecovery
+import Probability.SLE.Mass.WeightedCompactMass
+import Probability.SLE.Mass.MassCompensatorRecovery
 
 namespace OAI
 

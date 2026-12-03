@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ShortBlockPartition
-import number_theory.two_point.bounds.RunPartitionProperties
+import NumberTheory.TwoPoint.Bounds.ShortBlockPartition
+import NumberTheory.TwoPoint.Bounds.RunPartitionProperties
 
 namespace OAI
 

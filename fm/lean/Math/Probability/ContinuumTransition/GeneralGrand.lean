@@ -1,4 +1,4 @@
-import probability.continuum_transition.ExactAssignments
+import Probability.ContinuumTransition.ExactAssignments
 
 namespace OAI
 

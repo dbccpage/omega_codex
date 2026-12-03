@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ScalarPlancherel
-import representation_theory.weil.adelic_splitting.FieldTransport
+import RepresentationTheory.Weil.AdelicSplitting.ScalarPlancherel
+import RepresentationTheory.Weil.AdelicSplitting.FieldTransport
 
 /-! # Fourier Transport -/
 

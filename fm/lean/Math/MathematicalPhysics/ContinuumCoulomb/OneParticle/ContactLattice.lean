@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactBaseSeparation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactBaseSeparation
 
 namespace OAI
 

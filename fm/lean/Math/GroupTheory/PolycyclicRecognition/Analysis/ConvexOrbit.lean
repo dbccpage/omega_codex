@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.AffineLabels
+import GroupTheory.PolycyclicRecognition.Analysis.AffineLabels
 import Mathlib.Analysis.Convex.Strict.Extreme
 
 namespace OAI

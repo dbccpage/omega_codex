@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCatalog
-import hierarchy.DescentDatedImage
-import hierarchy.DescentFallbackGLWindow
+import Hierarchy.DescentResetCatalog
+import Hierarchy.DescentDatedImage
+import Hierarchy.DescentFallbackGLWindow
 
 namespace OAI
 /-! # Physically extract all signed, local, and neighbor-readable reset fields -/

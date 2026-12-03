@@ -1,4 +1,4 @@
-import probability.projection_moments.CapTests
+import Probability.ProjectionMoments.CapTests
 
 namespace OAI
 

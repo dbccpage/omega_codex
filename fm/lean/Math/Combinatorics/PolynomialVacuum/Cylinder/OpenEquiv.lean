@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.CombinedArcs
-import combinatorics.polynomial_vacuum.cylinder.StackEquiv
+import Combinatorics.PolynomialVacuum.Cylinder.CombinedArcs
+import Combinatorics.PolynomialVacuum.Cylinder.StackEquiv
 
 namespace OAI
 

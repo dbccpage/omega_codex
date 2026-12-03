@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.AugmentedCoercive
-import geometry.taming_compatibility.functional.EnergyKernelProjection
+import Geometry.TamingCompatibility.Elliptic.AugmentedCoercive
+import Geometry.TamingCompatibility.Functional.EnergyKernelProjection
 
 namespace OAI
 

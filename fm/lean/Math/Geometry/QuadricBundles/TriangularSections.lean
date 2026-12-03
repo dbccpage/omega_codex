@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.LaurentCech
+import Geometry.QuadricBundles.LaurentCech
 
 namespace OAI
 

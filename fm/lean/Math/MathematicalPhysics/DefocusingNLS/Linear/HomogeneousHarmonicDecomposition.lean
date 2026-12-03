@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPolynomialLaplacian
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPolynomialLaplacian
 import Mathlib.Tactic.Positivity
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.LocalLimits
-import computability.degree_rigidity.effective.LocalDecisive
+import Computability.DegreeRigidity.Effective.LocalLimits
+import Computability.DegreeRigidity.Effective.LocalDecisive
 
 namespace OAI
 

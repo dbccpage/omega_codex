@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
-import geometry.nodal_sets.elliptic.RealCoordinateDual
+import Geometry.NodalSets.Elliptic.RealCoordinateDual
 
 namespace OAI
 

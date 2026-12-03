@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeLogLogIntervalMass
+import NumberTheory.Ostmann.Construction.PrimeLogLogIntervalMass
 
 namespace OAI
 

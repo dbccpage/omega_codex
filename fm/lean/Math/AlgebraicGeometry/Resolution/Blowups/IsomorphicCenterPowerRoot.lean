@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.RegularRadicalPowerRoot
-import algebraic_geometry.resolution.blowups.IsomorphicBlowupCenterReduced
-import algebraic_geometry.resolution.blowups.affine.IdealChartDescent
-import algebraic_geometry.resolution.blowups.WeightedCoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.RegularRadicalPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.IsomorphicBlowupCenterReduced
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealChartDescent
+import AlgebraicGeometry.Resolution.Blowups.WeightedCoefficientIdeal
 
 /-! # Isomorphic Center Power Root -/
 

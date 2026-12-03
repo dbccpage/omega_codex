@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleExact
-import computability.vpvnp.PairShrinkHiddenHeaderTrace
-import computability.vpvnp.PairNodeChildScanCost
+import Computability.VPVNP.PairShrinkRoleExact
+import Computability.VPVNP.PairShrinkHiddenHeaderTrace
+import Computability.VPVNP.PairNodeChildScanCost
 
 /-! # Trace charges of the selected shrinking role
 

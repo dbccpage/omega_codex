@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Associated
-import number_theory.ostmann.arithmetic.BulkResidueCRT
-import number_theory.ostmann.zero_density.PageConductorProjection
+import NumberTheory.Ostmann.Arithmetic.BulkResidueCRT
+import NumberTheory.Ostmann.ZeroDensity.PageConductorProjection
 
 namespace OAI
 

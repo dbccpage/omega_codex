@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialAncestorNonvanishing
-import number_theory.ostmann.arithmetic.MovingGiantTree
+import NumberTheory.Ostmann.Characters.PolynomialAncestorNonvanishing
+import NumberTheory.Ostmann.Arithmetic.MovingGiantTree
 
 namespace OAI
 

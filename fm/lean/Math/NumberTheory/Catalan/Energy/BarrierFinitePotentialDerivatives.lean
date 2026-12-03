@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
-import number_theory.catalan.energy.BarrierFinitePotentialRat
-import number_theory.catalan.first_barrier.BarrierCaseOneDescartesX0
+import NumberTheory.Catalan.Energy.BarrierFinitePotentialRat
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneDescartesX0
 
 namespace OAI
 

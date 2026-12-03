@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalBasisBatchFraming
-import algorithms.subexponential_sat.subexp.LocalBasisBatchInputCode
-import algorithms.subexponential_sat.subexp.LocalBasisBatchSearch
-import algorithms.subexponential_sat.subexp.LocalBasisBatchState
-import algorithms.subexponential_sat.subexp.LocalBasisBatchFinish
-import algorithms.subexponential_sat.subexp.LocalBasisBatchLoopCode
-import algorithms.subexponential_sat.subexp.ConstraintMatrixProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchFraming
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchInputCode
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchSearch
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchState
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchFinish
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchLoopCode
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixProgram
 
 namespace OAI.Algorithms
 

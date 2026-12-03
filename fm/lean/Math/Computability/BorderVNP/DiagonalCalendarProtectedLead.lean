@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarPacketStartup
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalDeployedLeadPacket
-import computability.border_vnp.DiagonalFrozenPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalCalendarPacketStartup
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalDeployedLeadPacket
+import Computability.BorderVNP.DiagonalFrozenPrefixFinishCalibration
 
 /-! # The lead reader of the actual calendar deployment -/
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NodeAppendSpace
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NodeAppendSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! Actual node readout and loop continuation. The emitted coefficient stream
 retains its order. Node temporaries are physically reclaimed before refreshing

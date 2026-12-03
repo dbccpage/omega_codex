@@ -1,6 +1,6 @@
-import combinatorics.crossing.SubdivisionSegments
-import combinatorics.crossing.PolygonalArcInjective
-import combinatorics.crossing.ArcRangeMinimality
+import Combinatorics.Crossing.SubdivisionSegments
+import Combinatorics.Crossing.PolygonalArcInjective
+import Combinatorics.Crossing.ArcRangeMinimality
 
 namespace OAI
 

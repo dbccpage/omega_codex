@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CycleInvariants
-import analysis.commutator.EndpointElimination
-import analysis.commutator.EndpointElimination3
+import Analysis.Commutator.CycleInvariants
+import Analysis.Commutator.EndpointElimination
+import Analysis.Commutator.EndpointElimination3
 
 namespace OAI
 

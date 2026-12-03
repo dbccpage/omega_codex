@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.evolution.LogCoshTerminal
-import probability.sk_value.equations.BackwardComparison
-import probability.sk_value.equations.ForwardComparison
+import Probability.SKValue.Evolution.LogCoshTerminal
+import Probability.SKValue.Equations.BackwardComparison
+import Probability.SKValue.Equations.ForwardComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.FactoringInputLayout
+import Computability.QuantumFactoring.FactoringInputLayout
 
 namespace OAI
 

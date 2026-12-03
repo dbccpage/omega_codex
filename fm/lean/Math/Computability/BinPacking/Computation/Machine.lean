@@ -1,7 +1,7 @@
 import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Logic.Function.Iterate
-import computability.bin_packing.Model
-import computability.bin_packing.reductions.Target
+import Computability.BinPacking.Model
+import Computability.BinPacking.Reductions.Target
 
 namespace OAI
 

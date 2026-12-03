@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.flow.RootedFlow
+import Combinatorics.ThinTrees.Flow.RootedFlow
 
 namespace OAI
 

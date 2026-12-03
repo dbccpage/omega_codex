@@ -1,5 +1,5 @@
-import combinatorics.sunflower.placement.Sites
-import combinatorics.sunflower.Planar
+import Combinatorics.Sunflower.Placement.Sites
+import Combinatorics.Sunflower.Planar
 
 /-! # The planar anchor and satellite placement
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePolynomialGoodPathArea
-import analysis.lipschitz_hilbert.trees.SourceSelectedReferenceData
+import Analysis.LipschitzHilbert.Trees.SourcePolynomialGoodPathArea
+import Analysis.LipschitzHilbert.Trees.SourceSelectedReferenceData
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.triangular.construction.CurvatureEnvelope
-import analysis.triangular.construction.ActualInterpolation
-import analysis.triangular.signs.SineGridAnalytic
+import Analysis.Triangular.Construction.CurvatureEnvelope
+import Analysis.Triangular.Construction.ActualInterpolation
+import Analysis.Triangular.Signs.SineGridAnalytic
 
 namespace OAI
 

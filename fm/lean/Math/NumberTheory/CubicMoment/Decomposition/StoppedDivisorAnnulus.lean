@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedRadialForm
-import number_theory.cubic_moment.estimates.DivisorPoissonRadial
+import NumberTheory.CubicMoment.Decomposition.StoppedRadialForm
+import NumberTheory.CubicMoment.Estimates.DivisorPoissonRadial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PacketLogBounds
-import measure_theory.falconer.estimates.SampledRowCardinality
+import MeasureTheory.Falconer.Estimates.PacketLogBounds
+import MeasureTheory.Falconer.Estimates.SampledRowCardinality
 
 namespace OAI
 

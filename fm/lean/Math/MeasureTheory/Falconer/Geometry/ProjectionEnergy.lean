@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionCells
+import MeasureTheory.Falconer.Geometry.ProjectionCells
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

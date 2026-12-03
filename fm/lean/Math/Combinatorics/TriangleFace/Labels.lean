@@ -1,4 +1,4 @@
-import combinatorics.triangle_face.Model
+import Combinatorics.TriangleFace.Model
 
 namespace OAI
 

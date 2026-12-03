@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetROMCellsTrace
+import Computability.NearSquareRoot.CommonAlphabetROMCellsTrace
 
 /-!
 # Charged transition traces of the two-copy program reader

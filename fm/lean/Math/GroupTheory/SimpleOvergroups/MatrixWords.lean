@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_overgroups.MatrixNames
-import group_theory.simple_overgroups.NamedActions
-import group_theory.simple_overgroups.PolynomialBounds
+import GroupTheory.SimpleOvergroups.MatrixNames
+import GroupTheory.SimpleOvergroups.NamedActions
+import GroupTheory.SimpleOvergroups.PolynomialBounds
 
 namespace OAI
 

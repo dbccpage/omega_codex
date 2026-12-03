@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ActualRowExtraction
-import number_theory.ostmann.construction.IntegerPivotExtension
-import number_theory.ostmann.construction.SourcePriors
+import NumberTheory.Ostmann.Construction.ActualRowExtraction
+import NumberTheory.Ostmann.Construction.IntegerPivotExtension
+import NumberTheory.Ostmann.Construction.SourcePriors
 
 namespace OAI
 

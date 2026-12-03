@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.TubeClasses
-import topology.homotopy.RayTelescope
+import Geometry.NearbyLagrangian.TubeClasses
+import Topology.Homotopy.RayTelescope
 
 namespace OAI
 

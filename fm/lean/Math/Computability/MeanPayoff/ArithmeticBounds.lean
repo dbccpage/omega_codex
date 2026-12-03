@@ -1,4 +1,4 @@
-import computability.mean_payoff.StackSimulation
+import Computability.MeanPayoff.StackSimulation
 
 namespace OAI
 

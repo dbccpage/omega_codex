@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.PeriodicAngularBins
+import MeasureTheory.Falconer.Angular.PeriodicAngularBins
 
 namespace OAI
 

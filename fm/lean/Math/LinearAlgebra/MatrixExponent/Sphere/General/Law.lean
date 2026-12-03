@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.sphere.general.RawSpec
+import LinearAlgebra.MatrixExponent.Sphere.General.RawSpec
 
 /-!
 # General local concentration and binary bookkeeping

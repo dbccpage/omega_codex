@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.diffusion.VariableFeedbackEuler
-import probability.sk_support.foundations.SumRangeBlocks
-import probability.sk_support.foundations.Cascade
+import Probability.SKSupport.Diffusion.VariableFeedbackEuler
+import Probability.SKSupport.Foundations.SumRangeBlocks
+import Probability.SKSupport.Foundations.Cascade
 
 namespace OAI
 

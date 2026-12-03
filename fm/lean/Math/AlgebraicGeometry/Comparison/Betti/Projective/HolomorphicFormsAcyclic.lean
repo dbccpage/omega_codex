@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.Coherent
-import algebraic_geometry.comparison.betti.analytification.Term
-import algebraic_geometry.comparison.betti.smooth.ExteriorFrames
+import AlgebraicGeometry.Comparison.Betti.Projective.Coherent
+import AlgebraicGeometry.Comparison.Betti.Analytification.Term
+import AlgebraicGeometry.Comparison.Betti.Smooth.ExteriorFrames
 
 /-! # Holomorphic Forms Acyclic -/
 

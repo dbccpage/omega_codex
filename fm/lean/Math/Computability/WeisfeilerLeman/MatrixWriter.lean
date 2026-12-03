@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Writer
+import Computability.WeisfeilerLeman.Writer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.PivotEliminationActualSupport
-import number_theory.ostmann.characters.TemplateActualPhaseSplit
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceAmplitude
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceRows
+import NumberTheory.Ostmann.Characters.PivotEliminationActualSupport
+import NumberTheory.Ostmann.Characters.TemplateActualPhaseSplit
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceAmplitude
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceRows
 
 namespace OAI
 

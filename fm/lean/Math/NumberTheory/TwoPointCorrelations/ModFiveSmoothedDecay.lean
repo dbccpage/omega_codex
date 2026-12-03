@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFivePerronParameters
+import NumberTheory.TwoPointCorrelations.ModFivePerronParameters
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

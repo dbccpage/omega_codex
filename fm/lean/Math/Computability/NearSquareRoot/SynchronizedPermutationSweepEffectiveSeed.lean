@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSeed
-import computability.near_square_root.SynchronizedPermutationSweepEmit
+import Computability.NearSquareRoot.SynchronizedPermutationSeed
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEmit
 
 /-! # Generating permutation headers with the reserve exponent supplied in unary -/
 

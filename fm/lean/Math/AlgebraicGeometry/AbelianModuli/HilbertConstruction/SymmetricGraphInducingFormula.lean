@@ -1,10 +1,10 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.DiagonalPowerRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.ClassPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.ClassPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.Fibers
-import algebraic_geometry.picard.poincare_bundle.InducingClass
-import algebraic_geometry.picard.poincare_bundle.InducingMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PositiveFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.DiagonalPowerRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.ClassPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.ClassPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.InducingClass
+import AlgebraicGeometry.Picard.PoincareBundle.InducingMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PositiveFormula
 
 /-! # Symmetric Graph Inducing Formula -/
 

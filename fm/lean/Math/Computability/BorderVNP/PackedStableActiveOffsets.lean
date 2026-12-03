@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedStableCableOffset
-import computability.border_vnp.ShortenPublicPopulation
+import Computability.BorderVNP.PackedStableCableOffset
+import Computability.BorderVNP.ShortenPublicPopulation
 
 /-! # Restored offsets for active and inactive sparse public slots
 

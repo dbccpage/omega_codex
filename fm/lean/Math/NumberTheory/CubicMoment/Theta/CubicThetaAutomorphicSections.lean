@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaQuotientCharts
-import number_theory.cubic_moment.theta.CubicThetaKubotaCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotientCharts
+import NumberTheory.CubicMoment.Theta.CubicThetaKubotaCharacter
 import Mathlib.Topology.ContinuousMap.Algebra
 
 namespace OAI

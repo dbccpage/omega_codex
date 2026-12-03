@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBitRecordData
-import three_flat.diagonal.TraceBitHeader
+import ThreeFlat.Diagonal.TraceBitRecordData
+import ThreeFlat.Diagonal.TraceBitHeader
 
 namespace OAI
 /-! # Numerical source addresses with one open input bit per header word -/

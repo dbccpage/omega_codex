@@ -1,6 +1,6 @@
-import three_flat.diagonal.GuardedTransfer
-import three_flat.diagonal.SharedHistoryRegister
-import three_flat.diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.GuardedTransfer
+import ThreeFlat.Diagonal.SharedHistoryRegister
+import ThreeFlat.Diagonal.MotifBinaryPacking
 
 namespace OAI
 /-! # Summing one shared physical choice gives the initial contraction plus identity -/

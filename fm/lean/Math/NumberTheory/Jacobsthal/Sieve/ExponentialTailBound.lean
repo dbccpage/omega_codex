@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Exponential
-import number_theory.jacobsthal.estimates.LossBounds
-import number_theory.jacobsthal.probability.OrderedAffineMoment
+import NumberTheory.Jacobsthal.Estimates.LossBounds
+import NumberTheory.Jacobsthal.Probability.OrderedAffineMoment
 
 namespace OAI
 

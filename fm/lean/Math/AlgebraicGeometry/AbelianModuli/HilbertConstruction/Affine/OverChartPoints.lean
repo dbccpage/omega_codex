@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.OverlapSchemePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.OverlapSchemePoints
 
 /-! # Over Chart Points -/
 

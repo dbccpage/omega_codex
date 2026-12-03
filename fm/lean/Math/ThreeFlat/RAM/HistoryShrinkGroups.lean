@@ -1,13 +1,13 @@
-import three_flat.diagonal.HistoryStageCharges
-import three_flat.diagonal.HistorySiteFootprint
-import three_flat.diagonal.ShrinkDemandPrefix
-import three_flat.diagonal.ShrinkSupplyPrefix
-import three_flat.ram.HistoryStageSetup
-import three_flat.diagonal.ShrinkLayerCopies
-import three_flat.ram.HistoryMotifJoin
-import three_flat.ram.HistoryRefreshEmitter
-import three_flat.ram.HistoryGatherExecution
-import three_flat.diagonal.ShrinkSiteTree
+import ThreeFlat.Diagonal.HistoryStageCharges
+import ThreeFlat.Diagonal.HistorySiteFootprint
+import ThreeFlat.Diagonal.ShrinkDemandPrefix
+import ThreeFlat.Diagonal.ShrinkSupplyPrefix
+import ThreeFlat.RAM.HistoryStageSetup
+import ThreeFlat.Diagonal.ShrinkLayerCopies
+import ThreeFlat.RAM.HistoryMotifJoin
+import ThreeFlat.RAM.HistoryRefreshEmitter
+import ThreeFlat.RAM.HistoryGatherExecution
+import ThreeFlat.Diagonal.ShrinkSiteTree
 
 namespace OAI
 /-! # Emission of the occupied-party and active-motif joins of a physical shrink -/

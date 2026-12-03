@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.EnrichedUniformBounds
-import probability.perceptron.variational.IndexedAncestry
+import Probability.Perceptron.Variational.EnrichedUniformBounds
+import Probability.Perceptron.Variational.IndexedAncestry
 
 namespace OAI
 

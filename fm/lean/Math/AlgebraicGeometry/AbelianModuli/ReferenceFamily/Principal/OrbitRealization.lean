@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallRealization
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallOrbitQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallOrbitQuotient
 import Mathlib.Topology.Homeomorph.Quotient
 
 /-! # Orbit Realization -/

@@ -1,8 +1,8 @@
-import measure_theory.falconer.geometry.ProjectionRows
-import measure_theory.falconer.angular.AngularSamples
-import measure_theory.falconer.recursion.FiniteCountingPotential
-import measure_theory.falconer.graphs.GraphBallCover
-import measure_theory.falconer.angular.GoodProjectionDirections
+import MeasureTheory.Falconer.Geometry.ProjectionRows
+import MeasureTheory.Falconer.Angular.AngularSamples
+import MeasureTheory.Falconer.Recursion.FiniteCountingPotential
+import MeasureTheory.Falconer.Graphs.GraphBallCover
+import MeasureTheory.Falconer.Angular.GoodProjectionDirections
 
 namespace OAI
 

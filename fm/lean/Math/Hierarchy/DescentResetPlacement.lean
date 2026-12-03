@@ -1,6 +1,6 @@
-import hierarchy.DescentNativeBases
-import hierarchy.DescentSelectedBaseLoad
-import hierarchy.DescentGroupingFactor
+import Hierarchy.DescentNativeBases
+import Hierarchy.DescentSelectedBaseLoad
+import Hierarchy.DescentGroupingFactor
 
 namespace OAI
 /-! # The native dyadic bases and one common invertible block placement -/

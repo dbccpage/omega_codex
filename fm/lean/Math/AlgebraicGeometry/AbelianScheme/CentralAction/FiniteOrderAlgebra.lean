@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.CentralRepresentatives
+import AlgebraicGeometry.AbelianScheme.CentralAction.CentralRepresentatives
 
 /-! # Finite Order Algebra -/
 

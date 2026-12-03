@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AlignedFreshIncidence
-import combinatorics.balanced_ryser.local.AlignedUsedObservable
+import Combinatorics.BalancedRyser.Incidence.AlignedFreshIncidence
+import Combinatorics.BalancedRyser.Local.AlignedUsedObservable
 
 namespace OAI
 

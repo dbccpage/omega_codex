@@ -1,7 +1,7 @@
-import hierarchy.CatalystSubstitutionCopiesNetwork
-import hierarchy.CorrectionProductGap
-import hierarchy.CorrectionBenchmark
-import hierarchy.GridPriceReindex
+import Hierarchy.CatalystSubstitutionCopiesNetwork
+import Hierarchy.CorrectionProductGap
+import Hierarchy.CorrectionBenchmark
+import Hierarchy.GridPriceReindex
 
 namespace OAI
 /-! # Independent copies with their exposed, pointwise error gap -/

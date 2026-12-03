@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.HolomorphicClass
-import algebraic_geometry.abelian_moduli.reference_family.reference.TranslationSub
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticPullbackTransitions
-import representation_theory.theta.geometric.AlgebraicTranslation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.HolomorphicClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TranslationSub
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticPullbackTransitions
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
 
 /-! # Translation Cover -/
 

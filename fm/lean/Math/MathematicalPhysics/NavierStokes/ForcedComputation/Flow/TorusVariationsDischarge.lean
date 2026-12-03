@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.TorusDetectorMain
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarVariationDischarge
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatSolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TorusDetectorMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarVariationDischarge
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatSolution
 
 namespace OAI
 

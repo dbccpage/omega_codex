@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarVariance
-import probability.sk_ratio.certificates.CertifiedFunctionBounds
+import Probability.SKRatio.Variational.ScalarVariance
+import Probability.SKRatio.Certificates.CertifiedFunctionBounds
 
 namespace OAI
 

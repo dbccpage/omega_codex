@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ComparisonEquivalenceBudget
-import combinatorics.progressions.estimates.AllocatedMarkedDictionaryRecovery
+import Combinatorics.Progressions.Dynamics.ComparisonEquivalenceBudget
+import Combinatorics.Progressions.Estimates.AllocatedMarkedDictionaryRecovery
 
 namespace OAI
 

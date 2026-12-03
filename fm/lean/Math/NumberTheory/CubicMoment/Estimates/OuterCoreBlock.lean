@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.OuterSieveDilation
-import number_theory.cubic_moment.estimates.NoncubeSieveAssembly
+import NumberTheory.CubicMoment.Estimates.OuterSieveDilation
+import NumberTheory.CubicMoment.Estimates.NoncubeSieveAssembly
 
 namespace OAI
 

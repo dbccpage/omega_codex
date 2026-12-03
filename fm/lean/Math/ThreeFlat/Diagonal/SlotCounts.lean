@@ -1,4 +1,4 @@
-import three_flat.diagonal.SlotEnergy
+import ThreeFlat.Diagonal.SlotEnergy
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

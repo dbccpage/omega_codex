@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalNodeCountSpace
-import three_flat.diagonal.PhysicalNodeHeaderSpace
-import three_flat.diagonal.PublicationLayerBounds
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.Diagonal.PhysicalNodeCountSpace
+import ThreeFlat.Diagonal.PhysicalNodeHeaderSpace
+import ThreeFlat.Diagonal.PublicationLayerBounds
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # Word addresses of the chronological node publisher -/

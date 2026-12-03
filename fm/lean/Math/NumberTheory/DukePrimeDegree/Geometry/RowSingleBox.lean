@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RowCubes
-import number_theory.duke_prime_degree.entropy.RowConditionalCompatibility
+import NumberTheory.DukePrimeDegree.Geometry.RowCubes
+import NumberTheory.DukePrimeDegree.Entropy.RowConditionalCompatibility
 
 namespace OAI
 

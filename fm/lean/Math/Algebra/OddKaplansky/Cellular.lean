@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.Transfer
+import Algebra.OddKaplansky.Transfer
 
 namespace OAI
 

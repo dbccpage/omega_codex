@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FiniteTraceLinearGroup
-import group_theory.polycyclic_recognition.algebra.SimpleAlgebraAction
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixStabilizer
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteTraceLinearGroup
+import GroupTheory.PolycyclicRecognition.Algebra.SimpleAlgebraAction
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixStabilizer
 
 namespace OAI
 

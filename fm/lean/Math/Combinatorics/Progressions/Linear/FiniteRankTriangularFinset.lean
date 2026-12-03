@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteTriangularRationalCorrection
-import combinatorics.progressions.linear.FiniteDescendingRankOrder
+import Combinatorics.Progressions.Estimates.FiniteTriangularRationalCorrection
+import Combinatorics.Progressions.Linear.FiniteDescendingRankOrder
 
 namespace OAI
 

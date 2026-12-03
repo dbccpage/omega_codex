@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ArchimedeanNormCoordinates
-import representation_theory.weil.unitary_splitting.NormAdditiveMeasure
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanNormCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.NormAdditiveMeasure
 
 /-! # Archimedean Quadratic Character -/
 

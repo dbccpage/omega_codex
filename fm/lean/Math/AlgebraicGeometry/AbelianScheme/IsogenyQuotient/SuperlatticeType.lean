@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LatticeBounds
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ElementaryDivisors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LatticeBounds
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ElementaryDivisors
 
 /-! # Superlattice Type -/
 

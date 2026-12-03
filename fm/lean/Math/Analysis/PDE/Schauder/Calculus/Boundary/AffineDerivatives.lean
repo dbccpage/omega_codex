@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.KernelIntegral
+import Analysis.PDE.Schauder.Calculus.Boundary.KernelIntegral
 
 /-! Exact derivative scaling under an invertible scalar affine map. -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.AffineConstantBound
-import geometry.rcd.coordinates.CovectorCoefficientRecovery
+import Geometry.RCD.Harmonic.AffineConstantBound
+import Geometry.RCD.Coordinates.CovectorCoefficientRecovery
 
 namespace OAI
 

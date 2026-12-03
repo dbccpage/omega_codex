@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryField
-import computability.multitape_weak_eth.WordExpression
-import computability.vpvnp.PairShrinkHiddenInputs
+import Computability.MultitapeWeakETH.HistoryField
+import Computability.MultitapeWeakETH.WordExpression
+import Computability.VPVNP.PairShrinkHiddenInputs
 
 /-! # Recovering the ID and bit width of an absorbed shrinking field -/
 

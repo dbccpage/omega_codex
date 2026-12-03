@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeInputPorts
+import Computability.VPVNP.RAMTapeInputPorts
 
 /-!
 # Reading the complete input length before parsing the site fields

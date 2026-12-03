@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPeerCount
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentOrdinaryPeerCount
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Space for the actual ordinary successor's roster, host count and hub bits -/

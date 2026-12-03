@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.L2ProductConvergence
+import Analysis.CircleDomains.Sobolev.L2ProductConvergence
 import Mathlib.Analysis.SpecialFunctions.Sqrt
-import analysis.circle_domains.sobolev.SphericalGradientEnergyNorm
+import Analysis.CircleDomains.Sobolev.SphericalGradientEnergyNorm
 
 namespace OAI
 

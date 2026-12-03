@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientCohomology
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientCohomology
 
 /-! # Coefficient Pullback -/
 

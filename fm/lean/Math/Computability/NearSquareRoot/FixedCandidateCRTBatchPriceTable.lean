@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTBatchKernel
-import computability.near_square_root.PrecisionActualPhaseClock
+import Computability.NearSquareRoot.FixedCandidateCRTBatchKernel
+import Computability.NearSquareRoot.PrecisionActualPhaseClock
 
 /-! # Charging the seed and both reflection tables to a batch's storage -/
 

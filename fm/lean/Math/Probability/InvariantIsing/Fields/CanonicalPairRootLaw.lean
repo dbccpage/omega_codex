@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedPairFactorization
-import probability.invariant_ising.fields.SpinPairSubGaussian
+import Probability.InvariantIsing.Magnetic.RestrictedPairFactorization
+import Probability.InvariantIsing.Fields.SpinPairSubGaussian
 
 namespace OAI
 

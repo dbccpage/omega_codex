@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.UniformActualAmplitudeC1
-import geometry.surface_immersion.geometry.UniformRemainderBound
-import geometry.surface_immersion.primitive.PrimitiveTermC1Bounds
+import Geometry.SurfaceImmersion.Geometry.UniformActualAmplitudeC1
+import Geometry.SurfaceImmersion.Geometry.UniformRemainderBound
+import Geometry.SurfaceImmersion.Primitive.PrimitiveTermC1Bounds
 
 namespace OAI
 

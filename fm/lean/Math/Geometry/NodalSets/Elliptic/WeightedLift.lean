@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CircleLaplacian
-import geometry.nodal_sets.charts.SphereContravariant
+import Geometry.NodalSets.Charts.CircleLaplacian
+import Geometry.NodalSets.Charts.SphereContravariant
 
 namespace OAI
 

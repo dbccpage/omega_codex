@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.DisjointJetBounds
+import Geometry.SurfaceImmersion.Geometry.DisjointJetBounds
 
 namespace OAI
 

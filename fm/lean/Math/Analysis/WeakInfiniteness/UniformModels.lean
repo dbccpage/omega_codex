@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.FaithfulContractions
-import analysis.weak_infiniteness.UniversalMapping
+import Analysis.WeakInfiniteness.FaithfulContractions
+import Analysis.WeakInfiniteness.UniversalMapping
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.TripleReindex
-import group_theory.simple_amenable.configurations.EmptyStage
-import group_theory.simple_amenable.simplicial.FiberSum
+import GroupTheory.SimpleAmenable.Simplicial.TripleReindex
+import GroupTheory.SimpleAmenable.Configurations.EmptyStage
+import GroupTheory.SimpleAmenable.Simplicial.FiberSum
 
 namespace OAI
 

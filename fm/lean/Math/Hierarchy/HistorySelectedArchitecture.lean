@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedPrograms
-import hierarchy.HistorySelectedSeedProgram
-import three_flat.ram.HistoryStageResources
+import Hierarchy.HistorySelectedPrograms
+import Hierarchy.HistorySelectedSeedProgram
+import ThreeFlat.RAM.HistoryStageResources
 
 namespace OAI
 /-! # Static architecture of the receiver's reached-node loop -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEnrichedEpochTags
-import computability.border_vnp.DiagonalEnrichedTerminal
+import Computability.BorderVNP.DiagonalEnrichedEpochTags
+import Computability.BorderVNP.DiagonalEnrichedTerminal
 
 /-! # All original work predicates and birth observations on the terminal history -/
 

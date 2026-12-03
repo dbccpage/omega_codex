@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.SmallPartition
+import NumberTheory.DirichletL.PrimeRows.SmallPartition
 
 namespace OAI
 

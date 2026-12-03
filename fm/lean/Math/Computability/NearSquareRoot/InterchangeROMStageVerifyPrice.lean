@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageVerifyCost
-import computability.near_square_root.InterchangeROMStageVerifyTrajectory
+import Computability.NearSquareRoot.InterchangeROMStageVerifyCost
+import Computability.NearSquareRoot.InterchangeROMStageVerifyTrajectory
 
 /-! # Price of the actual six sparse movement banks in the generated script -/
 

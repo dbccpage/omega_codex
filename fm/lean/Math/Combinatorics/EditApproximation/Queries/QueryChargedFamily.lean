@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryFamilyActive
-import combinatorics.edit_approximation.queries.QueryChargedWarmup
-import combinatorics.edit_approximation.geometry.ChargedRandomGlobalQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryFamilyActive
+import Combinatorics.EditApproximation.Queries.QueryChargedWarmup
+import Combinatorics.EditApproximation.Geometry.ChargedRandomGlobalQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

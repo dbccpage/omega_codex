@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SemilinearCharpolyTo
-import number_theory.padic_hodge.geometric_comparison.FiltrationTransportT
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearCharpolyTo
+import NumberTheory.PadicHodge.GeometricComparison.FiltrationTransportT
 
 /-! # Semilinear Filtration T -/
 

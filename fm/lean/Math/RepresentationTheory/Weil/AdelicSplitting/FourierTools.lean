@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.TestSpace
+import RepresentationTheory.Weil.AdelicSplitting.TestSpace
 
 /-! # Fourier Tools -/
 

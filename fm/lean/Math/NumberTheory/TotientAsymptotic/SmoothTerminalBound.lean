@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SmoothTerminalMass
-import number_theory.totient_asymptotic.MertensProduct
+import NumberTheory.TotientAsymptotic.SmoothTerminalMass
+import NumberTheory.TotientAsymptotic.MertensProduct
 
 namespace OAI
 

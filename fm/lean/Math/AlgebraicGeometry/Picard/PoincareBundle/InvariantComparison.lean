@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.InvariantRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.InvariantRestriction
 
 /-! # Invariant Comparison -/
 

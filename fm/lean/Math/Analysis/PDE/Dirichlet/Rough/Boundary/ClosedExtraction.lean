@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.boundary.TangentExtraction
-import analysis.pde.dirichlet.rough.boundary.NormalJet
-import analysis.pde.dirichlet.closed.C2Regularity
+import Analysis.PDE.Dirichlet.Rough.Boundary.TangentExtraction
+import Analysis.PDE.Dirichlet.Rough.Boundary.NormalJet
+import Analysis.PDE.Dirichlet.Closed.C2Regularity
 
 noncomputable section
 open Set Filter

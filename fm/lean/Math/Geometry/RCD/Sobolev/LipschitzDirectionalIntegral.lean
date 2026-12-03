@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanEnergyRatios
+import Geometry.RCD.Sobolev.EuclideanEnergyRatios
 import Mathlib.Analysis.Calculus.Rademacher
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence

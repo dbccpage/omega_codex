@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryPadDriver
-import three_flat.ram.HistoryPadCorrect
+import ThreeFlat.RAM.HistoryPadDriver
+import ThreeFlat.RAM.HistoryPadCorrect
 
 namespace OAI
 /-! # The padded metadata and LUT frame at the native sweep exit -/

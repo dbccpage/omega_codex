@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialBalancedCellWeights
-import number_theory.ostmann.construction.HalfPrimeInitialAmplitude
+import NumberTheory.Ostmann.Construction.InitialBalancedCellWeights
+import NumberTheory.Ostmann.Construction.HalfPrimeInitialAmplitude
 
 namespace OAI
 

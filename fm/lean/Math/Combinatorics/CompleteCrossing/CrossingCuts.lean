@@ -1,8 +1,8 @@
-import combinatorics.complete_crossing.Reconnection
-import combinatorics.crossing.ExteriorSegmentGraph
-import combinatorics.crossing.GraphWalkRealizationLaws
-import combinatorics.crossing.OrderedPathParts
-import combinatorics.crossing.SegmentAugmentation
+import Combinatorics.CompleteCrossing.Reconnection
+import Combinatorics.Crossing.ExteriorSegmentGraph
+import Combinatorics.Crossing.GraphWalkRealizationLaws
+import Combinatorics.Crossing.OrderedPathParts
+import Combinatorics.Crossing.SegmentAugmentation
 
 namespace OAI
 

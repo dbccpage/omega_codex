@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.radial.ClosedInequality
+import Geometry.CAT0Fillings.Radial.ClosedInequality
 
 namespace OAI
 

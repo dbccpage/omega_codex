@@ -1,5 +1,5 @@
-import hierarchy.DescentBoundedBitHistory
-import hierarchy.DescentRecipeFootprint
+import Hierarchy.DescentBoundedBitHistory
+import Hierarchy.DescentRecipeFootprint
 
 namespace OAI
 /-! # Bit histories read genuine network inputs -/

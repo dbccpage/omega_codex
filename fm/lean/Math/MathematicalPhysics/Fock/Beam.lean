@@ -1,4 +1,4 @@
-import information_theory.photon_number.Basic
+import InformationTheory.PhotonNumber.Basic
 
 namespace OAI
 

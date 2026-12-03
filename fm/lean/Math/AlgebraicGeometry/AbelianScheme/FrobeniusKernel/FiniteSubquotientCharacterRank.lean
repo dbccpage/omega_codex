@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SubquotientCharacterRank
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SubquotientCharacterRank
 import Mathlib.Data.ZMod.Basic
 
 /-! # Finite Subquotient Character Rank -/

@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.PrincipalOuterFlux
-import analysis.circle_domains.rigidity.MatchedDiskDomainGeometry
-import analysis.circle_domains.topology.LimitSphereExtension
+import Analysis.CircleDomains.Rigidity.PrincipalOuterFlux
+import Analysis.CircleDomains.Rigidity.MatchedDiskDomainGeometry
+import Analysis.CircleDomains.Topology.LimitSphereExtension
 
 namespace OAI
 

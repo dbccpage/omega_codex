@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Obstructions
+import Analysis.SegmentLenses.Obstructions
 
 namespace OAI
 

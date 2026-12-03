@@ -1,7 +1,7 @@
-import hierarchy.TaggedDyadicBanks
-import hierarchy.ProbeStageWidthRatio
-import hierarchy.TaggedWideMenu
-import hierarchy.TaggedMenuFit
+import Hierarchy.TaggedDyadicBanks
+import Hierarchy.ProbeStageWidthRatio
+import Hierarchy.TaggedWideMenu
+import Hierarchy.TaggedMenuFit
 
 namespace OAI
 /-! # An address-induction menu from the protocol supergroup geometry -/

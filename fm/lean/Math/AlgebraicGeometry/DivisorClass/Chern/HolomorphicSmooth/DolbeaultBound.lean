@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.DolbeaultSolve
-import algebraic_geometry.divisor_class.chern.holomorphic.LaplacianPrimitiveBound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.DolbeaultSolve
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LaplacianPrimitiveBound
 
 /-! # Dolbeault Bound -/
 

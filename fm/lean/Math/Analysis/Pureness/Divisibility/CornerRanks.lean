@@ -1,5 +1,5 @@
-import analysis.pureness.operators.FiniteCorners
-import analysis.pureness.cuntz.MatrixRanks
+import Analysis.Pureness.Operators.FiniteCorners
+import Analysis.Pureness.Cuntz.MatrixRanks
 
 namespace OAI
 namespace CuntzPureness

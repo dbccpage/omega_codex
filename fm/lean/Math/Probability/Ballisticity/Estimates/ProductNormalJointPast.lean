@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CharacteristicProductLaw
+import Probability.Ballisticity.Estimates.CharacteristicProductLaw
 
 namespace OAI
 

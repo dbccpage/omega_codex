@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeSlots
+import Computability.NearSquareRoot.InterchangeSlots
 
 /-!
 # Address maps acting on selected physical fields

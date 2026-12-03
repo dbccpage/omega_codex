@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWalkErasure
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWalkErasure
 
 namespace OAI
 

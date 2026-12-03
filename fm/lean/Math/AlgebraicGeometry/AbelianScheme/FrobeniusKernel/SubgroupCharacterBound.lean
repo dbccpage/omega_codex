@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteSubquotientCharacterRank
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteSubquotientCharacterRank
 import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-! # Subgroup Character Bound -/

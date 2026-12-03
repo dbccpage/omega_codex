@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedCoverExpectation
-import probability.sle.gauge.CoverNumerics
+import Probability.SLE.Gauge.PrescribedCoverExpectation
+import Probability.SLE.Gauge.CoverNumerics
 
 namespace OAI
 

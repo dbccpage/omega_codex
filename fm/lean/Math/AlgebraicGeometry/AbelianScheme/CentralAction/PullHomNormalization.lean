@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.PullHomKernelPair
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullHomKernelPair
 
 /-! # Pull Hom Normalization -/
 

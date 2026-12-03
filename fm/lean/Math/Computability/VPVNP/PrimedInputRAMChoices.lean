@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.RAMRecords
 import Mathlib.Data.List.FinRange
 
 /-!

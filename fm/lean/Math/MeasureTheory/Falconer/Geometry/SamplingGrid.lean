@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.IidSampling
-import measure_theory.falconer.incidence.GridCount
+import MeasureTheory.Falconer.Estimates.IidSampling
+import MeasureTheory.Falconer.Incidence.GridCount
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideHost
-import hierarchy.TaggedWirePartyTrace
+import Hierarchy.TaggedWideHost
+import Hierarchy.TaggedWirePartyTrace
 
 namespace OAI
 /-! # Wiring the entry, chronological signed transitions and terminal site

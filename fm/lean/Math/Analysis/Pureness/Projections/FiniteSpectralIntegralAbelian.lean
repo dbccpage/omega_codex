@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.FiniteContinuousDimension
+import Analysis.Pureness.Divisibility.FiniteContinuousDimension
 
 namespace OAI
 noncomputable section

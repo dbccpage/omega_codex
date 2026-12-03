@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACallRow
-import computability.border_vnp.RoutingISACallTrace
+import Computability.BorderVNP.RoutingISACallRow
+import Computability.BorderVNP.RoutingISACallTrace
 
 /-!
 # Complete native execution of the owned-cell directory

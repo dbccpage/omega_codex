@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.calculus.NormSmulRightId
+import Analysis.MatrixSigning.Calculus.NormSmulRightId
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.SiegelThetaSeries
+import AlgebraicGeometry.ComplexMultiplication.SiegelThetaSeries
 import Mathlib.Topology.ContinuousMap.Bounded.Normed
 
 /-! # Weighted Theta -/

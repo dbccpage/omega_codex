@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.ConditionalRestriction
-import combinatorics.balanced_ryser.probability.FreshCoordinatePrescription
-import combinatorics.balanced_ryser.probability.RootSuccess
+import Combinatorics.BalancedRyser.Probability.ConditionalRestriction
+import Combinatorics.BalancedRyser.Probability.FreshCoordinatePrescription
+import Combinatorics.BalancedRyser.Probability.RootSuccess
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.GridPhysicalRegistration
-import hierarchy.TraceAdmissionWordRecovery
-import hierarchy.TraceNodeReceiverBounds
-import three_flat.diagonal.TraceJournalWordGeometry
+import Hierarchy.GridPhysicalRegistration
+import Hierarchy.TraceAdmissionWordRecovery
+import Hierarchy.TraceNodeReceiverBounds
+import ThreeFlat.Diagonal.TraceJournalWordGeometry
 
 namespace OAI
 /-! # Recovering the receiving tick's numbered word forest at its original S20 archive -/

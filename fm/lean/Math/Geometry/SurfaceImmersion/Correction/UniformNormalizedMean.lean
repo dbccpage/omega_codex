@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformMetricMeanDifference
-import geometry.surface_immersion.geometry.NormalizedPerturbedDifference
+import Geometry.SurfaceImmersion.Correction.UniformMetricMeanDifference
+import Geometry.SurfaceImmersion.Geometry.NormalizedPerturbedDifference
 
 namespace OAI
 

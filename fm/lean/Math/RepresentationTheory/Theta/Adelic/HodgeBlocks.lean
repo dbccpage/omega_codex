@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.GeometricGroup
-import representation_theory.theta.adelic.BallFramePositivity
+import RepresentationTheory.Theta.Adelic.GeometricGroup
+import RepresentationTheory.Theta.Adelic.BallFramePositivity
 
 /-! # Hodge Blocks -/
 

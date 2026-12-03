@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageCompactScanStart
+import Hierarchy.ProbeStageCompactScanStart
 
 namespace OAI
 /-! # Refinement of every native fallback countdown and candidate update -/

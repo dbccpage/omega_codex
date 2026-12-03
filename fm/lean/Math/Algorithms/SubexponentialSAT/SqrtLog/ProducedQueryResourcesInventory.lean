@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesFinal
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryRankMagnitude
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesFinal
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryRankMagnitude
 
 namespace OAI.Algorithms
 

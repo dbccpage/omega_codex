@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.classification.RelativeClassification
-import probability.critical_percolation.growth.GraphRelativeGrowth
-import probability.critical_percolation.graph_topology.CommensurableClosure
-import probability.critical_percolation.classification.DiscreteWeakGromovBridge
-import probability.critical_percolation.graph_geometry.GraphQuotientPolynomial
+import Probability.CriticalPercolation.Classification.RelativeClassification
+import Probability.CriticalPercolation.Growth.GraphRelativeGrowth
+import Probability.CriticalPercolation.GraphTopology.CommensurableClosure
+import Probability.CriticalPercolation.Classification.DiscreteWeakGromovBridge
+import Probability.CriticalPercolation.GraphGeometry.GraphQuotientPolynomial
 
 namespace OAI
 

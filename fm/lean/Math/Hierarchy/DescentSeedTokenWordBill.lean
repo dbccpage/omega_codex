@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedTokenPrice
-import hierarchy.DescentSeedTokenAlphabet
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentSeedTokenPrice
+import Hierarchy.DescentSeedTokenAlphabet
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! # Word and bit bills for the ballot-dependent first primitive emitter -/

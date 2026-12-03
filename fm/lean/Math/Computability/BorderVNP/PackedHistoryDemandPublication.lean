@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryPrivatePlacement
-import computability.border_vnp.PackedRoutingDemandHeader
-import computability.border_vnp.PackedRoutingPublishedRun
+import Computability.BorderVNP.PackedHistoryPrivatePlacement
+import Computability.BorderVNP.PackedRoutingDemandHeader
+import Computability.BorderVNP.PackedRoutingPublishedRun
 
 /-! # The positive demand directory on each real chosen profile return
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Grid
-import combinatorics.thin_trees.flow.Interior
-import combinatorics.thin_trees.flow.RootedRelaxation
+import Combinatorics.ThinTrees.Continuation.Grid
+import Combinatorics.ThinTrees.Flow.Interior
+import Combinatorics.ThinTrees.Flow.RootedRelaxation
 
 namespace OAI
 

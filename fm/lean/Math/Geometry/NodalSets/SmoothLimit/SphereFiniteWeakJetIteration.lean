@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereWeakJetSuccessor
-import geometry.nodal_sets.elliptic.RealPositiveNestedRadii
+import Geometry.NodalSets.Charts.SphereWeakJetSuccessor
+import Geometry.NodalSets.Elliptic.RealPositiveNestedRadii
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.ComplexIntrinsicAction
-import representation_theory.theta.adelic.PeriodCoordinates
-import representation_theory.theta.adelic.GeometricFrameCocycle
+import RepresentationTheory.Theta.Adelic.ComplexIntrinsicAction
+import RepresentationTheory.Theta.Adelic.PeriodCoordinates
+import RepresentationTheory.Theta.Adelic.GeometricFrameCocycle
 
 /-! # Coordinate Frame Action -/
 

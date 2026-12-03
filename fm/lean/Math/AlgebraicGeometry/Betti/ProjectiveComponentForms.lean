@@ -1,7 +1,7 @@
-import algebraic_geometry.betti.ProjectiveComponents
-import algebraic_topology.cohomology.singular.IndexedProduct
-import algebraic_topology.cohomology.singular.Representatives
-import analysis.differential_forms.manifold.ClassRepresentatives
+import AlgebraicGeometry.Betti.ProjectiveComponents
+import AlgebraicTopology.Cohomology.Singular.IndexedProduct
+import AlgebraicTopology.Cohomology.Singular.Representatives
+import Analysis.DifferentialForms.Manifold.ClassRepresentatives
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Projective Component Forms -/

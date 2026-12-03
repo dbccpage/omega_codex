@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedRegroup
-import hierarchy.DescentPackedZip
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedRegroup
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Transpose the old group radix into the successor block and expand the host -/

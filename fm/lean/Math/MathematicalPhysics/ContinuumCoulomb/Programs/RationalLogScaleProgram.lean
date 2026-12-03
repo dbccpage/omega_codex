@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalLogScale
-import computability.quantum_factoring.BitStackPowers
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalLogScale
+import Computability.QuantumFactoring.BitStackPowers
 
 namespace OAI
 

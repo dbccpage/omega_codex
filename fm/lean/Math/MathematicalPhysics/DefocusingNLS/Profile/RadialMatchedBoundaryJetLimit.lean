@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreePhysicalEquation
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSmooth
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalRobinLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreePhysicalEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSmooth
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalRobinLimit
 
 namespace OAI
 

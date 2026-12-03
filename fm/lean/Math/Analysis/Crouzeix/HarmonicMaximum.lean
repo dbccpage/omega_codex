@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.PoissonExtension
+import Analysis.Crouzeix.PoissonExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SmoothBilinearPullback
+import Geometry.NodalSets.Elliptic.SmoothBilinearPullback
 
 namespace OAI
 

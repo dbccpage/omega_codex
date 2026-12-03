@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.DefinitionsTorsion
+import ArithmeticGeometry.OrdinaryLocus.Openness.DefinitionsTorsion
 import Mathlib.GroupTheory.Coset.Basic
 
 /-! # Multiplication -/

@@ -1,6 +1,6 @@
-import three_flat.ram.TickWordBounds
-import three_flat.ram.TickActiveTransfer
-import three_flat.ram.TickBoundReads
+import ThreeFlat.RAM.TickWordBounds
+import ThreeFlat.RAM.TickActiveTransfer
+import ThreeFlat.RAM.TickBoundReads
 
 namespace OAI
 /-! # Data produced by the deterministic chronology and the selected slot -/

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.GraphTables
-import computability.vertex_cover.pcp.PoweringWalks
+import Computability.VertexCover.PCP.GraphTables
+import Computability.VertexCover.PCP.PoweringWalks
 
 namespace OAI
 

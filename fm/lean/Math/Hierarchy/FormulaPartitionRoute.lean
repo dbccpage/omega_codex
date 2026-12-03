@@ -1,6 +1,6 @@
-import hierarchy.FormulaPartitionMask
-import hierarchy.FormulaPartitionRank
-import hierarchy.FormulaPartitionMarks
+import Hierarchy.FormulaPartitionMask
+import Hierarchy.FormulaPartitionRank
+import Hierarchy.FormulaPartitionMarks
 
 namespace OAI
 /-! # Exact identification of the marks and slot partition of a heavy walk -/

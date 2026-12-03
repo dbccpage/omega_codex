@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.OddEmbedding
-import representation_theory.theta.geometric.ChosenAbelianModel
-import representation_theory.theta.geometric.AbelianPeriodModelIso
+import RepresentationTheory.Theta.Geometric.OddEmbedding
+import RepresentationTheory.Theta.Geometric.ChosenAbelianModel
+import RepresentationTheory.Theta.Geometric.AbelianPeriodModelIso
 
 /-! # Two Algebraizations -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiLocalUniform
-import geometry.prescribed_potential.PathCalabiRicci
-import geometry.prescribed_potential.PathEllipticity
+import Geometry.PrescribedPotential.CalabiLocalUniform
+import Geometry.PrescribedPotential.PathCalabiRicci
+import Geometry.PrescribedPotential.PathEllipticity
 
 namespace OAI
 

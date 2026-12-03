@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveOutsideBudget
-import computability.vpvnp.LiveHeaderAcceptance
-import computability.vpvnp.LiveProgramUnit
-import computability.vpvnp.LiveProgramHeader
+import Computability.VPVNP.LiveOutsideBudget
+import Computability.VPVNP.LiveHeaderAcceptance
+import Computability.VPVNP.LiveProgramUnit
+import Computability.VPVNP.LiveProgramHeader
 
 /-!
 # Outside costs of the actual live group reports

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TracialDevelopment
+import Analysis.Commutator.TracialDevelopment
 
 namespace OAI
 

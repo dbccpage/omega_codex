@@ -1,4 +1,4 @@
-import geometry.doubling_hilbert.Construction
+import Geometry.DoublingHilbert.Construction
 
 namespace OAI
 

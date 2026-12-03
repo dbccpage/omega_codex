@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireRoleSemantics
-import hierarchy.TaggedWireRoleROM
-import hierarchy.TaggedWireTerminalPorts
-import hierarchy.ProtocolRAMTurnItinerary
+import Hierarchy.TaggedWireRoleSemantics
+import Hierarchy.TaggedWireRoleROM
+import Hierarchy.TaggedWireTerminalPorts
+import Hierarchy.ProtocolRAMTurnItinerary
 
 namespace OAI
 

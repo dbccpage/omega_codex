@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionChainValidator
+import Combinatorics.ContingencyTables.Counting.CompanionChainValidator
 
 namespace OAI
 

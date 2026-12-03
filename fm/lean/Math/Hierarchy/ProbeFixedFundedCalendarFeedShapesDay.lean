@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideCalendarTerminalPins
-import hierarchy.TaggedWidePathRoleCells
-import hierarchy.TaggedWideBranchRoleHeight
-import hierarchy.TaggedWideOriginalCalendarPrice
-import hierarchy.WidthSelectedSpillRegisters
-import hierarchy.ProbeFixedFundedCalendarFeed
+import Hierarchy.TaggedWideCalendarTerminalPins
+import Hierarchy.TaggedWidePathRoleCells
+import Hierarchy.TaggedWideBranchRoleHeight
+import Hierarchy.TaggedWideOriginalCalendarPrice
+import Hierarchy.WidthSelectedSpillRegisters
+import Hierarchy.ProbeFixedFundedCalendarFeed
 
 namespace OAI
 /-! # The chosen original feed, measured scheduled sheets and authenticated native debit -/

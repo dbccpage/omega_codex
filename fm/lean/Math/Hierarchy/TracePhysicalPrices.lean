@@ -1,8 +1,8 @@
-import hierarchy.TracePhysicalTileCaps
-import three_flat.diagonal.TraceFactorPins
-import hierarchy.TraceFactorHeight
-import hierarchy.TracePhysicalCharges
-import three_flat.diagonal.PhysicalProgramFreshPrices
+import Hierarchy.TracePhysicalTileCaps
+import ThreeFlat.Diagonal.TraceFactorPins
+import Hierarchy.TraceFactorHeight
+import Hierarchy.TracePhysicalCharges
+import ThreeFlat.Diagonal.PhysicalProgramFreshPrices
 
 namespace OAI
 /-! # Fresh resources of the physical cursor at the native clock

@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.GenericComponentSection
+import AlgebraicGeometry.Isogenies.NeighborCounting.GenericComponentSection
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Identity Line Coordinates -/

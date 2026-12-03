@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FullStructuredMeanValue
+import NumberTheory.CubicMoment.Estimates.FullStructuredMeanValue
 
 namespace OAI
 

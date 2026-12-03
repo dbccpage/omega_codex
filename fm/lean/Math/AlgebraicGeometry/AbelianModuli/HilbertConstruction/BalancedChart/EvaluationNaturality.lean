@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.ConfigurationChartEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ChartEvaluationComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.ConfigurationChartEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ChartEvaluationComposition
 
 /-! # Evaluation Naturality -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.pcp.TupleBody
-import computability.min_uncut.machines.RuntimeFinish
-import computability.min_uncut.games.Parameters
+import Computability.MinUncut.PCP.TupleBody
+import Computability.MinUncut.Machines.RuntimeFinish
+import Computability.MinUncut.Games.Parameters
 
 namespace OAI
 

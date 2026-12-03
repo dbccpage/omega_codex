@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.BallAction
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.ArchimedeanCompactness
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.DefiniteEmbeddings
-import algebraic_geometry.abelian_moduli.reference_family.principal.LatticeTorsion
-import algebraic_geometry.abelian_moduli.reference_family.ProperActionTransport
-import geometry.complex_ball.Free
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.BallAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.ArchimedeanCompactness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.DefiniteEmbeddings
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.LatticeTorsion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProperActionTransport
+import Geometry.ComplexBall.Free
 import Mathlib.Topology.Homeomorph.Quotient
 import Mathlib.Topology.Covering.Quotient
 

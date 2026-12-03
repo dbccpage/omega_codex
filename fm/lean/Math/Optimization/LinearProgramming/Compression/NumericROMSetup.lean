@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.NumericROMBounds
-import optimization.linear_programming.compression.NumericROMPorts
-import optimization.linear_programming.compression.SignWireInitialResidentBound
-import optimization.linear_programming.primal_dual.InputSize
-import optimization.linear_programming.ram.SafeRun
+import Optimization.LinearProgramming.Compression.NumericROMBounds
+import Optimization.LinearProgramming.Compression.NumericROMPorts
+import Optimization.LinearProgramming.Compression.SignWireInitialResidentBound
+import Optimization.LinearProgramming.PrimalDual.InputSize
+import Optimization.LinearProgramming.RAM.SafeRun
 
 /-! Ordinary magnitude tape to the logical resident numerical cache and all five
 external physical address ports. The register bound is independent of input heights. -/

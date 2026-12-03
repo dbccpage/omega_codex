@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeQuotient
-import algebraic_geometry.intersection_theory.projection_formula.divisor.Stalk
-import algebraic_geometry.intersection_theory.projection_formula.affine.DivisorDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.Stalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.DivisorDimension
 
 /-! # Relative Height -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SphereLevels
+import Analysis.CircleDomains.Topology.SphereLevels
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import Mathlib.Topology.Maps.Proper.Basic

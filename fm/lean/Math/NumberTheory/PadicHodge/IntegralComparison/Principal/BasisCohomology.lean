@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.Topology
-import number_theory.padic_hodge.integral_comparison.lifted.AffineAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Principal.Topology
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.AffineAcyclicity
 
 /-! # Basis Cohomology -/
 

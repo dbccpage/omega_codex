@@ -1,6 +1,6 @@
-import category_theory.thick_closure.FreeHomology
-import category_theory.thick_closure.BackwardStep
-import category_theory.thick_closure.PeriodicDual
+import CategoryTheory.ThickClosure.FreeHomology
+import CategoryTheory.ThickClosure.BackwardStep
+import CategoryTheory.ThickClosure.PeriodicDual
 
 namespace OAI
 

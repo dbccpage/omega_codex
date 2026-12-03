@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedFundedBaseWidth
-import hierarchy.DescentNamedRegisteredSuffix
-import hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentNamedFundedBaseWidth
+import Hierarchy.DescentNamedRegisteredSuffix
+import Hierarchy.DescentRegisteredGeometry
 
 namespace OAI
 /-! # The resolver pitch of the actual ordinary date on a registered branch -/

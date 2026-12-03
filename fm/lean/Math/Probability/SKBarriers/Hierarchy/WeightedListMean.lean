@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedListBridge
-import probability.sk_barriers.replicas.TripleRetainedStats
-import probability.sk_barriers.scalar.ScalarWeightedMean
+import Probability.SKBarriers.Hierarchy.WeightedListBridge
+import Probability.SKBarriers.Replicas.TripleRetainedStats
+import Probability.SKBarriers.Scalar.ScalarWeightedMean
 
 namespace OAI
 

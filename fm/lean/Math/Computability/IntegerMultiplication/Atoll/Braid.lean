@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Rafter
-import computability.integer_multiplication.curtain.Freedom
+import Computability.IntegerMultiplication.Atoll.Rafter
+import Computability.IntegerMultiplication.Curtain.Freedom
 
 namespace OAI
 namespace Computability

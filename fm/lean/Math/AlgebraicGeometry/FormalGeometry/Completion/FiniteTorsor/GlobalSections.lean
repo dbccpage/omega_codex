@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.GlobalScheme
-import algebraic_geometry.formal_geometry.completion.RepresentableSlice
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.GlobalScheme
+import AlgebraicGeometry.FormalGeometry.Completion.RepresentableSlice
 
 /-! # Global Sections -/
 

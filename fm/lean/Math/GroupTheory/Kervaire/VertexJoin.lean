@@ -1,4 +1,4 @@
-import group_theory.kervaire.RelatorRigidity
+import GroupTheory.Kervaire.RelatorRigidity
 
 namespace OAI
 

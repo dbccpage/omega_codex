@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSmallDivisorTail
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallDivisorTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatParabolicStep
-import geometry.rcd.heat.HeatLevelMass
-import geometry.rcd.heat.ParabolicDyadicAlgebra
+import Geometry.RCD.Heat.HeatParabolicStep
+import Geometry.RCD.Heat.HeatLevelMass
+import Geometry.RCD.Heat.ParabolicDyadicAlgebra
 
 namespace OAI
 

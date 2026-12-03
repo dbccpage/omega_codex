@@ -1,4 +1,4 @@
-import probability.continuum_transition.NearbySupport
+import Probability.ContinuumTransition.NearbySupport
 
 namespace OAI
 

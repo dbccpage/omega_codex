@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FiniteGradedQuotient
+import RingTheory.Multiplicity.FiniteGradedQuotient
 
 namespace OAI
 

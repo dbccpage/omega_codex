@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideCalendarDateWords
-import hierarchy.TaggedWideCalendarSpillAddress
-import hierarchy.TaggedWireSignedComposition
-import hierarchy.ProbeFixedWideSignedRowTariff
-import hierarchy.ProbeFixedWideSpillRowTariff
-import hierarchy.ProbeFixedWideCorrectedSpill
+import Hierarchy.TaggedWideCalendarDateWords
+import Hierarchy.TaggedWideCalendarSpillAddress
+import Hierarchy.TaggedWireSignedComposition
+import Hierarchy.ProbeFixedWideSignedRowTariff
+import Hierarchy.ProbeFixedWideSpillRowTariff
+import Hierarchy.ProbeFixedWideCorrectedSpill
 
 namespace OAI
 /-! # The fixed trivalent local network at every original native date -/

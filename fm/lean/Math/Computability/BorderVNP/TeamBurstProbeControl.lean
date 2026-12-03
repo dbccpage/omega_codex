@@ -1,7 +1,7 @@
-import computability.border_vnp.TeamBurstProbeStep
-import computability.border_vnp.TeamGuessReplay
-import computability.border_vnp.TeamPrivateCall
-import computability.vpvnp.EvaluatorRadixDivision
+import Computability.BorderVNP.TeamBurstProbeStep
+import Computability.BorderVNP.TeamGuessReplay
+import Computability.BorderVNP.TeamPrivateCall
+import Computability.VPVNP.EvaluatorRadixDivision
 
 /-! # Fixed control for the consecutive shared-memory reads of a private call
 

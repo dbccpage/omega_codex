@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafSetup
-import algorithms.subexponential_sat.sqrt_log.CodeSetupOuterCostStartupBounds
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyProgram
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeaf
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafSetup
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSetupOuterCostStartupBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeaf
 
 /-! Actual loaded-leaf startup and canonical saved selector parameters. -/
 

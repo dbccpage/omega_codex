@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.NodePolynomial
+import Probability.LogConcave.Numerics.NodePolynomial
 
 namespace OAI
 

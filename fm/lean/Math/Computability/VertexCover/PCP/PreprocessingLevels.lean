@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.ExpanderTables
+import Computability.VertexCover.PCP.ExpanderTables
 
 namespace OAI
 

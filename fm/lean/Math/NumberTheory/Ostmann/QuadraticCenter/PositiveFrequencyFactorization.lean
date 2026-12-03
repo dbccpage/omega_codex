@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveSquarefreeKernel
+import NumberTheory.Ostmann.QuadraticSieveSquarefreeKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SummedLocalErrors
-import number_theory.joint_dickman.probability.CoarseKernelComparison
+import NumberTheory.JointDickman.Amplification.SummedLocalErrors
+import NumberTheory.JointDickman.Probability.CoarseKernelComparison
 
 namespace OAI
 

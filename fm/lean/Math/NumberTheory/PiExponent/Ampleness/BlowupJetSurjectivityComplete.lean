@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.BlowupJetReesReduction
-import number_theory.pi_exponent.ampleness.GlobalReesCanonicalRecovery
+import NumberTheory.PiExponent.Ampleness.BlowupJetReesReduction
+import NumberTheory.PiExponent.Ampleness.GlobalReesCanonicalRecovery
 
 namespace OAI
 

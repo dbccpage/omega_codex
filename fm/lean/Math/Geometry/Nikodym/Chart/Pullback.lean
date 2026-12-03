@@ -1,4 +1,4 @@
-import geometry.nikodym.chart.Maximal
+import Geometry.Nikodym.Chart.Maximal
 
 open OAI.Analysis.Fourier.Wave
 

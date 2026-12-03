@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.OpenBaseLocalization
-import algebraic_geometry.quotients.finite_descent.BaseModule
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechPushforward
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.OpenBaseLocalization
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseModule
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechPushforward
 
 /-! # Basic Open Module Restriction -/
 

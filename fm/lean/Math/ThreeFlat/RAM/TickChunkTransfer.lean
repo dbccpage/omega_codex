@@ -1,6 +1,6 @@
-import three_flat.ram.TickChunkPredicate
-import three_flat.diagonal.BucketIntervalCodes
-import three_flat.diagonal.RotatedBucketScan
+import ThreeFlat.RAM.TickChunkPredicate
+import ThreeFlat.Diagonal.BucketIntervalCodes
+import ThreeFlat.Diagonal.RotatedBucketScan
 
 namespace OAI
 /-! # Physical chunk indicators as chronological group transfers -/

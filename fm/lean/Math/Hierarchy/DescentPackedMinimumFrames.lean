@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMinimum
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedMinimum
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # The first-minimum controller preserves shared ROM on either side of its workspace -/

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.CWCellular
+import GroupTheory.FiniteType.CWCellular
 
 namespace OAI
 

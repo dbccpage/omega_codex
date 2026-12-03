@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Total
-import number_theory.padic_hodge.integral_comparison.koszul_partial.TopResidue
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Total
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.TopResidue
 
 /-! # Total Residue -/
 

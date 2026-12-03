@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientProducts
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingSectionReindex
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedRows
-import number_theory.padic_hodge.integral_comparison.bounded_supported.SectionFamilyCoordinates
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechReindex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientProducts
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingSectionReindex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedRows
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.SectionFamilyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechReindex
 
 /-! # Supported Reindex Data -/
 

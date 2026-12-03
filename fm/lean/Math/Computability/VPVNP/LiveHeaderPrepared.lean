@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderBootstrap
-import computability.vpvnp.LiveHeaderMetadata
-import computability.vpvnp.LiveHeaderPrimedStages
+import Computability.VPVNP.LiveHeaderBootstrap
+import Computability.VPVNP.LiveHeaderMetadata
+import Computability.VPVNP.LiveHeaderPrimedStages
 
 /-!
 # The native header prefix before incident-field extraction

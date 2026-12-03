@@ -1,5 +1,5 @@
-import category_theory.thomason.StrictCategories
-import category_theory.thomason.strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.StrictCategories
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
 
 namespace OAI
 

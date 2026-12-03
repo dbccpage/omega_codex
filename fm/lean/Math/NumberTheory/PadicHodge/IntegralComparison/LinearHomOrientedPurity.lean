@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.ResolutionOrientation
-import number_theory.padic_hodge.integral_comparison.LinearHomDualPurity
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ResolutionOrientation
+import NumberTheory.PadicHodge.IntegralComparison.LinearHomDualPurity
 
 /-! # Linear Hom Oriented Purity -/
 

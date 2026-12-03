@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.UniformLieLinearSystem
-import number_theory.arithmetic_groups.lattices.lie.MixedLattice
-import number_theory.arithmetic_groups.lattices.minkowski.QuadraticInvariant
+import NumberTheory.ArithmeticGroups.Lattices.UniformLieLinearSystem
+import NumberTheory.ArithmeticGroups.Lattices.Lie.MixedLattice
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.QuadraticInvariant
 
 /-! # Lie Eq -/
 

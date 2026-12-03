@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.AbelianModel
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedComplexFibers
-import algebraic_geometry.abelian_moduli.reference_family.level.ComplexCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.AbelianModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedComplexFibers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.ComplexCover
 
 /-! # Coefficient Level Cover -/
 

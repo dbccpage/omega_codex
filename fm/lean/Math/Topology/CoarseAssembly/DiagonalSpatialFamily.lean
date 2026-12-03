@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.ProjectionBlocks
-import topology.coarse_assembly.RoeRows
-import topology.coarse_assembly.SeparatedUnion
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.ProjectionBlocks
+import Topology.CoarseAssembly.RoeRows
+import Topology.CoarseAssembly.SeparatedUnion
 
 namespace OAI
 

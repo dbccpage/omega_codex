@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ModuleSections
-import algebraic_geometry.quotients.finite_descent.CechShort
-import algebraic_geometry.quotients.finite_descent.ModuleCechPullbackShort
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleSections
+import AlgebraicGeometry.Quotients.FiniteDescent.CechShort
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleCechPullbackShort
 
 /-! # Morphism Over -/
 

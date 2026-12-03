@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.cat0_fillings.tangent.CurrentDensity
-import geometry.cat0_fillings.minimizers.CriticalEnergy
-import geometry.cat0_fillings.chord.Moments
-import geometry.cat0_fillings.euler.Moments
-import geometry.cat0_fillings.chord.DensityContradiction
-import geometry.cat0_fillings.euler.OppositeIntegral
-import geometry.cat0_fillings.chord.Distribution
+import Geometry.CAT0Fillings.Tangent.CurrentDensity
+import Geometry.CAT0Fillings.Minimizers.CriticalEnergy
+import Geometry.CAT0Fillings.Chord.Moments
+import Geometry.CAT0Fillings.Euler.Moments
+import Geometry.CAT0Fillings.Chord.DensityContradiction
+import Geometry.CAT0Fillings.Euler.OppositeIntegral
+import Geometry.CAT0Fillings.Chord.Distribution
 
 namespace OAI
 

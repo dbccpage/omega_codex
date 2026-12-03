@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.CyclicApproximation
+import Analysis.KadisonSimilarity.Derivation.CyclicApproximation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkCoordinateInsertion
+import NumberTheory.Ostmann.Arithmetic.BulkCoordinateInsertion
 
 namespace OAI
 

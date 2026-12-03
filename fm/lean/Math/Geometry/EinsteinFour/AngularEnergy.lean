@@ -1,4 +1,4 @@
-import geometry.einstein_four.AngularDerivativeMoments
+import Geometry.EinsteinFour.AngularDerivativeMoments
 
 namespace OAI
 

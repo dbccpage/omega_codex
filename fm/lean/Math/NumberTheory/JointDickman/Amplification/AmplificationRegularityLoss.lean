@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AmplificationRegularityIdentity
+import NumberTheory.JointDickman.Amplification.AmplificationRegularityIdentity
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairRefreshTraversalAction
+import Computability.VPVNP.PairRefreshTraversalAction
 
 /-!
 # Histogram of a successful terminal refresh

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetBothPayloads
-import hierarchy.DescentPackedMatchPrepareIssued
-import hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentResetBothPayloads
+import Hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentGroupPeerOrder
 
 namespace OAI
 /-! # Exact reciprocal receipts on the actual padded old source and target banks -/

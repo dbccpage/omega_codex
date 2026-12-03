@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.BinaryToUnaryMachine
-import analysis.matrix_signing.machines.MachineRoundTrip
+import Analysis.MatrixSigning.Machines.BinaryToUnaryMachine
+import Analysis.MatrixSigning.Machines.MachineRoundTrip
 
 namespace OAI
 

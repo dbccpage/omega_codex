@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarTiltedExpectation
-import probability.sk_barriers.gaussian.GaussianTiltedCramer
+import Probability.SKBarriers.Scalar.ScalarTiltedExpectation
+import Probability.SKBarriers.Gaussian.GaussianTiltedCramer
 
 namespace OAI
 

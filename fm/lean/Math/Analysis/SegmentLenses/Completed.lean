@@ -1,4 +1,4 @@
-import analysis.segment_lenses.TailBudget
+import Analysis.SegmentLenses.TailBudget
 
 namespace OAI
 

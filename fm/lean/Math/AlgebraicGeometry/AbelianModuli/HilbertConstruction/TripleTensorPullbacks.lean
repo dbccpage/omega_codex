@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.AssociatorFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.AssociatorFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
 
 /-! # Triple Tensor Pullbacks -/
 

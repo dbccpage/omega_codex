@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredAcceptedDonor
-import hierarchy.DescentDatedOrdinaryPostedCut
+import Hierarchy.DescentRegisteredAcceptedDonor
+import Hierarchy.DescentDatedOrdinaryPostedCut
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.RegisterTimeline

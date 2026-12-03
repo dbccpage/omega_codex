@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorStagedAttempt
-import computability.near_square_root.Schedule
+import Computability.NearSquareRoot.ScheduleGeneratorStagedAttempt
+import Computability.NearSquareRoot.Schedule
 
 /-! # The fixed fallback and all split candidates share one ROM generator -/
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateConstants
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateRingNaturality
-import number_theory.pi_exponent.geometry.ProjectiveFrameNaturality
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateConstants
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateRingNaturality
+import NumberTheory.PiExponent.Geometry.ProjectiveFrameNaturality
 
 namespace OAI
 

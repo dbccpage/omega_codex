@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalMachine
-import computability.quantum_factoring.UniversalSplit
+import Computability.QuantumFactoring.PhysicalMachine
+import Computability.QuantumFactoring.UniversalSplit
 
 namespace OAI
 

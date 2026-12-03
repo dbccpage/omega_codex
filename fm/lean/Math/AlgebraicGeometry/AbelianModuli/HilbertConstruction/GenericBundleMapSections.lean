@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntegralLineBundleRestrictions
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.LocalLinearFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntegralLineBundleRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.LocalLinearFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsFunctor
 
 /-! # Generic Bundle Map Sections -/
 

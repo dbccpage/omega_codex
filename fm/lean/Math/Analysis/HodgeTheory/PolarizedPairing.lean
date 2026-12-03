@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.cm.Polarization
-import algebraic_geometry.complex_multiplication.EmbeddingHodgeType
-import analysis.hodge_theory.TopForms
+import AlgebraicGeometry.ComplexMultiplication.CM.Polarization
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingHodgeType
+import Analysis.HodgeTheory.TopForms
 
 /-! # Polarized Pairing -/
 

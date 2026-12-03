@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralPaths
+import Probability.InvariantIsing.Spectral.SpectralPaths
 
 namespace OAI
 

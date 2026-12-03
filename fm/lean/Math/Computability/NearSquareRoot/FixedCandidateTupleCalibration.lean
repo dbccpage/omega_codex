@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateTuples
-import computability.near_square_root.ScheduleArithmeticClocks
+import Computability.NearSquareRoot.FixedCandidateTuples
+import Computability.NearSquareRoot.ScheduleArithmeticClocks
 
 /-! # Calibration witnesses for a computable enumeration of physical candidates -/
 

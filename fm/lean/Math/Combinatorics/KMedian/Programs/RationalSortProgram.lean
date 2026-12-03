@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.preparation.SupplierListOperations
+import Combinatorics.KMedian.Preparation.SupplierListOperations
 
 namespace OAI
 

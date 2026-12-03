@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SummationByParts
+import Analysis.LipschitzHilbert.Estimates.SummationByParts
 
 namespace OAI
 

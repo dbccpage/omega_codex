@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkTable
-import three_flat.diagonal.RefreshDemandChoice
+import ThreeFlat.Diagonal.ShrinkTable
+import ThreeFlat.Diagonal.RefreshDemandChoice
 import Mathlib.Data.List.OfFn
 
 namespace OAI

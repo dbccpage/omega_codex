@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalSplitLaunch
-import computability.quantum_factoring.PolyBounds
+import Computability.QuantumFactoring.PhysicalSplitLaunch
+import Computability.QuantumFactoring.PolyBounds
 
 namespace OAI
 

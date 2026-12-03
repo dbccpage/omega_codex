@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.LineBundleKoszulStep
-import algebraic_geometry.abelian_moduli.hilbert_construction.LineBundleKoszulComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.FiniteTerms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.LineBundleKoszulStep
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundleKoszulComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.FiniteTerms
 
 /-! # Mixed Koszul Functor -/
 

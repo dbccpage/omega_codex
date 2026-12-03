@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DivisorFullMask
-import number_theory.dirichlet_l.moments.DivisorEnergy
+import NumberTheory.DirichletL.Moments.DivisorFullMask
+import NumberTheory.DirichletL.Moments.DivisorEnergy
 
 namespace OAI
 

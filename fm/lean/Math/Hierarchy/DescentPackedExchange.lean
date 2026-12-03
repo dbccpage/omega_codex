@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentNeighborOrder
-import computability.vpvnp.RAMSerialization
-import three_flat.routing.CallPoolBudget
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentNeighborOrder
+import Computability.VPVNP.RAMSerialization
+import ThreeFlat.Routing.CallPoolBudget
 
 namespace OAI
 /-! # Native packed-vector exchange on a common bounded-degree host -/

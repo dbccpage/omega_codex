@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeSum
-import combinatorics.matching_count.graphs.ExperimentSupport
-import combinatorics.matching_count.tapes.OnlineComposition
+import Combinatorics.MatchingCount.Machines.TreeSum
+import Combinatorics.MatchingCount.Graphs.ExperimentSupport
+import Combinatorics.MatchingCount.Tapes.OnlineComposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.LightLineBound
+import Probability.BinarySweep.FiniteLaws.LightLineBound
 
 namespace OAI
 

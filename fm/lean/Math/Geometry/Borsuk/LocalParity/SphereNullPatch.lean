@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.projectors.FinitePatch
-import geometry.borsuk.projectors.FiniteClosedCutoffs
-import geometry.borsuk.sphere_geometry.NormSphere
+import Geometry.Borsuk.Projectors.FinitePatch
+import Geometry.Borsuk.Projectors.FiniteClosedCutoffs
+import Geometry.Borsuk.SphereGeometry.NormSphere
 
 namespace OAI
 

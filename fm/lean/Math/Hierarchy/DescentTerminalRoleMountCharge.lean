@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalRawSpanBound
-import hierarchy.DescentTerminalRoleWordRoom
-import hierarchy.DescentTerminalRoleTableMount
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentTerminalRawSpanBound
+import Hierarchy.DescentTerminalRoleWordRoom
+import Hierarchy.DescentTerminalRoleTableMount
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! Price of the installed physical shifts and both terminal role decoding tables. -/

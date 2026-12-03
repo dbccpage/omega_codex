@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.foundations.PolynomialCatenaryT
+import Algebra.Foundations.PolynomialCatenaryT
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.RingTheory.QuasiFinite.Basic
 import Mathlib.RingTheory.KrullDimension.Field

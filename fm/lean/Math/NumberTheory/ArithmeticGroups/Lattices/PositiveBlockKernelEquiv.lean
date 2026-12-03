@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UpperUnipotentBlockKernel
-import number_theory.arithmetic_groups.lattices.OrderedTriangularCompatibility
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnipotentBlockKernel
+import NumberTheory.ArithmeticGroups.Lattices.OrderedTriangularCompatibility
 
 /-! # Positive Block Kernel Equiv -/
 

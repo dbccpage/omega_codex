@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialSlicedAnalyticIdentification
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialSlicedAnalyticIdentification
 
 namespace OAI
 

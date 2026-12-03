@@ -1,5 +1,5 @@
-import linear_algebra.moore.rank.mixed.Definition
-import linear_algebra.moore.Boundary
+import LinearAlgebra.Moore.Rank.Mixed.Definition
+import LinearAlgebra.Moore.Boundary
 
 noncomputable section
 namespace OAI.LinearAlgebra.Moore

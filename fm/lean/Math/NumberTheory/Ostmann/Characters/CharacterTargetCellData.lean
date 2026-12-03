@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetWords
-import number_theory.ostmann.construction.PrimeCellProductIntervals
+import NumberTheory.Ostmann.Characters.CharacterTargetWords
+import NumberTheory.Ostmann.Construction.PrimeCellProductIntervals
 
 namespace OAI
 

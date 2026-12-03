@@ -1,4 +1,4 @@
-import dynamics.standard_map.BiCocycle
+import Dynamics.StandardMap.BiCocycle
 
 namespace OAI
 

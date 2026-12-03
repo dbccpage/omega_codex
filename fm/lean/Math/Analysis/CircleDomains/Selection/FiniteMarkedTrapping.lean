@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.FiniteModelEnds
-import analysis.circle_domains.selection.MarkedEndTrapping
+import Analysis.CircleDomains.Uniformization.FiniteModelEnds
+import Analysis.CircleDomains.Selection.MarkedEndTrapping
 
 namespace OAI
 

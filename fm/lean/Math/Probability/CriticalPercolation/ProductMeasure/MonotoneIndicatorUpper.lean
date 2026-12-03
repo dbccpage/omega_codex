@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.DensityModular
-import probability.critical_percolation.product_measure.FiniteOpenWitness
+import Probability.CriticalPercolation.Modular.DensityModular
+import Probability.CriticalPercolation.ProductMeasure.FiniteOpenWitness
 
 namespace OAI
 

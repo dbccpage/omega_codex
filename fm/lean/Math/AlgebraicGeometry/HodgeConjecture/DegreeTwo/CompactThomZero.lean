@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GlobalSourceThomNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.RegularCompactThomStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GlobalSourceThomNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularCompactThomStage
 
 /-! # Compact Thom Zero -/
 

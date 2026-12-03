@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticLongGeometry
+import NumberTheory.CubicMoment.Transform.MetaplecticLongGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.processes.MeshRaw
+import Probability.SKValue.Processes.MeshRaw
 
 namespace OAI
 

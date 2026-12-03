@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedGenericRestriction
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupportStalk
-import algebraic_geometry.intersection_theory.projection_formula.support.GenericField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedGenericRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.GenericField
 
 /-! # Nested Generic Ratio -/
 

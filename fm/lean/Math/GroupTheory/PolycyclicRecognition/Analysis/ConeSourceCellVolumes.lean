@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.analysis.ConeIdealBoxCalculus
-import group_theory.polycyclic_recognition.geometry.WeightedHaarVolume
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCompact
-import group_theory.polycyclic_recognition.analysis.KernelHaarTransport
-import group_theory.polycyclic_recognition.analysis.CompactProbeLift
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealBoxCalculus
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedHaarVolume
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCompact
+import GroupTheory.PolycyclicRecognition.Analysis.KernelHaarTransport
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProbeLift
 
 namespace OAI
 

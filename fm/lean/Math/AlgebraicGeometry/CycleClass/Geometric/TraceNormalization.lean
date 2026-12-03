@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.ComplexManifoldTrace
-import algebraic_geometry.cycle_class.geometric.FundamentalNormalization
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTrace
+import AlgebraicGeometry.CycleClass.Geometric.FundamentalNormalization
 
 /-! # Trace Normalization -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaTangentIsometry
+import NumberTheory.CubicMoment.Theta.CubicThetaTangentIsometry
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Analysis.InnerProductSpace.PiL2
 

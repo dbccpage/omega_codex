@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenPrefixFinishCalibration
-import computability.border_vnp.DiagonalSupportedPostRate
-import computability.border_vnp.DiagonalSelectedPostWindows
-import computability.border_vnp.DiagonalNativeGeometryWindow
+import Computability.BorderVNP.DiagonalFrozenPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalSupportedPostRate
+import Computability.BorderVNP.DiagonalSelectedPostWindows
+import Computability.BorderVNP.DiagonalNativeGeometryWindow
 
 /-! # Post-call capacities of the selected signed geometry and reader -/
 

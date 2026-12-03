@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.CoefficientExtension
-import analysis.pde.weak.elliptic.LocalDerivative
-import analysis.pde.variational.LocalizedEquation
+import Analysis.PDE.Weak.Elliptic.CoefficientExtension
+import Analysis.PDE.Weak.Elliptic.LocalDerivative
+import Analysis.PDE.Variational.LocalizedEquation
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

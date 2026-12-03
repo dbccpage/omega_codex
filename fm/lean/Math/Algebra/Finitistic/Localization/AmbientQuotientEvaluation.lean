@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedVertexTensorEvaluation
-import algebra.finitistic.localization.HomotopyEvaluation
-import algebra.finitistic.localization.ThickEvaluation
+import Algebra.Finitistic.Selected.SelectedVertexTensorEvaluation
+import Algebra.Finitistic.Localization.HomotopyEvaluation
+import Algebra.Finitistic.Localization.ThickEvaluation
 
 namespace OAI
 noncomputable section

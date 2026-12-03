@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CentralCorner
-import analysis.commutator.SeparableFactorMain
+import Analysis.Commutator.CentralCorner
+import Analysis.Commutator.SeparableFactorMain
 
 namespace OAI
 

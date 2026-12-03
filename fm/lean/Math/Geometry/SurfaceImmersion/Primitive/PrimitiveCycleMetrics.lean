@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PositiveAtlasPrimitives
+import Geometry.SurfaceImmersion.Primitive.PositiveAtlasPrimitives
 
 namespace OAI
 

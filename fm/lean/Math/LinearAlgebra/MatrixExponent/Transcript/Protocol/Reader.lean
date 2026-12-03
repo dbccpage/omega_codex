@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.transcript.protocol.IndexSpec
-import linear_algebra.matrix_exponent.transcript.protocol.ReaderSpec
-import linear_algebra.matrix_exponent.transcript.protocol.StringOrder
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.IndexSpec
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.ReaderSpec
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.StringOrder
 
 /-! # Correctness of gated writes and their single-gate realization -/
 

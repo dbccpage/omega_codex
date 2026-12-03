@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceParentResidualReference
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceMasked
+import Analysis.LipschitzHilbert.Trees.SourceParentResidualReference
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceMasked
 
 namespace OAI
 

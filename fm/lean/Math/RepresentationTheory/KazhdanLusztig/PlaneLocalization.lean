@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.DihedralIntervals
+import RepresentationTheory.KazhdanLusztig.DihedralIntervals
 
 namespace OAI
 

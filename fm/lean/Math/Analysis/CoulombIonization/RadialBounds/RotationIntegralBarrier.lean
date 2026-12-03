@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.WeakFieldLimitBarrier
-import analysis.coulomb_ionization.radial_bounds.LocalArzelaAscoliBarrier
-import analysis.coulomb_ionization.field_analysis.SphericalMeanFieldBarrier
+import Analysis.CoulombIonization.FieldAnalysis.WeakFieldLimitBarrier
+import Analysis.CoulombIonization.RadialBounds.LocalArzelaAscoliBarrier
+import Analysis.CoulombIonization.FieldAnalysis.SphericalMeanFieldBarrier
 
 namespace OAI
 

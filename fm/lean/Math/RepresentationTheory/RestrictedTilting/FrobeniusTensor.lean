@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.restricted_tilting.SteinbergDuality
-import representation_theory.restricted_tilting.TensorLimits
+import RepresentationTheory.RestrictedTilting.SteinbergDuality
+import RepresentationTheory.RestrictedTilting.TensorLimits
 
 namespace OAI
 

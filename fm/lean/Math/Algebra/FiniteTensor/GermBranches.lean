@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.ArtinSteps
+import Algebra.FiniteTensor.ArtinSteps
 
 namespace OAI
 

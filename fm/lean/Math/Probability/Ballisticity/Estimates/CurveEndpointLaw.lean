@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.CappedMomentTransfer
-import probability.ballisticity.estimates.CurveWordDisjoint
+import Probability.Ballisticity.Estimates.CappedMomentTransfer
+import Probability.Ballisticity.Estimates.CurveWordDisjoint
 
 namespace OAI
 

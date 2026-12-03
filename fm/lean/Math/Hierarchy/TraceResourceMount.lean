@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Defs
-import three_flat.diagonal.NavigationScalar
+import ThreeFlat.Diagonal.NavigationScalar
 
 namespace OAI
 /-! # Writing public words into consecutive native RAM locations -/

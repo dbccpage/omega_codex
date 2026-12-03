@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedTerminalRate
+import Hierarchy.DescentDatedTerminalRate
 
 namespace OAI
 /-! # Terminal address rates from the five public row counts in the paid shell -/

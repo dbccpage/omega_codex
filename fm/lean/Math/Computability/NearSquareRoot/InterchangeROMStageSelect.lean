@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageVerifyPayload
-import computability.near_square_root.InterchangeROMStageTableCoverage
+import Computability.NearSquareRoot.InterchangeROMStageVerifyPayload
+import Computability.NearSquareRoot.InterchangeROMStageTableCoverage
 
 /-! # Feeding the verified source template to the grouped-stage coefficient compiler -/
 

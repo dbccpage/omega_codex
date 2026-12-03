@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Carleman
+import MathematicalPhysics.Elasticity.Carleman
 
 namespace OAI
 

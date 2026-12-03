@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedScalarCodeBits
-import combinatorics.edit_approximation.geometry.SourceRankedEncoding
-import combinatorics.edit_approximation.geometry.ChargedRequestSpace
-import combinatorics.edit_approximation.geometry.SeedFactorSchedule
+import Combinatorics.EditApproximation.Refinement.ComputedScalarCodeBits
+import Combinatorics.EditApproximation.Geometry.SourceRankedEncoding
+import Combinatorics.EditApproximation.Geometry.ChargedRequestSpace
+import Combinatorics.EditApproximation.Geometry.SeedFactorSchedule
 
 namespace OAI
 

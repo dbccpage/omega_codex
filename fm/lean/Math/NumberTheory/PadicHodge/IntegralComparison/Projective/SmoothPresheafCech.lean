@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.SmoothSheafCech
-import number_theory.padic_hodge.integral_comparison.cech.QuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SmoothSheafCech
+import NumberTheory.PadicHodge.IntegralComparison.Cech.QuasiIso
 
 /-! # Smooth Presheaf Cech -/
 

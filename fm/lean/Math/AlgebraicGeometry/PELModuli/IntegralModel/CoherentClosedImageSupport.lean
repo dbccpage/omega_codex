@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CoherentSupportSplit
-import algebraic_geometry.pel_moduli.integral_model.AnnihilatorSubobjects
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentSupportSplit
+import AlgebraicGeometry.PELModuli.IntegralModel.AnnihilatorSubobjects
 
 /-! # Coherent Closed Image Support -/
 

@@ -1,4 +1,4 @@
-import analysis.hot_spots.Dirichlet
+import Analysis.HotSpots.Dirichlet
 
 namespace OAI
 

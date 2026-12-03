@@ -1,5 +1,5 @@
-import three_flat.diagonal.LaneCursorCanonical
-import three_flat.diagonal.TracePhysicalArrayLayout
+import ThreeFlat.Diagonal.LaneCursorCanonical
+import ThreeFlat.Diagonal.TracePhysicalArrayLayout
 
 namespace OAI
 /-! # Word-address calculation for the public XOR-mask ordinals -/

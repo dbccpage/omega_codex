@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RegularInitialAmplitude
-import number_theory.ostmann.arithmetic.MovingOriginalSampleExpansion
+import NumberTheory.Ostmann.Construction.RegularInitialAmplitude
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalSampleExpansion
 
 namespace OAI
 

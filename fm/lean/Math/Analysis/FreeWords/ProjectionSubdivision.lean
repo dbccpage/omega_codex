@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.ProjectionChain
-import analysis.free_words.ProjectionSmall
+import Analysis.FreeWords.ProjectionChain
+import Analysis.FreeWords.ProjectionSmall
 
 namespace OAI
 

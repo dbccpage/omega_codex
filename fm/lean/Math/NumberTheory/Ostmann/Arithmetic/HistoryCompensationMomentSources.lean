@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.CompensationEqualityPatternsSources
-import number_theory.ostmann.arithmetic.HistoryCompensationMomentBasic
-import number_theory.ostmann.construction.SourcePriors
+import NumberTheory.Ostmann.Arithmetic.CompensationEqualityPatternsSources
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationMomentBasic
+import NumberTheory.Ostmann.Construction.SourcePriors
 
 namespace OAI
 

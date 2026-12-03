@@ -1,5 +1,5 @@
-import algebra.depth_five.AnalyticParameters
-import algebra.depth_five.FractionRounding
+import Algebra.DepthFive.AnalyticParameters
+import Algebra.DepthFive.FractionRounding
 
 namespace OAI
 

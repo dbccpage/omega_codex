@@ -1,4 +1,4 @@
-import analysis.free_entropy.TracialRealization
+import Analysis.FreeEntropy.TracialRealization
 
 namespace OAI
 

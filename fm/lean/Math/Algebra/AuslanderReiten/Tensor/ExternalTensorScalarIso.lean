@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalTensorScalarExt
-import algebra.auslander_reiten.ext.ExtIsoFunctor
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalarExt
+import Algebra.AuslanderReiten.Ext.ExtIsoFunctor
 
 namespace OAI
 

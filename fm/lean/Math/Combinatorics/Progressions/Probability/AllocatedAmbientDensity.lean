@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CoefficientAmbientFourier
-import combinatorics.progressions.sampling.AllocatedCoefficientSampler
+import Combinatorics.Progressions.Fourier.CoefficientAmbientFourier
+import Combinatorics.Progressions.Sampling.AllocatedCoefficientSampler
 
 namespace OAI
 

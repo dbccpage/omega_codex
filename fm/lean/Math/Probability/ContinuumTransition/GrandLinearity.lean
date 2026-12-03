@@ -1,4 +1,4 @@
-import probability.continuum_transition.BadEndpoints
+import Probability.ContinuumTransition.BadEndpoints
 
 namespace OAI
 

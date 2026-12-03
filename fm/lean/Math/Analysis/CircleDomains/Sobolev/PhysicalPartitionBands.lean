@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.QuotientFinitePlane
-import analysis.circle_domains.topology.QuotientSamplingBands
-import analysis.circle_domains.sobolev.LocalSmoothPartition
+import Analysis.CircleDomains.Topology.QuotientFinitePlane
+import Analysis.CircleDomains.Topology.QuotientSamplingBands
+import Analysis.CircleDomains.Sobolev.LocalSmoothPartition
 
 namespace OAI
 

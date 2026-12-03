@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.Pack
-import combinatorics.chromatic.shuffle.RestrictSplit
+import Combinatorics.Chromatic.Walls.Pack
+import Combinatorics.Chromatic.Shuffle.RestrictSplit
 
 namespace OAI
 

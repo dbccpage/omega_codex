@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.SuspensionPerturbations
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SuspensionPerturbations
 
 namespace OAI
 

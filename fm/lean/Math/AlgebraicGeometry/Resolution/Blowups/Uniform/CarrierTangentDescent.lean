@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.uniform.CoefficientCarrierProgram
-import algebraic_geometry.resolution.blowups.uniform.PointedCarrierCommonProgram
-import algebraic_geometry.resolution.blowups.TangentCarrierBoundaryReindex
-import algebraic_geometry.resolution.blowups.pointed.TangentPrefixDescent
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CoefficientCarrierProgram
+import AlgebraicGeometry.Resolution.Blowups.Uniform.PointedCarrierCommonProgram
+import AlgebraicGeometry.Resolution.Blowups.TangentCarrierBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.Pointed.TangentPrefixDescent
 
 /-! # Carrier Tangent Descent -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.DeRham
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicGeometry.AbelianVariety.DeRham
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Betti Numbers -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.TensorSelfSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Line.TensorSelfSymmetry
 
 /-! # Triple Tensor Factor Swap -/
 

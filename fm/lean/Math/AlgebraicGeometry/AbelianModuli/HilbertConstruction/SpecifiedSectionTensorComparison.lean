@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.ModelSpecifiedSectionCycles
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorModelSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.ModelSpecifiedSectionCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorModelSections
 
 /-! # Specified Section Tensor Comparison -/
 

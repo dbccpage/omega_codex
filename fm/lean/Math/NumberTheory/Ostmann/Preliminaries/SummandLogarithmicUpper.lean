@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.FixedShiftCount
+import NumberTheory.Ostmann.Preliminaries.FixedShiftCount
 
 namespace OAI
 

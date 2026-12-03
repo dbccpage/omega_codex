@@ -1,8 +1,8 @@
-import algebraic_geometry.stable_coordinate.Definitions
-import algebraic_geometry.stable_coordinate.ExponentialShift
-import algebraic_geometry.stable_coordinate.Linearization
-import algebraic_geometry.stable_coordinate.StabilizedQuotient
-import algebraic_geometry.stable_coordinate.Presentation
+import AlgebraicGeometry.StableCoordinate.Definitions
+import AlgebraicGeometry.StableCoordinate.ExponentialShift
+import AlgebraicGeometry.StableCoordinate.Linearization
+import AlgebraicGeometry.StableCoordinate.StabilizedQuotient
+import AlgebraicGeometry.StableCoordinate.Presentation
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 namespace OAI

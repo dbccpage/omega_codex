@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.FormSheafDuality
-import number_theory.padic_hodge.integral_comparison.sheaf.HomUnitEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FormSheafDuality
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.HomUnitEvaluation
 
 /-! # Module Trace -/
 

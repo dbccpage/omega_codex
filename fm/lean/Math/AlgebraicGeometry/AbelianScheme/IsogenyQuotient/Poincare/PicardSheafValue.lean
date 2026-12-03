@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.SheafMap
-import algebraic_geometry.picard.poincare_bundle.FamilyRecovery
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.SheafMap
+import AlgebraicGeometry.Picard.PoincareBundle.FamilyRecovery
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
 
 /-! # Picard Sheaf Value -/
 

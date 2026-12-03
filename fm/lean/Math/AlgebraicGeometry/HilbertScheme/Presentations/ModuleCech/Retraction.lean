@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Maps
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Maps
 
 /-! # Retraction -/
 

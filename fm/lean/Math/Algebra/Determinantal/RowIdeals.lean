@@ -1,4 +1,4 @@
-import algebra.determinantal.AdjugateNormalForm
+import Algebra.Determinantal.AdjugateNormalForm
 
 namespace OAI
 

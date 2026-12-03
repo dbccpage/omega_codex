@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.Hypergraph
+import Combinatorics.BalancedRyser.Hypergraph
 
 namespace OAI
 

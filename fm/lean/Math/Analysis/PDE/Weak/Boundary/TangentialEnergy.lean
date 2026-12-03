@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.InteriorEstimate
-import analysis.pde.weak.boundary.H1Translation
+import Analysis.PDE.Weak.Elliptic.InteriorEstimate
+import Analysis.PDE.Weak.Boundary.H1Translation
 
 /-! The actual difference-quotient energy estimate through a flat
 zero-Dirichlet boundary, in every tangential coordinate direction. -/

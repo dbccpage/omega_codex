@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusFormEvaluation
-import algebraic_geometry.crystalline.cohomology.TensorExterior
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusFormEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.TensorExterior
 
 /-! # Frobenius Form Square -/
 

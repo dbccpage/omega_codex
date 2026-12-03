@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsPhaseRecipe
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorLevelCounts
-import computability.vpvnp.CompressorRecordsLevelCalendar
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorLevelCounts
+import Computability.VPVNP.CompressorRecordsLevelCalendar
 
 /-!
 # Physical header operands for online compressor recipes

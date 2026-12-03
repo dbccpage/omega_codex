@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.HaarInvariantRepresentative
-import group_theory.polycyclic_recognition.algebra.PointwiseOrbitAverages
+import GroupTheory.PolycyclicRecognition.Analysis.HaarInvariantRepresentative
+import GroupTheory.PolycyclicRecognition.Algebra.PointwiseOrbitAverages
 
 namespace OAI
 

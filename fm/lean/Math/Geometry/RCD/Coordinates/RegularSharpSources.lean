@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularSharpProjection
-import geometry.rcd.harmonic.TwoCenterProjectionBudget
+import Geometry.RCD.Coordinates.RegularSharpProjection
+import Geometry.RCD.Harmonic.TwoCenterProjectionBudget
 
 namespace OAI
 

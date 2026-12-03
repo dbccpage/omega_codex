@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.FiniteUniqueness
+import Analysis.VlasovMaxwell.LocalPDE.FiniteUniqueness
 
 namespace OAI
 

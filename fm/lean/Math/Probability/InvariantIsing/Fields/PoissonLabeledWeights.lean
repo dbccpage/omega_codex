@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PoissonScaledWeights
+import Probability.InvariantIsing.Fields.PoissonScaledWeights
 
 namespace OAI
 

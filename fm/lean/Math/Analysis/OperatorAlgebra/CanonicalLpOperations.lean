@@ -1,5 +1,5 @@
-import analysis.operator_algebra.LpOperatorStructure
-import analysis.operator_algebra.LpOperatorTensorBound
+import Analysis.OperatorAlgebra.LpOperatorStructure
+import Analysis.OperatorAlgebra.LpOperatorTensorBound
 
 namespace OAI
 

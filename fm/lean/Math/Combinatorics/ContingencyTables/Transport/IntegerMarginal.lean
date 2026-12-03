@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BalancedSummation
-import combinatorics.contingency_tables.transport.FactorialSignatures
+import Combinatorics.ContingencyTables.Transport.BalancedSummation
+import Combinatorics.ContingencyTables.Transport.FactorialSignatures
 
 namespace OAI
 

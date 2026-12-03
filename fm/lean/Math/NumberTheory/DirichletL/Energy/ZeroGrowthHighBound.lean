@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.energy.ZeroUnbalancedOriginal
-import number_theory.dirichlet_l.energy.ZeroReferencePhysicalBounded
-import number_theory.dirichlet_l.energy.OriginalHighReflectionSymmetric
-import number_theory.dirichlet_l.energy.OriginalProfileControl
-import number_theory.dirichlet_l.energy.BandMonotonicity
-import number_theory.dirichlet_l.energy.ZeroGrowth
+import NumberTheory.DirichletL.Energy.ZeroUnbalancedOriginal
+import NumberTheory.DirichletL.Energy.ZeroReferencePhysicalBounded
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionSymmetric
+import NumberTheory.DirichletL.Energy.OriginalProfileControl
+import NumberTheory.DirichletL.Energy.BandMonotonicity
+import NumberTheory.DirichletL.Energy.ZeroGrowth
 
 namespace OAI
 

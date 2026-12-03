@@ -1,8 +1,8 @@
-import analysis.hyperbolic_cones.NormCongruence
-import analysis.hyperbolic_cones.NormLimits
-import analysis.hyperbolic_cones.MaxEigenvalue
-import analysis.hyperbolic_cones.RankNorm
-import analysis.hyperbolic_cones.OperatorEntries
+import Analysis.HyperbolicCones.NormCongruence
+import Analysis.HyperbolicCones.NormLimits
+import Analysis.HyperbolicCones.MaxEigenvalue
+import Analysis.HyperbolicCones.RankNorm
+import Analysis.HyperbolicCones.OperatorEntries
 
 namespace OAI
 

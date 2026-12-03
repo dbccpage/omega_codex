@@ -1,12 +1,12 @@
-import analysis.planar_packing.certificate.HighMoments0_0
-import analysis.planar_packing.certificate.HighMoments0_4
-import analysis.planar_packing.BernsteinBoxes
-import analysis.planar_packing.certificate.HighMoments0_1
-import analysis.planar_packing.certificate.HighMoments0_2
-import analysis.planar_packing.certificate.HighMoments0_3
-import analysis.planar_packing.certificate.HighMoments0_5
-import analysis.planar_packing.certificate.HighMoments0_6
-import analysis.planar_packing.certificate.HighMoments0_7
+import Analysis.PlanarPacking.Certificate.HighMoments0_0
+import Analysis.PlanarPacking.Certificate.HighMoments0_4
+import Analysis.PlanarPacking.BernsteinBoxes
+import Analysis.PlanarPacking.Certificate.HighMoments0_1
+import Analysis.PlanarPacking.Certificate.HighMoments0_2
+import Analysis.PlanarPacking.Certificate.HighMoments0_3
+import Analysis.PlanarPacking.Certificate.HighMoments0_5
+import Analysis.PlanarPacking.Certificate.HighMoments0_6
+import Analysis.PlanarPacking.Certificate.HighMoments0_7
 
 namespace OAI
 

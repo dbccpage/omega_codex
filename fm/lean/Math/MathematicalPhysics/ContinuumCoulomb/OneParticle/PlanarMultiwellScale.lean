@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarMultiwellGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarMultiwellGap
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

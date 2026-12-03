@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLongTreeSupport
-import analysis.lipschitz_hilbert.packets.SourcePacketDensity
+import Analysis.LipschitzHilbert.Trees.SourceLongTreeSupport
+import Analysis.LipschitzHilbert.Packets.SourcePacketDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.HighShellFourierError
-import measure_theory.falconer.estimates.ProfileMassError
+import MeasureTheory.Falconer.Shells.HighShellFourierError
+import MeasureTheory.Falconer.Estimates.ProfileMassError
 
 namespace OAI
 

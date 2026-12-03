@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedMiddleReplay
-import hierarchy.ProbeFixedWideSpillRank
+import Hierarchy.TaggedWireFundedMiddleReplay
+import Hierarchy.ProbeFixedWideSpillRank
 
 namespace OAI
 /-! # Recovery of an elected attempt's exact spill from its dated physical rank page -/

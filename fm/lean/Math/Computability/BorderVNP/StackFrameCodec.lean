@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierKeys
-import computability.border_vnp.StackBooleanFrame
+import Computability.BorderVNP.ParseBatchVerifierKeys
+import Computability.BorderVNP.StackBooleanFrame
 import Mathlib.Data.Nat.Bitwise
 import Mathlib.Data.Nat.Size
 

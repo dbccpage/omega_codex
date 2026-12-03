@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaFrobeniusShift
+import RingTheory.Multiplicity.DuttaFrobeniusShift
 
 namespace OAI
 

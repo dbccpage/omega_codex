@@ -1,4 +1,4 @@
-import probability.gamma_passage.CheapPathDecay
+import Probability.GammaPassage.CheapPathDecay
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Analysis.SpecificLimits.Normed
 

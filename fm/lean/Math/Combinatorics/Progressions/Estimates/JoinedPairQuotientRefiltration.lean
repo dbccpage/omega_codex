@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.JoinedPairProjection
+import Combinatorics.Progressions.Linear.JoinedPairProjection
 
 namespace OAI
 

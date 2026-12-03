@@ -1,5 +1,5 @@
-import combinatorics.crossing.SurgeryNoTriples
-import combinatorics.crossing.SurgeryStrictPointCount
+import Combinatorics.Crossing.SurgeryNoTriples
+import Combinatorics.Crossing.SurgeryStrictPointCount
 
 namespace OAI
 

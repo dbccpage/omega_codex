@@ -1,11 +1,11 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetRetraction
-import computability.vertex_cover.pcp.RawInitialTables
-import computability.vertex_cover.machines.DenseParse
-import computability.vertex_cover.machines.TableBase
-import computability.vertex_cover.machines.FinCode
-import computability.vertex_cover.machines.Codec
-import computability.vertex_cover.machines.Cardinal
+import Computability.VertexCover.PCP.AlphabetRetraction
+import Computability.VertexCover.PCP.RawInitialTables
+import Computability.VertexCover.Machines.DenseParse
+import Computability.VertexCover.Machines.TableBase
+import Computability.VertexCover.Machines.FinCode
+import Computability.VertexCover.Machines.Codec
+import Computability.VertexCover.Machines.Cardinal
 
 namespace OAI
 

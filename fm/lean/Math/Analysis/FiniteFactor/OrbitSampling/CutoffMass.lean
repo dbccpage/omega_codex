@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.DiagonalIntegral
+import Analysis.FiniteFactor.OrbitSampling.DiagonalIntegral
 
 namespace OAI
 

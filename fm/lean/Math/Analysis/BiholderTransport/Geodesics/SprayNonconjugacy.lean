@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.calculus.LocalCostSmooth
-import analysis.biholder_transport.geodesics.SprayActionMinimum
-import analysis.biholder_transport.regularity.ActionLocalData
-import analysis.biholder_transport.coordinates.CoordinateGradient
-import analysis.biholder_transport.calculus.ActionCalculus
+import Analysis.BiholderTransport.Calculus.LocalCostSmooth
+import Analysis.BiholderTransport.Geodesics.SprayActionMinimum
+import Analysis.BiholderTransport.Regularity.ActionLocalData
+import Analysis.BiholderTransport.Coordinates.CoordinateGradient
+import Analysis.BiholderTransport.Calculus.ActionCalculus
 
 namespace OAI
 

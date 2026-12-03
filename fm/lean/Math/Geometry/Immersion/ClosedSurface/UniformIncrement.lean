@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.ExplicitIncrement
+import Geometry.Immersion.ClosedSurface.ExplicitIncrement
 
 namespace OAI
 

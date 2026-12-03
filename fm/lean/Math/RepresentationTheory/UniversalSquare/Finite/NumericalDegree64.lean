@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.finite.DegreeChecks64
-import representation_theory.universal_square.finite.DegreeTreeProof64
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Finite.DegreeChecks64
+import RepresentationTheory.UniversalSquare.Finite.DegreeTreeProof64
 
 namespace OAI
 

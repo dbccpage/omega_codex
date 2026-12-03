@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.StaticPredicates
-import computability.quantum_factoring.RootCircuit
-import computability.quantum_factoring.ContinuedFractionRecovery
+import Computability.QuantumFactoring.StaticPredicates
+import Computability.QuantumFactoring.RootCircuit
+import Computability.QuantumFactoring.ContinuedFractionRecovery
 
 namespace OAI
 

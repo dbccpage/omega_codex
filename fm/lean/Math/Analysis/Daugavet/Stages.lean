@@ -1,4 +1,4 @@
-import analysis.daugavet.MeasureDistance
+import Analysis.Daugavet.MeasureDistance
 
 namespace OAI
 

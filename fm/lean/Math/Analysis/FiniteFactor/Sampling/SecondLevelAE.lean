@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.SecondLevels
-import analysis.finite_factor.sampling.IntervalSums
+import Analysis.FiniteFactor.Sampling.SecondLevels
+import Analysis.FiniteFactor.Sampling.IntervalSums
 
 namespace OAI
 

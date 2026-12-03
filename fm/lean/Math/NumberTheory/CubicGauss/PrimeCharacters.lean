@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.Eisenstein
-import number_theory.cubic_gram.GaussCharacters
+import NumberTheory.CubicGauss.Eisenstein
+import NumberTheory.CubicGram.GaussCharacters
 
 namespace OAI
 

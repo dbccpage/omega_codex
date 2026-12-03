@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.FieldTheory.Finite.GaloisField
-import linear_algebra.matrix_exponent.tagged.Array
+import LinearAlgebra.MatrixExponent.Tagged.Array
 
 section
 /-!

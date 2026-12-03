@@ -1,4 +1,4 @@
-import probability.classical_on.CylindricalFiber
+import Probability.ClassicalON.CylindricalFiber
 
 namespace OAI
 

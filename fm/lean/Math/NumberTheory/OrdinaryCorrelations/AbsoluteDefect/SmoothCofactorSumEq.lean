@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.SieveTriangleKernelErrorAt
-import number_theory.ordinary_correlations.absolute_defect.SmoothCofactorHarmonic
-import number_theory.ordinary_correlations.absolute_defect.PrimeCountRoughZero
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SieveTriangleKernelErrorAt
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SmoothCofactorHarmonic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeCountRoughZero
 
 namespace OAI
 

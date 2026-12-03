@@ -1,4 +1,4 @@
-import three_flat.diagonal.MotifPackedTile
+import ThreeFlat.Diagonal.MotifPackedTile
 
 namespace OAI
 /-! # The scalar table stored for a physical tile -/

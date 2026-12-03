@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RegularJordanCollar
+import Analysis.CircleDomains.Topology.RegularJordanCollar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCanvasStaging
-import hierarchy.DescentPackedCanvasIssued
+import Hierarchy.DescentPackedCanvasStaging
+import Hierarchy.DescentPackedCanvasIssued
 
 namespace OAI
 /-! # The public-dimension reset consumes the previous census and signed port fields in situ -/

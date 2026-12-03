@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialExcludedSource
-import number_theory.dirichlet_l.inversion.InitialRawDictionary
-import number_theory.dirichlet_l.hecke.ModulusRefinement
+import NumberTheory.DirichletL.Inversion.InitialExcludedSource
+import NumberTheory.DirichletL.Inversion.InitialRawDictionary
+import NumberTheory.DirichletL.Hecke.ModulusRefinement
 
 namespace OAI
 

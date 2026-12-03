@@ -1,6 +1,6 @@
-import analysis.planar_packing.ResidualTail
-import analysis.planar_packing.ResidualFinite
-import analysis.planar_packing.JetError
+import Analysis.PlanarPacking.ResidualTail
+import Analysis.PlanarPacking.ResidualFinite
+import Analysis.PlanarPacking.JetError
 
 namespace OAI
 

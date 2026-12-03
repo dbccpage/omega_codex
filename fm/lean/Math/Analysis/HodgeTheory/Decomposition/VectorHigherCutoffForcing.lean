@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorEllipticRegularity
-import analysis.hodge_theory.decomposition.VectorStrongCutoffGradient
+import Analysis.HodgeTheory.Decomposition.VectorEllipticRegularity
+import Analysis.HodgeTheory.Decomposition.VectorStrongCutoffGradient
 
 /-! # Vector Higher Cutoff Forcing -/
 

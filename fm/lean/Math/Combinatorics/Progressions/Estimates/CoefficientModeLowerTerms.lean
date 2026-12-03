@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.Coeff
-import combinatorics.progressions.estimates.HomogeneousScaledSubstitution
-import combinatorics.progressions.polynomial.PolynomialSiteRemoval
-import combinatorics.progressions.polynomial.RowPolynomialCombination
+import Combinatorics.Progressions.Estimates.HomogeneousScaledSubstitution
+import Combinatorics.Progressions.Polynomial.PolynomialSiteRemoval
+import Combinatorics.Progressions.Polynomial.RowPolynomialCombination
 
 namespace OAI
 

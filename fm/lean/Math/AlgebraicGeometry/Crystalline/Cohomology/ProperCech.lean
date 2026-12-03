@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.GlobalCech
-import algebraic_geometry.crystalline.cohomology.ProperCechIntersections
+import AlgebraicGeometry.Crystalline.Cohomology.GlobalCech
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCechIntersections
 
 /-! # Proper Cech -/
 

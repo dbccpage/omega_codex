@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.IncidenceCycleSigns
+import NumberTheory.Ostmann.Tree.IncidenceCycleSigns
 
 namespace OAI
 

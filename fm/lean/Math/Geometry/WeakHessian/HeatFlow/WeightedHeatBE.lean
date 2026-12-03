@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.WeightedBE
-import geometry.weak_hessian.heat_flow.WeightedHeatInterpolation
+import Geometry.WeakHessian.LocalBounds.WeightedBE
+import Geometry.WeakHessian.HeatFlow.WeightedHeatInterpolation
 
 namespace OAI
 

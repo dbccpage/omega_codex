@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.MatchingSublist
+import Combinatorics.BinaryEdit.MatchingSublist
 import Mathlib.Data.Finset.Sort
 import Mathlib.Tactic
 

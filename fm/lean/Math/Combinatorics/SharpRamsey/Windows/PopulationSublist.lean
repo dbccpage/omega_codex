@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.GoodPopulation
+import Combinatorics.SharpRamsey.Windows.GoodPopulation
 
 namespace OAI
 

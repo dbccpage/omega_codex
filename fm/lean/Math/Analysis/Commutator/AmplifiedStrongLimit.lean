@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.Definitions
-import analysis.commutator.StrongContractionLimit
+import Analysis.Commutator.Definitions
+import Analysis.Commutator.StrongContractionLimit
 
 namespace OAI
 

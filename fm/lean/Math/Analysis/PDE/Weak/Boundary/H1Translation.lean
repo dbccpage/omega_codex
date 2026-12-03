@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.H1
+import Analysis.PDE.Weak.Elliptic.H1
 
 /-! Translation and difference quotients on the genuine H¹ graph closure.
 The support statements apply both in the interior and to translations

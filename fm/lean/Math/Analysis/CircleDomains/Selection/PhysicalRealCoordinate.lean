@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RealPhysicalRepresentative
-import analysis.circle_domains.topology.PlaneRepresentativeBounds
-import analysis.circle_domains.topology.SpherePlaneContinuity
+import Analysis.CircleDomains.Selection.RealPhysicalRepresentative
+import Analysis.CircleDomains.Topology.PlaneRepresentativeBounds
+import Analysis.CircleDomains.Topology.SpherePlaneContinuity
 
 namespace OAI
 

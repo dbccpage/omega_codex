@@ -1,5 +1,5 @@
-import hierarchy.ProbeFailure
-import hierarchy.ProbeBoxBound
+import Hierarchy.ProbeFailure
+import Hierarchy.ProbeBoxBound
 
 namespace OAI
 /-! # Count genuinely failed rows after the controller's two discrepancy roundings -/

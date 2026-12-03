@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBoard
-import hierarchy.ProtocolStackContraction
-import three_flat.routing.TypedWiring
+import Hierarchy.DescentTerminalBoard
+import Hierarchy.ProtocolStackContraction
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Fixed trivalent factors for physical terminal padding and scalar-count digits -/

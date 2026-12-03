@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.Normalization
-import algebraic_geometry.comparison.betti.smooth.HolomorphicModuleIso
+import AlgebraicGeometry.Comparison.Betti.Module.Normalization
+import AlgebraicGeometry.Comparison.Betti.Smooth.HolomorphicModuleIso
 
 /-! # Term -/
 

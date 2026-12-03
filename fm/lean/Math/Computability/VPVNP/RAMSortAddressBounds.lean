@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSortCostLayout
+import Computability.VPVNP.RAMSortCostLayout
 
 /-!
 # Intermediate register widths for sort addresses

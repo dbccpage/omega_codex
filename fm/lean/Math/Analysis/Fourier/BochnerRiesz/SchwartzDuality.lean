@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.DualityNorm
+import Analysis.Fourier.BochnerRiesz.DualityNorm
 
 open OAI.Analysis.Fourier.Wave
 

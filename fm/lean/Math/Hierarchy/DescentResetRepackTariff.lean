@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStencilTariff
-import hierarchy.DescentPackedWalshPrice
+import Hierarchy.DescentResetStencilTariff
+import Hierarchy.DescentPackedWalshPrice
 
 namespace OAI
 /-! # Repacking price at the actual old Walsh pitch and the new kernel pitch -/

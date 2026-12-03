@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramUniversalEntry
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramTypeCompare
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramUniversalEntry
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramTypeCompare
 
 namespace OAI.Algorithms
 

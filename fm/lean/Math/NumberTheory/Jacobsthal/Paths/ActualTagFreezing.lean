@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.ReferenceCutoffRecurrence
-import number_theory.jacobsthal.paths.CorrectSearchTags
-import number_theory.jacobsthal.sieve.AlignedPrimeCongruence
+import NumberTheory.Jacobsthal.Estimates.ReferenceCutoffRecurrence
+import NumberTheory.Jacobsthal.Paths.CorrectSearchTags
+import NumberTheory.Jacobsthal.Sieve.AlignedPrimeCongruence
 
 namespace OAI
 

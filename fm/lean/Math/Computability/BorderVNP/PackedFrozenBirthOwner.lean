@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenBirthFields
+import Computability.BorderVNP.PackedFrozenBirthFields
 
 /-! # Live and owner pins of the frozen main birth rows
 

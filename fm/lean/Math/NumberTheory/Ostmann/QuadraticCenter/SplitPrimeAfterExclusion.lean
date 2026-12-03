@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PageKernelExclusion
-import number_theory.ostmann.quadratic_center.SplitMassNumerics
+import NumberTheory.Ostmann.QuadraticCenter.PageKernelExclusion
+import NumberTheory.Ostmann.QuadraticCenter.SplitMassNumerics
 
 namespace OAI
 

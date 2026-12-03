@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.RingTheory.MvPolynomial.Localization
-import number_theory.pi_exponent.polynomials.PolynomialLocalResidueResolution
+import NumberTheory.PiExponent.Polynomials.PolynomialLocalResidueResolution
 
 namespace OAI
 

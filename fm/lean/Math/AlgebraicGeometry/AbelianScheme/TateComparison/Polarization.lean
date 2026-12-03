@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PrimeToIsogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.PrimeToIsogeny
 
 /-! # Polarization -/
 

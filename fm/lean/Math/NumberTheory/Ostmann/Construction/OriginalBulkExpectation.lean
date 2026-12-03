@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FiniteCoordinatePrior
-import number_theory.ostmann.supply.PrimeSubsetMass
+import NumberTheory.Ostmann.Construction.FiniteCoordinatePrior
+import NumberTheory.Ostmann.Supply.PrimeSubsetMass
 
 namespace OAI
 

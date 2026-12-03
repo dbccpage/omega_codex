@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.Overlaps
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.Overlaps
 
 /-! # Gluing -/
 

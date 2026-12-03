@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.IntegrationInjectiveSections
-import algebraic_geometry.comparison.betti.filtered.DerivedInclusion
-import algebraic_geometry.comparison.betti.InjectiveExtPullback
+import AlgebraicGeometry.Comparison.Betti.IntegrationInjectiveSections
+import AlgebraicGeometry.Comparison.Betti.Filtered.DerivedInclusion
+import AlgebraicGeometry.Comparison.Betti.InjectiveExtPullback
 
 /-! # Integration Cocycle Normalization -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.JumpScalar
+import Analysis.TriangularHilbert.JumpScalar
 
 namespace OAI
 

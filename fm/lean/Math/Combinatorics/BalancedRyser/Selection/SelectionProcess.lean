@@ -2,7 +2,7 @@ import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Fintype.Option
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Powerset
-import combinatorics.balanced_ryser.selection.Selection
+import Combinatorics.BalancedRyser.Selection.Selection
 
 namespace OAI
 

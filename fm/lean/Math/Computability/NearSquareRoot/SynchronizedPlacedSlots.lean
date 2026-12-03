@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBlockSlots
-import computability.near_square_root.SynchronizedPlacedWord
+import Computability.NearSquareRoot.SynchronizedBlockSlots
+import Computability.NearSquareRoot.SynchronizedPlacedWord
 
 /-! # Placed permutation and phase slots
 

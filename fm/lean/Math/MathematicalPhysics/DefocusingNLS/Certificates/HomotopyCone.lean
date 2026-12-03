@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.NormalizedTailHolomorphy
-import mathematical_physics.defocusing_nls.certificates.ForwardMatching
+import MathematicalPhysics.DefocusingNLS.Certificates.NormalizedTailHolomorphy
+import MathematicalPhysics.DefocusingNLS.Certificates.ForwardMatching
 
 namespace OAI
 

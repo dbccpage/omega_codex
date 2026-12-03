@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.PacketDataConeSingleScale
-import analysis.lipschitz_hilbert.packets.PacketDataMaskedValue
-import analysis.lipschitz_hilbert.trees.SourceResidualBlockBudget
-import analysis.lipschitz_hilbert.trees.SourceResidualMask
-import analysis.lipschitz_hilbert.trees.SourceBoundaryScales
+import Analysis.LipschitzHilbert.Packets.PacketDataConeSingleScale
+import Analysis.LipschitzHilbert.Packets.PacketDataMaskedValue
+import Analysis.LipschitzHilbert.Trees.SourceResidualBlockBudget
+import Analysis.LipschitzHilbert.Trees.SourceResidualMask
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryScales
 
 namespace OAI
 

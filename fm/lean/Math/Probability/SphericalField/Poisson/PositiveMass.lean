@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.Campbell
+import Probability.SphericalField.Poisson.Campbell
 
 namespace OAI
 

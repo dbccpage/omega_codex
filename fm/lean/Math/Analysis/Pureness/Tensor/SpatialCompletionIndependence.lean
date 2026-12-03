@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialRepresentationIndependence
+import Analysis.Pureness.Tensor.SpatialRepresentationIndependence
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

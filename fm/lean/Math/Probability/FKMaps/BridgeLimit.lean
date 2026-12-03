@@ -1,4 +1,4 @@
-import probability.fk_maps.Offspring
+import Probability.FKMaps.Offspring
 
 namespace OAI
 

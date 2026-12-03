@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.finite.Law
+import Analysis.FourierLLogL.Finite.Law
 /-! # Finite conditional entropy -/
 open Function Set Filter
 open scoped BigOperators

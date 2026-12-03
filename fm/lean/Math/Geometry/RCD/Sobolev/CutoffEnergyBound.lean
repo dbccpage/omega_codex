@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HarmonicBochnerHeat
+import Geometry.RCD.Heat.HarmonicBochnerHeat
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.RadialOperatorCutoffs
+import Geometry.TamingCompatibility.Charts.RadialOperatorCutoffs
 
 namespace OAI
 

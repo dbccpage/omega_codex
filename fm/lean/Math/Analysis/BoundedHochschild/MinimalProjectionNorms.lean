@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CentralRowCompression
-import analysis.bounded_hochschild.NormalInfiniteAverages
+import Analysis.BoundedHochschild.CentralRowCompression
+import Analysis.BoundedHochschild.NormalInfiniteAverages
 
 namespace OAI
 

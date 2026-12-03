@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.calculus.BilinearIteratedBound
+import Analysis.MatrixSigning.Calculus.BilinearIteratedBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointProfileRouteClock
-import computability.border_vnp.RoutingISAScheduleClockFiniteIncidence
-import computability.border_vnp.CubeScatterTransmissionRealization
+import Computability.BorderVNP.DiagonalJointProfileRouteClock
+import Computability.BorderVNP.RoutingISAScheduleClockFiniteIncidence
+import Computability.BorderVNP.CubeScatterTransmissionRealization
 
 /-! # Actual core charge from the endpoint counts of the physically written route table -/
 

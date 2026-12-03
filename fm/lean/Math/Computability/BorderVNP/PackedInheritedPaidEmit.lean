@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedPaidPins
-import computability.border_vnp.PackedInheritedBirthRaw
+import Computability.BorderVNP.PackedInheritedPaidPins
+import Computability.BorderVNP.PackedInheritedBirthRaw
 
 /-! # Shared relative-address emitter writes the actual paid birth history
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPriorNodePresenceShape
-import hierarchy.DescentOperandLaneRead
+import Hierarchy.DescentPriorNodePresenceShape
+import Hierarchy.DescentOperandLaneRead
 
 namespace OAI
 /-! Deliver the true all-node occupancy and original arity on the reset's common page pitch. -/

@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.MatrixPermutation
-import analysis.pureness.stabilization.MatrixEntries
+import Analysis.Pureness.Stabilization.MatrixPermutation
+import Analysis.Pureness.Stabilization.MatrixEntries
 
 namespace OAI
 noncomputable section

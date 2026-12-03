@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicRamificationParametersComplex
+import Analysis.SymmetricDomains.SemialgebraicRamificationParametersComplex
 
 namespace OAI
 

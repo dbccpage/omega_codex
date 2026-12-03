@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
-import number_theory.padic_hodge.geometric_comparison.TotalFlip
-import algebraic_geometry.comparison.betti.TotalExists
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
+import NumberTheory.PadicHodge.GeometricComparison.TotalFlip
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 import Mathlib.Algebra.Homology.HomotopyFiber
 
 /-! # Total Homotopy -/

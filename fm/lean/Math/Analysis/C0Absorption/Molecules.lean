@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Core
+import Analysis.C0Absorption.Core
 import Mathlib
 
 namespace OAI

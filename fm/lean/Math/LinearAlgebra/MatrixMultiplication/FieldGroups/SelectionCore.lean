@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_groups.SelectionParameters
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
-import linear_algebra.matrix_multiplication.joint_extraction.OrdinarySelection
+import LinearAlgebra.MatrixMultiplication.FieldGroups.SelectionParameters
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
+import LinearAlgebra.MatrixMultiplication.JointExtraction.OrdinarySelection
 
 namespace OAI
 

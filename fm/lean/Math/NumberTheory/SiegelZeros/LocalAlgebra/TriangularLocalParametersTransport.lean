@@ -11,7 +11,7 @@ import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.Polynomial.Quotient
 import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.RingTheory.Regular.RegularSequence
-import number_theory.siegel_zeros.local_algebra.ConePrimeLocalization
+import NumberTheory.SiegelZeros.LocalAlgebra.ConePrimeLocalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.strict_means.CompactIndexSum
+import Analysis.StrictMeans.CompactIndexSum
 
 namespace OAI
 

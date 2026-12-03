@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceBinaryMass
-import three_flat.diagonal.TraceNetwork
-import three_flat.diagonal.TraceClockGuards
-import three_flat.diagonal.TraceFactorProduct
-import three_flat.diagonal.TraceMemoryPacket
+import ThreeFlat.Diagonal.TraceBinaryMass
+import ThreeFlat.Diagonal.TraceNetwork
+import ThreeFlat.Diagonal.TraceClockGuards
+import ThreeFlat.Diagonal.TraceFactorProduct
+import ThreeFlat.Diagonal.TraceMemoryPacket
 
 namespace OAI
 /-! # The contraction of the paired-row trace computes the weighted native RAM value -/

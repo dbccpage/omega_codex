@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.integral.IntrinsicFormNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Integral.IntrinsicFormNormalization
 
 /-! # Intrinsic Form Restriction -/
 

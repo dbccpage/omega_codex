@@ -1,7 +1,7 @@
-import algebraic_geometry.albanese.construction.GeneratingForms
-import algebraic_geometry.abelian_variety.PureAverage
-import algebraic_topology.de_rham.comparison.ProjectivePurePullback
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPrimitive
+import AlgebraicGeometry.Albanese.Construction.GeneratingForms
+import AlgebraicGeometry.AbelianVariety.PureAverage
+import AlgebraicTopology.DeRham.Comparison.ProjectivePurePullback
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPrimitive
 
 /-! # Generated Antiholomorphic -/
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.TickGreedyReplay
+import ThreeFlat.Diagonal.TickGreedyReplay
 
 namespace OAI
 /-! # Streaming group and processor ownership in a single traversal -/

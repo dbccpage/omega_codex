@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideLeafSupport
-import hierarchy.TaggedWideStack
-import hierarchy.TaggedWideFreeEdges
+import Hierarchy.TaggedWideLeafSupport
+import Hierarchy.TaggedWideStack
+import Hierarchy.TaggedWideFreeEdges
 
 namespace OAI
 /-! # The four simultaneous assignments on the selected physical board -/

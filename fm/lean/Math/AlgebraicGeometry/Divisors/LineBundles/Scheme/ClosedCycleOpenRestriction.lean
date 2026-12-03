@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
-import algebraic_geometry.divisors.line_bundles.open.GradedOverRestriction
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.PreimageSupport
-import algebraic_geometry.divisors.line_bundles.open.SupportGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Open.GradedOverRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.PreimageSupport
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportGenericPoint
 
 /-! # Closed Cycle Open Restriction -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticInverse
+import NumberTheory.Ostmann.Quadratic.QuadraticInverse
 
 namespace OAI
 

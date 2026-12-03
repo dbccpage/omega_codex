@@ -1,4 +1,4 @@
-import number_theory.single_fold.EllipticCoordinates
+import NumberTheory.SingleFold.EllipticCoordinates
 
 namespace OAI
 

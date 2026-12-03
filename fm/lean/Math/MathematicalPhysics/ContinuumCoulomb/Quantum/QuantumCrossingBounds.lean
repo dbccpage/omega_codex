@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.MachineOverlayRows
-import computability.bin_packing.computation.MachineVertexPadding
+import Computability.BinPacking.Computation.MachineOverlayRows
+import Computability.BinPacking.Computation.MachineVertexPadding
 
 namespace OAI
 

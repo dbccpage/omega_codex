@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.OrbitalHilbertBasis
-import analysis.coulomb_radii.packets.PacketSynthesisIndicator
+import Analysis.CoulombRadii.FormDomain.OrbitalHilbertBasis
+import Analysis.CoulombRadii.Packets.PacketSynthesisIndicator
 
 namespace OAI
 

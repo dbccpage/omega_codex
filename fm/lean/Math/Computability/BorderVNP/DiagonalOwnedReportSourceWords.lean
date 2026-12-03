@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedHostSupply
-import computability.border_vnp.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.DiagonalReturnedHostSupply
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
 
 /-! # Source-word authentication on all of the true owner report returns -/
 

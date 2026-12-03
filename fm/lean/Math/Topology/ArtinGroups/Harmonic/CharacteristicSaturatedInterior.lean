@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Characteristic
-import topology.artin_groups.realizations.LiftedWeightStar
+import Topology.ArtinGroups.Harmonic.Characteristic
+import Topology.ArtinGroups.Realizations.LiftedWeightStar
 
 namespace OAI
 

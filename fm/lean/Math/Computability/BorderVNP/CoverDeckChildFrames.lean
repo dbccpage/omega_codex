@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckGreedy
-import computability.vpvnp.VerifierMachineDecodeMatch
+import Computability.BorderVNP.CoverDeckGreedy
+import Computability.VPVNP.VerifierMachineDecodeMatch
 
 /-!
 # Listing the children of a dynamically supplied product-cover residue

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkTermOnline
-import computability.vpvnp.CompressorShrinkHeaderReads
+import Computability.VPVNP.CompressorShrinkTermOnline
+import Computability.VPVNP.CompressorShrinkHeaderReads
 
 /-!
 # Launching the shrinking term visits from the repeated calendar

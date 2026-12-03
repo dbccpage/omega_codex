@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.NonunitalSpectralTools
-import analysis.weak_infiniteness.SeparationCoreSelection
-import analysis.weak_infiniteness.SeparationNormCoverage
+import Analysis.WeakInfiniteness.NonunitalSpectralTools
+import Analysis.WeakInfiniteness.SeparationCoreSelection
+import Analysis.WeakInfiniteness.SeparationNormCoverage
 
 namespace OAI
 

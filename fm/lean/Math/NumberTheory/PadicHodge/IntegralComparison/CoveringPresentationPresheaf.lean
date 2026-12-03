@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.CoveringObjectsSheafDetection
-import number_theory.padic_hodge.integral_comparison.ComplexAssemblyRestriction
-import algebraic_geometry.crystalline.cohomology.cech.PresentationResolution
+import NumberTheory.PadicHodge.IntegralComparison.CoveringObjectsSheafDetection
+import NumberTheory.PadicHodge.IntegralComparison.ComplexAssemblyRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.PresentationResolution
 
 /-! # Covering Presentation Presheaf -/
 

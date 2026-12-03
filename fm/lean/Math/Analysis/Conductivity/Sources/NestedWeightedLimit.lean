@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevGaugeTransform
-import analysis.conductivity.sources.CriticalWallGap
+import Analysis.Conductivity.Sobolev.SobolevGaugeTransform
+import Analysis.Conductivity.Sources.CriticalWallGap
 
 namespace OAI
 

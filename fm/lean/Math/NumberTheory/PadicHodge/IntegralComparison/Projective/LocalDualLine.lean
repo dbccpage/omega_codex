@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine.LinearResolutionPurity
-import number_theory.padic_hodge.integral_comparison.affine_section.Isomorphism
-import number_theory.padic_hodge.integral_comparison.projective.ClosedImmersionPurity
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LinearResolutionPurity
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.Isomorphism
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ClosedImmersionPurity
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomCoherence
 
 /-! # Local Dual Line -/
 

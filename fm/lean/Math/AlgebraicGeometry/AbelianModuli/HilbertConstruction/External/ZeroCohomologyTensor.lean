@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExternalSectionCechLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExternalSectionCechLinearity
 
 /-! # Zero Cohomology Tensor -/
 

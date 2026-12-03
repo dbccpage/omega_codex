@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.terminal.FiniteSpinCalculus
-import probability.sk_gap.localization.CoordinateDeriv
-import probability.sk_gap.gaussian.PhiMoments
+import Probability.SKGap.Terminal.FiniteSpinCalculus
+import Probability.SKGap.Localization.CoordinateDeriv
+import Probability.SKGap.Gaussian.PhiMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.IsolatedEuler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.IsolatedEuler
 import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
 
 /-! # Prime Euler -/

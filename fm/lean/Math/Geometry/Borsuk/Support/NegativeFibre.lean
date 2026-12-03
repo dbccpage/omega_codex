@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.LineRepresentative
-import geometry.borsuk.sphere_geometry.TraceSphere
-import geometry.borsuk.matrix_geometry.MatrixFibre
+import Geometry.Borsuk.MatrixGeometry.LineRepresentative
+import Geometry.Borsuk.SphereGeometry.TraceSphere
+import Geometry.Borsuk.MatrixGeometry.MatrixFibre
 
 namespace OAI
 

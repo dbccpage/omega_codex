@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.CoarsePacketPoints
-import measure_theory.falconer.incidence.FrozenPacketRegularity
+import MeasureTheory.Falconer.Incidence.CoarsePacketPoints
+import MeasureTheory.Falconer.Incidence.FrozenPacketRegularity
 
 namespace OAI
 

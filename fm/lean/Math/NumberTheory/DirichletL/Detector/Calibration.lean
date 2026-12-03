@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.Physical
+import NumberTheory.DirichletL.Detector.Physical
 import Mathlib.Algebra.Group.Pi.Units
 
 namespace OAI

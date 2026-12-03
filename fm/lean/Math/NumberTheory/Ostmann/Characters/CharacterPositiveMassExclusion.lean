@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterConcreteBandContradiction
-import number_theory.ostmann.characters.CharacterBandSelection
-import number_theory.ostmann.characters.CharacterFixedParameters
+import NumberTheory.Ostmann.Characters.CharacterConcreteBandContradiction
+import NumberTheory.Ostmann.Characters.CharacterBandSelection
+import NumberTheory.Ostmann.Characters.CharacterFixedParameters
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.free_ising.gaussian.TreeCovariance
-import probability.free_ising.trees.ResponseAutomorphism
-import probability.free_ising.trees.ResponseLeaf
+import Probability.FreeIsing.Gaussian.TreeCovariance
+import Probability.FreeIsing.Trees.ResponseAutomorphism
+import Probability.FreeIsing.Trees.ResponseLeaf
 
 namespace OAI
 

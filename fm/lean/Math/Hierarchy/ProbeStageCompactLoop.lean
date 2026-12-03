@@ -1,7 +1,7 @@
-import hierarchy.ProbeStageCompactControls
-import hierarchy.ProbeStageProgramSize
-import hierarchy.ProtocolRAMCheapCode
-import three_flat.XParentTimeProcedure
+import Hierarchy.ProbeStageCompactControls
+import Hierarchy.ProbeStageProgramSize
+import Hierarchy.ProtocolRAMCheapCode
+import ThreeFlat.XParentTimeProcedure
 
 namespace OAI
 /-! # A single native counted visit loop, with the original zero root cells restored -/

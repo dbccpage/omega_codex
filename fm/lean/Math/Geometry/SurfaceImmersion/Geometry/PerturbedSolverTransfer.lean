@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UnperturbedGeometricSolver
-import geometry.surface_immersion.atlas.PhaseChartBounds
+import Geometry.SurfaceImmersion.Geometry.UnperturbedGeometricSolver
+import Geometry.SurfaceImmersion.Atlas.PhaseChartBounds
 
 namespace OAI
 

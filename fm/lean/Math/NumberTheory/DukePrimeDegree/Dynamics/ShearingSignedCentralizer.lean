@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingBoundedLimit
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingBoundedLimit
 
 namespace OAI
 

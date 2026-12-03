@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Relation
-import algebraic_geometry.quotients.finite_descent.OrbitQuotientExists
-import algebraic_geometry.abelian_moduli.reference_family.EtaleKernelPair
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Relation
+import AlgebraicGeometry.Quotients.FiniteDescent.OrbitQuotientExists
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleKernelPair
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Quotient -/
 

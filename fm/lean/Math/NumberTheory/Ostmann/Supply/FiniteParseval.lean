@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.Fourier
+import NumberTheory.Ostmann.Supply.Fourier
 
 namespace OAI
 

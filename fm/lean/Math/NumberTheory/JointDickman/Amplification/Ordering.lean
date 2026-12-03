@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.MainStatements
-import number_theory.joint_dickman.arithmetic.DickmanDistribution
+import NumberTheory.JointDickman.MainStatements
+import NumberTheory.JointDickman.Arithmetic.DickmanDistribution
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

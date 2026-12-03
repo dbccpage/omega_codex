@@ -1,7 +1,7 @@
-import geometry.relativity.cks.LogPhysicalTensor
-import geometry.relativity.cks.CKSTensorCompact
-import geometry.relativity.cks.CKSTensorRealization
-import geometry.relativity.cks.LogPhysicalMassJet
+import Geometry.Relativity.CKS.LogPhysicalTensor
+import Geometry.Relativity.CKS.CKSTensorCompact
+import Geometry.Relativity.CKS.CKSTensorRealization
+import Geometry.Relativity.CKS.LogPhysicalMassJet
 
 namespace OAI
 

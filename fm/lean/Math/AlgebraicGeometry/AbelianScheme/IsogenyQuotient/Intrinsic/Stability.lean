@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AmbientComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockStability
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AmbientComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockStability
 
 /-! # Stability -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.Sheaves
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.Sheaves
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductBaseChange
 
 /-! # Binary Tensor Id -/
 

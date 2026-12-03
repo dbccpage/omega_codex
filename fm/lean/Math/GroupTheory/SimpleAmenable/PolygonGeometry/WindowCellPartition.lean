@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.TangentRectangleCommutation
-import group_theory.simple_amenable.polygon_geometry.WindowCells
+import GroupTheory.SimpleAmenable.CentralCovers.TangentRectangleCommutation
+import GroupTheory.SimpleAmenable.PolygonGeometry.WindowCells
 
 namespace OAI
 

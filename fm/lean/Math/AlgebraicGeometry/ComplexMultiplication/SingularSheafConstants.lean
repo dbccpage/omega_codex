@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SingularSheafBridge
-import algebraic_geometry.complex_multiplication.SingularPresheafConstants
-import algebraic_geometry.complex_multiplication.reference_smooth.CanonicalConstants
+import AlgebraicGeometry.ComplexMultiplication.SingularSheafBridge
+import AlgebraicGeometry.ComplexMultiplication.SingularPresheafConstants
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.CanonicalConstants
 
 /-! # Singular Sheaf Constants -/
 

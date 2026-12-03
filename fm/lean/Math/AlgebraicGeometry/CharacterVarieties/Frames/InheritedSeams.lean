@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.frames.InheritedFrames
-import algebraic_geometry.character_varieties.frames.SeamCoordinates
+import AlgebraicGeometry.CharacterVarieties.Frames.InheritedFrames
+import AlgebraicGeometry.CharacterVarieties.Frames.SeamCoordinates
 
 namespace OAI
 

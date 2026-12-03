@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.MorphismStructureBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.TorsorStructureComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.MorphismStructureBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.TorsorStructureComparison
 
 /-! # Structure Base Change Iso -/
 

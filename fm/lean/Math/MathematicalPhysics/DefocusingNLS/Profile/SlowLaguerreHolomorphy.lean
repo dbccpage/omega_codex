@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowLaguerreParameterBound
+import MathematicalPhysics.DefocusingNLS.Profile.SlowLaguerreParameterBound
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

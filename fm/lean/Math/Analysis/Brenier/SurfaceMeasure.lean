@@ -1,4 +1,4 @@
-import analysis.brenier.SurfaceCoordinates
+import Analysis.Brenier.SurfaceCoordinates
 
 namespace OAI
 

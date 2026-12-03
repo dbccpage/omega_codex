@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.ChildH10Transport
+import Analysis.Conductivity.Sobolev.ChildH10Transport
 
 namespace OAI
 

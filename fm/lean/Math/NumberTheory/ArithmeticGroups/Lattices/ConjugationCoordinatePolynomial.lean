@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.PolynomialConstants
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.PolynomialConstants
 
 /-! # Conjugation Coordinate Polynomial -/
 

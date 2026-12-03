@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.RefreshOperands
-import computability.multitape_weak_eth.MotifBuffers
+import Computability.MultitapeWeakETH.RefreshOperands
+import Computability.MultitapeWeakETH.MotifBuffers
 
 /-! # Compiling the refresh width table and its two packet reads -/
 

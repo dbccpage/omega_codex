@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVirtualShrinkRowCost
-import computability.vpvnp.PairVertexSelectedRoleLayout
-import computability.vpvnp.PairSelectedPacketGeometry
+import Computability.VPVNP.PairVirtualShrinkRowCost
+import Computability.VPVNP.PairVertexSelectedRoleLayout
+import Computability.VPVNP.PairSelectedPacketGeometry
 
 /-! # Addresses and public tags for shrinking in the linked vertex memory
 

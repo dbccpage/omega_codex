@@ -1,4 +1,4 @@
-import computability.finite_compiler.Surface
+import Computability.FiniteCompiler.Surface
 
 namespace OAI
 

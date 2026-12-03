@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Morphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Morphisms
 
 /-! # Translations -/
 

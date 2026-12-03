@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedRegular
-import computability.border_vnp.TeamSiteTimedBoundary
+import Computability.BorderVNP.TeamSiteTimedRegular
+import Computability.BorderVNP.TeamSiteTimedBoundary
 
 /-! # Framing the repeated timed callback in the physical site bank -/
 

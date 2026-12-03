@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DisjointOpenSectionGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DisjointOpenSectionGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
 
 /-! # Disjoint Cover Section Extension -/
 

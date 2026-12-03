@@ -1,6 +1,6 @@
-import geometry.rcd.metric.FixedGaugeLocalSourceMass
-import geometry.rcd.sobolev.RadialSourceStrongGradient
-import geometry.rcd.metric.FixedGaugeLocalBounds
+import Geometry.RCD.Metric.FixedGaugeLocalSourceMass
+import Geometry.RCD.Sobolev.RadialSourceStrongGradient
+import Geometry.RCD.Metric.FixedGaugeLocalBounds
 
 namespace OAI
 

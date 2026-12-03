@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteProductMGF
+import NumberTheory.JointDickman.Amplification.FiniteProductMGF
 
 namespace OAI
 

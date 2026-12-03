@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.FiniteChartDerivativeSize
-import geometry.nodal_sets.coefficients.FiniteSphereCoefficientAtlas
-import geometry.nodal_sets.coefficients.SupportedCoefficientChartBounds
+import Geometry.NodalSets.Charts.FiniteChartDerivativeSize
+import Geometry.NodalSets.Coefficients.FiniteSphereCoefficientAtlas
+import Geometry.NodalSets.Coefficients.SupportedCoefficientChartBounds
 
 namespace OAI
 

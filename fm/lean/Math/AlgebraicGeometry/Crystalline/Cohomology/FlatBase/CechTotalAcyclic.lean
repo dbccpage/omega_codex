@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.FiniteAffineCechAcyclic
-import algebraic_geometry.crystalline.cohomology.mixed_cech.ComplexResolution
-import number_theory.padic_hodge.geometric_comparison.TruncatedExt
-import number_theory.padic_hodge.geometric_comparison.TotalExt
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.FiniteAffineCechAcyclic
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.ComplexResolution
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedExt
+import NumberTheory.PadicHodge.GeometricComparison.TotalExt
 
 /-! # Cech Total Acyclic -/
 

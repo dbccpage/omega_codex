@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryFromLogProducts
-import group_theory.polycyclic_recognition.analysis.ChainProducts
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryFromLogProducts
+import GroupTheory.PolycyclicRecognition.Analysis.ChainProducts
 
 namespace OAI
 

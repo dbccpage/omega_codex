@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.PolynomialLineBlowup
-import algebraic_geometry.resolution.blowups.etale.BlowupChart
-import algebraic_geometry.resolution.blowups.blowup.SubcenterDerivation
+import AlgebraicGeometry.Resolution.Blowups.PolynomialLineBlowup
+import AlgebraicGeometry.Resolution.Blowups.Etale.BlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Blowup.SubcenterDerivation
 
 /-! # Relative Line Blowup -/
 

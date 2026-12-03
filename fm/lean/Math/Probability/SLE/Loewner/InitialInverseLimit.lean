@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialInverseNormalFamily
+import Probability.SLE.Loewner.InitialInverseNormalFamily
 import TauCeti.Analysis.Complex.Conformal.Hurwitz
 
 namespace OAI

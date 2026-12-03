@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.MatrixDiagonal
+import Analysis.Pureness.Cuntz.MatrixDiagonal
 import Mathlib.Data.Matrix.Basis
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SmoothProductBounds
-import number_theory.two_point.walks.CanonicalRoughScale
+import NumberTheory.TwoPoint.Bounds.SmoothProductBounds
+import NumberTheory.TwoPoint.Walks.CanonicalRoughScale
 
 namespace OAI
 

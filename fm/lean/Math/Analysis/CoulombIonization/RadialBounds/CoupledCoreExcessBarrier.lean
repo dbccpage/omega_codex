@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.DeletedFieldBudget
-import analysis.coulomb_ionization.radial_bounds.RootMomentCauchyBarrier
-import analysis.coulomb_ionization.localization.CoreHistoryOutMaximumBarrier
+import Analysis.CoulombIonization.FieldAnalysis.DeletedFieldBudget
+import Analysis.CoulombIonization.RadialBounds.RootMomentCauchyBarrier
+import Analysis.CoulombIonization.Localization.CoreHistoryOutMaximumBarrier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerNormalizedJetColumns
+import Combinatorics.Progressions.Lattices.IntegerNormalizedJetColumns
 
 namespace OAI
 

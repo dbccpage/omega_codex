@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSlowJet
-import mathematical_physics.defocusing_nls.certificates.AnalyticMatchingColumn
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSlowJet
+import MathematicalPhysics.DefocusingNLS.Certificates.AnalyticMatchingColumn
 
 namespace OAI
 

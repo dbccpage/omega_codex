@@ -1,4 +1,4 @@
-import computability.border_vnp.OrderedModel
+import Computability.BorderVNP.OrderedModel
 import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.TreeMatchingCheck
+import Combinatorics.MatchingCount.Graphs.TreeMatchingCheck
 
 namespace OAI
 

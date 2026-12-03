@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CentralRepeatedProduct
-import number_theory.dirichlet_l.detector.CentralRepeatedChoices
+import NumberTheory.DirichletL.Detector.CentralRepeatedProduct
+import NumberTheory.DirichletL.Detector.CentralRepeatedChoices
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveAuxiliaryHeaderInputs
-import computability.vpvnp.LiveAuxiliaryDescriptorInit
-import computability.vpvnp.LiveOneShot
+import Computability.VPVNP.LiveAuxiliaryHeaderInputs
+import Computability.VPVNP.LiveAuxiliaryDescriptorInit
+import Computability.VPVNP.LiveOneShot
 
 /-!
 # Preparing a live group's sparse auxiliary RAM header

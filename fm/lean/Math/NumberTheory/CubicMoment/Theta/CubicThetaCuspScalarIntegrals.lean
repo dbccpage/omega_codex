@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspCoordinateEnergy
-import number_theory.cubic_moment.theta.CubicThetaCoordinateIntegral
-import number_theory.cubic_moment.theta.CubicThetaCuspStripReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspCoordinateEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStripReduction
 
 namespace OAI
 

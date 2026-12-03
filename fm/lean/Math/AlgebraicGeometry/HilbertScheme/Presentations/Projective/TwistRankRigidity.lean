@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Existence
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Existence
 
 /-! # Twist Rank Rigidity -/
 

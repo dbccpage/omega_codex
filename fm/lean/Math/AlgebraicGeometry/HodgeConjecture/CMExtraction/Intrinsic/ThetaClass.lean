@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerClasses
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerClasses
 
 /-! # Theta Class -/
 

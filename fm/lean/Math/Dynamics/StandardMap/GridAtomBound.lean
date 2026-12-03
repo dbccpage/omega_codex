@@ -1,4 +1,4 @@
-import dynamics.standard_map.BackwardSlice
+import Dynamics.StandardMap.BackwardSlice
 
 namespace OAI
 

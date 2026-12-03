@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.RadialBounds
-import analysis.biholder_transport.linear_algebra.ShearBounds
+import Analysis.BiholderTransport.CostGeometry.RadialBounds
+import Analysis.BiholderTransport.LinearAlgebra.ShearBounds
 
 namespace OAI
 

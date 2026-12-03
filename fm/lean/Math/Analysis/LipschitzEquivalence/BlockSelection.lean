@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SmoothRows
+import Analysis.LipschitzEquivalence.SmoothRows
 
 namespace OAI
 

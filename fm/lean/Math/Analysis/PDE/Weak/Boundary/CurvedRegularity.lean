@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.SmoothChart
-import analysis.pde.weak.boundary.chart.Regularity
-import analysis.pde.weak.boundary.chart.AE
+import Analysis.PDE.Weak.Boundary.SmoothChart
+import Analysis.PDE.Weak.Boundary.Chart.Regularity
+import Analysis.PDE.Weak.Boundary.Chart.AE
 
 noncomputable section
 open Set Filter _root_.MeasureTheory InnerProductSpace

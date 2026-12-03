@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.BottomSocleZero
-import topology.artin_groups.complexes.ComplexPacketPreserves
+import Topology.ArtinGroups.Complexes.BottomSocleZero
+import Topology.ArtinGroups.Complexes.ComplexPacketPreserves
 
 namespace OAI
 

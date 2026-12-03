@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorLimitingGG
-import probability.invariant_ising.fields.SpinPriorArrayDiagonal
-import probability.invariant_ising.arrays.TensorLimitingDiagonal
+import Probability.InvariantIsing.Fields.SpinPriorLimitingGG
+import Probability.InvariantIsing.Fields.SpinPriorArrayDiagonal
+import Probability.InvariantIsing.Arrays.TensorLimitingDiagonal
 
 namespace OAI
 

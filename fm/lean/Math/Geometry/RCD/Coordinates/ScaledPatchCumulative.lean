@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPatchCumulative
-import geometry.rcd.metric.ScaledCentralMass
+import Geometry.RCD.Coordinates.RegularPatchCumulative
+import Geometry.RCD.Metric.ScaledCentralMass
 
 namespace OAI
 

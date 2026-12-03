@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ClosedGraphLift
-import geometry.taming_compatibility.elliptic.SchwartzSobolev
+import Geometry.TamingCompatibility.DifferentialForms.ClosedGraphLift
+import Geometry.TamingCompatibility.Elliptic.SchwartzSobolev
 
 namespace OAI
 

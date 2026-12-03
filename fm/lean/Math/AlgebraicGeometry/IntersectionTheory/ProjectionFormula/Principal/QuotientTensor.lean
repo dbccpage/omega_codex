@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.TorSpecialization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.TorSpecialization
 
 /-! # Quotient Tensor -/
 

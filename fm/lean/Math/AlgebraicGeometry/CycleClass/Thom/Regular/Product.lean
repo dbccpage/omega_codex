@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ExteriorProduct
-import algebraic_geometry.cycle_class.thom.GeometricTrace
+import AlgebraicGeometry.CycleClass.Thom.ExteriorProduct
+import AlgebraicGeometry.CycleClass.Thom.GeometricTrace
 
 /-! # Product -/
 

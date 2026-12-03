@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCZero
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCZero
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.geometry.NormalizedCoefficientLimit
-import probability.sle.angle.TargetLevelMeasurability
+import Probability.SLE.Geometry.NormalizedCoefficientLimit
+import Probability.SLE.Angle.TargetLevelMeasurability
 
 namespace OAI
 

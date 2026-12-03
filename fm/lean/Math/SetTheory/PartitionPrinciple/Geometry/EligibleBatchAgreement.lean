@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.EligibleBatchEquivariance
+import SetTheory.PartitionPrinciple.Forcing.EligibleBatchEquivariance
 
 namespace OAI
 

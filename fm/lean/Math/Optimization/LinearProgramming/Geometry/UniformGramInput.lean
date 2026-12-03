@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.UniformGramLayout
-import optimization.linear_programming.geometry.UniformTable
-import optimization.linear_programming.compression.UniformBirdInput
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
+import Optimization.LinearProgramming.Geometry.UniformTable
+import Optimization.LinearProgramming.Compression.UniformBirdInput
 
 /-! Prepare the Gram projector's disjoint arrays from ordinary runtime dimensions
 and an unmodified scalar input tape. Allocation touches only the address bank. -/

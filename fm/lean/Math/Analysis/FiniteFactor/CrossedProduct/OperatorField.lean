@@ -1,6 +1,6 @@
-import analysis.finite_factor.matrix.Bounds
-import analysis.finite_factor.matrix.Integrals
-import analysis.finite_factor.BoundedMatrixOperator
+import Analysis.FiniteFactor.Matrix.Bounds
+import Analysis.FiniteFactor.Matrix.Integrals
+import Analysis.FiniteFactor.BoundedMatrixOperator
 
 namespace OAI
 

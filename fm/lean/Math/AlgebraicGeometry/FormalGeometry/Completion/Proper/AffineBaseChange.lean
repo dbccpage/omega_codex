@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.proper.GlobalFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.GlobalFunctions
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Affine Base Change -/

@@ -1,4 +1,4 @@
-import analysis.pureness.projections.QuotientSpectralPartition
+import Analysis.Pureness.Projections.QuotientSpectralPartition
 
 namespace OAI
 noncomputable section

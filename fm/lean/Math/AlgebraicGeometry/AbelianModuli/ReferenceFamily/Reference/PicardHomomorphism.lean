@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DescendedPicardHomomorphism
-import algebraic_geometry.abelian_moduli.reference_family.reference.DifferenceDescent
+import RepresentationTheory.Theta.Geometric.DescendedPicardHomomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DifferenceDescent
 
 /-! # Picard Homomorphism -/
 

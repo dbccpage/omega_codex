@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianSpectral
+import Probability.InvariantIsing.Cavity.CavityGaussianSpectral
 import Mathlib.Probability.StrongLaw
 import Mathlib.Probability.Independence.InfinitePi
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.InhomogeneousRow
-import combinatorics.polynomial_vacuum.pairing.TransferMatrix
+import Combinatorics.PolynomialVacuum.Algebra.InhomogeneousRow
+import Combinatorics.PolynomialVacuum.Pairing.TransferMatrix
 
 namespace OAI
 

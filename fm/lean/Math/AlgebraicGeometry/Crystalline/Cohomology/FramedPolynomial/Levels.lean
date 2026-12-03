@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.EnvelopeFrameUniversal
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.Category
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.EnvelopeFrameUniversal
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.Category
 
 /-! # Levels -/
 

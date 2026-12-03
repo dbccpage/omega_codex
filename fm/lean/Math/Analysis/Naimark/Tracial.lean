@@ -1,5 +1,5 @@
-import analysis.naimark.Recursion
-import analysis.naimark.Operators
+import Analysis.Naimark.Recursion
+import Analysis.Naimark.Operators
 
 namespace OAI
 

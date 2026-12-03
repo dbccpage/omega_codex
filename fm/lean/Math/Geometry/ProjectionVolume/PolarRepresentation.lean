@@ -1,6 +1,6 @@
-import geometry.projection_volume.FiniteVertices
-import geometry.projection_volume.PolytopeOperations
-import geometry.projection_volume.SupportGeometry
+import Geometry.ProjectionVolume.FiniteVertices
+import Geometry.ProjectionVolume.PolytopeOperations
+import Geometry.ProjectionVolume.SupportGeometry
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.Linarith

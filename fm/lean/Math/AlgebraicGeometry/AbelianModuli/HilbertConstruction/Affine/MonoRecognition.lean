@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.MorphismFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.MorphismFactorization
 import Mathlib.CategoryTheory.Comma.Over.Basic
 
 /-! # Mono Recognition -/

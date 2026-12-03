@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFEndpoint
-import probability.sk_barriers.parisi.CDFPotential
+import Probability.SKBarriers.Parisi.CDFEndpoint
+import Probability.SKBarriers.Parisi.CDFPotential
 
 namespace OAI
 

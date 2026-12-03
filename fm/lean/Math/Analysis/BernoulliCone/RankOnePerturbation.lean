@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.SmallPerturbation
+import Analysis.BernoulliCone.SmallPerturbation
 
 namespace OAI
 

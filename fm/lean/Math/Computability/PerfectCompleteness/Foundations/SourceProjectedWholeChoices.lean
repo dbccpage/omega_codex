@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.StoppedProjectedBucketIndex
-import computability.perfect_completeness.foundations.ProjectedWholeCut
-import computability.perfect_completeness.foundations.SourceProjectedChoices
+import Computability.PerfectCompleteness.Construction.StoppedProjectedBucketIndex
+import Computability.PerfectCompleteness.Foundations.ProjectedWholeCut
+import Computability.PerfectCompleteness.Foundations.SourceProjectedChoices
 
 namespace OAI
 

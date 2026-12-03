@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryActualNumerators
-import number_theory.ostmann.arithmetic.HistorySignedDecodeXi
+import NumberTheory.Ostmann.Arithmetic.HistoryActualNumerators
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeXi
 
 namespace OAI
 

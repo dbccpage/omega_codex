@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.FrameFrobenius
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.Levels
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.FrameFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.Levels
 
 /-! # Frame Frobenius Coordinates -/
 

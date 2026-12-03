@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTFirstClassEnergy
-import number_theory.two_point.short_intervals.MRTLaterClassEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTFirstClassEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTLaterClassEnergy
 
 namespace OAI
 

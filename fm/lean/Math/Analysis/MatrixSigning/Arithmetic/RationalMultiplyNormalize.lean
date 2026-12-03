@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalMultiplyProducts
-import analysis.matrix_signing.arithmetic.RationalCompareCorrectness
-import analysis.matrix_signing.arithmetic.RationalMagnitudeCorrect
+import Analysis.MatrixSigning.Arithmetic.RationalMultiplyProducts
+import Analysis.MatrixSigning.Arithmetic.RationalCompareCorrectness
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeCorrect
 
 namespace OAI
 

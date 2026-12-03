@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanGreenIdentity
+import Geometry.RCD.Metric.EuclideanGreenIdentity
 
 namespace OAI
 

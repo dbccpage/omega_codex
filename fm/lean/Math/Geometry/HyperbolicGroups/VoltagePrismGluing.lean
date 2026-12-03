@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.SmallSimplexCoordinates
-import geometry.hyperbolic_groups.VoltageCellGluing
+import Geometry.HyperbolicGroups.SmallSimplexCoordinates
+import Geometry.HyperbolicGroups.VoltageCellGluing
 
 namespace OAI
 

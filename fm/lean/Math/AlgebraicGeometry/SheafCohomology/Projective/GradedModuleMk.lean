@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedCyclicSubmodule
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedPolynomialModules
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCyclicSubmodule
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedPolynomialModules
 
 /-! # Graded Module Mk -/
 

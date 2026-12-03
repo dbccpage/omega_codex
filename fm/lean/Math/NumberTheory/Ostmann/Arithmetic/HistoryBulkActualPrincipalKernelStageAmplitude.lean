@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalReference
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalValueFrameMatched
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReferenceSplice
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalValueFrameMatched
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReferenceSplice
 
 namespace OAI
 

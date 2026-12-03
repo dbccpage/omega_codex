@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.PullHom
 
 /-! # Descent Equations -/
 

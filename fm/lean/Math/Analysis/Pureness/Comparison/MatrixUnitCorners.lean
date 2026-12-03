@@ -1,7 +1,7 @@
-import analysis.pureness.stabilization.MatrixFiniteRange
-import analysis.pureness.stabilization.MatrixEntries
-import analysis.pureness.stabilization.MatrixLimitLift
-import analysis.pureness.comparison.CuntzCornerReflection
+import Analysis.Pureness.Stabilization.MatrixFiniteRange
+import Analysis.Pureness.Stabilization.MatrixEntries
+import Analysis.Pureness.Stabilization.MatrixLimitLift
+import Analysis.Pureness.Comparison.CuntzCornerReflection
 
 namespace OAI
 noncomputable section

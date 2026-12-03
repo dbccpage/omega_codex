@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Units
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Units
 
 /-! # Frames -/
 

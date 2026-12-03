@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OriginalPivotTransfer
-import number_theory.ostmann.arithmetic.AveragedArithmeticTransfer
+import NumberTheory.Ostmann.Construction.OriginalPivotTransfer
+import NumberTheory.Ostmann.Arithmetic.AveragedArithmeticTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.SharedTorsionKernelIso
-import algebraic_geometry.picard.poincare_bundle.kernel.TypeTransport
+import AlgebraicGeometry.Picard.PoincareBundle.SharedTorsionKernelIso
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.TypeTransport
 
 /-! # Shared Torsion Type -/
 

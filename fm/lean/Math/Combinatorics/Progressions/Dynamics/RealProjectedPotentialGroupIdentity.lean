@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RealTranslationEvaluationContinuity
-import combinatorics.progressions.estimates.RealificationModuleTopology
-import combinatorics.progressions.probability.RealificationRationalDensity
+import Combinatorics.Progressions.Estimates.RealTranslationEvaluationContinuity
+import Combinatorics.Progressions.Estimates.RealificationModuleTopology
+import Combinatorics.Progressions.Probability.RealificationRationalDensity
 
 namespace OAI
 

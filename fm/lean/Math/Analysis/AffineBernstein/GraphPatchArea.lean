@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.PositiveDerivative
-import analysis.affine_bernstein.ConvexGradientBound
+import Analysis.AffineBernstein.PositiveDerivative
+import Analysis.AffineBernstein.ConvexGradientBound
 
 namespace OAI
 

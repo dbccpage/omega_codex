@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.LineSectionTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldExternalFirstCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyRetraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.LineSectionTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldExternalFirstCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyRetraction
 
 /-! # Nontrivial Homogeneous Line Cohomology -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.BallLipschitzExtension
+import Analysis.RieszRectifiability.Foundations.BallLipschitzExtension
 
 namespace OAI
 

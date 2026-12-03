@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereInteriorDifferenceBound
-import geometry.nodal_sets.charts.SphereThirdFluxSymmetry
-import geometry.nodal_sets.spectral.SphereEigenSecondEquation
-import geometry.nodal_sets.spectral.SphereEigenSecondForcingBound
+import Geometry.NodalSets.Charts.SphereInteriorDifferenceBound
+import Geometry.NodalSets.Charts.SphereThirdFluxSymmetry
+import Geometry.NodalSets.Spectral.SphereEigenSecondEquation
+import Geometry.NodalSets.Spectral.SphereEigenSecondForcingBound
 
 namespace OAI
 

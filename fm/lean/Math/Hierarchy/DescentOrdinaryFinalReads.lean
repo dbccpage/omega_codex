@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryFinal
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentOrdinaryFinal
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Reading the committed ordinary operand books at their physical addresses -/

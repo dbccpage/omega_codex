@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ReesExceptional
-import number_theory.pi_exponent.jets.CompactJetIdealCoherent
-import number_theory.pi_exponent.jets.CompactJetPolynomial
+import NumberTheory.PiExponent.Ampleness.ReesExceptional
+import NumberTheory.PiExponent.Jets.CompactJetIdealCoherent
+import NumberTheory.PiExponent.Jets.CompactJetPolynomial
 
 namespace OAI
 

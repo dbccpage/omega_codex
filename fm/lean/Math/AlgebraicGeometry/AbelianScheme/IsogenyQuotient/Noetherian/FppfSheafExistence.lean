@@ -1,5 +1,5 @@
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CoverSheafExistence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CoverSheafExistence
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.CategoryTheory.Sites.Over

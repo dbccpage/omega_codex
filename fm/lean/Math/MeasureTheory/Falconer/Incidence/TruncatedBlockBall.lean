@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.TruncatedBlockRatio
-import measure_theory.falconer.estimates.PlanarPathCenters
-import measure_theory.falconer.incidence.BlockProfileBallBound
+import MeasureTheory.Falconer.Incidence.TruncatedBlockRatio
+import MeasureTheory.Falconer.Estimates.PlanarPathCenters
+import MeasureTheory.Falconer.Incidence.BlockProfileBallBound
 
 namespace OAI
 

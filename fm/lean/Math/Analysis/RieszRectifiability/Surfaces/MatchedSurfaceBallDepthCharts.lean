@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.MatchedSurfaceDepthCharts
-import analysis.riesz_rectifiability.surfaces.SurfaceBallChartAssembly
+import Analysis.RieszRectifiability.Surfaces.MatchedSurfaceDepthCharts
+import Analysis.RieszRectifiability.Surfaces.SurfaceBallChartAssembly
 
 namespace OAI
 

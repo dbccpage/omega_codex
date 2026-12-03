@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionChosenStartup
-import computability.border_vnp.TransmissionStartupArena
+import Computability.BorderVNP.TransmissionChosenStartup
+import Computability.BorderVNP.TransmissionStartupArena
 
 /-! # Allocating the complete chosen-reader startup from the physical team dimensions -/
 

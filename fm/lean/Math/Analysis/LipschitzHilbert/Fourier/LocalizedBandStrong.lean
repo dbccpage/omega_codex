@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.SharpBandMeasurableRestricted
-import analysis.lipschitz_hilbert.estimates.ScalarRestrictedStrong
-import analysis.lipschitz_hilbert.estimates.L2Indicator
+import Analysis.LipschitzHilbert.Fourier.SharpBandMeasurableRestricted
+import Analysis.LipschitzHilbert.Estimates.ScalarRestrictedStrong
+import Analysis.LipschitzHilbert.Estimates.L2Indicator
 
 namespace OAI
 

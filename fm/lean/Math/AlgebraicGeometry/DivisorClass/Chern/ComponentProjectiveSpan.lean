@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ExtendedProjective
-import algebraic_geometry.divisor_class.chern.HolomorphicChernSpan
+import AlgebraicGeometry.DivisorClass.Chern.ExtendedProjective
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicChernSpan
 
 /-! # Component Projective Span -/
 

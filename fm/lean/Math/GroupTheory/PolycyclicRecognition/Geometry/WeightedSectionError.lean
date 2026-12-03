@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SectionErrorAbsorption
-import group_theory.polycyclic_recognition.algebra.IdealProductCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.SectionErrorAbsorption
+import GroupTheory.PolycyclicRecognition.Algebra.IdealProductCoordinates
 
 namespace OAI
 

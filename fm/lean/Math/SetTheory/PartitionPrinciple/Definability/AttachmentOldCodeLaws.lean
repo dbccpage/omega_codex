@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundBatchAttachment
+import SetTheory.PartitionPrinciple.Geometry.GroundBatchAttachment
 
 namespace OAI
 

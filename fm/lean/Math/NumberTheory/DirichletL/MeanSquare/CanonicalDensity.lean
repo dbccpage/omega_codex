@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.DualZeroMode
+import NumberTheory.DirichletL.CubicSieve.DualZeroMode
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SphereModel
+import MeasureTheory.Falconer.Angular.SphereModel
 import Mathlib.Analysis.Normed.Module.Normalize
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 

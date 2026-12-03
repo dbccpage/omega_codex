@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SuffixScales
+import MeasureTheory.Falconer.Estimates.SuffixScales
 
 namespace OAI
 

@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.geometry.convex.StdSimplexMetric
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Geometry.Convex.StdSimplexMetric
 
 import Mathlib.AlgebraicTopology.SingularSet
 

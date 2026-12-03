@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectedReturnPrefix
-import hierarchy.DescentReturnSharedPages
+import Hierarchy.DescentSelectedReturnPrefix
+import Hierarchy.DescentReturnSharedPages
 
 namespace OAI
 /-! # Charging the shared half-word pages to the actual original size -/

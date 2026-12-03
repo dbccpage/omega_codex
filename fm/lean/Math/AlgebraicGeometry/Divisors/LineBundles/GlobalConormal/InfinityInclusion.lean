@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.InfinityInclusionDiagram
-import algebraic_geometry.divisors.line_bundles.relative.GluedMap
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinityInclusionDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Relative.GluedMap
 
 /-! # Infinity Inclusion -/
 

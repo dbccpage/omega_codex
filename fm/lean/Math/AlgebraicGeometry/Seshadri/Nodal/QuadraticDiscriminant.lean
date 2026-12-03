@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.QuadraticJets
+import AlgebraicGeometry.Seshadri.Jets.QuadraticJets
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.FullnessDensity
+import Analysis.Pureness.Divisibility.FullnessDensity
 import Mathlib.RingTheory.SimpleRing.Field
 import Mathlib.Analysis.Normed.Algebra.GelfandFormula
 

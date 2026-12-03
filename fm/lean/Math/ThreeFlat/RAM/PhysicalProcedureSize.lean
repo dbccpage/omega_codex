@@ -1,4 +1,4 @@
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Native labels, registers and public words used by a procedure -/

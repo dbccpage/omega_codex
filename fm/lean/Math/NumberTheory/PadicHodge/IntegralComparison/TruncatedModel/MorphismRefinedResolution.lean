@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceResolution
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCech
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransportNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceResolution
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCech
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransportNaturality
 
 /-! # Morphism Refined Resolution -/
 

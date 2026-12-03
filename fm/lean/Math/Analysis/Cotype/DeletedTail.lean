@@ -1,5 +1,5 @@
-import analysis.cotype.GroupedPolynomial
-import analysis.cotype.CoefficientTarget
+import Analysis.Cotype.GroupedPolynomial
+import Analysis.Cotype.CoefficientTarget
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

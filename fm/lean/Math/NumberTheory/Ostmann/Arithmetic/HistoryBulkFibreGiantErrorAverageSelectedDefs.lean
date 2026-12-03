@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAveragePrincipal
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAveragePrincipal
 
 namespace OAI
 

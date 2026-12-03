@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronPathAlgebra
-import geometry.hyperbolic_groups.TriangleHomotopyExtension
-import geometry.hyperbolic_groups.VoltageGraphHomotopy
-import geometry.hyperbolic_groups.VoltageTriangles
+import Geometry.HyperbolicGroups.FinitePolyhedronPathAlgebra
+import Geometry.HyperbolicGroups.TriangleHomotopyExtension
+import Geometry.HyperbolicGroups.VoltageGraphHomotopy
+import Geometry.HyperbolicGroups.VoltageTriangles
 
 namespace OAI
 

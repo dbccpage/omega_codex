@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.JetPolynomialAlgebra
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
-import geometry.surface_immersion.geometry.LocalParameterIntegral
+import Geometry.SurfaceImmersion.Correction.JetPolynomialAlgebra
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Geometry.LocalParameterIntegral
 
 namespace OAI
 

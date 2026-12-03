@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TailVolume
-import number_theory.totient_asymptotic.RenewalLower
+import NumberTheory.TotientAsymptotic.TailVolume
+import NumberTheory.TotientAsymptotic.RenewalLower
 
 namespace OAI
 

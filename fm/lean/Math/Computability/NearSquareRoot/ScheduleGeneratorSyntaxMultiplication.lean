@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPublicRun
-import computability.near_square_root.UniformMultiplicationRelease
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPublicRun
+import Computability.NearSquareRoot.UniformMultiplicationRelease
 
 /-! # Effective raw-tape interfaces for named multiplication bodies
 

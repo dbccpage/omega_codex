@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.quotient.ParameterResidue
-import number_theory.padic_hodge.integral_comparison.TopExteriorBaseChange
-import number_theory.padic_hodge.integral_comparison.LineFrameBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.ParameterResidue
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.LineFrameBaseChange
 
 /-! # Parameter Line Adjunction -/
 

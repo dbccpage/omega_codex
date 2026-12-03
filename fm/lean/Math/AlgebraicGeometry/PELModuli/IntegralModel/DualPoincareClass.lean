@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.DualFamilyMorphism
-import algebraic_geometry.pel_moduli.integral_model.PoincareClass
+import AlgebraicGeometry.PELModuli.IntegralModel.DualFamilyMorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.PoincareClass
 
 /-! # Dual Poincare Class -/
 

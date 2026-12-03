@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import analysis.laughlin.EnergyNonnegative
+import Analysis.Laughlin.EnergyNonnegative
 
 namespace OAI
 

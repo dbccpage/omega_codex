@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.HaarEndpointLimitsDefinitions
-import analysis.free_words.HaarEndpoints
+import Analysis.FreeWords.HaarEndpointLimitsDefinitions
+import Analysis.FreeWords.HaarEndpoints
 
 namespace OAI
 

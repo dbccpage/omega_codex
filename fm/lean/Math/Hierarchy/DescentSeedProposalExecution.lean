@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedLoaderExecution
-import hierarchy.DescentSeedExteriorVote
-import hierarchy.DescentExteriorAppendedWords
-import hierarchy.DescentSeedSourceExtent
+import Hierarchy.DescentSeedLoaderExecution
+import Hierarchy.DescentSeedExteriorVote
+import Hierarchy.DescentExteriorAppendedWords
+import Hierarchy.DescentSeedSourceExtent
 
 namespace OAI
 /-! # Executing the complete initializer on every original ballot and exterior witness -/

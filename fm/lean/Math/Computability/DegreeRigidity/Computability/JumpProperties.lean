@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.OracleJump
-import computability.degree_rigidity.computability.ArithmeticAtoms
+import Computability.DegreeRigidity.Computability.OracleJump
+import Computability.DegreeRigidity.Computability.ArithmeticAtoms
 
 namespace OAI
 

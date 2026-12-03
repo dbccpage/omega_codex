@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.minimizers.Euler
-import geometry.cat0_fillings.calculus.AbsoluteValue
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Minimizers.Euler
+import Geometry.CAT0Fillings.Calculus.AbsoluteValue
 
 namespace OAI
 

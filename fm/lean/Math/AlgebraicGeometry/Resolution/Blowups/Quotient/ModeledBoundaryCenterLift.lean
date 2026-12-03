@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.DualFrame
-import algebraic_geometry.resolution.blowups.quotient.UnitOpenLift
-import algebraic_geometry.resolution.blowups.boundary.CoordinateLiftChoice
-import algebraic_geometry.resolution.blowups.quotient.CoordinateIdeal
-import algebraic_geometry.resolution.blowups.etale.DerivationHom
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.DualFrame
+import AlgebraicGeometry.Resolution.Blowups.Quotient.UnitOpenLift
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoordinateLiftChoice
+import AlgebraicGeometry.Resolution.Blowups.Quotient.CoordinateIdeal
+import AlgebraicGeometry.Resolution.Blowups.Etale.DerivationHom
 
 /-! # Modeled Boundary Center Lift -/
 

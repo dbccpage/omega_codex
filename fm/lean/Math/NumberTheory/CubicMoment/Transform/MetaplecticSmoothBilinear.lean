@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticSquarefreeBilinear
-import number_theory.cubic_moment.transform.MetaplecticTrivialSum
+import NumberTheory.CubicMoment.Transform.MetaplecticSquarefreeBilinear
+import NumberTheory.CubicMoment.Transform.MetaplecticTrivialSum
 
 namespace OAI
 

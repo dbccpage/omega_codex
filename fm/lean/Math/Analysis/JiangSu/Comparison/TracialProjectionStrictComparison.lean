@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.ExactRelativeCut
-import analysis.jiang_su.traces.UnitalNormToTracial
-import analysis.jiang_su.matrix_algebras.ProjectionLiftTraces
-import analysis.jiang_su.central_sequences.SmallTraceNormUltrapower
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.ExactRelativeCut
+import Analysis.JiangSu.Traces.UnitalNormToTracial
+import Analysis.JiangSu.MatrixAlgebras.ProjectionLiftTraces
+import Analysis.JiangSu.CentralSequences.SmallTraceNormUltrapower
 
 namespace OAI
 

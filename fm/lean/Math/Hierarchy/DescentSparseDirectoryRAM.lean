@@ -1,4 +1,4 @@
-import hierarchy.DescentSparseApertureRAM
+import Hierarchy.DescentSparseApertureRAM
 
 namespace OAI
 /-! # Whole fixed-aperture native publication for an occupied source colony -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Tensor
-import algebraic_geometry.divisors.line_bundles.laurent.ProjectionSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Tensor
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.ProjectionSmooth
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Product Square -/

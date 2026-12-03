@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RegularPieceCompactOrbit
+import Analysis.CircleDomains.Topology.RegularPieceCompactOrbit
 
 namespace OAI
 

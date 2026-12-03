@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalRoutedCoreReadback
-import computability.border_vnp.DiagonalCompletedColumnFiber
-import computability.border_vnp.DiagonalBootedPinExecution
+import Computability.BorderVNP.DiagonalRoutedCoreReadback
+import Computability.BorderVNP.DiagonalCompletedColumnFiber
+import Computability.BorderVNP.DiagonalBootedPinExecution
 
 /-! # The signed column from the booted machine, issued cells and protected finish -/
 

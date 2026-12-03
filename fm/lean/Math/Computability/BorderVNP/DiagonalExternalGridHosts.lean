@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBatchWiredGrid
-import computability.border_vnp.PackedGridExternal
-import computability.border_vnp.DiagonalExternalFreeGroups
+import Computability.BorderVNP.ParseBatchWiredGrid
+import Computability.BorderVNP.PackedGridExternal
+import Computability.BorderVNP.DiagonalExternalFreeGroups
 
 /-! # Bottom attachment hosts in the actual prewired processor grid
 

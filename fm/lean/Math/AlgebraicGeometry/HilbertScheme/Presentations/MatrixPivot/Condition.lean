@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.PivotLocus
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Transitions
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.PivotLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Transitions
 
 /-! # Condition -/
 

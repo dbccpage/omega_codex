@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorScheduler
-import hierarchy.DescentPackedWords
+import Hierarchy.DescentRotorScheduler
+import Hierarchy.DescentPackedWords
 import Mathlib.Algebra.Order.Floor.Div
 import Mathlib.Algebra.BigOperators.Fin
 

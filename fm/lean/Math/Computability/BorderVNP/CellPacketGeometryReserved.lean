@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryNative
-import computability.border_vnp.CellPacketGeometryReferences
+import Computability.BorderVNP.CellPacketGeometryNative
+import Computability.BorderVNP.CellPacketGeometryReferences
 
 /-! # Physical source arrays before the supplemental record prepass -/
 

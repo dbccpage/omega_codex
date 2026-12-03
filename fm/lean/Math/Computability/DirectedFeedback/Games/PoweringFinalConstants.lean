@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.FinalCNFPattern
+import Computability.DirectedFeedback.Encoding.FinalCNFPattern
 
 namespace OAI
 

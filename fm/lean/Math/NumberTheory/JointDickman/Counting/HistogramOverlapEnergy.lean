@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.HistogramWindowBounds
-import number_theory.joint_dickman.probability.ChannelNorm
+import NumberTheory.JointDickman.Counting.HistogramWindowBounds
+import NumberTheory.JointDickman.Probability.ChannelNorm
 
 namespace OAI
 

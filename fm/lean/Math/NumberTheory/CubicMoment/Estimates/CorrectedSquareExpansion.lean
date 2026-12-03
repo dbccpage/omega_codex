@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DispersionMixedAlgebra
-import number_theory.cubic_moment.estimates.SquarefreeMajorant
+import NumberTheory.CubicMoment.Estimates.DispersionMixedAlgebra
+import NumberTheory.CubicMoment.Estimates.SquarefreeMajorant
 
 namespace OAI
 

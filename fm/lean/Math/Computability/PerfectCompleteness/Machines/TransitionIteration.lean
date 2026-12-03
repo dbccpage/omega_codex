@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.ForestStage
-import computability.perfect_completeness.machines.InitializationStageLemmas
-import computability.perfect_completeness.machines.ProducerInvariant
-import computability.perfect_completeness.machines.TransitionMachine
+import Computability.PerfectCompleteness.Machines.ForestStage
+import Computability.PerfectCompleteness.Machines.InitializationStageLemmas
+import Computability.PerfectCompleteness.Machines.ProducerInvariant
+import Computability.PerfectCompleteness.Machines.TransitionMachine
 
 namespace OAI
 

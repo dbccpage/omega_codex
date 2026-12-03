@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.SubordinateGraphCompletion
-import analysis.circle_domains.rigidity.LocalMaskNeighborhoods
-import analysis.circle_domains.transfer.SubordinateGraphFilling
+import Analysis.CircleDomains.Transfer.SubordinateGraphCompletion
+import Analysis.CircleDomains.Rigidity.LocalMaskNeighborhoods
+import Analysis.CircleDomains.Transfer.SubordinateGraphFilling
 
 namespace OAI
 

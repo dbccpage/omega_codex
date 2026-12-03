@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ParameterEstimates
+import NumberTheory.JointDickman.Amplification.ParameterEstimates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.NativeHausdorffGrowth
-import analysis.riesz_rectifiability.flatness.ContractedAffinePatch
+import Analysis.RieszRectifiability.Foundations.NativeHausdorffGrowth
+import Analysis.RieszRectifiability.Flatness.ContractedAffinePatch
 
 namespace OAI
 

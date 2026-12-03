@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.ClosedIndexed
+import Combinatorics.Ramsey.CycleClique.Construction.ClosedIndexed
 
 namespace OAI
 

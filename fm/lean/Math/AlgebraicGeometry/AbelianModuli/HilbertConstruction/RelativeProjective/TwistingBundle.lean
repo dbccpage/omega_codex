@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.AbsoluteTwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.AbsoluteTwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
 
 /-! # Twisting Bundle -/
 

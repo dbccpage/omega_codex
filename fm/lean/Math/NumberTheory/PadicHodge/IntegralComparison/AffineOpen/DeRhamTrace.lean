@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionUnit
-import number_theory.padic_hodge.integral_comparison.etale.DeRhamTraceCoordinates
-import algebraic_geometry.crystalline.cohomology.DeRhamPullbackTo
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DeRhamTraceCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamPullbackTo
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.AlgebraPresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.AlgebraPresheaf
 import Mathlib.RingTheory.Flat.CategoryTheory
 
 /-! # Algebra Section Modules -/

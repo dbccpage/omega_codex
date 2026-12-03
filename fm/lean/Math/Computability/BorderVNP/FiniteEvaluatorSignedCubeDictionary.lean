@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorSignedLookupWriter
-import computability.border_vnp.FiniteEvaluatorSignedCubeInputs
-import computability.border_vnp.FiniteEvaluatorCubeInstalledArena
+import Computability.BorderVNP.FiniteEvaluatorSignedLookupWriter
+import Computability.BorderVNP.FiniteEvaluatorSignedCubeInputs
+import Computability.BorderVNP.FiniteEvaluatorCubeInstalledArena
 
 /-! # Complete signed field cube histories from the actual returned transmission
 

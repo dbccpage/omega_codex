@@ -1,6 +1,6 @@
 import Mathlib
-import probability.contingency.GreedyTable
-import probability.contingency.StackSafety
+import Probability.Contingency.GreedyTable
+import Probability.Contingency.StackSafety
 
 namespace OAI
 

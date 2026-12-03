@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.FunctionLimit
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.EvaluationDerivative
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.FunctionLimit
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.EvaluationDerivative
 
 /-! # Limit Evaluation -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TreeLeafProducts
+import NumberTheory.Ostmann.Characters.TreeLeafProducts
 
 namespace OAI
 

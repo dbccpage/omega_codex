@@ -1,4 +1,4 @@
-import number_theory.power_free.HighDegree
+import NumberTheory.PowerFree.HighDegree
 
 namespace OAI
 

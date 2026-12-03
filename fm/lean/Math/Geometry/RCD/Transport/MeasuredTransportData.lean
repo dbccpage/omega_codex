@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MeasuredDensityPair
-import geometry.rcd.transport.BoundedDensityPlanFamily
+import Geometry.RCD.Metric.MeasuredDensityPair
+import Geometry.RCD.Transport.BoundedDensityPlanFamily
 
 namespace OAI
 

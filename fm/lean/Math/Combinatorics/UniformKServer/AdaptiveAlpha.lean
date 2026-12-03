@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.Epochs
-import combinatorics.uniform_k_server.ProportionParameters
-import combinatorics.uniform_k_server.DomainTransport
+import Combinatorics.UniformKServer.Epochs
+import Combinatorics.UniformKServer.ProportionParameters
+import Combinatorics.UniformKServer.DomainTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Euclidean
+import Analysis.Fourier.WavePackets.Euclidean
 
 open OAI.Analysis.Fourier.Wave
 

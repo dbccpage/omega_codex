@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.MatrixInterval
+import Analysis.Triangular.Certificate.MatrixInterval
 import Mathlib.LinearAlgebra.Matrix.Notation
 
 namespace OAI

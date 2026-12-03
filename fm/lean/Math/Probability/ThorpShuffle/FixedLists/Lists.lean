@@ -1,5 +1,5 @@
-import probability.thorp_shuffle.fixed_lists.Objects
-import probability.thorp_shuffle.fixed_lists.Asymptotics
+import Probability.ThorpShuffle.FixedLists.Objects
+import Probability.ThorpShuffle.FixedLists.Asymptotics
 
 namespace OAI
 

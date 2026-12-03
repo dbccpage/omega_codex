@@ -3,8 +3,8 @@ import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.NormNum
-import computability.unique_games.pcp.AssignmentTester
-import computability.unique_games.pcp.CodeComposition
+import Computability.UniqueGames.PCP.AssignmentTester
+import Computability.UniqueGames.PCP.CodeComposition
 
 namespace OAI
 

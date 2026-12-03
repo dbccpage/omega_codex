@@ -1,6 +1,6 @@
-import dynamics.three_torus.PacketStates
-import dynamics.three_torus.PhysicalJets
-import dynamics.three_torus.PredictionModels
+import Dynamics.ThreeTorus.PacketStates
+import Dynamics.ThreeTorus.PhysicalJets
+import Dynamics.ThreeTorus.PredictionModels
 
 namespace OAI
 

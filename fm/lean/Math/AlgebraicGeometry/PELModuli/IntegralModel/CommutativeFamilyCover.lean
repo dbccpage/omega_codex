@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.CoverCoequalizer
-import algebraic_geometry.pel_moduli.integral_model.relative.CoverEnlargement
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.CoverCoequalizer
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.CoverEnlargement
 
 /-! # Commutative Family Cover -/
 

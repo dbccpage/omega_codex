@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalRoleRAM
-import hierarchy.DescentStableAtomFields
-import hierarchy.DescentFreshRoleFields
-import hierarchy.DescentResetTerminalNodeFields
+import Hierarchy.DescentTerminalRoleRAM
+import Hierarchy.DescentStableAtomFields
+import Hierarchy.DescentFreshRoleFields
+import Hierarchy.DescentResetTerminalNodeFields
 
-import hierarchy.DescentTerminalRoleShape
+import Hierarchy.DescentTerminalRoleShape
 
 namespace OAI
 

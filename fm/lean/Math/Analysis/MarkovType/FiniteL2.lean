@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteMartingaleBasic
-import analysis.markov_type.FiniteWeightedHolder
+import Analysis.MarkovType.FiniteMartingaleBasic
+import Analysis.MarkovType.FiniteWeightedHolder
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 

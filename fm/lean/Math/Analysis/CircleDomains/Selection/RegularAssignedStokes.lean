@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RegularAnnulusStokes
-import analysis.circle_domains.modulus.NonsingularStokesBudget
+import Analysis.CircleDomains.Sobolev.RegularAnnulusStokes
+import Analysis.CircleDomains.Modulus.NonsingularStokesBudget
 
 namespace OAI
 

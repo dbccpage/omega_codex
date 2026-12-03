@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ParametrizedConeEquation
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LinearPolynomial
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ParametrizedConeEquation
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LinearPolynomial
 
 /-! # Algebraic Cone -/
 

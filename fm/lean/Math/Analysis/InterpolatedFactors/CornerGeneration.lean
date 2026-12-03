@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Recognition
+import Analysis.InterpolatedFactors.Recognition
 
 namespace OAI
 

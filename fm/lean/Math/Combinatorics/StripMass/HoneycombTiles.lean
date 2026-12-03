@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.GraphPath
+import Combinatorics.StripMass.GraphPath
 
 namespace OAI
 

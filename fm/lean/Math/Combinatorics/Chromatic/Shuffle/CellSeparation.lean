@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.FourTensorKernel
-import combinatorics.chromatic.shuffle.ColumnTaylor
-import combinatorics.chromatic.shuffle.SeparationHomogeneity
-import combinatorics.chromatic.graded_algebra.LaurentScalarNaturality
-import combinatorics.chromatic.graded_algebra.LaurentUnitSigns
+import Combinatorics.Chromatic.Shuffle.FourTensorKernel
+import Combinatorics.Chromatic.Shuffle.ColumnTaylor
+import Combinatorics.Chromatic.Shuffle.SeparationHomogeneity
+import Combinatorics.Chromatic.GradedAlgebra.LaurentScalarNaturality
+import Combinatorics.Chromatic.GradedAlgebra.LaurentUnitSigns
 
 namespace OAI
 

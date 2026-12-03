@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.Actions
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.Actions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 import Mathlib.Algebra.Category.Ring.Basic
 
 /-! # Endomorphism Families Id -/

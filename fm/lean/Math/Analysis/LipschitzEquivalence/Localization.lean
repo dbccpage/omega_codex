@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.GraphObstruction
+import Analysis.LipschitzEquivalence.GraphObstruction
 
 namespace OAI
 

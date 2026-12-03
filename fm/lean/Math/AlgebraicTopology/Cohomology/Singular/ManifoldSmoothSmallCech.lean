@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothSmall
-import algebraic_topology.cohomology.singular.ManifoldSmoothOpenReflection
-import algebraic_topology.cohomology.singular.SmallCochainCechExact
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSmall
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothOpenReflection
+import AlgebraicTopology.Cohomology.Singular.SmallCochainCechExact
 
 /-! # Manifold Smooth Small Cech -/
 

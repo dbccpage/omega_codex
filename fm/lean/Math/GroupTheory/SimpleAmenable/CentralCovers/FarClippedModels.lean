@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ClippedGerms
-import group_theory.simple_amenable.polygon_geometry.FarClippingGeometry
-import group_theory.simple_amenable.polygon_geometry.CoordinateModels
-import group_theory.simple_amenable.central_covers.InitialGridActions
-import group_theory.simple_amenable.central_covers.PrimitiveStarCoherence
+import GroupTheory.SimpleAmenable.PolygonGeometry.ClippedGerms
+import GroupTheory.SimpleAmenable.PolygonGeometry.FarClippingGeometry
+import GroupTheory.SimpleAmenable.PolygonGeometry.CoordinateModels
+import GroupTheory.SimpleAmenable.CentralCovers.InitialGridActions
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveStarCoherence
 
 namespace OAI
 

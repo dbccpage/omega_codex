@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialAtlasMean
-import geometry.surface_immersion.correction.PolynomialBudgetMeanFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialAtlasMean
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetMeanFamily
 
 namespace OAI
 

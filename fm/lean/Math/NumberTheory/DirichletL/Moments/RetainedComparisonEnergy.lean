@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RetainedWeightedSource
-import number_theory.dirichlet_l.moments.ReflectedChoiceEnergy
+import NumberTheory.DirichletL.Moments.RetainedWeightedSource
+import NumberTheory.DirichletL.Moments.ReflectedChoiceEnergy
 
 namespace OAI
 

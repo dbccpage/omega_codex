@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentTerminalHostInvoice
-import hierarchy.DescentReachedOccurrence
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalHostInvoice
+import Hierarchy.DescentReachedOccurrence
 
 namespace OAI
 /-! # Joint choice of the residual tail and age on the reached terminal graph -/

@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Modules
-import number_theory.padic_hodge.integral_comparison.FlatCoefficientSheaves
-import number_theory.padic_hodge.integral_comparison.module.SheafUniverses
-import number_theory.padic_hodge.integral_comparison.witt.CoefficientFlatness
-import number_theory.padic_hodge.integral_comparison.independent.ExtAdjunction
-import number_theory.padic_hodge.integral_comparison.independent.ExtIsomorphism
-import number_theory.padic_hodge.integral_comparison.CoefficientConstants
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Modules
+import NumberTheory.PadicHodge.IntegralComparison.FlatCoefficientSheaves
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafUniverses
+import NumberTheory.PadicHodge.IntegralComparison.Witt.CoefficientFlatness
+import NumberTheory.PadicHodge.IntegralComparison.Independent.ExtAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Independent.ExtIsomorphism
+import NumberTheory.PadicHodge.IntegralComparison.CoefficientConstants
 
 /-! # Principal Coefficients -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.Support
-import mathematical_physics.rapid_forcing.Profiles
+import MathematicalPhysics.RapidForcing.Support
+import MathematicalPhysics.RapidForcing.Profiles
 
 namespace OAI
 

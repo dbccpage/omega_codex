@@ -1,6 +1,6 @@
-import probability.sle.geometry.TransverseCurveDifference
-import probability.sle.loewner.UnivalentInverseAnalytic
-import probability.sle.DyadicStrips
+import Probability.SLE.Geometry.TransverseCurveDifference
+import Probability.SLE.Loewner.UnivalentInverseAnalytic
+import Probability.SLE.DyadicStrips
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.ScaleSums
+import Analysis.Fourier.SquareFunction.ScaleSums
 
 /-! Geometric scale gains in the actual finite Hilbert-space vector norm. -/
 

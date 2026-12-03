@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Summation
-import geometry.cat0_fillings.prism.ClosedFamily
-import geometry.cat0_fillings.radial.Integrability
-import geometry.cat0_fillings.swept.Measure
+import Geometry.CAT0Fillings.Currents.Summation
+import Geometry.CAT0Fillings.Prism.ClosedFamily
+import Geometry.CAT0Fillings.Radial.Integrability
+import Geometry.CAT0Fillings.Swept.Measure
 
 namespace OAI
 

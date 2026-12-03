@@ -1,4 +1,4 @@
-import topology.euclidean.ProductComplexes
+import Topology.Euclidean.ProductComplexes
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 import Mathlib.LinearAlgebra.Pi
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CountableUnionDimension
-import group_theory.polycyclic_recognition.algebra.TorsionFreeAbelianRank
-import group_theory.polycyclic_recognition.finiteness.DimensionFromRegularCohomology
+import GroupTheory.PolycyclicRecognition.Algebra.CountableUnionDimension
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeAbelianRank
+import GroupTheory.PolycyclicRecognition.Finiteness.DimensionFromRegularCohomology
 
 namespace OAI
 

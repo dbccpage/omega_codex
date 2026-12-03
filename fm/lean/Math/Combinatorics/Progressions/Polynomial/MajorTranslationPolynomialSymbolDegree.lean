@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Finsupp.Defs
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-import combinatorics.progressions.estimates.WeightedAxisScaling
+import Combinatorics.Progressions.Estimates.WeightedAxisScaling
 
 namespace OAI
 

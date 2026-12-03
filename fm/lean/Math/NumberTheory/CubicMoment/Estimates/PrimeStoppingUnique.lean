@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeStoppingSplit
-import number_theory.cubic_moment.estimates.GeometricPrimeBins
+import NumberTheory.CubicMoment.Estimates.PrimeStoppingSplit
+import NumberTheory.CubicMoment.Estimates.GeometricPrimeBins
 
 namespace OAI
 

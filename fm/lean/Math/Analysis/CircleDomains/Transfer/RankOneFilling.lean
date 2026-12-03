@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CollarExtension
-import analysis.circle_domains.selection.WedgeEstimate
+import Analysis.CircleDomains.Topology.CollarExtension
+import Analysis.CircleDomains.Selection.WedgeEstimate
 
 namespace OAI
 

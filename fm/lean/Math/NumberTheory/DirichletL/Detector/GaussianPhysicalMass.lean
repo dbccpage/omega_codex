@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GaussianPhysicalTail
-import number_theory.dirichlet_l.detector.PhysicalCrudeMass
+import NumberTheory.DirichletL.Detector.GaussianPhysicalTail
+import NumberTheory.DirichletL.Detector.PhysicalCrudeMass
 
 namespace OAI
 

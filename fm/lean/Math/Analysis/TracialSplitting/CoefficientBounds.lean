@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.VectorApproximation
+import Analysis.TracialSplitting.VectorApproximation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.charge.Sectors
+import Analysis.Laughlin.Charge.Sectors
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.Bilinear2
-import probability.sk_gap.matrix.RegularizedLogDet
-import probability.sk_gap.brownian.LogDetPath
+import Probability.SKGap.Localization.Bilinear2
+import Probability.SKGap.Matrix.RegularizedLogDet
+import Probability.SKGap.Brownian.LogDetPath
 
 namespace OAI
 

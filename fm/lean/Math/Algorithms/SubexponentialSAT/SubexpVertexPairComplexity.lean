@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpVertexPairProgram
-import algorithms.subexponential_sat.SubexpPlanAlphabetBounds
-import algorithms.subexponential_sat.SubexpNodeCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpVertexPairProgram
+import Algorithms.SubexponentialSAT.SubexpPlanAlphabetBounds
+import Algorithms.SubexponentialSAT.SubexpNodeCost
 
 namespace OAI.Algorithms
 

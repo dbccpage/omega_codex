@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.DivisorGramArithmetic
+import NumberTheory.Ostmann.QuadraticCenter.DivisorGramArithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.OperatorField
-import analysis.finite_factor.matrix.Action
+import Analysis.FiniteFactor.CrossedProduct.OperatorField
+import Analysis.FiniteFactor.Matrix.Action
 
 namespace OAI
 

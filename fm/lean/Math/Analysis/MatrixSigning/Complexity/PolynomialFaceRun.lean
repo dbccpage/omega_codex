@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialFaceFuel
-import analysis.matrix_signing.complexity.PolynomialFaceOrbit
-import analysis.matrix_signing.complexity.PolynomialFaceNext
-import analysis.matrix_signing.complexity.PolynomialIterateFamilies
+import Analysis.MatrixSigning.Complexity.PolynomialFaceFuel
+import Analysis.MatrixSigning.Complexity.PolynomialFaceOrbit
+import Analysis.MatrixSigning.Complexity.PolynomialFaceNext
+import Analysis.MatrixSigning.Complexity.PolynomialIterateFamilies
 
 namespace OAI
 

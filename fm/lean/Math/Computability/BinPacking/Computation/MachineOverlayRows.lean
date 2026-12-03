@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.MachineLazyRows
-import computability.bin_packing.pcp.PreprocessingOverlayWords
+import Computability.BinPacking.Computation.MachineLazyRows
+import Computability.BinPacking.PCP.PreprocessingOverlayWords
 
 namespace OAI
 

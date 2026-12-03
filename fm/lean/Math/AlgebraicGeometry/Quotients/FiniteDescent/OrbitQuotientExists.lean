@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.FreeInvariant
-import algebraic_geometry.quotients.finite_descent.LocalSource
+import AlgebraicGeometry.Quotients.FiniteDescent.FreeInvariant
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalSource
 
 /-! # Orbit Quotient Exists -/
 

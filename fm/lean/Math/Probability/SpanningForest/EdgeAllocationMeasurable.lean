@@ -1,4 +1,4 @@
-import probability.spanning_forest.EdgeAllocation
+import Probability.SpanningForest.EdgeAllocation
 
 namespace OAI
 

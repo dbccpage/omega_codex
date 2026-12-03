@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BinExponential
-import number_theory.ostmann.construction.PrimeGroupBins
+import NumberTheory.Ostmann.Construction.BinExponential
+import NumberTheory.Ostmann.Construction.PrimeGroupBins
 
 namespace OAI
 

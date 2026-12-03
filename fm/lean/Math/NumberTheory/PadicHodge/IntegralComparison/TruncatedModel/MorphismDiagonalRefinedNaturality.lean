@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismDiagonalRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSectionHomotopy
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismDiagonalRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSectionHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
 
 /-! # Morphism Diagonal Refined Naturality -/
 

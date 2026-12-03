@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionDispatchSum
-import computability.near_square_root.CRTPositionPackedDispatch
-import computability.near_square_root.CRTPositionChunkSwap
-import computability.near_square_root.CRTPositionSingletonStage
+import Computability.NearSquareRoot.CRTPositionDispatchSum
+import Computability.NearSquareRoot.CRTPositionPackedDispatch
+import Computability.NearSquareRoot.CRTPositionChunkSwap
+import Computability.NearSquareRoot.CRTPositionSingletonStage
 
 /-! # Uniform four-way physical interpretation of the position bytecode -/
 

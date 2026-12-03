@@ -1,4 +1,4 @@
-import computability.integer_multiplication.sm.Stack
+import Computability.IntegerMultiplication.SM.Stack
 import Mathlib.Logic.Function.Basic
 
 namespace OAI

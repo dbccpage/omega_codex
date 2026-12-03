@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.MaximalQuadraticBias
-import number_theory.ostmann.construction.PositiveFourierCutoff
+import NumberTheory.Ostmann.QuadraticCenter.MaximalQuadraticBias
+import NumberTheory.Ostmann.Construction.PositiveFourierCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.TensorMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoefficientUpperBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.TensorMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoefficientUpperBounds
 
 /-! # Tensor Coefficients -/
 

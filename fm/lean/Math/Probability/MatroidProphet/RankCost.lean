@@ -1,5 +1,5 @@
-import probability.matroid_prophet.PathRankCost
-import probability.matroid_prophet.residual.Timeline
+import Probability.MatroidProphet.PathRankCost
+import Probability.MatroidProphet.Residual.Timeline
 
 namespace OAI
 

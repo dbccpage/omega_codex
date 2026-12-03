@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.BasisActionRelations
-import algebraic_geometry.abelian_moduli.reference_family.ReflexiveTransposeAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.BasisActionRelations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflexiveTransposeAction
 import Mathlib.RingTheory.LocalProperties.Basic
 
 /-! # Basis Local Dual Relations -/

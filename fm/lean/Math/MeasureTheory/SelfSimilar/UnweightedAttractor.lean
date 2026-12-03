@@ -1,4 +1,4 @@
-import measure_theory.self_similar.AttractorDimension
+import MeasureTheory.SelfSimilar.AttractorDimension
 
 namespace OAI
 

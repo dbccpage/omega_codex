@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitCosetComponents
-import algebraic_geometry.abelian_scheme.tate_comparison.CosetNeighbors
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitCosetComponents
+import AlgebraicGeometry.AbelianScheme.TateComparison.CosetNeighbors
 
 /-! # Lattice Coset Convolution -/
 

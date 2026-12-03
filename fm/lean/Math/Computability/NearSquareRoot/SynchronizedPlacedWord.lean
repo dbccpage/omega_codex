@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPlacedLayers
-import computability.near_square_root.SynchronizedWord
-import computability.near_square_root.SynchronizedBorrowedPass
-import computability.near_square_root.SynchronizedAuxiliaryLayout
+import Computability.NearSquareRoot.SynchronizedPlacedLayers
+import Computability.NearSquareRoot.SynchronizedWord
+import Computability.NearSquareRoot.SynchronizedBorrowedPass
+import Computability.NearSquareRoot.SynchronizedAuxiliaryLayout
 
 /-! Actual matrix words for a batch of restored short transforms. Each primitive
 factor executes on all its placements, with the identity on every unused cell.

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import number_theory.ostmann.preliminaries.PrimeCoverageWeight
+import NumberTheory.Ostmann.Preliminaries.PrimeCoverageWeight
 
 namespace OAI
 

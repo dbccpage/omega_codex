@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.CongruencePolynomial
-import number_theory.arithmetic_groups.lattices.bilinear.InfinitesimalExtension
-import number_theory.arithmetic_groups.lattices.infinitesimal.PolynomialConstants
+import NumberTheory.ArithmeticGroups.Lattices.CongruencePolynomial
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.InfinitesimalExtension
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.PolynomialConstants
 
 /-! # Invariant Integration -/
 

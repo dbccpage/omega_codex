@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonHessianInput
-import geometry.rcd.sobolev.PoissonSpanLift
+import Geometry.RCD.Sobolev.PoissonHessianInput
+import Geometry.RCD.Sobolev.PoissonSpanLift
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialSubgroupPolynomial
+import Analysis.Pureness.Tensor.SpatialSubgroupPolynomial
 
 namespace OAI
 noncomputable section

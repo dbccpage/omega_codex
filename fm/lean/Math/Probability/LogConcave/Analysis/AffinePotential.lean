@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.jet_estimates.CrossMoment
-import probability.log_concave.oracle_programs.Program
-import probability.log_concave.sampling.Map
+import Probability.LogConcave.JetEstimates.CrossMoment
+import Probability.LogConcave.OraclePrograms.Program
+import Probability.LogConcave.Sampling.Map
 
 namespace OAI
 

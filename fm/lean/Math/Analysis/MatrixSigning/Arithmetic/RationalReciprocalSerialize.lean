@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.SignedRationalSerializer
-import analysis.matrix_signing.arithmetic.RationalReciprocalCore
-import analysis.matrix_signing.encoding.InverseEncodingSize
+import Analysis.MatrixSigning.Arithmetic.SignedRationalSerializer
+import Analysis.MatrixSigning.Arithmetic.RationalReciprocalCore
+import Analysis.MatrixSigning.Encoding.InverseEncodingSize
 
 namespace OAI
 

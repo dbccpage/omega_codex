@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.DyadicCoefficients
-import linear_algebra.finite_fourier.PackedParameters
+import LinearAlgebra.FiniteFourier.DyadicCoefficients
+import LinearAlgebra.FiniteFourier.PackedParameters
 
 /-! # Coefficients and Fourier nodes for a packed dyadic list -/
 

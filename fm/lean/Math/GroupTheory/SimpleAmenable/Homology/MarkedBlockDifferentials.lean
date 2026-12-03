@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.MarkedGradedFinite
-import group_theory.simple_amenable.homology.MarkedPrimitiveFaces
-import group_theory.simple_amenable.homology.RegularTotalFiniteDifferentials
+import GroupTheory.SimpleAmenable.Homology.MarkedGradedFinite
+import GroupTheory.SimpleAmenable.Homology.MarkedPrimitiveFaces
+import GroupTheory.SimpleAmenable.Homology.RegularTotalFiniteDifferentials
 
 namespace OAI
 

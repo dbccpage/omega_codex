@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticFrameTransitions
 
 /-! # Chern Comparison -/
 

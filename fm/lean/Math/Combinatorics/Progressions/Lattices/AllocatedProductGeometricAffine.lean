@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AllocatedActualCoarseBudget
-import combinatorics.progressions.estimates.AllocatedUniformCommonCover
-import combinatorics.progressions.lattices.AllocatedCommonPrimitiveAffine
+import Combinatorics.Progressions.Dynamics.AllocatedActualCoarseBudget
+import Combinatorics.Progressions.Estimates.AllocatedUniformCommonCover
+import Combinatorics.Progressions.Lattices.AllocatedCommonPrimitiveAffine
 
 namespace OAI
 

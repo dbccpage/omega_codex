@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PaddingLiteralBins
+import NumberTheory.TwoPoint.Bounds.PaddingLiteralBins
 
 namespace OAI
 

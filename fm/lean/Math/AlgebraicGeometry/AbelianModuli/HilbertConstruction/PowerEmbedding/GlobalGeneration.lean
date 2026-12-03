@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ProjectiveGlobalGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingSectionsFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ProjectiveGlobalGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingSectionsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
 
 /-! # Global Generation -/
 

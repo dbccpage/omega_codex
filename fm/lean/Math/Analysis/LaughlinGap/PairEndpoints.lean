@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.SpectralBound
+import Analysis.LaughlinGap.SpectralBound
 
 namespace OAI
 

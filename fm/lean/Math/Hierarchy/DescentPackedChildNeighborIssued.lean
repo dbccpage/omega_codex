@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedChildNeighbor
+import Hierarchy.DescentPackedChildNeighbor
 
 namespace OAI
 /-! # The compact eight-hop lookup reports the actual signed child cable field -/

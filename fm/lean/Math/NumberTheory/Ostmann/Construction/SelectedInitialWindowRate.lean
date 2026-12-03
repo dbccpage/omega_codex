@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedInitialProductWindow
-import number_theory.ostmann.construction.InitialMixedNormalizer
+import NumberTheory.Ostmann.Construction.SelectedInitialProductWindow
+import NumberTheory.Ostmann.Construction.InitialMixedNormalizer
 
 namespace OAI
 

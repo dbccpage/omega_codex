@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.HermitianMat
+import Analysis.MatrixSigning.Matrices.HermitianMat
 
 namespace OAI
 

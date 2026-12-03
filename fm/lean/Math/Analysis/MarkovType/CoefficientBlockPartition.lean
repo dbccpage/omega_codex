@@ -1,4 +1,4 @@
-import analysis.markov_type.CoefficientConsecutiveBlocks
+import Analysis.MarkovType.CoefficientConsecutiveBlocks
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

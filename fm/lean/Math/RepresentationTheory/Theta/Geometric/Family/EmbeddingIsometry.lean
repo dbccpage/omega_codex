@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.family.HermitianTransport
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.IsometryEmbedding
+import RepresentationTheory.Theta.Geometric.Family.HermitianTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.IsometryEmbedding
 
 /-! # Embedding Isometry -/
 

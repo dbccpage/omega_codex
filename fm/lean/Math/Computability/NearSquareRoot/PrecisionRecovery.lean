@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionRecordArithmetic
-import computability.integer_multiplication.birch.Shell
+import Computability.NearSquareRoot.PrecisionRecordArithmetic
+import Computability.IntegerMultiplication.Birch.Shell
 
 /-! # Recovering exact nonnegative digit coefficients from a rounded transform -/
 

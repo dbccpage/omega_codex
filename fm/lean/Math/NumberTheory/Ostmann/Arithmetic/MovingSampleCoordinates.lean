@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSamplePrior
-import number_theory.ostmann.characters.TreeLeafIndex
+import NumberTheory.Ostmann.Arithmetic.MovingSamplePrior
+import NumberTheory.Ostmann.Characters.TreeLeafIndex
 
 namespace OAI
 

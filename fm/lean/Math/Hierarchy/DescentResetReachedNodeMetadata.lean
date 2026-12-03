@@ -1,10 +1,10 @@
-import hierarchy.DescentPostedResetSevenArchive
-import hierarchy.DescentRootPrimitivePaidRead
-import hierarchy.DescentPhysicalResetMetadataRead
-import hierarchy.DescentResetVenueScalarSpan
-import hierarchy.DescentRegisterArchiveFlagAfter
-import hierarchy.DescentMetadataInputCore
-import hierarchy.DescentResetSelectedNewbornRange
+import Hierarchy.DescentPostedResetSevenArchive
+import Hierarchy.DescentRootPrimitivePaidRead
+import Hierarchy.DescentPhysicalResetMetadataRead
+import Hierarchy.DescentResetVenueScalarSpan
+import Hierarchy.DescentRegisterArchiveFlagAfter
+import Hierarchy.DescentMetadataInputCore
+import Hierarchy.DescentResetSelectedNewbornRange
 
 namespace OAI
 /-! # The structural counts and funding bits at the true reset metadata input -/

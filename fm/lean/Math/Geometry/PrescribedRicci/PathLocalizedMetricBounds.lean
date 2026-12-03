@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.CutoffHigher
-import geometry.prescribed_ricci.CalabiMetricC1
-import geometry.prescribed_ricci.CompactPathBounds
-import geometry.prescribed_ricci.CutoffJetBound
-import geometry.prescribed_ricci.LocalizedPathData
+import Geometry.PrescribedPotential.CutoffHigher
+import Geometry.PrescribedRicci.CalabiMetricC1
+import Geometry.PrescribedRicci.CompactPathBounds
+import Geometry.PrescribedRicci.CutoffJetBound
+import Geometry.PrescribedRicci.LocalizedPathData
 
 namespace OAI
 

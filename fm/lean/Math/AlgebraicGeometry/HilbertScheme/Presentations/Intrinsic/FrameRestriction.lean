@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.FrameAtPoint
-import algebraic_geometry.sheaf_cohomology.projective.OpenPullbackFrame
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameAtPoint
+import AlgebraicGeometry.SheafCohomology.Projective.OpenPullbackFrame
 
 /-! # Frame Restriction -/
 

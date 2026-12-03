@@ -1,5 +1,5 @@
-import information_theory.quantum_circuit.Localization
-import information_theory.quantum_circuit.Physical
+import InformationTheory.QuantumCircuit.Localization
+import InformationTheory.QuantumCircuit.Physical
 
 namespace OAI
 

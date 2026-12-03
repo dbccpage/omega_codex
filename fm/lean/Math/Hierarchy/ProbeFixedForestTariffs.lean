@@ -1,9 +1,9 @@
-import hierarchy.ProbePaidForestInvoice
-import hierarchy.ProbeFixedOriginalPrice
-import hierarchy.ProbeFixedRowFaces
-import hierarchy.ProbePaidOriginalFaces
-import hierarchy.ProtocolRAMCatalystDateHeader
-import hierarchy.ProtocolRAMCatalystStripOwners
+import Hierarchy.ProbePaidForestInvoice
+import Hierarchy.ProbeFixedOriginalPrice
+import Hierarchy.ProbeFixedRowFaces
+import Hierarchy.ProbePaidOriginalFaces
+import Hierarchy.ProtocolRAMCatalystDateHeader
+import Hierarchy.ProtocolRAMCatalystStripOwners
 
 namespace OAI
 /-! # Original metric charges on both true strip forest traversals -/

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalHeatBox
-import mathematical_physics.continuum_coulomb.one_particle.RectangleQuadrature
-import mathematical_physics.continuum_coulomb.one_particle.HeatSampleError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalHeatBox
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RectangleQuadrature
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HeatSampleError
 
 namespace OAI
 

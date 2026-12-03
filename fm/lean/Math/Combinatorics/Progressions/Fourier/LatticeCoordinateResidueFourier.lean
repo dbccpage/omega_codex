@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.ToLin
-import combinatorics.progressions.lattices.StandardLatticeCoordinates
+import Combinatorics.Progressions.Lattices.StandardLatticeCoordinates
 
 namespace OAI
 

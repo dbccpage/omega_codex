@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingProtection
-import computability.near_square_root.CommonAlphabetExpand
+import Computability.NearSquareRoot.ScheduleStagingProtection
+import Computability.NearSquareRoot.CommonAlphabetExpand
 
 /-! # Serializing public operands for a fixed staged split
 

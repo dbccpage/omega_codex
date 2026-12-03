@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.OuterAngularDecay
-import measure_theory.falconer.estimates.OuterRestrictedConversion
+import MeasureTheory.Falconer.Angular.OuterAngularDecay
+import MeasureTheory.Falconer.Estimates.OuterRestrictedConversion
 
 namespace OAI
 

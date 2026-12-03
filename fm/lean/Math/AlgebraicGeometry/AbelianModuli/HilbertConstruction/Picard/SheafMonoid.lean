@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PresheafMonoid
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresheafMonoidSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PresheafMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresheafMonoidSections
 
 /-! # Sheaf Monoid -/
 

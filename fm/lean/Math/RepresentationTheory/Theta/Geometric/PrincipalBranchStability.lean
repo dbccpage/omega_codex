@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.ActiveBranchBijection
-import representation_theory.theta.geometric.ReverseClearedBranch
+import RepresentationTheory.Theta.Geometric.Reference.ActiveBranchBijection
+import RepresentationTheory.Theta.Geometric.ReverseClearedBranch
 
 /-! # Principal Branch Stability -/
 

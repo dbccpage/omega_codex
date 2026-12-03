@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.PicardRepresentation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DualExistence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.PicardRepresentation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DualExistence
 
 /-! # Isotropic Picard Representation -/
 

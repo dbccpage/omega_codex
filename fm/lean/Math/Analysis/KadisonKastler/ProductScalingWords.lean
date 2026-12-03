@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateScalingCoisometry
+import Analysis.KadisonKastler.StateScalingCoisometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.NavigationNodeFields
+import ThreeFlat.RAM.NavigationNodeFields
 
 namespace OAI
 /-! # Banks, loop controls and row caps of the native chronological publisher -/

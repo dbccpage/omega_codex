@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledResetSevenSource
-import hierarchy.DescentRegisteredCutArchiveTags
-import hierarchy.DescentResetAcquiredArchive
-import hierarchy.DescentRegisteredSevenSpans
+import Hierarchy.DescentProfiledResetSevenSource
+import Hierarchy.DescentRegisteredCutArchiveTags
+import Hierarchy.DescentResetAcquiredArchive
+import Hierarchy.DescentRegisteredSevenSpans
 
 namespace OAI
 /-! # Return the decoded reset archive to the original registered path -/

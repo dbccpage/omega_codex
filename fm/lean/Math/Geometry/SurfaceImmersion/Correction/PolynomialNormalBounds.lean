@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.WeightedRealAlgebra
-import geometry.immersion.closed_surface.NormalJets
+import Geometry.SurfaceImmersion.Atlas.WeightedRealAlgebra
+import Geometry.Immersion.ClosedSurface.NormalJets
 
 namespace OAI
 

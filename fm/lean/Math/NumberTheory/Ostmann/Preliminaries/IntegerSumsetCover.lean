@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.Group.List.Basic
-import number_theory.ostmann.preliminaries.CyclicSumsetCover
+import NumberTheory.Ostmann.Preliminaries.CyclicSumsetCover
 
 namespace OAI
 

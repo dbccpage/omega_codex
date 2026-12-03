@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.cohomology.ProjectiveFramedCech
-import number_theory.pi_exponent.polynomials.FrameCoefficientLaws
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.Cohomology.ProjectiveFramedCech
+import NumberTheory.PiExponent.Polynomials.FrameCoefficientLaws
 
 namespace OAI
 

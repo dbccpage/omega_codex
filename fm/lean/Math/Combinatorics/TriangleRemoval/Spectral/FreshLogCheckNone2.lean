@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.FreshLogCheckNone
+import Combinatorics.TriangleRemoval.Spectral.FreshLogCheckNone
 
 namespace OAI
 

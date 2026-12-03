@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.BiprodLinkColumn
+import Analysis.Commutator.BiprodLinkColumn
 
 namespace OAI
 

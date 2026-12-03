@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularGrid
+import MeasureTheory.Falconer.Angular.AngularGrid
 
 namespace OAI
 

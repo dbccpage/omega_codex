@@ -1,7 +1,7 @@
-import analysis.sphere_isometry.KuratowskiBasic
-import analysis.sphere_isometry.ConvexDiameter
-import analysis.sphere_isometry.CoefficientBins
-import analysis.sphere_isometry.ConvexCoverRegroup
+import Analysis.SphereIsometry.KuratowskiBasic
+import Analysis.SphereIsometry.ConvexDiameter
+import Analysis.SphereIsometry.CoefficientBins
+import Analysis.SphereIsometry.ConvexCoverRegroup
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Algebra.BigOperators.Ring.Finset
 

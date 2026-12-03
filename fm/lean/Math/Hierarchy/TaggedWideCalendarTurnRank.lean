@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireTurnStartRead
-import hierarchy.TaggedWireReportOrder
-import hierarchy.ProtocolRAMTurnAuthenticated
-import hierarchy.ProtocolRAMTurnStepOrder
-import hierarchy.TaggedWireNativeRoleSides
+import Hierarchy.TaggedWireTurnStartRead
+import Hierarchy.TaggedWireReportOrder
+import Hierarchy.ProtocolRAMTurnAuthenticated
+import Hierarchy.ProtocolRAMTurnStepOrder
+import Hierarchy.TaggedWireNativeRoleSides
 
 namespace OAI
 /-! # The weighted earlier rank of the real paid terminal occurrence -/

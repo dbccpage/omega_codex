@@ -1,8 +1,8 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.ActiveSums
-import linear_algebra.matrix_fields.construction.InitialFamily
-import linear_algebra.matrix_fields.entropy.ConditionalContinuity
-import linear_algebra.matrix_fields.parameters.StageCCapacity
+import LinearAlgebra.MatrixFields.Construction.ActiveSums
+import LinearAlgebra.MatrixFields.Construction.InitialFamily
+import LinearAlgebra.MatrixFields.Entropy.ConditionalContinuity
+import LinearAlgebra.MatrixFields.Parameters.StageCCapacity
 
 namespace OAI
 

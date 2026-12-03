@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochSide
-import combinatorics.uniform_k_server.AlphaFiniteInput
-import combinatorics.uniform_k_server.SideFiniteInput
+import Combinatorics.UniformKServer.EpochSide
+import Combinatorics.UniformKServer.AlphaFiniteInput
+import Combinatorics.UniformKServer.SideFiniteInput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ScaledExteriorBounds
+import Analysis.CircleDomains.Selection.ScaledExteriorBounds
 
 namespace OAI
 

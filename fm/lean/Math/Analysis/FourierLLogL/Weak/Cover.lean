@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.weak.Quantile
+import Analysis.FourierLLogL.Weak.Quantile
 
 /-! # Amplification by translations. -/
 noncomputable section

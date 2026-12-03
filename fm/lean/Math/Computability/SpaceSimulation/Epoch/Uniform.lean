@@ -1,5 +1,5 @@
-import computability.space_simulation.epoch.Nodes
-import computability.space_simulation.evaluation.Ready
+import Computability.SpaceSimulation.Epoch.Nodes
+import Computability.SpaceSimulation.Evaluation.Ready
 
 namespace OAI
 

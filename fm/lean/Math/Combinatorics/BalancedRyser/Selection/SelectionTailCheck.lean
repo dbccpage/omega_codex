@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionPrecheck
+import Combinatorics.BalancedRyser.Selection.SelectionPrecheck
 
 namespace OAI
 

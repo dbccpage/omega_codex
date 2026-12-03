@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMEndpointPrefixCheap
-import hierarchy.DescentCensusRAM
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.ProtocolRAMEndpointPrefixCheap
+import Hierarchy.DescentCensusRAM
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Scatter the structural tag of each occupied candidate to its observed prefix rank -/

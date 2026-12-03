@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.EndpointEvaluations
+import Combinatorics.HadwigerCounterexample.EndpointEvaluations
 
 namespace OAI
 

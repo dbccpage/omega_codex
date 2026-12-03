@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundBinaryRowRecordedPreparationBounds
+import SetTheory.PartitionPrinciple.Geometry.GroundBinaryRowRecordedPreparationBounds
 
 namespace OAI
 

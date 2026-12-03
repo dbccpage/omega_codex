@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.KeySizeTracker
-import combinatorics.uniform_k_server.AnchorScalar
+import Combinatorics.UniformKServer.KeySizeTracker
+import Combinatorics.UniformKServer.AnchorScalar
 
 namespace OAI
 

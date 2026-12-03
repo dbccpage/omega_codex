@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.LocalCoordinateScheme
+import GroupTheory.PolycyclicRecognition.Algebra.LocalCoordinateScheme
 import Mathlib.Topology.LocallyConstant.Basic
 
 namespace OAI

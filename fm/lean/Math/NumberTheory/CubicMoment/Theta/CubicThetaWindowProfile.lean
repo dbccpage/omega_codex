@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaIncomingWindow
-import number_theory.cubic_moment.theta.CubicThetaForcingBoundary
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingBoundary
 
 namespace OAI
 

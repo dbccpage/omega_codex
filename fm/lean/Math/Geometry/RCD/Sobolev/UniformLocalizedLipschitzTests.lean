@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakLocalizedTests
-import geometry.rcd.sobolev.BoundedLipschitzProduct
+import Geometry.RCD.Sobolev.WeakLocalizedTests
+import Geometry.RCD.Sobolev.BoundedLipschitzProduct
 
 namespace OAI
 

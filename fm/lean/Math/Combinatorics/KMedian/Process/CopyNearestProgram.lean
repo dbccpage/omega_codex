@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.process.CopyGraphProgram
-import combinatorics.k_median.geometry.NearestReindex
-import combinatorics.k_median.programs.NearestMaskProgram
-import combinatorics.k_median.geometry.RationalGridRound
-import combinatorics.k_median.programs.MaximumProgram
+import Combinatorics.KMedian.Process.CopyGraphProgram
+import Combinatorics.KMedian.Geometry.NearestReindex
+import Combinatorics.KMedian.Programs.NearestMaskProgram
+import Combinatorics.KMedian.Geometry.RationalGridRound
+import Combinatorics.KMedian.Programs.MaximumProgram
 
 namespace OAI
 

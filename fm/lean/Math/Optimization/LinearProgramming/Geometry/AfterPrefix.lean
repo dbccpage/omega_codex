@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.AfterPrefixCode
-import optimization.linear_programming.geometry.UniformGramTimeBound
-import optimization.linear_programming.geometry.GramRAMBits
-import optimization.linear_programming.geometry.ResidualBitsCommon
+import Optimization.LinearProgramming.Geometry.AfterPrefixCode
+import Optimization.LinearProgramming.Geometry.UniformGramTimeBound
+import Optimization.LinearProgramming.Geometry.GramRAMBits
+import Optimization.LinearProgramming.Geometry.ResidualBitsCommon
 
 /-! A fixed RAM code segment consuming the actual rounded pivot matrix. No matrix
 dimensions, buffer addresses or designated coordinate are embedded in the code. -/

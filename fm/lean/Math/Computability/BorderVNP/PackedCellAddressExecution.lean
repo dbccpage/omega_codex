@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCellAddressRead
-import computability.border_vnp.CellSparseCompiled
+import Computability.BorderVNP.PackedCellAddressRead
+import Computability.BorderVNP.CellSparseCompiled
 
 /-! # Private wire guessing with uniquely forced site staging words
 

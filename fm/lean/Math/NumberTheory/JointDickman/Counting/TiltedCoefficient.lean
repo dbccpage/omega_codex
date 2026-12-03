@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RegularPrimeSets
-import number_theory.joint_dickman.arithmetic.MixedThreeFormSieve
+import NumberTheory.JointDickman.Arithmetic.RegularPrimeSets
+import NumberTheory.JointDickman.Arithmetic.MixedThreeFormSieve
 
 namespace OAI
 

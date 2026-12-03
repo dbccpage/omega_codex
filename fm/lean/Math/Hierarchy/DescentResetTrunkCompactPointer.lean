@@ -1,7 +1,7 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Reading the opposite raw trunk terminal inside the compact actor directory -/

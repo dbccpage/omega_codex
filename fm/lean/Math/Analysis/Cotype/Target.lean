@@ -1,4 +1,4 @@
-import analysis.cotype.Cube
+import Analysis.Cotype.Cube
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorPlainMarkedState
-import number_theory.dirichlet_l.moments.DetectorPlainUnmarkedState
+import NumberTheory.DirichletL.Moments.DetectorPlainMarkedState
+import NumberTheory.DirichletL.Moments.DetectorPlainUnmarkedState
 
 namespace OAI
 

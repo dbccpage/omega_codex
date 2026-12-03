@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarResolution
+import Algebra.AuslanderReiten.Bar.BarResolution
 import Mathlib.RingTheory.TensorProduct.Finite
 
 namespace OAI

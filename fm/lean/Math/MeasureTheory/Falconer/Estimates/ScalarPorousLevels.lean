@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarLevelEnumeration
-import measure_theory.falconer.recursion.ScalarTerminalPorousGain
+import MeasureTheory.Falconer.Estimates.ScalarLevelEnumeration
+import MeasureTheory.Falconer.Recursion.ScalarTerminalPorousGain
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BranchContext
-import combinatorics.k_median_recovery.branching.BlueProgram
-import combinatorics.k_median_recovery.algorithms.CompletionAlgorithm
+import Combinatorics.KMedianRecovery.Branching.BranchContext
+import Combinatorics.KMedianRecovery.Branching.BlueProgram
+import Combinatorics.KMedianRecovery.Algorithms.CompletionAlgorithm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.WeightedLipschitzCurve
+import Analysis.CircleDomains.Sobolev.WeightedLipschitzCurve
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 
 namespace OAI

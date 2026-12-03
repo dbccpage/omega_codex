@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedRadixLayers
+import Computability.NearSquareRoot.SynchronizedRadixLayers
 
 /-! # Physical binary addresses of the normalized radix program
 

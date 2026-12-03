@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.CoordinatePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Bundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.PulledBackFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.CoordinatePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Bundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PulledBackFrameTransitions
 
 /-! # Twist Pullback Values -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.ThetaTails
+import NumberTheory.PrimePackets.ThetaTails
 
 namespace OAI
 

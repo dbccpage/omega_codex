@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.StartingMeasures
+import MeasureTheory.Falconer.Measures.StartingMeasures
 
 namespace OAI
 

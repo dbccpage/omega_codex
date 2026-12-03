@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # The padded core and acquired rows of the actual seven-field geometry -/

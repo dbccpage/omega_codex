@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstDyadicCell
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLivePartition
+import NumberTheory.DirichletL.Descent.FirstDyadicCell
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLivePartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.UniformCenteredRadial
-import geometry.rcd.sobolev.DyadicRadialEnergy
+import Geometry.RCD.Harmonic.UniformCenteredRadial
+import Geometry.RCD.Sobolev.DyadicRadialEnergy
 
 namespace OAI
 

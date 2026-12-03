@@ -1,5 +1,5 @@
-import probability.signed_sweeps.GroupAverage
-import probability.signed_sweeps.Invariants
+import Probability.SignedSweeps.GroupAverage
+import Probability.SignedSweeps.Invariants
 
 namespace OAI
 

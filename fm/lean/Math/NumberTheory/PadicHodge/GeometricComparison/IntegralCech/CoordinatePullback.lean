@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreePullback
-import number_theory.padic_hodge.geometric_comparison.integral_cech.Coordinate
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.SectionPullbackBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreePullback
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.Coordinate
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.SectionPullbackBicomplex
 
 /-! # Coordinate Pullback -/
 

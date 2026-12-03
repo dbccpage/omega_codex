@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMHeaders
-import computability.vpvnp.PrimedInputRAMUniform
+import Computability.VPVNP.PrimedInputRAMHeaders
+import Computability.VPVNP.PrimedInputRAMUniform
 
 /-!
 # Native RAM histories for the two primed input passes

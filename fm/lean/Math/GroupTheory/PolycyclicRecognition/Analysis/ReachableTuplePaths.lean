@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CenteredTuplePaths
-import group_theory.polycyclic_recognition.analysis.SourceBundleBlockPaths
+import GroupTheory.PolycyclicRecognition.Analysis.CenteredTuplePaths
+import GroupTheory.PolycyclicRecognition.Analysis.SourceBundleBlockPaths
 
 namespace OAI
 

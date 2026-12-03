@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.Coordinates
-import geometry.complex_torus.riemann_projectivity.Realization
+import AlgebraicGeometry.HodgeConjecture.Coordinates
+import Geometry.ComplexTorus.RiemannProjectivity.Realization
 
 /-! # Pair Switches -/
 

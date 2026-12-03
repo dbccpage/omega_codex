@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.LocalFlatExcess
-import geometry.perimeter.regularity.SequentialFlatness
-import geometry.perimeter.regularity.NormalAdjustment
+import Geometry.Perimeter.Regularity.LocalFlatExcess
+import Geometry.Perimeter.Regularity.SequentialFlatness
+import Geometry.Perimeter.Regularity.NormalAdjustment
 
 namespace OAI
 

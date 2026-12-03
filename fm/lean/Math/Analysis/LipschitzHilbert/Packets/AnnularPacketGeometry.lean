@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.AnnularSymbolForm
-import analysis.lipschitz_hilbert.estimates.OrdinaryModelNumerics
+import Analysis.LipschitzHilbert.Fourier.AnnularSymbolForm
+import Analysis.LipschitzHilbert.Estimates.OrdinaryModelNumerics
 
 namespace OAI
 

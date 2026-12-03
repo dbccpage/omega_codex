@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.Cutoff
-import analysis.pde.weak.elliptic.Energy
+import Analysis.PDE.Weak.Elliptic.Cutoff
+import Analysis.PDE.Weak.Elliptic.Energy
 
 noncomputable section
 open _root_.MeasureTheory Filter InnerProductSpace

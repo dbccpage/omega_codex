@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportBatch
+import Computability.BorderVNP.DiagonalTallyReportBatch
 import Mathlib.Data.List.OfFn
 
 /-! # Coordinates for the complete native stream of checked cell reports -/

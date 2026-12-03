@@ -1,7 +1,7 @@
-import hierarchy.DescentCanonicalRotor
-import hierarchy.DescentTreeGateRefs
-import hierarchy.DescentTreeCellLoad
-import hierarchy.DescentOrderedMixedRouter
+import Hierarchy.DescentCanonicalRotor
+import Hierarchy.DescentTreeGateRefs
+import Hierarchy.DescentTreeCellLoad
+import Hierarchy.DescentOrderedMixedRouter
 
 namespace OAI
 /-! # Fixed-alphabet bit recipes for every actual ordered reset-bank coefficient -/

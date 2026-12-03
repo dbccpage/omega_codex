@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightEndpointProfile
-import number_theory.cubic_moment.estimates.LowStopped
+import NumberTheory.CubicMoment.Estimates.HeightEndpointProfile
+import NumberTheory.CubicMoment.Estimates.LowStopped
 
 namespace OAI
 

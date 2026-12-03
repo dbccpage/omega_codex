@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.BruhatProducts
-import representation_theory.weil.adelic_splitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.BruhatProducts
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
 
 /-! # Correlation Families -/
 

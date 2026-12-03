@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.modular.NormalizedDiscrepancy
-import probability.critical_percolation.product_measure.MonotoneBernoulli
-import probability.critical_percolation.modular.HeavyThinning
-import probability.critical_percolation.modular.HeavyDiscrepancy
+import Probability.CriticalPercolation.Modular.NormalizedDiscrepancy
+import Probability.CriticalPercolation.ProductMeasure.MonotoneBernoulli
+import Probability.CriticalPercolation.Modular.HeavyThinning
+import Probability.CriticalPercolation.Modular.HeavyDiscrepancy
 
 namespace OAI
 

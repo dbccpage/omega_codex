@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.TotalUnitMap
-import number_theory.padic_hodge.integral_comparison.ArtinianCechStructureUnit
-import number_theory.padic_hodge.integral_comparison.IteratedCechStructureUnit
-import number_theory.padic_hodge.integral_comparison.finite.MapPureTrace
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TotalUnitMap
+import NumberTheory.PadicHodge.IntegralComparison.ArtinianCechStructureUnit
+import NumberTheory.PadicHodge.IntegralComparison.IteratedCechStructureUnit
+import NumberTheory.PadicHodge.IntegralComparison.Finite.MapPureTrace
 
 /-! # Section Class -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.IntervalMassDrop
+import Geometry.RCD.Metric.IntervalMassDrop
 
 namespace OAI
 

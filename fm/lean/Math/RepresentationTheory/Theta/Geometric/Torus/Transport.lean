@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.torus.Data
+import RepresentationTheory.Theta.Geometric.Torus.Data
 
 /-! # Transport -/
 

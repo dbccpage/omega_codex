@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_overgroups.MatrixWords
-import group_theory.simple_overgroups.Rekey
+import GroupTheory.SimpleOvergroups.MatrixWords
+import GroupTheory.SimpleOvergroups.Rekey
 
 namespace OAI
 

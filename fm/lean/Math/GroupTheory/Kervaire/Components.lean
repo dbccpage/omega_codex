@@ -1,4 +1,4 @@
-import group_theory.kervaire.PermutationCycles
+import GroupTheory.Kervaire.PermutationCycles
 
 namespace OAI
 

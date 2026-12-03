@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoefficientScaling
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteNonlinearSymbol
-import mathematical_physics.defocusing_nls.profile.RadialLogarithmicSymbol
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoefficientScaling
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteNonlinearSymbol
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLogarithmicSymbol
 
 namespace OAI
 

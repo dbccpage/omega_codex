@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.KahlerMetric
-import algebraic_geometry.complex_multiplication.hodge_comparison.MixedTwoCoefficient
+import Analysis.HodgeTheory.Decomposition.KahlerMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MixedTwoCoefficient
 
 /-! # Holomorphic Two Coefficient -/
 

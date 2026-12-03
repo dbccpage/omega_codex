@@ -1,4 +1,4 @@
-import computability.type_system.Pairs
+import Computability.TypeSystem.Pairs
 
 namespace OAI
 

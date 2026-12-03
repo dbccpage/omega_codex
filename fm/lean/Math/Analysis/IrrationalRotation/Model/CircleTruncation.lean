@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleTruncationEvent
-import analysis.irrational_rotation.model.ConditionalConvolution
-import analysis.irrational_rotation.model.Rotation
+import Analysis.IrrationalRotation.Model.CircleTruncationEvent
+import Analysis.IrrationalRotation.Model.ConditionalConvolution
+import Analysis.IrrationalRotation.Model.Rotation
 
 namespace OAI
 

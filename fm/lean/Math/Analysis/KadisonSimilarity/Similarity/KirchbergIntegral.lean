@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.similarity.KirchbergNumerics
+import Analysis.KadisonSimilarity.Similarity.KirchbergNumerics
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus

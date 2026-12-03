@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedScale
-import analysis.lipschitz_hilbert.trees.SourceRecordedEnergy
-import analysis.lipschitz_hilbert.trees.SourceScaleGramSplit
-import analysis.lipschitz_hilbert.packets.SourcePacketGram
+import Analysis.LipschitzHilbert.Trees.SourceSelectedScale
+import Analysis.LipschitzHilbert.Trees.SourceRecordedEnergy
+import Analysis.LipschitzHilbert.Trees.SourceScaleGramSplit
+import Analysis.LipschitzHilbert.Packets.SourcePacketGram
 
 namespace OAI
 

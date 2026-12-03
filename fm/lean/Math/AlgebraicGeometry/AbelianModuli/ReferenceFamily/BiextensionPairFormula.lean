@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarization.Biextension
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.Biextension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairClass
 
 /-! # Biextension Pair Formula -/
 

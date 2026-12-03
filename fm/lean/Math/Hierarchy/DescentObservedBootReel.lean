@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedCountedReel
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentNamedCountedReel
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

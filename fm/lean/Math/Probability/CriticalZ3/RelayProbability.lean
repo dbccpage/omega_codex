@@ -1,4 +1,4 @@
-import probability.critical_z3.Relay
+import Probability.CriticalZ3.Relay
 
 namespace OAI
 

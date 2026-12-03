@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.KernelChoiceTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.KernelChoiceIndices
-import algebraic_geometry.abelian_scheme.tate_comparison.PELKernelTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.KernelChoiceTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.KernelChoiceIndices
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELKernelTransport
 
 /-! # Quotient Kernel Transport -/
 

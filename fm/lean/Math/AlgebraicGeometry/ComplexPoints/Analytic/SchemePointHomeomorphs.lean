@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
 import Mathlib.Topology.Order
 
 /-! # Scheme Point Homeomorphs -/

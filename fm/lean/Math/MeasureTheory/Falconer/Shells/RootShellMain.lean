@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.RootShellOrder
-import measure_theory.falconer.shells.HighShellRadialBounds
-import measure_theory.falconer.estimates.FiniteSquareIntegrable
+import MeasureTheory.Falconer.Shells.RootShellOrder
+import MeasureTheory.Falconer.Shells.HighShellRadialBounds
+import MeasureTheory.Falconer.Estimates.FiniteSquareIntegrable
 
 namespace OAI
 

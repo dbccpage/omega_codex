@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalShrinkPre
-import three_flat.diagonal.CompressorChartPublication
+import ThreeFlat.Diagonal.PhysicalShrinkPre
+import ThreeFlat.Diagonal.CompressorChartPublication
 
 namespace OAI
 /-! # The complete guard precondition from the actual stored old graph and untrusted histogram bits -/

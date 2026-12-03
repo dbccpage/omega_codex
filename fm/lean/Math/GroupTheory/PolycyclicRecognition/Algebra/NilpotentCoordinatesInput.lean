@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarInput
-import group_theory.polycyclic_recognition.geometry.ConstructExponential
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarInput
+import GroupTheory.PolycyclicRecognition.Geometry.ConstructExponential
 
 namespace OAI
 

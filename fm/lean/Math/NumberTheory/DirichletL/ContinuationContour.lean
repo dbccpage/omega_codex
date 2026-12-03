@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ContinuationInversion
+import NumberTheory.DirichletL.ContinuationInversion
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 

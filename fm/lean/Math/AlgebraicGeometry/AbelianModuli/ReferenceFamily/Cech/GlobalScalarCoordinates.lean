@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.GlobalCoefficientFormula
-import algebraic_geometry.sheaf_cohomology.CechScalars
-import algebraic_geometry.sheaf_cohomology.cech.CochainExact
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.GlobalCoefficientFormula
+import AlgebraicGeometry.SheafCohomology.CechScalars
+import AlgebraicGeometry.SheafCohomology.Cech.CochainExact
 
 /-! # Global Scalar Coordinates -/
 

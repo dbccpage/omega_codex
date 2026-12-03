@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CharacteristicQuotientAction
-import group_theory.polycyclic_recognition.algebra.MaximalNilpotentCentralAction
-import group_theory.polycyclic_recognition.geometry.NilpotentUpperCentralRoots
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicQuotientAction
+import GroupTheory.PolycyclicRecognition.Algebra.MaximalNilpotentCentralAction
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentUpperCentralRoots
 
 namespace OAI
 

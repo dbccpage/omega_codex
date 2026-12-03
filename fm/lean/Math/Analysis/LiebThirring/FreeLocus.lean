@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.InitialOrbit
+import Analysis.LiebThirring.InitialOrbit
 
 namespace OAI
 

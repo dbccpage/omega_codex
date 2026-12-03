@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.SignedPermutationMatrices
+import NumberTheory.ArithmeticGroups.Lattices.SignedPermutationMatrices
 
 /-! # Permutation Matrix Units -/
 

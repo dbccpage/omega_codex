@@ -1,4 +1,4 @@
-import probability.localization.Termination
+import Probability.Localization.Termination
 
 namespace OAI
 

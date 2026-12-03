@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.CanonicalDualGroup
-import algebraic_geometry.picard.homomorphisms.DualFrobenius
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualGroup
+import AlgebraicGeometry.Picard.Homomorphisms.DualFrobenius
 
 /-! # Polarization -/
 

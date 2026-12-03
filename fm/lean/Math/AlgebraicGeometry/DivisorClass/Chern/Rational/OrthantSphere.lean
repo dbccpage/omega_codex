@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.SphereAssemblyChains
-import algebraic_geometry.divisor_class.chern.OrthantSmallComparison
-import algebraic_geometry.divisor_class.chern.rational.ChainRepresentatives
-import algebraic_geometry.divisor_class.chern.ProductDoubleBoundary
+import AlgebraicGeometry.DivisorClass.Chern.SphereAssemblyChains
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSmallComparison
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ChainRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.ProductDoubleBoundary
 
 /-! # Orthant Sphere -/
 

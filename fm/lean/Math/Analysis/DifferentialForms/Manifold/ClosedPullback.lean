@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ManifoldDeRhamPullback
-import analysis.differential_forms.manifold.ClassRepresentatives
+import Analysis.DifferentialForms.Manifold.ManifoldDeRhamPullback
+import Analysis.DifferentialForms.Manifold.ClassRepresentatives
 
 /-! # Closed Pullback -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.BridgeResidual
-import analysis.hard_sphere.comparison.PiAC
+import Analysis.HardSphere.Bridges.BridgeResidual
+import Analysis.HardSphere.Comparison.PiAC
 
 namespace OAI
 

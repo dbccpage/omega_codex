@@ -1,4 +1,4 @@
-import hierarchy.Models
+import Hierarchy.Models
 
 namespace OAI
 /-! # Uniform rescaling of variables in an affine branching program

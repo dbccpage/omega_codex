@@ -1,5 +1,5 @@
-import combinatorics.clique_free.Lottery
-import combinatorics.clique_free.Optimizer
+import Combinatorics.CliqueFree.Lottery
+import Combinatorics.CliqueFree.Optimizer
 
 namespace OAI
 

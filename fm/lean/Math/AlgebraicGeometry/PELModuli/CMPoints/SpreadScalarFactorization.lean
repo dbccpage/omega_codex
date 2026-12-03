@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.SpreadFactorArrows
-import algebraic_geometry.pel_moduli.cm_points.ScalarFactorTransport
+import AlgebraicGeometry.PELModuli.CMPoints.SpreadFactorArrows
+import AlgebraicGeometry.PELModuli.CMPoints.ScalarFactorTransport
 
 /-! # Spread Scalar Factorization -/
 

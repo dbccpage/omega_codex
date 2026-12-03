@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.SamplingRankProjectedContainment
+import Combinatorics.Progressions.Sampling.SamplingRankProjectedContainment
 
 namespace OAI
 

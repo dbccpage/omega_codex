@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.UnconditionedCollisionWidthLogBudget
-import combinatorics.progressions.estimates.CanonicalUnconditionedScalarTransfer
+import Combinatorics.Progressions.Dynamics.UnconditionedCollisionWidthLogBudget
+import Combinatorics.Progressions.Estimates.CanonicalUnconditionedScalarTransfer
 
 namespace OAI
 

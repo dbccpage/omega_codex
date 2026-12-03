@@ -1,4 +1,4 @@
-import analysis.steinitz.Correlation
+import Analysis.Steinitz.Correlation
 
 namespace OAI
 

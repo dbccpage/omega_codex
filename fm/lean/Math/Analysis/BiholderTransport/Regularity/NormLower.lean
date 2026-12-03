@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.QuantitativeDividedAction
-import analysis.biholder_transport.coordinates.JoiningCoordinates
-import analysis.biholder_transport.coordinates.FixedJoinSmooth
-import analysis.biholder_transport.coordinates.FixedJoinDifference
+import Analysis.BiholderTransport.CostGeometry.QuantitativeDividedAction
+import Analysis.BiholderTransport.Coordinates.JoiningCoordinates
+import Analysis.BiholderTransport.Coordinates.FixedJoinSmooth
+import Analysis.BiholderTransport.Coordinates.FixedJoinDifference
 
 namespace OAI
 

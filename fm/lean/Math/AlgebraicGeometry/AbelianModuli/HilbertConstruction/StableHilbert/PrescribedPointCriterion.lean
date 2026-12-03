@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelMonomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.PrescribedCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntrinsicTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelMonomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.PrescribedCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicTransport
 
 /-! # Prescribed Point Criterion -/
 

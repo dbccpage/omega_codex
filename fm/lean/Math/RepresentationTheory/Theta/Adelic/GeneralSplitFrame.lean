@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.GeneralSplitAction
+import RepresentationTheory.Theta.Adelic.GeneralSplitAction
 
 /-! # General Split Frame -/
 

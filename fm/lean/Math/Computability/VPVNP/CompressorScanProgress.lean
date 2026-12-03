@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshStageFrame
-import computability.vpvnp.CompressorSourceOnline
+import Computability.VPVNP.CompressorRefreshStageFrame
+import Computability.VPVNP.CompressorSourceOnline
 
 /-!
 # Scheduler guard progress of a finite ordinal scan

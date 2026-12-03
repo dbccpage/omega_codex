@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.NormalPrincipalRegular
-import algebraic_geometry.intersection_theory.projection_formula.WeightedDivisorEuler
-import algebraic_geometry.intersection_theory.projection_formula.regular.LocalTwoBound
-import algebraic_geometry.intersection_theory.projection_formula.local.PrincipalLeft
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalPrincipalRegular
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.WeightedDivisorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.LocalTwoBound
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.PrincipalLeft
 
 /-! # Normal Surface Order Sum -/
 

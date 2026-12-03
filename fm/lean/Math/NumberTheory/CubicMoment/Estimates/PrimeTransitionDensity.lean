@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SinglePrimeTransitionInput
-import number_theory.cubic_moment.decomposition.PrimeProductSharpMoments
+import NumberTheory.CubicMoment.Estimates.SinglePrimeTransitionInput
+import NumberTheory.CubicMoment.Decomposition.PrimeProductSharpMoments
 
 namespace OAI
 

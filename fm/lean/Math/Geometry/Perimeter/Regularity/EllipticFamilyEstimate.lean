@@ -1,7 +1,7 @@
-import geometry.perimeter.regularity.EllipticCutoffEnergy
-import geometry.perimeter.regularity.EllipticUniformGradient
-import geometry.perimeter.regularity.EllipticC1Limit
-import geometry.perimeter.regularity.GeometricHolder
+import Geometry.Perimeter.Regularity.EllipticCutoffEnergy
+import Geometry.Perimeter.Regularity.EllipticUniformGradient
+import Geometry.Perimeter.Regularity.EllipticC1Limit
+import Geometry.Perimeter.Regularity.GeometricHolder
 
 namespace OAI
 

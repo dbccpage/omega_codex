@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionRegionChildAssembly
+import Analysis.RieszRectifiability.Projections.ProjectionRegionChildAssembly
 
 namespace OAI
 

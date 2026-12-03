@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstructedHistoryGuards
-import number_theory.ostmann.construction.DyadicGuardedGraph
+import NumberTheory.Ostmann.Construction.ConstructedHistoryGuards
+import NumberTheory.Ostmann.Construction.DyadicGuardedGraph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.TagCutoffSeparation
+import NumberTheory.Jacobsthal.Paths.TagCutoffSeparation
 
 namespace OAI
 

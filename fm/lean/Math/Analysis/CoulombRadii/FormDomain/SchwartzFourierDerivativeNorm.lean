@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.PacketStateL2Norm
-import analysis.coulomb_radii.form_domain.L2MultiplierDistribution
+import Analysis.CoulombRadii.FormDomain.PacketStateL2Norm
+import Analysis.CoulombRadii.FormDomain.L2MultiplierDistribution
 
 namespace OAI
 

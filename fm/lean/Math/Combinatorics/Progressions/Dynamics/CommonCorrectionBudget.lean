@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CocycleHorizontalNormalization
+import Combinatorics.Progressions.Estimates.CocycleHorizontalNormalization
 
 namespace OAI
 

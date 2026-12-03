@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterPicardBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterPicardBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
 
 /-! # Character Point Base Change -/
 

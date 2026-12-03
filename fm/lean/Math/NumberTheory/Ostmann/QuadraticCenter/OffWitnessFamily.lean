@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.SmallKernelFamily
+import NumberTheory.Ostmann.QuadraticCenter.SmallKernelFamily
 
 namespace OAI
 

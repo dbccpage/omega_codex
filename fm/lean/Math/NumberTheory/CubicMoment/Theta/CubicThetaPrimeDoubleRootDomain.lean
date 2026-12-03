@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteCoverIntegral
-import number_theory.cubic_moment.theta.CubicThetaPrimeDoubleRootWeylSections
-import number_theory.cubic_moment.theta.CubicThetaPrimeDoubleRootAutomorphism
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteCoverIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDoubleRootWeylSections
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDoubleRootAutomorphism
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.CoulombTransfer
-import analysis.coulomb_radii.packets.FineNear
+import Analysis.CoulombRadii.FieldAnalysis.CoulombTransfer
+import Analysis.CoulombRadii.Packets.FineNear
 
 namespace OAI
 

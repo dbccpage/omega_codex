@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.RefreshGuard
-import computability.vpvnp.PairRefreshTraversalMapBody
+import Computability.MultitapeWeakETH.RefreshGuard
+import Computability.VPVNP.PairRefreshTraversalMapBody
 
 /-! # The complete local refresh action on independent bit tapes -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ArbitraryCechDescent
-import algebraic_geometry.divisor_class.chern.intrinsic.DescentCohomology
+import AlgebraicGeometry.DivisorClass.Chern.ArbitraryCechDescent
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.DescentCohomology
 
 /-! # Betti Sheaf Compatibility -/
 

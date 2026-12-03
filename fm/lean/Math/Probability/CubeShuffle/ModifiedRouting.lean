@@ -1,4 +1,4 @@
-import probability.cube_shuffle.DensityMoments
+import Probability.CubeShuffle.DensityMoments
 
 namespace OAI
 

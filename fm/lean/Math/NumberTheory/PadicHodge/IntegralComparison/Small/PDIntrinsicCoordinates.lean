@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineCounit
-import number_theory.padic_hodge.integral_comparison.small.PDComplexCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineCounit
+import NumberTheory.PadicHodge.IntegralComparison.Small.PDComplexCoordinates
 
 /-! # PD Intrinsic Coordinates -/
 

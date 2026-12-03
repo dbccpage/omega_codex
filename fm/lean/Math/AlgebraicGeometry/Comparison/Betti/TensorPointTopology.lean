@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.Topology.Algebra.Ring.Basic
 

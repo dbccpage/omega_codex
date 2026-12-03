@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FunctionAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SurjectiveRepresentationSmoothness
-import representation_theory.theta.adelic.Data
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FunctionAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SurjectiveRepresentationSmoothness
+import RepresentationTheory.Theta.Adelic.Data
 
 /-! # Theta Finite Function Action -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.proper.ChowNe
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowNe
 
 /-! # Dimension Pushforward Bound -/
 

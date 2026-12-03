@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularGaussTail
-import number_theory.cubic_moment.theta.CubicThetaUpperLowTailUniform
-import number_theory.cubic_moment.theta.CubicThetaOrdinaryTail
+import NumberTheory.CubicMoment.Angular.AngularGaussTail
+import NumberTheory.CubicMoment.Theta.CubicThetaUpperLowTailUniform
+import NumberTheory.CubicMoment.Theta.CubicThetaOrdinaryTail
 
 namespace OAI
 

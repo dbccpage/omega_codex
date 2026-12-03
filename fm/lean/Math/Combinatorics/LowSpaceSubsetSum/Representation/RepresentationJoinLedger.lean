@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationQueryBound
-import combinatorics.low_space_subset_sum.compression.CompressionTrialLedger
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationQueryBound
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionTrialLedger
 
 namespace OAI
 

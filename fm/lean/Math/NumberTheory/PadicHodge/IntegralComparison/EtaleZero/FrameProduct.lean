@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.FrameProductLift
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.FrameProductLift
 
 /-! # Frame Product -/
 

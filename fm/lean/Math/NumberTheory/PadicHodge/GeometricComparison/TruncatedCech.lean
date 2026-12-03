@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.finite.AffineCechAcyclic
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Functor
-import algebraic_geometry.crystalline.cohomology.HodgeFiltrationD
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineCechAcyclic
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeFiltrationD
 
 /-! # Truncated Cech -/
 

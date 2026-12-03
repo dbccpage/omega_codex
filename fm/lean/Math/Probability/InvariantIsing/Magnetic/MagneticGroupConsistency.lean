@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticGroupAverage
-import probability.invariant_ising.magnetic.MagneticBlockPathConvergence
+import Probability.InvariantIsing.Magnetic.MagneticGroupAverage
+import Probability.InvariantIsing.Magnetic.MagneticBlockPathConvergence
 
 namespace OAI
 

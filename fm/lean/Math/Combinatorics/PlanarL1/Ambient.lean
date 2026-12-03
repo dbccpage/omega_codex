@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.OrderedState
-import combinatorics.planar_l1.Increments
+import Combinatorics.PlanarL1.OrderedState
+import Combinatorics.PlanarL1.Increments
 
 namespace OAI
 

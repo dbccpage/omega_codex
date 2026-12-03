@@ -1,5 +1,5 @@
-import dynamics.three_torus.Cutoffs
-import dynamics.three_torus.NeutralSupport
+import Dynamics.ThreeTorus.Cutoffs
+import Dynamics.ThreeTorus.NeutralSupport
 
 namespace OAI
 

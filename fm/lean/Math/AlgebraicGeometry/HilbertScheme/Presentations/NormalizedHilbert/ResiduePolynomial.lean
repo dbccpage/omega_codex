@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.FieldPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.affine.HomogeneousCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.FieldPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.HomogeneousCoordinateBaseChange
 
 /-! # Residue Polynomial -/
 

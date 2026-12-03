@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.Compiler
+import Analysis.PeriodicLattice.Compiler
 
 namespace OAI
 

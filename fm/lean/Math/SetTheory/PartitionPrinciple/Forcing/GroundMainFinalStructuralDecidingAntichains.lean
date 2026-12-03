@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralFinalRefinements
-import set_theory.partition_principle.transfinite.GroundMainFinalStructuralSizeFamilies
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralFinalRefinements
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainFinalStructuralSizeFamilies
 
 namespace OAI
 

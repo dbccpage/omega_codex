@@ -1,6 +1,6 @@
-import computability.vpvnp.CursorBranchCommunication
-import computability.vpvnp.PairShrinkRoleChild
-import computability.vpvnp.PairSimulationAssembly
+import Computability.VPVNP.CursorBranchCommunication
+import Computability.VPVNP.PairShrinkRoleChild
+import Computability.VPVNP.PairSimulationAssembly
 
 /-! # Bounds on the selected shrinking child arguments
 

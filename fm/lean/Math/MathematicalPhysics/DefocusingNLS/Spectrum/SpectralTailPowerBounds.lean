@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralParameterShearLogJets
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailEulerPhysical
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingEstimates
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralParameterShearLogJets
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailEulerPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingEstimates
 
 namespace OAI
 

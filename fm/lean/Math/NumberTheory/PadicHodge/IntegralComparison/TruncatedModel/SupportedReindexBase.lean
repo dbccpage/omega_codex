@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedReindexGeometry
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechCoefficientReindex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedReindexGeometry
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechCoefficientReindex
 
 /-! # Supported Reindex Base -/
 

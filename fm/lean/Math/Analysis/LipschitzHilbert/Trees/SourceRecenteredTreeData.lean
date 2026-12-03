@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceRecenterTransport
+import Analysis.LipschitzHilbert.Trees.SourceRecenterTransport
 
 namespace OAI
 

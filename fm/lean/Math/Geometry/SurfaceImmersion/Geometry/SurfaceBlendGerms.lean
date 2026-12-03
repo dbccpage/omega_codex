@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SurfaceTimeBlend
+import Geometry.SurfaceImmersion.Geometry.SurfaceTimeBlend
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.Complexification
-import representation_theory.hecke.radial_dilation.RationalCoordinates
+import RepresentationTheory.Hecke.RadialDilation.Complexification
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
 
 /-! # Split Scalar Coordinates -/
 

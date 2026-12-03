@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CappedBilinearError
+import Analysis.RieszRectifiability.Kernel.CappedBilinearError
 
 namespace OAI
 

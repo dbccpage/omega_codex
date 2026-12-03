@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.FactorizedAngularState
+import MeasureTheory.Falconer.Angular.FactorizedAngularState
 
 namespace OAI
 

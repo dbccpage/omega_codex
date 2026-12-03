@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.HomogeneousPicardEvaluation
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.HomogeneousPicardEvaluation
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
 
 /-! # Poincare Class -/
 

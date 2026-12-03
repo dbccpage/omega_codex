@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.DFinsupp
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.foundations.RecursiveSpaces
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaces
 
 namespace OAI
 

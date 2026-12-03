@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularSquarefreeMomentTransfer
-import number_theory.cubic_moment.angular.AngularCommonPrimeIndicatorExponents
+import NumberTheory.CubicMoment.Angular.AngularSquarefreeMomentTransfer
+import NumberTheory.CubicMoment.Angular.AngularCommonPrimeIndicatorExponents
 
 namespace OAI
 

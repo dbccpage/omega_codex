@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ClosedCarrierCenters
-import algebraic_geometry.resolution.blowups.blowup.ClosedMap
-import algebraic_geometry.resolution.blowups.affine.ControlledIdealNaturality
-import algebraic_geometry.resolution.blowups.HypersurfaceBlowupKernel
+import AlgebraicGeometry.Resolution.Blowups.ClosedCarrierCenters
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ClosedMap
+import AlgebraicGeometry.Resolution.Blowups.Affine.ControlledIdealNaturality
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceBlowupKernel
 
 /-! # Blowup Kernel Sheaf -/
 

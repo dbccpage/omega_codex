@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.BaseChangeFunctionSheaf
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalFunctions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.BaseChangeFunctionSheaf
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalFunctions
 
 /-! # Universal Functions -/
 

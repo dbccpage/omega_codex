@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.TracePastSupport
-import probability.sle_gauge.BrownianGerm
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.TracePastSupport
+import Probability.SLEGauge.BrownianGerm
 
 namespace OAI
 

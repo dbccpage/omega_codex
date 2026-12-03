@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.UniformCycleMoments
+import NumberTheory.Jacobsthal.Renewal.UniformCycleMoments
 
 namespace OAI
 

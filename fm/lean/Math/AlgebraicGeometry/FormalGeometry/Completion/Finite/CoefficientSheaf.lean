@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientTopology
-import algebraic_geometry.formal_geometry.completion.CohomologyPullback
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientTopology
+import AlgebraicGeometry.FormalGeometry.Completion.CohomologyPullback
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 

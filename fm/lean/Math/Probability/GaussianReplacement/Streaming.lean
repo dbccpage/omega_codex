@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.SamplingLaw
+import Probability.GaussianReplacement.SamplingLaw
 
 namespace OAI
 

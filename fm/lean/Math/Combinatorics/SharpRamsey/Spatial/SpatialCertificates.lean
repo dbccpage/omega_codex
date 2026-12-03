@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialRow
+import Combinatorics.SharpRamsey.Spatial.SpatialRow
 
 namespace OAI
 

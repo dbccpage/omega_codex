@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.AffineBubble
+import Geometry.BallPacking.Necessity.AffineBubble
 
 namespace OAI
 

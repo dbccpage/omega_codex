@@ -1,5 +1,5 @@
-import probability.sle.geometry.RestartConformalRadius
-import probability.sle.loewner.ActualRadiusStops
+import Probability.SLE.Geometry.RestartConformalRadius
+import Probability.SLE.Loewner.ActualRadiusStops
 
 namespace OAI
 

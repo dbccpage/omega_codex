@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarNonporousPowers
+import MeasureTheory.Falconer.Estimates.ScalarNonporousPowers
 
 namespace OAI
 

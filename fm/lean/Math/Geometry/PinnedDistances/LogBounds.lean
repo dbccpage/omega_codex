@@ -1,4 +1,4 @@
-import geometry.pinned_distances.WeightedSelection
+import Geometry.PinnedDistances.WeightedSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPaidResetRecorded
-import hierarchy.DescentPaidResetBankSites
-import hierarchy.DescentResetHeaderPlacement
+import Hierarchy.DescentPaidResetRecorded
+import Hierarchy.DescentPaidResetBankSites
+import Hierarchy.DescentResetHeaderPlacement
 
 namespace OAI
 /-! # The reset resident funding source in the coordinates of the next chooser -/

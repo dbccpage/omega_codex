@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FiniteTripleCounting
+import MeasureTheory.Falconer.Estimates.FiniteTripleCounting
 
 namespace OAI
 

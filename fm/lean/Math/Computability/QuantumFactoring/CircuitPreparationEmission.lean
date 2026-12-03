@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.CircuitFinalEmission
+import Computability.QuantumFactoring.CircuitFinalEmission
 
 namespace OAI
 

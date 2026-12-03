@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalPrefixFinishCalibration
 
 /-! # Scalar widths of the installed signed control table -/
 

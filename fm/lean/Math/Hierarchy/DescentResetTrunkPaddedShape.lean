@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkShapeRead
-import hierarchy.DescentResetWindowEmittedSources
-import hierarchy.DescentResetPeerUnionRAM
+import Hierarchy.DescentResetTrunkShapeRead
+import Hierarchy.DescentResetWindowEmittedSources
+import Hierarchy.DescentResetPeerUnionRAM
 
 namespace OAI
 /-! # Raw pointers and signed class ranks under any physical old-host padding -/

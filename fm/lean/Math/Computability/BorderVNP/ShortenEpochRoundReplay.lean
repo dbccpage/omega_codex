@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochRoundTrackedRecords
+import Computability.BorderVNP.ShortenEpochRoundTrackedRecords
 
 /-!
 # Replaying the per-tile bound with arbitrary actual input records

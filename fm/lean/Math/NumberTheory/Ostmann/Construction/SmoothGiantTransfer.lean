@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingGiantTransfer
-import number_theory.ostmann.construction.SmoothGiantPrior
+import NumberTheory.Ostmann.Arithmetic.MovingGiantTransfer
+import NumberTheory.Ostmann.Construction.SmoothGiantPrior
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.Sieves
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Adjunction
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Covers
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.Sieves
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Adjunction
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Covers
 import Mathlib.CategoryTheory.Sites.CoverLifting
 import Mathlib.CategoryTheory.Sites.InducedTopology
 

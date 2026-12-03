@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SmoothLieExponential
-import group_theory.polycyclic_recognition.geometry.SmoothIntegralCurve
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothLieExponential
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothIntegralCurve
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntersectionRecoveryNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.DiagramComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntersectionRecoveryNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.DiagramComparison
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Equifibered
 
 /-! # Intersection Recovery Transformation -/

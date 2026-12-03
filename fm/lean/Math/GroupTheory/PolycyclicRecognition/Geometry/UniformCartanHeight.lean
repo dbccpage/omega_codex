@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanChosenSamplingHeight
-import group_theory.polycyclic_recognition.geometry.CartanNontrivialHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanChosenSamplingHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNontrivialHeight
 
 namespace OAI
 

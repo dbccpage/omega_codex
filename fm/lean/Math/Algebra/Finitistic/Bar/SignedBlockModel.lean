@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.MultibarDecomposition
+import Algebra.Finitistic.Bar.MultibarDecomposition
 import Mathlib.Data.Fintype.Vector
 
 namespace OAI

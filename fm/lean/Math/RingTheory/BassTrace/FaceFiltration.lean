@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.ZeroStrata
+import RingTheory.BassTrace.ZeroStrata
 
 namespace OAI
 

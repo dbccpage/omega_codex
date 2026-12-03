@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedNormSection
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.ProductPullbacks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedNormSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.ProductPullbacks
 
 /-! # Norm Section Line Isomorphism -/
 

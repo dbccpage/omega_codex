@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteGuardColumns
-import computability.border_vnp.DiagonalSignedFragmentPublication
-import computability.border_vnp.FragmentRowsPublishedStream
+import Computability.BorderVNP.CubeRouteGuardColumns
+import Computability.BorderVNP.DiagonalSignedFragmentPublication
+import Computability.BorderVNP.FragmentRowsPublishedStream
 
 /-! # The compacted delivery list in the returned signed fragment memory -/
 

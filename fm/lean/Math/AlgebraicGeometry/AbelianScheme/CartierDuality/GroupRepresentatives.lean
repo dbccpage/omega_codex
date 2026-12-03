@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroupSheaf
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentabilityDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroupSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentabilityDescent
 
 /-! # Group Representatives -/
 

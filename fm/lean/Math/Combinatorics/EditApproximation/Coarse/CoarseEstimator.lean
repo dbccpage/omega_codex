@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseSeed
-import combinatorics.edit_approximation.geometry.Seed
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseSeed
+import Combinatorics.EditApproximation.Geometry.Seed
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

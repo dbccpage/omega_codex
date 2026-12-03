@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalOrderNetworks
+import Computability.QuantumFactoring.PhysicalOrderNetworks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.calculus.current.NormBounds
+import Analysis.Calculus.Current.NormBounds
 
 /-! The source's lateral boundary is separated from all small-cap velocities. -/
 

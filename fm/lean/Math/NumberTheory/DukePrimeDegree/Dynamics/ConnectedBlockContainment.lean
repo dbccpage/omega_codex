@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.GenericBlockOrbit
+import NumberTheory.DukePrimeDegree.Dynamics.GenericBlockOrbit
 import Mathlib.Topology.Algebra.OpenSubgroup
 
 namespace OAI

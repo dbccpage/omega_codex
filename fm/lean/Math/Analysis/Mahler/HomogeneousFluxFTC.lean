@@ -1,4 +1,4 @@
-import analysis.mahler.HomogeneousFluxDifferentiation
+import Analysis.Mahler.HomogeneousFluxDifferentiation
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

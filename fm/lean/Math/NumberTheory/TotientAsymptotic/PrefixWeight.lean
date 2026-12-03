@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrefixReciprocals
-import number_theory.totient_asymptotic.WeightedFiber
+import NumberTheory.TotientAsymptotic.PrefixReciprocals
+import NumberTheory.TotientAsymptotic.WeightedFiber
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedDirichlet
-import number_theory.cubic_moment.estimates.ThetaUpperVerticalBound
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedDirichlet
+import NumberTheory.CubicMoment.Estimates.ThetaUpperVerticalBound
 
 namespace OAI
 

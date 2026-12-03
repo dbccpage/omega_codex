@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.MatrixExtension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TensorRepresentatives
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.MatrixExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TensorRepresentatives
 
 /-! # Rational Position Coordinates -/
 

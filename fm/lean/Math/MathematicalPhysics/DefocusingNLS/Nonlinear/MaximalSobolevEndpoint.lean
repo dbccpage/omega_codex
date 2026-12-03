@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.MaximalSobolevFlow
-import mathematical_physics.defocusing_nls.linear.SchrodingerNonlinearEquation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.MaximalSobolevFlow
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerNonlinearEquation
 
 namespace OAI
 

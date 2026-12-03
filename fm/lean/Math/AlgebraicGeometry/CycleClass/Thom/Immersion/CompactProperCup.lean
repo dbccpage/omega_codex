@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.ProperCompactSupport
-import algebraic_geometry.cycle_class.thom.immersion.GlobalSupportedCup
-import algebraic_geometry.hodge_conjecture.degree_two.CompactPointNaturality
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.ProperCompactSupport
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GlobalSupportedCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactPointNaturality
 
 /-! # Compact Proper Cup -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyProductPathBound
-import probability.free_ising.trees.CoupledPathDrift
+import Probability.FreeIsing.Ising.CopyProductPathBound
+import Probability.FreeIsing.Trees.CoupledPathDrift
 
 namespace OAI
 

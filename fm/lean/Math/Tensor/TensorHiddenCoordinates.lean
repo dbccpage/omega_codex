@@ -1,4 +1,4 @@
-import tensor.TensorPartialTranspose
+import Tensor.TensorPartialTranspose
 
 /-! A doubled positive carrier with independent preparations, product tests and
 reversible matrix operations. Product tests forget the summand flag, so this

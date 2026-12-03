@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceCounterpartValue
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedReindex
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceCounterpartValue
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedReindex
 
 namespace OAI
 

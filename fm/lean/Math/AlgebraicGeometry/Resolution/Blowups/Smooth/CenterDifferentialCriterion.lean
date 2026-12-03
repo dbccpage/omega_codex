@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterPointedFrame
-import algebraic_geometry.resolution.blowups.pointed.FlatContainment
-import algebraic_geometry.resolution.blowups.relative.EulerOrderCriterion
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.Pointed.FlatContainment
+import AlgebraicGeometry.Resolution.Blowups.Relative.EulerOrderCriterion
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
 
 /-! # Center Differential Criterion -/
 

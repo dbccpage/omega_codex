@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.EnergyAsymptotic
-import linear_algebra.spectral_books.EnergyPartition
-import linear_algebra.spectral_books.EnergyTails
-import linear_algebra.spectral_books.EnergyWindow
+import LinearAlgebra.SpectralBooks.EnergyAsymptotic
+import LinearAlgebra.SpectralBooks.EnergyPartition
+import LinearAlgebra.SpectralBooks.EnergyTails
+import LinearAlgebra.SpectralBooks.EnergyWindow
 
 /-! # Asymptotic count of fermionic states
 

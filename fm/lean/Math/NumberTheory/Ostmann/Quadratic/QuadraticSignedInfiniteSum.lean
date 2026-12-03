@@ -1,5 +1,5 @@
 import Mathlib.Topology.Algebra.InfiniteSum.Constructions
-import number_theory.ostmann.quadratic.QuadraticSignedFrequencyBijection
+import NumberTheory.Ostmann.Quadratic.QuadraticSignedFrequencyBijection
 
 namespace OAI
 

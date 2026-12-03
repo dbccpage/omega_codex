@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.FourierProduct
-import analysis.fourier.restriction.sparse.Kernel
-import analysis.fourier.restriction.Translations
+import Analysis.Fourier.Restriction.FourierProduct
+import Analysis.Fourier.Restriction.Sparse.Kernel
+import Analysis.Fourier.Restriction.Translations
 
 open OAI.Analysis.Fourier.Wave
 

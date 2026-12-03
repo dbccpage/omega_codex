@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.Model
+import InformationTheory.QuantumCircuit.Model
 
 namespace OAI
 

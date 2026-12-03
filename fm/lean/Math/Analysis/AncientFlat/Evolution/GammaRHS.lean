@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.PairClassical
-import analysis.ancient_flat.evolution.GammaRowIntegral
+import Analysis.AncientFlat.Evolution.PairClassical
+import Analysis.AncientFlat.Evolution.GammaRowIntegral
 
 namespace OAI
 noncomputable section

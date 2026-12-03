@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RelativeHaarExpectation
+import Analysis.KadisonKastler.RelativeHaarExpectation
 
 namespace OAI
 

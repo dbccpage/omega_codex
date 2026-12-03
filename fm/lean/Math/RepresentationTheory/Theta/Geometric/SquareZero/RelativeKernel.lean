@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.square_zero.SchemeFactorization
-import representation_theory.theta.geometric.square_zero.ParameterSeparation
+import RepresentationTheory.Theta.Geometric.SquareZero.SchemeFactorization
+import RepresentationTheory.Theta.Geometric.SquareZero.ParameterSeparation
 
 /-! # Relative Kernel -/
 

@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.ModOneCharacter
-import number_theory.ordinary_correlations.absolute_defect.Line
-import number_theory.ordinary_correlations.absolute_defect.ContinuousOnShiftRpow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ModOneCharacter
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Line
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ContinuousOnShiftRpow
 
 namespace OAI
 

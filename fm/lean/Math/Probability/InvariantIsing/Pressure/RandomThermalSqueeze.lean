@@ -1,5 +1,5 @@
-import probability.invariant_ising.pressure.RandomUniformIntegrability
-import probability.invariant_ising.pressure.ThermalLimitSqueeze
+import Probability.InvariantIsing.Pressure.RandomUniformIntegrability
+import Probability.InvariantIsing.Pressure.ThermalLimitSqueeze
 
 namespace OAI
 

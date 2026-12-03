@@ -1,7 +1,7 @@
-import hierarchy.DescentDepotPage
-import hierarchy.DescentTerminalChipBootPins
-import hierarchy.DescentExteriorShelf
-import hierarchy.DescentTerminalPlacedCapacity
+import Hierarchy.DescentDepotPage
+import Hierarchy.DescentTerminalChipBootPins
+import Hierarchy.DescentExteriorShelf
+import Hierarchy.DescentTerminalPlacedCapacity
 
 namespace OAI
 /-! # Physical bounds for the four original data columns and six immutable chip tables -/

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPruneCost
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
 import Mathlib.Data.Fintype.Sigma
 
 /-! # Computing all pruned tables of a patch

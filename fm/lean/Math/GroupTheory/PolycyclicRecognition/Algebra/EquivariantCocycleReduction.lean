@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FactorSystemCocycleReduction
-import group_theory.polycyclic_recognition.algebra.FactorSystemSymmetry
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemCocycleReduction
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemSymmetry
 
 namespace OAI
 

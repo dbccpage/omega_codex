@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingProgramInput
-import algorithms.subexponential_sat.SubexpMainPackingPorts
-import algorithms.subexponential_sat.SubexpPreparedSetupBounds
-import algorithms.subexponential_sat.RegisterResetProgram
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingProgramInput
+import Algorithms.SubexponentialSAT.SubexpMainPackingPorts
+import Algorithms.SubexponentialSAT.SubexpPreparedSetupBounds
+import Algorithms.SubexponentialSAT.RegisterResetProgram
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

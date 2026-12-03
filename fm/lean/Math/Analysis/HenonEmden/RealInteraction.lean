@@ -1,4 +1,4 @@
-import analysis.henon_emden.FarLocalization
+import Analysis.HenonEmden.FarLocalization
 
 namespace OAI
 

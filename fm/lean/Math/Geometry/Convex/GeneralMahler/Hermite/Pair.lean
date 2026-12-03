@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.hermite.Gradient
+import Geometry.Convex.GeneralMahler.Hermite.Gradient
 
 namespace OAI
 /-! Parseval identities for finite-dimensional Gaussian fields and bilinear pairings. -/

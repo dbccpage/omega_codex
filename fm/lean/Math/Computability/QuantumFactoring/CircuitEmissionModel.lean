@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.RegisterCircuit
-import computability.quantum_factoring.BitStackListCode
-import computability.quantum_factoring.BitStackNaturals
+import Computability.QuantumFactoring.RegisterCircuit
+import Computability.QuantumFactoring.BitStackListCode
+import Computability.QuantumFactoring.BitStackNaturals
 
 namespace OAI
 

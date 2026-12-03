@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalAdmittedReturnedOwner
+import Computability.BorderVNP.DiagonalAdmittedReturnedOwner
 
 /-! # The full original writer and its observed ownership scan -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AbelianLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.MarkedUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AbelianLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.MarkedUniqueness
 
 /-! # Level Recovery -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.BulkAnnealedTangent
-import probability.perceptron.cavity.BulkPairLaw
-import probability.perceptron.interpolation.AnnealedMarkedReplica
+import Probability.Perceptron.Cavity.BulkAnnealedTangent
+import Probability.Perceptron.Cavity.BulkPairLaw
+import Probability.Perceptron.Interpolation.AnnealedMarkedReplica
 
 namespace OAI
 

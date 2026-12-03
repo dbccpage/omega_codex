@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_corridor.BridgeFiniteness
-import combinatorics.polynomial_vacuum.bridge.BridgeTailTarget
+import Combinatorics.HoneycombCorridor.BridgeFiniteness
+import Combinatorics.PolynomialVacuum.Bridge.BridgeTailTarget
 
 namespace OAI
 

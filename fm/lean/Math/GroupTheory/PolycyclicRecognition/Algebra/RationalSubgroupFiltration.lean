@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentConjugationWords
-import group_theory.polycyclic_recognition.algebra.ActionDepth
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentConjugationWords
+import GroupTheory.PolycyclicRecognition.Algebra.ActionDepth
 
 namespace OAI
 

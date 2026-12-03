@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSelectedPayloadHistory
-import computability.vpvnp.CompressorCurrentGraph
-import computability.vpvnp.CompressorBlockLevelFit
+import Computability.VPVNP.CompressorSelectedPayloadHistory
+import Computability.VPVNP.CompressorCurrentGraph
+import Computability.VPVNP.CompressorBlockLevelFit
 
 /-!
 # Native refresh records retained by the selected history

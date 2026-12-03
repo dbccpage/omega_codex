@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.MetricPolynomialSlowStep
-import geometry.surface_immersion.primitive.AtlasPrimitiveSeedBounds
-import geometry.surface_immersion.primitive.PrimitiveInitialFamily
+import Geometry.SurfaceImmersion.Correction.MetricPolynomialSlowStep
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveSeedBounds
+import Geometry.SurfaceImmersion.Primitive.PrimitiveInitialFamily
 
 namespace OAI
 

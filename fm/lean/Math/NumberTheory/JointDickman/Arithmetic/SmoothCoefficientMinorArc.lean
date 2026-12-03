@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ComplexPartialSummation
-import number_theory.joint_dickman.counting.MinorArcSupportWindow
+import NumberTheory.JointDickman.Amplification.ComplexPartialSummation
+import NumberTheory.JointDickman.Counting.MinorArcSupportWindow
 
 namespace OAI
 

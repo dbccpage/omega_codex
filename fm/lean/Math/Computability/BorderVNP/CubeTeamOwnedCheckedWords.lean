@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupNativeCheckedRun
-import computability.border_vnp.CubeTeamOwnedScheduledWords
+import Computability.BorderVNP.CubeGroupNativeCheckedRun
+import Computability.BorderVNP.CubeTeamOwnedScheduledWords
 
 /-! # Capacity and scanner metadata on the actual checked schedule
 

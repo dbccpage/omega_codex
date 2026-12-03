@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.Transport
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
-import algebraic_topology.de_rham.comparison.ProjectiveRationalBettiIso
+import AlgebraicGeometry.PELModuli.CMPoints.Transport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
+import AlgebraicTopology.DeRham.Comparison.ProjectiveRationalBettiIso
 
 /-! # Iso -/
 

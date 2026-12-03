@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPacketProfiles
-import computability.border_vnp.CellTypedRecordSize
+import Computability.BorderVNP.PackedBankPacketProfiles
+import Computability.BorderVNP.CellTypedRecordSize
 
 /-! # Public scalar field count per site template
 

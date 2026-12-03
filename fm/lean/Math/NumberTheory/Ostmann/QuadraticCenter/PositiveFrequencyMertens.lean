@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.HighWeightEndpoint
-import number_theory.ostmann.quadratic_center.PositiveFrequencyEnvelopeEnergy
-import number_theory.ostmann.quadratic_center.QuadraticEnergyEuler
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightEndpoint
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyEnvelopeEnergy
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyEuler
 
 namespace OAI
 

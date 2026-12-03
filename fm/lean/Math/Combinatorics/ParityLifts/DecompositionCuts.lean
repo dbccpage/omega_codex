@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.ChoiceExtraction
+import Combinatorics.ParityLifts.ChoiceExtraction
 
 namespace OAI
 

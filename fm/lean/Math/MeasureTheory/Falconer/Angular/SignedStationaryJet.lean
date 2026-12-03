@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.NormalizedStationaryJet
-import measure_theory.falconer.angular.StationaryOppositePhase
+import MeasureTheory.Falconer.Angular.NormalizedStationaryJet
+import MeasureTheory.Falconer.Angular.StationaryOppositePhase
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceJournalRows
+import ThreeFlat.Diagonal.TraceJournalRows
 
 namespace OAI
 /-! # The induction property for recovery of the selected journal -/

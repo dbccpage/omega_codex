@@ -1,4 +1,4 @@
-import analysis.naimark.Omission
+import Analysis.Naimark.Omission
 
 namespace OAI
 

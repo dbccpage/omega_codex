@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootUlrichNaturality
+import RingTheory.Multiplicity.RootUlrichNaturality
 
 namespace OAI
 

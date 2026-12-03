@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.KoszulTermIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionKoszulCoherent
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CoherentEulerBiprod
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlternatingConeSums
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.CochainEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.LineBundleEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.KoszulTermIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionKoszulCoherent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CoherentEulerBiprod
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlternatingConeSums
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.CochainEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.LineBundleEuler
 
 /-! # Koszul Euler Sums -/
 

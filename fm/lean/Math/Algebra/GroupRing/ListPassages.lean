@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.TypeWeights
-import algebra.group_ring.PathIncidences
+import Algebra.GroupRing.TypeWeights
+import Algebra.GroupRing.PathIncidences
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.bin_packing.search.SearchInitializeEncoding
+import Computability.BinPacking.Search.SearchInitializeEncoding
 
 namespace OAI
 

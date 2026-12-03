@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.LinePowerPullback
-import representation_theory.theta.geometric.LineSectionNonvanishingPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.Powers
+import RepresentationTheory.Theta.Geometric.LinePowerPullback
+import RepresentationTheory.Theta.Geometric.LineSectionNonvanishingPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.Powers
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Ample Affine Pullback -/

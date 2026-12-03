@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.ChartOverlap
-import algebraic_geometry.resolution.blowups.TransformRegularElements
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartOverlap
+import AlgebraicGeometry.Resolution.Blowups.TransformRegularElements
 
 /-! # Overlap Transitions -/
 

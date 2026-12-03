@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Reading a small nonnegative integer previously written to the persistent scalar header.
 Only arithmetic, exact comparisons, and address increments are used. -/

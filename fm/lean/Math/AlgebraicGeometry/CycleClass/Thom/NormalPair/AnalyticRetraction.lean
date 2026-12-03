@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PairSmoothSourceChart
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairSourceRetraction
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PairSmoothSourceChart
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairSourceRetraction
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
 
 /-! # Analytic Retraction -/
 

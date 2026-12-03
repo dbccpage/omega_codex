@@ -1,4 +1,4 @@
-import dynamics.standard_map.ChangeVariablesBounds
+import Dynamics.StandardMap.ChangeVariablesBounds
 
 namespace OAI
 

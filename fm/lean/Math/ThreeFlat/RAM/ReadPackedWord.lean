@@ -1,4 +1,4 @@
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.DeterministicBlock
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Nat.Bitwise

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.rectangle.folding.Transfer
-import linear_algebra.matrix_exponent.rectangle.profile.Pairing
-import linear_algebra.matrix_exponent.upper.tensor.Semiring
-import linear_algebra.matrix_exponent.rectangle.Poly
+import LinearAlgebra.MatrixExponent.Rectangle.Folding.Transfer
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Semiring
+import LinearAlgebra.MatrixExponent.Rectangle.Poly
 
 /-!
 # Graded actions on nested blocks

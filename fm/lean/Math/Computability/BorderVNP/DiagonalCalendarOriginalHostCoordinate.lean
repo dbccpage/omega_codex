@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarNativeWriterOnOriginal
-import computability.border_vnp.DiagonalRegisteredRoutedEnds
-import computability.border_vnp.DiagonalCalendarOwnedHostWordsType
+import Computability.BorderVNP.DiagonalCalendarNativeWriterOnOriginal
+import Computability.BorderVNP.DiagonalRegisteredRoutedEnds
+import Computability.BorderVNP.DiagonalCalendarOwnedHostWordsType
 
 /-! # The original host reading after recovery of the complete registered route -/
 

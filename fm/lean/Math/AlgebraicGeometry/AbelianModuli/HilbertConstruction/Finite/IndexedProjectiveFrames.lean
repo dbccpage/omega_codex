@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseFiniteProjectiveFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Normalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseFiniteProjectiveFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Normalization
 
 /-! # Indexed Projective Frames -/
 

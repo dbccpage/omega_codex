@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceCanonicalWords
-import optimization.linear_programming.compression.MinorLoadInput
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Compression.ServiceCanonicalWords
+import Optimization.LinearProgramming.Compression.MinorLoadInput
+import Optimization.LinearProgramming.OracleSpec.Compression
 import Mathlib.Data.List.OfFn
 
 namespace OAI

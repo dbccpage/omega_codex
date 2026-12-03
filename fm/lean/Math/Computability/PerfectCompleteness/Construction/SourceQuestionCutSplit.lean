@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.CutSlotOutside
-import computability.perfect_completeness.sampling.PreliminarySampler
+import Computability.PerfectCompleteness.Foundations.CutSlotOutside
+import Computability.PerfectCompleteness.Sampling.PreliminarySampler
 
 namespace OAI
 

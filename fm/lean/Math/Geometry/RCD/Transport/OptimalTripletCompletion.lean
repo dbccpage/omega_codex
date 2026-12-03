@@ -1,4 +1,4 @@
-import geometry.rcd.transport.WeightedMatchedOptimality
+import Geometry.RCD.Transport.WeightedMatchedOptimality
 
 namespace OAI
 

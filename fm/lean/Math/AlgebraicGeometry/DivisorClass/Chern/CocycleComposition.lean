@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ConnectingDerivedCocycle
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingDerivedCocycle
 
 /-! # Cocycle Composition -/
 

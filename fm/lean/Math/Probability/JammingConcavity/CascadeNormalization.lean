@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.GaussianColeHopf
+import Probability.JammingConcavity.GaussianColeHopf
 
 namespace OAI
 

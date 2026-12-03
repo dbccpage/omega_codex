@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.GammaL2Stability
+import Geometry.RCD.Sobolev.GammaL2Stability
 
 namespace OAI
 

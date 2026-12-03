@@ -1,4 +1,4 @@
-import analysis.markov_type.CoefficientSequenceOps
+import Analysis.MarkovType.CoefficientSequenceOps
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

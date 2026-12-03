@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Discrepancy
+import Analysis.RotationWeights.Discrepancy
 
 namespace OAI
 

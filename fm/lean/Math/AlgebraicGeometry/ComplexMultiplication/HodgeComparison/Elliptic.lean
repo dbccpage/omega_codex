@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.EllipticDifferenceEstimate
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EllipticDifferenceEstimate
 
 /-! # Elliptic -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisterArchiveSeedClaim
+import Hierarchy.DescentRegisterArchiveSeedClaim
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.RegisterTimeline

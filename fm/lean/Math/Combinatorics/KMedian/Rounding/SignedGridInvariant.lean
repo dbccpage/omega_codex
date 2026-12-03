@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSignedPartial
-import combinatorics.k_median.rounding.WeightedGridInvariant
+import Combinatorics.KMedian.Sparse.SparseSignedPartial
+import Combinatorics.KMedian.Rounding.WeightedGridInvariant
 
 namespace OAI
 

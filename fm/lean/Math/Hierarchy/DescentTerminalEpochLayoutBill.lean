@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalEpochHeader
-import hierarchy.DescentTerminalEpochOrders
-import hierarchy.DescentTerminalEpochCapacity
+import Hierarchy.DescentTerminalEpochHeader
+import Hierarchy.DescentTerminalEpochOrders
+import Hierarchy.DescentTerminalEpochCapacity
 
 namespace OAI
 /-! # Extent of the emitted fixed physical selector prefix on every branch -/

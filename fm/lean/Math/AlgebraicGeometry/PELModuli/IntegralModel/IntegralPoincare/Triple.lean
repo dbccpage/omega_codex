@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.Cocycle
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.ZeroTarget
-import algebraic_geometry.pel_moduli.integral_model.DescentCocycleMapCartesian
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.Cocycle
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.ZeroTarget
+import AlgebraicGeometry.PELModuli.IntegralModel.DescentCocycleMapCartesian
 
 /-! # Triple -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentPackedPayloadBudget
-import hierarchy.ProtocolRAMPortScale
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentPackedPayloadBudget
+import Hierarchy.ProtocolRAMPortScale
 
 namespace OAI
 /-! # Paying for the fixed spent-variable table with the actual final stack width -/

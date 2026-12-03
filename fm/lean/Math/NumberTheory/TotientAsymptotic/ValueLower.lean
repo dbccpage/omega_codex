@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TupleTotients
-import number_theory.totient_asymptotic.TupleCoefficient
+import NumberTheory.TotientAsymptotic.TupleTotients
+import NumberTheory.TotientAsymptotic.TupleCoefficient
 
 namespace OAI
 

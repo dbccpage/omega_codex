@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialLargePool
+import NumberTheory.DirichletL.Inversion.InitialLargePool
 
 namespace OAI
 

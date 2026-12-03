@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.CurveCartierEuler
-import algebraic_geometry.seshadri.intersection.IntersectionCurveIso
+import AlgebraicGeometry.Seshadri.Intersection.CurveCartierEuler
+import AlgebraicGeometry.Seshadri.Intersection.IntersectionCurveIso
 
 namespace OAI
 

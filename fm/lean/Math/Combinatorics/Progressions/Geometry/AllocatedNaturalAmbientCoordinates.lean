@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedProbabilityGrid
+import Combinatorics.Progressions.Sampling.AllocatedProbabilityGrid
 
 namespace OAI
 

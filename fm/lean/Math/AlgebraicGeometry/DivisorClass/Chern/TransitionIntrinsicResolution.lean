@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.TransitionCechCoordinates
-import algebraic_geometry.divisor_class.chern.cech.GlobalCoordinates
-import algebraic_geometry.divisor_class.chern.cech.DegreeOneBoundary
+import AlgebraicGeometry.DivisorClass.Chern.TransitionCechCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Cech.GlobalCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Cech.DegreeOneBoundary
 
 /-! # Transition Intrinsic Resolution -/
 

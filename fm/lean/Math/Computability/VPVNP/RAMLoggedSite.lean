@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMLoggedCall
-import computability.vpvnp.RAMSiteWork
+import Computability.VPVNP.RAMLoggedCall
+import Computability.VPVNP.RAMSiteWork
 
 /-!
 # Single-pass site loop with concrete private word work

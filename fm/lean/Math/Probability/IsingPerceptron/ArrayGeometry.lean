@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ising_perceptron.ArraySynchronization
-import probability.ising_perceptron.EnrichedGGFinite
+import Probability.IsingPerceptron.ArraySynchronization
+import Probability.IsingPerceptron.EnrichedGGFinite
 
 namespace OAI
 

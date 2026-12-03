@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualProductComparison
-import algebraic_geometry.abelian_moduli.reference_family.EtaleSplittingAt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualProductComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleSplittingAt
 
 /-! # Dual Affine Product -/
 

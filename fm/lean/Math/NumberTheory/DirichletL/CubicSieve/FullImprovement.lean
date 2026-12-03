@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.AnnularImprovement
+import NumberTheory.DirichletL.CubicSieve.AnnularImprovement
 
 namespace OAI
 

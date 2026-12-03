@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.FiniteRankPositive
-import probability.sk_gap.localization.ScalarFixedPointJoined
+import Probability.SKGap.Localization.FiniteRankPositive
+import Probability.SKGap.Localization.ScalarFixedPointJoined
 
 namespace OAI
 

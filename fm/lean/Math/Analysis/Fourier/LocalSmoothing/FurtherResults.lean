@@ -1,12 +1,12 @@
-import analysis.fourier.Main
-import analysis.fourier.dispersion.MassiveStatements
-import geometry.kakeya.quadratic.DimensionMinimum
-import geometry.kakeya.quadratic.MatrixDimension
-import analysis.pde.wave_equation.Sobolev
-import analysis.fourier.dispersion.Statements
-import geometry.nikodym.LpTransfer
-import geometry.nikodym.Hausdorff
-import measure_theory.kakeya.Minkowski
+import Analysis.Fourier.Main
+import Analysis.Fourier.Dispersion.MassiveStatements
+import Geometry.Kakeya.Quadratic.DimensionMinimum
+import Geometry.Kakeya.Quadratic.MatrixDimension
+import Analysis.PDE.WaveEquation.Sobolev
+import Analysis.Fourier.Dispersion.Statements
+import Geometry.Nikodym.LpTransfer
+import Geometry.Nikodym.Hausdorff
+import MeasureTheory.Kakeya.Minkowski
 
 open OAI.Analysis.Fourier.Wave
 

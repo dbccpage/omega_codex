@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RowPinching
-import analysis.kadison_kastler.Algebra
-import analysis.factor_generation.SpectralPinching
+import Analysis.KadisonKastler.RowPinching
+import Analysis.KadisonKastler.Algebra
+import Analysis.FactorGeneration.SpectralPinching
 
 namespace OAI
 

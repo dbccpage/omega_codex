@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
 
 namespace OAI
 

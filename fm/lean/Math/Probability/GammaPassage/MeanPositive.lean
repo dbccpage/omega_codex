@@ -1,5 +1,5 @@
-import probability.gamma_passage.PassageLowerBound
-import probability.gamma_passage.MeanLimit
+import Probability.GammaPassage.PassageLowerBound
+import Probability.GammaPassage.MeanLimit
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 

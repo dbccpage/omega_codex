@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BitStackSubtractor
+import Computability.QuantumFactoring.BitStackSubtractor
 
 namespace OAI
 

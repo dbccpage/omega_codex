@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCubeCellApproximation
+import Geometry.NodalSets.Elliptic.RealCubeCellApproximation
 
 namespace OAI
 

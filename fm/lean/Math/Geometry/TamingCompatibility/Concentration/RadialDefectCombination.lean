@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.FourthMomentKernel
-import geometry.taming_compatibility.charts.RadialUnitCoordinates
+import Geometry.TamingCompatibility.DifferentialForms.FourthMomentKernel
+import Geometry.TamingCompatibility.Charts.RadialUnitCoordinates
 
 namespace OAI
 

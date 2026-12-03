@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Group.AddCircle
 import Mathlib.Topology.Instances.AddCircle.Real
-import combinatorics.progressions.fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
 
 namespace OAI
 

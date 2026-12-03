@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.PiExtension
+import AlgebraicGeometry.Quotients.FiniteDescent.PiExtension
 
 /-! # Pi Extension Iterated -/
 

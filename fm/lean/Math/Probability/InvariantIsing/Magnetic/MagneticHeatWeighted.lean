@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticHeatSecond
-import probability.invariant_ising.magnetic.MagneticWeightedJet
-import probability.invariant_ising.magnetic.MagneticHeatInverse
+import Probability.InvariantIsing.Magnetic.MagneticHeatSecond
+import Probability.InvariantIsing.Magnetic.MagneticWeightedJet
+import Probability.InvariantIsing.Magnetic.MagneticHeatInverse
 
 namespace OAI
 

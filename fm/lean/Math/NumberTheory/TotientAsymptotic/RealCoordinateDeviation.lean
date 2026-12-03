@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CoordinateRealEndpoint
+import NumberTheory.TotientAsymptotic.CoordinateRealEndpoint
 
 namespace OAI
 

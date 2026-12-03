@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialSourceMarks
-import optimization.linear_programming.price_game.ControlTrialMarkedSchedule
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceMarks
+import Optimization.LinearProgramming.PriceGame.ControlTrialMarkedSchedule
 
 /-! Compile local facts about real source packets into an invariant of every
 word-level instruction of the physical recursive stack, on all reply histories. -/

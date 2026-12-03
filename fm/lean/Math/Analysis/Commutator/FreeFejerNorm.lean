@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeCompressionNorm
-import analysis.commutator.HankelAlgebra
-import analysis.commutator.DihedralFejer
+import Analysis.Commutator.FreeCompressionNorm
+import Analysis.Commutator.HankelAlgebra
+import Analysis.Commutator.DihedralFejer
 
 namespace OAI
 

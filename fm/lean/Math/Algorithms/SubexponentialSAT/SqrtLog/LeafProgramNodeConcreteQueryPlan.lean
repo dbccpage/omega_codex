@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcretePlan
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputAddressedProvenance
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcretePlan
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputAddressedProvenance
 
 namespace OAI.Algorithms
 

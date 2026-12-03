@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ConditionalSlopeOperator
-import analysis.lipschitz_hilbert.estimates.VariableEndpointOperator
+import Analysis.LipschitzHilbert.Estimates.ConditionalSlopeOperator
+import Analysis.LipschitzHilbert.Estimates.VariableEndpointOperator
 
 namespace OAI
 

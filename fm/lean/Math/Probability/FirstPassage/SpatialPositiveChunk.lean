@@ -1,4 +1,4 @@
-import probability.first_passage.SpatialCrossingGeometry
+import Probability.FirstPassage.SpatialCrossingGeometry
 
 namespace OAI
 

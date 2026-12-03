@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeRigidifiedOperations
-import algebraic_geometry.picard.theta_construction.RelativeFiniteType
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeRigidifiedOperations
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFiniteType
 
 /-! # Relative Comparison -/
 

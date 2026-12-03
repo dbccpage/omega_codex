@@ -1,4 +1,4 @@
-import analysis.mahler.VerticalRadius
+import Analysis.Mahler.VerticalRadius
 
 namespace OAI
 

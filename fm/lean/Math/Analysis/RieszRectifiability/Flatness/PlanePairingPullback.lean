@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.PlaneHeightDistribution
-import analysis.riesz_rectifiability.kernel.HeightPairingRegions
+import Analysis.RieszRectifiability.Rigidity.PlaneHeightDistribution
+import Analysis.RieszRectifiability.Kernel.HeightPairingRegions
 
 namespace OAI
 

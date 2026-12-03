@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMFieldLoop
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.ProtocolRAMFieldLoop
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Fixed native interpreter of addressed Boolean updates to the live mark bank -/

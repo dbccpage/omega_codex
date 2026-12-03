@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Holomorphy
+import MathematicalPhysics.Elasticity.Holomorphy
 
 namespace OAI
 

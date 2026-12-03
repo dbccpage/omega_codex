@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.CycleStratumRealization
-import algebraic_geometry.complex_points.analytic.SupportRegularBoundary
+import AlgebraicGeometry.ComplexPoints.Analytic.CycleStratumRealization
+import AlgebraicGeometry.ComplexPoints.Analytic.SupportRegularBoundary
 import Mathlib.Topology.Constructions
 import Mathlib.Geometry.Manifold.ContMDiff.Basic
 

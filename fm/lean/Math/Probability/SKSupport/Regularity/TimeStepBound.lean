@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.moments.NormalFirstMoment
+import Probability.SKSupport.Moments.NormalFirstMoment
 
 namespace OAI
 

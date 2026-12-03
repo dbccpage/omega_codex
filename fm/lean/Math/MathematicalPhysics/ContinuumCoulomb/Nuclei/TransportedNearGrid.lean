@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserIntegrability
-import mathematical_physics.continuum_coulomb.one_particle.CubeIntegral
-import mathematical_physics.continuum_coulomb.nuclei.TransportedGrid
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserIntegrability
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CubeIntegral
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedGrid
 
 namespace OAI
 

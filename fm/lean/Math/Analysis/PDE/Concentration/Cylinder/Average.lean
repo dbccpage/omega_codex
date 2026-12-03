@@ -1,5 +1,5 @@
-import analysis.pde.concentration.AngularAverage
-import analysis.pde.concentration.TimeWeight
+import Analysis.PDE.Concentration.AngularAverage
+import Analysis.PDE.Concentration.TimeWeight
 
 namespace OAI.Analysis.PDE.Concentration
 

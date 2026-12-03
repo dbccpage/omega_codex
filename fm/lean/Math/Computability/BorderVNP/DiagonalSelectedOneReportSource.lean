@@ -1,12 +1,12 @@
-import computability.border_vnp.DiagonalOneReportSourceWords
-import computability.border_vnp.DiagonalSelectedHostSource
-import computability.border_vnp.DiagonalSelectedIssuedOwnerTables
-import computability.border_vnp.DiagonalSelectedIssuedSaved
-import computability.border_vnp.DiagonalReportSourceChart
-import computability.border_vnp.DiagonalCanonicalFragmentPlacements
-import computability.border_vnp.DiagonalSelectedReportSourceSlots
-import computability.border_vnp.DiagonalSignedWriterReceipt
-import computability.border_vnp.PackedFinalReportTemplate
+import Computability.BorderVNP.DiagonalOneReportSourceWords
+import Computability.BorderVNP.DiagonalSelectedHostSource
+import Computability.BorderVNP.DiagonalSelectedIssuedOwnerTables
+import Computability.BorderVNP.DiagonalSelectedIssuedSaved
+import Computability.BorderVNP.DiagonalReportSourceChart
+import Computability.BorderVNP.DiagonalCanonicalFragmentPlacements
+import Computability.BorderVNP.DiagonalSelectedReportSourceSlots
+import Computability.BorderVNP.DiagonalSignedWriterReceipt
+import Computability.BorderVNP.PackedFinalReportTemplate
 
 /-! # A physical report for one team on the selected wired history -/
 

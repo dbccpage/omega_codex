@@ -1,5 +1,5 @@
-import analysis.cotype.PrimalMomentLifts
-import analysis.cotype.FiniteL2DualNorm
+import Analysis.Cotype.PrimalMomentLifts
+import Analysis.Cotype.FiniteL2DualNorm
 
 namespace OAI
 

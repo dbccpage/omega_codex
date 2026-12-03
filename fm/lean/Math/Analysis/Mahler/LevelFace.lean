@@ -1,5 +1,5 @@
-import analysis.mahler.RegularChartStokes
-import analysis.mahler.DCRegularity
+import Analysis.Mahler.RegularChartStokes
+import Analysis.Mahler.DCRegularity
 
 namespace OAI
 

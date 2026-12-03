@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Morning
+import Computability.IntegerMultiplication.Phase.Morning
 
 namespace OAI
 namespace Computability

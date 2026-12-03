@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarOutputFeasibility
-import combinatorics.uniform_k_server.SwitchFinite
+import Combinatorics.UniformKServer.StarOutputFeasibility
+import Combinatorics.UniformKServer.SwitchFinite
 
 namespace OAI
 

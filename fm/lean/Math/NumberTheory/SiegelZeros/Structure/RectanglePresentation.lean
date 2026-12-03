@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
-import number_theory.siegel_zeros.local_algebra.PolynomialBridge
-import number_theory.siegel_zeros.local_algebra.SelectedLengthContradiction
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialBridge
+import NumberTheory.SiegelZeros.LocalAlgebra.SelectedLengthContradiction
 
 namespace OAI
 

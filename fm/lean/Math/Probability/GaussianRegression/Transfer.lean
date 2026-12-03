@@ -1,6 +1,6 @@
-import probability.gaussian_regression.Observation
-import probability.gaussian_regression.Caps
-import probability.gaussian_regression.Execution
+import Probability.GaussianRegression.Observation
+import Probability.GaussianRegression.Caps
+import Probability.GaussianRegression.Execution
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.Rotation
+import Analysis.FiniteFactor.CrossedProduct.Rotation
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

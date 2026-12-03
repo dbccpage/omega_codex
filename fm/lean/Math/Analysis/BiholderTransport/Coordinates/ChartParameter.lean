@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MaximumRow
-import analysis.biholder_transport.linear_algebra.ChartFirstMatrix
+import Analysis.BiholderTransport.Regularity.MaximumRow
+import Analysis.BiholderTransport.LinearAlgebra.ChartFirstMatrix
 
 namespace OAI
 

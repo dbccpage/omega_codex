@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoChart
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoDensity
-import algebraic_geometry.complex_multiplication.hodge_comparison.AntiholomorphicIntegration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoChart
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoDensity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AntiholomorphicIntegration
 
 /-! # Projective Two Flux -/
 

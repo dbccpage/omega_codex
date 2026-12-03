@@ -1,7 +1,7 @@
-import number_theory.ostmann.conclusion.RegularNormSourceRanges
-import number_theory.ostmann.conclusion.RegularNormTupleScale
-import number_theory.ostmann.construction.ActualIntegerTransfer
-import number_theory.ostmann.construction.HalfListTest
+import NumberTheory.Ostmann.Conclusion.RegularNormSourceRanges
+import NumberTheory.Ostmann.Conclusion.RegularNormTupleScale
+import NumberTheory.Ostmann.Construction.ActualIntegerTransfer
+import NumberTheory.Ostmann.Construction.HalfListTest
 
 namespace OAI
 

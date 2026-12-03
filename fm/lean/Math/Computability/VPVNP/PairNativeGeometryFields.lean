@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNativeGeometryArithmetic
+import Computability.VPVNP.PairNativeGeometryArithmetic
 
 /-!
 # Native word width and rounded bucket for a live pair

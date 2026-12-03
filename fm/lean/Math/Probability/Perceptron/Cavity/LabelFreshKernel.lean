@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.FreshDiagonalNoise
-import probability.perceptron.cavity.FreshMomentLimit
-import probability.perceptron.variational.SynchronizedLimit
+import Probability.Perceptron.Cavity.FreshDiagonalNoise
+import Probability.Perceptron.Cavity.FreshMomentLimit
+import Probability.Perceptron.Variational.SynchronizedLimit
 
 namespace OAI
 

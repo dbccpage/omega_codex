@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorFormPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorFormPolynomial
 
 namespace OAI
 

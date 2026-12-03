@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverMapReturn
+import Hierarchy.TraceReceiverMapReturn
 
 namespace OAI
 /-! # Actual compiled S12 records and S13 headers in the map writer's return state -/

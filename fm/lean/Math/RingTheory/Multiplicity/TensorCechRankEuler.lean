@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.BicomplexEuler
+import RingTheory.Multiplicity.BicomplexEuler
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.nuclear_ultrapower.TensorMatching
+import Analysis.NuclearUltrapower.TensorMatching
 
 namespace OAI
 

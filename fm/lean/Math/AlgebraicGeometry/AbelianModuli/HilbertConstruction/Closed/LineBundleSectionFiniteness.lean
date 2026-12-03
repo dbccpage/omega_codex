@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.LineBundleSectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ProjectiveHomogeneousPresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingSectionsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.LineBundleSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ProjectiveHomogeneousPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingSectionsFinite
 
 /-! # Line Bundle Section Finiteness -/
 

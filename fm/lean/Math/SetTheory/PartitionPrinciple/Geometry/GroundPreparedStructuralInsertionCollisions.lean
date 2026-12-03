@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundPreparedAlignedReferenceCollisions
+import SetTheory.PartitionPrinciple.Geometry.GroundPreparedAlignedReferenceCollisions
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.template.Network
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.history.BoardPush
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.history.Length
-import linear_algebra.matrix_exponent.assembly.history.Checks
+import LinearAlgebra.MatrixExponent.Assembly.Template.Network
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.History.Length
+import LinearAlgebra.MatrixExponent.Assembly.History.Checks
 
 /-! # Controlled construction of child windows from the elected poll -/
 

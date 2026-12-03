@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularBalancedSmallPartTransfer
-import number_theory.cubic_moment.angular.AngularLogSmallPartTransfer
+import NumberTheory.CubicMoment.Angular.AngularBalancedSmallPartTransfer
+import NumberTheory.CubicMoment.Angular.AngularLogSmallPartTransfer
 
 namespace OAI
 

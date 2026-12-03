@@ -1,4 +1,4 @@
-import analysis.mahler.ComplexCoordinates
+import Analysis.Mahler.ComplexCoordinates
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.HybridBound
+import NumberTheory.DirichletL.Descent.HybridBound
 
 namespace OAI
 

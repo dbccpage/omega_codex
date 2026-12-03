@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SliceDerivativeSurjective
+import Geometry.SurfaceImmersion.Geometry.SliceDerivativeSurjective
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

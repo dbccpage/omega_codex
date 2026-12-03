@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.MinorReplyMemory
-import optimization.linear_programming.ram.CallableOddBlock
+import Optimization.LinearProgramming.Geometry.MinorReplyMemory
+import Optimization.LinearProgramming.RAM.CallableOddBlock
 
 /-! Convert the native service's return tag and scalar into the published
 scalar-oracle response while keeping both logical register banks persistent. -/

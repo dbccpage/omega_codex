@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarL2BoundedMultiplier
+import Geometry.EinsteinFour.ScalarL2BoundedMultiplier
 import Mathlib.Topology.Algebra.Order.Group
 
 namespace OAI

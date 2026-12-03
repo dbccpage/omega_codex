@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthChild
-import number_theory.dirichlet_l.energy.ZeroReflectionSupport
-import number_theory.dirichlet_l.energy.ReferenceLowControl
+import NumberTheory.DirichletL.Energy.ZeroGrowthChild
+import NumberTheory.DirichletL.Energy.ZeroReflectionSupport
+import NumberTheory.DirichletL.Energy.ReferenceLowControl
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.StrongLimit
+import Analysis.RCDHeat.StrongLimit
 
 namespace OAI
 

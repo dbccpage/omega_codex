@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.sphere.control.Update
-import linear_algebra.matrix_exponent.sphere.order.History
-import linear_algebra.matrix_exponent.sphere.install.Ledger
-import linear_algebra.matrix_exponent.sphere.control.Reorder
-import linear_algebra.matrix_exponent.sphere.install.Owners
-import linear_algebra.matrix_exponent.transcript.route.Restore
-import linear_algebra.matrix_exponent.sphere.control.Depth
-import linear_algebra.matrix_exponent.sphere.order.Hub
-import linear_algebra.matrix_exponent.sphere.control.View
-import linear_algebra.matrix_exponent.sphere.concentration.Kits
+import LinearAlgebra.MatrixExponent.Sphere.Control.Update
+import LinearAlgebra.MatrixExponent.Sphere.Order.History
+import LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
+import LinearAlgebra.MatrixExponent.Sphere.Control.Reorder
+import LinearAlgebra.MatrixExponent.Sphere.Install.Owners
+import LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+import LinearAlgebra.MatrixExponent.Sphere.Control.Depth
+import LinearAlgebra.MatrixExponent.Sphere.Order.Hub
+import LinearAlgebra.MatrixExponent.Sphere.Control.View
+import LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
 
 /-!
 # The finite alphabet of each ordinary key

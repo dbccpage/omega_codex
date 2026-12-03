@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.PolynomialHolomorphic
-import geometry.complex_torus.riemann_projectivity.EquationAlgebraicityIs
+import Geometry.ComplexTorus.RiemannProjectivity.PolynomialHolomorphic
+import Geometry.ComplexTorus.RiemannProjectivity.EquationAlgebraicityIs
 
 /-! # Graph Germs On -/
 

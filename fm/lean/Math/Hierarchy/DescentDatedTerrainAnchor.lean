@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedMatchShape
-import hierarchy.DescentDatedMatcherRead
-import hierarchy.DescentDatedOriginRoom
-import hierarchy.DescentDonorTerrain
-import hierarchy.DescentDonorParts
+import Hierarchy.DescentPackedMatchShape
+import Hierarchy.DescentDatedMatcherRead
+import Hierarchy.DescentDatedOriginRoom
+import Hierarchy.DescentDonorTerrain
+import Hierarchy.DescentDonorParts
 
 namespace OAI
 /-! # Resolve the earlier matcher at the old source's actual winner leaf -/

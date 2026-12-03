@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerSquareSaturation
-import geometry.rcd.sobolev.FiniteDimensionalBochnerAE
+import Geometry.RCD.Sobolev.BochnerSquareSaturation
+import Geometry.RCD.Sobolev.FiniteDimensionalBochnerAE
 
 namespace OAI
 

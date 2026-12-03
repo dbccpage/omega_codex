@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.first.ZeroSaturatedImage
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.FunctionsOne
+import NumberTheory.PadicHodge.GeometricComparison.First.ZeroSaturatedImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.FunctionsOne
 
 /-! # Saturation -/
 

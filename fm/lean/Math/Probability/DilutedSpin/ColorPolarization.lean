@@ -1,5 +1,5 @@
-import probability.diluted_spin.ColorSymmetry
-import probability.diluted_spin.Polarization
+import Probability.DilutedSpin.ColorSymmetry
+import Probability.DilutedSpin.Polarization
 
 namespace OAI
 

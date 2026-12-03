@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexLevelScan
+import Computability.VPVNP.PairVertexLevelScan
 
 /-!
 # Recovering the selected site's packed ordinal and old header

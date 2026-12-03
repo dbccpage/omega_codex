@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.OriginalDyadicTests
+import Analysis.RieszRectifiability.Foundations.OriginalDyadicTests
 
 namespace OAI
 

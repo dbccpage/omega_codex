@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.EqualityDefinitions
-import geometry.cylinder_covering.rational.CostActual
-import geometry.cylinder_covering.rational.Realization
-import geometry.cylinder_covering.rational.EnergyIntegral
+import Geometry.CylinderCovering.Rational.EqualityDefinitions
+import Geometry.CylinderCovering.Rational.CostActual
+import Geometry.CylinderCovering.Rational.Realization
+import Geometry.CylinderCovering.Rational.EnergyIntegral
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeBQuestReindex
-import computability.near_square_root.InterchangeRequestHeader
-import computability.near_square_root.InterchangeLeaf
+import Computability.NearSquareRoot.InterchangeBQuestReindex
+import Computability.NearSquareRoot.InterchangeRequestHeader
+import Computability.NearSquareRoot.InterchangeLeaf
 
 /-!
 # Dispatching bounded recursive programs on the field width

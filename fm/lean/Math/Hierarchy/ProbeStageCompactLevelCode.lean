@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageCompactBody
-import hierarchy.ProbeStageCompactLoop
-import hierarchy.ProbeStageProgramCost
+import Hierarchy.ProbeStageCompactBody
+import Hierarchy.ProbeStageCompactLoop
+import Hierarchy.ProbeStageProgramCost
 
 namespace OAI
 /-! # The counted subdivision program and its uniform allowances -/

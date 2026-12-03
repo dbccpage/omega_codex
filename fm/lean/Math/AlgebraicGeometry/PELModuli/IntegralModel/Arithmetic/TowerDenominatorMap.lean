@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerEmbedding
-import algebraic_geometry.pel_moduli.integral_model.ArithmeticCoefficientLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.ArithmeticCoefficientLocalization
 
 /-! # Tower Denominator Map -/
 

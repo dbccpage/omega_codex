@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedCursorReplay
-import hierarchy.TaggedWireFundedBallots
+import Hierarchy.TaggedWireFundedCursorReplay
+import Hierarchy.TaggedWireFundedBallots
 
 namespace OAI
 /-! # Boundary and dated component readings on each genuine completed original tape -/

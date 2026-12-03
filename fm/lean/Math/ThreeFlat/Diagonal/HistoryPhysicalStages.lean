@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryPhysicalFootprint
-import three_flat.diagonal.ShrinkStageAssembly
-import three_flat.diagonal.RefreshStageAssembly
+import ThreeFlat.Diagonal.HistoryPhysicalFootprint
+import ThreeFlat.Diagonal.ShrinkStageAssembly
+import ThreeFlat.Diagonal.RefreshStageAssembly
 
 namespace OAI
 /-! # Concrete per-stage charges for the shrink and refresh history assemblers -/

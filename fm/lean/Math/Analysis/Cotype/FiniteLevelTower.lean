@@ -1,4 +1,4 @@
-import analysis.cotype.FiniteLevelLift
+import Analysis.Cotype.FiniteLevelLift
 
 namespace OAI
 

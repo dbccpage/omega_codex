@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateGlobalLineTotals
-import combinatorics.balanced_ryser.candidates.CandidateLabelBridge
-import combinatorics.balanced_ryser.probability.PatternGate
+import Combinatorics.BalancedRyser.Candidates.CandidateGlobalLineTotals
+import Combinatorics.BalancedRyser.Candidates.CandidateLabelBridge
+import Combinatorics.BalancedRyser.Probability.PatternGate
 
 namespace OAI
 

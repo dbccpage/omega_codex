@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.GroupGlobalParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompositeParameterPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.ConnectednessFieldTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.GroupGlobalParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompositeParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.ConnectednessFieldTests
 
 /-! # Group Point Data -/
 

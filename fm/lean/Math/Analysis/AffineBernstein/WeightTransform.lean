@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.LogMassWeight
-import analysis.affine_bernstein.AffineFamily
-import analysis.affine_bernstein.TubeLinearTransform
+import Analysis.AffineBernstein.LogMassWeight
+import Analysis.AffineBernstein.AffineFamily
+import Analysis.AffineBernstein.TubeLinearTransform
 
 namespace OAI
 

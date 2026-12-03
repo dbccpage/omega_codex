@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.RealCayleyOperator
-import representation_theory.weil.unitary_splitting.RealMoyalIdentity
-import representation_theory.weil.unitary_splitting.RealBilinearFourier
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyOperator
+import RepresentationTheory.Weil.UnitarySplitting.RealMoyalIdentity
+import RepresentationTheory.Weil.UnitarySplitting.RealBilinearFourier
 
 /-! # Real Cayley Energy -/
 

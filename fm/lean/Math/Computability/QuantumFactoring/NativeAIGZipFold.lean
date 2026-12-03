@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGBoolean
-import computability.quantum_factoring.NativeAIGVector
+import Computability.QuantumFactoring.NativeAIGBoolean
+import Computability.QuantumFactoring.NativeAIGVector
 
 namespace OAI
 

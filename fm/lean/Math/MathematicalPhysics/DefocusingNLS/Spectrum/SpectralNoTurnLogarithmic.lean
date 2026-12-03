@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnValue
-import mathematical_physics.defocusing_nls.spectrum.SpectralLogarithmicRatio
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnValue
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLogarithmicRatio
 
 namespace OAI
 

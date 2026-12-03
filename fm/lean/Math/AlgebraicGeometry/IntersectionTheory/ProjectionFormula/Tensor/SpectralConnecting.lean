@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SpectralObject
-import algebraic_geometry.intersection_theory.projection_formula.tensor.ShiftedHom
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SpectralObject
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.ShiftedHom
 
 /-! # Spectral Connecting -/
 

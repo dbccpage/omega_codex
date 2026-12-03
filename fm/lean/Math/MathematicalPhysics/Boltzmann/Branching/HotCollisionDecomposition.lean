@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.HotPhysicalSource
-import mathematical_physics.boltzmann.branching.PhaseDecompositionNorm
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
-import mathematical_physics.boltzmann.jets.ColdHotSourceDecomposition
+import MathematicalPhysics.Boltzmann.Branching.HotPhysicalSource
+import MathematicalPhysics.Boltzmann.Branching.PhaseDecompositionNorm
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Jets.ColdHotSourceDecomposition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OpenPullbackMapGluing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OpenPullbackMapGluing
 
 /-! # Basis Pullback Map Gluing -/
 

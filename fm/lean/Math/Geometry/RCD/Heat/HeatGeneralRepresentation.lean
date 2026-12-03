@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatJointSymmetry
-import geometry.rcd.metric.L2ClippingApproximation
+import Geometry.RCD.Heat.HeatJointSymmetry
+import Geometry.RCD.Metric.L2ClippingApproximation
 
 namespace OAI
 

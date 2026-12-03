@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.Components
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Components
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 import Mathlib.Algebra.Homology.TotalComplex
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products

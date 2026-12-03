@@ -1,5 +1,5 @@
-import geometry.einstein_four.ChartMetricSmoothness
-import geometry.einstein_four.CurvatureFirstBianchi
+import Geometry.EinsteinFour.ChartMetricSmoothness
+import Geometry.EinsteinFour.CurvatureFirstBianchi
 
 namespace OAI
 

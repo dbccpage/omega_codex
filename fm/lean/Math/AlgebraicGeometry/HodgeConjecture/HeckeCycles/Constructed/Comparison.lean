@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoherentCrystallineComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AbelianProjectivePresentation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoherentCrystallineComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AbelianProjectivePresentation
 
 /-! # Comparison -/
 

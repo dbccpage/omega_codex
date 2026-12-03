@@ -1,4 +1,4 @@
-import analysis.modular_recovery.TomitaResolvent
+import Analysis.ModularRecovery.TomitaResolvent
 
 namespace OAI
 

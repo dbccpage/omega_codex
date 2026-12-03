@@ -1,5 +1,5 @@
-import three_flat.ram.DescriptorDriver
-import three_flat.ram.ContractionTail
+import ThreeFlat.RAM.DescriptorDriver
+import ThreeFlat.RAM.ContractionTail
 
 namespace OAI
 /-! # Generating the network in memory and then contracting it on one RAM -/

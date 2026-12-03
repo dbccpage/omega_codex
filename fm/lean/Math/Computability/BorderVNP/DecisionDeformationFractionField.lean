@@ -1,4 +1,4 @@
-import computability.border_vnp.DecisionDeformationMotion
+import Computability.BorderVNP.DecisionDeformationMotion
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 
 /-! # The function field of the deformation curve

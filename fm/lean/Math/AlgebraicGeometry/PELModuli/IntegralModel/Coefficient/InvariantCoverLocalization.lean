@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GenericOpenEquality
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GenericOpenEquality
 
 /-! # Invariant Cover Localization -/
 

@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.Weights
+import Analysis.FiniteFactor.Sampling.Weights
 
 namespace OAI
 

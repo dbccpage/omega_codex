@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SumHighWeightCount
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SumHighWeightCount
 import Mathlib.LinearAlgebra.Span.Basic
 
 /-! # Sparse High Weight Spanning -/

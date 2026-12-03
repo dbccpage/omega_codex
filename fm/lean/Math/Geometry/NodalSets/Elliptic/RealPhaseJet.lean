@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.QuadraticTaylorBound
-import geometry.nodal_sets.waves.WaveHessian
+import Geometry.NodalSets.Elliptic.QuadraticTaylorBound
+import Geometry.NodalSets.Waves.WaveHessian
 
 namespace OAI
 

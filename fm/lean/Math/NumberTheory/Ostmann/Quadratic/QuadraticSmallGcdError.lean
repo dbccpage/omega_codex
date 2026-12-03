@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSmallGcdTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallGcdTransform
 
 namespace OAI
 

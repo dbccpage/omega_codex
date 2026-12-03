@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorContactMinimum
-import probability.invariant_ising.fields.SpinPriorGeometricLimit
+import Probability.InvariantIsing.Fields.SpinPriorContactMinimum
+import Probability.InvariantIsing.Fields.SpinPriorGeometricLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.DoubleLatticeCosets
-import representation_theory.theta.geometric.finite.AutomorphyTrace
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import RepresentationTheory.Theta.Geometric.DoubleLatticeCosets
+import RepresentationTheory.Theta.Geometric.Finite.AutomorphyTrace
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 
 /-! # Double Lattice Trace -/
 

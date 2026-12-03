@@ -1,4 +1,4 @@
-import probability.continuum_transition.AppendAttraction
+import Probability.ContinuumTransition.AppendAttraction
 
 namespace OAI
 

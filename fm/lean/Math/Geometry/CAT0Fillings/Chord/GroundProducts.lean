@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.conformal.Closed
-import geometry.cat0_fillings.minimizers.CriticalEnergy
-import geometry.cat0_fillings.chord.GroundState
+import Geometry.CAT0Fillings.Conformal.Closed
+import Geometry.CAT0Fillings.Minimizers.CriticalEnergy
+import Geometry.CAT0Fillings.Chord.GroundState
 
 namespace OAI
 

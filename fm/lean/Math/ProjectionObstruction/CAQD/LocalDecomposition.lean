@@ -1,4 +1,4 @@
-import projection_obstruction.caqd.Duhamel
+import ProjectionObstruction.CAQD.Duhamel
 
 namespace ProjectionObstruction.CAQD
 

@@ -1,14 +1,14 @@
-import three_flat.ram.HistorySelectedInterior
-import three_flat.diagonal.PhysicalNodeCountSpace
-import three_flat.diagonal.NavigationRootBranches
-import three_flat.diagonal.TracePrototypeImage
-import three_flat.diagonal.TickRuntimeBudget
-import three_flat.diagonal.NavigationResources
-import three_flat.diagonal.FoldPhysicalClock
-import three_flat.diagonal.TraceBucketImage
-import three_flat.ram.TickTerminalPrepare
-import three_flat.ram.TickLinkedProgram
-import three_flat.ram.TickScaleSpace
+import ThreeFlat.RAM.HistorySelectedInterior
+import ThreeFlat.Diagonal.PhysicalNodeCountSpace
+import ThreeFlat.Diagonal.NavigationRootBranches
+import ThreeFlat.Diagonal.TracePrototypeImage
+import ThreeFlat.Diagonal.TickRuntimeBudget
+import ThreeFlat.Diagonal.NavigationResources
+import ThreeFlat.Diagonal.FoldPhysicalClock
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.RAM.TickTerminalPrepare
+import ThreeFlat.RAM.TickLinkedProgram
+import ThreeFlat.RAM.TickScaleSpace
 
 namespace OAI
 /-! # The actual H cursor's physical tick configuration -/

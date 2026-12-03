@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginalZeroHalo
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentResetOriginalZeroHalo
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Size and address range of the original three reset digit tables -/

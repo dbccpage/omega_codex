@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsCursorCoordinates
-import computability.vpvnp.PairTraversalRows
+import Computability.VPVNP.CompressorRecordsCursorCoordinates
+import Computability.VPVNP.PairTraversalRows
 
 /-! # Decoding a cursor processor from its initial traversal row -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.WedgeAlgebra
-import algebraic_topology.kunneth.RestrictedFormPullback
+import AlgebraicTopology.Kunneth.WedgeAlgebra
+import AlgebraicTopology.Kunneth.RestrictedFormPullback
 
 /-! # Restricted Wedge -/
 

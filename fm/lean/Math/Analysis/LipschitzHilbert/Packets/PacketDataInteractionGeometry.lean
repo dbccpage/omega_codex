@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataScaleGeometry
-import analysis.lipschitz_hilbert.trees.SourceSelectedEnvelopeEnergy
-import analysis.lipschitz_hilbert.trees.SourceGramMargin
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Packets.PacketDataScaleGeometry
+import Analysis.LipschitzHilbert.Trees.SourceSelectedEnvelopeEnergy
+import Analysis.LipschitzHilbert.Trees.SourceGramMargin
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.einstein_four.FrameRegularity
-import geometry.einstein_four.JacobiVolume
+import Geometry.EinsteinFour.FrameRegularity
+import Geometry.EinsteinFour.JacobiVolume
 
 namespace OAI
 

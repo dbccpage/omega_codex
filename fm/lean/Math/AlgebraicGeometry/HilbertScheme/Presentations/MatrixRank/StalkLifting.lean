@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.Equations
-import algebraic_geometry.hilbert_scheme.presentations.finite.StalkEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.Equations
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.StalkEquations
 
 /-! # Stalk Lifting -/
 

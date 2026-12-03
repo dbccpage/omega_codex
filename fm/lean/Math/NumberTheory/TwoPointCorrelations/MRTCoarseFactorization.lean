@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTCoarseMean
+import NumberTheory.TwoPointCorrelations.MRTCoarseMean
 
 namespace OAI
 

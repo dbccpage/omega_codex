@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.StudentTail
-import linear_algebra.spectral_books.GaussianTest
+import LinearAlgebra.SpectralBooks.StudentTail
+import LinearAlgebra.SpectralBooks.GaussianTest
 
 namespace OAI
 /-!

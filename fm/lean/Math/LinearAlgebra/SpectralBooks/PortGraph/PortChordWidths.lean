@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementClass
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementClass
 
 /-! # Collecting parallel port-graph wires into chord widths -/
 

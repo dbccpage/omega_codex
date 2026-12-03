@@ -1,4 +1,4 @@
-import analysis.separable_quotients.positive.ScalarQuotients
+import Analysis.SeparableQuotients.Positive.ScalarQuotients
 
 namespace OAI
 

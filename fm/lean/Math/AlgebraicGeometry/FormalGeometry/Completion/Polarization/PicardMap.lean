@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.polarization.Family
-import algebraic_geometry.formal_geometry.completion.RelativePicard
+import AlgebraicGeometry.FormalGeometry.Completion.Polarization.Family
+import AlgebraicGeometry.FormalGeometry.Completion.RelativePicard
 
 /-! # Picard Map -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.ExternalRealization
+import SetTheory.PartitionPrinciple.Definability.ExternalRealization
 
 namespace OAI
 

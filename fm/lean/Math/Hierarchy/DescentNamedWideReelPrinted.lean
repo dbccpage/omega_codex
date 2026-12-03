@@ -1,12 +1,12 @@
-import hierarchy.DescentTerminalRectangularAliases
-import hierarchy.DescentTerminalBoundaryPointer
-import hierarchy.DescentTerminalSocketOccupation
-import hierarchy.DescentNamedCableFields
-import hierarchy.DescentTerminalExteriorHeaderBudget
-import hierarchy.DescentTerminalAcquiredPorts
-import hierarchy.DescentTerminalPreflightReelFrame
-import hierarchy.DescentNamedWidePaidPrinted
-import hierarchy.DescentNamedWidePaidSource
+import Hierarchy.DescentTerminalRectangularAliases
+import Hierarchy.DescentTerminalBoundaryPointer
+import Hierarchy.DescentTerminalSocketOccupation
+import Hierarchy.DescentNamedCableFields
+import Hierarchy.DescentTerminalExteriorHeaderBudget
+import Hierarchy.DescentTerminalAcquiredPorts
+import Hierarchy.DescentTerminalPreflightReelFrame
+import Hierarchy.DescentNamedWidePaidPrinted
+import Hierarchy.DescentNamedWidePaidSource
 
 namespace OAI
 /-! # The paid terminal leaf on the actual native validation-finished reel image -/

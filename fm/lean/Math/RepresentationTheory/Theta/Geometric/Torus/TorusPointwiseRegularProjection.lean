@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusFiniteConeFibers
-import representation_theory.theta.geometric.torus.TorusRegularCone
-import representation_theory.theta.geometric.torus.TorusConeInverse
-import representation_theory.theta.geometric.torus.TorusConeSurjectivity
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusFiniteConeFibers
+import RepresentationTheory.Theta.Geometric.Torus.TorusRegularCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusConeInverse
+import RepresentationTheory.Theta.Geometric.Torus.TorusConeSurjectivity
 
 /-! # Torus Pointwise Regular Projection -/
 

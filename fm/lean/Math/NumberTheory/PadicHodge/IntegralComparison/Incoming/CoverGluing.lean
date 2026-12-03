@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.incoming.CoverFamily
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.CoverFamily
 
 /-! # Cover Gluing -/
 

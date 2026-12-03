@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.GraphResidueMean
-import number_theory.joint_dickman.amplification.GraphEdgeMajorant
+import NumberTheory.JointDickman.Probability.GraphResidueMean
+import NumberTheory.JointDickman.Amplification.GraphEdgeMajorant
 
 namespace OAI
 

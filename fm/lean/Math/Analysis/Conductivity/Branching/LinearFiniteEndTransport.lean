@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.RegularPatch
-import analysis.conductivity.geometry.RegularPatchLinear
-import analysis.conductivity.flux.FiniteEndPhysicalTensor
+import Analysis.Conductivity.Geometry.RegularPatch
+import Analysis.Conductivity.Geometry.RegularPatchLinear
+import Analysis.Conductivity.Flux.FiniteEndPhysicalTensor
 
 namespace OAI
 

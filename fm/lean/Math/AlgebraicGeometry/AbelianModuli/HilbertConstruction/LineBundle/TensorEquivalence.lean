@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MonoidalTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorInverse
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MonoidalTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorInverse
 import Mathlib.CategoryTheory.Equivalence
 
 /-! # Tensor Equivalence -/

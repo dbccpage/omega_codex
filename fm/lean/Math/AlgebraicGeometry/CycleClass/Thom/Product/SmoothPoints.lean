@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.PointSections
-import algebraic_geometry.cycle_class.thom.product.SupportTo
+import AlgebraicGeometry.CycleClass.Thom.Product.PointSections
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportTo
 
 /-! # Smooth Points -/
 

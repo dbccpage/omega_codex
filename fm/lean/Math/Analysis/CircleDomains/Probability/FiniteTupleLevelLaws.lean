@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.FiniteFreeCount
+import Analysis.CircleDomains.Selection.FiniteFreeCount
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
-import analysis.circle_domains.probability.CircleNullImage
+import Analysis.CircleDomains.Probability.CircleNullImage
 
 namespace OAI
 

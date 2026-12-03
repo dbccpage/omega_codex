@@ -1,9 +1,9 @@
-import geometry.surface_immersion.correction.UniformLinearPerturbedMeanFamily
-import geometry.surface_immersion.geometry.UniformLinearQuadraticSolvers
-import geometry.surface_immersion.primitive.LinearPhaseDerivativeProfiles
-import geometry.surface_immersion.correction.LinearMeanReconstruction
-import geometry.surface_immersion.atlas.LinearPhaseTwoJetBounds
-import geometry.surface_immersion.geometry.UniformPerturbedLocalStep
+import Geometry.SurfaceImmersion.Correction.UniformLinearPerturbedMeanFamily
+import Geometry.SurfaceImmersion.Geometry.UniformLinearQuadraticSolvers
+import Geometry.SurfaceImmersion.Primitive.LinearPhaseDerivativeProfiles
+import Geometry.SurfaceImmersion.Correction.LinearMeanReconstruction
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseTwoJetBounds
+import Geometry.SurfaceImmersion.Geometry.UniformPerturbedLocalStep
 
 namespace OAI
 

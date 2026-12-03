@@ -1,4 +1,4 @@
-import analysis.mahler.ErrorBound
+import Analysis.Mahler.ErrorBound
 
 namespace OAI
 

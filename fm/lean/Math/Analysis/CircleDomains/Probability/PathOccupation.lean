@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.PathLengthKernel
-import analysis.circle_domains.probability.MomentLawBounds
+import Analysis.CircleDomains.Modulus.PathLengthKernel
+import Analysis.CircleDomains.Probability.MomentLawBounds
 import Mathlib.Probability.Kernel.MeasurableLIntegral
 
 namespace OAI

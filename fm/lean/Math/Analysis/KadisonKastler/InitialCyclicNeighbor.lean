@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CommonPositionInitialAlignment
-import analysis.kadison_kastler.CommonReducingEquiv
-import analysis.kadison_kastler.ConjugateFactor
+import Analysis.KadisonKastler.CommonPositionInitialAlignment
+import Analysis.KadisonKastler.CommonReducingEquiv
+import Analysis.KadisonKastler.ConjugateFactor
 
 namespace OAI
 

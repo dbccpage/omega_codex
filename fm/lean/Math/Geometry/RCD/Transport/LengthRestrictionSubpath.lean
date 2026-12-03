@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalLengthLaw
+import Geometry.RCD.Transport.OptimalLengthLaw
 
 namespace OAI
 

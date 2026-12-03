@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.TensorMetricRe
-import algebraic_geometry.divisor_class.chern.TensorMetricSmooth
-import algebraic_geometry.divisor_class.chern.compact.QuadraticLower
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricRe
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Compact.QuadraticLower
 
 /-! # Tensor Metric Uniform Lower -/
 

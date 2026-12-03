@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.TupleRelation
-import computability.degree_rigidity.set_models.InternalUniformization
+import Computability.DegreeRigidity.Effective.TupleRelation
+import Computability.DegreeRigidity.SetModels.InternalUniformization
 
 namespace OAI
 

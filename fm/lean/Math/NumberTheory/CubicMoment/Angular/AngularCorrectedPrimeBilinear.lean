@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularCorrectedDispersionTheorem
-import number_theory.cubic_moment.estimates.CorrectedBilinearScale
-import number_theory.cubic_moment.estimates.DispersionCutoff
+import NumberTheory.CubicMoment.Angular.AngularCorrectedDispersionTheorem
+import NumberTheory.CubicMoment.Estimates.CorrectedBilinearScale
+import NumberTheory.CubicMoment.Estimates.DispersionCutoff
 
 namespace OAI
 

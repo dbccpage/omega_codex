@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.SymbolProductBounds
-import measure_theory.falconer.recursion.DescriptorMaskSymmetry
+import MeasureTheory.Falconer.Fourier.SymbolProductBounds
+import MeasureTheory.Falconer.Recursion.DescriptorMaskSymmetry
 
 namespace OAI
 

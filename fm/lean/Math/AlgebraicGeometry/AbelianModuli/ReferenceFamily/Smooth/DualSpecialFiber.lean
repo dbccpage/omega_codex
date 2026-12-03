@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.MappedQuotient
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorReductionEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.MappedQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorReductionEquiv
 
 /-! # Dual Special Fiber -/
 

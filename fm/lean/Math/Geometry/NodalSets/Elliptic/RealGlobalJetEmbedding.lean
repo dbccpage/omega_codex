@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealCompactH1Approximation
-import geometry.nodal_sets.elliptic.RealTranslatedJetEmbedding
-import geometry.nodal_sets.elliptic.RealWeakJetPairings
+import Geometry.NodalSets.Elliptic.RealCompactH1Approximation
+import Geometry.NodalSets.Elliptic.RealTranslatedJetEmbedding
+import Geometry.NodalSets.Elliptic.RealWeakJetPairings
 
 namespace OAI
 

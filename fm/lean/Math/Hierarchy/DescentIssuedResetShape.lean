@@ -1,4 +1,4 @@
-import hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentChronologicalBundle
 
 namespace OAI
 /-! # The issued reset's installed recipes at a chronological archive cut -/

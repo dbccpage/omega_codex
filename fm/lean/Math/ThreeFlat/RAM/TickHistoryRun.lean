@@ -1,5 +1,5 @@
-import three_flat.ram.TickAfterAux
-import three_flat.ram.TickAuxBankRun
+import ThreeFlat.RAM.TickAfterAux
+import ThreeFlat.RAM.TickAuxBankRun
 
 namespace OAI
 /-! # Shared guard, pair scan and terminal evaluation in the same emitted text -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.FiniteChannelSchur
-import number_theory.joint_dickman.probability.ResidueCentering
+import NumberTheory.JointDickman.Probability.FiniteChannelSchur
+import NumberTheory.JointDickman.Probability.ResidueCentering
 
 namespace OAI
 

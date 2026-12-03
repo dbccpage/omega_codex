@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialEnergyMonotone
+import MathematicalPhysics.DefocusingNLS.Profile.RadialEnergyMonotone
 
 namespace OAI
 

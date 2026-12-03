@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.etale_line.TangentCenter
-import algebraic_geometry.resolution.blowups.affine.CurveFixedControlStep
-import algebraic_geometry.resolution.blowups.affine.CurveChart
-import algebraic_geometry.resolution.blowups.etale_line.CurveCenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.TangentCenter
+import AlgebraicGeometry.Resolution.Blowups.Affine.CurveFixedControlStep
+import AlgebraicGeometry.Resolution.Blowups.Affine.CurveChart
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.CurveCenterSmooth
 
 /-! # Curve Tangent Step -/
 

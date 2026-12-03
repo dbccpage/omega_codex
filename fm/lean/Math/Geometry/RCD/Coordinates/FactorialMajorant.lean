@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.InverseMajorant
+import Geometry.RCD.Coordinates.InverseMajorant
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Data.Nat.Factorial.Basic
 import Mathlib.Algebra.BigOperators.Intervals

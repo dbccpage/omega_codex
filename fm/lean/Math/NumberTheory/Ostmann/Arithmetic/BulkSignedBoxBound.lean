@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkSignedIntegralBound
-import number_theory.ostmann.arithmetic.BulkBoxReassembly
-import number_theory.ostmann.construction.HarmonicBoxMass
+import NumberTheory.Ostmann.Arithmetic.BulkSignedIntegralBound
+import NumberTheory.Ostmann.Arithmetic.BulkBoxReassembly
+import NumberTheory.Ostmann.Construction.HarmonicBoxMass
 
 namespace OAI
 

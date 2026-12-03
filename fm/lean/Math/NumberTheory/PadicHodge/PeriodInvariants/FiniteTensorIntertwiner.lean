@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.FiniteTensorCoordinates
-import number_theory.padic_hodge.period_invariants.ContinuousOrbit
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteTensorCoordinates
+import NumberTheory.PadicHodge.PeriodInvariants.ContinuousOrbit
 
 /-! # Finite Tensor Intertwiner -/
 

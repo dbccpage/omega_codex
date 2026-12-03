@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.intersection.TorusEvalOne
+import NumberTheory.SiegelZeros.Intersection.TorusEvalOne
 
 namespace OAI
 

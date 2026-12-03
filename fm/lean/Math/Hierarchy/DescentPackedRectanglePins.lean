@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedRectangle
-import three_flat.ram.WordSegment
+import Hierarchy.DescentPackedRectangle
+import ThreeFlat.RAM.WordSegment
 
 namespace OAI
 /-! # The seven public columns for the packed estimator contain only public row coordinates -/

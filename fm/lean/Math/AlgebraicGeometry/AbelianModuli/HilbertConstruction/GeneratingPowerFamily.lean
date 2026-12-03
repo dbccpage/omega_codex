@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ExtendedChartGenerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ChartGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ExtendedChartGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ChartGenerators
 
 /-! # Generating Power Family -/
 

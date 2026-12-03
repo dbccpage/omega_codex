@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.SelectedStopCoreGeometry
-import analysis.riesz_rectifiability.surfaces.ChildAndPointChartGluing
+import Analysis.RieszRectifiability.Restart.SelectedStopCoreGeometry
+import Analysis.RieszRectifiability.Surfaces.ChildAndPointChartGluing
 
 namespace OAI
 

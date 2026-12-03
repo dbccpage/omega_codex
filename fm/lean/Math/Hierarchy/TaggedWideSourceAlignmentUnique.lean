@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireWideSocketDirectory
-import hierarchy.ProtocolRAMCatalogueAlignment
-import hierarchy.ProtocolRAMCatalogueActiveBill
+import Hierarchy.TaggedWireWideSocketDirectory
+import Hierarchy.ProtocolRAMCatalogueAlignment
+import Hierarchy.ProtocolRAMCatalogueActiveBill
 
 namespace OAI
 /-! # The signed shelf and funded cut name the same original positive row -/

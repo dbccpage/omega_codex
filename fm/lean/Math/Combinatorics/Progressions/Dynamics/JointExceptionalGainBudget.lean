@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.JointExceptionalPolynomialBudget
+import Combinatorics.Progressions.Polynomial.JointExceptionalPolynomialBudget
 
 namespace OAI
 

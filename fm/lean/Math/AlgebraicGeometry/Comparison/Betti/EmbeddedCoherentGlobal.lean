@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.closed.AnalytificationPushforwardAdditiveSquare
-import algebraic_geometry.comparison.betti.projective.Coherent
+import AlgebraicGeometry.Comparison.Betti.Closed.AnalytificationPushforwardAdditiveSquare
+import AlgebraicGeometry.Comparison.Betti.Projective.Coherent
 
 /-! # Embedded Coherent Global -/
 

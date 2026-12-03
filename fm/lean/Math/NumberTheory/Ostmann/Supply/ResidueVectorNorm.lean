@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.PiL2
-import number_theory.ostmann.characters.SparseKernelEnergy
-import number_theory.ostmann.supply.CenteredSupportProjection
+import NumberTheory.Ostmann.Characters.SparseKernelEnergy
+import NumberTheory.Ostmann.Supply.CenteredSupportProjection
 
 namespace OAI
 

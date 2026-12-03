@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.OwnTotalEnergyNo
-import computability.vertex_cover.analysis.Poincare
+import Computability.VertexCover.Analysis.OwnTotalEnergyNo
+import Computability.VertexCover.Analysis.Poincare
 
 namespace OAI
 

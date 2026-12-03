@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.CircleInvariantDerivative
-import geometry.nodal_sets.charts.ProductChartFlux
-import geometry.nodal_sets.elliptic.TargetLaplacianBasis
+import Geometry.NodalSets.Charts.CircleInvariantDerivative
+import Geometry.NodalSets.Charts.ProductChartFlux
+import Geometry.NodalSets.Elliptic.TargetLaplacianBasis
 
 namespace OAI
 

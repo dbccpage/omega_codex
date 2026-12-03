@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ForwardHistorySupport
+import NumberTheory.Ostmann.Arithmetic.ForwardHistorySupport
 
 namespace OAI
 

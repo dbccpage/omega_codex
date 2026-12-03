@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.NilpotentModuleDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.NilpotentModuleDetection
 import Mathlib.RingTheory.Flat.Equalizer
 
 /-! # Nilpotent Linear Map Lifting -/

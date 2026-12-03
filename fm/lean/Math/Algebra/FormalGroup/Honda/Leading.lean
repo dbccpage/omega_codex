@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Jets
+import Algebra.FormalGroup.Honda.Jets
 
 namespace OAI
 

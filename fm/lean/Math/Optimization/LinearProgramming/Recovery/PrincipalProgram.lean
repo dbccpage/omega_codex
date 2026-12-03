@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PrincipalRuntime
-import optimization.linear_programming.ram.CallablePublicDecision
+import Optimization.LinearProgramming.Recovery.PrincipalRuntime
+import Optimization.LinearProgramming.RAM.CallablePublicDecision
 
 /-! A uniform feasibility program on ordinary `[m,d]` and the original unmodified
 row-major rational data, with its bounded complete trace and normalized sparse output. -/

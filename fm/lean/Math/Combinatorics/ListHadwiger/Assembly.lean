@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.PairedSources
+import Combinatorics.ListHadwiger.PairedSources
 
 namespace OAI
 

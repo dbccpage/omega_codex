@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialRetainedSum
-import number_theory.dirichlet_l.inversion.InitialDyadicTailBound
-import number_theory.dirichlet_l.inversion.InitialProfileBounds
+import NumberTheory.DirichletL.Inversion.InitialRetainedSum
+import NumberTheory.DirichletL.Inversion.InitialDyadicTailBound
+import NumberTheory.DirichletL.Inversion.InitialProfileBounds
 
 namespace OAI
 

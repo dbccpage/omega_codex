@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FunctionDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeFunctions
+import AlgebraicGeometry.Picard.Homomorphisms.FunctionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeFunctions
 
 /-! # Global Functions -/
 

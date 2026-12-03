@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.SpectralMain
+import Analysis.LiebThirring.SpectralMain
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.InitialState
-import linear_algebra.matrix_fields.entropy.InitialLeafRates
-import linear_algebra.matrix_fields.entropy.TerminalStatisticLaws
+import LinearAlgebra.MatrixFields.Construction.InitialState
+import LinearAlgebra.MatrixFields.Entropy.InitialLeafRates
+import LinearAlgebra.MatrixFields.Entropy.TerminalStatisticLaws
 
 namespace OAI
 

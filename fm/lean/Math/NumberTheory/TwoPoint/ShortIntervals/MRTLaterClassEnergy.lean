@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTLogClassData
+import NumberTheory.TwoPoint.ShortIntervals.MRTLogClassData
 
 namespace OAI
 

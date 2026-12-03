@@ -1,4 +1,4 @@
-import analysis.planar_packing.MixedTaylor
+import Analysis.PlanarPacking.MixedTaylor
 
 namespace OAI
 

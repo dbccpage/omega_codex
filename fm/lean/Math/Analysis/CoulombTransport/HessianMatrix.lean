@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.CoulombCalculus
-import analysis.coulomb_transport.HessianCLM
-import analysis.coulomb_transport.StationaryEquation
+import Analysis.CoulombTransport.CoulombCalculus
+import Analysis.CoulombTransport.HessianCLM
+import Analysis.CoulombTransport.StationaryEquation
 
 namespace OAI
 

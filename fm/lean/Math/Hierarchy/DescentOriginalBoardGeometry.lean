@@ -1,8 +1,8 @@
-import hierarchy.DescentResetOriginalDonorMeasured
-import hierarchy.DescentPhysicalNamedOriginals
-import hierarchy.DescentResetPublicParentPosted
-import hierarchy.DescentCalendarMixedGeometry
-import hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentResetOriginalDonorMeasured
+import Hierarchy.DescentPhysicalNamedOriginals
+import Hierarchy.DescentResetPublicParentPosted
+import Hierarchy.DescentCalendarMixedGeometry
+import Hierarchy.DescentResetStemOriginalSlots
 
 namespace OAI
 /-! The seven entries of the numerical original-word law are the actual reached board dimensions. -/

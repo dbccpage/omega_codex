@@ -1,4 +1,4 @@
-import probability.diluted_spin.UniformIndexCoupling
+import Probability.DilutedSpin.UniformIndexCoupling
 
 namespace OAI
 

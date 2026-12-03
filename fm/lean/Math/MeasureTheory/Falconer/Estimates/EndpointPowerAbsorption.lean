@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.EndpointCountBudget
+import MeasureTheory.Falconer.Estimates.EndpointCountBudget
 
 namespace OAI
 

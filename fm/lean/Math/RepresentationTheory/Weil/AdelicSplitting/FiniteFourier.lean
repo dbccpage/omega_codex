@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.NormalizationNonvanishing
-import representation_theory.weil.adelic_splitting.NonarchimedeanNormalization
-import representation_theory.weil.adelic_splitting.RationalLevi
+import RepresentationTheory.Weil.AdelicSplitting.NormalizationNonvanishing
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanNormalization
+import RepresentationTheory.Weil.AdelicSplitting.RationalLevi
 
 /-! # Finite Fourier -/
 

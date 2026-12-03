@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CurveH1Bound
-import algebraic_geometry.seshadri.intersection.ExactDimensionBound
+import AlgebraicGeometry.Seshadri.Cohomology.CurveH1Bound
+import AlgebraicGeometry.Seshadri.Intersection.ExactDimensionBound
 
 namespace OAI
 

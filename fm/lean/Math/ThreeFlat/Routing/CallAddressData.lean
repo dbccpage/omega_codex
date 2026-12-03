@@ -1,4 +1,4 @@
-import three_flat.routing.CallBatches
+import ThreeFlat.Routing.CallBatches
 
 namespace OAI
 /-! # Static addresses and external pin types of the public call board -/

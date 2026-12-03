@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.DisjointArcLengths
-import analysis.circle_domains.probability.PhysicalOccupationPushforward
+import Analysis.CircleDomains.Modulus.DisjointArcLengths
+import Analysis.CircleDomains.Probability.PhysicalOccupationPushforward
 
 namespace OAI
 

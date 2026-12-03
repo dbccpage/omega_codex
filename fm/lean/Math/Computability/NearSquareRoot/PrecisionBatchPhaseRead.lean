@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBatchPhaseRead
-import computability.near_square_root.PrecisionRoutedWalsh
+import Computability.NearSquareRoot.SynchronizedBatchPhaseRead
+import Computability.NearSquareRoot.PrecisionRoutedWalsh
 
 /-! # Preparing the scalar coefficient selected by a physical microinstruction -/
 

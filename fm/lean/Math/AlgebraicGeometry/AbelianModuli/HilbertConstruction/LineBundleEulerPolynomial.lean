@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.TwistedLine
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntegerOrbitPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TwistedLine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntegerOrbitPolynomial
 
 /-! # Line Bundle Euler Polynomial -/
 

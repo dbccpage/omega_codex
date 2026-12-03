@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AllDegreeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AllDegreeComparison
 
 /-! # Pushforward All Cohomology -/
 

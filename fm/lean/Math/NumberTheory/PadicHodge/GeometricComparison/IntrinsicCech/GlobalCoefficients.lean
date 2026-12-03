@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Functor
-import algebraic_geometry.crystalline.cohomology.cech.GlobalSectionsIso
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.GlobalSectionsIso
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
 
 /-! # Global Coefficients -/
 

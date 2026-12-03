@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseGridInvariant
+import Combinatorics.EditApproximation.Coarse.CoarseGridInvariant
 
 namespace OAI
 

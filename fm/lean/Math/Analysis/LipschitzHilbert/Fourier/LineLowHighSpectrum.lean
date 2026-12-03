@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineLowHighCommutator
+import Analysis.LipschitzHilbert.Fourier.LineLowHighCommutator
 
 namespace OAI
 

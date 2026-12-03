@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateSupportRemovalDegree
-import number_theory.ostmann.characters.TemplateSupportRemovalFamilyEstimate
-import number_theory.ostmann.characters.TemplateSupportRemovalSelected
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalDegree
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalFamilyEstimate
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalSelected
 
 namespace OAI
 

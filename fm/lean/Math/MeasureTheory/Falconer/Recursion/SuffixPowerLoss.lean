@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ActualSuffixReduction
+import MeasureTheory.Falconer.Recursion.ActualSuffixReduction
 
 namespace OAI
 

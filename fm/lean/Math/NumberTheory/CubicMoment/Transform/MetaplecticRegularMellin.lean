@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.transform.MetaplecticSmoothScale
-import number_theory.cubic_moment.transform.MetaplecticDecompletion
-import number_theory.cubic_moment.estimates.GammaQuotientGrowth
-import number_theory.cubic_moment.estimates.SmoothNormPartition
+import NumberTheory.CubicMoment.Transform.MetaplecticSmoothScale
+import NumberTheory.CubicMoment.Transform.MetaplecticDecompletion
+import NumberTheory.CubicMoment.Estimates.GammaQuotientGrowth
+import NumberTheory.CubicMoment.Estimates.SmoothNormPartition
 
 namespace OAI
 

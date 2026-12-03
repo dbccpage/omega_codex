@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenHomogeneity
-import computability.degree_rigidity.set_models.InternalOrderIsoTransport
-import computability.degree_rigidity.set_models.InternalBoundedTruth
-import computability.degree_rigidity.representation.SourceTGenericExistence
+import Computability.DegreeRigidity.CohenForcing.InternalCohenHomogeneity
+import Computability.DegreeRigidity.SetModels.InternalOrderIsoTransport
+import Computability.DegreeRigidity.SetModels.InternalBoundedTruth
+import Computability.DegreeRigidity.Representation.SourceTGenericExistence
 
 namespace OAI
 

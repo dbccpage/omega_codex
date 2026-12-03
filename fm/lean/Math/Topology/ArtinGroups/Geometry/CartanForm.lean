@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.geometry.CartanOffNonpos
-import topology.artin_groups.geometry.RootNonnegAscent
+import Topology.ArtinGroups.Geometry.CartanOffNonpos
+import Topology.ArtinGroups.Geometry.RootNonnegAscent
 
 namespace OAI
 

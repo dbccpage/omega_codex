@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDatedOperands
-import hierarchy.TaggedWideRoleScatter
-import three_flat.ram.ProcedureBank
+import Hierarchy.TaggedWideDatedOperands
+import Hierarchy.TaggedWideRoleScatter
+import ThreeFlat.RAM.ProcedureBank
 
 namespace OAI
 /-! # The three native role emitters and their external memory operands -/

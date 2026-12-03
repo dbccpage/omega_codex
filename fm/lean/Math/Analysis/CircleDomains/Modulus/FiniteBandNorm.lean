@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.TerminalNormBudget
+import Analysis.CircleDomains.Modulus.TerminalNormBudget
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 
 namespace OAI

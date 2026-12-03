@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHeckeLinear
-import number_theory.cubic_moment.theta.CubicThetaCuspRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHeckeLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspRestriction
 
 namespace OAI
 

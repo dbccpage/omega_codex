@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PeriodicLeakage
+import MathematicalPhysics.Heisenberg.PeriodicLeakage
 
 namespace OAI
 

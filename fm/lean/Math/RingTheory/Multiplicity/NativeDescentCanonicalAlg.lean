@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.StandardFactorChartsL
+import RingTheory.Multiplicity.StandardFactorChartsL
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitGroupLaws
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitGroupLaws
 
 namespace OAI
 

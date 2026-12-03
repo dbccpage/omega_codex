@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AntisymmetricPartitionApproximation
+import Combinatorics.Progressions.Estimates.AntisymmetricPartitionApproximation
 
 namespace OAI
 

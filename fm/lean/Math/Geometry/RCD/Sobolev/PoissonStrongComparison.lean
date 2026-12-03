@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.NormalizedCutoffDifference
-import geometry.rcd.sobolev.PoissonCutoffErrors
-import geometry.rcd.sobolev.EnergyGapLimit
+import Geometry.RCD.Coordinates.NormalizedCutoffDifference
+import Geometry.RCD.Sobolev.PoissonCutoffErrors
+import Geometry.RCD.Sobolev.EnergyGapLimit
 
 namespace OAI
 

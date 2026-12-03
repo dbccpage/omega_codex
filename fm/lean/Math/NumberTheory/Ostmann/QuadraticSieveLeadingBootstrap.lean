@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateNorm
-import number_theory.ostmann.QuadraticSieveLeadingBootstrapScales
-import number_theory.ostmann.QuadraticSieveLeadingCancellation
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateNorm
+import NumberTheory.Ostmann.QuadraticSieveLeadingBootstrapScales
+import NumberTheory.Ostmann.QuadraticSieveLeadingCancellation
 
 namespace OAI
 

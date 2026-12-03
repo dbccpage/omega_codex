@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Computation
-import algorithms.subexponential_sat.Moments
-import algorithms.subexponential_sat.Separation
-import algorithms.subexponential_sat.JetCRT
-import algorithms.subexponential_sat.SymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Computation
+import Algorithms.SubexponentialSAT.Moments
+import Algorithms.SubexponentialSAT.Separation
+import Algorithms.SubexponentialSAT.JetCRT
+import Algorithms.SubexponentialSAT.SymbolicCost
 
 namespace OAI.Algorithms
 

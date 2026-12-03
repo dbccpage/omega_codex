@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.PreparedPair
-import measure_theory.falconer.estimates.OddNonchargingPreparation
-import measure_theory.falconer.estimates.ChargedPlane
+import MeasureTheory.Falconer.Estimates.PreparedPair
+import MeasureTheory.Falconer.Estimates.OddNonchargingPreparation
+import MeasureTheory.Falconer.Estimates.ChargedPlane
 
 namespace OAI
 

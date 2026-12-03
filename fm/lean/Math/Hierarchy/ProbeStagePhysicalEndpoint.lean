@@ -1,6 +1,6 @@
-import hierarchy.ProbeStagePhysicalEdits
-import hierarchy.ProbeStageCellAddress
-import hierarchy.ProbeStageProgram
+import Hierarchy.ProbeStagePhysicalEdits
+import Hierarchy.ProbeStageCellAddress
+import Hierarchy.ProbeStageProgram
 
 namespace OAI
 /-! # Separated rank, counter and scratch words of the installed endpoint routine -/

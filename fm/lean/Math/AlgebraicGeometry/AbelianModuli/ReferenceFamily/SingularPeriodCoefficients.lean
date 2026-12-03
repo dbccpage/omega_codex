@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.SingularPeriods
-import algebraic_geometry.abelian_moduli.reference_family.SingularPeriodEquiv
-import algebraic_topology.cohomology.singular.Coefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.SingularPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularPeriodEquiv
+import AlgebraicTopology.Cohomology.Singular.Coefficients
 
 /-! # Singular Period Coefficients -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.IntrinsicCylinder
-import geometry.nearby_lagrangian.CoreEndpoint
-import geometry.nearby_lagrangian.CylinderFamilies
+import Geometry.NearbyLagrangian.IntrinsicCylinder
+import Geometry.NearbyLagrangian.CoreEndpoint
+import Geometry.NearbyLagrangian.CylinderFamilies
 
 namespace OAI
 

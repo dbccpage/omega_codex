@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPadding
-import computability.near_square_root.SynchronizedPair
+import Computability.NearSquareRoot.SynchronizedPadding
+import Computability.NearSquareRoot.SynchronizedPair
 
 /-! # The Walsh slot of a synchronized transform
 

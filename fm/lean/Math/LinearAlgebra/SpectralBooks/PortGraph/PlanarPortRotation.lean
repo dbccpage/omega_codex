@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchAveraging
-import linear_algebra.spectral_books.planar_patch.PlanarSeparatorCharge
-import geometry.hyperbolic_groups.PictureFullSeparator
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchAveraging
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarSeparatorCharge
+import Geometry.HyperbolicGroups.PictureFullSeparator
 
 /-! # Balanced separators for spherical port graphs
 

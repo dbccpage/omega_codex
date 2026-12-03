@@ -1,9 +1,9 @@
-import computability.border_vnp.RoutingISASignedReaderKeep
-import computability.border_vnp.RoutingISACubeArenaGuardBoot
-import computability.border_vnp.FiniteEvaluatorCubeTraversalLow
-import computability.border_vnp.FiniteEvaluatorCubeOpenSuffix
-import computability.border_vnp.DiagonalTallyAllocatedTaskSource
-import computability.border_vnp.DiagonalTallyCallReadback
+import Computability.BorderVNP.RoutingISASignedReaderKeep
+import Computability.BorderVNP.RoutingISACubeArenaGuardBoot
+import Computability.BorderVNP.FiniteEvaluatorCubeTraversalLow
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenSuffix
+import Computability.BorderVNP.DiagonalTallyAllocatedTaskSource
+import Computability.BorderVNP.DiagonalTallyCallReadback
 
 /-! # Actual signed evaluator preparation preserves the chosen reader's inputs -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalLift
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalLift
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
 

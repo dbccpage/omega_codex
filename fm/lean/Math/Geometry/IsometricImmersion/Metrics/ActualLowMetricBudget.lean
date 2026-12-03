@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.comparison.FiniteApproximationJets
-import geometry.isometric_immersion.pulses.PulseDerivativeBounds
+import Geometry.IsometricImmersion.Comparison.FiniteApproximationJets
+import Geometry.IsometricImmersion.Pulses.PulseDerivativeBounds
 
 namespace OAI
 

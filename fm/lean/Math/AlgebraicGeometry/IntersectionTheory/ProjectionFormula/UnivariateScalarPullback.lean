@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.ScalarPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.ScalarPullback
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-! # Univariate Scalar Pullback -/

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.torus.SmoothProjectiveModel
+import RepresentationTheory.Theta.Geometric.Torus.SmoothProjectiveModel
 
 /-! # Chosen Projective -/
 

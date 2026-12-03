@@ -1,5 +1,5 @@
-import computability.bin_packing.arithmetic.BinaryTallyMachine
-import computability.bin_packing.search.SearchInitializeEncoding
+import Computability.BinPacking.Arithmetic.BinaryTallyMachine
+import Computability.BinPacking.Search.SearchInitializeEncoding
 
 namespace OAI
 

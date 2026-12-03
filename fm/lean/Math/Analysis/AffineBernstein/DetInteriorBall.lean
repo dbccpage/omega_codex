@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.TranslateDet
+import Analysis.AffineBernstein.TranslateDet
 
 namespace OAI
 

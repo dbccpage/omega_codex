@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.TwoProfileRecursion
-import measure_theory.falconer.estimates.RootSupremum
+import MeasureTheory.Falconer.Recursion.TwoProfileRecursion
+import MeasureTheory.Falconer.Estimates.RootSupremum
 
 namespace OAI
 

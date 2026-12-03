@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Walsh
-import combinatorics.independent_sets.expansion.SpectralReturn
+import Combinatorics.IndependentSets.Fourier.Walsh
+import Combinatorics.IndependentSets.Expansion.SpectralReturn
 
 namespace OAI
 

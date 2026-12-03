@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.SplitProjectionSupport
+import NumberTheory.JointDickman.Probability.SplitProjectionSupport
 
 namespace OAI
 

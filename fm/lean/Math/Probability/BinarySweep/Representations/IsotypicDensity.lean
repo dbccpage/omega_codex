@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.SignedCommutant
-import probability.binary_sweep.matrix_bounds.MatrixProjection
-import probability.binary_sweep.tensor_bounds.SignedPinching
+import Probability.BinarySweep.TensorBounds.SignedCommutant
+import Probability.BinarySweep.MatrixBounds.MatrixProjection
+import Probability.BinarySweep.TensorBounds.SignedPinching
 
 namespace OAI
 

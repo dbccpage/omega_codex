@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentCentralRoots
-import group_theory.polycyclic_recognition.algebra.NilpotentQuotientRank
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentCentralRoots
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentQuotientRank
 
 namespace OAI
 

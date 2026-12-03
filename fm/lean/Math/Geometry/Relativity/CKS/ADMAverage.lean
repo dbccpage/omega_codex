@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SurfaceNormalization
-import geometry.relativity.cks.RadialTail
+import Geometry.Relativity.CKS.SurfaceNormalization
+import Geometry.Relativity.CKS.RadialTail
 
 namespace OAI
 

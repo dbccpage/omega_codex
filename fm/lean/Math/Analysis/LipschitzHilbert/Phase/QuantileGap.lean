@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.EventMass
-import analysis.lipschitz_hilbert.phase.FrequencyQuantiles
+import Analysis.LipschitzHilbert.Trees.EventMass
+import Analysis.LipschitzHilbert.Phase.FrequencyQuantiles
 
 namespace OAI
 

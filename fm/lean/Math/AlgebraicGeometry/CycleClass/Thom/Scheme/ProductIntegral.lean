@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme.ProductReduced
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProductReduced
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 

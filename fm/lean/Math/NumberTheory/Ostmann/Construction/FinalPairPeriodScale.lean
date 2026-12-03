@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WordPeriodBudget
-import number_theory.ostmann.construction.OneSidedDecayBudget
+import NumberTheory.Ostmann.Construction.WordPeriodBudget
+import NumberTheory.Ostmann.Construction.OneSidedDecayBudget
 
 namespace OAI
 

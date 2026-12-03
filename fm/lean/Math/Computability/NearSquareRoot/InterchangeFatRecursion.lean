@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeRequestHeader
-import computability.near_square_root.InterchangeLeaf
-import computability.near_square_root.InterchangeProgram
+import Computability.NearSquareRoot.InterchangeRequestHeader
+import Computability.NearSquareRoot.InterchangeLeaf
+import Computability.NearSquareRoot.InterchangeProgram
 
 /-!
 # Closing the literal recursive interchange on sufficiently wide records

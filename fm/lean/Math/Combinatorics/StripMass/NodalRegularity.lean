@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.SwapVacancy
+import Combinatorics.StripMass.SwapVacancy
 
 namespace OAI
 

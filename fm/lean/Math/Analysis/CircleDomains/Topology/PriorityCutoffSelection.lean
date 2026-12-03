@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CountableEnergyNeighborhoods
-import analysis.circle_domains.sobolev.L2SummableMajorant
+import Analysis.CircleDomains.Sobolev.CountableEnergyNeighborhoods
+import Analysis.CircleDomains.Sobolev.L2SummableMajorant
 
 namespace OAI
 

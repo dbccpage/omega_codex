@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.GraphBoundaryFirstHomotopy
-import analysis.symmetric_domains.BishopPathInterior
+import Analysis.SymmetricDomains.GraphBoundaryFirstHomotopy
+import Analysis.SymmetricDomains.BishopPathInterior
 
 namespace OAI
 

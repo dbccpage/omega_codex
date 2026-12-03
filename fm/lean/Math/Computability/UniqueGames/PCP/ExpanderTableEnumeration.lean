@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import computability.unique_games.pcp.ExpanderRowControlLemmas
+import Computability.UniqueGames.PCP.ExpanderRowControlLemmas
 
 namespace OAI
 

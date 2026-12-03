@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.supported.SectionsLocalizedExtension
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechRestriction
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SectionsLocalizedExtension
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechCoefficientNaturality
 
 /-! # Cech Localized Extension -/
 

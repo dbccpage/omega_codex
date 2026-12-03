@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.LowerCapacityProgram
-import combinatorics.matching_count.machines.TreeFiniteOps
+import Combinatorics.ContingencyTables.Machines.LowerCapacityProgram
+import Combinatorics.MatchingCount.Machines.TreeFiniteOps
 
 namespace OAI
 

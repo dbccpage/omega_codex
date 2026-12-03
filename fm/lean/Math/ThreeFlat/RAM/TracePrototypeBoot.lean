@@ -1,7 +1,7 @@
-import three_flat.ram.TracePrototypeHeader
-import three_flat.ram.EffectSeedProcedure
-import three_flat.ram.CountedProcedure
-import three_flat.diagonal.TickScratchRegion
+import ThreeFlat.RAM.TracePrototypeHeader
+import ThreeFlat.RAM.EffectSeedProcedure
+import ThreeFlat.RAM.CountedProcedure
+import ThreeFlat.Diagonal.TickScratchRegion
 
 namespace OAI
 /-! # Physical startup of the compact selected H trace reader -/

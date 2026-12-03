@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientModuleCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientModuleCharts
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.RingTheory.Ideal.Operations

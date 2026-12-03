@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.PortListing
+import Combinatorics.VariableWL.PortListing
 
 namespace OAI
 

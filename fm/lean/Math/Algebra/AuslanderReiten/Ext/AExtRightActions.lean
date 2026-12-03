@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.AExtCentral
-import algebra.auslander_reiten.bar.ModuleBarTensorCentralAction
+import Algebra.AuslanderReiten.Ext.AExtCentral
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorCentralAction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.mass.CanonicalMassAllTimes
-import probability.sle.mass.LevelStoppingConvex
-import probability.sle.mass.NonnegativeL2Passage
+import Probability.SLE.Mass.CanonicalMassAllTimes
+import Probability.SLE.Mass.LevelStoppingConvex
+import Probability.SLE.Mass.NonnegativeL2Passage
 
 namespace OAI
 

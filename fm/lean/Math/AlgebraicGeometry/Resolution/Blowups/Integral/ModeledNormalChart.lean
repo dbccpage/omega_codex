@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.modeled.NormalChartRefinement
-import algebraic_geometry.resolution.blowups.integral.AmbientCarrierRefinement
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.Modeled.NormalChartRefinement
+import AlgebraicGeometry.Resolution.Blowups.Integral.AmbientCarrierRefinement
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
 
 /-! # Modeled Normal Chart -/
 

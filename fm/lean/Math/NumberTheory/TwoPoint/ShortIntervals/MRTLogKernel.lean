@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTSmallClassSum
-import number_theory.two_point.short_intervals.MRTLinearKernel
+import NumberTheory.TwoPoint.ShortIntervals.MRTSmallClassSum
+import NumberTheory.TwoPoint.ShortIntervals.MRTLinearKernel
 
 namespace OAI
 

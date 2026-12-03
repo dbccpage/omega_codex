@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronPathAlgebra
-import geometry.hyperbolic_groups.LoopSpaceReversal
-import geometry.hyperbolic_groups.VoltageEdgeAgreement
+import Geometry.HyperbolicGroups.FinitePolyhedronPathAlgebra
+import Geometry.HyperbolicGroups.LoopSpaceReversal
+import Geometry.HyperbolicGroups.VoltageEdgeAgreement
 
 namespace OAI
 

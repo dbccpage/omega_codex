@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.AffineSchemePointTopology
-import algebraic_geometry.complex_points.analytic.ClosedImmersionPointTopology
-import algebraic_geometry.complex_points.analytic.SchemePointClosedMap
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineSchemePointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.ClosedImmersionPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointClosedMap
 
 /-! # Scheme Closed -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RampCutoff
-import number_theory.joint_dickman.amplification.CandidateFiniteCutoff
+import NumberTheory.JointDickman.Amplification.RampCutoff
+import NumberTheory.JointDickman.Amplification.CandidateFiniteCutoff
 
 namespace OAI
 

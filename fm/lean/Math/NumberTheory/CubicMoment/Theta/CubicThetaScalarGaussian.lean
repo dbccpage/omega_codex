@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRowGaussian
-import number_theory.cubic_moment.estimates.PrincipalIdealTheta
+import NumberTheory.CubicMoment.Theta.CubicThetaRowGaussian
+import NumberTheory.CubicMoment.Estimates.PrincipalIdealTheta
 
 namespace OAI
 

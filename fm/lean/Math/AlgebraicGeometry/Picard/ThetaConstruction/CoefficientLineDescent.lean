@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientLineDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Isomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientLineDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Coefficient Line Descent -/
 

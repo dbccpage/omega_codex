@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReverseBlocks
-import analysis.lipschitz_hilbert.trees.SourceSnapshotWindow
+import Analysis.LipschitzHilbert.Trees.SourceReverseBlocks
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotWindow
 
 namespace OAI
 

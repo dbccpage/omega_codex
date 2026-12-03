@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotDecisionCorrectness
-import analysis.matrix_signing.optimization.PivotDescentMachine
+import Analysis.MatrixSigning.Matrices.PivotDecisionCorrectness
+import Analysis.MatrixSigning.Optimization.PivotDescentMachine
 
 namespace OAI
 

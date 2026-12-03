@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementFamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterLevelPointComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementFamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterLevelPointComparison
 
 /-! # Enhancement Parameter Pullback -/
 

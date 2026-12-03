@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalPlain
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalAlignmentValue
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalPlain
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalAlignmentValue
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalDefs
 
 namespace OAI
 

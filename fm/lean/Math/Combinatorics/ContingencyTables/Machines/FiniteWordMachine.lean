@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FiniteWordExecution
-import combinatorics.contingency_tables.machines.LiteralProgram
+import Combinatorics.ContingencyTables.Machines.FiniteWordExecution
+import Combinatorics.ContingencyTables.Machines.LiteralProgram
 
 namespace OAI
 

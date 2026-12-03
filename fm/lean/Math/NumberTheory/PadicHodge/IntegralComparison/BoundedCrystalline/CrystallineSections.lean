@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.ConstantSections
-import number_theory.padic_hodge.integral_comparison.bounded.CohomologyTorsion
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ConstantSections
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CohomologyTorsion
 
 /-! # Crystalline Sections -/
 

@@ -1,5 +1,5 @@
-import geometry.einstein_four.OrientationCoverMetric
-import geometry.einstein_four.MetricDistance
+import Geometry.EinsteinFour.OrientationCoverMetric
+import Geometry.EinsteinFour.MetricDistance
 
 namespace OAI
 

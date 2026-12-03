@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodProjection
-import arithmetic_geometry.descent.cm_variety.MarkedAbelianPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodProjection
+import ArithmeticGeometry.Descent.CMVariety.MarkedAbelianPeriods
 
 /-! # Marked Rational Periods -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.AveragedDensity
+import Geometry.WeakHessian.Entropy.AveragedDensity
 
 namespace OAI
 

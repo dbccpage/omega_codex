@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.NameValidity
-import computability.degree_rigidity.set_models.InternalContainer
+import Computability.DegreeRigidity.SetModels.NameValidity
+import Computability.DegreeRigidity.SetModels.InternalContainer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.energy.ActualCriticalFieldMoments
-import probability.free_ising.ising.CavityTailTransport
+import Probability.FreeIsing.Energy.ActualCriticalFieldMoments
+import Probability.FreeIsing.Ising.CavityTailTransport
 
 namespace OAI
 

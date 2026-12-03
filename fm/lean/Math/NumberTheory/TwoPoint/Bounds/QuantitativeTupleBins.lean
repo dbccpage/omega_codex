@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.PartialTupleProfiles
-import number_theory.two_point.walks.TupleSliceSupport
+import NumberTheory.TwoPoint.Walks.PartialTupleProfiles
+import NumberTheory.TwoPoint.Walks.TupleSliceSupport
 
 namespace OAI
 

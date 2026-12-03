@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.CompactConfigurations
-import analysis.biholder_transport.regularity.FiniteSimplexRepresentation
+import Analysis.BiholderTransport.Coordinates.CompactConfigurations
+import Analysis.BiholderTransport.Regularity.FiniteSimplexRepresentation
 
 namespace OAI
 

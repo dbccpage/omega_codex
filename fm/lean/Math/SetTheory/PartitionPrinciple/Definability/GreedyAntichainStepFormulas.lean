@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GreedyAntichainTraces
-import set_theory.partition_principle.models.GroundChoiceEnumerationSteps
+import SetTheory.PartitionPrinciple.Forcing.GreedyAntichainTraces
+import SetTheory.PartitionPrinciple.Models.GroundChoiceEnumerationSteps
 
 namespace OAI
 

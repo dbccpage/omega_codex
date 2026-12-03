@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProjectivePrimePreparation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PreparedReduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IntegralOrdinaryReduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ExistentialEnrichment
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProjectivePrimePreparation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PreparedReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IntegralOrdinaryReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ExistentialEnrichment
 
 /-! # Projective Prepared Reduction -/
 

@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.ExactNormalizationComparison
-import geometry.rcd.sobolev.LocalBochnerInput
-import geometry.rcd.harmonic.TransformedColumns
-import geometry.rcd.coordinates.NormalizedBochnerMass
+import Geometry.RCD.Coordinates.ExactNormalizationComparison
+import Geometry.RCD.Sobolev.LocalBochnerInput
+import Geometry.RCD.Harmonic.TransformedColumns
+import Geometry.RCD.Coordinates.NormalizedBochnerMass
 
 namespace OAI
 

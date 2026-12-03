@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ExpectedCentralizer
-import analysis.kadison_kastler.IncreasingMatrixPreparation
-import analysis.kadison_kastler.ConjugateMatrixStages
-import analysis.kadison_kastler.ModularConjugationData
+import Analysis.KadisonKastler.ExpectedCentralizer
+import Analysis.KadisonKastler.IncreasingMatrixPreparation
+import Analysis.KadisonKastler.ConjugateMatrixStages
+import Analysis.KadisonKastler.ModularConjugationData
 
 namespace OAI
 

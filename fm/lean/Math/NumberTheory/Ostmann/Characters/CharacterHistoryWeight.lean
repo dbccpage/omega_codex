@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightLeaf
-import number_theory.ostmann.characters.HistoryReconstruction
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightLeaf
+import NumberTheory.Ostmann.Characters.HistoryReconstruction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseMatrixLayoutProgram
+import Combinatorics.ContingencyTables.Dense.DenseMatrixLayoutProgram
 
 namespace OAI
 

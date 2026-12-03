@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationSchedule
-import combinatorics.low_space_subset_sum.representation.RepresentationBucketWitness
-import combinatorics.low_space_subset_sum.streams.ModularFilters
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSchedule
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBucketWitness
+import Combinatorics.LowSpaceSubsetSum.Streams.ModularFilters
 
 namespace OAI
 

@@ -9,7 +9,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Prod
 import Mathlib.Tactic.Abel
-import computability.unique_games.gadgets.ConcatenationLemmas
+import Computability.UniqueGames.Gadgets.ConcatenationLemmas
 
 namespace OAI
 

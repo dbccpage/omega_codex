@@ -1,4 +1,4 @@
-import analysis.mahler.StripSublevelTopology
+import Analysis.Mahler.StripSublevelTopology
 
 namespace OAI
 

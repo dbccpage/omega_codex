@@ -1,5 +1,5 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.WindingSingular
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.WindingSingular
 
 /-! # Winding Loop -/
 

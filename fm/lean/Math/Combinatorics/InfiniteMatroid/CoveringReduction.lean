@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.Waves
+import Combinatorics.InfiniteMatroid.Waves
 
 namespace OAI
 

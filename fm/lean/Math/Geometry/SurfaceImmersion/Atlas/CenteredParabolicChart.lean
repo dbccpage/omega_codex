@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ParabolicPhaseChart
-import geometry.surface_immersion.atlas.CompactPhaseChart
+import Geometry.SurfaceImmersion.Atlas.ParabolicPhaseChart
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseChart
 
 namespace OAI
 

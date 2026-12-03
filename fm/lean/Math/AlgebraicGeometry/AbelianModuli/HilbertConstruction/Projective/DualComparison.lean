@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PointedMapsAreHomomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.RepresentingIsoPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PointedMapsAreHomomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.RepresentingIsoPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.FamilyTransport
 
 /-! # Dual Comparison -/
 

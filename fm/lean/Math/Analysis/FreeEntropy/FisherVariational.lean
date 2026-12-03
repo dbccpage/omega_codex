@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixWordDerivative
+import Analysis.FreeEntropy.MatrixWordDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.Network
+import LinearAlgebra.MatrixExponent.Network
 
 /-! # Batcher's bitonic sorting network on balanced arrays -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinGroupProjection
-import probability.invariant_ising.core.FiniteWeightedCauchy
+import Probability.InvariantIsing.Fields.SpinGroupProjection
+import Probability.InvariantIsing.Core.FiniteWeightedCauchy
 
 namespace OAI
 

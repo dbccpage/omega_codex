@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.LaurentWindow
-import analysis.irrational_rotation.analysis.FiniteConvolution
-import analysis.irrational_rotation.model.LaurentConvolution
+import Analysis.IrrationalRotation.Analysis.LaurentWindow
+import Analysis.IrrationalRotation.Analysis.FiniteConvolution
+import Analysis.IrrationalRotation.Model.LaurentConvolution
 
 namespace OAI
 

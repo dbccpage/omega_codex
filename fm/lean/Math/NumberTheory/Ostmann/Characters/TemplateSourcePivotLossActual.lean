@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SourceTemplateShells
-import number_theory.ostmann.characters.TemplateSourceIteration
-import number_theory.ostmann.characters.TemplateSourcePivotLossBasic
+import NumberTheory.Ostmann.Characters.SourceTemplateShells
+import NumberTheory.Ostmann.Characters.TemplateSourceIteration
+import NumberTheory.Ostmann.Characters.TemplateSourcePivotLossBasic
 
 namespace OAI
 

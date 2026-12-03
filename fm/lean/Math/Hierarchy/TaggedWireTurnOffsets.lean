@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireWordTurns
-import hierarchy.TaggedWireNativeSlot
-import hierarchy.TaggedWireChordRouter
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.TaggedWireWordTurns
+import Hierarchy.TaggedWireNativeSlot
+import Hierarchy.TaggedWireChordRouter
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Literal original occurrence offsets of every bit on a routed word -/

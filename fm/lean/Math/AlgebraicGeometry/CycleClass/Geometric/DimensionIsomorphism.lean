@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.IrreducibleSupportIsomorphism
-import algebraic_geometry.cycle_class.geometric.DimensionCycles
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.CycleClass.Geometric.IrreducibleSupportIsomorphism
+import AlgebraicGeometry.CycleClass.Geometric.DimensionCycles
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Dimension Isomorphism -/
 

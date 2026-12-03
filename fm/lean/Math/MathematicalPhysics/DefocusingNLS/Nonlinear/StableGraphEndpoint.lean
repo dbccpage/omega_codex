@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphProjectedRecurrence
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphProjectedRecurrence
 
 namespace OAI
 

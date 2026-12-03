@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.gradient.Chart
-import geometry.cat0_fillings.fillings.WeightedCone
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Gradient.Chart
+import Geometry.CAT0Fillings.Fillings.WeightedCone
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RareTestEvents
+import Combinatorics.HadwigerCounterexample.RareTestEvents
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.UltrapowerFreePositionTransfer
-import analysis.kadison_similarity.tracial.GeneratedGNSRecovery
+import Analysis.KadisonSimilarity.FreeProduct.UltrapowerFreePositionTransfer
+import Analysis.KadisonSimilarity.Tracial.GeneratedGNSRecovery
 
 namespace OAI
 

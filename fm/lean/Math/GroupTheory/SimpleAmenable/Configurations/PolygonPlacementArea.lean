@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ConfigurationResolution
-import group_theory.simple_amenable.polygon_geometry.PolygonGridEmbedding
-import group_theory.simple_amenable.polygon_geometry.PolygonAreaAlgebra
+import GroupTheory.SimpleAmenable.Homology.ConfigurationResolution
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonGridEmbedding
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonAreaAlgebra
 
 namespace OAI
 

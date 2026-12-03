@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CenteredWordMajorant
-import number_theory.two_point.bounds.ForcedSingletonDifference
+import NumberTheory.TwoPoint.Bounds.CenteredWordMajorant
+import NumberTheory.TwoPoint.Bounds.ForcedSingletonDifference
 
 namespace OAI
 

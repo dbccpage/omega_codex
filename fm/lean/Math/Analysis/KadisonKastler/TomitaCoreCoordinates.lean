@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaPolarResolventSymmetry
+import Analysis.KadisonKastler.TomitaPolarResolventSymmetry
 
 namespace OAI
 

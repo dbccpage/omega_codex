@@ -1,4 +1,4 @@
-import computability.bin_packing.pcp.PreprocessingRegularSoundness
+import Computability.BinPacking.PCP.PreprocessingRegularSoundness
 
 namespace OAI
 

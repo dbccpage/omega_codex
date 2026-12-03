@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph_normal.ComponentRank
-import algebraic_geometry.divisors.line_bundles.graph.DeformationTopology
-import algebraic_geometry.divisors.line_bundles.affine_bundle.AbsoluteClass
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ComponentRank
+import AlgebraicGeometry.Divisors.LineBundles.Graph.DeformationTopology
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.AbsoluteClass
 
 /-! # Component Cycle Class -/
 

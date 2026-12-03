@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamPrivateCall
+import Computability.BorderVNP.TeamPrivateCall
 
 /-!
 # Exact finite outcomes of a clocked private tape call

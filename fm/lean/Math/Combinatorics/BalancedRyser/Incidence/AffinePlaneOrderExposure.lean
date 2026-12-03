@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.incidence.AffinePermutationExposure
+import Combinatorics.BalancedRyser.Incidence.AffinePermutationExposure
 
 namespace OAI
 

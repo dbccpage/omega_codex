@@ -1,7 +1,7 @@
-import analysis.modular_theory.CornerRepresentation
-import analysis.modular_theory.FixedPointIdentification
-import analysis.operator_algebra.TracialMinimalMultiplication
-import analysis.operator_algebra.TracialStatePullback
+import Analysis.ModularTheory.CornerRepresentation
+import Analysis.ModularTheory.FixedPointIdentification
+import Analysis.OperatorAlgebra.TracialMinimalMultiplication
+import Analysis.OperatorAlgebra.TracialStatePullback
 
 namespace OAI
 

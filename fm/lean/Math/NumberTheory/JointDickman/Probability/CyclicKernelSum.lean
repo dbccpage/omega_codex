@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CyclicKernelPartialSums
+import NumberTheory.JointDickman.Probability.CyclicKernelPartialSums
 
 namespace OAI
 

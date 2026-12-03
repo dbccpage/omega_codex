@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.NormalOpenStage
-import algebraic_geometry.cycle_class.thom.immersion.FixedNormalComparison
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.NormalOpenStage
+import AlgebraicGeometry.CycleClass.Thom.Immersion.FixedNormalComparison
 
 /-! # Global Trace -/
 

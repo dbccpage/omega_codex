@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualOpenFactorization
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductData
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.RestrictionSquare
-import algebraic_geometry.abelian_moduli.reference_family.OverPullbackCartesianMap
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductComparisonRepresentative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualOpenFactorization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.RestrictionSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverPullbackCartesianMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductComparisonRepresentative
 
 /-! # Open Product Restriction -/
 

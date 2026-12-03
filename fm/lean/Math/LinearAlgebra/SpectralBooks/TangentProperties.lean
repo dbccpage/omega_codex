@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.PatchPrice
-import linear_algebra.spectral_books.PlacementConvexity
-import linear_algebra.spectral_books.Increment
-import linear_algebra.spectral_books.TangentPrice
+import LinearAlgebra.SpectralBooks.PatchPrice
+import LinearAlgebra.SpectralBooks.PlacementConvexity
+import LinearAlgebra.SpectralBooks.Increment
+import LinearAlgebra.SpectralBooks.TangentPrice
 
 /-! # Structural properties of tangent diagonal prices
 

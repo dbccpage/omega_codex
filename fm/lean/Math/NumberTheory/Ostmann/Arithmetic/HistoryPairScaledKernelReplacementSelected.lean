@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairScaledKernelReplacementBounds
-import number_theory.ostmann.arithmetic.HistoryPairScaledKernelReplacementSources
-import number_theory.ostmann.arithmetic.HistoryPairScaledKernelReplacementUnnormalizedExact
+import NumberTheory.Ostmann.Arithmetic.HistoryPairScaledKernelReplacementBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairScaledKernelReplacementSources
+import NumberTheory.Ostmann.Arithmetic.HistoryPairScaledKernelReplacementUnnormalizedExact
 
 namespace OAI
 

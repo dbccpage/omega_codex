@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.NestedAverage
-import analysis.lipschitz_hilbert.estimates.ProductPerturbation
-import analysis.lipschitz_hilbert.trees.PathDrops
+import Analysis.LipschitzHilbert.Estimates.NestedAverage
+import Analysis.LipschitzHilbert.Estimates.ProductPerturbation
+import Analysis.LipschitzHilbert.Trees.PathDrops
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

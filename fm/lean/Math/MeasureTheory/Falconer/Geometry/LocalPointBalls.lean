@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.PointBallCounts
-import measure_theory.falconer.recursion.LocalProfileRegularity
+import MeasureTheory.Falconer.Geometry.PointBallCounts
+import MeasureTheory.Falconer.Recursion.LocalProfileRegularity
 
 namespace OAI
 

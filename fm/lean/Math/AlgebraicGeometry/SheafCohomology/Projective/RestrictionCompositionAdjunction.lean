@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PullbackCompositionMate
-import algebraic_geometry.sheaf_cohomology.projective.ModuleComposition
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackCompositionMate
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleComposition
 
 /-! # Restriction Composition Adjunction -/
 

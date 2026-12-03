@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.BookScales
+import Combinatorics.SharpRamsey.Parameters.BookScales
 
 namespace OAI
 

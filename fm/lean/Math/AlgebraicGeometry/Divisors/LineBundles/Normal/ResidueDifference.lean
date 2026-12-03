@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.normal.ResidueCartier
-import algebraic_geometry.divisors.line_bundles.geometric.ResidueLaws
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ResidueCartier
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.ResidueLaws
 
 /-! # Residue Difference -/
 

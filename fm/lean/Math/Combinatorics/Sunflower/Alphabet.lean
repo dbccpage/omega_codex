@@ -1,5 +1,5 @@
-import combinatorics.sunflower.Basic
-import combinatorics.sunflower.Binary
+import Combinatorics.Sunflower.Basic
+import Combinatorics.Sunflower.Binary
 
 /-! # Transporting an arbitrary finite alphabet to binary words -/
 

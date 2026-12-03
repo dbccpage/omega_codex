@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.CantorProjective
+import Probability.StrongRayleigh.CantorProjective
 
 namespace OAI
 

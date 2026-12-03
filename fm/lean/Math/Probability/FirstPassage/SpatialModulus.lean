@@ -1,4 +1,4 @@
-import probability.first_passage.CoordinateTails
+import Probability.FirstPassage.CoordinateTails
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Data.Int.Interval
 

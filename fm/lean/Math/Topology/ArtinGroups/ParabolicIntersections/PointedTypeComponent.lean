@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativePeaks
-import topology.artin_groups.harmonic.TypeComponent
+import Topology.ArtinGroups.ParabolicIntersections.RelativePeaks
+import Topology.ArtinGroups.Harmonic.TypeComponent
 
 namespace OAI
 

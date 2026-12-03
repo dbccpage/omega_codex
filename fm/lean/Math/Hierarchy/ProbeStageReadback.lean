@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageNumbering
-import hierarchy.ProbeStageNativeCorrect
+import Hierarchy.ProbeStageNumbering
+import Hierarchy.ProbeStageNativeCorrect
 
 namespace OAI
 /-! # Reading every routed tile from its final physical stage bank -/

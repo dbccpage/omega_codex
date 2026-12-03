@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.SphereGeometry
+import MathematicalPhysics.CriticalSK.SphereGeometry
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PELSource
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RestrictedPlace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingKernelParameters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.KernelChoiceTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.KernelChoiceIndices
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.Types
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PELSource
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RestrictedPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingKernelParameters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.KernelChoiceTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.KernelChoiceIndices
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.Types
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
 
 /-! # Branch Labels -/
 

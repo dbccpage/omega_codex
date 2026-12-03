@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousProfileSymmetries
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousProfileSymmetries
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

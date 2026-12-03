@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.FiniteDivision
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.FiniteDivision
 
 /-! # Leading Bound Spans -/
 

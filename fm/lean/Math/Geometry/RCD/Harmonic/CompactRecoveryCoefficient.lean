@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.SupportedCoefficientL2Error
-import geometry.rcd.metric.ContainingMassUniformL2
-import geometry.rcd.harmonic.PointedRadialDistance
+import Geometry.RCD.Harmonic.SupportedCoefficientL2Error
+import Geometry.RCD.Metric.ContainingMassUniformL2
+import Geometry.RCD.Harmonic.PointedRadialDistance
 
 namespace OAI
 

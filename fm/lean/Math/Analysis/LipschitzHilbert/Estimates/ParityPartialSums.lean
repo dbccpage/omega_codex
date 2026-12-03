@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.BandAverageComparison
-import analysis.lipschitz_hilbert.estimates.VariationSubsequence
+import Analysis.LipschitzHilbert.Fourier.BandAverageComparison
+import Analysis.LipschitzHilbert.Estimates.VariationSubsequence
 
 namespace OAI
 

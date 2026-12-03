@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ComparisonMinimumRegularRawRatio
+import Probability.SKFluctuations.ComparisonMinimumRegularRawRatio
 
 namespace OAI
 

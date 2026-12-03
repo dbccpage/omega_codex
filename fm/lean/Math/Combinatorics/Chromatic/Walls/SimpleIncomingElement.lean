@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.SimpleBinomial
-import combinatorics.chromatic.graded_algebra.PureFaceLog
+import Combinatorics.Chromatic.GradedAlgebra.SimpleBinomial
+import Combinatorics.Chromatic.GradedAlgebra.PureFaceLog
 
 namespace OAI
 

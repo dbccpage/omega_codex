@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.closed_immersion.FieldPointLift
-import algebraic_geometry.comparison.betti.holomorphic.SchemeStalkPullback
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.FieldPointLift
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SchemeStalkPullback
 
 /-! # Point Range -/
 

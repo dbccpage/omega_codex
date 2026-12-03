@@ -1,4 +1,4 @@
-import probability.sle.loewner.InverseVerticalDifferentiation
+import Probability.SLE.Loewner.InverseVerticalDifferentiation
 
 namespace OAI
 

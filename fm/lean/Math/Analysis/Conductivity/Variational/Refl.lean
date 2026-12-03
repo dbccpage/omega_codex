@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.SpectralExtensionMono
-import analysis.conductivity.flux.SmoothFluxIntegrable
+import Analysis.Conductivity.Fourier.SpectralExtensionMono
+import Analysis.Conductivity.Flux.SmoothFluxIntegrable
 
 namespace OAI
 

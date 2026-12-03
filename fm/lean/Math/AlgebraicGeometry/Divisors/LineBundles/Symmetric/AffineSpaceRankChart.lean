@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.ModuleLocalBasisRank
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineSchemeIso
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ModuleLocalBasisRank
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineSchemeIso
 
 /-! # Affine Space Rank Chart -/
 

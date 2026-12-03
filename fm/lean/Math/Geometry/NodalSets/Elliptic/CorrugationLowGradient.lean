@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationGradientFreezing
-import geometry.nodal_sets.elliptic.CorrugationGradientRates
+import Geometry.NodalSets.Elliptic.CorrugationGradientFreezing
+import Geometry.NodalSets.Elliptic.CorrugationGradientRates
 
 namespace OAI
 

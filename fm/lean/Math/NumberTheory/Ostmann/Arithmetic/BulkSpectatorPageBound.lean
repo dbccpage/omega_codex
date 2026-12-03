@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkResiduePageBound
-import number_theory.ostmann.construction.NormalizedSpectatorComparison
+import NumberTheory.Ostmann.Arithmetic.BulkResiduePageBound
+import NumberTheory.Ostmann.Construction.NormalizedSpectatorComparison
 
 namespace OAI
 

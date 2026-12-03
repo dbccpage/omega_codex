@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.Picture
-import computability.integer_multiplication.net.Labels
+import Computability.IntegerMultiplication.Net.Picture
+import Computability.IntegerMultiplication.Net.Labels
 
 namespace OAI
 namespace Computability

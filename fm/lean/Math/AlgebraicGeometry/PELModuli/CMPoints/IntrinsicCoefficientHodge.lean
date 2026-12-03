@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicLineAnnihilator
-import algebraic_geometry.abelian_moduli.reference_family.CompactHodgeParts
-import algebraic_geometry.abelian_moduli.reference_family.normalized.HodgeLine
-import algebraic_geometry.pel_moduli.cm_points.ClosedCoefficientPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicLineAnnihilator
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CompactHodgeParts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.HodgeLine
+import AlgebraicGeometry.PELModuli.CMPoints.ClosedCoefficientPeriods
 
 /-! # Intrinsic Coefficient Hodge -/
 

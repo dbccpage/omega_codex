@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenSheafExact
-import arithmetic_geometry.ordinary_locus.openness.CohomologyTransport
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenSheafExact
+import ArithmeticGeometry.OrdinaryLocus.Openness.CohomologyTransport
 
 /-! # Open Embedding Sheaf Exact -/
 

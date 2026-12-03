@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineFlatBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ParameterCoordinateComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineFlatBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ParameterCoordinateComparison
 
 /-! # Flat Affine Parameters -/
 

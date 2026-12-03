@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.WeakLaplacianWeightedProduct
-import geometry.rcd.coordinates.RegularBochnerForm
-import geometry.rcd.sobolev.HessianActionIntegral
+import Geometry.RCD.Sobolev.WeakLaplacianWeightedProduct
+import Geometry.RCD.Coordinates.RegularBochnerForm
+import Geometry.RCD.Sobolev.HessianActionIntegral
 
 namespace OAI
 

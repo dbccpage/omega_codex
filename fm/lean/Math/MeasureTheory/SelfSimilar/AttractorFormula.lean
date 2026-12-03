@@ -1,4 +1,4 @@
-import measure_theory.self_similar.UnweightedAttractor
+import MeasureTheory.SelfSimilar.UnweightedAttractor
 
 namespace OAI
 

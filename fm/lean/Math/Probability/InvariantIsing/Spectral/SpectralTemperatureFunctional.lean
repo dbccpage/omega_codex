@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralEnergyPrimitive
+import Probability.InvariantIsing.Spectral.SpectralEnergyPrimitive
 
 namespace OAI
 

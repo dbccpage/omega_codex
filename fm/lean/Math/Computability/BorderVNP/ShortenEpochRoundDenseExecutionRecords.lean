@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenDenseExecution
-import computability.border_vnp.ShortenEpochRoundDenseSiteRecords
+import Computability.BorderVNP.ShortenDenseExecution
+import Computability.BorderVNP.ShortenEpochRoundDenseSiteRecords
 
 /-!
 # Record certificates on the actual publicly normalized site execution

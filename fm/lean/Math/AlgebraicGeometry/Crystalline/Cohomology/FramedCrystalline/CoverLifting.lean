@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.Topology
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.CoverLifting
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.Topology
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.CoverLifting
 
 /-! # Cover Lifting -/
 

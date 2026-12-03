@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.GridTrials
-import probability.ballisticity.crossings.CrossingSurplus
+import Probability.Ballisticity.Estimates.GridTrials
+import Probability.Ballisticity.Crossings.CrossingSurplus
 
 namespace OAI
 

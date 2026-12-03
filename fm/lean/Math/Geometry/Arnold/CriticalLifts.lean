@@ -1,4 +1,4 @@
-import geometry.arnold.FixedPoints
+import Geometry.Arnold.FixedPoints
 
 namespace OAI
 

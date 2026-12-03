@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.LeftInvariantRiemannianDistance
-import group_theory.polycyclic_recognition.analysis.GroupIncrementLipschitz
+import GroupTheory.PolycyclicRecognition.Algebra.LeftInvariantRiemannianDistance
+import GroupTheory.PolycyclicRecognition.Analysis.GroupIncrementLipschitz
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

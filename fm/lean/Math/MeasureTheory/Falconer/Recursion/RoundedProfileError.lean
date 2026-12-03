@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileGridCells
+import MeasureTheory.Falconer.Recursion.ProfileGridCells
 
 namespace OAI
 

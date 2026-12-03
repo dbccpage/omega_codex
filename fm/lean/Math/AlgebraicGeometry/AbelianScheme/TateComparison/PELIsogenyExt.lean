@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.DualFactorization
+import AlgebraicGeometry.AbelianScheme.CentralAction.DualFactorization
 
 /-! # PEL Isogeny Ext -/
 

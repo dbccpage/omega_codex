@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.product.ProductFields
-import analysis.irrational_rotation.rotation.FieldDiagonal
-import analysis.irrational_rotation.analysis.ScalarMultiplierFields
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
-import analysis.irrational_rotation.analysis.FieldCovariance
-import analysis.irrational_rotation.product.ProductBaseDynamics
+import Analysis.IrrationalRotation.Product.ProductFields
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplierFields
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Analysis.FieldCovariance
+import Analysis.IrrationalRotation.Product.ProductBaseDynamics
 
 namespace OAI
 

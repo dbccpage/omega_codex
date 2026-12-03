@@ -1,4 +1,4 @@
-import three_flat.ram.GuardedDescriptor
+import ThreeFlat.RAM.GuardedDescriptor
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.Abel
 

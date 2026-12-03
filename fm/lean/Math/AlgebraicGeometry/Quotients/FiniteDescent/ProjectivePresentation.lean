@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
-import algebraic_geometry.sheaf_cohomology.projective.MvPolynomialClosure
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
+import AlgebraicGeometry.SheafCohomology.Projective.MvPolynomialClosure
 
 /-! # Projective Presentation -/
 

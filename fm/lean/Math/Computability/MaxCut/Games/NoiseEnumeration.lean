@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.GapSemantics
-import computability.max_cut.encoding.AdviceFibers
-import computability.max_cut.games.FinalParameters
+import Computability.MaxCut.Games.GapSemantics
+import Computability.MaxCut.Encoding.AdviceFibers
+import Computability.MaxCut.Games.FinalParameters
 
 namespace OAI
 

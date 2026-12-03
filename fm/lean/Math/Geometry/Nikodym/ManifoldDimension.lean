@@ -1,7 +1,7 @@
-import geometry.nikodym.ManifoldGeodesic
-import geometry.nikodym.abstract.ChartVolume
-import geometry.nikodym.DimensionChart
-import analysis.fourier.local_smoothing.FurtherResults
+import Geometry.Nikodym.ManifoldGeodesic
+import Geometry.Nikodym.Abstract.ChartVolume
+import Geometry.Nikodym.DimensionChart
+import Analysis.Fourier.LocalSmoothing.FurtherResults
 
 open OAI.Analysis.Fourier.Wave
 

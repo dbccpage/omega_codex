@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.OpenSections
-import algebraic_geometry.comparison.betti.godement.TotalSections
-import algebraic_geometry.comparison.betti.SectionResolutionTotal
+import AlgebraicGeometry.Comparison.Betti.Godement.OpenSections
+import AlgebraicGeometry.Comparison.Betti.Godement.TotalSections
+import AlgebraicGeometry.Comparison.Betti.SectionResolutionTotal
 
 /-! # Total Open Sections -/
 

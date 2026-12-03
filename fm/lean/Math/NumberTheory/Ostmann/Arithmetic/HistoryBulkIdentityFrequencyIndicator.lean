@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIdentityFrequencyGuards
-import number_theory.ostmann.arithmetic.HistoryBulkIdentityFrequencyLeaf
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIdentityFrequencyGuards
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIdentityFrequencyLeaf
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.PortTreeCover
-import linear_algebra.spectral_books.port_graph.PlanarPortViews
+import LinearAlgebra.SpectralBooks.PortGraph.PortTreeCover
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortViews
 
 /-! # Decoding a locally labelled tree replacement
 

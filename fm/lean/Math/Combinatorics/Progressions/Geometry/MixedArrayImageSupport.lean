@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.MixedArrayIntegerImage
+import Combinatorics.Progressions.Lattices.MixedArrayIntegerImage
 
 namespace OAI
 

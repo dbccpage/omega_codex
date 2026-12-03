@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.ComparisonCongr
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.ComparisonCongr
 
 /-! # Comparison Isos -/
 

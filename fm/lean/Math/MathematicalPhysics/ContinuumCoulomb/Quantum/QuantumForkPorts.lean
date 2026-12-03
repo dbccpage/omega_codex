@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkDegreeBound
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkDegrees
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkDegreeBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkDegrees
 
 namespace OAI
 

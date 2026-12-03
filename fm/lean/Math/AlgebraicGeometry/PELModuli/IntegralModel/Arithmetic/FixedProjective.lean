@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.SmoothProjectiveParameters
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.CoefficientSpecialization
-import algebraic_geometry.pel_moduli.integral_model.affine.ProjectivePresentation
-import algebraic_geometry.pel_moduli.integral_model.Components
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SmoothProjectiveParameters
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.CoefficientSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ProjectivePresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
 
 /-! # Fixed Projective -/
 

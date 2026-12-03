@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BilinearPullbackAdjunction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BilinearPullbackAdjunction
 
 /-! # Torsion Reference Point -/
 

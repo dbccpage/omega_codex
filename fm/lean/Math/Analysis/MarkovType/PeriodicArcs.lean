@@ -1,5 +1,5 @@
-import analysis.markov_type.FourLetters
-import analysis.markov_type.PeriodicOrderIso
+import Analysis.MarkovType.FourLetters
+import Analysis.MarkovType.PeriodicOrderIso
 import Mathlib.Tactic.FinCases
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineInitialHeaders
-import computability.max_cut.pcp.RawInitialPredicate
+import Computability.MaxCut.Machines.MachineInitialHeaders
+import Computability.MaxCut.PCP.RawInitialPredicate
 
 namespace OAI
 

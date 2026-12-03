@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.PlanHeatEntropy
-import geometry.weak_hessian.heat_flow.InitialHeatLimit
+import Geometry.WeakHessian.HeatFlow.PlanHeatEntropy
+import Geometry.WeakHessian.HeatFlow.InitialHeatLimit
 
 namespace OAI
 

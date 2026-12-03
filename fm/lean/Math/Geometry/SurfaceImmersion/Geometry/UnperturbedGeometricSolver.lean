@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UnperturbedSolverScale
-import geometry.surface_immersion.correction.CompactModeCoefficients
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverScale
+import Geometry.SurfaceImmersion.Correction.CompactModeCoefficients
 
 namespace OAI
 

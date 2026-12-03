@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.Derivatives
+import Computability.DirectedFeedback.Games.Derivatives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.TiltingCovers
-import representation_theory.restricted_tilting.SteinbergSpan
-import representation_theory.restricted_tilting.BoundedStableFaithfulness
+import RepresentationTheory.RestrictedTilting.TiltingCovers
+import RepresentationTheory.RestrictedTilting.SteinbergSpan
+import RepresentationTheory.RestrictedTilting.BoundedStableFaithfulness
 
 namespace OAI
 

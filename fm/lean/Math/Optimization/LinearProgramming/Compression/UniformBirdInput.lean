@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 /-! Fixed RAM initialization from the ordinary row-major determinant input. -/
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.RetainedEdgeRows
-import number_theory.two_point.bounds.ProgressionBlockTesting
-import number_theory.two_point.bounds.PrimePairCatalog
+import NumberTheory.TwoPoint.Walks.RetainedEdgeRows
+import NumberTheory.TwoPoint.Bounds.ProgressionBlockTesting
+import NumberTheory.TwoPoint.Bounds.PrimePairCatalog
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ResidueCounts
+import NumberTheory.TwoPoint.Bounds.ResidueCounts
 import Mathlib.Data.ZMod.QuotientRing
 import Mathlib.Data.Fintype.Pi
 

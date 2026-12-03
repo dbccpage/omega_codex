@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.Repair
-import combinatorics.ramsey_five.marking.WindowReciprocalScores
-import combinatorics.ramsey_five.entropy.WindowVariation
+import Combinatorics.RamseyFive.Entropy.Repair
+import Combinatorics.RamseyFive.Marking.WindowReciprocalScores
+import Combinatorics.RamseyFive.Entropy.WindowVariation
 
 namespace OAI
 

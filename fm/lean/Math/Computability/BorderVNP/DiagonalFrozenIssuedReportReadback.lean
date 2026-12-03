@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenReportPreparation
-import computability.border_vnp.DiagonalOriginalIssuedExtras
-import computability.border_vnp.DiagonalPreparedBundleRows
+import Computability.BorderVNP.DiagonalFrozenReportPreparation
+import Computability.BorderVNP.DiagonalOriginalIssuedExtras
+import Computability.BorderVNP.DiagonalPreparedBundleRows
 
 /-! # The two actual source inputs of the issued sparse report data -/
 

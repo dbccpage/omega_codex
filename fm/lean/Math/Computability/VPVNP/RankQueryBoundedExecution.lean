@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryExecution
-import computability.vpvnp.RankQueryExecutionSpace
-import computability.vpvnp.RankCursorSchurSpace
+import Computability.VPVNP.RankQueryExecution
+import Computability.VPVNP.RankQueryExecutionSpace
+import Computability.VPVNP.RankCursorSchurSpace
 
 /-! # Separate time and space in the complete rectangular rank query
 

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.OperatorForm
+import Analysis.LiebThirring.OperatorForm
 
 namespace OAI
 

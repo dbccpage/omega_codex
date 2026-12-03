@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ComplexUniversal
-import algebraic_geometry.abelian_moduli.reference_family.polarized.ComparisonMarkedLevel
-import representation_theory.theta.geometric.FieldMarkingHodgeComparison
-import representation_theory.theta.geometric.FieldMarkingPeriodInvariants
-import representation_theory.theta.geometric.intrinsic.PolarizedComparisonAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ComplexUniversal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.ComparisonMarkedLevel
+import RepresentationTheory.Theta.Geometric.FieldMarkingHodgeComparison
+import RepresentationTheory.Theta.Geometric.FieldMarkingPeriodInvariants
+import RepresentationTheory.Theta.Geometric.Intrinsic.PolarizedComparisonAction
 
 /-! # PEL Comparison -/
 

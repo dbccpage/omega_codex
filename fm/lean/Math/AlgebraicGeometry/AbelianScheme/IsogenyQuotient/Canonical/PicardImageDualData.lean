@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardImageSourceMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.IsotropicPicardDual
-import algebraic_geometry.quotients.finite_descent.AbelianGeometric
-import algebraic_geometry.picard.poincare_bundle.product.Noetherian
-import algebraic_geometry.picard.poincare_bundle.TypedKernelAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardImageSourceMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.IsotropicPicardDual
+import AlgebraicGeometry.Quotients.FiniteDescent.AbelianGeometric
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Noetherian
+import AlgebraicGeometry.Picard.PoincareBundle.TypedKernelAnnihilator
 
 /-! # Picard Image Dual Data -/
 

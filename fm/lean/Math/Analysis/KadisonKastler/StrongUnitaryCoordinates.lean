@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StrongContractionLimits
+import Analysis.KadisonKastler.StrongContractionLimits
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.Topology.MetricSpace.Polish
 

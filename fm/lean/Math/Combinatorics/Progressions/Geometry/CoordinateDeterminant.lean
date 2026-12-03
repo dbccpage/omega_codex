@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import combinatorics.progressions.polynomial.PolynomialDeterminantDegree
-import combinatorics.progressions.polynomial.PolynomialDeterminantDerivativeBound
+import Combinatorics.Progressions.Polynomial.PolynomialDeterminantDegree
+import Combinatorics.Progressions.Polynomial.PolynomialDeterminantDerivativeBound
 
 namespace OAI
 

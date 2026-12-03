@@ -1,5 +1,5 @@
-import algebra.depth_five.IsolatedWeight
-import algebra.depth_five.ScheduleEnds
+import Algebra.DepthFive.IsolatedWeight
+import Algebra.DepthFive.ScheduleEnds
 
 namespace OAI
 

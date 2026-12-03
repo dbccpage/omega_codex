@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sle_localization.StoppedIto
-import probability.sle.IntegralLimits
-import probability.sle.ItoIsometry
-import probability.sle.StochasticIntegrals
+import Probability.SLELocalization.StoppedIto
+import Probability.SLE.IntegralLimits
+import Probability.SLE.ItoIsometry
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

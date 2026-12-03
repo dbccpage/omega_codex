@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.geometry.CapMatching
+import Probability.LatticeSurface.Geometry.CapMatching
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Operator.Extend
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.charts.SphereWeightedL2
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Charts.SphereWeightedL2
 
 namespace OAI
 

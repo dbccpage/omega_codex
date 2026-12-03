@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PointedEnergyCompactness
-import geometry.rcd.sobolev.HarmonicScaledEnergy
+import Geometry.RCD.Sobolev.PointedEnergyCompactness
+import Geometry.RCD.Sobolev.HarmonicScaledEnergy
 
 namespace OAI
 

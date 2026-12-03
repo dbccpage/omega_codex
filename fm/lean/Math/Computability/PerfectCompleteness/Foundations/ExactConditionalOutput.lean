@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.DummyEliminationLemmas
-import computability.perfect_completeness.reduction.TargetGameLemmas
+import Computability.PerfectCompleteness.Foundations.DummyEliminationLemmas
+import Computability.PerfectCompleteness.Reduction.TargetGameLemmas
 
 namespace OAI
 

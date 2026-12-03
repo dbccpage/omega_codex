@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeIMixedLogSaving
-import number_theory.cubic_moment.theta.CubicThetaCentralTypeIMixedFull
+import NumberTheory.CubicMoment.Estimates.TypeIMixedLogSaving
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralTypeIMixedFull
 
 namespace OAI
 

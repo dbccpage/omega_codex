@@ -1,4 +1,4 @@
-import number_theory.single_fold.SquareSupport
+import NumberTheory.SingleFold.SquareSupport
 
 namespace OAI
 

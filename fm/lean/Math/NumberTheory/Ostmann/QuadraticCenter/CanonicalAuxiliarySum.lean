@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.CanonicalAuxiliaryFrequency
-import number_theory.ostmann.quadratic_center.DivisorGramArithmetic
+import NumberTheory.Ostmann.QuadraticCenter.CanonicalAuxiliaryFrequency
+import NumberTheory.Ostmann.QuadraticCenter.DivisorGramArithmetic
 
 namespace OAI
 

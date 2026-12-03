@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.DiagonalField
-import analysis.commutator.FiberCommutator
-import analysis.commutator.MatrixField
-import analysis.commutator.SeparableFactorMain
-import analysis.commutator.UnitaryMainTransport
+import Analysis.Commutator.DiagonalField
+import Analysis.Commutator.FiberCommutator
+import Analysis.Commutator.MatrixField
+import Analysis.Commutator.SeparableFactorMain
+import Analysis.Commutator.UnitaryMainTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabLineIntegral
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabLineIntegral
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.OpenCochainPresheafComparison
-import algebraic_topology.cohomology.singular.ParacompactComparison
+import AlgebraicTopology.Cohomology.Singular.OpenCochainPresheafComparison
+import AlgebraicTopology.Cohomology.Singular.ParacompactComparison
 import Mathlib.CategoryTheory.Sites.CoverLifting
 import Mathlib.Topology.Sheaves.Over
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.ResidualMargins
+import Probability.Contingency.ResidualMargins
 
 namespace OAI
 

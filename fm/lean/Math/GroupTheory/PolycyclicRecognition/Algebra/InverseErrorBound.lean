@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InverseAverageL2
-import group_theory.polycyclic_recognition.algebra.InverseDefectControl
+import GroupTheory.PolycyclicRecognition.Algebra.InverseAverageL2
+import GroupTheory.PolycyclicRecognition.Algebra.InverseDefectControl
 
 namespace OAI
 

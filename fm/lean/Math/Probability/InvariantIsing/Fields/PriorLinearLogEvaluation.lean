@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorProjectedLog
-import probability.invariant_ising.fields.PriorFieldLogNormalizer
-import probability.invariant_ising.cavity.CavityLinearLogEvaluation
+import Probability.InvariantIsing.Fields.PriorProjectedLog
+import Probability.InvariantIsing.Fields.PriorFieldLogNormalizer
+import Probability.InvariantIsing.Cavity.CavityLinearLogEvaluation
 
 namespace OAI
 

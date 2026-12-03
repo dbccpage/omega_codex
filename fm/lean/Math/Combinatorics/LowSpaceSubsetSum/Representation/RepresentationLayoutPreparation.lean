@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationLayoutExecution
-import combinatorics.low_space_subset_sum.representation.RepresentationParameterPreparation
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLayoutExecution
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationParameterPreparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UpperUnitriangularMatrices
-import number_theory.arithmetic_groups.lattices.FilteredMatrixUnitProjection
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnitriangularMatrices
+import NumberTheory.ArithmeticGroups.Lattices.FilteredMatrixUnitProjection
 
 /-! # Upper Unitriangular Group -/
 

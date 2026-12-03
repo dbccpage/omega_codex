@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.HalfLineCompactArc
+import Geometry.SurfaceImmersion.Whitney.HalfLineCompactArc
 
 namespace OAI
 

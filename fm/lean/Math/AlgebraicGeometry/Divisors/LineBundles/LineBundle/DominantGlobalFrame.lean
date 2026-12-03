@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.DominantCoefficientOnReference
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericCoefficientGlobalFrame
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DominantCoefficientOnReference
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericCoefficientGlobalFrame
 
 /-! # Dominant Global Frame -/
 

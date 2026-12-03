@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateGroup
-import group_theory.polycyclic_recognition.algebra.CoordinateConjugation
-import group_theory.polycyclic_recognition.algebra.BilinearGeneratorOrbit
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateGroup
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.BilinearGeneratorOrbit
 
 namespace OAI
 

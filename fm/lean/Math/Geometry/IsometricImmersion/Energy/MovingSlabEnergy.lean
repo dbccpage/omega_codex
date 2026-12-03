@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.MovingEnergyPropagation
+import Geometry.IsometricImmersion.Energy.MovingEnergyPropagation
 
 namespace OAI
 

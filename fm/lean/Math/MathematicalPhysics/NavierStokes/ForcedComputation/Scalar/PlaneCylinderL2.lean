@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneSobolevL2
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderMeasure
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneSobolevL2
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderMeasure
 
 namespace OAI
 

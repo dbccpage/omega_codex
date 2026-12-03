@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWireIntertwining
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWireIntertwining
 
 namespace OAI
 

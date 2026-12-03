@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GrowthLayerSourceCongruence
+import SetTheory.PartitionPrinciple.Geometry.GrowthLayerSourceCongruence
 
 namespace OAI
 

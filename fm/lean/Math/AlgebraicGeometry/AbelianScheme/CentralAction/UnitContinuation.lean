@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.PullbackUnits
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullbackUnits
 
 /-! # Unit Continuation -/
 

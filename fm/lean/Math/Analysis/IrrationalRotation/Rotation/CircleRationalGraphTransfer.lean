@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.CircleRationalGraphs
-import analysis.irrational_rotation.rotation.CircleRationalGraphCaps
-import analysis.irrational_rotation.operators.OperatorCompactTransfer
-import analysis.irrational_rotation.analysis.CountableGraphTransfer
-import analysis.irrational_rotation.analysis.UniformAbsoluteContinuity
+import Analysis.IrrationalRotation.Model.CircleRationalGraphs
+import Analysis.IrrationalRotation.Rotation.CircleRationalGraphCaps
+import Analysis.IrrationalRotation.Operators.OperatorCompactTransfer
+import Analysis.IrrationalRotation.Analysis.CountableGraphTransfer
+import Analysis.IrrationalRotation.Analysis.UniformAbsoluteContinuity
 
 namespace OAI
 

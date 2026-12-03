@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.DiagramOrder
-import set_theory.partition_consistency.algebra.Placements
+import SetTheory.PartitionConsistency.Algebra.DiagramOrder
+import SetTheory.PartitionConsistency.Algebra.Placements
 
 namespace OAI
 

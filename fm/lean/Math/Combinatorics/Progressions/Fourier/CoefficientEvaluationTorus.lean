@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoefficientRowEvaluation
+import Combinatorics.Progressions.Estimates.CoefficientRowEvaluation
 
 namespace OAI
 

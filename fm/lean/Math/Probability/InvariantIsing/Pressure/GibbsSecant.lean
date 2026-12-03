@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.Ward
+import Probability.InvariantIsing.Core.Ward
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.arnold.Deformation
+import Geometry.Arnold.Deformation
 
 namespace OAI
 

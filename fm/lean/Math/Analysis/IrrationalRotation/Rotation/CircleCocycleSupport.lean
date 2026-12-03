@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.CirclePhaseSummability
-import analysis.irrational_rotation.rotation.CircleRepresentative
-import analysis.irrational_rotation.rotation.CocycleSupport
+import Analysis.IrrationalRotation.Sampling.CirclePhaseSummability
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Rotation.CocycleSupport
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 namespace OAI

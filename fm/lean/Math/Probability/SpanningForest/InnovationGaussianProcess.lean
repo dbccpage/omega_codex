@@ -1,6 +1,6 @@
-import probability.spanning_forest.InnovationErrorRate
-import probability.spanning_forest.InnovationPhaseRecurrence
-import probability.spanning_forest.InnovationLawIdentification
+import Probability.SpanningForest.InnovationErrorRate
+import Probability.SpanningForest.InnovationPhaseRecurrence
+import Probability.SpanningForest.InnovationLawIdentification
 
 namespace OAI
 

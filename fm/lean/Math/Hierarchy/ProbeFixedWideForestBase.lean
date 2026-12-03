@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedForestCheckout
-import hierarchy.ProbeFixedWideRowBoards
-import hierarchy.ProbeFixedPrintedOperands
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProtocolRAMBoughtCatalogueGeometry
+import Hierarchy.ProbeFixedForestCheckout
+import Hierarchy.ProbeFixedWideRowBoards
+import Hierarchy.ProbeFixedPrintedOperands
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProtocolRAMBoughtCatalogueGeometry
 
 namespace OAI
 /-! # Permanent physical row operands after all clock events -/

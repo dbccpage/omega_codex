@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeReduction
-import algebraic_geometry.quotients.finite_descent.GeometricCubeIs
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeReduction
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricCubeIs
 
 /-! # Scheme -/
 

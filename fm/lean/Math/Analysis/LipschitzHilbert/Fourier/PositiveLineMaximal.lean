@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.RankedMaximal
-import analysis.lipschitz_hilbert.estimates.DyadicSquareWeakL1
+import Analysis.LipschitzHilbert.Estimates.RankedMaximal
+import Analysis.LipschitzHilbert.Estimates.DyadicSquareWeakL1
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

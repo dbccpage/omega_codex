@@ -3,9 +3,9 @@ import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.Logic.Equiv.Prod
 import Mathlib.Tactic.FinCases
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.perfect_completeness.repetition.CleanConditioning
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.PerfectCompleteness.Repetition.CleanConditioning
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

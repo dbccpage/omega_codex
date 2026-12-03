@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaHeightBandCore
-import number_theory.cubic_moment.theta.CubicThetaIncomingSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaHeightBandCore
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingSmooth
 import Mathlib.Topology.ContinuousMap.CompactlySupported
-import number_theory.cubic_moment.theta.CubicThetaCuspStripReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStripReduction
 
 namespace OAI
 

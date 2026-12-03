@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CharacterCoordinateScale
-import combinatorics.progressions.probability.FiniteConditionedMass
+import Combinatorics.Progressions.Fourier.CharacterCoordinateScale
+import Combinatorics.Progressions.Probability.FiniteConditionedMass
 
 namespace OAI
 

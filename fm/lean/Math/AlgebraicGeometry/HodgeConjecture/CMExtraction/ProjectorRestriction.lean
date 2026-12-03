@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Spectrum
-import algebraic_geometry.hodge_conjecture.cm_extraction.ChosenOccurrence
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuotientRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Spectrum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ChosenOccurrence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuotientRadial
 
 /-! # Projector Restriction -/
 

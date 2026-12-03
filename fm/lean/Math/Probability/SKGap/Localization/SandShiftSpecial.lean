@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.localization.Vectorize
-import probability.sk_gap.localization.Quadratic
-import probability.sk_gap.brownian.PathResolvent
-import probability.sk_gap.matrix.InverseSubSquareMul
+import Probability.SKGap.Localization.Vectorize
+import Probability.SKGap.Localization.Quadratic
+import Probability.SKGap.Brownian.PathResolvent
+import Probability.SKGap.Matrix.InverseSubSquareMul
 
 namespace OAI
 

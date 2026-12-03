@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterCharacterLineSource
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterFamilySource
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterLineNaturality
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousPullback
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterCharacterLineSource
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterFamilySource
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterLineNaturality
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousPullback
 
 /-! # Character Picard Source -/
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.MetricNormalizationBounds
+import Geometry.NodalSets.Charts.MetricNormalizationBounds
 
 namespace OAI
 

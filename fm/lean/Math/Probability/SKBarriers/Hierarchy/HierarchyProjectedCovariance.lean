@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyMassPrefix
-import probability.sk_barriers.hierarchy.HierarchySandwich
+import Probability.SKBarriers.Hierarchy.HierarchyMassPrefix
+import Probability.SKBarriers.Hierarchy.HierarchySandwich
 
 namespace OAI
 

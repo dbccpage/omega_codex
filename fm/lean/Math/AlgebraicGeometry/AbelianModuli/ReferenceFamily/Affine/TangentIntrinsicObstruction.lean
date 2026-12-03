@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.TangentClassifyingMaps
-import algebraic_geometry.abelian_moduli.reference_family.pel.FineDualObstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.TangentClassifyingMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.FineDualObstruction
 
 /-! # Tangent Intrinsic Obstruction -/
 

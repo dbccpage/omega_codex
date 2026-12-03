@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.NuclearCutoff
-import mathematical_physics.continuum_coulomb.many_body.FiniteOverlap
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearCutoff
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteOverlap
 
 namespace OAI
 

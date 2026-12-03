@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerEnergy
-import geometry.prescribed_ricci.GlobalKahlerIntegral
-import geometry.prescribed_ricci.KahlerGradientCoercivity
-import geometry.prescribed_ricci.KahlerLocalL2Comparison
+import Geometry.PrescribedRicci.GlobalKahlerEnergy
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
+import Geometry.PrescribedRicci.KahlerGradientCoercivity
+import Geometry.PrescribedRicci.KahlerLocalL2Comparison
 
 namespace OAI
 

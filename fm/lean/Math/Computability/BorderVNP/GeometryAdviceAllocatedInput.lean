@@ -1,4 +1,4 @@
-import computability.border_vnp.GeometryAdviceAllocation
+import Computability.BorderVNP.GeometryAdviceAllocation
 
 /-! # Geometry operands in the actual extended-frame initialization image -/
 

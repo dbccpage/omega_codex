@@ -1,4 +1,4 @@
-import analysis.calculus.current.physical.Fiber
+import Analysis.Calculus.Current.Physical.Fiber
 
 /-! Compact physical fibers and a nonsingular collar. -/
 

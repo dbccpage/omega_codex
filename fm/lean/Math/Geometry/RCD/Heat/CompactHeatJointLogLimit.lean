@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatJointLaw
-import geometry.rcd.heat.CanonicalFractionalKernelLog
+import Geometry.RCD.Heat.CompactHeatJointLaw
+import Geometry.RCD.Heat.CanonicalFractionalKernelLog
 
 namespace OAI
 

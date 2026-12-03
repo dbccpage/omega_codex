@@ -1,4 +1,4 @@
-import analysis.rotation_weights.FieldExtraction
+import Analysis.RotationWeights.FieldExtraction
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappingConeContractions
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BaseChangeComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappingConeContractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BaseChangeComplex
 import Mathlib.Algebra.Homology.Linear
 import Mathlib.Algebra.Homology.Single
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.SequenceBasic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.SequenceBasic
 
 /-! # Koszul Complex -/
 

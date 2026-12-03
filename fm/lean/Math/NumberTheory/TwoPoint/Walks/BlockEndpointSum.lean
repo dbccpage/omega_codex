@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RetainedLiouvilleEdges
-import number_theory.two_point.bounds.OverlapPrefix
+import NumberTheory.TwoPoint.Walks.RetainedLiouvilleEdges
+import NumberTheory.TwoPoint.Bounds.OverlapPrefix
 
 namespace OAI
 

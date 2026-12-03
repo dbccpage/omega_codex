@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RelativeFiberSlicePatch
-import combinatorics.progressions.probability.FiniteProbabilityLipschitz
+import Combinatorics.Progressions.Estimates.RelativeFiberSlicePatch
+import Combinatorics.Progressions.Probability.FiniteProbabilityLipschitz
 
 namespace OAI
 

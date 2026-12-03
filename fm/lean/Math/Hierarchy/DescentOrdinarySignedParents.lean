@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinarySignedRanks
-import hierarchy.DescentIncidentFilter
-import hierarchy.DescentParentFilterTables
+import Hierarchy.DescentOrdinarySignedRanks
+import Hierarchy.DescentIncidentFilter
+import Hierarchy.DescentParentFilterTables
 
 namespace OAI
 /-! Recover the ordinary ranker's entire comparison record from the eleven

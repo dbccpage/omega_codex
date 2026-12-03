@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.MonomialTermination
+import AlgebraicGeometry.Resolution.Blowups.MonomialTermination
 import Mathlib.Algebra.Order.BigOperators.Group.List
 
 /-! # Monomial Schedule -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowLocal
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowLocal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.BoundedL1Tests
-import mathematical_physics.boltzmann.collision.VelocityCutoffEntropyError
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Branching.BoundedL1Tests
+import MathematicalPhysics.Boltzmann.Collision.VelocityCutoffEntropyError
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

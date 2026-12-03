@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedScalarStructuralBasePower
+import Combinatorics.Progressions.Estimates.PreparedScalarStructuralBasePower
 
 namespace OAI
 

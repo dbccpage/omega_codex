@@ -1,6 +1,6 @@
-import probability.sle.geometry.FiniteDensityAtPast
-import probability.sle.gauge.DenseRadiusGap
-import probability.sle.InverseMoments
+import Probability.SLE.Geometry.FiniteDensityAtPast
+import Probability.SLE.Gauge.DenseRadiusGap
+import Probability.SLE.InverseMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.GhostVolume
+import Probability.BenjaminiSchramm.GhostVolume
 
 namespace OAI
 

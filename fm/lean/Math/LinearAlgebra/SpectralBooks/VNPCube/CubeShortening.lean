@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.CATZero
+import Geometry.HyperbolicGroups.CATZero
 
 /-! # Antipodal wires on the binary cube
 

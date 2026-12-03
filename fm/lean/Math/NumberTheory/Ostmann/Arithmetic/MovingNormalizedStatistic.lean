@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeExternalLogCoordinates
-import number_theory.ostmann.arithmetic.MovingOriginalPrimeStatistic
+import NumberTheory.Ostmann.Construction.PrimeExternalLogCoordinates
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPrimeStatistic
 
 namespace OAI
 

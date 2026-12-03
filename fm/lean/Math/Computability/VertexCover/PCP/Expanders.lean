@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.CayleySampling
-import computability.vertex_cover.pcp.CayleyTailCount
-import computability.vertex_cover.pcp.CayleySpectral
+import Computability.VertexCover.PCP.CayleySampling
+import Computability.VertexCover.PCP.CayleyTailCount
+import Computability.VertexCover.PCP.CayleySpectral
 
 namespace OAI
 

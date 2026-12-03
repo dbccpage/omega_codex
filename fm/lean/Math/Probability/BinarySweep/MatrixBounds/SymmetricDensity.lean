@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.EmpiricalTensor
+import Probability.BinarySweep.TensorBounds.EmpiricalTensor
 
 namespace OAI
 

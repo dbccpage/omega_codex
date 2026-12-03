@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RescaledSeedDecay
-import geometry.nodal_sets.waves.LocalCovarianceGeometry
+import Geometry.NodalSets.Elliptic.RescaledSeedDecay
+import Geometry.NodalSets.Waves.LocalCovarianceGeometry
 
 namespace OAI
 

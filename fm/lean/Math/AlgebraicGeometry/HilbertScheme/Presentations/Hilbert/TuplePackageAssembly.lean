@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.TupleRepresentation
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.HomPackageAssembly
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.RepresentationProjectiveReduction
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.TupleRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.HomPackageAssembly
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.RepresentationProjectiveReduction
 
 /-! # Tuple Package Assembly -/
 

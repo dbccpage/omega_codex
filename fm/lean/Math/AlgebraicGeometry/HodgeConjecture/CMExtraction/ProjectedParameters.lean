@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectedSatake
-import representation_theory.hecke.GeometricParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectedSatake
+import RepresentationTheory.Hecke.GeometricParameters
 
 /-! # Projected Parameters -/
 

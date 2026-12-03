@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitiveBirthProgram
-import hierarchy.DescentResetRetainedPlacementTariff
+import Hierarchy.DescentPrimitiveBirthProgram
+import Hierarchy.DescentResetRetainedPlacementTariff
 
 namespace OAI
 /-! # Instructions and named hardware for the two primitive-origin tables and their physical lift -/

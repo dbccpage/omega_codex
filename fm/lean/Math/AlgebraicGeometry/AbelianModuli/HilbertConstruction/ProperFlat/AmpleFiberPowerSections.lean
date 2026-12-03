@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberSectionGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerSectionsAndVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberSectionGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerSectionsAndVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # Ample Fiber Power Sections -/
 

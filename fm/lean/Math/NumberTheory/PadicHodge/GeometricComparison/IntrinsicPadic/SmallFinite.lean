@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FiniteCech
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallAssemblyOne
-import number_theory.padic_hodge.geometric_comparison.RefinedGlobalSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FiniteCech
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallAssemblyOne
+import NumberTheory.PadicHodge.GeometricComparison.RefinedGlobalSquare
 
 /-! # Small Finite -/
 

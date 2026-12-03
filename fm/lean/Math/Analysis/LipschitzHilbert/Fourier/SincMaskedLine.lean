@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.SincMaskSpectrum
-import analysis.lipschitz_hilbert.fourier.SincMaskSchwartz
-import analysis.lipschitz_hilbert.packets.LinePacketReplacement
+import Analysis.LipschitzHilbert.Fourier.SincMaskSpectrum
+import Analysis.LipschitzHilbert.Fourier.SincMaskSchwartz
+import Analysis.LipschitzHilbert.Packets.LinePacketReplacement
 
 namespace OAI
 

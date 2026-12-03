@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.HomogeneousSheafInjection
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductPicard
+import RepresentationTheory.Theta.Geometric.HomogeneousSheafInjection
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductPicard
 
 /-! # Parameter Separation -/
 

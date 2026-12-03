@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.boundary.MoorePhysical
-import analysis.pde.dirichlet.rough.FixedDomainSmooth
-import analysis.calculus.smooth_extension.HalfspaceExtension
+import Analysis.PDE.Dirichlet.Rough.Boundary.MoorePhysical
+import Analysis.PDE.Dirichlet.Rough.FixedDomainSmooth
+import Analysis.Calculus.SmoothExtension.HalfspaceExtension
 
 noncomputable section
 open Set Filter Metric

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.IntegrationProduct
-import algebraic_geometry.abelian_variety.GeometricProduct
+import AlgebraicGeometry.AbelianVariety.IntegrationProduct
+import AlgebraicGeometry.AbelianVariety.GeometricProduct
 
 /-! # Geometric Cup -/
 

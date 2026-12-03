@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshHookSelectedPublished
-import computability.vpvnp.CompressorRefreshHookRetained
+import Computability.VPVNP.PairRefreshHookSelectedPublished
+import Computability.VPVNP.CompressorRefreshHookRetained
 
 /-!
 # The selected refresh hook at entry into the physical vertex traversal

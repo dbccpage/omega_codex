@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireRoleTurnBoard
-import hierarchy.TaggedWireLiveOriginal
-import hierarchy.TaggedWireTurnLive
-import hierarchy.TaggedWirePaidFits
+import Hierarchy.TaggedWireRoleTurnBoard
+import Hierarchy.TaggedWireLiveOriginal
+import Hierarchy.TaggedWireTurnLive
+import Hierarchy.TaggedWirePaidFits
 
 namespace OAI
 /-! # The signed turn board reads the original settled goods, catalyst and paid inventories -/

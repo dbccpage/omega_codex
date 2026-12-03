@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.SampledFlatCLM
-import probability.sk_gap.matrix.DoublePlantLogNorm
+import Probability.SKGap.Localization.SampledFlatCLM
+import Probability.SKGap.Matrix.DoublePlantLogNorm
 
 namespace OAI
 

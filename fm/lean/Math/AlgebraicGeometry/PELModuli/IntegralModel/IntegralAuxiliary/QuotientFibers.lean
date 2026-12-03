@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.FiberRelation
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.QuotientOver
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.FiberRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.QuotientOver
 
 /-! # Quotient Fibers -/
 

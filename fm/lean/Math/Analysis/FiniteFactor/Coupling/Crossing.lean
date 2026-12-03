@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.Law
+import Analysis.FiniteFactor.Coupling.Law
 
 namespace OAI
 

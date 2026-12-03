@@ -1,6 +1,6 @@
-import combinatorics.crossing.DrawingPassages
-import combinatorics.crossing.IntervalSegmentStrict
-import combinatorics.crossing.FiniteDiskCollar
+import Combinatorics.Crossing.DrawingPassages
+import Combinatorics.Crossing.IntervalSegmentStrict
+import Combinatorics.Crossing.FiniteDiskCollar
 
 namespace OAI
 

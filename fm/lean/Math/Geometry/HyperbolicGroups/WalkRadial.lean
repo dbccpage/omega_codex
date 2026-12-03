@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.MappedPicture
-import geometry.hyperbolic_groups.FaceWalk
-import geometry.hyperbolic_groups.WalkCell
-import geometry.hyperbolic_groups.WalkCancel
-import geometry.hyperbolic_groups.WalkNormal
+import Geometry.HyperbolicGroups.MappedPicture
+import Geometry.HyperbolicGroups.FaceWalk
+import Geometry.HyperbolicGroups.WalkCell
+import Geometry.HyperbolicGroups.WalkCancel
+import Geometry.HyperbolicGroups.WalkNormal
 
 namespace OAI
 

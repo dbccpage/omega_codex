@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CompactPairs
-import group_theory.polycyclic_recognition.analysis.StationaryProbability
+import GroupTheory.PolycyclicRecognition.Analysis.CompactPairs
+import GroupTheory.PolycyclicRecognition.Analysis.StationaryProbability
 import Mathlib.Topology.MetricSpace.IsometricSMul
 
 namespace OAI

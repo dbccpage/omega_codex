@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.Coefficients
-import algebraic_geometry.complex_multiplication.cm.LineTransfer
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCup
-import algebraic_topology.kunneth.ProjectiveCupPurity
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
+import AlgebraicGeometry.HodgeConjecture.Coefficients
+import AlgebraicGeometry.ComplexMultiplication.CM.LineTransfer
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCup
+import AlgebraicTopology.Kunneth.ProjectiveCupPurity
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
 import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-! # Pairs -/

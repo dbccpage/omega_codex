@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.CubicFourier
-import number_theory.cubic_gram.SieveImprovement
+import NumberTheory.CubicGauss.CubicFourier
+import NumberTheory.CubicGram.SieveImprovement
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceBitRecordWord
-import three_flat.diagonal.TraceBitAddresses
-import three_flat.diagonal.TraceVolumePins
-import three_flat.ram.CapacityBudget
+import ThreeFlat.Diagonal.TraceBitRecordWord
+import ThreeFlat.Diagonal.TraceBitAddresses
+import ThreeFlat.Diagonal.TraceVolumePins
+import ThreeFlat.RAM.CapacityBudget
 
 namespace OAI
 /-! # Word safety of every physical trace ROM record at the diagonal scale -/

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.QuadraticChart
+import MeasureTheory.Falconer.Geometry.QuadraticChart
 
 namespace OAI
 

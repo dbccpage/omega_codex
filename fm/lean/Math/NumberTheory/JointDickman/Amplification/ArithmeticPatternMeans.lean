@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BlockPatternTranspose
-import number_theory.joint_dickman.counting.ArithmeticCoefficientProbability
+import NumberTheory.JointDickman.Counting.BlockPatternTranspose
+import NumberTheory.JointDickman.Counting.ArithmeticCoefficientProbability
 
 namespace OAI
 

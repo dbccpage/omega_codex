@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.FunctionFieldInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.FunctionFieldInjectivity
 
 /-! # Overlap Ratio Units -/
 

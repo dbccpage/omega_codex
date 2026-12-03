@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.KernelCommutation
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.KernelCommutation
 
 /-! # Quotient Commutation -/
 

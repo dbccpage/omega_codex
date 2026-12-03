@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.GoodSmoothMap
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GoodSmoothMap
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
 
 /-! # Normalization Neighborhood -/
 

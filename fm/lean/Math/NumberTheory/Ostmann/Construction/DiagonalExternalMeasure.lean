@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.IntegerPivotExtension
+import NumberTheory.Ostmann.Construction.IntegerPivotExtension
 
 namespace OAI
 

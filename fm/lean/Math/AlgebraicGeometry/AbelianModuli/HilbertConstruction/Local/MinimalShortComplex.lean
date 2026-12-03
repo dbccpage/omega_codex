@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.IncomingReduction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.IncomingReduction
 
 /-! # Minimal Short Complex -/
 

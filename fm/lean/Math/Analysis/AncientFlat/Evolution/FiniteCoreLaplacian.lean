@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.FiniteCoreCalculus
-import analysis.ancient_flat.regularity.FiniteCoreCorrection
-import analysis.ancient_flat.kernel.BilapNorm
+import Analysis.AncientFlat.Evolution.FiniteCoreCalculus
+import Analysis.AncientFlat.Regularity.FiniteCoreCorrection
+import Analysis.AncientFlat.Kernel.BilapNorm
 
 namespace OAI
 noncomputable section

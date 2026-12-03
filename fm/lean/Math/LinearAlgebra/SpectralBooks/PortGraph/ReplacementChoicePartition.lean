@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementChoiceFamily
-import linear_algebra.spectral_books.port_graph.ReplacementExtraction
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceFamily
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementExtraction
 
 /-! # Pairing the canonical record occurrences of an old map -/
 

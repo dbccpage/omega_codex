@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedDriftResolvent
-import geometry.weak_hessian.heat_flow.LaplacianResolventUnique
+import Geometry.WeakHessian.HeatFlow.WeightedDriftResolvent
+import Geometry.WeakHessian.HeatFlow.LaplacianResolventUnique
 
 namespace OAI
 

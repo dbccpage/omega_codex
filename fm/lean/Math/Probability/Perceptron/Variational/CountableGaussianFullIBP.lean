@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.AnnealedReplicaConvergence
-import probability.perceptron.variational.GaussianGibbsEnergy
+import Probability.Perceptron.Interpolation.AnnealedReplicaConvergence
+import Probability.Perceptron.Variational.GaussianGibbsEnergy
 
 namespace OAI
 

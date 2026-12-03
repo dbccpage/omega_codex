@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceNewModuliBasic
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceSmallUnitDataBasic
-import number_theory.ostmann.construction.SourceFrequencyBoundsFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceNewModuliBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceSmallUnitDataBasic
+import NumberTheory.Ostmann.Construction.SourceFrequencyBoundsFamily
 
 namespace OAI
 

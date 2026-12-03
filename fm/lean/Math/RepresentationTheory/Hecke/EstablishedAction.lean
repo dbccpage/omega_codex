@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.Intrinsic
-import algebraic_geometry.abelian_scheme.central_action.Tate
-import representation_theory.theta.geometric.TateComparison
+import AlgebraicGeometry.AbelianScheme.CentralAction.Intrinsic
+import AlgebraicGeometry.AbelianScheme.CentralAction.Tate
+import RepresentationTheory.Theta.Geometric.TateComparison
 
 /-! # Established Action -/
 

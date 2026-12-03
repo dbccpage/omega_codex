@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.MultiplicityOne
-import representation_theory.theta.adelic.DataTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.MultiplicityOne
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # One Coordinates -/
 

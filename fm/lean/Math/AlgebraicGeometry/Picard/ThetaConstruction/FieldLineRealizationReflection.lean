@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.RelativeComparison
-import algebraic_geometry.picard.theta_construction.RigidifiedConstantLine
-import algebraic_geometry.picard.theta_construction.DifferenceBaseChangeValues
-import algebraic_geometry.formal_geometry.completion.RationalPointLift
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeComparison
+import AlgebraicGeometry.Picard.ThetaConstruction.RigidifiedConstantLine
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceBaseChangeValues
+import AlgebraicGeometry.FormalGeometry.Completion.RationalPointLift
 
 /-! # Field Line Realization Reflection -/
 

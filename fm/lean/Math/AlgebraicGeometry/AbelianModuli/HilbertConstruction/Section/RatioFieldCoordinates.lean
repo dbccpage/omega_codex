@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSectionRatioSubring
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectivePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.CoefficientRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSectionRatioSubring
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.CoefficientRecovery
 
 /-! # Ratio Field Coordinates -/
 

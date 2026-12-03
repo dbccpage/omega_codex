@@ -1,13 +1,13 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialArrays
-import analysis.matrix_signing.complexity.PolynomialSchedule
-import analysis.matrix_signing.realization.StencilRealization
-import analysis.matrix_signing.complexity.PolynomialFaceBasics
-import analysis.matrix_signing.complexity.PolynomialExplicit
-import analysis.matrix_signing.complexity.PolynomialArithmeticFamilies
-import analysis.matrix_signing.complexity.PolynomialFaceQuery
-import analysis.matrix_signing.complexity.PolynomialFinFamilies
-import analysis.matrix_signing.complexity.PolynomialCurvature
+import Analysis.MatrixSigning.Complexity.PolynomialArrays
+import Analysis.MatrixSigning.Complexity.PolynomialSchedule
+import Analysis.MatrixSigning.Realization.StencilRealization
+import Analysis.MatrixSigning.Complexity.PolynomialFaceBasics
+import Analysis.MatrixSigning.Complexity.PolynomialExplicit
+import Analysis.MatrixSigning.Complexity.PolynomialArithmeticFamilies
+import Analysis.MatrixSigning.Complexity.PolynomialFaceQuery
+import Analysis.MatrixSigning.Complexity.PolynomialFinFamilies
+import Analysis.MatrixSigning.Complexity.PolynomialCurvature
 
 namespace OAI
 

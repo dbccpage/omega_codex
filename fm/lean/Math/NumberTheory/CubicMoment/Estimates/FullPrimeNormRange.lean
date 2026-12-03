@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.GramStructuredRows
-import number_theory.cubic_moment.estimates.WideCoprimeMellin
+import NumberTheory.CubicMoment.Estimates.GramStructuredRows
+import NumberTheory.CubicMoment.Estimates.WideCoprimeMellin
 
 namespace OAI
 

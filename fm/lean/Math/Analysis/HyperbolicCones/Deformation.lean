@@ -1,1 +1,1 @@
-import analysis.hyperbolic_cones.QuadraticDeformation
+import Analysis.HyperbolicCones.QuadraticDeformation

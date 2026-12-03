@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FreeDiagonalNormalForm
-import analysis.kadison_kastler.FaithfulTracePullback
-import analysis.kadison_kastler.TracialFiniteAveraging
+import Analysis.KadisonKastler.FreeDiagonalNormalForm
+import Analysis.KadisonKastler.FaithfulTracePullback
+import Analysis.KadisonKastler.TracialFiniteAveraging
 
 namespace OAI
 

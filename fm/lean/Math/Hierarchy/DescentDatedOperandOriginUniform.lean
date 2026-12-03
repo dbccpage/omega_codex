@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryArgumentPhaseUnique
-import hierarchy.DescentDatedMouthPersistence
+import Hierarchy.DescentOrdinaryArgumentPhaseUnique
+import Hierarchy.DescentDatedMouthPersistence
 
 namespace OAI
 /-! The actor origin and newborn mouth use the same public references as the argument gather. -/

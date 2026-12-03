@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAddressAffine
+import Computability.NearSquareRoot.InterchangeROMAddressAffine
 
 /-! # The fixed binary field-address program on native shape headers -/
 

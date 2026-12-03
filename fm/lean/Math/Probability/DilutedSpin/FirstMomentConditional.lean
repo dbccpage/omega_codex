@@ -1,5 +1,5 @@
-import probability.diluted_spin.FirstMomentFresh
-import probability.diluted_spin.UpperConditional
+import Probability.DilutedSpin.FirstMomentFresh
+import Probability.DilutedSpin.UpperConditional
 
 namespace OAI
 

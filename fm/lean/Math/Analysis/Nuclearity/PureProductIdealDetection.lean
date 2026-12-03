@@ -1,4 +1,4 @@
-import analysis.nuclearity.PureProductFunctional
+import Analysis.Nuclearity.PureProductFunctional
 
 namespace OAI
 

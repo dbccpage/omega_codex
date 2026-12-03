@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkResidentScan
-import computability.vpvnp.CompressorShrinkResidentFormula
-import computability.vpvnp.CompressorShrinkMotifAbsolute
+import Computability.VPVNP.CompressorShrinkResidentScan
+import Computability.VPVNP.CompressorShrinkResidentFormula
+import Computability.VPVNP.CompressorShrinkMotifAbsolute
 
 /-!
 # Native owner columns for hidden and map residents of a shrinking node

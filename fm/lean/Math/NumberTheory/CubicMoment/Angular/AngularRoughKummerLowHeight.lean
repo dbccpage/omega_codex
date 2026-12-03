@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularFullKummerLogSaving
-import number_theory.cubic_moment.estimates.PrimeConductorScale
+import NumberTheory.CubicMoment.Angular.AngularFullKummerLogSaving
+import NumberTheory.CubicMoment.Estimates.PrimeConductorScale
 
 namespace OAI
 

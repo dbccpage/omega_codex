@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ConstantExt
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.SquareNormalization
+import NumberTheory.PadicHodge.GeometricComparison.ConstantExt
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.SquareNormalization
 
 /-! # Total Naturality -/
 

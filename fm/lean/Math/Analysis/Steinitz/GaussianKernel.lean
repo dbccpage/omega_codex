@@ -1,4 +1,4 @@
-import analysis.steinitz.Survival
+import Analysis.Steinitz.Survival
 
 namespace OAI
 

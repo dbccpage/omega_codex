@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.Manifold
+import AlgebraicTopology.DeRham.Comparison.Manifold
 
 /-! # Sigma Compact Integration -/
 

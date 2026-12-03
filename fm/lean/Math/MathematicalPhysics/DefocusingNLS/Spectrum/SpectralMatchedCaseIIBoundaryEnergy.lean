@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIIPositiveBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleEnergyLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIIPositiveBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleEnergyLimit
 
 namespace OAI
 

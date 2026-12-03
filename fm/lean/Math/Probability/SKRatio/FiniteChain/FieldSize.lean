@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.gaussian.PlantedEmpirical
-import probability.sk_ratio.quantization.BinStability
+import Probability.SKRatio.Gaussian.PlantedEmpirical
+import Probability.SKRatio.Quantization.BinStability
 
 namespace OAI
 

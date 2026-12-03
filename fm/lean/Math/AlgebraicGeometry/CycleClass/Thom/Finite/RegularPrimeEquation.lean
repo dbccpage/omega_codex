@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.PrimeAvoidanceCoset
-import algebraic_geometry.cycle_class.thom.regular.SequenceTailChange
-import algebraic_geometry.cycle_class.thom.regular.EquationQuotients
+import AlgebraicGeometry.CycleClass.Thom.PrimeAvoidanceCoset
+import AlgebraicGeometry.CycleClass.Thom.Regular.SequenceTailChange
+import AlgebraicGeometry.CycleClass.Thom.Regular.EquationQuotients
 
 /-! # Regular Prime Equation -/
 

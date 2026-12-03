@@ -1,5 +1,5 @@
-import computability.integer_multiplication.bits.Word
-import computability.integer_multiplication.code.Automata
+import Computability.IntegerMultiplication.Bits.Word
+import Computability.IntegerMultiplication.Code.Automata
 
 namespace OAI
 namespace Computability

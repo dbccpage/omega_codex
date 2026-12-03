@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedDistancePoisson
-import geometry.rcd.sobolev.AnnularPoincare
+import Geometry.RCD.Coordinates.NormalizedDistancePoisson
+import Geometry.RCD.Sobolev.AnnularPoincare
 
 namespace OAI
 

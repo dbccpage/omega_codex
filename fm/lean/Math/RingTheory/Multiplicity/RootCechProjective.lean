@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.HomogeneousRegradeIdentity
-import ring_theory.multiplicity.PureProjective
-import ring_theory.multiplicity.RootBaseProjective
+import RingTheory.Multiplicity.HomogeneousRegradeIdentity
+import RingTheory.Multiplicity.PureProjective
+import RingTheory.Multiplicity.RootBaseProjective
 
 namespace OAI
 

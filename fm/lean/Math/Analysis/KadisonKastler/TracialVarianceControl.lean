@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TraceInvariantVectors
+import Analysis.KadisonKastler.TraceInvariantVectors
 
 namespace OAI
 

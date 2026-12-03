@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.Incoming
-import number_theory.padic_hodge.integral_comparison.incoming.FrameTransport
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Incoming
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.FrameTransport
 
 /-! # Incoming Frame -/
 

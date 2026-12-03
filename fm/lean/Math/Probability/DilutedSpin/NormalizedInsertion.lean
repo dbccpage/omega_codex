@@ -1,5 +1,5 @@
-import probability.diluted_spin.RegularizedNormalization
-import probability.diluted_spin.UpperRegularized
+import Probability.DilutedSpin.RegularizedNormalization
+import Probability.DilutedSpin.UpperRegularized
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CompactMeasureBarycenter
-import analysis.circle_domains.probability.MeasureFamilyModulusBasic
+import Analysis.CircleDomains.Probability.CompactMeasureBarycenter
+import Analysis.CircleDomains.Probability.MeasureFamilyModulusBasic
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

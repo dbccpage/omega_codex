@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedCost
+import Geometry.WeakHessian.LocalBounds.BoundedCost
 
 namespace OAI
 

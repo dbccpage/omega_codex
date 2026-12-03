@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.FractionQuotient
-import number_theory.padic_hodge.integral_comparison.supported.CechHomotopyEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.FractionQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechHomotopyEquivalence
 
 /-! # Supported Class Annihilation -/
 

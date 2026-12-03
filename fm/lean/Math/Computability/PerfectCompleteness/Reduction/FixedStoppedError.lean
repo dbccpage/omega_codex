@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.StoppedSharedComparison
-import computability.perfect_completeness.reduction.FixedComparisonErrorsLemmas
+import Computability.PerfectCompleteness.Foundations.StoppedSharedComparison
+import Computability.PerfectCompleteness.Reduction.FixedComparisonErrorsLemmas
 
 namespace OAI
 

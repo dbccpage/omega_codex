@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.ExtendedCollar
+import Analysis.Conductivity.Geometry.ExtendedCollar
 
 namespace OAI
 

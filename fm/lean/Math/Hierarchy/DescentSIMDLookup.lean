@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCheapCode
-import computability.vpvnp.LiveHeaderBits
-import three_flat.routing.CallBatches
+import Hierarchy.ProtocolRAMCheapCode
+import Computability.VPVNP.LiveHeaderBits
+import ThreeFlat.Routing.CallBatches
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

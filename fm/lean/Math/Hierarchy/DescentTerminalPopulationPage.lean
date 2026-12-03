@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPopulationRAM
-import hierarchy.DescentTerminalPointerGather
+import Hierarchy.DescentTerminalPopulationRAM
+import Hierarchy.DescentTerminalPointerGather
 
 namespace OAI
 /-! # Install and emit the node population for all blocks on the terminal tape -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBootLookupInputs
-import computability.border_vnp.DiagonalCandidateFrameBuilders
+import Computability.BorderVNP.DiagonalBootLookupInputs
+import Computability.BorderVNP.DiagonalCandidateFrameBuilders
 
 /-! # Signed lookup publication from the admitted physical site histories -/
 

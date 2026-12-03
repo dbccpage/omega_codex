@@ -1,4 +1,4 @@
-import three_flat.ram.PackWordTable
+import ThreeFlat.RAM.PackWordTable
 
 namespace OAI
 /-! # Entering the bit-to-word packer from arbitrary registers -/

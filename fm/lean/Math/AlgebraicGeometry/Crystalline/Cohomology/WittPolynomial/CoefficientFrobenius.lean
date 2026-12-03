@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamSemilinearLeft
-import algebraic_geometry.crystalline.cohomology.AdicSemilinear
-import algebraic_geometry.crystalline.cohomology.semilinear.CompletionMap
-import algebraic_geometry.crystalline.cohomology.witt.DividedPowers
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamSemilinearLeft
+import AlgebraicGeometry.Crystalline.Cohomology.AdicSemilinear
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.CompletionMap
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.DividedPowers
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-! # Coefficient Frobenius -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.Smooth
-import algebraic_geometry.cycle_class.thom.affine.Coordinates
+import AlgebraicGeometry.Albanese.Construction.Smooth
+import AlgebraicGeometry.CycleClass.Thom.Affine.Coordinates
 
 /-! # Projective Cover -/
 

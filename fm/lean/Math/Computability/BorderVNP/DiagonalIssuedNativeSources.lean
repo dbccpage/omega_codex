@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRoutedIssuedInputs
-import computability.border_vnp.DiagonalJointSparseReadback
+import Computability.BorderVNP.DiagonalRoutedIssuedInputs
+import Computability.BorderVNP.DiagonalJointSparseReadback
 
 /-! # Restoring the native source and its certified report and geometry together -/
 

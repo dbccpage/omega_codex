@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.MetricFrequencyBounds
-import geometry.nodal_sets.waves.PlaneWaveJets
+import Geometry.NodalSets.Charts.MetricFrequencyBounds
+import Geometry.NodalSets.Waves.PlaneWaveJets
 
 namespace OAI
 

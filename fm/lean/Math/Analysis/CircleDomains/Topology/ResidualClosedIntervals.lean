@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ResidualOpenIntervals
+import Analysis.CircleDomains.Topology.ResidualOpenIntervals
 
 namespace OAI
 

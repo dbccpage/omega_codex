@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.Definitions
+import Combinatorics.Ryser.LineCover.Definitions
 import Mathlib.Data.Finset.Max
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith

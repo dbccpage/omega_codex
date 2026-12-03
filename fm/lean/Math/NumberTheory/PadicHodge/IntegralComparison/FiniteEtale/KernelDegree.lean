@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleGeometricCardinality
-import number_theory.padic_hodge.integral_comparison.finite.FlatGenericDegree
-import number_theory.padic_hodge.integral_comparison.geometric.TateModule
-import algebraic_geometry.quotients.finite_descent.SmoothStalk
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleGeometricCardinality
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatGenericDegree
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.TateModule
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothStalk
 
 /-! # Kernel Degree -/
 

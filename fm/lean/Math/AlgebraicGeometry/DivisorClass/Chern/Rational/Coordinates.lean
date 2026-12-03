@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.FramesFrame
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.DivisorClass.Chern.FramesFrame
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 import Mathlib.AlgebraicGeometry.OrderOfVanishing
 
 /-! # Coordinates -/

@@ -1,4 +1,4 @@
-import computability.wl_identification.TypedCases
+import Computability.WLIdentification.TypedCases
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.WordFrontData
+import Topology.ArtinGroups.Harmonic.WordFrontData
 
 namespace OAI
 

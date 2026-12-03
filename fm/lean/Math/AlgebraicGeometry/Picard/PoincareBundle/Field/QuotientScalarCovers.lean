@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.PositiveScalar
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveScalar
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
 
 /-! # Quotient Scalar Covers -/
 

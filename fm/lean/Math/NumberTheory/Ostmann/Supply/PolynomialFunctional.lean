@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.TensorOperators
+import NumberTheory.Ostmann.Supply.TensorOperators
 
 namespace OAI
 

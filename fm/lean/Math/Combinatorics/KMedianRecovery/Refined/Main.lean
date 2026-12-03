@@ -1,2 +1,2 @@
-import combinatorics.k_median_recovery.refined.ChargeBound
-import combinatorics.k_median_recovery.refined.StateWeight
+import Combinatorics.KMedianRecovery.Refined.ChargeBound
+import Combinatorics.KMedianRecovery.Refined.StateWeight

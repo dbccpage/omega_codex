@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.EquationsBefore
-import analysis.vlasov_maxwell.local_pde.PicardBoundary
+import Analysis.VlasovMaxwell.LocalPDE.EquationsBefore
+import Analysis.VlasovMaxwell.LocalPDE.PicardBoundary
 
 namespace OAI
 

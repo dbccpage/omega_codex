@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.RescaledImageVolume
-import group_theory.polycyclic_recognition.geometry.ExponentialRightHaar
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledImageVolume
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRightHaar
 
 namespace OAI
 

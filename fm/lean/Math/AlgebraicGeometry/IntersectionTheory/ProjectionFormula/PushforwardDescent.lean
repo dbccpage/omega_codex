@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.PrincipalDivisor
-import algebraic_geometry.intersection_theory.projection_formula.principal.Pushforward
-import algebraic_geometry.intersection_theory.projection_formula.DimensionDrop
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.PrincipalDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Pushforward
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DimensionDrop
 
 /-! # Pushforward Descent -/
 

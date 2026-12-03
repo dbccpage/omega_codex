@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordBandSupports
+import NumberTheory.TotientAsymptotic.FordBandSupports
 
 namespace OAI
 

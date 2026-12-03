@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ExactnessFurther2
-import computability.quantum_factoring.PreparedOracle
+import Computability.QuantumFactoring.ExactnessFurther2
+import Computability.QuantumFactoring.PreparedOracle
 
 namespace OAI
 

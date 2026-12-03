@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ScalarKernelEstimates
-import analysis.irrational_rotation.model.UniformIntervalPhase
+import Analysis.IrrationalRotation.Model.ScalarKernelEstimates
+import Analysis.IrrationalRotation.Model.UniformIntervalPhase
 import Mathlib.Analysis.Complex.Basic
 
 namespace OAI

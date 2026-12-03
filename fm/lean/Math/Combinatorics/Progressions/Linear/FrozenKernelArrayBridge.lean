@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RegularizedAffineComparison
+import Combinatorics.Progressions.Lattices.RegularizedAffineComparison
 
 namespace OAI
 

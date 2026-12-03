@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryResources
-import algorithms.subexponential_sat.sqrt_log_space.HashReturnBounds
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafPreparation
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryAccepted
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashReturnBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafPreparation
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryAccepted
 
 /-! The actual normalizer, trial source stage and marked-record parser supply
 the literal query sources. These proofs impose no length cap on the suspended

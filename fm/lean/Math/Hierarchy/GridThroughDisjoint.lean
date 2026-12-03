@@ -1,4 +1,4 @@
-import hierarchy.GridThroughRoutes
+import Hierarchy.GridThroughRoutes
 
 namespace OAI
 /-! # Each elementary rail slot has a unique programmed demand -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.AffineSchemeComplexPoints
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.Foundations.Scheme.AffineSchemeComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Affine Scheme Point Topology -/
 

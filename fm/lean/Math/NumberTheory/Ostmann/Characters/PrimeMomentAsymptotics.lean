@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PrimeMomentFactors
+import NumberTheory.Ostmann.Characters.PrimeMomentFactors
 
 namespace OAI
 

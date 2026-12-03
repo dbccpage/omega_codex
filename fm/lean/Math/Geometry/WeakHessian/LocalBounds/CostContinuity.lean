@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatCost
-import geometry.weak_hessian.local_bounds.WeightedTV
+import Geometry.WeakHessian.HeatFlow.HeatCost
+import Geometry.WeakHessian.LocalBounds.WeightedTV
 
 namespace OAI
 

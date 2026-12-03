@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCoordinates
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCoordinates
 
 namespace OAI
 

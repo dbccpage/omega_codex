@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationMetadata
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationSources
-import number_theory.ostmann.construction.CanonicalOccurrenceTransport
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationSources
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransport
 
 namespace OAI
 

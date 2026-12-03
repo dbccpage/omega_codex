@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereChartInverseControl
-import analysis.circle_domains.sobolev.SphericalAreaLocalization
+import Analysis.CircleDomains.Topology.SphereChartInverseControl
+import Analysis.CircleDomains.Sobolev.SphericalAreaLocalization
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 
 namespace OAI

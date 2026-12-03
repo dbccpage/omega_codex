@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DisjointPowersetSum
-import combinatorics.progressions.polynomial.RestrictedDegreeSupports
+import Combinatorics.Progressions.Estimates.DisjointPowersetSum
+import Combinatorics.Progressions.Polynomial.RestrictedDegreeSupports
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.fk_maps.InventoryDrift
-import probability.fk_maps.LadderRecords
+import Probability.FKMaps.InventoryDrift
+import Probability.FKMaps.LadderRecords
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothDoubleArc
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleArc
 
 namespace OAI
 

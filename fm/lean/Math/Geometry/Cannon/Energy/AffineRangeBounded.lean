@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.energy.MeshEnergySumFilter
+import Geometry.Cannon.Energy.MeshEnergySumFilter
 
 namespace OAI
 

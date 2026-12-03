@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportHeaderRun
+import Computability.BorderVNP.DiagonalTallyReportHeaderRun
 
 /-! # Chronological memory images of the compact cell report traversal -/
 

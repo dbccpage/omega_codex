@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CovectorMetric
+import Analysis.CircleDomains.Sobolev.CovectorMetric
 
 namespace OAI
 

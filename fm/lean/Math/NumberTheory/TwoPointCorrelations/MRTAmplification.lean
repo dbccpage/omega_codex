@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTMixedPolynomial
-import number_theory.two_point_correlations.MRTRestrictedEnergy
+import NumberTheory.TwoPointCorrelations.MRTMixedPolynomial
+import NumberTheory.TwoPointCorrelations.MRTRestrictedEnergy
 
 namespace OAI
 

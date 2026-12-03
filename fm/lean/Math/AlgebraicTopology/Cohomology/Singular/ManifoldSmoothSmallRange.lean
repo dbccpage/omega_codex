@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothSmall
-import algebraic_topology.cohomology.singular.ManifoldSmoothSubdivision
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSmall
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSubdivision
 
 /-! # Manifold Smooth Small Range -/
 

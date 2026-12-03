@@ -1,5 +1,5 @@
-import combinatorics.boolean_functions.MomentTransfer
-import combinatorics.boolean_functions.FiniteCLT
+import Combinatorics.BooleanFunctions.MomentTransfer
+import Combinatorics.BooleanFunctions.FiniteCLT
 
 namespace OAI
 

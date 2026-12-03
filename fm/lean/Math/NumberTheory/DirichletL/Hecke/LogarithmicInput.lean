@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.PrincipalStrip
+import NumberTheory.DirichletL.Hecke.PrincipalStrip
 
 namespace OAI
 

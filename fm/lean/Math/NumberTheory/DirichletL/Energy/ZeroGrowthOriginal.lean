@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthBounded
-import number_theory.dirichlet_l.energy.ZeroRetainedError
-import number_theory.dirichlet_l.energy.ReferenceDeletionEnergy
-import number_theory.dirichlet_l.energy.ReferenceProfileBudget
-import number_theory.dirichlet_l.energy.LiveClippingDefect
+import NumberTheory.DirichletL.Energy.ZeroGrowthBounded
+import NumberTheory.DirichletL.Energy.ZeroRetainedError
+import NumberTheory.DirichletL.Energy.ReferenceDeletionEnergy
+import NumberTheory.DirichletL.Energy.ReferenceProfileBudget
+import NumberTheory.DirichletL.Energy.LiveClippingDefect
 
 namespace OAI
 

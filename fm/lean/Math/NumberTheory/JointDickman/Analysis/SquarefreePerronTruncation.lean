@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreePerronIntegrable
-import number_theory.joint_dickman.analysis.SquarefreePerronTails
+import NumberTheory.JointDickman.Analysis.SquarefreePerronIntegrable
+import NumberTheory.JointDickman.Analysis.SquarefreePerronTails
 import PrimeNumberTheoremAnd.ResidueCalcOnRectangles
 import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.SmoothCrosscapAxisTangent
-import geometry.surface_immersion.whitney.SmoothArcStartGerm
-import geometry.surface_immersion.geometry.NonzeroGermDiffeomorphism
+import Geometry.SurfaceImmersion.Whitney.SmoothCrosscapAxisTangent
+import Geometry.SurfaceImmersion.Whitney.SmoothArcStartGerm
+import Geometry.SurfaceImmersion.Geometry.NonzeroGermDiffeomorphism
 
 namespace OAI
 

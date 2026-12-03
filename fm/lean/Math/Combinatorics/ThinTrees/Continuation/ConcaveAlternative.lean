@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.LightPoint
-import analysis.matrix_signing.realization.ScalarRealization
-import combinatorics.thin_trees.Duality
+import Analysis.MatrixSigning.Potential.LightPoint
+import Analysis.MatrixSigning.Realization.ScalarRealization
+import Combinatorics.ThinTrees.Duality
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideBallotRead
-import hierarchy.ProbeFixedDatedRepairs
-import hierarchy.ProbeFixedRepairWordRoom
+import Hierarchy.ProbeFixedWideBallotRead
+import Hierarchy.ProbeFixedDatedRepairs
+import Hierarchy.ProbeFixedRepairWordRoom
 
 namespace OAI
 /-! # Admissible native menu ordinals of elected physical ballots -/

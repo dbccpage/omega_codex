@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformImagePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformImagePaths
 
 namespace OAI
 

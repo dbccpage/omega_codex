@@ -1,4 +1,4 @@
-import probability.sle.angle.AngleEigenDifferential
+import Probability.SLE.Angle.AngleEigenDifferential
 
 namespace OAI
 

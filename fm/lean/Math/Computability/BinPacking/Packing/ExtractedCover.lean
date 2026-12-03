@@ -1,7 +1,7 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.Data.Finset.Sum
-import computability.bin_packing.configurations.CoverageSoundness
-import computability.bin_packing.trees.CompetingTrees
+import Computability.BinPacking.Configurations.CoverageSoundness
+import Computability.BinPacking.Trees.CompetingTrees
 
 namespace OAI
 

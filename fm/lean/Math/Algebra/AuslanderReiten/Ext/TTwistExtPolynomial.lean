@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.ModuleBarTwistIdentity
-import algebra.auslander_reiten.ext.TExplicitPolynomial
-import algebra.auslander_reiten.homology.TTwistCompatibility
+import Algebra.AuslanderReiten.Bar.ModuleBarTwistIdentity
+import Algebra.AuslanderReiten.Ext.TExplicitPolynomial
+import Algebra.AuslanderReiten.Homology.TTwistCompatibility
 
 namespace OAI
 

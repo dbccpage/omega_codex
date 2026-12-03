@@ -1,8 +1,8 @@
-import computability.near_square_root.CRTTableBatch
-import computability.near_square_root.CRTTableNode
-import computability.near_square_root.CRTTableInputSize
-import computability.near_square_root.CRTTree
-import computability.integer_multiplication.carry.Shrink
+import Computability.NearSquareRoot.CRTTableBatch
+import Computability.NearSquareRoot.CRTTableNode
+import Computability.NearSquareRoot.CRTTableInputSize
+import Computability.NearSquareRoot.CRTTree
+import Computability.IntegerMultiplication.Carry.Shrink
 
 /-! # Constructing the balanced CRT level on stacks
 

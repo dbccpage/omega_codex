@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereFiniteSmoothPartition
+import Geometry.NodalSets.Charts.SphereFiniteSmoothPartition
 
 namespace OAI
 

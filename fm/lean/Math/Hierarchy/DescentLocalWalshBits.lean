@@ -1,5 +1,5 @@
-import hierarchy.DescentWalshPrecision
-import hierarchy.DescentWalshPrecisionNumbers
+import Hierarchy.DescentWalshPrecision
+import Hierarchy.DescentWalshPrecisionNumbers
 
 namespace OAI
 /-! # Local Walsh precision and its bounds -/

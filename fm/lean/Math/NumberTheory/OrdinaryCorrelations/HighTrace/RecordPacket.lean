@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.UntaggedEdgeCode
-import number_theory.ordinary_correlations.high_trace.AttachedMetadata
-import number_theory.ordinary_correlations.high_trace.TaggedShapeMap
+import NumberTheory.OrdinaryCorrelations.HighTrace.UntaggedEdgeCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.AttachedMetadata
+import NumberTheory.OrdinaryCorrelations.HighTrace.TaggedShapeMap
 
 namespace OAI
 

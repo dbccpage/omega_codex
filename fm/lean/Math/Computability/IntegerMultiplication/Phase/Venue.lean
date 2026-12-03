@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Rig
+import Computability.IntegerMultiplication.Phase.Rig
 
 namespace OAI
 namespace Computability

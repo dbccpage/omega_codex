@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.NormalizedZeroComparison
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.NormalizedZeroComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
 
 /-! # Normalized Picard Local -/
 

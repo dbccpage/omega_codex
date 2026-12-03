@@ -1,4 +1,4 @@
-import probability.classical_on.PlanarAlgebra
+import Probability.ClassicalON.PlanarAlgebra
 
 namespace OAI
 

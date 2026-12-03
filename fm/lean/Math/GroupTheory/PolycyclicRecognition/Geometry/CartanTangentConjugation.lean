@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.RealPhaseExponential
-import group_theory.polycyclic_recognition.geometry.RealShadowConjugation
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointExponential
+import GroupTheory.PolycyclicRecognition.Geometry.RealPhaseExponential
+import GroupTheory.PolycyclicRecognition.Geometry.RealShadowConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointExponential
 
 namespace OAI
 

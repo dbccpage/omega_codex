@@ -1,4 +1,4 @@
-import geometry.hirsch.ModuleBudget
+import Geometry.Hirsch.ModuleBudget
 
 noncomputable section
 

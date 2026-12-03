@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.games.Conditioning
-import computability.vertex_cover.games.TotalVariation
-import computability.vertex_cover.information.Conditionals
+import Computability.VertexCover.Games.Conditioning
+import Computability.VertexCover.Games.TotalVariation
+import Computability.VertexCover.Information.Conditionals
 
 namespace OAI
 

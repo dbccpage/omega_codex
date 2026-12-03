@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryActiveSourceDomain
-import number_theory.ostmann.arithmetic.HistoryPairActiveXi
+import NumberTheory.Ostmann.Arithmetic.HistoryActiveSourceDomain
+import NumberTheory.Ostmann.Arithmetic.HistoryPairActiveXi
 
 namespace OAI
 

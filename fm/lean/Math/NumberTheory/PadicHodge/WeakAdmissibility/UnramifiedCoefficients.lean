@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.TiltCoefficients
-import number_theory.padic_hodge.weak_admissibility.ComparisonScalars
+import NumberTheory.PadicHodge.WeakAdmissibility.TiltCoefficients
+import NumberTheory.PadicHodge.WeakAdmissibility.ComparisonScalars
 
 /-! # Unramified Coefficients -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.FormStability
+import MathematicalPhysics.ContinuumCoulomb.Reduction.FormStability
 
 namespace OAI
 

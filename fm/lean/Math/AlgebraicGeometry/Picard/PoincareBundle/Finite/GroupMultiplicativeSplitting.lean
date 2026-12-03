@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.finite.GroupLineFrame
-import algebraic_geometry.picard.poincare_bundle.finite.GroupCocycleSplitting
-import algebraic_geometry.picard.poincare_bundle.GlobalNormalizedLineFrame
-import algebraic_geometry.picard.poincare_bundle.line.NaturalSchemeCocycle
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeFrameCorrection
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.GroupLineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.GroupCocycleSplitting
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalNormalizedLineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Line.NaturalSchemeCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeFrameCorrection
 
 /-! # Group Multiplicative Splitting -/
 

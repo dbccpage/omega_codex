@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ReferenceMetricStability
-import geometry.surface_immersion.geometry.ActualOperatorTolerance
-import geometry.surface_immersion.primitive.CircularPhaseTolerance
+import Geometry.SurfaceImmersion.Geometry.ReferenceMetricStability
+import Geometry.SurfaceImmersion.Geometry.ActualOperatorTolerance
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseTolerance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.RingModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.RingModulePresheaf
 
 /-! # Global Coefficient Localization -/
 

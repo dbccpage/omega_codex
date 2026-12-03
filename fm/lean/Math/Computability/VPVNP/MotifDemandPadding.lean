@@ -1,4 +1,4 @@
-import computability.vpvnp.WireTensor
+import Computability.VPVNP.WireTensor
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.PositiveLineKernel
+import Analysis.LipschitzHilbert.Fourier.PositiveLineKernel
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

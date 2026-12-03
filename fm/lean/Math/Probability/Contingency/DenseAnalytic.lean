@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.PieceQuantiles
+import Probability.Contingency.PieceQuantiles
 
 namespace OAI
 

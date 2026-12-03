@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionEvaluationLocal
-import arithmetic_geometry.ordinary_locus.openness.TensorRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionEvaluationLocal
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorRestriction
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 
 /-! # Section Evaluation Iso -/

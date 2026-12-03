@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.UnitMatrixProgram
-import combinatorics.contingency_tables.sampling.UnitBoxLaw
-import combinatorics.contingency_tables.sampling.ProfileTerminalSemantics
+import Combinatorics.ContingencyTables.Sampling.UnitMatrixProgram
+import Combinatorics.ContingencyTables.Sampling.UnitBoxLaw
+import Combinatorics.ContingencyTables.Sampling.ProfileTerminalSemantics
 
 namespace OAI
 

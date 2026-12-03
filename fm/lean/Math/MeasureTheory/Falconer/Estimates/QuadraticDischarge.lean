@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.QuadraticCoefficients
-import measure_theory.falconer.fourier.CompactFourierBound
+import MeasureTheory.Falconer.Estimates.QuadraticCoefficients
+import MeasureTheory.Falconer.Fourier.CompactFourierBound
 
 namespace OAI
 

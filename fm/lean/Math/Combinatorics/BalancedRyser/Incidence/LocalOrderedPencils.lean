@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.LocalConfigurationPattern
-import combinatorics.balanced_ryser.local.LocalTupleReindex
-import combinatorics.balanced_ryser.probability.OrderedEventCounting
+import Combinatorics.BalancedRyser.Local.LocalConfigurationPattern
+import Combinatorics.BalancedRyser.Local.LocalTupleReindex
+import Combinatorics.BalancedRyser.Probability.OrderedEventCounting
 
 namespace OAI
 

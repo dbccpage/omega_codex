@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGroupWeightImage
+import Computability.BorderVNP.CubeGroupWeightImage
 
 /-! # Native reads of a declared shared row or receiving-cell demand -/
 

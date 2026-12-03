@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.FiniteGaloisDiagonalization
-import number_theory.arithmetic_groups.lattices.SemisimpleMatrixDiagonalization
-import number_theory.arithmetic_groups.lattices.DiagonalConjugatorNormalization
+import NumberTheory.Quaternion.Arithmetic.FiniteGaloisDiagonalization
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleMatrixDiagonalization
+import NumberTheory.ArithmeticGroups.Lattices.DiagonalConjugatorNormalization
 
 /-! # Semisimple Finite Galois -/
 

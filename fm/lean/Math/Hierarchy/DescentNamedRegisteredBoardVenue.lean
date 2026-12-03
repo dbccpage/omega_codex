@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredIncomingVenue
-import hierarchy.DescentRegisteredSelectedReturn
-import hierarchy.DescentNamedOrdinaryEntryRoom
-import hierarchy.DescentRegisteredDonorExtent
-import hierarchy.DescentNamedSignedReturn
+import Hierarchy.DescentRegisteredIncomingVenue
+import Hierarchy.DescentRegisteredSelectedReturn
+import Hierarchy.DescentNamedOrdinaryEntryRoom
+import Hierarchy.DescentRegisteredDonorExtent
+import Hierarchy.DescentNamedSignedReturn
 
 namespace OAI
 /-! # The original named ballot returns its successor register from the actual earlier held archive -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupFunctor
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
 
 /-! # Typed Kernel Torsion -/
 

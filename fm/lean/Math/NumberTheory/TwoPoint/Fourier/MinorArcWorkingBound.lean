@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcParameterRanges
-import number_theory.two_point.fourier.MajorArcWorkingBand
+import NumberTheory.TwoPoint.Fourier.MinorArcParameterRanges
+import NumberTheory.TwoPoint.Fourier.MajorArcWorkingBand
 
 namespace OAI
 

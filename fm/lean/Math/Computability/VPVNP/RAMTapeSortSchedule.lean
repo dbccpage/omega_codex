@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.TallyStacks
-import computability.vpvnp.RAMSortCostLayout
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.TallyStacks
+import Computability.VPVNP.RAMSortCostLayout
 
 /-!
 # Finite control for the bitonic phase and stride loops

@@ -1,5 +1,5 @@
-import analysis.kls.convexity.LogConcavity
-import analysis.kls.convexity.PrekopaLeindler
+import Analysis.KLS.Convexity.LogConcavity
+import Analysis.KLS.Convexity.PrekopaLeindler
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 namespace OAI

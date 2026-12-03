@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticGroupParameterBound
-import probability.invariant_ising.magnetic.MagneticSliceFieldBound
-import probability.invariant_ising.arrays.TensorContactStep
+import Probability.InvariantIsing.Magnetic.MagneticGroupParameterBound
+import Probability.InvariantIsing.Magnetic.MagneticSliceFieldBound
+import Probability.InvariantIsing.Arrays.TensorContactStep
 
 namespace OAI
 

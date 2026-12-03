@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.StabilizerDescent
-import topology.artin_groups.coxeter.ParabolicProductMap
+import Topology.ArtinGroups.ParabolicIntersections.StabilizerDescent
+import Topology.ArtinGroups.Coxeter.ParabolicProductMap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalCutoff
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalCutoff
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 
 namespace OAI

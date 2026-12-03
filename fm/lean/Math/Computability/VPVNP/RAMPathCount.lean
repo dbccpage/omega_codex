@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMBitTranscript
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.RAMBitTranscript
+import Computability.VPVNP.RAMFinite
 
 /-!
 # Counting RAM paths as a contraction of local validators

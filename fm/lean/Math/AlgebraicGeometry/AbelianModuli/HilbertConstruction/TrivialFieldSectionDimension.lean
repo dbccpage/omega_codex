@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.StructureModuleComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalFunctionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.StructureModuleComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalFunctionDimension
 
 /-! # Trivial Field Section Dimension -/
 

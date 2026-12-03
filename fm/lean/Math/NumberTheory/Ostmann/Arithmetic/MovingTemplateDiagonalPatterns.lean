@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingTemplateExternalMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateExternalMultiplier
 
 namespace OAI
 

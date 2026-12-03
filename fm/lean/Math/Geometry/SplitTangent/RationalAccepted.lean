@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.split_tangent.RationalFamilies
-import geometry.split_tangent.Basic
+import Geometry.SplitTangent.RationalFamilies
+import Geometry.SplitTangent.Basic
 
 namespace OAI
 

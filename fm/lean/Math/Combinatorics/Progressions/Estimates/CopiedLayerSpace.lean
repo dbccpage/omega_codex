@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Dimension.Constructions
-import combinatorics.progressions.sampling.SamplingRankProjectedContainment
+import Combinatorics.Progressions.Sampling.SamplingRankProjectedContainment
 
 namespace OAI
 

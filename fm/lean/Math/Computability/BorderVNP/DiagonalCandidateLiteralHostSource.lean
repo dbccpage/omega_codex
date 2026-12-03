@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateCanonicalHostSource
+import Computability.BorderVNP.DiagonalCandidateCanonicalHostSource
 
 /-! # Canonical host rows at the literal directory of an issued site -/
 

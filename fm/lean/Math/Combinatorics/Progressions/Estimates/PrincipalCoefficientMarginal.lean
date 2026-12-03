@@ -1,10 +1,10 @@
 import Mathlib.Data.Finsupp.Weight
 import Mathlib.LinearAlgebra.Finsupp.LSum
 import Mathlib.LinearAlgebra.Pi
-import combinatorics.progressions.geometry.IndependentProductTransport
-import combinatorics.progressions.lattices.IntegralAffineModeRemoval
-import combinatorics.progressions.polynomial.PolynomialTermCount
-import combinatorics.progressions.polynomial.PrincipalMonomialScale
+import Combinatorics.Progressions.Geometry.IndependentProductTransport
+import Combinatorics.Progressions.Lattices.IntegralAffineModeRemoval
+import Combinatorics.Progressions.Polynomial.PolynomialTermCount
+import Combinatorics.Progressions.Polynomial.PrincipalMonomialScale
 
 namespace OAI
 

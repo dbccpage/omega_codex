@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_point.Source
-import number_theory.padic_hodge.integral_comparison.affine.ResolutionCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Source
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ResolutionCechRefinement
 
 /-! # Pulled Integer Refinement -/
 

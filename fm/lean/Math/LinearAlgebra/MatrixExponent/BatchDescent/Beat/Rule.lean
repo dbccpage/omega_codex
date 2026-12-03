@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.batch_descent.beat.HeaderCost
-import linear_algebra.matrix_exponent.batch_descent.Sweep
-import linear_algebra.matrix_exponent.assembly.template.Issue
-import linear_algebra.matrix_exponent.batch_descent.trail.TraceNet
-import linear_algebra.matrix_exponent.assembly.SpanSupplies
+import LinearAlgebra.MatrixExponent.BatchDescent.Beat.HeaderCost
+import LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Template.Issue
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.TraceNet
+import LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
 
 /-! # Preparation cost with common addresses and short per-block records -/
 

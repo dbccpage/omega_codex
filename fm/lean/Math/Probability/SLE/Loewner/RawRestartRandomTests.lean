@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawRestartGreenKernel
-import probability.sle.geometry.CanonicalRawMean
-import probability.sle.mass.ConditionalRadonRandomTests
+import Probability.SLE.Loewner.RawRestartGreenKernel
+import Probability.SLE.Geometry.CanonicalRawMean
+import Probability.SLE.Mass.ConditionalRadonRandomTests
 
 namespace OAI
 

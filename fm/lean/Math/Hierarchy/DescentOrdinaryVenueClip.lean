@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryVenueClipNumbers
-import hierarchy.DescentOrdinaryVenueIngressChart
-import hierarchy.DescentOverlapTables
+import Hierarchy.DescentOrdinaryVenueClipNumbers
+import Hierarchy.DescentOrdinaryVenueIngressChart
+import Hierarchy.DescentOverlapTables
 
 namespace OAI
 /-! # Packed row width and two incoming conversions for the ordinary venue raster -/

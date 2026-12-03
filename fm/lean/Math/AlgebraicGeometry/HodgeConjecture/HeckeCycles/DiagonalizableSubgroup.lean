@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.CharacterSpan
+import AlgebraicGeometry.Picard.Homomorphisms.CharacterSpan
 import Mathlib.RingTheory.HopfAlgebra.GroupLike
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

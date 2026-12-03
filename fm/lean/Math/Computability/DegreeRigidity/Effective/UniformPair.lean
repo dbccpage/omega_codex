@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.UniformSplit
-import computability.degree_rigidity.effective.UniformAgreement
-import computability.degree_rigidity.effective.EffectiveSplitConditions
+import Computability.DegreeRigidity.Effective.UniformSplit
+import Computability.DegreeRigidity.Effective.UniformAgreement
+import Computability.DegreeRigidity.Effective.EffectiveSplitConditions
 
 namespace OAI
 

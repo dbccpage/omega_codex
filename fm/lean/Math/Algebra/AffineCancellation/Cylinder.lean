@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.CylinderMaps
+import Algebra.AffineCancellation.CylinderMaps
 
 namespace OAI
 

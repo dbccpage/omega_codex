@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRecipeRows
-import hierarchy.DescentHistoryAdvice
+import Hierarchy.DescentTerminalRecipeRows
+import Hierarchy.DescentHistoryAdvice
 
 namespace OAI
 /-! # One shared scalar dictionary for bounded terminal row histories -/

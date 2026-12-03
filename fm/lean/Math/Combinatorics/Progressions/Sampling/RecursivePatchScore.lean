@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialPatchRankPadding
+import Combinatorics.Progressions.Polynomial.PolynomialPatchRankPadding
 
 namespace OAI
 

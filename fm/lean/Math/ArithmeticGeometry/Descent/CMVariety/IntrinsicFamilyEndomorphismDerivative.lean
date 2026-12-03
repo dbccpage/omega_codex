@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.FiberEndomorphismCoordinates
-import arithmetic_geometry.descent.cm_variety.ChartEndomorphismDerivative
-import arithmetic_geometry.descent.cm_variety.MultiplicationDerivative
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import ArithmeticGeometry.Descent.CMVariety.FiberEndomorphismCoordinates
+import ArithmeticGeometry.Descent.CMVariety.ChartEndomorphismDerivative
+import ArithmeticGeometry.Descent.CMVariety.MultiplicationDerivative
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 
 /-! # Intrinsic Family Endomorphism Derivative -/
 

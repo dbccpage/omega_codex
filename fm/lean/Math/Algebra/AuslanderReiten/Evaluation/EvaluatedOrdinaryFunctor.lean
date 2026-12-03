@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.resolutions.EvaluatedOrdinaryResolution
-import algebra.auslander_reiten.evaluation.EvaluatedQuotientCubic
-import algebra.auslander_reiten.tensor.EnvelopingEvaluationFunctor
+import Algebra.AuslanderReiten.Resolutions.EvaluatedOrdinaryResolution
+import Algebra.AuslanderReiten.Evaluation.EvaluatedQuotientCubic
+import Algebra.AuslanderReiten.Tensor.EnvelopingEvaluationFunctor
 
 namespace OAI
 

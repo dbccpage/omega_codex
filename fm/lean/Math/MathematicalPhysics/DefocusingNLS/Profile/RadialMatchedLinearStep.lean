@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedStableTransfer
-import mathematical_physics.defocusing_nls.nonlinear.CutoffDiagonalLinearStep
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedStableTransfer
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffDiagonalLinearStep
 
 namespace OAI
 

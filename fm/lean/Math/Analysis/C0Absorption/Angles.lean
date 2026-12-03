@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Weights
+import Analysis.C0Absorption.Weights
 
 namespace OAI
 

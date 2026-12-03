@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.RankOne
+import Combinatorics.ThinTrees.RankOne
 
 namespace OAI
 

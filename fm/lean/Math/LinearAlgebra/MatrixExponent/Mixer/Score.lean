@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
-import linear_algebra.matrix_exponent.packing.BadBases
-import linear_algebra.matrix_exponent.diagram.Pad
+import LinearAlgebra.MatrixExponent.Packing.BadBases
+import LinearAlgebra.MatrixExponent.Diagram.Pad
 
 section
 /-!

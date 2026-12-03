@@ -1,5 +1,5 @@
-import optimization.linear_programming.elimination.UniformSolve
-import optimization.linear_programming.compression.ProjectionOutputBits
+import Optimization.LinearProgramming.Elimination.UniformSolve
+import Optimization.LinearProgramming.Compression.ProjectionOutputBits
 
 /-! Every scalar on the fixed rectangular-solver trace has polynomial binary size,
 including partial Gram products, repeated determinant stages, and post-inverse products. -/

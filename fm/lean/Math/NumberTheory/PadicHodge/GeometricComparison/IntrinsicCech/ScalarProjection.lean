@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarBicomplex
-import number_theory.padic_hodge.geometric_comparison.intrinsic.FormsScalarOpenMap
-import number_theory.padic_hodge.geometric_comparison.ScalarProjection
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.FormsScalarOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.ScalarProjection
 
 /-! # Scalar Projection -/
 

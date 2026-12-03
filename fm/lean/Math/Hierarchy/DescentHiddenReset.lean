@@ -1,7 +1,7 @@
-import hierarchy.DescentArchiveRankData
-import hierarchy.DescentHiddenTransitions
-import hierarchy.DescentBundleReentry
-import hierarchy.DescentResetEdgeTape
+import Hierarchy.DescentArchiveRankData
+import Hierarchy.DescentHiddenTransitions
+import Hierarchy.DescentBundleReentry
+import Hierarchy.DescentResetEdgeTape
 
 namespace OAI
 /-! # Immutable hidden-coordinate names across the genuine p-wide reset -/

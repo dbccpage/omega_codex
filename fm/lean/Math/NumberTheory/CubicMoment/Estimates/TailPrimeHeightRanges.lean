@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TailPrimeSmallRange
-import number_theory.cubic_moment.estimates.TripleKernelScale
+import NumberTheory.CubicMoment.Estimates.TailPrimeSmallRange
+import NumberTheory.CubicMoment.Estimates.TripleKernelScale
 
 namespace OAI
 

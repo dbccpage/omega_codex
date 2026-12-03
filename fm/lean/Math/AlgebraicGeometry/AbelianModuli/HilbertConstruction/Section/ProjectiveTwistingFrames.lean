@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.TwistingTransitionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.TwistingTransitionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackIsomorphism
 
 /-! # Projective Twisting Frames -/
 

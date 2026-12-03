@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.PolynomialRaising
-import analysis.laughlin.pair.TensorLower
+import Analysis.Laughlin.Pair.PolynomialRaising
+import Analysis.Laughlin.Pair.TensorLower
 
 namespace OAI
 

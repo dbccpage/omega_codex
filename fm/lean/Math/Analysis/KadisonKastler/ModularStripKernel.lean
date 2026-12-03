@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CharacterContinuity
+import Analysis.KadisonKastler.CharacterContinuity
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

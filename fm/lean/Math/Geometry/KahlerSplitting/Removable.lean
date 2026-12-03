@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.CompactCurves
+import Geometry.KahlerSplitting.CompactCurves
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Base
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ProductPoints
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Base
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ProductPoints
 
 /-! # Tuple Kernel Points -/
 

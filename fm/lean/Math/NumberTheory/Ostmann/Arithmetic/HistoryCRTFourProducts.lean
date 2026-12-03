@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryCRTProjectedProducts
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTProjectedProducts
 
 namespace OAI
 

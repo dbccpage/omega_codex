@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionKernelDomain
-import number_theory.totient_asymptotic.SuffixClassKernel
+import NumberTheory.TotientAsymptotic.CollisionKernelDomain
+import NumberTheory.TotientAsymptotic.SuffixClassKernel
 
 namespace OAI
 

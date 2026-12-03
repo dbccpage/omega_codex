@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.BorrowedComposition
-import linear_algebra.finite_fourier.DiagonalShear
-import linear_algebra.finite_fourier.GeometricNewton
-import linear_algebra.finite_fourier.OccupiedWord
-import linear_algebra.finite_fourier.ToeplitzCirculant
-import linear_algebra.finite_fourier.ToeplitzWorkspace
+import LinearAlgebra.FiniteFourier.BorrowedComposition
+import LinearAlgebra.FiniteFourier.DiagonalShear
+import LinearAlgebra.FiniteFourier.GeometricNewton
+import LinearAlgebra.FiniteFourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.ToeplitzCirculant
+import LinearAlgebra.FiniteFourier.ToeplitzWorkspace
 
 /-! # From additive Toeplitz operations to triangular Toeplitz factors
 

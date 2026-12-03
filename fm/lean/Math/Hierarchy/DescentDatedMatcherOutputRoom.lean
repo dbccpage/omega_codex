@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedDonorOutputs
-import hierarchy.DescentRegisteredMatcherBanks
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentDatedDonorOutputs
+import Hierarchy.DescentRegisteredMatcherBanks
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Reading all donor operands from the completed ordinary matcher -/

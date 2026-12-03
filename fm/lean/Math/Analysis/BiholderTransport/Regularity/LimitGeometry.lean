@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.convexity.FirstCutConvex
-import analysis.biholder_transport.geodesics.GraphGlobalMinimal
+import Analysis.BiholderTransport.Convexity.FirstCutConvex
+import Analysis.BiholderTransport.Geodesics.GraphGlobalMinimal
 
 namespace OAI
 

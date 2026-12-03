@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.UniformCurveTaylor
+import Analysis.SymmetricDomains.UniformCurveTaylor
 
 namespace OAI
 

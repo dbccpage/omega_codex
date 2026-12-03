@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedModularGeneralDirectDetectionLateFloor
-import combinatorics.progressions.geometry.PreparedModularGeneralDetectorFreeSpatialBounds
+import Combinatorics.Progressions.Estimates.PreparedModularGeneralDirectDetectionLateFloor
+import Combinatorics.Progressions.Geometry.PreparedModularGeneralDetectorFreeSpatialBounds
 
 namespace OAI
 

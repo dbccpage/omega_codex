@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointGeometry
-import probability.sle.AngularLaws
+import Probability.SLE.Multipoint.MultipointGeometry
+import Probability.SLE.AngularLaws
 
 namespace OAI
 

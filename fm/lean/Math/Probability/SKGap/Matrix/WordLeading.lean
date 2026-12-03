@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.WordBaseBias
+import Probability.SKGap.Matrix.WordBaseBias
 
 namespace OAI
 

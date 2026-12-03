@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CoveringPresentationPresheaf
-import number_theory.padic_hodge.integral_comparison.module.SheafLinear
+import NumberTheory.PadicHodge.IntegralComparison.CoveringPresentationPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafLinear
 import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-! # Presentation Sections -/

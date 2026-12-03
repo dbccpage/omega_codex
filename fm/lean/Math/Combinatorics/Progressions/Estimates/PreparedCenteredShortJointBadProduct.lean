@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedPolynomialPhysicalBadProductSource
+import Combinatorics.Progressions.Polynomial.PreparedPolynomialPhysicalBadProductSource
 
 namespace OAI
 

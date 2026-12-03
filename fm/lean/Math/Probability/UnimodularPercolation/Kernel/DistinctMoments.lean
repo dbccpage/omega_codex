@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.clusters.ExteriorMoments
+import Probability.UnimodularPercolation.Clusters.ExteriorMoments
 
 namespace OAI
 

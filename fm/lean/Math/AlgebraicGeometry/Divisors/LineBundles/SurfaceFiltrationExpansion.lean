@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.SurfaceParameters
-import algebraic_geometry.divisors.line_bundles.PrimeIntersectionLength
-import algebraic_geometry.divisors.line_bundles.WholeFiltration
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceParameters
+import AlgebraicGeometry.Divisors.LineBundles.PrimeIntersectionLength
+import AlgebraicGeometry.Divisors.LineBundles.WholeFiltration
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-! # Surface Filtration Expansion -/

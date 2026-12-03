@@ -1,4 +1,4 @@
-import analysis.character_criterion.States
+import Analysis.CharacterCriterion.States
 
 namespace OAI
 

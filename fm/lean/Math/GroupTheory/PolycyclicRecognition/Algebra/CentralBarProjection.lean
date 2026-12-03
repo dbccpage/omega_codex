@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralBarLift
-import group_theory.polycyclic_recognition.finiteness.IntegralBarAugmentation
+import GroupTheory.PolycyclicRecognition.Algebra.CentralBarLift
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegralBarAugmentation
 
 namespace OAI
 

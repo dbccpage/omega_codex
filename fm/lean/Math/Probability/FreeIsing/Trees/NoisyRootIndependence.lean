@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.Descent
-import probability.free_ising.posterior.LatentObservationIndependence
-import probability.free_ising.trees.NoisyBranchIndependence
+import Probability.FreeIsing.Conditioning.Descent
+import Probability.FreeIsing.Posterior.LatentObservationIndependence
+import Probability.FreeIsing.Trees.NoisyBranchIndependence
 
 namespace OAI
 

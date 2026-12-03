@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMScan
-import three_flat.ram.PrefixExpressionScan
+import Hierarchy.ProtocolRAMScan
+import ThreeFlat.RAM.PrefixExpressionScan
 
 namespace OAI
 /-! # A native running score and final threshold comparison

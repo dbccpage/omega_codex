@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.Comparison
-import analysis.pde.dirichlet.DataBarriers
+import Analysis.PDE.Dirichlet.Periodic.Comparison
+import Analysis.PDE.Dirichlet.DataBarriers
 
 open Set Module
 open scoped Matrix ComplexOrder

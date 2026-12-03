@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.Weak
-import representation_theory.weil.adelic_splitting.Vacuum
+import RepresentationTheory.Weil.UnitarySplitting.Weak
+import RepresentationTheory.Weil.AdelicSplitting.Vacuum
 
 /-! # Circle Smoothness -/
 

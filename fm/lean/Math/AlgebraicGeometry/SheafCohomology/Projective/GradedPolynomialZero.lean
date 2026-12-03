@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedPolynomialMapSections
-import algebraic_geometry.sheaf_cohomology.projective.TwistedSectionsDetectMorphism
-import algebraic_geometry.sheaf_cohomology.projective.TwoStagePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPolynomialMapSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedSectionsDetectMorphism
+import AlgebraicGeometry.SheafCohomology.Projective.TwoStagePresentation
 
 /-! # Graded Polynomial Zero -/
 

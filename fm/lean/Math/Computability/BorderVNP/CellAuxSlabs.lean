@@ -1,4 +1,4 @@
-import computability.border_vnp.CellGuessBlock
+import Computability.BorderVNP.CellGuessBlock
 
 /-!
 # Disjoint exhaustive auxiliary flag storage

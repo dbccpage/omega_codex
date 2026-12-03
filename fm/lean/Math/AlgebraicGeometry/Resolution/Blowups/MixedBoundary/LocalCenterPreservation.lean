@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.NamedModeledMixedCenter
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterCharts
-import algebraic_geometry.resolution.blowups.mixed_boundary.BaseChange
-import algebraic_geometry.resolution.blowups.blowup.ChartOpenBaseChange
-import algebraic_geometry.resolution.blowups.boundary.OpenChartComposition
+import AlgebraicGeometry.Resolution.Blowups.NamedModeledMixedCenter
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterCharts
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.BaseChange
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartOpenBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OpenChartComposition
 
 /-! # Local Center Preservation -/
 

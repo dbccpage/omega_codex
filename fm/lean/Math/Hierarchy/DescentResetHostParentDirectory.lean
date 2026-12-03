@@ -1,5 +1,5 @@
-import hierarchy.DescentResetHostParents
-import hierarchy.DescentResetStemKeyReindex
+import Hierarchy.DescentResetHostParents
+import Hierarchy.DescentResetStemKeyReindex
 
 namespace OAI
 /-! # Recovering the preceding native actor at every actual successor actor index -/

@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedTerminalSliceLayout
-import hierarchy.DescentNamedTerminalLeaf
-import hierarchy.DescentTerminalSliceMachine
-import hierarchy.DescentTerminalPrintedNode
-import hierarchy.DescentTerminalRoleTables
+import Hierarchy.DescentNamedTerminalSliceLayout
+import Hierarchy.DescentNamedTerminalLeaf
+import Hierarchy.DescentTerminalSliceMachine
+import Hierarchy.DescentTerminalPrintedNode
+import Hierarchy.DescentTerminalRoleTables
 
 namespace OAI
 /-! # The six physical primitive fields of the reached named node -/

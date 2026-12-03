@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GrowthLayerWitnessRestrictions
-import set_theory.partition_principle.transfinite.GroundSerializedChronologyTimeEquality
+import SetTheory.PartitionPrinciple.Forcing.GrowthLayerWitnessRestrictions
+import SetTheory.PartitionPrinciple.Transfinite.GroundSerializedChronologyTimeEquality
 
 namespace OAI
 

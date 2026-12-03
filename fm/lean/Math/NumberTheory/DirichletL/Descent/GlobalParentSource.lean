@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityPhysical
+import NumberTheory.DirichletL.Descent.GlobalPriorityPhysical
 
 namespace OAI
 

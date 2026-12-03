@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorForever
-import computability.near_square_root.ScheduleInterpreterSlotScaledDriver
+import Computability.NearSquareRoot.ScheduleGeneratorForever
+import Computability.NearSquareRoot.ScheduleInterpreterSlotScaledDriver
 
 /-! # Literal raw multiplication inputs for the generated candidate interpreter -/
 

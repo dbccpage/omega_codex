@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GiantMean
+import NumberTheory.Ostmann.Construction.GiantMean
 
 namespace OAI
 

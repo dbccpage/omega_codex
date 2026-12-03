@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.BallNatural
-import representation_theory.theta.adelic.AnnihilatorFrame
-import representation_theory.theta.adelic.RationalSU
-import representation_theory.theta.Definitions
+import RepresentationTheory.Theta.Adelic.BallNatural
+import RepresentationTheory.Theta.Adelic.AnnihilatorFrame
+import RepresentationTheory.Theta.Adelic.RationalSU
+import RepresentationTheory.Theta.Definitions
 
 /-! # Ball Geometry Data -/
 

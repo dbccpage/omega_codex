@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.OverEffectiveDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.OverEffectiveDescent
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Over Kernel Pair Factor -/

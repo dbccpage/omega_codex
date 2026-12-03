@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.MeasurableCompletedMatrix
+import Probability.SKGap.Matrix.MeasurableCompletedMatrix
 
 namespace OAI
 

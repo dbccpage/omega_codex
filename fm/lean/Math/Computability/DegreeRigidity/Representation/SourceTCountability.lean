@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.SourceTTreeAbsoluteness
-import computability.degree_rigidity.set_models.SetModelCountablePresentation
-import computability.degree_rigidity.set_models.SetModelPersistentSatisfaction
+import Computability.DegreeRigidity.Representation.SourceTTreeAbsoluteness
+import Computability.DegreeRigidity.SetModels.SetModelCountablePresentation
+import Computability.DegreeRigidity.SetModels.SetModelPersistentSatisfaction
 
 namespace OAI
 

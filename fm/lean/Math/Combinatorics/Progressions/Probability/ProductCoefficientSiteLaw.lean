@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.WeightedCoefficientSplit
+import Combinatorics.Progressions.Estimates.WeightedCoefficientSplit
 
 namespace OAI
 

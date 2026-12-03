@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRegular
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRegular
 
 namespace OAI
 

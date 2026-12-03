@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RegularizedRipsRelations
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RegularizedRipsRelations
 
 namespace OAI
 

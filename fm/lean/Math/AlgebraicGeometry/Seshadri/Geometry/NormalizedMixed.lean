@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.SectionChart
-import algebraic_geometry.seshadri.divisors.MixedSections
+import AlgebraicGeometry.Seshadri.Divisors.SectionChart
+import AlgebraicGeometry.Seshadri.Divisors.MixedSections
 
 namespace OAI
 

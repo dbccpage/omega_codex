@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.RescaledProfiles
-import group_theory.polycyclic_recognition.algebra.RealParameterEquicontinuity
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledProfiles
+import GroupTheory.PolycyclicRecognition.Algebra.RealParameterEquicontinuity
 
 namespace OAI
 

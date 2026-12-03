@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ThinTopTail
-import analysis.lipschitz_hilbert.estimates.FatTopTail
+import Analysis.LipschitzHilbert.Estimates.ThinTopTail
+import Analysis.LipschitzHilbert.Estimates.FatTopTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalOriginalOwnedLow
-import computability.border_vnp.DiagonalPublishedControlReadback
-import computability.border_vnp.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalOriginalOwnedLow
+import Computability.BorderVNP.DiagonalPublishedControlReadback
+import Computability.BorderVNP.DiagonalBootLookupOwnership
 
 /-! # Reading the original frozen publication and boot from the reached source cut -/
 

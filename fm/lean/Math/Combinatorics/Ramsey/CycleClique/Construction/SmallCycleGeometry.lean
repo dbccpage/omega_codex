@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.FullLargeClique
-import combinatorics.ramsey.cycle_clique.construction.WalkCycle
+import Combinatorics.Ramsey.CycleClique.Construction.FullLargeClique
+import Combinatorics.Ramsey.CycleClique.Construction.WalkCycle
 
 namespace OAI
 

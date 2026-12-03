@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualSpecialFiber
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualAffineProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualSpecialFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualAffineProduct
 
 /-! # Dual Reduction Trivialization -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.AnalyticDerivativeBounds
-import analysis.conductivity.variational.WeakHarmonicMean
+import Analysis.Conductivity.Fourier.AnalyticDerivativeBounds
+import Analysis.Conductivity.Variational.WeakHarmonicMean
 
 namespace OAI
 

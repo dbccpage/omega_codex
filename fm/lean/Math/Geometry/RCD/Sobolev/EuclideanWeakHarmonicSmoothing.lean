@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.EuclideanReflectedLaplacian
-import geometry.rcd.sobolev.InteriorSmoothTestBounds
+import Geometry.RCD.Sobolev.EuclideanReflectedLaplacian
+import Geometry.RCD.Sobolev.InteriorSmoothTestBounds
 
 namespace OAI
 

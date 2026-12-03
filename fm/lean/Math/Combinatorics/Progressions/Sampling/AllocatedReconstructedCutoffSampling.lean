@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCutoffReferenceEnvelope
-import combinatorics.progressions.estimates.AllocatedRecenteredIdealError
+import Combinatorics.Progressions.Estimates.AllocatedCutoffReferenceEnvelope
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredIdealError
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainFinalStageTwoIndices
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainFinalStageTwoIndices
 
 namespace OAI
 

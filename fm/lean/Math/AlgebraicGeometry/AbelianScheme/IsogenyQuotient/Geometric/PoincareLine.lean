@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DiagonalMultiplicationCompatibility
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PulledMultiplicationUnits
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareInterchange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.PoincareSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DiagonalMultiplicationCompatibility
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PulledMultiplicationUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareInterchange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.PoincareSymmetry
 
 /-! # Poincare Line -/
 

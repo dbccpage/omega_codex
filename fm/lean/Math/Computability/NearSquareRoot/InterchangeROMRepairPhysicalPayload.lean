@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalEffective
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalEffective
 
 /-! # The selected repair instruction stream on native packed payloads -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientProductHaar
-import combinatorics.progressions.geometry.CoefficientCoordinateEquiv
+import Combinatorics.Progressions.Estimates.CoefficientProductHaar
+import Combinatorics.Progressions.Geometry.CoefficientCoordinateEquiv
 
 namespace OAI
 

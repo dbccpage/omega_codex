@@ -1,7 +1,7 @@
-import analysis.normed.function.holder.boundary.gradient.Local
-import analysis.pde.elliptic.boundary.PhysicalSmoothChart
-import analysis.pde.elliptic.boundary.HalfPatchClosure
-import analysis.pde.elliptic.boundary.third.Coverage
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Local
+import Analysis.PDE.Elliptic.Boundary.PhysicalSmoothChart
+import Analysis.PDE.Elliptic.Boundary.HalfPatchClosure
+import Analysis.PDE.Elliptic.Boundary.Third.Coverage
 
 noncomputable section
 open Set Filter Metric

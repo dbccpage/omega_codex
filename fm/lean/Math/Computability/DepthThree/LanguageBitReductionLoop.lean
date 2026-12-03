@@ -1,4 +1,4 @@
-import computability.depth_three.LanguageBitConvolutionUpdates
+import Computability.DepthThree.LanguageBitConvolutionUpdates
 
 namespace OAI
 

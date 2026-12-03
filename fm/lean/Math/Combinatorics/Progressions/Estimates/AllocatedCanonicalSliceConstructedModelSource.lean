@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PhysicalL1SourceAccuracy
-import combinatorics.progressions.lattices.AllocatedAffineRecenteredSource
-import combinatorics.progressions.lattices.AllocatedSupportedAffineBoundedAmbient
+import Combinatorics.Progressions.Estimates.PhysicalL1SourceAccuracy
+import Combinatorics.Progressions.Lattices.AllocatedAffineRecenteredSource
+import Combinatorics.Progressions.Lattices.AllocatedSupportedAffineBoundedAmbient
 
 namespace OAI
 

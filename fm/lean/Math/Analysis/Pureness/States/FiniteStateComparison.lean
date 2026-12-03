@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.SemigroupStateSeparation
-import analysis.pureness.cuntz.FiniteCuntzFullness
+import Analysis.Pureness.Cuntz.SemigroupStateSeparation
+import Analysis.Pureness.Cuntz.FiniteCuntzFullness
 
 namespace OAI
 noncomputable section

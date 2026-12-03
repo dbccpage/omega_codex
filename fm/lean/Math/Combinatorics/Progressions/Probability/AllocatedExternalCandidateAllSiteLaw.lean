@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalRetainedResidual
+import Combinatorics.Progressions.Estimates.AllocatedExternalRetainedResidual
 
 namespace OAI
 

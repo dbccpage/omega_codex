@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.EnumerationTransport
+import Computability.DegreeRigidity.SetModels.EnumerationTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PoissonBoundaryLimit
+import Analysis.KadisonKastler.PoissonBoundaryLimit
 
 namespace OAI
 

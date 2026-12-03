@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticContinuationTwoJet
-import probability.invariant_ising.magnetic.MagneticStationaryFamily
-import probability.invariant_ising.fields.FieldAffineAverageDerivative
+import Probability.InvariantIsing.Magnetic.MagneticContinuationTwoJet
+import Probability.InvariantIsing.Magnetic.MagneticStationaryFamily
+import Probability.InvariantIsing.Fields.FieldAffineAverageDerivative
 
 namespace OAI
 

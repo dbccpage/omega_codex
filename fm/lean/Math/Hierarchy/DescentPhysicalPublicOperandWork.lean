@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalPublicOperandInputs
-import hierarchy.DescentResetControlRegisters
+import Hierarchy.DescentPhysicalPublicOperandInputs
+import Hierarchy.DescentResetControlRegisters
 
 namespace OAI
 /-! # Expression work of every public operand column, including acquired packet fields -/

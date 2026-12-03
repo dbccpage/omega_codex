@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedThird
-import mathematical_physics.continuum_coulomb.quantum.QuantumSubdivisionSites
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedThird
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSubdivisionSites
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 
 /-! # Homogeneous Sheaf Injection -/
 

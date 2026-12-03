@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorLoadData
-import optimization.linear_programming.compression.MinorOrder
+import Optimization.LinearProgramming.Compression.MinorLoadData
+import Optimization.LinearProgramming.Compression.MinorOrder
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! The loader view for a request selecting either of two contiguous input matrices. -/

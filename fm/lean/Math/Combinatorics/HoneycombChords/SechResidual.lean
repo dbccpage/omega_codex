@@ -1,6 +1,6 @@
-import combinatorics.honeycomb_chords.FamilyGram
-import combinatorics.honeycomb_chords.SechExpectation
-import combinatorics.honeycomb_chords.CauchyResidual
+import Combinatorics.HoneycombChords.FamilyGram
+import Combinatorics.HoneycombChords.SechExpectation
+import Combinatorics.HoneycombChords.CauchyResidual
 
 namespace OAI
 

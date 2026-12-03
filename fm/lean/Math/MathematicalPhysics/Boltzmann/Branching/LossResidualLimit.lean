@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.MassNormalizedCollisionLimits
-import mathematical_physics.boltzmann.branching.UnitNormalizedResidual
-import mathematical_physics.boltzmann.compactness.LocalL1ApproximationLimit
-import mathematical_physics.boltzmann.compactness.StrongMassClip
+import MathematicalPhysics.Boltzmann.Approximation.MassNormalizedCollisionLimits
+import MathematicalPhysics.Boltzmann.Branching.UnitNormalizedResidual
+import MathematicalPhysics.Boltzmann.Compactness.LocalL1ApproximationLimit
+import MathematicalPhysics.Boltzmann.Compactness.StrongMassClip
 
 namespace OAI
 

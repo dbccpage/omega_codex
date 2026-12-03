@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.square.ExtensionDense
-import analysis.fourier.square_function.square.ExtensionNorm
+import Analysis.Fourier.SquareFunction.Square.ExtensionDense
+import Analysis.Fourier.SquareFunction.Square.ExtensionNorm
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RescaledGeneratorBounds
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledGeneratorBounds
 
 namespace OAI
 

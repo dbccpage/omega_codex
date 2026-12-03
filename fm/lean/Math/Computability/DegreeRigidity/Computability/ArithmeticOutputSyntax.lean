@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.ExtensionArithmeticRepresentative
-import computability.degree_rigidity.computability.ArithmeticRelations
-import computability.degree_rigidity.computability.ArithmeticSetSyntax
+import Computability.DegreeRigidity.SetModels.ExtensionArithmeticRepresentative
+import Computability.DegreeRigidity.Computability.ArithmeticRelations
+import Computability.DegreeRigidity.Computability.ArithmeticSetSyntax
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.calculus.current.Regularized
-import analysis.calculus.quaternion.CompactAverage
+import Analysis.Calculus.Current.Regularized
+import Analysis.Calculus.Quaternion.CompactAverage
 
 /-! Actual averaging of the finite wave current over compact spatial translations. -/
 

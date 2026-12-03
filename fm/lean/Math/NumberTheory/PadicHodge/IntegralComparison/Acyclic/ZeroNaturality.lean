@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionCycleMaps
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionCycleMaps
 
 /-! # Zero Naturality -/
 

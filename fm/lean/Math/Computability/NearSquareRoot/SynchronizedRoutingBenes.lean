@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPhysicalRouting
-import computability.near_square_root.CRTTableWordEquiv
+import Computability.NearSquareRoot.SynchronizedPhysicalRouting
+import Computability.NearSquareRoot.CRTTableWordEquiv
 
 /-! # Beneš input tables for the routed Walsh stages -/
 

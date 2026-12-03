@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.DominantReferencePullback
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericCoefficientScalar
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DominantReferencePullback
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericCoefficientScalar
 
 /-! # Dominant Coefficient On Reference -/
 

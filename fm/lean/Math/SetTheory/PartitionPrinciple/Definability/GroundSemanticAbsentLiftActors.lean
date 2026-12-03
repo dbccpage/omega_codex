@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundAbsentLiftClassTransport
+import SetTheory.PartitionPrinciple.Forcing.GroundAbsentLiftClassTransport
 
 namespace OAI
 

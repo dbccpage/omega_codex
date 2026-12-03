@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.PureAddedLevel
-import algebraic_geometry.pel_moduli.integral_model.GlobalReducedPolarizedRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.PureAddedLevel
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalReducedPolarizedRigidity
 
 /-! # Pure Added Level Rigidity -/
 

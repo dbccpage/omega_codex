@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.harmonic.ScaledGramEnvelope
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Harmonic.ScaledGramEnvelope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CircularBoundaryArcs
-import geometry.surface_immersion.atlas.LocalGenericAtlasPhases
+import Geometry.SurfaceImmersion.Whitney.CircularBoundaryArcs
+import Geometry.SurfaceImmersion.Atlas.LocalGenericAtlasPhases
 
 namespace OAI
 

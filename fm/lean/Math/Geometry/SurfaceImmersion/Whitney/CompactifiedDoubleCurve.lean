@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.UnorderedSurfacePairs
-import geometry.surface_immersion.whitney.CrosscapDiagonalClosure
+import Geometry.SurfaceImmersion.Whitney.UnorderedSurfacePairs
+import Geometry.SurfaceImmersion.Whitney.CrosscapDiagonalClosure
 
 namespace OAI
 

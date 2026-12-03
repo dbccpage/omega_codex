@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionPinchedStateProperties
+import Analysis.KadisonKastler.ProjectionPinchedStateProperties
 
 namespace OAI
 

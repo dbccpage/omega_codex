@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentEpimorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentEpimorphisms
 
 /-! # Quasicoherent Epimorphisms -/
 

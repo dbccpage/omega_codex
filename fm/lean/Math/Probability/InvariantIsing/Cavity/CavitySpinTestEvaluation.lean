@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLinearNoiseEvaluation
-import probability.invariant_ising.cavity.CavityInnovationAtomless
+import Probability.InvariantIsing.Cavity.CavityLinearNoiseEvaluation
+import Probability.InvariantIsing.Cavity.CavityInnovationAtomless
 
 namespace OAI
 

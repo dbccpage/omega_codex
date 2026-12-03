@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.CutoffWaveResidual
-import geometry.nodal_sets.coefficients.UniformUncutResidual
+import Geometry.NodalSets.Coefficients.CutoffWaveResidual
+import Geometry.NodalSets.Coefficients.UniformUncutResidual
 
 namespace OAI
 

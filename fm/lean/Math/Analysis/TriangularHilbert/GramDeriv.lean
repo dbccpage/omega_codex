@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.HeatBound
+import Analysis.TriangularHilbert.HeatBound
 
 namespace OAI
 

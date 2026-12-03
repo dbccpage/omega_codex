@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.Bayes
+import Analysis.FiniteFactor.Coupling.Bayes
 import Mathlib.Analysis.PSeries
 
 namespace OAI

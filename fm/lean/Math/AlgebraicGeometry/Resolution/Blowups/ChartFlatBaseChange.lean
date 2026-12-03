@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ChartLift
+import AlgebraicGeometry.Resolution.Blowups.ChartLift
 import Mathlib.RingTheory.Flat.Stability
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.TensorProduct.Maps

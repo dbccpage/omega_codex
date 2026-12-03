@@ -1,6 +1,6 @@
-import probability.free_ising.ising.CopyObservables
-import probability.free_ising.trees.InfiniteCanonicalPathResponse
-import probability.free_ising.trees.ResponseRowEnergy
+import Probability.FreeIsing.Ising.CopyObservables
+import Probability.FreeIsing.Trees.InfiniteCanonicalPathResponse
+import Probability.FreeIsing.Trees.ResponseRowEnergy
 
 namespace OAI
 

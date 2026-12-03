@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentIssuedOrdinaryResult
-import hierarchy.DescentDatedPublicOrdinaryCode
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentIssuedOrdinaryResult
+import Hierarchy.DescentDatedPublicOrdinaryCode
 
 namespace OAI
 /-! # The ordinary step on a public calendar and its actual preceding registers -/

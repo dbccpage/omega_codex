@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.CandidateFrontFactorPolynomialBudget
-import combinatorics.progressions.probability.CandidateFrontFactorMassBlockBudget
+import Combinatorics.Progressions.Polynomial.CandidateFrontFactorPolynomialBudget
+import Combinatorics.Progressions.Probability.CandidateFrontFactorMassBlockBudget
 
 namespace OAI
 

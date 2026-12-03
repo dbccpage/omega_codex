@@ -1,5 +1,5 @@
-import analysis.pde.concentration.GaussianFamily
-import analysis.calculus.current.Kernel
+import Analysis.PDE.Concentration.GaussianFamily
+import Analysis.Calculus.Current.Kernel
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

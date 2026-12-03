@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalNativeTally
-import computability.border_vnp.DiagonalNativeExpansionValue
+import Computability.BorderVNP.CubePhysicalNativeTally
+import Computability.BorderVNP.DiagonalNativeExpansionValue
 
 /-! # A common subtotal broadcast is forced by the actual allocated native team paths
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.WitnessTableCells
-import optimization.linear_programming.recovery.WitnessTableLayout
+import Optimization.LinearProgramming.Recovery.WitnessTableCells
+import Optimization.LinearProgramming.Recovery.WitnessTableLayout
 
 /-! Fixed, ordinary RAM code constructing the full augmented solver input after
 support deletion. It reads the rectangular matrix already present on the tape. -/

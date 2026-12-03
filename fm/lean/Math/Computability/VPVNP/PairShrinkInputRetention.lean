@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkAllocatedTables
-import computability.vpvnp.CompressorRecordsShrinkBranch
-import computability.vpvnp.CompressorShrinkResidentRun
-import computability.vpvnp.PairShrinkCallHeader
+import Computability.VPVNP.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorShrinkResidentRun
+import Computability.VPVNP.PairShrinkCallHeader
 
 /-!
 # Reading original arc lists and ranks during a shrinking simulation

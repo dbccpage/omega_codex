@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryRefreshBatch
+import ThreeFlat.RAM.HistoryRefreshBatch
 
 namespace OAI
 /-! # Scalar refresh batch cost bounds -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.EvaluatorMatrixStep
+import Computability.VPVNP.EvaluatorMatrixStep
 
 /-! # Composition of time-bounded evaluator routines
 

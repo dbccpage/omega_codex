@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.TensorKernelInjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.KernelScalarInjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberModelIntrinsicExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.TensorKernelInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.KernelScalarInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberModelIntrinsicExactness
 
 /-! # Fiber Kernel Tensor Injection -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.RealifiedSubgroupLattice
-import combinatorics.progressions.nilpotent.ChosenBCHGrids
+import Combinatorics.Progressions.Lattices.RealifiedSubgroupLattice
+import Combinatorics.Progressions.Nilpotent.ChosenBCHGrids
 
 namespace OAI
 

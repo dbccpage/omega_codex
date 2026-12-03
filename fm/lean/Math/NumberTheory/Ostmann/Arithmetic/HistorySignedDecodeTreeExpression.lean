@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedDecodeRebuild
-import number_theory.ostmann.arithmetic.HistorySignedDecodeTreeExpressionBasic
-import number_theory.ostmann.arithmetic.HistorySmoothWeightPositiveSupport
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeRebuild
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeTreeExpressionBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightPositiveSupport
 
 namespace OAI
 

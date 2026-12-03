@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.MarketAugmentSolver
+import Optimization.LinearProgramming.PriceGame.MarketAugmentSolver
 
 /-! # Leading zero bits leave the binary transshipment unchanged -/
 

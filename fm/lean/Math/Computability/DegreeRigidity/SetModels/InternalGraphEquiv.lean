@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalInverseGraph
+import Computability.DegreeRigidity.SetModels.InternalInverseGraph
 
 namespace OAI
 

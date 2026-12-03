@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeRecords
-import computability.vpvnp.RAMTapeRecordClose
-import computability.vpvnp.RAMBitTranscript
+import Computability.VPVNP.RAMTapeRecords
+import Computability.VPVNP.RAMTapeRecordClose
+import Computability.VPVNP.RAMBitTranscript
 
 /-!
 # Relating the emitted tape records to the site's initial sorting array

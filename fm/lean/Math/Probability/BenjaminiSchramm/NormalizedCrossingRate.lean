@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.NormalizedHalfspace
+import Probability.BenjaminiSchramm.NormalizedHalfspace
 
 namespace OAI
 

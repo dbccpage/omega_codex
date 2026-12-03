@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.UnitPullbackCoherence
+import AlgebraicGeometry.Picard.Homomorphisms.UnitPullbackCoherence
 
 /-! # Open Pullback Coherence -/
 

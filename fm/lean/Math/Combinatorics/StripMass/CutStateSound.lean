@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.CutPatch
+import Combinatorics.StripMass.CutPatch
 
 namespace OAI
 

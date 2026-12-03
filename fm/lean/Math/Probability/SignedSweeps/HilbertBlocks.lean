@@ -1,4 +1,4 @@
-import probability.signed_sweeps.WordEmbedding
+import Probability.SignedSweeps.WordEmbedding
 
 namespace OAI
 

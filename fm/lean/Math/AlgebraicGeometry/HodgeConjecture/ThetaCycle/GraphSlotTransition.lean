@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ApproximationCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalGraphSlots
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactComplex
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ApproximationCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalGraphSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactComplex
 
 /-! # Graph Slot Transition -/
 

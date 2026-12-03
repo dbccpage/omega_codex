@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FlatVerifiedData
-import computability.quantum_factoring.RetrospectiveStatistics
+import Computability.QuantumFactoring.FlatVerifiedData
+import Computability.QuantumFactoring.RetrospectiveStatistics
 
 namespace OAI
 

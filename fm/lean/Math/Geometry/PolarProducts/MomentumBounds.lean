@@ -1,4 +1,4 @@
-import geometry.polar_products.StripEmbedding
+import Geometry.PolarProducts.StripEmbedding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.entangled_games.MeasurementTransport
+import Probability.EntangledGames.MeasurementTransport
 
 namespace OAI
 

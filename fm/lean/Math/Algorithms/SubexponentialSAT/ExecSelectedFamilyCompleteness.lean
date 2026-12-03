@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNF
-import algorithms.subexponential_sat.ExecSelectedFamilyProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNF
+import Algorithms.SubexponentialSAT.ExecSelectedFamilyProgram
 
 namespace OAI.Algorithms
 

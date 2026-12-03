@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.HighestTails
+import Analysis.LaughlinFock.HighestTails
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.finite_unitary.Coefficients
+import RepresentationTheory.FiniteUnitary.Coefficients
 
 namespace OAI
 

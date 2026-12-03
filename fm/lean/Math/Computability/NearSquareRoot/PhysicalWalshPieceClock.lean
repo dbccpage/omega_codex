@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshPieceExecution
+import Computability.NearSquareRoot.PhysicalWalshPieceExecution
 
 /-! # Absorbing finitely many exceptional Walsh widths in a uniform clock
 

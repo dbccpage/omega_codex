@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.ResolutionSections
-import number_theory.padic_hodge.integral_comparison.bounded_frame.PresheafRestriction
-import number_theory.padic_hodge.integral_comparison.zero.FrameGeometricMap
-import number_theory.padic_hodge.integral_comparison.etale_zero.InverseNaturality
-import number_theory.padic_hodge.integral_comparison.HomologyMapPrecomposition
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.ResolutionSections
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.PresheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Zero.FrameGeometricMap
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.InverseNaturality
+import NumberTheory.PadicHodge.IntegralComparison.HomologyMapPrecomposition
 
 /-! # Geometric Sections -/
 

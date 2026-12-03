@@ -1,5 +1,5 @@
-import three_flat.ram.ChunkRequestBlock
-import three_flat.ram.CursorScan
+import ThreeFlat.RAM.ChunkRequestBlock
+import ThreeFlat.RAM.CursorScan
 
 namespace OAI
 /-! # A fixed native loop over one chunk's interval of prepared requests -/

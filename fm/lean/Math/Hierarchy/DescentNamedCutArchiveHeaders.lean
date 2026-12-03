@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedCutPublishedHeaders
-import hierarchy.DescentDatedArchiveWidths
+import Hierarchy.DescentNamedCutPublishedHeaders
+import Hierarchy.DescentDatedArchiveWidths
 
 namespace OAI
 /-! The original ordinary argument and match banks determine the registered ticket's thirteen headers. -/

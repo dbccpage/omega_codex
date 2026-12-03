@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.square.L2
-import analysis.fourier.bochner_riesz.RadialPartition
+import Analysis.Fourier.SquareFunction.Square.L2
+import Analysis.Fourier.BochnerRiesz.RadialPartition
 
 open OAI.Analysis.Fourier.Wave
 

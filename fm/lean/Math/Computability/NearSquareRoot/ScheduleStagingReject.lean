@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingFamily
+import Computability.NearSquareRoot.ScheduleStagingFamily
 
 /-! # Rejecting a staged attempt without reporting a successful halt -/
 

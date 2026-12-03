@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.CrystallineCup
-import number_theory.padic_hodge.integral_comparison.BilinearRestriction
-import number_theory.padic_hodge.integral_comparison.BilinearScalarExtension
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CrystallineCup
+import NumberTheory.PadicHodge.IntegralComparison.BilinearRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BilinearScalarExtension
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Rational Crystalline Cup -/

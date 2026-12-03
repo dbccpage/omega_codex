@@ -1,5 +1,5 @@
-import analysis.pde.green.physical.Change
-import analysis.pde.green.ParametricSet
+import Analysis.PDE.Green.Physical.Change
+import Analysis.PDE.Green.ParametricSet
 
 /-! Smoothness of the ordinary real-volume Jacobian on the nonsingular
 physical parameter domain. -/

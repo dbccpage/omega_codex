@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.ParentFullEndEnergy
-import analysis.conductivity.walls.ChildSeamCutoff
+import Analysis.Conductivity.Branching.ParentFullEndEnergy
+import Analysis.Conductivity.Walls.ChildSeamCutoff
 
 namespace OAI
 

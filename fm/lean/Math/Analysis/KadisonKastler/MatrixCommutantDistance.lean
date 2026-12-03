@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CuntzCommutator
-import analysis.kadison_kastler.PeriodicMatrixAveraging
+import Analysis.KadisonKastler.CuntzCommutator
+import Analysis.KadisonKastler.PeriodicMatrixAveraging
 
 namespace OAI
 

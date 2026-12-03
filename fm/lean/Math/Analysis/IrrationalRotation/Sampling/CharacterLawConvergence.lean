@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CharacterLaw
-import analysis.irrational_rotation.sampling.CharacterWeakConvergence
+import Analysis.IrrationalRotation.Model.CharacterLaw
+import Analysis.IrrationalRotation.Sampling.CharacterWeakConvergence
 
 namespace OAI
 

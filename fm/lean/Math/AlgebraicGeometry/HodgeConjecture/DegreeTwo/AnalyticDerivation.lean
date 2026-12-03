@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.SmoothAffineCharts
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothAffineCharts
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 
 /-! # Analytic Derivation -/

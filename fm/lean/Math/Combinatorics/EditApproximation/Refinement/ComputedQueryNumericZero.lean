@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.ComputedPreparedInputBounds
+import Combinatorics.EditApproximation.Refinement.ComputedPreparedInputBounds
 
 namespace OAI
 

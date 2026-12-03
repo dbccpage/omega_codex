@@ -1,5 +1,5 @@
-import three_flat.BoundedCrossing
-import three_flat.CrossingData
+import ThreeFlat.BoundedCrossing
+import ThreeFlat.CrossingData
 
 namespace OAI
 /-! # Escape of the two horizontal endpoints

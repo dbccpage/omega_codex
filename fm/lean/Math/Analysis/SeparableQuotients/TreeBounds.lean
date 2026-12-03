@@ -1,4 +1,4 @@
-import analysis.separable_quotients.StoppedCharges
+import Analysis.SeparableQuotients.StoppedCharges
 
 namespace OAI
 

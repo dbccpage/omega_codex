@@ -1,4 +1,4 @@
-import combinatorics.sharp_threshold.FourierBasis
+import Combinatorics.SharpThreshold.FourierBasis
 
 namespace OAI
 

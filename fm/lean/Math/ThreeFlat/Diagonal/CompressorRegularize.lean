@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorRefreshGraph
+import ThreeFlat.Diagonal.CompressorRefreshGraph
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

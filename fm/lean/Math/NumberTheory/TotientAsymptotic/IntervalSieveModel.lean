@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ShiftedSieveError
+import NumberTheory.TotientAsymptotic.ShiftedSieveError
 
 namespace OAI
 

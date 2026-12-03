@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetTailTariff
-import hierarchy.DescentResetSignedPagePrice
-import hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentPhysicalResetTailTariff
+import Hierarchy.DescentResetSignedPagePrice
+import Hierarchy.DescentOrdinaryOverlapReserve
 
 namespace OAI
 /-! Physical words touched by old-cost retile, the selected GL, and the new funded census. -/

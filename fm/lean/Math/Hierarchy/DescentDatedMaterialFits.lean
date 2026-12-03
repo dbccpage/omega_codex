@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedMaterialForward
+import Hierarchy.DescentDatedMaterialForward
 
 namespace OAI
 /-! Numeric address bounds for original and receiving material expressions on arbitrary memory. -/

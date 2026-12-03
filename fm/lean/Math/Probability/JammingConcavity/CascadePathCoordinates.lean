@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.FamilyPositiveTotal
+import Probability.JammingConcavity.FamilyPositiveTotal
 
 namespace OAI
 

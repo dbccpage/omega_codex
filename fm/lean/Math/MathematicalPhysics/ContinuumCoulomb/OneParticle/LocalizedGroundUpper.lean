@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedHubbardForm
-import mathematical_physics.continuum_coulomb.many_body.HubbardVariationalWitness
-import mathematical_physics.continuum_coulomb.many_body.TensorTrial
-import mathematical_physics.continuum_coulomb.reduction.PhysicalGroundComparison
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedHubbardForm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardVariationalWitness
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorTrial
+import MathematicalPhysics.ContinuumCoulomb.Reduction.PhysicalGroundComparison
 
 namespace OAI
 

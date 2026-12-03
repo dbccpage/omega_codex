@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.StalkSupportKernel
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
+import AlgebraicGeometry.Divisors.LineBundles.StalkSupportKernel
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
 
 /-! # Stalk Prime Support -/
 

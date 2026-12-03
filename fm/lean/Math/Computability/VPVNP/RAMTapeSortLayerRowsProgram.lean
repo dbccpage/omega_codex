@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortLayerRowsModel
-import computability.vpvnp.RAMTapeSortLayerRowsPost
-import computability.vpvnp.RAMTapeSortRowProgram
+import Computability.VPVNP.RAMTapeSortLayerRowsModel
+import Computability.VPVNP.RAMTapeSortLayerRowsPost
+import Computability.VPVNP.RAMTapeSortRowProgram
 
 /-!
 # Composing the address, record and counter controls for one sorting layer

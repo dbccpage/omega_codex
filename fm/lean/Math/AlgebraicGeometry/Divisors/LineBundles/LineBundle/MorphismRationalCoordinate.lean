@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.MorphismCoordinate
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalCoordinate
-import algebraic_geometry.divisors.line_bundles.line_bundle.Divisor
-import algebraic_geometry.divisors.line_bundles.principal.DivisorInverse
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.MorphismCoordinate
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalCoordinate
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Divisor
+import AlgebraicGeometry.Divisors.LineBundles.Principal.DivisorInverse
 
 /-! # Morphism Rational Coordinate -/
 

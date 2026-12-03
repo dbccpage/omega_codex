@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.box_transport.Geometry
+import Analysis.BoxTransport.Geometry
 
 namespace OAI
 

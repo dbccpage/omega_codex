@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.finite.CoverFiniteness
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.GroupLaw
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.Sections
-import algebraic_geometry.formal_geometry.completion.Multiplication
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CoverFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.GroupLaw
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.Sections
+import AlgebraicGeometry.FormalGeometry.Completion.Multiplication
 
 /-! # Abelian Finite Coefficient -/
 

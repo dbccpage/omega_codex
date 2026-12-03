@@ -1,4 +1,4 @@
-import hierarchy.GridPinScanPrefix
+import Hierarchy.GridPinScanPrefix
 
 namespace OAI
 /-! # The native class-major receiver filter returns the selected factors in order -/

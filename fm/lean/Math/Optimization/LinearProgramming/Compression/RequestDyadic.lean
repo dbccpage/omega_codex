@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestGrid
-import optimization.linear_programming.compression.CommitProgram
+import Optimization.LinearProgramming.Compression.RequestGrid
+import Optimization.LinearProgramming.Compression.CommitProgram
 
 /-! Exact floor decoding of the homogeneous dyadic search for a minor-request residual.
 The half-open interval convention preserves equality at any tested grid boundary. -/

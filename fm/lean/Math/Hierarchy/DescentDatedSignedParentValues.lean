@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedDrawing
-import hierarchy.DescentDatedSignedHeader
+import Hierarchy.DescentDatedSignedDrawing
+import Hierarchy.DescentDatedSignedHeader
 
 namespace OAI
 /-! The two retained original parent fields used by the successor's operand reader. -/

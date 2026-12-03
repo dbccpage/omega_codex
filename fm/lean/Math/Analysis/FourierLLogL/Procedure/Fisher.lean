@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.procedure.Addition
-import analysis.fourier_l_log_l.procedure.Counts
+import Analysis.FourierLLogL.Procedure.Addition
+import Analysis.FourierLLogL.Procedure.Counts
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

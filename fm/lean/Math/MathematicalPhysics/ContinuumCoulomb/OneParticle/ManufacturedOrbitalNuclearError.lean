@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.UniformAbsoluteNuclearForm
-import mathematical_physics.continuum_coulomb.one_particle.CompactOrbitalNuclearError
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalNuclearTail
+import MathematicalPhysics.ContinuumCoulomb.Reduction.UniformAbsoluteNuclearForm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactOrbitalNuclearError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalNuclearTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteFiberInfinity
-import combinatorics.chromatic.walls.CompletedInfinityCut
+import Combinatorics.Chromatic.Walls.FiniteFiberInfinity
+import Combinatorics.Chromatic.Walls.CompletedInfinityCut
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ManifoldLipschitz
-import analysis.biholder_transport.coordinates.PoleCoordinates
+import Analysis.BiholderTransport.Coordinates.ManifoldLipschitz
+import Analysis.BiholderTransport.Coordinates.PoleCoordinates
 
 namespace OAI
 

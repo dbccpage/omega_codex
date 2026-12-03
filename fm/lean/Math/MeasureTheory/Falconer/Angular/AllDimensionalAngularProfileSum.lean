@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphNormalization
-import measure_theory.falconer.estimates.InversePowerSum
+import MeasureTheory.Falconer.Graphs.GraphNormalization
+import MeasureTheory.Falconer.Estimates.InversePowerSum
 
 namespace OAI
 

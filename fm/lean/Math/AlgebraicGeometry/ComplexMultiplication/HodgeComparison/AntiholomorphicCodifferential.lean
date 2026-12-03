@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicCodifferential
-import algebraic_geometry.complex_multiplication.hodge_comparison.AdjointConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicCodifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AdjointConjugation
 
 /-! # Antiholomorphic Codifferential -/
 

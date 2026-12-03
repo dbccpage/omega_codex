@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.EdgeGraph
-import number_theory.ordinary_correlations.high_trace.BitWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeGraph
+import NumberTheory.OrdinaryCorrelations.HighTrace.BitWeight
 
 namespace OAI
 

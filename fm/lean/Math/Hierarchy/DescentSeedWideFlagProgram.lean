@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedPackedHeaderNumbers
-import hierarchy.DescentPackedScore
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentPackedScore
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Native original-count flag checker and its exact instruction-table size -/

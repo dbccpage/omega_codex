@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.convexity.ShortEnvelopeJetTest
-import analysis.biholder_transport.regularity.ParametricLowerSequence
+import Analysis.BiholderTransport.Convexity.ShortEnvelopeJetTest
+import Analysis.BiholderTransport.Regularity.ParametricLowerSequence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageTape
+import Computability.NearSquareRoot.InterchangeROMStageTape
 
 /-! # End-to-end execution of the grouped interchange stage -/
 

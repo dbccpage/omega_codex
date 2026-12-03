@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateHistorySquareSum
-import number_theory.ostmann.characters.TemplateRetainedNorm
+import NumberTheory.Ostmann.Characters.TemplateHistorySquareSum
+import NumberTheory.Ostmann.Characters.TemplateRetainedNorm
 
 namespace OAI
 

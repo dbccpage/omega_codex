@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.BackwardBarrier
+import Probability.SKBarriers.Dynamics.BackwardBarrier
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.StratumLayerEmbedding
-import algebraic_geometry.complex_points.analytic.ImmersionNormalForm
-import algebraic_geometry.complex_points.analytic.NormalPairRecenter
-import algebraic_geometry.complex_points.analytic.ImmersionComplementDimension
+import AlgebraicGeometry.CycleClass.Geometric.StratumLayerEmbedding
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionNormalForm
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairRecenter
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionComplementDimension
 
 /-! # Stratum Layer Normal Pair -/
 

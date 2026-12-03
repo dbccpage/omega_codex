@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.RootGrid
-import probability.sk_gap.posterior.StaticExperimentBridge
+import Probability.SKGap.Stability.RootGrid
+import Probability.SKGap.Posterior.StaticExperimentBridge
 
 namespace OAI
 

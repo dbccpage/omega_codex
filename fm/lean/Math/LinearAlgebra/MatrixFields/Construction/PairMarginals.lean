@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.NativeLaws
+import LinearAlgebra.MatrixFields.Entropy.NativeLaws
 
 namespace OAI
 

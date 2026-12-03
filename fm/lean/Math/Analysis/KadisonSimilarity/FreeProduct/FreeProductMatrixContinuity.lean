@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.FreeProductAutomorphisms
+import Analysis.KadisonSimilarity.FreeProduct.FreeProductAutomorphisms
 import Mathlib.Topology.UniformSpace.UniformApproximation
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Topology.Sequences

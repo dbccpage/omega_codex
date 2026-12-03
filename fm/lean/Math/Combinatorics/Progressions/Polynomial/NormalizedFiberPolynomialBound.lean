@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import combinatorics.progressions.lattices.IntegerImageProbabilityLaw
+import Combinatorics.Progressions.Lattices.IntegerImageProbabilityLaw
 
 namespace OAI
 

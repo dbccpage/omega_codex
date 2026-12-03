@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingFromPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SheafPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingFromPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SheafPairing
 
 /-! # Pairing -/
 

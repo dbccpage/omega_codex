@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-import number_theory.ostmann.quadratic.QuadraticSignedInfiniteSum
+import NumberTheory.Ostmann.Quadratic.QuadraticSignedInfiniteSum
 
 namespace OAI
 

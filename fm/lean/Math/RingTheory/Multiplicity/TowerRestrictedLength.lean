@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.CoefficientFieldLocalSection
+import RingTheory.Multiplicity.CoefficientFieldLocalSection
 
 namespace OAI
 

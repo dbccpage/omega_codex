@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientSplitUnitary
-import geometry.complex_ball.PolynomialCurves
+import Geometry.ComplexBall.ArithmeticQuotientSplitUnitary
+import Geometry.ComplexBall.PolynomialCurves
 
 /-! # Semisimple -/
 

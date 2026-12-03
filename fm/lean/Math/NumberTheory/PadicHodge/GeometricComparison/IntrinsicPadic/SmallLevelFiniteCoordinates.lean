@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralLevelGlobalCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralLevelGlobalCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallGlobalLevel
 
 /-! # Small Level Finite Coordinates -/
 

@@ -1,13 +1,13 @@
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionOne
-import algebraic_geometry.hodge_conjecture.Intersections
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionQ
-import algebra.field_theory.ScalarDescentTrace
-import algebraic_geometry.hodge_conjecture.degree_two.Algebraicity
-import algebraic_geometry.cycles.functoriality.DimensionPreserving
-import algebraic_geometry.cycle_class.thom.intersection.Core
-import algebraic_geometry.intersection_theory.projection_formula.general.GeneralChowIntersection
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowPullback
-import algebraic_geometry.intersection_theory.projection_formula.general.Chow
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionOne
+import AlgebraicGeometry.HodgeConjecture.Intersections
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionQ
+import Algebra.FieldTheory.ScalarDescentTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Algebraicity
+import AlgebraicGeometry.Cycles.Functoriality.DimensionPreserving
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Core
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.GeneralChowIntersection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.Chow
 
 /-! # Established -/
 

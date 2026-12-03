@@ -1,6 +1,6 @@
-import analysis.pureness.completion.CompletedSharedTrace
-import analysis.pureness.completion.CompletedOrthogonalRanks
-import analysis.pureness.stabilization.MatrixAdditionAssoc
+import Analysis.Pureness.Completion.CompletedSharedTrace
+import Analysis.Pureness.Completion.CompletedOrthogonalRanks
+import Analysis.Pureness.Stabilization.MatrixAdditionAssoc
 
 namespace OAI
 open scoped CStarAlgebra

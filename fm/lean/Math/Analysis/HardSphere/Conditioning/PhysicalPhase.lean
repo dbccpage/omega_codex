@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SmoothSiteWeight
-import analysis.hard_sphere.geometry.ScalarNormSqIntegral
-import analysis.hard_sphere.geometry.BoxWeight
-import analysis.hard_sphere.conditioning.BathPhase
+import Analysis.HardSphere.Geometry.SmoothSiteWeight
+import Analysis.HardSphere.Geometry.ScalarNormSqIntegral
+import Analysis.HardSphere.Geometry.BoxWeight
+import Analysis.HardSphere.Conditioning.BathPhase
 
 namespace OAI
 

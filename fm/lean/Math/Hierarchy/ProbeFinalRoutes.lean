@@ -1,5 +1,5 @@
-import hierarchy.ProbeBudget
-import hierarchy.ProbeScore
+import Hierarchy.ProbeBudget
+import Hierarchy.ProbeScore
 
 namespace OAI
 /-! # Paying the actual residual and unused-catalyst routes -/

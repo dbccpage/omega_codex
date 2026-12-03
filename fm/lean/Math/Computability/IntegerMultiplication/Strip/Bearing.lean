@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Cars
+import Computability.IntegerMultiplication.Strip.Cars
 
 /-! Linear overhead lemma for lifting arbitrary procedures to sequential streams
 with rectangular group boundaries supplied on tape. -/

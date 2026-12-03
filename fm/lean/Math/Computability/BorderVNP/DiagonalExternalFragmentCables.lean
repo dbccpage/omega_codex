@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFragmentCableOrder
-import computability.border_vnp.PackedRoutingImage
-import computability.border_vnp.PackedCablePhysical
+import Computability.BorderVNP.DiagonalExternalFragmentCableOrder
+import Computability.BorderVNP.PackedRoutingImage
+import Computability.BorderVNP.PackedCablePhysical
 
 /-! # The actual crossing cables in the public fragment stream
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log.HighIncidence
-import algorithms.subexponential_sat.BinaryArithmetic
-import algorithms.subexponential_sat.SAT
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidence
+import Algorithms.SubexponentialSAT.BinaryArithmetic
+import Algorithms.SubexponentialSAT.SAT
 
 /-! Exact disjoint conditioning and bounded-width accumulation on original variables.
 The finite sums below specify the stream; they are not materialized by its program.

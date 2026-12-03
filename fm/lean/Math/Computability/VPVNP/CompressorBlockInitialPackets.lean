@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockCursorPacket
-import computability.vpvnp.CompressorBlockRoleZero
+import Computability.VPVNP.CompressorBlockCursorPacket
+import Computability.VPVNP.CompressorBlockRoleZero
 
 /-!
 # The four chronological source visits at level zero

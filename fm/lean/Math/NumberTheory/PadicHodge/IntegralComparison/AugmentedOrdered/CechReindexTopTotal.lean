@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTop
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTotal
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechLargeTop
-import number_theory.padic_hodge.integral_comparison.module.CochainClassNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTop
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTotal
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechLargeTop
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClassNaturality
 
 /-! # Cech Reindex Top Total -/
 

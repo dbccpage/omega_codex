@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.VolumePreservingOperatorUnits
+import NumberTheory.ArithmeticGroups.Lattices.VolumePreservingOperatorUnits
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-! # Volume Normalized Coordinates -/

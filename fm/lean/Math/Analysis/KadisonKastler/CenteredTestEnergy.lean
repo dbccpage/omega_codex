@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularProductTest
+import Analysis.KadisonKastler.ModularProductTest
 
 namespace OAI
 

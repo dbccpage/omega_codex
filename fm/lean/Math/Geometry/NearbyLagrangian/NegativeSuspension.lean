@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.NegativeEquivalence
-import geometry.nearby_lagrangian.Latitude
+import Geometry.NearbyLagrangian.NegativeEquivalence
+import Geometry.NearbyLagrangian.Latitude
 
 namespace OAI
 

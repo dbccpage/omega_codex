@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.component.CenterMonotonicity
-import algebraic_geometry.resolution.blowups.affine.KernelOrderEquiv
-import algebraic_geometry.resolution.blowups.global_component.CenterRestriction
+import AlgebraicGeometry.Resolution.Blowups.Component.CenterMonotonicity
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelOrderEquiv
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.CenterRestriction
 
 /-! # Monotonicity -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticOddKernelCutoff
-import number_theory.ostmann.quadratic.QuadraticSignedKernelTail
+import NumberTheory.Ostmann.Quadratic.QuadraticOddKernelCutoff
+import NumberTheory.Ostmann.Quadratic.QuadraticSignedKernelTail
 
 namespace OAI
 

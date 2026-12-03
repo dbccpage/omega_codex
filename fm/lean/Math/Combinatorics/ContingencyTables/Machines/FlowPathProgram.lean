@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.machines.ResidualGraphProgram
-import combinatorics.contingency_tables.transport.ResidualAugmentation
-import combinatorics.contingency_tables.machines.FiniteGraphRootProgram
-import combinatorics.contingency_tables.transport.FlowClamp
+import Combinatorics.ContingencyTables.Machines.ResidualGraphProgram
+import Combinatorics.ContingencyTables.Transport.ResidualAugmentation
+import Combinatorics.ContingencyTables.Machines.FiniteGraphRootProgram
+import Combinatorics.ContingencyTables.Transport.FlowClamp
 
 namespace OAI
 

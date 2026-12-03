@@ -1,5 +1,5 @@
-import computability.space_simulation.register.Loop
-import computability.space_simulation.stack.Count
+import Computability.SpaceSimulation.Register.Loop
+import Computability.SpaceSimulation.Stack.Count
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorContactContradiction
-import probability.invariant_ising.fields.SpinPriorContactGG
+import Probability.InvariantIsing.Fields.SpinPriorContactContradiction
+import Probability.InvariantIsing.Fields.SpinPriorContactGG
 
 namespace OAI
 

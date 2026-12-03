@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OscillatorScalarComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.ConstructedAdelicGroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.CoverFields
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OscillatorScalarComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.ConstructedAdelicGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.CoverFields
 
 /-! # Scalar Comparison -/
 

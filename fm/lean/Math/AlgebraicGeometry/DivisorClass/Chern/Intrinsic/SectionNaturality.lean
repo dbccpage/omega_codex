@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.SectionCohomologyMap
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueDerivedNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.SectionCohomologyMap
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueDerivedNaturality
 
 /-! # Section Naturality -/
 

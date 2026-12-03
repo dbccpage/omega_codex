@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMaskAllocation
-import hierarchy.DescentTerminalHomeFrame
+import Hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalHomeFrame
 
 namespace OAI
 /-! # Shared issued terminal fields for the private counter and masked scalar suffix -/

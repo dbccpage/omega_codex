@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.ModelCoordinateComposition
-import algebraic_geometry.formal_geometry.completion.GlobalSectionComposition
-import algebraic_geometry.quotients.finite_descent.CechModelSections
+import AlgebraicGeometry.FormalGeometry.Completion.ModelCoordinateComposition
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionComposition
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelSections
 
 /-! # Model Section Composition -/
 

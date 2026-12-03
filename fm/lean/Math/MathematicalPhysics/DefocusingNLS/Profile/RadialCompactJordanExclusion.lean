@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCompactJordanPositive
-import mathematical_physics.defocusing_nls.profile.RadialCompactSpectralClassification
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactJordanPositive
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactSpectralClassification
 
 namespace OAI
 

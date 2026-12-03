@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.PartialUnitaryWords
+import Analysis.Commutator.PartialUnitaryWords
 
 namespace OAI
 

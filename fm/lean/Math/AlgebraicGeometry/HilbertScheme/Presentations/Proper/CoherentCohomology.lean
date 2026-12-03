@@ -1,9 +1,9 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.IntegralCohomologyInduction
-import algebraic_geometry.pel_moduli.integral_model.CoherentSupportInduction
-import algebraic_geometry.pel_moduli.integral_model.CoherentNilpotentInduction
-import algebraic_geometry.pel_moduli.integral_model.CoherentClosedImageSupport
-import algebraic_geometry.pel_moduli.integral_model.integral.ClosedSupport
-import algebraic_geometry.pel_moduli.integral_model.affine.PushforwardCohomology
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.IntegralCohomologyInduction
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentSupportInduction
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentNilpotentInduction
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentClosedImageSupport
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ClosedSupport
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.PushforwardCohomology
 
 /-! # Coherent Cohomology -/
 

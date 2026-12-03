@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.DualLattice
+import RepresentationTheory.Theta.Geometric.Period.DualLattice
 import Mathlib.GroupTheory.OrderOfElement
 
 /-! # Dual Quotient -/

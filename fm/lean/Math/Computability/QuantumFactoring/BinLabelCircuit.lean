@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ExpressionPredicates
-import computability.quantum_factoring.ContinuedFractionCircuit
+import Computability.QuantumFactoring.ExpressionPredicates
+import Computability.QuantumFactoring.ContinuedFractionCircuit
 
 namespace OAI
 

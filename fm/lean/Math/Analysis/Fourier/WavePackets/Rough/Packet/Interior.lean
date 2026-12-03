@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.JointFamily
-import analysis.fourier.wave_packets.FamilyHessianContinuity
+import Analysis.Fourier.WavePackets.Packet.JointFamily
+import Analysis.Fourier.WavePackets.FamilyHessianContinuity
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

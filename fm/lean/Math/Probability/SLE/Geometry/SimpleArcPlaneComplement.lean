@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarRetractComplement
+import Probability.SLE.Stochastic.PlanarRetractComplement
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Topology.TietzeExtension
 

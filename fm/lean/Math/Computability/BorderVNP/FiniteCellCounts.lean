@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteCellDirectory
-import computability.vpvnp.LiveHeaderBits
+import Computability.BorderVNP.FiniteCellDirectory
+import Computability.VPVNP.LiveHeaderBits
 
 /-! # Unique finite-field multiplicity reports in a private cell
 

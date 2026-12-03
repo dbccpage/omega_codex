@@ -1,8 +1,8 @@
-import combinatorics.progressions.geometry.NativeProductOrbitMetric
-import combinatorics.progressions.geometry.OptionProductMetric
-import combinatorics.progressions.geometry.ProductComponentCoordinates
-import combinatorics.progressions.geometry.SquarefreeActionMetric
-import combinatorics.progressions.lattices.SourceLatticeCover
+import Combinatorics.Progressions.Geometry.NativeProductOrbitMetric
+import Combinatorics.Progressions.Geometry.OptionProductMetric
+import Combinatorics.Progressions.Geometry.ProductComponentCoordinates
+import Combinatorics.Progressions.Geometry.SquarefreeActionMetric
+import Combinatorics.Progressions.Lattices.SourceLatticeCover
 
 namespace OAI
 

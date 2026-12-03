@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.RowSelectionProgramReuse
-import algorithms.subexponential_sat.RecordPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.RowSelectionProgramReuse
+import Algorithms.SubexponentialSAT.RecordPrograms
 
 namespace OAI.Algorithms
 

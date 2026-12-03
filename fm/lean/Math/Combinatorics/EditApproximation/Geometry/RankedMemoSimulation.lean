@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.RankedMemoProgram
+import Combinatorics.EditApproximation.Geometry.RankedMemoProgram
 
 namespace OAI
 

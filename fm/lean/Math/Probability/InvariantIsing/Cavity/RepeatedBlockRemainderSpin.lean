@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.RepeatedBlockRemainderPrior
-import probability.invariant_ising.magnetic.RestrictedFullTail
-import probability.invariant_ising.cavity.CavitySpinSplitOverlap
+import Probability.InvariantIsing.Cavity.RepeatedBlockRemainderPrior
+import Probability.InvariantIsing.Magnetic.RestrictedFullTail
+import Probability.InvariantIsing.Cavity.CavitySpinSplitOverlap
 
 namespace OAI
 

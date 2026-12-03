@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.TensorCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.RegularSections
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationSectionMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.TensorCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationSectionMorphism
 
 /-! # Regular Sections -/
 

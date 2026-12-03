@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorOpcodeCommand
-import computability.near_square_root.PhysicalWalshXorRowTotal
+import Computability.NearSquareRoot.PhysicalWalshXorOpcodeCommand
+import Computability.NearSquareRoot.PhysicalWalshXorRowTotal
 
 /-! # Unconditional execution of a native Walsh XOR instruction
 

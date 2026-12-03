@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.HiddenBucketBias
-import computability.perfect_completeness.sampling.PreliminarySampler
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
-import computability.perfect_completeness.sampling.SourceChildKernelMarginalLemmas
+import Computability.PerfectCompleteness.Construction.HiddenBucketBias
+import Computability.PerfectCompleteness.Sampling.PreliminarySampler
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Sampling.SourceChildKernelMarginalLemmas
 
 namespace OAI
 

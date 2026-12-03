@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ClosedBallRadial
+import AlgebraicGeometry.CycleClass.Geometric.ClosedBallRadial
 import Mathlib.Topology.MetricSpace.Bounded
 
 /-! # Convex Complement -/

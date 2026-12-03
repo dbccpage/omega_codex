@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetAngleLaw
-import probability.sle.BoundaryDensity
+import Probability.SLE.Angle.TargetAngleLaw
+import Probability.SLE.BoundaryDensity
 
 namespace OAI
 

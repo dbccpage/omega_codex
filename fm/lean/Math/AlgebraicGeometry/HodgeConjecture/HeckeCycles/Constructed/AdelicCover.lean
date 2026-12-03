@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.ConstructedAdelicGroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.PairUnitary
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.PairIntertwiner
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.ConstructedAdelicGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.PairUnitary
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.PairIntertwiner
 
 /-! # Adelic Cover -/
 

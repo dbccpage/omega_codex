@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.NormalSupportTransport
-import analysis.kadison_similarity.tracial.TracialRightSupportDischarge
+import Analysis.KadisonSimilarity.Representation.NormalSupportTransport
+import Analysis.KadisonSimilarity.Tracial.TracialRightSupportDischarge
 
 namespace OAI
 

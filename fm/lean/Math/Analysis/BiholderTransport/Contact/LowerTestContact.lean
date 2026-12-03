@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.volume.LocalJacobianBarrier
+import Analysis.BiholderTransport.Volume.LocalJacobianBarrier
 
 namespace OAI
 

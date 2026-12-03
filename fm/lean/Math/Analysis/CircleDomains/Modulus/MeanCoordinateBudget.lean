@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.MeanCoordinateData
-import analysis.circle_domains.modulus.SourceStokesBudgetEstimate
-import analysis.circle_domains.probability.SliceDensityNorm
+import Analysis.CircleDomains.Selection.MeanCoordinateData
+import Analysis.CircleDomains.Modulus.SourceStokesBudgetEstimate
+import Analysis.CircleDomains.Probability.SliceDensityNorm
 
 namespace OAI
 

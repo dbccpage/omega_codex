@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorFieldDerivative
-import probability.invariant_ising.fields.PriorContactMinimum
-import probability.invariant_ising.arrays.TensorContactField
+import Probability.InvariantIsing.Fields.PriorFieldDerivative
+import Probability.InvariantIsing.Fields.PriorContactMinimum
+import Probability.InvariantIsing.Arrays.TensorContactField
 
 namespace OAI
 

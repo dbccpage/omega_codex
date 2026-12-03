@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamPrivateMeterReset
-import computability.border_vnp.TeamPrivateTimeout
-import computability.border_vnp.TeamSitePrivate
+import Computability.BorderVNP.TeamPrivateMeterReset
+import Computability.BorderVNP.TeamPrivateTimeout
+import Computability.BorderVNP.TeamSitePrivate
 
 /-! # Physical banks of a private call with a trusted time budget -/
 

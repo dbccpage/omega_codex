@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpTemplateProgram
-import algorithms.subexponential_sat.SubexpNodeCacheSetup
-import algorithms.subexponential_sat.SubexpNodeMomentLoop
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpTemplateProgram
+import Algorithms.SubexponentialSAT.SubexpNodeCacheSetup
+import Algorithms.SubexponentialSAT.SubexpNodeMomentLoop
 
 namespace OAI.Algorithms
 

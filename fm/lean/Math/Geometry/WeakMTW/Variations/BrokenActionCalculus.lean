@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.NoFocalCalculus
+import Geometry.WeakMTW.Variations.NoFocalCalculus
 
 namespace OAI
 

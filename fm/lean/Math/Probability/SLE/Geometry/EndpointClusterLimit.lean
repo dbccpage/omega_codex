@@ -1,4 +1,4 @@
-import probability.sle.geometry.EndpointClusterInterval
+import Probability.SLE.Geometry.EndpointClusterInterval
 import Mathlib.Topology.Compactness.Compact
 
 namespace OAI

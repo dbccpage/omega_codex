@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Potential
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Reality
-import algebraic_geometry.divisor_class.chern.projective.CurvaturePotential
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Potential
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Reality
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CurvaturePotential
 
 /-! # Prescribed Curvature -/
 

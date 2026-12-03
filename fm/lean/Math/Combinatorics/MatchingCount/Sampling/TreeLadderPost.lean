@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeProgramUnique
-import combinatorics.matching_count.sampling.TreeLadderIndexed
+import Combinatorics.MatchingCount.Machines.TreeProgramUnique
+import Combinatorics.MatchingCount.Sampling.TreeLadderIndexed
 
 namespace OAI
 

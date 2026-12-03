@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilshadowRealAction
-import group_theory.polycyclic_recognition.algebra.FactorSystemPullback
-import group_theory.polycyclic_recognition.geometry.InvariantGraphLieModel
+import GroupTheory.PolycyclicRecognition.Lattices.NilshadowRealAction
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemPullback
+import GroupTheory.PolycyclicRecognition.Geometry.InvariantGraphLieModel
 
 namespace OAI
 

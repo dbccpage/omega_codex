@@ -1,7 +1,7 @@
-import probability.matroid_prophet.algorithm.Feasible
-import probability.matroid_prophet.maximum.Guarantee
-import probability.matroid_prophet.Priority
-import probability.matroid_prophet.Simulation
+import Probability.MatroidProphet.Algorithm.Feasible
+import Probability.MatroidProphet.Maximum.Guarantee
+import Probability.MatroidProphet.Priority
+import Probability.MatroidProphet.Simulation
 
 namespace OAI
 

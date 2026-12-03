@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.mixed_targets.ReductionData55
-import analysis.mutually_unbiased.mixed_targets.ReductionData56
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeData54
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionData55
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionData56
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeData54
 
 namespace OAI
 

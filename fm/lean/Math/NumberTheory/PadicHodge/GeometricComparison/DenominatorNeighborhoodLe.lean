@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.smooth.StalkFactorial
-import algebraic_geometry.quotients.finite_descent.DenominatorStalkIs
-import algebraic_geometry.quotients.finite_descent.PrincipalNeighborhoodEq
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.StalkFactorial
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorStalkIs
+import AlgebraicGeometry.Quotients.FiniteDescent.PrincipalNeighborhoodEq
 
 /-! # Denominator Neighborhood Le -/
 

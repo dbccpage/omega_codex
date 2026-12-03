@@ -1,4 +1,4 @@
-import analysis.pde.concentration.physical.LatticeComparison
+import Analysis.PDE.Concentration.Physical.LatticeComparison
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

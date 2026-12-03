@@ -1,4 +1,4 @@
-import combinatorics.ryser.probability.Finite
+import Combinatorics.Ryser.Probability.Finite
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
 

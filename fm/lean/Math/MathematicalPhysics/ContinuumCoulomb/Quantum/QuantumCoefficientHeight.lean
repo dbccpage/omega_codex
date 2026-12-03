@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAlgebraicHeight
-import mathematical_physics.continuum_coulomb.quantum.QuantumFixedPauli
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAlgebraicHeight
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFixedPauli
 
 namespace OAI
 

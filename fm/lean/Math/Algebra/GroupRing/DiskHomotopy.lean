@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.DiskTracks
-import algebra.group_ring.HomotopyTracks
+import Algebra.GroupRing.DiskTracks
+import Algebra.GroupRing.HomotopyTracks
 
 namespace OAI
 

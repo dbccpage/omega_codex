@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.BallReflectionLifts
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionInterfaces
-import algebraic_geometry.abelian_moduli.reference_family.RationalReflectionNormLevel
-import algebraic_geometry.abelian_moduli.reference_family.NonisotropicReflectionVector
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.BallReflectionLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionInterfaces
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RationalReflectionNormLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NonisotropicReflectionVector
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallRealization
 
 /-! # Rational Ball Neighborhood -/
 

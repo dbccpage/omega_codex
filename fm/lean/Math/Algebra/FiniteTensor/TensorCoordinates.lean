@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.ExteriorForms
-import algebra.finite_tensor.FrobeniusQuotient
+import Algebra.FiniteTensor.ExteriorForms
+import Algebra.FiniteTensor.FrobeniusQuotient
 
 namespace OAI
 

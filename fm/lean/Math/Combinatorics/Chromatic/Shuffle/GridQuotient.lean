@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNExpansion
-import combinatorics.chromatic.shuffle.Restriction
+import Combinatorics.Chromatic.Shuffle.HNExpansion
+import Combinatorics.Chromatic.Shuffle.Restriction
 
 namespace OAI
 

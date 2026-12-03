@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CNFNormalize
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseBudget
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseAccumulatorProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseFrontierProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseControllerProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CNFNormalize
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseBudget
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseAccumulatorProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseFrontierProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseControllerProgram
 
 /-! Appendix A: the mathematical depth-first transition and its count invariant.
 

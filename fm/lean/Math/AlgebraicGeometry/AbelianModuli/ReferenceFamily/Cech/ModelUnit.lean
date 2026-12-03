@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GlobalModel
+import AlgebraicGeometry.Quotients.FiniteDescent.GlobalModel
 
 /-! # Model Unit -/
 

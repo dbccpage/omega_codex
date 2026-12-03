@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Marks
+import Analysis.DiskMaximal.Marks
 
 namespace OAI
 

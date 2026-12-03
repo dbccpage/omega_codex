@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTBandIdentity
-import number_theory.two_point.short_intervals.MRTSmoothEuler
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandIdentity
+import NumberTheory.TwoPoint.ShortIntervals.MRTSmoothEuler
 
 namespace OAI
 

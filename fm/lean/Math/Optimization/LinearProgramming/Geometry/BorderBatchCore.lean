@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderBatchFrame
-import optimization.linear_programming.geometry.BorderDescriptors
+import Optimization.LinearProgramming.Geometry.BorderBatchFrame
+import Optimization.LinearProgramming.Geometry.BorderDescriptors
 
 /-! Materialize every signed prefix minor using a single fixed RAM block, preserving
 all public matrix entries, prices, pivot indices and previously rounded rows. -/

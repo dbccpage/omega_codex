@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.BitTests
+import Combinatorics.MatchingPSD.BitTests
 
 namespace OAI
 

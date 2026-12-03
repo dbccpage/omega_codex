@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConditionedProbeSequence
-import group_theory.polycyclic_recognition.analysis.UniformProfileConcentration
+import GroupTheory.PolycyclicRecognition.Analysis.ConditionedProbeSequence
+import GroupTheory.PolycyclicRecognition.Analysis.UniformProfileConcentration
 
 namespace OAI
 

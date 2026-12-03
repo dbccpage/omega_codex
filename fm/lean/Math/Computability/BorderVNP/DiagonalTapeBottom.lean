@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBottomSubstitution
-import computability.border_vnp.DiagonalExternalSewFactory
-import computability.border_vnp.ParseBatchWiredWitnessTape
+import Computability.BorderVNP.DiagonalBottomSubstitution
+import Computability.BorderVNP.DiagonalExternalSewFactory
+import Computability.BorderVNP.ParseBatchWiredWitnessTape
 
 /-! # Grouped bottom substitution on the actual programmed tape and team wires -/
 

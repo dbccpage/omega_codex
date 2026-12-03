@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RepeatRemovalAsymptotics
-import number_theory.ostmann.preliminaries.FiniteWitnessProbability
+import NumberTheory.Ostmann.Construction.RepeatRemovalAsymptotics
+import NumberTheory.Ostmann.Preliminaries.FiniteWitnessProbability
 
 namespace OAI
 

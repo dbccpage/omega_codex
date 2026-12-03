@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.packing.FieldLift
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.assembly.mixer.Choice
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.Mixer.Choice
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
 
 /-!
 # Charging decoded histories to current and retired ports

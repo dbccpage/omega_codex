@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRotor
-import hierarchy.DescentRouterSlots
+import Hierarchy.DescentNamedRotor
+import Hierarchy.DescentRouterSlots
 
 namespace OAI
 /-! # The configured good-base rotor on the actual coarse bank slots -/

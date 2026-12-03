@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeExclusion
-import number_theory.cubic_moment.estimates.LogarithmicPrimeSaving
+import NumberTheory.CubicMoment.Estimates.PrimeExclusion
+import NumberTheory.CubicMoment.Estimates.LogarithmicPrimeSaving
 
 namespace OAI
 

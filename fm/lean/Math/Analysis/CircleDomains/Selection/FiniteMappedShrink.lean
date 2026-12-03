@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.FiniteJordanShrink
+import Analysis.CircleDomains.Topology.FiniteJordanShrink
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

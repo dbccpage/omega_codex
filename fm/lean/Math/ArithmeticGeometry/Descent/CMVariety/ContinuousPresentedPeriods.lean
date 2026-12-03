@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.PresentedChartPeriods
-import arithmetic_geometry.descent.cm_variety.PeriodCoordinateContinuity
+import ArithmeticGeometry.Descent.CMVariety.PresentedChartPeriods
+import ArithmeticGeometry.Descent.CMVariety.PeriodCoordinateContinuity
 
 /-! # Continuous Presented Periods -/
 

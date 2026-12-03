@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConeQuotientAutomorphism
-import group_theory.polycyclic_recognition.geometry.ExponentialHaarImage
+import GroupTheory.PolycyclicRecognition.Algebra.ConeQuotientAutomorphism
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialHaarImage
 
 namespace OAI
 

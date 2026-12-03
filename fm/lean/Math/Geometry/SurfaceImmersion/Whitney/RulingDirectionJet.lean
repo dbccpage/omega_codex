@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.TransverseRuledSurface
+import Geometry.SurfaceImmersion.Whitney.TransverseRuledSurface
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

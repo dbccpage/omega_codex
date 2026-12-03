@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.Reflection
-import analysis.finite_factor.crossed_product.VacuumSeparating
+import Analysis.FiniteFactor.CrossedProduct.Reflection
+import Analysis.FiniteFactor.CrossedProduct.VacuumSeparating
 
 namespace OAI
 

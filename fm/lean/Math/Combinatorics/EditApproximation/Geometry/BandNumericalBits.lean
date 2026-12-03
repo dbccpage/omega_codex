@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.numerics.GradientStorageBits
-import combinatorics.edit_approximation.geometry.BandOptimizerWork
-import combinatorics.edit_approximation.numerics.OptimizerWorkspace
+import Combinatorics.EditApproximation.Numerics.GradientStorageBits
+import Combinatorics.EditApproximation.Geometry.BandOptimizerWork
+import Combinatorics.EditApproximation.Numerics.OptimizerWorkspace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.Raw
-import linear_algebra.spectral_books.Spectrum
+import LinearAlgebra.SpectralBooks.SiteTensor.Raw
+import LinearAlgebra.SpectralBooks.Spectrum
 
 /-!
 # Finite-party diagonal bounds and simultaneous extension constraints

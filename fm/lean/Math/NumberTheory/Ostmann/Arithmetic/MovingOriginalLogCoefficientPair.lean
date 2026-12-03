@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingBulkPairedLogWeight
-import number_theory.ostmann.arithmetic.MovingBulkOriginalCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingBulkPairedLogWeight
+import NumberTheory.Ostmann.Arithmetic.MovingBulkOriginalCoefficient
 
 namespace OAI
 

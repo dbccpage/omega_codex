@@ -1,5 +1,5 @@
-import number_theory.catalan.second_barrier.BarrierCaseTwoLogsSixControl
-import number_theory.catalan.second_barrier.BarrierCaseTwoPointX0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoLogsSixControl
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoPointX0
 
 namespace OAI
 

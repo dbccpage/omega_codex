@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetNumbering
+import Computability.NearSquareRoot.CommonAlphabetNumbering
 import Mathlib.Computability.Primrec.List
 import Mathlib.Data.List.Dedup
 import Mathlib.Data.List.NodupEquivFin

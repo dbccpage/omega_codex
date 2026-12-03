@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GeneralCriticalFiniteness
-import probability.benjamini_schramm.NormalizedHalfspace
+import Probability.BenjaminiSchramm.GeneralCriticalFiniteness
+import Probability.BenjaminiSchramm.NormalizedHalfspace
 
 namespace OAI
 

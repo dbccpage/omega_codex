@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.picard.PicardPullback
-import algebraic_geometry.formal_geometry.completion.product.LineNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Picard
+import RepresentationTheory.Theta.Geometric.Picard.PicardPullback
+import AlgebraicGeometry.FormalGeometry.Completion.Product.LineNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Picard
 
 /-! # Multiplicative Family Criterion -/
 

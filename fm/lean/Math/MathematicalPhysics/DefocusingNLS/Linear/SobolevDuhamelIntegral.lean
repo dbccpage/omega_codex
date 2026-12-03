@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SobolevDuhamel
-import mathematical_physics.defocusing_nls.linear.SobolevIntervalUniqueness
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevIntervalUniqueness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.LocalizedAmbientExteriorRestriction
-import number_theory.padic_hodge.integral_comparison.LocalizedConormalBasisTransport
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedAmbientExteriorRestriction
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedConormalBasisTransport
 
 /-! # Localized Residue Restriction -/
 

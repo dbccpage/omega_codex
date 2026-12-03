@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixMessageEnvelopeSmall
-import combinatorics.triangle_removal.coupling.GridUniformError
+import Combinatorics.TriangleRemoval.Tracking.PrefixMessageEnvelopeSmall
+import Combinatorics.TriangleRemoval.Coupling.GridUniformError
 
 namespace OAI
 

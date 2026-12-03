@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.OuterFieldMaximum
-import analysis.coulomb_ionization.localization.CoreHistoryMassBarrier
-import analysis.coulomb_ionization.field_analysis.QuantumFieldExcessBarrier
+import Analysis.CoulombIonization.FieldAnalysis.OuterFieldMaximum
+import Analysis.CoulombIonization.Localization.CoreHistoryMassBarrier
+import Analysis.CoulombIonization.FieldAnalysis.QuantumFieldExcessBarrier
 
 namespace OAI
 

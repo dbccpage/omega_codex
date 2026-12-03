@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.PrimeHypersurfaceDimension
-import number_theory.pi_exponent.polynomials.PolynomialPrimeDimension
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHypersurfaceDimension
+import NumberTheory.PiExponent.Polynomials.PolynomialPrimeDimension
 
 namespace OAI
 

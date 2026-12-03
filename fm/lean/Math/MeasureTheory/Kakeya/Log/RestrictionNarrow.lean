@@ -1,6 +1,6 @@
-import measure_theory.kakeya.log.RestrictionDuality
-import measure_theory.kakeya.log.SmoothingWeight
-import analysis.fourier.restriction.CriticalInput
+import MeasureTheory.Kakeya.Log.RestrictionDuality
+import MeasureTheory.Kakeya.Log.SmoothingWeight
+import Analysis.Fourier.Restriction.CriticalInput
 
 open OAI.Analysis.Fourier.Wave
 

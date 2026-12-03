@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.MixedEulerAlgebra
-import number_theory.pi_exponent.cohomology.MixedEulerCartier
+import NumberTheory.PiExponent.Cohomology.MixedEulerAlgebra
+import NumberTheory.PiExponent.Cohomology.MixedEulerCartier
 
 namespace OAI
 

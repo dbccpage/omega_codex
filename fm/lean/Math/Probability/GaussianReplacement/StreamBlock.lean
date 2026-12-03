@@ -1,5 +1,5 @@
-import probability.gaussian_replacement.StreamSphere
-import probability.gaussian_regression.Blocks
+import Probability.GaussianReplacement.StreamSphere
+import Probability.GaussianRegression.Blocks
 
 namespace OAI
 

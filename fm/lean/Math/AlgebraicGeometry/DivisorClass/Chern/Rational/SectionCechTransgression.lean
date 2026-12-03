@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SubspaceCechD
-import algebraic_geometry.divisor_class.chern.rational.SectionLogEquations
+import AlgebraicGeometry.DivisorClass.Chern.SubspaceCechD
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SectionLogEquations
 
 /-! # Section Cech Transgression -/
 

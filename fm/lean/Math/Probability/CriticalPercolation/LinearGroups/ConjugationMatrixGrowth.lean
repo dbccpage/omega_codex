@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.criticality.ExpandingCharacterGrowth
+import Probability.CriticalPercolation.Criticality.ExpandingCharacterGrowth
 
 namespace OAI
 

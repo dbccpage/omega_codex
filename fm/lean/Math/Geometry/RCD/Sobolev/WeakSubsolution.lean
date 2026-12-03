@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PositiveDirichletFunctional
-import geometry.rcd.harmonic.UpperLevelCaccioppoli
+import Geometry.RCD.Sobolev.PositiveDirichletFunctional
+import Geometry.RCD.Harmonic.UpperLevelCaccioppoli
 
 namespace OAI
 

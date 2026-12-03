@@ -1,8 +1,8 @@
-import geometry.complex_torus.riemann_projectivity.LocalReduced
-import geometry.complex_torus.riemann_projectivity.PeriodWhole
-import geometry.complex_torus.riemann_projectivity.RemovableGlobal
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.MonicRoots
-import geometry.complex_torus.riemann_projectivity.CoefficientRoot
+import Geometry.ComplexTorus.RiemannProjectivity.LocalReduced
+import Geometry.ComplexTorus.RiemannProjectivity.PeriodWhole
+import Geometry.ComplexTorus.RiemannProjectivity.RemovableGlobal
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.MonicRoots
+import Geometry.ComplexTorus.RiemannProjectivity.CoefficientRoot
 
 /-! # Reduced Families On -/
 

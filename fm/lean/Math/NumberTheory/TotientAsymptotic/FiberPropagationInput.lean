@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalSuffixRegular
-import number_theory.totient_asymptotic.PPTOriginalRegular
-import number_theory.totient_asymptotic.LocalFullCandidateScale
+import NumberTheory.TotientAsymptotic.LocalSuffixRegular
+import NumberTheory.TotientAsymptotic.PPTOriginalRegular
+import NumberTheory.TotientAsymptotic.LocalFullCandidateScale
 
 namespace OAI
 

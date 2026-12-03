@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.CommonInvariantCharts
+import Geometry.NodalSets.Charts.CommonInvariantCharts
 
 namespace OAI
 

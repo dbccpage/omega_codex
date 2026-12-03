@@ -1,8 +1,8 @@
 import Mathlib.Data.Fin.VecNotation
-import computability.perfect_completeness.machines.PositionLemmas
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineTransducerCopy
-import computability.unique_games.machines.MachineUnaryLessAtLemmas
+import Computability.PerfectCompleteness.Machines.PositionLemmas
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineTransducerCopy
+import Computability.UniqueGames.Machines.MachineUnaryLessAtLemmas
 
 namespace OAI
 

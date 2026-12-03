@@ -1,8 +1,8 @@
-import optimization.linear_programming.geometry.LabelTheorem
-import optimization.linear_programming.geometry.WinningAssignment
-import optimization.linear_programming.geometry.GeneratorService
-import optimization.linear_programming.geometry.DimensionBounds
-import optimization.linear_programming.compression.MinorOrder
+import Optimization.LinearProgramming.Geometry.LabelTheorem
+import Optimization.LinearProgramming.Geometry.WinningAssignment
+import Optimization.LinearProgramming.Geometry.GeneratorService
+import Optimization.LinearProgramming.Geometry.DimensionBounds
+import Optimization.LinearProgramming.Compression.MinorOrder
 
 /-! The deterministic marked-coordinate decision procedure of Section 2.3, reducing a
 rational complementary basis pair to the paper's compression and extremal-sign algorithms. -/

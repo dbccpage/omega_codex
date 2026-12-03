@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.BandAverageComparison
+import Analysis.LipschitzHilbert.Fourier.BandAverageComparison
 
 namespace OAI
 

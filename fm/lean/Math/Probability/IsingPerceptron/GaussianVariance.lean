@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.NodalGaussianLipschitz
+import Probability.IsingPerceptron.NodalGaussianLipschitz
 
 namespace OAI
 

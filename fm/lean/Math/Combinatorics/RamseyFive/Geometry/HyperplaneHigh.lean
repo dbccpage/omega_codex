@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.Peeling
-import combinatorics.ramsey_five.geometry.PlaneExceptionScalars
-import combinatorics.ramsey_five.geometry.HighGeometryClosure
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.Peeling
+import Combinatorics.RamseyFive.Geometry.PlaneExceptionScalars
+import Combinatorics.RamseyFive.Geometry.HighGeometryClosure
 
 namespace OAI
 

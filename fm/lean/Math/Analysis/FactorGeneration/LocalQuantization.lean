@@ -1,4 +1,4 @@
-import analysis.factor_generation.MatrixExpectation
+import Analysis.FactorGeneration.MatrixExpectation
 
 namespace OAI
 

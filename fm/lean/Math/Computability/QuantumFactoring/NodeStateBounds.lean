@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NodeControlBounds
-import computability.quantum_factoring.NodeStateCircuit
+import Computability.QuantumFactoring.NodeControlBounds
+import Computability.QuantumFactoring.NodeStateCircuit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.PatchFieldMeans
-import analysis.coulomb_radii.propagation.ObservationGoodGap
+import Analysis.CoulombRadii.ThomasFermi.PatchFieldMeans
+import Analysis.CoulombRadii.Propagation.ObservationGoodGap
 
 namespace OAI
 

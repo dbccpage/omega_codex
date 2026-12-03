@@ -1,4 +1,4 @@
-import analysis.segment_lenses.ConeBlocks
+import Analysis.SegmentLenses.ConeBlocks
 
 namespace OAI
 

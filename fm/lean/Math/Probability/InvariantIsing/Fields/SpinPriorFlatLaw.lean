@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorFlatVariance
-import probability.invariant_ising.fields.SpinPriorCascadePressure
+import Probability.InvariantIsing.Fields.SpinPriorFlatVariance
+import Probability.InvariantIsing.Fields.SpinPriorCascadePressure
 
 namespace OAI
 

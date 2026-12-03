@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.ProperOrdinaryFormCharts
-import algebraic_geometry.crystalline.cohomology.OrdinaryFormSheaf
-import algebraic_geometry.crystalline.cohomology.ProperCoherentCoefficient
-import number_theory.padic_hodge.integral_comparison.affine_open.ModuleGenerators
+import AlgebraicGeometry.Crystalline.Cohomology.ProperOrdinaryFormCharts
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryFormSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCoherentCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.ModuleGenerators
 
 /-! # Proper Ordinary Form Finiteness -/
 

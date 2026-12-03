@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshHookWitness
-import computability.vpvnp.PairRefreshTraversalOriginBits
-import computability.vpvnp.PairTreeNodeReaders
+import Computability.VPVNP.PairRefreshHookWitness
+import Computability.VPVNP.PairRefreshTraversalOriginBits
+import Computability.VPVNP.PairTreeNodeReaders
 
 /-! # Equality of the refresh hook and the selected term reader on suffixes
 

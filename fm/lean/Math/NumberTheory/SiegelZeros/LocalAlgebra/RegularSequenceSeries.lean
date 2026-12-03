@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.RingTheory.Regular.RegularSequence
-import number_theory.siegel_zeros.hilbert.HilbertZeroVariables
+import NumberTheory.SiegelZeros.Hilbert.HilbertZeroVariables
 
 namespace OAI
 

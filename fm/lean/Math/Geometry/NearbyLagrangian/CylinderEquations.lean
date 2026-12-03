@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.OpenCylinders
+import Geometry.NearbyLagrangian.OpenCylinders
 
 namespace OAI
 

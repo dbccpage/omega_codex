@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.DiagonalSingleHistory
+import NumberTheory.Ostmann.Construction.DiagonalSingleHistory
 
 namespace OAI
 

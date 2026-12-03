@@ -1,5 +1,5 @@
-import analysis.kls.convexity.PrekopaLeindler
-import combinatorics.contingency_tables.PublishedInputs
+import Analysis.KLS.Convexity.PrekopaLeindler
+import Combinatorics.ContingencyTables.PublishedInputs
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 namespace OAI

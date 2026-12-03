@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PositiveFrequencyArray
-import number_theory.ostmann.quadratic_center.QuadraticEnergyDivisors
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyArray
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyDivisors
 
 namespace OAI
 

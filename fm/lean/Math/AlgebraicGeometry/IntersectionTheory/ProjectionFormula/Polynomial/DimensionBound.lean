@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.Resolution
-import algebraic_geometry.intersection_theory.projection_formula.projective.DimensionFunctor
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.Resolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.DimensionFunctor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-! # Dimension Bound -/

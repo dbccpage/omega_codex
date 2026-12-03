@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.ChainRepresentatives
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
 
 /-! # Chain Degree Transport -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCircleExtraction
+import NumberTheory.CubicMoment.Theta.CubicThetaCircleExtraction
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

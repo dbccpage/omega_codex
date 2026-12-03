@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.PhaseMotion
+import Analysis.LipschitzHilbert.Phase.PhaseMotion
 
 namespace OAI
 

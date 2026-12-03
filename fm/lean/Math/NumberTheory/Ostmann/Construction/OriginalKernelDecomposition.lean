@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OriginalFourierCoefficients
+import NumberTheory.Ostmann.Construction.OriginalFourierCoefficients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.lie.BracketIntegralLattice
-import number_theory.arithmetic_groups.lattices.integral.AdjointSubgroup
-import number_theory.arithmetic_groups.lattices.LatticeOpenImage
+import NumberTheory.ArithmeticGroups.Lattices.Lie.BracketIntegralLattice
+import NumberTheory.ArithmeticGroups.Lattices.Integral.AdjointSubgroup
+import NumberTheory.ArithmeticGroups.Lattices.LatticeOpenImage
 
 /-! # Adjoint Lattice -/
 

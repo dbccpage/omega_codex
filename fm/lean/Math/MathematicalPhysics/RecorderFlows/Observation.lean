@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.recorder_flows.Model
-import computability.solenoidal_recorder.Machines
+import MathematicalPhysics.RecorderFlows.Model
+import Computability.SolenoidalRecorder.Machines
 
 namespace OAI
 

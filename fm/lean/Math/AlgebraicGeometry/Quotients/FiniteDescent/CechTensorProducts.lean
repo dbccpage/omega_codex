@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CechBaseChangeFactors
-import algebraic_geometry.quotients.finite_descent.ProductAdjunctionEq
-import algebraic_geometry.quotients.finite_descent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseChangeFactors
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductAdjunctionEq
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
 
 /-! # Cech Tensor Products -/
 

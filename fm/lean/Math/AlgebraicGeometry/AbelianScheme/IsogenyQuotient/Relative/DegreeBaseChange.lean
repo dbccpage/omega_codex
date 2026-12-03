@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.DegreeLoci
-import algebraic_geometry.abelian_scheme.cartier_duality.LocalIsomorphismsIs
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.DegreeLoci
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LocalIsomorphismsIs
 
 /-! # Degree Base Change -/
 

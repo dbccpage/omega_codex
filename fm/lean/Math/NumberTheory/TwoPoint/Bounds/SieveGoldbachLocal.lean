@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.GoldbachSieveLocal
-import number_theory.two_point.bounds.SieveEulerTruncation
+import NumberTheory.EgyptianFractions.GoldbachSieveLocal
+import NumberTheory.TwoPoint.Bounds.SieveEulerTruncation
 
 namespace OAI
 

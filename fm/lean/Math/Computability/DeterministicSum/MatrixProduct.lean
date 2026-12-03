@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.MatrixUp
+import Computability.DeterministicSum.MatrixUp
 
 namespace OAI
 

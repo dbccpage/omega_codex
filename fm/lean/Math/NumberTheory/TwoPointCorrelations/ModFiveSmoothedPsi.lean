@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.ModFivePerronSeries
-import number_theory.two_point_correlations.ModFivePositivity
+import NumberTheory.TwoPointCorrelations.ModFivePerronSeries
+import NumberTheory.TwoPointCorrelations.ModFivePositivity
 
 namespace OAI
 

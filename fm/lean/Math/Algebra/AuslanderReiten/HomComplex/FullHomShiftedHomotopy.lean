@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.TriangleHomExact
+import Algebra.AuslanderReiten.Homology.TriangleHomExact
 
 namespace OAI
 

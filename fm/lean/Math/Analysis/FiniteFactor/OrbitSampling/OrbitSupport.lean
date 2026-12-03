@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.OrderedRestriction
+import Analysis.FiniteFactor.OrbitSampling.OrderedRestriction
 
 namespace OAI
 

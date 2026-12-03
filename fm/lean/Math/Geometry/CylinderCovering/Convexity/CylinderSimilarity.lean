@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.convexity.SimilarityDefinitions
+import Geometry.CylinderCovering.Convexity.SimilarityDefinitions
 
 namespace OAI
 

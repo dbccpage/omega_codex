@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.moments.Moments
-import analysis.mutually_unbiased.moments.SamplingAverage
+import Analysis.MutuallyUnbiased.Moments.Moments
+import Analysis.MutuallyUnbiased.Moments.SamplingAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.PrimeProductPolynomialBounds
-import number_theory.cubic_moment.estimates.PrimaryPrimeUpper
+import NumberTheory.CubicMoment.Decomposition.PrimeProductPolynomialBounds
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimeUpper
 
 namespace OAI
 

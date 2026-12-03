@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.AugmentedCotangent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AugmentedCotangent
 import Mathlib.RingTheory.RegularLocalRing.Defs
 import Mathlib.LinearAlgebra.Dimension.Free
 

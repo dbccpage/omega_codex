@@ -1,4 +1,4 @@
-import hierarchy.GridPassageRAMReadback
+import Hierarchy.GridPassageRAMReadback
 
 namespace OAI
 /-! # Exact cells removed by a width-dependent mark correction -/

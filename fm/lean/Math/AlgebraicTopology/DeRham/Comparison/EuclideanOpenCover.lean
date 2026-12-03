@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.ConvexResolution
-import algebraic_topology.de_rham.comparison.CechComplexAugmentation
+import AlgebraicTopology.Cohomology.Singular.ConvexResolution
+import AlgebraicTopology.DeRham.Comparison.CechComplexAugmentation
 
 /-! # Euclidean Open Cover -/
 

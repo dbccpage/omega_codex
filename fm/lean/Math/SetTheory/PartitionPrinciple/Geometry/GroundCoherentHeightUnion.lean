@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundCompressionStampBounds
-import set_theory.partition_principle.transfinite.GroundMainStageFromCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionStampBounds
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainStageFromCodes
 
 namespace OAI
 

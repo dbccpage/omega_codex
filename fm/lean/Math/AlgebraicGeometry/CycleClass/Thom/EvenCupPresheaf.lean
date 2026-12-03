@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.EvenCupComplex
-import algebraic_topology.cohomology.singular.RelativeSupportedNaturality
+import AlgebraicGeometry.CycleClass.Thom.EvenCupComplex
+import AlgebraicTopology.Cohomology.Singular.RelativeSupportedNaturality
 
 /-! # Even Cup Presheaf -/
 

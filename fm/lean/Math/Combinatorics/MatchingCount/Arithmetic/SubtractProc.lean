@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.FiniteStore
-import combinatorics.matching_count.arithmetic.BinarySubtract
+import Combinatorics.MatchingCount.Machines.FiniteStore
+import Combinatorics.MatchingCount.Arithmetic.BinarySubtract
 
 namespace OAI
 

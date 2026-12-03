@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Endpoints
-import algebraic_geometry.hodge_conjecture.cm_reduction.PackedRegroup
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Endpoints
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PackedRegroup
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 
 /-! # Bridge -/
 

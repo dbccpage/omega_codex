@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.LogClassComparison
-import algebraic_geometry.divisor_class.chern.cech.SheafBoundaries
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.LogClassComparison
+import AlgebraicGeometry.DivisorClass.Chern.Cech.SheafBoundaries
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Global Gluing -/

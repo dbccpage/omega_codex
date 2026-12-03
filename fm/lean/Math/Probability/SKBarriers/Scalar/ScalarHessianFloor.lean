@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSuffixSusceptibility
-import probability.sk_barriers.scalar.ScalarHierarchyCramer
-import probability.sk_barriers.scalar.ScalarPositiveHessian
+import Probability.SKBarriers.Scalar.ScalarSuffixSusceptibility
+import Probability.SKBarriers.Scalar.ScalarHierarchyCramer
+import Probability.SKBarriers.Scalar.ScalarPositiveHessian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicFrameOn
-import representation_theory.theta.kernel.IntrinsicChartSections
+import RepresentationTheory.Theta.Kernel.IntrinsicFrameOn
+import RepresentationTheory.Theta.Kernel.IntrinsicChartSections
 
 /-! # Intrinsic Fixed Slots -/
 

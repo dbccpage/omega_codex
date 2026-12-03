@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenControlSources
-import computability.border_vnp.FiniteEvaluatorPhysicalControlReturns
-import computability.border_vnp.FiniteEvaluatorReportPublishedWidths
-import computability.border_vnp.DiagonalPinnedGuards
+import Computability.BorderVNP.DiagonalFrozenControlSources
+import Computability.BorderVNP.FiniteEvaluatorPhysicalControlReturns
+import Computability.BorderVNP.FiniteEvaluatorReportPublishedWidths
+import Computability.BorderVNP.DiagonalPinnedGuards
 
 /-! # Checking physical endpoint padding after the frozen signed packet is read -/
 

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.IndexedAdelicStabilization
-import representation_theory.hecke.radial_dilation.CanonicalVacuumTensor
+import RepresentationTheory.Hecke.RadialDilation.IndexedAdelicStabilization
+import RepresentationTheory.Hecke.RadialDilation.CanonicalVacuumTensor
 
 /-! # Auxiliary Stabilization -/
 

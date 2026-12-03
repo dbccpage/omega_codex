@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.TensorOperatorSmooth
-import geometry.surface_immersion.geometry.PositiveTensorMetric
-import geometry.surface_immersion.geometry.ShortMetricPath
+import Geometry.SurfaceImmersion.Correction.TensorOperatorSmooth
+import Geometry.SurfaceImmersion.Geometry.PositiveTensorMetric
+import Geometry.SurfaceImmersion.Geometry.ShortMetricPath
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineComposition
-import combinatorics.independent_sets.machines.Placement
+import Combinatorics.IndependentSets.Machines.MachineComposition
+import Combinatorics.IndependentSets.Machines.Placement
 
 namespace OAI
 

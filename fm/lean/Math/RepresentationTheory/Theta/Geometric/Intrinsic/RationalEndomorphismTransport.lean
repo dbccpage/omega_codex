@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.EndomorphismTransport
-import representation_theory.theta.geometric.intrinsic_frame.RationalTransport
-import representation_theory.theta.geometric.RealPeriodEndomorphisms
+import RepresentationTheory.Theta.Geometric.Intrinsic.EndomorphismTransport
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.RationalTransport
+import RepresentationTheory.Theta.Geometric.RealPeriodEndomorphisms
 
 /-! # Rational Endomorphism Transport -/
 

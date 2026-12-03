@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.SieveOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.OpenModuleMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.SieveOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.OpenModuleMaps
 
 /-! # Zariski Open Cover -/
 

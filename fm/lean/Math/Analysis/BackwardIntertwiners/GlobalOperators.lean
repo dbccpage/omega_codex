@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.BackwardWeights
+import Analysis.BackwardIntertwiners.BackwardWeights
 
 namespace OAI
 

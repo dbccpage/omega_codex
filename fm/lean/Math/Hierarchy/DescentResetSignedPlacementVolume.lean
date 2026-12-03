@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPrimitiveReceivedVolume
-import hierarchy.DescentResetLookupFactor
+import Hierarchy.DescentResetPrimitiveReceivedVolume
+import Hierarchy.DescentResetLookupFactor
 
 namespace OAI
 /-! The earlier signed candidate slots use the actual projected pitch in both passes. -/

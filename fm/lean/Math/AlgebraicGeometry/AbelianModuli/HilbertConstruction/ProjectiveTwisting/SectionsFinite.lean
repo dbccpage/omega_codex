@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.SectionsCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.SectionsCech
 
 /-! # Sections Finite -/
 

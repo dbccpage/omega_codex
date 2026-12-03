@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorSectionsInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.CechTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorSectionsInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.CechTensorComparison
 
 /-! # Section Tensor Injection -/
 

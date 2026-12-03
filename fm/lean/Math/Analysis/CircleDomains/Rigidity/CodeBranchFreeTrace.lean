@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.LocalBandIncidence
+import Analysis.CircleDomains.Modulus.LocalBandIncidence
 
 namespace OAI
 

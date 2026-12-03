@@ -1,6 +1,6 @@
-import analysis.brenier.CellMeasure
-import analysis.brenier.Flux
-import analysis.brenier.MomentAlgebra
+import Analysis.Brenier.CellMeasure
+import Analysis.Brenier.Flux
+import Analysis.Brenier.MomentAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactVectorFieldFlow
+import Analysis.CircleDomains.Topology.CompactVectorFieldFlow
 
 namespace OAI
 

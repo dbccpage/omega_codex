@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.volterra.VolterraParameterJets
+import Geometry.IsometricImmersion.Volterra.VolterraParameterJets
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.endomorphism.PolynomialHeight
-import algebraic_geometry.formal_geometry.completion.PolynomialHeightDescent
-import algebraic_geometry.formal_geometry.completion.endomorphism.HeightDescent
-import algebraic_geometry.formal_geometry.completion.endomorphism.GeometricEmbedding
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.PolynomialHeight
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialHeightDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.HeightDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.GeometricEmbedding
 
 /-! # Finite Generation -/
 

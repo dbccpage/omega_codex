@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ThetaFourierPositive
-import representation_theory.weil.adelic_splitting.PositiveTestFamily
+import RepresentationTheory.Weil.AdelicSplitting.ThetaFourierPositive
+import RepresentationTheory.Weil.AdelicSplitting.PositiveTestFamily
 
 /-! # Uniform Poisson -/
 

@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceNodeLive
-import three_flat.diagonal.TraceJournalRows
-import three_flat.diagonal.TraceNodeCompactCode
-import hierarchy.TraceNodeSeedRows
-import three_flat.diagonal.TraceNodePublishRun
+import ThreeFlat.Diagonal.TraceNodeLive
+import ThreeFlat.Diagonal.TraceJournalRows
+import ThreeFlat.Diagonal.TraceNodeCompactCode
+import Hierarchy.TraceNodeSeedRows
+import ThreeFlat.Diagonal.TraceNodePublishRun
 
 namespace OAI
 /-! # The compact physical S43/S44 publisher on a genuinely selected journal -/

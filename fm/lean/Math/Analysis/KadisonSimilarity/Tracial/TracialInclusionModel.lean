@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.FiniteFactorPresentation
-import analysis.kadison_similarity.tracial.TracialInclusionNormality
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorPresentation
+import Analysis.KadisonSimilarity.Tracial.TracialInclusionNormality
 
 namespace OAI
 

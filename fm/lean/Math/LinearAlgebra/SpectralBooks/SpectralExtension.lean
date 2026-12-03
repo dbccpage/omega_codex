@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GroundFieldComparison
-import linear_algebra.spectral_books.CutSpectrum
-import linear_algebra.spectral_books.ConcreteSpectrum
+import LinearAlgebra.SpectralBooks.GroundFieldComparison
+import LinearAlgebra.SpectralBooks.CutSpectrum
+import LinearAlgebra.SpectralBooks.ConcreteSpectrum
 
 /-!
 # Selecting a normalized spectral point in a one-party extension

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.CutoffAsymptotics
-import analysis.hard_sphere.allocation.CertificateMeasurable
+import Analysis.HardSphere.Thermodynamics.CutoffAsymptotics
+import Analysis.HardSphere.Allocation.CertificateMeasurable
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.free_group_factor.LocalAutomorphism
+import Analysis.FreeGroupFactor.LocalAutomorphism
 
 namespace OAI
 

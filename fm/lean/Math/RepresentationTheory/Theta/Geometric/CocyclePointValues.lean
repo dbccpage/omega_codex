@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ContinuousLine
-import algebraic_geometry.divisor_class.chern.BundleLogarithms
+import RepresentationTheory.Theta.Geometric.ContinuousLine
+import AlgebraicGeometry.DivisorClass.Chern.BundleLogarithms
 
 /-! # Cocycle Point Values -/
 

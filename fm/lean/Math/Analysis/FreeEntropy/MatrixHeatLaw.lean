@@ -1,4 +1,4 @@
-import analysis.free_entropy.RandomHeatConvergence
+import Analysis.FreeEntropy.RandomHeatConvergence
 
 namespace OAI
 

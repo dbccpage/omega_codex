@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortChainProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingInputActual
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedPortChain
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortChainProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingInputActual
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedPortChain
 
 namespace OAI
 

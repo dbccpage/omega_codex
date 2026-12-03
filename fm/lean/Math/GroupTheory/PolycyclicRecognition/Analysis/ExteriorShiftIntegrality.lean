@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.AbelianNormalHigherExteriorFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianNormalHigherExteriorFiniteness
 import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 
 namespace OAI

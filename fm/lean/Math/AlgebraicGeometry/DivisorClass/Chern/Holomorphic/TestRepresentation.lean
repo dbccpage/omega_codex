@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.TestSourceCoordinates
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Localization
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.TestSourceCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Localization
 
 /-! # Test Representation -/
 

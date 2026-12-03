@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.Ops
-import optimization.linear_programming.bit_ram.DispatchSource
-import optimization.linear_programming.bit_ram.DispatchLoop
+import Optimization.LinearProgramming.BitRAM.Ops
+import Optimization.LinearProgramming.BitRAM.DispatchSource
+import Optimization.LinearProgramming.BitRAM.DispatchLoop
 
 /-! Unique observable boundaries of the frozen bit machine: ordinary instructions
 run to completion until a pending request or the actual halt pointer is reached. -/

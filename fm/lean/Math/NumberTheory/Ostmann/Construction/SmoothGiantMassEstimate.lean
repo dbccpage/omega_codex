@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SmoothGiantSupport
-import number_theory.ostmann.construction.PrimeCellMassRate
+import NumberTheory.Ostmann.Construction.SmoothGiantSupport
+import NumberTheory.Ostmann.Construction.PrimeCellMassRate
 
 namespace OAI
 

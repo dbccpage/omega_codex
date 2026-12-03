@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMFrozenWindow
-import hierarchy.ProtocolRAMFrozenWidthFrame
-import hierarchy.TaggedShorterSlotWidth
+import Hierarchy.ProtocolRAMFrozenWindow
+import Hierarchy.ProtocolRAMFrozenWidthFrame
+import Hierarchy.TaggedShorterSlotWidth
 
 namespace OAI
 namespace Hierarchy.ProtocolRAMFrozenWindow

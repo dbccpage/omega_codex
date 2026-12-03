@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Nat.Log
 import Mathlib.Tactic.GCongr
-import linear_algebra.matrix_exponent.processor.Labels
+import LinearAlgebra.MatrixExponent.Processor.Labels
 
 section
 /-! # Uniform polynomial bounds with a variable base -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdentityParameterIdealRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ConditionIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdentityParameterIdealRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ConditionIdeals
 
 /-! # Ideal Pullback Comparison -/
 

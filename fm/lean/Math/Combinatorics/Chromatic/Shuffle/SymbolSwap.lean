@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalCoproductUnits
+import Combinatorics.Chromatic.Shuffle.UnitalCoproductUnits
 
 namespace OAI
 

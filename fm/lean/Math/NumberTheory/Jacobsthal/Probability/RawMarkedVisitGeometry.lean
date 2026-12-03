@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.RawPhysicalHit
+import NumberTheory.Jacobsthal.Paths.RawPhysicalHit
 
 namespace OAI
 

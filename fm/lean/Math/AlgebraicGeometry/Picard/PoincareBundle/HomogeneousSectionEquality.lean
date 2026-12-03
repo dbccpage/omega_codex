@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.Homogeneous
+import AlgebraicGeometry.Picard.PoincareBundle.Homogeneous
 
 /-! # Homogeneous Section Equality -/
 

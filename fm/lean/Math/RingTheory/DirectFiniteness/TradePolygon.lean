@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.TradeDegree
+import RingTheory.DirectFiniteness.TradeDegree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.SixCycles
+import RepresentationTheory.FoulkesSixth.SixCycles
 
 namespace OAI
 

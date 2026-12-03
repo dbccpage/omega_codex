@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.Quotient
+import AlgebraicGeometry.Picard.Homomorphisms.Quotient
 
 /-! # Kernel -/
 

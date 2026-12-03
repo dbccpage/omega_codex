@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarReceipt
-import hierarchy.TaggedWideCursorReportRows
+import Hierarchy.TaggedWideCalendarReceipt
+import Hierarchy.TaggedWideCursorReportRows
 
 namespace OAI
 /-! # The common purchase data at the selected calendar rank -/

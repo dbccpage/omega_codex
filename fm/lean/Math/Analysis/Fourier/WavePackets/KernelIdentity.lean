@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Poisson
+import Analysis.Fourier.WavePackets.Poisson
 
 namespace OAI.Analysis.Fourier.WavePackets
 

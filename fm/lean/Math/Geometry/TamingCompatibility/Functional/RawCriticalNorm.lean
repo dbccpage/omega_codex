@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.InteriorEstimateApply
+import Geometry.TamingCompatibility.DifferentialForms.InteriorEstimateApply
 
 namespace OAI
 

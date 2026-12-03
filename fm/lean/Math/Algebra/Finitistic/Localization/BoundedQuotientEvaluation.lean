@@ -1,6 +1,6 @@
-import algebra.finitistic.localization.FiniteProjectiveHomotopy
-import algebra.finitistic.localization.AmbientQuotientEvaluation
-import algebra.finitistic.selected.SelectedFiniteTensorEvaluation
+import Algebra.Finitistic.Localization.FiniteProjectiveHomotopy
+import Algebra.Finitistic.Localization.AmbientQuotientEvaluation
+import Algebra.Finitistic.Selected.SelectedFiniteTensorEvaluation
 import Mathlib.Algebra.Homology.HomotopyCategory.Triangulated
 
 namespace OAI

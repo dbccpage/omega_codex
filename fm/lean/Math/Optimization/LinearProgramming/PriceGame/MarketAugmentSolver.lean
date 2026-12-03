@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketAugmentRoutes
-import optimization.linear_programming.price_game.MarketOptimumDual
+import Optimization.LinearProgramming.PriceGame.MarketAugmentRoutes
+import Optimization.LinearProgramming.PriceGame.MarketOptimumDual
 
 /-! Executable bit-scaling integral transshipment on the expert–good–dummy network. -/
 

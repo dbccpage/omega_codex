@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.LinearPhaseDerivativeBounds
-import geometry.surface_immersion.atlas.SupportedChartTransport
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseDerivativeBounds
+import Geometry.SurfaceImmersion.Atlas.SupportedChartTransport
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelUniqueness
+import Geometry.EinsteinFour.ScalarPoissonKernelUniqueness
 
 namespace OAI
 

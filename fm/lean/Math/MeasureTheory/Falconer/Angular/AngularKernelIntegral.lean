@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ProductSchurIntegral
-import measure_theory.falconer.graphs.GraphOriginalFubini
+import MeasureTheory.Falconer.Measures.ProductSchurIntegral
+import MeasureTheory.Falconer.Graphs.GraphOriginalFubini
 
 namespace OAI
 

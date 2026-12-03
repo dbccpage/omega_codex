@@ -1,9 +1,9 @@
-import analysis.mutually_unbiased.bases.CompleteVanishing
-import analysis.mutually_unbiased.mixed_moments.MixedObstruction
-import analysis.mutually_unbiased.mixed_sources.Main
-import analysis.mutually_unbiased.mixed_targets.Main
-import analysis.mutually_unbiased.completion.Completion
-import analysis.mutually_unbiased.bases.Families
+import Analysis.MutuallyUnbiased.Bases.CompleteVanishing
+import Analysis.MutuallyUnbiased.MixedMoments.MixedObstruction
+import Analysis.MutuallyUnbiased.MixedSources.Main
+import Analysis.MutuallyUnbiased.MixedTargets.Main
+import Analysis.MutuallyUnbiased.Completion.Completion
+import Analysis.MutuallyUnbiased.Bases.Families
 
 namespace OAI
 

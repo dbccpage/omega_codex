@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PaddingBinCoverage
+import NumberTheory.TwoPoint.Bounds.PaddingBinCoverage
 
 namespace OAI
 

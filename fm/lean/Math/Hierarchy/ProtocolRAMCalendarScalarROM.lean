@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarOccurrenceROM
-import hierarchy.ProtocolRAMScalarROMTable
+import Hierarchy.ProtocolRAMCalendarOccurrenceROM
+import Hierarchy.ProtocolRAMScalarROMTable
 
 namespace OAI
 /-! # The true scalar phase-price pages share one finite input with the port directories -/

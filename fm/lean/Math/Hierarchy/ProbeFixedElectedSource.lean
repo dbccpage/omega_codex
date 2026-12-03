@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWideEarnedInstall
-import hierarchy.TaggedWireEarnedStock
-import hierarchy.TaggedWireElectedSource
-import hierarchy.ProbeFixedWideBallotRead
-import hierarchy.ProbeFixedWidePaidRows
+import Hierarchy.ProbeFixedWideEarnedInstall
+import Hierarchy.TaggedWireEarnedStock
+import Hierarchy.TaggedWireElectedSource
+import Hierarchy.ProbeFixedWideBallotRead
+import Hierarchy.ProbeFixedWidePaidRows
 
 namespace OAI
 /-! # Recover the installed source of each original affirmative candidate from its chronological directory -/

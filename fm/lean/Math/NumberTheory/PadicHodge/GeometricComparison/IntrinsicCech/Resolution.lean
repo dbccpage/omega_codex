@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Bicomplex
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionSheafQuasiIso
-import number_theory.padic_hodge.geometric_comparison.module.SheafTotalEdge
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Bicomplex
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionSheafQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.Module.SheafTotalEdge
 import Mathlib.Algebra.Homology.Embedding.TruncGEHomology
 import Mathlib.Algebra.Homology.CochainComplexPlus
 

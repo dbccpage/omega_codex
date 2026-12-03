@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Trace
-import algebraic_geometry.cycle_class.thom.immersion.TraceStage
-import algebraic_geometry.cycle_class.thom.proper_image.Projection
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Trace
+import AlgebraicGeometry.CycleClass.Thom.Immersion.TraceStage
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Projection
 
 /-! # Prime Divisor Compact Trace -/
 

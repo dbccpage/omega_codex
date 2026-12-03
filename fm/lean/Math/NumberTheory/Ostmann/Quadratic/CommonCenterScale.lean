@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.CommonCenterDiscard
-import number_theory.ostmann.construction.OriginalMomentBudget
+import NumberTheory.Ostmann.Quadratic.CommonCenterDiscard
+import NumberTheory.Ostmann.Construction.OriginalMomentBudget
 
 namespace OAI
 

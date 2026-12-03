@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedStockWindow
-import hierarchy.ProtocolRAMCalendarStripBuyIdle
-import hierarchy.ProtocolRAMCalendarEconomicBoot
+import Hierarchy.ProbeFixedStockWindow
+import Hierarchy.ProtocolRAMCalendarStripBuyIdle
+import Hierarchy.ProtocolRAMCalendarEconomicBoot
 
 namespace OAI
 /-! # Original stock-commit operands of the priced fixed chart -/

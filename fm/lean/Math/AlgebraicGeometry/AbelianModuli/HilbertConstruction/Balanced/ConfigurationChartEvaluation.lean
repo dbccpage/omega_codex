@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameChartNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.AwayEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameChartNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.AwayEvaluation
 
 /-! # Configuration Chart Evaluation -/
 

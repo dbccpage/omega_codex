@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.finite.SupportRegularHead
-import algebraic_geometry.cycle_class.thom.StalkTailSection
-import algebraic_geometry.cycle_class.thom.section.StalkNonvanishing
-import algebraic_geometry.cycle_class.thom.affine.NormalizationNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Finite.SupportRegularHead
+import AlgebraicGeometry.CycleClass.Thom.StalkTailSection
+import AlgebraicGeometry.CycleClass.Thom.Section.StalkNonvanishing
+import AlgebraicGeometry.CycleClass.Thom.Affine.NormalizationNeighborhood
 
 /-! # Support Elementary Section Head -/
 

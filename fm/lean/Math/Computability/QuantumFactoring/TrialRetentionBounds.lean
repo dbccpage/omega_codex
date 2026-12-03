@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RetentionDenominators
+import Computability.QuantumFactoring.RetentionDenominators
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialSourceConstruction
-import number_theory.ostmann.construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Construction.InitialSourceConstruction
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
 
 namespace OAI
 

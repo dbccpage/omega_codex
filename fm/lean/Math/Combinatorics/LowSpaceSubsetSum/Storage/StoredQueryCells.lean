@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.StoredSeparatorCheck
+import Combinatorics.LowSpaceSubsetSum.Separators.StoredSeparatorCheck
 
 namespace OAI
 

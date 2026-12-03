@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.DensityAbscissaSample
-import number_theory.ostmann.zero_density.DensityVerticalPolynomial
-import number_theory.ostmann.zero_density.DensityGaussianFubini
+import NumberTheory.Ostmann.ZeroDensity.DensityAbscissaSample
+import NumberTheory.Ostmann.ZeroDensity.DensityVerticalPolynomial
+import NumberTheory.Ostmann.ZeroDensity.DensityGaussianFubini
 
 namespace OAI
 

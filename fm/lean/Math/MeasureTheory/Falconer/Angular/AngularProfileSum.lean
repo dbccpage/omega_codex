@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularDyadicSum
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer.frostman.FrostmanProfileCells
+import MeasureTheory.Falconer.Angular.AngularDyadicSum
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.Falconer.Frostman.FrostmanProfileCells
 
 namespace OAI
 

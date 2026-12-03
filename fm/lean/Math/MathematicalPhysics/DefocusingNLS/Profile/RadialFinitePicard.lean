@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFiniteIntegral
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFiniteIntegral
 import Mathlib.Topology.Order.ProjIcc
 import Mathlib.Topology.MetricSpace.Contracting
 

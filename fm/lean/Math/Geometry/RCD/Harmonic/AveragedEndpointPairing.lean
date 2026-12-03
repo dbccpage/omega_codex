@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactLaplacian
+import Geometry.RCD.Sobolev.CompactLaplacian
 
 namespace OAI
 

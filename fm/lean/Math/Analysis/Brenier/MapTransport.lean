@@ -1,5 +1,5 @@
-import analysis.brenier.MapDistance
-import analysis.brenier.Wasserstein
+import Analysis.Brenier.MapDistance
+import Analysis.Brenier.Wasserstein
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequenceModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequenceModule
 
 /-! # Sequence Flat Base Change -/
 

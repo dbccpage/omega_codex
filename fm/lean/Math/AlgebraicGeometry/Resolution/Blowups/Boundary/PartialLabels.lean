@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
 
 /-! # Partial Labels -/
 

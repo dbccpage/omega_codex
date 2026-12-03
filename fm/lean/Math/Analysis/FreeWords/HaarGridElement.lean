@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.DyadicPhases
-import analysis.free_words.PartitionHom
+import Analysis.FreeWords.DyadicPhases
+import Analysis.FreeWords.PartitionHom
 
 namespace OAI
 

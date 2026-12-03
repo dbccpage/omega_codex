@@ -1,4 +1,4 @@
-import computability.integer_multiplication.curtain.Scanner
+import Computability.IntegerMultiplication.Curtain.Scanner
 
 /-! # Reading the Boolean prefix in physical pin order
 

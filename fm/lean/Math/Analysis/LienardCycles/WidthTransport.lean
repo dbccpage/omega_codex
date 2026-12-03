@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.WidthCoordinates
+import Analysis.LienardCycles.WidthCoordinates
 
 namespace OAI
 

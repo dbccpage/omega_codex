@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ExtExtensions
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.ExtExtensions
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientSheaf
 import Mathlib.CategoryTheory.Sites.EpiMono
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 

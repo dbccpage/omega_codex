@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.SectionChart
+import AlgebraicGeometry.Seshadri.Divisors.SectionChart
 
 namespace OAI
 

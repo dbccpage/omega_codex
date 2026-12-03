@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FourPointPartition
-import measure_theory.falconer.geometry.FarCellGeometry
+import MeasureTheory.Falconer.Estimates.FourPointPartition
+import MeasureTheory.Falconer.Geometry.FarCellGeometry
 
 namespace OAI
 

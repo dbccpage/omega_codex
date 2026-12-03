@@ -1,4 +1,4 @@
-import probability.continuum_transition.KacLimit
+import Probability.ContinuumTransition.KacLimit
 
 namespace OAI
 

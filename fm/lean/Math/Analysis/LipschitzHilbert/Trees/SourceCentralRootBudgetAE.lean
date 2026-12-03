@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceRootIntegral
-import analysis.lipschitz_hilbert.trees.SourceCentralBudgetAE
+import Analysis.LipschitzHilbert.Trees.SourceRootIntegral
+import Analysis.LipschitzHilbert.Trees.SourceCentralBudgetAE
 
 namespace OAI
 

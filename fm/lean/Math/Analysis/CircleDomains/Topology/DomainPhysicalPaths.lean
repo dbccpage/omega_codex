@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DomainPathAdmissibility
-import analysis.circle_domains.probability.DyadicMeasurePartition
+import Analysis.CircleDomains.Topology.DomainPathAdmissibility
+import Analysis.CircleDomains.Probability.DyadicMeasurePartition
 
 namespace OAI
 

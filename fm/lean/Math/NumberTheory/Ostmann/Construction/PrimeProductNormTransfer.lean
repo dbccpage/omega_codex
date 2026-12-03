@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeProductMoment
+import NumberTheory.Ostmann.Construction.PrimeProductMoment
 
 namespace OAI
 

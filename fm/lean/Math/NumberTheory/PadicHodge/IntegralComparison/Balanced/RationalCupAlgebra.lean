@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.CupAlgebra
-import number_theory.padic_hodge.integral_comparison.balanced.RationalCrystallineCup
-import number_theory.padic_hodge.integral_comparison.ScalarCupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.RationalCrystallineCup
+import NumberTheory.PadicHodge.IntegralComparison.ScalarCupAlgebra
 
 /-! # Rational Cup Algebra -/
 

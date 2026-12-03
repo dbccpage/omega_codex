@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.KeyTestCorrespondence
+import Combinatorics.HadwigerCounterexample.KeyTestCorrespondence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TransferTupleSupport
-import number_theory.ostmann.construction.TransferGraphPhase
+import NumberTheory.Ostmann.Construction.TransferTupleSupport
+import NumberTheory.Ostmann.Construction.TransferGraphPhase
 
 namespace OAI
 

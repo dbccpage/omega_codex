@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryRecordPins
-import computability.border_vnp.CellPacketGeometrySiteSplice
+import Computability.BorderVNP.CellPacketGeometryRecordPins
+import Computability.BorderVNP.CellPacketGeometrySiteSplice
 
 /-! # Complete site-major sparse source frame for the final geometry pass -/
 

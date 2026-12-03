@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.ModuleComposition
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleComposition
 
 /-! # Module Composition Evaluation -/
 

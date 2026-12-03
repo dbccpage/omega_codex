@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.ComplexOperator
-import geometry.prescribed_potential.GlobalBounds
-import geometry.prescribed_potential.GlobalError
-import geometry.prescribed_potential.PatchCutoffs
+import Geometry.PrescribedPotential.ComplexOperator
+import Geometry.PrescribedPotential.GlobalBounds
+import Geometry.PrescribedPotential.GlobalError
+import Geometry.PrescribedPotential.PatchCutoffs
 
 namespace OAI
 

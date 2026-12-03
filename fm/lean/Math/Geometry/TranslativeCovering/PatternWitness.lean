@@ -1,4 +1,4 @@
-import geometry.translative_covering.TargetGeometry
+import Geometry.TranslativeCovering.TargetGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RealBasis
-import analysis.differential_forms.manifold.ComplexDerivativeParts
-import analysis.hodge_theory.decomposition.CovectorPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RealBasis
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
+import Analysis.HodgeTheory.Decomposition.CovectorPair
 
 /-! # Complex Covector -/
 

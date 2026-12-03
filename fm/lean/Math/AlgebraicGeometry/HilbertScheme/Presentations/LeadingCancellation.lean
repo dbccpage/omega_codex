@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.CriticalPairMultiples
+import AlgebraicGeometry.HilbertScheme.Presentations.CriticalPairMultiples
 
 /-! # Leading Cancellation -/
 

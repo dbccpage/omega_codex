@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.entropy.Optimization
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Entropy.Optimization
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity

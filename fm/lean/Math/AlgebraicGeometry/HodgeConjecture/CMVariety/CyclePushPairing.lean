@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.ProjectivePairing
-import algebraic_geometry.hodge_conjecture.cm_variety.CycleResolution
+import AlgebraicGeometry.HodgeConjecture.CMVariety.ProjectivePairing
+import AlgebraicGeometry.HodgeConjecture.CMVariety.CycleResolution
 
 /-! # Cycle Push Pairing -/
 

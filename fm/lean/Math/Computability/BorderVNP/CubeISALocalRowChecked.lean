@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISALocalRowRole
-import computability.border_vnp.CubeISALocalRowStrict
-import computability.border_vnp.CubeISALocalRowDiagonal
+import Computability.BorderVNP.CubeISALocalRowRole
+import Computability.BorderVNP.CubeISALocalRowStrict
+import Computability.BorderVNP.CubeISALocalRowDiagonal
 
 /-! # Exact native verification of the physical declaration at every owned row
 

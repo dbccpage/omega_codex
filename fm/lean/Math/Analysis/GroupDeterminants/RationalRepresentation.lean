@@ -1,4 +1,4 @@
-import analysis.group_determinants.TransferTrace
+import Analysis.GroupDeterminants.TransferTrace
 
 namespace OAI
 

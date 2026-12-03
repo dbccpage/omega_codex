@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ModuleCechD
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleCechD
 
 /-! # Module Cech Pullback Short -/
 

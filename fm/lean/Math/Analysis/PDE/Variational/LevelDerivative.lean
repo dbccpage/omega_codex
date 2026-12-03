@@ -1,4 +1,4 @@
-import analysis.pde.variational.CellL2
+import Analysis.PDE.Variational.CellL2
 import Mathlib.Analysis.Calculus.Deriv.Inverse
 import Mathlib.Topology.Order.LeftRightNhds
 import Mathlib.MeasureTheory.Constructions.Pi

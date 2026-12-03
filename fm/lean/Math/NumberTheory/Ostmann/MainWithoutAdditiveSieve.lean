@@ -1,5 +1,5 @@
-import number_theory.ostmann.MainWithoutProgression
-import number_theory.ostmann.preliminaries.AdditiveSieveProof
+import NumberTheory.Ostmann.MainWithoutProgression
+import NumberTheory.Ostmann.Preliminaries.AdditiveSieveProof
 
 namespace OAI
 

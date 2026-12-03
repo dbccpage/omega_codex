@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.LieWordDerivative
-import group_theory.polycyclic_recognition.algebra.FilteredDeterminant
+import GroupTheory.PolycyclicRecognition.Geometry.LieWordDerivative
+import GroupTheory.PolycyclicRecognition.Algebra.FilteredDeterminant
 
 namespace OAI
 

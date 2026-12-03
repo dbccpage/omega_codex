@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationNormalizationBudgetCounts
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationNormalizationBudgetCounts
 
 namespace OAI
 

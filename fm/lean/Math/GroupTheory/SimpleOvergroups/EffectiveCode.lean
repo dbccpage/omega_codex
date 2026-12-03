@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_overgroups.VariableCode
+import GroupTheory.SimpleOvergroups.VariableCode
 
 namespace OAI
 

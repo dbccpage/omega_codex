@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryRoleControl
+import Hierarchy.DescentOrdinaryRoleControl
 
 namespace OAI
 /-! # Issue the real per-donor populations and desired host label at each packed receiver -/

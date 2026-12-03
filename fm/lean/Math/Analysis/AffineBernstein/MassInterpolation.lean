@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.TubeWeightAlgebra
+import Analysis.AffineBernstein.TubeWeightAlgebra
 
 namespace OAI
 

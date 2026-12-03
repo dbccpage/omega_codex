@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.RationalCutIdentity
-import combinatorics.chromatic.quantum_torus.SymplecticTorusMap
-import combinatorics.chromatic.quantum_torus.MutationFiberArithmetic
+import Combinatorics.Chromatic.Walls.RationalCutIdentity
+import Combinatorics.Chromatic.QuantumTorus.SymplecticTorusMap
+import Combinatorics.Chromatic.QuantumTorus.MutationFiberArithmetic
 
 namespace OAI
 

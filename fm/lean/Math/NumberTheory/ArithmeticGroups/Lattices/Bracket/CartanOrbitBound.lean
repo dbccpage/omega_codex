@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.VolumeBracketActionOrbit
-import number_theory.arithmetic_groups.lattices.OperatorCartanInvolution
-import number_theory.arithmetic_groups.lattices.ClosedOrbitBoundedRepresentatives
+import NumberTheory.ArithmeticGroups.Lattices.VolumeBracketActionOrbit
+import NumberTheory.ArithmeticGroups.Lattices.OperatorCartanInvolution
+import NumberTheory.ArithmeticGroups.Lattices.ClosedOrbitBoundedRepresentatives
 
 /-! # Cartan Orbit Bound -/
 

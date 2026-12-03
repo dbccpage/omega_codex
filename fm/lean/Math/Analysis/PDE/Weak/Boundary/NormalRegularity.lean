@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.DiagonalFormula
-import analysis.pde.weak.boundary.RegularityVector
-import analysis.pde.weak.boundary.weak.Vector
+import Analysis.PDE.Weak.Boundary.DiagonalFormula
+import Analysis.PDE.Weak.Boundary.RegularityVector
+import Analysis.PDE.Weak.Boundary.Weak.Vector
 
 /-! The equation transfers every finite weak-derivative order from the
 tangential Hessian entries to the missing normal entry. -/

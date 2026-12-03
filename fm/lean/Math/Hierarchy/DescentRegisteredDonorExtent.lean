@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOrdinaryMachine
-import hierarchy.DescentOrdinaryMountedInlet
-import hierarchy.DescentIssuedSignedChart
+import Hierarchy.DescentNamedOrdinaryMachine
+import Hierarchy.DescentOrdinaryMountedInlet
+import Hierarchy.DescentIssuedSignedChart
 
 namespace OAI
 /-! The actual packed donor register fits its allocated incoming panel at each ordinary date. -/

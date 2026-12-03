@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.brownian.GaussianCovarianceSupport
-import probability.lattice_surface.brownian.GaussianRegression
+import Probability.LatticeSurface.Brownian.GaussianCovarianceSupport
+import Probability.LatticeSurface.Brownian.GaussianRegression
 
 namespace OAI
 

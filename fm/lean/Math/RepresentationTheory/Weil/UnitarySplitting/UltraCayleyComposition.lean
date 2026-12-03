@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.UltraCayleyMatrixCoefficient
-import representation_theory.weil.unitary_splitting.GaussianCutoff
+import RepresentationTheory.Weil.UnitarySplitting.UltraCayleyMatrixCoefficient
+import RepresentationTheory.Weil.UnitarySplitting.GaussianCutoff
 
 /-! # Ultra Cayley Composition -/
 

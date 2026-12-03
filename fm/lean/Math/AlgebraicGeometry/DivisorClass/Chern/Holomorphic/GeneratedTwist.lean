@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Fin
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Fin
 
 /-! # Generated Twist -/
 

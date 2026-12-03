@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ContinuousIntegral
-import probability.free_ising.brownian.IntegralCompensator
+import Probability.FreeIsing.Brownian.ContinuousIntegral
+import Probability.FreeIsing.Brownian.IntegralCompensator
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.supported.SourceNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTopSupportNaturality
-import algebraic_geometry.cycle_class.thom.GlobalSupportedSource
+import AlgebraicGeometry.CycleClass.Thom.Supported.SourceNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTopSupportNaturality
+import AlgebraicGeometry.CycleClass.Thom.GlobalSupportedSource
 
 /-! # Global Source Naturality -/
 

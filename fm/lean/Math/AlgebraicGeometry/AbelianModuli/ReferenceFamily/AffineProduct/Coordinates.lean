@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.OverAlgebraIsomorphism
-import algebraic_geometry.abelian_moduli.reference_family.smooth.AffineDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OverAlgebraIsomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.AffineDualProduct
 
 /-! # Coordinates -/
 

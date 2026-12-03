@@ -1,5 +1,5 @@
-import probability.diluted_spin.DoubledStemProjection
-import probability.diluted_spin.RootMatrixTriple
+import Probability.DilutedSpin.DoubledStemProjection
+import Probability.DilutedSpin.RootMatrixTriple
 
 namespace OAI
 

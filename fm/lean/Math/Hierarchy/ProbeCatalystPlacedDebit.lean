@@ -1,8 +1,8 @@
-import hierarchy.ProbeCatalystLiveDebit
-import hierarchy.ProbeNativeRoleAddress
-import hierarchy.ProbeStripPlacedBoard
-import hierarchy.ProbeStripCompiledFormat
-import hierarchy.ProbeMenuSizes
+import Hierarchy.ProbeCatalystLiveDebit
+import Hierarchy.ProbeNativeRoleAddress
+import Hierarchy.ProbeStripPlacedBoard
+import Hierarchy.ProbeStripCompiledFormat
+import Hierarchy.ProbeMenuSizes
 
 namespace OAI
 /-! # Catalyst demand on a live rectangular histogram board -/

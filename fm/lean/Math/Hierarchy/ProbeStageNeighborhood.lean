@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageChains
-import hierarchy.ProbeBalls
+import Hierarchy.ProbeStageChains
+import Hierarchy.ProbeBalls
 
 namespace OAI
 /-! # Bounded physical test neighborhoods on the routed partial matching -/

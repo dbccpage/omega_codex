@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.KMSUniqueness
-import analysis.kadison_kastler.StateCoreTransport
+import Analysis.KadisonKastler.KMSUniqueness
+import Analysis.KadisonKastler.StateCoreTransport
 
 namespace OAI
 

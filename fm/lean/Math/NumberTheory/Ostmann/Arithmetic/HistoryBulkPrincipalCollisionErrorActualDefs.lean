@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalCollisionErrorFinite
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalCollisionErrorReferences
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalCollisionErrorFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalCollisionErrorReferences
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSampleIntegrality
+import NumberTheory.Ostmann.Arithmetic.MovingSampleIntegrality
 
 namespace OAI
 

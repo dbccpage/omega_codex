@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryPortFootprint
-import three_flat.diagonal.ShrinkSiteTree
-import three_flat.diagonal.RefreshSiteTree
+import ThreeFlat.Diagonal.HistoryPortFootprint
+import ThreeFlat.Diagonal.ShrinkSiteTree
+import ThreeFlat.Diagonal.RefreshSiteTree
 
 namespace OAI
 /-! # Replay depth of the physical shrink and refresh site trees -/

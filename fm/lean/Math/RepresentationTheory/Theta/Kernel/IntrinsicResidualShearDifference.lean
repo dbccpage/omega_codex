@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicCompactShear
-import representation_theory.theta.kernel.IntrinsicCompactRealPhase
-import representation_theory.theta.kernel.IntrinsicResidualEquiv
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactShear
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactRealPhase
+import RepresentationTheory.Theta.Kernel.IntrinsicResidualEquiv
 
 /-! # Intrinsic Residual Shear Difference -/
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedOriginalArchive
-import hierarchy.DescentNamedSeedOrigin
-import hierarchy.DescentCanonicalSeedHistory
-import hierarchy.DescentWholeEpochs
-import hierarchy.DescentSeedProjection
+import Hierarchy.DescentNamedOriginalArchive
+import Hierarchy.DescentNamedSeedOrigin
+import Hierarchy.DescentCanonicalSeedHistory
+import Hierarchy.DescentWholeEpochs
+import Hierarchy.DescentSeedProjection
 
 namespace OAI
 /-! # The initialized physical tape and archive of the named trajectory -/

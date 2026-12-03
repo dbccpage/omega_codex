@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeConditioning
+import Computability.BorderVNP.CubeConditioning
 
 /-!
 # Endpoint indexing for conditional-expectation records

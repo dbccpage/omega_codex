@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.IntegerRecursivePotential
-import combinatorics.contingency_tables.transport.IntegerLeafEnergy
-import combinatorics.contingency_tables.transport.IntegerRootEstimate
+import Combinatorics.ContingencyTables.Transport.IntegerRecursivePotential
+import Combinatorics.ContingencyTables.Transport.IntegerLeafEnergy
+import Combinatorics.ContingencyTables.Transport.IntegerRootEstimate
 
 namespace OAI
 

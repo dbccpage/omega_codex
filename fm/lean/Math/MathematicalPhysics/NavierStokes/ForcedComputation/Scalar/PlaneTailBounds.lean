@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneTailProfile
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneTailProfile
 
 namespace OAI
 

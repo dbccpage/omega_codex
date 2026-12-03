@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkRouting
-import computability.border_vnp.PackedSubdivisionPrivatePrograms
-import computability.border_vnp.ShortenPublicSubdivisionRows
+import Computability.BorderVNP.PackedInheritedWorkRouting
+import Computability.BorderVNP.PackedSubdivisionPrivatePrograms
+import Computability.BorderVNP.ShortenPublicSubdivisionRows
 
 /-! # Work words at the subdivision and parallel boundaries
 

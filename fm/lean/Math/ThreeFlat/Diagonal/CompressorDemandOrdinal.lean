@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorRadixKey
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.CompressorRadixKey
+import ThreeFlat.Diagonal.CompressorWordEncoding
 
 namespace OAI
 /-! # The physical width-array address as a common old-arc ordering -/

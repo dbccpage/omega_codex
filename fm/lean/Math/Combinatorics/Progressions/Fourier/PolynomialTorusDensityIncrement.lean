@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PolynomialProgressionPartition
-import combinatorics.progressions.probability.ProgressionPartitionDensity
+import Combinatorics.Progressions.Polynomial.PolynomialProgressionPartition
+import Combinatorics.Progressions.Probability.ProgressionPartitionDensity
 
 namespace OAI
 

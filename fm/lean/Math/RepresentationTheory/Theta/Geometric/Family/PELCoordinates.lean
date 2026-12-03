@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CompatibleFieldEquiv
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PELMarking
+import RepresentationTheory.Theta.Geometric.CompatibleFieldEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PELMarking
 
 /-! # PEL Coordinates -/
 

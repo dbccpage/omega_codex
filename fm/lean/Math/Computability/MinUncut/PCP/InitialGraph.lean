@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.encoding.FormulaEncoding
-import computability.min_uncut.pcp.Generator
+import Computability.MinUncut.Encoding.FormulaEncoding
+import Computability.MinUncut.PCP.Generator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorReportFactors
-import computability.border_vnp.FiniteEvaluatorCubeOpenSuffix
+import Computability.BorderVNP.FiniteEvaluatorReportFactors
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenSuffix
 
 /-! # The true padding branch of the finite-field continuation
 

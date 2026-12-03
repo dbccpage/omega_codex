@@ -1,4 +1,4 @@
-import dynamics.standard_map.CosineNull
+import Dynamics.StandardMap.CosineNull
 
 namespace OAI
 

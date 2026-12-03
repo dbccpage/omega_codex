@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafIncidentScratch
-import computability.vpvnp.PairSimulationLeafFieldCopy
+import Computability.VPVNP.PairSimulationLeafIncidentScratch
+import Computability.VPVNP.PairSimulationLeafFieldCopy
 
 /-!
 # Representing the full stack bank after loading the incident bits

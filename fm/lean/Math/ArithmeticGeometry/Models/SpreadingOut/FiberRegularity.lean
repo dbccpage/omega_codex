@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.GenericFlatness
+import ArithmeticGeometry.Models.SpreadingOut.GenericFlatness
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

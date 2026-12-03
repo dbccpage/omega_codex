@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.UnitBlowupOtherCenter
-import algebraic_geometry.resolution.blowups.mixed_boundary.OutsideCenter
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterComposition
-import algebraic_geometry.resolution.blowups.ControlledTransformMap
+import AlgebraicGeometry.Resolution.Blowups.UnitBlowupOtherCenter
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.OutsideCenter
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterComposition
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransformMap
 
 /-! # Blowup Boundary Center -/
 

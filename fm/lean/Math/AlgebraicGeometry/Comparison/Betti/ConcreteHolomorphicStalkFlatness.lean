@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.affine.SchemeStalkFlatness
-import algebraic_geometry.comparison.betti.RegularSmoothness
-import algebraic_geometry.comparison.betti.ConcreteHolomorphicStalkLocal
+import AlgebraicGeometry.Comparison.Betti.Affine.SchemeStalkFlatness
+import AlgebraicGeometry.Comparison.Betti.RegularSmoothness
+import AlgebraicGeometry.Comparison.Betti.ConcreteHolomorphicStalkLocal
 import Mathlib.RingTheory.RingHom.FaithfullyFlat
 
 /-! # Concrete Holomorphic Stalk Flatness -/

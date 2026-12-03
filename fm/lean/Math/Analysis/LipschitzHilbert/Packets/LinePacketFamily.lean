@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.ShortLineVariation
-import analysis.lipschitz_hilbert.fourier.LongLineVariation
-import analysis.lipschitz_hilbert.fourier.VariationLineBMO
+import Analysis.LipschitzHilbert.Fourier.ShortLineVariation
+import Analysis.LipschitzHilbert.Fourier.LongLineVariation
+import Analysis.LipschitzHilbert.Fourier.VariationLineBMO
 
 namespace OAI
 

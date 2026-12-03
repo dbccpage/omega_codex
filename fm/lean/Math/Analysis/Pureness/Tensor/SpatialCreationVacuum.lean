@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialPartialTranslations
+import Analysis.Pureness.Tensor.SpatialPartialTranslations
 
 namespace OAI
 noncomputable section

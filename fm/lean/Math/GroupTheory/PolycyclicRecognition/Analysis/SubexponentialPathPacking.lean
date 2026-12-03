@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.BasedImagePaths
-import group_theory.polycyclic_recognition.analysis.SubexponentialVolumeComparison
+import GroupTheory.PolycyclicRecognition.Analysis.BasedImagePaths
+import GroupTheory.PolycyclicRecognition.Analysis.SubexponentialVolumeComparison
 
 namespace OAI
 

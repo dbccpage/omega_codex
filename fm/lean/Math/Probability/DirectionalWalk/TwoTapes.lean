@@ -1,4 +1,4 @@
-import probability.directional_walk.Renewal
+import Probability.DirectionalWalk.Renewal
 
 namespace OAI
 

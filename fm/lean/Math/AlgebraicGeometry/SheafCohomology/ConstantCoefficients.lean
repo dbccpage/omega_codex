@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.IntegerCoefficients
+import AlgebraicGeometry.SheafCohomology.IntegerCoefficients
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Constant Coefficients -/

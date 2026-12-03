@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.ScalarShrinker
+import Analysis.AncientFlat.Profile.ScalarShrinker
 
 namespace OAI
 noncomputable section

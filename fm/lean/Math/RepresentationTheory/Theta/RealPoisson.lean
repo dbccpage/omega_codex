@@ -1,5 +1,5 @@
-import representation_theory.theta.PeriodizationIntegral
-import representation_theory.theta.RealFourier
+import RepresentationTheory.Theta.PeriodizationIntegral
+import RepresentationTheory.Theta.RealFourier
 
 /-! # Real Poisson -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticWeightedNonnegative
-import probability.invariant_ising.magnetic.MagneticSquareJet
+import Probability.InvariantIsing.Magnetic.MagneticWeightedNonnegative
+import Probability.InvariantIsing.Magnetic.MagneticSquareJet
 
 namespace OAI
 

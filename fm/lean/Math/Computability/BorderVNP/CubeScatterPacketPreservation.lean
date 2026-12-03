@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPacketReadback
+import Computability.BorderVNP.CubeScatterPacketReadback
 
 /-! # Retaining already scattered vertices when both endpoint groups share a team -/
 

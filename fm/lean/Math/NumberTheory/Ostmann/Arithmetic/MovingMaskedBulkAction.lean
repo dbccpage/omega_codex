@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateExternalMultiplier
-import number_theory.ostmann.construction.SelectedBulkPermutation
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateExternalMultiplier
+import NumberTheory.Ostmann.Construction.SelectedBulkPermutation
 
 namespace OAI
 

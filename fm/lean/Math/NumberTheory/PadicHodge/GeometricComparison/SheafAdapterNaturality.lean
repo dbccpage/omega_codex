@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.SheafFormsAdapter
-import number_theory.padic_hodge.geometric_comparison.de_rham.Int
-import algebraic_geometry.comparison.betti.OpenForms
+import NumberTheory.PadicHodge.GeometricComparison.SheafFormsAdapter
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Int
+import AlgebraicGeometry.Comparison.Betti.OpenForms
 
 /-! # Sheaf Adapter Naturality -/
 

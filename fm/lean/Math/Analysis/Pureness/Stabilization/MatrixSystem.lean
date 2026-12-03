@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.MatrixCorners
+import Analysis.Pureness.Stabilization.MatrixCorners
 
 namespace OAI
 noncomputable section

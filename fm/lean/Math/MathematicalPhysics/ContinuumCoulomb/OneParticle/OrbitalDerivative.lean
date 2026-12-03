@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalTensor
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalTensor
 
 namespace OAI
 

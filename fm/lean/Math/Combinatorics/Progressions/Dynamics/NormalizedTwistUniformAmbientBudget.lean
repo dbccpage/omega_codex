@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedTwistUniformAmbientHaar
+import Combinatorics.Progressions.Estimates.NormalizedTwistUniformAmbientHaar
 
 namespace OAI
 

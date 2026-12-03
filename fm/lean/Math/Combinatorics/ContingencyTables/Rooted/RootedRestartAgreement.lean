@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionMultiplierAgreement
-import combinatorics.contingency_tables.rooted.RootedRestartWords
-import combinatorics.contingency_tables.rooted.RootedPhaseExperiment
+import Combinatorics.ContingencyTables.Counting.CompanionMultiplierAgreement
+import Combinatorics.ContingencyTables.Rooted.RootedRestartWords
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseExperiment
 
 namespace OAI
 

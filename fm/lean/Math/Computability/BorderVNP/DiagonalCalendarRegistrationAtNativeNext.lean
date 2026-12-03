@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRegisteredSourceRunner
-import computability.border_vnp.DiagonalNativeSelectedContinuation
+import Computability.BorderVNP.DiagonalCalendarRegisteredSourceRunner
+import Computability.BorderVNP.DiagonalNativeSelectedContinuation
 
 /-! # Original report registrations on the continuation issued by the native calls -/
 

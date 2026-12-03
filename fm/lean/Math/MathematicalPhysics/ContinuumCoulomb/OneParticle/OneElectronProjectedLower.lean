@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.OneElectronFormDecomposition
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedRemainderGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneElectronFormDecomposition
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedRemainderGap
 
 namespace OAI
 

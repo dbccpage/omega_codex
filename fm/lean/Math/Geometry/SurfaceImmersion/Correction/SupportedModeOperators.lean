@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
-import geometry.immersion.closed_surface.SupportedCancellation
-import geometry.immersion.closed_surface.ModeDifferences
-import geometry.immersion.closed_surface.ModeScaling
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
+import Geometry.Immersion.ClosedSurface.SupportedCancellation
+import Geometry.Immersion.ClosedSurface.ModeDifferences
+import Geometry.Immersion.ClosedSurface.ModeScaling
 
 namespace OAI
 

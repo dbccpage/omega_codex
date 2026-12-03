@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.ParameterFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.Universality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.ParameterFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.Universality
 
 /-! # Parameter Equivalence -/
 

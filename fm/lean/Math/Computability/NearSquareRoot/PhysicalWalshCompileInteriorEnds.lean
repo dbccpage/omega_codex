@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileInteriorFrame
-import computability.near_square_root.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorFrame
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
 
 /-! # Termination of the compiled interior pass for arbitrary native clocks -/
 

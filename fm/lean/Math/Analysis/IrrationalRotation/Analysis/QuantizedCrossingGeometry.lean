@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.UniformQuantization
+import Analysis.IrrationalRotation.Analysis.UniformQuantization
 
 namespace OAI
 

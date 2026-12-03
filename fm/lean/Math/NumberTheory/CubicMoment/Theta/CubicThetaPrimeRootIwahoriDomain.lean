@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootIwahoriConjugation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootIwahoriConjugation
 
 namespace OAI
 

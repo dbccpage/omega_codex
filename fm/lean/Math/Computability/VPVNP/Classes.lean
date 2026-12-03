@@ -1,5 +1,5 @@
-import computability.vpvnp.CircuitSize
-import computability.vpvnp.EventualBounds
+import Computability.VPVNP.CircuitSize
+import Computability.VPVNP.EventualBounds
 
 /-! # Nonuniform arithmetic complexity classes
 

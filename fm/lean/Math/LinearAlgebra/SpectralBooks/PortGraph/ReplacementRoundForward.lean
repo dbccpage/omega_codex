@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementCatalogueSlots
-import linear_algebra.spectral_books.port_graph.ReplacementChoiceTag
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogueSlots
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
 
 /-! # Forward map for a catalogue choice on a certified representative
 

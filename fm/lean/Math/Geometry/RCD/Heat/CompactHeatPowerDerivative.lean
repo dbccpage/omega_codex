@@ -1,6 +1,6 @@
-import geometry.rcd.heat.KernelHeatCompactPowerDerivative
-import geometry.rcd.metric.CompactFactorL2
-import geometry.rcd.heat.CompactHeatScalingData
+import Geometry.RCD.Heat.KernelHeatCompactPowerDerivative
+import Geometry.RCD.Metric.CompactFactorL2
+import Geometry.RCD.Heat.CompactHeatScalingData
 
 namespace OAI
 

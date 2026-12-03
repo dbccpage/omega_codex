@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.CanonicalKeyReference
+import NumberTheory.Jacobsthal.Estimates.CanonicalKeyReference
 
 namespace OAI
 

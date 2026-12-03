@@ -1,4 +1,4 @@
-import analysis.integral_means.BoundaryEscape
+import Analysis.IntegralMeans.BoundaryEscape
 
 namespace OAI
 

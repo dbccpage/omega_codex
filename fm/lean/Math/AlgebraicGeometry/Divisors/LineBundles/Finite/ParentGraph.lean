@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.GraphDimension
-import algebraic_geometry.divisors.line_bundles.finite_affine.PrimeGraphRange
-import algebraic_geometry.cycle_class.thom.affine.SchemeGraphAnalytic
-import algebraic_geometry.cycle_class.thom.RestrictedGraphSmallerFibers
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphImageRestriction
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.GraphDimension
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.PrimeGraphRange
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeGraphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.RestrictedGraphSmallerFibers
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphImageRestriction
 
 /-! # Parent Graph -/
 

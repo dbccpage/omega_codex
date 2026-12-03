@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ProductCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ProductCharts
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Product Opens -/

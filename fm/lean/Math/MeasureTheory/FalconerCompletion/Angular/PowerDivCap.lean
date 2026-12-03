@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.RecursiveLoss
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveLoss
 
 namespace OAI
 

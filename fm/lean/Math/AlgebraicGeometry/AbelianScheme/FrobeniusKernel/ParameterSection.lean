@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.MultiplicativeUnitPoints
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterKernelPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.MultiplicativeUnitPoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterKernelPoints
 
 /-! # Parameter Section -/
 

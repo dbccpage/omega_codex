@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarOwnerEvidence
-import hierarchy.DescentReachedScalarVenue
+import Hierarchy.DescentScalarOwnerEvidence
+import Hierarchy.DescentReachedScalarVenue
 
 namespace OAI
 /-! # Original owner-register tickets for the reached ordinary archive -/

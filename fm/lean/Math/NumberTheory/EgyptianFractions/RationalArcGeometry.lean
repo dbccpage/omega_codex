@@ -1,8 +1,8 @@
-import number_theory.egyptian_fractions.MinorArcLogWindow
-import number_theory.egyptian_fractions.MajorArcDecomposition
-import number_theory.egyptian_fractions.PeriodicMajorArcIntegrals
-import number_theory.egyptian_fractions.RationalArcErrorBudget
-import number_theory.egyptian_fractions.MajorArcBridge
+import NumberTheory.EgyptianFractions.MinorArcLogWindow
+import NumberTheory.EgyptianFractions.MajorArcDecomposition
+import NumberTheory.EgyptianFractions.PeriodicMajorArcIntegrals
+import NumberTheory.EgyptianFractions.RationalArcErrorBudget
+import NumberTheory.EgyptianFractions.MajorArcBridge
 /-!
 # Checked rational major/minor arc geometry
 

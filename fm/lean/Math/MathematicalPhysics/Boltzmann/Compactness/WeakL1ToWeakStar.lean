@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.AverageMajorant
-import mathematical_physics.boltzmann.branching.ProductionDualLimit
-import mathematical_physics.boltzmann.branching.VaryingBoundedMultiplier
-import mathematical_physics.boltzmann.compactness.StrongPairMoment
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Branching.AverageMajorant
+import MathematicalPhysics.Boltzmann.Branching.ProductionDualLimit
+import MathematicalPhysics.Boltzmann.Branching.VaryingBoundedMultiplier
+import MathematicalPhysics.Boltzmann.Compactness.StrongPairMoment
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorExecution
-import computability.near_square_root.ScheduleGeneratorCode
+import Computability.NearSquareRoot.ScheduleGeneratorExecution
+import Computability.NearSquareRoot.ScheduleGeneratorCode
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-! # Effective strict call-count comparisons and their physical search cost -/

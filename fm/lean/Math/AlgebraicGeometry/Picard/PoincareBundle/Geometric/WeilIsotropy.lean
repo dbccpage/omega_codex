@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentBaseChange
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilPolarizationDescent
-import algebraic_geometry.picard.poincare_bundle.RepresentedDualBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilPolarizationDescent
+import AlgebraicGeometry.Picard.PoincareBundle.RepresentedDualBaseChange
 
 /-! # Weil Isotropy -/
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.GuardedPair
+import Computability.DegreeRigidity.Effective.GuardedPair
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.RowCutoffModel
+import NumberTheory.TotientAsymptotic.RowCutoffModel
 
 namespace OAI
 

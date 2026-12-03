@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenRouteRealization
-import mathematical_physics.continuum_coulomb.quantum.QuantumInflatedSeparation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenRouteRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumInflatedSeparation
 
 namespace OAI
 

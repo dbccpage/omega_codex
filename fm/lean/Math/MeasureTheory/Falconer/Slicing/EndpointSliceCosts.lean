@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ChartCostMeasurable
-import measure_theory.falconer.estimates.BadTripleRelation
+import MeasureTheory.Falconer.Geometry.ChartCostMeasurable
+import MeasureTheory.Falconer.Estimates.BadTripleRelation
 
 namespace OAI
 

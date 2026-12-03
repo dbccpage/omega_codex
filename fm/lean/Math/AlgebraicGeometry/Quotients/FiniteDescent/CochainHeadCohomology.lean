@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CochainHeadD
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainHeadD
 
 /-! # Cochain Head Cohomology -/
 

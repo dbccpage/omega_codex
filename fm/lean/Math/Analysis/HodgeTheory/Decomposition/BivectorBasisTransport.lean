@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.LefschetzSymbol
+import Analysis.HodgeTheory.Decomposition.LefschetzSymbol
 
 /-! # Bivector Basis Transport -/
 

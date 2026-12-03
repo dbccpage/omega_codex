@@ -1,6 +1,6 @@
-import analysis.fourier.bessel_potential.Schwartz
-import analysis.fourier.bochner_riesz.Annular
-import analysis.fourier.bochner_riesz.Projection
+import Analysis.Fourier.BesselPotential.Schwartz
+import Analysis.Fourier.BochnerRiesz.Annular
+import Analysis.Fourier.BochnerRiesz.Projection
 
 open OAI.Analysis.Fourier.Wave
 

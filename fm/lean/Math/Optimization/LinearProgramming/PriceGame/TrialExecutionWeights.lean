@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.MomentRational
+import Optimization.LinearProgramming.PriceGame.MomentRational
 
 /-! Replaying a prefix of an adaptive trial gives the weights available when the
 next query was chosen. The statements cover both the probe phase and the final

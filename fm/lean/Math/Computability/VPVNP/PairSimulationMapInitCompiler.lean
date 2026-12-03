@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRegisterSetup
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.CompressorRecordRegisterSetup
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Register recipes reading the private call descriptor

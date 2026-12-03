@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalPhysicalFieldCount
-import hierarchy.DescentExteriorSnapshotArea
-import hierarchy.DescentDatedEarlyReelRate
-import hierarchy.DescentDatedTerminalRate
-import hierarchy.DescentTerminalPreflightRate
-import hierarchy.DescentTerminalFullAddress
+import Hierarchy.DescentTerminalPhysicalFieldCount
+import Hierarchy.DescentExteriorSnapshotArea
+import Hierarchy.DescentDatedEarlyReelRate
+import Hierarchy.DescentDatedTerminalRate
+import Hierarchy.DescentTerminalPreflightRate
+import Hierarchy.DescentTerminalFullAddress
 
 namespace OAI
 /-! # One physical terminal address range from the end of the exterior reel through the five chips -/

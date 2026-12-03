@@ -1,4 +1,4 @@
-import probability.signed_sweeps.KernelTransition
+import Probability.SignedSweeps.KernelTransition
 
 namespace OAI
 

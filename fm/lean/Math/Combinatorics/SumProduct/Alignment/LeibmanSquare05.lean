@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.BracketDrift01
-import combinatorics.sum_product.alignment.PolynomialCharacter01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.BracketDrift01
+import Combinatorics.SumProduct.Alignment.PolynomialCharacter01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

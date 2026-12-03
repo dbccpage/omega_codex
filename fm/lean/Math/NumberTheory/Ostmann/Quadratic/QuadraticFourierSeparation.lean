@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import number_theory.ostmann.quadratic.QuadraticGaussBilinear
-import number_theory.ostmann.quadratic_center.RealQuadraticPhase
+import NumberTheory.Ostmann.Quadratic.QuadraticGaussBilinear
+import NumberTheory.Ostmann.QuadraticCenter.RealQuadraticPhase
 
 namespace OAI
 

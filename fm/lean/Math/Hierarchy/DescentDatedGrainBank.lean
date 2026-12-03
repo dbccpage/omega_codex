@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPriorOperand
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # A single public grain column for all operands of an ordinary date -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.AffineProjectiveEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.AffineProjectiveEmbedding
 
 /-! # Affine Projective Transport -/
 

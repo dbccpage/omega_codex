@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.NormalSubdifferential
-import analysis.biholder_transport.contact.MovingCostSupport
-import analysis.biholder_transport.convexity.CompactConvexHullFinite
+import Analysis.BiholderTransport.Coordinates.NormalSubdifferential
+import Analysis.BiholderTransport.Contact.MovingCostSupport
+import Analysis.BiholderTransport.Convexity.CompactConvexHullFinite
 
 namespace OAI
 

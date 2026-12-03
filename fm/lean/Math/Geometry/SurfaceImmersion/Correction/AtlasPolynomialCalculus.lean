@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasPolynomialMetric
-import geometry.surface_immersion.correction.CoordinatePolynomialCalculus
-import geometry.surface_immersion.atlas.AtlasTensorDerivatives
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialMetric
+import Geometry.SurfaceImmersion.Correction.CoordinatePolynomialCalculus
+import Geometry.SurfaceImmersion.Atlas.AtlasTensorDerivatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.GraphRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FamilyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.GraphRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FamilyNaturality
 
 /-! # Graph Embedding Cartesian -/
 

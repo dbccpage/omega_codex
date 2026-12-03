@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.NormalizedTwoZeroAxis
+import Geometry.SurfaceImmersion.Geometry.NormalizedTwoZeroAxis
 
 namespace OAI
 

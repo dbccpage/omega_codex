@@ -1,6 +1,6 @@
-import topology.coarse_assembly.SeparatedFamilyBoundary
-import topology.coarse_assembly.DiagonalFamilyContinuity
-import topology.coarse_assembly.BoundaryRoePerturbation
+import Topology.CoarseAssembly.SeparatedFamilyBoundary
+import Topology.CoarseAssembly.DiagonalFamilyContinuity
+import Topology.CoarseAssembly.BoundaryRoePerturbation
 
 namespace OAI
 

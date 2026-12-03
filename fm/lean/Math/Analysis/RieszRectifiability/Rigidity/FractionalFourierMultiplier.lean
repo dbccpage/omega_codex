@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalFourierFubini
+import Analysis.RieszRectifiability.Rigidity.FractionalFourierFubini
 
 namespace OAI
 

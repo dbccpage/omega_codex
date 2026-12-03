@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_section.Family
-import number_theory.padic_hodge.integral_comparison.crystalline.ResolutionComplexExact
-import number_theory.padic_hodge.integral_comparison.crystalline.BoundedResolutionLevels
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.Family
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ResolutionComplexExact
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.BoundedResolutionLevels
 
 /-! # Bounded Product Cohomology -/
 

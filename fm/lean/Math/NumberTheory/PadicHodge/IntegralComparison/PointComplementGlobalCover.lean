@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.global.PureCover
-import number_theory.padic_hodge.integral_comparison.ComplementaryAffineCover
-import number_theory.padic_hodge.integral_comparison.relative.AffineCommonCover
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureCover
+import NumberTheory.PadicHodge.IntegralComparison.ComplementaryAffineCover
+import NumberTheory.PadicHodge.IntegralComparison.Relative.AffineCommonCover
 
 /-! # Point Complement Global Cover -/
 

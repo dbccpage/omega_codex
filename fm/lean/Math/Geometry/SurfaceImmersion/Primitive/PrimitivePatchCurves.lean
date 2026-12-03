@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SupportedPrimitivePatch
-import geometry.surface_immersion.atlas.CompactPhaseCurveVectors
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitivePatch
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseCurveVectors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cascade.ReweightedMomentLimit
+import Probability.Perceptron.Cascade.ReweightedMomentLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CompactEnergyDensity
-import geometry.rcd.sobolev.BochnerSobolevLimit
+import Geometry.RCD.Sobolev.CompactEnergyDensity
+import Geometry.RCD.Sobolev.BochnerSobolevLimit
 
 namespace OAI
 

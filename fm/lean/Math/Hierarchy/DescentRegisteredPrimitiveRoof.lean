@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredPrimitiveCheckpoint
-import hierarchy.DescentPrimitiveDateLocalBounds
-import hierarchy.DescentDatedPrimitiveWidthCeilings
-import hierarchy.DescentRegisteredOrdinaryGeometry
+import Hierarchy.DescentRegisteredPrimitiveCheckpoint
+import Hierarchy.DescentPrimitiveDateLocalBounds
+import Hierarchy.DescentDatedPrimitiveWidthCeilings
+import Hierarchy.DescentRegisteredOrdinaryGeometry
 
 namespace OAI
 /-! # Address room for the authentic ordinary primitive compiler on every registered cut -/

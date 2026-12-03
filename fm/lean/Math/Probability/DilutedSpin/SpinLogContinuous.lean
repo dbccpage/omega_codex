@@ -1,5 +1,5 @@
-import probability.diluted_spin.MeasureHierarchy
-import probability.diluted_spin.ProductTower
+import Probability.DilutedSpin.MeasureHierarchy
+import Probability.DilutedSpin.ProductTower
 
 namespace OAI
 

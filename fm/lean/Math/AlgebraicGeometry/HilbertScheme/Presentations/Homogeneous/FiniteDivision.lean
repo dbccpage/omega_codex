@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.Polynomials
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.Polynomials
 
 /-! # Finite Division -/
 

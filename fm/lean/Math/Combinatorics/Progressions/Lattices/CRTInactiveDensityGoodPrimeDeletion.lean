@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.CRTPolynomialInputAffineLaw
-import combinatorics.progressions.polynomial.PrimePowerPolynomialUnchargedDensity
+import Combinatorics.Progressions.Polynomial.CRTPolynomialInputAffineLaw
+import Combinatorics.Progressions.Polynomial.PrimePowerPolynomialUnchargedDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixBank
-import hierarchy.TaggedRadixChainSockets
+import Hierarchy.TaggedRadixBank
+import Hierarchy.TaggedRadixChainSockets
 
 namespace OAI
 /-! # Installing all oracle calls of a radix chain -/

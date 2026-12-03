@@ -1,5 +1,5 @@
-import analysis.pde.green.LocalExtension
-import analysis.calculus.current.physical.Compact
+import Analysis.PDE.Green.LocalExtension
+import Analysis.Calculus.Current.Physical.Compact
 
 /-! Smooth global extensions of the actual physical fiber geometry.  The
 extensions preserve the exact sublevel sets; every quantitative estimate is

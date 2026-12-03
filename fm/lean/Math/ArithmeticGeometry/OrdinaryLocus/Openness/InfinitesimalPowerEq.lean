@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.GroupTangentsEq
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupTangentsEq
 
 /-! # Infinitesimal Power Eq -/
 

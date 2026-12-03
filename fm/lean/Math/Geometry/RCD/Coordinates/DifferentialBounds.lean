@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ScalarAbsorption
+import Geometry.RCD.Sobolev.ScalarAbsorption
 import Mathlib.Analysis.Normed.Operator.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideDatedLayout
+import Hierarchy.TaggedWideDatedLayout
 
 namespace OAI
 /-! # The original transport width is published at its measured row's fixed stride -/

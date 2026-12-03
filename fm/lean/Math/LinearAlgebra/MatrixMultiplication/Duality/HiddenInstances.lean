@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.duality.HiddenRates
-import linear_algebra.matrix_multiplication.duality.UniformInstances
-import linear_algebra.matrix_multiplication.duality.WitnessRecurrence
+import LinearAlgebra.MatrixMultiplication.Duality.HiddenRates
+import LinearAlgebra.MatrixMultiplication.Duality.UniformInstances
+import LinearAlgebra.MatrixMultiplication.Duality.WitnessRecurrence
 
 namespace OAI
 

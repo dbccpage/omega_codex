@@ -1,4 +1,4 @@
-import analysis.nodal_length.Descent
+import Analysis.NodalLength.Descent
 
 namespace OAI
 

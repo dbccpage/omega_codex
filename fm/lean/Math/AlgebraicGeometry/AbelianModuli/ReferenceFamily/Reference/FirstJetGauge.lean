@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.GaugeNormalization
-import representation_theory.theta.geometric.GaugeFirstJet
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.GaugeNormalization
+import RepresentationTheory.Theta.Geometric.GaugeFirstJet
 
 /-! # First Jet Gauge -/
 

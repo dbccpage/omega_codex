@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.HighestLocalGeneratorTest
+import Topology.ArtinGroups.Complexes.HighestLocalGeneratorTest
 
 namespace OAI
 

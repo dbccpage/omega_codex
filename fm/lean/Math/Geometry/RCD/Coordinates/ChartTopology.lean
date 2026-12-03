@@ -1,5 +1,5 @@
-import analysis.rcd_heat.Foundations
-import geometry.rcd.metric.MetricLimit
+import Analysis.RCDHeat.Foundations
+import Geometry.RCD.Metric.MetricLimit
 
 namespace OAI
 

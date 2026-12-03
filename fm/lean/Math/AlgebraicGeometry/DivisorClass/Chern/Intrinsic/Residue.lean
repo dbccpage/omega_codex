@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.NormalCoordinateResidue
-import algebraic_geometry.divisor_class.chern.LocalEquations
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorWinding
+import AlgebraicGeometry.DivisorClass.Chern.NormalCoordinateResidue
+import AlgebraicGeometry.DivisorClass.Chern.LocalEquations
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorWinding
 
 /-! # Residue -/
 

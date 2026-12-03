@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CornerSymmetrization
-import analysis.commutator.FreeActualStructure
-import analysis.commutator.FreeHankelBound
-import analysis.commutator.FreePropagationStage
+import Analysis.Commutator.CornerSymmetrization
+import Analysis.Commutator.FreeActualStructure
+import Analysis.Commutator.FreeHankelBound
+import Analysis.Commutator.FreePropagationStage
 
 namespace OAI
 

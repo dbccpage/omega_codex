@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingCalibration
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumOffsetProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingCalibration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOffsetProgram
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ZetaDiskQuotient
+import NumberTheory.Ostmann.ZeroDensity.ZetaDiskQuotient
 
 namespace OAI
 

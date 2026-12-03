@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.AssemblyLosses
+import MeasureTheory.Falconer.Shells.AssemblyLosses
 
 namespace OAI
 

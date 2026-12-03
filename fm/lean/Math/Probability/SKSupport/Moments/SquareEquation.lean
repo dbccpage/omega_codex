@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.diffusion.BoundedDiffusionProperties
-import probability.sk_support.regularity.RightRegularity
+import Probability.SKSupport.Diffusion.BoundedDiffusionProperties
+import Probability.SKSupport.Regularity.RightRegularity
 
 namespace OAI
 

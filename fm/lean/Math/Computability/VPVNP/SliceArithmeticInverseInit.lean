@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticPowerPorts
-import computability.vpvnp.SliceArithmeticConstant
-import computability.vpvnp.SliceArithmeticZero
+import Computability.VPVNP.SliceArithmeticPowerPorts
+import Computability.VPVNP.SliceArithmeticConstant
+import Computability.VPVNP.SliceArithmeticZero
 
 /-!
 # Initializing inversion on packed field-element stacks

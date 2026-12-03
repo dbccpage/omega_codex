@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.HyperbolaCorrelation
-import number_theory.egyptian_fractions.VaughanBilinear
+import NumberTheory.EgyptianFractions.HyperbolaCorrelation
+import NumberTheory.EgyptianFractions.VaughanBilinear
 
 namespace OAI
 noncomputable section

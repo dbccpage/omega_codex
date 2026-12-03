@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryRectangleRange
-import computability.border_vnp.PackedHistorySubdivisionCost
+import Computability.BorderVNP.PackedHistoryRectangleRange
+import Computability.BorderVNP.PackedHistorySubdivisionCost
 
 /-! # Public costs at the actual input and output rectangles of a site epoch -/
 

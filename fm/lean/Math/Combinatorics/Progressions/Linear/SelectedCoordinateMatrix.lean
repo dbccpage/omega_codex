@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CoordinateInjection
-import combinatorics.progressions.linear.MatrixSupInverse
+import Combinatorics.Progressions.Geometry.CoordinateInjection
+import Combinatorics.Progressions.Linear.MatrixSupInverse
 
 namespace OAI
 

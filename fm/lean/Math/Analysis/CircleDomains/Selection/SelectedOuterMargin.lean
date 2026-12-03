@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.OuterBarrierMargin
-import analysis.circle_domains.rigidity.SelectedTraceBound
+import Analysis.CircleDomains.Modulus.OuterBarrierMargin
+import Analysis.CircleDomains.Rigidity.SelectedTraceBound
 
 namespace OAI
 

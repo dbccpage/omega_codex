@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialParameterSubsequence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialParameterSubsequence
 import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.FisherSourceCancellation
-import geometry.rcd.heat.FisherEnergyCancellation
+import Geometry.RCD.Heat.FisherSourceCancellation
+import Geometry.RCD.Heat.FisherEnergyCancellation
 
 namespace OAI
 

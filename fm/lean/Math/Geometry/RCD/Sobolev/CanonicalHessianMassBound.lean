@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CanonicalHeatHessian
-import geometry.rcd.coordinates.BoundedRegularPrescribedHessian
-import geometry.rcd.sobolev.ScalarBochnerConstruction
-import geometry.rcd.sobolev.HessianL1MassBound
+import Geometry.RCD.Heat.CanonicalHeatHessian
+import Geometry.RCD.Coordinates.BoundedRegularPrescribedHessian
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Sobolev.HessianL1MassBound
 
 namespace OAI
 

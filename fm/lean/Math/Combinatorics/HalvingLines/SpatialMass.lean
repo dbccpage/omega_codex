@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Noncollapse
+import Combinatorics.HalvingLines.Noncollapse
 
 namespace OAI
 

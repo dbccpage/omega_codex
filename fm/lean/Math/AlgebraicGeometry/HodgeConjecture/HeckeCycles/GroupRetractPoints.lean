@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IdempotentCoordinateGroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CharacterCoordinates
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IdempotentCoordinateGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CharacterCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Group Retract Points -/
 

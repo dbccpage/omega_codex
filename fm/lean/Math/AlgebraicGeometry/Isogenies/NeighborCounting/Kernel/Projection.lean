@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Models
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Models
 
 /-! # Projection -/
 

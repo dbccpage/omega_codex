@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceReadHeader
-import optimization.linear_programming.compression.ServiceAddressPlan
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.ServiceReadHeader
+import Optimization.LinearProgramming.Compression.ServiceAddressPlan
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Primitive transfer of constructed exponents into the cache's address registers. -/
 

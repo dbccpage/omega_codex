@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.NormalizedPair
-import information_theory.soft_channel.LRegularity
+import InformationTheory.BooleanNoise.NormalizedPair
+import InformationTheory.SoftChannel.LRegularity
 
 namespace OAI
 

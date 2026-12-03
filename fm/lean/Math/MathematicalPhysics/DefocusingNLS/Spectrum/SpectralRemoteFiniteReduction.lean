@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteSymbolBilinear
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteSymbolInverse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteSymbolBilinear
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteSymbolInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalBadPairInverse
-import number_theory.ostmann.construction.DiagonalCounterpartReindexFixed
+import NumberTheory.Ostmann.Construction.DiagonalBadPairInverse
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexFixed
 
 namespace OAI
 

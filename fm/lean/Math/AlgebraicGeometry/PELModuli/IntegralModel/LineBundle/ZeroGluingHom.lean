@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.ZeroGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.ZeroGluing
 
 /-! # Zero Gluing Hom -/
 

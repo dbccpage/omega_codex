@@ -1,5 +1,5 @@
-import analysis.brenier.CompactMeasure
-import analysis.brenier.Wasserstein
+import Analysis.Brenier.CompactMeasure
+import Analysis.Brenier.Wasserstein
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.finite_flux.Gram082
-import analysis.laughlin.four_body.Symmetry
+import Analysis.Laughlin.FiniteFlux.Gram082
+import Analysis.Laughlin.FourBody.Symmetry
 
 namespace OAI
 

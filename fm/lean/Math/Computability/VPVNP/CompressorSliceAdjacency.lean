@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorSliceAdjacencyNative
-import computability.vpvnp.CompressorSliceAdjacencyRows
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.CompressorSliceAdjacencyNative
+import Computability.VPVNP.CompressorSliceAdjacencyRows
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMBuckets
 
 /-!
 # Native construction of both endpoint directories for copy slices

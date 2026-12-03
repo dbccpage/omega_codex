@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.OfFn
-import computability.bin_packing.pcp.PCPIteration
+import Computability.BinPacking.PCP.PCPIteration
 
 namespace OAI
 

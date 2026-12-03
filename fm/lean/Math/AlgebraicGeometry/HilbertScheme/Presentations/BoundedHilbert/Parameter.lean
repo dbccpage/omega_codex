@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.DegreeLocus
-import algebraic_geometry.hilbert_scheme.presentations.bounded.RelativeProjectiveFlatness
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialFinitePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.DegreeLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.RelativeProjectiveFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialFinitePresentation
 
 /-! # Parameter -/
 

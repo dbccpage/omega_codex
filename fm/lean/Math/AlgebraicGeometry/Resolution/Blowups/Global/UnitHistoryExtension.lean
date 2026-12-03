@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.LogarithmicLe
-import algebraic_geometry.resolution.blowups.finite.BoundaryHistoryExtension
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicLe
+import AlgebraicGeometry.Resolution.Blowups.Finite.BoundaryHistoryExtension
 
 /-! # Unit History Extension -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Add
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
+import AlgebraicGeometry.AbelianScheme.TateComparison.Add
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
 
 /-! # Intrinsic Torsion Points -/
 

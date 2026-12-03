@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.SpectralRows
-import combinatorics.honeycomb_chords.YangBaxter
+import Combinatorics.HoneycombChords.SpectralRows
+import Combinatorics.HoneycombChords.YangBaxter
 
 namespace OAI
 

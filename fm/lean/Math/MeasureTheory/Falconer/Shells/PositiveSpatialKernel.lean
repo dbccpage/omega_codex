@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.PositiveKernel
+import MeasureTheory.Falconer.Shells.PositiveKernel
 
 namespace OAI
 

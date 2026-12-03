@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorSupplyKeyRead
-import three_flat.diagonal.CompressorSupplyCopyRead
-import three_flat.diagonal.CompressorSuccessorFiles
+import ThreeFlat.Diagonal.CompressorSupplyKeyRead
+import ThreeFlat.Diagonal.CompressorSupplyCopyRead
+import ThreeFlat.Diagonal.CompressorSuccessorFiles
 
 namespace OAI
 /-! # Reading the physical outgoing or mate port for one particular retained supply copy -/

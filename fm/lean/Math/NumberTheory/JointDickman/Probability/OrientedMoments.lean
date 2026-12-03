@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.FirstOrientedMoment
-import number_theory.joint_dickman.amplification.SecondOrientedProbability
-import number_theory.joint_dickman.probability.RegularOrientedSplit
+import NumberTheory.JointDickman.Probability.FirstOrientedMoment
+import NumberTheory.JointDickman.Amplification.SecondOrientedProbability
+import NumberTheory.JointDickman.Probability.RegularOrientedSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkHiddenGuess
+import Computability.VPVNP.PairShrinkHiddenGuess
 
 /-!
 # Decoding an arbitrary complete native hidden-field stream

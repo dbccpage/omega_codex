@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.DoubleAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.DoubleAnnihilator
 
 /-! # Relative Annihilator -/
 

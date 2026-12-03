@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailRadialForm
-import number_theory.cubic_moment.estimates.HeightPoissonAnnulus
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailRadialForm
+import NumberTheory.CubicMoment.Estimates.HeightPoissonAnnulus
 
 namespace OAI
 

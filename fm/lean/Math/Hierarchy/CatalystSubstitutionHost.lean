@@ -1,5 +1,5 @@
-import hierarchy.Catalyst
-import three_flat.routing.TypedWiring
+import Hierarchy.Catalyst
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Open physical hosts and their exact oracle contractions -/

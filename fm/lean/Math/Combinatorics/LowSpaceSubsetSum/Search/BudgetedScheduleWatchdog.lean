@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.BudgetedScheduleLedger
-import combinatorics.low_space_subset_sum.word.WordWidthBounds
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedScheduleLedger
+import Combinatorics.LowSpaceSubsetSum.Word.WordWidthBounds
 
 namespace OAI
 

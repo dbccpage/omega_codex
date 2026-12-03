@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryAssociativeTensorModules
-import algebra.finitistic.ordinary.OrdinaryTensorBimap
+import Algebra.Finitistic.Ordinary.OrdinaryAssociativeTensorModules
+import Algebra.Finitistic.Ordinary.OrdinaryTensorBimap
 
 namespace OAI
 noncomputable section

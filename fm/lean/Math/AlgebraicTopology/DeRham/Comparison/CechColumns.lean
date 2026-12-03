@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.CechDoubleComplexFunctor
-import topology.euclidean.ProductComplexes
+import AlgebraicTopology.DeRham.Comparison.CechDoubleComplexFunctor
+import Topology.Euclidean.ProductComplexes
 
 /-! # Cech Columns -/
 

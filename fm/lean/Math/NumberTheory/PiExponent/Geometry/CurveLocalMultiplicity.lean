@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CurveComponentMultiplicity
-import number_theory.pi_exponent.geometry.CurveComponentStalks
-import number_theory.pi_exponent.geometry.FromSpecStalkLocalIso
-import number_theory.pi_exponent.geometry.SectionZeroStalk
+import NumberTheory.PiExponent.Geometry.CurveComponentMultiplicity
+import NumberTheory.PiExponent.Geometry.CurveComponentStalks
+import NumberTheory.PiExponent.Geometry.FromSpecStalkLocalIso
+import NumberTheory.PiExponent.Geometry.SectionZeroStalk
 
 namespace OAI
 

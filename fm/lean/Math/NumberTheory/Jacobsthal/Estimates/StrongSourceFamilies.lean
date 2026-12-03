@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.UncappedCompactMass
-import number_theory.jacobsthal.partitions.StrongReferenceTransport
+import NumberTheory.Jacobsthal.Analysis.UncappedCompactMass
+import NumberTheory.Jacobsthal.Partitions.StrongReferenceTransport
 
 namespace OAI
 

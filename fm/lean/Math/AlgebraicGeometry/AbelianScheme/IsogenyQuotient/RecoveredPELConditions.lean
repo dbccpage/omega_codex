@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedRosatiDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LieRankSurjectiveDescent
-import algebraic_geometry.pel_moduli.integral_model.RosatiIsoTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedRosatiDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LieRankSurjectiveDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.RosatiIsoTransport
 
 /-! # Recovered PEL Conditions -/
 

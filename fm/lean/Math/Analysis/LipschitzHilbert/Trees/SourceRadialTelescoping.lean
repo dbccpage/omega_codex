@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceRadialMassBounds
-import analysis.lipschitz_hilbert.trees.BoundaryDepthCrossing
+import Analysis.LipschitzHilbert.Trees.SourceRadialMassBounds
+import Analysis.LipschitzHilbert.Trees.BoundaryDepthCrossing
 
 namespace OAI
 

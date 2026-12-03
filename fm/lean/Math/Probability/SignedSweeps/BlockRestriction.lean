@@ -1,4 +1,4 @@
-import probability.signed_sweeps.CoefficientPush
+import Probability.SignedSweeps.CoefficientPush
 
 namespace OAI
 

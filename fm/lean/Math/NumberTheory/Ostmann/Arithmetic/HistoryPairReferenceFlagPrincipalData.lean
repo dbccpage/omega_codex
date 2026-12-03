@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalCollisionErrorAmplitude
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesOrder
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalCollisionErrorAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesOrder
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationSelected
 
 namespace OAI
 

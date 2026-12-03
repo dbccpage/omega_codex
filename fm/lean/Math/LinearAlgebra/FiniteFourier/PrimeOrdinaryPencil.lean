@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeWindowPencil
+import LinearAlgebra.FiniteFourier.PrimeWindowPencil
 
 /-! # An ordinary pencil stage on the clock rows
 

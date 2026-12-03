@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.TopSingleEdge
-import number_theory.padic_hodge.integral_comparison.ordered_cech.ProjectionCoefficients
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.TopSingleEdge
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.ProjectionCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientNaturality
 
 /-! # Top Coefficient Edge -/
 

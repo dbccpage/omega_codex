@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstMixedRoot
-import number_theory.dirichlet_l.moments.FirstMixedCommonRadius
-import number_theory.dirichlet_l.moments.FirstCommonTransport
+import NumberTheory.DirichletL.Moments.FirstMixedRoot
+import NumberTheory.DirichletL.Moments.FirstMixedCommonRadius
+import NumberTheory.DirichletL.Moments.FirstCommonTransport
 
 namespace OAI
 

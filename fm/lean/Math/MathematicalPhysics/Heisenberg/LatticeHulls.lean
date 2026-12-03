@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LatticeCuts
+import MathematicalPhysics.Heisenberg.LatticeCuts
 
 namespace OAI
 

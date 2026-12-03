@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Cycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Cycle
 
 /-! # Cycle Support -/
 

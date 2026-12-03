@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalPath
-import mathematical_physics.defocusing_nls.linear.ExpandingStrongEquation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalPath
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingStrongEquation
 
 namespace OAI
 

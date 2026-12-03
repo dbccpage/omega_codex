@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.GeometricGalois
-import number_theory.padic_hodge.period_invariants.IntegralGeometry
+import NumberTheory.PadicHodge.PeriodInvariants.GeometricGalois
+import NumberTheory.PadicHodge.PeriodInvariants.IntegralGeometry
 
 /-! # Geometric Naturality -/
 

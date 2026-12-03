@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.DifferentCellDomination
+import GroupTheory.PolycyclicRecognition.Analysis.DifferentCellDomination
 
 namespace OAI
 

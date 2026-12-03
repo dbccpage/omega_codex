@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarPorousGroupingGain
-import measure_theory.falconer.estimates.ScalarClusterTree
+import MeasureTheory.Falconer.Estimates.ScalarPorousGroupingGain
+import MeasureTheory.Falconer.Estimates.ScalarClusterTree
 
 namespace OAI
 

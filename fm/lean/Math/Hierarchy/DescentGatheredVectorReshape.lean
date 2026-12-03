@@ -1,6 +1,6 @@
-import hierarchy.DescentScalarBookColumns
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentVectorBookReshape
+import Hierarchy.DescentScalarBookColumns
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentVectorBookReshape
 
 namespace OAI
 /-! # One program gathers every operand page and sends it to the receiving bank -/

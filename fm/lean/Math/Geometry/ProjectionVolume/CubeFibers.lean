@@ -1,4 +1,4 @@
-import geometry.projection_volume.CubeBrightness
+import Geometry.ProjectionVolume.CubeBrightness
 import Mathlib.Algebra.Order.Group.Pointwise.Interval
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SeedMetricNeighborhood
+import Geometry.NodalSets.Charts.SeedMetricNeighborhood
 
 namespace OAI
 

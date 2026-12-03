@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalSourceReindexOptionMean
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalSourceReindexOptionMean
 
 namespace OAI
 

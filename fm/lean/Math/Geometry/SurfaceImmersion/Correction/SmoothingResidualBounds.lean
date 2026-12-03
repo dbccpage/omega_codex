@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingResidual
+import Geometry.SurfaceImmersion.Correction.SmoothingResidual
 
 namespace OAI
 

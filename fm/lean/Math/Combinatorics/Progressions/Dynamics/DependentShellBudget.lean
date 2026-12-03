@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.WeightedListError
-import combinatorics.progressions.geometry.GeometricSpectralBudgets
+import Combinatorics.Progressions.Estimates.WeightedListError
+import Combinatorics.Progressions.Geometry.GeometricSpectralBudgets
 
 namespace OAI
 

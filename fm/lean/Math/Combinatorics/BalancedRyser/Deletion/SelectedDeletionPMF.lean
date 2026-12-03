@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.ConfigurationDeletion
-import combinatorics.balanced_ryser.deletion.SelectedDeletionBound
+import Combinatorics.BalancedRyser.Deletion.ConfigurationDeletion
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionBound
 
 namespace OAI
 

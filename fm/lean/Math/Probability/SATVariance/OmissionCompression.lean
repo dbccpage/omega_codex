@@ -1,4 +1,4 @@
-import probability.sat_variance.SupportProbabilities
+import Probability.SATVariance.SupportProbabilities
 
 namespace OAI
 

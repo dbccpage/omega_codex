@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.search.FiniteEnumeration
+import Computability.MinUncut.Search.FiniteEnumeration
 
 namespace OAI
 

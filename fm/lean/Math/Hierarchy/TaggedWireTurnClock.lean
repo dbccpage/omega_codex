@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSocketWork
-import hierarchy.TaggedWireOldBoardNative
+import Hierarchy.TaggedWireSocketWork
+import Hierarchy.TaggedWireOldBoardNative
 
 namespace OAI
 /-! # Native execution time for all eleven signed turn columns -/

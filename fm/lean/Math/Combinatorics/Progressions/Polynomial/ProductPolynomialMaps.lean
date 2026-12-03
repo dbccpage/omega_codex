@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SquareRecoveryCoordinates
+import Combinatorics.Progressions.Geometry.SquareRecoveryCoordinates
 
 namespace OAI
 

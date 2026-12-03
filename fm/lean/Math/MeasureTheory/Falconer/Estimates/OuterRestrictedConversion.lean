@@ -1,10 +1,10 @@
-import measure_theory.falconer.estimates.OuterScalarConversion
-import measure_theory.falconer.measures.SpatialRestriction
-import measure_theory.falconer.recursion.TwoProfileInverseCost
-import measure_theory.falconer.fourier.TwoProfileDerivatives
-import measure_theory.falconer.estimates.OuterDescriptors
-import measure_theory.falconer.shells.DescriptorShellRegime
-import measure_theory.falconer.estimates.ScalarErrorBudget
+import MeasureTheory.Falconer.Estimates.OuterScalarConversion
+import MeasureTheory.Falconer.Measures.SpatialRestriction
+import MeasureTheory.Falconer.Recursion.TwoProfileInverseCost
+import MeasureTheory.Falconer.Fourier.TwoProfileDerivatives
+import MeasureTheory.Falconer.Estimates.OuterDescriptors
+import MeasureTheory.Falconer.Shells.DescriptorShellRegime
+import MeasureTheory.Falconer.Estimates.ScalarErrorBudget
 
 namespace OAI
 

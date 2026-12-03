@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.CutoffExactificationSmoothNeighborhood
+import Geometry.SmoothYau.Smoothness.CutoffExactificationSmoothNeighborhood
 
 namespace OAI
 

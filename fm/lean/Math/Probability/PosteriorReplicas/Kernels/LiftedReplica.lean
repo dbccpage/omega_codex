@@ -1,6 +1,6 @@
-import probability.posterior_replicas.information.KLTools
-import probability.posterior_replicas.information.NormalizedLikelihood
-import probability.posterior_replicas.kernels.ReplicaGaussianMarginals
+import Probability.PosteriorReplicas.Information.KLTools
+import Probability.PosteriorReplicas.Information.NormalizedLikelihood
+import Probability.PosteriorReplicas.Kernels.ReplicaGaussianMarginals
 
 namespace OAI
 

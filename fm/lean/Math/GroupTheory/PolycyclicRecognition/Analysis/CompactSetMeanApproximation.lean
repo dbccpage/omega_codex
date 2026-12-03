@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.DeterministicProfileCenters
-import group_theory.polycyclic_recognition.analysis.BoundedProbabilityMean
+import GroupTheory.PolycyclicRecognition.Analysis.DeterministicProfileCenters
+import GroupTheory.PolycyclicRecognition.Analysis.BoundedProbabilityMean
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

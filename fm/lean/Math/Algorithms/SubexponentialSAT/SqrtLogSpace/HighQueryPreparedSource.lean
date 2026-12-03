@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySetup
-import algorithms.subexponential_sat.sqrt_log_space.NativeQuerySourceBank
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeMetadata
-import algorithms.subexponential_sat.sqrt_log_space.QueryReadyConstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQuerySourceBank
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeMetadata
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReadyConstruction
 
 /-! Actual produced ring, parked layout and source bytes at the current-query
 high-loop entry. Every field is derived from the same executed preparation

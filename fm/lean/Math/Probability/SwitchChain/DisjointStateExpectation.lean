@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointStateLaw
-import probability.switch_chain.PairFibers
+import Probability.SwitchChain.DisjointStateLaw
+import Probability.SwitchChain.PairFibers
 
 namespace OAI
 

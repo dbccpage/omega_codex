@@ -2,15 +2,15 @@ import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.Ring
 import Std
-import computability.unique_games.analysis.A13IndexLemmas
-import computability.unique_games.analysis.AntecedentCountLemmas
-import computability.unique_games.analysis.BadConvolution
-import computability.unique_games.analysis.FiberEnergyLemmas
-import computability.unique_games.analysis.Identities
-import computability.unique_games.analysis.MatrixCharactersLemmas
-import computability.unique_games.analysis.MatrixNoiseLemmas
-import computability.unique_games.analysis.MatrixRestrictions
-import computability.unique_games.analysis.WeightedFourthMoment
+import Computability.UniqueGames.Analysis.A13IndexLemmas
+import Computability.UniqueGames.Analysis.AntecedentCountLemmas
+import Computability.UniqueGames.Analysis.BadConvolution
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.Identities
+import Computability.UniqueGames.Analysis.MatrixCharactersLemmas
+import Computability.UniqueGames.Analysis.MatrixNoiseLemmas
+import Computability.UniqueGames.Analysis.MatrixRestrictions
+import Computability.UniqueGames.Analysis.WeightedFourthMoment
 
 namespace OAI
 

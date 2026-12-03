@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.SecondLiveFamily
-import number_theory.dirichlet_l.moments.ReflectedSource
-import number_theory.dirichlet_l.moments.SecondRadicalBudget
-import number_theory.dirichlet_l.hecke.PrimeScale
+import NumberTheory.DirichletL.Moments.SecondLiveFamily
+import NumberTheory.DirichletL.Moments.ReflectedSource
+import NumberTheory.DirichletL.Moments.SecondRadicalBudget
+import NumberTheory.DirichletL.Hecke.PrimeScale
 
 namespace OAI
 

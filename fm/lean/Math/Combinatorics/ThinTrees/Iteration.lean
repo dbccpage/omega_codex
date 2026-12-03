@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.IterationBounds
+import Combinatorics.ThinTrees.IterationBounds
 
 namespace OAI
 

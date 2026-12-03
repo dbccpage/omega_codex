@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideInstalledKeep
-import hierarchy.TaggedWideInstalledPrivate
-import hierarchy.TaggedWideInstalledPlane
-import hierarchy.TaggedWideWindowMask
-import hierarchy.TaggedWideWindowFullLocal
+import Hierarchy.TaggedWideInstalledKeep
+import Hierarchy.TaggedWideInstalledPrivate
+import Hierarchy.TaggedWideInstalledPlane
+import Hierarchy.TaggedWideWindowMask
+import Hierarchy.TaggedWideWindowFullLocal
 
 namespace OAI
 /-! # One common physically mounted frame for the purchased windows and calendar cells -/

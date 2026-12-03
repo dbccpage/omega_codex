@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.profiles.Profile
-import combinatorics.balanced_ryser.profiles.ProfileWeakLimits
+import Combinatorics.BalancedRyser.Profiles.Profile
+import Combinatorics.BalancedRyser.Profiles.ProfileWeakLimits
 
 namespace OAI
 

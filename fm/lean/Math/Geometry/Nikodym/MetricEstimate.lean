@@ -1,5 +1,5 @@
-import geometry.nikodym.MetricMaximal
-import geometry.nikodym.chart.Pullback
+import Geometry.Nikodym.MetricMaximal
+import Geometry.Nikodym.Chart.Pullback
 
 open OAI.Analysis.Fourier.Wave
 

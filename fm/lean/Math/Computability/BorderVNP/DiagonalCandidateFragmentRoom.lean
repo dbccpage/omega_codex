@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedBareFragmentRoom
-import computability.border_vnp.DiagonalFrozenPostReportWords
-import computability.border_vnp.DiagonalCandidateReturnedRouteOwner
-import computability.border_vnp.DiagonalPublishedHostCables
+import Computability.BorderVNP.DiagonalSignedBareFragmentRoom
+import Computability.BorderVNP.DiagonalFrozenPostReportWords
+import Computability.BorderVNP.DiagonalCandidateReturnedRouteOwner
+import Computability.BorderVNP.DiagonalPublishedHostCables
 
 /-! # The fragment directory of one returning candidate -/
 

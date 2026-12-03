@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RieszExponentialParameters
+import NumberTheory.Ostmann.ZeroDensity.RieszExponentialParameters
 
 namespace OAI
 

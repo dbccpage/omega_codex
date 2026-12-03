@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ArithmeticBounds
-import computability.quantum_factoring.PhysicalTrialLaw
+import Computability.QuantumFactoring.ArithmeticBounds
+import Computability.QuantumFactoring.PhysicalTrialLaw
 
 namespace OAI
 

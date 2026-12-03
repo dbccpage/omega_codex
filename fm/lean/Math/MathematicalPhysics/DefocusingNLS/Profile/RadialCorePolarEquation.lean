@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialPolarJet
-import mathematical_physics.defocusing_nls.profile.RadialPlateauPhase
-import mathematical_physics.defocusing_nls.profile.RadialPolarBalance
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolarJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPlateauPhase
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolarBalance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedRootWidths
-import hierarchy.DescentPreparedRootPrice
+import Hierarchy.DescentIssuedRootWidths
+import Hierarchy.DescentPreparedRootPrice
 
 namespace OAI
 /-! # Maximum lookup exponent of the physical installed root table -/

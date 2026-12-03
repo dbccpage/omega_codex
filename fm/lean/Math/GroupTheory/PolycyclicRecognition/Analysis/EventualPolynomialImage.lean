@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PositiveParameterSets
-import group_theory.polycyclic_recognition.analysis.SubmersivePolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveParameterSets
+import GroupTheory.PolycyclicRecognition.Analysis.SubmersivePolynomialImage
 
 namespace OAI
 

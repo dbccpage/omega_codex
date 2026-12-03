@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.BulkConcentration
-import probability.perceptron.cavity.CavityBlockProduct
-import probability.perceptron.cavity.CavityShellPerturbation
+import Probability.Perceptron.Cavity.BulkConcentration
+import Probability.Perceptron.Cavity.CavityBlockProduct
+import Probability.Perceptron.Cavity.CavityShellPerturbation
 
 namespace OAI
 

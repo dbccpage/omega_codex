@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarStripTrees
+import Hierarchy.ProtocolRAMCalendarStripTrees
 
 namespace OAI
 /-! # Work of the physical strip edge decoder and broadcast trees -/

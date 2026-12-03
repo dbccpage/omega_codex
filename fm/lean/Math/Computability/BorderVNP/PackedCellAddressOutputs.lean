@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellAddressViews
+import Computability.BorderVNP.PackedCellAddressViews
 
 /-! # Checked canonical outputs of the sparse cell allocation program -/
 

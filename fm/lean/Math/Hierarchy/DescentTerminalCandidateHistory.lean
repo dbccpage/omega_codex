@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalCandidateType
+import Hierarchy.DescentTerminalCandidateType
 
 namespace OAI
 /-! # The original history pins inside the complete terminal candidate -/

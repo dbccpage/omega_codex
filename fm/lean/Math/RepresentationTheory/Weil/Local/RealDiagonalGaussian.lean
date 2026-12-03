@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealFourierFamily
-import representation_theory.weil.local.FresnelLimit
+import RepresentationTheory.Weil.Local.RealFourierFamily
+import RepresentationTheory.Weil.Local.FresnelLimit
 
 /-! # Real Diagonal Gaussian -/
 

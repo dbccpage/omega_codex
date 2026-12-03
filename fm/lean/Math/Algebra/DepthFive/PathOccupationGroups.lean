@@ -1,5 +1,5 @@
-import algebra.depth_five.FockPaths
-import algebra.depth_five.ImmOperatorPaths
+import Algebra.DepthFive.FockPaths
+import Algebra.DepthFive.ImmOperatorPaths
 
 namespace OAI
 

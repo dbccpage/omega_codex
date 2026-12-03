@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.BalancedTensorResolution
-import algebra.auslander_reiten.complete.CompleteCokernelLifts
+import Algebra.AuslanderReiten.Tensor.BalancedTensorResolution
+import Algebra.AuslanderReiten.Complete.CompleteCokernelLifts
 
 namespace OAI
 

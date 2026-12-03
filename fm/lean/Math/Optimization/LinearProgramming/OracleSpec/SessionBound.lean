@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.DialogueProof
+import Optimization.LinearProgramming.OracleSpec.DialogueProof
 
 /-! Monotonicity of the size bound on an oracle dialogue. -/
 

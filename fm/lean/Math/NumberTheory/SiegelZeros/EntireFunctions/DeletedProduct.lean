@@ -4,7 +4,7 @@ import Mathlib.NumberTheory.LSeries.DirichletContinuation
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.structure.Convergence
+import NumberTheory.SiegelZeros.Structure.Convergence
 
 namespace OAI
 

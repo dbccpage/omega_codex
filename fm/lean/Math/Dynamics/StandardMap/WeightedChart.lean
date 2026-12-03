@@ -1,4 +1,4 @@
-import dynamics.standard_map.RecenteredGraphs
+import Dynamics.StandardMap.RecenteredGraphs
 
 namespace OAI
 

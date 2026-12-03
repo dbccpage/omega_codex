@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.DifferencePairsRelational
-import algorithms.subexponential_sat.sqrt_log_space.QueryReadyConstruction
-import algorithms.subexponential_sat.sqrt_log_space.QueryPairCommit
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamProgram
-import algorithms.subexponential_sat.sqrt_log_space.QueryPairControlFrame
-import algorithms.subexponential_sat.sqrt_log_space.CommandStackTransport
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DifferencePairsRelational
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReadyConstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryPairCommit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryPairControlFrame
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandStackTransport
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleRun
 
 /-! The actual finite-difference callback uses the physical pair masks and
 one semantic node accumulator. The reference support decoding below is used

@@ -1,4 +1,4 @@
-import computability.witnessed_choice.LowerBound
+import Computability.WitnessedChoice.LowerBound
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import hierarchy.ProtocolRAMNativeStripFormats
-import hierarchy.ProtocolRAMCalendarStripBuild
-import hierarchy.ProtocolRAMCalendarPortFormat
-import hierarchy.ProtocolRAMCalendarStripHeader
-import hierarchy.ProbeStripPortGeometry
-import hierarchy.ProtocolRAMCatalogueRows
-import hierarchy.ProtocolRAMCatalogueEdgeID
+import Hierarchy.ProtocolRAMNativeStripFormats
+import Hierarchy.ProtocolRAMCalendarStripBuild
+import Hierarchy.ProtocolRAMCalendarPortFormat
+import Hierarchy.ProtocolRAMCalendarStripHeader
+import Hierarchy.ProbeStripPortGeometry
+import Hierarchy.ProtocolRAMCatalogueRows
+import Hierarchy.ProtocolRAMCatalogueEdgeID
 
 namespace OAI
 /-! # The paid calendar instantiated with the two rooted strip programs -/

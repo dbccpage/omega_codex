@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.MixedCapDenominator
-import measure_theory.falconer.estimates.MixedComposition
-import measure_theory.falconer.angular.NormalizedCaps
+import MeasureTheory.Falconer.Angular.MixedCapDenominator
+import MeasureTheory.Falconer.Estimates.MixedComposition
+import MeasureTheory.Falconer.Angular.NormalizedCaps
 
 namespace OAI
 

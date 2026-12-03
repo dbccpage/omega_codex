@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackNaturality
 
 /-! # Morphism Composition Laws -/
 

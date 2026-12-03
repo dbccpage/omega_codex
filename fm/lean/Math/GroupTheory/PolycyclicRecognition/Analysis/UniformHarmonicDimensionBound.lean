@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.HarmonicAnalyticScales
-import group_theory.polycyclic_recognition.analysis.HarmonicDimensionCriterion
-import group_theory.polycyclic_recognition.analysis.HarmonicCoverFactorBound
+import GroupTheory.PolycyclicRecognition.Geometry.HarmonicAnalyticScales
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicDimensionCriterion
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicCoverFactorBound
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

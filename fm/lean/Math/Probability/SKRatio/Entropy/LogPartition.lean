@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianProductIntegral
-import probability.sk_ratio.entropy.Partition
+import Probability.SKRatio.Matrices.GaussianProductIntegral
+import Probability.SKRatio.Entropy.Partition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.RelationInvariance
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.ChartNormalizedRankPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.RelationInvariance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.ChartNormalizedRankPoints
 
 /-! # Relations -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessor
-import computability.border_vnp.TeamContractionReplay
+import Computability.BorderVNP.TeamSiteProcessor
+import Computability.BorderVNP.TeamContractionReplay
 
 /-! # Signed terminal validation of the actual emitted record buffer
 

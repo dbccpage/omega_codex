@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.HilbertAtlas
-import geometry.cat0_fillings.mass.IntrinsicCoarea
-import geometry.cat0_fillings.rearrangement.Sobolev
+import Geometry.CAT0Fillings.Gradient.HilbertAtlas
+import Geometry.CAT0Fillings.Mass.IntrinsicCoarea
+import Geometry.CAT0Fillings.Rearrangement.Sobolev
 
 namespace OAI
 

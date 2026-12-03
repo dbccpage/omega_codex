@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalSumPresentation
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalSumPresentation
 
 namespace OAI
 

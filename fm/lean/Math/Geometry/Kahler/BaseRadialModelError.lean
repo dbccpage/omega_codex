@@ -1,4 +1,4 @@
-import geometry.kahler.BasePatchComparison
+import Geometry.Kahler.BasePatchComparison
 
 namespace OAI
 

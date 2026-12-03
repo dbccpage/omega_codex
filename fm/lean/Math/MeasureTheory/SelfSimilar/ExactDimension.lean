@@ -1,4 +1,4 @@
-import measure_theory.self_similar.RadialLimit
+import MeasureTheory.SelfSimilar.RadialLimit
 
 namespace OAI
 

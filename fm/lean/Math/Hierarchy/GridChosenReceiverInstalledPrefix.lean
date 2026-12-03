@@ -1,9 +1,9 @@
-import hierarchy.GridChosenReceiverPrefix
-import hierarchy.GridReceiverBanks
-import hierarchy.GridPinArenaRoom
-import hierarchy.GridReceiverElectionRoom
-import hierarchy.GridInstalledFit
-import hierarchy.TraceReceiverRuns
+import Hierarchy.GridChosenReceiverPrefix
+import Hierarchy.GridReceiverBanks
+import Hierarchy.GridPinArenaRoom
+import Hierarchy.GridReceiverElectionRoom
+import Hierarchy.GridInstalledFit
+import Hierarchy.TraceReceiverRuns
 
 namespace OAI
 /-! # The registered and elected prefix on each actual installed receiver stream -/

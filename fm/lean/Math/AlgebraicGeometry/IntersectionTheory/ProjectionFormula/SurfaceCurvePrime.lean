@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.DivisorImage
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupportPrime
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.DivisorImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupportPrime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorSupport
 
 /-! # Surface Curve Prime -/
 

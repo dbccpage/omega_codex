@@ -1,5 +1,5 @@
-import probability.sle.geometry.ExteriorFirstCoefficient
-import probability.sle.geometry.RootExteriorFlux
+import Probability.SLE.Geometry.ExteriorFirstCoefficient
+import Probability.SLE.Geometry.RootExteriorFlux
 
 namespace OAI
 

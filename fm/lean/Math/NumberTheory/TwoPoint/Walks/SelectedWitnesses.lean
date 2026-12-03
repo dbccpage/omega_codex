@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WitnessOrdering
-import number_theory.two_point.bounds.PartialCentering
+import NumberTheory.TwoPoint.Walks.WitnessOrdering
+import NumberTheory.TwoPoint.Bounds.PartialCentering
 
 namespace OAI
 

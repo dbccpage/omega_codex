@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeSharpCutoff
-import number_theory.cubic_moment.estimates.IntervalTransform
-import number_theory.cubic_moment.estimates.HeightPolynomialIntegral
+import NumberTheory.CubicMoment.Estimates.PrimeSharpCutoff
+import NumberTheory.CubicMoment.Estimates.IntervalTransform
+import NumberTheory.CubicMoment.Estimates.HeightPolynomialIntegral
 
 namespace OAI
 

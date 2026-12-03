@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LocalizedCompositionBounds
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Geometry.LocalizedCompositionBounds
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

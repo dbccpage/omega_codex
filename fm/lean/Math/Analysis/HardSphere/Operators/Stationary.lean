@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.comparison.DensityForcesTwoParticles
-import analysis.hard_sphere.geometry.GroundPathWeight
+import Analysis.HardSphere.Comparison.DensityForcesTwoParticles
+import Analysis.HardSphere.Geometry.GroundPathWeight
 
 namespace OAI
 

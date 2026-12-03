@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SuppliedTupleWords
+import NumberTheory.TwoPoint.Bounds.SuppliedTupleWords
 
 namespace OAI
 

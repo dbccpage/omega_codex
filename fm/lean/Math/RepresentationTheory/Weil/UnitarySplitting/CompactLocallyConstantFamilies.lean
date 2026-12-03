@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.FourierUltra
+import RepresentationTheory.Weil.UnitarySplitting.FourierUltra
 
 /-! # Compact Locally Constant Families -/
 

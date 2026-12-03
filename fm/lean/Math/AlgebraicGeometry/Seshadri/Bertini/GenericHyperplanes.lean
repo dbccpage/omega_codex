@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.LinearForms
+import AlgebraicGeometry.Seshadri.Bertini.LinearForms
 
 namespace OAI
 

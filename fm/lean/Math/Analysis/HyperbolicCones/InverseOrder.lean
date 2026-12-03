@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.KernelSpectrum
+import Analysis.HyperbolicCones.KernelSpectrum
 
 namespace OAI
 

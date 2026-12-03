@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicBesselLogIntegrable
-import number_theory.cubic_moment.estimates.ThetaHeatKernelBound
+import NumberTheory.CubicMoment.Estimates.CubicBesselLogIntegrable
+import NumberTheory.CubicMoment.Estimates.ThetaHeatKernelBound
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

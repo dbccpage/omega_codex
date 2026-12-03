@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RenewalRegularSum
-import number_theory.totient_asymptotic.RenewalConvolution
+import NumberTheory.TotientAsymptotic.RenewalRegularSum
+import NumberTheory.TotientAsymptotic.RenewalConvolution
 
 namespace OAI
 

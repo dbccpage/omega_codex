@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.CechAdditiveCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered.EdgeCoefficient
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.SingleEdge
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.CechAdditiveCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.EdgeCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.SingleEdge
 
 /-! # Edge Coordinates -/
 

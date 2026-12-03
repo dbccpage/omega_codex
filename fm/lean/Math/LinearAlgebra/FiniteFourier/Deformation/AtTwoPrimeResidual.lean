@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeFactor
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeFrequency
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeMatrix
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeRawFourier
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeFactor
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeFrequency
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeMatrix
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeRawFourier
 
 /-! # Residual frequency blocks in the prime-axis conversion
 

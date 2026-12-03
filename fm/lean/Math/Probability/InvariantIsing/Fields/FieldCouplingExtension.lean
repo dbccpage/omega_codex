@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SimpleFieldTransport
+import Probability.InvariantIsing.Fields.SimpleFieldTransport
 
 namespace OAI
 

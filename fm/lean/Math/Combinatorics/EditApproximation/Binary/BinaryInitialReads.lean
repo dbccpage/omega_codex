@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryScaleGrid
-import combinatorics.edit_approximation.binary.BinaryReadComposition
-import combinatorics.edit_approximation.binary.BinaryCachedShellWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryScaleGrid
+import Combinatorics.EditApproximation.Binary.BinaryReadComposition
+import Combinatorics.EditApproximation.Binary.BinaryCachedShellWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorROMDigits
-import computability.near_square_root.ScheduleInterpreterReset
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleGeneratorROMDigits
+import Computability.NearSquareRoot.ScheduleInterpreterReset
+import Computability.NearSquareRoot.ShortWordSpace
 import Mathlib.Data.Fintype.Option
 import Mathlib.Data.ZMod.Defs
 

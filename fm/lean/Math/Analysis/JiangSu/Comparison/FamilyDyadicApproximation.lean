@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.ExactRelativeCut
-import analysis.jiang_su.comparison.FamilyFiniteCoefficients
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.ExactRelativeCut
+import Analysis.JiangSu.Comparison.FamilyFiniteCoefficients
 
 namespace OAI
 

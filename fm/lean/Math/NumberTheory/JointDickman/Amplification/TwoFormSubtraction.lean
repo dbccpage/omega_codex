@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.TwoFormLocalBound
+import NumberTheory.JointDickman.Amplification.TwoFormLocalBound
 
 namespace OAI
 

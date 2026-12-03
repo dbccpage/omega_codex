@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanConeTrace
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeTrace
 
 namespace OAI
 

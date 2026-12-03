@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.CrystallineFrobenius
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackSheafNaturality
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.ResolutionFunctor
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.CrystallineFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackSheafNaturality
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.ResolutionFunctor
 
 /-! # Frame Frobenius Sheaf -/
 

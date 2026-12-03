@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.PairGenericSelection
+import Computability.DegreeRigidity.Representation.PairGenericSelection
 
 namespace OAI
 

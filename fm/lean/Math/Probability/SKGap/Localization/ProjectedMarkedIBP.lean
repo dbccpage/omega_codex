@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.MarkedProductIBP
+import Probability.SKGap.Localization.MarkedProductIBP
 
 namespace OAI
 

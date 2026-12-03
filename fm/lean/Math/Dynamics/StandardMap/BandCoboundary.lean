@@ -1,4 +1,4 @@
-import dynamics.standard_map.BandSeries
+import Dynamics.StandardMap.BandSeries
 
 namespace OAI
 

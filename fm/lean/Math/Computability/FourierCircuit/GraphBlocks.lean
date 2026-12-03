@@ -1,4 +1,4 @@
-import computability.fourier_circuit.SparseSpectral
+import Computability.FourierCircuit.SparseSpectral
 
 namespace OAI
 

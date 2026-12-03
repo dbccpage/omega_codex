@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.SpatialSharedShell
-import measure_theory.falconer.shells.SmoothShellDomination
+import MeasureTheory.Falconer.Shells.SpatialSharedShell
+import MeasureTheory.Falconer.Shells.SmoothShellDomination
 
 namespace OAI
 

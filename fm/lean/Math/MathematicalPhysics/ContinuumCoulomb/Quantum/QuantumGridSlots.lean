@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighbors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighbors
 
 namespace OAI
 

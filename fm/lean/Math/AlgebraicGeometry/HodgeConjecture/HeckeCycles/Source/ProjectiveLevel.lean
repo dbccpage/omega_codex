@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ProjectiveOpen
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.MarkedAwayLevel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SplittingProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ProjectiveOpen
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.MarkedAwayLevel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SplittingProjection
 
 /-! # Projective Level -/
 

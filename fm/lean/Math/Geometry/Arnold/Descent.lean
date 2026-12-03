@@ -1,4 +1,4 @@
-import geometry.arnold.Extension
+import Geometry.Arnold.Extension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.GroupSheafMaps
-import algebraic_geometry.picard.homomorphisms.TensorPowerGroup
+import AlgebraicGeometry.Picard.Homomorphisms.GroupSheafMaps
+import AlgebraicGeometry.Picard.Homomorphisms.TensorPowerGroup
 
 /-! # Relative Group -/
 

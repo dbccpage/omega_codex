@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.ReciprocalFrequencyBound
-import geometry.nodal_sets.elliptic.RoundDenominatorDerivatives
+import Geometry.NodalSets.Elliptic.ReciprocalFrequencyBound
+import Geometry.NodalSets.Elliptic.RoundDenominatorDerivatives
 
 namespace OAI
 

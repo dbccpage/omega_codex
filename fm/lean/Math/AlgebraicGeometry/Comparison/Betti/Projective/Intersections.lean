@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.IntersectionDomains
-import algebraic_geometry.comparison.betti.open.AffineIsoEvaluation
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import AlgebraicGeometry.Comparison.Betti.Projective.IntersectionDomains
+import AlgebraicGeometry.Comparison.Betti.Open.AffineIsoEvaluation
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 
 /-! # Intersections -/
 

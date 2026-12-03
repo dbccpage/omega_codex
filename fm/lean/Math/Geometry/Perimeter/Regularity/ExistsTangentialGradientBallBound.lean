@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.RankOneNormalError
+import Geometry.Perimeter.Regularity.RankOneNormalError
 
 namespace OAI
 

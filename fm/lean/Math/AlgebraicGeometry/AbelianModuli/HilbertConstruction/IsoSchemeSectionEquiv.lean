@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoCoefficientSectionBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoCoefficientSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsPushforward
 
 /-! # Iso Scheme Section Equiv -/
 

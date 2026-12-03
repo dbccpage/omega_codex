@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.HomPostcomp
+import AlgebraicGeometry.ComplexMultiplication.HomPostcomp
 
 /-! # Hom Functor Map -/
 

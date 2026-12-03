@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.TriangleGrowth
-import combinatorics.triangle_removal.embeddings.PathBirthIndex
-import combinatorics.triangle_removal.process.LookupGraph
-import combinatorics.triangle_removal.process.PathForest
-import combinatorics.triangle_removal.process.PathPattern
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth
+import Combinatorics.TriangleRemoval.Embeddings.PathBirthIndex
+import Combinatorics.TriangleRemoval.Process.LookupGraph
+import Combinatorics.TriangleRemoval.Process.PathForest
+import Combinatorics.TriangleRemoval.Process.PathPattern
 
 namespace OAI
 

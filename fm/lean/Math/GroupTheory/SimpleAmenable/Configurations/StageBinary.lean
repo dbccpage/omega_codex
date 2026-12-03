@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonFixedReturn
-import group_theory.simple_amenable.homology.ReducedNatural
-import group_theory.simple_amenable.homology.BinaryPullback
+import GroupTheory.SimpleAmenable.Configurations.PolygonFixedReturn
+import GroupTheory.SimpleAmenable.Homology.ReducedNatural
+import GroupTheory.SimpleAmenable.Homology.BinaryPullback
 
 namespace OAI
 

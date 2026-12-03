@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NodeSplitMachine
-import computability.quantum_factoring.NodeStateNil
+import Computability.QuantumFactoring.NodeSplitMachine
+import Computability.QuantumFactoring.NodeStateNil
 
 namespace OAI
 

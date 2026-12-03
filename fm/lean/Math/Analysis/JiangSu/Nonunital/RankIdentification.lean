@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.Pullback
-import analysis.jiang_su.nonunital.TraceRays
-import analysis.jiang_su.nonunital.CommonMinorant
-import analysis.jiang_su.nonunital.IdealDensity
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.Pullback
+import Analysis.JiangSu.Nonunital.TraceRays
+import Analysis.JiangSu.Nonunital.CommonMinorant
+import Analysis.JiangSu.Nonunital.IdealDensity
 
 namespace OAI
 

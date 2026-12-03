@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarPacket
-import hierarchy.TaggedWideCalendarPacketMiddle
+import Hierarchy.TaggedWideCalendarPacket
+import Hierarchy.TaggedWideCalendarPacketMiddle
 
 namespace OAI
 /-! # Evaluating the actual fixed signed branch against an occupied original party -/

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.VariableWindowComparison
-import number_theory.two_point.walks.TuplePaddingDeletion
+import NumberTheory.TwoPoint.Bounds.VariableWindowComparison
+import NumberTheory.TwoPoint.Walks.TuplePaddingDeletion
 
 namespace OAI
 

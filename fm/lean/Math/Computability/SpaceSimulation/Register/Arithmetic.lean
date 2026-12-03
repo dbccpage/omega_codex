@@ -1,4 +1,4 @@
-import computability.space_simulation.register.Fold
+import Computability.SpaceSimulation.Register.Fold
 
 namespace OAI
 

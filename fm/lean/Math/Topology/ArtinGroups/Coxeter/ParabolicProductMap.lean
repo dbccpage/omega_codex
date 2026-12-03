@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.ProbeFixedOutside
+import Topology.ArtinGroups.Harmonic.ProbeFixedOutside
 
 namespace OAI
 

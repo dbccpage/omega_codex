@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientPadic
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FiniteTensorUnitary
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.ActiveProjection
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.UnitaryInverse
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FiniteTensorUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.ActiveProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.UnitaryInverse
 
 /-! # Padic -/
 

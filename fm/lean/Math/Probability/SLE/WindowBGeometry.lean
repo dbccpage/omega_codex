@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.WindowTails
+import Probability.SLE.WindowTails
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MapImageValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MapImageValues
 
 /-! # Map Composition -/
 

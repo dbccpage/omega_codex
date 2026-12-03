@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GaussianDensityBudget
+import NumberTheory.DirichletL.Detector.GaussianDensityBudget
 
 namespace OAI
 

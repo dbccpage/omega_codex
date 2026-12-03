@@ -1,8 +1,8 @@
-import number_theory.arithmetic_groups.lattices.AdditiveSplitProductCoordinates
-import number_theory.arithmetic_groups.lattices.ExponentialLinearCharacter
-import number_theory.arithmetic_groups.lattices.UnipotentConjugationHaarScaling
-import number_theory.arithmetic_groups.lattices.UnipotentExponentialInverseMeasure
-import number_theory.arithmetic_groups.lattices.split.ProductInvariantDensity
+import NumberTheory.ArithmeticGroups.Lattices.AdditiveSplitProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialLinearCharacter
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentConjugationHaarScaling
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentExponentialInverseMeasure
+import NumberTheory.ArithmeticGroups.Lattices.Split.ProductInvariantDensity
 
 /-! # Chamber Finite Measure -/
 

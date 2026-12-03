@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RelativeScalarPassageDiscount
-import combinatorics.progressions.estimates.UnconditionedTrimmedSliceFamily
+import Combinatorics.Progressions.Estimates.RelativeScalarPassageDiscount
+import Combinatorics.Progressions.Estimates.UnconditionedTrimmedSliceFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentTerminalAppendixNumbers
 
 namespace OAI
 /-! # The genuine chip proposals and immutable ROM occupy at most the purchased bin capacity -/

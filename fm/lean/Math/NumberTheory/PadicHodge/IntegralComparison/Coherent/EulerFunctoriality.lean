@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.coherent.EulerIndex
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechPushforward
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.EulerIndex
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechPushforward
 
 /-! # Euler Functoriality -/
 

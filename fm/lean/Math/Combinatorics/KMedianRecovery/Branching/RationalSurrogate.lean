@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.MetricArrays
-import combinatorics.k_median_recovery.branching.BranchWeights
-import combinatorics.k_median_recovery.encoding.RationalCap
+import Combinatorics.KMedianRecovery.Geometry.MetricArrays
+import Combinatorics.KMedianRecovery.Branching.BranchWeights
+import Combinatorics.KMedianRecovery.Encoding.RationalCap
 
 namespace OAI
 

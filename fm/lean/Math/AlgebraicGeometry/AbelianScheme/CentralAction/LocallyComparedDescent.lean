@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.PullHomScalars
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullHomScalars
 
 /-! # Locally Compared Descent -/
 

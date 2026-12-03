@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalSupportedPrefixDomain
-import computability.border_vnp.DiagonalPositiveExteriorHeader
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalSupportedPrefixDomain
+import Computability.BorderVNP.DiagonalPositiveExteriorHeader
 
 /-! # The signed processor on the actual jointly prepared exterior -/
 

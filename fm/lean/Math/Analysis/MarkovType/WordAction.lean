@@ -1,5 +1,5 @@
-import analysis.markov_type.PeriodicArcs
-import analysis.markov_type.WordReduction
+import Analysis.MarkovType.PeriodicArcs
+import Analysis.MarkovType.WordReduction
 import Mathlib.Data.List.TakeDrop
 import Mathlib.Tactic.Linarith
 

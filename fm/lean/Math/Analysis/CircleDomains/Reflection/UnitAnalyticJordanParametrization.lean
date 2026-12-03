@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.AnalyticJordanParametrization
-import analysis.circle_domains.topology.SymmetricCircleAnnulus
+import Analysis.CircleDomains.Reflection.AnalyticJordanParametrization
+import Analysis.CircleDomains.Topology.SymmetricCircleAnnulus
 
 namespace OAI
 

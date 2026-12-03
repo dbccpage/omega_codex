@@ -1,4 +1,4 @@
-import analysis.fourier.local_smoothing.interpolation.Scale
+import Analysis.Fourier.LocalSmoothing.Interpolation.Scale
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

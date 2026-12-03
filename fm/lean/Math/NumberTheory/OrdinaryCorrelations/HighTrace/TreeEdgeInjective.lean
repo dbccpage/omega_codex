@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.TreeEdge
-import number_theory.ordinary_correlations.high_trace.Append
+import NumberTheory.OrdinaryCorrelations.HighTrace.TreeEdge
+import NumberTheory.OrdinaryCorrelations.HighTrace.Append
 
 namespace OAI
 

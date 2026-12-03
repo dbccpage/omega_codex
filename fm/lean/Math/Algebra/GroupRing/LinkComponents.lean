@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.IntervalSelfLinks
+import Algebra.GroupRing.IntervalSelfLinks
 
 namespace OAI
 

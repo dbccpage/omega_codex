@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighIncidenceProgram
-import algorithms.subexponential_sat.sqrt_log.LeafHighContextProgram
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramShiftSemantics
-import algorithms.subexponential_sat.sqrt_log.LeafAssignmentMergeProgramNative
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CanonicalWordProgram
-import algorithms.subexponential_sat.sqrt_log_space.EncodingBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighIncidenceProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHighContextProgram
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramShiftSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.LeafAssignmentMergeProgramNative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CanonicalWordProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.EncodingBounds
 
 /-! Concrete per-high-assignment setup and compressed head overlays.
 The routines read physical counter/mask words and preserve ambient coordinates. -/

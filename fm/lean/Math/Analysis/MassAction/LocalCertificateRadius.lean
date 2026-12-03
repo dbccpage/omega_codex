@@ -1,6 +1,6 @@
-import analysis.mass_action.AffineCertificates
-import analysis.mass_action.AffineLocalBand
-import analysis.mass_action.UniformOffsetDecay
+import Analysis.MassAction.AffineCertificates
+import Analysis.MassAction.AffineLocalBand
+import Analysis.MassAction.UniformOffsetDecay
 
 namespace OAI
 

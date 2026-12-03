@@ -1,4 +1,4 @@
-import geometry.complex_ball.ArithmeticQuotientSplitUnitary
+import Geometry.ComplexBall.ArithmeticQuotientSplitUnitary
 
 /-! # Real Quadratic -/
 

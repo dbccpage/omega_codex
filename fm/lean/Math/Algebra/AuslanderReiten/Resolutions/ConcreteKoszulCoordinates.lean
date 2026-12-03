@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.ConcreteKoszulCoordinateLaws
+import Algebra.AuslanderReiten.Resolutions.ConcreteKoszulCoordinateLaws
 
 namespace OAI
 

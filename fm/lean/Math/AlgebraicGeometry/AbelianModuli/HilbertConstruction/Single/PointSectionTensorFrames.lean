@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.SectionSpanning
-import algebraic_geometry.abelian_moduli.hilbert_construction.LineBundleRationalFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.PointBaseSectionFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.SectionSpanning
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundleRationalFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.PointBaseSectionFrames
 
 /-! # Point Section Tensor Frames -/
 

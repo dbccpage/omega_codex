@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.CompressionArrayWork
-import combinatorics.low_space_subset_sum.compression.CompressionPreparationLedger
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionArrayWork
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionPreparationLedger
 
 namespace OAI
 

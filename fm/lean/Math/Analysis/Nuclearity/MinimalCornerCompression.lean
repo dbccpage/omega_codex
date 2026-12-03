@@ -1,5 +1,5 @@
-import analysis.nuclearity.MinimalCornerNorm
-import analysis.operator_algebra.TracialSpatialMultiplication
+import Analysis.Nuclearity.MinimalCornerNorm
+import Analysis.OperatorAlgebra.TracialSpatialMultiplication
 
 namespace OAI
 

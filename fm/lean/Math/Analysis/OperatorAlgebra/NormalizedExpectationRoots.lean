@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ExpectationDensityRoots
-import analysis.operator_algebra.HilbertSchmidtUnitaryActions
+import Analysis.OperatorAlgebra.ExpectationDensityRoots
+import Analysis.OperatorAlgebra.HilbertSchmidtUnitaryActions
 
 namespace OAI
 

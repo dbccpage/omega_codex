@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityLinearNoiseEvaluation
-import probability.invariant_ising.cavity.CavityLinearDepthEvaluation
-import probability.invariant_ising.cavity.CavityLabeledDepthPair
-import probability.invariant_ising.cavity.CavityRootedDepthMean
+import Probability.InvariantIsing.Cavity.CavityLinearNoiseEvaluation
+import Probability.InvariantIsing.Cavity.CavityLinearDepthEvaluation
+import Probability.InvariantIsing.Cavity.CavityLabeledDepthPair
+import Probability.InvariantIsing.Cavity.CavityRootedDepthMean
 
 namespace OAI
 

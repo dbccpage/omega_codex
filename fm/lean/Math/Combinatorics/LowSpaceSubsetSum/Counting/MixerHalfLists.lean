@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredMixerCount
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredMixerCount
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionCells
-import analysis.riesz_rectifiability.limits.LipschitzMomentConvergence
-import analysis.riesz_rectifiability.nets.CellEnergyAE
+import Analysis.RieszRectifiability.Projections.ProjectionCells
+import Analysis.RieszRectifiability.Limits.LipschitzMomentConvergence
+import Analysis.RieszRectifiability.Nets.CellEnergyAE
 
 namespace OAI
 

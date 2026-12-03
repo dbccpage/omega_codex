@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongSobolevOperators
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongSobolevOperators
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-! # Strong Sobolev Adjoints -/

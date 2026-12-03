@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularStoppedOrdinaryLowSaving
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularStoppedProductLowSaving
+import NumberTheory.CubicMoment.Angular.AngularStoppedOrdinaryLowSaving
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularStoppedProductLowSaving
 
 namespace OAI
 

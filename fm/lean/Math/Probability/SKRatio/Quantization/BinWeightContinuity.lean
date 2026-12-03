@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinPartition
-import probability.sk_ratio.quantization.BinNet
-import probability.sk_ratio.variational.ScalarCoherent
+import Probability.SKRatio.Quantization.BinPartition
+import Probability.SKRatio.Quantization.BinNet
+import Probability.SKRatio.Variational.ScalarCoherent
 
 namespace OAI
 

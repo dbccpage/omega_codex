@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderEuclideanLimit
-import geometry.rcd.metric.LocalIsometryDensityTransfer
+import Geometry.RCD.Harmonic.FirstOrderEuclideanLimit
+import Geometry.RCD.Metric.LocalIsometryDensityTransfer
 
 namespace OAI
 

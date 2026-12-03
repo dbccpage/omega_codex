@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CorrespondenceTests
+import NumberTheory.DirichletL.Eisenstein.CorrespondenceTests
 
 namespace OAI
 

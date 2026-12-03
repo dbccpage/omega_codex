@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.AffineFibers
+import NumberTheory.Ostmann.Tree.AffineFibers
 
 namespace OAI
 

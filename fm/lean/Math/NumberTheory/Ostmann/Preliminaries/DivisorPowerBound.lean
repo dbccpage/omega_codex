@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecificLimits.Normed
-import number_theory.ostmann.arithmetic.SquareRootProbability
+import NumberTheory.Ostmann.Arithmetic.SquareRootProbability
 
 namespace OAI
 

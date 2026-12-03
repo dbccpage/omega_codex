@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.OpenSectionFirstJet
-import representation_theory.theta.geometric.QuotientIndexedFrames
+import RepresentationTheory.Theta.Geometric.Intrinsic.OpenSectionFirstJet
+import RepresentationTheory.Theta.Geometric.QuotientIndexedFrames
 
 /-! # Frame Transition First Jet -/
 

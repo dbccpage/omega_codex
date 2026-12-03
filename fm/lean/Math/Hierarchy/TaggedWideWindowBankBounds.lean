@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideInstalledWindowGeometry
-import hierarchy.TaggedWideWindowROMBanks
-import hierarchy.TaggedWideFundedGateRoom
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.TaggedWideInstalledWindowGeometry
+import Hierarchy.TaggedWideWindowROMBanks
+import Hierarchy.TaggedWideFundedGateRoom
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Address bounds and readiness for the installed frozen windows -/

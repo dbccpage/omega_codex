@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularizedMonotoneHeat
-import geometry.rcd.heat.GaussianHeatInput
+import Geometry.RCD.Coordinates.RegularizedMonotoneHeat
+import Geometry.RCD.Heat.GaussianHeatInput
 
 namespace OAI
 

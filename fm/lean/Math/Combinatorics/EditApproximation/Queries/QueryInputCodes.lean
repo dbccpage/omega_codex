@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryOrderedInputs
-import combinatorics.edit_approximation.geometry.LocalRefinementQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryOrderedInputs
+import Combinatorics.EditApproximation.Geometry.LocalRefinementQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

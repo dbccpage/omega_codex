@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarOneAtomMoments
-import probability.sk_barriers.coverage.ThermodynamicLimit
+import Probability.SKBarriers.Scalar.ScalarOneAtomMoments
+import Probability.SKBarriers.Coverage.ThermodynamicLimit
 
 namespace OAI
 

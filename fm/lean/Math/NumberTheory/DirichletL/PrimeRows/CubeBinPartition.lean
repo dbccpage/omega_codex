@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CubeCalibration
+import NumberTheory.DirichletL.PrimeRows.CubeCalibration
 
 namespace OAI
 

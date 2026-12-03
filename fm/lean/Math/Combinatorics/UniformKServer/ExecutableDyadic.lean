@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.DyadicRows
-import combinatorics.uniform_k_server.BitPaths
+import Combinatorics.UniformKServer.DyadicRows
+import Combinatorics.UniformKServer.BitPaths
 
 namespace OAI
 

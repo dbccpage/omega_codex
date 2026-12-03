@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ReesRootCech
-import ring_theory.multiplicity.RootProjectiveEuler
+import RingTheory.Multiplicity.ReesRootCech
+import RingTheory.Multiplicity.RootProjectiveEuler
 
 namespace OAI
 

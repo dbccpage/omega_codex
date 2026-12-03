@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedLaunchedCells
-import computability.border_vnp.FragmentDirectoryReturn
+import Computability.BorderVNP.DiagonalSignedLaunchedCells
+import Computability.BorderVNP.FragmentDirectoryReturn
 
 /-! # The sparse patch on the real signed argument history -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.SchemeGraphAnalytic
-import algebraic_geometry.cycle_class.thom.proper_image.EtaleDifferential
-import algebraic_geometry.cycle_class.thom.EtaleCoordinateDimension
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeGraphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.EtaleDifferential
+import AlgebraicGeometry.CycleClass.Thom.EtaleCoordinateDimension
 
 /-! # Etale Coordinate Analytic -/
 

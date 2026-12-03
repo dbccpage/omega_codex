@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.ModuleComplex
-import number_theory.padic_hodge.integral_comparison.crystalline.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.ModuleComplex
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.DeRham
 
 /-! # Form Map -/
 

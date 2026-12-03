@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.SmallArcModel
-import number_theory.joint_dickman.counting.CoefficientFourierContinuity
-import number_theory.joint_dickman.counting.FrozenCoefficientLaw
-import number_theory.joint_dickman.amplification.SchwartzFourierProfile
+import NumberTheory.JointDickman.Amplification.SmallArcModel
+import NumberTheory.JointDickman.Counting.CoefficientFourierContinuity
+import NumberTheory.JointDickman.Counting.FrozenCoefficientLaw
+import NumberTheory.JointDickman.Amplification.SchwartzFourierProfile
 
 namespace OAI
 

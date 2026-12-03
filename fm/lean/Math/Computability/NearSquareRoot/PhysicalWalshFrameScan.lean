@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshRelease
-import computability.near_square_root.BoundedProgramForget
-import computability.integer_multiplication.code.Carry
+import Computability.NearSquareRoot.PhysicalWalshRelease
+import Computability.NearSquareRoot.BoundedProgramForget
+import Computability.IntegerMultiplication.Code.Carry
 
 /-! # Changing a serialized Walsh bank's shape header during a linear scan
 

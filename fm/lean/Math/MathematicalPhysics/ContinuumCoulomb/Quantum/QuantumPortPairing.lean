@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighborsFour
-import mathematical_physics.continuum_coulomb.quantum.QuantumCornerPatch
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighborsFour
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCornerPatch
 
 namespace OAI
 

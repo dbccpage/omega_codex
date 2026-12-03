@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Compact
-import analysis.pde.schauder.calculus.schauder.Interpolation
+import Analysis.PDE.Schauder.Calculus.Schauder.Compact
+import Analysis.PDE.Schauder.Calculus.Schauder.Interpolation
 
 /-! The quantitative frozen-coefficient perturbation estimate. -/
 

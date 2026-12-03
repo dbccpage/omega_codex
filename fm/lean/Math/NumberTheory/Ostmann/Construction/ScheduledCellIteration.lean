@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedScheduledTransfer
-import number_theory.ostmann.construction.VariableTransferIteration
+import NumberTheory.Ostmann.Construction.SelectedScheduledTransfer
+import NumberTheory.Ostmann.Construction.VariableTransferIteration
 
 namespace OAI
 

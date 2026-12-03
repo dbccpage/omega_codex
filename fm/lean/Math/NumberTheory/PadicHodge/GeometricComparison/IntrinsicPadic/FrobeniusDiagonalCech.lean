@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusSectionMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusCechResolution
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechChange
-import number_theory.padic_hodge.geometric_comparison.functor.SquareIsoTransport
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalSectionMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusSectionMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusCechResolution
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechChange
+import NumberTheory.PadicHodge.GeometricComparison.Functor.SquareIsoTransport
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalSectionMap
 
 /-! # Frobenius Diagonal Cech -/
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.RealPhaseDerivative
-import group_theory.polycyclic_recognition.geometry.DifferentialAlongExponential
-import group_theory.polycyclic_recognition.algebra.ComplexFactorParameters
-import group_theory.polycyclic_recognition.geometry.FactorRotationCharacter
+import GroupTheory.PolycyclicRecognition.Geometry.RealPhaseDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.DifferentialAlongExponential
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexFactorParameters
+import GroupTheory.PolycyclicRecognition.Geometry.FactorRotationCharacter
 
 namespace OAI
 

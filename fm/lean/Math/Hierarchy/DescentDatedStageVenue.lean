@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandHeader
-import hierarchy.DescentDatedVenueSources
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentReached
+import Hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentReached
 
 namespace OAI
 /-! # Shared physical venue of a reached ordinary or reset date -/

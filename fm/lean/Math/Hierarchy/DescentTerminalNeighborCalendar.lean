@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalGrainStreams
+import Hierarchy.DescentTerminalGrainStreams
 
 namespace OAI
 /-! # One calendar entry per upper-triangular neighbor in the native host roster -/

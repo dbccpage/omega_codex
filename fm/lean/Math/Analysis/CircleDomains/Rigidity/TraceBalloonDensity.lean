@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CountableBallSynthesis
-import analysis.circle_domains.rigidity.TraceBalloonPacking
+import Analysis.CircleDomains.Topology.CountableBallSynthesis
+import Analysis.CircleDomains.Rigidity.TraceBalloonPacking
 
 namespace OAI
 

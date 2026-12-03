@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.QuotientSectionHaar
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientSectionHaar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileTailBound
-import mathematical_physics.defocusing_nls.linear.ExpandingCoefficientCompactness
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileTailBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCoefficientCompactness
 
 namespace OAI
 

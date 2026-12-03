@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SurvivingCollision
+import NumberTheory.TotientAsymptotic.SurvivingCollision
 
 namespace OAI
 

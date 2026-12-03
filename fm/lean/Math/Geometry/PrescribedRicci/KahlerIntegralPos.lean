@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerIntegral
-import geometry.prescribed_ricci.KahlerLocalL2Comparison
-import geometry.prescribed_ricci.KahlerVolumeMeasure
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
+import Geometry.PrescribedRicci.KahlerLocalL2Comparison
+import Geometry.PrescribedRicci.KahlerVolumeMeasure
 
 namespace OAI
 

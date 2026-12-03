@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveRectangleShift
+import NumberTheory.TwoPointCorrelations.ModFiveRectangleShift
 
 namespace OAI
 

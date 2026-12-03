@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.Fields
+import Probability.FreeIsing.Posterior.Fields
 
 namespace OAI
 

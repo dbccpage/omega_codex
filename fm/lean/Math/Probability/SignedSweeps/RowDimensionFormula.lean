@@ -1,5 +1,5 @@
-import probability.signed_sweeps.BranchingDimensions
-import probability.signed_sweeps.ShiftedRows
+import Probability.SignedSweeps.BranchingDimensions
+import Probability.SignedSweeps.ShiftedRows
 
 namespace OAI
 

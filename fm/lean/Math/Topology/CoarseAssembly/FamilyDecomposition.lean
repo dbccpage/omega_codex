@@ -1,7 +1,7 @@
-import topology.coarse_assembly.CoefficientFamilyMultiplier
-import topology.coarse_assembly.BlockIsometryRelations
-import topology.coarse_assembly.IsometricDecomposition
-import topology.coarse_assembly.MultiplierOrthogonalEmbeddings
+import Topology.CoarseAssembly.CoefficientFamilyMultiplier
+import Topology.CoarseAssembly.BlockIsometryRelations
+import Topology.CoarseAssembly.IsometricDecomposition
+import Topology.CoarseAssembly.MultiplierOrthogonalEmbeddings
 
 namespace OAI
 

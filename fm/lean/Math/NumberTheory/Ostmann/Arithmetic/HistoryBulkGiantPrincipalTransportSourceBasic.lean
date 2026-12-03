@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceGiantDerivativeCutoff
-import number_theory.ostmann.arithmetic.HistoryGiantGridCellBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceGiantDerivativeCutoff
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantGridCellBounds
 
 namespace OAI
 

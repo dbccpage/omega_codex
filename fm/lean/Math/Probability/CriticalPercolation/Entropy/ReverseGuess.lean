@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.ClosedPivotWeight
-import probability.critical_percolation.modular.Mass
+import Probability.CriticalPercolation.Exploration.ClosedPivotWeight
+import Probability.CriticalPercolation.Modular.Mass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenLayerTape
-import computability.border_vnp.PackedFrozenCarryCost
-import computability.border_vnp.PackedRoutingCost
+import Computability.BorderVNP.PackedFrozenLayerTape
+import Computability.BorderVNP.PackedFrozenCarryCost
+import Computability.BorderVNP.PackedRoutingCost
 
 /-! # Sparse gate budget of the retained interval tape
 

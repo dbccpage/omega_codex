@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.MarkedVisitGeometry
+import NumberTheory.Jacobsthal.Probability.MarkedVisitGeometry
 
 namespace OAI
 

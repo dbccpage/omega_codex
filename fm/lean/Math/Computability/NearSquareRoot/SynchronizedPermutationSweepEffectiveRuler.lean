@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweepTicket
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveHeader
-import computability.near_square_root.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.SynchronizedPermutationSweepTicket
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveHeader
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
 
 /-! # A candidate-dependent reserve ruler for polynomial ticket compilation -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstChildLower
-import number_theory.dirichlet_l.energy.AmplifiedRayDictionary
+import NumberTheory.DirichletL.Moments.FirstChildLower
+import NumberTheory.DirichletL.Energy.AmplifiedRayDictionary
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.wl_identification.AffineIncidence
+import Computability.WLIdentification.AffineIncidence
 
 namespace OAI
 

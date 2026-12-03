@@ -1,4 +1,4 @@
-import analysis.triangular.construction.NormalizedJets
+import Analysis.Triangular.Construction.NormalizedJets
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.nuclear_ultrapower.HilbertInduction
-import analysis.nuclear_ultrapower.Schur
-import analysis.nuclear_ultrapower.HilbertTensor
+import Analysis.NuclearUltrapower.HilbertInduction
+import Analysis.NuclearUltrapower.Schur
+import Analysis.NuclearUltrapower.HilbertTensor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.thorp_results.SignedBudget
-import probability.thorp_results.FullDensity
-import probability.thorp_results.Mixing
+import Probability.ThorpResults.SignedBudget
+import Probability.ThorpResults.FullDensity
+import Probability.ThorpResults.Mixing
 
 namespace OAI
 

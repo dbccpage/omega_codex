@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.CollarVolumeBound
+import Analysis.Conductivity.Geometry.CollarVolumeBound
 
 namespace OAI
 

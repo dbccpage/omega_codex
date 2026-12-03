@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealJetErrorExpansion
+import Geometry.NodalSets.Elliptic.RealJetErrorExpansion
 
 namespace OAI
 

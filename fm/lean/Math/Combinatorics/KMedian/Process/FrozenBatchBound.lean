@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.PotentialBounds
-import combinatorics.k_median.process.BatchEstimate
-import combinatorics.k_median.geometry.FixedBatchTransition
+import Combinatorics.KMedian.Geometry.PotentialBounds
+import Combinatorics.KMedian.Process.BatchEstimate
+import Combinatorics.KMedian.Geometry.FixedBatchTransition
 
 namespace OAI
 

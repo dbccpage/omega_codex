@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.BoundedConvolutionComposition
+import Analysis.LipschitzHilbert.Fourier.BoundedConvolutionComposition
 
 namespace OAI
 

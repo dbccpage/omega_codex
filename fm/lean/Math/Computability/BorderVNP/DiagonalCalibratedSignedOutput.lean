@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenPacketInputs
-import computability.border_vnp.DiagonalNativeGeometryWindow
+import Computability.BorderVNP.DiagonalFrozenPacketInputs
+import Computability.BorderVNP.DiagonalNativeGeometryWindow
 
 /-! # A single choice of public table ceiling and signed directory bounds -/
 

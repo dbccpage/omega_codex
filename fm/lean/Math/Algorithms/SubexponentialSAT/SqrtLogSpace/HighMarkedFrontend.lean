@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighCountSeed
-import algorithms.subexponential_sat.sqrt_log_space.HighMarkedCleanup
-import algorithms.subexponential_sat.sqrt_log_space.HighFrontendSources
-import algorithms.subexponential_sat.sqrt_log_space.HighFrontendMask
-import algorithms.subexponential_sat.sqrt_log_space.HashMarkedReturn
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryFrontend
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryAccepted
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendUniform
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighCountSeed
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighMarkedCleanup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighFrontendSources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighFrontendMask
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMarkedReturn
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryFrontend
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryAccepted
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendUniform
 
 /-! The original actual marked-scope/high-mask/parameter frontend is lifted
 into the shared leaf ABI. Upper caller words and the marked mass collector

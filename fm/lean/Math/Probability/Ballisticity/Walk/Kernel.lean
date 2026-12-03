@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.MeasurableCountableSample
+import Probability.Ballisticity.Estimates.MeasurableCountableSample
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Associated
-import number_theory.ostmann.characters.TemplateAmplitudePrior
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePrior
 
 namespace OAI
 

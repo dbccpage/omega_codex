@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiConnection
-import geometry.prescribed_potential.CalabiNormAlgebra
-import geometry.prescribed_potential.FrameCompactBounds
-import geometry.prescribed_potential.LinearFrameCalculus
+import Geometry.PrescribedPotential.CalabiConnection
+import Geometry.PrescribedPotential.CalabiNormAlgebra
+import Geometry.PrescribedPotential.FrameCompactBounds
+import Geometry.PrescribedPotential.LinearFrameCalculus
 
 namespace OAI
 

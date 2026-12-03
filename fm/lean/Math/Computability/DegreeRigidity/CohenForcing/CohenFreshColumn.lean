@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalSingletonColumn
-import computability.degree_rigidity.cohen_forcing.InternalCohenUnusedColumns
+import Computability.DegreeRigidity.SetModels.InternalSingletonColumn
+import Computability.DegreeRigidity.CohenForcing.InternalCohenUnusedColumns
 
 namespace OAI
 

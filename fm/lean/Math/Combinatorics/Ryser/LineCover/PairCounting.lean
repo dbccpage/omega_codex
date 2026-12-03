@@ -1,5 +1,5 @@
-import combinatorics.ryser.geometry.AffineJoins
-import combinatorics.ryser.line_cover.Overlap
+import Combinatorics.Ryser.Geometry.AffineJoins
+import Combinatorics.Ryser.LineCover.Overlap
 import Mathlib.Data.Finset.Prod
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 

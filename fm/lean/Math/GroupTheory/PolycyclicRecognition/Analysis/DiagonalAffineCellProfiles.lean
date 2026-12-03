@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.DiagonalCellProfilePairs
-import group_theory.polycyclic_recognition.geometry.AffineProfileBoundary
+import GroupTheory.PolycyclicRecognition.Analysis.DiagonalCellProfilePairs
+import GroupTheory.PolycyclicRecognition.Geometry.AffineProfileBoundary
 
 namespace OAI
 

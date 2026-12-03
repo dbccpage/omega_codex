@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualSourcePoincare
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardInjection
-import algebraic_geometry.pel_moduli.integral_model.picard.RigidifiedUniqueness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualSourcePoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardInjection
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.RigidifiedUniqueness
 
 /-! # Quotient Dual Normalized Transport -/
 

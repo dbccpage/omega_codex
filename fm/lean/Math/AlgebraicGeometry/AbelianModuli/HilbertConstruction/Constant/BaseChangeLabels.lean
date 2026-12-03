@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Morphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.RepresentingIsoPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Morphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RepresentingIsoPoints
 
 /-! # Base Change Labels -/
 

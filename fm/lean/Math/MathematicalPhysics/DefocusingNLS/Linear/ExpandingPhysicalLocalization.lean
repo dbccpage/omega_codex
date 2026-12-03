@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadianFourierSeries
-import mathematical_physics.defocusing_nls.linear.ExpandingTorus
-import mathematical_physics.defocusing_nls.linear.TorusDerivatives
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierSeries
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingTorus
+import MathematicalPhysics.DefocusingNLS.Linear.TorusDerivatives
 
 namespace OAI
 

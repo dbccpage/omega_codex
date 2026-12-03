@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.UnionIteration
+import Computability.DegreeRigidity.SetModels.UnionIteration
 
 namespace OAI
 

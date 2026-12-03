@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSortCompareCost
+import Computability.VPVNP.RAMSortCompareCost
 
 /-!
 # Word tests for the boundary records of a RAM transcript

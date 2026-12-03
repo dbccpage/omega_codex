@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedScheduleSpace
-import hierarchy.DescentAllDateDonorWidth
-import hierarchy.DescentDonorMatcherSpace
-import hierarchy.DescentDatedOrdinaryRate
+import Hierarchy.DescentDatedScheduleSpace
+import Hierarchy.DescentAllDateDonorWidth
+import Hierarchy.DescentDonorMatcherSpace
+import Hierarchy.DescentDatedOrdinaryRate
 
 namespace OAI
 /-! # Numerical rows and matching alphabets of every ordinary date -/

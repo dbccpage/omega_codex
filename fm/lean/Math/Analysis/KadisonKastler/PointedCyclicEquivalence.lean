@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PointedWordMoments
-import analysis.kadison_kastler.CyclicGeneratorSpan
-import analysis.kadison_kastler.SpatialAssociatorTransport
+import Analysis.KadisonKastler.PointedWordMoments
+import Analysis.KadisonKastler.CyclicGeneratorSpan
+import Analysis.KadisonKastler.SpatialAssociatorTransport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ScalarQuotientDescent
-import analysis.circle_domains.transfer.ModelProjectionFibers
-import analysis.circle_domains.topology.SpherePlaneContinuity
+import Analysis.CircleDomains.Topology.ScalarQuotientDescent
+import Analysis.CircleDomains.Transfer.ModelProjectionFibers
+import Analysis.CircleDomains.Topology.SpherePlaneContinuity
 
 namespace OAI
 

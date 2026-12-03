@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicCartierNaturality
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelTorsionComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.MorphismSquares
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicCartierNaturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelTorsionComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.MorphismSquares
 
 /-! # Intrinsic Multiplication Naturality -/
 

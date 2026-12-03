@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangeTensorExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ScalarExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.TensorExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangeTensorExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ScalarExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.TensorExactness
 
 /-! # Tower Cochain Exactness -/
 

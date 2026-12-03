@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.CochainLimits
-import analysis.bounded_hochschild.CollisionBounds
+import Analysis.BoundedHochschild.CochainLimits
+import Analysis.BoundedHochschild.CollisionBounds
 
 namespace OAI
 

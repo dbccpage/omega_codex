@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SurfaceDirectionEstimates
+import Geometry.SurfaceImmersion.Geometry.SurfaceDirectionEstimates
 
 namespace OAI
 

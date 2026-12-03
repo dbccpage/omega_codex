@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.ScalarSeedCompatibility
-import analysis.circle_domains.selection.PresentedRealSeed
-import analysis.circle_domains.selection.ZeroRealCoordinate
+import Analysis.CircleDomains.Selection.ScalarSeedCompatibility
+import Analysis.CircleDomains.Selection.PresentedRealSeed
+import Analysis.CircleDomains.Selection.ZeroRealCoordinate
 
 namespace OAI
 

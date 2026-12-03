@@ -1,9 +1,9 @@
-import analysis.hodge_theory.decomposition.Core
-import algebraic_geometry.complex_multiplication.WeightOne
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_geometry.complex_multiplication.hodge_comparison.BettiConjugation
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import Analysis.HodgeTheory.Decomposition.Core
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BettiConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 
 /-! # Mem -/
 

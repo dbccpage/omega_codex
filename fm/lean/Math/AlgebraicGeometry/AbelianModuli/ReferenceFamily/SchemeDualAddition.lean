@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualProducts
-import algebraic_geometry.albanese.construction.Smooth
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualProducts
+import AlgebraicGeometry.Albanese.Construction.Smooth
 
 /-! # Scheme Dual Addition -/
 

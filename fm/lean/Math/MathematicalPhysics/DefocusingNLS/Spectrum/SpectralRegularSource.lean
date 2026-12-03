@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularOperator
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Topology.ContinuousMap.Bounded.Star
 

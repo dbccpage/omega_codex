@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
-import algebraic_geometry.pel_moduli.integral_model.picard.RigidifiedUniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.RigidifiedUniqueness
 
 /-! # Family Frame Uniqueness -/
 

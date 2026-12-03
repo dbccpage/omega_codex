@@ -1,9 +1,9 @@
-import combinatorics.progressions.dynamics.FastTerminalBudget
-import combinatorics.progressions.dynamics.FormalGeometryBudget
-import combinatorics.progressions.dynamics.UniformFormalInductionIteration
-import combinatorics.progressions.linear.BoundedSpanningPadding
-import combinatorics.progressions.linear.FullFastRelativeSpanning
-import combinatorics.progressions.linear.StepDropBasisBudget
+import Combinatorics.Progressions.Dynamics.FastTerminalBudget
+import Combinatorics.Progressions.Dynamics.FormalGeometryBudget
+import Combinatorics.Progressions.Dynamics.UniformFormalInductionIteration
+import Combinatorics.Progressions.Linear.BoundedSpanningPadding
+import Combinatorics.Progressions.Linear.FullFastRelativeSpanning
+import Combinatorics.Progressions.Linear.StepDropBasisBudget
 
 namespace OAI
 

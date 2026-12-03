@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.WindowJets
-import analysis.ancient_flat.regularity.HolderProducts
+import Analysis.AncientFlat.Geometry.WindowJets
+import Analysis.AncientFlat.Regularity.HolderProducts
 
 namespace OAI
 noncomputable section

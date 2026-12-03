@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCountWindows
-import number_theory.two_point.short_intervals.MRTTypicalCoarse
+import NumberTheory.TwoPoint.ShortIntervals.MRTCountWindows
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalCoarse
 
 namespace OAI
 

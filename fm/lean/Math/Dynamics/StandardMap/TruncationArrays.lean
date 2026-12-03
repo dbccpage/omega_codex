@@ -1,4 +1,4 @@
-import dynamics.standard_map.FineArrays
+import Dynamics.StandardMap.FineArrays
 
 namespace OAI
 

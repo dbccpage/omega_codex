@@ -1,4 +1,4 @@
-import probability.sle.stochastic.WienerGridSupport
+import Probability.SLE.Stochastic.WienerGridSupport
 
 namespace OAI
 

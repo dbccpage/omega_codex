@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkPartyNative
+import Computability.VPVNP.PairShrinkPartyNative
 
 /-!
 # Retaining saved scratch below a shrinking job's staging area

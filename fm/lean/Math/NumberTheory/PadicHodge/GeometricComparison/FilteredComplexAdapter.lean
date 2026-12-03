@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SheafFormsAdapter
-import algebraic_geometry.crystalline.cohomology.HodgeFiltrationD
+import NumberTheory.PadicHodge.GeometricComparison.SheafFormsAdapter
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeFiltrationD
 
 /-! # Filtered Complex Adapter -/
 

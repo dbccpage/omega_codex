@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.analysis.AnalyticEnvelopes
-import combinatorics.k_median.analysis.ScalarTransfer
+import Combinatorics.KMedian.Analysis.AnalyticEnvelopes
+import Combinatorics.KMedian.Analysis.ScalarTransfer
 
 namespace OAI
 

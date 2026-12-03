@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedModularRankBadProduct
-import combinatorics.progressions.polynomial.ConditionPolynomialMapDegree
+import Combinatorics.Progressions.Linear.AllocatedModularRankBadProduct
+import Combinatorics.Progressions.Polynomial.ConditionPolynomialMapDegree
 
 namespace OAI
 

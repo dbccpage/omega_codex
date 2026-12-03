@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RealSymbolAffine
+import Combinatorics.Progressions.Lattices.RealSymbolAffine
 
 namespace OAI
 

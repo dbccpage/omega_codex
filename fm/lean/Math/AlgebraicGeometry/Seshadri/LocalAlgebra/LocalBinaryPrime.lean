@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.local_algebra.LocalCurvePrincipal
+import AlgebraicGeometry.Seshadri.LocalAlgebra.LocalCurvePrincipal
 
 namespace OAI
 

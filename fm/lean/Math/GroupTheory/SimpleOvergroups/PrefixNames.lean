@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_overgroups.CanonicalNames
-import group_theory.simple_overgroups.PrefixEffective
-import group_theory.simple_overgroups.PrefixProduct
+import GroupTheory.SimpleOvergroups.CanonicalNames
+import GroupTheory.SimpleOvergroups.PrefixEffective
+import GroupTheory.SimpleOvergroups.PrefixProduct
 
 namespace OAI
 

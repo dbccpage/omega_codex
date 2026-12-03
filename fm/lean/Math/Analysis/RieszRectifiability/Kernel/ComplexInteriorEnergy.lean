@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CappedBilinearError
-import analysis.riesz_rectifiability.kernel.ComplexHeightPairing
+import Analysis.RieszRectifiability.Kernel.CappedBilinearError
+import Analysis.RieszRectifiability.Kernel.ComplexHeightPairing
 
 namespace OAI
 

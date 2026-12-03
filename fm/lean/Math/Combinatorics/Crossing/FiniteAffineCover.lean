@@ -1,6 +1,6 @@
-import combinatorics.crossing.AffinePathHalves
-import combinatorics.crossing.PolygonalChains
-import combinatorics.crossing.PlanarSegments
+import Combinatorics.Crossing.AffinePathHalves
+import Combinatorics.Crossing.PolygonalChains
+import Combinatorics.Crossing.PlanarSegments
 import Mathlib.Data.Finset.Image
 
 namespace OAI

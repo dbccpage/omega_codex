@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetScene
-import hierarchy.DescentResetParentDirectoryRead
+import Hierarchy.DescentPhysicalResetScene
+import Hierarchy.DescentResetParentDirectoryRead
 
 namespace OAI
 /-! # Actual intermediate memory words in the completed stem image -/

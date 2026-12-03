@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchedPairOrdinal
-import hierarchy.DescentPackLabels
+import Hierarchy.DescentMatchedPairOrdinal
+import Hierarchy.DescentPackLabels
 
 namespace OAI
 /-! # Matched row ordinals in the order of the occupied colonies -/

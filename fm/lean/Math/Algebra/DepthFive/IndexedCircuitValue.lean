@@ -1,4 +1,4 @@
-import algebra.depth_five.IndexedCircuit
+import Algebra.DepthFive.IndexedCircuit
 
 namespace OAI
 

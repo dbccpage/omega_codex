@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixApproximation
-import analysis.commutator.MatrixExpectation
+import Analysis.Commutator.MatrixApproximation
+import Analysis.Commutator.MatrixExpectation
 
 namespace OAI
 

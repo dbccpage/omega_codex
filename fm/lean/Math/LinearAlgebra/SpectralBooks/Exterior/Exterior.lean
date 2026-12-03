@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.exterior.Signs
+import LinearAlgebra.SpectralBooks.Exterior.Signs
 import Mathlib.Data.Matrix.Basic
 import Mathlib.Data.Fintype.Powerset
 

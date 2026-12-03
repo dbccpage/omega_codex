@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingAuxiliaryCoprime
+import NumberTheory.Ostmann.Arithmetic.MovingAuxiliaryCoprime
 
 namespace OAI
 

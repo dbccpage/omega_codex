@@ -1,7 +1,7 @@
-import optimization.linear_programming.oracle_spec.SessionBound
-import optimization.linear_programming.price_game.ControlCampaignWireBounds
-import optimization.linear_programming.price_game.CampaignRounds
-import optimization.linear_programming.price_game.ControlWireFormula
+import Optimization.LinearProgramming.OracleSpec.SessionBound
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWireBounds
+import Optimization.LinearProgramming.PriceGame.CampaignRounds
+import Optimization.LinearProgramming.PriceGame.ControlWireFormula
 
 /-! A single input polynomial bounds the size and number of all physical oracle exchanges. -/
 

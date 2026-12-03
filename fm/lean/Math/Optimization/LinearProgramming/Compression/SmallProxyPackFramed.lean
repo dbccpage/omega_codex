@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SmallProxyPack
-import optimization.linear_programming.compression.ProxyPrepared
+import Optimization.LinearProgramming.Compression.SmallProxyPack
+import Optimization.LinearProgramming.Compression.ProxyPrepared
 
 /-! Materialize both arguments and all four flat-input metadata cells for a
 framed invocation of the numerical proxy evaluator. -/

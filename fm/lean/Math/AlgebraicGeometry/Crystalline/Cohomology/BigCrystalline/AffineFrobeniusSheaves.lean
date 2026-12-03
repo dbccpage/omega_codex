@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusFrames
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PullbackSheafAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusFrames
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PullbackSheafAugmentation
 
 /-! # Affine Frobenius Sheaves -/
 

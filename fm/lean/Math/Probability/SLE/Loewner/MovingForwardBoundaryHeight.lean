@@ -1,6 +1,6 @@
-import probability.sle.loewner.InitialInverseJointContinuity
-import probability.sle.loewner.SlitUniformForwardBound
-import probability.sle.loewner.FutureSlitDomain
+import Probability.SLE.Loewner.InitialInverseJointContinuity
+import Probability.SLE.Loewner.SlitUniformForwardBound
+import Probability.SLE.Loewner.FutureSlitDomain
 
 namespace OAI
 

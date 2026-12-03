@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianPatternAspect
+import Probability.InvariantIsing.Gaussian.GaussianPatternAspect
 
 namespace OAI
 

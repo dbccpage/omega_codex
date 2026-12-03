@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.TerminalRestorationCoefficients
+import Probability.Perceptron.Pressure.TerminalRestorationCoefficients
 
 namespace OAI
 

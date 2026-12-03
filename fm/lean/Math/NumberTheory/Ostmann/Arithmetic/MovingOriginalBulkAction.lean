@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedBulkPermutation
-import number_theory.ostmann.arithmetic.MovingOriginalMatchedCorrelation
-import number_theory.ostmann.characters.MixedExternalAverage
+import NumberTheory.Ostmann.Construction.SelectedBulkPermutation
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalMatchedCorrelation
+import NumberTheory.Ostmann.Characters.MixedExternalAverage
 
 namespace OAI
 

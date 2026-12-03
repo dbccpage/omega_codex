@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.GeometricWeightedEuler
-import algebraic_geometry.intersection_theory.projection_formula.LocalizedTorEuler
-import algebraic_geometry.intersection_theory.projection_formula.finite.Tor
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricWeightedEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizedTorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Tor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDimension
 
 /-! # Geometric Iterated Expansion -/
 

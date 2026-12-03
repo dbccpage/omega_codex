@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ActiveProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.CoordinateBlockMatrix
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SplittingProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.IntrinsicFilledPEL
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ActiveProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.CoordinateBlockMatrix
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SplittingProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.IntrinsicFilledPEL
 
 /-! # Active Weil Projection -/
 

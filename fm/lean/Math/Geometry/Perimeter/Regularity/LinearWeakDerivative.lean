@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticLocality
-import geometry.perimeter.regularity.WeakDerivative
+import Geometry.Perimeter.Regularity.EllipticLocality
+import Geometry.Perimeter.Regularity.WeakDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarBunchTransfer
+import MeasureTheory.Falconer.Estimates.ScalarBunchTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.BKRounded
+import Probability.GammaPassage.BKRounded
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

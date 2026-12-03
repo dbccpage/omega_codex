@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.LocalAdjoint
+import Analysis.HodgeTheory.Decomposition.LocalAdjoint
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-! # Formal Adjoint Pair Derivative -/

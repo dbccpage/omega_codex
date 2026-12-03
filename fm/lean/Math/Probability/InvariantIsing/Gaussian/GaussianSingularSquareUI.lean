@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianPatternAspect
-import probability.invariant_ising.gaussian.GaussianCenteredSquare
+import Probability.InvariantIsing.Gaussian.GaussianPatternAspect
+import Probability.InvariantIsing.Gaussian.GaussianCenteredSquare
 
 namespace OAI
 

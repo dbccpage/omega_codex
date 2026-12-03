@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base_affine.OpenFormRegularity
-import algebraic_geometry.crystalline.cohomology.base.ProperDeRhamCechFiniteness
-import number_theory.padic_hodge.geometric_comparison.module.TotalRegularity
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OpenFormRegularity
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ProperDeRhamCechFiniteness
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalRegularity
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 
 /-! # Smooth Proper Cech Regularity -/
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryMemo
+import Combinatorics.EditApproximation.Binary.BinaryMemo
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityProjectorHamiltonian
+import Probability.InvariantIsing.Cavity.CavityProjectorHamiltonian
 
 namespace OAI
 

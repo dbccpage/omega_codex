@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingOriginalFactor
-import number_theory.ostmann.arithmetic.MovingSymmetrizedProductLower
+import NumberTheory.Ostmann.Construction.InitialMovingOriginalFactor
+import NumberTheory.Ostmann.Arithmetic.MovingSymmetrizedProductLower
 
 namespace OAI
 

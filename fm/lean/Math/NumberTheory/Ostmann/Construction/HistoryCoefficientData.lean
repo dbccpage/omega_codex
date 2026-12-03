@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.GlobalHistoryCoefficient
+import NumberTheory.Ostmann.Arithmetic.GlobalHistoryCoefficient
 
 namespace OAI
 

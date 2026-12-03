@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudePriorDisintegration
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorDisintegration
 
 namespace OAI
 

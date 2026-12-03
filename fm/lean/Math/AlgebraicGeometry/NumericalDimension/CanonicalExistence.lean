@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CanonicalForms
+import AlgebraicGeometry.NumericalDimension.CanonicalForms
 
 namespace OAI
 

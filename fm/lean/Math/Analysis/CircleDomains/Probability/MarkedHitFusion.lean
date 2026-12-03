@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.MarkedHitFusionLaw
-import analysis.circle_domains.probability.ContinuousLawMeasurable
-import analysis.circle_domains.modulus.MarkedConfigurationNorm
+import Analysis.CircleDomains.Probability.MarkedHitFusionLaw
+import Analysis.CircleDomains.Probability.ContinuousLawMeasurable
+import Analysis.CircleDomains.Modulus.MarkedConfigurationNorm
 
 namespace OAI
 

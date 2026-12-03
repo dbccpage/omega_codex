@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMNative
+import Computability.VPVNP.PrimedStackRAMNative
 
 /-!
 # Header preservation by the complete parser visit

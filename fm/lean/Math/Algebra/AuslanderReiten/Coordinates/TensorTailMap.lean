@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.coordinates.TensorHighLift
-import algebra.auslander_reiten.cones.TwoConeTailRestriction
+import Algebra.AuslanderReiten.Coordinates.TensorHighLift
+import Algebra.AuslanderReiten.Cones.TwoConeTailRestriction
 
 namespace OAI
 

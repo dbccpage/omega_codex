@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedStripSizes
+import Hierarchy.ProbeFixedStripSizes
 
 namespace OAI
 /-! # Fixed strip copy masses and the word bounds of purchased socket walks -/

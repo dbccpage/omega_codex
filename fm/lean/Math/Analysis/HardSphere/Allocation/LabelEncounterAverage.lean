@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalCodedMoment
+import Analysis.HardSphere.Allocation.PhysicalCodedMoment
 
 namespace OAI
 

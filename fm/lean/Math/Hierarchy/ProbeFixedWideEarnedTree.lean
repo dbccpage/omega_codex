@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireEarnedTreeMeasure
-import hierarchy.ProbeFixedWideBallotMenu
-import hierarchy.ProbeFixedBroadcastDate
-import hierarchy.ProbeFixedForestCheckout
+import Hierarchy.TaggedWireEarnedTreeMeasure
+import Hierarchy.ProbeFixedWideBallotMenu
+import Hierarchy.ProbeFixedBroadcastDate
+import Hierarchy.ProbeFixedForestCheckout
 
 namespace OAI
 /-! # Selector bits on the original two dated broadcast pages -/

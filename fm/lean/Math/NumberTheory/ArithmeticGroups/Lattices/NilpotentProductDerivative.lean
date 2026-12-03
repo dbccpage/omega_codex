@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.SubmoduleStrictDerivative
-import number_theory.arithmetic_groups.lattices.minkowski.LieLocalExponential
+import NumberTheory.ArithmeticGroups.Lattices.SubmoduleStrictDerivative
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieLocalExponential
 import Mathlib.LinearAlgebra.Projection
 
 /-! # Nilpotent Product Derivative -/

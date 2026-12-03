@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.Model
+import NumberTheory.Jacobsthal.Model
 
 namespace OAI
 

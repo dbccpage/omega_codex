@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.SincMaskMotion
-import analysis.lipschitz_hilbert.trees.SourceLabeledMotion
-import analysis.lipschitz_hilbert.packets.PlanarPacketScaling
+import Analysis.LipschitzHilbert.Fourier.SincMaskMotion
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMotion
+import Analysis.LipschitzHilbert.Packets.PlanarPacketScaling
 
 namespace OAI
 

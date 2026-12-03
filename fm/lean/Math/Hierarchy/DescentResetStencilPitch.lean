@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStencilText
+import Hierarchy.DescentResetStencilText
 
 namespace OAI
 /-! # One numerical reset pitch fits the selected Walsh word and all dated lookup tables -/

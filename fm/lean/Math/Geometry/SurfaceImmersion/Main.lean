@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ConditionalMain
-import geometry.surface_immersion.whitney.WhitneySurfaceImmersion
+import Geometry.SurfaceImmersion.Geometry.ConditionalMain
+import Geometry.SurfaceImmersion.Whitney.WhitneySurfaceImmersion
 
 namespace OAI
 

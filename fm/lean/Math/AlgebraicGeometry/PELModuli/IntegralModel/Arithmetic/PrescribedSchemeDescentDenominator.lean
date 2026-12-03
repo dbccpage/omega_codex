@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.FamilyComplexCover
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.RelationAffineCoverSpecialization
-import algebraic_geometry.pel_moduli.integral_model.ChangedDescentAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.FamilyComplexCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.RelationAffineCoverSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.ChangedDescentAffineCover
 
 /-! # Prescribed Scheme Descent Denominator -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.LabelRelabel
-import group_theory.simple_amenable.configurations.CellFunctor
-import group_theory.simple_amenable.simplicial.CellMonoidal
+import GroupTheory.SimpleAmenable.Homology.LabelRelabel
+import GroupTheory.SimpleAmenable.Configurations.CellFunctor
+import GroupTheory.SimpleAmenable.Simplicial.CellMonoidal
 
 namespace OAI
 

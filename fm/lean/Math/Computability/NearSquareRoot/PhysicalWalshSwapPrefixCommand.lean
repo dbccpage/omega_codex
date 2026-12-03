@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSwapPrefix
-import computability.near_square_root.PhysicalWalshParamLiterals
+import Computability.NearSquareRoot.PhysicalWalshSwapPrefix
+import Computability.NearSquareRoot.PhysicalWalshParamLiterals
 
 /-! # Effective prefix extension and truncation for a Walsh lane
 

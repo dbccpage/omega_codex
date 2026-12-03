@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeightedSobolevIntegralLower
+import Geometry.RCD.Sobolev.WeightedSobolevIntegralLower
 
 namespace OAI
 

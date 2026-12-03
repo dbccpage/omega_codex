@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineFixedBlockMap
+import Combinatorics.IndependentSets.Machines.MachineFixedBlockMap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualProjectiveDensity
-import analysis.affine_bernstein.ProjectiveInverseWeight
+import Analysis.AffineBernstein.ActualProjectiveDensity
+import Analysis.AffineBernstein.ProjectiveInverseWeight
 
 namespace OAI
 

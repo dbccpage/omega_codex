@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NormalBandExponent
-import number_theory.totient_asymptotic.SmallIntervalPart
+import NumberTheory.TotientAsymptotic.NormalBandExponent
+import NumberTheory.TotientAsymptotic.SmallIntervalPart
 
 namespace OAI
 

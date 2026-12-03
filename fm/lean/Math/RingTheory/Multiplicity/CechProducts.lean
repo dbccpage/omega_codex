@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.CechExact
+import RingTheory.Multiplicity.CechExact
 
 namespace OAI
 

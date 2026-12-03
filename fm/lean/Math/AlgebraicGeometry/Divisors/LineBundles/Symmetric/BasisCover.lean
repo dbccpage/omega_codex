@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.DegreeOneCover
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.DegreeOneCover
 import Mathlib.LinearAlgebra.Basis.Basic
 
 /-! # Basis Cover -/

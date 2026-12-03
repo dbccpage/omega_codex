@@ -2,9 +2,9 @@ import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.pcp.InitialGraphLemmas
-import computability.unique_games.pcp.PoweringLabelsLemmas
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
+import Computability.UniqueGames.PCP.InitialGraphLemmas
+import Computability.UniqueGames.PCP.PoweringLabelsLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
 
 namespace OAI
 

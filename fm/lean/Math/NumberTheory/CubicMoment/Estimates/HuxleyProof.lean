@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HuxleyResiduePoints
+import NumberTheory.CubicMoment.Estimates.HuxleyResiduePoints
 
 namespace OAI
 

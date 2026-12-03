@@ -1,5 +1,5 @@
-import geometry.rcd.metric.RecenterApproximation
-import geometry.rcd.harmonic.TransformedColumns
+import Geometry.RCD.Metric.RecenterApproximation
+import Geometry.RCD.Harmonic.TransformedColumns
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.HaarMixedCenter
-import combinatorics.progressions.probability.ProductCoefficientSiteLaw
+import Combinatorics.Progressions.Estimates.HaarMixedCenter
+import Combinatorics.Progressions.Probability.ProductCoefficientSiteLaw
 
 namespace OAI
 

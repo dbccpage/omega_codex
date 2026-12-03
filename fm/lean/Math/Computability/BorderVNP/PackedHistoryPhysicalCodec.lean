@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryEquiv
-import computability.border_vnp.PackedBankProfiles
-import computability.border_vnp.ShortenPhysicalTree
+import Computability.BorderVNP.PackedHistoryEquiv
+import Computability.BorderVNP.PackedBankProfiles
+import Computability.BorderVNP.ShortenPhysicalTree
 
 /-! # Fixed public words for the measured physical shortening steps
 

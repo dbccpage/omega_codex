@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.FiniteMatchedField
-import analysis.circle_domains.rigidity.AxialLineDifferentiation
-import analysis.circle_domains.rigidity.SmoothMatchedScalar
+import Analysis.CircleDomains.Rigidity.FiniteMatchedField
+import Analysis.CircleDomains.Rigidity.AxialLineDifferentiation
+import Analysis.CircleDomains.Rigidity.SmoothMatchedScalar
 
 namespace OAI
 

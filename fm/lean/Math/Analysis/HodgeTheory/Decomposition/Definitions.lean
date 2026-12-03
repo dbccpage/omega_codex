@@ -1,5 +1,5 @@
-import algebraic_geometry.betti.ProjectivePresentationComparison
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
+import AlgebraicGeometry.Betti.ProjectivePresentationComparison
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
 import Mathlib.Algebra.DirectSum.Module
 
 /-! # Definitions -/

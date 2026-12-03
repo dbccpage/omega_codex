@@ -1,5 +1,5 @@
-import analysis.pde.concentration.cylinder.Calculus
-import analysis.pde.concentration.IntervalAverage
+import Analysis.PDE.Concentration.Cylinder.Calculus
+import Analysis.PDE.Concentration.IntervalAverage
 
 namespace OAI.Analysis.PDE.Concentration
 

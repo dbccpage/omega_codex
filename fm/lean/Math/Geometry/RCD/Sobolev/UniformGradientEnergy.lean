@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.UniformEnergyDensity
-import geometry.rcd.sobolev.GradientEnergyFromDensity
+import Geometry.RCD.Sobolev.UniformEnergyDensity
+import Geometry.RCD.Sobolev.GradientEnergyFromDensity
 
 namespace OAI
 

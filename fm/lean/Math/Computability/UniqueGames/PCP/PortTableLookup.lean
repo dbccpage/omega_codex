@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.CloudRoundingLemmas
+import Computability.UniqueGames.PCP.CloudRoundingLemmas
 
 namespace OAI
 

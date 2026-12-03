@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.smooth.ConormalDerivationLift
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ConormalDerivationLift
 
 /-! # Conormal Projective -/
 

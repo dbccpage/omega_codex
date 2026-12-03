@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.RationalBallNeighborhood
-import algebraic_geometry.abelian_moduli.reference_family.ClearedLatticeIsogenies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RationalBallNeighborhood
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ClearedLatticeIsogenies
 
 /-! # Prime Ball Lattice Isogenies -/
 

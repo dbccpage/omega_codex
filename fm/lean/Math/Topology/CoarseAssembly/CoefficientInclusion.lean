@@ -1,6 +1,6 @@
-import topology.coarse_assembly.CoefficientIsometry
-import topology.coarse_assembly.AmpleRipsFamily
-import topology.coarse_assembly.RipsInclusionNaturality
+import Topology.CoarseAssembly.CoefficientIsometry
+import Topology.CoarseAssembly.AmpleRipsFamily
+import Topology.CoarseAssembly.RipsInclusionNaturality
 
 namespace OAI
 

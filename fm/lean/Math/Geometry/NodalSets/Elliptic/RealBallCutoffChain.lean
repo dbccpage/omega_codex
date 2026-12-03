@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CommonLocalExtension
-import geometry.nodal_sets.elliptic.RealInteriorJetEstimate
+import Geometry.NodalSets.Elliptic.CommonLocalExtension
+import Geometry.NodalSets.Elliptic.RealInteriorJetEstimate
 
 namespace OAI
 

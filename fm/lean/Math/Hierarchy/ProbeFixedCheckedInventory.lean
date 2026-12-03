@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProbeFixedTerminalStock
-import hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProbeFixedTerminalStock
+import Hierarchy.ProtocolRAMCalendarVerdict
 
 namespace OAI
 /-! # Stock and dated price words survive the terminal write to the verdict cell -/

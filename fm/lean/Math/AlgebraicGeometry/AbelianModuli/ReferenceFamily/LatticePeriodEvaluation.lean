@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.SingularPeriodEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularPeriodEquiv
 import Mathlib.Algebra.Module.LinearMap.Rat
 import Mathlib.LinearAlgebra.Dual.Defs
 

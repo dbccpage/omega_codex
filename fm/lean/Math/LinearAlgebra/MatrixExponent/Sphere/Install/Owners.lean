@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.sphere.plant.Decoded
-import linear_algebra.matrix_exponent.sphere.footprint.Load
-import linear_algebra.matrix_exponent.sphere.private.Install
-import linear_algebra.matrix_exponent.sphere.surface.Pull
-import linear_algebra.matrix_exponent.sphere.Seam
-import linear_algebra.matrix_exponent.transcript.route.Restore
-import linear_algebra.matrix_exponent.packing.Frame
+import LinearAlgebra.MatrixExponent.Sphere.Plant.Decoded
+import LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
+import LinearAlgebra.MatrixExponent.Sphere.Private.Install
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+import LinearAlgebra.MatrixExponent.Sphere.Seam
+import LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+import LinearAlgebra.MatrixExponent.Packing.Frame
 
 /-!
 # One cell with station and seam marks

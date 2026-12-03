@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPublishSpace
-import computability.border_vnp.PackedTerminalSignedHosts
-import computability.border_vnp.PackedFrozenTapedInstallation
+import Computability.BorderVNP.DiagonalCalendarPublishSpace
+import Computability.BorderVNP.PackedTerminalSignedHosts
+import Computability.BorderVNP.PackedFrozenTapedInstallation
 
 /-! # The placement bounds on the publisher's actual attached terminal hosts -/
 

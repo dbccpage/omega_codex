@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ConcreteRationalCoefficientCochains
-import algebraic_geometry.complex_multiplication.SingularDualMap
+import AlgebraicGeometry.ComplexMultiplication.ConcreteRationalCoefficientCochains
+import AlgebraicGeometry.ComplexMultiplication.SingularDualMap
 
 /-! # Concrete Rational Naturality -/
 

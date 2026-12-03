@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LowCommonRow
-import number_theory.cubic_moment.estimates.LowCommonScale
-import number_theory.cubic_moment.estimates.HeightGramContinuity
+import NumberTheory.CubicMoment.Estimates.LowCommonRow
+import NumberTheory.CubicMoment.Estimates.LowCommonScale
+import NumberTheory.CubicMoment.Estimates.HeightGramContinuity
 
 namespace OAI
 noncomputable section

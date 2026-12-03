@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.potential.LightPoint
-import analysis.matrix_signing.realization.NaturalRealization
-import analysis.matrix_signing.realization.ScalarRealization
-import combinatorics.thin_trees.ShortcutDuality
+import Analysis.MatrixSigning.Potential.LightPoint
+import Analysis.MatrixSigning.Realization.NaturalRealization
+import Analysis.MatrixSigning.Realization.ScalarRealization
+import Combinatorics.ThinTrees.ShortcutDuality
 
 namespace OAI
 

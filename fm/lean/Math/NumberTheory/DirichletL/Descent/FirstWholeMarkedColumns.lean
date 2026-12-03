@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstMarkedZero
+import NumberTheory.DirichletL.Descent.FirstMarkedZero
 
 namespace OAI
 

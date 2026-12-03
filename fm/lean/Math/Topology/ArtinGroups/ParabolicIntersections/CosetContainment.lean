@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.Basic
-import topology.artin_groups.harmonic.Coset
+import Topology.ArtinGroups.ParabolicIntersections.Basic
+import Topology.ArtinGroups.Harmonic.Coset
 
 namespace OAI
 

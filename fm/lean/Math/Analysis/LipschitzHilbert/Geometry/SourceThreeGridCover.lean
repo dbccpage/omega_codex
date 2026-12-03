@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineNesting
+import Analysis.LipschitzHilbert.Fourier.DyadicLineNesting
 
 namespace OAI
 

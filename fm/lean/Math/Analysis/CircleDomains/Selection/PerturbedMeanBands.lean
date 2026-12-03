@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MappedMeanBands
-import analysis.circle_domains.sobolev.CircleSmoothingBands
+import Analysis.CircleDomains.Selection.MappedMeanBands
+import Analysis.CircleDomains.Sobolev.CircleSmoothingBands
 
 namespace OAI
 

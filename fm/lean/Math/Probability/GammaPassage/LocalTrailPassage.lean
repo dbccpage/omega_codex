@@ -1,4 +1,4 @@
-import probability.gamma_passage.LocalTrailCandidates
+import Probability.GammaPassage.LocalTrailCandidates
 
 namespace OAI
 

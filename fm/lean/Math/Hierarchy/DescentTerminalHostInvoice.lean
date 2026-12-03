@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentCalendarNumbers
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import representation_theory.saxl.CyclicTensor
+import RepresentationTheory.Saxl.CyclicTensor
 
 namespace OAI
 

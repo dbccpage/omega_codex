@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplatePrimeRowUnits
+import NumberTheory.Ostmann.Characters.TemplatePrimeRowUnits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.PrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.PrimeEuler
 import Mathlib.RingTheory.KrullDimension.Regular
 
 /-! # Isolated Parameter Dimension -/

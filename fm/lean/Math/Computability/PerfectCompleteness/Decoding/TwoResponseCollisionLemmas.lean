@@ -5,8 +5,8 @@ import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
-import computability.unique_games.foundations.KernelSampling
-import computability.unique_games.foundations.ValueLemmas
+import Computability.UniqueGames.Foundations.KernelSampling
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

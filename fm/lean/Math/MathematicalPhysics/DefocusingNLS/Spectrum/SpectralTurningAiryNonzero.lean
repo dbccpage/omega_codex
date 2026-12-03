@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningOutgoingFlux
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningOutgoingAiry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningOutgoingFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningOutgoingAiry
 
 namespace OAI
 

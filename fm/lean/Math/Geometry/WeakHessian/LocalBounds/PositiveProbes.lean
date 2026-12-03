@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.DensityMeasure
+import Geometry.WeakHessian.Transport.DensityMeasure
 
 namespace OAI
 

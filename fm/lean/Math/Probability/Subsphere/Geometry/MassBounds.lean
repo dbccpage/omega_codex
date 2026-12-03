@@ -1,6 +1,6 @@
 import Mathlib
-import probability.subsphere.kernels.Precision
-import probability.subsphere.geometry.Integration
+import Probability.Subsphere.Kernels.Precision
+import Probability.Subsphere.Geometry.Integration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.LoopOscillationMinimum
+import Analysis.CircleDomains.Modulus.LoopOscillationMinimum
 import Mathlib.Topology.Order.DenselyOrdered
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.JointWeierstrassPreparation
+import AlgebraicGeometry.Comparison.Betti.JointWeierstrassPreparation
 import Mathlib.Analysis.Analytic.IsolatedZeros
 
 /-! # Distinguished Preparation -/

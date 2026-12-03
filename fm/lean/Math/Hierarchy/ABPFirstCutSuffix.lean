@@ -1,4 +1,4 @@
-import hierarchy.ABPFirstCutStep
+import Hierarchy.ABPFirstCutStep
 
 namespace OAI
 /-! # Multilinear suffix coefficients of an affine branching program

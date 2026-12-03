@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.ModuleGenerators
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ModuleGenerators
 
 /-! # Shift Equiv -/
 

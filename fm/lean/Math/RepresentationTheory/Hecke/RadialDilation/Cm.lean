@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import representation_theory.hecke.radial_dilation.Prerequisites
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import RepresentationTheory.Hecke.RadialDilation.Prerequisites
 
 /-! # Cm -/
 

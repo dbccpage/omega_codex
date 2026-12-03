@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PicardPolarizationComparison
-import algebraic_geometry.abelian_moduli.reference_family.PoincarePeriodPairing
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PicardPolarizationComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincarePeriodPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodMaps
 
 /-! # To Polarized Form -/
 

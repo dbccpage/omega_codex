@@ -1,4 +1,4 @@
-import probability.sat_variance.OccupationBounds
+import Probability.SATVariance.OccupationBounds
 
 namespace OAI
 

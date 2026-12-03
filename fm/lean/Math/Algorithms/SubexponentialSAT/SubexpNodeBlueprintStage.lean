@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeBasisStage
-import algorithms.subexponential_sat.SubexpNodeBankStage
-import algorithms.subexponential_sat.SubexpNodeOriginStage
-import algorithms.subexponential_sat.SubexpFactorPacketProgram
-import algorithms.subexponential_sat.SubexpRawTemplateProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeBasisStage
+import Algorithms.SubexponentialSAT.SubexpNodeBankStage
+import Algorithms.SubexponentialSAT.SubexpNodeOriginStage
+import Algorithms.SubexponentialSAT.SubexpFactorPacketProgram
+import Algorithms.SubexponentialSAT.SubexpRawTemplateProgram
 
 namespace OAI.Algorithms
 

@@ -1,9 +1,9 @@
-import computability.near_square_root.SynchronizedPermutationDirectoryHeaders
-import computability.near_square_root.SynchronizedBlockPermutationTable
-import computability.near_square_root.SynchronizedRoutingBenes
-import computability.near_square_root.FixedLayerTickets
-import computability.near_square_root.PrecisionSlotSchedule
-import computability.near_square_root.CRTTableInputRows
+import Computability.NearSquareRoot.SynchronizedPermutationDirectoryHeaders
+import Computability.NearSquareRoot.SynchronizedBlockPermutationTable
+import Computability.NearSquareRoot.SynchronizedRoutingBenes
+import Computability.NearSquareRoot.FixedLayerTickets
+import Computability.NearSquareRoot.PrecisionSlotSchedule
+import Computability.NearSquareRoot.CRTTableInputRows
 
 /-! # Generating the complete block permutation directory of a directed row -/
 

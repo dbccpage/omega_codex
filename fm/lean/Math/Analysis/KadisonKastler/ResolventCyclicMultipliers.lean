@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ResolventCyclicModel
-import analysis.kadison_kastler.RegularCoreFields
+import Analysis.KadisonKastler.ResolventCyclicModel
+import Analysis.KadisonKastler.RegularCoreFields
 
 namespace OAI
 

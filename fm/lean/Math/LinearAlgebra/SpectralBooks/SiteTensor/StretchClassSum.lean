@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.ClassComparison
-import linear_algebra.spectral_books.BookRaw
-import linear_algebra.spectral_books.TrivialSlots
+import LinearAlgebra.SpectralBooks.ClassComparison
+import LinearAlgebra.SpectralBooks.BookRaw
+import LinearAlgebra.SpectralBooks.TrivialSlots
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # Applying a coefficient sum estimate to a sum of restriction classes

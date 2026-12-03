@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.CoefficientJet
-import analysis.pde.dirichlet.fourth.FieldBackground
+import Analysis.PDE.Dirichlet.Fourth.CoefficientJet
+import Analysis.PDE.Dirichlet.Fourth.FieldBackground
 
 noncomputable section
 open scoped Matrix.Norms.Elementwise

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.SyntaxProgram
+import Computability.MultitapeWeakETH.SyntaxProgram
 
 /-! # Computing the next equality-wire address by a bounded-key scan -/
 

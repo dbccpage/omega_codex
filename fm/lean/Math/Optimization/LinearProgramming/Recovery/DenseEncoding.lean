@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformTable
-import optimization.linear_programming.geometry.GramEncoding
+import Optimization.LinearProgramming.Geometry.UniformTable
+import Optimization.LinearProgramming.Geometry.GramEncoding
 
 /-! Read a rectangular scalar tape through its canonical dense encoding. -/
 namespace OAI

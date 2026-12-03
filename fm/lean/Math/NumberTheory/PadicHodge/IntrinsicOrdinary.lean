@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Specialized
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Polynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Specialized
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Polynomial
 
 /-! # Intrinsic Ordinary -/
 

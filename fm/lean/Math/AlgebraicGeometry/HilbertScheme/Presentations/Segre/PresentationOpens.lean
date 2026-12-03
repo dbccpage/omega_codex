@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.segre.CoefficientLift
-import algebraic_geometry.hilbert_scheme.presentations.segre.OpenRatioSections
-import algebraic_geometry.hilbert_scheme.presentations.projective.ReindexOpens
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.CoefficientLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.OpenRatioSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ReindexOpens
 
 /-! # Presentation Opens -/
 

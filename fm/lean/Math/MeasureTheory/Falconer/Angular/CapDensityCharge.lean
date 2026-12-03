@@ -1,6 +1,6 @@
-import measure_theory.falconer.measures.MultiscaleDensityPruning
-import measure_theory.falconer.measures.DensityCellCharge
-import measure_theory.falconer.radial.RadialCapTube
+import MeasureTheory.Falconer.Measures.MultiscaleDensityPruning
+import MeasureTheory.Falconer.Measures.DensityCellCharge
+import MeasureTheory.Falconer.Radial.RadialCapTube
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormalTwoStateIntertwining
-import analysis.kadison_kastler.ModularSpectralConstruction
+import Analysis.KadisonKastler.NormalTwoStateIntertwining
+import Analysis.KadisonKastler.ModularSpectralConstruction
 
 namespace OAI
 

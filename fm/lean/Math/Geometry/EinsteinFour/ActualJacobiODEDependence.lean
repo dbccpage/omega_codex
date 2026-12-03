@@ -1,4 +1,4 @@
-import geometry.einstein_four.ActualJacobiODEMatrix
+import Geometry.EinsteinFour.ActualJacobiODEMatrix
 
 namespace OAI
 

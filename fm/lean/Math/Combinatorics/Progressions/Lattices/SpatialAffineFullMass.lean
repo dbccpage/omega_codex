@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PreparedLayerFreezing
-import combinatorics.progressions.estimates.VectorRealSubstitutionBound
-import combinatorics.progressions.polynomial.PreparedPolynomialPullback
+import Combinatorics.Progressions.Estimates.PreparedLayerFreezing
+import Combinatorics.Progressions.Estimates.VectorRealSubstitutionBound
+import Combinatorics.Progressions.Polynomial.PreparedPolynomialPullback
 
 namespace OAI
 

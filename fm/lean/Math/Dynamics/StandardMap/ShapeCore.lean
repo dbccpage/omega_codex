@@ -1,4 +1,4 @@
-import dynamics.standard_map.ShapeComponents
+import Dynamics.StandardMap.ShapeComponents
 
 namespace OAI
 

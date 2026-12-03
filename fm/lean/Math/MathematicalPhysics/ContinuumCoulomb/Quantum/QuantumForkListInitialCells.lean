@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListCellLocality
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListCellLocality
 
 namespace OAI
 

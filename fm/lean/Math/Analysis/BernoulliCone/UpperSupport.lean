@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.CylindricalCalculus
+import Analysis.BernoulliCone.CylindricalCalculus
 
 namespace OAI
 

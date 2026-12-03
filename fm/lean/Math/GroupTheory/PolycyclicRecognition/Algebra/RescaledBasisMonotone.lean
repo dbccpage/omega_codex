@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCoordinates
-import group_theory.polycyclic_recognition.analysis.PolynomialBoxAbsorption
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialBoxAbsorption
 
 namespace OAI
 

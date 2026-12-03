@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldPairingError
-import probability.invariant_ising.fields.FieldBounds
+import Probability.InvariantIsing.Fields.FieldPairingError
+import Probability.InvariantIsing.Fields.FieldBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateMaskPeriod
-import hierarchy.DescentResetStemProjectExprTariff
+import Hierarchy.DescentPrivateMaskPeriod
+import Hierarchy.DescentResetStemProjectExprTariff
 
 namespace OAI
 /-! # Cost of the emitted private mask program and its three projected fields -/

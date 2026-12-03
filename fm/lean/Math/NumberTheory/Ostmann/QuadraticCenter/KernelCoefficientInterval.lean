@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.KernelCoefficientLower
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientLower
 
 namespace OAI
 

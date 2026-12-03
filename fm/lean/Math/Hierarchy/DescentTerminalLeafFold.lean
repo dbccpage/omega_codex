@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalShelfControl
-import hierarchy.DescentTerminalLeafDigits
-import hierarchy.DescentTerminalHeaderScatterRAM
-import hierarchy.ProtocolRAMWeightedScatter
+import Hierarchy.DescentTerminalShelfControl
+import Hierarchy.DescentTerminalLeafDigits
+import Hierarchy.DescentTerminalHeaderScatterRAM
+import Hierarchy.ProtocolRAMWeightedScatter
 
 namespace OAI
 /-! # Native sparse add-and-decode of the real chronological leaf events -/

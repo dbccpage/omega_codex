@@ -1,4 +1,4 @@
-import geometry.polar_products.RegularizedMaximum
+import Geometry.PolarProducts.RegularizedMaximum
 
 namespace OAI
 

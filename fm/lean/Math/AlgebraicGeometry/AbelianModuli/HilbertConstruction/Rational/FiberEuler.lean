@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.FiberIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.FiberEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.FiberIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.FiberEuler
 
 /-! # Fiber Euler -/
 

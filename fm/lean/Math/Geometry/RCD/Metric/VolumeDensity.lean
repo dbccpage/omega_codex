@@ -1,6 +1,6 @@
-import analysis.rcd_heat.VolumeComparison2
-import geometry.rcd.metric.VolumeRigidityInput
-import geometry.rcd.metric.ComparisonModel
+import Analysis.RCDHeat.VolumeComparison2
+import Geometry.RCD.Metric.VolumeRigidityInput
+import Geometry.RCD.Metric.ComparisonModel
 
 namespace OAI
 

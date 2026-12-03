@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialDifferentiateIntegral
-import mathematical_physics.defocusing_nls.profile.RadialGreenOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDifferentiateIntegral
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGreenOperator
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

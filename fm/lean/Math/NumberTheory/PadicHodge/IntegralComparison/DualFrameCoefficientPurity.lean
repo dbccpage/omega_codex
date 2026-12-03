@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.quotient.CoefficientEvaluation
-import number_theory.padic_hodge.integral_comparison.finite.DualFrame
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.CoefficientEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Finite.DualFrame
 
 /-! # Dual Frame Coefficient Purity -/
 

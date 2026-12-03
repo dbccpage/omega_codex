@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedModel
 import Mathlib.Data.List.NodupEquivFin
 
 namespace OAI

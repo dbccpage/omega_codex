@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.ReplacementAssembly
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
 
 /-! # Removing the padded exterior indices after tree replacement
 

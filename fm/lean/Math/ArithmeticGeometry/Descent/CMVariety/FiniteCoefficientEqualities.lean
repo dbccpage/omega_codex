@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.FiniteCoefficientFst
+import ArithmeticGeometry.Descent.CMVariety.FiniteCoefficientFst
 
 /-! # Finite Coefficient Equalities -/
 

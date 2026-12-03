@@ -1,4 +1,4 @@
-import probability.gaussian_regression.Success
+import Probability.GaussianRegression.Success
 
 namespace OAI
 

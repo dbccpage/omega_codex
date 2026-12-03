@@ -1,4 +1,4 @@
-import analysis.allen_cahn.DyadicDerivatives
+import Analysis.AllenCahn.DyadicDerivatives
 
 namespace OAI
 

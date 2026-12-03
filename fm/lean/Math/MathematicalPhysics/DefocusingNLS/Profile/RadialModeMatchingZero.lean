@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularMode
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchingIntersection
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularMode
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchingIntersection
 
 namespace OAI
 

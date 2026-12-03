@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TwoRatioScalingWords
+import Analysis.KadisonKastler.TwoRatioScalingWords
 import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
 
 namespace OAI

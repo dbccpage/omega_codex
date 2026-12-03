@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.OverCoordinateBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.AffineGrassmannian
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.OverCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.AffineGrassmannian
 
 /-! # Family Coordinate Kernel -/
 

@@ -1,18 +1,18 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.ProjectiveCartier
-import algebraic_geometry.seshadri.intersection.FiniteLineEuler
-import algebraic_geometry.seshadri.nodal.NodalDivisorDegree
-import algebraic_geometry.seshadri.nodal.NodalIdealEuler
-import algebraic_geometry.seshadri.projective.QuarticDivision
-import algebraic_geometry.seshadri.intersection.CurveSectionDegree
-import algebraic_geometry.seshadri.sheaves.ClosedPushforwardExact
-import algebraic_geometry.seshadri.cohomology.CycleStructures
-import algebraic_geometry.seshadri.intersection.ArbitraryCartierEuler
-import algebraic_geometry.seshadri.sheaves.BaseChangeNatural
-import algebraic_geometry.seshadri.interpolation.SurfaceQuadrilateral
-import algebraic_geometry.seshadri.geometry.AmplePowers
-import algebraic_geometry.seshadri.blowup.BoundaryNef
-import algebraic_geometry.seshadri.interpolation.SeshadriUpper
+import AlgebraicGeometry.Seshadri.Projective.ProjectiveCartier
+import AlgebraicGeometry.Seshadri.Intersection.FiniteLineEuler
+import AlgebraicGeometry.Seshadri.Nodal.NodalDivisorDegree
+import AlgebraicGeometry.Seshadri.Nodal.NodalIdealEuler
+import AlgebraicGeometry.Seshadri.Projective.QuarticDivision
+import AlgebraicGeometry.Seshadri.Intersection.CurveSectionDegree
+import AlgebraicGeometry.Seshadri.Sheaves.ClosedPushforwardExact
+import AlgebraicGeometry.Seshadri.Cohomology.CycleStructures
+import AlgebraicGeometry.Seshadri.Intersection.ArbitraryCartierEuler
+import AlgebraicGeometry.Seshadri.Sheaves.BaseChangeNatural
+import AlgebraicGeometry.Seshadri.Interpolation.SurfaceQuadrilateral
+import AlgebraicGeometry.Seshadri.Geometry.AmplePowers
+import AlgebraicGeometry.Seshadri.Blowup.BoundaryNef
+import AlgebraicGeometry.Seshadri.Interpolation.SeshadriUpper
 
 namespace OAI
 

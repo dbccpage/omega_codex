@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreMassFamily
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreMassFamily
 
 namespace OAI
 

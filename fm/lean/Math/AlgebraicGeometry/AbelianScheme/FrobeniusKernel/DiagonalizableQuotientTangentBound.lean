@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HopfMap
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HopfSubquotientCharacterBound
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DiagonalizableSubquotientLieBound
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HopfMap
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HopfSubquotientCharacterBound
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DiagonalizableSubquotientLieBound
 
 /-! # Diagonalizable Quotient Tangent Bound -/
 

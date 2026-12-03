@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.SmallBoxAffinity
+import Combinatorics.ProgressionColoring.SmallBoxAffinity
 
 namespace OAI
 

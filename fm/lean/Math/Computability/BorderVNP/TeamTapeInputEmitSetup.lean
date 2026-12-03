@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeInputEmit
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.BorderVNP.TeamTapeInputEmit
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Initializing the team record-buffer stacks from the processor's public fields
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.SequentialModuleDifference
+import NumberTheory.PadicHodge.IntegralComparison.SequentialModuleDifference
 import Mathlib
 
 /-! # Inverse Difference -/

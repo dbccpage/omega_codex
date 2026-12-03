@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSuffixData
-import hierarchy.DescentTerminalMaskedRAM
-import hierarchy.DescentTerminalStableSortRAM
+import Hierarchy.DescentTerminalSuffixData
+import Hierarchy.DescentTerminalMaskedRAM
+import Hierarchy.DescentTerminalStableSortRAM
 
 namespace OAI
 /-! # Memory bounds for the physical terminal suffix -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.DualFrameTransition
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneTransitions
-import algebraic_geometry.sheaf_cohomology.projective.IntrinsicHyperplaneFrameEquality
+import AlgebraicGeometry.SheafCohomology.Projective.DualFrameTransition
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneTransitions
+import AlgebraicGeometry.SheafCohomology.Projective.IntrinsicHyperplaneFrameEquality
 
 /-! # Hyperplane Frame Transition -/
 

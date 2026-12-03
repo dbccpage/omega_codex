@@ -1,11 +1,11 @@
-import mathematical_physics.transonic.certificates.Window48
-import mathematical_physics.transonic.certificates.Window49
-import mathematical_physics.transonic.certificates.Window50
-import mathematical_physics.transonic.certificates.Window51
-import mathematical_physics.transonic.certificates.Window52
-import mathematical_physics.transonic.certificates.Window53
-import mathematical_physics.transonic.certificates.Window54
-import mathematical_physics.transonic.certificates.Window55
+import MathematicalPhysics.Transonic.Certificates.Window48
+import MathematicalPhysics.Transonic.Certificates.Window49
+import MathematicalPhysics.Transonic.Certificates.Window50
+import MathematicalPhysics.Transonic.Certificates.Window51
+import MathematicalPhysics.Transonic.Certificates.Window52
+import MathematicalPhysics.Transonic.Certificates.Window53
+import MathematicalPhysics.Transonic.Certificates.Window54
+import MathematicalPhysics.Transonic.Certificates.Window55
 
 namespace OAI
 

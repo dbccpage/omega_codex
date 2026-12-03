@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarSamplingLimit
-import probability.sle.stochastic.PlanarDomainStops
+import Probability.SLE.Stochastic.PlanarSamplingLimit
+import Probability.SLE.Stochastic.PlanarDomainStops
 
 namespace OAI
 

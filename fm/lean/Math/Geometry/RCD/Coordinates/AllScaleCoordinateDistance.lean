@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedHausdorffImage
+import Geometry.RCD.Coordinates.NormalizedHausdorffImage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.lookup.Defs
+import LinearAlgebra.MatrixExponent.Lookup.Defs
 
 /-!
 # Binary counts

@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.StationaryScaleFactor2
-import measure_theory.falconer_completion.sphere.SphereCutoffB
+import MeasureTheory.FalconerCompletion.Estimates.StationaryScaleFactor2
+import MeasureTheory.FalconerCompletion.Sphere.SphereCutoffB
 
 namespace OAI
 

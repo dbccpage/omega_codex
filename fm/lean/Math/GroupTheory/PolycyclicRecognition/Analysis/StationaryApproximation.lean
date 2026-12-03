@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.StationaryCentered
+import GroupTheory.PolycyclicRecognition.Analysis.StationaryCentered
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

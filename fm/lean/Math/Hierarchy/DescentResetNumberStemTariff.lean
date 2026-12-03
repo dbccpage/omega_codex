@@ -1,4 +1,4 @@
-import hierarchy.DescentResetNumberStem
+import Hierarchy.DescentResetNumberStem
 
 namespace OAI
 /-! # Program size and runtime of the six measured stem operands and both installed laws -/

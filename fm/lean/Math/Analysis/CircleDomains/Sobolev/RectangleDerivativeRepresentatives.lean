@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.MeasurableLineDerivatives
+import Analysis.CircleDomains.Sobolev.MeasurableLineDerivatives
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import Mathlib.MeasureTheory.Measure.Prod

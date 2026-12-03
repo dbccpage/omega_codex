@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.AdaptivePivotCoefficients
-import number_theory.ostmann.arithmetic.CompensatedPivotPrecision
+import NumberTheory.Ostmann.Construction.AdaptivePivotCoefficients
+import NumberTheory.Ostmann.Arithmetic.CompensatedPivotPrecision
 
 namespace OAI
 

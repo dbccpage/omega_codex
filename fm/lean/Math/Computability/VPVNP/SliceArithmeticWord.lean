@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWordISAStage
+import Computability.VPVNP.RAMTapeWordISAStage
 import Mathlib.Data.Nat.Log
 
 /-!

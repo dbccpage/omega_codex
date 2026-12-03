@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.ReplacementCellPotential
-import combinatorics.progressions.fixed_density.Conclusions
-import combinatorics.progressions.fixed_density.CountExtraction
-import combinatorics.progressions.fixed_density.ShortInterval
+import Combinatorics.Progressions.Dynamics.ReplacementCellPotential
+import Combinatorics.Progressions.FixedDensity.Conclusions
+import Combinatorics.Progressions.FixedDensity.CountExtraction
+import Combinatorics.Progressions.FixedDensity.ShortInterval
 
 namespace OAI
 

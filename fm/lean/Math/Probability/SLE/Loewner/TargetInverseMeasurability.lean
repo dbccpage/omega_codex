@@ -1,4 +1,4 @@
-import probability.sle.angle.TargetFlowInjectivity
+import Probability.SLE.Angle.TargetFlowInjectivity
 
 namespace OAI
 

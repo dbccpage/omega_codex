@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledUniformPreliminary
-import hierarchy.DescentProfiledOrdinaryUniformRaster
-import hierarchy.DescentProfiledUniformSignedGuard
-import hierarchy.DescentRegisteredSignedBeforeFull
+import Hierarchy.DescentProfiledUniformPreliminary
+import Hierarchy.DescentProfiledOrdinaryUniformRaster
+import Hierarchy.DescentProfiledUniformSignedGuard
+import Hierarchy.DescentRegisteredSignedBeforeFull
 
 namespace OAI
 /-! One address exponent controls both the advancing floor and the actual

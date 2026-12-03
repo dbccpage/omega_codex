@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundaryErgodicReduction
-import analysis.kadison_kastler.TraceUnitaryIsomorphism
+import Analysis.KadisonKastler.BoundaryErgodicReduction
+import Analysis.KadisonKastler.TraceUnitaryIsomorphism
 
 namespace OAI
 

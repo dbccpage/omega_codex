@@ -1,8 +1,8 @@
-import hierarchy.CorrectionRetained
-import hierarchy.Catalyst
-import hierarchy.SparseCorrection
-import hierarchy.CorrectionWiring
-import hierarchy.CorrectionMask
+import Hierarchy.CorrectionRetained
+import Hierarchy.Catalyst
+import Hierarchy.SparseCorrection
+import Hierarchy.CorrectionWiring
+import Hierarchy.CorrectionMask
 
 namespace OAI
 /-! # Trivalent assembly of sparse exact corrections

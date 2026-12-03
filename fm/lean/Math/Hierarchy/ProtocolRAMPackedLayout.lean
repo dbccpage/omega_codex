@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPackedRanked
-import hierarchy.ProtocolRAMPackedBias
+import Hierarchy.ProtocolRAMPackedRanked
+import Hierarchy.ProtocolRAMPackedBias
 
 namespace OAI
 /-! # Flat workspace of the translated group-counter and rank passes -/

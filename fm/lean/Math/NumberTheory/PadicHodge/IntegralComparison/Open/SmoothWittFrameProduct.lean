@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.open.SmoothWittFrame
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameProduct
-import number_theory.padic_hodge.integral_comparison.crystalline.MonomorphismProducts
-import number_theory.padic_hodge.integral_comparison.free.DividedFlatness
+import NumberTheory.PadicHodge.IntegralComparison.Open.SmoothWittFrame
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.MonomorphismProducts
+import NumberTheory.PadicHodge.IntegralComparison.Free.DividedFlatness
 
 /-! # Smooth Witt Frame Product -/
 

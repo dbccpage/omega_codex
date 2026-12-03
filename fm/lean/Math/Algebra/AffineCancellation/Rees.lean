@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.Cylinder
-import algebra.affine_cancellation.Dimension
+import Algebra.AffineCancellation.Cylinder
+import Algebra.AffineCancellation.Dimension
 
 namespace OAI
 

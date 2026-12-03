@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import number_theory.ostmann.characters.FinitePoissonTransform
+import NumberTheory.Ostmann.Characters.FinitePoissonTransform
 
 namespace OAI
 

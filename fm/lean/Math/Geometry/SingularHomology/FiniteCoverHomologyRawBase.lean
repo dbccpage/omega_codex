@@ -1,5 +1,5 @@
-import geometry.singular_homology.FiniteCoverHomology
-import dynamics.entropy_counterexample.RawBaseGoodCover
+import Geometry.SingularHomology.FiniteCoverHomology
+import Dynamics.EntropyCounterexample.RawBaseGoodCover
 
 namespace OAI
 

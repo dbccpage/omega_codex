@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.SetDensities
-import geometry.weak_hessian.heat_flow.CompactHeatPairing
-import geometry.weak_hessian.curvature.Doubling
+import Geometry.WeakHessian.LocalBounds.SetDensities
+import Geometry.WeakHessian.HeatFlow.CompactHeatPairing
+import Geometry.WeakHessian.Curvature.Doubling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.ProjectiveComplex
-import number_theory.padic_hodge.geometric_comparison.Betti
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.ProjectiveComplex
+import NumberTheory.PadicHodge.GeometricComparison.Betti
 
 /-! # Projective Complex Naturality -/
 

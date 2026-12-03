@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.FrameSections
+import NumberTheory.PiExponent.Approximation.FrameSections
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPrefixFinishRun
-import computability.border_vnp.DiagonalGuardedReportTransport
-import computability.border_vnp.DiagonalReceivedReportLayoutCast
-import computability.border_vnp.CubePhysicalReceivedReportReaders
+import Computability.BorderVNP.DiagonalPrefixFinishRun
+import Computability.BorderVNP.DiagonalGuardedReportTransport
+import Computability.BorderVNP.DiagonalReceivedReportLayoutCast
+import Computability.BorderVNP.CubePhysicalReceivedReportReaders
 
 /-! # All subtotal proposals on the same routed positive assignment -/
 

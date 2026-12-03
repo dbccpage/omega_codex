@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.ConditionalHessianLaw
-import probability.sk_gap.localization.ScalarEmpirical
-import probability.sk_gap.gaussian.ScalarGaussianReductionAlgebra
+import Probability.SKGap.Localization.ConditionalHessianLaw
+import Probability.SKGap.Localization.ScalarEmpirical
+import Probability.SKGap.Gaussian.ScalarGaussianReductionAlgebra
 
 namespace OAI
 

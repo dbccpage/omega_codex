@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteConsistencyInterior
-import computability.border_vnp.TeamSiteConsistencyHandoff
-import computability.border_vnp.TeamSiteChunkJoint
+import Computability.BorderVNP.TeamSiteConsistencyInterior
+import Computability.BorderVNP.TeamSiteConsistencyHandoff
+import Computability.BorderVNP.TeamSiteChunkJoint
 
 /-! # Actual finite processor histories and transmitted interior bits
 

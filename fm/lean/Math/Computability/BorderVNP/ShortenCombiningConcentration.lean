@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenCombiningStep
-import computability.border_vnp.ShortenEpochSewnConcentration
+import Computability.BorderVNP.ShortenCombiningStep
+import Computability.BorderVNP.ShortenEpochSewnConcentration
 
 /-!
 # Concentration of the sorted and sewn output

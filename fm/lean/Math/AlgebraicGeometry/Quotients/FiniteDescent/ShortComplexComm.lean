@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ShortComplexOf
-import algebraic_geometry.quotients.finite_descent.CompletionCokernelEq
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexOf
+import AlgebraicGeometry.Quotients.FiniteDescent.CompletionCokernelEq
 
 /-! # Short Complex Comm -/
 

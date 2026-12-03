@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.MarkedVariance
-import probability.perceptron.cavity.BulkEmpiricalLimit
+import Probability.Perceptron.Variational.MarkedVariance
+import Probability.Perceptron.Cavity.BulkEmpiricalLimit
 
 namespace OAI
 

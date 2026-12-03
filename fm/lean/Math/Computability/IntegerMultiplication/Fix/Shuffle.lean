@@ -1,5 +1,5 @@
-import computability.integer_multiplication.fix.Roster
-import computability.integer_multiplication.code.Binary
+import Computability.IntegerMultiplication.Fix.Roster
+import Computability.IntegerMultiplication.Code.Binary
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.heilbronn_triangle.PrimitiveVector
+import Geometry.HeilbronnTriangle.PrimitiveVector
 
 namespace OAI
 

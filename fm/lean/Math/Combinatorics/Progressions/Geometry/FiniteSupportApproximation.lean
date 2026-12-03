@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.FiniteDensityMassBound
+import Combinatorics.Progressions.Probability.FiniteDensityMassBound
 
 namespace OAI
 

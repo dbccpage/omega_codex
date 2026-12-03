@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalProbabilityGammaBound
+import Geometry.RCD.Sobolev.LocalProbabilityGammaBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.OperatorProperties
-import analysis.irrational_rotation.analysis.ClosedRangeTransport
-import analysis.irrational_rotation.operators.AffiliatedTransport
+import Analysis.IrrationalRotation.Model.OperatorProperties
+import Analysis.IrrationalRotation.Analysis.ClosedRangeTransport
+import Analysis.IrrationalRotation.Operators.AffiliatedTransport
 
 namespace OAI
 

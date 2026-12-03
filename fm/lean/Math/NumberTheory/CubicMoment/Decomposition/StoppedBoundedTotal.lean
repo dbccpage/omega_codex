@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedBoundedAnnulus
-import number_theory.cubic_moment.decomposition.StoppedBoundedTail
-import number_theory.cubic_moment.estimates.CoprimePoissonSeries
+import NumberTheory.CubicMoment.Decomposition.StoppedBoundedAnnulus
+import NumberTheory.CubicMoment.Decomposition.StoppedBoundedTail
+import NumberTheory.CubicMoment.Estimates.CoprimePoissonSeries
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import hierarchy.DescentRegisteredPositivePitch
-import hierarchy.DescentNamedPrimitiveCharge
-import hierarchy.DescentNamedOrdinaryEntryRoom
-import hierarchy.DescentRegisteredSignedSpace
-import hierarchy.DescentNamedMaterialRoom
-import hierarchy.DescentRegisteredOrdinaryPeerRoom
-import hierarchy.DescentNamedOrdinaryExecution
+import Hierarchy.DescentRegisteredPositivePitch
+import Hierarchy.DescentNamedPrimitiveCharge
+import Hierarchy.DescentNamedOrdinaryEntryRoom
+import Hierarchy.DescentRegisteredSignedSpace
+import Hierarchy.DescentNamedMaterialRoom
+import Hierarchy.DescentRegisteredOrdinaryPeerRoom
+import Hierarchy.DescentNamedOrdinaryExecution
 
 namespace OAI
 /-! # The native banks used by the selected ordinary transition -/

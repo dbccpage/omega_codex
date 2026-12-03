@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfileLiveEnergy
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileLiveEnergy
 
 namespace OAI
 

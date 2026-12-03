@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.ReferenceRobustOriginal
-import number_theory.dirichlet_l.energy.ReferenceScalarReserve
-import number_theory.dirichlet_l.energy.ReferenceProfileBudget
+import NumberTheory.DirichletL.Energy.ReferenceRobustOriginal
+import NumberTheory.DirichletL.Energy.ReferenceScalarReserve
+import NumberTheory.DirichletL.Energy.ReferenceProfileBudget
 
 namespace OAI
 

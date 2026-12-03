@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSAnalyticFrequencyShift
+import Computability.MaxCut.Games.KMSAnalyticFrequencyShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.AffineVanishing
+import AlgebraicGeometry.Seshadri.Cohomology.AffineVanishing
 
 namespace OAI
 

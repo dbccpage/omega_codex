@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.Action
-import representation_theory.theta.geometric.torus.AbelianModel
-import representation_theory.theta.geometric.AlgebraicAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Action
+import RepresentationTheory.Theta.Geometric.Torus.AbelianModel
+import RepresentationTheory.Theta.Geometric.AlgebraicAction
 
 /-! # Algebraization -/
 

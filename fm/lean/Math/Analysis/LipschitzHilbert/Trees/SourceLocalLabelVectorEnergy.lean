@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLocalLabelEnergy
-import analysis.lipschitz_hilbert.estimates.PlanarFixedScaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLocalLabelEnergy
+import Analysis.LipschitzHilbert.Estimates.PlanarFixedScaleEnergy
 
 namespace OAI
 

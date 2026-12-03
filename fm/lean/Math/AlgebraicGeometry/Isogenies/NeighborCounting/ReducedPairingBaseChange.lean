@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.PairingIntrinsicValues
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.PolarizationPointBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicWeilBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeFlip
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.PairingIntrinsicValues
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.PolarizationPointBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicWeilBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeFlip
 
 /-! # Reduced Pairing Base Change -/
 

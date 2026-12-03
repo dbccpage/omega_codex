@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProjectionExceptional
-import measure_theory.falconer.geometry.ConditionalProjectionBuffer
+import MeasureTheory.Falconer.Geometry.ProjectionExceptional
+import MeasureTheory.Falconer.Geometry.ConditionalProjectionBuffer
 
 namespace OAI
 

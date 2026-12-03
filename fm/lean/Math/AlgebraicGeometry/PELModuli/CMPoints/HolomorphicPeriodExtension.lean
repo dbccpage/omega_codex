@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.PeriodContinuation
+import ArithmeticGeometry.Descent.CMVariety.PeriodContinuation
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.Add

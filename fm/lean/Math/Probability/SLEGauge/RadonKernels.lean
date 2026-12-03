@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.MassVersionsCore
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.MassVersionsCore
 
 namespace OAI
 

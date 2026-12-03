@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.RelativeStructureSections
-import algebraic_geometry.formal_geometry.completion.QuotientPushoutLinear
+import AlgebraicGeometry.FormalGeometry.Completion.RelativeStructureSections
+import AlgebraicGeometry.FormalGeometry.Completion.QuotientPushoutLinear
 
 /-! # Chart Modules -/
 

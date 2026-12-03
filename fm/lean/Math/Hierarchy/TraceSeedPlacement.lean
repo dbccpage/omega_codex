@@ -1,6 +1,6 @@
-import hierarchy.TraceSeedWriter
-import hierarchy.TraceIterationPlacement
-import three_flat.diagonal.SeedDirectoryWords
+import Hierarchy.TraceSeedWriter
+import Hierarchy.TraceIterationPlacement
+import ThreeFlat.Diagonal.SeedDirectoryWords
 
 namespace OAI
 /-! # Initial graph, widths and public directory at the mounted trace addresses -/

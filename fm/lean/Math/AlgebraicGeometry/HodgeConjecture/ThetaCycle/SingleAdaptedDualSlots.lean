@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceHalfDetAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.Slots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceHalfDetAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Slots
 
 /-! # Single Adapted Dual Slots -/
 

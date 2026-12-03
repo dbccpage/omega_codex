@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidResidentGeometry
-import hierarchy.DescentIssuedDonorChart
+import Hierarchy.DescentPaidResidentGeometry
+import Hierarchy.DescentIssuedDonorChart
 
 namespace OAI
 /-! # Charged particles follow the actual destination of each normalized row -/

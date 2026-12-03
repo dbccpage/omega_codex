@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPAngularTransform
+import Probability.InvariantIsing.Gaussian.MPAngularTransform
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 
 namespace OAI

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.sphere.waves.Window
-import linear_algebra.matrix_exponent.sphere.print.children.Correct
-import linear_algebra.matrix_exponent.sphere.print.Presentation
-import linear_algebra.matrix_exponent.sphere.print.children.Traces
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Window
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Correct
+import LinearAlgebra.MatrixExponent.Sphere.Print.Presentation
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Traces
 
 /-!
 # Reading a short neighbor address from colors

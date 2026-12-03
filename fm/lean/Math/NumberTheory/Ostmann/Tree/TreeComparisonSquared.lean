@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.CoupledDiagramCorrelation
-import number_theory.ostmann.tree.DensityL2
-import number_theory.ostmann.tree.TreeProjectionBound
+import NumberTheory.Ostmann.Tree.CoupledDiagramCorrelation
+import NumberTheory.Ostmann.Tree.DensityL2
+import NumberTheory.Ostmann.Tree.TreeProjectionBound
 
 namespace OAI
 

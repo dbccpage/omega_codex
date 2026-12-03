@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactifiedDiskRay
+import Analysis.CircleDomains.Topology.CompactifiedDiskRay
 
 namespace OAI
 

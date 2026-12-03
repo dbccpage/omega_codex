@@ -1,5 +1,5 @@
-import analysis.markov_type.FinitelyRepresentable
-import analysis.markov_type.ScalarUltralimit
+import Analysis.MarkovType.FinitelyRepresentable
+import Analysis.MarkovType.ScalarUltralimit
 import Mathlib.LinearAlgebra.Span.Defs
 
 namespace OAI

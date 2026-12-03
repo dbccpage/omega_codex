@@ -1,6 +1,6 @@
-import computability.integer_multiplication.code.Pace
-import computability.integer_multiplication.code.Padding
-import computability.near_square_root.CoprimeBox
+import Computability.IntegerMultiplication.Code.Pace
+import Computability.IntegerMultiplication.Code.Padding
+import Computability.NearSquareRoot.CoprimeBox
 
 /-! # Polynomial-time bounded search for coprime axes on the P192 stack compiler
 

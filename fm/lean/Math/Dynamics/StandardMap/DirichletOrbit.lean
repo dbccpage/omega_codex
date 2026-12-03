@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeNonlinear
+import Dynamics.StandardMap.BridgeNonlinear
 
 namespace OAI
 

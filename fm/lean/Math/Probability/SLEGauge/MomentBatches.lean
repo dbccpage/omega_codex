@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.GaugeBounds
-import probability.sle_gauge.RadiusComparison
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.GaugeBounds
+import Probability.SLEGauge.RadiusComparison
 
 namespace OAI
 

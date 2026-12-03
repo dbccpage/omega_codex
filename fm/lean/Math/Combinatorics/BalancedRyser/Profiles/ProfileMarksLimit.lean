@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.profiles.ProfileGridFiniteIdentity
-import combinatorics.balanced_ryser.profiles.ProfileScheduledApproximation
-import combinatorics.balanced_ryser.profiles.ProfileScheduledMargin
+import Combinatorics.BalancedRyser.Profiles.ProfileGridFiniteIdentity
+import Combinatorics.BalancedRyser.Profiles.ProfileScheduledApproximation
+import Combinatorics.BalancedRyser.Profiles.ProfileScheduledMargin
 
 namespace OAI
 

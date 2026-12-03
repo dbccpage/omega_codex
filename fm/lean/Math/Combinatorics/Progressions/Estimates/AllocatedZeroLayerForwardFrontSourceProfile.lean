@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.PreparedFiniteForwardActualNativeBudget
-import combinatorics.progressions.dynamics.PreparedFiniteForwardFrontProfileBudget
-import combinatorics.progressions.polynomial.AllocatedNestedDegreeInduction
+import Combinatorics.Progressions.Dynamics.PreparedFiniteForwardActualNativeBudget
+import Combinatorics.Progressions.Dynamics.PreparedFiniteForwardFrontProfileBudget
+import Combinatorics.Progressions.Polynomial.AllocatedNestedDegreeInduction
 
 namespace OAI
 

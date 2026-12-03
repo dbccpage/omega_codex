@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.Phase
+import Geometry.NearbyLagrangian.Phase
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactPlanarProcessor
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedPlanarProgram
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPerturbations
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactPlanarProcessor
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedPlanarProgram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPerturbations
 
 namespace OAI
 

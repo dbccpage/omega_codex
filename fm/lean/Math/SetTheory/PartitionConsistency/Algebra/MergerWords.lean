@@ -1,8 +1,8 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.DiagramOrder
-import set_theory.partition_consistency.forcing.Diagrams
-import set_theory.partition_consistency.algebra.Placements
-import set_theory.partition_consistency.algebra.PlacementExtensions
+import SetTheory.PartitionConsistency.Algebra.DiagramOrder
+import SetTheory.PartitionConsistency.Forcing.Diagrams
+import SetTheory.PartitionConsistency.Algebra.Placements
+import SetTheory.PartitionConsistency.Algebra.PlacementExtensions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalMultiplyProducts
+import Analysis.MatrixSigning.Arithmetic.RationalMultiplyProducts
 
 namespace OAI
 

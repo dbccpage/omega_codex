@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstRowGeometry
+import NumberTheory.DirichletL.Descent.FirstRowGeometry
 
 namespace OAI
 

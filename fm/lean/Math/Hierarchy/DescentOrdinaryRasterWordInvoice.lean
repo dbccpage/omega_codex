@@ -1,5 +1,5 @@
-import hierarchy.DescentRasterPlaneWordTariff
-import hierarchy.DescentOrdinaryRasterPrice
+import Hierarchy.DescentRasterPlaneWordTariff
+import Hierarchy.DescentOrdinaryRasterPrice
 
 namespace OAI
 /-! # Padded old-to-new return of the paid and actor quantities -/

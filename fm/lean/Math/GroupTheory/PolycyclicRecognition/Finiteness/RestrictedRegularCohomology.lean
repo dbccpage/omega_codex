@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RestrictedRegular
-import group_theory.polycyclic_recognition.finiteness.InductionCochains
+import GroupTheory.PolycyclicRecognition.Algebra.RestrictedRegular
+import GroupTheory.PolycyclicRecognition.Finiteness.InductionCochains
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitDecisionDNF
+import NumberTheory.TwoPoint.Circuits.CircuitDecisionDNF
 
 namespace OAI
 

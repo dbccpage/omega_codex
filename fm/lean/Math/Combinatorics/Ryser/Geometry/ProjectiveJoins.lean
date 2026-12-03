@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.AffineJoins
+import Combinatorics.Ryser.Geometry.AffineJoins
 
 namespace OAI
 

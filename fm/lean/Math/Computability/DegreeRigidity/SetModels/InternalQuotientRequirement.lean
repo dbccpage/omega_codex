@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalQuotientLifting
-import computability.degree_rigidity.cohen_forcing.CheckedForcingRelation
+import Computability.DegreeRigidity.SetModels.InternalQuotientLifting
+import Computability.DegreeRigidity.CohenForcing.CheckedForcingRelation
 
 namespace OAI
 

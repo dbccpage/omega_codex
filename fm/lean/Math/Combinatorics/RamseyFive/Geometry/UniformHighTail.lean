@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.entropy.High
-import combinatorics.ramsey_five.probability.UniformTails
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Entropy.High
+import Combinatorics.RamseyFive.Probability.UniformTails
 
 namespace OAI
 

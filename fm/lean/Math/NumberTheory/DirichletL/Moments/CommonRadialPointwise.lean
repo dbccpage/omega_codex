@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.CommonRadialSource
-import number_theory.dirichlet_l.moments.CommonRadialCost
-import number_theory.dirichlet_l.moments.RadialPointwiseUniform
+import NumberTheory.DirichletL.Moments.CommonRadialSource
+import NumberTheory.DirichletL.Moments.CommonRadialCost
+import NumberTheory.DirichletL.Moments.RadialPointwiseUniform
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeSparseComponents
-import combinatorics.matching_count.machines.TreeLabelTable
-import combinatorics.matching_count.graphs.TreeSwitchValid
+import Combinatorics.MatchingCount.Tapes.TreeSparseComponents
+import Combinatorics.MatchingCount.Machines.TreeLabelTable
+import Combinatorics.MatchingCount.Graphs.TreeSwitchValid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Models
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FramedOrdinary
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Models
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FramedOrdinary
 
 /-! # Prime -/
 

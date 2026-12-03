@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.TreeAvoidingGraph
-import topology.artin_groups.parabolic_intersections.TreeTripod
-import topology.artin_groups.parabolic_intersections.GraphWalkLevels
+import Topology.ArtinGroups.ParabolicIntersections.TreeAvoidingGraph
+import Topology.ArtinGroups.ParabolicIntersections.TreeTripod
+import Topology.ArtinGroups.ParabolicIntersections.GraphWalkLevels
 
 namespace OAI
 

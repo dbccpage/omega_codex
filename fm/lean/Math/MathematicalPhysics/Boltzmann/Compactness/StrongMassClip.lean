@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.PairwiseSubsequenceCauchy
-import mathematical_physics.boltzmann.compactness.StrongPairMoment
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.compactness.WeakL1ToWeakStar
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Branching.PairwiseSubsequenceCauchy
+import MathematicalPhysics.Boltzmann.Compactness.StrongPairMoment
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1ToWeakStar
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 import Mathlib.Algebra.Order.Group.MinMax
 import Mathlib.MeasureTheory.Function.L1Space.AEEqFun
 import Mathlib.MeasureTheory.Measure.Continuity

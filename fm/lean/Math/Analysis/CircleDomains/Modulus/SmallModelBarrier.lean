@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ModelPairBarrierEnergy
+import Analysis.CircleDomains.Sobolev.ModelPairBarrierEnergy
 
 namespace OAI
 

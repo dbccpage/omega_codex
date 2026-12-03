@@ -1,4 +1,4 @@
-import probability.directional_walk.ShiftedBlocks
+import Probability.DirectionalWalk.ShiftedBlocks
 
 namespace OAI
 

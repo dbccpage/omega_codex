@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevDuhamelIntegral
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevDuhamelIntegral
 
 namespace OAI
 

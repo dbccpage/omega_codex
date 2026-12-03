@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.GraphTorsionSectionDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.LineBundleEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.GraphTorsionSectionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.LineBundleEvaluation
 
 /-! # Torsion Section Evaluation Injection -/
 

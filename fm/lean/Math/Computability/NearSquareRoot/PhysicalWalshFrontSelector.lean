@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorInteriorHeader
-import computability.near_square_root.PhysicalWalshXorThreshold
+import Computability.NearSquareRoot.PhysicalWalshXorInteriorHeader
+import Computability.NearSquareRoot.PhysicalWalshXorThreshold
 
 /-! # Computing the interior XOR branch from the compact descriptor -/
 

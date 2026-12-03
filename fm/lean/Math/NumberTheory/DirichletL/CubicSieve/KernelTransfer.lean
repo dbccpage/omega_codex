@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.FullNorm
-import number_theory.dirichlet_l.cubic_sieve.PairPoisson
+import NumberTheory.DirichletL.CubicSieve.FullNorm
+import NumberTheory.DirichletL.CubicSieve.PairPoisson
 
 namespace OAI
 

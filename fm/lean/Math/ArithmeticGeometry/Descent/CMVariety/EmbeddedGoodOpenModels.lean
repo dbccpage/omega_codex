@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.GoodOpenCoefficientModels
-import arithmetic_geometry.descent.cm_variety.EmbeddedCoefficientEnlargement
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Isomorphisms
+import ArithmeticGeometry.Descent.CMVariety.GoodOpenCoefficientModels
+import ArithmeticGeometry.Descent.CMVariety.EmbeddedCoefficientEnlargement
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Isomorphisms
 
 /-! # Embedded Good Open Models -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.expanders.EqualityExpansion
-import combinatorics.k_median.expanders.ExpanderFamily
-import combinatorics.k_median.pcp.AlphabetReduction
+import Combinatorics.KMedian.Expanders.EqualityExpansion
+import Combinatorics.KMedian.Expanders.ExpanderFamily
+import Combinatorics.KMedian.PCP.AlphabetReduction
 
 namespace OAI
 

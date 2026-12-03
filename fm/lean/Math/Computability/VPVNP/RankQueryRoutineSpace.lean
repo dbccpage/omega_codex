@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryGramReadSpace
-import computability.vpvnp.EvaluatorRadixSpace
+import Computability.VPVNP.RankQueryGramReadSpace
+import Computability.VPVNP.EvaluatorRadixSpace
 
 /-! # Lifting a bounded local trace at a known call boundary -/
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.ContextWeightedEnumeration
-import combinatorics.contingency_tables.sampling.PhysicalPrefixEnergies
-import combinatorics.contingency_tables.transport.FiniteChoiceFibres
+import Combinatorics.ContingencyTables.Transport.ContextWeightedEnumeration
+import Combinatorics.ContingencyTables.Sampling.PhysicalPrefixEnergies
+import Combinatorics.ContingencyTables.Transport.FiniteChoiceFibres
 
 namespace OAI
 

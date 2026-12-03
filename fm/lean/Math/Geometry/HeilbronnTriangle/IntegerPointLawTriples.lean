@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.IntegerPointLaw
-import geometry.heilbronn_triangle.OrbitSampling
-import geometry.heilbronn_triangle.ProjectiveBadEvent
+import Geometry.HeilbronnTriangle.IntegerPointLaw
+import Geometry.HeilbronnTriangle.OrbitSampling
+import Geometry.HeilbronnTriangle.ProjectiveBadEvent
 
 namespace OAI
 

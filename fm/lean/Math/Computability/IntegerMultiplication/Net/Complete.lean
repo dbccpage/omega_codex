@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Tensor
+import Computability.IntegerMultiplication.Net.Tensor
 
 /-! Explicit completions to a coordinate chart. -/
 

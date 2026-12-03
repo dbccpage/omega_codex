@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
-import algebraic_topology.cohomology.singular.Augmentation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
+import AlgebraicTopology.Cohomology.Singular.Augmentation
 
 /-! # Rational Cochain Naturality -/
 

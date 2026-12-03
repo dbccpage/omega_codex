@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.FiniteConditioning
-import combinatorics.hadwiger_counterexample.MatrixRanks
-import combinatorics.hadwiger_counterexample.ExponentialRates
+import Combinatorics.HadwigerCounterexample.FiniteConditioning
+import Combinatorics.HadwigerCounterexample.MatrixRanks
+import Combinatorics.HadwigerCounterexample.ExponentialRates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import geometry.nodal_sets.elliptic.CorrugationCubePartition
-import geometry.nodal_sets.elliptic.RealScaledCubeIntegration
+import Geometry.NodalSets.Elliptic.CorrugationCubePartition
+import Geometry.NodalSets.Elliptic.RealScaledCubeIntegration
 
 namespace OAI
 

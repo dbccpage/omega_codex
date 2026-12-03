@@ -1,5 +1,5 @@
-import analysis.laughlin.operators.PhysicalPairKernel
-import analysis.laughlin.spin.Polynomial2
+import Analysis.Laughlin.Operators.PhysicalPairKernel
+import Analysis.Laughlin.Spin.Polynomial2
 
 namespace OAI
 

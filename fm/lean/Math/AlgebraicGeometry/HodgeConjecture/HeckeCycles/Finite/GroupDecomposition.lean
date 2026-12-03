@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.GroupRetraction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SplitGroupScheme
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenOrdinaryKernels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.GroupRetraction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SplitGroupScheme
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenOrdinaryKernels
 
 /-! # Group Decomposition -/
 

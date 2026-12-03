@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimePowerMoments
+import NumberTheory.CubicMoment.Estimates.PrimePowerMoments
 
 namespace OAI
 

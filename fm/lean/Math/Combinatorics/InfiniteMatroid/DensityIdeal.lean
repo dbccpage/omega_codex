@@ -1,6 +1,6 @@
-import combinatorics.infinite_matroid.OrdinalRank
-import combinatorics.infinite_matroid.Columns
-import combinatorics.infinite_matroid.LocalBases
+import Combinatorics.InfiniteMatroid.OrdinalRank
+import Combinatorics.InfiniteMatroid.Columns
+import Combinatorics.InfiniteMatroid.LocalBases
 
 namespace OAI
 

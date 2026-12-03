@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityUniformRemainder
-import probability.perceptron.cavity.CavitySphericalMoments
-import probability.perceptron.cavity.CavityShellPerturbation
+import Probability.Perceptron.Cavity.CavityUniformRemainder
+import Probability.Perceptron.Cavity.CavitySphericalMoments
+import Probability.Perceptron.Cavity.CavityShellPerturbation
 
 namespace OAI
 

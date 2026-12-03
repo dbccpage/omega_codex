@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralObservedComplexLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralObservedComplexLimit
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 

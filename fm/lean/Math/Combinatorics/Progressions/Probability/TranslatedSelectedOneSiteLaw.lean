@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.TranslatedSelectedNormalization
-import combinatorics.progressions.estimates.TranslatedSelectedOneSite
+import Combinatorics.Progressions.Estimates.TranslatedSelectedNormalization
+import Combinatorics.Progressions.Estimates.TranslatedSelectedOneSite
 
 namespace OAI
 

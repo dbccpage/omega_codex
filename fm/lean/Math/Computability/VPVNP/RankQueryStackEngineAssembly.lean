@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryStackScanSetup
-import computability.vpvnp.RankQueryStackStages
-import computability.vpvnp.RankQueryStackMultiplyAdd
+import Computability.VPVNP.RankQueryStackScanSetup
+import Computability.VPVNP.RankQueryStackStages
+import Computability.VPVNP.RankQueryStackMultiplyAdd
 
 /-!
 # Linking the Schur determinant callbacks

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.open.ChartEvaluation
+import AlgebraicGeometry.Comparison.Betti.Open.ChartEvaluation
 
 /-! # Filtration Step -/
 

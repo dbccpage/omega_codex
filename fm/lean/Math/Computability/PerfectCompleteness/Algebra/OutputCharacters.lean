@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Field
-import computability.perfect_completeness.foundations.DualQuotientRowsLemmas
+import Computability.PerfectCompleteness.Foundations.DualQuotientRowsLemmas
 
 namespace OAI
 

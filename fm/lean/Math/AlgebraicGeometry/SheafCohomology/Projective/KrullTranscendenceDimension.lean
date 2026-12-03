@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.NoetherNormalizationDimension
-import algebraic_geometry.foundations.scheme.TranscendenceDegreeTransfer
-import algebraic_geometry.foundations.scheme.TranscendenceDimension
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.SheafCohomology.Projective.NoetherNormalizationDimension
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDegreeTransfer
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDimension
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 
 /-! # Krull Transcendence Dimension -/
 

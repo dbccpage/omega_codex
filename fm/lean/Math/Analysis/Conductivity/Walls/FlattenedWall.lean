@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.walls.SimpleWallGraph
-import analysis.conductivity.variational.ParametricDiffeomorph
-import analysis.conductivity.variational.SmoothNormalizedEndFamily
+import Analysis.Conductivity.Walls.SimpleWallGraph
+import Analysis.Conductivity.Variational.ParametricDiffeomorph
+import Analysis.Conductivity.Variational.SmoothNormalizedEndFamily
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.PolynomialExponentialCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialExponentialCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSignedSeedDecay
-import computability.border_vnp.PackedSeedBoxRate
+import Computability.BorderVNP.PackedSignedSeedDecay
+import Computability.BorderVNP.PackedSeedBoxRate
 
 /-! # Actual padded original tapes on any batch meeting the parse volume
 

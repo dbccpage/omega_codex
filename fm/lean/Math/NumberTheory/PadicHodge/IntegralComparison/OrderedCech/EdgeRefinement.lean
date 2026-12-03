@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCechEdge
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechRefinement
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Refinement
 
 /-! # Edge Refinement -/
 

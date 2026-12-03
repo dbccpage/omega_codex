@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.RealLogDerivConductorCompletedLDivisorTsum
-import number_theory.siegel_zeros.structure.CharacterEstimates
+import NumberTheory.SiegelZeros.Characters.RealLogDerivConductorCompletedLDivisorTsum
+import NumberTheory.SiegelZeros.Structure.CharacterEstimates
 
 namespace OAI
 

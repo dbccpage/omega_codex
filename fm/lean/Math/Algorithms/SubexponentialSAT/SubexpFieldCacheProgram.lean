@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldCachePairLoop
-import algorithms.subexponential_sat.SubexpFieldCachePreparation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldCachePairLoop
+import Algorithms.SubexponentialSAT.SubexpFieldCachePreparation
 
 namespace OAI.Algorithms
 

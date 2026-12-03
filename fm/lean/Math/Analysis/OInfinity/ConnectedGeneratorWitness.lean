@@ -1,5 +1,5 @@
-import analysis.o_infinity.TailCancellationWitness
-import analysis.o_infinity.CentralBufferImage
+import Analysis.OInfinity.TailCancellationWitness
+import Analysis.OInfinity.CentralBufferImage
 
 namespace OAI
 

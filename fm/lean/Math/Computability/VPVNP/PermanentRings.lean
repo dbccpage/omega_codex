@@ -1,4 +1,4 @@
-import computability.vpvnp.PermanentCoefficient
+import Computability.VPVNP.PermanentCoefficient
 import Mathlib.Algebra.Group.Fin.Basic
 
 /-!

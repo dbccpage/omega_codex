@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.CoarsePathWords
-import group_theory.polycyclic_recognition.analysis.CoarsePathRadius
-import group_theory.polycyclic_recognition.analysis.CoarsePackingAsymptotics
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathWords
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathRadius
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePackingAsymptotics
 
 namespace OAI
 

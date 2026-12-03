@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalNodeChargeWork
-import three_flat.diagonal.NavigationCountedLoop
+import ThreeFlat.Diagonal.PhysicalNodeChargeWork
+import ThreeFlat.Diagonal.NavigationCountedLoop
 
 namespace OAI
 /-! # Native node-row publisher hardware independent of the physical bank addresses -/

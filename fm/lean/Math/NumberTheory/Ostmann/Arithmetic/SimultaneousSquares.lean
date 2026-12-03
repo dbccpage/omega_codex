@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.UniformGroupReduction
+import NumberTheory.Ostmann.Tree.UniformGroupReduction
 
 namespace OAI
 

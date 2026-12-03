@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmallBMellin
-import number_theory.cubic_moment.estimates.GramStructuredRows
-import number_theory.cubic_moment.angular.AngularAlgebra
+import NumberTheory.CubicMoment.Estimates.SmallBMellin
+import NumberTheory.CubicMoment.Estimates.GramStructuredRows
+import NumberTheory.CubicMoment.Angular.AngularAlgebra
 
 namespace OAI
 

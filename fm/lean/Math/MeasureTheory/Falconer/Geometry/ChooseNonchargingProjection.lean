@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.ProjectedHyperplaneNull
-import measure_theory.falconer.measures.ChooseProjectedFrostman
+import MeasureTheory.Falconer.Radial.ProjectedHyperplaneNull
+import MeasureTheory.Falconer.Measures.ChooseProjectedFrostman
 
 namespace OAI
 

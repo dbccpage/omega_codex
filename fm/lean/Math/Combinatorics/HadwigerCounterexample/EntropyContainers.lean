@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteEntropy
+import Combinatorics.HadwigerCounterexample.FiniteEntropy
 import Mathlib.Data.Finset.Card
 
 namespace OAI

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousAnnulusBounds
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousAnnulusBounds
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 namespace OAI

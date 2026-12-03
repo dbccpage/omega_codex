@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.FixedTerminalShearing
-import number_theory.duke_prime_degree.dynamics.TerminalGenericWindows
+import NumberTheory.DukePrimeDegree.Dynamics.FixedTerminalShearing
+import NumberTheory.DukePrimeDegree.Dynamics.TerminalGenericWindows
 
 namespace OAI
 

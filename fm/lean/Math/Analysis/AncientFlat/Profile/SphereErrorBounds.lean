@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.SphereJetBounds
+import Analysis.AncientFlat.Profile.SphereJetBounds
 
 namespace OAI
 noncomputable section

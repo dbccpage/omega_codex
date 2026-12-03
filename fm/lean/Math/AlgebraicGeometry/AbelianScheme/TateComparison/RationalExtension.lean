@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseRationalEnd
-import algebraic_geometry.abelian_scheme.tate_comparison.Cohomology
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseRationalEnd
+import AlgebraicGeometry.AbelianScheme.TateComparison.Cohomology
 
 /-! # Rational Extension -/
 

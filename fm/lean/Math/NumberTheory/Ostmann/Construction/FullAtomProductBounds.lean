@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentAtomProductBounds
+import NumberTheory.Ostmann.Construction.ConstituentAtomProductBounds
 
 namespace OAI
 

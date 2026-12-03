@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.StrictSupportExtension
+import Algebra.Finitistic.Bar.StrictSupportExtension
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 
 namespace OAI

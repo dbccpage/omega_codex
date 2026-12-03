@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.CStarRowSquare
-import analysis.kadison_similarity.derivation.HomPolarBound
+import Analysis.KadisonSimilarity.Derivation.CStarRowSquare
+import Analysis.KadisonSimilarity.Derivation.HomPolarBound
 
 namespace OAI
 

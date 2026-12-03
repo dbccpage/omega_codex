@@ -1,11 +1,11 @@
 import Mathlib.Algebra.Lie.Prod
-import combinatorics.progressions.geometry.SquarefreeAlgebraCoordinates
-import combinatorics.progressions.nilpotent.BCHConjugationLinear
-import combinatorics.progressions.nilpotent.SquarefreeSupportBracket
-import combinatorics.progressions.polynomial.AdaptedBinomialFactorization
-import combinatorics.progressions.polynomial.DegreeRankSunflower
-import combinatorics.progressions.polynomial.RealBlockPolynomialEval
-import combinatorics.progressions.polynomial.SquarefreeTotalDegree
+import Combinatorics.Progressions.Geometry.SquarefreeAlgebraCoordinates
+import Combinatorics.Progressions.Nilpotent.BCHConjugationLinear
+import Combinatorics.Progressions.Nilpotent.SquarefreeSupportBracket
+import Combinatorics.Progressions.Polynomial.AdaptedBinomialFactorization
+import Combinatorics.Progressions.Polynomial.DegreeRankSunflower
+import Combinatorics.Progressions.Polynomial.RealBlockPolynomialEval
+import Combinatorics.Progressions.Polynomial.SquarefreeTotalDegree
 
 namespace OAI
 

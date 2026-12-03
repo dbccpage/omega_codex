@@ -1,9 +1,9 @@
-import linear_algebra.matrix_multiplication.field_history.MaskCore
-import linear_algebra.matrix_multiplication.field_history.ChildLaws
-import linear_algebra.matrix_multiplication.field_history.Support
-import linear_algebra.matrix_multiplication.recovery.HistorySymmetry
-import linear_algebra.matrix_multiplication.recovery.InheritedMaskAction
-import linear_algebra.matrix_multiplication.recovery.InheritedMaskOrbitFilter
+import LinearAlgebra.MatrixMultiplication.FieldHistory.MaskCore
+import LinearAlgebra.MatrixMultiplication.FieldHistory.ChildLaws
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Support
+import LinearAlgebra.MatrixMultiplication.Recovery.HistorySymmetry
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMaskAction
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMaskOrbitFilter
 
 namespace OAI
 

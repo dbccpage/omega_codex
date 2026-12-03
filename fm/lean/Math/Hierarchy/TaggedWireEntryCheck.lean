@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireMatchingEntry
-import hierarchy.TaggedWireEquality
+import Hierarchy.TaggedWireMatchingEntry
+import Hierarchy.TaggedWireEquality
 
 namespace OAI
 /-! # Actual entry cells at the exposed payload and signed reserve ends -/

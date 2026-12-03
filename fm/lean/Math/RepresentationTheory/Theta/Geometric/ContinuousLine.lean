@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.SchemeLineCocycle
-import algebraic_geometry.hodge_conjecture.degree_two.CechPullbackF
+import RepresentationTheory.Theta.Geometric.SchemeLineCocycle
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CechPullbackF
 
 /-! # Continuous Line -/
 

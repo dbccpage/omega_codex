@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.ImmediateChildChartAssembly
-import analysis.riesz_rectifiability.restart.ActiveCellDeficitAssembly
+import Analysis.RieszRectifiability.Surfaces.ImmediateChildChartAssembly
+import Analysis.RieszRectifiability.Restart.ActiveCellDeficitAssembly
 
 namespace OAI
 

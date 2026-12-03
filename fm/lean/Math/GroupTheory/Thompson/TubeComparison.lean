@@ -1,5 +1,5 @@
-import group_theory.thompson.TubeRegularCurve
-import group_theory.thompson.TubeTangent
+import GroupTheory.Thompson.TubeRegularCurve
+import GroupTheory.Thompson.TubeTangent
 
 namespace OAI
 

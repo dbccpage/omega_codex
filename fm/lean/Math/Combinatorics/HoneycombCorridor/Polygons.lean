@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.Incidence
-import combinatorics.honeycomb_corridor.Curvature
+import Combinatorics.HoneycombCorridor.Incidence
+import Combinatorics.HoneycombCorridor.Curvature
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import geometry.nodal_sets.elliptic.SmoothBeamJet
+import Geometry.NodalSets.Elliptic.SmoothBeamJet
 
 namespace OAI
 

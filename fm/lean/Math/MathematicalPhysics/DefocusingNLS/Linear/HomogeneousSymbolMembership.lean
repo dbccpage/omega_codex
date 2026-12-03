@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDyadicPartition
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDyadicPartition
 
 namespace OAI
 

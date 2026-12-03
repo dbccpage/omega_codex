@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.repetition.ProfileCorrection
-import computability.vertex_cover.repetition.SelectedCommon
+import Computability.VertexCover.Repetition.ProfileCorrection
+import Computability.VertexCover.Repetition.SelectedCommon
 
 namespace OAI
 

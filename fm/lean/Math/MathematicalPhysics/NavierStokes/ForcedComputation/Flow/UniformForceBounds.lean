@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.UniformJetBounds
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGlobalBounds
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularForce
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneUnitImpulse
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.UniformJetBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGlobalBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularForce
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneUnitImpulse
 
 namespace OAI
 

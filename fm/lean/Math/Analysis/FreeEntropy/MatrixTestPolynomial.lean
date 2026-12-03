@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixFisherTest
+import Analysis.FreeEntropy.MatrixFisherTest
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedTaggedOperandPanels
-import hierarchy.DescentScheduledArchivePanels
-import hierarchy.DescentNamedPanelPublicCapacity
+import Hierarchy.DescentNamedTaggedOperandPanels
+import Hierarchy.DescentScheduledArchivePanels
+import Hierarchy.DescentNamedPanelPublicCapacity
 
 namespace OAI
 /-! # Seven attained reset fields after the registered predecessor and its own public menu -/

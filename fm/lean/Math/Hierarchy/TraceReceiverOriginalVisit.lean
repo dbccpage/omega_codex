@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverOriginalFrame
-import hierarchy.TraceReceiverWarmEntry
+import Hierarchy.TraceReceiverOriginalFrame
+import Hierarchy.TraceReceiverWarmEntry
 
 namespace OAI
 /-! # Genuine seed case of chronological cache dispatch on a registered receiver -/

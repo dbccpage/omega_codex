@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchStreamOrder
-import hierarchy.DescentOldOccurrenceRank
+import Hierarchy.DescentPackedMatchStreamOrder
+import Hierarchy.DescentOldOccurrenceRank
 
 namespace OAI
 /-! # Locate an original old occurrence by its strict three-field ordinal -/

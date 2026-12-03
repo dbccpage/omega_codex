@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.CoordinateSectionRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.CoordinateSectionRecovery
 
 /-! # Comparison Transport -/
 

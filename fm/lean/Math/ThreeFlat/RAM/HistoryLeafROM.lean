@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryLeafDispatch
-import three_flat.ram.TraceEndpointFixed
-import three_flat.ram.HeaderScan
+import ThreeFlat.RAM.HistoryLeafDispatch
+import ThreeFlat.RAM.TraceEndpointFixed
+import ThreeFlat.RAM.HeaderScan
 
 namespace OAI
 /-! # The concrete selected-leaf reader for all trace and motif leaves -/

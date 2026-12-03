@@ -1,9 +1,9 @@
-import geometry.nodal_sets.elliptic.RealConvolutionContraction
-import geometry.nodal_sets.elliptic.RealFiniteWordBounds
-import geometry.nodal_sets.elliptic.RealGlobalJetEmbedding
-import geometry.nodal_sets.elliptic.RealL2PointwiseLimit
-import geometry.nodal_sets.elliptic.RealSmoothLocalCompactness
-import geometry.nodal_sets.elliptic.RealWeakJetConvolution
+import Geometry.NodalSets.Elliptic.RealConvolutionContraction
+import Geometry.NodalSets.Elliptic.RealFiniteWordBounds
+import Geometry.NodalSets.Elliptic.RealGlobalJetEmbedding
+import Geometry.NodalSets.Elliptic.RealL2PointwiseLimit
+import Geometry.NodalSets.Elliptic.RealSmoothLocalCompactness
+import Geometry.NodalSets.Elliptic.RealWeakJetConvolution
 
 namespace OAI
 

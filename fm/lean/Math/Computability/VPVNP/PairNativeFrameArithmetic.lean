@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeFrameReads
-import computability.vpvnp.PrimedStackRAMNodeTable
+import Computability.VPVNP.PairNativeFrameReads
+import Computability.VPVNP.PrimedStackRAMNodeTable
 
 /-!
 # Word arithmetic for the terminal vertex's pair frame

@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.PrimitiveVector
-import combinatorics.progression_coloring.RationalReturn
+import Combinatorics.ProgressionColoring.PrimitiveVector
+import Combinatorics.ProgressionColoring.RationalReturn
 
 namespace OAI
 

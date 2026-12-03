@@ -1,6 +1,6 @@
-import hierarchy.DescentResetEdgeTape
-import hierarchy.DescentCommonHostSize
-import hierarchy.DescentRosterOrder
+import Hierarchy.DescentResetEdgeTape
+import Hierarchy.DescentCommonHostSize
+import Hierarchy.DescentRosterOrder
 
 namespace OAI
 /-! # Stable dense host IDs after a real reset

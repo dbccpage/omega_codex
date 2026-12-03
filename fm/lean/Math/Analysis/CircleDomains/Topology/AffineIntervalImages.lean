@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.AffinePathTime
+import Analysis.CircleDomains.Topology.AffinePathTime
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

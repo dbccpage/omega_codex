@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.kurosh.ScheduledLimit
+import RingTheory.Kurosh.ScheduledLimit
 
 namespace OAI
 

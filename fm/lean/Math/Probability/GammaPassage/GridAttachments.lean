@@ -1,6 +1,6 @@
-import probability.gamma_passage.CoordinateTails
-import probability.gamma_passage.GridIndependence
-import probability.gamma_passage.GridGeometry
+import Probability.GammaPassage.CoordinateTails
+import Probability.GammaPassage.GridIndependence
+import Probability.GammaPassage.GridGeometry
 
 namespace OAI
 

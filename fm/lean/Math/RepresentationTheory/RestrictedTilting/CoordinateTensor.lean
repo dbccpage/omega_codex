@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.PlaneMatrixTensor
+import RepresentationTheory.RestrictedTilting.PlaneMatrixTensor
 
 namespace OAI
 namespace FiberFunctorProof

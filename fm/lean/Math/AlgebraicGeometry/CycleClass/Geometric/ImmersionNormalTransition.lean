@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalFin
-import algebraic_geometry.cycle_class.geometric.RationalNormalSliceAction
-import algebraic_geometry.complex_points.analytic.NormalPairTransition
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalFin
+import AlgebraicGeometry.CycleClass.Geometric.RationalNormalSliceAction
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairTransition
 
 /-! # Immersion Normal Transition -/
 

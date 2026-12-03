@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.OpenArch
+import Analysis.LienardCycles.OpenArch
 
 namespace OAI
 

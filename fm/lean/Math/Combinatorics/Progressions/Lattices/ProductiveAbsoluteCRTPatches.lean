@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.ToLin
-import combinatorics.progressions.polynomial.AbsoluteCRTPolynomialPatch
+import Combinatorics.Progressions.Polynomial.AbsoluteCRTPolynomialPatch
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import hierarchy.DescentNamedResetRootPagesFit
-import hierarchy.DescentNamedStemNumberFit
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentResetOriginalNumberRoom
-import hierarchy.DescentNamedOriginalScalarFit
-import hierarchy.DescentPhysicalTrunkRoom
-import hierarchy.DescentResetPublicCuts
+import Hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentNamedStemNumberFit
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentResetOriginalNumberRoom
+import Hierarchy.DescentNamedOriginalScalarFit
+import Hierarchy.DescentPhysicalTrunkRoom
+import Hierarchy.DescentResetPublicCuts
 
 namespace OAI
 /-! Bounds for each measured original-parent operand on the calendar reset. -/

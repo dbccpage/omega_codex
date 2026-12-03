@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundedSphereHomotopy
+import Analysis.CircleDomains.Topology.BoundedSphereHomotopy
 
 namespace OAI
 

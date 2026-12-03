@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.NestedMatrixAmplification
+import Analysis.BoundedHochschild.NestedMatrixAmplification
 
 namespace OAI
 

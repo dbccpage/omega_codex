@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.DyadicRecurrence
-import number_theory.cubic_gram.FullCubeExtraction
+import NumberTheory.CubicGram.DyadicRecurrence
+import NumberTheory.CubicGram.FullCubeExtraction
 
 namespace OAI
 

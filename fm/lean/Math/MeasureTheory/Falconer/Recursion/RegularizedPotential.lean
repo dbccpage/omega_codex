@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.InversePowerSum
-import measure_theory.falconer.estimates.SphericalEnergy
+import MeasureTheory.Falconer.Estimates.InversePowerSum
+import MeasureTheory.Falconer.Estimates.SphericalEnergy
 
 namespace OAI
 

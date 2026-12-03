@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryDenseReconstruction
-import computability.border_vnp.ShortenPublicRoundInput
-import computability.border_vnp.ShortenPublicDenseSiteReads
-import computability.border_vnp.ShortenDenseSourceReceipts
+import Computability.BorderVNP.PackedHistoryDenseReconstruction
+import Computability.BorderVNP.ShortenPublicRoundInput
+import Computability.BorderVNP.ShortenPublicDenseSiteReads
+import Computability.BorderVNP.ShortenDenseSourceReceipts
 
 /-! # One physical cut, guarded by the guessed count words
 

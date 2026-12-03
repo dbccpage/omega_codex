@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.ProperDivisorEmission
-import computability.quantum_factoring.StackEmission
-import computability.quantum_factoring.NetworkFoldChoiceEmission
+import Computability.QuantumFactoring.ProperDivisorEmission
+import Computability.QuantumFactoring.StackEmission
+import Computability.QuantumFactoring.NetworkFoldChoiceEmission
 
 namespace OAI
 

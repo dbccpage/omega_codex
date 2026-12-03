@@ -1,5 +1,5 @@
-import analysis.calculus.current.fiber.Coercivity
-import analysis.calculus.current.fiber.TimeBounds
+import Analysis.Calculus.Current.Fiber.Coercivity
+import Analysis.Calculus.Current.Fiber.TimeBounds
 
 /-! Exact row scaling from the compact model to the actual fiber Hessian. -/
 

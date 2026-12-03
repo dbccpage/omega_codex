@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketGeometryCounts
-import computability.border_vnp.CellPacketGeometrySiteWords
-import computability.border_vnp.PackedBankBoxOrdinal
-import computability.border_vnp.PackedBankPacket
+import Computability.BorderVNP.CellPacketGeometryCounts
+import Computability.BorderVNP.CellPacketGeometrySiteWords
+import Computability.BorderVNP.PackedBankBoxOrdinal
+import Computability.BorderVNP.PackedBankPacket
 
 /-! # Fixed source pins for all actual public site-word records
 

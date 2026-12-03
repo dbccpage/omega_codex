@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.IntermediateSupports
-import algebraic_geometry.intersection_theory.projection_formula.AdjacentSupportCoheight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntermediateSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdjacentSupportCoheight
 
 /-! # Nested Support Coheight -/
 

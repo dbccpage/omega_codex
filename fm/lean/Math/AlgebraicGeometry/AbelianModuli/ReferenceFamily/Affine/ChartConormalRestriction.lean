@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartConormalPrecomposition
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartConormalNaturality
-import algebraic_geometry.abelian_moduli.reference_family.EtaleHomDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartConormalPrecomposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleHomDerivation
 
 /-! # Chart Conormal Restriction -/
 

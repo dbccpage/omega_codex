@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.complex.LinearOpenPullback
-import algebraic_geometry.divisor_class.chern.ScalarDolbeaultCommutation
+import AlgebraicGeometry.DivisorClass.Chern.Complex.LinearOpenPullback
+import AlgebraicGeometry.DivisorClass.Chern.ScalarDolbeaultCommutation
 
 /-! # Linear Pullback Laws -/
 

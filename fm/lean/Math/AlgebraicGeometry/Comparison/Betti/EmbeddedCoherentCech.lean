@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytification.PushforwardCech
-import algebraic_geometry.comparison.betti.EmbeddedCoherentGlobal
+import AlgebraicGeometry.Comparison.Betti.Analytification.PushforwardCech
+import AlgebraicGeometry.Comparison.Betti.EmbeddedCoherentGlobal
 
 /-! # Embedded Coherent Cech -/
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.UniformCorrection
+import Analysis.AncientFlat.Regularity.UniformCorrection
 
 namespace OAI
 noncomputable section

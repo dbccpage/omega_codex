@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.TorusModel
-import analysis.finite_factor.orbit_sampling.OrbitSupport
-import analysis.finite_factor.orbit_sampling.TrimmedWeak
+import Analysis.FiniteFactor.CrossedProduct.TorusModel
+import Analysis.FiniteFactor.OrbitSampling.OrbitSupport
+import Analysis.FiniteFactor.OrbitSampling.TrimmedWeak
 
 namespace OAI
 

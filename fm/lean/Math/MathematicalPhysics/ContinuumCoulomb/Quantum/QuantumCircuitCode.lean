@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.SourcePrograms
-import mathematical_physics.continuum_coulomb.quantum.QuantumCircuitPadding
-import computability.quantum_factoring.BitStackSumInjection
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourcePrograms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCircuitPadding
+import Computability.QuantumFactoring.BitStackSumInjection
 
 namespace OAI
 

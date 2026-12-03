@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.OverlapComponents
+import NumberTheory.Ostmann.Conclusion.OverlapComponents
 
 namespace OAI
 

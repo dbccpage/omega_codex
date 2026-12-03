@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalTagPacking
-import three_flat.routing.CallBatches
+import Hierarchy.DescentTerminalTagPacking
+import ThreeFlat.Routing.CallBatches
 
 namespace OAI
 /-! # Batching a finite family of local tagged calls -/

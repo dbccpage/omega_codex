@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.LocalCorrelationBounds
-import combinatorics.progressions.estimates.LocalCorrelationEnergy
-import combinatorics.progressions.estimates.PeelingDecomposition
-import combinatorics.progressions.fourier.RelativeSpectrumDimension
+import Combinatorics.Progressions.Estimates.LocalCorrelationBounds
+import Combinatorics.Progressions.Estimates.LocalCorrelationEnergy
+import Combinatorics.Progressions.Estimates.PeelingDecomposition
+import Combinatorics.Progressions.Fourier.RelativeSpectrumDimension
 
 namespace OAI
 

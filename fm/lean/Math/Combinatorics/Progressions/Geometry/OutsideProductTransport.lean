@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ScaledConditionedComparison
+import Combinatorics.Progressions.Estimates.ScaledConditionedComparison
 
 namespace OAI
 

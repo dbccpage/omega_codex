@@ -1,4 +1,4 @@
-import three_flat.ram.ExpressionPublicParams
+import ThreeFlat.RAM.ExpressionPublicParams
 
 namespace OAI
 /-! # A common instruction stream with literals supplied in public words -/

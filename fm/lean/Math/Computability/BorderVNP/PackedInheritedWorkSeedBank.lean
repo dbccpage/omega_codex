@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkBottomPrepSeed
-import computability.border_vnp.PackedBankProgramCapacity
+import Computability.BorderVNP.PackedInheritedWorkBottomPrepSeed
+import Computability.BorderVNP.PackedBankProgramCapacity
 
 /-! # Charging the physical work compiler's actual wired-verifier birth programs -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.PowerRow
+import Computability.VertexCover.Machines.PowerRow
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTop
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopSingle
-import number_theory.padic_hodge.integral_comparison.principal.AdditiveSections
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTop
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopSingle
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdditiveSections
 
 /-! # Principal Top Coordinates -/
 

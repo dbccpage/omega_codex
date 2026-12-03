@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepCells
-import computability.quantum_factoring.BitStackListMapWith
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepCells
+import Computability.QuantumFactoring.BitStackListMapWith
 
 namespace OAI
 

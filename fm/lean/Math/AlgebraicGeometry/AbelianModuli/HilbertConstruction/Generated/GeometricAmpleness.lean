@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GeometricallyAmpleSectionMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionMorphismAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GeometricallyAmpleSectionMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionMorphismAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
 
 /-! # Geometric Ampleness -/
 

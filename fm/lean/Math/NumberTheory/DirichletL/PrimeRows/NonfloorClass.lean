@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.NonfloorMoments
-import number_theory.dirichlet_l.prime_rows.NonfloorExponent
+import NumberTheory.DirichletL.PrimeRows.NonfloorMoments
+import NumberTheory.DirichletL.PrimeRows.NonfloorExponent
 
 namespace OAI
 

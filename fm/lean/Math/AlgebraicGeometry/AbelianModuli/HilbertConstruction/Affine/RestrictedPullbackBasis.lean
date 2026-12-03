@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GeometricSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.PullbackSquare
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictedSectionBases
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GeometricSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.PullbackSquare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictedSectionBases
 
 /-! # Restricted Pullback Basis -/
 

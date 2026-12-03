@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCone
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctorChange
-import number_theory.padic_hodge.geometric_comparison.semilattice.DiagonalConeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCone
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctorChange
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.DiagonalConeNaturality
 
 /-! # Diagonal Cone Change -/
 

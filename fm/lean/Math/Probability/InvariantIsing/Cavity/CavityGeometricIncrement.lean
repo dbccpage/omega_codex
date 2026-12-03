@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCoupledOverlap
-import probability.invariant_ising.cavity.CavityFiniteIncrement
+import Probability.InvariantIsing.Cavity.CavityCoupledOverlap
+import Probability.InvariantIsing.Cavity.CavityFiniteIncrement
 
 namespace OAI
 

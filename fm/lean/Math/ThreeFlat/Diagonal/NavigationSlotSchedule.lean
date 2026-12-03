@@ -1,7 +1,7 @@
-import three_flat.diagonal.NavigationRootPublication
-import three_flat.ram.TickTerminalPrepare
-import three_flat.ram.TickSelectedFiber
-import three_flat.diagonal.TickEvaluationProduct
+import ThreeFlat.Diagonal.NavigationRootPublication
+import ThreeFlat.RAM.TickTerminalPrepare
+import ThreeFlat.RAM.TickSelectedFiber
+import ThreeFlat.Diagonal.TickEvaluationProduct
 
 namespace OAI
 /-! # Reading each true work-bounded processor slot in chronological root order -/

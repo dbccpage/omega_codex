@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.geometry.convex.StdSimplexMetric
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Geometry.Convex.StdSimplexMetric
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.FundamentalClass
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.FundamentalClass
 import Mathlib.Algebra.Homology.HomologySequence
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj

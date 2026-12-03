@@ -1,4 +1,4 @@
-import combinatorics.crossing.PolygonalChainComposition
+import Combinatorics.Crossing.PolygonalChainComposition
 
 namespace OAI
 

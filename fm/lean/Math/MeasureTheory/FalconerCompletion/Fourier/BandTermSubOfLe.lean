@@ -1,11 +1,11 @@
 import Mathlib
-import measure_theory.falconer.fourier.LowFrequencyKernel
-import measure_theory.falconer.fourier.MeasureKernelConvolution
-import measure_theory.falconer.fourier.SchwartzLpTests
-import measure_theory.falconer.Model
-import measure_theory.falconer.shells.ShellKernels
-import measure_theory.falconer.shells.ShellTestConvergence
-import measure_theory.falconer_completion.estimates.BandTerm
+import MeasureTheory.Falconer.Fourier.LowFrequencyKernel
+import MeasureTheory.Falconer.Fourier.MeasureKernelConvolution
+import MeasureTheory.Falconer.Fourier.SchwartzLpTests
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Shells.ShellKernels
+import MeasureTheory.Falconer.Shells.ShellTestConvergence
+import MeasureTheory.FalconerCompletion.Estimates.BandTerm
 
 namespace OAI
 

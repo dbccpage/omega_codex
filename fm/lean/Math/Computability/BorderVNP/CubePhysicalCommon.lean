@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalHost
-import computability.border_vnp.CubePhysicalPaddingZeros
+import Computability.BorderVNP.CubePhysicalHost
+import Computability.BorderVNP.CubePhysicalPaddingZeros
 
 /-! # Removing zero padding from the original cell contraction
 

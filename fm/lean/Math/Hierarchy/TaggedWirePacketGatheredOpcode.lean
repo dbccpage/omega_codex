@@ -1,7 +1,7 @@
-import hierarchy.TaggedWirePacketShiftScan
-import hierarchy.TaggedWirePacketNeighbor
-import hierarchy.TaggedWirePacketShiftedRows
-import hierarchy.TaggedWirePacketSiteFields
+import Hierarchy.TaggedWirePacketShiftScan
+import Hierarchy.TaggedWirePacketNeighbor
+import Hierarchy.TaggedWirePacketShiftedRows
+import Hierarchy.TaggedWirePacketSiteFields
 
 namespace OAI
 /-! # The real candidate program for shifted two-radius apertures at one public participant -/

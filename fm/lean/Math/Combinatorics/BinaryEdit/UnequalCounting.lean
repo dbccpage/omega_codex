@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.MatchingSpanBudget
+import Combinatorics.BinaryEdit.MatchingSpanBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CoordinateEnergy
+import Analysis.CircleDomains.Sobolev.CoordinateEnergy
 
 namespace OAI
 

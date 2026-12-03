@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.RenormalizedIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.RenormalizedIntegrability
 
 namespace OAI
 

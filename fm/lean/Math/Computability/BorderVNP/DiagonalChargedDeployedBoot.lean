@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedJointClock
-import computability.border_vnp.DiagonalBootChargeDomains
+import Computability.BorderVNP.DiagonalDeployedJointClock
+import Computability.BorderVNP.DiagonalBootChargeDomains
 
 /-! # Charging all supported boots from the original bare visits -/
 

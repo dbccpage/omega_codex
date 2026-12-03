@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationSelectorReindex
+import Computability.VPVNP.PairSimulationSelectorReindex
 
 /-! # A common pre-selection state for the physical compressor
 

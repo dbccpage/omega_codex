@@ -1,4 +1,4 @@
-import probability.sat_computability.TrialDescriptions
+import Probability.SATComputability.TrialDescriptions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.BinomialBounds
+import Probability.ThorpCompatibility.BinomialBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TFResponseMargins
+import Analysis.CoulombRadii.ThomasFermi.TFResponseMargins
 
 namespace OAI
 

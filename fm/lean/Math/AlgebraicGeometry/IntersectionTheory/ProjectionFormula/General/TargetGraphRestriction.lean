@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.TargetRestriction
-import algebraic_geometry.intersection_theory.projection_formula.general.ClopenTarget
-import algebraic_geometry.intersection_theory.projection_formula.general.ClopenChow
-import algebraic_geometry.intersection_theory.projection_formula.general.GraphChowValue
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.TargetRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ClopenTarget
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ClopenChow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.GraphChowValue
 
 /-! # Target Graph Restriction -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BasePathCodes
+import Analysis.CircleDomains.Topology.BasePathCodes
 
 namespace OAI
 

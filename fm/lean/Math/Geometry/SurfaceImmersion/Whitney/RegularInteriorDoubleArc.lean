@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothInteriorDoubleArc
-import geometry.surface_immersion.whitney.SmoothDoubleArcProjections
+import Geometry.SurfaceImmersion.Whitney.SmoothInteriorDoubleArc
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleArcProjections
 
 namespace OAI
 

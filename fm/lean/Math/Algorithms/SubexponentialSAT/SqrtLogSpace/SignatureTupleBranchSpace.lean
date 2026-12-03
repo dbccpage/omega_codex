@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleRefinement
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleRefinement
 
 /-! Prefix composition for the actual exhausted and leaf branches of the
 attained-signature controller. The component executions are the installed

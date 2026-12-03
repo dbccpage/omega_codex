@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.NorthGluing
-import combinatorics.strip_mass.SplitProjection
+import Combinatorics.StripMass.NorthGluing
+import Combinatorics.StripMass.SplitProjection
 
 namespace OAI
 

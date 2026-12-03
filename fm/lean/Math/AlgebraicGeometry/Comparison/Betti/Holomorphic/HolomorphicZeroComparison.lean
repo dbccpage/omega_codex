@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.CochainZeroCriterion
-import algebraic_geometry.comparison.betti.holomorphic.PresheafInclusion
+import AlgebraicGeometry.Comparison.Betti.CochainZeroCriterion
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.PresheafInclusion
 import Mathlib.Algebra.Homology.Functor
 
 /-! # Holomorphic Zero Comparison -/

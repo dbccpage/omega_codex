@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeLogSlack
-import computability.near_square_root.Asymptotic
-import computability.near_square_root.PrecisionWalshWidth
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.InterchangeLogSlack
+import Computability.NearSquareRoot.Asymptotic
+import Computability.NearSquareRoot.PrecisionWalshWidth
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-! # Time and visited cells of the synchronized permutation passes
 

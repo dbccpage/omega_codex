@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorCompactFormula
-import computability.near_square_root.ScheduleGeneratorStackRows
-import computability.near_square_root.CommonAlphabetPublic
+import Computability.NearSquareRoot.ScheduleGeneratorCompactFormula
+import Computability.NearSquareRoot.ScheduleGeneratorStackRows
+import Computability.NearSquareRoot.CommonAlphabetPublic
 
 /-! # Exact ranks of the public compactor's control and tape commands -/
 

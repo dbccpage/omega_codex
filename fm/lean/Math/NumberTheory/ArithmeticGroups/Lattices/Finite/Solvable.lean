@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.IdentityComponent
-import number_theory.arithmetic_groups.lattices.SeparateClosure
+import NumberTheory.ArithmeticGroups.Lattices.IdentityComponent
+import NumberTheory.ArithmeticGroups.Lattices.SeparateClosure
 
 /-! # Solvable -/
 

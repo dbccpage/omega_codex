@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.FactorCorner
-import analysis.commutator.WeakDualHull
-import analysis.commutator.VonNeumannCStar
-import analysis.commutator.ProjectionDimensionUnitary
-import analysis.commutator.DyadicDimensionNormal
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.WeakDualHull
+import Analysis.Commutator.VonNeumannCStar
+import Analysis.Commutator.ProjectionDimensionUnitary
+import Analysis.Commutator.DyadicDimensionNormal
 
 namespace OAI
 

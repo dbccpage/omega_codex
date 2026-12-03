@@ -1,7 +1,7 @@
-import computability.vpvnp.MacaulayBaseAdvice
-import computability.vpvnp.MacaulaySignedCoefficient
-import computability.vpvnp.MacaulayPinArm
-import computability.vpvnp.MacaulayEntryExecution
+import Computability.VPVNP.MacaulayBaseAdvice
+import Computability.VPVNP.MacaulaySignedCoefficient
+import Computability.VPVNP.MacaulayPinArm
+import Computability.VPVNP.MacaulayEntryExecution
 
 /-! # The fixed scalar-entry program for the augmented Macaulay matrix
 

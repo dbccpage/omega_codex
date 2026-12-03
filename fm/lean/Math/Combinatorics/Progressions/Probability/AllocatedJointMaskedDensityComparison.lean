@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientPairCover
-import combinatorics.progressions.lattices.SelectedResidueRefinementMean
+import Combinatorics.Progressions.Estimates.CoefficientPairCover
+import Combinatorics.Progressions.Lattices.SelectedResidueRefinementMean
 
 namespace OAI
 

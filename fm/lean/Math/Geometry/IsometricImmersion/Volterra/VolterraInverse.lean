@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.volterra.VolterraOperator
+import Geometry.IsometricImmersion.Volterra.VolterraOperator
 import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 import Mathlib.Analysis.Calculus.ContDiff.Operations

@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.RingTheory.Ideal.Quotient.Operations
-import algebraic_geometry.foundations.scheme.TranscendenceDegreeTransfer
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDegreeTransfer
 
 /-! # Strict Transcendence Drop -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecificLimits.Basic
-import number_theory.ostmann.preliminaries.SummandLogarithmicLower
+import NumberTheory.Ostmann.Preliminaries.SummandLogarithmicLower
 
 namespace OAI
 

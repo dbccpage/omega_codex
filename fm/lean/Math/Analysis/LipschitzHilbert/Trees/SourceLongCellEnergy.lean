@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceLongPrefixes
-import analysis.lipschitz_hilbert.trees.SourceTreeCells
-import analysis.lipschitz_hilbert.trees.SourceWeightedCellSupremum
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceLongPrefixes
+import Analysis.LipschitzHilbert.Trees.SourceTreeCells
+import Analysis.LipschitzHilbert.Trees.SourceWeightedCellSupremum
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
 
 namespace OAI
 

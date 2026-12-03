@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.general.FlowFields
-import analysis.pde.schauder.calculus.LocalFamilyPushback
+import Analysis.Fourier.WavePackets.General.FlowFields
+import Analysis.PDE.Schauder.Calculus.LocalFamilyPushback
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

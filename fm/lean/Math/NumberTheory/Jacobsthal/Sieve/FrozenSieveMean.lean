@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.SmallModelSourceScales
-import number_theory.jacobsthal.primes.PrimeExceptionalMean
+import NumberTheory.Jacobsthal.Estimates.SmallModelSourceScales
+import NumberTheory.Jacobsthal.Primes.PrimeExceptionalMean
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionNodePlanStep
-import computability.near_square_root.PrecisionPlanBase
-import computability.near_square_root.PrecisionFlatWalshNodeExact
-import computability.near_square_root.PrecisionFlatWalshLaneNorm
+import Computability.NearSquareRoot.PrecisionNodePlanStep
+import Computability.NearSquareRoot.PrecisionPlanBase
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeExact
+import Computability.NearSquareRoot.PrecisionFlatWalshLaneNorm
 
 /-! # The actual recursive node is ready and computes the normalized Walsh map
 

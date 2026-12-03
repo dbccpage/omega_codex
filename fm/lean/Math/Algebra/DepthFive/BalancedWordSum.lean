@@ -1,6 +1,6 @@
-import algebra.depth_five.LowerSchedule
-import algebra.depth_five.ScheduleWeightBridge
-import algebra.depth_five.WordSum
+import Algebra.DepthFive.LowerSchedule
+import Algebra.DepthFive.ScheduleWeightBridge
+import Algebra.DepthFive.WordSum
 
 namespace OAI
 

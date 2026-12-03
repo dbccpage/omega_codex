@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.SheafExactness
-import algebraic_geometry.seshadri.cohomology.LaurentLattices
-import algebraic_geometry.seshadri.cohomology.LaurentTorsion
+import AlgebraicGeometry.Seshadri.Cohomology.SheafExactness
+import AlgebraicGeometry.Seshadri.Cohomology.LaurentLattices
+import AlgebraicGeometry.Seshadri.Cohomology.LaurentTorsion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportSectionCup
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.SectionFormula
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportSectionCup
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.SectionFormula
 
 /-! # Intersection Support -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Card
-import algebraic_geometry.hilbert_scheme.presentations.localized.FreeDegrees
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CechExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Card
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.FreeDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CechExactness
 
 /-! # Free Module Cech Exactness -/
 

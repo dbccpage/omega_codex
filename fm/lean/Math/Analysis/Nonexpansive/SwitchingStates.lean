@@ -1,5 +1,5 @@
-import analysis.nonexpansive.TreeEvaluation
-import analysis.nonexpansive.SwitchingNorm
+import Analysis.Nonexpansive.TreeEvaluation
+import Analysis.Nonexpansive.SwitchingNorm
 import Mathlib.Algebra.BigOperators.Intervals
 import Lean.Elab.Tactic.Omega
 

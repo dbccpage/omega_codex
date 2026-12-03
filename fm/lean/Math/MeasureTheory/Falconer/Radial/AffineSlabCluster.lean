@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.VanishingSlabs
-import measure_theory.falconer.graphs.AllDimensionalGraphGeometry
+import MeasureTheory.Falconer.Radial.VanishingSlabs
+import MeasureTheory.Falconer.Graphs.AllDimensionalGraphGeometry
 
 namespace OAI
 

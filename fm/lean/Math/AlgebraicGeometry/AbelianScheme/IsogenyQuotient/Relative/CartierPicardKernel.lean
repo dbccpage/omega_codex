@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CartierCharacterPicardMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CharacterIsoPicardLifting
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MonoSheafLocalImage
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CartierCharacterPicardMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CharacterIsoPicardLifting
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MonoSheafLocalImage
 
 /-! # Cartier Picard Kernel -/
 

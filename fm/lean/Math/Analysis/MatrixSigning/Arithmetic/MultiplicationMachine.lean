@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.MultiplicationLoop
-import analysis.matrix_signing.arithmetic.MultiplicationNormalize
-import analysis.matrix_signing.arithmetic.MultiplicationInitialize
+import Analysis.MatrixSigning.Arithmetic.MultiplicationLoop
+import Analysis.MatrixSigning.Arithmetic.MultiplicationNormalize
+import Analysis.MatrixSigning.Arithmetic.MultiplicationInitialize
 
 namespace OAI
 

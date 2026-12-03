@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedFieldEndpointLoss
-import probability.invariant_ising.fields.FieldCanonicalRootLaw
+import Probability.InvariantIsing.Magnetic.RestrictedFieldEndpointLoss
+import Probability.InvariantIsing.Fields.FieldCanonicalRootLaw
 
 namespace OAI
 

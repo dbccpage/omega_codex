@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.metrics.LocalMetricQFull
-import geometry.isometric_immersion.darboux.QFirstSpatialBounds
-import geometry.isometric_immersion.darboux.QSpatialSlabData
-import geometry.isometric_immersion.calculus.CoordinateJetReverseNorm
+import Geometry.IsometricImmersion.Metrics.LocalMetricQFull
+import Geometry.IsometricImmersion.Darboux.QFirstSpatialBounds
+import Geometry.IsometricImmersion.Darboux.QSpatialSlabData
+import Geometry.IsometricImmersion.Calculus.CoordinateJetReverseNorm
 
 namespace OAI
 

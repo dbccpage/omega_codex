@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledNonanchorDiagonal
-import number_theory.ostmann.construction.ConstituentMatchingError
+import NumberTheory.Ostmann.Construction.ScheduledNonanchorDiagonal
+import NumberTheory.Ostmann.Construction.ConstituentMatchingError
 
 namespace OAI
 

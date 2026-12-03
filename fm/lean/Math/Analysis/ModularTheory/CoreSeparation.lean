@@ -1,5 +1,5 @@
-import analysis.modular_theory.ScalarCompression
-import analysis.modular_recovery.ErgodicAverages
+import Analysis.ModularTheory.ScalarCompression
+import Analysis.ModularRecovery.ErgodicAverages
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RealJetCoefficients
+import Geometry.SurfaceImmersion.Geometry.RealJetCoefficients
 
 namespace OAI
 

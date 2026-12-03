@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedIndependence
-import analysis.kadison_kastler.TraceLimits
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.PublishedIndependence
+import Analysis.KadisonKastler.TraceLimits
+import Analysis.FactorGeneration.Bicommutant
 
 namespace OAI
 

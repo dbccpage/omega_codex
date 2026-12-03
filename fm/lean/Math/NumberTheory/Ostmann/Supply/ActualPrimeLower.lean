@@ -1,8 +1,8 @@
-import number_theory.ostmann.supply.ActualPrimeMeanError
-import number_theory.ostmann.supply.PrimeMeanBounds
-import number_theory.ostmann.supply.PrimeMeanScale
-import number_theory.ostmann.supply.WeightFiniteIndex
-import number_theory.ostmann.zero_density.SupplyPrimeError
+import NumberTheory.Ostmann.Supply.ActualPrimeMeanError
+import NumberTheory.Ostmann.Supply.PrimeMeanBounds
+import NumberTheory.Ostmann.Supply.PrimeMeanScale
+import NumberTheory.Ostmann.Supply.WeightFiniteIndex
+import NumberTheory.Ostmann.ZeroDensity.SupplyPrimeError
 
 namespace OAI
 

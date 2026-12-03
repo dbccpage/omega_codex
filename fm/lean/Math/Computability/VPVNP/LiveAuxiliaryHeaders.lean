@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderBits
-import computability.vpvnp.PrimedInputRAMHeaders
+import Computability.VPVNP.LiveHeaderBits
+import Computability.VPVNP.PrimedInputRAMHeaders
 
 /-!
 # Sparse initialization of the auxiliary pair counter

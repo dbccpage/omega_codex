@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.Disintegration
+import Dynamics.ConditionalShuffle.Disintegration
 
 namespace OAI
 

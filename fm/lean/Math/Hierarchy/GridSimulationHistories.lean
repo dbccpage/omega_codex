@@ -1,6 +1,6 @@
-import hierarchy.GridSimulationPadding
-import hierarchy.TraceIterationTerminalRoom
-import three_flat.ram.TickProcedureContracts
+import Hierarchy.GridSimulationPadding
+import Hierarchy.TraceIterationTerminalRoom
+import ThreeFlat.RAM.TickProcedureContracts
 
 namespace OAI
 /-! # The native histogram and terminal scans on a single full grid selector -/

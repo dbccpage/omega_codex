@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningConstraints
-import optimization.linear_programming.price_game.LearningPaths
+import Optimization.LinearProgramming.PriceGame.LearningConstraints
+import Optimization.LinearProgramming.PriceGame.LearningPaths
 
 /-! # Computing a representative or discarding an empty cell -/
 

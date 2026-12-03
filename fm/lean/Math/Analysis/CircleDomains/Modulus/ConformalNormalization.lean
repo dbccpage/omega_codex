@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.MobiusConformal
+import Analysis.CircleDomains.Uniformization.MobiusConformal
 
 namespace OAI
 

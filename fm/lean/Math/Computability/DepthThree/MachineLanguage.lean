@@ -1,6 +1,6 @@
-import computability.depth_three.TapeDecodeParsed
-import computability.depth_three.TapeEvaluation
-import computability.depth_three.TapeBranch
+import Computability.DepthThree.TapeDecodeParsed
+import Computability.DepthThree.TapeEvaluation
+import Computability.DepthThree.TapeBranch
 
 namespace OAI
 

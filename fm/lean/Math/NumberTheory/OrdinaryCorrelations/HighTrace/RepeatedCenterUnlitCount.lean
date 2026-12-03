@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SourceListSlotBudget
-import number_theory.ordinary_correlations.high_trace.FixedDisconnected
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceListSlotBudget
+import NumberTheory.OrdinaryCorrelations.HighTrace.FixedDisconnected
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.FiniteEnds
+import Combinatorics.StripMass.FiniteEnds
 
 namespace OAI
 

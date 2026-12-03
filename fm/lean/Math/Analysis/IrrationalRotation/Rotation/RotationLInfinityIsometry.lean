@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.RotationLInfinity
-import analysis.irrational_rotation.rotation.RotationMeasurableLaws
+import Analysis.IrrationalRotation.Rotation.RotationLInfinity
+import Analysis.IrrationalRotation.Rotation.RotationMeasurableLaws
 
 namespace OAI
 

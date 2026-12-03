@@ -1,4 +1,4 @@
-import analysis.nodal_length.CompactCover
+import Analysis.NodalLength.CompactCover
 
 namespace OAI
 

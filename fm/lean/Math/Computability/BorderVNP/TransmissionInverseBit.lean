@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionScan
-import computability.border_vnp.TransmissionPinsReplay
-import computability.border_vnp.TransmissionPinsEffects
+import Computability.BorderVNP.TransmissionScan
+import Computability.BorderVNP.TransmissionPinsReplay
+import Computability.BorderVNP.TransmissionPinsEffects
 
 /-! # Inverting the physical transmission bit handlers
 

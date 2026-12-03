@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CharacterPicardValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.FamilyLineTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnbundledPicardPullbackHom
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CharacterPicardValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.FamilyLineTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnbundledPicardPullbackHom
 
 /-! # Character Pullback -/
 

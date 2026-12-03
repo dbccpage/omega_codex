@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.interpolation.LocalSmoothingLowFrequencyCore
-import analysis.fourier.local_smoothing.DyadicCutoff
+import Analysis.Fourier.LocalSmoothing.Interpolation.LocalSmoothingLowFrequencyCore
+import Analysis.Fourier.LocalSmoothing.DyadicCutoff
 
 open OAI.Analysis.Fourier.Wave
 

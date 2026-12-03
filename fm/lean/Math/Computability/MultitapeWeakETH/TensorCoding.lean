@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.PinStar
+import Computability.MultitapeWeakETH.PinStar
 
 /-! # Local tensor maps for endpoint coding over repeated uses -/
 

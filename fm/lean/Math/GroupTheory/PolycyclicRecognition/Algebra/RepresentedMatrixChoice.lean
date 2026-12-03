@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ChooseFaithfulMatrixRepresentation
-import group_theory.polycyclic_recognition.geometry.ExponentialTriangularImage
-import group_theory.polycyclic_recognition.geometry.AnalyticRepresentationAtlas
+import GroupTheory.PolycyclicRecognition.Algebra.ChooseFaithfulMatrixRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialTriangularImage
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticRepresentationAtlas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.Edge2
+import Combinatorics.MatchingCount.Graphs.Edge2
 
 namespace OAI
 

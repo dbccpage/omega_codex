@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AlternatingPolynomialCoordinates
-import group_theory.polycyclic_recognition.analysis.GrowingEventualPolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingPolynomialCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.GrowingEventualPolynomialImage
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import geometry.rcd.metric.MeasuredBallLaw
-import geometry.rcd.coordinates.NormalizedLawCompression
-import geometry.rcd.harmonic.PointedRadialDistance
-import geometry.rcd.metric.EuclideanPairCompactness
-import geometry.rcd.transport.PointedPlanSupport
+import Geometry.RCD.Metric.MeasuredBallLaw
+import Geometry.RCD.Coordinates.NormalizedLawCompression
+import Geometry.RCD.Harmonic.PointedRadialDistance
+import Geometry.RCD.Metric.EuclideanPairCompactness
+import Geometry.RCD.Transport.PointedPlanSupport
 
 namespace OAI
 

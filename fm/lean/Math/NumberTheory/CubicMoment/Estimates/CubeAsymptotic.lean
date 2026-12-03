@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubeSchwartz
-import number_theory.cubic_moment.estimates.SchwartzLattice
+import NumberTheory.CubicMoment.Estimates.CubeSchwartz
+import NumberTheory.CubicMoment.Estimates.SchwartzLattice
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarTwistExtAction
-import algebra.auslander_reiten.resolutions.ResolutionExtIdentity
+import Algebra.AuslanderReiten.Bar.ModuleBarTwistExtAction
+import Algebra.AuslanderReiten.Resolutions.ResolutionExtIdentity
 
 namespace OAI
 

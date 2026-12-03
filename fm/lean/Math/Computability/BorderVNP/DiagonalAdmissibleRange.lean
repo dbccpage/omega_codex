@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalAdvice
+import Computability.BorderVNP.DiagonalAdvice
 
 /-! # Intersecting processor bounds before the two stretch exponents are chosen -/
 

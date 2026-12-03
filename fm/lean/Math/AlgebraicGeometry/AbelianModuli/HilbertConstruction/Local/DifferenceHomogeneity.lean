@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.RelativeCube
-import representation_theory.theta.geometric.TestDifferenceClasses
-import representation_theory.theta.geometric.picard.BaseTwists
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.RelativeCube
+import RepresentationTheory.Theta.Geometric.TestDifferenceClasses
+import RepresentationTheory.Theta.Geometric.Picard.BaseTwists
 
 /-! # Difference Homogeneity -/
 

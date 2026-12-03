@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.CoarseResidueSmoothing
+import NumberTheory.JointDickman.Arithmetic.CoarseResidueSmoothing
 
 namespace OAI
 

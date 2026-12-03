@@ -1,6 +1,6 @@
-import computability.depth_three.HashBool
-import computability.depth_three.FiniteProbabilityBounds
-import computability.depth_three.RestrictionProbability
+import Computability.DepthThree.HashBool
+import Computability.DepthThree.FiniteProbabilityBounds
+import Computability.DepthThree.RestrictionProbability
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 

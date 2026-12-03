@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.control.ControlVerification
-import probability.sk_value.processes.Feedback
+import Probability.SKValue.Control.ControlVerification
+import Probability.SKValue.Processes.Feedback
 
 namespace OAI
 

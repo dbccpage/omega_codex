@@ -1,5 +1,5 @@
-import three_flat.ram.TerminalWireArchive
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.TerminalWireArchive
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Composing the chronological physical owner vectors

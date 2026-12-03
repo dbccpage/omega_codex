@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ResidueMatrix
-import algebraic_geometry.quotients.finite_descent.BasisSplitCoordinate
-import algebraic_geometry.quotients.finite_descent.LinearMapBlocks
+import AlgebraicGeometry.Quotients.FiniteDescent.ResidueMatrix
+import AlgebraicGeometry.Quotients.FiniteDescent.BasisSplitCoordinate
+import AlgebraicGeometry.Quotients.FiniteDescent.LinearMapBlocks
 
 /-! # Local Gaussian Step -/
 

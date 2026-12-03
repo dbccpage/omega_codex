@@ -1,4 +1,4 @@
-import number_theory.power_free.UnitBalancing
+import NumberTheory.PowerFree.UnitBalancing
 
 namespace OAI
 

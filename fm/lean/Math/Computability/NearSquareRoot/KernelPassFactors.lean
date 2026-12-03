@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassMonomial
+import Computability.NearSquareRoot.KernelPassMonomial
 
 /-! # Lowering signs and partial transforms of a single binary column
 

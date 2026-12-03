@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshStatePrice
-import hierarchy.DescentWalshPrecision
+import Hierarchy.DescentPackedWalshStatePrice
+import Hierarchy.DescentWalshPrecision
 
 namespace OAI
 /-! # The actual populated bit-cost of the packed estimator's fixed literal prefix -/

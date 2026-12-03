@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.EncodedWitnessDecay
-import number_theory.two_point.walks.WitnessSegmentation
+import NumberTheory.TwoPoint.Bounds.EncodedWitnessDecay
+import NumberTheory.TwoPoint.Walks.WitnessSegmentation
 
 namespace OAI
 

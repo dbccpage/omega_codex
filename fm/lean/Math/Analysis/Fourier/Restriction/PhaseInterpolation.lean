@@ -1,7 +1,7 @@
-import analysis.fourier.restriction.PhaseBands
-import analysis.fourier.restriction.DyadicAmplitude
-import analysis.fourier.restriction.BandPowers
-import analysis.fourier.bochner_riesz.FourierLimit
+import Analysis.Fourier.Restriction.PhaseBands
+import Analysis.Fourier.Restriction.DyadicAmplitude
+import Analysis.Fourier.Restriction.BandPowers
+import Analysis.Fourier.BochnerRiesz.FourierLimit
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.product.CoverBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Product.CoverBaseChange
 
 /-! # Cover Factor Change -/
 

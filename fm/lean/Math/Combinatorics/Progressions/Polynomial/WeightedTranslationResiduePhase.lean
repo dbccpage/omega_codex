@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.WeightedTranslationResidueNilmanifold
+import Combinatorics.Progressions.Nilpotent.WeightedTranslationResidueNilmanifold
 
 namespace OAI
 

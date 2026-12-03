@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HeadIdentifierProgramLoop
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HeadIdentifierProgramLoop
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 
 namespace OAI.Algorithms
 

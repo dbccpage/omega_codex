@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ScaledMetricQuadraticTargets
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
+import Geometry.SurfaceImmersion.Geometry.ScaledMetricQuadraticTargets
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
 
 namespace OAI
 

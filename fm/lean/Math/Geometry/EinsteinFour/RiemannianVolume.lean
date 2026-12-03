@@ -1,4 +1,4 @@
-import geometry.einstein_four.WeylGeometry
+import Geometry.EinsteinFour.WeylGeometry
 import Mathlib.MeasureTheory.Measure.Hausdorff
 
 namespace OAI

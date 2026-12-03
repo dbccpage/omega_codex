@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CappedLowerGrowth
-import analysis.riesz_rectifiability.limits.OriginalGrowthLimit
+import Analysis.RieszRectifiability.Foundations.CappedLowerGrowth
+import Analysis.RieszRectifiability.Limits.OriginalGrowthLimit
 
 namespace OAI
 

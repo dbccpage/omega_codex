@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.KummerCanonicalCharts
-import algebraic_geometry.surface_cones.KummerSectionAffineOpen
+import AlgebraicGeometry.SurfaceCones.KummerCanonicalCharts
+import AlgebraicGeometry.SurfaceCones.KummerSectionAffineOpen
 
 namespace OAI
 

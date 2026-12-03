@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.Batched
-import linear_algebra.finite_fourier.CircuitToFeedback
+import LinearAlgebra.FiniteFourier.Batched
+import LinearAlgebra.FiniteFourier.CircuitToFeedback
 
 /-! # A linear lower bound with unrestricted mixing between the blocks
 

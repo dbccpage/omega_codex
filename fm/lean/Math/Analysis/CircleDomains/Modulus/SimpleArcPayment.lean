@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.SimplePhysicalArcOccupation
-import analysis.circle_domains.probability.LevelPaymentMeasure
-import analysis.circle_domains.modulus.InterleavedCollarCost
+import Analysis.CircleDomains.Probability.SimplePhysicalArcOccupation
+import Analysis.CircleDomains.Probability.LevelPaymentMeasure
+import Analysis.CircleDomains.Modulus.InterleavedCollarCost
 
 namespace OAI
 

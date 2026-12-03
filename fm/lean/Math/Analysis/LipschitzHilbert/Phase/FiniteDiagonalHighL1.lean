@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.phase.FiniteDiagonalBandL1
-import analysis.lipschitz_hilbert.fourier.VerticalWindowRescalingL1
-import analysis.lipschitz_hilbert.fourier.PartitionedAnnularHighL1
-import analysis.lipschitz_hilbert.estimates.BoundedSupportedCoordinates
-import analysis.lipschitz_hilbert.estimates.FiniteSlopeGeometry
+import Analysis.LipschitzHilbert.Phase.FiniteDiagonalBandL1
+import Analysis.LipschitzHilbert.Fourier.VerticalWindowRescalingL1
+import Analysis.LipschitzHilbert.Fourier.PartitionedAnnularHighL1
+import Analysis.LipschitzHilbert.Estimates.BoundedSupportedCoordinates
+import Analysis.LipschitzHilbert.Estimates.FiniteSlopeGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalCompleteState
-import number_theory.dirichlet_l.descent.CanonicalLongGeometry
+import NumberTheory.DirichletL.Descent.CanonicalCompleteState
+import NumberTheory.DirichletL.Descent.CanonicalLongGeometry
 
 namespace OAI
 

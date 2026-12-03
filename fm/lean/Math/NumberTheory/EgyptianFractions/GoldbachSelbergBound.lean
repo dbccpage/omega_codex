@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.OptimizedSelbergError
-import number_theory.egyptian_fractions.GoldbachSieveApplication
-import number_theory.egyptian_fractions.GoldbachSieveRootBounds
+import NumberTheory.EgyptianFractions.OptimizedSelbergError
+import NumberTheory.EgyptianFractions.GoldbachSieveApplication
+import NumberTheory.EgyptianFractions.GoldbachSieveRootBounds
 
 namespace OAI
 noncomputable section

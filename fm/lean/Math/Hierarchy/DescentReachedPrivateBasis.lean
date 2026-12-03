@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedPrivateBooks
-import hierarchy.DescentPrivateBookHalo
-import hierarchy.DescentOrdinaryPrivateBasis
+import Hierarchy.DescentIssuedPrivateBooks
+import Hierarchy.DescentPrivateBookHalo
+import Hierarchy.DescentOrdinaryPrivateBasis
 
 namespace OAI
 /-! # The exact compact operand key of a live private word after the issued ordinary step -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorBudget
+import Computability.BorderVNP.CellSparseExteriorBudget
 
 /-! # Length-only scratch and burst reservations for genuine signed cell calls -/
 

@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Agreement of word-fit certificates and natural execution under a memory change -/

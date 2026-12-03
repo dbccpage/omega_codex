@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.FocusedRootProbability
+import Probability.Perceptron.Variational.FocusedRootProbability
 
 namespace OAI
 

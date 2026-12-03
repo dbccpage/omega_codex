@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeScanRun
-import combinatorics.matching_count.machines.TreeRefreshIndexed
-import combinatorics.matching_count.machines.TreePostRealization
-import combinatorics.matching_count.sampling.TreeIndexedPair
+import Combinatorics.MatchingCount.Sampling.TreeScanRun
+import Combinatorics.MatchingCount.Machines.TreeRefreshIndexed
+import Combinatorics.MatchingCount.Machines.TreePostRealization
+import Combinatorics.MatchingCount.Sampling.TreeIndexedPair
 
 namespace OAI
 

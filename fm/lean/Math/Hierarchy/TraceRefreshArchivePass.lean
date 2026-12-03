@@ -1,6 +1,6 @@
-import hierarchy.TraceRefreshRetained
-import three_flat.diagonal.NavigationArchive
-import three_flat.diagonal.NavigationQuotaImage
+import Hierarchy.TraceRefreshRetained
+import ThreeFlat.Diagonal.NavigationArchive
+import ThreeFlat.Diagonal.NavigationQuotaImage
 
 namespace OAI
 /-! # A refresh transition on the mounted chronological archive

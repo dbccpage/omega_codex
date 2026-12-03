@@ -1,4 +1,4 @@
-import number_theory.catalan.polynomial.BlaschkeDensityPolynomial
+import NumberTheory.Catalan.Polynomial.BlaschkeDensityPolynomial
 
 namespace OAI
 

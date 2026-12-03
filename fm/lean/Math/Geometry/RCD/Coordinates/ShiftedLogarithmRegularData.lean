@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.ShiftedLogarithmJets
-import geometry.rcd.sobolev.WeakLaplacianAffineChain
-import geometry.rcd.sobolev.BoundedLipschitzMultiplier
+import Geometry.RCD.Coordinates.ShiftedLogarithmJets
+import Geometry.RCD.Sobolev.WeakLaplacianAffineChain
+import Geometry.RCD.Sobolev.BoundedLipschitzMultiplier
 
 namespace OAI
 

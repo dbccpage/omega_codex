@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Selection
+import Analysis.C0Absorption.Selection
 
 namespace OAI
 

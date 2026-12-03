@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.OrdinalCodes
+import SetTheory.PartitionConsistency.Models.OrdinalCodes
 
 namespace OAI
 

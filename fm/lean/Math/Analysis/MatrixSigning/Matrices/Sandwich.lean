@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.InvH
+import Analysis.MatrixSigning.Matrices.InvH
 
 namespace OAI
 

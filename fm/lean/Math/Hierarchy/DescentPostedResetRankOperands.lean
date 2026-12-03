@@ -1,6 +1,6 @@
-import hierarchy.DescentPostedSnapshotRankReturn
-import hierarchy.DescentIssuedSnapshotRanks
-import hierarchy.DescentResetHubRectangle
+import Hierarchy.DescentPostedSnapshotRankReturn
+import Hierarchy.DescentIssuedSnapshotRanks
+import Hierarchy.DescentResetHubRectangle
 
 namespace OAI
 /-! # Input evidence for the snapshot rank written by an issued reset -/

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularTransportBounds
+import MeasureTheory.Falconer.Angular.AngularTransportBounds
 
 namespace OAI
 

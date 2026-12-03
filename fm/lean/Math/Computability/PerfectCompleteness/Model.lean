@@ -1,5 +1,5 @@
 import Mathlib
-import computability.unique_games.Model
+import Computability.UniqueGames.Model
 
 namespace OAI
 

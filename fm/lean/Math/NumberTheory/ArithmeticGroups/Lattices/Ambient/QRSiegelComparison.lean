@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.QRMatrixReconstruction
-import number_theory.arithmetic_groups.lattices.BoundedUpperUnipotentSet
-import number_theory.arithmetic_groups.lattices.QRChamberFiniteVolume
+import NumberTheory.ArithmeticGroups.Lattices.QRMatrixReconstruction
+import NumberTheory.ArithmeticGroups.Lattices.BoundedUpperUnipotentSet
+import NumberTheory.ArithmeticGroups.Lattices.QRChamberFiniteVolume
 
 /-! # QR Siegel Comparison -/
 

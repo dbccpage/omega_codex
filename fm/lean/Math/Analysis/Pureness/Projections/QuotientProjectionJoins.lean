@@ -1,5 +1,5 @@
-import analysis.pureness.projections.QuotientProjectionLimits
-import analysis.pureness.quasitrace.QuasitraceQuotientRickart
+import Analysis.Pureness.Projections.QuotientProjectionLimits
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientRickart
 
 namespace OAI
 noncomputable section

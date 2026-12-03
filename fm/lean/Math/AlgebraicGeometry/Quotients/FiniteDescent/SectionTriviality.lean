@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.SectionBase
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Frames
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Frames
 import Mathlib.AlgebraicGeometry.Fiber
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 

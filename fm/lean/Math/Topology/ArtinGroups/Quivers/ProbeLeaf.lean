@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorArray2
-import topology.artin_groups.complexes.Initial
-import topology.artin_groups.quivers.ProbeVertex
+import Topology.ArtinGroups.Complexes.GeneratorArray2
+import Topology.ArtinGroups.Complexes.Initial
+import Topology.ArtinGroups.Quivers.ProbeVertex
 
 namespace OAI
 

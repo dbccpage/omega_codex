@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairIntrinsicPoincare
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizationIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.PolarizationPositiveTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairIntrinsicPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizationIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationPositiveTransport
 
 /-! # Pair Polarization Positive -/
 

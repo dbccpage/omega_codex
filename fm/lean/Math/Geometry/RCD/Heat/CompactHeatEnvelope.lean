@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatLaplaceLimit
+import Geometry.RCD.Heat.CompactHeatLaplaceLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.GramTraceDefect
-import geometry.rcd.coordinates.FrameResidualEnergy
-import geometry.rcd.harmonic.GramDefect
+import Geometry.RCD.Harmonic.GramTraceDefect
+import Geometry.RCD.Coordinates.FrameResidualEnergy
+import Geometry.RCD.Harmonic.GramDefect
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.SurfacePositiveSquare
-import algebraic_geometry.seshadri.cohomology.SurfaceH2Untwist
+import AlgebraicGeometry.Seshadri.Intersection.SurfacePositiveSquare
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceH2Untwist
 
 namespace OAI
 

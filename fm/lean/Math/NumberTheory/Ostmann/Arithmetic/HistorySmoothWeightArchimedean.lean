@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCutoffDeriv
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCutoffDeriv
 
 namespace OAI
 

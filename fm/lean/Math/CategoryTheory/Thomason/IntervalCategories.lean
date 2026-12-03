@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.PastingInterchange
+import CategoryTheory.Thomason.PastingInterchange
 
 namespace OAI
 

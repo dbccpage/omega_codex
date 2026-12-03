@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.TraceCoercivity
+import Analysis.PDE.Elliptic.TraceCoercivity
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 open InnerProductSpace

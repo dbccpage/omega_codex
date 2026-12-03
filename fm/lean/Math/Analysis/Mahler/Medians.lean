@@ -1,4 +1,4 @@
-import analysis.mahler.HannerBodies
+import Analysis.Mahler.HannerBodies
 import Mathlib.Analysis.Convex.KreinMilman
 import Mathlib.Analysis.Convex.Strict.Extreme
 

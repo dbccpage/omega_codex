@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.projective_line.MetricOperator
-import algebraic_geometry.divisor_class.chern.line.ConnectionOperator
-import algebraic_geometry.divisor_class.chern.projective_line.WeightedAdjoint
-import analysis.hodge_theory.decomposition.FormalAdjointPairDerivative
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.MetricOperator
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionOperator
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.WeightedAdjoint
+import Analysis.HodgeTheory.Decomposition.FormalAdjointPairDerivative
 
 /-! # Adjoint Numerator -/
 

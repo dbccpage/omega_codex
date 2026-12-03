@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FinitePredictions
+import Combinatorics.HadwigerCounterexample.FinitePredictions
 
 namespace OAI
 

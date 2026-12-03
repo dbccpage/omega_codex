@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.PositiveRankOneInverse
+import Probability.InvariantIsing.Spectral.PositiveRankOneInverse
 
 namespace OAI
 

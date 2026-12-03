@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgramShift
-import algorithms.subexponential_sat.sqrt_log.WalshExistenceEnumeration
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramRepresentation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgramShift
+import Algorithms.SubexponentialSAT.SqrtLog.WalshExistenceEnumeration
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramRepresentation
 
 namespace OAI.Algorithms
 

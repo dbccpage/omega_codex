@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.AnnularLatticeScales
-import analysis.riesz_rectifiability.nets.BoundaryCellGeometry
+import Analysis.RieszRectifiability.Nets.AnnularLatticeScales
+import Analysis.RieszRectifiability.Nets.BoundaryCellGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.two_way_automata.Tape
+import Combinatorics.TwoWayAutomata.Tape
 
 namespace OAI
 

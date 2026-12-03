@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.PoincareClass
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DiagonalLineSymmetry
-import algebraic_geometry.picard.poincare_bundle.tensor.LinePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.PoincareClass
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DiagonalLineSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LinePullback
 
 /-! # Product Isomorphisms -/
 

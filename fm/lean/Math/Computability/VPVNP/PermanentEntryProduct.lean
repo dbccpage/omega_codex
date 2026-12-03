@@ -1,5 +1,5 @@
-import computability.vpvnp.PermanentDirect
-import computability.vpvnp.PermanentRegroup
+import Computability.VPVNP.PermanentDirect
+import Computability.VPVNP.PermanentRegroup
 
 /-!
 # Separating exterior ring edges from occurrence ports

@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveIntegral
+import Dynamics.StandardMap.CurveIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaMeromorphicIdentity
-import number_theory.cubic_moment.theta.CubicThetaRadialRealPositive
+import NumberTheory.CubicMoment.Theta.CubicThetaMeromorphicIdentity
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialRealPositive
 
 namespace OAI
 

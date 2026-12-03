@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PhysicalBallMeasuredTests
-import geometry.rcd.sobolev.EuclideanEnergyRatios
+import Geometry.RCD.Sobolev.PhysicalBallMeasuredTests
+import Geometry.RCD.Sobolev.EuclideanEnergyRatios
 
 namespace OAI
 

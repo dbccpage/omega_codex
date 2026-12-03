@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressionProcedure
-import computability.vpvnp.CompressionTemplates
+import Computability.VPVNP.CompressionProcedure
+import Computability.VPVNP.CompressionTemplates
 
 /-!
 # Running the fixed refresh template

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.WeakGraphObstruction
-import measure_theory.falconer.estimates.ScalarWeakRefinement
+import MeasureTheory.Falconer.Graphs.WeakGraphObstruction
+import MeasureTheory.Falconer.Estimates.ScalarWeakRefinement
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite.GlobalSupportNeighborhood
-import algebraic_geometry.divisors.line_bundles.finite.SectionCommonRestriction
-import algebraic_geometry.divisors.line_bundles.closed.SupportOpenAnalyticDetection
-import algebraic_geometry.divisors.line_bundles.relative.OpenRestrictionComposition
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GlobalSupportNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionCommonRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportOpenAnalyticDetection
+import AlgebraicGeometry.Divisors.LineBundles.Relative.OpenRestrictionComposition
 
 /-! # Global Section Formula -/
 

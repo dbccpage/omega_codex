@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyGuards
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramPositivity
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyGuards
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramPositivity
 
 namespace OAI.Algorithms
 

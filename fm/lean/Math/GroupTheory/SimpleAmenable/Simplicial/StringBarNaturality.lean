@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.Supplemental
+import GroupTheory.SimpleAmenable.Simplicial.Supplemental
 
 namespace OAI
 

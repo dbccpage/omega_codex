@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPieceBudget
-import computability.near_square_root.PhysicalWalshPaddingSetup
+import Computability.NearSquareRoot.PhysicalWalshPieceBudget
+import Computability.NearSquareRoot.PhysicalWalshPaddingSetup
 
 /-! # Pointwise padding bounds from the selected and spectator bit counts -/
 

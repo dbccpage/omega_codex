@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEpochChart
+import Hierarchy.DescentTerminalEpochChart
 
 namespace OAI
 /-! # Total reference histories for arbitrary raw profile prefixes -/

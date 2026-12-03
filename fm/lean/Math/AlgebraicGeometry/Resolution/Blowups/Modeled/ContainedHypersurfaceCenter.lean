@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.boundary_model.ModelRestriction
-import algebraic_geometry.resolution.blowups.NamedActiveContainedCenter
-import algebraic_geometry.resolution.blowups.mixed.CenterRestoreInactiveLabels
-import algebraic_geometry.resolution.blowups.UnitBoundaryPrincipalNeighborhood
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterComposition
-import algebraic_geometry.resolution.blowups.modeled.MixedBoundaryFamily
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.ModelRestriction
+import AlgebraicGeometry.Resolution.Blowups.NamedActiveContainedCenter
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterRestoreInactiveLabels
+import AlgebraicGeometry.Resolution.Blowups.UnitBoundaryPrincipalNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterComposition
+import AlgebraicGeometry.Resolution.Blowups.Modeled.MixedBoundaryFamily
 
 /-! # Contained Hypersurface Center -/
 

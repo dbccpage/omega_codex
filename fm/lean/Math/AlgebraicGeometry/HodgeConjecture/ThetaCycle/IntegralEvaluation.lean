@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealModelForms
-import algebraic_topology.fundamental_class.ChartLocalEvaluation
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealModelForms
+import AlgebraicTopology.FundamentalClass.ChartLocalEvaluation
 
 /-! # Integral Evaluation -/
 

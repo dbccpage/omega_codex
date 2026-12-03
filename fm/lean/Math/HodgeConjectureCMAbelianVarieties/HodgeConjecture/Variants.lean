@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.Statement
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Statement
 import Mathlib.CategoryTheory.Monoidal.Grp
 
 namespace OAI.AlgebraicGeometry.Foundations.Variants

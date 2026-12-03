@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedRead
-import hierarchy.DescentTerminalMaskedMass
+import Hierarchy.DescentTerminalPlacedRead
+import Hierarchy.DescentTerminalMaskedMass
 
 namespace OAI
 /-! # The actual final histogram mass from five earlier cable-header columns -/

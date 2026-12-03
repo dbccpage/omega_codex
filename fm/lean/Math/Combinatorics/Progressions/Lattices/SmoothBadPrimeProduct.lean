@@ -1,8 +1,8 @@
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Data.ZMod.QuotientRing
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.progressions.estimates.FiniteProductWeightL1
-import combinatorics.progressions.lattices.StrideSelectedResidueBadProduct
+import Combinatorics.Progressions.Estimates.FiniteProductWeightL1
+import Combinatorics.Progressions.Lattices.StrideSelectedResidueBadProduct
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSecondMeasurable
+import Probability.InvariantIsing.Fields.FieldSecondMeasurable
 
 namespace OAI
 

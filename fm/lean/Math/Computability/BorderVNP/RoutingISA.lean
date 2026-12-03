@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamOpcode
+import Computability.BorderVNP.TeamOpcode
 
 /-!
 # Fixed instruction tables for the packed evaluator

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamOwnedPhysicalSetup
+import Computability.BorderVNP.CubeTeamOwnedPhysicalSetup
 
 /-! # Owned input banks after publishing the vertex directory
 

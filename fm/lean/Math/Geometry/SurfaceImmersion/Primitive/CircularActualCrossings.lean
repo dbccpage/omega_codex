@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularFamilyProfile
-import geometry.surface_immersion.primitive.ActualProfileCrossing
+import Geometry.SurfaceImmersion.Primitive.CircularFamilyProfile
+import Geometry.SurfaceImmersion.Primitive.ActualProfileCrossing
 
 namespace OAI
 

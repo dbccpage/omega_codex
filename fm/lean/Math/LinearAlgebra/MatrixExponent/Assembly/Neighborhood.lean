@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.transcript.route.Restore
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.transcript.match.Reciprocal
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
 import Mathlib.Algebra.BigOperators.Fin
-import linear_algebra.matrix_exponent.assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Compute
 
 /-!
 # The exterior payload bank of a stage

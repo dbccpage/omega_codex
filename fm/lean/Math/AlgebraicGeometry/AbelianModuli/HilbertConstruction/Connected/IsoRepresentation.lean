@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.ProjectivePolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.ZeroGraphUniversalBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.ProductPowerEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.LevelIsoFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineIsoRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.ProjectivePolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.ZeroGraphUniversalBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.ProductPowerEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.LevelIsoFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineIsoRepresentation
 
 /-! # Iso Representation -/
 

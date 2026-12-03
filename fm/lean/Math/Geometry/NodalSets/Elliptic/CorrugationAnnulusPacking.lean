@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationAnnulusBoxes
+import Geometry.NodalSets.Elliptic.CorrugationAnnulusBoxes
 
 namespace OAI
 

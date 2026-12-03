@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-import number_theory.siegel_zeros.structure.Factorization
+import NumberTheory.SiegelZeros.Structure.Factorization
 
 namespace OAI
 

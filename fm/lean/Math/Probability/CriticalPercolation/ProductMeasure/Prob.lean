@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.product_measure.ExpectMulReal
+import Probability.CriticalPercolation.ProductMeasure.ExpectMulReal
 
 namespace OAI
 

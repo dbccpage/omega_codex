@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.FairBits
+import Combinatorics.ContingencyTables.Machines.FairBits
 import Mathlib.Algebra.Order.Ring.Pow
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset

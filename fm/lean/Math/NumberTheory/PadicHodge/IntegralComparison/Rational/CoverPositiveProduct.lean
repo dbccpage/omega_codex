@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.CoverProductEquiv
-import number_theory.padic_hodge.integral_comparison.GradedPositiveProduct
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.CoverProductEquiv
+import NumberTheory.PadicHodge.IntegralComparison.GradedPositiveProduct
 
 /-! # Cover Positive Product -/
 

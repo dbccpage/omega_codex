@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.expanders.SmallBias
-import combinatorics.k_median.expanders.Zigzag
-import combinatorics.k_median.expanders.GraphRelabel
+import Combinatorics.KMedian.Expanders.SmallBias
+import Combinatorics.KMedian.Expanders.Zigzag
+import Combinatorics.KMedian.Expanders.GraphRelabel
 
 namespace OAI
 

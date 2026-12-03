@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOwnerTablesOnNativeCalls
-import computability.border_vnp.DiagonalIssuerRouteDomain
+import Computability.BorderVNP.DiagonalOwnerTablesOnNativeCalls
+import Computability.BorderVNP.DiagonalIssuerRouteDomain
 
 /-! # The owner tables on the issuer's exact route type -/
 

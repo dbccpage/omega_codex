@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.AnalyticCircularization
+import Analysis.CircleDomains.Reflection.AnalyticCircularization
 
 namespace OAI
 

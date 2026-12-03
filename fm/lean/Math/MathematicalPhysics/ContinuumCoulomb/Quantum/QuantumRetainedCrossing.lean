@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPairSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortCrossingSelection
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortLinks
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPairSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortCrossingSelection
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortLinks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistShiftedMap
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductPolynomialSections
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftedMapEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistShiftedMap
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductPolynomialSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftedMapEvaluation
 
 /-! # Negative Twist Section Coordinates -/
 

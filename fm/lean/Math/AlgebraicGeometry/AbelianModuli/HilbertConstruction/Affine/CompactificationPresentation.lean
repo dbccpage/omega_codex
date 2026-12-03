@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Compactification
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoordinateProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Compactification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoordinateProjectivePresentation
 
 /-! # Compactification Presentation -/
 

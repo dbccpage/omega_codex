@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.HomDetector
-import topology.artin_groups.complexes.DiagonalVertex
+import Topology.ArtinGroups.Complexes.HomDetector
+import Topology.ArtinGroups.Complexes.DiagonalVertex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.BoundedDictionary
-import combinatorics.low_space_subset_sum.streams.RowMerge
+import Combinatorics.LowSpaceSubsetSum.Streams.BoundedDictionary
+import Combinatorics.LowSpaceSubsetSum.Streams.RowMerge
 
 namespace OAI
 

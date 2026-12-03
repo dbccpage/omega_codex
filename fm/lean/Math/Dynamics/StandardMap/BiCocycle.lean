@@ -1,4 +1,4 @@
-import dynamics.standard_map.FourPoint
+import Dynamics.StandardMap.FourPoint
 
 namespace OAI
 

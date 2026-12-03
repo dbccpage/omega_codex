@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryGatherPolynomial
+import Combinatorics.EditApproximation.Queries.QueryGatherPolynomial
 
 namespace OAI
 

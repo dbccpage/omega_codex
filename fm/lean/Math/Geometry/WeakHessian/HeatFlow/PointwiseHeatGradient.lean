@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.GradientProbes
+import Geometry.WeakHessian.Sobolev.GradientProbes
 
 namespace OAI
 

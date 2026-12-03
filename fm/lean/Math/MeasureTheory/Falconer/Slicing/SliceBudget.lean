@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.SlicePruningRatios
+import MeasureTheory.Falconer.Slicing.SlicePruningRatios
 
 namespace OAI
 

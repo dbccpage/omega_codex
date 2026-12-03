@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.JetPolynomialAlgebra
+import Geometry.SurfaceImmersion.Correction.JetPolynomialAlgebra
 
 namespace OAI
 

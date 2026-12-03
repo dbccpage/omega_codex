@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.TangentExtension
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.TangentExtension
 
 /-! # Scalar Equiv -/
 

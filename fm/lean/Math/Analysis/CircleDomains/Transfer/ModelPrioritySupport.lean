@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ModelScalarEnergy
-import analysis.circle_domains.transfer.ModelPriorityContinuity
-import analysis.circle_domains.sobolev.PrioritySupportEnergy
+import Analysis.CircleDomains.Sobolev.ModelScalarEnergy
+import Analysis.CircleDomains.Transfer.ModelPriorityContinuity
+import Analysis.CircleDomains.Sobolev.PrioritySupportEnergy
 
 namespace OAI
 

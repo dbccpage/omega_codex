@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.rough.parameter.Fields
-import analysis.pde.schauder.calculus.parameter.Value
-import analysis.pde.schauder.calculus.PositiveImplicitFamily
-import analysis.pde.schauder.calculus.DomainPushback
+import Analysis.PDE.Dirichlet.Rough.Parameter.Fields
+import Analysis.PDE.Schauder.Calculus.Parameter.Value
+import Analysis.PDE.Schauder.Calculus.PositiveImplicitFamily
+import Analysis.PDE.Schauder.Calculus.DomainPushback
 
 noncomputable section
 open Set Filter Metric Module

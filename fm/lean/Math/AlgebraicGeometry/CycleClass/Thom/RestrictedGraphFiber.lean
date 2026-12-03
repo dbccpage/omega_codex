@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.GraphBaseRestriction
+import AlgebraicGeometry.CycleClass.Thom.GraphBaseRestriction
 import Mathlib.SetTheory.Cardinal.NatCard
 
 /-! # Restricted Graph Fiber -/

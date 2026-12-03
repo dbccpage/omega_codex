@@ -1,4 +1,4 @@
-import analysis.forest_space.Coordinates
+import Analysis.ForestSpace.Coordinates
 
 namespace OAI
 

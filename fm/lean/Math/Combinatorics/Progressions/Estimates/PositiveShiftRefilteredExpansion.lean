@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PositiveShiftRefilteredExpansionSpec
-import combinatorics.progressions.polynomial.ProductPolynomialMaps
+import Combinatorics.Progressions.Estimates.PositiveShiftRefilteredExpansionSpec
+import Combinatorics.Progressions.Polynomial.ProductPolynomialMaps
 
 namespace OAI
 

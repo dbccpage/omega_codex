@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorRankCorrect
-import three_flat.diagonal.CompressorRegularize
+import ThreeFlat.Diagonal.CompressorRankCorrect
+import ThreeFlat.Diagonal.CompressorRegularize
 
 namespace OAI
 /-! # Native rank and lookup reproduce the regular graph's slot numbering -/

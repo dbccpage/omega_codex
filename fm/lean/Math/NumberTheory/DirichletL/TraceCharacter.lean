@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.FiniteFourier
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.FiniteFourier
 
 namespace OAI
 

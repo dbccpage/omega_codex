@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.AccessibleProfilePaths
-import group_theory.polycyclic_recognition.analysis.SegmentProfileLegs
+import GroupTheory.PolycyclicRecognition.Analysis.AccessibleProfilePaths
+import GroupTheory.PolycyclicRecognition.Analysis.SegmentProfileLegs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeIdealEulerExclusion
-import number_theory.cubic_moment.estimates.IdealDirichletInverse
+import NumberTheory.CubicMoment.Estimates.PrimeIdealEulerExclusion
+import NumberTheory.CubicMoment.Estimates.IdealDirichletInverse
 
 namespace OAI
 

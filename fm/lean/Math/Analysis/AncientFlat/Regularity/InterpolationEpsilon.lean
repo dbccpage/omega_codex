@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.ParabolicInterpolation
+import Analysis.AncientFlat.Regularity.ParabolicInterpolation
 
 namespace OAI
 noncomputable section

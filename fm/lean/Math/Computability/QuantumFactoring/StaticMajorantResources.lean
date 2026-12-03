@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TrialExpressionResources
+import Computability.QuantumFactoring.TrialExpressionResources
 
 namespace OAI
 

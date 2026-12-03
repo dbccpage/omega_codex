@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.CoefficientGradientApply
+import Geometry.SmoothYau.Geometry.CoefficientGradientApply
 
 namespace OAI
 

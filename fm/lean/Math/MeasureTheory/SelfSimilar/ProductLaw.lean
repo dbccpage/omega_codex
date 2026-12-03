@@ -1,4 +1,4 @@
-import measure_theory.self_similar.FairPairs
+import MeasureTheory.SelfSimilar.FairPairs
 
 namespace OAI
 

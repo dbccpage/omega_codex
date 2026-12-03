@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticLogRootKernel
-import number_theory.ostmann.quadratic.QuadraticVaryingGauss
+import NumberTheory.Ostmann.Quadratic.QuadraticLogRootKernel
+import NumberTheory.Ostmann.Quadratic.QuadraticVaryingGauss
 
 namespace OAI
 

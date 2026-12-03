@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base.EtaleOrdinaryFormRegularity
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
-import number_theory.padic_hodge.geometric_comparison.OpenForms
-import number_theory.padic_hodge.geometric_comparison.OpenSheafOf
+import AlgebraicGeometry.Crystalline.Cohomology.Base.EtaleOrdinaryFormRegularity
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
+import NumberTheory.PadicHodge.GeometricComparison.OpenForms
+import NumberTheory.PadicHodge.GeometricComparison.OpenSheafOf
 
 /-! # Open Form Regularity -/
 

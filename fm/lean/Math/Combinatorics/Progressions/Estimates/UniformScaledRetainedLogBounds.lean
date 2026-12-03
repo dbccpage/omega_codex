@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.UniformSpectrumLogBounds
+import Combinatorics.Progressions.Fourier.UniformSpectrumLogBounds
 
 namespace OAI
 

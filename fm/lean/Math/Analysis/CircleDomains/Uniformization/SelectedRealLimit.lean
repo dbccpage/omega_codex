@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SelectedRealCollapse
-import analysis.circle_domains.selection.UnmarkedRealEnds
-import analysis.circle_domains.transfer.EnlargedRealModels
+import Analysis.CircleDomains.Selection.SelectedRealCollapse
+import Analysis.CircleDomains.Selection.UnmarkedRealEnds
+import Analysis.CircleDomains.Transfer.EnlargedRealModels
 
 namespace OAI
 

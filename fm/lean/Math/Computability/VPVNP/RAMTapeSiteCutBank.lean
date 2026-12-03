@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMTapeProcessorStartup
-import computability.vpvnp.RAMTapeSuccessorTotal
-import computability.vpvnp.RAMTapeSuccessorCuts
-import computability.vpvnp.RAMTapeRoutineTotalPorts
-import computability.vpvnp.EvaluatorRoutineFrame
+import Computability.VPVNP.RAMTapeProcessorStartup
+import Computability.VPVNP.RAMTapeSuccessorTotal
+import Computability.VPVNP.RAMTapeSuccessorCuts
+import Computability.VPVNP.RAMTapeRoutineTotalPorts
+import Computability.VPVNP.EvaluatorRoutineFrame
 
 /-!
 # The successor guard on the actual public processor bank

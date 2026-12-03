@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCleanLiteralsProgram
-import algorithms.subexponential_sat.SubexpTautologyFilterProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCleanLiteralsProgram
+import Algorithms.SubexponentialSAT.SubexpTautologyFilterProgram
 
 namespace OAI.Algorithms
 

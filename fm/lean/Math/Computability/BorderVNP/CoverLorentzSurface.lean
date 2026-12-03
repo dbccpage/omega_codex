@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzInjectivity
+import Computability.BorderVNP.CoverLorentzInjectivity
 
 /-!
 # The metric on the congruence surfaces

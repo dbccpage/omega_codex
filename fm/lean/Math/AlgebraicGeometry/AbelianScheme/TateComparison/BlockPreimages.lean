@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PreimageQuotient
-import algebraic_geometry.abelian_scheme.tate_comparison.BlockMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.PreimageQuotient
+import AlgebraicGeometry.AbelianScheme.TateComparison.BlockMaps
 
 /-! # Block Preimages -/
 

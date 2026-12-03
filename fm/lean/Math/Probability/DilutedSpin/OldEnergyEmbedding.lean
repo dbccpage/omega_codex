@@ -1,5 +1,5 @@
-import probability.diluted_spin.OneNewLaw
-import probability.diluted_spin.PhysicalCavityPoisson
+import Probability.DilutedSpin.OneNewLaw
+import Probability.DilutedSpin.PhysicalCavityPoisson
 
 namespace OAI
 

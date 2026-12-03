@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.WholeBallJetFormula
-import analysis.conductivity.branching.ChildTransportFormula
+import Analysis.Conductivity.Variational.WholeBallJetFormula
+import Analysis.Conductivity.Branching.ChildTransportFormula
 
 namespace OAI
 

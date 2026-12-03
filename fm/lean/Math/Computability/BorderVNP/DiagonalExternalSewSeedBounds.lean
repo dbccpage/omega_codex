@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalSewEnrichedLayout
-import computability.border_vnp.PackedSeedSelectedCaps
-import computability.border_vnp.PackedSeedInstalledCaps
+import Computability.BorderVNP.DiagonalExternalSewEnrichedLayout
+import Computability.BorderVNP.PackedSeedSelectedCaps
+import Computability.BorderVNP.PackedSeedInstalledCaps
 
 /-!
 # Exterior sewing with the true verifier birth metadata

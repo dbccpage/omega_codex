@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.CompletedModel
+import Probability.GaussianReplacement.CompletedModel
 
 namespace OAI
 

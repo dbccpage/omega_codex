@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISASingleTallyRow
+import Computability.BorderVNP.CubeISASingleTallyRow
 
 /-! # Preparing one physical orientation and computing its subtotal
 

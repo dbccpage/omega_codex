@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.GeometricContact
-import geometry.nodal_sets.coefficients.GlobalWaveResidual
-import geometry.nodal_sets.elliptic.CompactNormalOperator
-import geometry.nodal_sets.waves.NormalFrameWaveJet
+import Geometry.NodalSets.Charts.GeometricContact
+import Geometry.NodalSets.Coefficients.GlobalWaveResidual
+import Geometry.NodalSets.Elliptic.CompactNormalOperator
+import Geometry.NodalSets.Waves.NormalFrameWaveJet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.RoundDiskReflection
-import analysis.circle_domains.modulus.SphericalChartCost
+import Analysis.CircleDomains.Reflection.RoundDiskReflection
+import Analysis.CircleDomains.Modulus.SphericalChartCost
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 
 namespace OAI

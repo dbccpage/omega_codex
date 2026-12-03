@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealModelCharts
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealModelCharts
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.MeasureTheory.Constructions.Pi
 

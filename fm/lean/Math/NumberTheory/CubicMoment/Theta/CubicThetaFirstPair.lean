@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.CubicBesselFirstSlope
-import number_theory.cubic_moment.theta.CubicThetaAxisDerivativeBalance
-import number_theory.cubic_moment.theta.CubicThetaPrimaryCoefficients
-import number_theory.cubic_moment.theta.CubicThetaEven
+import NumberTheory.CubicMoment.Estimates.CubicBesselFirstSlope
+import NumberTheory.CubicMoment.Theta.CubicThetaAxisDerivativeBalance
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryCoefficients
+import NumberTheory.CubicMoment.Theta.CubicThetaEven
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

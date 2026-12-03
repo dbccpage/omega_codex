@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CyclicCutNeighborhood
-import combinatorics.progressions.estimates.LinearCutoff
-import combinatorics.progressions.fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Estimates.CyclicCutNeighborhood
+import Combinatorics.Progressions.Estimates.LinearCutoff
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
 
 namespace OAI
 

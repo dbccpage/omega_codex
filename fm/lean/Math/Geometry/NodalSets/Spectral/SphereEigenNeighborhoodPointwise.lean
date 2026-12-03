@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereUniformChartL2
-import geometry.nodal_sets.coefficients.RealCoefficientNeighborhoodPointwise
-import geometry.nodal_sets.spectral.SphereEigenDirectRepresentative
+import Geometry.NodalSets.Charts.SphereUniformChartL2
+import Geometry.NodalSets.Coefficients.RealCoefficientNeighborhoodPointwise
+import Geometry.NodalSets.Spectral.SphereEigenDirectRepresentative
 
 namespace OAI
 

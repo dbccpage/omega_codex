@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.ConeProduct
-import number_theory.padic_hodge.integral_comparison.cochain.CupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ConeProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.CupNaturality
 
 /-! # Cochain Cup -/
 

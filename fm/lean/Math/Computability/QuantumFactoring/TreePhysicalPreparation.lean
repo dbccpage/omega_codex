@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalTreeLaunch
-import computability.quantum_factoring.TreePadding
+import Computability.QuantumFactoring.PhysicalTreeLaunch
+import Computability.QuantumFactoring.TreePadding
 
 namespace OAI
 

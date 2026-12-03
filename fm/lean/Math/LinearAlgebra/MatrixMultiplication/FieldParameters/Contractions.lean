@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_parameters.Basic
-import linear_algebra.matrix_multiplication.numerical.AllFieldCertificatesReplay
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Basic
+import LinearAlgebra.MatrixMultiplication.Numerical.AllFieldCertificatesReplay
 import Std.Data.TreeMap.Basic
 
 namespace OAI

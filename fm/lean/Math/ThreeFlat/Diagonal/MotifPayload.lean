@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifOuterTerms
-import computability.vpvnp.MotifWidths
+import ThreeFlat.Diagonal.MotifOuterTerms
+import Computability.VPVNP.MotifWidths
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

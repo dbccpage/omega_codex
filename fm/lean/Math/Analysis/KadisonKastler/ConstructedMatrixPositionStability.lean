@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixCommonPositionConstruction
-import analysis.kadison_kastler.ConstructedMatrixFactorStability
-import analysis.kadison_kastler.MatrixStagesInClosure
+import Analysis.KadisonKastler.MatrixCommonPositionConstruction
+import Analysis.KadisonKastler.ConstructedMatrixFactorStability
+import Analysis.KadisonKastler.MatrixStagesInClosure
 
 namespace OAI
 

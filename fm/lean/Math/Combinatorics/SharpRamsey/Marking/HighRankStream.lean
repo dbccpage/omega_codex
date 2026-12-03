@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.HighRankMixture
-import combinatorics.sharp_ramsey.learning.HighRankPrepared
-import combinatorics.sharp_ramsey.marking.HighGoodHistory
+import Combinatorics.SharpRamsey.Exposure.HighRankMixture
+import Combinatorics.SharpRamsey.Learning.HighRankPrepared
+import Combinatorics.SharpRamsey.Marking.HighGoodHistory
 
 namespace OAI
 

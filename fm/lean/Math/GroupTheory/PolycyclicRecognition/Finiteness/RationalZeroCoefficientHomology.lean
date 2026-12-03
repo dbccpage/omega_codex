@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.RationalCoefficientHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalCoefficientHomology
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedOriginTransport
-import hierarchy.DescentArchiveRegisterCoordinates
-import hierarchy.DescentDatedPaddedBirthSocket
+import Hierarchy.DescentReachedOriginTransport
+import Hierarchy.DescentArchiveRegisterCoordinates
+import Hierarchy.DescentDatedPaddedBirthSocket
 
 namespace OAI
 /-! The attained six W fields and physical source coordinates on the registered cable job. -/

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PositiveConvolution
-import analysis.lipschitz_hilbert.fourier.LineKernelOscillation
+import Analysis.LipschitzHilbert.Fourier.PositiveConvolution
+import Analysis.LipschitzHilbert.Fourier.LineKernelOscillation
 
 namespace OAI
 

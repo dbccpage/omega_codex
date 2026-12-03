@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramTerminalStage
-import computability.vpvnp.LiveEvaluatorTailCostFacts
-import computability.vpvnp.LiveEvaluatorRAMMalformed
+import Computability.VPVNP.LiveProgramTerminalStage
+import Computability.VPVNP.LiveEvaluatorTailCostFacts
+import Computability.VPVNP.LiveEvaluatorRAMMalformed
 
 /-!
 # The terminal transition of the linked live evaluator

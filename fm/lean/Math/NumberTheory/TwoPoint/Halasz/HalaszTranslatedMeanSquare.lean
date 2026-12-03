@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPrimeMeanSquare
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeMeanSquare
 
 namespace OAI
 

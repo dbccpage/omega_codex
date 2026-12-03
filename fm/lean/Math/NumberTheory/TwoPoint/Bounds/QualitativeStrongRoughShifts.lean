@@ -1,8 +1,8 @@
-import number_theory.two_point.bounds.QualitativeRoughFourier
-import number_theory.two_point.bounds.QualitativeSquareWindows
-import number_theory.two_point.bounds.QualitativeStrongScale
-import number_theory.two_point.bounds.QualitativeShiftScale
-import number_theory.two_point.bounds.WeightedShiftParameters
+import NumberTheory.TwoPoint.Bounds.QualitativeRoughFourier
+import NumberTheory.TwoPoint.Bounds.QualitativeSquareWindows
+import NumberTheory.TwoPoint.Bounds.QualitativeStrongScale
+import NumberTheory.TwoPoint.Bounds.QualitativeShiftScale
+import NumberTheory.TwoPoint.Bounds.WeightedShiftParameters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.star.Music
+import Computability.IntegerMultiplication.Star.Music
 
 namespace OAI
 namespace Computability

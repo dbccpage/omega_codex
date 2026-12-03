@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.CrossModes
+import Geometry.Immersion.ClosedSurface.CrossModes
 
 namespace OAI
 

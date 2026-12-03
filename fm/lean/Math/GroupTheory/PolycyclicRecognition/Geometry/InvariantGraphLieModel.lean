@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CompactRotationalTwist
-import group_theory.polycyclic_recognition.geometry.CompactSemidirectModel
-import group_theory.polycyclic_recognition.geometry.PolynomialExponentialCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.CompactRotationalTwist
+import GroupTheory.PolycyclicRecognition.Geometry.CompactSemidirectModel
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialExponentialCoordinates
 
 namespace OAI
 

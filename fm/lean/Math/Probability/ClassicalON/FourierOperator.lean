@@ -1,4 +1,4 @@
-import probability.classical_on.MatrixSquare
+import Probability.ClassicalON.MatrixSquare
 
 namespace OAI
 

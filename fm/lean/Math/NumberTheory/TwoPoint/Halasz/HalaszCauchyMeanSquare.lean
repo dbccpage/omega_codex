@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszUnitPrimeWindows
+import NumberTheory.TwoPoint.Halasz.HalaszUnitPrimeWindows
 import Mathlib.Analysis.PSeries
 
 namespace OAI

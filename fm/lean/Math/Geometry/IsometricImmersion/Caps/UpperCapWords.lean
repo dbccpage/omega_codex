@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.FixedMetricLowerCap
-import geometry.isometric_immersion.caps.CapReflectionCalculus
+import Geometry.IsometricImmersion.Caps.FixedMetricLowerCap
+import Geometry.IsometricImmersion.Caps.CapReflectionCalculus
 
 namespace OAI
 

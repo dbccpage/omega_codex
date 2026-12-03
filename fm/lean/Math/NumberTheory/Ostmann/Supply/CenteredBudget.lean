@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.SiftedEnergy
-import number_theory.ostmann.supply.CenteredPrimitiveEnergy
-import number_theory.ostmann.supply.CompletionInterchange
+import NumberTheory.Ostmann.Preliminaries.SiftedEnergy
+import NumberTheory.Ostmann.Supply.CenteredPrimitiveEnergy
+import NumberTheory.Ostmann.Supply.CompletionInterchange
 
 namespace OAI
 

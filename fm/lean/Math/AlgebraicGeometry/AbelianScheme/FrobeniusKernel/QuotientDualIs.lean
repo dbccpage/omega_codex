@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterQuotient
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardIsogenySurjectivity
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricQuotientSheafCokernel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterQuotient
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardIsogenySurjectivity
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricQuotientSheafCokernel
 
 /-! # Quotient Dual Is -/
 

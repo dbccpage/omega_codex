@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.GlobalBandOperator
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValueBound
+import Analysis.LipschitzHilbert.Fourier.GlobalBandOperator
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValueBound
 
 namespace OAI
 

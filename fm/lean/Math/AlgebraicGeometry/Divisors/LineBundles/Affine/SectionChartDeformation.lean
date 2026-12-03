@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine.SectionDeformationSmooth
-import algebraic_geometry.divisors.line_bundles.section.AffineRingMaps
-import algebraic_geometry.divisors.line_bundles.global.DeformationProperties
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SectionDeformationSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Section.AffineRingMaps
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationProperties
 
 /-! # Section Chart Deformation -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cascade.CascadeIndependentTilt
-import probability.perceptron.cascade.CascadeHeat
+import Probability.Perceptron.Cascade.CascadeIndependentTilt
+import Probability.Perceptron.Cascade.CascadeHeat
 
 namespace OAI
 

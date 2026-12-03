@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import number_theory.ostmann.construction.DoubledWordExpansion
-import number_theory.ostmann.construction.RepeatedTuplePoisson
+import NumberTheory.Ostmann.Construction.DoubledWordExpansion
+import NumberTheory.Ostmann.Construction.RepeatedTuplePoisson
 
 namespace OAI
 

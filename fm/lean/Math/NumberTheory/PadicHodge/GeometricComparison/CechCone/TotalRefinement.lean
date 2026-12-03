@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Refinement
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctor
 
 /-! # Total Refinement -/
 

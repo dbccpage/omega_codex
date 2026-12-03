@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.IdealModuleGenerator
-import algebraic_geometry.divisors.line_bundles.module.SectionHom
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealModuleGenerator
+import AlgebraicGeometry.Divisors.LineBundles.Module.SectionHom
 
 /-! # Ideal Open Generator -/
 

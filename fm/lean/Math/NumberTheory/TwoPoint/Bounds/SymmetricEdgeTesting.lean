@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.GraphTesting
-import number_theory.two_point.bounds.IntegerLiouville
+import NumberTheory.TwoPoint.Bounds.GraphTesting
+import NumberTheory.TwoPoint.Bounds.IntegerLiouville
 
 namespace OAI
 

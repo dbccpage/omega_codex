@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.ScalarGeneration
+import Analysis.InterpolatedFactors.ScalarGeneration
 
 namespace OAI
 

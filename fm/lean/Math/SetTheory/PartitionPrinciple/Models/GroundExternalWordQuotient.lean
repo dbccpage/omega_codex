@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.ExternalWordRewriteRealization
-import set_theory.partition_principle.definability.GroundFlatCopyPresentation
+import SetTheory.PartitionPrinciple.Definability.ExternalWordRewriteRealization
+import SetTheory.PartitionPrinciple.Definability.GroundFlatCopyPresentation
 
 namespace OAI
 

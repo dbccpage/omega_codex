@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroPicardEquationBound
-import algebraic_geometry.picard.theta_construction.RelativeComparison
-import algebraic_geometry.picard.theta_construction.RelativeEtaleCriterion
-import algebraic_geometry.picard.theta_construction.GeometricPointSurjectivity
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroPicardEquationBound
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeComparison
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeEtaleCriterion
+import AlgebraicGeometry.Picard.ThetaConstruction.GeometricPointSurjectivity
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 
 /-! # Picard Comparison -/

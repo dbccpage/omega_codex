@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.scalarization.FineScalarSequence
+import Analysis.Conductivity.Scalarization.FineScalarSequence
 
 namespace OAI
 

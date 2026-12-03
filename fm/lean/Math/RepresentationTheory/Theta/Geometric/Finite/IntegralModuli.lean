@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.TraceB
-import representation_theory.theta.geometric.IntegralRationalModuli
+import RepresentationTheory.Theta.Geometric.Local.TraceB
+import RepresentationTheory.Theta.Geometric.IntegralRationalModuli
 
 /-! # Integral Moduli -/
 

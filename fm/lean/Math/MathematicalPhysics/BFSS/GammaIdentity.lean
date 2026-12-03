@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.GammaWords
+import MathematicalPhysics.BFSS.GammaWords
 
 namespace OAI
 

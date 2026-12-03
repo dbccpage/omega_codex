@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.DeRhamFrobeniusLinearity
+import NumberTheory.PadicHodge.IntegralComparison.DeRhamFrobeniusLinearity
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # De Rham Complex -/

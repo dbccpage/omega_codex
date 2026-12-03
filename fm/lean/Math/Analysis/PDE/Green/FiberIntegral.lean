@@ -1,4 +1,4 @@
-import analysis.pde.green.FiberCoordinates
+import Analysis.PDE.Green.FiberCoordinates
 
 /-! Moving-fiber integration of the determinant energy. -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleChildTyped
-import computability.vpvnp.PrimedInputRAMHeaders
+import Computability.VPVNP.PairShrinkRoleChildTyped
+import Computability.VPVNP.PrimedInputRAMHeaders
 
 /-!
 # Reading the two independent arguments of a refresh node

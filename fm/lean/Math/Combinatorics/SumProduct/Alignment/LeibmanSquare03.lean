@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.DensePolynomial01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.DensePolynomial01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

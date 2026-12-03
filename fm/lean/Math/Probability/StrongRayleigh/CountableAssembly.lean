@@ -1,7 +1,7 @@
-import probability.strong_rayleigh.Model
-import probability.strong_rayleigh.BinaryProjective
-import probability.strong_rayleigh.DPPReindex
-import probability.strong_rayleigh.DeterminantalUniqueness
+import Probability.StrongRayleigh.Model
+import Probability.StrongRayleigh.BinaryProjective
+import Probability.StrongRayleigh.DPPReindex
+import Probability.StrongRayleigh.DeterminantalUniqueness
 
 namespace OAI
 

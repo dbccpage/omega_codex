@@ -1,4 +1,4 @@
-import geometry.rcd.transport.HarmonicGeodesicAffine
+import Geometry.RCD.Transport.HarmonicGeodesicAffine
 import Mathlib.Topology.TietzeExtension
 
 namespace OAI

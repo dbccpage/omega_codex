@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentVenueShape
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentVenueShape
 
 namespace OAI
 /-! # The dimensions, banks, and addresses of the signed-token upload -/

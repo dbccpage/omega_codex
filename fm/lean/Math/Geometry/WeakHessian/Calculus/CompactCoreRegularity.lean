@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.GlobalTestCore
-import geometry.weak_hessian.local_bounds.FormDualRegularity
-import geometry.weak_hessian.local_bounds.FormCorePairing
-import geometry.weak_hessian.calculus.CompactCoreLocalization
+import Geometry.WeakHessian.LocalBounds.GlobalTestCore
+import Geometry.WeakHessian.LocalBounds.FormDualRegularity
+import Geometry.WeakHessian.LocalBounds.FormCorePairing
+import Geometry.WeakHessian.Calculus.CompactCoreLocalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPublishedPin
+import Computability.BorderVNP.DiagonalCalendarPublishedPin
 
 /-! # Metadata on the issued chronological pin return -/
 

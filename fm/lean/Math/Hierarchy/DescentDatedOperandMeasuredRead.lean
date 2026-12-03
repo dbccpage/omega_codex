@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOperandReadPipeline
+import Hierarchy.DescentDatedOperandReadPipeline
 
 namespace OAI
 /-! # Reading each nested selector back from the memory on which the previous one ran -/

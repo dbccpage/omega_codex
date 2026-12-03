@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.JetPolynomialEvaluation
-import geometry.surface_immersion.correction.PeriodicCorrectorFormula
+import Geometry.SurfaceImmersion.Correction.JetPolynomialEvaluation
+import Geometry.SurfaceImmersion.Correction.PeriodicCorrectorFormula
 
 namespace OAI
 

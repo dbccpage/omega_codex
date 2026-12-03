@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Machine
-import combinatorics.independent_sets.machines.MachineUnaryCounter
+import Combinatorics.IndependentSets.Machines.Machine
+import Combinatorics.IndependentSets.Machines.MachineUnaryCounter
 
 namespace OAI
 

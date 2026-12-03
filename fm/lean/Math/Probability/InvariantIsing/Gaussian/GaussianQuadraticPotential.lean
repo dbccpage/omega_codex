@@ -1,4 +1,4 @@
-import analysis.kls.spectral.RegularPoincare
+import Analysis.KLS.Spectral.RegularPoincare
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt.PrimeWeightUnits
-import algebraic_geometry.crystalline.cohomology.multivariable.Primitive
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.PrimeWeightUnits
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Primitive
 import Mathlib.Algebra.MonoidAlgebra.Module
 import Mathlib.Algebra.MvPolynomial.PDeriv
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.SectorTo
-import algebraic_geometry.comparison.betti.laurent.SectorSum
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorTo
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorSum
 
 /-! # Finite Uniqueness -/
 

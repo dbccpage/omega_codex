@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SquarefreeRealAction
+import Combinatorics.Progressions.Estimates.SquarefreeRealAction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QFirstJetEnergy
+import Geometry.IsometricImmersion.Darboux.QFirstJetEnergy
 
 namespace OAI
 

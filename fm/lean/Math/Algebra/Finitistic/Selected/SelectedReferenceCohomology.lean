@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedCohomologyAssembly
-import algebra.finitistic.localization.EvaluationVertexDiagram
+import Algebra.Finitistic.Selected.SelectedCohomologyAssembly
+import Algebra.Finitistic.Localization.EvaluationVertexDiagram
 
 namespace OAI
 noncomputable section

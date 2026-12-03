@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.SourceRankedProgram
+import Combinatorics.EditApproximation.Geometry.SourceRankedProgram
 
 namespace OAI
 

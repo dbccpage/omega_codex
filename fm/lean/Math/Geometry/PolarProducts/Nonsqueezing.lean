@@ -1,4 +1,4 @@
-import geometry.polar_products.ExteriorHamiltonian
+import Geometry.PolarProducts.ExteriorHamiltonian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DiscrepancyPaddedCap
-import hierarchy.ProtocolRAMCalendarChargePages
+import Hierarchy.DiscrepancyPaddedCap
+import Hierarchy.ProtocolRAMCalendarChargePages
 
 namespace OAI
 /-! # All physical recommendation slots retain their menu bounds across the initial boot -/

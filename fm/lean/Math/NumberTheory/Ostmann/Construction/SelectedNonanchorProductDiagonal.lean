@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedSupportedPairDecay
-import number_theory.ostmann.construction.SelectedAnchorSymmetry
-import number_theory.ostmann.construction.ConstituentSupportedPairSum
+import NumberTheory.Ostmann.Construction.SelectedSupportedPairDecay
+import NumberTheory.Ostmann.Construction.SelectedAnchorSymmetry
+import NumberTheory.Ostmann.Construction.ConstituentSupportedPairSum
 
 namespace OAI
 

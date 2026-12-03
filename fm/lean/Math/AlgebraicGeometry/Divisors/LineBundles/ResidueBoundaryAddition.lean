@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ResidueCycleFamily
-import algebraic_geometry.divisors.line_bundles.finite.FamilyReindex
+import AlgebraicGeometry.Divisors.LineBundles.ResidueCycleFamily
+import AlgebraicGeometry.Divisors.LineBundles.Finite.FamilyReindex
 import Mathlib.LinearAlgebra.Finsupp.LSum
 
 /-! # Residue Boundary Addition -/

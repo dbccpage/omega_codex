@@ -1,4 +1,4 @@
-import analysis.rotation_weights.GraphTransfer
+import Analysis.RotationWeights.GraphTransfer
 
 namespace OAI
 

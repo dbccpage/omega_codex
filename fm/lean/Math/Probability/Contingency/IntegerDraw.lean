@@ -1,6 +1,6 @@
 import Mathlib
-import probability.contingency.CompletionTranslation
-import probability.contingency.StackCompiler
+import Probability.Contingency.CompletionTranslation
+import Probability.Contingency.StackCompiler
 
 namespace OAI
 

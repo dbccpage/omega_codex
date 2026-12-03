@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.FiniteDiagonalBandL1
-import analysis.lipschitz_hilbert.fourier.VerticalBinReconstruction
-import analysis.lipschitz_hilbert.fourier.FiniteTimeKernelMoment
+import Analysis.LipschitzHilbert.Phase.FiniteDiagonalBandL1
+import Analysis.LipschitzHilbert.Fourier.VerticalBinReconstruction
+import Analysis.LipschitzHilbert.Fourier.FiniteTimeKernelMoment
 
 namespace OAI
 

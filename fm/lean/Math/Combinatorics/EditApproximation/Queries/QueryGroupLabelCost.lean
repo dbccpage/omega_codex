@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryGroupInputs
-import combinatorics.edit_approximation.binary.BinaryGroupSetupWork
-import combinatorics.edit_approximation.binary.BinaryBandGuardWork
+import Combinatorics.EditApproximation.Queries.QueryGroupInputs
+import Combinatorics.EditApproximation.Binary.BinaryGroupSetupWork
+import Combinatorics.EditApproximation.Binary.BinaryBandGuardWork
 
 namespace OAI
 

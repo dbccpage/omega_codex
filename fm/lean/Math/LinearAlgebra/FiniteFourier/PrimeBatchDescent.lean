@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeKernel
-import linear_algebra.finite_fourier.ExtensionCircuit
+import LinearAlgebra.FiniteFourier.PrimeKernel
+import LinearAlgebra.FiniteFourier.ExtensionCircuit
 
 /-! # Descent after the prime Fourier recursion
 

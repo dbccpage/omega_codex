@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.RealManifold
-import representation_theory.theta.geometric.torus.TorusPeriodManifoldImmersion
-import geometry.complex_torus.riemann_projectivity.ManifoldProjective
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCoordinatesM
+import RepresentationTheory.Theta.Geometric.Torus.RealManifold
+import RepresentationTheory.Theta.Geometric.Torus.TorusPeriodManifoldImmersion
+import Geometry.ComplexTorus.RiemannProjectivity.ManifoldProjective
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCoordinatesM
 
 /-! # Intrinsic Period Comparison -/
 

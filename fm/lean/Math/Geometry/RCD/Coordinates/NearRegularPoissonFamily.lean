@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.NearRegularDistanceSources
-import geometry.rcd.sobolev.DistancePoissonFamily
-import geometry.rcd.metric.AnnularVolume
+import Geometry.RCD.Coordinates.NearRegularDistanceSources
+import Geometry.RCD.Sobolev.DistancePoissonFamily
+import Geometry.RCD.Metric.AnnularVolume
 
 namespace OAI
 

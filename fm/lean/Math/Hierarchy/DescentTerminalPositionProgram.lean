@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCompiledPrefix
-import hierarchy.DescentTerminalPositionIssue
-import hierarchy.DescentTerminalReachedPanels
+import Hierarchy.DescentTerminalCompiledPrefix
+import Hierarchy.DescentTerminalPositionIssue
+import Hierarchy.DescentTerminalReachedPanels
 
 namespace OAI
 /-! # The terminal program from eight actual short local scalar-field columns -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.RandomizedZeroBranch
-import combinatorics.k_median_recovery.sampling.FairPrefix
+import Combinatorics.KMedianRecovery.Branching.RandomizedZeroBranch
+import Combinatorics.KMedianRecovery.Sampling.FairPrefix
 
 namespace OAI
 

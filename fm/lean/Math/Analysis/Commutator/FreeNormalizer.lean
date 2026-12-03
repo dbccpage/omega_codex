@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ConjugationNormalizer
-import analysis.commutator.FreeActualCovariance
+import Analysis.Commutator.ConjugationNormalizer
+import Analysis.Commutator.FreeActualCovariance
 
 namespace OAI
 

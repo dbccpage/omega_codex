@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.Amplification
+import Analysis.KadisonSimilarity.Representation.Amplification
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 import Mathlib.Analysis.CStarAlgebra.Hom
 import Mathlib.Analysis.InnerProductSpace.StarOrder

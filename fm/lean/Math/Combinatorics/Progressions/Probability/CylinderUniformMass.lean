@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RegularCylinderDecomposition
+import Combinatorics.Progressions.Estimates.RegularCylinderDecomposition
 
 namespace OAI
 

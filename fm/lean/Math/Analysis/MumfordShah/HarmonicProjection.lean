@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.mumford_shah.Variations
-import analysis.mumford_shah.WeakHarmonic
+import Analysis.MumfordShah.Variations
+import Analysis.MumfordShah.WeakHarmonic
 
 namespace OAI
 

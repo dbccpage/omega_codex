@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BitStackListFold
+import Computability.QuantumFactoring.BitStackListFold
 
 namespace OAI
 

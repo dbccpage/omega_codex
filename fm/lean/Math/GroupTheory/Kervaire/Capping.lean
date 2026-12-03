@@ -1,4 +1,4 @@
-import group_theory.kervaire.Splicing
+import GroupTheory.Kervaire.Splicing
 
 namespace OAI
 

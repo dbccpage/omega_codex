@@ -1,4 +1,4 @@
-import geometry.translative_covering.MatchingSelf
+import Geometry.TranslativeCovering.MatchingSelf
 
 namespace OAI
 

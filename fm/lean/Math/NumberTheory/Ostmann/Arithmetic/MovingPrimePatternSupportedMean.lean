@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPrimePatternBulkMajorant
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternBulkMajorant
 
 namespace OAI
 

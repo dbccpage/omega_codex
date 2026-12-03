@@ -1,5 +1,5 @@
-import hierarchy.DescentOverlapTables
-import hierarchy.DescentPackedSumWords
+import Hierarchy.DescentOverlapTables
+import Hierarchy.DescentPackedSumWords
 
 namespace OAI
 /-! # Native conversion between arbitrary positive lane counts in successive dates -/

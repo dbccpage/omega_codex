@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.CanonicalCoefficients
+import AlgebraicGeometry.HodgeConjecture.CanonicalCoefficients
 
 /-! # Neg Realization -/
 

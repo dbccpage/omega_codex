@@ -1,4 +1,4 @@
-import probability.continuum_transition.GrandProduct
+import Probability.ContinuumTransition.GrandProduct
 
 namespace OAI
 

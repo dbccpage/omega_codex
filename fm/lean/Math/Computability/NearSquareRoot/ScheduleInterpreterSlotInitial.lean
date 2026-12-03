@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterSlotDriver
-import computability.near_square_root.ScheduleInterpreterSlotBootstrap
+import Computability.NearSquareRoot.ScheduleInterpreterSlotDriver
+import Computability.NearSquareRoot.ScheduleInterpreterSlotBootstrap
 import Batteries.Tactic.OpenPrivate
 
 /-! # Literal input and the common-blank physical scheduler frame -/

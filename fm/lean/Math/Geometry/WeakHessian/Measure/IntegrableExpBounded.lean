@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.MulLogFenchel
+import Geometry.WeakHessian.Entropy.MulLogFenchel
 
 namespace OAI
 

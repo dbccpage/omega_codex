@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.MinorArcApproximation
+import NumberTheory.JointDickman.Amplification.MinorArcApproximation
 
 namespace OAI
 

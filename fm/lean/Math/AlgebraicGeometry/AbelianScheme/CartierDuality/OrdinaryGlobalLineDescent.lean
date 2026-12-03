@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.DescentOverlapCharts
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicDescentRecovery
-import algebraic_geometry.abelian_scheme.cartier_duality.EffectiveLineDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.DescentOverlapCharts
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicDescentRecovery
+import AlgebraicGeometry.AbelianScheme.CartierDuality.EffectiveLineDescent
 
 /-! # Ordinary Global Line Descent -/
 

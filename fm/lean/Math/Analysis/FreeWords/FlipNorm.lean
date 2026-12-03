@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.FlipBasic
+import Analysis.FreeWords.FlipBasic
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.perfect_completeness.foundations.SignedTupleLayout
-import computability.perfect_completeness.machines.SourceTupleMachine
-import computability.perfect_completeness.reduction.CompletionLemmas
-import computability.perfect_completeness.reduction.SignedCompletionSchedule
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.machines.MachineFiniteTable
+import Computability.PerfectCompleteness.Foundations.SignedTupleLayout
+import Computability.PerfectCompleteness.Machines.SourceTupleMachine
+import Computability.PerfectCompleteness.Reduction.CompletionLemmas
+import Computability.PerfectCompleteness.Reduction.SignedCompletionSchedule
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.Machines.MachineFiniteTable
 
 namespace OAI
 

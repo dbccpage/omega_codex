@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.AdjacentFirstRoot
+import NumberTheory.DukePrimeDegree.Geometry.AdjacentFirstRoot
 
 namespace OAI
 

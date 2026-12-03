@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.PolicyBranchCoefficients
-import measure_theory.falconer.fourier.PolicyJetChildren
+import MeasureTheory.Falconer.Recursion.PolicyBranchCoefficients
+import MeasureTheory.Falconer.Fourier.PolicyJetChildren
 
 namespace OAI
 

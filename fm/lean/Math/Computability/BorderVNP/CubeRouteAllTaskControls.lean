@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteJointPacket
-import computability.border_vnp.PackedSparseArgumentControls
+import Computability.BorderVNP.CubeRouteJointPacket
+import Computability.BorderVNP.PackedSparseArgumentControls
 
 /-! # All 37 signed-task control words in the actual published directory state
 

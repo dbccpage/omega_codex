@@ -1,5 +1,5 @@
-import probability.spanning_forest.Theory
-import probability.spanning_forest.FinalFactor
+import Probability.SpanningForest.Theory
+import Probability.SpanningForest.FinalFactor
 
 namespace OAI
 

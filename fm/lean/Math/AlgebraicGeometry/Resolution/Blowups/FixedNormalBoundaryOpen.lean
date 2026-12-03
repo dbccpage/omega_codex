@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.modeled.FixedTransverseCoordinates
-import algebraic_geometry.resolution.blowups.ActiveModeledBoundaryChart
-import algebraic_geometry.resolution.blowups.boundary.Coordinates
-import algebraic_geometry.resolution.blowups.boundary.UnitLabelsUnused
-import algebraic_geometry.resolution.blowups.TransverseBoundaryOpen
-import algebraic_geometry.resolution.blowups.RefinedNormalOpen
+import AlgebraicGeometry.Resolution.Blowups.Modeled.FixedTransverseCoordinates
+import AlgebraicGeometry.Resolution.Blowups.ActiveModeledBoundaryChart
+import AlgebraicGeometry.Resolution.Blowups.Boundary.Coordinates
+import AlgebraicGeometry.Resolution.Blowups.Boundary.UnitLabelsUnused
+import AlgebraicGeometry.Resolution.Blowups.TransverseBoundaryOpen
+import AlgebraicGeometry.Resolution.Blowups.RefinedNormalOpen
 
 /-! # Fixed Normal Boundary Open -/
 

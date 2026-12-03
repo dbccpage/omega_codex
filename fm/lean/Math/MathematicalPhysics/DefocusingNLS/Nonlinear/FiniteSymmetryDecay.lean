@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.FiniteSymmetryBackward
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteSymmetryBackward
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

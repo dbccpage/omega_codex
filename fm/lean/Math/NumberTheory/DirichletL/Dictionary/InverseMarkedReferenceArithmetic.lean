@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceReindex
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceDeleted
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceReindex
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceDeleted
 
 namespace OAI
 

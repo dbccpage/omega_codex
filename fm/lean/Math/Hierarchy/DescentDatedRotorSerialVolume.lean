@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPublicQueryRoom
-import hierarchy.DescentRotorSerialVolume
-import hierarchy.DescentIssuedSerialCap
+import Hierarchy.DescentDatedPublicQueryRoom
+import Hierarchy.DescentRotorSerialVolume
+import Hierarchy.DescentIssuedSerialCap
 
 namespace OAI
 /-! The real masked capacity register pays every rotor serial, including padded coordinates. -/

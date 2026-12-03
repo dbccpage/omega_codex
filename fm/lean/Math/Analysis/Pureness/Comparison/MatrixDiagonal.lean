@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.MatrixTrace
-import analysis.pureness.comparison.SupportApproximation
+import Analysis.Pureness.Comparison.MatrixTrace
+import Analysis.Pureness.Comparison.SupportApproximation
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi
 import Mathlib.Data.Matrix.Basic
 

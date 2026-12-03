@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.PeriodicEntropy
+import Dynamics.EntropyCounterexample.PeriodicEntropy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.mean_payoff.RawSolutions
+import Computability.MeanPayoff.RawSolutions
 
 namespace OAI
 

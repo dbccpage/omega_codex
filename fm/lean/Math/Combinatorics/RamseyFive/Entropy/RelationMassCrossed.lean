@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.EventWeight
+import Combinatorics.RamseyFive.Entropy.EventWeight
 
 namespace OAI
 

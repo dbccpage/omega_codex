@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.BaseCoverInjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.EffectiveDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.BaseCoverInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.EffectiveDescent
 
 /-! # Fpqc Parameter Classification -/
 

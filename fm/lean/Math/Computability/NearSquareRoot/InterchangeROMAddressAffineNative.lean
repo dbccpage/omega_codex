@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressAffineBudget
-import computability.near_square_root.InterchangeROMAddressMirrorHeader
+import Computability.NearSquareRoot.InterchangeROMAddressAffineBudget
+import Computability.NearSquareRoot.InterchangeROMAddressMirrorHeader
 
 /-! # Connecting projected addresses and class masks to the actual layout -/
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceCentralHolder
-import analysis.lipschitz_hilbert.trees.SourceCentralPowerGain
-import analysis.lipschitz_hilbert.trees.SourceCountParameters
+import Analysis.LipschitzHilbert.Trees.SourceCentralHolder
+import Analysis.LipschitzHilbert.Trees.SourceCentralPowerGain
+import Analysis.LipschitzHilbert.Trees.SourceCountParameters
 
 namespace OAI
 

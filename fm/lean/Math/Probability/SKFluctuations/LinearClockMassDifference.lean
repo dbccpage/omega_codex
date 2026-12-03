@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.WeightCongrAt
+import Probability.SKFluctuations.WeightCongrAt
 
 namespace OAI
 

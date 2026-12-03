@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileInteriorEnds
-import computability.near_square_root.PhysicalWalshSwapPrefixCommand
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorEnds
+import Computability.NearSquareRoot.PhysicalWalshSwapPrefixCommand
 
 /-! # Compiling the complete large canonical XOR on a real Walsh row -/
 

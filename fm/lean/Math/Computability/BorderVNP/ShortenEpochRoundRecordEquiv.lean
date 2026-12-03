@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochRoundReplay
+import Computability.BorderVNP.ShortenEpochRoundReplay
 
 /-!
 # Exact agreement of physical and record-carrying histograms

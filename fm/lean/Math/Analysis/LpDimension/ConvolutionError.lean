@@ -1,4 +1,4 @@
-import analysis.lp_dimension.ProjectedRamps
+import Analysis.LpDimension.ProjectedRamps
 
 namespace OAI
 

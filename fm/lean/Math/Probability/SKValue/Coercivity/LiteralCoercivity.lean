@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.processes.VariableTestLaw
-import probability.sk_value.gaussian.SplitJets
+import Probability.SKValue.Processes.VariableTestLaw
+import Probability.SKValue.Gaussian.SplitJets
 
 namespace OAI
 

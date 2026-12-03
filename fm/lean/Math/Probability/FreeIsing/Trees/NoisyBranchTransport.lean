@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.RelabelMeasure
-import probability.free_ising.trees.NoisyRootIndependence
+import Probability.FreeIsing.Estimates.RelabelMeasure
+import Probability.FreeIsing.Trees.NoisyRootIndependence
 
 namespace OAI
 

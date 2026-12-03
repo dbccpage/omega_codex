@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Resolution
-import number_theory.padic_hodge.geometric_comparison.TruncatedCech
-import number_theory.padic_hodge.geometric_comparison.TotalExt
-import number_theory.padic_hodge.geometric_comparison.TruncatedExt
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Resolution
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedCech
+import NumberTheory.PadicHodge.GeometricComparison.TotalExt
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedExt
 
 /-! # Truncated Total Acyclic -/
 

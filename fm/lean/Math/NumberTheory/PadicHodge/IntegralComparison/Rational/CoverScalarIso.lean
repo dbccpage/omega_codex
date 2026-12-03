@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechScalarCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarBicomplex
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechScalarCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarBicomplex
 
 /-! # Cover Scalar Iso -/
 

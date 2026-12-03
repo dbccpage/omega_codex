@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.RoutingPath
-import measure_theory.dyadic_avoidance.GridSeparation
+import MeasureTheory.DyadicAvoidance.RoutingPath
+import MeasureTheory.DyadicAvoidance.GridSeparation
 
 namespace OAI
 

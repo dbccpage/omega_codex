@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPreviousFields
-import hierarchy.DescentPostedSignedNames
+import Hierarchy.DescentCalendarPreviousFields
+import Hierarchy.DescentPostedSignedNames
 
 namespace OAI
 /-! # Canonical signed venue rows in the measured operand memory -/

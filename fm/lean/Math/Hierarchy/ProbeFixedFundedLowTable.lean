@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFundedLowRead
-import hierarchy.ProbeFixedFundedOccupiedRows
+import Hierarchy.ProbeFixedFundedLowRead
+import Hierarchy.ProbeFixedFundedOccupiedRows
 
 namespace OAI
 /-! # Original pre- and post-ballot widths in every physical output cell -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.WindingCech
-import algebraic_geometry.divisor_class.chern.WindingComparisonD
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
+import AlgebraicGeometry.DivisorClass.Chern.WindingCech
+import AlgebraicGeometry.DivisorClass.Chern.WindingComparisonD
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
 
 /-! # Winding -/
 

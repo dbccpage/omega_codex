@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ArithmeticProductSupport
+import NumberTheory.Ostmann.Arithmetic.ArithmeticProductSupport
 
 namespace OAI
 

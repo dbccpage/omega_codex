@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteCellCopiesContraction
-import computability.border_vnp.CrossingCellBoxRecords
-import computability.border_vnp.CellPacketFields
+import Computability.BorderVNP.FiniteCellCopiesContraction
+import Computability.BorderVNP.CrossingCellBoxRecords
+import Computability.BorderVNP.CellPacketFields
 
 /-! # Fixed local table sizes of the actual finite-field and crossing boxes
 

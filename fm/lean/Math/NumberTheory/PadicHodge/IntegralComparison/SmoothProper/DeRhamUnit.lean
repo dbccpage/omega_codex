@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.DeRhamOpenSheafificationUnit
-import number_theory.padic_hodge.integral_comparison.DeRhamSheafificationUnit
-import number_theory.padic_hodge.integral_comparison.smooth_proper.FrobeniusCharts
+import NumberTheory.PadicHodge.IntegralComparison.DeRhamOpenSheafificationUnit
+import NumberTheory.PadicHodge.IntegralComparison.DeRhamSheafificationUnit
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.FrobeniusCharts
 
 /-! # De Rham Unit -/
 

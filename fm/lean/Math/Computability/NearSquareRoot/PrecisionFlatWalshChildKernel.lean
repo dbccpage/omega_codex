@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionFlatWalshKernel
+import Computability.NearSquareRoot.PrecisionFlatWalshKernel
 
 /-! # Packed selected addresses of a recursive Walsh child
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.DyadicNormalizedLipschitz
+import Geometry.RCD.Coordinates.DyadicNormalizedLipschitz
 
 namespace OAI
 

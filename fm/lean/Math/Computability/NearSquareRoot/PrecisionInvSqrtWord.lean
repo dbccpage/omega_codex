@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridQuantization
-import computability.integer_multiplication.carry.Remainder
+import Computability.NearSquareRoot.PrecisionGridQuantization
+import Computability.IntegerMultiplication.Carry.Remainder
 
 /-! # Downward-rounded reciprocal square roots on the integer multiplier's grid
 

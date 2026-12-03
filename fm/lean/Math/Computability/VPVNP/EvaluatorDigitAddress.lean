@@ -1,5 +1,5 @@
-import computability.vpvnp.TallyConstants
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.TallyConstants
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # Computing an address in the packed radix table

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusReduction
-import number_theory.padic_hodge.geometric_comparison.LinearEquivZero
-import number_theory.padic_hodge.geometric_comparison.integral.OperatorDivisibility
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusReduction
+import NumberTheory.PadicHodge.GeometricComparison.LinearEquivZero
+import NumberTheory.PadicHodge.GeometricComparison.Integral.OperatorDivisibility
 
 /-! # Integral Frobenius -/
 

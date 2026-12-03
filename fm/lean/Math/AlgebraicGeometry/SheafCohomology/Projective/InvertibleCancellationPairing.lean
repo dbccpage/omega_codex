@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.TensorFrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFrameSections
 
 /-! # Invertible Cancellation Pairing -/
 

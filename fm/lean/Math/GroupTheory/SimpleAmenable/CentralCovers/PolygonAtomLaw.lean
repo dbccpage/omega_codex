@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.StarAtomLaw
+import GroupTheory.SimpleAmenable.CentralCovers.StarAtomLaw
 
 namespace OAI
 

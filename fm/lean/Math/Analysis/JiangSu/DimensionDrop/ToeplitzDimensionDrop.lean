@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.HalfFlip
-import analysis.jiang_su.absorption.CanonicalUnitalAbsorption
-import analysis.jiang_su.dimension_drop.SequentialCentralEmbedding
-import analysis.jiang_su.dimension_drop.SequentialEmbedding
-import analysis.jiang_su.traceless.TracelessFiniteIdentityExcision
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.HalfFlip
+import Analysis.JiangSu.Absorption.CanonicalUnitalAbsorption
+import Analysis.JiangSu.DimensionDrop.SequentialCentralEmbedding
+import Analysis.JiangSu.DimensionDrop.SequentialEmbedding
+import Analysis.JiangSu.Traceless.TracelessFiniteIdentityExcision
 
 namespace OAI
 

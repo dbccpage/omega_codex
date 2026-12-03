@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixEntryFrames
-import algorithms.subexponential_sat.subexp.CoefficientPascalProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixEntryFrames
+import Algorithms.SubexponentialSAT.Subexp.CoefficientPascalProgram
 
 namespace OAI.Algorithms
 

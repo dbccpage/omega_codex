@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedCohortFiber
-import hierarchy.DescentTerminalGrainStreams
-import hierarchy.DescentTerminalCohortRanks
+import Hierarchy.DescentNamedCohortFiber
+import Hierarchy.DescentTerminalGrainStreams
+import Hierarchy.DescentTerminalCohortRanks
 
 namespace OAI
 /-! # Frozen-cohort counts on every host equal the number of actual public grains -/

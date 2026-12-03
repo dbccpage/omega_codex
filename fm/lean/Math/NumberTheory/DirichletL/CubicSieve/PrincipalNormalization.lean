@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.MaskedPrincipalBounds
-import number_theory.dirichlet_l.cubic_sieve.GlobalEncoding
+import NumberTheory.DirichletL.QuadraticSieve.MaskedPrincipalBounds
+import NumberTheory.DirichletL.CubicSieve.GlobalEncoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ThetaMainTerm
+import NumberTheory.Ostmann.ZeroDensity.ThetaMainTerm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.StripWindows
+import Combinatorics.HoneycombCorridor.StripWindows
 
 namespace OAI
 

@@ -16,11 +16,11 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.BarycentricAllDegrees
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.geometry.convex.StdSimplexMetric
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.BarycentricAllDegrees
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Geometry.Convex.StdSimplexMetric
 import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.BarycentricOuterFaces
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.BarycentricOuterFaces
 import Mathlib.Logic.Equiv.PartialEquiv
 
 namespace OAI.AlgebraicTopology.Singular.SubdivisionAffine

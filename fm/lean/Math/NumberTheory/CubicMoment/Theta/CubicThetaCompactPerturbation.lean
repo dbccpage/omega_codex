@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaEnergyPencilKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyPencilKernel
 import Mathlib.Analysis.Normed.Operator.Compact.FredholmAlternative
 
 namespace OAI

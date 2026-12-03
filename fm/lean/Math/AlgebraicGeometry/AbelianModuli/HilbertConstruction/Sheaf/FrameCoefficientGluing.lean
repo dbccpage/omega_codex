@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.FrameCoefficientMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.FrameCoefficientMaps
 
 /-! # Frame Coefficient Gluing -/
 

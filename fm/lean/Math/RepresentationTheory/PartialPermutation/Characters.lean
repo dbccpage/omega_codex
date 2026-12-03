@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.MatrixCoefficients
+import RepresentationTheory.PartialPermutation.MatrixCoefficients
 
 namespace OAI
 

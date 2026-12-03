@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedNativeDemandLabels
+import Computability.BorderVNP.PackedNativeDemandLabels
 
 /-! # Reindexing the padded sparse cable directory -/
 

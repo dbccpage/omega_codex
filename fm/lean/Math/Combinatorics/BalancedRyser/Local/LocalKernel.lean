@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.candidates.Candidates
-import combinatorics.balanced_ryser.local.Local
+import Combinatorics.BalancedRyser.Candidates.Candidates
+import Combinatorics.BalancedRyser.Local.Local
 
 namespace OAI
 

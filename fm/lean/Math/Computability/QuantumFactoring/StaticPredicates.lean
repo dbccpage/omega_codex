@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.ModularPower
-import computability.quantum_factoring.HornerEncoding
-import computability.quantum_factoring.ArithmeticPredicates
+import Computability.QuantumFactoring.ModularPower
+import Computability.QuantumFactoring.HornerEncoding
+import Computability.QuantumFactoring.ArithmeticPredicates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.LogarithmicActual
+import NumberTheory.DirichletL.Hecke.LogarithmicActual
 
 namespace OAI
 

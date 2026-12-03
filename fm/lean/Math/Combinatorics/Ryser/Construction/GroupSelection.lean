@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.GroupBounds
-import combinatorics.ryser.construction.DeletionUnionBasic
-import combinatorics.ryser.selection.Definitions
+import Combinatorics.Ryser.Construction.GroupBounds
+import Combinatorics.Ryser.Construction.DeletionUnionBasic
+import Combinatorics.Ryser.Selection.Definitions
 
 namespace OAI
 

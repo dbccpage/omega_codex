@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixRestrictions
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixRestrictions
 
 namespace OAI
 

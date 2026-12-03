@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnRead
-import hierarchy.ProtocolRAMVisitColumns
+import Hierarchy.ProtocolRAMTurnRead
+import Hierarchy.ProtocolRAMVisitColumns
 
 namespace OAI
 /-! # Orienting the immutable turn header from the actual old and paid words -/

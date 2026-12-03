@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.FinalCNFHeader
+import Computability.DirectedFeedback.Machines.FinalCNFHeader
 
 namespace OAI
 

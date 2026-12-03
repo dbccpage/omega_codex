@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LocalSchemeFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.LocalSchemeFlatness
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Fiberwise Flatness -/

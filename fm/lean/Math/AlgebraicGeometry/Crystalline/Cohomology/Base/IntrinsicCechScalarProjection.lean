@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicCechScalarBicomplex
-import algebraic_geometry.crystalline.cohomology.base.FormsScalarOpenMap
-import number_theory.padic_hodge.geometric_comparison.ScalarProjection
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicCechScalarBicomplex
+import AlgebraicGeometry.Crystalline.Cohomology.Base.FormsScalarOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.ScalarProjection
 
 /-! # Intrinsic Cech Scalar Projection -/
 

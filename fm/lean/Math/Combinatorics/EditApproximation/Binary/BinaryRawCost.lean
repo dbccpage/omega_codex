@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryRawStorage
+import Combinatorics.EditApproximation.Binary.BinaryRawStorage
 
 namespace OAI
 

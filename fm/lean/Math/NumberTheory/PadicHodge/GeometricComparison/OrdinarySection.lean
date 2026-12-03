@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyQuasi
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyQuasi
 
 /-! # Ordinary Section -/
 

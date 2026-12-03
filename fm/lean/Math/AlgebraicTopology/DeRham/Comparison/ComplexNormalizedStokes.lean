@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ComplexChainStokes
-import algebraic_topology.de_rham.comparison.CubicalDegenerateQ
-import analysis.differential_forms.manifold.ExteriorDerivative
+import AlgebraicTopology.DeRham.Comparison.ComplexChainStokes
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateQ
+import Analysis.DifferentialForms.Manifold.ExteriorDerivative
 
 /-! # Complex Normalized Stokes -/
 

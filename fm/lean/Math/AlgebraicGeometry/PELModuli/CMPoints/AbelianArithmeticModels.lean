@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.AbelianModelDimension
-import algebraic_geometry.pel_moduli.cm_points.HomDescent
-import algebraic_geometry.pel_moduli.cm_points.Descent
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianModelDimension
+import AlgebraicGeometry.PELModuli.CMPoints.HomDescent
+import AlgebraicGeometry.PELModuli.CMPoints.Descent
 
 /-! # Abelian Arithmetic Models -/
 

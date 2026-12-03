@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointGibbsApproximation
-import linear_algebra.matrix_fields.construction.JointMarginalSupport
+import LinearAlgebra.MatrixFields.Construction.JointGibbsApproximation
+import LinearAlgebra.MatrixFields.Construction.JointMarginalSupport
 
 namespace OAI
 

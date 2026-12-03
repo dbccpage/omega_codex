@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WeightedPrimeSelection
-import number_theory.ostmann.construction.LargeCellTargets
+import NumberTheory.Ostmann.Construction.WeightedPrimeSelection
+import NumberTheory.Ostmann.Construction.LargeCellTargets
 
 namespace OAI
 

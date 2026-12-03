@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenCompiledSourceTemplate
-import computability.border_vnp.ShortenDensePath
+import Computability.BorderVNP.ShortenCompiledSourceTemplate
+import Computability.BorderVNP.ShortenDensePath
 
 /-!
 # Installing the compiled choices of a whole source path

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.IdealDirichletBounds
-import number_theory.cubic_moment.angular.AngularHeckeGrowth
-import number_theory.cubic_moment.estimates.GammaInverseGrowth
+import NumberTheory.CubicMoment.Estimates.IdealDirichletBounds
+import NumberTheory.CubicMoment.Angular.AngularHeckeGrowth
+import NumberTheory.CubicMoment.Estimates.GammaInverseGrowth
 
 namespace OAI
 

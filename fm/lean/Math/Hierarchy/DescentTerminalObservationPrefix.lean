@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEpochChart
+import Hierarchy.DescentTerminalEpochChart
 
 namespace OAI
 /-! # Low-level observation prefixes and the size of a fixed selector directory -/

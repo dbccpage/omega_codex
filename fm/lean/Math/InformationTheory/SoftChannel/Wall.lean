@@ -1,4 +1,4 @@
-import information_theory.soft_channel.RateSlope
+import InformationTheory.SoftChannel.RateSlope
 
 namespace OAI
 

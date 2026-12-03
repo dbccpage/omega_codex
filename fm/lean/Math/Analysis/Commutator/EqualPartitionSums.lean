@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.EqualProjectionPartition
-import analysis.commutator.ProjectionSumEquivalence
-import analysis.commutator.DyadicPartition
+import Analysis.Commutator.EqualProjectionPartition
+import Analysis.Commutator.ProjectionSumEquivalence
+import Analysis.Commutator.DyadicPartition
 
 namespace OAI
 

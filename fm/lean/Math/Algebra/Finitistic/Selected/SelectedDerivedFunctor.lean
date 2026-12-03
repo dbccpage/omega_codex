@@ -1,6 +1,6 @@
-import algebra.finitistic.localization.NativeSingleEvaluation
-import algebra.finitistic.selected.SelectedWindow
-import algebra.finitistic.selected.SelectedIteration
+import Algebra.Finitistic.Localization.NativeSingleEvaluation
+import Algebra.Finitistic.Selected.SelectedWindow
+import Algebra.Finitistic.Selected.SelectedIteration
 
 namespace OAI
 noncomputable section

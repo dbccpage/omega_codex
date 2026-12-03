@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedProfileSeatFit
-import hierarchy.DescentObservedStageInputs
+import Hierarchy.DescentNamedProfileSeatFit
+import Hierarchy.DescentObservedStageInputs
 
 namespace OAI
 /-! # Physical site names, bounded counters and overflow-free seat counts on the original cut -/

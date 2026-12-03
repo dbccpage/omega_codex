@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteCarlesonEmbedding
+import Analysis.LipschitzHilbert.Estimates.FiniteCarlesonEmbedding
 
 namespace OAI
 

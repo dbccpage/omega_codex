@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MultidegreeDilationPair
+import Combinatorics.Progressions.Estimates.MultidegreeDilationPair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentCoreEnergy
-import number_theory.ostmann.construction.ConstituentPrimeFrequencySupport
+import NumberTheory.Ostmann.Construction.ConstituentCoreEnergy
+import NumberTheory.Ostmann.Construction.ConstituentPrimeFrequencySupport
 
 namespace OAI
 

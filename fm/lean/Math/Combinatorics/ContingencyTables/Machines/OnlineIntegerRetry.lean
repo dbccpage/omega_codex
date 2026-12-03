@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.OnlineRetryPrefix
-import combinatorics.matching_count.machines.OnlineTree
+import Combinatorics.ContingencyTables.Machines.OnlineRetryPrefix
+import Combinatorics.MatchingCount.Machines.OnlineTree
 
 namespace OAI
 

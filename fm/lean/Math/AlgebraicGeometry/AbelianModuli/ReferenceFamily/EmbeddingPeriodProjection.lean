@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.FieldEigenspaces
-import algebraic_geometry.abelian_moduli.reference_family.PeriodComplementProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.FieldEigenspaces
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodComplementProjection
 
 /-! # Embedding Period Projection -/
 

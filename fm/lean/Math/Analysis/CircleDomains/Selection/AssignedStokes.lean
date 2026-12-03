@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.AnnulusStokes
-import analysis.circle_domains.topology.SimultaneousRoundCollars
+import Analysis.CircleDomains.Sobolev.AnnulusStokes
+import Analysis.CircleDomains.Topology.SimultaneousRoundCollars
 
 namespace OAI
 

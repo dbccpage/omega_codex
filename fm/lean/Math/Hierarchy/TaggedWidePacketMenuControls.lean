@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePacketFields
-import hierarchy.TaggedWideDatedAddresses
+import Hierarchy.TaggedWidePacketFields
+import Hierarchy.TaggedWideDatedAddresses
 
 namespace OAI
 /-! # Immutable party program using the actual width and opposite pages of the dated ballot -/

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.RadialLocalSobolev
-import geometry.rcd.metric.CompactSupportedL2Limit
-import geometry.rcd.sobolev.SobolevWeakEnergyLower
+import Geometry.RCD.Sobolev.RadialLocalSobolev
+import Geometry.RCD.Metric.CompactSupportedL2Limit
+import Geometry.RCD.Sobolev.SobolevWeakEnergyLower
 
 namespace OAI
 

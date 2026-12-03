@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEnrichedNamedPath
+import Computability.BorderVNP.ShortenEnrichedNamedPath
 
 /-!
 # A normalized program of the literal named physical node circuits

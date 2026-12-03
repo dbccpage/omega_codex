@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.KoszulSmooth
-import analysis.hodge_theory.decomposition.ProjectiveConnectionSmooth
+import Analysis.HodgeTheory.Decomposition.KoszulSmooth
+import Analysis.HodgeTheory.Decomposition.ProjectiveConnectionSmooth
 
 /-! # Projective Sharp Derivative -/
 

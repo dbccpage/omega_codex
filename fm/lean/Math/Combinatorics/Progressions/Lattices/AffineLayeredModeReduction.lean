@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SubspaceLayeredModeSmoothRemoval
+import Combinatorics.Progressions.Estimates.SubspaceLayeredModeSmoothRemoval
 
 namespace OAI
 

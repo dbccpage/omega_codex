@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.HeatInsert
+import Analysis.TriangularHilbert.HeatInsert
 
 namespace OAI
 

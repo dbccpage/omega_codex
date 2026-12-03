@@ -1,4 +1,4 @@
-import geometry.projection_body.GeometryDefinitions
+import Geometry.ProjectionBody.GeometryDefinitions
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.Geometry.Euclidean.Volume.Measure
 

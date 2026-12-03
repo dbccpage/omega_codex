@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.FiniteModeProfileChains
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteModeProfileChains
 
 namespace OAI
 

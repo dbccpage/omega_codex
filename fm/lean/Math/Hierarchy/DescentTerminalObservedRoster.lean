@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedHostRoster
-import hierarchy.DescentStageVenuePeers
+import Hierarchy.DescentIssuedHostRoster
+import Hierarchy.DescentStageVenuePeers
 
 namespace OAI
 /-! # Recovering the terminal Book neighbor fields from the reached venue port bank -/

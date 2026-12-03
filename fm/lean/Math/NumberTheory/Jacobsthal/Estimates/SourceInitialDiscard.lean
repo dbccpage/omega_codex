@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.jacobsthal.partitions.SourceLabelCount
+import NumberTheory.Jacobsthal.Partitions.SourceLabelCount
 
 namespace OAI
 

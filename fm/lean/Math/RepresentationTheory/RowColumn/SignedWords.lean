@@ -1,4 +1,4 @@
-import representation_theory.row_column.Basic
+import RepresentationTheory.RowColumn.Basic
 
 namespace OAI
 

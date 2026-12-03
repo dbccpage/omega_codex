@@ -1,4 +1,4 @@
-import analysis.separable_quotients.AdjointSurjectivity
+import Analysis.SeparableQuotients.AdjointSurjectivity
 
 namespace OAI
 

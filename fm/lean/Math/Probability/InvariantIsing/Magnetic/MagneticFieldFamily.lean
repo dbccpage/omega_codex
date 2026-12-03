@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticImplicitBias
-import probability.invariant_ising.fields.FieldHeightLocal
+import Probability.InvariantIsing.Magnetic.MagneticImplicitBias
+import Probability.InvariantIsing.Fields.FieldHeightLocal
 
 namespace OAI
 

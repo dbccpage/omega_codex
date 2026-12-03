@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCountMean
-import number_theory.two_point.halasz.HalaszGeneralException
+import NumberTheory.TwoPoint.ShortIntervals.MRTCountMean
+import NumberTheory.TwoPoint.Halasz.HalaszGeneralException
 
 namespace OAI
 

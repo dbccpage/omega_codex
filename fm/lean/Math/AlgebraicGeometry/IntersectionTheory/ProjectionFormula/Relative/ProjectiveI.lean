@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectiveLinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectiveLinear
 import Mathlib.RingTheory.MvPolynomial.Ideal
 
 /-! # Projective I -/

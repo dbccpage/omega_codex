@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideWindowFullLocal
-import hierarchy.TaggedWideWindowCutImage
-import hierarchy.TaggedWideCalendarMask
-import hierarchy.TaggedWideSwitchTariff
+import Hierarchy.TaggedWideWindowFullLocal
+import Hierarchy.TaggedWideWindowCutImage
+import Hierarchy.TaggedWideCalendarMask
+import Hierarchy.TaggedWideSwitchTariff
 
 namespace OAI
 /-! # Positive-port masks on the original frozen width banks -/

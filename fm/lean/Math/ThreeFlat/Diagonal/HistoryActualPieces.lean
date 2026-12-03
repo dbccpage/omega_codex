@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistogramBitAddresses
-import three_flat.diagonal.ParallelSlotRewrite
-import three_flat.diagonal.HistorySupplyPointers
+import ThreeFlat.Diagonal.HistogramBitAddresses
+import ThreeFlat.Diagonal.ParallelSlotRewrite
+import ThreeFlat.Diagonal.HistorySupplyPointers
 
 namespace OAI
 /-! # Pointers to the actual half-slots of a balanced history subdivision -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.Contours
+import Combinatorics.HoneycombCorridor.Contours
 
 namespace OAI
 

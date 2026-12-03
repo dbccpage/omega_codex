@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.AlgebraicPeriod
-import geometry.complex_torus.riemann_projectivity.ProjectiveClosureIs
+import Geometry.ComplexTorus.RiemannProjectivity.AlgebraicPeriod
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectiveClosureIs
 
 /-! # Exact Projective -/
 

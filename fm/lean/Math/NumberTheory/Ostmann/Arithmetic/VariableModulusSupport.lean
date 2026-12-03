@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.CompensatedPairSupport
+import NumberTheory.Ostmann.Arithmetic.CompensatedPairSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenReturnedWriter
-import computability.border_vnp.DiagonalCalendarEarlyParameters
+import Computability.BorderVNP.DiagonalFrozenReturnedWriter
+import Computability.BorderVNP.DiagonalCalendarEarlyParameters
 
 /-! # Entry to the actual calendar writer for a physically returned pin -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.ClusterMatrix
-import probability.critical_percolation.graph_geometry.ColumnHitOthersOffdiag
+import Probability.CriticalPercolation.LinearGroups.ClusterMatrix
+import Probability.CriticalPercolation.GraphGeometry.ColumnHitOthersOffdiag
 
 namespace OAI
 

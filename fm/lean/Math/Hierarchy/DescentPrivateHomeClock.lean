@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateHostCalendar
+import Hierarchy.DescentPrivateHostCalendar
 
 namespace OAI
 /-! # Complete native cost of the authenticated terminal used-word register -/

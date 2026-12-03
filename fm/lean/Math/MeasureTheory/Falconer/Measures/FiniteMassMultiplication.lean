@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.DensityCellCharge
+import MeasureTheory.Falconer.Measures.DensityCellCharge
 
 namespace OAI
 

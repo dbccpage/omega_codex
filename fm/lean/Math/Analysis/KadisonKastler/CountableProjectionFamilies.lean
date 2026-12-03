@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Algebra
-import analysis.factor_generation.DyadicComparison
+import Analysis.KadisonKastler.Algebra
+import Analysis.FactorGeneration.DyadicComparison
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 
 namespace OAI

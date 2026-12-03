@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamNativeFrame
+import Computability.BorderVNP.CubeTeamNativeFrame
 
 /-! # The finite native group assignment pass of Section 8.2
 

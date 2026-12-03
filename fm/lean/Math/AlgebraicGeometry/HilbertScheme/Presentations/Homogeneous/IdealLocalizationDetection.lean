@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.TensorSubmoduleDetection
-import algebraic_geometry.hilbert_scheme.presentations.RelationsBaseChangeMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.TensorSubmoduleDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.RelationsBaseChangeMap
 
 /-! # Ideal Localization Detection -/
 

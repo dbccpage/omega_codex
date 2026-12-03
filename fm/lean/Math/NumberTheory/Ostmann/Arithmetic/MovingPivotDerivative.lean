@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import number_theory.ostmann.arithmetic.MovingGiantArchimedean
+import NumberTheory.Ostmann.Arithmetic.MovingGiantArchimedean
 
 namespace OAI
 

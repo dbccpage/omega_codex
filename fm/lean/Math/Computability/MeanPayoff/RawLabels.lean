@@ -1,4 +1,4 @@
-import computability.mean_payoff.RawMass
+import Computability.MeanPayoff.RawMass
 
 namespace OAI
 

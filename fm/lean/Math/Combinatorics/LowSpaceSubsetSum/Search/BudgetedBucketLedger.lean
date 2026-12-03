@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.search.BudgetedPreparedBucket
-import combinatorics.low_space_subset_sum.counting.CheckListWork
-import combinatorics.low_space_subset_sum.streams.PrefixTaskCount
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPreparedBucket
+import Combinatorics.LowSpaceSubsetSum.Counting.CheckListWork
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixTaskCount
 
 namespace OAI
 

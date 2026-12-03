@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FrameCoefficientBound
+import Geometry.RCD.Coordinates.FrameCoefficientBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DigammaTailEstimate
+import NumberTheory.Ostmann.ZeroDensity.DigammaTailEstimate
 
 namespace OAI
 

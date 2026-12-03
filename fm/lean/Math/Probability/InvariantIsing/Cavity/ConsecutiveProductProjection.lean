@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.ConsecutiveProductPrior
-import probability.invariant_ising.magnetic.RestrictedDisorderTest
-import probability.invariant_ising.cavity.CavityFullProjectionMoment
-import probability.invariant_ising.cavity.CavityFullTail
+import Probability.InvariantIsing.Cavity.ConsecutiveProductPrior
+import Probability.InvariantIsing.Magnetic.RestrictedDisorderTest
+import Probability.InvariantIsing.Cavity.CavityFullProjectionMoment
+import Probability.InvariantIsing.Cavity.CavityFullTail
 
 namespace OAI
 

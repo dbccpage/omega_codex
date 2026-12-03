@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundEqualityStep
+import SetTheory.PartitionPrinciple.Geometry.GroundEqualityStep
 
 namespace OAI
 

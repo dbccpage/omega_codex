@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.PolynomialCanonicalCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.UniversalIdeal
-import algebraic_geometry.hilbert_scheme.presentations.affine.NormalizedChartPoint
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialIdealRingMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.PolynomialCanonicalCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.UniversalIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.NormalizedChartPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialIdealRingMap
 
 /-! # Affine Coordinates -/
 

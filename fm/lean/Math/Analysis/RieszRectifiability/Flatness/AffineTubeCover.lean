@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.EuclideanBallNet
-import analysis.riesz_rectifiability.packing.AffinePlaneNormalFrame
+import Analysis.RieszRectifiability.Nets.EuclideanBallNet
+import Analysis.RieszRectifiability.Packing.AffinePlaneNormalFrame
 
 namespace OAI
 

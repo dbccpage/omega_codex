@@ -1,4 +1,4 @@
-import analysis.modular_recovery.RealGraph
+import Analysis.ModularRecovery.RealGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.RetainedAngularFailure
-import measure_theory.falconer.recursion.DescriptorMaskSymmetry
+import MeasureTheory.Falconer.Angular.RetainedAngularFailure
+import MeasureTheory.Falconer.Recursion.DescriptorMaskSymmetry
 
 namespace OAI
 

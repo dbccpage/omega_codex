@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.DiagramGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.DiagramGluing
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 
 /-! # Equifibered Over Diagrams -/

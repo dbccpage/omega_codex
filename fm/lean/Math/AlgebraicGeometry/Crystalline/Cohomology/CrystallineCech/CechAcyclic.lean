@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.InjectiveCechExact
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.ShortExact
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafCech
+import AlgebraicGeometry.Crystalline.Cohomology.InjectiveCechExact
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.ShortExact
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafCech
 import Mathlib.Algebra.Homology.HomologySequence
 
 /-! # Cech Acyclic -/

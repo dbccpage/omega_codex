@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVirtualShrinkRowCost
-import computability.vpvnp.PairShrinkPhysicalSiteBank
-import computability.vpvnp.PairShrinkHookActionRates
+import Computability.VPVNP.PairVirtualShrinkRowCost
+import Computability.VPVNP.PairShrinkPhysicalSiteBank
+import Computability.VPVNP.PairShrinkHookActionRates
 
 /-!
 # The native probe and instruction charges at a shrinking occurrence

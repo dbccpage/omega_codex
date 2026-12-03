@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Projection
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Projection
 
 /-! # Compact Kernel Recovery -/
 

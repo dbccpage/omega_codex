@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Family
-import representation_theory.hecke.GaloisValuationCm
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Family
+import RepresentationTheory.Hecke.GaloisValuationCm
 
 /-! # Root Valuations -/
 

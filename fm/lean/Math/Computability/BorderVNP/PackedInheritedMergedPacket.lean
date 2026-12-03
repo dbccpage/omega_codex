@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedMergeRows
-import computability.border_vnp.PackedInheritedPlacementBoxes
+import Computability.BorderVNP.PackedInheritedMergeRows
+import Computability.BorderVNP.PackedInheritedPlacementBoxes
 
 /-! # Field read of the fully merged site packet at its actual physical assignment
 

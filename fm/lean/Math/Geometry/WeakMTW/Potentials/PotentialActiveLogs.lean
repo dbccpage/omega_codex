@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.support.ActiveGraphLimits
-import geometry.weak_mtw.support.TangentHullCompact
-import geometry.weak_mtw.potentials.PotentialDefinitions
+import Geometry.WeakMTW.Support.ActiveGraphLimits
+import Geometry.WeakMTW.Support.TangentHullCompact
+import Geometry.WeakMTW.Potentials.PotentialDefinitions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantCompensationErrorCap
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCompensationErrorCap
 
 namespace OAI
 

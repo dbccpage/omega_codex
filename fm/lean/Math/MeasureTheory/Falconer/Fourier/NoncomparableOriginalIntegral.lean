@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.JetStateNoncomparableFull
-import measure_theory.falconer.estimates.NoncomparableKernelScale
-import measure_theory.falconer.estimates.FourPointPartition
-import measure_theory.falconer.shells.OriginalShellIntegral
+import MeasureTheory.Falconer.Fourier.JetStateNoncomparableFull
+import MeasureTheory.Falconer.Estimates.NoncomparableKernelScale
+import MeasureTheory.Falconer.Estimates.FourPointPartition
+import MeasureTheory.Falconer.Shells.OriginalShellIntegral
 
 namespace OAI
 

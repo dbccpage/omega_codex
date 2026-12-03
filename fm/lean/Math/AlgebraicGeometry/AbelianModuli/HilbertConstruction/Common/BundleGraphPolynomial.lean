@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.GraphTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.GraphTwisting
 
 /-! # Bundle Graph Polynomial -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledActiveCardTail
-import analysis.lipschitz_hilbert.trees.SourceLabeledGoodTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledActiveCardTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledGoodTail
 
 namespace OAI
 

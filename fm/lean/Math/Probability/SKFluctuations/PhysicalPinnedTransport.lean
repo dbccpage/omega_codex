@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalQuantileSampling
+import Probability.SKFluctuations.PhysicalQuantileSampling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeRectangleFreeCounts
-import linear_algebra.finite_fourier.PrimeRectangleCounts
-import linear_algebra.finite_fourier.PrimeBatchParameters
+import LinearAlgebra.FiniteFourier.PrimeRectangleFreeCounts
+import LinearAlgebra.FiniteFourier.PrimeRectangleCounts
+import LinearAlgebra.FiniteFourier.PrimeBatchParameters
 
 /-! # Recursive calls in one routed clock stage -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Basic
-import combinatorics.independent_sets.repetition.TraceLaw
+import Combinatorics.IndependentSets.Repetition.Basic
+import Combinatorics.IndependentSets.Repetition.TraceLaw
 
 namespace OAI
 

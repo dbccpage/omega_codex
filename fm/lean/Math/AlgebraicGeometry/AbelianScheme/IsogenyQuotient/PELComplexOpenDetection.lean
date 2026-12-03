@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.FinePELPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.CountableRankSchemePoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.FinePELPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.CountableRankSchemePoints
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.Analysis.Complex.Cardinality
 

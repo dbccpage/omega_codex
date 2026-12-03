@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
 
 /-! # Finite Morphism -/
 

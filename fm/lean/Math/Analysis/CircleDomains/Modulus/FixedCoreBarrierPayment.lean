@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.RealAnchorRetention
-import analysis.circle_domains.transfer.RealTargetEnds
-import analysis.circle_domains.modulus.RotatedRealPayment
-import analysis.circle_domains.selection.LocalCrossingGeometry
+import Analysis.CircleDomains.Selection.RealAnchorRetention
+import Analysis.CircleDomains.Transfer.RealTargetEnds
+import Analysis.CircleDomains.Modulus.RotatedRealPayment
+import Analysis.CircleDomains.Selection.LocalCrossingGeometry
 
 namespace OAI
 

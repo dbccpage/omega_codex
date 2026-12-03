@@ -1,5 +1,5 @@
-import analysis.nuclearity.UnitizedCompression
-import analysis.pure_infiniteness.CutSampleReturn
+import Analysis.Nuclearity.UnitizedCompression
+import Analysis.PureInfiniteness.CutSampleReturn
 
 namespace OAI
 

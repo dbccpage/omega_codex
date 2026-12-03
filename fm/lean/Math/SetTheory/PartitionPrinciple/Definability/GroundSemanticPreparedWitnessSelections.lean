@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralRequestBatches
-import set_theory.partition_principle.forcing.GroundPreparedWitnessSelections
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralRequestBatches
+import SetTheory.PartitionPrinciple.Forcing.GroundPreparedWitnessSelections
 
 namespace OAI
 

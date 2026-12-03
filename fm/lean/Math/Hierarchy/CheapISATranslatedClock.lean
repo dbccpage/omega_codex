@@ -1,5 +1,5 @@
-import hierarchy.CheapISAMachine
-import hierarchy.CheapISAHostClock
+import Hierarchy.CheapISAMachine
+import Hierarchy.CheapISAHostClock
 
 namespace OAI
 /-! # Native entry and bounded simulation on the actual 72-label instruction machine -/

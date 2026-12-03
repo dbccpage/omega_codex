@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PairOverlapEnergy
+import NumberTheory.CubicMoment.Estimates.PairOverlapEnergy
 
 namespace OAI
 

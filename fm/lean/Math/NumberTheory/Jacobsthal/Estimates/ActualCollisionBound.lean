@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.primes.BadPrimeProduct
-import number_theory.jacobsthal.primes.PrimeRationalList
-import number_theory.jacobsthal.probability.PreciseIncidenceMoment
-import number_theory.jacobsthal.sieve.LargePrimeDivisors
+import NumberTheory.Jacobsthal.Primes.BadPrimeProduct
+import NumberTheory.Jacobsthal.Primes.PrimeRationalList
+import NumberTheory.Jacobsthal.Probability.PreciseIncidenceMoment
+import NumberTheory.Jacobsthal.Sieve.LargePrimeDivisors
 
 namespace OAI
 

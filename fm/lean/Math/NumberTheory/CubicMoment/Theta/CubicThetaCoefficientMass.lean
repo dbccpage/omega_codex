@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticModelEnergy
-import number_theory.cubic_moment.theta.CubicThetaCommonIndex
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticModelEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaCommonIndex
 
 namespace OAI
 

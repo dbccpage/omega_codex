@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.MetricNormalizationStabilityLemmas
-import geometry.nodal_sets.elliptic.CorrugationFrequencyScale
-import geometry.nodal_sets.elliptic.CorrugationGradientFreezing
-import geometry.nodal_sets.elliptic.CorrugationLeadingLength
+import Geometry.NodalSets.Charts.MetricNormalizationStabilityLemmas
+import Geometry.NodalSets.Elliptic.CorrugationFrequencyScale
+import Geometry.NodalSets.Elliptic.CorrugationGradientFreezing
+import Geometry.NodalSets.Elliptic.CorrugationLeadingLength
 
 namespace OAI
 

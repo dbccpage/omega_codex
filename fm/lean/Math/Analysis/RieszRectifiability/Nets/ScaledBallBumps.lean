@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.OpenPlaneBoxes
-import analysis.riesz_rectifiability.kernel.BoundedRegionTests
+import Analysis.RieszRectifiability.Flatness.OpenPlaneBoxes
+import Analysis.RieszRectifiability.Kernel.BoundedRegionTests
 
 namespace OAI
 

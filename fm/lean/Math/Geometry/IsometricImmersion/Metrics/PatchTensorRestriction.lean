@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.EnumeratedPatchTensors
-import geometry.isometric_immersion.obstructions.PatchAdmissibility
+import Geometry.IsometricImmersion.Assembly.EnumeratedPatchTensors
+import Geometry.IsometricImmersion.Obstructions.PatchAdmissibility
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.BundledAbelianBridge
-import algebraic_geometry.complex_multiplication.AnalyticIntrinsicAtlasRegular
-import algebraic_geometry.abelian_variety.AnalyticGroup
+import AlgebraicGeometry.ComplexMultiplication.BundledAbelianBridge
+import AlgebraicGeometry.ComplexMultiplication.AnalyticIntrinsicAtlasRegular
+import AlgebraicGeometry.AbelianVariety.AnalyticGroup
 
 /-! # Intrinsic Abelian Analytic Group -/
 

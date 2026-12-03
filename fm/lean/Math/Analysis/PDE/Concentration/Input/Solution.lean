@@ -1,6 +1,6 @@
-import analysis.pde.concentration.physical.Comparison
-import analysis.pde.concentration.input.Exponent
-import analysis.pde.concentration.packet.Fiber
+import Analysis.PDE.Concentration.Physical.Comparison
+import Analysis.PDE.Concentration.Input.Exponent
+import Analysis.PDE.Concentration.Packet.Fiber
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,7 +1,7 @@
-import analysis.planar_packing.Entire
-import analysis.planar_packing.KernelDerivative
-import analysis.planar_packing.TableKBridge
-import analysis.planar_packing.HighMomentsBase
+import Analysis.PlanarPacking.Entire
+import Analysis.PlanarPacking.KernelDerivative
+import Analysis.PlanarPacking.TableKBridge
+import Analysis.PlanarPacking.HighMomentsBase
 
 namespace OAI
 

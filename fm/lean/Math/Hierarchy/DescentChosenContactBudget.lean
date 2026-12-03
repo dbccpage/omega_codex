@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedReservations
-import hierarchy.DescentBaseReservations
+import Hierarchy.DescentObservedReservations
+import Hierarchy.DescentBaseReservations
 
 namespace OAI
 /-! # Paying only the real observed pairs out of each dyadic reservation -/

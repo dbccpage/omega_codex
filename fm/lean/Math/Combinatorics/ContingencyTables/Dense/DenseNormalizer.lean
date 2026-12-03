@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseReindexedVolume
-import combinatorics.contingency_tables.dense.DenseLayerArithmetic
-import combinatorics.contingency_tables.dense.GridPartition
+import Combinatorics.ContingencyTables.Dense.DenseReindexedVolume
+import Combinatorics.ContingencyTables.Dense.DenseLayerArithmetic
+import Combinatorics.ContingencyTables.Dense.GridPartition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
-import number_theory.ostmann.zero_density.DensitySquareGaussian
-import number_theory.ostmann.zero_density.DensityCompletedStrip
+import NumberTheory.Ostmann.ZeroDensity.DensitySquareGaussian
+import NumberTheory.Ostmann.ZeroDensity.DensityCompletedStrip
 
 namespace OAI
 

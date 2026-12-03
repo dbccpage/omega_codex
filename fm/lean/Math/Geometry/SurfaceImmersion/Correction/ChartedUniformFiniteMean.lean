@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ChartedUniformMajorants
-import geometry.surface_immersion.correction.ChartedAdjustedMean
+import Geometry.SurfaceImmersion.Atlas.ChartedUniformMajorants
+import Geometry.SurfaceImmersion.Correction.ChartedAdjustedMean
 
 namespace OAI
 

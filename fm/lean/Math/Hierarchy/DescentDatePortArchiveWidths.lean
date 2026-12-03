@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentPrimitivePalettePrintedBits
-import hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentPrimitivePalettePrintedBits
+import Hierarchy.DescentResetRetainedCalendarWidths
 
 namespace OAI
 /-! # Widths of the operand and primitive banks retained at a date -/

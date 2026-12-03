@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarSpillGather
-import hierarchy.TaggedWideCalendarDatedState
+import Hierarchy.TaggedWideCalendarSpillGather
+import Hierarchy.TaggedWideCalendarDatedState
 
-import hierarchy.TaggedWidePooledSpill
+import Hierarchy.TaggedWidePooledSpill
 
 namespace OAI
 /-! # The dated spill gathers, the physical comparator, and the pooled state matrix -/

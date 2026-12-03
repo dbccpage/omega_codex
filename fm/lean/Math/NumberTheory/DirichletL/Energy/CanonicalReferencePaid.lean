@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.CanonicalCommonPaid
-import number_theory.dirichlet_l.moments.FirstAmplifiedCapacityCommon
+import NumberTheory.DirichletL.Energy.CanonicalCommonPaid
+import NumberTheory.DirichletL.Moments.FirstAmplifiedCapacityCommon
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowTimeVariation
+import Geometry.IsometricImmersion.Flows.FlowTimeVariation
 
 namespace OAI
 

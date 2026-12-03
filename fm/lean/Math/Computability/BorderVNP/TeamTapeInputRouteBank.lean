@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputRouteSize
+import Computability.BorderVNP.TeamTapeInputRouteSize
 
 /-! # Identification of the extracted bit fields with the physical sorting bank -/
 

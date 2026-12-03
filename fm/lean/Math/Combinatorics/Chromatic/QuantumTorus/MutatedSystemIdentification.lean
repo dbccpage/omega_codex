@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutatedIncomingNonpureRoot
+import Combinatorics.Chromatic.Walls.MutatedIncomingNonpureRoot
 
 namespace OAI
 

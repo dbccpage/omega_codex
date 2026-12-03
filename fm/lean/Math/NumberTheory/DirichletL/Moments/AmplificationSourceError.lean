@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.AmplificationSourcePolynomial
-import number_theory.dirichlet_l.moments.AmplificationSourcePool
-import number_theory.dirichlet_l.moments.AmplificationRectangle
-import number_theory.dirichlet_l.moments.GaussNormalization
+import NumberTheory.DirichletL.Moments.AmplificationSourcePolynomial
+import NumberTheory.DirichletL.Moments.AmplificationSourcePool
+import NumberTheory.DirichletL.Moments.AmplificationRectangle
+import NumberTheory.DirichletL.Moments.GaussNormalization
 
 namespace OAI
 

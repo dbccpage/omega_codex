@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.DeformationSmooth
-import algebraic_geometry.divisors.line_bundles.deformation.EtaleBaseChange
-import algebraic_geometry.divisors.line_bundles.DifferentialCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.DeformationSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.EtaleBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.DifferentialCoordinates
 
 /-! # Coordinate Deformation Smooth -/
 

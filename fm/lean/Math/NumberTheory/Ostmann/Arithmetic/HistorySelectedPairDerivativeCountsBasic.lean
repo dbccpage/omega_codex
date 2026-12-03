@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedSample
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCounts
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedSample
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCounts
 
 namespace OAI
 

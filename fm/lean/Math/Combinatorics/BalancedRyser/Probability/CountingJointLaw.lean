@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.deletion.UniformDeletionEnumeration
-import combinatorics.balanced_ryser.probability.PermutationHistoryLaw
-import combinatorics.balanced_ryser.probability.UniformOrderedSubset
-import combinatorics.balanced_ryser.profiles.ProfileWitnessPayment
+import Combinatorics.BalancedRyser.Deletion.UniformDeletionEnumeration
+import Combinatorics.BalancedRyser.Probability.PermutationHistoryLaw
+import Combinatorics.BalancedRyser.Probability.UniformOrderedSubset
+import Combinatorics.BalancedRyser.Profiles.ProfileWitnessPayment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ArithmeticTangentBasis
-import group_theory.simple_amenable.polygon_geometry.TangentChartTemplates
+import GroupTheory.SimpleAmenable.Homology.ArithmeticTangentBasis
+import GroupTheory.SimpleAmenable.PolygonGeometry.TangentChartTemplates
 
 namespace OAI
 

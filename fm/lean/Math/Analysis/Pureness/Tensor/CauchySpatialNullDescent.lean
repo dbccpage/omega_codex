@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.CauchySpatialRange
-import analysis.pureness.quasitrace.QuasitraceProportionalFunctor
-import analysis.pureness.group_algebra.CauchyFreeGroupExactness
+import Analysis.Pureness.Tensor.CauchySpatialRange
+import Analysis.Pureness.Quasitrace.QuasitraceProportionalFunctor
+import Analysis.Pureness.GroupAlgebra.CauchyFreeGroupExactness
 
 namespace OAI
 noncomputable section

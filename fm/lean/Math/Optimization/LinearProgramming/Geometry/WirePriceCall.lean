@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.WirePriceSlice
-import optimization.linear_programming.geometry.WordService
-import optimization.linear_programming.geometry.PriceStepNamed
+import Optimization.LinearProgramming.Geometry.WirePriceSlice
+import Optimization.LinearProgramming.Geometry.WordService
+import Optimization.LinearProgramming.Geometry.PriceStepNamed
 
 /-! The response to each literal learner packet has a correctly charged segment of
 persistent minor history. Rejected minor requests contribute exactly one outer restart. -/

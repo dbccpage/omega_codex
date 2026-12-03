@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.Global
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.Global
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
 
 /-! # Pullback Frames -/
 

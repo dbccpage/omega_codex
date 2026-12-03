@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseRawEnergy
-import number_theory.dirichlet_l.dictionary.InverseClippedUniform
+import NumberTheory.DirichletL.Dictionary.InverseRawEnergy
+import NumberTheory.DirichletL.Dictionary.InverseClippedUniform
 
 namespace OAI
 

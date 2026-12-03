@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.IntegralFrobenius
-import number_theory.padic_hodge.geometric_comparison.cohomology.Invertibility
-import number_theory.padic_hodge.geometric_comparison.WeakAdmissibilityTransport
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.IntegralFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.Invertibility
+import NumberTheory.PadicHodge.GeometricComparison.WeakAdmissibilityTransport
 
 /-! # Frobenius Equiv -/
 

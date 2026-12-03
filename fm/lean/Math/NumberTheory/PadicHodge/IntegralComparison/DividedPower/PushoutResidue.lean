@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided_power.PushoutLift
-import number_theory.padic_hodge.integral_comparison.divided_power.Nilpotence
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PushoutLift
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Nilpotence
 
 /-! # Pushout Residue -/
 

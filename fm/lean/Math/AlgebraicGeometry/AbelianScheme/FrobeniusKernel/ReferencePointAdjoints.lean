@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointBicharacter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourcePolarizationAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescriptionActions
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointBicharacter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourcePolarizationAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescriptionActions
 
 /-! # Reference Point Adjoints -/
 

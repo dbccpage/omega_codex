@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ProjectiveComponentDimension
+import AlgebraicGeometry.CycleClass.Geometric.ProjectiveComponentDimension
 
 /-! # Component Dimension -/
 

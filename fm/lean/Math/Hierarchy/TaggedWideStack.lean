@@ -1,5 +1,5 @@
-import hierarchy.ProtocolStackContraction
-import hierarchy.TaggedShorterGroups
+import Hierarchy.ProtocolStackContraction
+import Hierarchy.TaggedShorterGroups
 
 namespace OAI
 /-! # Contracting a finite menu of physical stacks at distinct word lengths -/

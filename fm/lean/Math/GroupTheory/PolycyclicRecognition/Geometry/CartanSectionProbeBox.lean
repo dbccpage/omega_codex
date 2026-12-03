@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConeAdaptedPathBasis
-import group_theory.polycyclic_recognition.analysis.IdealSectionBoxCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.ConeAdaptedPathBasis
+import GroupTheory.PolycyclicRecognition.Analysis.IdealSectionBoxCoordinates
 
 namespace OAI
 

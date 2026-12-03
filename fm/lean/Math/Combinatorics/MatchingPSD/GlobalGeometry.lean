@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.MatchingFibers
+import Combinatorics.MatchingPSD.MatchingFibers
 
 namespace OAI
 

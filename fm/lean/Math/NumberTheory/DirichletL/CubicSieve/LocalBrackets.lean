@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.CrossFactorization
+import NumberTheory.DirichletL.CubicSieve.CrossFactorization
 
 namespace OAI
 

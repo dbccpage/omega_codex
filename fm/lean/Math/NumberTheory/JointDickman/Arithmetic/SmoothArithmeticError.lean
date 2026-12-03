@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SmoothArithmeticTensor
+import NumberTheory.JointDickman.Arithmetic.SmoothArithmeticTensor
 
 namespace OAI
 

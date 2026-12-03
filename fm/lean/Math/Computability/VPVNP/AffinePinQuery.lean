@@ -1,6 +1,6 @@
-import computability.vpvnp.AffinePinStage
-import computability.vpvnp.AffinePinScalar
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.AffinePinStage
+import Computability.VPVNP.AffinePinScalar
+import Computability.VPVNP.RoutineSpace
 
 /-!
 # Fixed bit-stack program for affine pin coefficients

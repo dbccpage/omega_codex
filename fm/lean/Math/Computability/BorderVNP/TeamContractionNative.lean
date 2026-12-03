@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamContractionLayout
-import computability.border_vnp.TeamContractionReplay
+import Computability.BorderVNP.TeamContractionLayout
+import Computability.BorderVNP.TeamContractionReplay
 
 /-! # Signed team values as finite sums over actual replay leaves
 

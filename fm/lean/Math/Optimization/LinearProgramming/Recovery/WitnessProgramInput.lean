@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.WitnessProgramData
-import optimization.linear_programming.recovery.ConstraintBits
-import optimization.linear_programming.recovery.WitnessSolveSize
-import optimization.linear_programming.geometry.GramEncoding
+import Optimization.LinearProgramming.Recovery.WitnessProgramData
+import Optimization.LinearProgramming.Recovery.ConstraintBits
+import Optimization.LinearProgramming.Recovery.WitnessSolveSize
+import Optimization.LinearProgramming.Geometry.GramEncoding
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.Tactic.Ring
 

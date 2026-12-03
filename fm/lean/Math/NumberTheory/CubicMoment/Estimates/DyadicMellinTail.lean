@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NormMellinMoments
+import NumberTheory.CubicMoment.Estimates.NormMellinMoments
 
 namespace OAI
 

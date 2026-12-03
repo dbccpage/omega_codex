@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.PositiveNaturality
-import number_theory.padic_hodge.integral_comparison.contravariant.ZeroNaturality
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.PositiveNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ZeroNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionCohomology
 
 /-! # Resolution Naturality -/
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.ModifiedMoments
+import Probability.ContinuumTransition.ModifiedMoments
 
 namespace OAI
 

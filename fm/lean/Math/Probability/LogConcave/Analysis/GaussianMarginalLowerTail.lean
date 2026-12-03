@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.analysis.InterpolationPotential
+import Probability.LogConcave.Analysis.InterpolationPotential
 
 namespace OAI
 

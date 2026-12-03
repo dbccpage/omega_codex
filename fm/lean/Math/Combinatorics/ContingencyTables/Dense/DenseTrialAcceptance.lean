@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseTrialWeights
+import Combinatorics.ContingencyTables.Dense.DenseTrialWeights
 
 namespace OAI
 

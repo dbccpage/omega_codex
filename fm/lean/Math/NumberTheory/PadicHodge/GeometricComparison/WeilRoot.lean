@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.Linear
+import NumberTheory.PadicHodge.GeometricComparison.Linear
 
 /-! # Weil Root -/
 

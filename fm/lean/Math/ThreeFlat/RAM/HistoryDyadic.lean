@@ -1,5 +1,5 @@
-import three_flat.ram.ContinuationLink
-import three_flat.ram.HistoryJoinController
+import ThreeFlat.RAM.ContinuationLink
+import ThreeFlat.RAM.HistoryJoinController
 import Mathlib.Data.Nat.Log
 
 namespace OAI

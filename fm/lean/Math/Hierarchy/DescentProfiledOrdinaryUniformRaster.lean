@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledOrdinaryUniformAxes
-import hierarchy.DescentFundedRasterUniformSpace
-import hierarchy.DescentRegisteredOrdinaryGeometry
-import hierarchy.DescentRegisteredVenuePitchBounds
-import hierarchy.DescentDonorCensusFloor
+import Hierarchy.DescentProfiledOrdinaryUniformAxes
+import Hierarchy.DescentFundedRasterUniformSpace
+import Hierarchy.DescentRegisteredOrdinaryGeometry
+import Hierarchy.DescentRegisteredVenuePitchBounds
+import Hierarchy.DescentDonorCensusFloor
 
 namespace OAI
 /-! # The ordinary raster address exponent is fixed before the two cofinality parameters -/

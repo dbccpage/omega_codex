@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSparsifyNodeBranch
-import algorithms.subexponential_sat.ExecCNFNodeSearch
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSparsifyNodeBranch
+import Algorithms.SubexponentialSAT.ExecCNFNodeSearch
 
 namespace OAI.Algorithms
 

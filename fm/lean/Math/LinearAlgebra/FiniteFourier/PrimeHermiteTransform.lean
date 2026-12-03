@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeHermiteLabelCost
-import linear_algebra.finite_fourier.PrimeSpectrumQueries
-import linear_algebra.finite_fourier.PrimeSpectralCost
+import LinearAlgebra.FiniteFourier.PrimeHermiteLabelCost
+import LinearAlgebra.FiniteFourier.PrimeSpectrumQueries
+import LinearAlgebra.FiniteFourier.PrimeSpectralCost
 
 /-! # Fourier batch obtained from the compiled Hermite repair
 

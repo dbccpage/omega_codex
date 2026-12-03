@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringAddresses
-import computability.vertex_cover.machines.Walk
+import Computability.VertexCover.PCP.PoweringAddresses
+import Computability.VertexCover.Machines.Walk
 
 namespace OAI
 

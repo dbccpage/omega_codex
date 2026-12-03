@@ -1,6 +1,6 @@
-import combinatorics.crossing.AdjacentSurgeryPointRemoval
-import combinatorics.crossing.ExtraDrawingSubdivision
-import combinatorics.crossing.CrossingDiskOwners
+import Combinatorics.Crossing.AdjacentSurgeryPointRemoval
+import Combinatorics.Crossing.ExtraDrawingSubdivision
+import Combinatorics.Crossing.CrossingDiskOwners
 
 namespace OAI
 

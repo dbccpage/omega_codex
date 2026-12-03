@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialAmplitudeReindex
-import number_theory.ostmann.construction.WordGraphAmplitude
+import NumberTheory.Ostmann.Construction.InitialAmplitudeReindex
+import NumberTheory.Ostmann.Construction.WordGraphAmplitude
 
 namespace OAI
 

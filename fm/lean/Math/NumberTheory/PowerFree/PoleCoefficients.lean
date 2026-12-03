@@ -1,4 +1,4 @@
-import number_theory.power_free.AffineHilbert
+import NumberTheory.PowerFree.AffineHilbert
 
 namespace OAI
 

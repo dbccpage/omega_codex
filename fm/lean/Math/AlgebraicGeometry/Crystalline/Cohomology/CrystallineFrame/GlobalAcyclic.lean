@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.ExtVanishing
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.FiniteSplitting
-import algebraic_geometry.crystalline.cohomology.finite.SplitExtVanishing
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.ExtVanishing
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.FiniteSplitting
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.SplitExtVanishing
 
 /-! # Global Acyclic -/
 

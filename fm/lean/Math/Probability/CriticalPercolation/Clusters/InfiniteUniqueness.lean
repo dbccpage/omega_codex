@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.clusters.InfiniteUniquenessGeometry
-import probability.critical_percolation.clusters.PercolationTail
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.Clusters.InfiniteUniquenessGeometry
+import Probability.CriticalPercolation.Clusters.PercolationTail
 
 namespace OAI
 

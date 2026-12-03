@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PointSamples
-import measure_theory.falconer.estimates.Packing
+import MeasureTheory.Falconer.Estimates.PointSamples
+import MeasureTheory.Falconer.Estimates.Packing
 
 namespace OAI
 

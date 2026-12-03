@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.MappingConeQuasiIso
+import NumberTheory.PadicHodge.PeriodInvariants.MappingConeQuasiIso
 import Mathlib.Algebra.Homology.HomotopyCategory.ShortExact
 
 /-! # Short Exact Cone Kernel -/

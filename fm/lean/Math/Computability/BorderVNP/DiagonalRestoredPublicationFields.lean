@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBootedProfilePublication
-import computability.border_vnp.DiagonalSignedCandidateSite
+import Computability.BorderVNP.DiagonalBootedProfilePublication
+import Computability.BorderVNP.DiagonalSignedCandidateSite
 
 /-! # The published packet on its registered processor fields -/
 

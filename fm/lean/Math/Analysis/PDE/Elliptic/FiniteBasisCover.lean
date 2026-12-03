@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.FrameDecomposition
+import Analysis.PDE.Elliptic.FrameDecomposition
 import Mathlib.Analysis.InnerProductSpace.Spectrum
 
 open Set InnerProductSpace

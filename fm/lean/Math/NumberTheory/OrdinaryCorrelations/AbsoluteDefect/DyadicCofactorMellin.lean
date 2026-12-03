@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.ShellGridScales
-import number_theory.ordinary_correlations.absolute_defect.CharacterModulation
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ShellGridScales
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CharacterModulation
 
 namespace OAI
 

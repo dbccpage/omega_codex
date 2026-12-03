@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.PivotCochainLifts
-import algebraic_geometry.hilbert_scheme.presentations.cech.ContractionLift
+import AlgebraicGeometry.HilbertScheme.Presentations.PivotCochainLifts
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.ContractionLift
 
 /-! # Variable Torsion -/
 

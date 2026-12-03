@@ -1,5 +1,5 @@
-import analysis.triangular.energy.PairPoisson
-import analysis.triangular.schwartz.GaussianPair
+import Analysis.Triangular.Energy.PairPoisson
+import Analysis.Triangular.Schwartz.GaussianPair
 
 namespace OAI
 

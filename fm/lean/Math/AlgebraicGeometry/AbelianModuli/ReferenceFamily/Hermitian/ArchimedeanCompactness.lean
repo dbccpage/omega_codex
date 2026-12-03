@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.ArithmeticCompactness
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.ArchimedeanModel
-import algebraic_geometry.abelian_moduli.reference_family.DefiniteUnitaryCompactness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.ArithmeticCompactness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.ArchimedeanModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DefiniteUnitaryCompactness
 
 /-! # Archimedean Compactness -/
 

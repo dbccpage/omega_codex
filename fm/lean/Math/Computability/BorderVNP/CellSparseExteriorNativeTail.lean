@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorNativeSpan
+import Computability.BorderVNP.CellSparseExteriorNativeSpan
 
 /-! # The terminal zero run and the unquoted private report suffix -/
 

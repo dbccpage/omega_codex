@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.SparseMatrixPolynomial
-import number_theory.ostmann.characters.SparseTensorKernel
-import number_theory.ostmann.supply.BilinearCube
-import number_theory.ostmann.characters.FiniteKernelOperator
+import NumberTheory.Ostmann.Characters.SparseMatrixPolynomial
+import NumberTheory.Ostmann.Characters.SparseTensorKernel
+import NumberTheory.Ostmann.Supply.BilinearCube
+import NumberTheory.Ostmann.Characters.FiniteKernelOperator
 
 namespace OAI
 

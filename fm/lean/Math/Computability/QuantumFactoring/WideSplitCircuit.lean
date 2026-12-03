@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.SuppliedDivisorCircuit
+import Computability.QuantumFactoring.SuppliedDivisorCircuit
 
 namespace OAI
 

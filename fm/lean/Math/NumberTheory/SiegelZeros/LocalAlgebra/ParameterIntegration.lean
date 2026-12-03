@@ -3,9 +3,9 @@ import Mathlib.RingTheory.Ideal.IsPrimary
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import Mathlib.RingTheory.Localization.Submodule
 import Mathlib.RingTheory.Polynomial.Basic
-import number_theory.siegel_zeros.structure.ComponentHeight
-import number_theory.siegel_zeros.structure.FinsuppCandidates
-import number_theory.siegel_zeros.structure.GenericCombination
+import NumberTheory.SiegelZeros.Structure.ComponentHeight
+import NumberTheory.SiegelZeros.Structure.FinsuppCandidates
+import NumberTheory.SiegelZeros.Structure.GenericCombination
 
 namespace OAI
 

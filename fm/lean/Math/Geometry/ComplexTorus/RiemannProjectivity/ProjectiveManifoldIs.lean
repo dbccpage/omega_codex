@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeParametrization
-import geometry.complex_torus.riemann_projectivity.Fin
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeParametrization
+import Geometry.ComplexTorus.RiemannProjectivity.Fin
 
 /-! # Projective Manifold Is -/
 

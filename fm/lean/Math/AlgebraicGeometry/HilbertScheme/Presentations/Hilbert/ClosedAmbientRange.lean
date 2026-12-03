@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ClosedAmbientNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ClosedAmbientNaturality
 import Mathlib.CategoryTheory.Subfunctor.Image
 
 /-! # Closed Ambient Range -/

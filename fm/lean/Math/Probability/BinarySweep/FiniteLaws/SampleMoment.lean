@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.representations.IsotypicProjectionMoment
-import probability.binary_sweep.finite_laws.LinearEvenMoment
-import probability.binary_sweep.finite_laws.IndependentPush
+import Probability.BinarySweep.Representations.IsotypicProjectionMoment
+import Probability.BinarySweep.FiniteLaws.LinearEvenMoment
+import Probability.BinarySweep.FiniteLaws.IndependentPush
 
 namespace OAI
 

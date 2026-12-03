@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedOriginalCommonResources
+import Combinatorics.Progressions.Estimates.AllocatedOriginalCommonResources
 
 namespace OAI
 

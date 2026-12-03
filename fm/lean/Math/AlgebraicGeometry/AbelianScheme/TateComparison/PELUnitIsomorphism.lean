@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.KernelDetermination
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
-import algebraic_geometry.abelian_scheme.central_action.DualFactorization
+import AlgebraicGeometry.AbelianScheme.TateComparison.KernelDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
+import AlgebraicGeometry.AbelianScheme.CentralAction.DualFactorization
 
 /-! # PEL Unit Isomorphism -/
 

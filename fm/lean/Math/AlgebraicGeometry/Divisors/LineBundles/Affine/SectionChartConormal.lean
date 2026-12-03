@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.SectionChartCone
-import algebraic_geometry.divisors.line_bundles.section.QuotientProjective
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SectionChartCone
+import AlgebraicGeometry.Divisors.LineBundles.Section.QuotientProjective
 
 /-! # Section Chart Conormal -/
 

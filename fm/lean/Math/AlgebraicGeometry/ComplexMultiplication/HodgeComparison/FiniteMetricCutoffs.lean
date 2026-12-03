@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactMetricCover
-import algebraic_geometry.complex_multiplication.hodge_comparison.NestedCutoffExistence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactMetricCover
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NestedCutoffExistence
 
 /-! # Finite Metric Cutoffs -/
 

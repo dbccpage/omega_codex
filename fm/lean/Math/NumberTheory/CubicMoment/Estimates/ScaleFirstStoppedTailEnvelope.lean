@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailEnergy
-import number_theory.cubic_moment.transform.MetaplecticBilinearMellin
-import number_theory.cubic_moment.estimates.GramMellinTwist
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailEnergy
+import NumberTheory.CubicMoment.Transform.MetaplecticBilinearMellin
+import NumberTheory.CubicMoment.Estimates.GramMellinTwist
 
 namespace OAI
 

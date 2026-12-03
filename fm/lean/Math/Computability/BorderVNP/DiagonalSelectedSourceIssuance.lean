@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedSitePrefixRun
-import computability.border_vnp.DiagonalFrameSourceOwnedAt
-import computability.border_vnp.DiagonalReceivedFrameAllocation
-import computability.border_vnp.DiagonalReportCutLayoutCast
+import Computability.BorderVNP.DiagonalSelectedSitePrefixRun
+import Computability.BorderVNP.DiagonalFrameSourceOwnedAt
+import Computability.BorderVNP.DiagonalReceivedFrameAllocation
+import Computability.BorderVNP.DiagonalReportCutLayoutCast
 
 /-! # Issuing the original prefix from the selected frame's reached report operands -/
 

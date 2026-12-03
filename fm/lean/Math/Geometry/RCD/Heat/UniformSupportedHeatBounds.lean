@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.SupportedHeatEnvelope
-import geometry.rcd.heat.UniformHeatMassIncrement
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.SupportedHeatEnvelope
+import Geometry.RCD.Heat.UniformHeatMassIncrement
 
 namespace OAI
 

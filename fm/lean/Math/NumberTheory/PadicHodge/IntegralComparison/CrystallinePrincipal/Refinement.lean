@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.Isomorphism
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Isomorphism
 
 /-! # Refinement -/
 

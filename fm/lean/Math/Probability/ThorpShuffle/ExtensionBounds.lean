@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.LinearExtensions
+import Probability.ThorpShuffle.LinearExtensions
 
 namespace OAI
 

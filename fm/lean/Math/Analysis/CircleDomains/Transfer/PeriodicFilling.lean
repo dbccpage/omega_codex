@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CircleDifferential
-import analysis.circle_domains.selection.FinitePatching
+import Analysis.CircleDomains.Sobolev.CircleDifferential
+import Analysis.CircleDomains.Selection.FinitePatching
 import Mathlib.Topology.LocallyConstant.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.ContDiff
 

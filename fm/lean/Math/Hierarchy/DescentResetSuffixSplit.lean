@@ -1,5 +1,5 @@
-import hierarchy.DescentCoarseCellSum
-import hierarchy.DescentColonyScanLeaves
+import Hierarchy.DescentCoarseCellSum
+import Hierarchy.DescentColonyScanLeaves
 
 namespace OAI
 /-! # The measured reset split restricts to each packed low-coordinate panel -/

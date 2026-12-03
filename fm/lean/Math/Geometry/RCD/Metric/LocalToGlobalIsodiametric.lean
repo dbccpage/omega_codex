@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ReflectedMidpointMass
+import Geometry.RCD.Transport.ReflectedMidpointMass
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 
 namespace OAI

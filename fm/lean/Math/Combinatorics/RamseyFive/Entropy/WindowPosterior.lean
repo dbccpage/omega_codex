@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.HistoryPrivateStream
-import combinatorics.ramsey_five.entropy.MarkedActualBudget
-import combinatorics.ramsey_five.geometry.RectangleTransport
+import Combinatorics.RamseyFive.Trees.HistoryPrivateStream
+import Combinatorics.RamseyFive.Entropy.MarkedActualBudget
+import Combinatorics.RamseyFive.Geometry.RectangleTransport
 
 namespace OAI
 

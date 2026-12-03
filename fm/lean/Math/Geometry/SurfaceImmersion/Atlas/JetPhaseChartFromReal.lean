@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.UniformCenteredCharts
-import geometry.surface_immersion.atlas.SurfacePhaseCharts
+import Geometry.SurfaceImmersion.Atlas.UniformCenteredCharts
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseCharts
 
 namespace OAI
 

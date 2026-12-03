@@ -1,10 +1,10 @@
-import hierarchy.ProbeFixedUniformCalendar
-import hierarchy.ProbeFixedBroadcastCap
-import hierarchy.ProbeFixedUniformSink
-import hierarchy.ProbeFixedWideOwnerRoutes
-import hierarchy.ProbeFixedWidePaidClock
-import hierarchy.ProbeFixedWideFromCT
-import hierarchy.ProbeStageCompactProgram
+import Hierarchy.ProbeFixedUniformCalendar
+import Hierarchy.ProbeFixedBroadcastCap
+import Hierarchy.ProbeFixedUniformSink
+import Hierarchy.ProbeFixedWideOwnerRoutes
+import Hierarchy.ProbeFixedWidePaidClock
+import Hierarchy.ProbeFixedWideFromCT
+import Hierarchy.ProbeStageCompactProgram
 
 namespace OAI
 /-! # Fixed program size and linear instruction time of the complete paid controller -/

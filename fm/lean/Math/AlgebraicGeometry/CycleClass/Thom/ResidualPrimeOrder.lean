@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SurjectivePrincipalOrder
+import AlgebraicGeometry.CycleClass.Thom.SurjectivePrincipalOrder
 
 /-! # Residual Prime Order -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedRetainedPrivateBook
-import hierarchy.DescentReachedPointerAlias
-import hierarchy.DescentRetainedMovedHeaders
+import Hierarchy.DescentReachedRetainedPrivateBook
+import Hierarchy.DescentReachedPointerAlias
+import Hierarchy.DescentRetainedMovedHeaders
 
 namespace OAI
 /-! Private-key readback and zero padding on the full measured retained rectangle. -/

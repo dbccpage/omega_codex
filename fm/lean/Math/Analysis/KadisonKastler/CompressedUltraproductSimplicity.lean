@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormUltraproductSimplicity
-import analysis.kadison_kastler.PositiveCompressionFullness
+import Analysis.KadisonKastler.NormUltraproductSimplicity
+import Analysis.KadisonKastler.PositiveCompressionFullness
 
 namespace OAI
 

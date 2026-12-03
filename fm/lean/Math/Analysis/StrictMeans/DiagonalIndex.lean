@@ -1,4 +1,4 @@
-import analysis.strict_means.LatticeGeometry
+import Analysis.StrictMeans.LatticeGeometry
 
 namespace OAI
 

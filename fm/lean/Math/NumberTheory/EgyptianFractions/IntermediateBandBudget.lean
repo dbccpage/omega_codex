@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.IntermediatePrefixClass
-import number_theory.egyptian_fractions.DivisorClasses
-import number_theory.egyptian_fractions.DivisorBandDecay
+import NumberTheory.EgyptianFractions.IntermediatePrefixClass
+import NumberTheory.EgyptianFractions.DivisorClasses
+import NumberTheory.EgyptianFractions.DivisorBandDecay
 
 namespace OAI
 open Filter

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.RoughSieveProbability
-import number_theory.two_point.bounds.RoughFourier
+import NumberTheory.TwoPoint.Bounds.RoughSieveProbability
+import NumberTheory.TwoPoint.Bounds.RoughFourier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.hopf.SixLargeQuadricPacking
+import Geometry.BallPacking.Hopf.SixLargeQuadricPacking
 
 namespace OAI
 

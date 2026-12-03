@@ -1,6 +1,6 @@
-import hierarchy.DescentInstalledTreeLeafKey
-import hierarchy.DescentFallbackRootSocket
-import hierarchy.DescentFreshTreeRange
+import Hierarchy.DescentInstalledTreeLeafKey
+import Hierarchy.DescentFallbackRootSocket
+import Hierarchy.DescentFreshTreeRange
 
 namespace OAI
 /-! The issued exceptional leaf word points to the actual direct contact at either endpoint. -/

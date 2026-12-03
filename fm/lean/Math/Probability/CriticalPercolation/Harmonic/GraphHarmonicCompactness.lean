@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.growth.HomogeneousGrowth
-import probability.critical_percolation.harmonic.GraphProjectedFunctions
-import probability.critical_percolation.harmonic.GraphWalkEnergy
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Growth.HomogeneousGrowth
+import Probability.CriticalPercolation.Harmonic.GraphProjectedFunctions
+import Probability.CriticalPercolation.Harmonic.GraphWalkEnergy
 
 namespace OAI
 

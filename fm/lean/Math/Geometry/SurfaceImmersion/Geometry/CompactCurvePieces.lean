@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.FiniteCurveArcCover
-import geometry.surface_immersion.whitney.FiniteArcPieces
+import Geometry.SurfaceImmersion.Whitney.FiniteCurveArcCover
+import Geometry.SurfaceImmersion.Whitney.FiniteArcPieces
 
 namespace OAI
 

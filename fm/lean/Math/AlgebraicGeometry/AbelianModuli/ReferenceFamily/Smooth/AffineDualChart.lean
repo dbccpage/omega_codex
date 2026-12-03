@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.StandardSmoothChartDifferential
-import algebraic_geometry.abelian_moduli.reference_family.dual.Localization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StandardSmoothChartDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Localization
 
 /-! # Affine Dual Chart -/
 

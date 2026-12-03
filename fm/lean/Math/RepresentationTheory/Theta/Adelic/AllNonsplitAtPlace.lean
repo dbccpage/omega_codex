@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.AllNonsplitLocalSplitting
-import representation_theory.theta.adelic.NonsplitAtPlace
-import representation_theory.theta.adelic.FiniteCharacterNontrivial
-import representation_theory.weil.adelic_splitting.LocalKernel
+import RepresentationTheory.Theta.Adelic.AllNonsplitLocalSplitting
+import RepresentationTheory.Theta.Adelic.NonsplitAtPlace
+import RepresentationTheory.Theta.Adelic.FiniteCharacterNontrivial
+import RepresentationTheory.Weil.AdelicSplitting.LocalKernel
 
 /-! # All Nonsplit At Place -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaPeriodComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaAdaptedCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ThetaGeometricCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.MultiplierSign
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaPeriodComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaAdaptedCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ThetaGeometricCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.MultiplierSign
 
 /-! # Theta Half -/
 

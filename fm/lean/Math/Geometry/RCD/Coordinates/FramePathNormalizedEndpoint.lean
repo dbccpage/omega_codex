@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedFrameEndpoint
+import Geometry.RCD.Coordinates.NormalizedFrameEndpoint
 
 namespace OAI
 

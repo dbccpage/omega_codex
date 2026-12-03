@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairFlattenChart
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairCompactGysin
-import algebraic_geometry.hodge_conjecture.degree_two.OpenProductTrace
-import algebraic_geometry.hodge_conjecture.degree_two.ChartExtensionFactorization
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairFlattenChart
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairCompactGysin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenProductTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ChartExtensionFactorization
 
 /-! # Normal Pair Intrinsic Trace -/
 

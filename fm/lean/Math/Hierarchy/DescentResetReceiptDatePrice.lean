@@ -1,5 +1,5 @@
-import hierarchy.DescentResetReceivedFactor
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetReceivedFactor
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! A uniform bit budget for the whole received candidate bank. All exponent

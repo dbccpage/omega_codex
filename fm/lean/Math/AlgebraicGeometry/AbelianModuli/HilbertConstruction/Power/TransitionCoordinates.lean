@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.PowerNumerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.PowerNumerators
 
 /-! # Transition Coordinates -/
 

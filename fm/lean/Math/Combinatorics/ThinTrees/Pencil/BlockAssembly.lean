@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.arithmetic.UnaryArithmetic
-import combinatorics.thin_trees.continuation.Interior
+import Combinatorics.ThinTrees.Arithmetic.UnaryArithmetic
+import Combinatorics.ThinTrees.Continuation.Interior
 
 namespace OAI
 

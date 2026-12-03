@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.AffineContainment
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.AffineContainment
 
 /-! # Affine Containment Spectrum Tests -/
 

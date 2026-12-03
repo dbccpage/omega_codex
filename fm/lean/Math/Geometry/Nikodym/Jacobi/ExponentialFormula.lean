@@ -1,4 +1,4 @@
-import geometry.nikodym.jacobi.Exponential
+import Geometry.Nikodym.Jacobi.Exponential
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

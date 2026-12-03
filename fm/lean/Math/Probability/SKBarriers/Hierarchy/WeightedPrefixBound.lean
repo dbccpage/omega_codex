@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleRetainedStats
-import probability.sk_barriers.scalar.ScalarPrefixCoefficient
+import Probability.SKBarriers.Replicas.TripleRetainedStats
+import Probability.SKBarriers.Scalar.ScalarPrefixCoefficient
 
 namespace OAI
 

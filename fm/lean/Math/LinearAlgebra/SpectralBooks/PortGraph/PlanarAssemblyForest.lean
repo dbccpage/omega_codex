@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyIncidence
-import linear_algebra.spectral_books.planar_surgery.PlanarForestEuler
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+import LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarForestEuler
 
 /-! # Euler counts for an assembly of patch forests
 

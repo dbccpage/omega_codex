@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszLongShortEnergy
-import number_theory.two_point.halasz.HalaszPowerTranslation
+import NumberTheory.TwoPoint.Halasz.HalaszLongShortEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszPowerTranslation
 
 namespace OAI
 

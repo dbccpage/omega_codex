@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.AntiholomorphicIntegration
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicExteriorTrace
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AntiholomorphicIntegration
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicExteriorTrace
 
 /-! # Two Form Supported Pair -/
 

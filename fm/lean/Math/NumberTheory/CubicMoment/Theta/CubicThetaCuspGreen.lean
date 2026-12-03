@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaHilbertCompact
-import number_theory.cubic_moment.theta.CubicThetaRadialCompactInclusion
-import number_theory.cubic_moment.theta.CubicThetaRadialConductor
-import number_theory.cubic_moment.theta.CubicThetaFourierRadial
+import NumberTheory.CubicMoment.Theta.CubicThetaHilbertCompact
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialCompactInclusion
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialConductor
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierRadial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ProEtaleTransport
-import number_theory.padic_hodge.period_invariants.ConstantSheafCoherence
+import NumberTheory.PadicHodge.GeometricComparison.ProEtaleTransport
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantSheafCoherence
 
 /-! # Pro Etale Constant -/
 

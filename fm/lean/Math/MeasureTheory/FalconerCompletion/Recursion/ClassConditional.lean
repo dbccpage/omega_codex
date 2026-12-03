@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.estimates.TreeCenter2
-import measure_theory.falconer_completion.graphs.GraphPerp2
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Estimates.TreeCenter2
+import MeasureTheory.FalconerCompletion.Graphs.GraphPerp2
 
 namespace OAI
 

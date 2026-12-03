@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.GraphEncoding
+import Combinatorics.GraphThreshold.GraphEncoding
 import Mathlib.Tactic
 
 namespace OAI

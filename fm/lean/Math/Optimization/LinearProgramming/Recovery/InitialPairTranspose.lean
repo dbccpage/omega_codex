@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.InitialPairHeaders
-import optimization.linear_programming.recovery.InitialPairCopy
+import Optimization.LinearProgramming.Recovery.InitialPairHeaders
+import Optimization.LinearProgramming.Recovery.InitialPairCopy
 
 /-! One row-major traversal copies the slack tableau into the column-basis orientation.
 All protected source words remain readable after the traversal. -/

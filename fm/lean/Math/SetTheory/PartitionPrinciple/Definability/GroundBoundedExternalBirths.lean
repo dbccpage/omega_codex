@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundFixedTopStep
-import set_theory.partition_principle.geometry.GroundProfiledExternalRequests
-import set_theory.partition_principle.transfinite.GroundExternalBirthLayers
+import SetTheory.PartitionPrinciple.Forcing.GroundFixedTopStep
+import SetTheory.PartitionPrinciple.Geometry.GroundProfiledExternalRequests
+import SetTheory.PartitionPrinciple.Transfinite.GroundExternalBirthLayers
 
 namespace OAI
 

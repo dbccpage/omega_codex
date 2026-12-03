@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierKeys
-import computability.border_vnp.ParseBatchVerifierTreesAssembly
+import Computability.BorderVNP.ParseBatchVerifierKeys
+import Computability.BorderVNP.ParseBatchVerifierTreesAssembly
 
 /-! # Joining the shared batch parse verifier and the sparse histogram verifier -/
 

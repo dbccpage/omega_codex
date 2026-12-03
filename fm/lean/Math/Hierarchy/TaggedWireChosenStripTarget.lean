@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireElectedStripTarget
+import Hierarchy.TaggedWireElectedStripTarget
 
 namespace OAI
 /-! # Measured original strip routes for the true signed histogram on a padded native board -/

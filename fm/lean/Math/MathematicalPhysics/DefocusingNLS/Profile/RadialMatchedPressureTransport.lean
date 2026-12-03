@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPressureSlope
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPressureSlope
 
 namespace OAI
 

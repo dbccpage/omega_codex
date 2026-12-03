@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialTerminalUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTerminalUniqueness
 import Mathlib.Topology.UniformSpace.UniformConvergence
 
 namespace OAI

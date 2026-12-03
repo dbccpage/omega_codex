@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SeedCoordMetricRegularity
-import geometry.nodal_sets.elliptic.EnvelopePlacement
-import geometry.nodal_sets.elliptic.SeedCoordPatchTopology
+import Geometry.NodalSets.Charts.SeedCoordMetricRegularity
+import Geometry.NodalSets.Elliptic.EnvelopePlacement
+import Geometry.NodalSets.Elliptic.SeedCoordPatchTopology
 
 namespace OAI
 

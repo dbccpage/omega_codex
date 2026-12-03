@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.IntegerHilbertPolynomial
-import algebraic_geometry.sheaf_cohomology.projective.HilbertPolynomialDegreeBound
-import algebraic_geometry.sheaf_cohomology.projective.BoundedEventualPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.IntegerHilbertPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.HilbertPolynomialDegreeBound
+import AlgebraicGeometry.SheafCohomology.Projective.BoundedEventualPolynomial
 
 /-! # Integer Hilbert Degree Bound -/
 

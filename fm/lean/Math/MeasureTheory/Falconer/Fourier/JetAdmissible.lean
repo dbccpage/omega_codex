@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.JetChartControl
-import measure_theory.falconer.angular.AngularEnvelope
+import MeasureTheory.Falconer.Fourier.JetChartControl
+import MeasureTheory.Falconer.Angular.AngularEnvelope
 
 namespace OAI
 

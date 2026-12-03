@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MixedSelectedOneSite
+import Combinatorics.Progressions.Estimates.MixedSelectedOneSite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalNilpotentTorsion
-import group_theory.polycyclic_recognition.finiteness.LocallyFiniteRationalHomology
+import GroupTheory.PolycyclicRecognition.Algebra.RationalNilpotentTorsion
+import GroupTheory.PolycyclicRecognition.Finiteness.LocallyFiniteRationalHomology
 
 namespace OAI
 

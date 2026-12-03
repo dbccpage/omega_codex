@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.Pi
-import number_theory.ostmann.tree.FiniteActionAverage
+import NumberTheory.Ostmann.Tree.FiniteActionAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.MatchedFiberKernel
-import three_flat.ExpanderTransfer
+import Hierarchy.MatchedFiberKernel
+import ThreeFlat.ExpanderTransfer
 import Mathlib.Tactic
 
 namespace OAI

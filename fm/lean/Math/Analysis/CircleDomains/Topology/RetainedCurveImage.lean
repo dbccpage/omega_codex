@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.RetainedJordanSides
-import analysis.circle_domains.topology.ImageCoreJordan
-import analysis.circle_domains.rigidity.MatchedEndChains
+import Analysis.CircleDomains.Topology.RetainedJordanSides
+import Analysis.CircleDomains.Topology.ImageCoreJordan
+import Analysis.CircleDomains.Rigidity.MatchedEndChains
 
 namespace OAI
 

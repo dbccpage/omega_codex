@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairCanonicalScan
-import computability.vpvnp.PairSimulationLeafArguments
+import Computability.VPVNP.LiveVirtualPairCanonicalScan
+import Computability.VPVNP.PairSimulationLeafArguments
 
 /-! # Transferring physical cursor leaves to the virtual pair
 

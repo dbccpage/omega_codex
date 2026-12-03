@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedNodeDigit
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # An ordinary operand reads its actual earlier compact node header -/

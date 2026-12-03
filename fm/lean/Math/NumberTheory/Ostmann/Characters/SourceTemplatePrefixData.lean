@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.SourceTemplatePhaseDefs
-import number_theory.ostmann.characters.SourceTemplateShells
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceScheduledData
-import number_theory.ostmann.characters.TemplateTerminalParity
+import NumberTheory.Ostmann.Characters.SourceTemplatePhaseDefs
+import NumberTheory.Ostmann.Characters.SourceTemplateShells
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceScheduledData
+import NumberTheory.Ostmann.Characters.TemplateTerminalParity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.EquivariantKoszul
+import NumberTheory.PadicHodge.PeriodInvariants.EquivariantKoszul
 
 /-! # Exterior Wedge Scalar Naturality -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedBoxSeparation
-import analysis.lipschitz_hilbert.trees.SourceGramMargin
+import Analysis.LipschitzHilbert.Trees.SourceSelectedBoxSeparation
+import Analysis.LipschitzHilbert.Trees.SourceGramMargin
 
 namespace OAI
 

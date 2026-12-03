@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapCallArg
-import computability.vpvnp.CompressorRecordsPhaseRecipe
-import computability.vpvnp.CompressorShrinkTermSelection
+import Computability.VPVNP.PairSimulationMapCallArg
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.CompressorShrinkTermSelection
 
 /-!
 # The descriptor words of a resident six-party map

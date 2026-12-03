@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotGraph
+import Computability.VPVNP.SlotGraph
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic

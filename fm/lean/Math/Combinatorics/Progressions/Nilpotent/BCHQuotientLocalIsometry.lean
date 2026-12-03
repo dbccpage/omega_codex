@@ -1,8 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Topology.Covering.Quotient
-import combinatorics.progressions.estimates.GroupReductionFactors
-import combinatorics.progressions.estimates.SeparatedCosetBalls
-import combinatorics.progressions.nilpotent.BCHLatticeImageGap
+import Combinatorics.Progressions.Estimates.GroupReductionFactors
+import Combinatorics.Progressions.Estimates.SeparatedCosetBalls
+import Combinatorics.Progressions.Nilpotent.BCHLatticeImageGap
 
 namespace OAI
 

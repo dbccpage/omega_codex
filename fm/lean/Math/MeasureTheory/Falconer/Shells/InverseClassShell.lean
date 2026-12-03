@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.InverseClassIntegration
-import measure_theory.falconer.fourier.JetStateSpatialShell
+import MeasureTheory.Falconer.Fourier.InverseClassIntegration
+import MeasureTheory.Falconer.Fourier.JetStateSpatialShell
 
 namespace OAI
 

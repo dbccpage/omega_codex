@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PublishedSimpleDerivation
+import Analysis.KadisonKastler.PublishedSimpleDerivation
 
 namespace OAI
 

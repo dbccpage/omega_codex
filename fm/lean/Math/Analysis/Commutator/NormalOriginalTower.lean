@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixTowerGNS
-import analysis.commutator.OperatorAmplification
+import Analysis.Commutator.MatrixTowerGNS
+import Analysis.Commutator.OperatorAmplification
 
 namespace OAI
 

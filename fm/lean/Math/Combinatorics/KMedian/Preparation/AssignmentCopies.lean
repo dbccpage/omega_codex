@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.rounding.ExactRounding
-import combinatorics.k_median.probability.Conditioning
-import combinatorics.k_median.process.CopyState
+import Combinatorics.KMedian.Rounding.ExactRounding
+import Combinatorics.KMedian.Probability.Conditioning
+import Combinatorics.KMedian.Process.CopyState
 
 namespace OAI
 

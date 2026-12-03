@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.ChartOn
-import analysis.hodge_theory.decomposition.CoefficientLinearity
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.ChartOn
+import Analysis.HodgeTheory.Decomposition.CoefficientLinearity
 
 /-! # Coordinates Lp -/
 

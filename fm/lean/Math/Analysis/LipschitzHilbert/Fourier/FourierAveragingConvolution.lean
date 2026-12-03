@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.FourierAveragingMeasure
-import analysis.lipschitz_hilbert.trees.FixedPathAverage
+import Analysis.LipschitzHilbert.Fourier.FourierAveragingMeasure
+import Analysis.LipschitzHilbert.Trees.FixedPathAverage
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 import Mathlib.MeasureTheory.Measure.Sub
 

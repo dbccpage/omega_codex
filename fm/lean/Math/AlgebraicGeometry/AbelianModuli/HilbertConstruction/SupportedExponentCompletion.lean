@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.ExponentCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.ExponentCompletion
 
 /-! # Supported Exponent Completion -/
 

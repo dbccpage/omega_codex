@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.segre.RowColumnSections
-import algebraic_geometry.hilbert_scheme.presentations.segre.TargetChartSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinatePreimages
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.RowColumnSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.TargetChartSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinatePreimages
 
 /-! # Chart Ratio Identity -/
 

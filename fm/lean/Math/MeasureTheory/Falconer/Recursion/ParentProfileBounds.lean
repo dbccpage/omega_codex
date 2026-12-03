@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.ParentEndpointGeometry
-import measure_theory.falconer.recursion.RetainedProfileBounds
-import measure_theory.falconer.estimates.QuarterEndpointMap
+import MeasureTheory.Falconer.Geometry.ParentEndpointGeometry
+import MeasureTheory.Falconer.Recursion.RetainedProfileBounds
+import MeasureTheory.Falconer.Estimates.QuarterEndpointMap
 
 namespace OAI
 

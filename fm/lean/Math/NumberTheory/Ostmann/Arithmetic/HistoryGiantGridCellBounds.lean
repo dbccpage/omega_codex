@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantGridCellBoundsBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantGridCellBoundsBudget
 
 namespace OAI
 

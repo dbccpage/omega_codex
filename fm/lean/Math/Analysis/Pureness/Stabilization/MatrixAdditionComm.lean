@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.PositiveCore
-import analysis.pureness.stabilization.MatrixBlockNorm
+import Analysis.Pureness.Stabilization.PositiveCore
+import Analysis.Pureness.Stabilization.MatrixBlockNorm
 
 namespace OAI
 noncomputable section

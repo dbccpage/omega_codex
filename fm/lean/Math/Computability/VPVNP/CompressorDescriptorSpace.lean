@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsDirectory
-import computability.vpvnp.CompressorRecordsWorkspace
-import computability.vpvnp.CompressorRecordIncidenceLayout
+import Computability.VPVNP.CompressorRecordsDirectory
+import Computability.VPVNP.CompressorRecordsWorkspace
+import Computability.VPVNP.CompressorRecordIncidenceLayout
 
 /-!
 # Descriptor addresses across compressor levels

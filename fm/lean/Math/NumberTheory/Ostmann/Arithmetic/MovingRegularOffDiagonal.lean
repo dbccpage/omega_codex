@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRegularTransfer
-import number_theory.ostmann.arithmetic.MovingPrimeArithmeticTransfer
-import number_theory.ostmann.construction.TransferOutputSupport
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeArithmeticTransfer
+import NumberTheory.Ostmann.Construction.TransferOutputSupport
 
 namespace OAI
 

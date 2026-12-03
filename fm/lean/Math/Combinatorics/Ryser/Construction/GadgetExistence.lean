@@ -1,8 +1,8 @@
-import combinatorics.ryser.construction.GadgetGood
-import combinatorics.ryser.construction.GadgetOriginalDensity
-import combinatorics.ryser.construction.SmallPrimes
-import combinatorics.ryser.field.ExtensionSubfields
-import combinatorics.ryser.line_cover.Main
+import Combinatorics.Ryser.Construction.GadgetGood
+import Combinatorics.Ryser.Construction.GadgetOriginalDensity
+import Combinatorics.Ryser.Construction.SmallPrimes
+import Combinatorics.Ryser.Field.ExtensionSubfields
+import Combinatorics.Ryser.LineCover.Main
 
 namespace OAI
 

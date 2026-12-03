@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeEligibility
+import Dynamics.StandardMap.BridgeEligibility
 
 namespace OAI
 

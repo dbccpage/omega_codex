@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceContinuousAverageJoint
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceContinuousAverageJoint
 
 namespace OAI
 

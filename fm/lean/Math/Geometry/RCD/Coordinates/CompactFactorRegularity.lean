@@ -1,6 +1,6 @@
-import geometry.rcd.metric.CompactFactorL2
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
-import geometry.rcd.heat.KernelHeatSpatialSource
+import Geometry.RCD.Metric.CompactFactorL2
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Heat.KernelHeatSpatialSource
 
 namespace OAI
 

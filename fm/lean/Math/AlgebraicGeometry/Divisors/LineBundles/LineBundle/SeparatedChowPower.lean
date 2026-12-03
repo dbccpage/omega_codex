@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChow
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperChowIntersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperChowIntersection
 
 /-! # Separated Chow Power -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarSlopeInvariant
+import Probability.SKFluctuations.ScalarSlopeInvariant
 
 namespace OAI
 

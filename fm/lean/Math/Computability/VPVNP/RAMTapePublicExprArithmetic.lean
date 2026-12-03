@@ -1,6 +1,6 @@
-import computability.vpvnp.LivePublicExpr
-import computability.vpvnp.RAMTapeISAComparison
-import computability.vpvnp.RAMTapeWordISAStage
+import Computability.VPVNP.LivePublicExpr
+import Computability.VPVNP.RAMTapeISAComparison
+import Computability.VPVNP.RAMTapeWordISAStage
 
 /-! # Physical word operations for the length-only public expressions
 

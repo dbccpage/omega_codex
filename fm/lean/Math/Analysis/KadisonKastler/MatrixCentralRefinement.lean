@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CentralLineApproximation
+import Analysis.KadisonKastler.CentralLineApproximation
 
 namespace OAI
 

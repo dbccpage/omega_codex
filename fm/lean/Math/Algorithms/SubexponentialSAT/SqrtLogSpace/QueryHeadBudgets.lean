@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorHead
-import algorithms.subexponential_sat.sqrt_log.NodeTimeColumns
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorHead
+import Algorithms.SubexponentialSAT.SqrtLog.NodeTimeColumns
 
 /-! A concrete numerical HeadBounds certificate for the actual visitor.
 Source columns are bounded from its stored native input, all incidence rows

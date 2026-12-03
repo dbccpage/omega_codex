@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.PrincipalSubgroup
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntegralUnitaryMatrices
-import algebraic_geometry.hodge_conjecture.theta_cycle.LocalUnitaryNeighborhoods
+import RepresentationTheory.Theta.Adelic.PrincipalSubgroup
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntegralUnitaryMatrices
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LocalUnitaryNeighborhoods
 
 /-! # Principal Local Coefficients -/
 

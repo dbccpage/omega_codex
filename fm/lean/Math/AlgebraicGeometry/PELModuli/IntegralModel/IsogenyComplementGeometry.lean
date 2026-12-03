@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.IsogenyComplement
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyComplement
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Isogeny Complement Geometry -/

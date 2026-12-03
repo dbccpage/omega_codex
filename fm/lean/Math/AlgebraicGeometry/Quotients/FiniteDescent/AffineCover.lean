@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GenericLift
+import AlgebraicGeometry.Quotients.FiniteDescent.GenericLift
 
 /-! # Affine Cover -/
 

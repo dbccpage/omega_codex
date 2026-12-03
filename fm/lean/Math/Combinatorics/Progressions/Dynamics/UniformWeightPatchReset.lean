@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.PolynomialTorusDensityIncrement
-import combinatorics.progressions.fourier.UniformWeightTorusModel
+import Combinatorics.Progressions.Fourier.PolynomialTorusDensityIncrement
+import Combinatorics.Progressions.Fourier.UniformWeightTorusModel
 
 namespace OAI
 

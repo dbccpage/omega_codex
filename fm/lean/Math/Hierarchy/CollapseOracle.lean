@@ -1,7 +1,7 @@
-import hierarchy.CatalystIndependentCopies
-import hierarchy.CatalystSubstitutionPointwise
-import hierarchy.TaggedApproximation
-import three_flat.bit_network.PinMap
+import Hierarchy.CatalystIndependentCopies
+import Hierarchy.CatalystSubstitutionPointwise
+import Hierarchy.TaggedApproximation
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # The tagged-oracle descent interface in terms of actual open networks

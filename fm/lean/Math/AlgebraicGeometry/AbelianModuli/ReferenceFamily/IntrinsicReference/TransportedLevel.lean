@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TransportedMarking
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestLevelExponential
-import representation_theory.theta.geometric.relative.RationalExponential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TransportedMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestLevelExponential
+import RepresentationTheory.Theta.Geometric.Relative.RationalExponential
 
 /-! # Transported Level -/
 

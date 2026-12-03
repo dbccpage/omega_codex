@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexRoleDomains
-import computability.vpvnp.PairSimulationMapResidentRows
-import computability.vpvnp.CompressorLevelOrder
+import Computability.VPVNP.PairVertexRoleDomains
+import Computability.VPVNP.PairSimulationMapResidentRows
+import Computability.VPVNP.CompressorLevelOrder
 
 /-! # The selected shrinking state and packed argument at a physical site -/
 

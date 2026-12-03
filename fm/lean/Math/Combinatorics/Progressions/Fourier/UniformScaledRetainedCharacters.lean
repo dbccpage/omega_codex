@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.MultiaffineBiasBudget
-import combinatorics.progressions.estimates.LengthDyadicCutoff
-import combinatorics.progressions.geometry.GeometricLocalizationThreshold
-import combinatorics.progressions.polynomial.PolynomialGridCover
+import Combinatorics.Progressions.Dynamics.MultiaffineBiasBudget
+import Combinatorics.Progressions.Estimates.LengthDyadicCutoff
+import Combinatorics.Progressions.Geometry.GeometricLocalizationThreshold
+import Combinatorics.Progressions.Polynomial.PolynomialGridCover
 
 namespace OAI
 

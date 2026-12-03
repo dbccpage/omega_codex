@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryStageCharges
-import three_flat.diagonal.TraceBucketInitial
-import three_flat.diagonal.LaneBucketAddresses
+import ThreeFlat.Diagonal.HistoryStageCharges
+import ThreeFlat.Diagonal.TraceBucketInitial
+import ThreeFlat.Diagonal.LaneBucketAddresses
 
 namespace OAI
 /-! # Charges at true and relay leaves of the actual addressed trace -/

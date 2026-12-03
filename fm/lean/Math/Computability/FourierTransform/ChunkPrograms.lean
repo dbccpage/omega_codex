@@ -1,5 +1,5 @@
-import computability.fourier_transform.ChunkCompiler
-import computability.fourier_transform.WordCompilation
+import Computability.FourierTransform.ChunkCompiler
+import Computability.FourierTransform.WordCompilation
 
 namespace OAI
 

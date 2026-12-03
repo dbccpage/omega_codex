@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.LocalizationChartParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.AffineCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocalizationChartParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.AffineCharts
 
 /-! # Overlap Schemes -/
 

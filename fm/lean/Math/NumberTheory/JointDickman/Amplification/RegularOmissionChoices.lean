@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.PrefixOmissionWindow
-import number_theory.joint_dickman.counting.SubsetWindowEntropy
-import number_theory.joint_dickman.amplification.SmallAdditionCount
+import NumberTheory.JointDickman.Counting.PrefixOmissionWindow
+import NumberTheory.JointDickman.Counting.SubsetWindowEntropy
+import NumberTheory.JointDickman.Amplification.SmallAdditionCount
 
 namespace OAI
 

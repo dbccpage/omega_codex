@@ -1,5 +1,5 @@
-import linear_algebra.tensor_spectrum.additive_cone.Integer
-import linear_algebra.tensor_spectrum.additive_cone.StableGroup
+import LinearAlgebra.TensorSpectrum.AdditiveCone.Integer
+import LinearAlgebra.TensorSpectrum.AdditiveCone.StableGroup
 import Mathlib.Algebra.BigOperators.Module
 import Mathlib.Algebra.Module.BigOperators
 import Mathlib.Algebra.Module.NatInt

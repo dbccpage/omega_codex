@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SequenceQuotientVolume
-import group_theory.polycyclic_recognition.geometry.ExponentialSubsetVolume
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceQuotientVolume
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialSubsetVolume
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import three_flat.routing.SpillLinks
-import three_flat.routing.SpillReserveSelectorNetwork
-import three_flat.concentrator.TwoPassBank
-import three_flat.concentrator.PublicGraph
+import ThreeFlat.Routing.SpillLinks
+import ThreeFlat.Routing.SpillReserveSelectorNetwork
+import ThreeFlat.Concentrator.TwoPassBank
+import ThreeFlat.Concentrator.PublicGraph
 
 namespace OAI
 /-! # The public edges joining both sparse-packing banks -/

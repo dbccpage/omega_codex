@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductCouplingCircle
-import analysis.irrational_rotation.couplings.ProductConditionalAttenuation
+import Analysis.IrrationalRotation.Couplings.ProductCouplingCircle
+import Analysis.IrrationalRotation.Couplings.ProductConditionalAttenuation
 
 namespace OAI
 

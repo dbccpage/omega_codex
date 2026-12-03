@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GnomonicInverse
+import MeasureTheory.Falconer.Angular.GnomonicInverse
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Integral.Prod

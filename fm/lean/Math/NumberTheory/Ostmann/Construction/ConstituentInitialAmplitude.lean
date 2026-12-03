@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentPrimeGuardedAmplitude
-import number_theory.ostmann.construction.ScheduledInitialPhase
+import NumberTheory.Ostmann.Construction.ConstituentPrimeGuardedAmplitude
+import NumberTheory.Ostmann.Construction.ScheduledInitialPhase
 
 namespace OAI
 

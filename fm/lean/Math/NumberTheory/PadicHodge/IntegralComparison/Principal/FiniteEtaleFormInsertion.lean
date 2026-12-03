@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.FiniteEtaleFormTensor
-import number_theory.padic_hodge.integral_comparison.principal.PushforwardSection
-import number_theory.padic_hodge.integral_comparison.principal.SectionTransformationAtOne
-import number_theory.padic_hodge.integral_comparison.smooth.FormCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FiniteEtaleFormTensor
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PushforwardSection
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SectionTransformationAtOne
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.FormCoherence
 
 /-! # Finite Etale Form Insertion -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.ExteriorNormal
-import analysis.crouzeix.SeparateHolomorphic
+import Analysis.Crouzeix.ExteriorNormal
+import Analysis.Crouzeix.SeparateHolomorphic
 
 namespace OAI
 

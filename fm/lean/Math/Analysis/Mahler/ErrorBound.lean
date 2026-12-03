@@ -1,4 +1,4 @@
-import analysis.mahler.TailIntegral
+import Analysis.Mahler.TailIntegral
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 

@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.LinearBootstrap
-import analysis.pde.nonlinear.FirstJetExtension
-import analysis.pde.nonlinear.SmoothHolder
+import Analysis.PDE.Nonlinear.LinearBootstrap
+import Analysis.PDE.Nonlinear.FirstJetExtension
+import Analysis.PDE.Nonlinear.SmoothHolder
 
 /-! The local linear bootstrap, stated only in terms of actual functions and derivatives. -/
 

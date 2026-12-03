@@ -1,5 +1,5 @@
-import algebra.depth_five.RelaxedWeightBound
-import algebra.depth_five.PairingNeighborCount
+import Algebra.DepthFive.RelaxedWeightBound
+import Algebra.DepthFive.PairingNeighborCount
 
 namespace OAI
 

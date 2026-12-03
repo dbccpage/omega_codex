@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.DivergenceIntegrand
+import Probability.SKGap.Localization.DivergenceIntegrand
 
 namespace OAI
 

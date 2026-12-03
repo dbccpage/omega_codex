@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.TupleSystemCertificate
+import Computability.DegreeRigidity.Effective.TupleSystemCertificate
 
 namespace OAI
 

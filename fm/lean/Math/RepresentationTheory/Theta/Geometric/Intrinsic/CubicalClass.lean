@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.CubicalIso
-import representation_theory.theta.geometric.intrinsic.CubeClass
-import representation_theory.theta.geometric.ProductPicardClass
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubicalIso
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubeClass
+import RepresentationTheory.Theta.Geometric.ProductPicardClass
 
 /-! # Cubical Class -/
 

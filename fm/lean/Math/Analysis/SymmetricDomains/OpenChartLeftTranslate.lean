@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FirstJetConstMul2
+import Analysis.SymmetricDomains.FirstJetConstMul2
 
 namespace OAI
 

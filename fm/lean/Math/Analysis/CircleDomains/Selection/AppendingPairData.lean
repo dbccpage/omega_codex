@@ -1,11 +1,11 @@
-import analysis.circle_domains.selection.PreparedHeightSelection
-import analysis.circle_domains.topology.FixedDiskCutoffs
-import analysis.circle_domains.selection.RestrictedFlattenedSelection
-import analysis.circle_domains.transfer.ModelFixedWorkingBounds
-import analysis.circle_domains.sobolev.SmallSelectedBarrierEnergy
-import analysis.circle_domains.selection.SelectedOuterMargin
-import analysis.circle_domains.selection.SelectedOldError
-import analysis.circle_domains.modulus.TranslatedPhysicalBarrier
+import Analysis.CircleDomains.Selection.PreparedHeightSelection
+import Analysis.CircleDomains.Topology.FixedDiskCutoffs
+import Analysis.CircleDomains.Selection.RestrictedFlattenedSelection
+import Analysis.CircleDomains.Transfer.ModelFixedWorkingBounds
+import Analysis.CircleDomains.Sobolev.SmallSelectedBarrierEnergy
+import Analysis.CircleDomains.Selection.SelectedOuterMargin
+import Analysis.CircleDomains.Selection.SelectedOldError
+import Analysis.CircleDomains.Modulus.TranslatedPhysicalBarrier
 
 namespace OAI
 

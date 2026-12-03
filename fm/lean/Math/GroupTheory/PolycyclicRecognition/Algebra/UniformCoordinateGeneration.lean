@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateSchemeSubmersion
-import group_theory.polycyclic_recognition.algebra.BoundedGeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateSchemeSubmersion
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedGeneratorSchemes
 
 namespace OAI
 

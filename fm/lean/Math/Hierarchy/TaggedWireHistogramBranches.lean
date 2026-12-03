@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePathCore
-import hierarchy.TaggedWireShelf
-import hierarchy.ProtocolRAMCalendarRun
+import Hierarchy.TaggedWirePathCore
+import Hierarchy.TaggedWireShelf
+import Hierarchy.ProtocolRAMCalendarRun
 
 namespace OAI
 /-! # The menu-dependent finite choices at each native calendar event -/

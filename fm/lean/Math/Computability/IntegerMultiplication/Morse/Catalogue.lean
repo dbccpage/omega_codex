@@ -1,5 +1,5 @@
-import computability.integer_multiplication.morse.Tablet
-import computability.integer_multiplication.halo.Lyric
+import Computability.IntegerMultiplication.Morse.Tablet
+import Computability.IntegerMultiplication.Halo.Lyric
 
 namespace OAI
 namespace Computability

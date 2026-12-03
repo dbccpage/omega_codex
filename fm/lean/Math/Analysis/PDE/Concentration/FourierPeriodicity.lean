@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.Phase
-import analysis.pde.concentration.lattice.Unwrap
+import Analysis.PDE.Concentration.Packet.Phase
+import Analysis.PDE.Concentration.Lattice.Unwrap
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

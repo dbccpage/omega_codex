@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupGeometry
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.TwistedTensorResolution
-import algebra.auslander_reiten.coordinates.TensorTailTop
+import Algebra.AuslanderReiten.Tensor.TwistedTensorResolution
+import Algebra.AuslanderReiten.Coordinates.TensorTailTop
 
 namespace OAI
 

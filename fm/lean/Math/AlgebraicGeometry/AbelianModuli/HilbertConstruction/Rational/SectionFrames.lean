@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReducedSectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosedRationalPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReducedSectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedRationalPoints
 
 /-! # Section Frames -/
 

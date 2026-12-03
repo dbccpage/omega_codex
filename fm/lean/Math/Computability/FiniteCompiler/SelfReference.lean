@@ -1,5 +1,5 @@
-import computability.finite_compiler.UniformPaths
-import group_theory.boone_higman.PartialAffine
+import Computability.FiniteCompiler.UniformPaths
+import GroupTheory.BooneHigman.PartialAffine
 
 namespace OAI
 

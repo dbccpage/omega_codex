@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.VolumeRegularity
-import geometry.rcd.harmonic.IntegratedRadialDensity
-import geometry.rcd.harmonic.SmallRadialVolume
+import Geometry.RCD.Coordinates.VolumeRegularity
+import Geometry.RCD.Harmonic.IntegratedRadialDensity
+import Geometry.RCD.Harmonic.SmallRadialVolume
 
 namespace OAI
 

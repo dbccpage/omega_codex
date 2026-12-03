@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CechCup
-import number_theory.padic_hodge.integral_comparison.bounded.PostcomposeTopology
-import number_theory.padic_hodge.integral_comparison.frame.CosimplicialRefinement
-import number_theory.padic_hodge.integral_comparison.frame.TupleRefinement
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PostcomposeTopology
+import NumberTheory.PadicHodge.IntegralComparison.Frame.CosimplicialRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Frame.TupleRefinement
 
 /-! # Cup Refinement -/
 

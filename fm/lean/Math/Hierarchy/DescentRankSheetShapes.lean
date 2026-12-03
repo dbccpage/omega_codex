@@ -1,4 +1,4 @@
-import hierarchy.DescentResetCandidatePair
+import Hierarchy.DescentResetCandidatePair
 
 namespace OAI
 /-! # Change the finite notation for the measured candidate sheets -/

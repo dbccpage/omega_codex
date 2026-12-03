@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.PolynomialCovers
-import representation_theory.restricted_tilting.GoodKernelExtension
+import RepresentationTheory.RestrictedTilting.PolynomialCovers
+import RepresentationTheory.RestrictedTilting.GoodKernelExtension
 
 namespace OAI
 

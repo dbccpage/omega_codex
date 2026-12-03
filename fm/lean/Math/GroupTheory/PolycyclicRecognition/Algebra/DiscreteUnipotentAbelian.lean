@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CommutingUnipotentLogarithm
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentExponential
-import group_theory.polycyclic_recognition.algebra.Abelian
+import GroupTheory.PolycyclicRecognition.Algebra.CommutingUnipotentLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Algebra.Abelian
 import Mathlib.Algebra.Module.ZLattice.Basic
 import Mathlib.Topology.Algebra.Polynomial
 

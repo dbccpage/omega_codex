@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale.FormDualTrace
-import number_theory.padic_hodge.integral_comparison.integral.IntrinsicFormNormalization
-import number_theory.padic_hodge.integral_comparison.finite_etale.DeRhamSheafTraceNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Etale.FormDualTrace
+import NumberTheory.PadicHodge.IntegralComparison.Integral.IntrinsicFormNormalization
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.DeRhamSheafTraceNormalization
 
 /-! # Etale Form Duality -/
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.RecursiveReturnTowers
-import analysis.irrational_rotation.analysis.TowerItineraryFits
+import Analysis.IrrationalRotation.Analysis.RecursiveReturnTowers
+import Analysis.IrrationalRotation.Analysis.TowerItineraryFits
 
 namespace OAI
 

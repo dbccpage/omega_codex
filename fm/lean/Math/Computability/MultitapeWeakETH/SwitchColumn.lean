@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.SwitchWord
+import Computability.MultitapeWeakETH.SwitchWord
 
 /-! # Recovering the two observations and the unused outgoing bit at each switch offset -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBookROM
-import hierarchy.DescentTerminalFieldPart
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentTerminalBookROM
+import Hierarchy.DescentTerminalFieldPart
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Publishing the literal six columns of a compact terminal incidence record -/

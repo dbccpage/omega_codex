@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.rounds.Construct
-import linear_algebra.matrix_exponent.sphere.price.Run
-import linear_algebra.matrix_exponent.shaving.Network
-import linear_algebra.matrix_exponent.valued.Shared
+import LinearAlgebra.MatrixExponent.Rounds.Construct
+import LinearAlgebra.MatrixExponent.Sphere.Price.Run
+import LinearAlgebra.MatrixExponent.Shaving.Network
+import LinearAlgebra.MatrixExponent.Valued.Shared
 
 /-! # Compression of tensor powers over finite fields -/
 

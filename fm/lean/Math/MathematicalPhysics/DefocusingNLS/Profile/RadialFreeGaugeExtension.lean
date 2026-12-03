@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGaugePair
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeODEUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGaugePair
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeODEUniqueness
 
 namespace OAI
 

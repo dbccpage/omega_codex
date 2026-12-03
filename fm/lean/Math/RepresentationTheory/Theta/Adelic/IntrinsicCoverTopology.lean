@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.GroupTopology
-import representation_theory.weil.adelic_splitting.Oscillator
+import RepresentationTheory.Weil.UnitarySplitting.GroupTopology
+import RepresentationTheory.Weil.AdelicSplitting.Oscillator
 
 /-! # Intrinsic Cover Topology -/
 

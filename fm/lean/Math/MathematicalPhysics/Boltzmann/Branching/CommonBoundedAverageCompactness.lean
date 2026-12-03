@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.BoundedAverageCompactness
-import mathematical_physics.boltzmann.branching.ComplexWeakL2Diagonal
+import MathematicalPhysics.Boltzmann.Branching.BoundedAverageCompactness
+import MathematicalPhysics.Boltzmann.Branching.ComplexWeakL2Diagonal
 
 namespace OAI
 

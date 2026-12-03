@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateLabelBridge
-import combinatorics.balanced_ryser.probability.FiniteCenteredPatternLemmas
+import Combinatorics.BalancedRyser.Candidates.CandidateLabelBridge
+import Combinatorics.BalancedRyser.Probability.FiniteCenteredPatternLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ProjectedLattice
+import NumberTheory.ArithmeticGroups.Lattices.ProjectedLattice
 
 /-! # Fractional Projection Lift -/
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.OperatorWeightMatrix
-import number_theory.arithmetic_groups.lattices.FilteredOperatorProjection
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.OperatorWeightMatrix
+import NumberTheory.ArithmeticGroups.Lattices.FilteredOperatorProjection
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
 
 /-! # Unipotent Filtered Units -/
 

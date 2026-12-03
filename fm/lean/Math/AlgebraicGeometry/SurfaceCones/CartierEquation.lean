@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.TensorLineCoherent
+import AlgebraicGeometry.SurfaceCones.TensorLineCoherent
 
 namespace OAI
 

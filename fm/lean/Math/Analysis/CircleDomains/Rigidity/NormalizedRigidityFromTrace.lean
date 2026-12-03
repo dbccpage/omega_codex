@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.MatchedPrincipalFlux
-import analysis.circle_domains.rigidity.ActualFiniteFluxLimit
-import analysis.circle_domains.sobolev.ExteriorOmittedAreaInput
-import analysis.circle_domains.rigidity.GeometricRigidity
+import Analysis.CircleDomains.Rigidity.MatchedPrincipalFlux
+import Analysis.CircleDomains.Rigidity.ActualFiniteFluxLimit
+import Analysis.CircleDomains.Sobolev.ExteriorOmittedAreaInput
+import Analysis.CircleDomains.Rigidity.GeometricRigidity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationSectionData
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.BaseChangeIsoProjections
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Ampleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.BaseChangeIsoProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Ampleness
 
 /-! # Section Data Base Change -/
 

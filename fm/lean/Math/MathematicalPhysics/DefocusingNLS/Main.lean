@@ -1,9 +1,9 @@
-import mathematical_physics.defocusing_nls.Certificates
-import mathematical_physics.defocusing_nls.Profile
-import mathematical_physics.defocusing_nls.Spectrum
-import mathematical_physics.defocusing_nls.Linear
-import mathematical_physics.defocusing_nls.Nonlinear
-import mathematical_physics.defocusing_nls.MainTheorems
+import MathematicalPhysics.DefocusingNLS.Certificates
+import MathematicalPhysics.DefocusingNLS.Profile
+import MathematicalPhysics.DefocusingNLS.Spectrum
+import MathematicalPhysics.DefocusingNLS.Linear
+import MathematicalPhysics.DefocusingNLS.Nonlinear
+import MathematicalPhysics.DefocusingNLS.MainTheorems
 
 /-!
 # Stable blowup for the defocusing Schrödinger equation

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomologyStalk
-import algebraic_geometry.cycle_class.geometric.CompactConvexNeighborhood
-import algebraic_geometry.cycle_class.geometric.FiniteConvexSupport
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyStalk
+import AlgebraicGeometry.CycleClass.Geometric.CompactConvexNeighborhood
+import AlgebraicGeometry.CycleClass.Geometric.FiniteConvexSupport
 
 /-! # Euclidean Compact Support -/
 

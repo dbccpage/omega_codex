@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.ExistsLocalPolarEqApproximateNormal
+import Geometry.Perimeter.Regularity.ExistsLocalPolarEqApproximateNormal
 
 namespace OAI
 

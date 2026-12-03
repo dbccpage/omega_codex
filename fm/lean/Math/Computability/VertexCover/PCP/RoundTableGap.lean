@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.RoundTables
-import computability.vertex_cover.pcp.RoundGap
-import computability.vertex_cover.pcp.PoweringPortReindex
+import Computability.VertexCover.PCP.RoundTables
+import Computability.VertexCover.PCP.RoundGap
+import Computability.VertexCover.PCP.PoweringPortReindex
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.EuclideanAngularPoint
-import geometry.taming_compatibility.hodge.HodgeWedgeMassUpper
+import Geometry.TamingCompatibility.DifferentialForms.EuclideanAngularPoint
+import Geometry.TamingCompatibility.Hodge.HodgeWedgeMassUpper
 
 namespace OAI
 

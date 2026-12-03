@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.Certificate11
-import analysis.laughlin_gap.SumTable12
+import Analysis.LaughlinGap.Certificate11
+import Analysis.LaughlinGap.SumTable12
 
 namespace OAI
 

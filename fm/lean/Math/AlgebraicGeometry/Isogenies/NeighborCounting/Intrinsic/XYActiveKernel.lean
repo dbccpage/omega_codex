@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.ExhaustiveFrobeniusLine
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveRestriction
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.HigherChosenSupport
+import AlgebraicGeometry.Isogenies.NeighborCounting.ExhaustiveFrobeniusLine
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveRestriction
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.HigherChosenSupport
 
 /-! # XY Active Kernel -/
 

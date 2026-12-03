@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.MixedSmoothUniformBadPrimeProduct
+import Combinatorics.Progressions.Lattices.MixedSmoothUniformBadPrimeProduct
 
 namespace OAI
 

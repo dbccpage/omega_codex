@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireChronologicalTape
-import hierarchy.ProtocolRAMCalendarStripCausal
+import Hierarchy.TaggedWireChronologicalTape
+import Hierarchy.ProtocolRAMCalendarStripCausal
 
 namespace OAI
 /-! # Admission on the actual native strip arenas and their original input pages -/

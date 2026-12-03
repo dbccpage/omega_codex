@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.pulled.LineBilinear
-import algebraic_geometry.picard.poincare_bundle.bilinear.FrameProducts
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.LineBilinear
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.FrameProducts
 
 /-! # Line Section -/
 

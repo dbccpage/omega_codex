@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenCoordinates
-import computability.degree_rigidity.representation.AutomorphismName
+import Computability.DegreeRigidity.CohenForcing.CohenCoordinates
+import Computability.DegreeRigidity.Representation.AutomorphismName
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PairMellinVariables
-import number_theory.ostmann.tree.TwistedPairSpectrum
+import NumberTheory.Ostmann.Tree.PairMellinVariables
+import NumberTheory.Ostmann.Tree.TwistedPairSpectrum
 
 namespace OAI
 

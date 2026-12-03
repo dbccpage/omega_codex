@@ -1,20 +1,20 @@
-import analysis.mutually_unbiased.mixed_semantics.SourceRules
-import analysis.mutually_unbiased.mixed_semantics.FiniteSums
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.Canonical44
-import analysis.mutually_unbiased.mixed_semantics.Canonical49
-import analysis.mutually_unbiased.mixed_semantics.Canonical50
-import analysis.mutually_unbiased.mixed_semantics.Canonical52
-import analysis.mutually_unbiased.mixed_semantics.Canonical53
-import analysis.mutually_unbiased.mixed_semantics.Canonical55
-import analysis.mutually_unbiased.mixed_semantics.Canonical56
-import analysis.mutually_unbiased.mixed_semantics.Canonical61
-import analysis.mutually_unbiased.mixed_semantics.Canonical62
-import analysis.mutually_unbiased.mixed_semantics.Canonical66
-import analysis.mutually_unbiased.mixed_semantics.Canonical67
-import analysis.mutually_unbiased.mixed_semantics.Canonical68
-import analysis.mutually_unbiased.mixed_semantics.Canonical69
-import analysis.mutually_unbiased.mixed_semantics.Canonical70
+import Analysis.MutuallyUnbiased.MixedSemantics.SourceRules
+import Analysis.MutuallyUnbiased.MixedSemantics.FiniteSums
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical44
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical49
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical50
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical52
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical53
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical55
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical56
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical61
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical62
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical66
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical67
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical68
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical69
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical70
 
 namespace OAI
 

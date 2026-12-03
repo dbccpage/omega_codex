@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticInverseMean
-import number_theory.cubic_moment.transform.MetaplecticShortResidue
+import NumberTheory.CubicMoment.Transform.MetaplecticInverseMean
+import NumberTheory.CubicMoment.Transform.MetaplecticShortResidue
 
 namespace OAI
 

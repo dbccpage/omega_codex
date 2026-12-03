@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenTable
-import computability.vpvnp.PairVertexImage
+import Computability.VPVNP.PairShrinkHiddenTable
+import Computability.VPVNP.PairVertexImage
 
 /-!
 # Hosting the absorbed-field scan inside the vertex image

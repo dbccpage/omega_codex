@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalRawMass
-import probability.sle.mass.TerminalMassTestLimit
+import Probability.SLE.Mass.CanonicalRawMass
+import Probability.SLE.Mass.TerminalMassTestLimit
 
 namespace OAI
 

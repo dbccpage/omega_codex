@@ -1,6 +1,6 @@
-import probability.invariant_ising.pressure.VarianceLimit
-import probability.invariant_ising.core.FiniteGaussianVariance
-import probability.ising_perceptron.NormalizedRestrictionPi
+import Probability.InvariantIsing.Pressure.VarianceLimit
+import Probability.InvariantIsing.Core.FiniteGaussianVariance
+import Probability.IsingPerceptron.NormalizedRestrictionPi
 
 namespace OAI
 

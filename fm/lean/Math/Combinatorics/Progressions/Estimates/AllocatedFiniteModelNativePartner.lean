@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedRecenteredIdealError
-import combinatorics.progressions.probability.ExactPhysicalMixtureNativePartner
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredIdealError
+import Combinatorics.Progressions.Probability.ExactPhysicalMixtureNativePartner
 
 namespace OAI
 

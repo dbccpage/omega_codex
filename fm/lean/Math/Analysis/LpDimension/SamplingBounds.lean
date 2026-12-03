@@ -1,4 +1,4 @@
-import analysis.lp_dimension.GradientSampling
+import Analysis.LpDimension.GradientSampling
 
 namespace OAI
 

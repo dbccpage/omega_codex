@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupProjectivity
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import number_theory.padic_hodge.geometric_comparison.Geometry
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
 
 /-! # Abelian Projective Presentation -/
 

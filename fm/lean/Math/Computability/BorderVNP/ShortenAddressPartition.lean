@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenNetworkBundle
-import computability.border_vnp.CrossingParallel
+import Computability.BorderVNP.ShortenNetworkBundle
+import Computability.BorderVNP.CrossingParallel
 
 /-!
 # Simultaneous replacements at disjoint seed addresses

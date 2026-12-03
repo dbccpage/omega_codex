@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryHeld
-import hierarchy.DescentPreviousOperandLimit
+import Hierarchy.DescentDatedOrdinaryHeld
+import Hierarchy.DescentPreviousOperandLimit
 
 namespace OAI
 /-! The seven returned operand pages survive the new primitive archive and both honest counters. -/

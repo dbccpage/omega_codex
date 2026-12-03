@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.GuardedHistoryCancellation
-import number_theory.ostmann.arithmetic.ClearedPolynomialRanges
+import NumberTheory.Ostmann.Arithmetic.GuardedHistoryCancellation
+import NumberTheory.Ostmann.Arithmetic.ClearedPolynomialRanges
 
 namespace OAI
 

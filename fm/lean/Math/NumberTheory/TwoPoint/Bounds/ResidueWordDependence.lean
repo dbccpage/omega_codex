@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PositiveWordProbability
-import number_theory.two_point.walks.SelectedWitnesses
+import NumberTheory.TwoPoint.Bounds.PositiveWordProbability
+import NumberTheory.TwoPoint.Walks.SelectedWitnesses
 
 namespace OAI
 

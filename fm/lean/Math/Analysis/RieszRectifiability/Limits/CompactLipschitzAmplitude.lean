@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.MeanZeroGramDecay
-import analysis.riesz_rectifiability.kernel.LipschitzTests
+import Analysis.RieszRectifiability.Kernel.MeanZeroGramDecay
+import Analysis.RieszRectifiability.Kernel.LipschitzTests
 
 namespace OAI
 

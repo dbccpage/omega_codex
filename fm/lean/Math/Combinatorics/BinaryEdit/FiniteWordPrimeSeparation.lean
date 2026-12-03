@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.FiniteTreeInstantiation
-import combinatorics.binary_edit.PrimeSeparation
+import Combinatorics.BinaryEdit.FiniteTreeInstantiation
+import Combinatorics.BinaryEdit.PrimeSeparation
 
 namespace OAI
 

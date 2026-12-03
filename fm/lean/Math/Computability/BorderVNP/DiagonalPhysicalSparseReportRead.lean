@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalNativeReportBindingReadback
-import computability.border_vnp.DiagonalNativeSparseValues
-import computability.border_vnp.FragmentRowsSparseLaunch
-import computability.border_vnp.RoutingISAScheduleClockMergeSource
-import computability.border_vnp.RoutingISAScheduleClockReportWords
+import Computability.BorderVNP.DiagonalNativeReportBindingReadback
+import Computability.BorderVNP.DiagonalNativeSparseValues
+import Computability.BorderVNP.FragmentRowsSparseLaunch
+import Computability.BorderVNP.RoutingISAScheduleClockMergeSource
+import Computability.BorderVNP.RoutingISAScheduleClockReportWords
 
 /-! # Identifying the signed report recovered by the native sparse packet -/
 

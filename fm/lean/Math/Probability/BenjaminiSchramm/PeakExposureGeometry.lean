@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakComparisonAveraging
-import probability.benjamini_schramm.PeakHalfspaceGeometry
+import Probability.BenjaminiSchramm.PeakComparisonAveraging
+import Probability.BenjaminiSchramm.PeakHalfspaceGeometry
 
 namespace OAI
 

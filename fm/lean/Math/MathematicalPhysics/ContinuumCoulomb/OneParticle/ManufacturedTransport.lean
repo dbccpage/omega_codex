@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedUniformFlow
-import mathematical_physics.continuum_coulomb.nuclei.MoserUniformInverse
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedUniformFlow
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserUniformInverse
 
 namespace OAI
 

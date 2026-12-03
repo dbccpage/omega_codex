@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.support.NegativeFibre
-import geometry.borsuk.matrix_geometry.BlockParts
+import Geometry.Borsuk.Support.NegativeFibre
+import Geometry.Borsuk.MatrixGeometry.BlockParts
 
 namespace OAI
 

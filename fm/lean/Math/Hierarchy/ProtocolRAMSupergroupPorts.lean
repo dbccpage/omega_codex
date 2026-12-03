@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Reindexing an actual physical port reservation into its fixed supergroup -/

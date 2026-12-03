@@ -1,5 +1,5 @@
-import hierarchy.ProbeCrudeReplay
-import hierarchy.ProbeRepairReplayAccount
+import Hierarchy.ProbeCrudeReplay
+import Hierarchy.ProbeRepairReplayAccount
 
 namespace OAI
 /-! # Native balance receipt for a saturated inner reserve interval -/

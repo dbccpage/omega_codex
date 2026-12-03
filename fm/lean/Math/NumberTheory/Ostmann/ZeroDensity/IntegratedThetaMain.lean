@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ThetaMainTerm
-import number_theory.ostmann.zero_density.RieszSmoothRecovery
+import NumberTheory.Ostmann.ZeroDensity.ThetaMainTerm
+import NumberTheory.Ostmann.ZeroDensity.RieszSmoothRecovery
 
 namespace OAI
 

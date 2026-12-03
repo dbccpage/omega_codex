@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidResidentROM
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentPaidResidentROM
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # All occupied ordinary actor labels from the physical old and born registers -/

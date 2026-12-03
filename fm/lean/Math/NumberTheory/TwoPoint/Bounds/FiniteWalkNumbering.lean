@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FiniteWalkFamily
-import number_theory.two_point.walks.ColumnDecoder
+import NumberTheory.TwoPoint.Bounds.FiniteWalkFamily
+import NumberTheory.TwoPoint.Walks.ColumnDecoder
 
 namespace OAI
 

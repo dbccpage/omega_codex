@@ -1,5 +1,5 @@
-import representation_theory.weil.local.ComplexFresnelPairing
-import representation_theory.weil.local.ComplexCover
+import RepresentationTheory.Weil.Local.ComplexFresnelPairing
+import RepresentationTheory.Weil.Local.ComplexCover
 
 /-! # Complex Fresnel Normalization -/
 

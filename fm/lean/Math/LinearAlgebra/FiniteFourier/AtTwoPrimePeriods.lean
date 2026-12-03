@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.AtTwoPrimeFourierBasis
-import linear_algebra.finite_fourier.PrimeAxisUnit
+import LinearAlgebra.FiniteFourier.AtTwoPrimeFourierBasis
+import LinearAlgebra.FiniteFourier.PrimeAxisUnit
 
 /-! # The invariant periods on a prime axis at two
 

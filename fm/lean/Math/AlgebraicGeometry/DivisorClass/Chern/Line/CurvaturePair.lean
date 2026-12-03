@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.line.CurvatureContraction
+import AlgebraicGeometry.DivisorClass.Chern.Line.CurvatureContraction
 
 /-! # Curvature Pair -/
 

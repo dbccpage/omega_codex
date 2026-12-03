@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorAlphabetDigits
+import Computability.NearSquareRoot.ScheduleGeneratorAlphabetDigits
 
 /-! # Uniform computable presentations for families of finite alphabets -/
 

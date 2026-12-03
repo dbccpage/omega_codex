@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenOriginalIssuedDirectory
-import computability.border_vnp.CellPacketGeometryOriginalInputs
+import Computability.BorderVNP.PackedFrozenOriginalIssuedDirectory
+import Computability.BorderVNP.CellPacketGeometryOriginalInputs
 
 /-! # All original directory operands on one frozen history -/
 

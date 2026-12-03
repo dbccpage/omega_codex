@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FiniteCellMeans
-import number_theory.ostmann.construction.PrimeLogCellUpper
-import number_theory.ostmann.construction.PrimeLogGrid
+import NumberTheory.Ostmann.Construction.FiniteCellMeans
+import NumberTheory.Ostmann.Construction.PrimeLogCellUpper
+import NumberTheory.Ostmann.Construction.PrimeLogGrid
 
 namespace OAI
 

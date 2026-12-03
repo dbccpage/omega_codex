@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.BlockQuotientTriangular
-import combinatorics.progressions.linear.FastCoefficientRelativeKernel
-import combinatorics.progressions.linear.RealFastCoefficientMatrix
-import combinatorics.progressions.linear.RealFastCoefficientQuotientBasis
+import Combinatorics.Progressions.Estimates.BlockQuotientTriangular
+import Combinatorics.Progressions.Linear.FastCoefficientRelativeKernel
+import Combinatorics.Progressions.Linear.RealFastCoefficientMatrix
+import Combinatorics.Progressions.Linear.RealFastCoefficientQuotientBasis
 
 namespace OAI
 

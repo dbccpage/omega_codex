@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.finite.HomogeneousFamilyDescent
-import representation_theory.theta.geometric.picard.FiniteTypeUniversality
-import representation_theory.theta.geometric.picard.ComparisonParameter
+import RepresentationTheory.Theta.Geometric.Finite.HomogeneousFamilyDescent
+import RepresentationTheory.Theta.Geometric.Picard.FiniteTypeUniversality
+import RepresentationTheory.Theta.Geometric.Picard.ComparisonParameter
 
 /-! # Picard Universality -/
 

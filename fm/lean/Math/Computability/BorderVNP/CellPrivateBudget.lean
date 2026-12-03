@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamScales
-import computability.border_vnp.RoutingISACompactFrame
+import Computability.BorderVNP.TeamScales
+import Computability.BorderVNP.RoutingISACompactFrame
 
 /-! # Private cell input and execution bounds at the physical word interface
 

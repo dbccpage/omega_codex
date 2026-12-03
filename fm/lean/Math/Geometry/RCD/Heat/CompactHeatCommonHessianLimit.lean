@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatPreservedLawLimit
-import geometry.rcd.heat.CompactHeatIntrinsicHessian
-import geometry.rcd.heat.CompactHeatActionRealization
-import geometry.rcd.sobolev.LocalL1WeakPairing
+import Geometry.RCD.Heat.CompactHeatPreservedLawLimit
+import Geometry.RCD.Heat.CompactHeatIntrinsicHessian
+import Geometry.RCD.Heat.CompactHeatActionRealization
+import Geometry.RCD.Sobolev.LocalL1WeakPairing
 
 namespace OAI
 

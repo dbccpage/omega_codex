@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinStability
-import probability.sk_ratio.quantization.TanhEnds
-import probability.sk_ratio.quantization.Quantizer
+import Probability.SKRatio.Quantization.BinStability
+import Probability.SKRatio.Quantization.TanhEnds
+import Probability.SKRatio.Quantization.Quantizer
 
 namespace OAI
 

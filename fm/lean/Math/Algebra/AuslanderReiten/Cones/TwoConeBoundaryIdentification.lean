@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.TwoConeExtensionDiagrams
-import algebra.auslander_reiten.modules.FiniteModuleNaturality
+import Algebra.AuslanderReiten.Cones.TwoConeExtensionDiagrams
+import Algebra.AuslanderReiten.Modules.FiniteModuleNaturality
 
 namespace OAI
 

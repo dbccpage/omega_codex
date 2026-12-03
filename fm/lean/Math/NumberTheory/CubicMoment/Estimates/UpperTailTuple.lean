@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstGeometry
-import number_theory.cubic_moment.estimates.TypeIProductWindow
+import NumberTheory.CubicMoment.Estimates.ScaleFirstGeometry
+import NumberTheory.CubicMoment.Estimates.TypeIProductWindow
 
 namespace OAI
 

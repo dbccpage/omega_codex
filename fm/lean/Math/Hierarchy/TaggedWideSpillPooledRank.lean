@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireSpillRowOrder
-import hierarchy.TaggedWireTurnOffsets
-import hierarchy.ProtocolRAMTurnStepOrder
-import hierarchy.ProtocolRAMDateSpillRank
+import Hierarchy.TaggedWireSpillRowOrder
+import Hierarchy.TaggedWireTurnOffsets
+import Hierarchy.ProtocolRAMTurnStepOrder
+import Hierarchy.ProtocolRAMDateSpillRank
 
 namespace OAI
 /-! # Actual scanned starts in the dated electrical routing matrix -/

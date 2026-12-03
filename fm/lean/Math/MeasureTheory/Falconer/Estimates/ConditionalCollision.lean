@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionLaw
+import MeasureTheory.Falconer.Geometry.ProjectionLaw
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

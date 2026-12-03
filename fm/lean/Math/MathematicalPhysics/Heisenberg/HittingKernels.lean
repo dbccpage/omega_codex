@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LayerExposure
+import MathematicalPhysics.Heisenberg.LayerExposure
 
 namespace OAI
 

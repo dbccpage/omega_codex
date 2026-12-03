@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.AppendingPairData
+import Analysis.CircleDomains.Selection.AppendingPairData
 
 namespace OAI
 

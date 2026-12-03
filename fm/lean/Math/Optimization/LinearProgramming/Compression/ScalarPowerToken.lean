@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ScalarPowerWidth
-import optimization.linear_programming.compression.ScalarPowerDigits
-import optimization.linear_programming.compression.ScalarPowerMarkers
+import Optimization.LinearProgramming.Compression.ScalarPowerWidth
+import Optimization.LinearProgramming.Compression.ScalarPowerDigits
+import Optimization.LinearProgramming.Compression.ScalarPowerMarkers
 
 /-! A fixed RAM block taking one signed scalar to the literal, canonical
 address-bank representation required by the power-product comparator. -/

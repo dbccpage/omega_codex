@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.SkewProduct
-import geometry.singular_homology.HomologySpectrumFactor
+import Dynamics.EntropyCounterexample.SkewProduct
+import Geometry.SingularHomology.HomologySpectrumFactor
 
 namespace OAI
 

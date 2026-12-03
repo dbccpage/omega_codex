@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.Bounds
+import Analysis.FiniteFactor.Coupling.Bounds
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Measure.WithDensity
 

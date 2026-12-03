@@ -1,4 +1,4 @@
-import combinatorics.crossing.PolygonalWalks
+import Combinatorics.Crossing.PolygonalWalks
 
 namespace OAI
 

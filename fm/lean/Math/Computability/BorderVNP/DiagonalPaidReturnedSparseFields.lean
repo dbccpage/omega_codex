@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReturnedSparseFields
+import Computability.BorderVNP.DiagonalReturnedSparseFields
 
 namespace OAI
 namespace Computability

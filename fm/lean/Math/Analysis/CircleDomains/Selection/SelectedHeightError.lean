@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.ModelHeightErrorTransport
-import analysis.circle_domains.transfer.ModelFlattenedSelection
-import analysis.circle_domains.modulus.BarrierErrorBudgets
+import Analysis.CircleDomains.Transfer.ModelHeightErrorTransport
+import Analysis.CircleDomains.Transfer.ModelFlattenedSelection
+import Analysis.CircleDomains.Modulus.BarrierErrorBudgets
 
 namespace OAI
 

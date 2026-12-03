@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.AngularShellEnergy
+import MeasureTheory.Falconer.Shells.AngularShellEnergy
 
 namespace OAI
 

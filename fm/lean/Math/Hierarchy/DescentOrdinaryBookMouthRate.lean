@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBooksAtDate
-import hierarchy.DescentStageMouthRate
-import hierarchy.DescentSeedNumberRates
+import Hierarchy.DescentOrdinaryBooksAtDate
+import Hierarchy.DescentStageMouthRate
+import Hierarchy.DescentSeedNumberRates
 
 namespace OAI
 /-! The four remaining ordinary mouth dimensions are read from the actual calendar book.

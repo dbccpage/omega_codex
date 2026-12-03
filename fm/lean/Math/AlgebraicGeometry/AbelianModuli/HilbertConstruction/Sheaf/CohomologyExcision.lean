@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.InjectiveTwoOpenComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InjectiveTwoOpenComplex
 
 /-! # Cohomology Excision -/
 

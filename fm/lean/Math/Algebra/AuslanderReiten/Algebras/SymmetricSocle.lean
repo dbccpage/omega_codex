@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.FrobeniusTrace
-import algebra.auslander_reiten.stable.StableHom
+import Algebra.AuslanderReiten.Algebras.FrobeniusTrace
+import Algebra.AuslanderReiten.Stable.StableHom
 import Mathlib.RingTheory.Ideal.Defs
 
 namespace OAI

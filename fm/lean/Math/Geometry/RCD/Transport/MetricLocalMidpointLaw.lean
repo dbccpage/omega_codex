@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MetricLocalMidpointVolume
-import geometry.rcd.metric.MetricLawMass
+import Geometry.RCD.Transport.MetricLocalMidpointVolume
+import Geometry.RCD.Metric.MetricLawMass
 
 namespace OAI
 

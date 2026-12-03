@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.CurvatureActionSmooth
-import algebraic_geometry.divisor_class.chern.CovectorPairCoefficient
-import algebraic_geometry.divisor_class.chern.projective_line.Gradient
-import algebraic_geometry.divisor_class.chern.OneCovectorAntiProjection
+import AlgebraicGeometry.DivisorClass.Chern.CurvatureActionSmooth
+import AlgebraicGeometry.DivisorClass.Chern.CovectorPairCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.Gradient
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorAntiProjection
 
 /-! # Curvature Coefficient -/
 

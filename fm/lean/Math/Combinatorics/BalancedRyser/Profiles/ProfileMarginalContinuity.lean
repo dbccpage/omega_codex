@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Group.Arithmetic
-import combinatorics.balanced_ryser.profiles.Profile
-import combinatorics.balanced_ryser.profiles.ProfileContinuity
+import Combinatorics.BalancedRyser.Profiles.Profile
+import Combinatorics.BalancedRyser.Profiles.ProfileContinuity
 
 namespace OAI
 

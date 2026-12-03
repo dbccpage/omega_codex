@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import computability.bin_packing.machines.GraphPackingJobEdge
-import computability.bin_packing.machines.GraphPackingStockStreams
+import Computability.BinPacking.Machines.GraphPackingJobEdge
+import Computability.BinPacking.Machines.GraphPackingStockStreams
 
 namespace OAI
 

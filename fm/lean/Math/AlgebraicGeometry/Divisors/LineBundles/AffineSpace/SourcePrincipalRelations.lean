@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceDivisor
-import algebraic_geometry.divisors.line_bundles.affine_source.ChartsPullback
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceDivisor
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChartsPullback
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
 
 /-! # Source Principal Relations -/
 

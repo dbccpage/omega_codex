@@ -1,8 +1,8 @@
-import probability.invariant_ising.cavity.CavityLinearNoiseEvaluation
-import probability.invariant_ising.magnetic.RestrictedLinearDepthEvaluation
-import probability.invariant_ising.fields.PriorLabeledDepthPair
-import probability.invariant_ising.fields.PriorLinearIntegrability
-import probability.invariant_ising.cavity.CavityRootedDepthMean
+import Probability.InvariantIsing.Cavity.CavityLinearNoiseEvaluation
+import Probability.InvariantIsing.Magnetic.RestrictedLinearDepthEvaluation
+import Probability.InvariantIsing.Fields.PriorLabeledDepthPair
+import Probability.InvariantIsing.Fields.PriorLinearIntegrability
+import Probability.InvariantIsing.Cavity.CavityRootedDepthMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.weighted.WeightedRescaling
-import analysis.ancient_flat.evolution.UniformC0
+import Analysis.AncientFlat.Weighted.WeightedRescaling
+import Analysis.AncientFlat.Evolution.UniformC0
 
 namespace OAI
 noncomputable section

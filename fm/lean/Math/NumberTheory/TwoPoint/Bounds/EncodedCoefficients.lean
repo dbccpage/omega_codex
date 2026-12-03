@@ -1,6 +1,6 @@
-import number_theory.two_point.circuits.BitMarginals
-import number_theory.two_point.bounds.SampleDensity
-import number_theory.two_point.bounds.FourierMass
+import NumberTheory.TwoPoint.Circuits.BitMarginals
+import NumberTheory.TwoPoint.Bounds.SampleDensity
+import NumberTheory.TwoPoint.Bounds.FourierMass
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 
 namespace OAI

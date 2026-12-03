@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.CompactifiedSlowContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.CompactifiedSlowContinuity
 import Mathlib.Analysis.Calculus.FDeriv.Extend
 
 namespace OAI

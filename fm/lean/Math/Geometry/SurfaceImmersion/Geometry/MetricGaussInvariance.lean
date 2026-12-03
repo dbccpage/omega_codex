@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CoordinateGauss
+import Geometry.SurfaceImmersion.Atlas.CoordinateGauss
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.CechFiniteModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.CechScalarExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.ExtensionQuasiIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.CechFiniteModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.CechScalarExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.ExtensionQuasiIso
 
 /-! # Cech Universal Model -/
 

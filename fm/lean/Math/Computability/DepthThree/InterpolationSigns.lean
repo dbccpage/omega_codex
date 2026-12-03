@@ -1,5 +1,5 @@
-import computability.depth_three.AlgebraBits
-import computability.depth_three.InterpolationEvaluation
+import Computability.DepthThree.AlgebraBits
+import Computability.DepthThree.InterpolationEvaluation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.derived.Cocycle
+import AlgebraicGeometry.Comparison.Betti.Derived.Cocycle
 
 /-! # Hom Functor -/
 

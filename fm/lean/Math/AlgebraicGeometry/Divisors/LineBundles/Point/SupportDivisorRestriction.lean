@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportMap
-import algebraic_geometry.divisors.line_bundles.MorphismOrderStalk
-import algebraic_geometry.divisors.line_bundles.open.PrincipalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportMap
+import AlgebraicGeometry.Divisors.LineBundles.MorphismOrderStalk
+import AlgebraicGeometry.Divisors.LineBundles.Open.PrincipalRestriction
 
 /-! # Support Divisor Restriction -/
 

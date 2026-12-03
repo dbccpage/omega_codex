@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.Slope
+import Analysis.PDE.Elliptic.Boundary.Slope
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

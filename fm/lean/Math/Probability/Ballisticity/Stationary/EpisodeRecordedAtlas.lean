@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeAdapted
-import probability.ballisticity.stationary.LocalEpisodeLog
-import probability.ballisticity.estimates.StageClassification
+import Probability.Ballisticity.Stationary.EpisodeAdapted
+import Probability.Ballisticity.Stationary.LocalEpisodeLog
+import Probability.Ballisticity.Estimates.StageClassification
 
 namespace OAI
 

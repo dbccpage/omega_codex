@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.kurosh.Independence
-import ring_theory.kurosh.IndependentWords
+import RingTheory.Kurosh.Independence
+import RingTheory.Kurosh.IndependentWords
 
 namespace OAI
 

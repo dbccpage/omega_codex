@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeSquareSupport
+import NumberTheory.CubicMoment.Estimates.LargeSquareSupport
 
 namespace OAI
 

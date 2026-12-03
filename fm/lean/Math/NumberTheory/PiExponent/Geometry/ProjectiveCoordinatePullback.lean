@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.CoordinateFrameIdentification
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateChartMap
-import number_theory.pi_exponent.geometry.ProjectivePullbackFrames
+import NumberTheory.PiExponent.Approximation.CoordinateFrameIdentification
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateChartMap
+import NumberTheory.PiExponent.Geometry.ProjectivePullbackFrames
 
 namespace OAI
 

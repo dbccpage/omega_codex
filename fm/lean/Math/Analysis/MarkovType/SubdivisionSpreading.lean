@@ -1,4 +1,4 @@
-import analysis.markov_type.SubdivisionOperators
+import Analysis.MarkovType.SubdivisionOperators
 
 namespace OAI
 

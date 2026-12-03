@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffineQuotientPoint
-import algebraic_geometry.hilbert_scheme.presentations.affine.QuotientInjectivity
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffineQuotientPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.QuotientInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.BaseChange
 
 /-! # Quotient Point Injectivity -/
 

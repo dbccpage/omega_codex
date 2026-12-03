@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserChargeBounds
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserChargeBounds
 
 namespace OAI
 

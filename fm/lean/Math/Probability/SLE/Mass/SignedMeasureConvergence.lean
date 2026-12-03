@@ -1,4 +1,4 @@
-import probability.sle.mass.RadonKernelIntegral
+import Probability.SLE.Mass.RadonKernelIntegral
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 import Mathlib.Analysis.Normed.Group.FunctionSeries

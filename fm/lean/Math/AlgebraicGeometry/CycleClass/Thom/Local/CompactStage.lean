@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.GlobalSourceOpenNaturality
-import algebraic_geometry.cycle_class.thom.regular.CompactStage
-import algebraic_geometry.hodge_conjecture.degree_two.CompactImageOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.GlobalSourceOpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.Regular.CompactStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactImageOpenRestriction
 
 /-! # Compact Stage -/
 

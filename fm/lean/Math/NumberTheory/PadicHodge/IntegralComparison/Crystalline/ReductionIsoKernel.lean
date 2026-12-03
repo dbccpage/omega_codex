@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.LevelReduction
-import number_theory.padic_hodge.integral_comparison.crystalline.RelativeIso
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LevelReduction
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RelativeIso
 
 /-! # Reduction Iso Kernel -/
 

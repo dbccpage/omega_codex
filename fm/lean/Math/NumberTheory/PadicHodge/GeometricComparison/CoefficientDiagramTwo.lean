@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.AdjunctionComplexUniqueness
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComplexUniqueness
 
 /-! # Coefficient Diagram Two -/
 

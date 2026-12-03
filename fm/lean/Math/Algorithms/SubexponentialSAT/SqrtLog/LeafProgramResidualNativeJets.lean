@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramResidualNativeSamples
-import algorithms.subexponential_sat.sqrt_log.MomentsReadoutProgramSemantics
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramModel
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramResidualNativeSamples
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsReadoutProgramSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramModel
 
 namespace OAI.Algorithms
 

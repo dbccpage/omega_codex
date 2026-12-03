@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PicardField
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardField
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring
 

@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.SimplicialForms
-import algebraic_topology.kunneth.CochainModelHomotopy
+import AlgebraicTopology.Kunneth.SimplicialForms
+import AlgebraicTopology.Kunneth.CochainModelHomotopy
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Tensor Simplicial Forms -/

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.rounds.contraction.beat.Fanout
-import linear_algebra.matrix_exponent.rounds.Scale
-import linear_algebra.matrix_exponent.assembly.SpanSupplies
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.assembly.attachment.ShortNet
-import linear_algebra.matrix_exponent.packing.Beat
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
+import LinearAlgebra.MatrixExponent.Rounds.Scale
+import LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.ShortNet
+import LinearAlgebra.MatrixExponent.Packing.Beat
 
 /-! # Relaxing the degree and resource allowances after a contraction -/
 

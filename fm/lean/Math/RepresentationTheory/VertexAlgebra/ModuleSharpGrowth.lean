@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleSharpNormalProducts
+import RepresentationTheory.VertexAlgebra.ModuleSharpNormalProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerWindows
-import number_theory.dirichlet_l.moments.DyadicCount
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerWindows
+import NumberTheory.DirichletL.Moments.DyadicCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisteredPointerOrigins
+import Hierarchy.DescentRegisteredPointerOrigins
 
 namespace OAI
 /-! The two native banks consumed by the argument writer on its metadata snapshot. -/

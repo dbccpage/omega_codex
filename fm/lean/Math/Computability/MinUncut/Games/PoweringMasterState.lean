@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineFiniteAlphabet
-import computability.min_uncut.machines.PoweringMachineRow
+import Computability.MinUncut.Machines.MachineFiniteAlphabet
+import Computability.MinUncut.Machines.PoweringMachineRow
 
 namespace OAI
 

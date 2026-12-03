@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.EnergyStates
+import LinearAlgebra.SpectralBooks.EnergyStates
 import Mathlib.Analysis.SumIntegralComparisons
 
 /-! # The free-energy limit of the fermionic partition function

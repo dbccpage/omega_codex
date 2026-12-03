@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledActiveSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceLabeledActiveSpectrum
 
 namespace OAI
 

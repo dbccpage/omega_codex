@@ -1,6 +1,6 @@
-import analysis.integral_means.Main
-import analysis.integral_means.InverseMoment
-import analysis.integral_means.KoebeDivergence
+import Analysis.IntegralMeans.Main
+import Analysis.IntegralMeans.InverseMoment
+import Analysis.IntegralMeans.KoebeDivergence
 
 namespace OAI
 

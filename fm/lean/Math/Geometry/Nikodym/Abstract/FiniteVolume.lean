@@ -1,4 +1,4 @@
-import geometry.nikodym.abstract.ChartVolume
+import Geometry.Nikodym.Abstract.ChartVolume
 
 noncomputable section
 open Set _root_.MeasureTheory Manifold Bundle

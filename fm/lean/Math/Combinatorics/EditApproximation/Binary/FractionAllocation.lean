@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BitAllocation
-import combinatorics.edit_approximation.geometry.CanonicalFractionWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitAllocation
+import Combinatorics.EditApproximation.Geometry.CanonicalFractionWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

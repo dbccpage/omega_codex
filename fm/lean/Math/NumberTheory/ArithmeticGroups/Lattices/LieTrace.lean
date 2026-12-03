@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.Perfect
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Perfect
 
 /-! # Lie Trace -/
 

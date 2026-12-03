@@ -1,6 +1,6 @@
-import set_theory.partition_principle.transfinite.GroundMainOrdinalConstructionData
-import set_theory.partition_principle.transfinite.GroundMainPrefixFinalDirectedness
-import set_theory.partition_principle.transfinite.GroundMainPrefixFinalInsertion
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainOrdinalConstructionData
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixFinalDirectedness
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixFinalInsertion
 
 namespace OAI
 

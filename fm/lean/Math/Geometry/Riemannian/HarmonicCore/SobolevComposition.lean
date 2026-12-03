@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.ClassicalHarmonic
+import Geometry.Riemannian.HarmonicCore.ClassicalHarmonic
 
 namespace OAI
 

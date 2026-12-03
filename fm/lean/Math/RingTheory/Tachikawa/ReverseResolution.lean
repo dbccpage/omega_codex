@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Socle
+import RingTheory.Tachikawa.Socle
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTranscript
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.RAMTranscript
+import Computability.VPVNP.RAMFinite
 
 /-!
 # Materializing the site's initial sorting block

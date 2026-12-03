@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalResidueRAMFrame
-import computability.border_vnp.RoutingISADeterministic
+import Computability.BorderVNP.DiagonalResidueRAMFrame
+import Computability.BorderVNP.RoutingISADeterministic
 
 /-!
 # Native accumulation of the team's private monomial exponents

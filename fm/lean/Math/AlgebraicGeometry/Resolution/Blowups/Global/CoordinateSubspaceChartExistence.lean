@@ -1,10 +1,10 @@
-import algebraic_geometry.resolution.blowups.global.CoordinateSubspaceChart
-import algebraic_geometry.resolution.blowups.pointed.CoordinateSubspaceModel
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
-import algebraic_geometry.resolution.blowups.affine.IdealSheafIdentification
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhoodBoundary
-import algebraic_geometry.resolution.blowups.affine.KernelZero
+import AlgebraicGeometry.Resolution.Blowups.Global.CoordinateSubspaceChart
+import AlgebraicGeometry.Resolution.Blowups.Pointed.CoordinateSubspaceModel
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealSheafIdentification
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhoodBoundary
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelZero
 
 /-! # Coordinate Subspace Chart Existence -/
 

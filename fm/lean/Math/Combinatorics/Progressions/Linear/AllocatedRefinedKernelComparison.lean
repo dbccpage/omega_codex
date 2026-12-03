@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedDensityParameterBounds
-import combinatorics.progressions.sampling.PrincipalGridMixture
+import Combinatorics.Progressions.Probability.AllocatedDensityParameterBounds
+import Combinatorics.Progressions.Sampling.PrincipalGridMixture
 
 namespace OAI
 

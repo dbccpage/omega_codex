@@ -1,4 +1,4 @@
-import computability.superstring.Windows
+import Computability.Superstring.Windows
 
 namespace OAI
 

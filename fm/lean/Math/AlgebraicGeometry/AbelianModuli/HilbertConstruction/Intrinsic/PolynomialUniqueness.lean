@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.SectionPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.SectionPolynomial
 
 /-! # Polynomial Uniqueness -/
 

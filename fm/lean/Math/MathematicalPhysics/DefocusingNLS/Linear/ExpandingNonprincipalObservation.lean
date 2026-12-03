@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingNonprincipalEnergy
-import mathematical_physics.defocusing_nls.linear.ExpandingQuadraticObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonprincipalEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingQuadraticObservation
 
 namespace OAI
 

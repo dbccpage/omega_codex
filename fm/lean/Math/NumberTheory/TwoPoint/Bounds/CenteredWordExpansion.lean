@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualDesignations
-import number_theory.two_point.bounds.ResidueTraceBound
+import NumberTheory.TwoPoint.Bounds.ActualDesignations
+import NumberTheory.TwoPoint.Bounds.ResidueTraceBound
 
 namespace OAI
 

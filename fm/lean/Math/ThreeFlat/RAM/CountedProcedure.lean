@@ -1,5 +1,5 @@
-import three_flat.ram.CompressorIteration
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.CompressorIteration
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # A fixed procedure loop driven by a word in the mutable memory -/

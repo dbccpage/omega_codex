@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedGeometry
-import hierarchy.DescentHubNetwork
+import Hierarchy.DescentSeedGeometry
+import Hierarchy.DescentHubNetwork
 
 namespace OAI
 /-! # Trivalence of the seed network with its attached hubs -/

@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.algebra.RescaledFixedTranslation
-import group_theory.polycyclic_recognition.algebra.DynkinTranslations
-import group_theory.polycyclic_recognition.algebra.DensityOccupationError
-import group_theory.polycyclic_recognition.analysis.BasisDynkinHaar
-import group_theory.polycyclic_recognition.algebra.MappedBasisBrackets
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledFixedTranslation
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinTranslations
+import GroupTheory.PolycyclicRecognition.Algebra.DensityOccupationError
+import GroupTheory.PolycyclicRecognition.Analysis.BasisDynkinHaar
+import GroupTheory.PolycyclicRecognition.Algebra.MappedBasisBrackets
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpHornerControl
-import algorithms.subexponential_sat.SubexpPreparedQuartic
-import algorithms.subexponential_sat.PolynomialAlgorithm
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpHornerControl
+import Algorithms.SubexponentialSAT.SubexpPreparedQuartic
+import Algorithms.SubexponentialSAT.PolynomialAlgorithm
 
 namespace OAI.Algorithms
 

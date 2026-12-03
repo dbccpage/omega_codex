@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.VariationIntervals
-import analysis.lipschitz_hilbert.estimates.HilbertVariation
+import Analysis.LipschitzHilbert.Estimates.VariationIntervals
+import Analysis.LipschitzHilbert.Estimates.HilbertVariation
 
 namespace OAI
 

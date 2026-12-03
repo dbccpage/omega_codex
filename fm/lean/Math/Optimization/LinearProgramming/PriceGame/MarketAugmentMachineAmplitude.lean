@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.MarketAugmentMachineStep
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineStep
 
 /-! Operand and path-length bounds for the serialized transshipment program,
 including arbitrary input words of the typed wire format. -/

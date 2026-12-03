@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.PartitionRefine
-import analysis.free_words.UnitaryFiniteSpectrum
+import Analysis.FreeWords.PartitionRefine
+import Analysis.FreeWords.UnitaryFiniteSpectrum
 
 namespace OAI
 

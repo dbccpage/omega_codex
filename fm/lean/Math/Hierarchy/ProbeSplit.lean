@@ -1,5 +1,5 @@
-import hierarchy.ProbeAxisPlane
-import hierarchy.ProbeCalibration
+import Hierarchy.ProbeAxisPlane
+import Hierarchy.ProbeCalibration
 
 namespace OAI
 /-! # Removing one common signed axis from a family of marked columns -/

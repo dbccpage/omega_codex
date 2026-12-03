@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataModelConfig
+import Analysis.LipschitzHilbert.Packets.PacketDataModelConfig
 
 namespace OAI
 

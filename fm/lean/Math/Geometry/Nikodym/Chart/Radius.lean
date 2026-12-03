@@ -1,4 +1,4 @@
-import geometry.nikodym.chart.Segments
+import Geometry.Nikodym.Chart.Segments
 
 open OAI.Analysis.Fourier.Wave
 

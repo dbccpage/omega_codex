@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardGlobal
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardGlobal
 import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
 import Mathlib.LinearAlgebra.StdBasis
 

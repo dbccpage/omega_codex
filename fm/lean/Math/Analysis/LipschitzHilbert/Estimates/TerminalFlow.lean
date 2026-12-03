@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.HierarchyVariation
+import Analysis.LipschitzHilbert.Trees.HierarchyVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.AddressMachineInitial
+import Computability.DirectedFeedback.Machines.AddressMachineInitial
 
 namespace OAI
 

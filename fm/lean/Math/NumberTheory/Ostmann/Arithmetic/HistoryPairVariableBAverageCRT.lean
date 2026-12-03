@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairVariableBAverageFactor
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBAverageFactor
 
 namespace OAI
 

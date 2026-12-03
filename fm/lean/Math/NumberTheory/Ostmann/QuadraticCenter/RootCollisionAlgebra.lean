@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.RootCollisionEnergy
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisionEnergy
 
 namespace OAI
 

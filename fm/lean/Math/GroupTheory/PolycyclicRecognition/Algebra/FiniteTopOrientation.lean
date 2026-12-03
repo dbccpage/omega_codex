@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.PoincareTopHomology
-import group_theory.polycyclic_recognition.finiteness.FiniteIntegralHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.PoincareTopHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteIntegralHomology
 
 namespace OAI
 

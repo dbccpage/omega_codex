@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.MarkedActions
-import arithmetic_geometry.descent.cm_variety.AlgebraicEnhancement
+import ArithmeticGeometry.Descent.CMVariety.MarkedActions
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicEnhancement
 
 /-! # Marked Rigidity -/
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWirePastPatch
+import Hierarchy.TaggedWirePastPatch
 
 namespace OAI
 /-! # Both compared histogram elections are reachable native runs -/

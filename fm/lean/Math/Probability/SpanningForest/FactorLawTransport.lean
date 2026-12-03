@@ -1,5 +1,5 @@
-import probability.spanning_forest.FactorAssembly
-import probability.spanning_forest.FUSFLawUnique
+import Probability.SpanningForest.FactorAssembly
+import Probability.SpanningForest.FUSFLawUnique
 
 namespace OAI
 

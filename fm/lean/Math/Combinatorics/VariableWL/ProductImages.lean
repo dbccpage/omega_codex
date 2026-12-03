@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Wrapping
+import Combinatorics.VariableWL.Wrapping
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.diagonal.AlphabetCode
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
 
 section
 /-! # Locality at stations and junctions of a subdivided graph -/

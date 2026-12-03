@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.ClosedChartBaseChange
+import AlgebraicGeometry.SurfaceCones.ClosedChartBaseChange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CommonOpenCoefficientRestriction
-import algebraic_geometry.abelian_moduli.reference_family.EtaleHomDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CommonOpenCoefficientRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleHomDerivation
 
 /-! # Common Open Derivation Extension -/
 

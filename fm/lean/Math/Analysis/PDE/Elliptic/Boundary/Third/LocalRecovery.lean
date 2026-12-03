@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.third.Jet
-import analysis.pde.schauder.calculus.schauder.HolderPullback
-import analysis.pde.schauder.calculus.schauder.CutoffOperators
+import Analysis.PDE.Elliptic.Boundary.Third.Jet
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffOperators
 
 noncomputable section
 open Set

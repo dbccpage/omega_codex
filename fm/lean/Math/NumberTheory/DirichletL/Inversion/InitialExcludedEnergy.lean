@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialExcludedPolynomial
+import NumberTheory.DirichletL.Inversion.InitialExcludedPolynomial
 
 namespace OAI
 

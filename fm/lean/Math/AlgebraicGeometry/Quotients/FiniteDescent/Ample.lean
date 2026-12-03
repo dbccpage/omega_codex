@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.AmpleClosedIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
+import AlgebraicGeometry.Quotients.FiniteDescent.AmpleClosedIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
 
 /-! # Ample -/
 

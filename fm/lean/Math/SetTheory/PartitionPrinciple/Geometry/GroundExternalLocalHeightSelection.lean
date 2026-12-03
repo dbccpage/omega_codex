@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.CompressionExternalStepRealization
-import set_theory.partition_principle.definability.IntervalHeightFormulas
-import set_theory.partition_principle.geometry.GroundIndexedSubstructures
+import SetTheory.PartitionPrinciple.Definability.CompressionExternalStepRealization
+import SetTheory.PartitionPrinciple.Definability.IntervalHeightFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundIndexedSubstructures
 
 namespace OAI
 

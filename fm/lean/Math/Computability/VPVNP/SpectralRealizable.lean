@@ -1,4 +1,4 @@
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.WireSpectrum
 
 /-!
 # Finite configurations of spectral wire distances

@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.CodeExistence
-import combinatorics.binary_edit.CodeConversion
-import combinatorics.binary_edit.EncodedSegmentSeparation
+import Combinatorics.BinaryEdit.CodeExistence
+import Combinatorics.BinaryEdit.CodeConversion
+import Combinatorics.BinaryEdit.EncodedSegmentSeparation
 
 namespace OAI
 

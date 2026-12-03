@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundRefinementPairClassGraphs
-import set_theory.partition_principle.forcing.GroundCompleteProjectionAtomicTruth
-import set_theory.partition_principle.forcing.PairFamilyEvaluation
+import SetTheory.PartitionPrinciple.Definability.GroundRefinementPairClassGraphs
+import SetTheory.PartitionPrinciple.Forcing.GroundCompleteProjectionAtomicTruth
+import SetTheory.PartitionPrinciple.Forcing.PairFamilyEvaluation
 
 namespace OAI
 

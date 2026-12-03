@@ -1,5 +1,5 @@
-import linear_algebra.mixed_discriminant.GreenLinear
-import linear_algebra.moore.rank.mixed.Cofactor
+import LinearAlgebra.MixedDiscriminant.GreenLinear
+import LinearAlgebra.Moore.Rank.Mixed.Cofactor
 
 noncomputable section
 open Set Matrix _root_.MeasureTheory

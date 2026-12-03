@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TotalOneQuasiIso
-import number_theory.padic_hodge.geometric_comparison.TruncatedFunctorIso
-import algebraic_geometry.comparison.betti.finite.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalOneQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedFunctorIso
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalFunctor
 
 /-! # Total Truncation -/
 

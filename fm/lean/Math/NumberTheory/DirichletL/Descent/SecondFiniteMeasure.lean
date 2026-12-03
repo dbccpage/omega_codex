@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondKernelMeasure
-import number_theory.dirichlet_l.descent.ProfileIntegral
+import NumberTheory.DirichletL.Descent.SecondKernelMeasure
+import NumberTheory.DirichletL.Descent.ProfileIntegral
 
 namespace OAI
 

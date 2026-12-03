@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.KernelTrivialization
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.KernelTrivialization
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Torsion Kernel Frame -/
 

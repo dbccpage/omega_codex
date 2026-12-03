@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseMetropolisProgram
+import Combinatorics.ContingencyTables.Dense.DenseMetropolisProgram
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FiberDimensionCharts
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberDimensionCharts
 
 /-! # Fiber Dimension -/
 

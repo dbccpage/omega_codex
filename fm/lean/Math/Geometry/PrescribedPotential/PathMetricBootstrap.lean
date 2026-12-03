@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.AffineFamilyJets
-import geometry.prescribed_potential.MetricFamilyBootstrap
-import geometry.prescribed_potential.PathMetricCompactC1
+import Geometry.PrescribedPotential.AffineFamilyJets
+import Geometry.PrescribedPotential.MetricFamilyBootstrap
+import Geometry.PrescribedPotential.PathMetricCompactC1
 
 namespace OAI
 

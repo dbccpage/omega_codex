@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BoundedGraphRow
+import Analysis.KadisonKastler.BoundedGraphRow
 
 namespace OAI
 

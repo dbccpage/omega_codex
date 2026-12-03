@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.Four
-import analysis.laughlin_gap.FourTransfer
+import Analysis.LaughlinGap.Four
+import Analysis.LaughlinGap.FourTransfer
 
 namespace OAI
 

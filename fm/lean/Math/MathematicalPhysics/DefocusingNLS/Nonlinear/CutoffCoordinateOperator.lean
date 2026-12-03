@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffCoordinateTransfer
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileOperator
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffCoordinateTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileOperator
 
 namespace OAI
 

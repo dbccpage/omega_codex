@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SourceThomOpen
-import algebraic_geometry.hodge_conjecture.degree_two.GlobalSupportedSourceThom
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceThomOpen
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GlobalSupportedSourceThom
 
 /-! # Source Thom Open Naturality -/
 

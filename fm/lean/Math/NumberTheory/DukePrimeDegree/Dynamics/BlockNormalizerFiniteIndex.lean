@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.BlockGroupNormalizer
+import NumberTheory.DukePrimeDegree.Dynamics.BlockGroupNormalizer
 import Mathlib.GroupTheory.Index
 import Mathlib.Algebra.Group.Action.End
 import Mathlib.Data.Finite.Perm

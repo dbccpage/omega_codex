@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.PulseCurvaturePrincipal
-import geometry.isometric_immersion.caps.PulseCapSeparation
-import geometry.isometric_immersion.energy.MovingSlabEnergy
+import Geometry.IsometricImmersion.Pulses.PulseCurvaturePrincipal
+import Geometry.IsometricImmersion.Caps.PulseCapSeparation
+import Geometry.IsometricImmersion.Energy.MovingSlabEnergy
 
 namespace OAI
 

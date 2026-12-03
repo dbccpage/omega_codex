@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CentralPeriods
-import representation_theory.theta.geometric.family.EmbeddingInclusion
-import representation_theory.theta.geometric.family.NormalizedHodgeLines
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CentralPeriods
+import RepresentationTheory.Theta.Geometric.Family.EmbeddingInclusion
+import RepresentationTheory.Theta.Geometric.Family.NormalizedHodgeLines
 
 /-! # Embedding Matrices -/
 

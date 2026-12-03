@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.EvaluationModule
+import Algebra.Finitistic.Localization.EvaluationModule
 import Mathlib.Algebra.Algebra.Tower
 
 namespace OAI

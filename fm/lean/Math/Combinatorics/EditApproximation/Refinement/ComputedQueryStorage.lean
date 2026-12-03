@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryExecution
-import combinatorics.edit_approximation.refinement.ComputedQueryWidth
-import combinatorics.edit_approximation.binary.BitMemoStorage
+import Combinatorics.EditApproximation.Refinement.ComputedQueryExecution
+import Combinatorics.EditApproximation.Refinement.ComputedQueryWidth
+import Combinatorics.EditApproximation.Binary.BitMemoStorage
 
 namespace OAI
 

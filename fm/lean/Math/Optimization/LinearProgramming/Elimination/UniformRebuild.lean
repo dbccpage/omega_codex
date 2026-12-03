@@ -1,5 +1,5 @@
-import optimization.linear_programming.elimination.UniformBasisLayout
-import optimization.linear_programming.elimination.UniformInverseLayout
+import Optimization.LinearProgramming.Elimination.UniformBasisLayout
+import Optimization.LinearProgramming.Elimination.UniformInverseLayout
 
 /-! Rebuild the final mask after a scan, before computing the inverse. An unsuccessful
 last probe may have temporarily written a different table. -/

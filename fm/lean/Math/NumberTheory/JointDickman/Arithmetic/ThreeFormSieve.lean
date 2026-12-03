@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ThreeFormLocalBound
-import number_theory.joint_dickman.amplification.SingularFactor
+import NumberTheory.JointDickman.Amplification.ThreeFormLocalBound
+import NumberTheory.JointDickman.Amplification.SingularFactor
 
 namespace OAI
 

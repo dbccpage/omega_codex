@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpComponents
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpComponents
 
 /-! # Finite Lp -/
 

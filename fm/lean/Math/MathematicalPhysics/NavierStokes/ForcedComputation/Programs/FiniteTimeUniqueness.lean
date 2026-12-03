@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.ClassicalUniqueness
+import MathematicalPhysics.NavierStokes.ShearFlows.ClassicalUniqueness
 
 namespace OAI
 

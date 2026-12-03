@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MajorArcDivisors
-import number_theory.two_point.fourier.MajorArcDivisorBounds
+import NumberTheory.TwoPoint.Fourier.MajorArcDivisors
+import NumberTheory.TwoPoint.Fourier.MajorArcDivisorBounds
 
 namespace OAI
 

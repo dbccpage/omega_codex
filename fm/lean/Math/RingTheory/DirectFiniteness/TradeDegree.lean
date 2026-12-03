@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.TradeFamily
+import RingTheory.DirectFiniteness.TradeFamily
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueAffineProfileLaw
+import Combinatorics.Progressions.Lattices.ResidueAffineProfileLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.RepeatedPositionNeighbors
-import number_theory.jacobsthal.probability.RepeatedWordEvents
+import NumberTheory.Jacobsthal.Estimates.RepeatedPositionNeighbors
+import NumberTheory.Jacobsthal.Probability.RepeatedWordEvents
 
 namespace OAI
 

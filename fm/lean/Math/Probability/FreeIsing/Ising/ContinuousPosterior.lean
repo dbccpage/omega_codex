@@ -1,7 +1,7 @@
-import probability.free_ising.ising.ContinuousCovarianceIntegral
-import probability.free_ising.ising.FiniteCovarianceEnergy
-import probability.free_ising.ising.PosteriorIntegralRepresentation
-import probability.free_ising.spectral.OrthogonalRowIdentification
+import Probability.FreeIsing.Ising.ContinuousCovarianceIntegral
+import Probability.FreeIsing.Ising.FiniteCovarianceEnergy
+import Probability.FreeIsing.Ising.PosteriorIntegralRepresentation
+import Probability.FreeIsing.Spectral.OrthogonalRowIdentification
 
 namespace OAI
 

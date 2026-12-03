@@ -1,4 +1,4 @@
-import geometry.polar_products.PolarApproximation
+import Geometry.PolarProducts.PolarApproximation
 
 namespace OAI
 

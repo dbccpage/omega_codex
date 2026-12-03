@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Family
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Dilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Family
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Dilation
 
 /-! # Theta Family Transfer -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopDyadicDomination
-import analysis.lipschitz_hilbert.geometry.SlopeRectangle
+import Analysis.LipschitzHilbert.Estimates.TopDyadicDomination
+import Analysis.LipschitzHilbert.Geometry.SlopeRectangle
 
 namespace OAI
 

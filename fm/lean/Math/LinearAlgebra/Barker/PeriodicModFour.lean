@@ -1,4 +1,4 @@
-import linear_algebra.barker.Model
+import LinearAlgebra.Barker.Model
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 

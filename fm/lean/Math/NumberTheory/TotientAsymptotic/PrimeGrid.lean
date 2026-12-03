@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeBox
+import NumberTheory.TotientAsymptotic.PrimeBox
 
 namespace OAI
 

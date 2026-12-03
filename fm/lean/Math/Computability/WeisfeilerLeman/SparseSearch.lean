@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Transducer
+import Computability.WeisfeilerLeman.Transducer
 
 namespace OAI
 

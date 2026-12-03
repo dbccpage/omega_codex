@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NonnegativeQuadraticBilinear
-import algebraic_geometry.formal_geometry.completion.RationalizationDetection
+import AlgebraicGeometry.FormalGeometry.Completion.NonnegativeQuadraticBilinear
+import AlgebraicGeometry.FormalGeometry.Completion.RationalizationDetection
 import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
 

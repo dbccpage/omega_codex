@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.TradePolygon
+import RingTheory.DirectFiniteness.TradePolygon
 
 namespace OAI
 

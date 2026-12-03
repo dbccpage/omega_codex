@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkNodePolynomials
-import number_theory.ostmann.arithmetic.MovingNodeCutoffFactor
+import NumberTheory.Ostmann.Arithmetic.BulkNodePolynomials
+import NumberTheory.Ostmann.Arithmetic.MovingNodeCutoffFactor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryProgramPolynomial
-import combinatorics.edit_approximation.refinement.ComputedPreparedInputBounds
-import combinatorics.edit_approximation.refinement.ComputedLocalKernelWork
+import Combinatorics.EditApproximation.Queries.QueryProgramPolynomial
+import Combinatorics.EditApproximation.Refinement.ComputedPreparedInputBounds
+import Combinatorics.EditApproximation.Refinement.ComputedLocalKernelWork
 
 namespace OAI
 

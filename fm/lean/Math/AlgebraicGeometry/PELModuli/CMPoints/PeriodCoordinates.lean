@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.Products
-import algebraic_geometry.pel_moduli.cm_points.Descent
-import algebraic_geometry.pel_moduli.cm_points.Models
-import number_theory.arithmetic_groups.EmbeddingLattice
+import AlgebraicGeometry.PELModuli.CMPoints.Products
+import AlgebraicGeometry.PELModuli.CMPoints.Descent
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import NumberTheory.ArithmeticGroups.EmbeddingLattice
 
 /-! # Period Coordinates -/
 

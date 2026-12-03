@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.numerics.RationalIntermediateBits
-import combinatorics.edit_approximation.binary.BinaryArithmeticWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Numerics.RationalIntermediateBits
+import Combinatorics.EditApproximation.Binary.BinaryArithmeticWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

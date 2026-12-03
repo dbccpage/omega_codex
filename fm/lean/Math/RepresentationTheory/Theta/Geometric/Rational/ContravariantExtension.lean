@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalExtension
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalExtension
 
 /-! # Contravariant Extension -/
 

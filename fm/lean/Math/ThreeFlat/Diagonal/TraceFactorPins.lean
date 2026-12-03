@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # Terminal pin count of the physical word assembly

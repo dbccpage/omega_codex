@@ -1,11 +1,11 @@
-import hierarchy.TaggedWideProgramSyntax
-import hierarchy.TaggedWideNativeFamily
-import hierarchy.TaggedWideWorkspaceTariff
-import hierarchy.ProtocolRAMFrozenWindowROM
-import hierarchy.TaggedWideReadoutPurchases
-import hierarchy.ProbePhysicalTypeMenu
+import Hierarchy.TaggedWideProgramSyntax
+import Hierarchy.TaggedWideNativeFamily
+import Hierarchy.TaggedWideWorkspaceTariff
+import Hierarchy.ProtocolRAMFrozenWindowROM
+import Hierarchy.TaggedWideReadoutPurchases
+import Hierarchy.ProbePhysicalTypeMenu
 
-import hierarchy.TaggedWideWindowGeometry
+import Hierarchy.TaggedWideWindowGeometry
 
 namespace OAI
 /-! # Width-class windows, workspace tariff and address bounds -/

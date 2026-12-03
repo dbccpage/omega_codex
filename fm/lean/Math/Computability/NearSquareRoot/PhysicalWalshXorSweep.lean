@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionProgramBounded
-import computability.near_square_root.CRTPositionChunkView
+import Computability.NearSquareRoot.CRTPositionProgramBounded
+import Computability.NearSquareRoot.CRTPositionChunkView
 
 /-! # The emitted residue schedule for an aligned slot XOR
 

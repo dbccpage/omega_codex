@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.segment.Small
+import Geometry.Convex.GeneralMahler.Segment.Small
 
 namespace OAI
 /-! Angular bounds in tail cases. -/

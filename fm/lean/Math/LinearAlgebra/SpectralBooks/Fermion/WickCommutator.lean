@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.fermion.WickFiniteExpansion
-import linear_algebra.spectral_books.fermion.WickNormalMatrix
-import linear_algebra.spectral_books.fermion.WickReversalTerms
+import LinearAlgebra.SpectralBooks.Fermion.WickFiniteExpansion
+import LinearAlgebra.SpectralBooks.Fermion.WickNormalMatrix
+import LinearAlgebra.SpectralBooks.Fermion.WickReversalTerms
 
 /-! # The finite supercommutator as a single sum over matchings
 

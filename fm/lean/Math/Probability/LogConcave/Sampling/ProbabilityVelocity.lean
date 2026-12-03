@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.InterpolationResidual
-import probability.log_concave.dynamics.Curve
+import Probability.LogConcave.Sampling.InterpolationResidual
+import Probability.LogConcave.Dynamics.Curve
 
 namespace OAI
 

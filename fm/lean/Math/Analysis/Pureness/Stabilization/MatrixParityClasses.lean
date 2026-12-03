@@ -1,6 +1,6 @@
-import analysis.pureness.stabilization.MatrixEmbedding
-import analysis.pureness.stabilization.MatrixCuntzAddition
-import analysis.pureness.stabilization.CuntzDenseMaps
+import Analysis.Pureness.Stabilization.MatrixEmbedding
+import Analysis.Pureness.Stabilization.MatrixCuntzAddition
+import Analysis.Pureness.Stabilization.CuntzDenseMaps
 
 namespace OAI
 noncomputable section

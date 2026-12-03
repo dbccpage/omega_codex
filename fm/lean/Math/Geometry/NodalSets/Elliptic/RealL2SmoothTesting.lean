@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Lp.SmoothApprox
-import geometry.nodal_sets.elliptic.RealDifferenceQuotientTest
+import Geometry.NodalSets.Elliptic.RealDifferenceQuotientTest
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedSelfAnnihilator
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BundleSelfAnnihilatorTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedSelfAnnihilator
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BundleSelfAnnihilatorTransport
 
 /-! # Canonical Poincare Bundle -/
 

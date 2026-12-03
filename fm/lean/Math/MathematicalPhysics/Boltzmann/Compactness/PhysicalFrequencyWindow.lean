@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.LossIntegrability
-import mathematical_physics.boltzmann.collision.CollisionWeakMarginals
-import mathematical_physics.boltzmann.collision.FourierCompactness
-import mathematical_physics.boltzmann.collision.VelocitySmoothingError
+import MathematicalPhysics.Boltzmann.Branching.LossIntegrability
+import MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals
+import MathematicalPhysics.Boltzmann.Collision.FourierCompactness
+import MathematicalPhysics.Boltzmann.Collision.VelocitySmoothingError
 
 namespace OAI
 

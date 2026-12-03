@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.TaskRepresentativeCodes
+import SetTheory.PartitionPrinciple.Definability.TaskRepresentativeCodes
 
 namespace OAI
 

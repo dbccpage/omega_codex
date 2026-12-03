@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.LocalSmoothing
-import analysis.fourier.bochner_riesz.Product
+import Analysis.Fourier.BochnerRiesz.LocalSmoothing
+import Analysis.Fourier.BochnerRiesz.Product
 
 open OAI.Analysis.Fourier.Wave
 

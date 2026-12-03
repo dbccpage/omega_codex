@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.GeometricRangeInverse
-import number_theory.jacobsthal.primes.LatePrimeRatio
+import NumberTheory.Jacobsthal.Partitions.GeometricRangeInverse
+import NumberTheory.Jacobsthal.Primes.LatePrimeRatio
 
 namespace OAI
 

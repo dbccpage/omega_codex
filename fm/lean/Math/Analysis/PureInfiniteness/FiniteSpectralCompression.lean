@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.SpectralRowSampling
-import analysis.pure_infiniteness.FiniteCompressionError
+import Analysis.PureInfiniteness.SpectralRowSampling
+import Analysis.PureInfiniteness.FiniteCompressionError
 
 namespace OAI
 

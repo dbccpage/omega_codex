@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.RegularNeighborhoodHeat
-import geometry.rcd.harmonic.NeighborhoodGramEnvelope
-import geometry.rcd.heat.EventualEnvelopeOrder
-import geometry.rcd.harmonic.ContinuousAffineImprovement
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.RegularNeighborhoodHeat
+import Geometry.RCD.Harmonic.NeighborhoodGramEnvelope
+import Geometry.RCD.Heat.EventualEnvelopeOrder
+import Geometry.RCD.Harmonic.ContinuousAffineImprovement
 
 namespace OAI
 

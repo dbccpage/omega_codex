@@ -1,9 +1,9 @@
-import computability.unique_games.machines.MachineCanonicalOutputLemmas
-import computability.unique_games.machines.MachinePaddedExpanderFamilyBoundsLemmas
-import computability.unique_games.machines.MachinePaddedOverlay
-import computability.unique_games.machines.MachineRegularInternalRow
-import computability.unique_games.machines.MachineRegularMetadata
-import computability.unique_games.pcp.PreprocessingRegularLoopWordsLemmas
+import Computability.UniqueGames.Machines.MachineCanonicalOutputLemmas
+import Computability.UniqueGames.Machines.MachinePaddedExpanderFamilyBoundsLemmas
+import Computability.UniqueGames.Machines.MachinePaddedOverlay
+import Computability.UniqueGames.Machines.MachineRegularInternalRow
+import Computability.UniqueGames.Machines.MachineRegularMetadata
+import Computability.UniqueGames.PCP.PreprocessingRegularLoopWordsLemmas
 
 namespace OAI
 

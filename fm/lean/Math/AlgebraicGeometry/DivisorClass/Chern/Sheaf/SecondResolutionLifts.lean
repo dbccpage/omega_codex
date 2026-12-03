@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.sheaf.BoundaryDegreeTwo
-import algebraic_geometry.divisor_class.chern.sheaf.TransitionCocycle
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.BoundaryDegreeTwo
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TransitionCocycle
 
 /-! # Second Resolution Lifts -/
 

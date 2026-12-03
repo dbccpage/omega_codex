@@ -1,5 +1,5 @@
-import information_theory.entanglement.InstrumentCovariance
-import information_theory.entanglement.ProbeFactorization
+import InformationTheory.Entanglement.InstrumentCovariance
+import InformationTheory.Entanglement.ProbeFactorization
 
 namespace OAI
 

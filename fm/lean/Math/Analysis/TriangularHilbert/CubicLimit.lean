@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CubicApprox
+import Analysis.TriangularHilbert.CubicApprox
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ConcentratedMidpointLimit
+import Geometry.RCD.Transport.ConcentratedMidpointLimit
 
 namespace OAI
 

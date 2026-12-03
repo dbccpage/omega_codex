@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismScalars
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservingUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservingUnits
 
 /-! # Endomorphism Scalar Morphisms -/
 

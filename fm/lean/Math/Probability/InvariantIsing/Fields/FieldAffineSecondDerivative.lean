@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldAffineNeighborhood
-import probability.invariant_ising.fields.FieldAdjacentDerivative
+import Probability.InvariantIsing.Fields.FieldAffineNeighborhood
+import Probability.InvariantIsing.Fields.FieldAdjacentDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.line.BilinearSelfSymmetry
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TensorSymmetrySections
+import AlgebraicGeometry.Picard.PoincareBundle.Line.BilinearSelfSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TensorSymmetrySections
 
 /-! # Tensor Self Symmetry -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSiteRowContext
-import computability.border_vnp.TeamSiteTraversalSort
+import Computability.BorderVNP.TransmissionSiteRowContext
+import Computability.BorderVNP.TeamSiteTraversalSort
 
 /-! # Identifying the installed endpoint and memory checks with team traversal
 

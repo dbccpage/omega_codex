@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.OriginalCofactorSums
+import NumberTheory.Jacobsthal.Sieve.OriginalCofactorSums
 
 namespace OAI
 

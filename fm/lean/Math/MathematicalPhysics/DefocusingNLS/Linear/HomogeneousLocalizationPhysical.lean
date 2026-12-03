@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalMap
-import mathematical_physics.defocusing_nls.linear.HomogeneousYLocalization
-import mathematical_physics.defocusing_nls.profile.RadianFourierInversion
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalMap
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYLocalization
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierInversion
 
 namespace OAI
 

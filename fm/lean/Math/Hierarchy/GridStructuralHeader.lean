@@ -1,9 +1,9 @@
-import three_flat.ram.HistoryPhysicalLibrary
-import hierarchy.GridReceiverHeader
-import hierarchy.TraceSeedDirectories
-import hierarchy.TraceReceiverAge
-import three_flat.diagonal.TickWorkspace
-import hierarchy.TraceReceiverTemplate
+import ThreeFlat.RAM.HistoryPhysicalLibrary
+import Hierarchy.GridReceiverHeader
+import Hierarchy.TraceSeedDirectories
+import Hierarchy.TraceReceiverAge
+import ThreeFlat.Diagonal.TickWorkspace
+import Hierarchy.TraceReceiverTemplate
 
 namespace OAI
 /-! # The public parameter words shared by the controller and grid receivers -/

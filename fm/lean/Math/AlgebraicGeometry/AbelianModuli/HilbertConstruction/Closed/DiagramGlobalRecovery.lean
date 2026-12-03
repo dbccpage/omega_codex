@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramPullbackGluedNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.EquifiberedGluedIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.PullbackRecoveredIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramPullbackGluedNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EquifiberedGluedIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.PullbackRecoveredIso
 
 /-! # Diagram Global Recovery -/
 

@@ -1,8 +1,8 @@
-import geometry.nodal_sets.elliptic.SignScaleSeed
-import geometry.nodal_sets.waves.FixedDomainLatticeActualTwoPoint
-import geometry.nodal_sets.waves.LatticeSignMargin
-import geometry.nodal_sets.waves.LatticeSignValueBounds
-import geometry.nodal_sets.waves.TwoValueSignProbability
+import Geometry.NodalSets.Elliptic.SignScaleSeed
+import Geometry.NodalSets.Waves.FixedDomainLatticeActualTwoPoint
+import Geometry.NodalSets.Waves.LatticeSignMargin
+import Geometry.NodalSets.Waves.LatticeSignValueBounds
+import Geometry.NodalSets.Waves.TwoValueSignProbability
 
 namespace OAI
 

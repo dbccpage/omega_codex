@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ListChains
+import GroupTheory.FiniteType.ListChains
 
 namespace OAI
 

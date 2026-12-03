@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.FinitePrimeWeight
-import number_theory.joint_dickman.arithmetic.PrimeSiteBridge
-import number_theory.joint_dickman.arithmetic.RandomRootSieve
+import NumberTheory.JointDickman.Arithmetic.FinitePrimeWeight
+import NumberTheory.JointDickman.Arithmetic.PrimeSiteBridge
+import NumberTheory.JointDickman.Arithmetic.RandomRootSieve
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 namespace OAI

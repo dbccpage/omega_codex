@@ -1,4 +1,4 @@
-import hierarchy.GridPinPublisherLayout
+import Hierarchy.GridPinPublisherLayout
 
 namespace OAI
 /-! # Named physical tables of the pin publisher and their immutable boundaries -/

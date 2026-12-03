@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativePositivePacket
-import computability.border_vnp.RoutingISASignedPrepCoupling
-import computability.border_vnp.DiagonalNativeTypedRows
+import Computability.BorderVNP.DiagonalNativePositivePacket
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.DiagonalNativeTypedRows
 
 /-! # Actual task inputs at the final instruction of a signed preparation -/
 

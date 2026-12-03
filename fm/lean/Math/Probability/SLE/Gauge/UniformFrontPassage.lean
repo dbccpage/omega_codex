@@ -1,5 +1,5 @@
-import probability.sle.geometry.FrontSuccessStopped
-import probability.sle.gauge.UniformPassageThreshold
+import Probability.SLE.Geometry.FrontSuccessStopped
+import Probability.SLE.Gauge.UniformPassageThreshold
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.ParametricIntegral
-import combinatorics.progressions.geometry.DivergenceSupport
-import combinatorics.progressions.probability.BoundedSmoothTestDensity
-import combinatorics.progressions.probability.DiagonalImageDensity
+import Combinatorics.Progressions.Geometry.DivergenceSupport
+import Combinatorics.Progressions.Probability.BoundedSmoothTestDensity
+import Combinatorics.Progressions.Probability.DiagonalImageDensity
 
 namespace OAI
 

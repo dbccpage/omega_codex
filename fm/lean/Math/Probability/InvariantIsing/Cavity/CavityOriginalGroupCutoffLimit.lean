@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCanonicalGroupAverage
-import probability.invariant_ising.cavity.CavityHaarCutoffLimit
+import Probability.InvariantIsing.Cavity.CavityCanonicalGroupAverage
+import Probability.InvariantIsing.Cavity.CavityHaarCutoffLimit
 
 namespace OAI
 

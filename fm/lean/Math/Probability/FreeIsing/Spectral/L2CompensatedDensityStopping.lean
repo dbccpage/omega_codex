@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.IntegrableTimePrimitive
-import probability.free_ising.martingales.StoppedTimePrimitive
-import probability.free_ising.spectral.L2CompensatedSquareStopping
-import probability.free_ising.trees.InnovationPathMap
+import Probability.FreeIsing.Estimates.IntegrableTimePrimitive
+import Probability.FreeIsing.Martingales.StoppedTimePrimitive
+import Probability.FreeIsing.Spectral.L2CompensatedSquareStopping
+import Probability.FreeIsing.Trees.InnovationPathMap
 
 namespace OAI
 

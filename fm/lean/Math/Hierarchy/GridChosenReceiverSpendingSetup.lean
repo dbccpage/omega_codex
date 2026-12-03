@@ -1,6 +1,6 @@
-import hierarchy.GridChosenReceiverStartup
-import hierarchy.GridChosenReceiverPrefix
-import hierarchy.TraceReceiverDescendantExecution
+import Hierarchy.GridChosenReceiverStartup
+import Hierarchy.GridChosenReceiverPrefix
+import Hierarchy.TraceReceiverDescendantExecution
 
 namespace OAI
 /-! # Fixed work of the two receiver elections and the mounted terminal job -/

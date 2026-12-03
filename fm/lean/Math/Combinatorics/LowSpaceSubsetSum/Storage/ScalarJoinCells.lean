@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.ScalarStepCells
-import combinatorics.low_space_subset_sum.storage.BudgetedStoppedCells
-import combinatorics.low_space_subset_sum.search.BudgetedJoinExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.ScalarStepCells
+import Combinatorics.LowSpaceSubsetSum.Storage.BudgetedStoppedCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedJoinExecution
 
 namespace OAI
 

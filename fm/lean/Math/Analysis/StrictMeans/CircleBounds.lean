@@ -1,4 +1,4 @@
-import analysis.strict_means.DyadicGap
+import Analysis.StrictMeans.DyadicGap
 
 namespace OAI
 

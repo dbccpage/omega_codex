@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.GroupedKernelFeatures
+import NumberTheory.JointDickman.Probability.GroupedKernelFeatures
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalSplit
+import Hierarchy.DescentPhysicalSplit
 
 namespace OAI
 /-! # Exact size and degree of the physically split binary network -/

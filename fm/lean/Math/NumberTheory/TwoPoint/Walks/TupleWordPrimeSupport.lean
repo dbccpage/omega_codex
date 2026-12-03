@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.TuplePrimeArithmetic
-import number_theory.two_point.walks.TupleOccurrences
-import number_theory.two_point.bounds.PaddingResidueEvent
+import NumberTheory.TwoPoint.Walks.TuplePrimeArithmetic
+import NumberTheory.TwoPoint.Walks.TupleOccurrences
+import NumberTheory.TwoPoint.Bounds.PaddingResidueEvent
 
 namespace OAI
 

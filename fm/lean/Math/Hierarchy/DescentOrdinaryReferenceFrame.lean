@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryReferenceInputs
+import Hierarchy.DescentOrdinaryReferenceInputs
 
 namespace OAI
 /-! # The real compactor remains installed while the six birth pages are materialized -/

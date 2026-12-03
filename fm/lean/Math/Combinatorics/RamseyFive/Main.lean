@@ -1,14 +1,14 @@
 import Mathlib
-import combinatorics.sharp_ramsey.bounds.SamplingParameter
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.sharp_ramsey.geometry.Weight
-import combinatorics.ramsey_five.entropy.FinalValidationBudget
-import combinatorics.ramsey_five.iteration.EventuallyRichScale
-import combinatorics.ramsey_five.entropy.RetainedCounters
-import combinatorics.ramsey_five.entropy.TreeOmissionBound
-import combinatorics.ramsey_five.entropy.RevealMarginalDeficit
-import combinatorics.ramsey_five.geometry.LowConflictSubsets
-import combinatorics.ramsey_five.bounds.PrimeStream
+import Combinatorics.SharpRamsey.Bounds.SamplingParameter
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.SharpRamsey.Geometry.Weight
+import Combinatorics.RamseyFive.Entropy.FinalValidationBudget
+import Combinatorics.RamseyFive.Iteration.EventuallyRichScale
+import Combinatorics.RamseyFive.Entropy.RetainedCounters
+import Combinatorics.RamseyFive.Entropy.TreeOmissionBound
+import Combinatorics.RamseyFive.Entropy.RevealMarginalDeficit
+import Combinatorics.RamseyFive.Geometry.LowConflictSubsets
+import Combinatorics.RamseyFive.Bounds.PrimeStream
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.CanonicalColumnNames
-import number_theory.two_point.walks.ColumnEncodingRealization
+import NumberTheory.TwoPoint.Walks.CanonicalColumnNames
+import NumberTheory.TwoPoint.Walks.ColumnEncodingRealization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRangeAcquisition
-import hierarchy.DescentVacantOrdinaryPayload
+import Hierarchy.DescentOrdinaryRangeAcquisition
+import Hierarchy.DescentVacantOrdinaryPayload
 
 namespace OAI
 /-! Occupied and ghost W stamps from the registered ordinary geometry. -/

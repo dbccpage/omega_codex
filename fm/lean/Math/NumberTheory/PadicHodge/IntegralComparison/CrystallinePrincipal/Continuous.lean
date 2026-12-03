@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Limits
-import number_theory.padic_hodge.integral_comparison.principal.Topology
-import number_theory.padic_hodge.integral_comparison.crystalline.ClosedTopology
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Limits
+import NumberTheory.PadicHodge.IntegralComparison.Principal.Topology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ClosedTopology
 import Mathlib.CategoryTheory.Sites.Over
 
 /-! # Continuous -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ManifoldDolbeaultZeroKernel
+import AlgebraicGeometry.DivisorClass.Chern.ManifoldDolbeaultZeroKernel
 
 /-! # Scalar Sheaf -/
 

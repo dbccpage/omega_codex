@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.path_selection.InverseAsymptotics
-import analysis.path_selection.PhaseSectors
-import analysis.path_selection.RelativeStrips
+import Analysis.PathSelection.InverseAsymptotics
+import Analysis.PathSelection.PhaseSectors
+import Analysis.PathSelection.RelativeStrips
 
 namespace OAI
 

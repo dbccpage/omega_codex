@@ -1,4 +1,4 @@
-import analysis.henon_emden.AngularLoss
+import Analysis.HenonEmden.AngularLoss
 
 namespace OAI
 

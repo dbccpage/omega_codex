@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWideForestBase
-import hierarchy.ProbeFixedPaidPortData
-import hierarchy.ProbeFixedPaidArchiveWord
-import hierarchy.ProbeFixedBirthFees
-import hierarchy.ProbeRetainedRows
+import Hierarchy.ProbeFixedWideForestBase
+import Hierarchy.ProbeFixedPaidPortData
+import Hierarchy.ProbeFixedPaidArchiveWord
+import Hierarchy.ProbeFixedBirthFees
+import Hierarchy.ProbeRetainedRows
 
 namespace OAI
 /-! # The paid arrays on both original native reporter tapes -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComparisonJets
-import algebraic_geometry.hodge_conjecture.theta_cycle.IndexedInverseMultiplier
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComparisonJets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IndexedInverseMultiplier
 
 /-! # Comparison Return Tensor -/
 

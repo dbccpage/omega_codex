@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.BettiFinite
-import number_theory.padic_hodge.geometric_comparison.SingularFiniteDescent
+import NumberTheory.PadicHodge.GeometricComparison.BettiFinite
+import NumberTheory.PadicHodge.GeometricComparison.SingularFiniteDescent
 
 /-! # Betti Finite -/
 

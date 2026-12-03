@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.AdjointUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.FromOpenFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.AdjointUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.FromOpenFrames
 
 /-! # Pullback Isomorphism -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.RationalCenteredAction
+import Combinatorics.Chromatic.GradedAlgebra.RationalCenteredAction
 
 namespace OAI
 

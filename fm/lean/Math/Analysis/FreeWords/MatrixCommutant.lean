@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FactorStructure
-import analysis.free_words.MatrixCorner
+import Analysis.FreeWords.FactorStructure
+import Analysis.FreeWords.MatrixCorner
 
 namespace OAI
 

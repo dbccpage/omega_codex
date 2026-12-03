@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.StandardEtaleLiftAlgebra
-import number_theory.padic_hodge.integral_comparison.NilpotentFiberAmpleness
+import NumberTheory.PadicHodge.IntegralComparison.StandardEtaleLiftAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentFiberAmpleness
 import Mathlib.RingTheory.Finiteness.NilpotentKer
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.Finite

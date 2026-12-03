@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.OperatorSystemMatrices
-import analysis.bounded_hochschild.MatrixFunctionalDilation
+import Analysis.BoundedHochschild.OperatorSystemMatrices
+import Analysis.BoundedHochschild.MatrixFunctionalDilation
 
 namespace OAI
 

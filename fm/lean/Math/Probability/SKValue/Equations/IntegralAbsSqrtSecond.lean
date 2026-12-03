@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.processes.Measurable
+import Probability.SKValue.Processes.Measurable
 
 namespace OAI
 

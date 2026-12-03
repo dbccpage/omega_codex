@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelEffectiveFamily
+import Computability.NearSquareRoot.KernelEffectiveFamily
 
 /-! # Product constructors for effective linear commands -/
 

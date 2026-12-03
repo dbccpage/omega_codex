@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelOriginalMass
-import analysis.riesz_rectifiability.restart.ActiveRegionZeroSet
-import analysis.riesz_rectifiability.nets.HausdorffFiniteCoverBound
+import Analysis.RieszRectifiability.Restart.ActiveLevelOriginalMass
+import Analysis.RieszRectifiability.Restart.ActiveRegionZeroSet
+import Analysis.RieszRectifiability.Nets.HausdorffFiniteCoverBound
 
 namespace OAI
 

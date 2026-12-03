@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedInheritedWorkGeometryCosts
-import computability.border_vnp.PackedFrozenSelectedNodeCost
-import computability.border_vnp.PackedFrozenNativeFrames
-import computability.border_vnp.PackedFrozenPrepBudget
-import computability.border_vnp.PackedFrozenHistoryBudget
+import Computability.BorderVNP.PackedInheritedWorkGeometryCosts
+import Computability.BorderVNP.PackedFrozenSelectedNodeCost
+import Computability.BorderVNP.PackedFrozenNativeFrames
+import Computability.BorderVNP.PackedFrozenPrepBudget
+import Computability.BorderVNP.PackedFrozenHistoryBudget
 
 /-! # Total gate and guess budget for the native chronological record tree -/
 

@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineCloudPadding
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineUnaryAddAt
-import computability.unique_games.pcp.PreprocessingPaddingOffsets
+import Computability.UniqueGames.Machines.MachineCloudPadding
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAddAt
+import Computability.UniqueGames.PCP.PreprocessingPaddingOffsets
 
 namespace OAI
 

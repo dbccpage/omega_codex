@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.NSpinTensorAncestorInput
+import Probability.InvariantIsing.Arrays.NSpinTensorAncestorInput
 
 namespace OAI
 

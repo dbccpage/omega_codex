@@ -1,9 +1,9 @@
-import computability.unique_games.gadgets.ConcatenationLemmas
-import computability.unique_games.quadratic.AlignmentCertificateLemmas
-import computability.unique_games.quadratic.Block
-import computability.unique_games.quadratic.BlockNoiseProbabilityLemmas
-import computability.unique_games.quadratic.BlockSpanLemmas
-import computability.unique_games.quadratic.BlockTrace
+import Computability.UniqueGames.Gadgets.ConcatenationLemmas
+import Computability.UniqueGames.Quadratic.AlignmentCertificateLemmas
+import Computability.UniqueGames.Quadratic.Block
+import Computability.UniqueGames.Quadratic.BlockNoiseProbabilityLemmas
+import Computability.UniqueGames.Quadratic.BlockSpanLemmas
+import Computability.UniqueGames.Quadratic.BlockTrace
 
 namespace OAI
 

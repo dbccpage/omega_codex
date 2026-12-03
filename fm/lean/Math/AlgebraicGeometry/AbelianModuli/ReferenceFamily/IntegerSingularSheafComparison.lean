@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientSingularSheafResolution
-import algebraic_geometry.abelian_moduli.reference_family.InjectiveSingularSheafSections
-import algebraic_geometry.sheaf_cohomology.IntegerCoefficients
-import algebraic_geometry.divisor_class.chern.intrinsic.AugmentationNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientSingularSheafResolution
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InjectiveSingularSheafSections
+import AlgebraicGeometry.SheafCohomology.IntegerCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.AugmentationNaturality
 
 /-! # Integer Singular Sheaf Comparison -/
 

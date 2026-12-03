@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.NewtonCoefficients
+import Computability.DeterministicSum.NewtonCoefficients
 
 namespace OAI
 

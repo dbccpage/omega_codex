@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ScaledHeatGramBound
+import Geometry.RCD.Heat.ScaledHeatGramBound
 
 namespace OAI
 

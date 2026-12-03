@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorCountingWords
+import Combinatorics.ExpectationThreshold.SelectorCountingWords
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset

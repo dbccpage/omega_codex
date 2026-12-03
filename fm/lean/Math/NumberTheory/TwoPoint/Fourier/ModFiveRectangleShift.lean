@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveContourRegion
+import NumberTheory.TwoPoint.Fourier.ModFiveContourRegion
 
 namespace OAI
 

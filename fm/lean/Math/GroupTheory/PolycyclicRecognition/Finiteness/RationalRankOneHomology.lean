@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.HomologyRankOneLimit
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyRankOneLimit
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.LinearAlgebra.Span.Basic

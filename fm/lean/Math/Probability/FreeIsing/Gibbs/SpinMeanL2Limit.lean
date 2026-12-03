@@ -1,6 +1,6 @@
-import probability.free_ising.energy.FiniteIsingCrossEnergy
-import probability.free_ising.gibbs.CovarianceCriticalEnergy
-import probability.free_ising.stochastic.FiniteObservationFiltrationLimit
+import Probability.FreeIsing.Energy.FiniteIsingCrossEnergy
+import Probability.FreeIsing.Gibbs.CovarianceCriticalEnergy
+import Probability.FreeIsing.Stochastic.FiniteObservationFiltrationLimit
 
 namespace OAI
 

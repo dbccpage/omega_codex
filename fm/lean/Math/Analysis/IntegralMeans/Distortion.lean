@@ -1,4 +1,4 @@
-import analysis.integral_means.UnivalentArea
+import Analysis.IntegralMeans.UnivalentArea
 
 namespace OAI
 

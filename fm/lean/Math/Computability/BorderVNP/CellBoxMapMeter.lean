@@ -1,5 +1,5 @@
-import computability.border_vnp.CellCQFListMapCost
-import computability.border_vnp.CellCQFMeasured
+import Computability.BorderVNP.CellCQFListMapCost
+import Computability.BorderVNP.CellCQFMeasured
 
 /-! # Metering compact reference lookup on the true input and output table -/
 

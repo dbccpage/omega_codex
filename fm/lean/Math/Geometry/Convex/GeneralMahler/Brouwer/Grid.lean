@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.brouwer.Color
+import Geometry.Convex.GeneralMahler.Brouwer.Color
 
 namespace OAI
 /-! A colorful primitive room in grids on the standard simplex. -/

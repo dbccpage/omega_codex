@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexSigns
-import algebraic_topology.de_rham.comparison.DoubleComplexProjections
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexSigns
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexProjections
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-! # Double Complex Augmentation -/

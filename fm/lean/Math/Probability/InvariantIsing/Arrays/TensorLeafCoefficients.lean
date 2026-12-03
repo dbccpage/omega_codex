@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorRotationCovariance
-import probability.invariant_ising.arrays.PerturbationMeasurability
+import Probability.InvariantIsing.Arrays.TensorRotationCovariance
+import Probability.InvariantIsing.Arrays.PerturbationMeasurability
 
 namespace OAI
 

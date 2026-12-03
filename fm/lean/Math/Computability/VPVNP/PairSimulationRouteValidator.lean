@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationRouteSuccessors
-import computability.vpvnp.PairSimulationRoutePhases
-import computability.vpvnp.PairSimulationRouteTiming
-import computability.vpvnp.PairSimulationMapLookup
+import Computability.VPVNP.PairSimulationRouteSuccessors
+import Computability.VPVNP.PairSimulationRoutePhases
+import Computability.VPVNP.PairSimulationRouteTiming
+import Computability.VPVNP.PairSimulationMapLookup
 
 /-!
 # Executing the native routing checker on a cursor vertex

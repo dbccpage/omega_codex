@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTIsomorphism
+import Computability.NearSquareRoot.CRTIsomorphism
 
 /-! # Mixed-radix rank of a slowest-axis-first traversal -/
 

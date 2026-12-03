@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.GenerationLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroRelationLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GradedParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IncidenceEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.GenerationLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroRelationLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GradedParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IncidenceEquivalence
 
 /-! # Generation Opens -/
 

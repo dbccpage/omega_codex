@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.PositiveRectangleAuxiliary
+import Analysis.LipschitzHilbert.Geometry.PositiveRectangleAuxiliary
 
 namespace OAI
 

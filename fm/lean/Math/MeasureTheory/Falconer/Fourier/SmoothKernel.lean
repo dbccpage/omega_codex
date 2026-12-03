@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.FiberSlice
-import measure_theory.falconer.fourier.FourierConvolution
+import MeasureTheory.Falconer.Graphs.FiberSlice
+import MeasureTheory.Falconer.Fourier.FourierConvolution
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 
 namespace OAI

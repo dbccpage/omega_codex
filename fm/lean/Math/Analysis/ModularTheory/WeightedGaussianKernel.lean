@@ -1,4 +1,4 @@
-import analysis.modular_theory.FourierOrbit
+import Analysis.ModularTheory.FourierOrbit
 
 namespace OAI
 

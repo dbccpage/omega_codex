@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.OmegaModelAxiomTransport
-import computability.degree_rigidity.set_models.SetModelArithmeticClosure
+import Computability.DegreeRigidity.OrdinalCodes.OmegaModelAxiomTransport
+import Computability.DegreeRigidity.SetModels.SetModelArithmeticClosure
 
 namespace OAI
 

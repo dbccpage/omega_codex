@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.CandidateAdditionClasses
-import number_theory.joint_dickman.amplification.RegularTiltAverage
-import number_theory.joint_dickman.amplification.AllLargeLowExpectation
-import number_theory.joint_dickman.amplification.AllLargeHighExpectation
+import NumberTheory.JointDickman.Amplification.CandidateAdditionClasses
+import NumberTheory.JointDickman.Amplification.RegularTiltAverage
+import NumberTheory.JointDickman.Amplification.AllLargeLowExpectation
+import NumberTheory.JointDickman.Amplification.AllLargeHighExpectation
 
 namespace OAI
 

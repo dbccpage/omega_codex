@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FamilyCover
-import algebraic_geometry.pel_moduli.integral_model.coefficient.CoverCoequalizer
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FamilyCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.CoverCoequalizer
 
 /-! # Family Relation -/
 

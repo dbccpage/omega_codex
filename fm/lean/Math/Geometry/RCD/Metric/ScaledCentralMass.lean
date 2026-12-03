@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.ScaledRegularData
-import geometry.rcd.coordinates.RegularShiftedCentralMass
+import Geometry.RCD.Coordinates.ScaledRegularData
+import Geometry.RCD.Coordinates.RegularShiftedCentralMass
 
 namespace OAI
 

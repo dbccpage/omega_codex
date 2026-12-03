@@ -1,5 +1,5 @@
-import probability.sle.geometry.BoundaryNull
-import probability.sle.gauge.CoverLimits
+import Probability.SLE.Geometry.BoundaryNull
+import Probability.SLE.Gauge.CoverLimits
 
 namespace OAI
 

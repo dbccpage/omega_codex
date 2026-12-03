@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.Finite
-import optimization.linear_programming.primal_dual.JointDatum
+import Optimization.LinearProgramming.PrimalDual.Finite
+import Optimization.LinearProgramming.PrimalDual.JointDatum
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.SplitIfs
 

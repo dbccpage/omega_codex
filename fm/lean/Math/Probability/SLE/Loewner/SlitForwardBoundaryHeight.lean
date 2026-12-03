@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitChartProper
-import probability.sle.geometry.ComplexEndpointCluster
+import Probability.SLE.Loewner.SlitChartProper
+import Probability.SLE.Geometry.ComplexEndpointCluster
 
 namespace OAI
 

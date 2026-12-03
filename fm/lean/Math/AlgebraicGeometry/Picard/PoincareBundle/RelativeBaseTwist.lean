@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.open.Locality
-import algebraic_geometry.picard.poincare_bundle.tensor.ClassUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Open.Locality
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.ClassUnits
 
 /-! # Relative Base Twist -/
 

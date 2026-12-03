@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.HarmonicCoordinateValueLimit
+import Geometry.RCD.Coordinates.HarmonicCoordinateValueLimit
 
 namespace OAI
 

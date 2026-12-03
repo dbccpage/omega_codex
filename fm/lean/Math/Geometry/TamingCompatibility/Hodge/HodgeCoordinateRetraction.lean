@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeFiniteFrameResolution
+import Geometry.TamingCompatibility.Hodge.HodgeFiniteFrameResolution
 
 namespace OAI
 

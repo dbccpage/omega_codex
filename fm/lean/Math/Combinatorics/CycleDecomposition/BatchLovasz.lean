@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.Decomposition
+import Combinatorics.CycleDecomposition.Decomposition
 
 namespace OAI
 

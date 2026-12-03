@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.BlockEmbedding
+import Probability.ThorpShuffle.BlockEmbedding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.ruled_covering.Isometries
+import Geometry.RuledCovering.Isometries
 
 namespace OAI
 

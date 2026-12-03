@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.LocalWeakCappedTransform
-import analysis.riesz_rectifiability.limits.WeakTransformInterior
+import Analysis.RieszRectifiability.Limits.LocalWeakCappedTransform
+import Analysis.RieszRectifiability.Limits.WeakTransformInterior
 
 namespace OAI
 

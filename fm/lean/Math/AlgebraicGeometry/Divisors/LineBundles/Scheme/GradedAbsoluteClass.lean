@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteCycleClass
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Graded Absolute Class -/
 

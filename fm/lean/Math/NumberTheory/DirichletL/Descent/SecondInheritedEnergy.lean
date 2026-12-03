@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondSupportedEnergy
-import number_theory.dirichlet_l.descent.SecondPuncture
+import NumberTheory.DirichletL.Descent.SecondSupportedEnergy
+import NumberTheory.DirichletL.Descent.SecondPuncture
 
 namespace OAI
 

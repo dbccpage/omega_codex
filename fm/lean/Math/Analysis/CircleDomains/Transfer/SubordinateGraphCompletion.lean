@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.GraphGeometricCompletion
-import analysis.circle_domains.transfer.SubordinateGraphFilling
+import Analysis.CircleDomains.Transfer.GraphGeometricCompletion
+import Analysis.CircleDomains.Transfer.SubordinateGraphFilling
 
 namespace OAI
 

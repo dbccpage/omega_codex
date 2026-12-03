@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMCanonicalSectionCycles
-import algebraic_topology.sheaf.OpenRestrictedLowestCohomology
+import AlgebraicGeometry.ComplexMultiplication.CMCanonicalSectionCycles
+import AlgebraicTopology.Sheaf.OpenRestrictedLowestCohomology
 
 /-! # Open Restricted Section Normalization -/
 

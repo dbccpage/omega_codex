@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.AdelicPacketPoints
-import number_theory.prime_packets.PacketMoments
+import NumberTheory.PrimePackets.AdelicPacketPoints
+import NumberTheory.PrimePackets.PacketMoments
 
 namespace OAI
 

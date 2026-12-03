@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCompilerRows
-import computability.border_vnp.PackedFieldBoundGrid
+import Computability.BorderVNP.PackedCompilerRows
+import Computability.BorderVNP.PackedFieldBoundGrid
 
 /-! # Shape and scalar bounds of an installed one-copy site table -/
 

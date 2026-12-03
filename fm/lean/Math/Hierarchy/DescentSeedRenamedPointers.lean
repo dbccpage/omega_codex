@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedRawPointer
-import hierarchy.DescentNamedSeedInitialShape
-import hierarchy.DescentDatedSeedOriginalCoordinates
-import hierarchy.DescentSeedNamedFirstCable
+import Hierarchy.DescentSeedRawPointer
+import Hierarchy.DescentNamedSeedInitialShape
+import Hierarchy.DescentDatedSeedOriginalCoordinates
+import Hierarchy.DescentSeedNamedFirstCable
 
 namespace OAI
 /-! # Four pointer fields survive the physical relabelling of the original seed -/

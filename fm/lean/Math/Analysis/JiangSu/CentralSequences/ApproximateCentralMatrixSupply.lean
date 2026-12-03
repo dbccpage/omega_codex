@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.QuotientSurjective
-import analysis.jiang_su.matrix_algebras.MatrixUnitsHom
-import analysis.jiang_su.c_star_algebras.ContractionLift
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.QuotientSurjective
+import Analysis.JiangSu.MatrixAlgebras.MatrixUnitsHom
+import Analysis.JiangSu.CStarAlgebras.ContractionLift
 
 namespace OAI
 

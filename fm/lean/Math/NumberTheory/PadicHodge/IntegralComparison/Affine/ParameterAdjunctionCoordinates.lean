@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.ParameterAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ParameterAdjunction
 
 /-! # Parameter Adjunction Coordinates -/
 

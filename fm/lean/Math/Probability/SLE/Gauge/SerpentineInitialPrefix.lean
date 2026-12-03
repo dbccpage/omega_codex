@@ -1,6 +1,6 @@
-import probability.sle.geometry.FirstHeightSupport
-import probability.sle.gauge.RibbonGoodPrefix
-import probability.sle.gauge.SerpentineExperimentGeometry
+import Probability.SLE.Geometry.FirstHeightSupport
+import Probability.SLE.Gauge.RibbonGoodPrefix
+import Probability.SLE.Gauge.SerpentineExperimentGeometry
 
 namespace OAI
 

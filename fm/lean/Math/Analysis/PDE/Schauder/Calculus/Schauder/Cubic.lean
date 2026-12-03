@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.DifferenceEstimate
-import analysis.pde.schauder.calculus.schauder.DifferenceLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceEstimate
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceLimit
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 
 /-! A genuine C²,α-to-C³ upgrade for C¹,α elliptic data. -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.TopCone
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalProjection
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCechEdge
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.TopCone
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalProjection
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCechEdge
 
 /-! # Ordinary Ordered Edge -/
 

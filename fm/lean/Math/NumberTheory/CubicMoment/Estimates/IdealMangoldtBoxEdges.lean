@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealMangoldtTail
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtTail
 
 namespace OAI
 

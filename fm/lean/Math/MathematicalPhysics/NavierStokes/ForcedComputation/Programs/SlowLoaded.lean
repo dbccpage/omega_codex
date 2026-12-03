@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.LoadedMachine
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowBundle
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LoadedMachine
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowBundle
 
 namespace OAI
 

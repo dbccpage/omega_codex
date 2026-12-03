@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.ActualPhaseReflection
+import Analysis.CircleDomains.Reflection.ActualPhaseReflection
 
 namespace OAI
 

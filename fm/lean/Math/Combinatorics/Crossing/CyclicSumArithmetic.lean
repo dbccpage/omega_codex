@@ -1,4 +1,4 @@
-import combinatorics.crossing.FourCycles
+import Combinatorics.Crossing.FourCycles
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BilateralBlockEstimates
-import analysis.kadison_kastler.BilateralTranslateInverse
+import Analysis.KadisonKastler.BilateralBlockEstimates
+import Analysis.KadisonKastler.BilateralTranslateInverse
 
 namespace OAI
 

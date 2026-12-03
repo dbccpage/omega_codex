@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientResidueAdjunction
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientResidueConcentration
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientPurity
-import number_theory.padic_hodge.integral_comparison.principal.IntrinsicDualCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientResidueAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientResidueConcentration
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientPurity
+import NumberTheory.PadicHodge.IntegralComparison.Principal.IntrinsicDualCoordinates
 
 /-! # Coefficient Residue Dimension Data -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.GatedMeanCollar
+import Analysis.CircleDomains.Topology.GatedMeanCollar
 
 namespace OAI
 

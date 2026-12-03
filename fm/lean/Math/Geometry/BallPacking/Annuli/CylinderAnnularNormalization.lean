@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.AnnularCurvaturePrimitive
+import Geometry.BallPacking.Annuli.AnnularCurvaturePrimitive
 
 namespace OAI
 

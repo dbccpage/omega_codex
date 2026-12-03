@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexHierarchyEntropy
-import linear_algebra.matrix_multiplication.entropy.ComplexConditionalTypeCounting
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexHierarchyEntropy
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexConditionalTypeCounting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideRowBoards
-import hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProbeFixedWideRowBoards
+import Hierarchy.ProbeFixedCatalystBirth
 
 namespace OAI
 /-! # Real packed chain births on the original wide route and its chronological inner states -/

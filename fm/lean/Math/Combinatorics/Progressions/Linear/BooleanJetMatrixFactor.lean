@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.BoundedArrayPolynomial
+import Combinatorics.Progressions.Polynomial.BoundedArrayPolynomial
 
 namespace OAI
 

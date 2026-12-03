@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineSampleAlphabet
+import Combinatorics.Progressions.Lattices.AffineSampleAlphabet
 
 namespace OAI
 

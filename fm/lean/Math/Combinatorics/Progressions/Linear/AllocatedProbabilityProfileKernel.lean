@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.AllocatedErrorStandardFourier
-import combinatorics.progressions.geometry.AllocatedAmbientSiteCoordinates
-import combinatorics.progressions.probability.AllocatedProbabilityMajorantMass
+import Combinatorics.Progressions.Fourier.AllocatedErrorStandardFourier
+import Combinatorics.Progressions.Geometry.AllocatedAmbientSiteCoordinates
+import Combinatorics.Progressions.Probability.AllocatedProbabilityMajorantMass
 
 namespace OAI
 

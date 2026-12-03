@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.ClosedProfiles
+import MathematicalPhysics.BFSS.ClosedProfiles
 
 namespace OAI
 

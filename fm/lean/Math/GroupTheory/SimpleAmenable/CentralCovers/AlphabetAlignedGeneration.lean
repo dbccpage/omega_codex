@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.AlignedPolygonGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.AlignedPolygonGeneration
 
 namespace OAI
 

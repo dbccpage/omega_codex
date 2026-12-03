@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalCalendarCheckedOperation
-import computability.border_vnp.DiagonalCalendarSuppliedAtRoutes
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarCheckedOperation
+import Computability.BorderVNP.DiagonalCalendarSuppliedAtRoutes
 
 /-! # Native sources for the original report family -/
 

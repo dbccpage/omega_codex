@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineExpanderTableProgram
+import Combinatorics.IndependentSets.Machines.MachineExpanderTableProgram
 
 namespace OAI
 

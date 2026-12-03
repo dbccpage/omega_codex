@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ScalarTowerSubspace
-import number_theory.padic_hodge.geometric_comparison.EquivOperatorTransport
+import NumberTheory.PadicHodge.GeometricComparison.ScalarTowerSubspace
+import NumberTheory.PadicHodge.GeometricComparison.EquivOperatorTransport
 
 /-! # Scalar Tower -/
 

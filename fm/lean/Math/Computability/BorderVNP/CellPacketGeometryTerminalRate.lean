@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryTerminalFeeds
-import computability.border_vnp.PackedFinalTieCost
+import Computability.BorderVNP.CellPacketGeometryTerminalFeeds
+import Computability.BorderVNP.PackedFinalTieCost
 
 /-! # Charging the concrete retained-history feeds and physical site lookup -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RealBandPaidThreshold
-import analysis.circle_domains.topology.CompactBandNeighborhood
+import Analysis.CircleDomains.Selection.RealBandPaidThreshold
+import Analysis.CircleDomains.Topology.CompactBandNeighborhood
 
 namespace OAI
 

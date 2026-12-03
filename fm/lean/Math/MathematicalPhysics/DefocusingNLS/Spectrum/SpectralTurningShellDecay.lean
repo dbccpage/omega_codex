@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningComparison
-import mathematical_physics.defocusing_nls.spectrum.SpectralForbiddenDecay
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleNormPositive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForbiddenDecay
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleNormPositive
 
 namespace OAI
 

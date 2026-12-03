@@ -1,5 +1,5 @@
-import probability.signed_sweeps.WordSpectral
-import probability.signed_sweeps.PairWordTypes
+import Probability.SignedSweeps.WordSpectral
+import Probability.SignedSweeps.PairWordTypes
 
 namespace OAI
 

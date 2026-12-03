@@ -1,6 +1,6 @@
-import computability.border_vnp.CellGadgetRowCost
-import computability.border_vnp.CellSubtotalInputs
-import computability.border_vnp.CellLocalSweepFields
+import Computability.BorderVNP.CellGadgetRowCost
+import Computability.BorderVNP.CellSubtotalInputs
+import Computability.BorderVNP.CellLocalSweepFields
 
 /-! # Physical fields for one original indexed gadget subtotal -/
 

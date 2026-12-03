@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingFourierSupported
-import number_theory.ostmann.arithmetic.MovingFourierBudget
-import number_theory.ostmann.arithmetic.MovingSpectatorProduct
+import NumberTheory.Ostmann.Arithmetic.MovingFourierSupported
+import NumberTheory.Ostmann.Arithmetic.MovingFourierBudget
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorProduct
 
 namespace OAI
 

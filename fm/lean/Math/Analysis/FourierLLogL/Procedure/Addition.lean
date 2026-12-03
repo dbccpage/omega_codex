@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.procedure.Deficit
-import analysis.fourier_l_log_l.thermal.Posterior
+import Analysis.FourierLLogL.Procedure.Deficit
+import Analysis.FourierLLogL.Thermal.Posterior
 /-! # Cost of revealing the new main observation -/
 
 open Function Set Filter

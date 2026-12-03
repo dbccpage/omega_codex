@@ -1,4 +1,4 @@
-import geometry.hirsch.RedSlacks
+import Geometry.Hirsch.RedSlacks
 
 noncomputable section
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.CMCSecantSymbol
+import Geometry.CubicTorus.Profiles.CMCSecantSymbol
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeLeafSetupTable
-import computability.vpvnp.PairVertexSiteSegments
+import Computability.VPVNP.PairNativeLeafSetupTable
+import Computability.VPVNP.PairVertexSiteSegments
 
 /-! # Installing the combined geometry and cache in the terminal vertex image
 

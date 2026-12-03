@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeCellActualErrorBudgetPrime
-import number_theory.ostmann.conclusion.Scales
+import NumberTheory.Ostmann.Arithmetic.PrimeCellActualErrorBudgetPrime
+import NumberTheory.Ostmann.Conclusion.Scales
 
 namespace OAI
 

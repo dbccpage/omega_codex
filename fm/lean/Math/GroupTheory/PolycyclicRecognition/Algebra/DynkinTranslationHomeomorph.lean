@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DynkinFiniteDifference
-import group_theory.polycyclic_recognition.geometry.NormedLiePolynomial
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinFiniteDifference
+import GroupTheory.PolycyclicRecognition.Geometry.NormedLiePolynomial
 
 namespace OAI
 

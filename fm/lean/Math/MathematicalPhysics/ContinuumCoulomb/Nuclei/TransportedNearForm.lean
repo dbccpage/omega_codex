@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ScaledNuclearNear
-import mathematical_physics.continuum_coulomb.nuclei.TransportedNodes
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ScaledNuclearNear
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedNodes
 
 namespace OAI
 

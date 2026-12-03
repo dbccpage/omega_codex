@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.CalculusPacketPushback
-import analysis.fourier.wave_packets.dirichlet.Closed
+import Analysis.Fourier.WavePackets.CalculusPacketPushback
+import Analysis.Fourier.WavePackets.Dirichlet.Closed
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

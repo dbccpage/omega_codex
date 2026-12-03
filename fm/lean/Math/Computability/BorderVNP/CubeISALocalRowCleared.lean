@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowSetup
+import Computability.BorderVNP.CubeISALocalRowSetup
 
 /-! # Preserving the actual descriptor while clearing a local declaration row -/
 

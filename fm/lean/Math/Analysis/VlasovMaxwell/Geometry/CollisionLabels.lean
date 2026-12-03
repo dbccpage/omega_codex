@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ReceiverRadialDomain
+import Analysis.VlasovMaxwell.Retarded.ReceiverRadialDomain
 
 namespace OAI
 

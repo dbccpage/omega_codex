@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.PositiveTests
+import MeasureTheory.Falconer.Shells.PositiveTests
 
 namespace OAI
 

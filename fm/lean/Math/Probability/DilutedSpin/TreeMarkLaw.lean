@@ -1,5 +1,5 @@
-import probability.diluted_spin.AnchorExtension
-import probability.diluted_spin.HistoryGeometry
+import Probability.DilutedSpin.AnchorExtension
+import Probability.DilutedSpin.HistoryGeometry
 
 namespace OAI
 

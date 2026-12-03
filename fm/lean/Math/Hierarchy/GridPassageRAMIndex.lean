@@ -1,4 +1,4 @@
-import hierarchy.GridPassageRAMDecode
+import Hierarchy.GridPassageRAMDecode
 
 namespace OAI
 /-! # The row-major candidate index of the first-passage machine -/

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCoreFreeIntegral
-import mathematical_physics.defocusing_nls.profile.RadialBoundaryMonotonicity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoreFreeIntegral
+import MathematicalPhysics.DefocusingNLS.Profile.RadialBoundaryMonotonicity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.AllSamplingMachine
-import combinatorics.contingency_tables.transport.FiniteCorrectionLaw
+import Combinatorics.ContingencyTables.Sampling.AllSamplingMachine
+import Combinatorics.ContingencyTables.Transport.FiniteCorrectionLaw
 
 namespace OAI
 

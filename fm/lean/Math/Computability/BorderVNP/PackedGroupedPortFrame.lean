@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedNamedPortHeaders
-import computability.border_vnp.PackedHistorySeedPlan
-import computability.border_vnp.PackedFrozenHistoryCapacity
+import Computability.BorderVNP.PackedNamedPortHeaders
+import Computability.BorderVNP.PackedHistorySeedPlan
+import Computability.BorderVNP.PackedFrozenHistoryCapacity
 
 /-! # The literal bit frame of the grouped exterior-port header
 

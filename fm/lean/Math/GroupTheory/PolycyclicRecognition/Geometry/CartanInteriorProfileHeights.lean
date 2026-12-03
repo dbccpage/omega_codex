@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanCompactSupportSlack
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCompactSupportSlack
 
 namespace OAI
 

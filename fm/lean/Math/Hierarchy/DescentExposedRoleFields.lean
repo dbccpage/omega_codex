@@ -1,5 +1,5 @@
-import hierarchy.DescentSliceFields
-import hierarchy.DescentBundleExpose
+import Hierarchy.DescentSliceFields
+import Hierarchy.DescentBundleExpose
 
 namespace OAI
 /-! # Fields and arity of a scalar recipe exposed as whole words -/

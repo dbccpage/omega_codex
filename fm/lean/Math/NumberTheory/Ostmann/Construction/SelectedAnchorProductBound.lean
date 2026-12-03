@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentSupportedFamilyEnergy
-import number_theory.ostmann.construction.FullAtomProductBounds
-import number_theory.ostmann.construction.SelectedAnchorHarmonicBudget
+import NumberTheory.Ostmann.Construction.ConstituentSupportedFamilyEnergy
+import NumberTheory.Ostmann.Construction.FullAtomProductBounds
+import NumberTheory.Ostmann.Construction.SelectedAnchorHarmonicBudget
 
 namespace OAI
 

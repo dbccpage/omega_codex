@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.BaseGenerated
-import number_theory.padic_hodge.geometric_comparison.crystalline.AmbientFaithful
+import NumberTheory.PadicHodge.GeometricComparison.BaseGenerated
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.AmbientFaithful
 
 /-! # Open Factor -/
 

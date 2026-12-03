@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.CompactProbabilityDensity
-import group_theory.polycyclic_recognition.geometry.CompactFlowNeighborhood
-import group_theory.polycyclic_recognition.algebra.OccupationDomination
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProbabilityDensity
+import GroupTheory.PolycyclicRecognition.Geometry.CompactFlowNeighborhood
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationDomination
 
 namespace OAI
 

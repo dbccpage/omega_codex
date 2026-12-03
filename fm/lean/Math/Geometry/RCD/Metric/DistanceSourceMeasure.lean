@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DistanceLaplacianInput
-import geometry.rcd.metric.InwardLocality
+import Geometry.RCD.Sobolev.DistanceLaplacianInput
+import Geometry.RCD.Metric.InwardLocality
 
 namespace OAI
 

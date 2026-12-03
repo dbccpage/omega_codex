@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FixedGaugeHeatRegular
-import geometry.rcd.heat.CompactScaledLogBound
+import Geometry.RCD.Coordinates.FixedGaugeHeatRegular
+import Geometry.RCD.Heat.CompactScaledLogBound
 
 namespace OAI
 

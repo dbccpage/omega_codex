@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorRecordsShrinkGreedyLayout
-import computability.vpvnp.CompressorGreedyRelocated
-import computability.vpvnp.CompressorRecordsShrinkTagColumn
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorRecordsShrinkGreedyLayout
+import Computability.VPVNP.CompressorGreedyRelocated
+import Computability.VPVNP.CompressorRecordsShrinkTagColumn
 
 /-!
 # Planning the ordered greedy scans for a shrinking level

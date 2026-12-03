@@ -1,4 +1,4 @@
-import computability.integer_multiplication.TMModel
+import Computability.IntegerMultiplication.TMModel
 import Mathlib.Data.Nat.Log
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

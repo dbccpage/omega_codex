@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceDisintegrationDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceDisintegrationDefs
 
 namespace OAI
 

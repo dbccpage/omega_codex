@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.AutomorphyBundleMetric
+import RepresentationTheory.Theta.Geometric.AutomorphyBundleMetric
 
 /-! # Automorphy Frame Derivative -/
 

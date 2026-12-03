@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.PairGeometry
+import Combinatorics.PlanarL1.PairGeometry
 
 namespace OAI
 

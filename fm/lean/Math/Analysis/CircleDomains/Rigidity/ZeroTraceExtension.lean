@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.SignedTraceTruncationWeak
+import Analysis.CircleDomains.Rigidity.SignedTraceTruncationWeak
 
 namespace OAI
 

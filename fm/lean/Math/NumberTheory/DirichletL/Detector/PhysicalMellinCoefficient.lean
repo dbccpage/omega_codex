@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PhysicalCoefficientScaling
-import number_theory.dirichlet_l.detector.MellinPowers
+import NumberTheory.DirichletL.Detector.PhysicalCoefficientScaling
+import NumberTheory.DirichletL.Detector.MellinPowers
 
 namespace OAI
 

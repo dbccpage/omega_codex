@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.IntrinsicIwasawaQRCoordinates
-import number_theory.arithmetic_groups.lattices.AdjacentWeightBounds
-import number_theory.arithmetic_groups.lattices.BoundedUnipotentCoordinates
-import number_theory.arithmetic_groups.lattices.IntrinsicSiegelFiniteVolume
+import NumberTheory.ArithmeticGroups.Lattices.IntrinsicIwasawaQRCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.AdjacentWeightBounds
+import NumberTheory.ArithmeticGroups.Lattices.BoundedUnipotentCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.IntrinsicSiegelFiniteVolume
 
 /-! # QR Chamber Finite Volume -/
 

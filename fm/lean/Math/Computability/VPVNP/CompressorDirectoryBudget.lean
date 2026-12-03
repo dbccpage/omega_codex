@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorPhaseVisits
-import computability.vpvnp.CompressorRecordsOnline
-import computability.vpvnp.CompressorRecordsDirectoryCursor
-import computability.vpvnp.CursorBranchCommunication
+import Computability.VPVNP.CompressorPhaseVisits
+import Computability.VPVNP.CompressorRecordsOnline
+import Computability.VPVNP.CompressorRecordsDirectoryCursor
+import Computability.VPVNP.CursorBranchCommunication
 
 /-!
 # Uniform cost of the selected branch's linked descriptor scans

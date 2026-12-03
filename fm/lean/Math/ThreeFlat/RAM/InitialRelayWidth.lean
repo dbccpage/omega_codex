@@ -1,4 +1,4 @@
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Constant width bootstrap for every physical edge of the initial cursor

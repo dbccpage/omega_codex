@@ -1,6 +1,6 @@
-import hierarchy.DescentColonyScanLeaves
-import hierarchy.DescentColonyLayout
-import hierarchy.DescentResidueMultiplication
+import Hierarchy.DescentColonyScanLeaves
+import Hierarchy.DescentColonyLayout
+import Hierarchy.DescentResidueMultiplication
 
 namespace OAI
 /-! # Computing the fixed-modulus score from finite marked site arrays -/

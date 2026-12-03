@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGlobalExpansion
+import Computability.BorderVNP.CubeGlobalExpansion
 
 /-! # The scalar field sum of all genuine cube packet assignments
 

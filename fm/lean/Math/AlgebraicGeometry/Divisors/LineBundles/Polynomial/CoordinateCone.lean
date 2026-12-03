@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.HomogeneousRees
-import algebraic_geometry.divisors.line_bundles.normal.ConeSymmetric
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.HomogeneousRees
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeSymmetric
 
 /-! # Coordinate Cone -/
 

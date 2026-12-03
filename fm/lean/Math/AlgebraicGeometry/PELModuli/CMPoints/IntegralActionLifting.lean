@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.Actions
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.Actions
 
 /-! # Integral Action Lifting -/
 

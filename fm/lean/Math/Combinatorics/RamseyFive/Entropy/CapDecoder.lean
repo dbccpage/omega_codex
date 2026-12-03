@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.FreshValidation
+import Combinatorics.RamseyFive.Decoding.FreshValidation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The exact integer quantum used in the terminal population reserve -/

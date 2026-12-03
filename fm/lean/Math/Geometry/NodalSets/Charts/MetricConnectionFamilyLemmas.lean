@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.PositiveMetric
+import Geometry.NodalSets.Charts.PositiveMetric
 
 namespace OAI
 

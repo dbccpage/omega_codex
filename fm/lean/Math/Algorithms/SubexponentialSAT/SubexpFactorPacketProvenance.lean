@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFactorPacketData
-import algorithms.subexponential_sat.SubexpBlueprintExecution
-import algorithms.subexponential_sat.SubexpMomentSourceSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFactorPacketData
+import Algorithms.SubexponentialSAT.SubexpBlueprintExecution
+import Algorithms.SubexponentialSAT.SubexpMomentSourceSemantics
 
 namespace OAI.Algorithms
 

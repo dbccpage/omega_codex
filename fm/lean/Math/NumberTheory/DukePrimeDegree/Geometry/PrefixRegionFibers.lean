@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PrefixExchangeMeasures
-import number_theory.duke_prime_degree.geometry.ConjugationRestrictions
+import NumberTheory.DukePrimeDegree.Geometry.PrefixExchangeMeasures
+import NumberTheory.DukePrimeDegree.Geometry.ConjugationRestrictions
 
 namespace OAI
 

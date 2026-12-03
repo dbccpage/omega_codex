@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.OffWitnessMoment
-import number_theory.ostmann.quadratic.QuadraticArrayApproximation
+import NumberTheory.Ostmann.QuadraticCenter.OffWitnessMoment
+import NumberTheory.Ostmann.Quadratic.QuadraticArrayApproximation
 
 namespace OAI
 

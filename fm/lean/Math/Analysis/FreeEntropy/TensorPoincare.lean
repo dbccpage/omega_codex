@@ -1,4 +1,4 @@
-import analysis.free_entropy.OrthogonalExpansion
+import Analysis.FreeEntropy.OrthogonalExpansion
 
 namespace OAI
 

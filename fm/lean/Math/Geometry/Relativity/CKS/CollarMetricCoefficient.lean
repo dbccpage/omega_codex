@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarAngularWeighted
-import geometry.relativity.cks.CovariantHeat
+import Geometry.Relativity.CKS.CollarAngularWeighted
+import Geometry.Relativity.CKS.CovariantHeat
 
 namespace OAI
 

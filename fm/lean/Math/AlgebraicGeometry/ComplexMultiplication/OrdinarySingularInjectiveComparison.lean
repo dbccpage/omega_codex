@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OpenGlobalSingularNormalization
-import algebraic_geometry.complex_multiplication.SupportedInjectiveGlobalSquare
+import AlgebraicGeometry.ComplexMultiplication.OpenGlobalSingularNormalization
+import AlgebraicGeometry.ComplexMultiplication.SupportedInjectiveGlobalSquare
 
 /-! # Ordinary Singular Injective Comparison -/
 

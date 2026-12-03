@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCutCircuit
-import computability.border_vnp.ShortenStaticRowsOccupancy
+import Computability.BorderVNP.PackedCutCircuit
+import Computability.BorderVNP.ShortenStaticRowsOccupancy
 
 /-!
 # Boolean serializer for the old-band rectangles

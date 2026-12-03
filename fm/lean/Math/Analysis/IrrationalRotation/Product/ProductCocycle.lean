@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ProductCocycle
-import analysis.irrational_rotation.rotation.FiniteSupportCocycle
-import analysis.irrational_rotation.analysis.InvariantConullCore
-import analysis.irrational_rotation.product.ProductSupport
+import Analysis.IrrationalRotation.Model.ProductCocycle
+import Analysis.IrrationalRotation.Rotation.FiniteSupportCocycle
+import Analysis.IrrationalRotation.Analysis.InvariantConullCore
+import Analysis.IrrationalRotation.Product.ProductSupport
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

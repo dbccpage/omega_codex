@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.IndependentReturnScale
-import combinatorics.progressions.fourier.UnbalancedBohrShape
+import Combinatorics.Progressions.Estimates.IndependentReturnScale
+import Combinatorics.Progressions.Fourier.UnbalancedBohrShape
 
 namespace OAI
 

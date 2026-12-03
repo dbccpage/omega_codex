@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideCalendarAssemblyCore
+import Hierarchy.TaggedWideCalendarAssemblyCore
 
 namespace OAI
 /-! # Actual rejection flags annihilate the assembled terminal tensor -/

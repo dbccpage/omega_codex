@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.App
-import algebraic_geometry.formal_geometry.completion.pro_etale.SingleCover
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.App
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.SingleCover
 
 /-! # Integer Generator -/
 

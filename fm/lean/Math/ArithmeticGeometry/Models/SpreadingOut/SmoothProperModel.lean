@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.spreading_out.IntegralProperCover
-import arithmetic_geometry.models.spreading_out.ProperCoproducts
-import arithmetic_geometry.models.spreading_out.SmoothComponents
+import ArithmeticGeometry.Models.SpreadingOut.IntegralProperCover
+import ArithmeticGeometry.Models.SpreadingOut.ProperCoproducts
+import ArithmeticGeometry.Models.SpreadingOut.SmoothComponents
 
 /-! # Smooth Proper Model -/
 

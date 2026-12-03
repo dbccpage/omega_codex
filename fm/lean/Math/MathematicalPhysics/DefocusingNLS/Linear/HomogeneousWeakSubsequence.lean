@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousYSpace
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYSpace
 import Mathlib.Analysis.Normed.Module.WeakDual
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.MeasureTheory.Measure.SeparableMeasure

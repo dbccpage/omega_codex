@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.FiberPullbackComposition
-import algebraic_geometry.picard.poincare_bundle.bilinear.PullbackComposition
-import algebraic_geometry.picard.poincare_bundle.bilinear.TransportComposition
+import AlgebraicGeometry.Picard.PoincareBundle.FiberPullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.PullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.TransportComposition
 
 /-! # Fiber Bilinear Composition -/
 

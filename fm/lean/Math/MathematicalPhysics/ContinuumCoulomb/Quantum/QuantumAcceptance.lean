@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGates
-import mathematical_physics.continuum_coulomb.many_body.FockBlocks
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGates
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockBlocks
 
 namespace OAI
 

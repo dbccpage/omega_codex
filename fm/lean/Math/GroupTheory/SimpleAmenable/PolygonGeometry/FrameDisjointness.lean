@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.SectorControl
-import group_theory.simple_amenable.homology.FinitePrimitiveResolution
-import group_theory.simple_amenable.central_covers.FrameActions
+import GroupTheory.SimpleAmenable.PolygonGeometry.SectorControl
+import GroupTheory.SimpleAmenable.Homology.FinitePrimitiveResolution
+import GroupTheory.SimpleAmenable.CentralCovers.FrameActions
 
 namespace OAI
 

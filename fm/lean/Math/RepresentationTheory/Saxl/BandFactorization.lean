@@ -1,4 +1,4 @@
-import representation_theory.saxl.PositionSplit
+import RepresentationTheory.Saxl.PositionSplit
 
 namespace OAI
 

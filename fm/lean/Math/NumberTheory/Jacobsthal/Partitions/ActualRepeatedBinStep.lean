@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.FrozenSuffixData
-import number_theory.jacobsthal.paths.MovingStopBandParameters
+import NumberTheory.Jacobsthal.Estimates.FrozenSuffixData
+import NumberTheory.Jacobsthal.Paths.MovingStopBandParameters
 
 namespace OAI
 

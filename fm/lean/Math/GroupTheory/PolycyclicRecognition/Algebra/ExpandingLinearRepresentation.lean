@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteTypeExpandingEmbedding
-import group_theory.polycyclic_recognition.algebra.TorsionSpectrumFiniteTrace
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteTypeExpandingEmbedding
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionSpectrumFiniteTrace
 
 namespace OAI
 

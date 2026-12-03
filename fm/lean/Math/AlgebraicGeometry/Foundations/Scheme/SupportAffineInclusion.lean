@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.SupportAffineQuotient
+import AlgebraicGeometry.Foundations.Scheme.SupportAffineQuotient
 
 /-! # Support Affine Inclusion -/
 

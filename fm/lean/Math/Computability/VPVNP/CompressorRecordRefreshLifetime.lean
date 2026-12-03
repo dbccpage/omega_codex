@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRefreshBuild
+import Computability.VPVNP.CompressorRecordRefreshBuild
 
 /-!
 # Retaining an earlier refresh level for the history traversal

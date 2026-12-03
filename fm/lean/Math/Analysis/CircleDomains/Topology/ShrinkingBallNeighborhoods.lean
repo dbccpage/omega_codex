@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ClosedRelationNeighborhood
+import Analysis.CircleDomains.Topology.ClosedRelationNeighborhood
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 

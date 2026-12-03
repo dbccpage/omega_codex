@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.Padic
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.AwayPELLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.Padic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.AwayPELLevel
 
 /-! # Away Padic -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.FrameChern
-import algebraic_geometry.divisor_class.chern.LogGauge
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FrameChern
+import AlgebraicGeometry.DivisorClass.Chern.LogGauge
 
 /-! # Frame Trivial -/
 

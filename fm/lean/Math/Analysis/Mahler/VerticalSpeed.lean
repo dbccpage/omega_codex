@@ -1,4 +1,4 @@
-import analysis.mahler.RadialBridge
+import Analysis.Mahler.RadialBridge
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Calculus.ImplicitFunction.Bivariate
 

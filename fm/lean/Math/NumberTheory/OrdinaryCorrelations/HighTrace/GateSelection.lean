@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.TwoBlockRerooting
-import number_theory.ordinary_correlations.high_trace.BlockActiveCapacity
-import number_theory.ordinary_correlations.high_trace.DisconnectedWitness
-import number_theory.ordinary_correlations.high_trace.BlockGateExists
+import NumberTheory.OrdinaryCorrelations.HighTrace.TwoBlockRerooting
+import NumberTheory.OrdinaryCorrelations.HighTrace.BlockActiveCapacity
+import NumberTheory.OrdinaryCorrelations.HighTrace.DisconnectedWitness
+import NumberTheory.OrdinaryCorrelations.HighTrace.BlockGateExists
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.nodal_length.Subdivision
+import Analysis.NodalLength.Subdivision
 
 namespace OAI
 

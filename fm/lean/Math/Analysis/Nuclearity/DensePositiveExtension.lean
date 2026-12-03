@@ -1,4 +1,4 @@
-import analysis.nuclearity.CommutingCPGram
+import Analysis.Nuclearity.CommutingCPGram
 
 namespace OAI
 

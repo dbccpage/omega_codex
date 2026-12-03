@@ -1,6 +1,6 @@
-import geometry.projection_volume.BallBrightness
-import geometry.projection_volume.SupportLimit
-import geometry.projection_volume.InnerSequence
+import Geometry.ProjectionVolume.BallBrightness
+import Geometry.ProjectionVolume.SupportLimit
+import Geometry.ProjectionVolume.InnerSequence
 
 namespace OAI
 

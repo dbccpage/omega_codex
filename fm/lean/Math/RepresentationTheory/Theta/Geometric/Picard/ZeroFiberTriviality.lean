@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.MonoResidueFields
-import representation_theory.theta.geometric.picard.ZeroSchemeLocalEquations
-import algebraic_geometry.formal_geometry.completion.rigidified.RelativeZeroTriviality
+import RepresentationTheory.Theta.Geometric.MonoResidueFields
+import RepresentationTheory.Theta.Geometric.Picard.ZeroSchemeLocalEquations
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.RelativeZeroTriviality
 
 /-! # Zero Fiber Triviality -/
 

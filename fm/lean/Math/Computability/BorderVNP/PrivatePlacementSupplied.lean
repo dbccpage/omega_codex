@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDataSlabs
-import computability.border_vnp.PackedCellAddresses
+import Computability.BorderVNP.TransmissionDataSlabs
+import Computability.BorderVNP.PackedCellAddresses
 
 /-! # The supplied prefix in the actual packed network's cell-bank addresses -/
 

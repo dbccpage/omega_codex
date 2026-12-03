@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RotatedLocalizedPayment
-import analysis.circle_domains.modulus.LocalizedGeometricPayment
+import Analysis.CircleDomains.Modulus.RotatedLocalizedPayment
+import Analysis.CircleDomains.Modulus.LocalizedGeometricPayment
 
 namespace OAI
 

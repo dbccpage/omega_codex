@@ -1,4 +1,4 @@
-import probability.first_passage.WitnessEntropy
+import Probability.FirstPassage.WitnessEntropy
 
 namespace OAI
 

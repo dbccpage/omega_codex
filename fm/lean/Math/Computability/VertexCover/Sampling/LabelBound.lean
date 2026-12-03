@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.sampling.TraceLaw
-import computability.vertex_cover.sampling.Rectangle
+import Computability.VertexCover.Sampling.TraceLaw
+import Computability.VertexCover.Sampling.Rectangle
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.RestrictedPrimeLayer
-import number_theory.totient_asymptotic.OmegaPrimeMass
-import number_theory.totient_asymptotic.OmegaFailureReduction
+import NumberTheory.TotientAsymptotic.RestrictedPrimeLayer
+import NumberTheory.TotientAsymptotic.OmegaPrimeMass
+import NumberTheory.TotientAsymptotic.OmegaFailureReduction
 
 namespace OAI
 

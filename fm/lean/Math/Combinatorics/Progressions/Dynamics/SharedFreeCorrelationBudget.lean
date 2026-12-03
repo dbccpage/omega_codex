@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SharedFreeFrozenComparison
-import combinatorics.progressions.estimates.SharedFreeLowerFactorization
+import Combinatorics.Progressions.Estimates.SharedFreeFrozenComparison
+import Combinatorics.Progressions.Estimates.SharedFreeLowerFactorization
 
 namespace OAI
 

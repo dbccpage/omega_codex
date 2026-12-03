@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.AnalyticInverseImage
+import AlgebraicGeometry.ComplexMultiplication.Reference.AnalyticInverseImage
 
 /-! # Hypercohomology Pullback -/
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.SpectralEigenvector
-import combinatorics.polynomial_vacuum.cylinder.Resolvent
+import Combinatorics.PolynomialVacuum.Algebra.SpectralEigenvector
+import Combinatorics.PolynomialVacuum.Cylinder.Resolvent
 
 namespace OAI
 

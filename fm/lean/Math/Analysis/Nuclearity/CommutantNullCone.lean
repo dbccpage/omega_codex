@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.ConjugateCoefficientTest
-import analysis.nuclearity.CommutantTensorWitness
-import analysis.pure_infiniteness.SelfAdjointCoefficientCone
+import Analysis.PureInfiniteness.ConjugateCoefficientTest
+import Analysis.Nuclearity.CommutantTensorWitness
+import Analysis.PureInfiniteness.SelfAdjointCoefficientCone
 
 namespace OAI
 

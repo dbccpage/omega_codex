@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveExponentIterationInitial
+import NumberTheory.Ostmann.QuadraticSieveExponentIterationInitial
 
 namespace OAI
 

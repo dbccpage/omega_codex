@@ -7,8 +7,8 @@ import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.bin_packing.games.Reindexing
-import computability.bin_packing.pcp.BinaryFormula
+import Computability.BinPacking.Games.Reindexing
+import Computability.BinPacking.PCP.BinaryFormula
 
 namespace OAI
 

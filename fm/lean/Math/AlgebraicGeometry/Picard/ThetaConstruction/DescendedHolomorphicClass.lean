@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.PointClass
-import algebraic_geometry.picard.theta_construction.DualHolomorphicInjection
-import algebraic_geometry.picard.theta_construction.IntegralDualIsogenyKernel
+import AlgebraicGeometry.Picard.ThetaConstruction.PointClass
+import AlgebraicGeometry.Picard.ThetaConstruction.DualHolomorphicInjection
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualIsogenyKernel
 
 /-! # Descended Holomorphic Class -/
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedActorPanelFromVenue
-import hierarchy.DescentOriginalHeaderOnPublic
-import hierarchy.DescentIndexedRootState
-import hierarchy.DescentReindexedIssuedBook
-import hierarchy.DescentNamedMatrixPacketRoom
+import Hierarchy.DescentNamedActorPanelFromVenue
+import Hierarchy.DescentOriginalHeaderOnPublic
+import Hierarchy.DescentIndexedRootState
+import Hierarchy.DescentReindexedIssuedBook
+import Hierarchy.DescentNamedMatrixPacketRoom
 
 namespace OAI
 /-! # The original root header from the named date's measured native memory -/

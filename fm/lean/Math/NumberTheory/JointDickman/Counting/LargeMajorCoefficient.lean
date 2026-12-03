@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.MajorCoefficientBound
-import number_theory.joint_dickman.arithmetic.TotientLogBound
-import number_theory.joint_dickman.arithmetic.SmoothCoefficientMinorArc
+import NumberTheory.JointDickman.Counting.MajorCoefficientBound
+import NumberTheory.JointDickman.Arithmetic.TotientLogBound
+import NumberTheory.JointDickman.Arithmetic.SmoothCoefficientMinorArc
 
 namespace OAI
 

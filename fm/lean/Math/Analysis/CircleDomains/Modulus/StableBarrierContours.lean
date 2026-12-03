@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.SmallImageDustContours
-import analysis.circle_domains.modulus.SavedBarrierMargins
+import Analysis.CircleDomains.Transfer.SmallImageDustContours
+import Analysis.CircleDomains.Modulus.SavedBarrierMargins
 
 namespace OAI
 

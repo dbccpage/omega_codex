@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.moser.ManifoldExteriorNaturality
-import geometry.ball_packing.circle_action.CircleRelativeOneForm
+import Geometry.BallPacking.Moser.ManifoldExteriorNaturality
+import Geometry.BallPacking.CircleAction.CircleRelativeOneForm
 
 namespace OAI
 

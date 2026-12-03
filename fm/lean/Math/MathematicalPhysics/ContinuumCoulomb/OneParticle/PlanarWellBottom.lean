@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarModeEnergy
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarModeEnergy
 
 namespace OAI
 

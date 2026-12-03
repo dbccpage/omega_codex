@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NumericDomain
-import computability.degree_rigidity.constructibility.SeedBoundStageSyntax
+import Computability.DegreeRigidity.OrdinalCodes.NumericDomain
+import Computability.DegreeRigidity.Constructibility.SeedBoundStageSyntax
 
 namespace OAI
 

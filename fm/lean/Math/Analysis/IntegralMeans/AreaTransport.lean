@@ -1,4 +1,4 @@
-import analysis.integral_means.BorelPairing
+import Analysis.IntegralMeans.BorelPairing
 
 namespace OAI
 

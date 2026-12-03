@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PolygonTarget
-import geometry.hyperbolic_groups.WordPicture
+import Geometry.HyperbolicGroups.PolygonTarget
+import Geometry.HyperbolicGroups.WordPicture
 
 namespace OAI
 

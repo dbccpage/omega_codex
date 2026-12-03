@@ -1,4 +1,4 @@
-import geometry.complex_bundle.Incidence
+import Geometry.ComplexBundle.Incidence
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import Mathlib.Topology.MetricSpace.HausdorffDimension

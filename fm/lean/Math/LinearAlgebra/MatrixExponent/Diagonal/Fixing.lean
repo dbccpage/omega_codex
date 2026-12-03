@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.diagonal.Physical
+import LinearAlgebra.MatrixExponent.Diagonal.Physical
 
 /-!
 # Reconnecting processor inputs

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalBasisInput
-import algorithms.subexponential_sat.subexp.GlobalBasisDescriptors
-import algorithms.subexponential_sat.subexp.TypeByteIndex
-import algorithms.subexponential_sat.subexp.PackingMetadata
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisInput
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisDescriptors
+import Algorithms.SubexponentialSAT.Subexp.TypeByteIndex
+import Algorithms.SubexponentialSAT.Subexp.PackingMetadata
 
 namespace OAI.Algorithms
 

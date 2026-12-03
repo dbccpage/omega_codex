@@ -1,5 +1,5 @@
-import three_flat.ram.TickAgeSpace
-import three_flat.diagonal.TraceVolumePins
+import ThreeFlat.RAM.TickAgeSpace
+import ThreeFlat.Diagonal.TraceVolumePins
 
 namespace OAI
 /-! # Scratch and coefficient-table capacity at every sufficiently large age -/

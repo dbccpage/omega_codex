@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConstructedCoreTraceSymmetry
-import analysis.kadison_kastler.CoreFrequencyFinite
+import Analysis.KadisonKastler.ConstructedCoreTraceSymmetry
+import Analysis.KadisonKastler.CoreFrequencyFinite
 
 namespace OAI
 

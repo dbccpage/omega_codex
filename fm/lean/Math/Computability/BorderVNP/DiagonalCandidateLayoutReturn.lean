@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # Reading a returned native site at an equal calibrated cube layout -/
 

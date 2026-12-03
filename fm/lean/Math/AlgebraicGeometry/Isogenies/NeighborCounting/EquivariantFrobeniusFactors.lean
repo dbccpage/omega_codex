@@ -1,9 +1,9 @@
-import algebraic_geometry.isogenies.neighbor_counting.EquivariantFrobeniusKernel
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.MixedLineFactors
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.BlockFactors
-import algebraic_geometry.isogenies.neighbor_counting.canonical.MixedActiveKernel
-import algebraic_geometry.isogenies.neighbor_counting.EquivariantActiveInclusions
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenSourceIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.EquivariantFrobeniusKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.MixedLineFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.BlockFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.MixedActiveKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.EquivariantActiveInclusions
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenSourceIso
 
 /-! # Equivariant Frobenius Factors -/
 

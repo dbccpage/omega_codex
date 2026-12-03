@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.CollapseFiniteCompression
+import Analysis.PureInfiniteness.CollapseFiniteCompression
 
 namespace OAI
 

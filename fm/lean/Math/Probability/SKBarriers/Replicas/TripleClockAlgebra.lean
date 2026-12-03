@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.TriplePerturbation
+import Probability.SKBarriers.Replicas.TriplePerturbation
 
 namespace OAI
 

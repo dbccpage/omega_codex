@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.amplitude.Lp
+import Analysis.Fourier.SquareFunction.Amplitude.Lp
 
 open OAI.Analysis.Fourier.Wave
 

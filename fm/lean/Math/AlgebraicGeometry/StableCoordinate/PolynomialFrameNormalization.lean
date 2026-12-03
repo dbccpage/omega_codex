@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.FrameScaling
+import AlgebraicGeometry.StableCoordinate.FrameScaling
 import Mathlib.RingTheory.Polynomial.Nilpotent
 
 namespace OAI

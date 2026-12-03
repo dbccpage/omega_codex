@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialCornerEstimate
-import analysis.kadison_similarity.tracial.MatrixCornerFrames
+import Analysis.KadisonSimilarity.Tracial.TracialCornerEstimate
+import Analysis.KadisonSimilarity.Tracial.MatrixCornerFrames
 
 namespace OAI
 

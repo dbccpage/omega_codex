@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.LocalComplexWeyl
-import analysis.circle_domains.selection.PrincipalExteriorGerm
-import analysis.circle_domains.selection.ExteriorDecay
-import analysis.circle_domains.topology.HomeomorphicCoordinateRange
+import Analysis.CircleDomains.Sobolev.LocalComplexWeyl
+import Analysis.CircleDomains.Selection.PrincipalExteriorGerm
+import Analysis.CircleDomains.Selection.ExteriorDecay
+import Analysis.CircleDomains.Topology.HomeomorphicCoordinateRange
 
 namespace OAI
 

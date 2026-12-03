@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.FiniteDetection
-import algebraic_geometry.divisor_class.chern.Component
-import algebraic_geometry.cycle_class.geometric.Span
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExtensionNaturality
+import AlgebraicGeometry.DivisorClass.Chern.FiniteDetection
+import AlgebraicGeometry.DivisorClass.Chern.Component
+import AlgebraicGeometry.CycleClass.Geometric.Span
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExtensionNaturality
 
 /-! # Supported Divisor Sum -/
 

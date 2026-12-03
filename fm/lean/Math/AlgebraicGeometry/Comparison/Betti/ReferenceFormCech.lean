@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.cech.PullbackNaturality
-import algebraic_geometry.comparison.betti.module.AnalytificationCechMap
-import algebraic_geometry.comparison.betti.analytification.Term
-import algebraic_geometry.comparison.betti.affine.ExteriorAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Cech.PullbackNaturality
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationCechMap
+import AlgebraicGeometry.Comparison.Betti.Analytification.Term
+import AlgebraicGeometry.Comparison.Betti.Affine.ExteriorAcyclicity
 
 /-! # Reference Form Cech -/
 

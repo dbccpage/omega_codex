@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalPaidHeaderRAM
-import hierarchy.DescentTerminalSiteCursorPlan
-import hierarchy.DescentTerminalRowArenaPrime
-import hierarchy.DescentTerminalRowPlanNames
-import hierarchy.DescentTerminalRowFrames
+import Hierarchy.DescentTerminalPaidHeaderRAM
+import Hierarchy.DescentTerminalSiteCursorPlan
+import Hierarchy.DescentTerminalRowArenaPrime
+import Hierarchy.DescentTerminalRowPlanNames
+import Hierarchy.DescentTerminalRowFrames
 
 namespace OAI
 /-! # A fixed row-plan checkpoint to issue header incidences before the final scalar pass -/

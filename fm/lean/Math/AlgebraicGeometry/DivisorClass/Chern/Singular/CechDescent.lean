@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.singular.PrimitiveCover
-import algebraic_topology.duality.poincare.CompactSupportCohomology
+import AlgebraicGeometry.DivisorClass.Chern.Singular.PrimitiveCover
+import AlgebraicTopology.Duality.Poincare.CompactSupportCohomology
 import Mathlib.Topology.ShrinkingLemma
-import algebraic_geometry.divisor_class.chern.cech.Obj
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Obj
 
 /-! # Cech Descent -/
 

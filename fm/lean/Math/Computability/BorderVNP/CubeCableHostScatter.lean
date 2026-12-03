@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # The per-bit host scatter of a packed crossing cable -/
 

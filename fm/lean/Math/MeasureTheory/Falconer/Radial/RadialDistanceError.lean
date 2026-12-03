@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.RadialShellMass
-import measure_theory.falconer.estimates.InactivePairMass
-import measure_theory.falconer.estimates.DistanceForm
+import MeasureTheory.Falconer.Shells.RadialShellMass
+import MeasureTheory.Falconer.Estimates.InactivePairMass
+import MeasureTheory.Falconer.Estimates.DistanceForm
 
 namespace OAI
 

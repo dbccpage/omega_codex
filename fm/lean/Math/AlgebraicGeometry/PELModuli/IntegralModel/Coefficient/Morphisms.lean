@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Models
-import arithmetic_geometry.models.Descent
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Models
+import ArithmeticGeometry.Models.Descent
 
 /-! # Morphisms -/
 

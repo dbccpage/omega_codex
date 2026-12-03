@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.PaddedGroupWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.PaddedGroupWeight
 
 namespace OAI
 

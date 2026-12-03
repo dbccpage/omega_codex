@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CyclicProgressionCoordinates
+import Combinatorics.Progressions.Geometry.CyclicProgressionCoordinates
 
 namespace OAI
 

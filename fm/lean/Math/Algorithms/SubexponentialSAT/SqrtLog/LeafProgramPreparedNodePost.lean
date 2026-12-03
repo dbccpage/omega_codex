@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedNodePostTransport
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedReadyCollector
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryCostNode
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopeQueryCaps
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedNodePostTransport
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedReadyCollector
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryCostNode
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopeQueryCaps
 
 namespace OAI.Algorithms
 

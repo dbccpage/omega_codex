@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.SwallowExit
+import Probability.SLE.SwallowExit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.State
+import NumberTheory.DirichletL.Energy.State
 
 namespace OAI
 

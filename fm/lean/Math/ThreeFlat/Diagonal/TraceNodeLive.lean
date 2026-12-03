@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationArchiveFields
-import three_flat.diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.NavigationArchiveFields
+import ThreeFlat.Diagonal.ProgramDirectory
 
 namespace OAI
 /-! # Positive successor counts through the physical compressor program -/

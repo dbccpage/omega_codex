@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenReportDirectoryAllocation
-import computability.border_vnp.DiagonalLocalReportPreparation
-import computability.border_vnp.DiagonalFrozenReportScannerRoom
+import Computability.BorderVNP.DiagonalFrozenReportDirectoryAllocation
+import Computability.BorderVNP.DiagonalLocalReportPreparation
+import Computability.BorderVNP.DiagonalFrozenReportScannerRoom
 
 /-! # The submitted report and original allocation on a frozen control return -/
 

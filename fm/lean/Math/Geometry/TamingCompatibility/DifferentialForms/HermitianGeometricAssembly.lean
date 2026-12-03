@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.HermitianCutoffSupported
+import Geometry.TamingCompatibility.Charts.HermitianCutoffSupported
 
 namespace OAI
 

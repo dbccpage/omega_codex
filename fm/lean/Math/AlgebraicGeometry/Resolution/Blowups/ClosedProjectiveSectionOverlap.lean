@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ProjectiveSectionOverlap
-import algebraic_geometry.resolution.blowups.blowup.Functor
+import AlgebraicGeometry.Resolution.Blowups.ProjectiveSectionOverlap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Functor
 
 /-! # Closed Projective Section Overlap -/
 

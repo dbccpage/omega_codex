@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionFactorHeights
-import number_theory.totient_asymptotic.PairedComparisonGrid
+import NumberTheory.TotientAsymptotic.CollisionFactorHeights
+import NumberTheory.TotientAsymptotic.PairedComparisonGrid
 
 namespace OAI
 

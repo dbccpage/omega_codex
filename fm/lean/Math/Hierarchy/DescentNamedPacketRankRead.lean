@@ -1,18 +1,18 @@
-import hierarchy.DescentNamedPacketRankEntry
-import hierarchy.DescentOriginalPacketRank
-import hierarchy.DescentNamedPacketDirectory
-import hierarchy.DescentNamedCalendarOriginals
-import hierarchy.DescentNamedPacketRootLimits
-import hierarchy.DescentNamedPacketRankLimits
-import hierarchy.DescentNamedRankSectors
-import hierarchy.DescentNamedRootPacketRooms
-import hierarchy.DescentNamedChartRootBank
-import hierarchy.DescentNamedOriginalSenderRoom
-import hierarchy.DescentNamedPostedStemGeometry
-import hierarchy.DescentNamedScalarLayout
-import hierarchy.DescentNamedDonorSources
-import hierarchy.DescentNamedPacketIntake
-import hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentNamedPacketRankEntry
+import Hierarchy.DescentOriginalPacketRank
+import Hierarchy.DescentNamedPacketDirectory
+import Hierarchy.DescentNamedCalendarOriginals
+import Hierarchy.DescentNamedPacketRootLimits
+import Hierarchy.DescentNamedPacketRankLimits
+import Hierarchy.DescentNamedRankSectors
+import Hierarchy.DescentNamedRootPacketRooms
+import Hierarchy.DescentNamedChartRootBank
+import Hierarchy.DescentNamedOriginalSenderRoom
+import Hierarchy.DescentNamedPostedStemGeometry
+import Hierarchy.DescentNamedScalarLayout
+import Hierarchy.DescentNamedDonorSources
+import Hierarchy.DescentNamedPacketIntake
+import Hierarchy.DescentResetReceiverPitch
 
 namespace OAI
 /-! # Reached rank inputs and the original signed roster after one named reset prefix -/

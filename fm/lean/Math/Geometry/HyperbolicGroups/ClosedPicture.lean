@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeFullNormal
-import geometry.hyperbolic_groups.ActualFragment
+import Geometry.HyperbolicGroups.ConeFullNormal
+import Geometry.HyperbolicGroups.ActualFragment
 
 namespace OAI
 

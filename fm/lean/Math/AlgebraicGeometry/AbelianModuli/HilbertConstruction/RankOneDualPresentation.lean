@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.DualBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.RankOneDifferentialCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.DualBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RankOneDifferentialCoefficients
 
 /-! # Rank One Dual Presentation -/
 

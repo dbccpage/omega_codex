@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeCorePaths
+import Computability.BorderVNP.DiagonalNativeCorePaths
 
 /-! # Guard evaluation is independent of unused public owner rows -/
 

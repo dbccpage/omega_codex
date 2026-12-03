@@ -1,6 +1,6 @@
-import hierarchy.DescentOldSenderReturn
-import hierarchy.DescentPreparedRotorInputs
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentOldSenderReturn
+import Hierarchy.DescentPreparedRotorInputs
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # One old sender gather, a shared field projection, and both directed payload returns -/

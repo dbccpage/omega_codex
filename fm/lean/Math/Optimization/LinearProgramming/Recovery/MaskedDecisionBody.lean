@@ -1,9 +1,9 @@
-import optimization.linear_programming.normal_subspace.Calls
-import optimization.linear_programming.recovery.MaskedProgram
-import optimization.linear_programming.recovery.PairBuilder
-import optimization.linear_programming.recovery.ConstraintBits
-import optimization.linear_programming.ram.SafeRun
-import optimization.linear_programming.ram.CallableOddLeaf
+import Optimization.LinearProgramming.NormalSubspace.Calls
+import Optimization.LinearProgramming.Recovery.MaskedProgram
+import Optimization.LinearProgramming.Recovery.PairBuilder
+import Optimization.LinearProgramming.Recovery.ConstraintBits
+import Optimization.LinearProgramming.RAM.SafeRun
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
 
 /-! The caller's support flags are the actual input to a fixed numerical subroutine.
 Only the matrix, its flags, and ordinary dimensions enter the native branch. -/

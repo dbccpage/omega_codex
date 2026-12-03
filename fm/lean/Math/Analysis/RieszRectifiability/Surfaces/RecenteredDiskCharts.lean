@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.CoveredProjectionCharts
+import Analysis.RieszRectifiability.Projections.CoveredProjectionCharts
 
 namespace OAI
 

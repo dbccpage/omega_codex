@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryDyadicCeiling
-import combinatorics.edit_approximation.binary.BinaryOnlineInputs
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryDyadicCeiling
+import Combinatorics.EditApproximation.Binary.BinaryOnlineInputs
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

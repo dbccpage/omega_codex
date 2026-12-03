@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ProductIdealSampling
-import analysis.irrational_rotation.sampling.ProductSampling
-import analysis.irrational_rotation.sampling.ProductSamplingTrimming
-import analysis.irrational_rotation.analysis.VaryingMapWeakLimit
+import Analysis.IrrationalRotation.Model.ProductIdealSampling
+import Analysis.IrrationalRotation.Sampling.ProductSampling
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTrimming
+import Analysis.IrrationalRotation.Analysis.VaryingMapWeakLimit
 
 namespace OAI
 

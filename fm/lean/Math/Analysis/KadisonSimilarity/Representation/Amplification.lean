@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.OperatorAlgebra
+import Analysis.KadisonSimilarity.OperatorAlgebra
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Topology.MetricSpace.HausdorffDistance

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceJournalWordRecoveryShrink
-import three_flat.diagonal.TraceJournalWordRecoveryRefresh
+import ThreeFlat.Diagonal.TraceJournalWordRecoveryShrink
+import ThreeFlat.Diagonal.TraceJournalWordRecoveryRefresh
 
 namespace OAI
 /-! # Word assembly visits of the actual retained receiver trace -/

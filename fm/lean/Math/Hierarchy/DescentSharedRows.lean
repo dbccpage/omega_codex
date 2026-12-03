@@ -1,5 +1,5 @@
-import hierarchy.DescentFineRows
-import hierarchy.DescentBadBundles
+import Hierarchy.DescentFineRows
+import Hierarchy.DescentBadBundles
 
 namespace OAI
 /-! # One input row for an old tensor across both reset routing banks -/

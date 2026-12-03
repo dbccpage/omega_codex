@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.FiniteProductPointMass
+import Combinatorics.Progressions.Probability.FiniteProductPointMass
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GluedPicardDifferenceIsogeny
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.BoundProjectiveDual
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GluedPicardDifferenceIsogeny
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.BoundProjectiveDual
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineGluing
 
 /-! # Bound Projective Global Dual -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ReversedCechSigns
-import algebraic_geometry.hilbert_scheme.presentations.cech.DimensionShift
+import AlgebraicGeometry.HilbertScheme.Presentations.ReversedCechSigns
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.DimensionShift
 
 /-! # Reversed Module Cech -/
 

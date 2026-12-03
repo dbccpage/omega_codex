@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereInteriorWeakDerivativeGain
-import geometry.nodal_sets.elliptic.RealWeakJetEquation
-import geometry.nodal_sets.elliptic.RealWeakJetForcingBounds
+import Geometry.NodalSets.Charts.SphereInteriorWeakDerivativeGain
+import Geometry.NodalSets.Elliptic.RealWeakJetEquation
+import Geometry.NodalSets.Elliptic.RealWeakJetForcingBounds
 
 namespace OAI
 

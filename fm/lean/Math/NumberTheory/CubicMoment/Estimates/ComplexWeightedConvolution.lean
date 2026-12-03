@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.PrimaryProductCoefficients
-import number_theory.cubic_moment.estimates.PrimePowerConvolution
-import number_theory.cubic_moment.estimates.ArithmeticTwist
-import number_theory.cubic_moment.estimates.ShortConvolutionMoments
+import NumberTheory.CubicMoment.Estimates.PrimaryProductCoefficients
+import NumberTheory.CubicMoment.Estimates.PrimePowerConvolution
+import NumberTheory.CubicMoment.Estimates.ArithmeticTwist
+import NumberTheory.CubicMoment.Estimates.ShortConvolutionMoments
 
 namespace OAI
 

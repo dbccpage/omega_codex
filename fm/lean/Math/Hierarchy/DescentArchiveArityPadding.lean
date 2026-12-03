@@ -1,7 +1,7 @@
-import hierarchy.DescentNodeCellRoleCount
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentPackedSourceAccess
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentNodeCellRoleCount
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentPackedSourceAccess
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Live and padded arities in the original metadata word -/

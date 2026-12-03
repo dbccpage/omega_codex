@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEnrichedReaderBounds
-import computability.border_vnp.DiagonalNativeWiredFiber
-import computability.border_vnp.DiagonalSpecializedChart
+import Computability.BorderVNP.DiagonalEnrichedReaderBounds
+import Computability.BorderVNP.DiagonalNativeWiredFiber
+import Computability.BorderVNP.DiagonalSpecializedChart
 
 /-! # Realization on the common tape used by the native program and the parsed verifier -/
 

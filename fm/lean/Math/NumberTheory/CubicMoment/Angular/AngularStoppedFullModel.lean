@@ -1,10 +1,10 @@
-import number_theory.cubic_moment.angular.AngularStoppedActualCommon
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedDivisorModel
-import number_theory.cubic_moment.decomposition.StoppedFullModel
-import number_theory.cubic_moment.decomposition.StoppedActualCommon
-import number_theory.cubic_moment.decomposition.StoppedDivisorModel
-import number_theory.cubic_moment.decomposition.StoppedDivisorCutoff
+import NumberTheory.CubicMoment.Angular.AngularStoppedActualCommon
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedDivisorModel
+import NumberTheory.CubicMoment.Decomposition.StoppedFullModel
+import NumberTheory.CubicMoment.Decomposition.StoppedActualCommon
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorModel
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorCutoff
 
 namespace OAI
 

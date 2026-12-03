@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.PopularTopCount
-import analysis.lipschitz_hilbert.estimates.SlopeMaskIntegral
+import Analysis.LipschitzHilbert.Estimates.PopularTopCount
+import Analysis.LipschitzHilbert.Estimates.SlopeMaskIntegral
 
 namespace OAI
 

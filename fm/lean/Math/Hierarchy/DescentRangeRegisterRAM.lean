@@ -1,6 +1,6 @@
-import hierarchy.DescentRangeRegisterCore
-import hierarchy.DescentReachedRangeHistory
-import hierarchy.DescentPriorResetArchive
+import Hierarchy.DescentRangeRegisterCore
+import Hierarchy.DescentReachedRangeHistory
+import Hierarchy.DescentPriorResetArchive
 
 namespace OAI
 /-! # Range registers from the actual dated node archive, SIMD lane and local number -/

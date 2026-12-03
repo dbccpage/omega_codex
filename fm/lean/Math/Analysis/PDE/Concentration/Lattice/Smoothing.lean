@@ -1,5 +1,5 @@
-import analysis.pde.concentration.lattice.Unwrap
-import analysis.pde.concentration.Recovery
+import Analysis.PDE.Concentration.Lattice.Unwrap
+import Analysis.PDE.Concentration.Recovery
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

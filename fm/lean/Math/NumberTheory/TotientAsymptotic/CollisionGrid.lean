@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CollisionSlack
+import NumberTheory.TotientAsymptotic.CollisionSlack
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

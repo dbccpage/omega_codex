@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ImmersionOpenRestriction
-import algebraic_geometry.cycle_class.thom.normal_pair.ChangeSource
-import algebraic_geometry.cycle_class.thom.open.NormalPairAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Closed.ImmersionOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.ChangeSource
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalPairAnalytic
 
 /-! # Restriction Normal Pair -/
 

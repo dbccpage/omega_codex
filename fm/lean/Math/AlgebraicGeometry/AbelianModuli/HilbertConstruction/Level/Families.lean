@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Data
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.LevelParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Data
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.LevelParameters
 
 /-! # Families -/
 

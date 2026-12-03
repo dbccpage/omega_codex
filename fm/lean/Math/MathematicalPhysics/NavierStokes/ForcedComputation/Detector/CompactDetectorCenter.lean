@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CompactDetectorCore
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CompactDetectorCore
 
 namespace OAI
 

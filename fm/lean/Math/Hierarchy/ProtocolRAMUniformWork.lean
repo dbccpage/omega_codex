@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMBatch
+import Hierarchy.ProtocolRAMBatch
 
 namespace OAI
 /-! # Address- and width-independent size of the actual histogram controller -/

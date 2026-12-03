@@ -1,4 +1,4 @@
-import computability.wl_identification.CircuitForms
+import Computability.WLIdentification.CircuitForms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.PullbackStalk
-import algebraic_geometry.comparison.betti.analytification.RingedStalk
+import AlgebraicGeometry.Comparison.Betti.Module.PullbackStalk
+import AlgebraicGeometry.Comparison.Betti.Analytification.RingedStalk
 
 /-! # Module Stalk -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Module.FiniteDimension
-import geometry.nodal_sets.waves.GaussianFactor
+import Geometry.NodalSets.Waves.GaussianFactor
 
 namespace OAI
 

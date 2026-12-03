@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NativeIntegerAffinePullbackHom
+import Combinatorics.Progressions.Lattices.NativeIntegerAffinePullbackHom
 
 namespace OAI
 

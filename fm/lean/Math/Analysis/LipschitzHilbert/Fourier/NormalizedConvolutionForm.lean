@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.NormalizedLatticeAverage
+import Analysis.LipschitzHilbert.Estimates.NormalizedLatticeAverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureKeyNative
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleVisitor
-import algorithms.subexponential_sat.sqrt_log_space.HeadSelectionSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureKeyNative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleVisitor
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSelectionSpace
 
 /-! Paid setup for one visited signature head. The physical key workspace,
 old master words and selector outputs are cleared by the command itself. -/

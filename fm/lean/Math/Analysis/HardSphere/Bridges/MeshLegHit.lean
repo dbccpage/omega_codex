@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.PathDiameter
-import analysis.hard_sphere.bridges.SegmentSimplify
+import Analysis.HardSphere.Cutoffs.PathDiameter
+import Analysis.HardSphere.Bridges.SegmentSimplify
 
 namespace OAI
 

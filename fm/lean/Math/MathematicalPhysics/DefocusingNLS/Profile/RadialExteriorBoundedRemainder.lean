@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorUniformRemainder
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorUniformRemainder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineStalkParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.PullbackCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.ModelLocalizationLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineStalkParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.PullbackCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.ModelLocalizationLinearity
 
 /-! # Affine Localized Model -/
 

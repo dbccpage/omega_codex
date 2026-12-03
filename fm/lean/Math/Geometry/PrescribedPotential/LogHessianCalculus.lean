@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.KaehlerClosedDerivatives
-import geometry.prescribed_potential.MatrixLogDet
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.MatrixLogDet
 
 namespace OAI
 

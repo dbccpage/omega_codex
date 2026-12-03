@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarLocatedEmitter
-import computability.border_vnp.PackedLocatedBundleAddresses
+import Computability.BorderVNP.DiagonalCalendarLocatedEmitter
+import Computability.BorderVNP.PackedLocatedBundleAddresses
 
 /-! # The two original-bundle bank addresses of the selected calendar -/
 

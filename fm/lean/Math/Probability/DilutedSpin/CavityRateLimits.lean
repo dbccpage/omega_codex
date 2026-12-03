@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavitySplit
-import probability.diluted_spin.NormalizationSymmetry
+import Probability.DilutedSpin.CavitySplit
+import Probability.DilutedSpin.NormalizationSymmetry
 
 namespace OAI
 

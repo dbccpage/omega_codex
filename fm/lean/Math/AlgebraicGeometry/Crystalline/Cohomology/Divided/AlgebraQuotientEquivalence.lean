@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.divided.AlgebraBaseChange
-import algebraic_geometry.crystalline.cohomology.multivariable.AugmentationPowers
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AlgebraBaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.AugmentationPowers
 
 /-! # Algebra Quotient Equivalence -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalRoutedSourceReports
+import Computability.BorderVNP.DiagonalRoutedSourceReports
 
 /-! # Original deliveries on cell rows selected by equal labels -/
 

@@ -1,6 +1,6 @@
-import algebraic_topology.products.CupOppositeMap
-import algebraic_topology.products.CupReversalAlgebra
-import algebraic_topology.products.SingularReversalHomotopy
+import AlgebraicTopology.Products.CupOppositeMap
+import AlgebraicTopology.Products.CupReversalAlgebra
+import AlgebraicTopology.Products.SingularReversalHomotopy
 
 /-! # Cup Graded Commutativity -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.EnrichedUniformBounds
-import probability.perceptron.cascade.EnrichedPoissonVariance
+import Probability.Perceptron.Variational.EnrichedUniformBounds
+import Probability.Perceptron.Cascade.EnrichedPoissonVariance
 
 namespace OAI
 

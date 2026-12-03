@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.TensorLiftIndex
+import MathematicalPhysics.Heisenberg.TensorLiftIndex
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CompactIntegralPropagation
-import geometry.prescribed_potential.CoordinateBalls
-import geometry.prescribed_potential.CoordinatePotential
-import geometry.prescribed_potential.QuasiPSHLocalMean
+import Geometry.PrescribedPotential.CompactIntegralPropagation
+import Geometry.PrescribedPotential.CoordinateBalls
+import Geometry.PrescribedPotential.CoordinatePotential
+import Geometry.PrescribedPotential.QuasiPSHLocalMean
 
 namespace OAI
 

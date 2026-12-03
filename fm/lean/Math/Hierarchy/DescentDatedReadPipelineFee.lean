@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandSelectorWidth
-import hierarchy.DescentSelectorNativeCharge
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentOperandSelectorWidth
+import Hierarchy.DescentSelectorNativeCharge
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # The five conditioned reads, final ticket dictionary, and eight returned expressions -/

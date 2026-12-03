@@ -1,6 +1,6 @@
-import combinatorics.complete_crossing.CycleIntersections
-import combinatorics.complete_crossing.Refinement
-import combinatorics.complete_crossing.Tensor
+import Combinatorics.CompleteCrossing.CycleIntersections
+import Combinatorics.CompleteCrossing.Refinement
+import Combinatorics.CompleteCrossing.Tensor
 
 namespace OAI
 

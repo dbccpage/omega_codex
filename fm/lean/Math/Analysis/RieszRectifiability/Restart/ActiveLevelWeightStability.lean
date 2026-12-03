@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelWeights
+import Analysis.RieszRectifiability.Restart.ActiveLevelWeights
 
 namespace OAI
 

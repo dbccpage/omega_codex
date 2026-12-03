@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.currents.Summation
+import Geometry.IntegralFillings.Currents.Summation
 
 namespace OAI
 

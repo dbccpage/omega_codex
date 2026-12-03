@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.CoarseRayFactorBounds
-import group_theory.polycyclic_recognition.algebra.FactorTrajectoryIncrements
-import group_theory.polycyclic_recognition.algebra.TrajectoryProductLimits
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseRayFactorBounds
+import GroupTheory.PolycyclicRecognition.Algebra.FactorTrajectoryIncrements
+import GroupTheory.PolycyclicRecognition.Algebra.TrajectoryProductLimits
 
 namespace OAI
 

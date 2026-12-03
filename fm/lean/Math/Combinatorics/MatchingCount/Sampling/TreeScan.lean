@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeScanChoice
-import combinatorics.matching_count.sampling.TreeLocalSampler
+import Combinatorics.MatchingCount.Sampling.TreeScanChoice
+import Combinatorics.MatchingCount.Sampling.TreeLocalSampler
 
 namespace OAI
 

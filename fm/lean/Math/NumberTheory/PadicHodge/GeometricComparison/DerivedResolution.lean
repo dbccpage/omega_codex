@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.AcyclicExact
-import number_theory.padic_hodge.geometric_comparison.ShiftedInverse
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import algebraic_geometry.comparison.betti.derived.ResolutionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.AcyclicExact
+import NumberTheory.PadicHodge.GeometricComparison.ShiftedInverse
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import AlgebraicGeometry.Comparison.Betti.Derived.ResolutionNaturality
 
 /-! # Derived Resolution -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyAllocatedInputsDirectory
-import computability.border_vnp.PackedBottomReportBundle
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsDirectory
+import Computability.BorderVNP.PackedBottomReportBundle
 
 /-! # The true one-copy private placement supplies each allocated scanner site -/
 

@@ -1,6 +1,6 @@
-import probability.posterior_replicas.geometry.DensityBinEnvelope
-import probability.posterior_replicas.information.ObservableLikelihood
-import probability.posterior_replicas.kernels.PosteriorKernel
+import Probability.PosteriorReplicas.Geometry.DensityBinEnvelope
+import Probability.PosteriorReplicas.Information.ObservableLikelihood
+import Probability.PosteriorReplicas.Kernels.PosteriorKernel
 
 namespace OAI
 

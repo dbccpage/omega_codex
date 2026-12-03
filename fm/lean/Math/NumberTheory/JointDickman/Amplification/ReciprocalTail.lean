@@ -1,5 +1,5 @@
 import Mathlib.Analysis.PSeries
-import number_theory.joint_dickman.probability.TwoSplitLaw
+import NumberTheory.JointDickman.Probability.TwoSplitLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPacketSlotFrame
+import Hierarchy.DescentTerminalPacketSlotFrame
 
 namespace OAI
 /-! # One native site-relative slot per stable-sorted terminal cohort -/

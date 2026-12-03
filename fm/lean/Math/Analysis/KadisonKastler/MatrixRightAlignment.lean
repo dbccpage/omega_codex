@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteStageEmbedding
-import analysis.kadison_kastler.StandardTracialCommutant
-import analysis.kadison_kastler.ExpectedModularPreparation
+import Analysis.KadisonKastler.FiniteStageEmbedding
+import Analysis.KadisonKastler.StandardTracialCommutant
+import Analysis.KadisonKastler.ExpectedModularPreparation
 
 namespace OAI
 

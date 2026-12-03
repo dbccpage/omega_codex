@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.GlobalMultiplierCore
-import geometry.weak_hessian.local_bounds.OriginalCoreProducer
+import Geometry.WeakHessian.LocalBounds.GlobalMultiplierCore
+import Geometry.WeakHessian.LocalBounds.OriginalCoreProducer
 
 namespace OAI
 

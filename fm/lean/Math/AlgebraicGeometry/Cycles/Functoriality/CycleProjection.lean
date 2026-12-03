@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.CycleSupport
-import algebraic_geometry.cycles.functoriality.RationalCompactFundamental
+import AlgebraicGeometry.Cycles.Functoriality.CycleSupport
+import AlgebraicGeometry.Cycles.Functoriality.RationalCompactFundamental
 
 /-! # Cycle Projection -/
 

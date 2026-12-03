@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeClassSum
+import Analysis.LipschitzHilbert.Estimates.AmplitudeClassSum
 
 namespace OAI
 

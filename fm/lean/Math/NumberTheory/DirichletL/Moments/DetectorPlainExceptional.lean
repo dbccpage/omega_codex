@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.DetectorPlainFiberSource
-import number_theory.dirichlet_l.moments.DetectorEnergyInitialState
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceFreeExceptional
+import NumberTheory.DirichletL.Moments.DetectorPlainFiberSource
+import NumberTheory.DirichletL.Moments.DetectorEnergyInitialState
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceFreeExceptional
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.MarginalUniformIntegrability
-import mathematical_physics.boltzmann.compactness.EntropyUniformIntegrability
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Branching.MarginalUniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.EntropyUniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 

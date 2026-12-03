@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.godement.Functor
+import AlgebraicGeometry.Comparison.Betti.Godement.Functor
 
 /-! # Supported Extension -/
 

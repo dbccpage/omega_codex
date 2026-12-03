@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.bounds.SamplingParameter
+import Combinatorics.SharpRamsey.Bounds.SamplingParameter
 
 namespace OAI
 

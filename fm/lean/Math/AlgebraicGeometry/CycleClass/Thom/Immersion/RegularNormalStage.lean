@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.LocalSupportCup
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSupportRelative
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.LocalSupportCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSupportRelative
 
 /-! # Regular Normal Stage -/
 

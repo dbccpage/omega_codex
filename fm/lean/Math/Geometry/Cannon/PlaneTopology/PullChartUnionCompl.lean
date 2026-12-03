@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.RegionEdges
-import geometry.cannon.planar_graphs.ChartLabel
+import Geometry.Cannon.PlaneTopology.RegionEdges
+import Geometry.Cannon.PlanarGraphs.ChartLabel
 
 namespace OAI
 

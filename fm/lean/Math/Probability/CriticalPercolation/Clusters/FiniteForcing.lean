@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.product_measure.ClosedCutProbability
+import Probability.CriticalPercolation.ProductMeasure.ClosedCutProbability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkBranch
-import computability.vpvnp.CompressorShrinkSelectedOutput
+import Computability.VPVNP.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorShrinkSelectedOutput
 
 /-!
 # A shrinking pass on the represented RAM wire graph

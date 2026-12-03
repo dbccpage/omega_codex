@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarChildChoice
-import measure_theory.falconer.estimates.ScalarTaggedPrefix
+import MeasureTheory.Falconer.Estimates.ScalarChildChoice
+import MeasureTheory.Falconer.Estimates.ScalarTaggedPrefix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.DirectionSets
-import combinatorics.ryser.construction.LinearPlacement
+import Combinatorics.Ryser.Construction.DirectionSets
+import Combinatorics.Ryser.Construction.LinearPlacement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CayleyDirichletEnergy
+import GroupTheory.PolycyclicRecognition.Algebra.CayleyDirichletEnergy
 import Mathlib.Tactic.Positivity
 
 namespace OAI

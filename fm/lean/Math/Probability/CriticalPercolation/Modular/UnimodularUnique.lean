@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.clusters.InfiniteUniqueness
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.criticality.ParameterLeftBounds
-import probability.critical_percolation.criticality.PositiveCritical
-import probability.critical_percolation.criticality.SubcriticalLocalRateBound
-import probability.critical_percolation.modular.UnimodularAdjacent
+import Probability.CriticalPercolation.Clusters.InfiniteUniqueness
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.Criticality.ParameterLeftBounds
+import Probability.CriticalPercolation.Criticality.PositiveCritical
+import Probability.CriticalPercolation.Criticality.SubcriticalLocalRateBound
+import Probability.CriticalPercolation.Modular.UnimodularAdjacent
 
 namespace OAI
 

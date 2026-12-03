@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.ProjectiveComponentCover
-import algebraic_geometry.pel_moduli.integral_model.ComplexClosedImageDisjointness
-import algebraic_geometry.pel_moduli.integral_model.DisjointOpenCoverFinite
-import arithmetic_geometry.models.spreading_out.ProperCoproducts
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ProjectiveComponentCover
+import AlgebraicGeometry.PELModuli.IntegralModel.ComplexClosedImageDisjointness
+import AlgebraicGeometry.PELModuli.IntegralModel.DisjointOpenCoverFinite
+import ArithmeticGeometry.Models.SpreadingOut.ProperCoproducts
 
 /-! # Partition -/
 

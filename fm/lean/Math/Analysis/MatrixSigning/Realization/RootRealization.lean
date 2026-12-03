@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.SquareInterval
-import analysis.matrix_signing.arithmetic.CubeInterval
-import analysis.matrix_signing.realization.RatFieldsRealization
+import Analysis.MatrixSigning.Optimization.SquareInterval
+import Analysis.MatrixSigning.Arithmetic.CubeInterval
+import Analysis.MatrixSigning.Realization.RatFieldsRealization
 
 namespace OAI
 

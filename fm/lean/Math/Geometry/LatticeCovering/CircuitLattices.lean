@@ -1,4 +1,4 @@
-import geometry.lattice_covering.CircuitVolumes
+import Geometry.LatticeCovering.CircuitVolumes
 
 namespace OAI
 

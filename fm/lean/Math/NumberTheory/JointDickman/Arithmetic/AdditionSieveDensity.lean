@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SingleFormSieve
-import number_theory.joint_dickman.arithmetic.PrimeNormalizerUpper
+import NumberTheory.JointDickman.Arithmetic.SingleFormSieve
+import NumberTheory.JointDickman.Arithmetic.PrimeNormalizerUpper
 
 namespace OAI
 

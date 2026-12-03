@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.PlantedInformation
-import probability.free_ising.energy.Attenuation
-import probability.free_ising.posterior.InfinitePosteriorField
-import probability.free_ising.posterior.SelectedPosteriorSymmetry
+import Probability.FreeIsing.Conditioning.PlantedInformation
+import Probability.FreeIsing.Energy.Attenuation
+import Probability.FreeIsing.Posterior.InfinitePosteriorField
+import Probability.FreeIsing.Posterior.SelectedPosteriorSymmetry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.integral_fillings.geometry.Comparison
-import linear_algebra.spectral_books.FacetCube
+import Geometry.IntegralFillings.Geometry.Comparison
+import LinearAlgebra.SpectralBooks.FacetCube
 import Mathlib.Analysis.Convex.Strong
 
 /-!

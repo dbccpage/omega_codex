@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicDateMachine
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentPublicDateMachine
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # The state at every date of one fixed native public program -/

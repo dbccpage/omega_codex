@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.WeightedShiftAlgebra
+import Analysis.IrrationalRotation.Rotation.WeightedShiftAlgebra
 
 namespace OAI
 

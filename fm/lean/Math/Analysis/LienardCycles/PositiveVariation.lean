@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveCanonical
+import Analysis.LienardCycles.PositiveCanonical
 
 namespace OAI
 

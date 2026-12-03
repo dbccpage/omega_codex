@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.BinaryRowTransport
+import Computability.MaxCut.Encoding.BinaryRowTransport
 
 namespace OAI
 

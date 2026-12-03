@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.HomeomorphicCoordinateRange
-import analysis.circle_domains.selection.ScaledExteriorBounds
+import Analysis.CircleDomains.Topology.HomeomorphicCoordinateRange
+import Analysis.CircleDomains.Selection.ScaledExteriorBounds
 
 namespace OAI
 

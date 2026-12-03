@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.probability.ExactSuffixDP
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Probability.ExactSuffixDP
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

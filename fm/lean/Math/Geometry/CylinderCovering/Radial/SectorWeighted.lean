@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.SectorArea
+import Geometry.CylinderCovering.Radial.SectorArea
 
 namespace OAI
 

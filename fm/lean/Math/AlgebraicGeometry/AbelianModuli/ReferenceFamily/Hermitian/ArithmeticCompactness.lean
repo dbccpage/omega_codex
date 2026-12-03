@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.ArithmeticModel
-import algebraic_geometry.abelian_moduli.reference_family.principal.LatticeCompactness
-import representation_theory.theta.geometric.StableCMRealLattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.ArithmeticModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.LatticeCompactness
+import RepresentationTheory.Theta.Geometric.StableCMRealLattice
 
 /-! # Arithmetic Compactness -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankShift
-import computability.border_vnp.CellDirectoryBoxRebase
-import computability.border_vnp.CellDirectoryObservationLedger
+import Computability.BorderVNP.PackedBankShift
+import Computability.BorderVNP.CellDirectoryBoxRebase
+import Computability.BorderVNP.CellDirectoryObservationLedger
 
 /-! # Persistent site-local sparse histories
 

@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.Property
-import algebraic_topology.duality.poincare.NestedOpenCapNaturality
-import algebraic_topology.duality.poincare.CompactSupportOpenUnion
+import AlgebraicTopology.Duality.Poincare.Property
+import AlgebraicTopology.Duality.Poincare.NestedOpenCapNaturality
+import AlgebraicTopology.Duality.Poincare.CompactSupportOpenUnion
 
 /-! # Open Union -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointChosenIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointBlockEq
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointChosenIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointBlockEq
 
 /-! # Point Chosen Source Squares -/
 

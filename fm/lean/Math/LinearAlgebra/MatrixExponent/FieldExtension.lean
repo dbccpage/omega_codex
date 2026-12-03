@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.RankCriterion
-import linear_algebra.matrix_exponent.Descent
-import linear_algebra.matrix_exponent.RankPower
+import LinearAlgebra.MatrixExponent.RankCriterion
+import LinearAlgebra.MatrixExponent.Descent
+import LinearAlgebra.MatrixExponent.RankPower
 
 /-!
 # Invariance under field extension

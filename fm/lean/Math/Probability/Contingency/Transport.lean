@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.Signature
+import Probability.Contingency.Signature
 
 namespace OAI
 

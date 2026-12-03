@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.JointMaskedSelection
-import linear_algebra.matrix_fields.extraction.JointPairClassWindows
+import LinearAlgebra.MatrixFields.Extraction.JointMaskedSelection
+import LinearAlgebra.MatrixFields.Extraction.JointPairClassWindows
 
 namespace OAI
 

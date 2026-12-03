@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkTangentError
-import probability.perceptron.cavity.BulkReplicaDominated
+import Probability.Perceptron.Cavity.BulkTangentError
+import Probability.Perceptron.Cavity.BulkReplicaDominated
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ComparableCommutatorSum
+import Analysis.LipschitzHilbert.Estimates.ComparableCommutatorSum
 
 namespace OAI
 

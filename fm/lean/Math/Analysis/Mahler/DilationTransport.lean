@@ -1,5 +1,5 @@
-import analysis.mahler.ExteriorFlux
-import analysis.mahler.WedgeAlgebra
+import Analysis.Mahler.ExteriorFlux
+import Analysis.Mahler.WedgeAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.GlobalSmoothedMetricStep
-import geometry.surface_immersion.geometry.GlobalScaleGain
+import Geometry.SurfaceImmersion.Correction.GlobalSmoothedMetricStep
+import Geometry.SurfaceImmersion.Geometry.GlobalScaleGain
 
 namespace OAI
 

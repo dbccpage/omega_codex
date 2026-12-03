@@ -1,5 +1,5 @@
-import computability.perfect_completeness.sampling.BucketResamplingLaw
-import computability.perfect_completeness.sampling.BucketUniformLemmas
+import Computability.PerfectCompleteness.Sampling.BucketResamplingLaw
+import Computability.PerfectCompleteness.Sampling.BucketUniformLemmas
 
 namespace OAI
 

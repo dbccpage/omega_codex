@@ -1,9 +1,9 @@
-import number_theory.ostmann.characters.HigherBiasValue
-import number_theory.ostmann.characters.MixedFlatnessFinite
-import number_theory.ostmann.characters.MixedPrimeBiasDefs
-import number_theory.ostmann.construction.HarmonicPriorEvent
-import number_theory.ostmann.construction.LogLogPrimeBandSupport
-import number_theory.ostmann.quadratic_center.QuadraticBiasLittleOHarmonic
+import NumberTheory.Ostmann.Characters.HigherBiasValue
+import NumberTheory.Ostmann.Characters.MixedFlatnessFinite
+import NumberTheory.Ostmann.Characters.MixedPrimeBiasDefs
+import NumberTheory.Ostmann.Construction.HarmonicPriorEvent
+import NumberTheory.Ostmann.Construction.LogLogPrimeBandSupport
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticBiasLittleOHarmonic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tree_potential.DualCoordinates
+import Analysis.TreePotential.DualCoordinates
 
 namespace OAI
 

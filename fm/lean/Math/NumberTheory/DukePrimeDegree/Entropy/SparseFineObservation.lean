@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.LastActiveEntropy
-import number_theory.duke_prime_degree.dynamics.ForwardOrbitSection
-import number_theory.duke_prime_degree.geometry.FiniteTransverseCode
+import NumberTheory.DukePrimeDegree.Entropy.LastActiveEntropy
+import NumberTheory.DukePrimeDegree.Dynamics.ForwardOrbitSection
+import NumberTheory.DukePrimeDegree.Geometry.FiniteTransverseCode
 
 namespace OAI
 

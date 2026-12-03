@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Targets
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointSpecializationFormula
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Targets
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointSpecializationFormula
 
 /-! # Valuative Points -/
 

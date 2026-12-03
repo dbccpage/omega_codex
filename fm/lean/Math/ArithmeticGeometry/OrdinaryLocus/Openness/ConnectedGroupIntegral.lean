@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FlatTranslations
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
+import ArithmeticGeometry.OrdinaryLocus.Openness.FlatTranslations
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
 import Mathlib.Topology.Connected.Clopen
 
 /-! # Connected Group Integral -/

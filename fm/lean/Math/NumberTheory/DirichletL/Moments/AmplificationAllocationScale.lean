@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationAllocationCost
-import number_theory.dirichlet_l.moments.CommonRawScale
+import NumberTheory.DirichletL.Moments.AmplificationAllocationCost
+import NumberTheory.DirichletL.Moments.CommonRawScale
 
 namespace OAI
 

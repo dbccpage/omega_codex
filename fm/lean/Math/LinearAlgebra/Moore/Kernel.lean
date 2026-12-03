@@ -1,4 +1,4 @@
-import linear_algebra.moore.Basic
+import LinearAlgebra.Moore.Basic
 
 /-! Singularity of the signed Moore determinant from a quaternionic null vector. -/
 

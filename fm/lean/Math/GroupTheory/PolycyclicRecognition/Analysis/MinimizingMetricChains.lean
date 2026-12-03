@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.LinearMetricChains
+import GroupTheory.PolycyclicRecognition.Analysis.LinearMetricChains
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.HeavyReturnSeparation
-import combinatorics.progression_coloring.CyclicHeavyIntervalWidth
+import Combinatorics.ProgressionColoring.HeavyReturnSeparation
+import Combinatorics.ProgressionColoring.CyclicHeavyIntervalWidth
 
 namespace OAI
 

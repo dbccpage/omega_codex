@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.FamilyQuotient
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilyStalkQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.FamilyQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilyStalkQuotient
 
 /-! # Family Intrinsic Quotient -/
 

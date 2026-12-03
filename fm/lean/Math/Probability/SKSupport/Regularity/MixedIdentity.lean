@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.moments.SquareEquation
-import probability.sk_support.control.ValueDifference
-import probability.sk_support.diffusion.MixedDrift
+import Probability.SKSupport.Moments.SquareEquation
+import Probability.SKSupport.Control.ValueDifference
+import Probability.SKSupport.Diffusion.MixedDrift
 
 namespace OAI
 

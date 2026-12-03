@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.SubspacePointsEquiv
-import combinatorics.ramsey_five.entropy.RelationMassCrossed
+import Combinatorics.RamseyFive.Geometry.SubspacePointsEquiv
+import Combinatorics.RamseyFive.Entropy.RelationMassCrossed
 
 namespace OAI
 

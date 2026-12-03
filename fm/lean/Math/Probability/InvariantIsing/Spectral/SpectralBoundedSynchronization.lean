@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralPathSynchronization
+import Probability.InvariantIsing.Spectral.SpectralPathSynchronization
 
 namespace OAI
 

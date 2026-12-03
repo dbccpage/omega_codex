@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedWideFlightSources
-import hierarchy.DescentNamedWideChoiceFactors
-import hierarchy.DescentNamedCopyPin
-import hierarchy.DescentCanonicalSeedHistory
-import hierarchy.DescentPhysicalStageHost
+import Hierarchy.DescentNamedWideFlightSources
+import Hierarchy.DescentNamedWideChoiceFactors
+import Hierarchy.DescentNamedCopyPin
+import Hierarchy.DescentCanonicalSeedHistory
+import Hierarchy.DescentPhysicalStageHost
 
 namespace OAI
 /-! # Simultaneous physical host for the original normalized paid run -/

@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBoxDecode
-import computability.near_square_root.SynchronizedBoxPhysicalLayout
+import Computability.NearSquareRoot.SynchronizedBoxDecode
+import Computability.NearSquareRoot.SynchronizedBoxPhysicalLayout
 
 /-! # Physical forward and adjoint Fourier instructions in execution order -/
 

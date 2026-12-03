@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorSupplyDispatch
+import ThreeFlat.Diagonal.CompressorSupplyDispatch
 
 namespace OAI
 /-! # Resolving an issued bit to its actual balanced copy with native words -/

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetConvolution
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetBilinear
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetConvolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetBilinear
 
 namespace OAI
 

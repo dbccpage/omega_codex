@@ -1,5 +1,5 @@
-import probability.sle.loewner.InverseCircleArea
-import probability.sle.geometry.AnalyticCircleSquare
+import Probability.SLE.Loewner.InverseCircleArea
+import Probability.SLE.Geometry.AnalyticCircleSquare
 
 namespace OAI
 

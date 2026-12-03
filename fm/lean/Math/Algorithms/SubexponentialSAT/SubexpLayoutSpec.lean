@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.LayoutSpec
-import algorithms.subexponential_sat.SubexpDirectSums
-import algorithms.subexponential_sat.SubexpCosetCount
-import algorithms.subexponential_sat.SubexpInvariance
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.LayoutSpec
+import Algorithms.SubexponentialSAT.SubexpDirectSums
+import Algorithms.SubexponentialSAT.SubexpCosetCount
+import Algorithms.SubexponentialSAT.SubexpInvariance
 
 namespace OAI.Algorithms
 

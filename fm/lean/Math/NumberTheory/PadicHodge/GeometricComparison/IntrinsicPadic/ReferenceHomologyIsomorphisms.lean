@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CommonHomologyMaps
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CommonHomologyMaps
 
 /-! # Reference Homology Isomorphisms -/
 

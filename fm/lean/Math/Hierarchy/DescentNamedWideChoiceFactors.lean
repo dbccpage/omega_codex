@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedInitialCircuit
-import hierarchy.DescentNamedOriginalExterior
-import hierarchy.DescentNamedTerminalLeaf
-import hierarchy.DescentExteriorChoice
-import hierarchy.DescentTerminalFullPins
-import hierarchy.DescentTerminalFromChip
+import Hierarchy.DescentNamedInitialCircuit
+import Hierarchy.DescentNamedOriginalExterior
+import Hierarchy.DescentNamedTerminalLeaf
+import Hierarchy.DescentExteriorChoice
+import Hierarchy.DescentTerminalFullPins
+import Hierarchy.DescentTerminalFromChip
 
 namespace OAI
 /-! # Seed and terminal factors on the full physical candidate -/

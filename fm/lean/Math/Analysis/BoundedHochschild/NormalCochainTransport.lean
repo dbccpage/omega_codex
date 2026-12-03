@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteGroupCochainAverages
+import Analysis.BoundedHochschild.FiniteGroupCochainAverages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestIntegerEvaluation
-import combinatorics.matching_count.complexity.TreePolynomialSums
+import Combinatorics.ContingencyTables.Rooted.ForestIntegerEvaluation
+import Combinatorics.MatchingCount.Complexity.TreePolynomialSums
 
 namespace OAI
 

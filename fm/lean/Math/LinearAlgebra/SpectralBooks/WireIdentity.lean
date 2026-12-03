@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.WireTile
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementClass
+import LinearAlgebra.SpectralBooks.WireTile
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementClass
 
 namespace OAI
 /-! # From finite wire prices to identities in the port coordinates

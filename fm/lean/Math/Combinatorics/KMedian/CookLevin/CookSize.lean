@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.CookBox
-import combinatorics.k_median.cook_levin.InitialSize
+import Combinatorics.KMedian.CookLevin.CookBox
+import Combinatorics.KMedian.CookLevin.InitialSize
 
 namespace OAI
 

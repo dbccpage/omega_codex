@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.HeckeFactors
+import NumberTheory.DukePrimeDegree.Arithmetic.HeckeFactors
 
 namespace OAI
 

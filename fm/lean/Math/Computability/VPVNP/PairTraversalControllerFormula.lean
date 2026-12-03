@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRegisterSetup
-import computability.vpvnp.PairTraversalOnlineWorker
+import Computability.VPVNP.CompressorRecordRegisterSetup
+import Computability.VPVNP.PairTraversalOnlineWorker
 
 /-!
 # Runtime operands for the post-calendar traversal controller

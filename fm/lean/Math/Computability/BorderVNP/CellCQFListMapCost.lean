@@ -1,8 +1,8 @@
-import computability.border_vnp.CellCQFPairCost
-import computability.border_vnp.CellCQFPrimitiveCosts
-import computability.border_vnp.CellCQFTabulateCost
-import computability.quantum_factoring.BitStackListMapWith
-import computability.quantum_factoring.BitStackListMapIdx
+import Computability.BorderVNP.CellCQFPairCost
+import Computability.BorderVNP.CellCQFPrimitiveCosts
+import Computability.BorderVNP.CellCQFTabulateCost
+import Computability.QuantumFactoring.BitStackListMapWith
+import Computability.QuantumFactoring.BitStackListMapIdx
 
 /-! # Actual cost of the private cell compiler's environment-indexed list maps
 

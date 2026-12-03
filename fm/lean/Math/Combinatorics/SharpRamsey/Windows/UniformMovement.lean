@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.OpenScales
-import combinatorics.sharp_ramsey.windows.OpenMovement
+import Combinatorics.SharpRamsey.Parameters.OpenScales
+import Combinatorics.SharpRamsey.Windows.OpenMovement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.ContinuousEigenpairLinearization
+import Geometry.SmoothYau.Spectrum.ContinuousEigenpairLinearization
 
 namespace OAI
 

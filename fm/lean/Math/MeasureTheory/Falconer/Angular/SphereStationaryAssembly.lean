@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.OffPoleAmbient
+import MeasureTheory.Falconer.Estimates.OffPoleAmbient
 
 namespace OAI
 

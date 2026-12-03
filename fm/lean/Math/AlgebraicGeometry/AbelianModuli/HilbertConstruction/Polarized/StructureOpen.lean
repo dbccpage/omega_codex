@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.StructureOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.CohomologyDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.StructureOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.CohomologyDimensions
 
 /-! # Structure Open -/
 

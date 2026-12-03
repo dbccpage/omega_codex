@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceJournalRecoveryGoal
-import hierarchy.TraceRefreshRetained
+import ThreeFlat.Diagonal.TraceJournalRecoveryGoal
+import Hierarchy.TraceRefreshRetained
 
 namespace OAI
 /-! # Recover the selected refresh row and continue through the original tail -/

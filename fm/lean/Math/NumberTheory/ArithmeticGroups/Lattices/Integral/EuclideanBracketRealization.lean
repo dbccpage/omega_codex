@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.integral.BilinearCoordinates
-import number_theory.arithmetic_groups.lattices.positive.Killing
-import number_theory.arithmetic_groups.lattices.CovolumeTransport
+import NumberTheory.ArithmeticGroups.Lattices.Integral.BilinearCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Positive.Killing
+import NumberTheory.ArithmeticGroups.Lattices.CovolumeTransport
 
 /-! # Euclidean Bracket Realization -/
 

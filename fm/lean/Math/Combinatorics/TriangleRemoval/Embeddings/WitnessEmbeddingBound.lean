@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.WitnessDimensions
-import combinatorics.triangle_removal.process.WitnessCountEventually
+import Combinatorics.TriangleRemoval.Process.WitnessDimensions
+import Combinatorics.TriangleRemoval.Process.WitnessCountEventually
 
 namespace OAI
 

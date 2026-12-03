@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueContribution
-import algebraic_geometry.divisors.line_bundles.line_bundle.RestrictionOpenCycle
-import algebraic_geometry.divisors.line_bundles.normal.RestrictionOpenDivisor
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueContribution
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RestrictionOpenCycle
+import AlgebraicGeometry.Divisors.LineBundles.Normal.RestrictionOpenDivisor
 
 /-! # Proper Residue Open -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SubgroupStability
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SubgroupStability
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
 import Mathlib.LinearAlgebra.Basis.Defs
 import Mathlib.Algebra.Module.Submodule.Lattice
 import Mathlib.Algebra.Group.Subgroup.Lattice

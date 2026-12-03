@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.ActionLower
-import combinatorics.edit_approximation.geometry.BalancedIntervals
-import combinatorics.edit_approximation.geometry.StateGeometry
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.ActionLower
+import Combinatorics.EditApproximation.Geometry.BalancedIntervals
+import Combinatorics.EditApproximation.Geometry.StateGeometry
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FixedObservableMarkedFiberGlobalLift
-import combinatorics.progressions.nilpotent.FrozenComplexNiltest
+import Combinatorics.Progressions.Estimates.FixedObservableMarkedFiberGlobalLift
+import Combinatorics.Progressions.Nilpotent.FrozenComplexNiltest
 
 namespace OAI
 

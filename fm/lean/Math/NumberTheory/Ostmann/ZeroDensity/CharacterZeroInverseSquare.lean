@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.InverseSquareZeroSum
-import number_theory.ostmann.characters.CharacterFaithfulEnumeration
+import NumberTheory.Ostmann.ZeroDensity.InverseSquareZeroSum
+import NumberTheory.Ostmann.Characters.CharacterFaithfulEnumeration
 
 namespace OAI
 

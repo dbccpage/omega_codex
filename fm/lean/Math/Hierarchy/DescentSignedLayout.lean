@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentSignedTableDimensions
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentSignedTableDimensions
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! Public extent of the cross-indexed signed parent rank and renderer pages. -/

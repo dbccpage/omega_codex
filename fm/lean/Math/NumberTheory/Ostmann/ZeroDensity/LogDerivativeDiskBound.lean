@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.BorelCaratheodory
 import Mathlib.Analysis.Complex.Liouville
-import number_theory.ostmann.zero_density.AnalyticLogBall
+import NumberTheory.Ostmann.ZeroDensity.AnalyticLogBall
 
 namespace OAI
 

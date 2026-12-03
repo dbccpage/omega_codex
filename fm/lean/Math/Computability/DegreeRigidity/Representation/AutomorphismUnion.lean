@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.PersistentRestrictions
-import computability.degree_rigidity.cohen_forcing.CountableForcing
+import Computability.DegreeRigidity.Constructibility.PersistentRestrictions
+import Computability.DegreeRigidity.CohenForcing.CountableForcing
 
 namespace OAI
 

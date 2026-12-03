@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.RAMArithmetic
-import optimization.linear_programming.ram.RAMFrame
-import optimization.linear_programming.compression.ParameterPolynomialRAM
-import optimization.linear_programming.compression.BitBudget
+import Optimization.LinearProgramming.RAM.RAMArithmetic
+import Optimization.LinearProgramming.RAM.RAMFrame
+import Optimization.LinearProgramming.Compression.ParameterPolynomialRAM
+import Optimization.LinearProgramming.Compression.BitBudget
 
 /-! Fixed natural-coefficient polynomials evaluated entirely in the address bank. This
 produces the bit exponent used by PCG without writing an exponential address or scalar. -/

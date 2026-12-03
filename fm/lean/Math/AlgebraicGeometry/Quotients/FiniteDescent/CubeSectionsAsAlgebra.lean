@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeRelativeModuleSheaf
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeRelativeModuleSheaf
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-! # Cube Sections As Algebra -/

@@ -1,6 +1,6 @@
-import analysis.ancient_flat.spectral.QuasiFinite
-import analysis.ancient_flat.spectral.QuasiPowers
-import analysis.ancient_flat.spectral.CompactFredholm
+import Analysis.AncientFlat.Spectral.QuasiFinite
+import Analysis.AncientFlat.Spectral.QuasiPowers
+import Analysis.AncientFlat.Spectral.CompactFredholm
 
 namespace OAI
 noncomputable section

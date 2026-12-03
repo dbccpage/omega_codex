@@ -1,4 +1,4 @@
-import analysis.rotation_weights.ProductSampling
+import Analysis.RotationWeights.ProductSampling
 
 namespace OAI
 

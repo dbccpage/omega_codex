@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.GlobalUnits
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalUnits
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
 
 /-! # Canonical Singular Global Classes -/
 

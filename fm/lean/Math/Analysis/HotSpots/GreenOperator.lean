@@ -1,4 +1,4 @@
-import analysis.hot_spots.Green
+import Analysis.HotSpots.Green
 
 namespace OAI
 

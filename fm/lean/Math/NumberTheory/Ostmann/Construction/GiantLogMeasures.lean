@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import number_theory.ostmann.arithmetic.MovingKernelRates
+import NumberTheory.Ostmann.Arithmetic.MovingKernelRates
 
 namespace OAI
 

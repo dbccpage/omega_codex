@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.finite_factor.crossed_product.FloorSupport
+import Analysis.FiniteFactor.CrossedProduct.FloorSupport
 
 namespace OAI
 

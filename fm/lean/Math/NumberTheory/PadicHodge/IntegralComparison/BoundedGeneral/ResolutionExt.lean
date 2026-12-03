@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_general.ResolutionMap
-import number_theory.padic_hodge.integral_comparison.acyclic.IsoTransportNaturality
-import number_theory.padic_hodge.integral_comparison.InjectiveSectionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.ResolutionMap
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.IsoTransportNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveSectionCohomology
 
 /-! # Resolution Ext -/
 

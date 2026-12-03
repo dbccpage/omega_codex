@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.DihedralWordOrthogonality
+import Analysis.KadisonSimilarity.FreeProduct.DihedralWordOrthogonality
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

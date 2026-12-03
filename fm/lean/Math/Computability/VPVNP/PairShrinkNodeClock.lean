@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkNodeStageCost
-import computability.vpvnp.PairShrinkRoleSetup
-import computability.vpvnp.PairShrinkRoleHeaderSetup
-import computability.vpvnp.PairShrinkRoleHandoff
-import computability.vpvnp.PairSimulationMapResidentInputs
+import Computability.VPVNP.PairShrinkNodeStageCost
+import Computability.VPVNP.PairShrinkRoleSetup
+import Computability.VPVNP.PairShrinkRoleHeaderSetup
+import Computability.VPVNP.PairShrinkRoleHandoff
+import Computability.VPVNP.PairSimulationMapResidentInputs
 
 /-! # Counts for a complete shrinking visit
 

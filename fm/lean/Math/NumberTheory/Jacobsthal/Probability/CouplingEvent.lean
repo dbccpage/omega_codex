@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.IntegerLaw
+import NumberTheory.Jacobsthal.Sieve.IntegerLaw
 
 namespace OAI
 

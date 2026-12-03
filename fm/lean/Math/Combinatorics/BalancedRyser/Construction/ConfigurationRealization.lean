@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.construction.ConstructionBlockCardinality
-import combinatorics.balanced_ryser.construction.ConstructionRepresentationLemmas
-import combinatorics.balanced_ryser.construction.PartitionHypergraph
+import Combinatorics.BalancedRyser.Construction.ConstructionBlockCardinality
+import Combinatorics.BalancedRyser.Construction.ConstructionRepresentationLemmas
+import Combinatorics.BalancedRyser.Construction.PartitionHypergraph
 
 namespace OAI
 

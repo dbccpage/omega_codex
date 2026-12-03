@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffPicardResidual
-import mathematical_physics.defocusing_nls.linear.ExpandingApproximateExistence
-import mathematical_physics.defocusing_nls.linear.SchwartzProfileSampling
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffPicardResidual
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingApproximateExistence
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzProfileSampling
 
 namespace OAI
 

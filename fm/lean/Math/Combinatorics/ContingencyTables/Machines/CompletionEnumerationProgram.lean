@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.BoxCompletion
-import combinatorics.contingency_tables.transport.FiniteGridWords
-import combinatorics.contingency_tables.dense.DenseCanonicalProgram
+import Combinatorics.ContingencyTables.Transport.BoxCompletion
+import Combinatorics.ContingencyTables.Transport.FiniteGridWords
+import Combinatorics.ContingencyTables.Dense.DenseCanonicalProgram
 
 namespace OAI
 

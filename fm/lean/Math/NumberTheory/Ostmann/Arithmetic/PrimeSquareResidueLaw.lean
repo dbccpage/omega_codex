@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationBasic
-import number_theory.ostmann.arithmetic.PrimeSquareResidueLawBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationBasic
+import NumberTheory.Ostmann.Arithmetic.PrimeSquareResidueLawBasic
 
 namespace OAI
 

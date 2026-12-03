@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.OperatorPartition
+import Analysis.Fourier.BochnerRiesz.OperatorPartition
 
 open OAI.Analysis.Fourier.Wave
 

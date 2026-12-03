@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityRebase
-import analysis.lipschitz_hilbert.packets.SourcePacketDensity
-import analysis.lipschitz_hilbert.trees.SourceScaleRestriction
+import Analysis.LipschitzHilbert.Trees.SourceDensityRebase
+import Analysis.LipschitzHilbert.Packets.SourcePacketDensity
+import Analysis.LipschitzHilbert.Trees.SourceScaleRestriction
 
 namespace OAI
 

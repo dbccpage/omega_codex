@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSharedFields
+import Computability.VPVNP.RAMSharedFields
 import Mathlib.Tactic.FinCases
 
 /-!

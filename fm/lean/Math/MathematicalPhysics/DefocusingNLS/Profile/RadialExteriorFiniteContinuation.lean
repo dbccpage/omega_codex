@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFiniteExistence
-import mathematical_physics.defocusing_nls.profile.RadialExteriorFiniteField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFiniteExistence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorFiniteField
 
 namespace OAI
 

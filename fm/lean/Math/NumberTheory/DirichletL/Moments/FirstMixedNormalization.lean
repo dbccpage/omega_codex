@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstMixedCommonRadius
-import number_theory.dirichlet_l.moments.AmplificationErrorEnergy
+import NumberTheory.DirichletL.Moments.FirstMixedCommonRadius
+import NumberTheory.DirichletL.Moments.AmplificationErrorEnergy
 
 namespace OAI
 

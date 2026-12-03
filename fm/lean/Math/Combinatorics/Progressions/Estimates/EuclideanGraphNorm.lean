@@ -1,8 +1,8 @@
 import Mathlib.Analysis.InnerProductSpace.GramMatrix
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.StdBasis
-import combinatorics.progressions.fourier.ExpandingGramSpectrum
-import combinatorics.progressions.geometry.ProductEuclideanCoordinates
+import Combinatorics.Progressions.Fourier.ExpandingGramSpectrum
+import Combinatorics.Progressions.Geometry.ProductEuclideanCoordinates
 
 namespace OAI
 

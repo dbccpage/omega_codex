@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRoleWords
-import hierarchy.DescentTerminalSumExpr
+import Hierarchy.DescentTerminalRoleWords
+import Hierarchy.DescentTerminalSumExpr
 
 namespace OAI
 /-! Six input banks, six shift arrays and the two terminal role table payloads. -/

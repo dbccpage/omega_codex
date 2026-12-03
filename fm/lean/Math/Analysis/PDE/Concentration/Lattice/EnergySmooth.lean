@@ -1,4 +1,4 @@
-import analysis.pde.concentration.lattice.FiberMap
+import Analysis.PDE.Concentration.Lattice.FiberMap
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldCanonicalEndpoint
+import Probability.InvariantIsing.Fields.FieldCanonicalEndpoint
 
 namespace OAI
 

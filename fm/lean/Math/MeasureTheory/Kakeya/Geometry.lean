@@ -1,4 +1,4 @@
-import analysis.fourier.Estimates
+import Analysis.Fourier.Estimates
 
 open OAI.Analysis.Fourier.Wave
 

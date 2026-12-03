@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.footprints.ConvergenceDefinitions
-import geometry.cylinder_covering.footprints.Area
-import geometry.cylinder_covering.radial.Riemann
+import Geometry.CylinderCovering.Footprints.ConvergenceDefinitions
+import Geometry.CylinderCovering.Footprints.Area
+import Geometry.CylinderCovering.Radial.Riemann
 
 namespace OAI
 

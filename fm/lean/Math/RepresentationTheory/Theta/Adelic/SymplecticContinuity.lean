@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.GeometricActionContinuity
+import RepresentationTheory.Theta.Adelic.GeometricActionContinuity
 
 /-! # Symplectic Continuity -/
 

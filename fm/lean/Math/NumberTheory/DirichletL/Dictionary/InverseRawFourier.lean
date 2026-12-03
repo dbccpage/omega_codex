@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialDetectorSource
-import number_theory.dirichlet_l.descent.ClippedEnergy
+import NumberTheory.DirichletL.Inversion.InitialDetectorSource
+import NumberTheory.DirichletL.Descent.ClippedEnergy
 
 namespace OAI
 

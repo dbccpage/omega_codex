@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPrivateReferences
-import hierarchy.DescentTerminalPrivateHome
-import hierarchy.DescentTerminalArgumentFields
+import Hierarchy.DescentTerminalPrivateReferences
+import Hierarchy.DescentTerminalPrivateHome
+import Hierarchy.DescentTerminalArgumentFields
 
 namespace OAI
 /-! # Only node counts, live arities and live operand slots affect the terminal private counters -/

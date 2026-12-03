@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CompactMeasureMajorants
+import Analysis.CircleDomains.Probability.CompactMeasureMajorants
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 import Mathlib.Topology.ContinuousMap.CompactlySupported
 

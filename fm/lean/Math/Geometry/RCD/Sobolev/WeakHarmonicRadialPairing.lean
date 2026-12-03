@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakHarmonicWeightedPairing
+import Geometry.RCD.Sobolev.WeakHarmonicWeightedPairing
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

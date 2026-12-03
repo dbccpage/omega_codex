@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeCoreBoundary
-import mathematical_physics.defocusing_nls.profile.RadialFreeFluxGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeCoreBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeFluxGauge
 
 namespace OAI
 

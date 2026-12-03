@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalDenseMask
-import hierarchy.DescentTerminalThreshold
+import Hierarchy.DescentTerminalDenseMask
+import Hierarchy.DescentTerminalThreshold
 
 namespace OAI
 /-! # Linear static verification of the paid-row cutoff words on the live trace -/

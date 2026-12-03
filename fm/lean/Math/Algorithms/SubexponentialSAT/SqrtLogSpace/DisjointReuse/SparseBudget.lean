@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.BranchTree
-import algorithms.subexponential_sat.Sunflower
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparsePriority
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseCharging
+import Algorithms.SubexponentialSAT.BranchTree
+import Algorithms.SubexponentialSAT.Sunflower
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparsePriority
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseCharging
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Data.Nat.Log
 import Mathlib.Data.Nat.Find

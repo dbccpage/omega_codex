@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkHookBudget
-import computability.vpvnp.PairShrinkNodeRates
-import computability.vpvnp.PairShrinkPrologueBudget
+import Computability.VPVNP.PairShrinkHookBudget
+import Computability.VPVNP.PairShrinkNodeRates
+import Computability.VPVNP.PairShrinkPrologueBudget
 
 /-!
 # Ordinal cost of a selected shrinking hook

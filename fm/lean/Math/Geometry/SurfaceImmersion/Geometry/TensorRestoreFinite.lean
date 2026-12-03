@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TensorPlaneReconstruction
+import Geometry.SurfaceImmersion.Geometry.TensorPlaneReconstruction
 
 namespace OAI
 

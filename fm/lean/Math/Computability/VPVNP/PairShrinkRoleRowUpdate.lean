@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexFrameData
+import Computability.VPVNP.PairVertexFrameData
 
 /-! # Private cells updated by a selected shrinking row -/
 

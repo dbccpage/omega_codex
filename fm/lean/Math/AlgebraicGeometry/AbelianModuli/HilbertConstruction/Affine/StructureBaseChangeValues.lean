@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PullbackSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.SheafBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Image
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PullbackSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.SheafBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Image
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
 
 /-! # Structure Base Change Values -/
 

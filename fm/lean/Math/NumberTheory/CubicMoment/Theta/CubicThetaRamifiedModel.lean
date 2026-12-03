@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaUnitPhaseSymbol
-import number_theory.cubic_moment.theta.CubicThetaPrimaryPowerCoordinates
-import number_theory.cubic_moment.theta.CubicThetaPrimaryCoefficients
-import number_theory.cubic_moment.theta.CubicThetaEven
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitPhaseSymbol
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryPowerCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryCoefficients
+import NumberTheory.CubicMoment.Theta.CubicThetaEven
 
 namespace OAI
 

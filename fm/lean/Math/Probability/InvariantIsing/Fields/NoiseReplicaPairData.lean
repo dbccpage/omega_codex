@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.CascadeSeedPath
-import probability.invariant_ising.fields.NoiseLeafAncestry
+import Probability.InvariantIsing.Fields.CascadeSeedPath
+import Probability.InvariantIsing.Fields.NoiseLeafAncestry
 
 namespace OAI
 

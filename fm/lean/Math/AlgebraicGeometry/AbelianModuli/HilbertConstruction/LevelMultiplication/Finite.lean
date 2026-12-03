@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Unramified
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedQuasiFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Unramified
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedQuasiFinite
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Finite -/

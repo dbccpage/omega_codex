@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialDyadicBracket
-import measure_theory.falconer.radial.RadialScaleWindow
+import MeasureTheory.Falconer.Radial.RadialDyadicBracket
+import MeasureTheory.Falconer.Radial.RadialScaleWindow
 
 namespace OAI
 

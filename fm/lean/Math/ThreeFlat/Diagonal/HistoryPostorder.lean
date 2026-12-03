@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryReplayCost
+import ThreeFlat.Diagonal.HistoryReplayCost
 
 namespace OAI
 /-! # Tape allocation for the actual ordered history tree

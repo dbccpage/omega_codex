@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.StoppedProjectedExperiment
-import computability.perfect_completeness.repetition.StoppedCleanGeometry
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedExperiment
+import Computability.PerfectCompleteness.Repetition.StoppedCleanGeometry
 
 namespace OAI
 

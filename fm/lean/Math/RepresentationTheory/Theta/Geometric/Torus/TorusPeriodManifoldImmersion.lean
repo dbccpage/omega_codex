@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.torus.RealManifold
-import geometry.complex_torus.riemann_projectivity.ManifoldProjective
-import representation_theory.theta.geometric.torus.SmoothProjectiveModel
+import RepresentationTheory.Theta.Geometric.Torus.RealManifold
+import Geometry.ComplexTorus.RiemannProjectivity.ManifoldProjective
+import RepresentationTheory.Theta.Geometric.Torus.SmoothProjectiveModel
 
 /-! # Torus Period Manifold Immersion -/
 

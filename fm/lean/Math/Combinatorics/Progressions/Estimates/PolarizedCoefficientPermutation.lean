@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.SubmoduleSupRestriction
-import combinatorics.progressions.polynomial.AdditiveTriplePolynomialRestriction
-import combinatorics.progressions.polynomial.DilationPairPolynomial
-import combinatorics.progressions.polynomial.MultiaffineTriplePolynomial
-import combinatorics.progressions.polynomial.MultidegreeDilationDegree
+import Combinatorics.Progressions.Estimates.SubmoduleSupRestriction
+import Combinatorics.Progressions.Polynomial.AdditiveTriplePolynomialRestriction
+import Combinatorics.Progressions.Polynomial.DilationPairPolynomial
+import Combinatorics.Progressions.Polynomial.MultiaffineTriplePolynomial
+import Combinatorics.Progressions.Polynomial.MultidegreeDilationDegree
 
 namespace OAI
 

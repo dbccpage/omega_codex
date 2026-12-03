@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateVectorNormComparison
-import analysis.kadison_kastler.StateBicentralizerLocal
+import Analysis.KadisonKastler.StateVectorNormComparison
+import Analysis.KadisonKastler.StateBicentralizerLocal
 
 namespace OAI
 

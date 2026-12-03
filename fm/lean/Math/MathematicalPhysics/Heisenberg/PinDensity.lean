@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SimultaneousPins
+import MathematicalPhysics.Heisenberg.SimultaneousPins
 
 namespace OAI
 

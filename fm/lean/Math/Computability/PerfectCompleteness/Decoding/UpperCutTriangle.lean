@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.UpperScalarPairAveraging
-import computability.perfect_completeness.foundations.DependentPredictionDifferenceLemmas
-import computability.perfect_completeness.sampling.CommonProductVariationLemmas
+import Computability.PerfectCompleteness.Decoding.UpperScalarPairAveraging
+import Computability.PerfectCompleteness.Foundations.DependentPredictionDifferenceLemmas
+import Computability.PerfectCompleteness.Sampling.CommonProductVariationLemmas
 
 namespace OAI
 

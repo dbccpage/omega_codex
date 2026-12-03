@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarKernelPairing
+import Analysis.OperatorAlgebra.ScalarKernelPairing
 
 namespace OAI
 

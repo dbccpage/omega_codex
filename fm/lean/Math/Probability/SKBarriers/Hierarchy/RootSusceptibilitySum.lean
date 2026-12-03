@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinHessianFormula
+import Probability.SKBarriers.SpinGlass.SpinHessianFormula
 
 namespace OAI
 

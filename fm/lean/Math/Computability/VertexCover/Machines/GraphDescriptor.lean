@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.FiniteFunction
-import computability.vertex_cover.machines.GraphConstraint
+import Computability.VertexCover.Machines.FiniteFunction
+import Computability.VertexCover.Machines.GraphConstraint
 
 namespace OAI
 

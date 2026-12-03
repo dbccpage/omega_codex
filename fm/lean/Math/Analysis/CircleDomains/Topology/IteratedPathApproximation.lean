@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ClosedSetPathLimit
+import Analysis.CircleDomains.Topology.ClosedSetPathLimit
 
 namespace OAI
 

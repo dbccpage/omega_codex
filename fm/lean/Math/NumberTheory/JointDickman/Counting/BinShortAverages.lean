@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.BinCounts
-import number_theory.joint_dickman.counting.ShortIntervalConsequences
+import NumberTheory.JointDickman.Amplification.BinCounts
+import NumberTheory.JointDickman.Counting.ShortIntervalConsequences
 import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 namespace OAI

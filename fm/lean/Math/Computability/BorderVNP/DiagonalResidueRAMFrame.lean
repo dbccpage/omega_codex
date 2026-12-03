@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMSteps
+import Computability.BorderVNP.DiagonalResidueRAMSteps
 
 /-! # Register and memory effects of the fixed residue-reader loop bodies -/
 

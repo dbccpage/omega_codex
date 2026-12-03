@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Fourier
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.CosetPoisson
-import representation_theory.theta.CosetTests
-import representation_theory.theta.Convergence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Fourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.CosetPoisson
+import RepresentationTheory.Theta.CosetTests
+import RepresentationTheory.Theta.Convergence
 
 /-! # Poisson -/
 

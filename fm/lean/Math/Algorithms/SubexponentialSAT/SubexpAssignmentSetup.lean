@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpScopeCountSetup
-import algorithms.subexponential_sat.CounterConversions
-import algorithms.subexponential_sat.SubexpPreparedSetupBounds
-import algorithms.subexponential_sat.SubexpPlanAlphabetProgram
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpScopeCountSetup
+import Algorithms.SubexponentialSAT.CounterConversions
+import Algorithms.SubexponentialSAT.SubexpPreparedSetupBounds
+import Algorithms.SubexponentialSAT.SubexpPlanAlphabetProgram
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 
 namespace OAI.Algorithms
 

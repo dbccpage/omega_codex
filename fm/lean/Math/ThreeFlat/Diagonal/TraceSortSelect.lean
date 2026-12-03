@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSlotComparator
-import computability.vpvnp.RAMSortReplay
+import ThreeFlat.Diagonal.TraceSlotComparator
+import Computability.VPVNP.RAMSortReplay
 
 namespace OAI
 /-! # Computing the selected output slot of a comparator stage -/

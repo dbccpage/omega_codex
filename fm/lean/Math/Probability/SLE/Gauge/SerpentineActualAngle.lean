@@ -1,6 +1,6 @@
-import probability.sle.gauge.SerpentineActualGuide
-import probability.sle.geometry.GoodPrefixCoordinates
-import probability.sle.geometry.MarkedAccessAngle
+import Probability.SLE.Gauge.SerpentineActualGuide
+import Probability.SLE.Geometry.GoodPrefixCoordinates
+import Probability.SLE.Geometry.MarkedAccessAngle
 
 namespace OAI
 

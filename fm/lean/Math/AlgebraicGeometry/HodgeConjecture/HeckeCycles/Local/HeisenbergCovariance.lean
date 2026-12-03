@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IntegralHeisenberg
-import representation_theory.weil.adelic_splitting.Oscillator
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IntegralHeisenberg
+import RepresentationTheory.Weil.AdelicSplitting.Oscillator
 
 /-! # Heisenberg Covariance -/
 

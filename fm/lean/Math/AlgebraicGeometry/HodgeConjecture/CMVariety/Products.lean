@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 import Mathlib.CategoryTheory.Limits.Shapes.Products
 
 /-! # Products -/

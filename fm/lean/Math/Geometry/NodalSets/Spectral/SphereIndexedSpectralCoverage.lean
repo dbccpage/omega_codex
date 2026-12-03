@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereIndexedDivergence
-import geometry.nodal_sets.spectral.FiniteEigenframeCaptureLemmas
+import Geometry.NodalSets.Charts.SphereIndexedDivergence
+import Geometry.NodalSets.Spectral.FiniteEigenframeCaptureLemmas
 
 namespace OAI
 

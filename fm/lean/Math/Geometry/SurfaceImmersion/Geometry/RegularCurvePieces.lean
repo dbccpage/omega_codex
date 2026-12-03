@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SurfaceCurveCoordinates
-import geometry.surface_immersion.whitney.RegularArcPaths
+import Geometry.SurfaceImmersion.Atlas.SurfaceCurveCoordinates
+import Geometry.SurfaceImmersion.Whitney.RegularArcPaths
 
 namespace OAI
 

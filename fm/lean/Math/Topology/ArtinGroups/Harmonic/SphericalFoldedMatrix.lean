@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FiniteFusionEdge
-import topology.artin_groups.geometry.CartanOffNonpos
-import topology.artin_groups.geometry.SphericalCartanPos
+import Topology.ArtinGroups.Harmonic.FiniteFusionEdge
+import Topology.ArtinGroups.Geometry.CartanOffNonpos
+import Topology.ArtinGroups.Geometry.SphericalCartanPos
 
 namespace OAI
 

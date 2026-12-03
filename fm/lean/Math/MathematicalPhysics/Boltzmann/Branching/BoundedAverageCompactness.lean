@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.AverageFourierTail
-import mathematical_physics.boltzmann.branching.BoundedMeshStep
-import mathematical_physics.boltzmann.branching.ComplexWeakL2Diagonal
-import mathematical_physics.boltzmann.collision.FourierCompactness
-import mathematical_physics.boltzmann.compactness.PhysicalFrequencyWindow
+import MathematicalPhysics.Boltzmann.Branching.AverageFourierTail
+import MathematicalPhysics.Boltzmann.Branching.BoundedMeshStep
+import MathematicalPhysics.Boltzmann.Branching.ComplexWeakL2Diagonal
+import MathematicalPhysics.Boltzmann.Collision.FourierCompactness
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalFrequencyWindow
 
 namespace OAI
 

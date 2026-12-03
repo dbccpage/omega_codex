@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.EuclideanOpenCover
-import algebraic_topology.de_rham.comparison.EuclideanIntegrationDescent
-import algebraic_topology.cohomology.singular.ManifoldSmoothRelativeCech
+import AlgebraicTopology.DeRham.Comparison.EuclideanOpenCover
+import AlgebraicTopology.DeRham.Comparison.EuclideanIntegrationDescent
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothRelativeCech
 
 /-! # Euclidean -/
 

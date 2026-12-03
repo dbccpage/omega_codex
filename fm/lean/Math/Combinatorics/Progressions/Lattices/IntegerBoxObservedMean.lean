@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NormalizedTwistParameterPartition
-import combinatorics.progressions.estimates.PhysicalBaseInjection
-import combinatorics.progressions.sampling.FiniteObservationRetraction
+import Combinatorics.Progressions.Estimates.NormalizedTwistParameterPartition
+import Combinatorics.Progressions.Estimates.PhysicalBaseInjection
+import Combinatorics.Progressions.Sampling.FiniteObservationRetraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.Presheaf
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.Presheaf
 
 /-! # Resolution Sections -/
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.CanonicalBijection
+import Probability.FKMaps.CanonicalBijection
 
 namespace OAI
 

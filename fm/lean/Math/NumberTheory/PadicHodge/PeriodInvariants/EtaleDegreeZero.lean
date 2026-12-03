@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.DegreeZeroSections
-import number_theory.padic_hodge.period_invariants.FiniteContinuousSections
-import number_theory.padic_hodge.integral_comparison.Cohomology
+import NumberTheory.PadicHodge.PeriodInvariants.DegreeZeroSections
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteContinuousSections
+import NumberTheory.PadicHodge.IntegralComparison.Cohomology
 
 /-! # Etale Degree Zero -/
 

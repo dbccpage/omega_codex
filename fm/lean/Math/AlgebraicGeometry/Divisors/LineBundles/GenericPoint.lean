@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Scheme
-import algebraic_geometry.divisors.line_bundles.SpecFieldOf
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Scheme
+import AlgebraicGeometry.Divisors.LineBundles.SpecFieldOf
 
 /-! # Generic Point -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PhaseRegion
+import Analysis.CoulombRadii.FieldAnalysis.PhaseRegion
 
 namespace OAI
 

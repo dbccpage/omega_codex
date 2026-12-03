@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.ThresholdChoice
+import Probability.SKGap.Localization.ThresholdChoice
 
 namespace OAI
 

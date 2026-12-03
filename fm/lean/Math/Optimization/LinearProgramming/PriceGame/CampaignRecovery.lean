@@ -1,8 +1,8 @@
-import optimization.linear_programming.price_game.CampaignRounds
-import optimization.linear_programming.price_game.Campaign
-import optimization.linear_programming.price_game.PhasesIds
-import optimization.linear_programming.price_game.LearningPolynomial
-import optimization.linear_programming.price_game.ChargingSkeleton
+import Optimization.LinearProgramming.PriceGame.CampaignRounds
+import Optimization.LinearProgramming.PriceGame.Campaign
+import Optimization.LinearProgramming.PriceGame.PhasesIds
+import Optimization.LinearProgramming.PriceGame.LearningPolynomial
+import Optimization.LinearProgramming.PriceGame.ChargingSkeleton
 
 /-! Assemble the greedy exception partition, the executed trial weights and the root charges.
 Every operation on the hidden costs in this file is used solely to analyze the public campaign. -/

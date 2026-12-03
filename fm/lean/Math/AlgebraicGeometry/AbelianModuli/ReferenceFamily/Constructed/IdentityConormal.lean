@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.PointChartCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.GroupCoefficientConormal
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PointChartCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupCoefficientConormal
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalMaps
 
 /-! # Identity Conormal -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedModels
-import computability.border_vnp.PackedSeedLiteralReportRoom
-import computability.border_vnp.PackedFrozenBundleShape
+import Computability.BorderVNP.DiagonalFrozenSignedModels
+import Computability.BorderVNP.PackedSeedLiteralReportRoom
+import Computability.BorderVNP.PackedFrozenBundleShape
 
 /-! # Absolute word range for the original report on a selected signed terminal -/
 

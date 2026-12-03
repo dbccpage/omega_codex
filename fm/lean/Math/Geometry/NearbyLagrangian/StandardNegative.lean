@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.Stabilization
+import Geometry.NearbyLagrangian.Stabilization
 
 namespace OAI
 

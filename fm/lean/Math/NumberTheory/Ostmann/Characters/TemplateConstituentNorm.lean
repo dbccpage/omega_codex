@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateChosenPrimePrior
-import number_theory.ostmann.characters.TemplateConstituentNormBasic
-import number_theory.ostmann.characters.TemplateNormAsymptotic
+import NumberTheory.Ostmann.Characters.TemplateChosenPrimePrior
+import NumberTheory.Ostmann.Characters.TemplateConstituentNormBasic
+import NumberTheory.Ostmann.Characters.TemplateNormAsymptotic
 
 namespace OAI
 

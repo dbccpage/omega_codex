@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.NormFoundation
+import Geometry.HeilbronnTriangle.NormFoundation
 
 namespace OAI
 

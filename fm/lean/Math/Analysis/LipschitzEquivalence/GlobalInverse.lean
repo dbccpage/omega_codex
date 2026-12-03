@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.BanachAssembly
+import Analysis.LipschitzEquivalence.BanachAssembly
 
 namespace OAI
 

@@ -2,11 +2,11 @@ import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.Algebra.Polynomial.FieldDivision
 import Mathlib.Algebra.Polynomial.RuleOfSigns
 import Mathlib.Data.List.Pairwise
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesX0
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesX1Group0
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesX1Group1
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesX1Group2
-import number_theory.catalan.second_barrier.BarrierCaseTwoYRootSimplicity
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesX0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesX1Group0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesX1Group1
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesX1Group2
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoYRootSimplicity
 
 namespace OAI
 

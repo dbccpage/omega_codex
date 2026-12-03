@@ -1,5 +1,5 @@
-import hierarchy.DescentDenseHostOrder
-import hierarchy.DescentResetPeerJointRAM
+import Hierarchy.DescentDenseHostOrder
+import Hierarchy.DescentResetPeerJointRAM
 
 namespace OAI
 /-! The two public trunk shapes supply enough digits for the predecessor sign

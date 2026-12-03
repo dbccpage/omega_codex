@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedActorPanelFromVenue
-import hierarchy.DescentPhysicalResetHeadFrame
-import hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentNamedActorPanelFromVenue
+import Hierarchy.DescentPhysicalResetHeadFrame
+import Hierarchy.DescentPackedCensusInvoice
 
 namespace OAI
 /-! # Compact reset actors from the genuine paid input venue and the named native program -/

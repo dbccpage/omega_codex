@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianDensity
+import MeasureTheory.Falconer.Slicing.GaussianDensity
 
 namespace OAI
 

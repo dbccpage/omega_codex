@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedStripQuotes
-import hierarchy.TaggedWireEarnedMeasuredRow
-import hierarchy.TaggedWireEarnedTreeMeasure
+import Hierarchy.ProbeFixedStripQuotes
+import Hierarchy.TaggedWireEarnedMeasuredRow
+import Hierarchy.TaggedWireEarnedTreeMeasure
 
 namespace OAI
 /-! # Physical target coordinates of an elected strip and its recorded histogram -/

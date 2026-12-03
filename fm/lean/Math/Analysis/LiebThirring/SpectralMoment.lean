@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.SchrodingerOperator
+import Analysis.LiebThirring.SchrodingerOperator
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryDirectory
-import computability.border_vnp.CellPacketGeometryMarkers
-import computability.border_vnp.CellPacketSources
+import Computability.BorderVNP.CellPacketGeometryDirectory
+import Computability.BorderVNP.CellPacketGeometryMarkers
+import Computability.BorderVNP.CellPacketSources
 
 /-! # Three addressed fields for each sparse cell chunk
 

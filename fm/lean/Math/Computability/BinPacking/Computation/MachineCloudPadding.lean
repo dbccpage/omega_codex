@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.MachineCeilingPower
-import computability.bin_packing.computation.MachineCloudRank
+import Computability.BinPacking.Computation.MachineCeilingPower
+import Computability.BinPacking.Computation.MachineCloudRank
 
 namespace OAI
 

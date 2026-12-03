@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.DiagonalTorsionFrame
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramePathTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.DiagonalTorsionFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramePathTransport
 
 /-! # Torsion Transport -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianLocalization
-import measure_theory.falconer.measures.WeightedIntegralSquare
+import MeasureTheory.Falconer.Slicing.GaussianLocalization
+import MeasureTheory.Falconer.Measures.WeightedIntegralSquare
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

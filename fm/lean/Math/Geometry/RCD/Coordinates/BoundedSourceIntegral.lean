@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.LongBoundedSource
-import geometry.rcd.harmonic.AveragedLpPairing
-import geometry.rcd.heat.DyadicTimeIntegral
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.LongBoundedSource
+import Geometry.RCD.Harmonic.AveragedLpPairing
+import Geometry.RCD.Heat.DyadicTimeIntegral
 
 namespace OAI
 

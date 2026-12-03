@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingProductFrequency
-import number_theory.ostmann.construction.SmoothGiantIntervalBridge
+import NumberTheory.Ostmann.Arithmetic.MovingProductFrequency
+import NumberTheory.Ostmann.Construction.SmoothGiantIntervalBridge
 
 namespace OAI
 

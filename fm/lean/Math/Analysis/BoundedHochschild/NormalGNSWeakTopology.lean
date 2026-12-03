@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.NormalGNSRepresentation
+import Analysis.BoundedHochschild.NormalGNSRepresentation
 import Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology
 
 namespace OAI

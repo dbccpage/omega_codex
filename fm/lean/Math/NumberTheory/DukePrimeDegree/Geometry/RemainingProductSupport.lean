@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RemainingProductMass
-import number_theory.duke_prime_degree.geometry.RemainingRebase
-import number_theory.duke_prime_degree.geometry.UpperRootContraction
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductMass
+import NumberTheory.DukePrimeDegree.Geometry.RemainingRebase
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootContraction
 
 namespace OAI
 

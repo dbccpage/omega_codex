@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.CentralSequenceAbsorption
-import analysis.o_infinity.Simple
-import analysis.o_infinity.TensorNorm
+import Analysis.PureInfiniteness.CentralSequenceAbsorption
+import Analysis.OInfinity.Simple
+import Analysis.OInfinity.TensorNorm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.binary_edit.TaggedGaps
-import combinatorics.binary_edit.TaggedNonsplit
-import combinatorics.binary_edit.BlockRestriction
-import combinatorics.binary_edit.LCS
+import Combinatorics.BinaryEdit.TaggedGaps
+import Combinatorics.BinaryEdit.TaggedNonsplit
+import Combinatorics.BinaryEdit.BlockRestriction
+import Combinatorics.BinaryEdit.LCS
 
 namespace OAI
 

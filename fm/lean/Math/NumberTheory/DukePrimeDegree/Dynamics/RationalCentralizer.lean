@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.PrimeBlockEndpoint
+import NumberTheory.DukePrimeDegree.Dynamics.PrimeBlockEndpoint
 import Mathlib.RingTheory.Flat.IsBaseChange
 import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 

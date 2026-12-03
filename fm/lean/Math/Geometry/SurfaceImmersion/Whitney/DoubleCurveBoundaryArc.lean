@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.DoubleCurveBoundaryPaths
-import geometry.surface_immersion.whitney.CurveBoundaryEmbeddedArc
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveBoundaryPaths
+import Geometry.SurfaceImmersion.Whitney.CurveBoundaryEmbeddedArc
 
 namespace OAI
 

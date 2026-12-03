@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.ModuleHomSheaf
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomSheaf
 import Mathlib.CategoryTheory.Preadditive.FunctorCategory
 
 /-! # Module Hom Sections -/

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTopDivisor
-import topology.artin_groups.coxeter.OrdinaryCoxeterMatrix
+import Topology.ArtinGroups.Complexes.PositiveTopDivisor
+import Topology.ArtinGroups.Coxeter.OrdinaryCoxeterMatrix
 
 namespace OAI
 

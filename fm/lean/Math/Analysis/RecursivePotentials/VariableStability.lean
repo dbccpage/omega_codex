@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.VariableLp
+import Analysis.RecursivePotentials.VariableLp
 
 namespace OAI
 

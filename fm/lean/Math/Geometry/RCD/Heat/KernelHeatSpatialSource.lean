@@ -1,4 +1,4 @@
-import geometry.rcd.heat.KernelHeatGeneratorDerivative
+import Geometry.RCD.Heat.KernelHeatGeneratorDerivative
 
 namespace OAI
 

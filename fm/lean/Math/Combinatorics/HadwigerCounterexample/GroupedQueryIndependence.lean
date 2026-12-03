@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RepeatedBatchLaws
+import Combinatorics.HadwigerCounterexample.RepeatedBatchLaws
 
 namespace OAI
 

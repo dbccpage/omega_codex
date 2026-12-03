@@ -6,7 +6,7 @@ import Mathlib.Data.Fintype.Option
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Basic.Real.Basic
-import computability.unique_games.foundations.Basic
+import Computability.UniqueGames.Foundations.Basic
 
 namespace OAI
 

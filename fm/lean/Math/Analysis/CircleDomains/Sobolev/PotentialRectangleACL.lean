@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PotentialLineRegularity
-import analysis.circle_domains.sobolev.LocalDensityIntegrability
-import analysis.circle_domains.sobolev.SphereChartLipschitz
+import Analysis.CircleDomains.Sobolev.PotentialLineRegularity
+import Analysis.CircleDomains.Sobolev.LocalDensityIntegrability
+import Analysis.CircleDomains.Sobolev.SphereChartLipschitz
 
 namespace OAI
 

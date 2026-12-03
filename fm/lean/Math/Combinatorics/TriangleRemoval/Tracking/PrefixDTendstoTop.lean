@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.GoodPrefixSurvivalMoments
+import Combinatorics.TriangleRemoval.Tracking.GoodPrefixSurvivalMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.relative.PolarizedHodgeIso
-import representation_theory.theta.geometric.relative.FieldEquiv
+import RepresentationTheory.Theta.Geometric.Relative.PolarizedHodgeIso
+import RepresentationTheory.Theta.Geometric.Relative.FieldEquiv
 
 /-! # Hodge Action -/
 

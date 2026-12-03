@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalGoodResidual
-import analysis.lipschitz_hilbert.trees.SourceResidualBlockBudget
-import analysis.lipschitz_hilbert.trees.SourceBoundaryScales
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalGoodResidual
+import Analysis.LipschitzHilbert.Trees.SourceResidualBlockBudget
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryScales
 
 namespace OAI
 

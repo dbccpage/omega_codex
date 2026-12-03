@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshGrouped
-import computability.near_square_root.CRTPositionDescriptor
+import Computability.NearSquareRoot.PhysicalWalshGrouped
+import Computability.NearSquareRoot.CRTPositionDescriptor
 
 /-! # Conjugating the physical grouped Walsh pass by bit-position routing
 

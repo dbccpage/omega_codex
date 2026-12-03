@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.PolynomialOperators
-import algebraic_geometry.crystalline.cohomology.free_divided.KoszulHomotopy
-import algebraic_geometry.crystalline.cohomology.koszul.FunctorResolution
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialOperators
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.KoszulHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.FunctorResolution
 
 /-! # Polynomial Resolution -/
 

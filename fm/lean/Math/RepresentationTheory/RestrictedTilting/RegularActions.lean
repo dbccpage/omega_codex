@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.DualSplitting
+import RepresentationTheory.RestrictedTilting.DualSplitting
 
 namespace OAI
 

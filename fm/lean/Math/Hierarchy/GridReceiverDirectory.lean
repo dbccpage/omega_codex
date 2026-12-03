@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverRegistered
-import hierarchy.GridInstalledFit
-import hierarchy.TraceReceiverProgram
-import hierarchy.GridRegisteredOrder
+import Hierarchy.TraceReceiverRegistered
+import Hierarchy.GridInstalledFit
+import Hierarchy.TraceReceiverProgram
+import Hierarchy.GridRegisteredOrder
 
 namespace OAI
 /-! # Canonical compact receiving directory and public terminal cardinality -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.TranslatedShortRange
-import analysis.coulomb_ionization.form_domain.FormRawPotential
+import Analysis.CoulombIonization.RadialBounds.TranslatedShortRange
+import Analysis.CoulombIonization.FormDomain.FormRawPotential
 
 namespace OAI
 

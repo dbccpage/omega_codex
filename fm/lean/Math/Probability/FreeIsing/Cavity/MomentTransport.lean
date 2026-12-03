@@ -1,4 +1,4 @@
-import probability.free_ising.cavity.MomentRecurrence
+import Probability.FreeIsing.Cavity.MomentRecurrence
 
 namespace OAI
 

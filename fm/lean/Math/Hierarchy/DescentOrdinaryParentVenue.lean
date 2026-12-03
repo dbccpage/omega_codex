@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedScalarReshape
-import hierarchy.DescentIssuedDonors
+import Hierarchy.DescentReachedScalarReshape
+import Hierarchy.DescentIssuedDonors
 
 namespace OAI
 /-! # The old rack and compact local ordinal of the actual successor host -/

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothDoubleAtlas
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleAtlas
 
 namespace OAI
 

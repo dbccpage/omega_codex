@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.Barriers
-import linear_algebra.moore.OuterPencil
+import Analysis.PDE.Dirichlet.Barriers
+import LinearAlgebra.Moore.OuterPencil
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

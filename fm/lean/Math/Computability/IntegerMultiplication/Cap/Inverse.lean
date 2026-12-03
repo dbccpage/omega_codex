@@ -1,4 +1,4 @@
-import computability.integer_multiplication.cap.Mix
+import Computability.IntegerMultiplication.Cap.Mix
 import Mathlib.Data.Int.GCD
 
 namespace OAI

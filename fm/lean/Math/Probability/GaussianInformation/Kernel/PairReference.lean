@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.RowConcatenation
+import Probability.GaussianInformation.Kernel.RowConcatenation
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

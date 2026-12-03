@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.RingProgramTableBasic
-import algorithms.subexponential_sat.sqrt_log.RingProgramWords
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramTableBasic
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramWords
 
 namespace OAI.Algorithms
 

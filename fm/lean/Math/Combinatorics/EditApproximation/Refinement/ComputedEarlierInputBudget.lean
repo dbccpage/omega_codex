@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.EarlierInputBudget
-import combinatorics.edit_approximation.refinement.ComputedBandSpacing
+import Combinatorics.EditApproximation.Geometry.EarlierInputBudget
+import Combinatorics.EditApproximation.Refinement.ComputedBandSpacing
 
 namespace OAI
 

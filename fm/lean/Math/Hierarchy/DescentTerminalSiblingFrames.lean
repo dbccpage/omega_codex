@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalReachedPanels
-import hierarchy.DescentTerminalSiblingRAM
+import Hierarchy.DescentTerminalReachedPanels
+import Hierarchy.DescentTerminalSiblingRAM
 
 namespace OAI
 /-! # Running the variable population prefix and clipped sibling lookup in physical memory -/

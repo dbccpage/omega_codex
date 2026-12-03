@@ -1,4 +1,4 @@
-import group_theory.kervaire.TraceCalculus
+import GroupTheory.Kervaire.TraceCalculus
 
 namespace OAI
 

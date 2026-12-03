@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularWeightedTupleMellin
-import number_theory.cubic_moment.angular.AngularShortProductSize
-import number_theory.cubic_moment.angular.AngularBalancedTruncatedNeighborhood
-import number_theory.cubic_moment.estimates.NeighborhoodTailPower
+import NumberTheory.CubicMoment.Angular.AngularWeightedTupleMellin
+import NumberTheory.CubicMoment.Angular.AngularShortProductSize
+import NumberTheory.CubicMoment.Angular.AngularBalancedTruncatedNeighborhood
+import NumberTheory.CubicMoment.Estimates.NeighborhoodTailPower
 
 namespace OAI
 

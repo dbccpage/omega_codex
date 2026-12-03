@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.GeometricSectors
-import group_theory.simple_amenable.random_fields.PrimitiveCovariance
+import GroupTheory.SimpleAmenable.CentralCovers.GeometricSectors
+import GroupTheory.SimpleAmenable.RandomFields.PrimitiveCovariance
 
 namespace OAI
 

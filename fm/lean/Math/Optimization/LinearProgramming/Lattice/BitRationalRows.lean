@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitClearRows
-import optimization.linear_programming.lattice.LLLNative
-import computability.quantum_factoring.BitStackRationalDivision
+import Optimization.LinearProgramming.Lattice.BitClearRows
+import Optimization.LinearProgramming.Lattice.LLLNative
+import Computability.QuantumFactoring.BitStackRationalDivision
 
 /-! A common denominator on the framed input, one integral reduction, and full
 output rescaling realize rational LLL at variable input and output dimensions. -/

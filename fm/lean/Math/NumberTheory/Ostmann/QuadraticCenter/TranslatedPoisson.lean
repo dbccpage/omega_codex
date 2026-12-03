@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveHeathBrownPoisson
+import NumberTheory.Ostmann.QuadraticSieveHeathBrownPoisson
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldPublishedPairInput
-import probability.ising_perceptron.TiltedLabelLaw
+import Probability.InvariantIsing.Fields.FieldPublishedPairInput
+import Probability.IsingPerceptron.TiltedLabelLaw
 
 namespace OAI
 

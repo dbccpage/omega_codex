@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedCheckedWords
-import computability.border_vnp.CubeISALocalRowLabelBoot
-import computability.border_vnp.CubeISALocalRowBootMinimum
+import Computability.BorderVNP.CubeTeamOwnedCheckedWords
+import Computability.BorderVNP.CubeISALocalRowLabelBoot
+import Computability.BorderVNP.CubeISALocalRowBootMinimum
 
 /-! # Public preparation through the actual checked greedy group schedule
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PoincareFormulaPullback
-import algebraic_geometry.picard.homomorphisms.SchemeGroup
+import RepresentationTheory.Theta.Geometric.PoincareFormulaPullback
+import AlgebraicGeometry.Picard.Homomorphisms.SchemeGroup
 
 /-! # Algebraic Difference Bundle -/
 

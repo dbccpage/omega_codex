@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCapTailAverage
+import Probability.InvariantIsing.Cavity.CavityCapTailAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorCoefficientNaturality
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorDerivationGauges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorDerivationGauges
 
 /-! # Tensor Gauge Naturality -/
 

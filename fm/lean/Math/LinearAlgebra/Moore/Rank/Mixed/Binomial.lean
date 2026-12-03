@@ -1,4 +1,4 @@
-import linear_algebra.moore.rank.mixed.Definition
+import LinearAlgebra.Moore.Rank.Mixed.Definition
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import Mathlib.Logic.Equiv.Fintype
 

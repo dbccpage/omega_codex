@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteRankResolvent
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteRankResolvent
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.Analysis.Normed.Module.FiniteDimension

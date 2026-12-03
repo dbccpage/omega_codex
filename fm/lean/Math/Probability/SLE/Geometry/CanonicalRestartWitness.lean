@@ -1,6 +1,6 @@
-import probability.sle.geometry.PublishedInputs
-import probability.sle.loewner.TraceWitnessUniqueness
-import probability.sle.geometry.FiniteBoundaryRestart
+import Probability.SLE.Geometry.PublishedInputs
+import Probability.SLE.Loewner.TraceWitnessUniqueness
+import Probability.SLE.Geometry.FiniteBoundaryRestart
 
 namespace OAI
 

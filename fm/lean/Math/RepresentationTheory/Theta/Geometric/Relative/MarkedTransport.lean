@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.relative.NormalizedHodgeLines
-import algebraic_geometry.abelian_moduli.reference_family.CMTypeHodgeCriterion
-import algebraic_geometry.abelian_moduli.reference_family.CompactHodgeParts
-import representation_theory.theta.geometric.intrinsic.FrameRationalEquiv
+import RepresentationTheory.Theta.Geometric.Relative.NormalizedHodgeLines
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CMTypeHodgeCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CompactHodgeParts
+import RepresentationTheory.Theta.Geometric.Intrinsic.FrameRationalEquiv
 
 /-! # Marked Transport -/
 

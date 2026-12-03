@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.InactiveBinDecay
-import measure_theory.falconer.angular.ActualStationaryExpansion
-import measure_theory.falconer.angular.CircleRotation
+import MeasureTheory.Falconer.Geometry.InactiveBinDecay
+import MeasureTheory.Falconer.Angular.ActualStationaryExpansion
+import MeasureTheory.Falconer.Angular.CircleRotation
 
 namespace OAI
 

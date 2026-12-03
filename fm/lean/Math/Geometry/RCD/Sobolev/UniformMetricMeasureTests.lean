@@ -1,6 +1,6 @@
-import geometry.rcd.metric.MetricInnerLawSubsequence
-import geometry.rcd.sobolev.WeakCompactUniformTests
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Metric.MetricInnerLawSubsequence
+import Geometry.RCD.Sobolev.WeakCompactUniformTests
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.FixedConductor
+import NumberTheory.DirichletL.Eisenstein.FixedConductor
 
 namespace OAI
 

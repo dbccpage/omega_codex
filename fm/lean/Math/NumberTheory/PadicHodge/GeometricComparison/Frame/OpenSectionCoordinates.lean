@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.OpenSectionNaturality
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenSectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexRestriction
 
 /-! # Open Section Coordinates -/
 

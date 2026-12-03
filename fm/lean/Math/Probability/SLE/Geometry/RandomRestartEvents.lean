@@ -1,4 +1,4 @@
-import probability.sle.gauge.StoppedTubePassage
+import Probability.SLE.Gauge.StoppedTubePassage
 
 namespace OAI
 

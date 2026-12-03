@@ -1,4 +1,4 @@
-import computability.integer_multiplication.packed.Light
+import Computability.IntegerMultiplication.Packed.Light
 
 namespace OAI
 namespace Computability

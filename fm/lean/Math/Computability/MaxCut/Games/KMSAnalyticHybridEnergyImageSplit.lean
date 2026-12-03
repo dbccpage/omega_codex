@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.Derivatives
+import Computability.MaxCut.Games.Derivatives
 
 namespace OAI
 

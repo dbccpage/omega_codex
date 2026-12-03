@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RoughMeanNormalization
-import number_theory.joint_dickman.arithmetic.RoughAuxiliaryExpansion
+import NumberTheory.JointDickman.Arithmetic.RoughMeanNormalization
+import NumberTheory.JointDickman.Arithmetic.RoughAuxiliaryExpansion
 
 namespace OAI
 

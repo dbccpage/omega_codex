@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.sparse_bounds.SparseKernel
-import probability.binary_sweep.trajectories.EndpointPlacement
+import Probability.BinarySweep.SparseBounds.SparseKernel
+import Probability.BinarySweep.Trajectories.EndpointPlacement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.ProductTangentTo
-import number_theory.quaternion.arithmetic.ProductLieIdeals
+import NumberTheory.Quaternion.Arithmetic.ProductTangentTo
+import NumberTheory.Quaternion.Arithmetic.ProductLieIdeals
 
 /-! # Product Tangent Lie -/
 

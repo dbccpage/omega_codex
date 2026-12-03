@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.SmoothComparison
-import algebraic_topology.cohomology.singular.SmoothOpen
+import AlgebraicTopology.Cohomology.Singular.SmoothComparison
+import AlgebraicTopology.Cohomology.Singular.SmoothOpen
 
 /-! # Smooth Convex Comparison -/
 

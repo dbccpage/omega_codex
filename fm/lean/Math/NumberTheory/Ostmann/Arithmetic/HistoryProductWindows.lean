@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsCells
-import number_theory.ostmann.arithmetic.HistoryProductWindowsSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsCells
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsSupport
 
 namespace OAI
 

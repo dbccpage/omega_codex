@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.ChartProgramComparison
-import algebraic_geometry.resolution.blowups.ProtectedPatternChart
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.ChartProgramComparison
+import AlgebraicGeometry.Resolution.Blowups.ProtectedPatternChart
 
 /-! # Comparison Protected Chart -/
 

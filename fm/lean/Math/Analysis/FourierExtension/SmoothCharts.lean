@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.fourier_extension.Surface
+import Analysis.FourierExtension.Surface
 
 namespace OAI
 

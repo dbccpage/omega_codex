@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometrySchema
-import computability.border_vnp.CellPacketGeometryExecute
-import computability.border_vnp.CellPacketGeometrySiteOffsets
+import Computability.BorderVNP.CellPacketGeometrySchema
+import Computability.BorderVNP.CellPacketGeometryExecute
+import Computability.BorderVNP.CellPacketGeometrySiteOffsets
 
 /-! # Canonical public and descriptor subsequences of a physical sort return -/
 

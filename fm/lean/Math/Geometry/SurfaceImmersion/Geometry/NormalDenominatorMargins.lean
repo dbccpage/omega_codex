@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialFrameEnvelope
+import Geometry.SurfaceImmersion.Correction.PolynomialFrameEnvelope
 
 namespace OAI
 

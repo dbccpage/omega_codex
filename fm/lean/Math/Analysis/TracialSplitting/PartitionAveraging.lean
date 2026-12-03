@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.KrausApproximation
+import Analysis.TracialSplitting.KrausApproximation
 
 namespace OAI
 

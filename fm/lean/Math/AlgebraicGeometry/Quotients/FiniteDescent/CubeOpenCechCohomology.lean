@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeOpenCechCocycles
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeOpenCechCocycles
 import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-! # Cube Open Cech Cohomology -/

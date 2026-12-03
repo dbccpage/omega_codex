@@ -1,4 +1,4 @@
-import hierarchy.ProbeBroadcastPinEquality
+import Hierarchy.ProbeBroadcastPinEquality
 
 namespace OAI
 /-! # The signed local matrix on every possible physical selector input -/

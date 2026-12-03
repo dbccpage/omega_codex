@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.TwoBlockParabolicChart
-import number_theory.duke_prime_degree.geometry.NeutralCoordinateMeasure
+import NumberTheory.DukePrimeDegree.Dynamics.TwoBlockParabolicChart
+import NumberTheory.DukePrimeDegree.Geometry.NeutralCoordinateMeasure
 
 namespace OAI
 

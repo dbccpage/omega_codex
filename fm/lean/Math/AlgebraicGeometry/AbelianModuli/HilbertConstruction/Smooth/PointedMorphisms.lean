@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.GroupProductRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedMonoidAxes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.GroupProductRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedMonoidAxes
 
 /-! # Pointed Morphisms -/
 

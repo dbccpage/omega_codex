@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.GeneralSwitch
-import geometry.hyperbolic_groups.MappedPicture
+import Geometry.HyperbolicGroups.GeneralSwitch
+import Geometry.HyperbolicGroups.MappedPicture
 
 namespace OAI
 

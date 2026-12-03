@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMinimumAny
-import hierarchy.DescentPackedMinimumFrames
+import Hierarchy.DescentPackedMinimumAny
+import Hierarchy.DescentPackedMinimumFrames
 
 namespace OAI
 /-! # Preservation of both memory intervals through a minimum search on arbitrary words -/

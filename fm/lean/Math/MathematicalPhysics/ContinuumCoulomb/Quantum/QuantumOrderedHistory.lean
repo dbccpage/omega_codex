@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedReference
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedReference
 
 namespace OAI
 

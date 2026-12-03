@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageBankArena
-import three_flat.ram.HistoryStageBankWords
+import ThreeFlat.RAM.HistoryStageBankArena
+import ThreeFlat.RAM.HistoryStageBankWords
 
 namespace OAI
 /-! # Reaching the result from a selected stage's actual map and copy commands -/

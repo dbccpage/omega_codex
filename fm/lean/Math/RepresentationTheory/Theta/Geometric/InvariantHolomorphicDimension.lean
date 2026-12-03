@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.holomorphic.CovectorDimension
-import algebraic_geometry.abelian_variety.PureAverage
+import RepresentationTheory.Theta.Geometric.Holomorphic.CovectorDimension
+import AlgebraicGeometry.AbelianVariety.PureAverage
 
 /-! # Invariant Holomorphic Dimension -/
 

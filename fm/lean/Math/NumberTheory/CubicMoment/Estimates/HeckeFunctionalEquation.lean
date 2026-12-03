@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeSymmetry
+import NumberTheory.CubicMoment.Estimates.HeckeSymmetry
 
 namespace OAI
 

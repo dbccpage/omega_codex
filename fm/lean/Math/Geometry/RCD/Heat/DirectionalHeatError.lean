@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.DyadicMeanControl
-import geometry.rcd.heat.HeatGramError
+import Geometry.RCD.Coordinates.DyadicMeanControl
+import Geometry.RCD.Heat.HeatGramError
 
 namespace OAI
 

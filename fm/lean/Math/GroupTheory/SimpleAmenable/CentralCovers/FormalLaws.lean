@@ -1,10 +1,10 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
-import group_theory.simple_amenable.central_covers.FormalPairSplits
-import group_theory.simple_amenable.central_covers.GridFormalPatching
-import group_theory.simple_amenable.central_covers.GridPrimitiveInputs
-import group_theory.simple_amenable.simplicial.FormalLawReindex
-import group_theory.simple_amenable.random_fields.FormalLawCovariance
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.CentralCovers.FormalPairSplits
+import GroupTheory.SimpleAmenable.CentralCovers.GridFormalPatching
+import GroupTheory.SimpleAmenable.CentralCovers.GridPrimitiveInputs
+import GroupTheory.SimpleAmenable.Simplicial.FormalLawReindex
+import GroupTheory.SimpleAmenable.RandomFields.FormalLawCovariance
 
 namespace OAI
 

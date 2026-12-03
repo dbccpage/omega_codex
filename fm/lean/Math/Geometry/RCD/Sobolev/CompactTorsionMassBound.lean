@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HarmonicSquareTestPositive
-import geometry.rcd.harmonic.EuclideanHarmonicCompactExtension
+import Geometry.RCD.Sobolev.HarmonicSquareTestPositive
+import Geometry.RCD.Harmonic.EuclideanHarmonicCompactExtension
 
 namespace OAI
 

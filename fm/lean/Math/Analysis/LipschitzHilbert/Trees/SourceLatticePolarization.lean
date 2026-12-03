@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceLatticePacket
-import analysis.lipschitz_hilbert.estimates.PlanarProfilePolarization
+import Analysis.LipschitzHilbert.Packets.SourceLatticePacket
+import Analysis.LipschitzHilbert.Estimates.PlanarProfilePolarization
 
 namespace OAI
 

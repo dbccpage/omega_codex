@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.CyclicWords
+import Combinatorics.TreeEdit.CyclicWords
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.CanonicalRationalRestriction
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackGenericIndependence
-import algebraic_geometry.divisors.line_bundles.point.SupportOpenEvaluation
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.CanonicalRationalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackGenericIndependence
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportOpenEvaluation
 
 /-! # Restriction Regular Representative -/
 

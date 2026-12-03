@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.NormalDefectCoordinates
+import Geometry.SurfaceImmersion.Atlas.NormalDefectCoordinates
 
 namespace OAI
 

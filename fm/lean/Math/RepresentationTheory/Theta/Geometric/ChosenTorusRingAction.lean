@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.torus.AlgebraicAction
+import RepresentationTheory.Theta.Geometric.Torus.AlgebraicAction
 
 /-! # Chosen Torus Ring Action -/
 

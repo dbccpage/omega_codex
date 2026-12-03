@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.complex.Extension
-import algebraic_geometry.comparison.betti.derived.ResolutionFunctor
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
+import AlgebraicGeometry.Comparison.Betti.Derived.ResolutionFunctor
 import Mathlib.CategoryTheory.Abelian.Injective.Extend
 
 /-! # Resolution Map Extension -/

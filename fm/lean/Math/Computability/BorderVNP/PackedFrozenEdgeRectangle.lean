@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSelectedEpochNodeFrames
+import Computability.BorderVNP.PackedSelectedEpochNodeFrames
 
 /-! # Cable capacity of the actual selected seeded public stage -/
 

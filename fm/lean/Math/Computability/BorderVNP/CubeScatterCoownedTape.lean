@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterTransmissionLocalTape
+import Computability.BorderVNP.CubeScatterTransmissionLocalTape
 
 /-! # The local transmission tape determined by the four public descriptor fields -/
 

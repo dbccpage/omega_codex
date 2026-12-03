@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ZeroCyclesLinearSections
-import algebraic_geometry.sheaf_cohomology.projective.NonnegativeLaurentPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeights
+import AlgebraicGeometry.SheafCohomology.Projective.ZeroCyclesLinearSections
+import AlgebraicGeometry.SheafCohomology.Projective.NonnegativeLaurentPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeights
 
 /-! # Polynomial Sections -/
 

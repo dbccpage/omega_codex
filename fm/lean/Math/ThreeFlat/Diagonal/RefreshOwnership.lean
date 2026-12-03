@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshDemandRows
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.RefreshDemandRows
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # The transpose between old and fresh site ordinals in a degree refresh

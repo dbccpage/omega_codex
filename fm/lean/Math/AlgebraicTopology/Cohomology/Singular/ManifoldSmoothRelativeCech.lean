@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.SmoothRelativeCechTransport
-import algebraic_topology.cohomology.singular.ManifoldSmoothCechComparison
+import AlgebraicTopology.Cohomology.Singular.SmoothRelativeCechTransport
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothCechComparison
 
 /-! # Manifold Smooth Relative Cech -/
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionHistory
-import combinatorics.balanced_ryser.selection.SelectionPostcheckTail
+import Combinatorics.BalancedRyser.Selection.SelectionHistory
+import Combinatorics.BalancedRyser.Selection.SelectionPostcheckTail
 
 namespace OAI
 

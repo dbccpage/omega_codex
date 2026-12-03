@@ -1,5 +1,5 @@
-import hierarchy.Catalyst
-import hierarchy.SparseCorrection
+import Hierarchy.Catalyst
+import Hierarchy.SparseCorrection
 
 namespace OAI
 noncomputable section

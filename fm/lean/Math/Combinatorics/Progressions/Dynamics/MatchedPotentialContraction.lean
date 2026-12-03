@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FiniteCellRefinement
+import Combinatorics.Progressions.Estimates.FiniteCellRefinement
 
 namespace OAI
 

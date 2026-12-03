@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelBinOrdinals
-import computability.border_vnp.CubeLabelISAPass
-import computability.border_vnp.CubeLabelISABins
+import Computability.BorderVNP.CubeLabelBinOrdinals
+import Computability.BorderVNP.CubeLabelISAPass
+import Computability.BorderVNP.CubeLabelISABins
 
 /-! # The native trial and commit arithmetic from the semantic cache bounds -/
 

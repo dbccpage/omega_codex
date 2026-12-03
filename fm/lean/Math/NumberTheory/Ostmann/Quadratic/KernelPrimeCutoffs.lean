@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.KernelAnalyticParameters
+import NumberTheory.Ostmann.Quadratic.KernelAnalyticParameters
 
 namespace OAI
 

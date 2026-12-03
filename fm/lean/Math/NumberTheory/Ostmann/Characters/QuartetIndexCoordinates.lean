@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.QuartetProductFibers
+import NumberTheory.Ostmann.Characters.QuartetProductFibers
 
 namespace OAI
 

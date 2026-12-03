@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedCutResolverKeys
-import hierarchy.DescentNamedOrdinaryRoleCapture
-import hierarchy.DescentRegisteredHeaderFrames
-import hierarchy.DescentPrimitiveBankFloor
-import hierarchy.DescentNamedPrimitiveCharge
-import hierarchy.DescentRegisteredArgumentGatherRoom
+import Hierarchy.DescentNamedCutResolverKeys
+import Hierarchy.DescentNamedOrdinaryRoleCapture
+import Hierarchy.DescentRegisteredHeaderFrames
+import Hierarchy.DescentPrimitiveBankFloor
+import Hierarchy.DescentNamedPrimitiveCharge
+import Hierarchy.DescentRegisteredArgumentGatherRoom
 
 namespace OAI
 /-! The primitive archive rows returned by the native program on the selected ordinary cut. -/

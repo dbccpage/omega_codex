@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.CyclicIntegerOrders
-import number_theory.duke_prime_degree.arithmetic.FixedFieldTower
+import NumberTheory.DukePrimeDegree.Arithmetic.CyclicIntegerOrders
+import NumberTheory.DukePrimeDegree.Arithmetic.FixedFieldTower
 
 namespace OAI
 

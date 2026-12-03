@@ -1,5 +1,5 @@
-import geometry.rcd.metric.PointedLimitCompatibility
-import geometry.rcd.coordinates.NormalizedUniformMean
+import Geometry.RCD.Metric.PointedLimitCompatibility
+import Geometry.RCD.Coordinates.NormalizedUniformMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeStagePackedMasks
-import hierarchy.ProbeStageMaskUpdate
-import hierarchy.ProbeStageAdviceSize
+import Hierarchy.ProbeStagePackedMasks
+import Hierarchy.ProbeStageMaskUpdate
+import Hierarchy.ProbeStageAdviceSize
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

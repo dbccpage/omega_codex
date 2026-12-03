@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaKloostermanCRTPhase
-import number_theory.cubic_moment.theta.CubicThetaKloostermanFourierGram
-import number_theory.cubic_moment.theta.CubicThetaKloostermanInversion
-import number_theory.cubic_moment.theta.CubicThetaGaussFactor
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanCRTPhase
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanFourierGram
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanInversion
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussFactor
 
 namespace OAI
 

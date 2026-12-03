@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.AlbaneseTransfer
-import algebraic_geometry.pel_moduli.integral_model.ComponentBaseChange
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Tower
+import AlgebraicGeometry.PELModuli.IntegralModel.AlbaneseTransfer
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Tower
 
 /-! # Component Albanese Base Change -/
 

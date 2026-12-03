@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
-import algebraic_geometry.divisor_class.chern.holomorphic.ManifoldZeroForms
-import algebraic_geometry.divisor_class.chern.open.ConjugateProjection
-import analysis.differential_forms.manifold.Holomorphic
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ManifoldZeroForms
+import AlgebraicGeometry.DivisorClass.Chern.Open.ConjugateProjection
+import Analysis.DifferentialForms.Manifold.Holomorphic
 
 /-! # Smooth Holomorphic Scalar -/
 

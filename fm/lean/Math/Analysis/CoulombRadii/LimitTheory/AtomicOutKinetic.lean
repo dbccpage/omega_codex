@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.AtomicPatchCap
-import analysis.coulomb_radii.field_analysis.PoissonInterior
+import Analysis.CoulombRadii.Screening.AtomicPatchCap
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
 
 namespace OAI
 

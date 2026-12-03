@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.Topology
-import algebraic_geometry.divisors.line_bundles.open.SupportOver
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.Topology
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportOver
 
 /-! # Ambient -/
 

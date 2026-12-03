@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.homology.LinearDualHomotopy
+import Algebra.Homology.LinearDualHomotopy
 
 /-! # Linear Dual Naturality -/
 

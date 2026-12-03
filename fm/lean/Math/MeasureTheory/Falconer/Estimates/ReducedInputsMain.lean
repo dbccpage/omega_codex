@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.AllDimensionalMain
-import measure_theory.falconer.incidence.FiniteLatticeLoomis
+import MeasureTheory.Falconer.Estimates.AllDimensionalMain
+import MeasureTheory.Falconer.Incidence.FiniteLatticeLoomis
 
 namespace OAI
 

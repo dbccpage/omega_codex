@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.PointwiseHeatGradient
-import geometry.weak_hessian.heat_flow.DriftHeatSobolev
-import geometry.weak_hessian.local_bounds.WeightedConservation
+import Geometry.WeakHessian.HeatFlow.PointwiseHeatGradient
+import Geometry.WeakHessian.HeatFlow.DriftHeatSobolev
+import Geometry.WeakHessian.LocalBounds.WeightedConservation
 
 namespace OAI
 

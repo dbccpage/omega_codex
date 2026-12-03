@@ -1,8 +1,8 @@
-import algebraic_geometry.quotients.finite_descent.AbelianQuotient
-import algebraic_geometry.quotients.finite_descent.GroupAffine
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PairedKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
-import algebraic_geometry.picard.homomorphisms.Quotient
+import AlgebraicGeometry.Quotients.FiniteDescent.AbelianQuotient
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupAffine
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PairedKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
+import AlgebraicGeometry.Picard.Homomorphisms.Quotient
 
 /-! # Geometric Quotient -/
 

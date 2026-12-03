@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameLifts
-import algebraic_geometry.crystalline.cohomology.divided.AffineMaps
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameLifts
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AffineMaps
 
 /-! # Frame Maps -/
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.BeamStrip
-import geometry.cylinder_covering.radial.Riemann
+import Geometry.CylinderCovering.Beams.BeamStrip
+import Geometry.CylinderCovering.Radial.Riemann
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UniformSecondFormMargin
-import geometry.surface_immersion.atlas.UniformMetricPhaseGeometry
+import Geometry.SurfaceImmersion.Geometry.UniformSecondFormMargin
+import Geometry.SurfaceImmersion.Atlas.UniformMetricPhaseGeometry
 
 namespace OAI
 

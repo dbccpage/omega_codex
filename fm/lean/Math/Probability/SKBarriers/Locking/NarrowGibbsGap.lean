@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.replicas.ReplicaMarginal
-import probability.sk_barriers.replicas.PairGibbsGap
-import probability.sk_barriers.replicas.ReplicaEventSplit
-import probability.sk_barriers.locking.NarrowScaledGap
-import probability.sk_barriers.locking.NarrowCDFMass
+import Probability.SKBarriers.Replicas.ReplicaMarginal
+import Probability.SKBarriers.Replicas.PairGibbsGap
+import Probability.SKBarriers.Replicas.ReplicaEventSplit
+import Probability.SKBarriers.Locking.NarrowScaledGap
+import Probability.SKBarriers.Locking.NarrowCDFMass
 
 namespace OAI
 

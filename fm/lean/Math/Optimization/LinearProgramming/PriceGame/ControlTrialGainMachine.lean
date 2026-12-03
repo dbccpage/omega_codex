@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlTrialStepData
-import optimization.linear_programming.price_game.ControlRatListSum
-import optimization.linear_programming.price_game.LearningPackedTestMachine
-import optimization.linear_programming.price_game.ControlFeedbackMachine
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepData
+import Optimization.LinearProgramming.PriceGame.ControlRatListSum
+import Optimization.LinearProgramming.PriceGame.LearningPackedTestMachine
+import Optimization.LinearProgramming.PriceGame.ControlFeedbackMachine
 
 /-! Physical rational dot products for the actual charged market allocation. -/
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNamedReceipt
-import computability.border_vnp.ShortenPublicSelectedOperands
+import Computability.BorderVNP.PackedHistoryNamedReceipt
+import Computability.BorderVNP.ShortenPublicSelectedOperands
 
 /-! # Installing the selected numerical population and geometry on the same named child states -/
 

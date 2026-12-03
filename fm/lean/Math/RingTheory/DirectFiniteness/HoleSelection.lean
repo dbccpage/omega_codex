@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.HoleEvents
+import RingTheory.DirectFiniteness.HoleEvents
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.TracialDecomposition
+import Analysis.BoundedHochschild.TracialDecomposition
 
 namespace OAI
 

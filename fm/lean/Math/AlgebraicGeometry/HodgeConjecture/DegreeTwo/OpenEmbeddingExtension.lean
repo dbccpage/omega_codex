@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExcision
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExcision
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
 
 /-! # Open Embedding Extension -/
 

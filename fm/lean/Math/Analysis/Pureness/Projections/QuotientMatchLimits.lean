@@ -1,6 +1,6 @@
-import analysis.pureness.projections.PartialIsometryMatch
-import analysis.pureness.projections.QuotientPartialIsometryLimits
-import analysis.pureness.projections.QuotientProjectionNormality
+import Analysis.Pureness.Projections.PartialIsometryMatch
+import Analysis.Pureness.Projections.QuotientPartialIsometryLimits
+import Analysis.Pureness.Projections.QuotientProjectionNormality
 
 namespace OAI
 noncomputable section

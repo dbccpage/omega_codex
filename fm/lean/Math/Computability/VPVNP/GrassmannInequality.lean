@@ -1,7 +1,7 @@
-import computability.vpvnp.CubeExclusion
-import computability.vpvnp.GrassmannEnergy
-import computability.vpvnp.GrassmannPlaneRigidity
-import computability.vpvnp.GrassmannPresentation
+import Computability.VPVNP.CubeExclusion
+import Computability.VPVNP.GrassmannEnergy
+import Computability.VPVNP.GrassmannPlaneRigidity
+import Computability.VPVNP.GrassmannPresentation
 
 /-!
 # The strict Grassmann inequality

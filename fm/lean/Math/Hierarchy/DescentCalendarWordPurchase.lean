@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalStageLedger
-import hierarchy.DescentProfiledUniformCalendarRate
+import Hierarchy.DescentOriginalStageLedger
+import Hierarchy.DescentProfiledUniformCalendarRate
 
 namespace OAI
 /-! The machine word is chosen first. The epoch tail and logarithmic divisor

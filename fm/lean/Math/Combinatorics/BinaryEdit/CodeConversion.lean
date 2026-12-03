@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.CodeNumerics
-import combinatorics.binary_edit.EditDeficit
-import combinatorics.binary_edit.EncodingUpper
+import Combinatorics.BinaryEdit.CodeNumerics
+import Combinatorics.BinaryEdit.EditDeficit
+import Combinatorics.BinaryEdit.EncodingUpper
 
 namespace OAI
 

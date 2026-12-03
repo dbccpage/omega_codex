@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.ConfigurationPolynomialRankLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.ChartNormalizedRankPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.MatrixRankComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.CokernelRelabeling
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffineStalkPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.ConfigurationPolynomialRankLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.ChartNormalizedRankPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.MatrixRankComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.CokernelRelabeling
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffineStalkPoints
 
 /-! # Polynomial Rank Stalk Points -/
 

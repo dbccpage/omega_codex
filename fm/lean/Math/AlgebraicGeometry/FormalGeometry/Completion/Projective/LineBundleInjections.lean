@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.projective.SectionGeneration
-import algebraic_geometry.formal_geometry.completion.IntegralSectionMono
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.SectionGeneration
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralSectionMono
 
 /-! # Line Bundle Injections -/
 

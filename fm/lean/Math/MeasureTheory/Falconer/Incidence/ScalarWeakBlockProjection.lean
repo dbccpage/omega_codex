@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarSumsetLogBound
+import MeasureTheory.Falconer.Estimates.ScalarSumsetLogBound
 
 namespace OAI
 

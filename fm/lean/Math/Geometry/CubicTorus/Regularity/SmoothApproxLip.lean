@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVRegularity
+import Geometry.CubicTorus.Regularity.BVRegularity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.Operator
-import analysis.finite_factor.crossed_product.Attenuation
-import analysis.finite_factor.Quasinilpotence
+import Analysis.FiniteFactor.CrossedProduct.Operator
+import Analysis.FiniteFactor.CrossedProduct.Attenuation
+import Analysis.FiniteFactor.Quasinilpotence
 
 namespace OAI
 

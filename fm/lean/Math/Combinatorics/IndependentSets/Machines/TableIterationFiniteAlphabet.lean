@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineFiniteAlphabet
-import combinatorics.independent_sets.machines.FinalCNFComputation
+import Combinatorics.IndependentSets.Machines.MachineFiniteAlphabet
+import Combinatorics.IndependentSets.Machines.FinalCNFComputation
 
 namespace OAI
 

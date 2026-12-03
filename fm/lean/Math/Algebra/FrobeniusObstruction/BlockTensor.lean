@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.TensorKernels
+import Algebra.FrobeniusObstruction.TensorKernels
 
 namespace OAI
 

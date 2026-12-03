@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorEncodedCheck
-import combinatorics.low_space_subset_sum.separators.SeparatorWorkBound
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorEncodedCheck
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorWorkBound
 
 namespace OAI
 

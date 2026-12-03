@@ -1,10 +1,10 @@
 import Mathlib.NumberTheory.Chebyshev
-import number_theory.jacobsthal.estimates.CorrectionFloorRemainder
-import number_theory.jacobsthal.estimates.ReciprocalEnvelope
-import number_theory.jacobsthal.estimates.SourcePairRemainder
-import number_theory.jacobsthal.partitions.CellLengthLower
-import number_theory.jacobsthal.partitions.ParentEdgeCoordinates
-import number_theory.jacobsthal.sieve.ClosedEulerIndividualUpper
+import NumberTheory.Jacobsthal.Estimates.CorrectionFloorRemainder
+import NumberTheory.Jacobsthal.Estimates.ReciprocalEnvelope
+import NumberTheory.Jacobsthal.Estimates.SourcePairRemainder
+import NumberTheory.Jacobsthal.Partitions.CellLengthLower
+import NumberTheory.Jacobsthal.Partitions.ParentEdgeCoordinates
+import NumberTheory.Jacobsthal.Sieve.ClosedEulerIndividualUpper
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.NatWords
-import combinatorics.k_median_recovery.machines.GridMachine
+import Combinatorics.KMedianRecovery.Encoding.NatWords
+import Combinatorics.KMedianRecovery.Machines.GridMachine
 
 namespace OAI
 

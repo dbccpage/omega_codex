@@ -1,7 +1,7 @@
-import game_theory.snaky_conditional.regions.Region595
-import game_theory.snaky_conditional.templates.Level16Part06
-import game_theory.snaky_conditional.templates.Level18Part06
-import game_theory.snaky_conditional.templates.Level24Part02
+import GameTheory.SnakyConditional.Regions.Region595
+import GameTheory.SnakyConditional.Templates.Level16Part06
+import GameTheory.SnakyConditional.Templates.Level18Part06
+import GameTheory.SnakyConditional.Templates.Level24Part02
 
 namespace OAI
 

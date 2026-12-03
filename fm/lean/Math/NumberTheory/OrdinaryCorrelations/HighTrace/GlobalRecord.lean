@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.UsedPrimeReciprocal
-import number_theory.ordinary_correlations.high_trace.RecordPacket
-import number_theory.ordinary_correlations.high_trace.UntaggedReferenceWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.UsedPrimeReciprocal
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordPacket
+import NumberTheory.OrdinaryCorrelations.HighTrace.UntaggedReferenceWeight
 
 namespace OAI
 

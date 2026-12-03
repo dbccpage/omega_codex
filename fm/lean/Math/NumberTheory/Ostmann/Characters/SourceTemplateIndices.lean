@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SourceTemplateListIndices
-import number_theory.ostmann.characters.SourceTemplateRoleIndices
+import NumberTheory.Ostmann.Characters.SourceTemplateListIndices
+import NumberTheory.Ostmann.Characters.SourceTemplateRoleIndices
 
 namespace OAI
 

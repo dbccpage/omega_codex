@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitPartialAssignment
-import number_theory.two_point.circuits.CircuitBernoulli
+import NumberTheory.TwoPoint.Circuits.CircuitPartialAssignment
+import NumberTheory.TwoPoint.Circuits.CircuitBernoulli
 
 namespace OAI
 

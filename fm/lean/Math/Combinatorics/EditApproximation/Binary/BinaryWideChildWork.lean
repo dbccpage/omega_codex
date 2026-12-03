@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryWideGridWork
+import Combinatorics.EditApproximation.Binary.BinaryWideGridWork
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.packed.Column
+import Computability.IntegerMultiplication.Packed.Column
 
 /-! # Eight shifts with an external control word
 

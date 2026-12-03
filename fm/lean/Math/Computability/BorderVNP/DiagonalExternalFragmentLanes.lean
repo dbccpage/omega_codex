@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFreeCell
-import computability.border_vnp.DiagonalExternalFragmentCandidates
+import Computability.BorderVNP.DiagonalExternalFreeCell
+import Computability.BorderVNP.DiagonalExternalFragmentCandidates
 
 /-! # Bit positions of live fragment rows in the final supplied bank -/
 

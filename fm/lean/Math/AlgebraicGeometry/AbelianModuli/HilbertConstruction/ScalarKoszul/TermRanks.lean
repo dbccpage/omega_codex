@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.FiniteTerms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.FiniteTerms
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.Data.Nat.Choose.Basic

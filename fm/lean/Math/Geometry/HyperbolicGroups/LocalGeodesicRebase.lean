@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.LocalGeodesicTopology
+import Geometry.HyperbolicGroups.LocalGeodesicTopology
 
 namespace OAI
 

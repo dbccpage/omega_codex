@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.DoubleCurveBoundaryArc
-import geometry.surface_immersion.whitney.ClosedDoubleArcLift
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveBoundaryArc
+import Geometry.SurfaceImmersion.Whitney.ClosedDoubleArcLift
 
 namespace OAI
 

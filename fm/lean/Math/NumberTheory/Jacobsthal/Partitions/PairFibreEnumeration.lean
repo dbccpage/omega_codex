@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.PairCollisionCount
+import NumberTheory.Jacobsthal.Estimates.PairCollisionCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.Bidegree
+import Analysis.Laughlin.Fock.Bidegree
 
 namespace OAI
 

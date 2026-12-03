@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.Detection
+import Combinatorics.ParityLifts.Detection
 
 namespace OAI
 

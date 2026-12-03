@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.HomDerivedPrecomp
-import algebraic_topology.support.CohomologyInjectiveModel
+import AlgebraicGeometry.ComplexMultiplication.HomDerivedPrecomp
+import AlgebraicTopology.Support.CohomologyInjectiveModel
 
 /-! # Supported Injective Derived Class -/
 

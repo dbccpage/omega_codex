@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomology
-import algebraic_topology.cohomology.singular.Evaluation
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
+import AlgebraicTopology.Cohomology.Singular.Evaluation
 
 /-! # Relative Scalar Chains -/
 

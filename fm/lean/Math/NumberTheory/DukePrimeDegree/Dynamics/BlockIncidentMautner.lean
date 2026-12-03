@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.MautnerBlockL2
-import number_theory.duke_prime_degree.dynamics.SingleBlockErgodicity
+import NumberTheory.DukePrimeDegree.Dynamics.MautnerBlockL2
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockErgodicity
 
 namespace OAI
 

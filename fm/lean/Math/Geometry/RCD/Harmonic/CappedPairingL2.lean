@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CappedIntegralProduct
+import Geometry.RCD.Heat.CappedIntegralProduct
 
 namespace OAI
 

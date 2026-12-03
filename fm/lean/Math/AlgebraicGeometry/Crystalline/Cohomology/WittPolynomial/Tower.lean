@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Thickening
-import algebraic_geometry.crystalline.cohomology.QuotientPolynomialTransition
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Thickening
+import AlgebraicGeometry.Crystalline.Cohomology.QuotientPolynomialTransition
 import Mathlib.CategoryTheory.Category.Preorder
 
 /-! # Tower -/

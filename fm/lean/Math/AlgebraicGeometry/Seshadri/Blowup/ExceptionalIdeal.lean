@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.ReesCharts
+import AlgebraicGeometry.Seshadri.Blowup.ReesCharts
 
 namespace OAI
 

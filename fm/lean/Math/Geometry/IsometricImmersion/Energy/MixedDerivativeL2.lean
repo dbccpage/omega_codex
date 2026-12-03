@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.MixedRemainderL2
+import Geometry.IsometricImmersion.Energy.MixedRemainderL2
 
 namespace OAI
 

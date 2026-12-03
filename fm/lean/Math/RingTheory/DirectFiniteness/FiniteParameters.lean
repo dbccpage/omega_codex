@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PrimeCertificate
+import RingTheory.DirectFiniteness.PrimeCertificate
 
 namespace OAI
 

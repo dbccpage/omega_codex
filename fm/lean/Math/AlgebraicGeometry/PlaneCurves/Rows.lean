@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.CoefficientBlocks
-import algebraic_geometry.plane_curves.LineGeometry
+import AlgebraicGeometry.PlaneCurves.CoefficientBlocks
+import AlgebraicGeometry.PlaneCurves.LineGeometry
 
 namespace OAI
 

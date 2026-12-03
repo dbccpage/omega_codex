@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedBranchTrace
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarClockMargins
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedBranchTrace
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarClockMargins
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HalfPrimeInitialAmplitude
-import number_theory.ostmann.construction.SupportedRegularInitialAmplitude
+import NumberTheory.Ostmann.Construction.HalfPrimeInitialAmplitude
+import NumberTheory.Ostmann.Construction.SupportedRegularInitialAmplitude
 
 namespace OAI
 

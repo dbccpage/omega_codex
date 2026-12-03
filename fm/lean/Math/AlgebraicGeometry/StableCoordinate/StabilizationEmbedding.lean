@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.Definitions
+import AlgebraicGeometry.StableCoordinate.Definitions
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 namespace OAI

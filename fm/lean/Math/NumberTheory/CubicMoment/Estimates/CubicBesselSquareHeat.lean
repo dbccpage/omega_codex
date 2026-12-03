@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselSumIntegral
+import NumberTheory.CubicMoment.Estimates.CubicBesselSumIntegral
 
 namespace OAI
 

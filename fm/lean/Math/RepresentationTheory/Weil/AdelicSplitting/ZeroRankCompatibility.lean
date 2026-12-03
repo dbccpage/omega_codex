@@ -1,8 +1,8 @@
-import representation_theory.weil.adelic_splitting.NormalizationLevi
-import representation_theory.weil.adelic_splitting.Assembly
-import representation_theory.weil.adelic_splitting.CharacterProduct
-import representation_theory.weil.adelic_splitting.Scalars
-import representation_theory.weil.adelic_splitting.CorrectedNormalizationAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.NormalizationLevi
+import RepresentationTheory.Weil.AdelicSplitting.Assembly
+import RepresentationTheory.Weil.AdelicSplitting.CharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.Scalars
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalizationAnalysis
 
 /-! # Zero Rank Compatibility -/
 

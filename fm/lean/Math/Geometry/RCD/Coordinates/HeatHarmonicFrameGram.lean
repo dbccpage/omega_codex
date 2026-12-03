@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatMixedGramEnergy
-import geometry.rcd.sobolev.HarmonicCoreBochnerMeasure
+import Geometry.RCD.Heat.HeatMixedGramEnergy
+import Geometry.RCD.Sobolev.HarmonicCoreBochnerMeasure
 
 namespace OAI
 

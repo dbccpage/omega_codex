@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.AntiholomorphicDivergence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AntiholomorphicDivergence
 
 /-! # Inverse Metric Transport -/
 

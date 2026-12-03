@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSiteMachine
-import computability.vpvnp.RAMTapeLinkedClock
-import computability.vpvnp.RAMTapeInputOperandStartup
+import Computability.VPVNP.RAMTapeSiteMachine
+import Computability.VPVNP.RAMTapeLinkedClock
+import Computability.VPVNP.RAMTapeInputOperandStartup
 
 /-!
 # A literal universal coefficient for the live RAM transcript

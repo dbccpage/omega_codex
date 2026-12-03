@@ -1,5 +1,5 @@
-import probability.matroid_prophet.reverse.Hazard
-import probability.matroid_prophet.density.Birth
+import Probability.MatroidProphet.Reverse.Hazard
+import Probability.MatroidProphet.Density.Birth
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryCells
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepCellProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryPrecisionProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepCellProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryPrecisionProgram
 
 namespace OAI
 

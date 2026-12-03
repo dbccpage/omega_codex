@@ -1,7 +1,7 @@
-import analysis.fourier.local_smoothing.sharpness.CriticalNorm
-import analysis.fourier.local_smoothing.sharpness.LogPowers
-import analysis.fourier.local_smoothing.sharpness.PacketInputBound
-import analysis.fourier.local_smoothing.sharpness.AnnularWeights
+import Analysis.Fourier.LocalSmoothing.Sharpness.CriticalNorm
+import Analysis.Fourier.LocalSmoothing.Sharpness.LogPowers
+import Analysis.Fourier.LocalSmoothing.Sharpness.PacketInputBound
+import Analysis.Fourier.LocalSmoothing.Sharpness.AnnularWeights
 
 open OAI.Analysis.Fourier.Wave
 

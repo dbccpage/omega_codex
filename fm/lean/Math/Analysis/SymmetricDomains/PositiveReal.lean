@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.RatLieAlgebra
-import analysis.symmetric_domains.OneKernel
+import Analysis.SymmetricDomains.RatLieAlgebra
+import Analysis.SymmetricDomains.OneKernel
 
 namespace OAI
 

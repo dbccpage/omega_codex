@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NaturalTermFormula
+import Computability.DegreeRigidity.OrdinalCodes.NaturalTermFormula
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

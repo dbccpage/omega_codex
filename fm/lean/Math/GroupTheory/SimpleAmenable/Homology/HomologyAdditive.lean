@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.TransitiveCanonical
-import group_theory.simple_amenable.homology.BoundedHomologyEdge
+import GroupTheory.SimpleAmenable.Homology.TransitiveCanonical
+import GroupTheory.SimpleAmenable.Homology.BoundedHomologyEdge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateBankReportTests
+import Computability.BorderVNP.DiagonalCandidateBankReportTests
 
 /-! # Transferring the returned publication and capacities to the observed team history -/
 

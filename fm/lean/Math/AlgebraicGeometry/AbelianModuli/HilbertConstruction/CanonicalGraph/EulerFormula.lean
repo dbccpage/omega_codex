@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.EulerPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.EulerSequence
-import algebraic_geometry.abelian_moduli.hilbert_construction.EventualPolynomialScaling
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.EmbeddingEulerPositive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.EulerPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.EulerSequence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EventualPolynomialScaling
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.EmbeddingEulerPositive
 
 /-! # Euler Formula -/
 

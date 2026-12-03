@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPairedTransform
-import number_theory.ostmann.arithmetic.MovingChildListSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPairedTransform
+import NumberTheory.Ostmann.Arithmetic.MovingChildListSupport
 
 namespace OAI
 

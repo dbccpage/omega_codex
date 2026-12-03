@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.mapped.ConcentrationHomology
-import number_theory.padic_hodge.integral_comparison.ConcentrationZigzagSingle
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.ConcentrationHomology
+import NumberTheory.PadicHodge.IntegralComparison.ConcentrationZigzagSingle
 
 /-! # Functor Concentration -/
 

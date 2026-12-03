@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.IndexScript
-import optimization.linear_programming.ram.StrideCopy
-import optimization.linear_programming.Specification
+import Optimization.LinearProgramming.BitRAM.IndexScript
+import Optimization.LinearProgramming.RAM.StrideCopy
+import Optimization.LinearProgramming.Specification
 
 /-! Last-stage publication from the native solver's stride-two scalar bank into the sealed
 RAM output convention. The zero-th returned component is written last, after register zero

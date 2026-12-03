@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlBoard
-import hierarchy.TaggedWideControlGateEval
+import Hierarchy.TaggedWideControlBoard
+import Hierarchy.TaggedWideControlGateEval
 
 namespace OAI
 /-! # The terminal site's positive keep cell reads the native prune flag -/

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.DifferentCellDomination
-import group_theory.polycyclic_recognition.analysis.CellProfileRestriction
-import group_theory.polycyclic_recognition.analysis.IndependentSupportedSampling
+import GroupTheory.PolycyclicRecognition.Analysis.DifferentCellDomination
+import GroupTheory.PolycyclicRecognition.Analysis.CellProfileRestriction
+import GroupTheory.PolycyclicRecognition.Analysis.IndependentSupportedSampling
 
 namespace OAI
 

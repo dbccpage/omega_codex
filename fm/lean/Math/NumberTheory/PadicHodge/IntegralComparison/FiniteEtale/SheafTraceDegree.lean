@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.DeRhamSheafTrace
-import number_theory.padic_hodge.integral_comparison.affine_open.TraceDegree
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.DeRhamSheafTrace
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.TraceDegree
 
 /-! # Sheaf Trace Degree -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExterior
-import computability.border_vnp.CubeHostScatterLayout
-import computability.border_vnp.PackedDirectoryKeys
+import Computability.BorderVNP.CellSparseExterior
+import Computability.BorderVNP.CubeHostScatterLayout
+import Computability.BorderVNP.PackedDirectoryKeys
 
 /-! # The public sparse incoming-fragment stream
 

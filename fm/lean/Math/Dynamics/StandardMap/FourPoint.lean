@@ -1,4 +1,4 @@
-import dynamics.standard_map.CocycleAlgebra
+import Dynamics.StandardMap.CocycleAlgebra
 
 namespace OAI
 

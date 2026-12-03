@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactCommutator
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactLowProduct
-import mathematical_physics.defocusing_nls.linear.ExpandingCommutatorCoefficient
-import mathematical_physics.defocusing_nls.certificates.ApproximateNullLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactLowProduct
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCommutatorCoefficient
+import MathematicalPhysics.DefocusingNLS.Certificates.ApproximateNullLimit
 
 namespace OAI
 

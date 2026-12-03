@@ -1,5 +1,5 @@
-import analysis.o_infinity.FiniteRowIsometry
-import analysis.o_infinity.ZeroCornerRows
+import Analysis.OInfinity.FiniteRowIsometry
+import Analysis.OInfinity.ZeroCornerRows
 
 namespace OAI
 

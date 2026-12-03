@@ -1,4 +1,4 @@
-import probability.gaussian_regression.Smoothing
+import Probability.GaussianRegression.Smoothing
 
 namespace OAI
 

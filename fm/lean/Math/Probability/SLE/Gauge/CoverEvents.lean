@@ -1,4 +1,4 @@
-import probability.sle.SausageCharge
+import Probability.SLE.SausageCharge
 
 namespace OAI
 

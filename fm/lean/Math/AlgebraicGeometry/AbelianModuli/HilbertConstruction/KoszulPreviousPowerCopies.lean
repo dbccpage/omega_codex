@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.RetractCopies
-import algebraic_geometry.abelian_moduli.hilbert_construction.KoszulTopTensorPower
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.KoszulTermIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.RetractCopies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KoszulTopTensorPower
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.KoszulTermIsomorphisms
 
 /-! # Koszul Previous Power Copies -/
 

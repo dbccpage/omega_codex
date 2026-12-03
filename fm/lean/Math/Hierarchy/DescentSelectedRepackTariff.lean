@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRepackTariff
-import hierarchy.DescentResetRemixTariff
+import Hierarchy.DescentResetRepackTariff
+import Hierarchy.DescentResetRemixTariff
 
 namespace OAI
 /-! # The physical return from wide Walsh words to the selected receiver pitch -/

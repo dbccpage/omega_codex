@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.IntrinsicWeightedLift
-import geometry.nodal_sets.elliptic.TargetWeightedVolume
+import Geometry.NodalSets.Elliptic.IntrinsicWeightedLift
+import Geometry.NodalSets.Elliptic.TargetWeightedVolume
 
 namespace OAI
 

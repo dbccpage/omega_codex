@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedTraceWeight
+import Analysis.Pureness.Completion.CompletedTraceWeight
 
 namespace OAI
 noncomputable section

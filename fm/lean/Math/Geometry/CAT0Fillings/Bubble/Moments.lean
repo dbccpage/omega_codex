@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.Model
-import geometry.cat0_fillings.bubble.Beta
+import Geometry.CAT0Fillings.Model
+import Geometry.CAT0Fillings.Bubble.Beta
 
 namespace OAI
 

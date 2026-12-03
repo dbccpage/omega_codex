@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.GlobalIntegralQuartic
+import AlgebraicGeometry.Seshadri.Projective.GlobalIntegralQuartic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AnchoredCoefficientDensityMass
+import Combinatorics.Progressions.Probability.AnchoredCoefficientDensityMass
 
 namespace OAI
 

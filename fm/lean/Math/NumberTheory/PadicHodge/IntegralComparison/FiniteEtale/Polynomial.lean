@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.GeometricComponents
-import number_theory.padic_hodge.integral_comparison.PermutationPolynomial
-import number_theory.padic_hodge.integral_comparison.smooth_proper.EtaleDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.GeometricComponents
+import NumberTheory.PadicHodge.IntegralComparison.PermutationPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.EtaleDegreeZero
 
 /-! # Polynomial -/
 

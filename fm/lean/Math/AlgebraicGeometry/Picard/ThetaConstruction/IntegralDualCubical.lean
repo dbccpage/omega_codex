@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualTranslation
-import algebraic_geometry.abelian_moduli.reference_family.ThetaConstructionCubicalPolarization
-import representation_theory.theta.geometric.QuotientPicardClass
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualTranslation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ThetaConstructionCubicalPolarization
+import RepresentationTheory.Theta.Geometric.QuotientPicardClass
 
 /-! # Integral Dual Cubical -/
 

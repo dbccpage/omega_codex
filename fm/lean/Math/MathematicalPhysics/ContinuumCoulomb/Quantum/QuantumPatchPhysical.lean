@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingsGraph
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPatch
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingSize
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingsGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPatch
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingSize
 
 namespace OAI
 

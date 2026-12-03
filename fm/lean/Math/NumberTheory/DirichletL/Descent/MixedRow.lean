@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ActiveCusp
+import NumberTheory.DirichletL.Descent.ActiveCusp
 
 namespace OAI
 

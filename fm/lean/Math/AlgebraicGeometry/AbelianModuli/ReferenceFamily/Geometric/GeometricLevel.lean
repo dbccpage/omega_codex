@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientLevelCover
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientLevelCover
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
 
 /-! # Geometric Level -/
 

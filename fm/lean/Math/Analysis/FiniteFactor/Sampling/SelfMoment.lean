@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.TestedFirstMoment
+import Analysis.FiniteFactor.Sampling.TestedFirstMoment
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

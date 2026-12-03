@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.positivity.Cliques
+import Probability.SphericalField.Positivity.Cliques
 
 namespace OAI
 

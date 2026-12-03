@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.GradientRows
-import analysis.hodge_theory.decomposition.LocalRellich
+import Analysis.HodgeTheory.Decomposition.GradientRows
+import Analysis.HodgeTheory.Decomposition.LocalRellich
 
 /-! # Schwartz Gradient Support -/
 

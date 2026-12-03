@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PhaseBridge
+import Analysis.HardSphere.Bridges.PhaseBridge
 
 namespace OAI
 

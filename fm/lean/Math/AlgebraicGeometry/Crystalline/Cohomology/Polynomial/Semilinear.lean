@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.RationalPolynomial
-import algebraic_geometry.crystalline.cohomology.semilinear.HomologyBijective
+import AlgebraicGeometry.Crystalline.Cohomology.RationalPolynomial
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.HomologyBijective
 
 /-! # Semilinear -/
 

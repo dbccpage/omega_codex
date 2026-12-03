@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.BoundedPathGrowth
-import group_theory.polycyclic_recognition.analysis.MeasurePacking
+import GroupTheory.PolycyclicRecognition.Analysis.BoundedPathGrowth
+import GroupTheory.PolycyclicRecognition.Analysis.MeasurePacking
 
 namespace OAI
 

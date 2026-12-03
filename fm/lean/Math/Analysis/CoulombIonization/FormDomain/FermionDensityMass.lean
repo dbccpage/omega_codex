@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.ParticleDensity
+import Analysis.CoulombIonization.Fermionic.ParticleDensity
 
 namespace OAI
 

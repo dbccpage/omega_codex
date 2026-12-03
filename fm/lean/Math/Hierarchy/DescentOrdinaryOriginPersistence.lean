@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedWOrigin
+import Hierarchy.DescentDatedWOrigin
 
 namespace OAI
 /-! Transition from a genuinely measured W inlet to the actor projections read after its vector gather. -/

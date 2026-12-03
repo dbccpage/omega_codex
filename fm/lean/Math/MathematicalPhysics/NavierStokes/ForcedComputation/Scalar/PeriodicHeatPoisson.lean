@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PeriodicHeatSeries
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatLattice
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PeriodicHeatSeries
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatLattice
 import Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation
 
 namespace OAI

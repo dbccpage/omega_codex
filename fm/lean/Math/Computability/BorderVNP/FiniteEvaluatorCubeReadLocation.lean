@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeBanksNative
-import computability.border_vnp.FiniteEvaluatorCubeReadSet
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksNative
+import Computability.BorderVNP.FiniteEvaluatorCubeReadSet
 
 /-! # Every live cube operand in the length-only allocation
 

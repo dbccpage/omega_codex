@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.Splice
+import NumberTheory.OrdinaryCorrelations.HighTrace.Splice
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.ResolvedPullback
-import number_theory.padic_hodge.geometric_comparison.DerivedCoefficient
-import number_theory.padic_hodge.geometric_comparison.de_rham.Composition
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.ResolvedPullback
+import NumberTheory.PadicHodge.GeometricComparison.DerivedCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Composition
 
 /-! # Resolved De Rham -/
 

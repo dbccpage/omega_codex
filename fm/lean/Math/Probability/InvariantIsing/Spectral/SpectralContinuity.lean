@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralConvexity
+import Probability.InvariantIsing.Spectral.SpectralConvexity
 
 namespace OAI
 

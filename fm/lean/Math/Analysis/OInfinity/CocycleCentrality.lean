@@ -1,4 +1,4 @@
-import analysis.o_infinity.CocycleGluing
+import Analysis.OInfinity.CocycleGluing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
 
 /-! # Filtration Base Length -/
 

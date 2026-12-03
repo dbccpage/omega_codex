@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstScale
+import NumberTheory.DirichletL.Moments.FirstScale
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

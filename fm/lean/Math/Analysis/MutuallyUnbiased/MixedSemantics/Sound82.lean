@@ -1,15 +1,15 @@
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.Values82
-import analysis.mutually_unbiased.mixed_semantics.SoundPriority
-import analysis.mutually_unbiased.mixed_semantics.Sound42
-import analysis.mutually_unbiased.mixed_semantics.Sound43
-import analysis.mutually_unbiased.mixed_semantics.Sound47
-import analysis.mutually_unbiased.mixed_semantics.Sound48
-import analysis.mutually_unbiased.mixed_semantics.Sound54
-import analysis.mutually_unbiased.mixed_semantics.Sound55
-import analysis.mutually_unbiased.mixed_semantics.Sound56
-import analysis.mutually_unbiased.mixed_semantics.Zeros82
-import analysis.mutually_unbiased.mixed_semantics.Singletons82
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.Values82
+import Analysis.MutuallyUnbiased.MixedSemantics.SoundPriority
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound42
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound43
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound47
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound48
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound54
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound55
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound56
+import Analysis.MutuallyUnbiased.MixedSemantics.Zeros82
+import Analysis.MutuallyUnbiased.MixedSemantics.Singletons82
 
 namespace OAI
 

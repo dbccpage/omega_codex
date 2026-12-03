@@ -1,5 +1,5 @@
-import computability.vpvnp.Barycenter
-import three_flat.ExpanderCesaroMatrix
+import Computability.VPVNP.Barycenter
+import ThreeFlat.ExpanderCesaroMatrix
 
 namespace OAI
 /-! # The variance of a stationary walk under barycentric smoothing -/

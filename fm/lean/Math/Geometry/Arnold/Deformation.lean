@@ -1,4 +1,4 @@
-import geometry.arnold.Descent
+import Geometry.Arnold.Descent
 
 namespace OAI
 

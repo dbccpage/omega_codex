@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.OpenQuasiIso
-import number_theory.padic_hodge.integral_comparison.cech.PresheafGlobalAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.OpenQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafGlobalAugmentation
 
 /-! # Global Cone Quasi Iso -/
 

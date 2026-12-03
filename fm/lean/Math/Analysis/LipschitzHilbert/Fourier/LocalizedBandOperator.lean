@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LocalizedBandStrong
+import Analysis.LipschitzHilbert.Fourier.LocalizedBandStrong
 
 namespace OAI
 

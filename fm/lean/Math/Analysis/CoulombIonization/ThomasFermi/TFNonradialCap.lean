@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TFNonradialBarrier
-import analysis.coulomb_ionization.radial_bounds.WeakSemilinearComparison
+import Analysis.CoulombIonization.ThomasFermi.TFNonradialBarrier
+import Analysis.CoulombIonization.RadialBounds.WeakSemilinearComparison
 
 namespace OAI
 

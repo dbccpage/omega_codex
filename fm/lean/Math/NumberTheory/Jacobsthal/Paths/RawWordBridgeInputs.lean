@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.probability.RawMarkedWords
-import number_theory.jacobsthal.probability.SourceMarkedWords
+import NumberTheory.Jacobsthal.Probability.RawMarkedWords
+import NumberTheory.Jacobsthal.Probability.SourceMarkedWords
 
 namespace OAI
 

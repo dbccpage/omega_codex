@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingConvolution
-import mathematical_physics.defocusing_nls.linear.ExpandingTorus
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingTorus
 import Mathlib.Analysis.Normed.Operator.Bilinear
 
 namespace OAI

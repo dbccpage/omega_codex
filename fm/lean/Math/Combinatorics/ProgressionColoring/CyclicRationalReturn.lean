@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.CyclicModel
-import combinatorics.progression_coloring.RationalReturn
-import combinatorics.progression_coloring.PrimitiveVector
+import Combinatorics.ProgressionColoring.CyclicModel
+import Combinatorics.ProgressionColoring.RationalReturn
+import Combinatorics.ProgressionColoring.PrimitiveVector
 
 namespace OAI
 

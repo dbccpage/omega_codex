@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.GraphOrder
-import algebraic_geometry.plane_curves.NormalPolynomials
+import AlgebraicGeometry.PlaneCurves.GraphOrder
+import AlgebraicGeometry.PlaneCurves.NormalPolynomials
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.CauchyFreeGroupFourier
+import Analysis.Pureness.GroupAlgebra.CauchyFreeGroupFourier
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ComplexTensorComparison
+import RingTheory.Multiplicity.ComplexTensorComparison
 
 namespace OAI
 

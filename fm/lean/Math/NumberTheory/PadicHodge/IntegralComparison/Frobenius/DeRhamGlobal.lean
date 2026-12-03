@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamPresheaf
-import number_theory.padic_hodge.integral_comparison.AlgebraPresheafScalars
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraPresheafScalars
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Sheafification
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.CoordinateBasis
-import algebraic_geometry.crystalline.cohomology.multivariable.Poincare
+import AlgebraicGeometry.Crystalline.Cohomology.PD.CoordinateBasis
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Poincare
 
 /-! # Forms -/
 

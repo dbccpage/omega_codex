@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.PortTemplates
-import computability.border_vnp.BranchSpecializationConstants
+import Computability.MultitapeWeakETH.PortTemplates
+import Computability.BorderVNP.BranchSpecializationConstants
 import Mathlib.RingTheory.Norm.Basic
 
 /-! # Fixed number-field coordinates for the characteristic-zero templates -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSmallKernels
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.IntrinsicAmbientExtension
+import Geometry.NodalSets.Elliptic.IntrinsicAmbientExtension
 
 namespace OAI
 

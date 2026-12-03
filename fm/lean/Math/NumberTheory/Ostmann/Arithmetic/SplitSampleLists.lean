@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.SplitPrefixProducts
-import number_theory.ostmann.characters.TreeSplitCoordinates
+import NumberTheory.Ostmann.Arithmetic.SplitPrefixProducts
+import NumberTheory.Ostmann.Characters.TreeSplitCoordinates
 
 namespace OAI
 

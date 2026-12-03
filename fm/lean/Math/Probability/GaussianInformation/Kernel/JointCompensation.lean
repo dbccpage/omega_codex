@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.Bayes
+import Probability.GaussianInformation.Kernel.Bayes
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

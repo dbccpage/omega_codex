@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ClippedDirectionalDerivative
-import analysis.circle_domains.sobolev.FilledScalarGlobalEnergy
+import Analysis.CircleDomains.Sobolev.ClippedDirectionalDerivative
+import Analysis.CircleDomains.Sobolev.FilledScalarGlobalEnergy
 
 namespace OAI
 

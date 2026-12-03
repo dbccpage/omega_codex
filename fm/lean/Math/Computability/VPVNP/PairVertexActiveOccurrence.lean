@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVertexBurstReadback
-import computability.vpvnp.PairVertexSelectedReport
-import computability.vpvnp.PairVertexSelectedControl
-import computability.vpvnp.PairSelectedRowChecks
+import Computability.VPVNP.PairVertexBurstReadback
+import Computability.VPVNP.PairVertexSelectedReport
+import Computability.VPVNP.PairVertexSelectedControl
+import Computability.VPVNP.PairSelectedRowChecks
 
 /-! # Exact transcripts of a complete active terminal vertex call -/
 

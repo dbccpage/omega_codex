@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.MaskedFourier
-import measure_theory.falconer.measures.AmbientProduct
-import measure_theory.falconer.estimates.ScaledInverseRemainder
+import MeasureTheory.Falconer.Fourier.MaskedFourier
+import MeasureTheory.Falconer.Measures.AmbientProduct
+import MeasureTheory.Falconer.Estimates.ScaledInverseRemainder
 
 namespace OAI
 

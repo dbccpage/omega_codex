@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Energy
-import linear_algebra.spectral_books.fermion.FermionOverhead
+import LinearAlgebra.SpectralBooks.Energy
+import LinearAlgebra.SpectralBooks.Fermion.FermionOverhead
 
 /-! # Logarithmic dimensions of the shifted fermionic crossing
 

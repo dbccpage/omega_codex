@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.locally.PrincipalRegular
-import algebraic_geometry.resolution.blowups.ideal_sheaf.EqualityGluing
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalRegular
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.EqualityGluing
 
 /-! # Principal Ideal Cancellation -/
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.loom.Skein
-import computability.integer_multiplication.loom.Network
+import Computability.IntegerMultiplication.Loom.Skein
+import Computability.IntegerMultiplication.Loom.Network
 
 namespace OAI
 namespace Computability

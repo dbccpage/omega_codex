@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEndpointListProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumManhattanListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEndpointListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumManhattanListProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.StateLaw
-import probability.log_concave.sampling.NoiseKernel
+import Probability.LogConcave.Sampling.StateLaw
+import Probability.LogConcave.Sampling.NoiseKernel
 
 namespace OAI
 

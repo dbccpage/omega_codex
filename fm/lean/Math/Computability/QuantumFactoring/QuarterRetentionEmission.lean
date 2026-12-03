@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RationalEmission
-import computability.quantum_factoring.TreePreparationEmission
+import Computability.QuantumFactoring.RationalEmission
+import Computability.QuantumFactoring.TreePreparationEmission
 
 namespace OAI
 

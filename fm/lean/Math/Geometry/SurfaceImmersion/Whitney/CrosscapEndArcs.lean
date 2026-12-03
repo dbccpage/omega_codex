@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.CrosscapEndpointSmoothArc
-import geometry.surface_immersion.whitney.SmoothArcReverse
-import geometry.surface_immersion.geometry.RegularCurveGerms
+import Geometry.SurfaceImmersion.Whitney.CrosscapEndpointSmoothArc
+import Geometry.SurfaceImmersion.Whitney.SmoothArcReverse
+import Geometry.SurfaceImmersion.Geometry.RegularCurveGerms
 
 namespace OAI
 

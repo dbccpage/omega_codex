@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerCandidates
+import Hierarchy.DescentResetPeerCandidates
 
 namespace OAI
 /-! # Decoding the self and neighbor socket numbers in a reset frame -/

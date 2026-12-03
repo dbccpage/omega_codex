@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformProduct
-import optimization.linear_programming.geometry.UniformGramLayout
+import Optimization.LinearProgramming.Geometry.UniformProduct
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
 
 /-! The common fixed product phase for the Gram matrix, Dᵀ G⁻¹, and the output. -/
 

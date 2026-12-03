@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.frames.Mirror
+import AlgebraicGeometry.CharacterVarieties.Frames.Mirror
 
 namespace OAI
 

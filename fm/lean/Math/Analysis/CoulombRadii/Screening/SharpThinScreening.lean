@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.AtomicPatchCap
-import analysis.coulomb_radii.form_domain.PhysicalEnsemble
+import Analysis.CoulombRadii.Screening.AtomicPatchCap
+import Analysis.CoulombRadii.FormDomain.PhysicalEnsemble
 
 namespace OAI
 

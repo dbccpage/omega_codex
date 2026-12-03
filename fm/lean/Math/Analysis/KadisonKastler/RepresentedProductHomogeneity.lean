@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RepresentedProductBicentralizer
-import analysis.kadison_kastler.CoisometryStateHomogeneity
-import analysis.kadison_kastler.SpatialStateHomogeneity
+import Analysis.KadisonKastler.RepresentedProductBicentralizer
+import Analysis.KadisonKastler.CoisometryStateHomogeneity
+import Analysis.KadisonKastler.SpatialStateHomogeneity
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import ring_theory.multiplicity.ScalarCechComparison
-import ring_theory.multiplicity.ScalarCechShift
-import ring_theory.multiplicity.TensorCechEuler
-import ring_theory.multiplicity.TensorCechHomotopy
-import ring_theory.multiplicity.TorsionAcyclicity
-import ring_theory.multiplicity.TorsionScalarComparison
+import RingTheory.Multiplicity.ScalarCechComparison
+import RingTheory.Multiplicity.ScalarCechShift
+import RingTheory.Multiplicity.TensorCechEuler
+import RingTheory.Multiplicity.TensorCechHomotopy
+import RingTheory.Multiplicity.TorsionAcyclicity
+import RingTheory.Multiplicity.TorsionScalarComparison
 
 namespace OAI
 

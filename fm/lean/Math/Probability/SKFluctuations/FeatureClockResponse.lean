@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.FilledSquare
+import Probability.SKFluctuations.FilledSquare
 
 namespace OAI
 

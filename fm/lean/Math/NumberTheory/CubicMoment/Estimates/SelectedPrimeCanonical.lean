@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargestPrimeCanonical
-import number_theory.cubic_moment.estimates.LargestPrimeRoles
+import NumberTheory.CubicMoment.Estimates.LargestPrimeCanonical
+import NumberTheory.CubicMoment.Estimates.LargestPrimeRoles
 
 namespace OAI
 

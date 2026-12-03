@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeDistanceComparison
-import number_theory.joint_dickman.arithmetic.MertensDischarge
+import NumberTheory.JointDickman.Arithmetic.PrimeDistanceComparison
+import NumberTheory.JointDickman.Arithmetic.MertensDischarge
 import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 namespace OAI

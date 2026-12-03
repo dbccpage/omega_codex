@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.completion.Kraus
+import Analysis.MutuallyUnbiased.Completion.Kraus
 
 namespace OAI
 

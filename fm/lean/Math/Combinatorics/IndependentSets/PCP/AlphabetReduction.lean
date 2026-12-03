@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Bits
-import combinatorics.independent_sets.pcp.AssignmentTester
-import combinatorics.independent_sets.pcp.CodeComposition
+import Combinatorics.IndependentSets.Reduction.Bits
+import Combinatorics.IndependentSets.PCP.AssignmentTester
+import Combinatorics.IndependentSets.PCP.CodeComposition
 
 namespace OAI
 

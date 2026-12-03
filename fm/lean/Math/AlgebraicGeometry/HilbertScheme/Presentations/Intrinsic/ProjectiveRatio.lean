@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapRatioUnits
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapRatioUnits
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
 
 /-! # Projective Ratio -/
 

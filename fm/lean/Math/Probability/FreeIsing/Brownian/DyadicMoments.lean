@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.FourthMoment
-import probability.free_ising.estimates.DyadicIncrementControl
+import Probability.FreeIsing.Brownian.FourthMoment
+import Probability.FreeIsing.Estimates.DyadicIncrementControl
 
 namespace OAI
 

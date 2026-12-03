@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.MainLowerAppend
-import number_theory.egyptian_fractions.DenominatorBound
-import number_theory.egyptian_fractions.LengthBasic
-import number_theory.egyptian_fractions.EgyptianExistence
+import NumberTheory.EgyptianFractions.MainLowerAppend
+import NumberTheory.EgyptianFractions.DenominatorBound
+import NumberTheory.EgyptianFractions.LengthBasic
+import NumberTheory.EgyptianFractions.EgyptianExistence
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.AngularLaws
-import probability.sle.DiskHalfPlane
+import Probability.SLE.AngularLaws
+import Probability.SLE.DiskHalfPlane
 
 namespace OAI
 

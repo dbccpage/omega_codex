@@ -1,4 +1,4 @@
-import group_theory.kervaire.WordNormalization
+import GroupTheory.Kervaire.WordNormalization
 
 namespace OAI
 

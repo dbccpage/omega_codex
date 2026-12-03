@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.FrameIndependence
-import algebraic_geometry.picard.poincare_bundle.ConcreteKernelPairing
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentMap
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.FrameIndependence
+import AlgebraicGeometry.Picard.PoincareBundle.ConcreteKernelPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentMap
 
 /-! # Kernel Pairing -/
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Endpoints
+import Geometry.Hirsch.Endpoints
 
 noncomputable section
 

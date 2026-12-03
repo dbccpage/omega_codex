@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.DifferentialDivisibility
-import algebraic_geometry.numerical_dimension.KltMembers
+import AlgebraicGeometry.NumericalDimension.DifferentialDivisibility
+import AlgebraicGeometry.NumericalDimension.KltMembers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SectionGraphRegularCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RegularMapGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionGraphRegularCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RegularMapGluing
 
 /-! # Generated Holomorphic Morphisms -/
 

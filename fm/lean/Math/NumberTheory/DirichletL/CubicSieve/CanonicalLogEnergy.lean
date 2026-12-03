@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.LogSeparation
+import NumberTheory.DirichletL.CubicSieve.LogSeparation
 
 namespace OAI
 

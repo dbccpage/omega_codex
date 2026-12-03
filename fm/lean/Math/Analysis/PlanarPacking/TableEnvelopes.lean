@@ -1,6 +1,6 @@
-import analysis.planar_packing.Envelopes
-import analysis.planar_packing.TableNorms
-import analysis.planar_packing.FullMomentBridge
+import Analysis.PlanarPacking.Envelopes
+import Analysis.PlanarPacking.TableNorms
+import Analysis.PlanarPacking.FullMomentBridge
 
 namespace OAI
 

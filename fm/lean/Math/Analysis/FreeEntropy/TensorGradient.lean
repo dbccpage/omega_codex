@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixBasisChart
+import Analysis.FreeEntropy.MatrixBasisChart
 
 namespace OAI
 

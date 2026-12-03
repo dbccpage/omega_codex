@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.JordanTransversalLinearMap
-import group_theory.polycyclic_recognition.algebra.PolynomialLangTransversal
+import GroupTheory.PolycyclicRecognition.Geometry.JordanTransversalLinearMap
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialLangTransversal
 
 namespace OAI
 

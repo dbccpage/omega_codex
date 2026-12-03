@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseGenerator
+import Computability.BorderVNP.CellSparseGenerator
 
 /-! # Boolean constraints in the bounded-loop cell compiler
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDefectExclusion
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDefectExclusion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.UnitAnnihilator
+import RepresentationTheory.RestrictedTilting.UnitAnnihilator
 
 namespace OAI
 

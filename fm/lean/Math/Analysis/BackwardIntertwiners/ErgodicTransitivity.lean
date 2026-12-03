@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.GlobalOperators
+import Analysis.BackwardIntertwiners.GlobalOperators
 
 namespace OAI
 

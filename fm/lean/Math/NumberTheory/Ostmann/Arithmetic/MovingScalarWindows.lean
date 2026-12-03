@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSupportWeight
-import number_theory.ostmann.arithmetic.MovingFourierSupported
+import NumberTheory.Ostmann.Arithmetic.MovingSupportWeight
+import NumberTheory.Ostmann.Arithmetic.MovingFourierSupported
 
 namespace OAI
 

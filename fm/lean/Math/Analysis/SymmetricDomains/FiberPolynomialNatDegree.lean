@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FiniteProperMapOpen
+import Analysis.SymmetricDomains.FiniteProperMapOpen
 
 namespace OAI
 

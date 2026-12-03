@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.AffineEntropy
+import Combinatorics.ProgressionColoring.AffineEntropy
 
 namespace OAI
 

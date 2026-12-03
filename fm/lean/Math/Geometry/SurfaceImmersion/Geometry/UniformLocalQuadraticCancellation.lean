@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CombinedQuadraticSolverInput
-import geometry.surface_immersion.geometry.ScaledQuadraticCancellation
-import geometry.surface_immersion.correction.PolynomialProfileTransfer
+import Geometry.SurfaceImmersion.Geometry.CombinedQuadraticSolverInput
+import Geometry.SurfaceImmersion.Geometry.ScaledQuadraticCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialProfileTransfer
 
 namespace OAI
 

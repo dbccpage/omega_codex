@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.kurosh.Lifting
-import ring_theory.kurosh.ScalarChange
+import RingTheory.Kurosh.Lifting
+import RingTheory.Kurosh.ScalarChange
 
 namespace OAI
 

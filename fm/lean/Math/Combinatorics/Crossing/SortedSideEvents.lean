@@ -1,4 +1,4 @@
-import combinatorics.crossing.AffineSideEvents
+import Combinatorics.Crossing.AffineSideEvents
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

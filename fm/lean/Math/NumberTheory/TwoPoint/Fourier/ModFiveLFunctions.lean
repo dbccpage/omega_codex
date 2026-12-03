@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveMangoldt
+import NumberTheory.TwoPoint.Fourier.ModFiveMangoldt
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 
 namespace OAI

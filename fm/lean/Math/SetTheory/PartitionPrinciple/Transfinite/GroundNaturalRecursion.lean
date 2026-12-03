@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.FiniteIterationTraces
+import SetTheory.PartitionPrinciple.Geometry.FiniteIterationTraces
 
 namespace OAI
 

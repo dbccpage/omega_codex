@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.AnalyticDiskLowerBound
-import number_theory.cubic_moment.estimates.HeckeNormalizedDisk
-import number_theory.cubic_moment.estimates.HeckeZeros
+import NumberTheory.CubicMoment.Estimates.AnalyticDiskLowerBound
+import NumberTheory.CubicMoment.Estimates.HeckeNormalizedDisk
+import NumberTheory.CubicMoment.Estimates.HeckeZeros
 
 namespace OAI
 

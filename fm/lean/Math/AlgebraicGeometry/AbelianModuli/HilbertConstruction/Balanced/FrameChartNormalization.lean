@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.AmbientFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.FrameCoordinateValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.AmbientFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.FrameCoordinateValues
 
 /-! # Frame Chart Normalization -/
 

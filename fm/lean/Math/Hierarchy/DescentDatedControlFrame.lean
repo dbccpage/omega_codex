@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentPhysicalResetDateOperands
 
 namespace OAI
 /-! # The exact control-register memory inside the reset's fixed operand date -/

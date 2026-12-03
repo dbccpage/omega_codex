@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldEndpointProduct
+import Probability.InvariantIsing.Fields.FieldEndpointProduct
 
 namespace OAI
 

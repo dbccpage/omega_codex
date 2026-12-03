@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.PureTrace
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveSerre
-import number_theory.padic_hodge.integral_comparison.ArtinianCechStructureUnit
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PureTrace
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveSerre
+import NumberTheory.PadicHodge.IntegralComparison.ArtinianCechStructureUnit
 
 /-! # Projective Pure Trace -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.WeightedJetStability
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetStability
 
 namespace OAI
 

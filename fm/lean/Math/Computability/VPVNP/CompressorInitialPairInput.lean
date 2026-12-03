@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorInitialLiveBoundary
-import computability.vpvnp.PaperPairParameters
+import Computability.VPVNP.CompressorInitialLiveBoundary
+import Computability.VPVNP.PaperPairParameters
 
 /-! # Identifying the physical initial graph with the compression theorem's input
 

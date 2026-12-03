@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.MovingSlabEnergy
+import Geometry.IsometricImmersion.Energy.MovingSlabEnergy
 
 namespace OAI
 

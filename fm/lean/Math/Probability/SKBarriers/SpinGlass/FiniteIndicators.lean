@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.FiniteLaw
-import probability.sk_barriers.spin_glass.FiniteProduct
+import Probability.SKBarriers.SpinGlass.FiniteLaw
+import Probability.SKBarriers.SpinGlass.FiniteProduct
 
 namespace OAI
 

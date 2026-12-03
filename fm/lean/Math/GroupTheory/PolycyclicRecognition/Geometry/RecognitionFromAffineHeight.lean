@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.VirtualPolycyclicDuality
-import group_theory.polycyclic_recognition.algebra.RecognitionFromPolycyclicComparison
-import group_theory.polycyclic_recognition.analysis.CoarseModelMean
+import GroupTheory.PolycyclicRecognition.Finiteness.VirtualPolycyclicDuality
+import GroupTheory.PolycyclicRecognition.Algebra.RecognitionFromPolycyclicComparison
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseModelMean
 
 namespace OAI
 

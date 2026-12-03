@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideSwitchTariff
-import hierarchy.TaggedWideCalendarMask
-import hierarchy.TaggedWideTimeGuard
-import hierarchy.TaggedWideCalendarPlane
-import hierarchy.TaggedWideDataCost
+import Hierarchy.TaggedWideSwitchTariff
+import Hierarchy.TaggedWideCalendarMask
+import Hierarchy.TaggedWideTimeGuard
+import Hierarchy.TaggedWideCalendarPlane
+import Hierarchy.TaggedWideDataCost
 
 namespace OAI
 /-! # Prices of the reported shorter-output mask, chronological mask and decoded output plane -/

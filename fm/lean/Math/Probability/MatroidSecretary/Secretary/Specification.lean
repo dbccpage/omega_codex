@@ -1,4 +1,4 @@
-import probability.matroid_secretary.secretary.ProbabilityModel
+import Probability.MatroidSecretary.Secretary.ProbabilityModel
 import Mathlib.Probability.Independence.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 

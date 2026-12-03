@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelReferenceRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.ParameterIsoDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelReferenceRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.ParameterIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwisting
 
 /-! # Reference Normalized Line -/
 

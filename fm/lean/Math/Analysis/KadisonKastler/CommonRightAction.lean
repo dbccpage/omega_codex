@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TracialConjugationBound
+import Analysis.KadisonKastler.TracialConjugationBound
 
 namespace OAI
 

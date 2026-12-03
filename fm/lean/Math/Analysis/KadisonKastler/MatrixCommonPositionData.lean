@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.MatrixRightAlignment
-import analysis.kadison_kastler.MatrixCommonStandardPosition
-import analysis.kadison_kastler.ConjugatedRepresentationComparison
-import analysis.kadison_kastler.CommonPositionConstants
-import analysis.kadison_kastler.PublishedCommonPosition
+import Analysis.KadisonKastler.MatrixRightAlignment
+import Analysis.KadisonKastler.MatrixCommonStandardPosition
+import Analysis.KadisonKastler.ConjugatedRepresentationComparison
+import Analysis.KadisonKastler.CommonPositionConstants
+import Analysis.KadisonKastler.PublishedCommonPosition
 
 namespace OAI
 

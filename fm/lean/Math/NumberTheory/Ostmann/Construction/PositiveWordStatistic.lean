@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.PositiveWordBins
-import number_theory.ostmann.construction.ComplexCellMeans
-import number_theory.ostmann.arithmetic.ScaledPoisson
+import NumberTheory.Ostmann.Construction.PositiveWordBins
+import NumberTheory.Ostmann.Construction.ComplexCellMeans
+import NumberTheory.Ostmann.Arithmetic.ScaledPoisson
 
 namespace OAI
 

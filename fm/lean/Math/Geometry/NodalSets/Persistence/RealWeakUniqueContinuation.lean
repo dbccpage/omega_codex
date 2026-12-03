@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealZeroBallExpansion
+import Geometry.NodalSets.Elliptic.RealZeroBallExpansion
 
 namespace OAI
 

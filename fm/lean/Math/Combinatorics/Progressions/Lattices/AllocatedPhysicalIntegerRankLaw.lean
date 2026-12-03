@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 import Mathlib.MeasureTheory.Group.Arithmetic
-import combinatorics.progressions.linear.AllocatedShortRankWitnessWidth
+import Combinatorics.Progressions.Linear.AllocatedShortRankWitnessWidth
 
 namespace OAI
 

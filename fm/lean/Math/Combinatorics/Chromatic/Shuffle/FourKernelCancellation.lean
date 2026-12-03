@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.FourAffineKernel
-import combinatorics.chromatic.graded_algebra.LaurentSigns
+import Combinatorics.Chromatic.Shuffle.FourAffineKernel
+import Combinatorics.Chromatic.GradedAlgebra.LaurentSigns
 
 namespace OAI
 

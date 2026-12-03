@@ -1,4 +1,4 @@
-import projection_obstruction.dual_witness.GeneralCertificate
+import ProjectionObstruction.DualWitness.GeneralCertificate
 
 /-!
 # Countermodels to weakened dual-witness certificate checks

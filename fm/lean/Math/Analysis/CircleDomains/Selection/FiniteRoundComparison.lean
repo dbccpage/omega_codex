@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.FiniteAnalyticBeltrami
-import analysis.circle_domains.reflection.RoundDiskReflection
+import Analysis.CircleDomains.Reflection.FiniteAnalyticBeltrami
+import Analysis.CircleDomains.Reflection.RoundDiskReflection
 
 namespace OAI
 

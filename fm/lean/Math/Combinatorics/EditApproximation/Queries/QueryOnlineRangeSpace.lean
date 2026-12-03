@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryOnlineSources
-import combinatorics.edit_approximation.binary.BinaryRepresentativeSpace
-import combinatorics.edit_approximation.binary.BinaryTriangularSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryOnlineSources
+import Combinatorics.EditApproximation.Binary.BinaryRepresentativeSpace
+import Combinatorics.EditApproximation.Binary.BinaryTriangularSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

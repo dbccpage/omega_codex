@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.BitonicSort
+import LinearAlgebra.MatrixExponent.BitonicSort
 
 /-!
 # Bitonic merge

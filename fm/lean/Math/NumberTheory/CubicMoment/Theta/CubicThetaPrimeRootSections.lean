@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootAction
-import number_theory.cubic_moment.theta.CubicThetaPrimeAtkinAction
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootAction
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeAtkinAction
 
 namespace OAI
 

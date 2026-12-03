@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.HSpacePathObstruction
-import geometry.hyperbolic_groups.PathHomotopyTopology
-import geometry.hyperbolic_groups.ParameterizedSquareFilling
+import Geometry.HyperbolicGroups.HSpacePathObstruction
+import Geometry.HyperbolicGroups.PathHomotopyTopology
+import Geometry.HyperbolicGroups.ParameterizedSquareFilling
 
 namespace OAI
 

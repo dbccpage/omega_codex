@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimitiveCharacterStar
-import number_theory.cubic_moment.estimates.PublishedPrimitiveHecke
-import number_theory.cubic_moment.estimates.HeckePrimeIdealEstimate
+import NumberTheory.CubicMoment.Estimates.PrimitiveCharacterStar
+import NumberTheory.CubicMoment.Estimates.PublishedPrimitiveHecke
+import NumberTheory.CubicMoment.Estimates.HeckePrimeIdealEstimate
 
 namespace OAI
 

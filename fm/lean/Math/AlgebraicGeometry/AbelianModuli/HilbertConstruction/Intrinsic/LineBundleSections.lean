@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionsSchemeIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionsSchemeIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-! # Line Bundle Sections -/

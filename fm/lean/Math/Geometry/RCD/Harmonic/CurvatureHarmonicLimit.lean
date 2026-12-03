@@ -1,8 +1,8 @@
-import geometry.rcd.harmonic.CurvatureHarmonicVariation
-import geometry.rcd.sobolev.CompactEnergyHarmonic
-import geometry.rcd.sobolev.SharpRecoveryEnergy
-import geometry.rcd.sobolev.HarmonicScaledEnergy
-import geometry.rcd.coordinates.EuclideanWeakHarmonicRegularity
+import Geometry.RCD.Harmonic.CurvatureHarmonicVariation
+import Geometry.RCD.Sobolev.CompactEnergyHarmonic
+import Geometry.RCD.Sobolev.SharpRecoveryEnergy
+import Geometry.RCD.Sobolev.HarmonicScaledEnergy
+import Geometry.RCD.Coordinates.EuclideanWeakHarmonicRegularity
 
 namespace OAI
 

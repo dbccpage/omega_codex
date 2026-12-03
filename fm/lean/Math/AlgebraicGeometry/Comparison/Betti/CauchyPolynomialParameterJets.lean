@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.CauchyPolynomialDirections
+import AlgebraicGeometry.Comparison.Betti.CauchyPolynomialDirections
 
 /-! # Cauchy Polynomial Parameter Jets -/
 

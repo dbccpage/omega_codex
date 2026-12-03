@@ -1,6 +1,6 @@
-import analysis.brenier.CompactTransport
-import analysis.brenier.Coupling
-import analysis.brenier.Existence
+import Analysis.Brenier.CompactTransport
+import Analysis.Brenier.Coupling
+import Analysis.Brenier.Existence
 
 namespace OAI
 

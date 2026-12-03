@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.HistogramWindows
+import NumberTheory.JointDickman.Counting.HistogramWindows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ProjectiveEquiv
+import Combinatorics.RamseyFive.Geometry.ProjectiveEquiv
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Measure.Real
 import Mathlib.Probability.ProbabilityMassFunction.Constructions
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.deletion.Deletion
+import Combinatorics.BalancedRyser.Deletion.Deletion
 
 namespace OAI
 

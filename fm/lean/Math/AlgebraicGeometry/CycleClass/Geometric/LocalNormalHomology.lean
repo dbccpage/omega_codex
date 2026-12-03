@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RelativeHomologyExact
-import algebraic_geometry.cycle_class.geometric.ContractibleModel
-import algebraic_geometry.cycle_class.geometric.NormalSphereHomology
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomologyExact
+import AlgebraicGeometry.CycleClass.Geometric.ContractibleModel
+import AlgebraicGeometry.CycleClass.Geometric.NormalSphereHomology
 
 /-! # Local Normal Homology -/
 

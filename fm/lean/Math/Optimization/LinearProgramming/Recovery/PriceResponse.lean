@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PriceHandler
-import optimization.linear_programming.geometry.PriceStepRAM
+import Optimization.LinearProgramming.Recovery.PriceHandler
+import Optimization.LinearProgramming.Geometry.PriceStepRAM
 
 /-! The native packet handler agrees with the deterministic price service computed
 from the saved chronological minor transcript. This identifies individual executions,

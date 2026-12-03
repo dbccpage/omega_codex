@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.ForgetfulMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.ForgetfulMaps
 
 /-! # Ambient Isomorphisms -/
 

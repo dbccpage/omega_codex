@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.RetractionKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.RetractionKernel
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-! # Graph Substitution Ideal -/

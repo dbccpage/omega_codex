@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.AnalyticObstruction
-import geometry.nearby_lagrangian.QuadraticStability
-import geometry.nearby_lagrangian.SmoothTubeApproximation
+import Geometry.NearbyLagrangian.AnalyticObstruction
+import Geometry.NearbyLagrangian.QuadraticStability
+import Geometry.NearbyLagrangian.SmoothTubeApproximation
 
 namespace OAI
 

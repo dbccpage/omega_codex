@@ -1,5 +1,5 @@
-import topology.euclidean.IncreasingCover
-import topology.euclidean.Telescope
+import Topology.Euclidean.IncreasingCover
+import Topology.Euclidean.Telescope
 
 /-! # Increasing Cochains -/
 

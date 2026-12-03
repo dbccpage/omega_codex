@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedDirectoryOccupiedRoom
-import computability.border_vnp.ShortenPublicPaddedWords
-import computability.border_vnp.PackedInitialLayout
+import Computability.BorderVNP.PackedDirectoryOccupiedRoom
+import Computability.BorderVNP.ShortenPublicPaddedWords
+import Computability.BorderVNP.PackedInitialLayout
 
 /-! # Word width of the real native directory traversal
 

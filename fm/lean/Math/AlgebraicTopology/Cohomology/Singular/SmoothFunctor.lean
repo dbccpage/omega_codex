@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Smooth
+import AlgebraicTopology.Cohomology.Singular.Smooth
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-! # Smooth Functor -/

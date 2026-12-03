@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryPhysicalContinuationWork
-import combinatorics.edit_approximation.binary.BinaryPreparedLocalOnlineWork
-import combinatorics.edit_approximation.binary.BinaryPreparedLocalGroupWork
-import combinatorics.edit_approximation.binary.BinaryPreparedListBounds
+import Combinatorics.EditApproximation.Binary.BinaryPhysicalContinuationWork
+import Combinatorics.EditApproximation.Binary.BinaryPreparedLocalOnlineWork
+import Combinatorics.EditApproximation.Binary.BinaryPreparedLocalGroupWork
+import Combinatorics.EditApproximation.Binary.BinaryPreparedListBounds
 
 namespace OAI
 

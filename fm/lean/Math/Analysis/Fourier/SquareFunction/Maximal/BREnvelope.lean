@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.maximal.BRShell
-import analysis.fourier.square_function.maximal.BRSummation
+import Analysis.Fourier.SquareFunction.Maximal.BRShell
+import Analysis.Fourier.SquareFunction.Maximal.BRSummation
 
 open OAI.Analysis.Fourier.Wave
 

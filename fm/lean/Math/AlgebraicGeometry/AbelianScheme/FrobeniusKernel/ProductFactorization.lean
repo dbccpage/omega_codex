@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ProductPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ProductPoints
 
 /-! # Product Factorization -/
 

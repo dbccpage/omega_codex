@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.dynamics.PathEndpoint
-import probability.sk_barriers.dynamics.ThresholdObstruction
-import probability.sk_barriers.dynamics.BankPool
+import Probability.SKBarriers.Dynamics.PathEndpoint
+import Probability.SKBarriers.Dynamics.ThresholdObstruction
+import Probability.SKBarriers.Dynamics.BankPool
 
 namespace OAI
 

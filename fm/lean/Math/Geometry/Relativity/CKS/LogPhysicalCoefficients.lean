@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CKSPhysicalCoefficients
-import geometry.relativity.cks.MixedInputBounds
+import Geometry.Relativity.CKS.CKSPhysicalCoefficients
+import Geometry.Relativity.CKS.MixedInputBounds
 
 namespace OAI
 

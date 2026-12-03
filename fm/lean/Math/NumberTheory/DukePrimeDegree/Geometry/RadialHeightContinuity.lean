@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.ControlledRadialHeight
-import number_theory.duke_prime_degree.entropy.ContractingCutItineraries
+import NumberTheory.DukePrimeDegree.Geometry.ControlledRadialHeight
+import NumberTheory.DukePrimeDegree.Entropy.ContractingCutItineraries
 
 namespace OAI
 

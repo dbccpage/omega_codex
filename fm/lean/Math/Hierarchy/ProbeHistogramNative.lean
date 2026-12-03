@@ -1,8 +1,8 @@
-import hierarchy.ProbeBatchReplacement
-import three_flat.diagonal.MotifSelectorChecks
-import three_flat.diagonal.MotifBinaryPacking
-import three_flat.routing.StableCompactNative
-import three_flat.routing.StableCompactionPadRows
+import Hierarchy.ProbeBatchReplacement
+import ThreeFlat.Diagonal.MotifSelectorChecks
+import ThreeFlat.Diagonal.MotifBinaryPacking
+import ThreeFlat.Routing.StableCompactNative
+import ThreeFlat.Routing.StableCompactionPadRows
 
 namespace OAI
 /-! # The trivalent network for checking a finite packet selector histogram

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialVolterraWeight
-import mathematical_physics.defocusing_nls.profile.RadialGreenOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVolterraWeight
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGreenOperator
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph_normal.InverseChow
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionChowFamily
-import algebraic_geometry.divisors.line_bundles.global.ChowPointSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.InverseChow
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionChowFamily
+import AlgebraicGeometry.Divisors.LineBundles.Global.ChowPointSpecialization
 
 /-! # Chow Pullback -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GroupAffine
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupAffine
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.Noetherian

@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticContinuationJet
+import Probability.InvariantIsing.Magnetic.MagneticContinuationJet
 
 namespace OAI
 

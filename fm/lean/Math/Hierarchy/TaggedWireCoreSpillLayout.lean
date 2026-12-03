@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireCoreLayout
+import Hierarchy.TaggedWireCoreLayout
 
 namespace OAI
 /-! # Ordinary commodity paths of the dated spill receiver -/

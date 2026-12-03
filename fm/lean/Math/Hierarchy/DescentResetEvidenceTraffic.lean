@@ -1,4 +1,4 @@
-import hierarchy.DescentResetReceivedEvidencePrice
+import Hierarchy.DescentResetReceivedEvidencePrice
 
 namespace OAI
 /-! Host and packed-group traffic of the actual installed private, stem, trunk and

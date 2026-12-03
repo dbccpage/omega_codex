@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.Main
-import analysis.pde.wave_equation.Estimate
+import Analysis.Fourier.LocalSmoothing.Main
+import Analysis.PDE.WaveEquation.Estimate
 
 /-! # Logarithmic estimates for displacement and velocity data -/
 

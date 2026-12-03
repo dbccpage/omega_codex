@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import analysis.laughlin.operators.CollectionAnnihilatorBound
-import analysis.laughlin.pair.FockHaar
+import Analysis.Laughlin.Operators.CollectionAnnihilatorBound
+import Analysis.Laughlin.Pair.FockHaar
 
 namespace OAI
 

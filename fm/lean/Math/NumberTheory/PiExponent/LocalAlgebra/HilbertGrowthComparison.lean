@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.PrimeHilbertDegree
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHilbertDegree
 
 namespace OAI
 

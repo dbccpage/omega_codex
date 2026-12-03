@@ -1,5 +1,5 @@
-import probability.diluted_spin.CompoundPoisson
-import probability.diluted_spin.PatternComparison
+import Probability.DilutedSpin.CompoundPoisson
+import Probability.DilutedSpin.PatternComparison
 
 namespace OAI
 

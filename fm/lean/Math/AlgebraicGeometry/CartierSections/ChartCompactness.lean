@@ -3,8 +3,8 @@ Copyright (c) 2026 OpenAI. All rights reserved.
 Released under Apache 2.0 license.
 Authors: OpenAI
 -/
-import algebraic_geometry.cartier_sections.FieldTopology
-import algebraic_geometry.cartier_sections.FieldRetraction
+import AlgebraicGeometry.CartierSections.FieldTopology
+import AlgebraicGeometry.CartierSections.FieldRetraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.IntegralLinearExtension
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralLinearExtension
 
 namespace OAI
 

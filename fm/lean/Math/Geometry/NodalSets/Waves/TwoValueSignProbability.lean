@@ -1,6 +1,6 @@
-import geometry.nodal_sets.waves.GaussianFactorTwoSided
-import geometry.nodal_sets.waves.GaussianUniformBall
-import geometry.nodal_sets.waves.TwoValueGaussianMap
+import Geometry.NodalSets.Waves.GaussianFactorTwoSided
+import Geometry.NodalSets.Waves.GaussianUniformBall
+import Geometry.NodalSets.Waves.TwoValueGaussianMap
 
 namespace OAI
 

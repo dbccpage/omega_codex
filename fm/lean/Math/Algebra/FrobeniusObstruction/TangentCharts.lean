@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.FormalData
+import Algebra.FrobeniusObstruction.FormalData
 
 namespace OAI
 

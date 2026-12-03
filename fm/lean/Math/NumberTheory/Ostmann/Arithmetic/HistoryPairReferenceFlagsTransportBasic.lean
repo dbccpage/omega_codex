@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairRepresentativeVariables
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportPairRows
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRepresentativeVariables
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportPairRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.DistanceSincSpectralIdentity
+import MeasureTheory.Falconer.Fourier.DistanceSincSpectralIdentity
 
 namespace OAI
 

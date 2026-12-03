@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalFive
+import Computability.VPVNP.PairSimulationTerminalFive
 
 /-!
 # Uniqueness of the five terminal phases

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BirationalPrincipalDivisor
-import algebraic_geometry.intersection_theory.projection_formula.PositiveCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalPrincipalDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PositiveCycle
 
 /-! # Pushforward Compare -/
 

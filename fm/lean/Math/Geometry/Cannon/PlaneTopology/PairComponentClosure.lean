@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.plane_topology.Spans
+import Geometry.Cannon.PlaneTopology.Spans
 
 namespace OAI
 

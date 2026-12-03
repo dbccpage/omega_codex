@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.ComplexMinimalResolution
-import algebraic_geometry.sheaf_cohomology.projective.GradedPolynomialMono
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexMinimalResolution
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPolynomialMono
 
 /-! # Complex Minimal Resolution Finite -/
 

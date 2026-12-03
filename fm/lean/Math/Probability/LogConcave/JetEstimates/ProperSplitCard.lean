@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.jet_estimates.ProperSplit
-import probability.log_concave.sampling.NaturalMomentNorm
+import Probability.LogConcave.JetEstimates.ProperSplit
+import Probability.LogConcave.Sampling.NaturalMomentNorm
 
 namespace OAI
 

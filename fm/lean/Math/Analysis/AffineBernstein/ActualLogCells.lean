@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualLogGrowth
-import analysis.affine_bernstein.LogCellBound
+import Analysis.AffineBernstein.ActualLogGrowth
+import Analysis.AffineBernstein.LogCellBound
 
 namespace OAI
 

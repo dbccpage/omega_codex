@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.L2TranslationAverage
-import analysis.conductivity.geometry.BoxCoordinateBridge
-import analysis.conductivity.flux.CentralDistributionLaplacian
+import Analysis.Conductivity.Variational.L2TranslationAverage
+import Analysis.Conductivity.Geometry.BoxCoordinateBridge
+import Analysis.Conductivity.Flux.CentralDistributionLaplacian
 
 namespace OAI
 

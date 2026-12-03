@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.FullHomProducts
+import Algebra.AuslanderReiten.HomComplex.FullHomProducts
 import Mathlib.CategoryTheory.Abelian.Projective.Ext
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 

@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.arithmetic.SubfieldOrders
-import number_theory.duke_prime_degree.arithmetic.RationalZeroGap
-import number_theory.prime_packets.ZetaResidues
+import NumberTheory.DukePrimeDegree.Arithmetic.SubfieldOrders
+import NumberTheory.DukePrimeDegree.Arithmetic.RationalZeroGap
+import NumberTheory.PrimePackets.ZetaResidues
 
 namespace OAI
 

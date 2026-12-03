@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.SmoothHorizontalLimit
-import number_theory.ostmann.zero_density.SmoothRightContour
-import number_theory.ostmann.zero_density.SmoothActualZeroSum
+import NumberTheory.Ostmann.ZeroDensity.SmoothHorizontalLimit
+import NumberTheory.Ostmann.ZeroDensity.SmoothRightContour
+import NumberTheory.Ostmann.ZeroDensity.SmoothActualZeroSum
 
 namespace OAI
 

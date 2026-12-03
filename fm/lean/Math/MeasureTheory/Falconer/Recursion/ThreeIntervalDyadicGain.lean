@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DyadicLocalGain
-import measure_theory.falconer.recursion.ThreeIntervalData
+import MeasureTheory.Falconer.Estimates.DyadicLocalGain
+import MeasureTheory.Falconer.Recursion.ThreeIntervalData
 
 namespace OAI
 

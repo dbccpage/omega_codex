@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteCellEvaluation
-import computability.border_vnp.CrossingCellBoxRecords
+import Computability.BorderVNP.FiniteCellEvaluation
+import Computability.BorderVNP.CrossingCellBoxRecords
 
 /-! # Sharing one finite-field cell directory across a bottom bundle
 

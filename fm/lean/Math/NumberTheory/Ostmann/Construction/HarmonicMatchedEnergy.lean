@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.MatchedDiagonalEnergy
-import number_theory.ostmann.arithmetic.BulkSymmetrization
+import NumberTheory.Ostmann.Construction.MatchedDiagonalEnergy
+import NumberTheory.Ostmann.Arithmetic.BulkSymmetrization
 
 namespace OAI
 

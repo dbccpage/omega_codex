@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBatchInputEnd
-import hierarchy.ProbeStripInputEnd
-import hierarchy.ProtocolRAMPortPadding
+import Hierarchy.ProtocolRAMBatchInputEnd
+import Hierarchy.ProbeStripInputEnd
+import Hierarchy.ProtocolRAMPortPadding
 
 namespace OAI
 /-! # Input spans of the genuine strip quotation, occurrence and padded port expressions -/

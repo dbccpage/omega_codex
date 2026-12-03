@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactClosedCoordinates
-import mathematical_physics.continuum_coulomb.one_particle.ContactGadgetStability
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactClosedCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactGadgetStability
 
 namespace OAI
 

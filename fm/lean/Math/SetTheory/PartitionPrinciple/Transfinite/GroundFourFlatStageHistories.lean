@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.FlatConditionSystems
-import set_theory.partition_principle.forcing.GroundFlatLimitConditions
-import set_theory.partition_principle.forcing.StageTwoAssignmentTestActions
+import SetTheory.PartitionPrinciple.Forcing.FlatConditionSystems
+import SetTheory.PartitionPrinciple.Forcing.GroundFlatLimitConditions
+import SetTheory.PartitionPrinciple.Forcing.StageTwoAssignmentTestActions
 
 namespace OAI
 

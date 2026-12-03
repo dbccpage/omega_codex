@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldHeightBox
-import probability.invariant_ising.fields.FieldHeightHessianSign
+import Probability.InvariantIsing.Fields.FieldHeightBox
+import Probability.InvariantIsing.Fields.FieldHeightHessianSign
 
 namespace OAI
 

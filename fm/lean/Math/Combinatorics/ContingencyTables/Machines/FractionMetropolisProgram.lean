@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FractionAcceptanceProgram
-import combinatorics.contingency_tables.transport.FiniteObservableTransport
+import Combinatorics.ContingencyTables.Machines.FractionAcceptanceProgram
+import Combinatorics.ContingencyTables.Transport.FiniteObservableTransport
 
 namespace OAI
 

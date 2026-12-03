@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkNodeClock
-import computability.vpvnp.PairVertexLevelSchedule
-import computability.vpvnp.PairVertexOrdinalRoleCost
-import computability.vpvnp.PairDispatchedRowEffects
+import Computability.VPVNP.PairShrinkNodeClock
+import Computability.VPVNP.PairVertexLevelSchedule
+import Computability.VPVNP.PairVertexOrdinalRoleCost
+import Computability.VPVNP.PairDispatchedRowEffects
 
 /-! # Uniform resources of a shrinking node in the ordinal traversal
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetOperandSetup
-import hierarchy.DescentRetainedSevenTariff
-import hierarchy.DescentResetRetainedPlacementTariff
-import hierarchy.DescentResetSheetLookupTariff
+import Hierarchy.DescentResetOperandSetup
+import Hierarchy.DescentRetainedSevenTariff
+import Hierarchy.DescentResetRetainedPlacementTariff
+import Hierarchy.DescentResetSheetLookupTariff
 
 namespace OAI
 /-! The four original operand laws and the two complete prepared root packets on the actual setup clock. -/

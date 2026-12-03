@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalSiteLinear
+import Computability.VPVNP.PairSimulationTerminalSiteLinear
 
 /-!
 # The final-site ordinal guard and DFS entry

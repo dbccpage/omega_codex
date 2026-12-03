@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.TrivialExtensionRadical
-import algebra.auslander_reiten.algebras.TensorRadical
+import Algebra.AuslanderReiten.Algebras.TrivialExtensionRadical
+import Algebra.AuslanderReiten.Algebras.TensorRadical
 import Mathlib.RingTheory.TensorProduct.Pi
 import Mathlib.RingTheory.TensorProduct.Finite
 

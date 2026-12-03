@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ConcentrationHomologyNormalization
-import number_theory.padic_hodge.integral_comparison.mapped.SingleLeftHomology
+import NumberTheory.PadicHodge.IntegralComparison.ConcentrationHomologyNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleLeftHomology
 
 /-! # Concentration Homology -/
 

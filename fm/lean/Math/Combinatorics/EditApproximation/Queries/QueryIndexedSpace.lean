@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryGatherSpace
-import combinatorics.edit_approximation.queries.QueryIndexedSlice
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryGatherSpace
+import Combinatorics.EditApproximation.Queries.QueryIndexedSlice
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

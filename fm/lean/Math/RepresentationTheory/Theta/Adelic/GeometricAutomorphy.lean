@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.GeometricComparison
-import representation_theory.theta.adelic.BallHolomorphicSquare
+import RepresentationTheory.Theta.Adelic.GeometricComparison
+import RepresentationTheory.Theta.Adelic.BallHolomorphicSquare
 
 /-! # Geometric Automorphy -/
 

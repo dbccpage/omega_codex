@@ -1,5 +1,5 @@
-import computability.vpvnp.Circuits
-import computability.vpvnp.Hamiltonian
+import Computability.VPVNP.Circuits
+import Computability.VPVNP.Hamiltonian
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.GroupTheory.Perm.Fin

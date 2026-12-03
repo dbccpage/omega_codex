@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationMeanBounds
-import analysis.coulomb_radii.thomas_fermi.TFResponseMargins
-import analysis.coulomb_radii.variational.RetainedMasterTransfer
-import analysis.coulomb_radii.form_domain.RetainedPotentialMean
-import analysis.coulomb_radii.packets.InverseErrorScale
+import Analysis.CoulombRadii.RandomFields.ObservationMeanBounds
+import Analysis.CoulombRadii.ThomasFermi.TFResponseMargins
+import Analysis.CoulombRadii.Variational.RetainedMasterTransfer
+import Analysis.CoulombRadii.FormDomain.RetainedPotentialMean
+import Analysis.CoulombRadii.Packets.InverseErrorScale
 
 namespace OAI
 

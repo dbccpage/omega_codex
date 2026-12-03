@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicPlaceMatrices
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealGaussianCovariance
-import representation_theory.theta.adelic.RealSymplecticAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicPlaceMatrices
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealGaussianCovariance
+import RepresentationTheory.Theta.Adelic.RealSymplecticAction
 
 /-! # Intrinsic Block -/
 

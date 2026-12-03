@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.RationalBasis
+import Analysis.MatrixSigning.Potential.RationalBasis
 
 namespace OAI
 

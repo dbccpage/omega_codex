@@ -1,4 +1,4 @@
-import probability.directional_walk.CommonBands
+import Probability.DirectionalWalk.CommonBands
 
 namespace OAI
 

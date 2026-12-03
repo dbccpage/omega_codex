@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryGatherOnly
-import hierarchy.DescentDatedPhysicalOperandBanks
-import hierarchy.DescentDatedOperandWords
-import hierarchy.DescentOrdinaryRegisteredOperands
+import Hierarchy.DescentOrdinaryGatherOnly
+import Hierarchy.DescentDatedPhysicalOperandBanks
+import Hierarchy.DescentDatedOperandWords
+import Hierarchy.DescentOrdinaryRegisteredOperands
 
 namespace OAI
 /-! # Ordinary scalar arguments from prior seven-field books before signed publication -/

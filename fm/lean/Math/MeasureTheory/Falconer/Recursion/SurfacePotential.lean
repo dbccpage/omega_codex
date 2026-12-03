@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereCapBound
-import measure_theory.falconer.geometry.EuclideanRieszEnergy
+import MeasureTheory.Falconer.Angular.SphereCapBound
+import MeasureTheory.Falconer.Geometry.EuclideanRieszEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.laughlin.finite_flux.Error07
-import analysis.laughlin.finite_flux.Gram07
-import analysis.laughlin.four_body.Matrix
+import Analysis.Laughlin.FiniteFlux.Error07
+import Analysis.Laughlin.FiniteFlux.Gram07
+import Analysis.Laughlin.FourBody.Matrix
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.GraphColoring
+import Analysis.LipschitzFree.GraphColoring
 
 namespace OAI
 

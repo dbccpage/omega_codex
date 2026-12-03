@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.AmplificationFairKernel
-import number_theory.joint_dickman.amplification.AmplificationArithmeticFeatures
+import NumberTheory.JointDickman.Probability.AmplificationFairKernel
+import NumberTheory.JointDickman.Amplification.AmplificationArithmeticFeatures
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentCanonicalFrontScene
+import Hierarchy.DescentCanonicalFrontScene
 
 namespace OAI
 /-! # Register bounds already certified by the real masked stem expressions -/

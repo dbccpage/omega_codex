@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedLongIntegralMass
+import Combinatorics.Progressions.Probability.AllocatedLongIntegralMass
 
 namespace OAI
 

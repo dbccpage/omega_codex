@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedFiniteForwardFixedCenterThreshold
-import combinatorics.progressions.estimates.PreparedUniformEarlyRadiusWithCutoff
+import Combinatorics.Progressions.Estimates.PreparedFiniteForwardFixedCenterThreshold
+import Combinatorics.Progressions.Estimates.PreparedUniformEarlyRadiusWithCutoff
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.SubchainView
-import combinatorics.independent_sets.reduction.AuxiliaryJointMeasurable
+import Combinatorics.IndependentSets.Reduction.SubchainView
+import Combinatorics.IndependentSets.Reduction.AuxiliaryJointMeasurable
 
 namespace OAI
 

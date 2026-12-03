@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuerRouteDomain
-import computability.border_vnp.DiagonalSuppliedOriginalDirectories
+import Computability.BorderVNP.DiagonalIssuerRouteDomain
+import Computability.BorderVNP.DiagonalSuppliedOriginalDirectories
 
 /-! # Data-valued original input on the physical issuer's route -/
 

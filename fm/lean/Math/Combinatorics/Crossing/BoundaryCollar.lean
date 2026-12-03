@@ -1,4 +1,4 @@
-import combinatorics.crossing.RadialExterior
+import Combinatorics.Crossing.RadialExterior
 import Mathlib.Analysis.Normed.Module.Convex
 
 namespace OAI

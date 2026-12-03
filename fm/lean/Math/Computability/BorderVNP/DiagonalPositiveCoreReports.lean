@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPositiveReportClaimFiber
+import Computability.BorderVNP.DiagonalPositiveReportClaimFiber
 
 /-! # Report and subtotal choices before any original core is screened -/
 

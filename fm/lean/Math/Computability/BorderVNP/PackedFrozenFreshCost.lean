@@ -1,9 +1,9 @@
-import computability.border_vnp.PackedFrozenBirthSection
-import computability.border_vnp.PackedFrozenLayerCost
-import computability.border_vnp.PackedInheritedHookQuery
-import computability.border_vnp.PackedInheritedHookCode
-import computability.border_vnp.PackedFrozenRowCapacity
-import computability.border_vnp.PackedDeckScoreCost
+import Computability.BorderVNP.PackedFrozenBirthSection
+import Computability.BorderVNP.PackedFrozenLayerCost
+import Computability.BorderVNP.PackedInheritedHookQuery
+import Computability.BorderVNP.PackedInheritedHookCode
+import Computability.BorderVNP.PackedFrozenRowCapacity
+import Computability.BorderVNP.PackedDeckScoreCost
 
 /-! # Gate bound of all fresh frozen sections of one physical combining node -/
 

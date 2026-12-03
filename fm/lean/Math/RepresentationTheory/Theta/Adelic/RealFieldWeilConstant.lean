@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealFieldEq
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
+import RepresentationTheory.Weil.Local.RealFieldEq
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
 
 /-! # Real Field Weil Constant -/
 

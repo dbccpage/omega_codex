@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.SpectralIntegration
-import analysis.pureness.comparison.SpectralSplitting
+import Analysis.Pureness.Comparison.SpectralIntegration
+import Analysis.Pureness.Comparison.SpectralSplitting
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

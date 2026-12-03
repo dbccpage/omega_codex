@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.FiniteMomentConvergence
+import Geometry.RCD.Sobolev.FiniteMomentConvergence
 import Mathlib.Topology.Sequences
 
 namespace OAI

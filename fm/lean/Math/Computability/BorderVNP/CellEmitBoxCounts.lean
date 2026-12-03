@@ -1,7 +1,7 @@
-import computability.border_vnp.CellEmitBoxes
-import computability.border_vnp.CellGadgetSteps
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackMultiplier
+import Computability.BorderVNP.CellEmitBoxes
+import Computability.BorderVNP.CellGadgetSteps
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackMultiplier
 import Mathlib.Data.List.DropRight
 
 /-! # Physical visit counts and global offsets for the sparse box printer

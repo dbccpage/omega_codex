@@ -1,6 +1,6 @@
-import probability.sle.mass.RawScaledMassPaths
-import probability.sle.mass.ScaledGreenMeasure
-import probability.sle.mass.GreenMassProcessUniqueness
+import Probability.SLE.Mass.RawScaledMassPaths
+import Probability.SLE.Mass.ScaledGreenMeasure
+import Probability.SLE.Mass.GreenMassProcessUniqueness
 
 namespace OAI
 

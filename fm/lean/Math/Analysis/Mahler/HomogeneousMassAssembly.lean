@@ -1,5 +1,5 @@
-import analysis.mahler.SourceRadiusFlux
-import analysis.mahler.SpecialSourceMass
+import Analysis.Mahler.SourceRadiusFlux
+import Analysis.Mahler.SpecialSourceMass
 
 namespace OAI
 

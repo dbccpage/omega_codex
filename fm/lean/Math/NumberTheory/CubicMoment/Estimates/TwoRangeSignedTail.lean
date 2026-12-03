@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TwoRangeMellinTail
-import number_theory.cubic_moment.estimates.MellinMassIntegration
+import NumberTheory.CubicMoment.Estimates.TwoRangeMellinTail
+import NumberTheory.CubicMoment.Estimates.MellinMassIntegration
 
 namespace OAI
 

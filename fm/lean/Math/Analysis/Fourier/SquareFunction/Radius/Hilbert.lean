@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.shell.Projected
-import analysis.fourier.square_function.shell.L2
+import Analysis.Fourier.SquareFunction.Shell.Projected
+import Analysis.Fourier.SquareFunction.Shell.L2
 
 /-! The concrete radius Hilbert space on `[1,2]`, with its unnormalized
 Lebesgue measure. Continuous radius functions map into it contractively. -/

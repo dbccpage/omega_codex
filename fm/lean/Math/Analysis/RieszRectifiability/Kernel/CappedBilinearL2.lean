@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CapErrorBilinear
-import analysis.riesz_rectifiability.kernel.HardBilinearPairing
+import Analysis.RieszRectifiability.Kernel.CapErrorBilinear
+import Analysis.RieszRectifiability.Kernel.HardBilinearPairing
 
 namespace OAI
 

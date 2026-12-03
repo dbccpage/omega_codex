@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.affine.ClosedNormalCoordinates
-import algebraic_geometry.comparison.betti.affine.ClosedGermQuotient
-import algebraic_geometry.comparison.betti.holomorphic.NormalEquationKernel
+import AlgebraicGeometry.Comparison.Betti.Affine.ClosedNormalCoordinates
+import AlgebraicGeometry.Comparison.Betti.Affine.ClosedGermQuotient
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.NormalEquationKernel
 
 /-! # Closed Germ Kernel -/
 

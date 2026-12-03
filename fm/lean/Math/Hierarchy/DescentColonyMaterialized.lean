@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyWinningColumns
+import Hierarchy.DescentColonyWinningColumns
 
 namespace OAI
 /-! # Materialized winning outgoing and split banks for every group and site -/

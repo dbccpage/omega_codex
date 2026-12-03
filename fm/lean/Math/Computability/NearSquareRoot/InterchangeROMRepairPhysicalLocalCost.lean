@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalLift
-import computability.near_square_root.InterchangeROMStageVolume
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalLift
+import Computability.NearSquareRoot.InterchangeROMStageVolume
 
 /-! # Uniform local time and space in the physical bank volume -/
 

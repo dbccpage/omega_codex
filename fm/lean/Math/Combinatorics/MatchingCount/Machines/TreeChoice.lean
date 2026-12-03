@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeCompare
-import combinatorics.matching_count.machines.RegisterStructured
-import combinatorics.matching_count.machines.TreeTyped
+import Combinatorics.MatchingCount.Arithmetic.TreeCompare
+import Combinatorics.MatchingCount.Machines.RegisterStructured
+import Combinatorics.MatchingCount.Machines.TreeTyped
 
 namespace OAI
 

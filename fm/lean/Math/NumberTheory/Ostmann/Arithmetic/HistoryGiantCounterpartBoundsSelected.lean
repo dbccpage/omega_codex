@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantCounterpartBoundsBasic
-import number_theory.ostmann.construction.SelectedCounterpartWindows
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCounterpartBoundsBasic
+import NumberTheory.Ostmann.Construction.SelectedCounterpartWindows
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import combinatorics.progressions.dynamics.CoefficientProfileBudget
-import combinatorics.progressions.geometry.FixedSupportRawArray
-import combinatorics.progressions.lattices.IntegerAxisPrincipalLaw
-import combinatorics.progressions.lattices.IntegerAxisTailLaw
+import Combinatorics.Progressions.Dynamics.CoefficientProfileBudget
+import Combinatorics.Progressions.Geometry.FixedSupportRawArray
+import Combinatorics.Progressions.Lattices.IntegerAxisPrincipalLaw
+import Combinatorics.Progressions.Lattices.IntegerAxisTailLaw
 
 namespace OAI
 

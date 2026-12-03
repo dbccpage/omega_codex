@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PointStalkRegularParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.SequenceProjectiveDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PointStalkRegularParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.SequenceProjectiveDimension
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Point Residue Projective Dimension -/

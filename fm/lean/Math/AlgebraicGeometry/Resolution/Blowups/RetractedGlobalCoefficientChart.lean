@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.EtaleCoefficientFamilyChart
-import algebraic_geometry.resolution.blowups.retracted.GlobalCoefficientChart
-import algebraic_geometry.resolution.blowups.smooth.NormalLineNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.EtaleCoefficientFamilyChart
+import AlgebraicGeometry.Resolution.Blowups.Retracted.GlobalCoefficientChart
+import AlgebraicGeometry.Resolution.Blowups.Smooth.NormalLineNeighborhood
 
 /-! # Retracted Global Coefficient Chart -/
 

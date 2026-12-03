@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Finsupp.Multiset
-import combinatorics.progressions.lattices.AffineCoefficientSubspace
+import Combinatorics.Progressions.Lattices.AffineCoefficientSubspace
 
 namespace OAI
 

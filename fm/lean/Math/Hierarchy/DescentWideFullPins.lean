@@ -1,5 +1,5 @@
-import hierarchy.DescentWideExteriorRoot
-import hierarchy.DescentTerminalFullPins
+import Hierarchy.DescentWideExteriorRoot
+import Hierarchy.DescentTerminalFullPins
 
 namespace OAI
 /-! # Original catalyst, history and terminal chip pins for a narrow seed in wide RAM words -/

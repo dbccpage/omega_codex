@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HomomorphismsPolarizationAdapter
-import algebraic_geometry.picard.homomorphisms.UnbundledDualBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HomomorphismsPolarizationAdapter
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
 
 /-! # Dual Base Change Comparison -/
 

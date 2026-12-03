@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.TensorSmoothing
-import geometry.surface_immersion.correction.BundleSmoothingLinearity
+import Geometry.SurfaceImmersion.Correction.TensorSmoothing
+import Geometry.SurfaceImmersion.Correction.BundleSmoothingLinearity
 
 namespace OAI
 

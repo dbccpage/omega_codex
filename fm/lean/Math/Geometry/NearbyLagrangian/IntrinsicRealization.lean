@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.CylinderFamilies
-import geometry.nearby_lagrangian.ClosedRealization
+import Geometry.NearbyLagrangian.CylinderFamilies
+import Geometry.NearbyLagrangian.ClosedRealization
 
 namespace OAI
 

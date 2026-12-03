@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.mixed.CenterPartialLabels
-import algebraic_geometry.resolution.blowups.ActiveBoundaryLabelRestriction
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterPartialLabels
+import AlgebraicGeometry.Resolution.Blowups.ActiveBoundaryLabelRestriction
 
 /-! # Center Restore Inactive Labels -/
 

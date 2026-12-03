@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.CommutingStarTensor
+import Analysis.Pureness.Tensor.CommutingStarTensor
 
 namespace OAI
 noncomputable section

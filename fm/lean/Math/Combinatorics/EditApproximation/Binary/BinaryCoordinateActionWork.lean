@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryCoordinateAction
+import Combinatorics.EditApproximation.Binary.BinaryCoordinateAction
 
 namespace OAI
 

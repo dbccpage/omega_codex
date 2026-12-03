@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundInternalRowsInZF
+import SetTheory.PartitionPrinciple.Geometry.GroundInternalRowsInZF
 
 namespace OAI
 

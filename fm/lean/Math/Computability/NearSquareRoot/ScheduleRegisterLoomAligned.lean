@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterLoomWitness
-import computability.near_square_root.ScheduleRegisterLoomMap
-import computability.near_square_root.ScheduleRegisterLookup
+import Computability.NearSquareRoot.ScheduleRegisterLoomWitness
+import Computability.NearSquareRoot.ScheduleRegisterLoomMap
+import Computability.NearSquareRoot.ScheduleRegisterLookup
 
 /-!
 # Compiled table calls on aligned column banks

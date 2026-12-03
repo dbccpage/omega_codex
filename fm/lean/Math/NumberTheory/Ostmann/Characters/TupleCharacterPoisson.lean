@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
-import number_theory.ostmann.characters.TupleCRTFourier
-import number_theory.ostmann.arithmetic.PeriodicWeightPoisson
+import NumberTheory.Ostmann.Characters.TupleCRTFourier
+import NumberTheory.Ostmann.Arithmetic.PeriodicWeightPoisson
 
 namespace OAI
 

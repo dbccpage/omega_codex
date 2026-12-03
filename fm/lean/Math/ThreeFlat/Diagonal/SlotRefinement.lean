@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryContraction
-import three_flat.diagonal.SlotPayload
+import ThreeFlat.Diagonal.HistoryContraction
+import ThreeFlat.Diagonal.SlotPayload
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

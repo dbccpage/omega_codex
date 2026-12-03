@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.Energy
-import algebraic_geometry.divisor_class.chern.projective.OneFieldBound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.Energy
+import AlgebraicGeometry.DivisorClass.Chern.Projective.OneFieldBound
 
 /-! # Derivative -/
 

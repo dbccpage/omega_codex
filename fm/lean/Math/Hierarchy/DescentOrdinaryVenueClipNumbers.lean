@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorWidths
-import hierarchy.DescentPackedActorMask
-import hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentDonorWidths
+import Hierarchy.DescentPackedActorMask
+import Hierarchy.DescentSharedCableSerial
 
 namespace OAI
 /-! # Per-lane table widths and group-aligned pitch of the original ordinary receiver -/

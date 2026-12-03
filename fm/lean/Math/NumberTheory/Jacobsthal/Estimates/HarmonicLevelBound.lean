@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.Harmonic.Bounds
-import number_theory.jacobsthal.sieve.SourcePairSieve
+import NumberTheory.Jacobsthal.Sieve.SourcePairSieve
 
 namespace OAI
 

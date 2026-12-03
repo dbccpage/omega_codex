@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.OrbitAverageIntegral
+import GroupTheory.PolycyclicRecognition.Analysis.OrbitAverageIntegral
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 
 namespace OAI

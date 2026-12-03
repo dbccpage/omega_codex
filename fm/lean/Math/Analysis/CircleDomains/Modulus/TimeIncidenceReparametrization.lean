@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.CountableImageIncidence
+import Analysis.CircleDomains.Modulus.CountableImageIncidence
 
 namespace OAI
 

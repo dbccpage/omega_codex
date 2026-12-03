@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.EuclideanSurfaceImageNull
+import Geometry.SurfaceImmersion.Geometry.EuclideanSurfaceImageNull
 import Mathlib.LinearAlgebra.CrossProduct
 
 namespace OAI

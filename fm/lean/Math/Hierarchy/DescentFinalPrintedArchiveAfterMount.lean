@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedFinalPointerArchive
-import hierarchy.DescentTerminalArchiveWindows
-import hierarchy.DescentArchiveReadBetween
+import Hierarchy.DescentNamedFinalPointerArchive
+import Hierarchy.DescentTerminalArchiveWindows
+import Hierarchy.DescentArchiveReadBetween
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.RegisterTimeline

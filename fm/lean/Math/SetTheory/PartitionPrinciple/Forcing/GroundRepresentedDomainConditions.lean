@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.GroundAssignmentClassGraphs
-import set_theory.partition_principle.definability.GroundQuantifiedGraphFormulas
-import set_theory.partition_principle.geometry.GroundRowAssignmentCuts
-import set_theory.partition_principle.transfinite.GroundStageOneAssignmentUnions
+import SetTheory.PartitionPrinciple.Definability.GroundAssignmentClassGraphs
+import SetTheory.PartitionPrinciple.Definability.GroundQuantifiedGraphFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundRowAssignmentCuts
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageOneAssignmentUnions
 
 namespace OAI
 

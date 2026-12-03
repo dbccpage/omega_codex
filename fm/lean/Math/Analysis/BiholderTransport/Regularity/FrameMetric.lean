@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.convexity.UniformEnvelope
-import analysis.biholder_transport.regularity.MovingPrefix
-import analysis.biholder_transport.local_flow.ModelTangentJet
+import Analysis.BiholderTransport.Convexity.UniformEnvelope
+import Analysis.BiholderTransport.Regularity.MovingPrefix
+import Analysis.BiholderTransport.LocalFlow.ModelTangentJet
 
 namespace OAI
 

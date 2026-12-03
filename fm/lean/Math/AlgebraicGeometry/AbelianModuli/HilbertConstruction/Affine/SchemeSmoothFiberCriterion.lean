@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.MapSmoothFiberCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FiberCartesianComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.MapSmoothFiberCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FiberCartesianComparison
 
 /-! # Scheme Smooth Fiber Criterion -/
 

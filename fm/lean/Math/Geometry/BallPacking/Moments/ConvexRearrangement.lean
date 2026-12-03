@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.models.BallVolume
+import Geometry.BallPacking.Models.BallVolume
 
 namespace OAI
 

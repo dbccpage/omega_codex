@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import combinatorics.progressions.lattices.PhysicalSubboxResidueSlice
+import Combinatorics.Progressions.Lattices.PhysicalSubboxResidueSlice
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualOpen
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualOpen
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Scheme Dual Tangent -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.DiscreteVariationalCalculus
+import Geometry.WeakMTW.Variations.DiscreteVariationalCalculus
 
 namespace OAI
 

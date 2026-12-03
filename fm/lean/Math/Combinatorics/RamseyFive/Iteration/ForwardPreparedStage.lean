@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ClassifiedStream
-import combinatorics.ramsey_five.marking.ReciprocalSharpRound
-import combinatorics.ramsey_five.marking.ReciprocalStageArithmetic
-import combinatorics.ramsey_five.entropy.ReciprocalCodeNumerics
-import combinatorics.ramsey_five.entropy.ReciprocalLossBudget
-import combinatorics.ramsey_five.marking.BandEndpoints
+import Combinatorics.RamseyFive.Marking.ClassifiedStream
+import Combinatorics.RamseyFive.Marking.ReciprocalSharpRound
+import Combinatorics.RamseyFive.Marking.ReciprocalStageArithmetic
+import Combinatorics.RamseyFive.Entropy.ReciprocalCodeNumerics
+import Combinatorics.RamseyFive.Entropy.ReciprocalLossBudget
+import Combinatorics.RamseyFive.Marking.BandEndpoints
 
 namespace OAI
 

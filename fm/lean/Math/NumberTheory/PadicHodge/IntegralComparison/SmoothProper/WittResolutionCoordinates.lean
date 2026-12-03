@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittResolutionReduction
-import number_theory.padic_hodge.integral_comparison.presentation.SheafRestrictionCoordinates
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittTupleReductionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittResolutionReduction
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.SheafRestrictionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittTupleReductionCoordinates
 
 /-! # Witt Resolution Coordinates -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHolomorphicDifference
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHolomorphicDifference
 
 namespace OAI
 

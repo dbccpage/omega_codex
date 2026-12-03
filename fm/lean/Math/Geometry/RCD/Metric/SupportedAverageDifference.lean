@@ -1,4 +1,4 @@
-import geometry.rcd.metric.AverageMassEnvelope
+import Geometry.RCD.Metric.AverageMassEnvelope
 
 namespace OAI
 

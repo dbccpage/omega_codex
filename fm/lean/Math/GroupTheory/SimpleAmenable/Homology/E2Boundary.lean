@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.TotalFiltration
+import GroupTheory.SimpleAmenable.Homology.TotalFiltration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RadialCoefficientMatrix
-import geometry.rcd.coordinates.LinearRadialFits
+import Geometry.RCD.Coordinates.RadialCoefficientMatrix
+import Geometry.RCD.Coordinates.LinearRadialFits
 
 namespace OAI
 

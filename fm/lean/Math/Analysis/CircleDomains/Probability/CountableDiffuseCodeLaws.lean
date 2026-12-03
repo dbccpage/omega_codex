@@ -1,10 +1,10 @@
-import analysis.circle_domains.sobolev.FiniteSphericalArea
-import analysis.circle_domains.probability.PhysicalLastEntryLaw
-import analysis.circle_domains.topology.JordanCollarCountability
-import analysis.circle_domains.selection.LocalCodeMeetingBound
-import analysis.circle_domains.topology.CountableJordanCollars
-import analysis.circle_domains.topology.PuncturedSquareNeighborhood
-import analysis.circle_domains.probability.OccupationNeighborhood
+import Analysis.CircleDomains.Sobolev.FiniteSphericalArea
+import Analysis.CircleDomains.Probability.PhysicalLastEntryLaw
+import Analysis.CircleDomains.Topology.JordanCollarCountability
+import Analysis.CircleDomains.Selection.LocalCodeMeetingBound
+import Analysis.CircleDomains.Topology.CountableJordanCollars
+import Analysis.CircleDomains.Topology.PuncturedSquareNeighborhood
+import Analysis.CircleDomains.Probability.OccupationNeighborhood
 
 namespace OAI
 

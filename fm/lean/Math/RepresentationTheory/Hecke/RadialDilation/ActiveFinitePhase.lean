@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.ActivePrimeWeil
-import representation_theory.hecke.radial_dilation.DiagonalPowerBounds
+import RepresentationTheory.Hecke.RadialDilation.ActivePrimeWeil
+import RepresentationTheory.Hecke.RadialDilation.DiagonalPowerBounds
 
 /-! # Active Finite Phase -/
 

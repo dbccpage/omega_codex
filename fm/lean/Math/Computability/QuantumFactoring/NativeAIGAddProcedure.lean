@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGAddBounded
-import computability.quantum_factoring.Emission
+import Computability.QuantumFactoring.NativeAIGAddBounded
+import Computability.QuantumFactoring.Emission
 
 namespace OAI
 

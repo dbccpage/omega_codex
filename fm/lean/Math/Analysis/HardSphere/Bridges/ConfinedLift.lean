@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PhysicalInsertionBound
-import analysis.hard_sphere.bridges.PhysicalInsertion
+import Analysis.HardSphere.Bridges.PhysicalInsertionBound
+import Analysis.HardSphere.Bridges.PhysicalInsertion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.MatrixBlock
+import RingTheory.DirectFiniteness.MatrixBlock
 
 namespace OAI
 

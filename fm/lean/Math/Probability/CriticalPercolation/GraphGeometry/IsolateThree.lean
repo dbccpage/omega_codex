@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.clusters.ClusterObjectAvoidanceCross
-import probability.critical_percolation.modular.ObjectAvoidMass
-import probability.critical_percolation.product_measure.Prob
+import Probability.CriticalPercolation.Clusters.ClusterObjectAvoidanceCross
+import Probability.CriticalPercolation.Modular.ObjectAvoidMass
+import Probability.CriticalPercolation.ProductMeasure.Prob
 
 namespace OAI
 

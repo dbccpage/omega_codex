@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameInjectiveHomotopy
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCommonGlobal
-import algebraic_geometry.crystalline.cohomology.cech.TotalHomotopySquare
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameInjectiveHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCommonGlobal
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalHomotopySquare
 
 /-! # Morphism Frame Cech Homology -/
 

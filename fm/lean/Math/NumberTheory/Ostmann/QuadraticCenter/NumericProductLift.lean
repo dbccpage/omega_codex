@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.LiftCountingBasic
-import number_theory.ostmann.quadratic_center.NumericWitnessLift
-import number_theory.ostmann.quadratic_center.PositiveFrequencyDivisor
-import number_theory.ostmann.quadratic_center.PrimeProductTransform
+import NumberTheory.Ostmann.QuadraticCenter.LiftCountingBasic
+import NumberTheory.Ostmann.QuadraticCenter.NumericWitnessLift
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyDivisor
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductTransform
 
 namespace OAI
 

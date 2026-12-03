@@ -1,6 +1,6 @@
-import probability.sle.loewner.SlitUniformForwardBound
-import probability.sle.loewner.ReflectedExteriorHeight
-import probability.sle.loewner.InitialForwardJointContinuity
+import Probability.SLE.Loewner.SlitUniformForwardBound
+import Probability.SLE.Loewner.ReflectedExteriorHeight
+import Probability.SLE.Loewner.InitialForwardJointContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineLookupSpec
+import Computability.DirectedFeedback.Machines.MachineLookupSpec
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveFiberInverse
+import Geometry.SurfaceImmersion.Primitive.PrimitiveFiberInverse
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

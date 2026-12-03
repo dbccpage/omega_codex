@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveOutsideTailStages
-import computability.vpvnp.PaperPairParameters
+import Computability.VPVNP.LiveOutsideTailStages
+import Computability.VPVNP.PaperPairParameters
 
 /-!
 # Eventual call and instruction caps for the live group's outside work

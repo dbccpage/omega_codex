@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.PhysicalPartialSequence
+import Combinatorics.ContingencyTables.Sampling.PhysicalPartialSequence
 
 namespace OAI
 

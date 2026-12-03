@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.FourColumns
+import Computability.MultitapeWeakETH.FourColumns
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.Ring.Fin
 import Mathlib.Algebra.BigOperators.Fin

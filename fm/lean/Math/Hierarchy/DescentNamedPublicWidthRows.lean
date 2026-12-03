@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSocketWidths
-import hierarchy.DescentNamedPublicGrains
-import hierarchy.DescentNamedTerminalPrior
-import hierarchy.DescentTerminalPublicWidthTape
+import Hierarchy.DescentTerminalSocketWidths
+import Hierarchy.DescentNamedPublicGrains
+import Hierarchy.DescentNamedTerminalPrior
+import Hierarchy.DescentTerminalPublicWidthTape
 
 namespace OAI
 /-! # The named branch's actual public width bank and four shared ROM columns -/

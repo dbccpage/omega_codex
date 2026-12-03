@@ -1,5 +1,5 @@
-import probability.spanning_forest.EdgeAction
-import probability.spanning_forest.Picard
+import Probability.SpanningForest.EdgeAction
+import Probability.SpanningForest.Picard
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.MixedJetPartialDerivatives
+import AlgebraicGeometry.Comparison.Betti.MixedJetPartialDerivatives
 import Mathlib.Analysis.Calculus.FDeriv.Partial
 
 /-! # Mixed Jet Differential -/

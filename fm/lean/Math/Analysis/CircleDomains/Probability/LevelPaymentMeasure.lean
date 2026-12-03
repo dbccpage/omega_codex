@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SimpleArcToll
+import Analysis.CircleDomains.Topology.SimpleArcToll
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Measure.Hausdorff
 

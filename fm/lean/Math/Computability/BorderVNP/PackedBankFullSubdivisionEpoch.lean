@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedBankFullProgramFields
-import computability.border_vnp.PackedSubdivisionCharges
-import computability.border_vnp.PackedHistoryOuterPrivateSites
-import computability.border_vnp.PackedSiteRecords
-import computability.border_vnp.ShortenEpochRoundDenseExecutionRecords
+import Computability.BorderVNP.PackedBankFullProgramFields
+import Computability.BorderVNP.PackedSubdivisionCharges
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedSiteRecords
+import Computability.BorderVNP.ShortenEpochRoundDenseExecutionRecords
 
 /-! # Stored one-copy program charge of the actual epoch subdivision -/
 

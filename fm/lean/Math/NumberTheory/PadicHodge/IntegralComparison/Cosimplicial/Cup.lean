@@ -1,4 +1,4 @@
-import algebraic_topology.products.SimplexFaceIdentities
+import AlgebraicTopology.Products.SimplexFaceIdentities
 import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 import Mathlib.Algebra.Category.Ring.Limits
 import Mathlib.Tactic.Abel

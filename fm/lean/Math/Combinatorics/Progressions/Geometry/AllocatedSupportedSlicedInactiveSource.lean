@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedInactiveResidueScale
-import combinatorics.progressions.lattices.AllocatedSupportedSlicedResidueJet
+import Combinatorics.Progressions.Lattices.AllocatedInactiveResidueScale
+import Combinatorics.Progressions.Lattices.AllocatedSupportedSlicedResidueJet
 
 namespace OAI
 

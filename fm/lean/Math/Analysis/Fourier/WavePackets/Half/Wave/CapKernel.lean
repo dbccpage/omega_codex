@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.half.wave.CapSmooth
-import analysis.fourier.wave_packets.half.wave.Modulation
-import analysis.fourier.wave_packets.AngularCompact
+import Analysis.Fourier.WavePackets.Half.Wave.CapSmooth
+import Analysis.Fourier.WavePackets.Half.Wave.Modulation
+import Analysis.Fourier.WavePackets.AngularCompact
 
 open OAI.Analysis.Fourier.Wave
 

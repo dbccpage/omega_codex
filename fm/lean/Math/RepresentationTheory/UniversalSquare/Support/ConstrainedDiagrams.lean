@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.BalanceDominance
-import representation_theory.universal_square.support.ConstrainedRows
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.BalanceDominance
+import RepresentationTheory.UniversalSquare.Support.ConstrainedRows
 
 namespace OAI
 

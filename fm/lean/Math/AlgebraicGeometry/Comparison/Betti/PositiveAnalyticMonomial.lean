@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PositiveLaurentPolynomialCoefficients
-import algebraic_geometry.comparison.betti.NormalizedHomogeneousPolynomials
+import AlgebraicGeometry.Comparison.Betti.PositiveLaurentPolynomialCoefficients
+import AlgebraicGeometry.Comparison.Betti.NormalizedHomogeneousPolynomials
 
 /-! # Positive Analytic Monomial -/
 

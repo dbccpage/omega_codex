@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSignedStencilRun
-import hierarchy.DescentResetMeasuredReturn
-import hierarchy.DescentRecordedReservationRead
+import Hierarchy.DescentResetSignedStencilRun
+import Hierarchy.DescentResetMeasuredReturn
+import Hierarchy.DescentRecordedReservationRead
 
 namespace OAI
 /-! # The attained reset stencil cell is exactly its original terminal code and exceptional flag -/

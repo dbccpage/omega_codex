@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.WeightedDivisorEuler
-import algebraic_geometry.intersection_theory.projection_formula.local.DivisorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.WeightedDivisorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.DivisorEuler
 
 /-! # Divisor Weights -/
 

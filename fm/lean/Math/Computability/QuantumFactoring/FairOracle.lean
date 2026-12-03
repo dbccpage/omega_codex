@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.InitialOrderState
-import computability.quantum_factoring.FactorGuess
+import Computability.QuantumFactoring.InitialOrderState
+import Computability.QuantumFactoring.FactorGuess
 
 namespace OAI
 

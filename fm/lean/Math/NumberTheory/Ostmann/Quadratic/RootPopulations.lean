@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Dist
-import number_theory.ostmann.quadratic_center.RootResidueSeparation
-import number_theory.ostmann.quadratic.RootPopulationGeometry
+import NumberTheory.Ostmann.QuadraticCenter.RootResidueSeparation
+import NumberTheory.Ostmann.Quadratic.RootPopulationGeometry
 
 namespace OAI
 

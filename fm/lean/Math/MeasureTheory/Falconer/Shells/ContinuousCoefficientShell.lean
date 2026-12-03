@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.WeightedIntegralSquare
+import MeasureTheory.Falconer.Measures.WeightedIntegralSquare
 
 namespace OAI
 

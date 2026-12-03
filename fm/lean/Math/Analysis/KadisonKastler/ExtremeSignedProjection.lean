@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SignedFunctionalCompression
-import analysis.kadison_kastler.ExtremeHermitianSplit
-import analysis.kadison_kastler.SpatialCoefficientClosure
+import Analysis.KadisonKastler.SignedFunctionalCompression
+import Analysis.KadisonKastler.ExtremeHermitianSplit
+import Analysis.KadisonKastler.SpatialCoefficientClosure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.geometry.FiniteDensityAtPast
-import probability.sle.loewner.ActualRadiusStops
-import probability.sle.gauge.ExtendedExperimentStop
+import Probability.SLE.Geometry.FiniteDensityAtPast
+import Probability.SLE.Loewner.ActualRadiusStops
+import Probability.SLE.Gauge.ExtendedExperimentStop
 
 namespace OAI
 

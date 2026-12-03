@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.PathEndpoints
+import Combinatorics.Ramsey.CycleClique.Construction.PathEndpoints
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

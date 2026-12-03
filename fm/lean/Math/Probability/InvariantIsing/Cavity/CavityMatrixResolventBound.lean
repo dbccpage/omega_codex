@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityScalarResolventBound
-import probability.invariant_ising.cavity.CavityGaussianSpectral
+import Probability.InvariantIsing.Cavity.CavityScalarResolventBound
+import Probability.InvariantIsing.Cavity.CavityGaussianSpectral
 
 namespace OAI
 

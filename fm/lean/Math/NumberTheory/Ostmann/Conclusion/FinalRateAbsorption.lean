@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.BadFraction
-import number_theory.ostmann.conclusion.FinalRateAbsorptionScales
-import number_theory.ostmann.conclusion.SymmetrizedNorm
+import NumberTheory.Ostmann.Conclusion.BadFraction
+import NumberTheory.Ostmann.Conclusion.FinalRateAbsorptionScales
+import NumberTheory.Ostmann.Conclusion.SymmetrizedNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.angle.AngleLogCosineDerivatives
+import Probability.SLE.Angle.AngleLogCosineDerivatives
 
 namespace OAI
 

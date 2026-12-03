@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.SymmetricSets
+import SetTheory.PartitionConsistency.Forcing.SymmetricSets
 
 namespace OAI
 

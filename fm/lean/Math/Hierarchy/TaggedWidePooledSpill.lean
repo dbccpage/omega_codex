@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSpillAperture
-import hierarchy.TaggedWidePhysicalSpill
+import Hierarchy.TaggedWideSpillAperture
+import Hierarchy.TaggedWidePhysicalSpill
 
 namespace OAI
 /-! # Fixed turn comparator for a dated commodity spill with local output states -/

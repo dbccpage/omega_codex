@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringFieldPlan
-import combinatorics.independent_sets.machines.PoweringMachineField
+import Combinatorics.IndependentSets.Expansion.PoweringFieldPlan
+import Combinatorics.IndependentSets.Machines.PoweringMachineField
 
 namespace OAI
 

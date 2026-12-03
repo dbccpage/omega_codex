@@ -1,5 +1,5 @@
-import probability.sle.mass.RestartStoppedMass
-import probability.sle.gauge.CanonicalDenseSections
+import Probability.SLE.Mass.RestartStoppedMass
+import Probability.SLE.Gauge.CanonicalDenseSections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.FiniteParameters
+import RingTheory.DirectFiniteness.FiniteParameters
 
 namespace OAI
 

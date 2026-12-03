@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.one_particle.RealOneElectronState
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalGraphBounds
-import mathematical_physics.continuum_coulomb.many_body.WeightedSourcePairing
-import mathematical_physics.continuum_coulomb.one_particle.CompactOrbitalDensity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RealOneElectronState
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalGraphBounds
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.WeightedSourcePairing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactOrbitalDensity
 
 namespace OAI
 

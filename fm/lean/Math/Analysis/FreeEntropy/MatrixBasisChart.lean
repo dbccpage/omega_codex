@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixBasis
+import Analysis.FreeEntropy.MatrixBasis
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.NoiseEnumeration
-import computability.max_cut.games.RowErasureSliceQuotient
+import Computability.MaxCut.Games.NoiseEnumeration
+import Computability.MaxCut.Games.RowErasureSliceQuotient
 
 namespace OAI
 

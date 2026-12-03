@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.CanonicalModeEntries
-import combinatorics.matrix_removal.ModeLocalization
+import Combinatorics.MatrixRemoval.CanonicalModeEntries
+import Combinatorics.MatrixRemoval.ModeLocalization
 
 namespace OAI
 

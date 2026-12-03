@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.ScalarBundle
-import arithmetic_geometry.ordinary_locus.openness.AmpleEmbeddingPower
-import algebraic_geometry.formal_geometry.completion.geometric.Projectivity
-import algebraic_geometry.formal_geometry.completion.geometric.LineBundleInvariance
+import AlgebraicGeometry.SheafCohomology.Projective.ScalarBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleEmbeddingPower
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Projectivity
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.LineBundleInvariance
 
 /-! # Symmetric Projective Embedding -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
-import algebraic_geometry.divisor_class.chern.projective.WeightedTransition
-import analysis.hodge_theory.decomposition.ProjectiveMetricCompatibility
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Projective.WeightedTransition
+import Analysis.HodgeTheory.Decomposition.ProjectiveMetricCompatibility
 
 /-! # Global Pair Coordinates -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.AffineClosed
-import algebraic_geometry.complex_points.analytic.FiniteTypeSchemeTopology
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.ComplexPoints.AffineClosed
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeSchemeTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 

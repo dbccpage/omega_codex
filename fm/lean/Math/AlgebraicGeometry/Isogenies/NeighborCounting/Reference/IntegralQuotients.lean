@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralActiveKernels
-import algebraic_geometry.isogenies.neighbor_counting.lifted.CanonicalQuotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralActiveKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.CanonicalQuotients
 
 /-! # Integral Quotients -/
 

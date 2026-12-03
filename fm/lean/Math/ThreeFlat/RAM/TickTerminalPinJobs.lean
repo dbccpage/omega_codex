@@ -1,5 +1,5 @@
-import three_flat.ram.TickTerminalPrimitive
-import three_flat.ram.HistoryTerminalWire
+import ThreeFlat.RAM.TickTerminalPrimitive
+import ThreeFlat.RAM.HistoryTerminalWire
 
 namespace OAI
 /-! # Pin jobs of the native terminal root and their memory footprint -/

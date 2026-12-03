@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorSignedRouteInvalid
-import computability.border_vnp.CubeISALocalRowBootMinimum
-import computability.border_vnp.CubeRouteScheduledWriters
+import Computability.BorderVNP.FiniteEvaluatorSignedRouteInvalid
+import Computability.BorderVNP.CubeISALocalRowBootMinimum
+import Computability.BorderVNP.CubeRouteScheduledWriters
 
 /-! # Reading the declaration used by the finite field evaluator's route inverse
 

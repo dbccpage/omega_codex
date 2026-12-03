@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.SheafComposition
-import number_theory.padic_hodge.geometric_comparison.ExtensionComposition
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.SheafComposition
+import NumberTheory.PadicHodge.GeometricComparison.ExtensionComposition
 
 /-! # Integer Composition -/
 

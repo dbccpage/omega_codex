@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.BilinearCoefficient
-import probability.sk_gap.localization.QueryResidual
-import probability.sk_gap.gaussian.SubgaussianAbsTail
+import Probability.SKGap.Localization.BilinearCoefficient
+import Probability.SKGap.Localization.QueryResidual
+import Probability.SKGap.Gaussian.SubgaussianAbsTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RationalElimination
-import analysis.matrix_signing.matrices.Pivot
+import Analysis.MatrixSigning.Matrices.RationalElimination
+import Analysis.MatrixSigning.Matrices.Pivot
 
 namespace OAI
 

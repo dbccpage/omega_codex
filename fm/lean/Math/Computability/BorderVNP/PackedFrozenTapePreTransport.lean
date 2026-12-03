@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenTapeRows
-import computability.border_vnp.PackedInheritedWorkPrepTransport
+import Computability.BorderVNP.PackedFrozenTapeRows
+import Computability.BorderVNP.PackedInheritedWorkPrepTransport
 
 /-! # The complete subdivision tape at the named input of the first inner node
 

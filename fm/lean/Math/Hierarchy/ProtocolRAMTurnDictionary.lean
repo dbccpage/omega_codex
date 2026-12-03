@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnEdgeData
-import hierarchy.TaggedWireCoreLayout
-import hierarchy.TaggedWireNativeOrder
+import Hierarchy.ProtocolRAMTurnEdgeData
+import Hierarchy.TaggedWireCoreLayout
+import Hierarchy.TaggedWireNativeOrder
 
 namespace OAI
 /-! # Fixed and live paid-edge words in original occurrence order -/

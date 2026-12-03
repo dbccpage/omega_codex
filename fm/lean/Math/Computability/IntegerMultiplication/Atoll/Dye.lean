@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Braid
-import computability.integer_multiplication.staff.Tabs
+import Computability.IntegerMultiplication.Atoll.Braid
+import Computability.IntegerMultiplication.Staff.Tabs
 
 namespace OAI
 namespace Computability

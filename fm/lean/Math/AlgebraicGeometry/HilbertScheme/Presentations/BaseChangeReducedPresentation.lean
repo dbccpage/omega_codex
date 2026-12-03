@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.BaseChangePresentationRelations
-import algebraic_geometry.hilbert_scheme.presentations.AnnihilatedPresentationCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.BaseChangePresentationRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.AnnihilatedPresentationCriterion
 import Mathlib.Algebra.Module.Torsion.Basic
 
 /-! # Base Change Reduced Presentation -/

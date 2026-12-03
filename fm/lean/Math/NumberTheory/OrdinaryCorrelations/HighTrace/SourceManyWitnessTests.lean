@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.SourcePolyDivTendsto
-import number_theory.ordinary_correlations.high_trace.ExceptionalBudget
-import number_theory.ordinary_correlations.high_trace.ResidualRankPrivateFamily
-import number_theory.ordinary_correlations.high_trace.Precedes
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourcePolyDivTendsto
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExceptionalBudget
+import NumberTheory.OrdinaryCorrelations.HighTrace.ResidualRankPrivateFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.Precedes
 
 namespace OAI
 

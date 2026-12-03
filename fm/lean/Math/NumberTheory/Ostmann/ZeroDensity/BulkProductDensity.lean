@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Pi
-import number_theory.ostmann.construction.GiantLogMeasures
+import NumberTheory.Ostmann.Construction.GiantLogMeasures
 
 namespace OAI
 

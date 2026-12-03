@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FiniteCurveTangencies
-import geometry.surface_immersion.atlas.ConvexQuadraticPhase
+import Geometry.SurfaceImmersion.Geometry.FiniteCurveTangencies
+import Geometry.SurfaceImmersion.Atlas.ConvexQuadraticPhase
 
 namespace OAI
 

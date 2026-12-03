@@ -1,4 +1,4 @@
-import computability.fourier_circuit.FFTCircuit
+import Computability.FourierCircuit.FFTCircuit
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.TaggedWireFundedMiddle
-import hierarchy.ProbeFixedDatedWireLedger
+import Hierarchy.TaggedWireFundedMiddle
+import Hierarchy.ProbeFixedDatedWireLedger
 
-import hierarchy.TaggedWireFundedMiddleReplay
-import hierarchy.TaggedWireFundedSpillAmount
-import hierarchy.TaggedWireFeedTransferCongr
+import Hierarchy.TaggedWireFundedMiddleReplay
+import Hierarchy.TaggedWireFundedSpillAmount
+import Hierarchy.TaggedWireFeedTransferCongr
 
 namespace OAI
 /-! # Settling an admitted attempt in the original checked spill chart -/

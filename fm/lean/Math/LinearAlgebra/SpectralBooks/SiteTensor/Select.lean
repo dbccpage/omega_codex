@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.Identity
-import linear_algebra.spectral_books.Prices
-import linear_algebra.spectral_books.site_tensor.WireProduct
+import LinearAlgebra.SpectralBooks.SiteTensor.Identity
+import LinearAlgebra.SpectralBooks.Prices
+import LinearAlgebra.SpectralBooks.SiteTensor.WireProduct
 
 /-! # Following a nonzero child of an exterior split
 

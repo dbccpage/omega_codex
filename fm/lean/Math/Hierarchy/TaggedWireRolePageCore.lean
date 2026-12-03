@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBinarySpan
-import hierarchy.ProtocolRAMScan
-import three_flat.ram.WordSegment
+import Hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMScan
+import ThreeFlat.RAM.WordSegment
 
 namespace OAI
 /-! # Reading a mounted finite role table by its native lookup expression -/

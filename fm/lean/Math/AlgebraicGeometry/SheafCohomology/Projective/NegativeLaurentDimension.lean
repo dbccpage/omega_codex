@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentCount
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentTop
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentCount
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentTop
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Negative Laurent Dimension -/

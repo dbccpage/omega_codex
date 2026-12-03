@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.SignedPairProgram
-import combinatorics.matching_count.machines.TreeFiniteOps
+import Combinatorics.ContingencyTables.Machines.SignedPairProgram
+import Combinatorics.MatchingCount.Machines.TreeFiniteOps
 import Mathlib.Data.Rat.Floor
 
 namespace OAI

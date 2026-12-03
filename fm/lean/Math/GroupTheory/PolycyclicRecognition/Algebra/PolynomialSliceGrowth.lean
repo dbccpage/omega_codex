@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.PolynomialDerivativeGrowth
-import group_theory.polycyclic_recognition.geometry.PolynomialMinorDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialDerivativeGrowth
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialMinorDifferential
 
 namespace OAI
 

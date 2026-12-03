@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousYProduct
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYProduct
 
 namespace OAI
 

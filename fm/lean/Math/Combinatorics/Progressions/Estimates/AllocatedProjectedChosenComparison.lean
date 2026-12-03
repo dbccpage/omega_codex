@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedChosenScaleBudget
-import combinatorics.progressions.dynamics.AllocatedProjectedBudgetedComparison
+import Combinatorics.Progressions.Dynamics.AllocatedChosenScaleBudget
+import Combinatorics.Progressions.Dynamics.AllocatedProjectedBudgetedComparison
 
 namespace OAI
 

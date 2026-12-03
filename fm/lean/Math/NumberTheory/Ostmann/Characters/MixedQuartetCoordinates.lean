@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.QuartetConjugation
+import NumberTheory.Ostmann.Characters.QuartetConjugation
 
 namespace OAI
 

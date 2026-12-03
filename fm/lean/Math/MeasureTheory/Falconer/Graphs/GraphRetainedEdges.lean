@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphActualNonedgeSum
+import MeasureTheory.Falconer.Graphs.GraphActualNonedgeSum
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopPhysical
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopReference
-import analysis.lipschitz_hilbert.trees.SourceSlottedConcentration
-import analysis.lipschitz_hilbert.trees.SourceReferenceSelectorGeometry
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopPhysical
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopReference
+import Analysis.LipschitzHilbert.Trees.SourceSlottedConcentration
+import Analysis.LipschitzHilbert.Trees.SourceReferenceSelectorGeometry
 
 namespace OAI
 

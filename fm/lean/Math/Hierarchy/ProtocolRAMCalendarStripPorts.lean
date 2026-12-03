@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCalendarStripPortBanks
-import hierarchy.ProtocolRAMCalendarStripChart
-import hierarchy.ProtocolRAMStripNativeIDs
-import hierarchy.ProtocolRAMCataloguePaidSupport
+import Hierarchy.ProtocolRAMCalendarStripPortBanks
+import Hierarchy.ProtocolRAMCalendarStripChart
+import Hierarchy.ProtocolRAMStripNativeIDs
+import Hierarchy.ProtocolRAMCataloguePaidSupport
 
 namespace OAI
 /-! # Installing physical core and acquired edge addresses and the second catalyst radius -/

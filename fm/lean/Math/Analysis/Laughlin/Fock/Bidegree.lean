@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.Inner
+import Analysis.Laughlin.Fock.Inner
 
 namespace OAI
 

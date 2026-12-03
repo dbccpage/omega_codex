@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateHistoryUnary
-import number_theory.ostmann.characters.TemplatePhaseConjugate
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnary
+import NumberTheory.Ostmann.Characters.TemplatePhaseConjugate
 
 namespace OAI
 

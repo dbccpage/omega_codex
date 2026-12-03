@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralDataSupport
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralDataSupport
 
 namespace OAI
 

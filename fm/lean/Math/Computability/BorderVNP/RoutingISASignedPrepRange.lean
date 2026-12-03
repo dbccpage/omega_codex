@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepCoupling
-import computability.border_vnp.CubeRouteAllDeclarations
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.CubeRouteAllDeclarations
 
 /-! # Range, minimum and load guards forced by the actual signed public phase
 

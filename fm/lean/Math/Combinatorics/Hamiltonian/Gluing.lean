@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.CappedDuality
+import Combinatorics.Hamiltonian.CappedDuality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.UnitEvaluation
-import representation_theory.theta.geometric.UnitGaugeIdentities
+import RepresentationTheory.Theta.Geometric.Dual.UnitEvaluation
+import RepresentationTheory.Theta.Geometric.UnitGaugeIdentities
 
 /-! # Gauge Covariance -/
 

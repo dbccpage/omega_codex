@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RealDecode
-import analysis.matrix_signing.optimization.Affine
+import Analysis.MatrixSigning.Matrices.RealDecode
+import Analysis.MatrixSigning.Optimization.Affine
 
 namespace OAI
 

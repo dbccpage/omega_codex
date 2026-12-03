@@ -1,4 +1,4 @@
-import topology.coarse_assembly.BlockOperators
+import Topology.CoarseAssembly.BlockOperators
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

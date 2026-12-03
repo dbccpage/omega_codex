@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPrimitiveFrames
+import Hierarchy.DescentTerminalPrimitiveFrames
 
-import hierarchy.DescentTerminalRolePairedRead
+import Hierarchy.DescentTerminalRolePairedRead
 
 namespace OAI
 

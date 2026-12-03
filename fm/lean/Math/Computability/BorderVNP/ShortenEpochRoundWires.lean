@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochRoundInitial
-import computability.border_vnp.CoverSiteRoundingFinite
-import computability.border_vnp.ShortenEpochQuotientMidpoint
+import Computability.BorderVNP.ShortenEpochRoundInitial
+import Computability.BorderVNP.CoverSiteRoundingFinite
+import Computability.BorderVNP.ShortenEpochQuotientMidpoint
 
 /-!
 # The rounded active wire set and its endpoint histogram

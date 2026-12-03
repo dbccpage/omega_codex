@@ -1,5 +1,5 @@
-import hierarchy.FlatPrices
-import three_flat.BitNetwork
+import Hierarchy.FlatPrices
+import ThreeFlat.BitNetwork
 
 namespace OAI
 /-! # Finite table networks with directed Euclidean catalysts

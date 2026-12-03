@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.CompletionEnumerationProgram
+import Combinatorics.ContingencyTables.Machines.CompletionEnumerationProgram
 
 namespace OAI
 

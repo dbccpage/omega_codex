@@ -1,7 +1,7 @@
-import hierarchy.TaggedAlignBuckets
-import hierarchy.TaggedPassRead
-import hierarchy.TaggedLocalSortBuckets
-import hierarchy.TaggedPassState
+import Hierarchy.TaggedAlignBuckets
+import Hierarchy.TaggedPassRead
+import Hierarchy.TaggedLocalSortBuckets
+import Hierarchy.TaggedPassState
 
 namespace OAI
 /-! # The retained local prefixes preserve each real digit bucket -/

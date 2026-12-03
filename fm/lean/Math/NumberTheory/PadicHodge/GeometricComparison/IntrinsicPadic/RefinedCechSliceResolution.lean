@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechPresheafResolution
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PresheafSliceDiagram
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SubchartSliceResolution
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalCechTotal
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalAugmentationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechPresheafResolution
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PresheafSliceDiagram
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SubchartSliceResolution
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalCechTotal
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalAugmentationNaturality
 
 /-! # Refined Cech Slice Resolution -/
 

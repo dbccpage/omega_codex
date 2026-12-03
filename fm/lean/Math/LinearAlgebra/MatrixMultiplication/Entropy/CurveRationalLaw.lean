@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.numerical.CurveLawsCertificates
-import linear_algebra.matrix_multiplication.entropy.ConditionalContinuity
-import linear_algebra.matrix_multiplication.entropy.ConditionalRateBridge
+import LinearAlgebra.MatrixMultiplication.Numerical.CurveLawsCertificates
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalContinuity
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalRateBridge
 
 namespace OAI
 

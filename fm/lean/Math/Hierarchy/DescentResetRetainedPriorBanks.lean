@@ -1,7 +1,7 @@
-import hierarchy.DescentResetRetainedDimensions
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentDatedNodeMetadataChart
-import hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentResetRetainedDimensions
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentDatedNodeMetadataChart
+import Hierarchy.DescentPreviousOperandLayout
 
 namespace OAI
 /-! # Complete original input directory for a reset of the retained operand registers -/

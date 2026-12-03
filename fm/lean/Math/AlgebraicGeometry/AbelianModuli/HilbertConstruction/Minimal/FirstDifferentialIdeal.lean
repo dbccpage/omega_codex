@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DifferentialCoefficientIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.DifferentialIdealPointSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ModelSectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DifferentialCoefficientIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DifferentialIdealPointSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ModelSectionBaseChange
 
 /-! # First Differential Ideal -/
 

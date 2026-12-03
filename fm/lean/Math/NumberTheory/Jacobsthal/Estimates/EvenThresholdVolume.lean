@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.EvenThresholdGeometry
+import NumberTheory.Jacobsthal.Partitions.EvenThresholdGeometry
 
 namespace OAI
 

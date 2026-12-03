@@ -1,4 +1,4 @@
-import group_theory.boone_higman.SteinbergLimits
+import GroupTheory.BooneHigman.SteinbergLimits
 
 namespace OAI
 

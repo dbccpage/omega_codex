@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.RectangleBoundaryShuffle
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupClosedSections
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.PairPullback
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Refinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RectangleBoundaryShuffle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupClosedSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.PairPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Refinement
 
 /-! # Rectangle Cup Shuffle -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.PrincipalEnergy
-import number_theory.dirichlet_l.descent.ChildCutoff
+import NumberTheory.DirichletL.Inversion.PrincipalEnergy
+import NumberTheory.DirichletL.Descent.ChildCutoff
 
 namespace OAI
 

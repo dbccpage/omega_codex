@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyRun
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyStagedSpace
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyScanSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyStagedSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyScanSpace
 
 /-! Uniform source-prefix storage for the actual physically staged greedy run.
 The caller and attained-history bounds are maintained by the actual loops;

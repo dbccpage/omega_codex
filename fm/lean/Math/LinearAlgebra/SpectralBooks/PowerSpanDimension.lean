@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PowerSpan
+import LinearAlgebra.SpectralBooks.PowerSpan
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 
 /-! # A polynomial dimension bound for the span of coordinate powers

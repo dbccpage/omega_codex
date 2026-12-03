@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.CrossingEnergy
-import mathematical_physics.peps_filters.SiteBlocks
-import mathematical_physics.peps_filters.ContourReduction
+import MathematicalPhysics.PEPSFilters.CrossingEnergy
+import MathematicalPhysics.PEPSFilters.SiteBlocks
+import MathematicalPhysics.PEPSFilters.ContourReduction
 
 namespace OAI
 

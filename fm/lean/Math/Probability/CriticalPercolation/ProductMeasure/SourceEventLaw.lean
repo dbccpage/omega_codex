@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.HitEvent
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.gluing.PinnedTest
-import probability.critical_percolation.gluing.SourceConnectivity
-import probability.critical_percolation.criticality.RestrictedSeed
-import probability.critical_percolation.product_measure.ProductEmbedding
+import Probability.CriticalPercolation.GraphGeometry.HitEvent
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.Gluing.PinnedTest
+import Probability.CriticalPercolation.Gluing.SourceConnectivity
+import Probability.CriticalPercolation.Criticality.RestrictedSeed
+import Probability.CriticalPercolation.ProductMeasure.ProductEmbedding
 
 namespace OAI
 

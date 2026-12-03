@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.PointOne
-import representation_theory.weil.adelic_splitting.QuadraticTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.PointOne
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticTopology
 import Mathlib.Topology.Algebra.Group.Matrix
 
 /-! # Point Topology -/

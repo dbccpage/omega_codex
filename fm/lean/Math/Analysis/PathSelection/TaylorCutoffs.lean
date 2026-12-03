@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.ClockAlgebra
+import Analysis.PathSelection.ClockAlgebra
 
 namespace OAI
 

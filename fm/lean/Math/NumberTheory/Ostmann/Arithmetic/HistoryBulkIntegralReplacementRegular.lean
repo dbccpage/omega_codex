@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIntegralReplacementIntegrated
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralParameter
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIntegralReplacementIntegrated
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralParameter
 
 namespace OAI
 

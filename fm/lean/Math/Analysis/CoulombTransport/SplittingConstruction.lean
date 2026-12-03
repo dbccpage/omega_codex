@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.Splitting
-import analysis.coulomb_transport.SplitMeasure
+import Analysis.CoulombTransport.Splitting
+import Analysis.CoulombTransport.SplitMeasure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CutoffHigher
-import geometry.prescribed_potential.StrongSobolevEmbedding
+import Geometry.PrescribedPotential.CutoffHigher
+import Geometry.PrescribedPotential.StrongSobolevEmbedding
 
 namespace OAI
 

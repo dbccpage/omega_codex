@@ -1,4 +1,4 @@
-import analysis.markov_type.MarkedPaths
+import Analysis.MarkovType.MarkedPaths
 
 namespace OAI
 

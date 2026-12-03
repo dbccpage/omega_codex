@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.GradientRows
-import analysis.hodge_theory.decomposition.LocalCoefficientOperators
+import Analysis.HodgeTheory.Decomposition.GradientRows
+import Analysis.HodgeTheory.Decomposition.LocalCoefficientOperators
 
 /-! # Gradient Coefficient -/
 

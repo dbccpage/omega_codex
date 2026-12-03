@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.balanced_transport.BoxCoding
-import mathematical_physics.navier_stokes.balanced_transport.FieldBounds
-import mathematical_physics.navier_stokes.balanced_transport.CompactFamilies
+import MathematicalPhysics.NavierStokes.BalancedTransport.BoxCoding
+import MathematicalPhysics.NavierStokes.BalancedTransport.FieldBounds
+import MathematicalPhysics.NavierStokes.BalancedTransport.CompactFamilies
 
 namespace OAI
 

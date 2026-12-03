@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SeedMetricNeighborhood
-import geometry.nodal_sets.charts.SphereChartVolume
-import geometry.nodal_sets.coefficients.CoefficientMetricJets
+import Geometry.NodalSets.Charts.SeedMetricNeighborhood
+import Geometry.NodalSets.Charts.SphereChartVolume
+import Geometry.NodalSets.Coefficients.CoefficientMetricJets
 
 namespace OAI
 

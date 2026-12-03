@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.AtlasInputPhaseCancellation
-import geometry.surface_immersion.geometry.QuadraticSolverInputBounds
-import geometry.surface_immersion.atlas.AtlasPhaseReadBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasInputPhaseCancellation
+import Geometry.SurfaceImmersion.Geometry.QuadraticSolverInputBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseReadBounds
 
 namespace OAI
 

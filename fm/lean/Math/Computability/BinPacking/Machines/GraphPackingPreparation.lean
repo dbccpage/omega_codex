@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.machines.GraphPackingPreparationFinish
+import Computability.BinPacking.Machines.GraphPackingPreparationFinish
 
 namespace OAI
 

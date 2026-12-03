@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.JAction
+import Geometry.TamingCompatibility.DifferentialForms.JAction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.LocalIntersectionLength
+import AlgebraicGeometry.Divisors.LineBundles.LocalIntersectionLength
 import Mathlib.RingTheory.KrullDimension.Zero
 import Mathlib.RingTheory.HopkinsLevitzki
 

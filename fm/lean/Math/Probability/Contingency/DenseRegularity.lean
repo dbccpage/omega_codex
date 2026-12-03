@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.LawComposition
+import Probability.Contingency.LawComposition
 
 namespace OAI
 

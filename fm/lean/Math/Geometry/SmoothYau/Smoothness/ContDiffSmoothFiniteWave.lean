@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CanonicalCutoffWave
-import geometry.smooth_yau.geometry.WaveDerivCompLinear
-import geometry.smooth_yau.limits.FrameDualNorm
-import geometry.smooth_yau.smoothness.FlowInitialFderiv
+import Geometry.SmoothYau.Estimates.CanonicalCutoffWave
+import Geometry.SmoothYau.Geometry.WaveDerivCompLinear
+import Geometry.SmoothYau.Limits.FrameDualNorm
+import Geometry.SmoothYau.Smoothness.FlowInitialFderiv
 
 namespace OAI
 

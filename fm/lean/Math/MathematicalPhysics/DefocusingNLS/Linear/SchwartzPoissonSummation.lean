@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPeriodizationIntegral
-import mathematical_physics.defocusing_nls.linear.SobolevConjugation
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPeriodizationIntegral
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevConjugation
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 namespace OAI

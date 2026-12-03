@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IndependentMellin
-import number_theory.cubic_moment.estimates.TwistedConvolutionMoments
+import NumberTheory.CubicMoment.Estimates.IndependentMellin
+import NumberTheory.CubicMoment.Estimates.TwistedConvolutionMoments
 
 namespace OAI
 

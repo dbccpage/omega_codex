@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.DescentCocycleBaseKernel
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.ZeroRelation
-import algebraic_geometry.quotients.finite_descent.RelativeFunctionsIs
+import AlgebraicGeometry.PELModuli.IntegralModel.DescentCocycleBaseKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.ZeroRelation
+import AlgebraicGeometry.Quotients.FiniteDescent.RelativeFunctionsIs
 
 /-! # Overlap Base -/
 

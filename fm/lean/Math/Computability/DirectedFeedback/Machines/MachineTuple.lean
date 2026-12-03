@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineSingleOrbitCodec
+import Computability.DirectedFeedback.Machines.MachineSingleOrbitCodec
 
 namespace OAI
 

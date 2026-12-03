@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RankProbability
-import number_theory.two_point.bounds.ZeroRows
+import NumberTheory.TwoPoint.Walks.RankProbability
+import NumberTheory.TwoPoint.Bounds.ZeroRows
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

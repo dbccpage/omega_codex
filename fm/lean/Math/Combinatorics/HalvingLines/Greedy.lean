@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Packing
+import Combinatorics.HalvingLines.Packing
 
 namespace OAI
 

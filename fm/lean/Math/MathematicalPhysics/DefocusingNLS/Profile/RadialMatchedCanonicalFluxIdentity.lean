@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCanonicalRobinAnalytic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCanonicalRobinAnalytic
 
 namespace OAI
 

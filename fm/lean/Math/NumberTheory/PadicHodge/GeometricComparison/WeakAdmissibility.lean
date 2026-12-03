@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.Interface
+import NumberTheory.PadicHodge.WeakAdmissibility.Interface
 
 /-! # Weak Admissibility -/
 

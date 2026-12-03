@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.Fin
-import geometry.complex_torus.riemann_projectivity.AnalyticIrreducibilityEq
-import geometry.complex_torus.riemann_projectivity.ProjectiveClosureIs
-import algebraic_geometry.complex_points.analytic.PolynomialDerivative
+import Geometry.ComplexTorus.RiemannProjectivity.Fin
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticIrreducibilityEq
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectiveClosureIs
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialDerivative
 
 /-! # Projective Irreducibility Of -/
 

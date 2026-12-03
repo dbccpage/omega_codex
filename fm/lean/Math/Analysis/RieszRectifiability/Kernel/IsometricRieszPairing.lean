@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.PlanarPullbackMeasure
-import analysis.riesz_rectifiability.kernel.RieszPairingIdentification
+import Analysis.RieszRectifiability.Foundations.PlanarPullbackMeasure
+import Analysis.RieszRectifiability.Kernel.RieszPairingIdentification
 
 namespace OAI
 

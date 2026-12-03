@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.BoundedPatchReplacementClosure
+import LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
 
 /-! # Realizing a prescribed stub order by a polygon numbering -/
 

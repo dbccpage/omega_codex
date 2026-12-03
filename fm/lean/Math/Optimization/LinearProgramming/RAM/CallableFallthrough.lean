@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! A fall-through primitive must advance from every source program counter to its
 successor. A fixed jump destination and a terminal output each rule this out. -/

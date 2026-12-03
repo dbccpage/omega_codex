@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.LinearTensorEllipticity
-import analysis.conductivity.fourier.AngularInverseTensor
+import Analysis.Conductivity.Flux.LinearTensorEllipticity
+import Analysis.Conductivity.Fourier.AngularInverseTensor
 
 namespace OAI
 

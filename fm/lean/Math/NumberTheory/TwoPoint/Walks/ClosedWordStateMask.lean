@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualWordStateIdentity
-import number_theory.two_point.bounds.ShiftedIntegerPaths
+import NumberTheory.TwoPoint.Bounds.ActualWordStateIdentity
+import NumberTheory.TwoPoint.Bounds.ShiftedIntegerPaths
 
 namespace OAI
 

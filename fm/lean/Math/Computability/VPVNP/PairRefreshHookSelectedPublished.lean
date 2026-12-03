@@ -1,7 +1,7 @@
-import computability.vpvnp.PairRefreshHookSelectedLocation
-import computability.vpvnp.PairRefreshSelectedSite
-import computability.vpvnp.CompressorRefreshPayloadHistory
-import computability.vpvnp.CompressorSelectedChildDirectory
+import Computability.VPVNP.PairRefreshHookSelectedLocation
+import Computability.VPVNP.PairRefreshSelectedSite
+import Computability.VPVNP.CompressorRefreshPayloadHistory
+import Computability.VPVNP.CompressorSelectedChildDirectory
 
 /-!
 # Physical publication of the selected refresh hook

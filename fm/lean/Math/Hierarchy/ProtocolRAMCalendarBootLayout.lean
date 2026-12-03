@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseCapacity
-import hierarchy.ProtocolRAMCalendarBootFrame
+import Hierarchy.ProtocolRAMPurchaseCapacity
+import Hierarchy.ProtocolRAMCalendarBootFrame
 
 namespace OAI
 /-! # Addresses for the calendar's failure, price and sampler words -/

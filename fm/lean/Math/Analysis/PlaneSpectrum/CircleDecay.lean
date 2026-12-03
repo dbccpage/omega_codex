@@ -1,5 +1,5 @@
-import analysis.plane_spectrum.Fourier
-import geometry.plane_coloring.Coloring
+import Analysis.PlaneSpectrum.Fourier
+import Geometry.PlaneColoring.Coloring
 
 namespace OAI
 

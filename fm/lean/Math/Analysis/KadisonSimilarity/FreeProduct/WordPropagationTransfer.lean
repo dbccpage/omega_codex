@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.WordLevelRepeatedOperators
-import analysis.kadison_similarity.free_product.FreeCornerEndgame
+import Analysis.KadisonSimilarity.FreeProduct.WordLevelRepeatedOperators
+import Analysis.KadisonSimilarity.FreeProduct.FreeCornerEndgame
 
 namespace OAI
 

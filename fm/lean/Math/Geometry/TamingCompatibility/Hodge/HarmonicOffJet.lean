@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.NormalizedHarmonicRHS
-import geometry.taming_compatibility.differential_forms.RawPairLinear
+import Geometry.TamingCompatibility.Hodge.NormalizedHarmonicRHS
+import Geometry.TamingCompatibility.DifferentialForms.RawPairLinear
 
 namespace OAI
 

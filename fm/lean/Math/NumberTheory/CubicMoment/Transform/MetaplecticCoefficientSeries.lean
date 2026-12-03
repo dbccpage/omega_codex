@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticCoefficientDecay
+import NumberTheory.CubicMoment.Transform.MetaplecticCoefficientDecay
 
 namespace OAI
 

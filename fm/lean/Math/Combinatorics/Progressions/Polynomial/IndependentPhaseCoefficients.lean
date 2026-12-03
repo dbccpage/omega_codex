@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CorrelationDerivative
-import combinatorics.progressions.fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Estimates.CorrelationDerivative
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
 
 namespace OAI
 

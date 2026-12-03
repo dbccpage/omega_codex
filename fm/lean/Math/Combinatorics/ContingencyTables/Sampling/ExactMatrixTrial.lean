@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ExactIntegerOnline
-import combinatorics.contingency_tables.sampling.OriginalTableBox
-import combinatorics.contingency_tables.sampling.ExactIntegerPhysical
+import Combinatorics.ContingencyTables.Sampling.ExactIntegerOnline
+import Combinatorics.ContingencyTables.Sampling.OriginalTableBox
+import Combinatorics.ContingencyTables.Sampling.ExactIntegerPhysical
 
 namespace OAI
 

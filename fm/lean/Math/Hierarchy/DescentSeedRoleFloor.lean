@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedTokenStartup
-import hierarchy.DescentSeedTokenRate
-import hierarchy.DescentDatedSeedAperture
+import Hierarchy.DescentSeedTokenStartup
+import Hierarchy.DescentSeedTokenRate
+import Hierarchy.DescentDatedSeedAperture
 
 namespace OAI
 /-! # The physical, ballot-independent upper fence at the first dated stage -/

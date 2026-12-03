@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.SelbergSchur
+import Probability.CriticalPercolation.LinearGroups.SelbergSchur
 
 namespace OAI
 

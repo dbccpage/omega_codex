@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarization.PeriodIso
-import algebraic_geometry.abelian_moduli.reference_family.ExactPolarizationPairing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.PeriodIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ExactPolarizationPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyNaturality
 
 /-! # Poincare Period Pairing -/
 

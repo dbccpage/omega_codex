@@ -1,6 +1,6 @@
-import geometry.rcd.metric.RescaledEvolution
-import geometry.rcd.metric.DimensionalRateContinuity
-import geometry.rcd.metric.DimensionalRatePair
+import Geometry.RCD.Metric.RescaledEvolution
+import Geometry.RCD.Metric.DimensionalRateContinuity
+import Geometry.RCD.Metric.DimensionalRatePair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.SiegelWalfisz
-import number_theory.jacobsthal.primes.PrimeIntervalFlags
+import NumberTheory.Jacobsthal.Estimates.SiegelWalfisz
+import NumberTheory.Jacobsthal.Primes.PrimeIntervalFlags
 
 /-! # Dyadic prime counts in small arithmetic progressions
 

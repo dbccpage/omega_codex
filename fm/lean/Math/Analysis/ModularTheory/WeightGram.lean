@@ -1,4 +1,4 @@
-import analysis.modular_theory.CoreSquareWeight
+import Analysis.ModularTheory.CoreSquareWeight
 import Mathlib.Topology.Order.MonotoneConvergence
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.CommonMinorant
+import Analysis.Pureness.Divisibility.CommonMinorant
 
 namespace OAI
 namespace CuntzPureness

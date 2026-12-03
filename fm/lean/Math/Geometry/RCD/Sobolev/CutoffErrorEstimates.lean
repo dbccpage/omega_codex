@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.GoodLaplacianCutoff
-import geometry.rcd.heat.HarmonicBochnerHeatSource
+import Geometry.RCD.Sobolev.GoodLaplacianCutoff
+import Geometry.RCD.Heat.HarmonicBochnerHeatSource
 
 namespace OAI
 

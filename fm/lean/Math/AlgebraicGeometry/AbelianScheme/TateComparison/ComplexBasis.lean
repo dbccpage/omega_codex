@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicBasis
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
-import algebraic_geometry.abelian_scheme.tate_comparison.TensorLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianScheme.TateComparison.TensorLattice
 
 /-! # Complex Basis -/
 

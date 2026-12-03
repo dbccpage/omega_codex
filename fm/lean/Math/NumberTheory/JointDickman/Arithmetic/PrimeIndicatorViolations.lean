@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeIndicatorErrors
-import number_theory.joint_dickman.amplification.TailViolationSum
+import NumberTheory.JointDickman.Arithmetic.PrimeIndicatorErrors
+import NumberTheory.JointDickman.Amplification.TailViolationSum
 
 namespace OAI
 

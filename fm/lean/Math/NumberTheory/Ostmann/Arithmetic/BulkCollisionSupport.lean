@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkSlotNodup
-import number_theory.ostmann.arithmetic.FrozenFrequencyAverage
+import NumberTheory.Ostmann.Arithmetic.BulkSlotNodup
+import NumberTheory.Ostmann.Arithmetic.FrozenFrequencyAverage
 
 namespace OAI
 

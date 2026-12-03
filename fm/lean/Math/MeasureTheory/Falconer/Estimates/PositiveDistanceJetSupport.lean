@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.PositiveDistancePushforward
-import measure_theory.falconer.angular.StationaryPairSupport
-import measure_theory.falconer.recursion.InheritedPolicyState
+import MeasureTheory.Falconer.Estimates.PositiveDistancePushforward
+import MeasureTheory.Falconer.Angular.StationaryPairSupport
+import MeasureTheory.Falconer.Recursion.InheritedPolicyState
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedMinimum
-import hierarchy.DescentColonySearchHardware
-import hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.DescentPackedMinimum
+import Hierarchy.DescentColonySearchHardware
+import Hierarchy.ProtocolRAMSumScoresCheap
 
 namespace OAI
 /-! # Instruction and storage cost of the packed score accumulator and candidate search -/

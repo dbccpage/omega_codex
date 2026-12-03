@@ -1,5 +1,5 @@
-import hierarchy.DescentLocalPrivateNames
-import hierarchy.DescentPackingOrdinals
+import Hierarchy.DescentLocalPrivateNames
+import Hierarchy.DescentPackingOrdinals
 
 namespace OAI
 /-! # Packed first-use aliases in genuine local scalar-node order -/

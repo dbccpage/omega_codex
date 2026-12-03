@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LocalDefiningFunction
+import Geometry.SurfaceImmersion.Geometry.LocalDefiningFunction
 
 namespace OAI
 

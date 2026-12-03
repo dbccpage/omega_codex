@@ -1,6 +1,6 @@
-import computability.vpvnp.FixedModelDiagonal
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.LiveTranscriptCoefficients
+import Computability.VPVNP.FixedModelDiagonal
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.LiveTranscriptCoefficients
 
 /-!
 # Choosing the exceptional length after the literal program

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.SharedFreeCorrelationBudget
+import Combinatorics.Progressions.Dynamics.SharedFreeCorrelationBudget
 
 namespace OAI
 

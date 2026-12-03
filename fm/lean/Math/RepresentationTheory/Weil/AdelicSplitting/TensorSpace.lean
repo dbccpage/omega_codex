@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.UnitaryBase
-import representation_theory.weil.local.FunctionsMetaplectic
+import RepresentationTheory.Weil.AdelicSplitting.UnitaryBase
+import RepresentationTheory.Weil.Local.FunctionsMetaplectic
 
 /-! # Tensor Space -/
 

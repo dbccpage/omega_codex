@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaLocalizationLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalizationLinear
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

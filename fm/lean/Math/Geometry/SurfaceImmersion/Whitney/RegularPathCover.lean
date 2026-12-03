@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RegularArcPaths
+import Geometry.SurfaceImmersion.Whitney.RegularArcPaths
 
 namespace OAI
 

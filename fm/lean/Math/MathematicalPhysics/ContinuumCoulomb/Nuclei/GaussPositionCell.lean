@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.GaussTensorError
-import mathematical_physics.continuum_coulomb.one_particle.DirectionalFourthDerivative
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.GaussTensorError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.DirectionalFourthDerivative
 
 namespace OAI
 

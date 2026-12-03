@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialClampedPhase
-import mathematical_physics.defocusing_nls.profile.RadialLimitUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialClampedPhase
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLimitUniqueness
 
 namespace OAI
 

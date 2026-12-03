@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.TubeCompactIntegral
-import analysis.affine_bernstein.TubeCombination
+import Analysis.AffineBernstein.TubeCompactIntegral
+import Analysis.AffineBernstein.TubeCombination
 
 namespace OAI
 

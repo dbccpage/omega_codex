@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerCoordinateOrbits
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LiftRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerCoordinateOrbits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LiftRecovery
 
 /-! # Graph Power Chart Injectivity -/
 

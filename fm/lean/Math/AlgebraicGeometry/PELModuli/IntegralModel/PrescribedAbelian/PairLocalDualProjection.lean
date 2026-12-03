@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLocalProduct
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarPairProjection
-import algebraic_geometry.pel_moduli.integral_model.ComparedPairProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLocalProduct
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarPairProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.ComparedPairProjection
 
 /-! # Pair Local Dual Projection -/
 

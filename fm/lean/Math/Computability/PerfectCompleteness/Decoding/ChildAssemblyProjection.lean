@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.CutChildGrouping
-import computability.perfect_completeness.decoding.ChildBlockProjection
+import Computability.PerfectCompleteness.Construction.CutChildGrouping
+import Computability.PerfectCompleteness.Decoding.ChildBlockProjection
 
 namespace OAI
 

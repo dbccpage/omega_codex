@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshInputBounds
-import three_flat.diagonal.RefreshWidthFits
+import ThreeFlat.Diagonal.RefreshInputBounds
+import ThreeFlat.Diagonal.RefreshWidthFits
 
 namespace OAI
 /-! # The native refresh descriptor publishes the canonical choice triple -/

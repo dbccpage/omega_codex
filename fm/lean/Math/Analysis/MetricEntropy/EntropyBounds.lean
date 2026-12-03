@@ -1,5 +1,5 @@
-import analysis.metric_entropy.Parameters
-import analysis.metric_entropy.DimensionRatio
+import Analysis.MetricEntropy.Parameters
+import Analysis.MetricEntropy.DimensionRatio
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity

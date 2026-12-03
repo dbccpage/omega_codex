@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterOwnedStaticWords
+import Computability.BorderVNP.CubeScatterOwnedStaticWords
 
 /-! # Actual delivered cell-bank words across the cube installer and owned-group scan -/
 

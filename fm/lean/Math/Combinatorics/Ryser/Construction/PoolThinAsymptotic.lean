@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.PoolThinProbability
-import combinatorics.ryser.construction.GroupBounds
+import Combinatorics.Ryser.Construction.PoolThinProbability
+import Combinatorics.Ryser.Construction.GroupBounds
 import Mathlib.Topology.Algebra.Order.Field
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic.FieldSimp

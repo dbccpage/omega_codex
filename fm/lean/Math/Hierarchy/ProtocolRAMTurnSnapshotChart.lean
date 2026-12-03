@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnSnapshot
-import hierarchy.ProtocolRAMTurnChart
+import Hierarchy.ProtocolRAMTurnSnapshot
+import Hierarchy.ProtocolRAMTurnChart
 
 namespace OAI
 /-! # Orientation and width of every original row, including dormant records -/

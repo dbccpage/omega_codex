@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTopConcentration
-import analysis.lipschitz_hilbert.trees.SourceCovariantTop
+import Analysis.LipschitzHilbert.Trees.SourceTopConcentration
+import Analysis.LipschitzHilbert.Trees.SourceCovariantTop
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.product.ProductMultiplierFunctionalCalculus
-import analysis.irrational_rotation.product.ProductScalarity
-import analysis.irrational_rotation.product.ProductTracialVector
-import analysis.irrational_rotation.analysis.DiffuseFromSmallPartitions
+import Analysis.IrrationalRotation.Product.ProductMultiplierFunctionalCalculus
+import Analysis.IrrationalRotation.Product.ProductScalarity
+import Analysis.IrrationalRotation.Product.ProductTracialVector
+import Analysis.IrrationalRotation.Analysis.DiffuseFromSmallPartitions
 import Mathlib.MeasureTheory.Measure.Regular
 
 namespace OAI

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaCoordinateSectionPairing
-import number_theory.cubic_moment.theta.CubicThetaArithmeticLocalWeak
-import number_theory.cubic_moment.theta.CubicThetaArithmeticEnergy
-import number_theory.cubic_moment.theta.CubicThetaForcingCore
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateSectionPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticLocalWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingCore
 
 namespace OAI
 

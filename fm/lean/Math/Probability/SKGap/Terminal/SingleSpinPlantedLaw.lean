@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.ContinuousEnergy
-import probability.sk_gap.localization.UpperCoefficient
+import Probability.SKGap.Brownian.ContinuousEnergy
+import Probability.SKGap.Localization.UpperCoefficient
 
 namespace OAI
 

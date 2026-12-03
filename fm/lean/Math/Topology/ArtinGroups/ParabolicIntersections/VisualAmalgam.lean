@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.DynamicsDefinitions
-import topology.artin_groups.harmonic.RestrictedArtinHom
+import Topology.ArtinGroups.ParabolicIntersections.DynamicsDefinitions
+import Topology.ArtinGroups.Harmonic.RestrictedArtinHom
 import Mathlib.GroupTheory.PushoutI
-import topology.artin_groups.coxeter.AlternatingLiftProd
+import Topology.ArtinGroups.Coxeter.AlternatingLiftProd
 
 namespace OAI
 

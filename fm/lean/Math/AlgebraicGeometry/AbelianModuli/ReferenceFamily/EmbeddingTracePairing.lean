@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.RankThreeEmbeddingCoordinates
-import algebraic_geometry.complex_multiplication.cm.TraceForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RankThreeEmbeddingCoordinates
+import AlgebraicGeometry.ComplexMultiplication.CM.TraceForm
 
 /-! # Embedding Trace Pairing -/
 

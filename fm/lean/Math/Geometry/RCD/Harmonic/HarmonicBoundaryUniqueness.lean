@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicLayerMassBound
+import Geometry.RCD.Harmonic.HarmonicLayerMassBound
 
 namespace OAI
 

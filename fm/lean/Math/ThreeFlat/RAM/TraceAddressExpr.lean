@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceAddressRecord
-import three_flat.ram.LiteralTable
-import computability.vpvnp.PrimedInputRAMOpcodeFields
+import ThreeFlat.Diagonal.TraceAddressRecord
+import ThreeFlat.RAM.LiteralTable
+import Computability.VPVNP.PrimedInputRAMOpcodeFields
 
 namespace OAI
 /-! # Native row-address calculation with bounded program length -/

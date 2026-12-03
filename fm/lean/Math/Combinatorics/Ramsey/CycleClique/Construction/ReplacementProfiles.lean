@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedCutProfile
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedCutProfile
 
 namespace OAI
 

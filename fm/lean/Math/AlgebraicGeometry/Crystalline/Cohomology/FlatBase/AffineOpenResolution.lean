@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.OrdinaryAffineVanishing
-import algebraic_geometry.crystalline.cohomology.RestrictedCoefficient
-import algebraic_geometry.crystalline.cohomology.OpenSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.OrdinaryAffineVanishing
+import AlgebraicGeometry.Crystalline.Cohomology.RestrictedCoefficient
+import AlgebraicGeometry.Crystalline.Cohomology.OpenSheaf
 
 /-! # Affine Open Resolution -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ExtVanishing
+import AlgebraicGeometry.Comparison.Betti.ExtVanishing
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Resolution Cycles -/

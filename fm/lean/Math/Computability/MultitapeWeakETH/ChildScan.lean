@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.TerminalBanks
-import computability.vpvnp.PairTraversalNativeLayer
+import Computability.MultitapeWeakETH.TerminalBanks
+import Computability.VPVNP.PairTraversalNativeLayer
 
 /-! # Recovering a selected compressor node's ordered child list on tape -/
 

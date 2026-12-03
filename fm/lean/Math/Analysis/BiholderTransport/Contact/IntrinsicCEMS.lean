@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.contact.ContactCharts
-import analysis.biholder_transport.contact.LocalCEMS2
-import analysis.biholder_transport.volume.UniformCharts
+import Analysis.BiholderTransport.Contact.ContactCharts
+import Analysis.BiholderTransport.Contact.LocalCEMS2
+import Analysis.BiholderTransport.Volume.UniformCharts
 
 namespace OAI
 

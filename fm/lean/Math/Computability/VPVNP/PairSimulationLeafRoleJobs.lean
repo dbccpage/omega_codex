@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafSegment
-import computability.vpvnp.PairSimulationLeafRealization
-import computability.vpvnp.PairSimulationLeafImageFrame
+import Computability.VPVNP.PairSimulationLeafSegment
+import Computability.VPVNP.PairSimulationLeafRealization
+import Computability.VPVNP.PairSimulationLeafImageFrame
 
 /-! # The selected cursor occurrence on the terminal vertex's native leaf role -/
 

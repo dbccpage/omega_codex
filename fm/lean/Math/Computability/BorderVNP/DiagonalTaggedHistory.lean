@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTaggedHistoryStorage
+import Computability.BorderVNP.DiagonalTaggedHistoryStorage
 
 /-!
 # Replaying a fixed physical adaptive history on independently conditioned leaves

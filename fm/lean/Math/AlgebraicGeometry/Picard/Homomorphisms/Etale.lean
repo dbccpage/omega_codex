@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.Properties
+import AlgebraicGeometry.Picard.Homomorphisms.Properties
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SourceSector
+import Algebra.OddKaplansky.SourceSector
 
 namespace OAI
 

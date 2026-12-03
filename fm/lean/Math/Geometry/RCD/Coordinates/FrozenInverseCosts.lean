@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedUpdate
-import geometry.rcd.coordinates.DifferentialStep
+import Geometry.RCD.Coordinates.NormalizedUpdate
+import Geometry.RCD.Coordinates.DifferentialStep
 
 namespace OAI
 

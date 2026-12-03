@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedSelectedRoom
-import computability.border_vnp.RoutingISASignedPhysicalRoomStride
-import computability.border_vnp.DiagonalTallyReportOwnedAllocation
+import Computability.BorderVNP.RoutingISASignedSelectedRoom
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomStride
+import Computability.BorderVNP.DiagonalTallyReportOwnedAllocation
 
 /-! # Length-only parameters for the physical signed-task allocation -/
 

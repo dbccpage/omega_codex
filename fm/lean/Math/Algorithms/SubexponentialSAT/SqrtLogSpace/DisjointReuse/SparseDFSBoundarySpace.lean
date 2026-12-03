@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseFrontierProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseAccumulatorProgram
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseFrontierProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseAccumulatorProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
 
 /-! Physical storage at the depth-first controller boundary.
 

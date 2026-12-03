@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianPatternSingularVariance
+import Probability.InvariantIsing.Gaussian.GaussianPatternSingularVariance
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 namespace OAI

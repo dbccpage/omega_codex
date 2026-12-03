@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Mono
-import combinatorics.k_median_recovery.recovery.MaximalSuperset
-import combinatorics.k_median_recovery.geometry.NearestInsertEqual
+import Combinatorics.KMedianRecovery.Recovery.Mono
+import Combinatorics.KMedianRecovery.Recovery.MaximalSuperset
+import Combinatorics.KMedianRecovery.Geometry.NearestInsertEqual
 
 namespace OAI
 

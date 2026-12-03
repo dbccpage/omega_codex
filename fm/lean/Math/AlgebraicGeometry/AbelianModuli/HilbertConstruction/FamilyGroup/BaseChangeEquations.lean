@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.MappedLaws
-import algebraic_geometry.abelian_moduli.hilbert_construction.CommutativeGroupLawEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.MappedLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CommutativeGroupLawEquations
 
 /-! # Base Change Equations -/
 

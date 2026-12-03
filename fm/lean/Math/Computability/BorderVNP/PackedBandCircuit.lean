@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedPoolWords
+import Computability.BorderVNP.PackedPoolWords
 
 /-! # Emitting the boundaries of every direction band
 

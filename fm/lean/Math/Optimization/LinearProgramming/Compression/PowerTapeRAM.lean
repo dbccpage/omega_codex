@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.PowerTape
-import optimization.linear_programming.ram.Execution
+import Optimization.LinearProgramming.Compression.PowerTape
+import Optimization.LinearProgramming.RAM.Execution
 
 /-! A uniform interpreter for the signed-power product instruction tape. Scalar inputs are
 kept in a separate bank from the constructed five-opcode stream. -/

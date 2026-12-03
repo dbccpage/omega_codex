@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocalSuffixFamily
+import NumberTheory.TotientAsymptotic.LocalSuffixFamily
 
 namespace OAI
 

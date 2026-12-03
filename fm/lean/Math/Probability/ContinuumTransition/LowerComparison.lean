@@ -1,4 +1,4 @@
-import probability.continuum_transition.LowerGibbs
+import Probability.ContinuumTransition.LowerGibbs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.HistorySelector
-import probability.diluted_spin.MatrixPair
+import Probability.DilutedSpin.HistorySelector
+import Probability.DilutedSpin.MatrixPair
 
 namespace OAI
 

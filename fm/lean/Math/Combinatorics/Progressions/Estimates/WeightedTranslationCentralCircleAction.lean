@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.WeightedTranslationCentralLattice
+import Combinatorics.Progressions.Lattices.WeightedTranslationCentralLattice
 
 namespace OAI
 

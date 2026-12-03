@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
-import computability.border_vnp.FiniteEvaluatorCubeTripleInverse
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleInverse
 
 /-! # The exact rank-indexed lookup column of the recovered physical assignment -/
 

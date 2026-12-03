@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.OriginalStationaryReplacement
+import MeasureTheory.Falconer.Fourier.OriginalStationaryReplacement
 
 namespace OAI
 

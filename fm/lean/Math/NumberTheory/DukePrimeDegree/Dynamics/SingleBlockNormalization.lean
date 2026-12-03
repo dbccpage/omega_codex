@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockErgodicity
-import number_theory.duke_prime_degree.dynamics.BlockTransverseDiagonal
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockErgodicity
+import NumberTheory.DukePrimeDegree.Dynamics.BlockTransverseDiagonal
 
 namespace OAI
 

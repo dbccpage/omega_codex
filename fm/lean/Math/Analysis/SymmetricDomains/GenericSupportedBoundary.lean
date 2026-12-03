@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.BoundaryParametricDimensionLt
-import analysis.symmetric_domains.InjectiveConormalFinrank
-import analysis.symmetric_domains.HolomorphicSupportIndependent
-import analysis.symmetric_domains.EntireSupports
+import Analysis.SymmetricDomains.BoundaryParametricDimensionLt
+import Analysis.SymmetricDomains.InjectiveConormalFinrank
+import Analysis.SymmetricDomains.HolomorphicSupportIndependent
+import Analysis.SymmetricDomains.EntireSupports
 
 namespace OAI
 

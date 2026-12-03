@@ -6,8 +6,8 @@ Authors: AINTLIB ModularCurves project
 ForMathlib (OURS, not vendored): upstream candidate. Ticket T-A2d.
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.GradedQuotient
-import algebraic_geometry.sheaf_cohomology.projective.SpaceChart
+import AlgebraicGeometry.SheafCohomology.Projective.GradedQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.SpaceChart
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 

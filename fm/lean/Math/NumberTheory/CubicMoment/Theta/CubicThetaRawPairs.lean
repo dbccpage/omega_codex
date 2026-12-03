@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCharacterAverage
+import NumberTheory.CubicMoment.Theta.CubicThetaCharacterAverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.Product
-import analysis.irrational_rotation.model.ConcreteSpectral
-import analysis.irrational_rotation.spectral.FieldDiagonalPolar
+import Analysis.IrrationalRotation.Model.Product
+import Analysis.IrrationalRotation.Model.ConcreteSpectral
+import Analysis.IrrationalRotation.Spectral.FieldDiagonalPolar
 
 namespace OAI
 

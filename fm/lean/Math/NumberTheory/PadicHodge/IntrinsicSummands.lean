@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.IntrinsicParameters
-import number_theory.padic_hodge.GeometricComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.SummandOperators
-import linear_algebra.endomorphisms.Commuting
+import NumberTheory.PadicHodge.IntrinsicParameters
+import NumberTheory.PadicHodge.GeometricComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.SummandOperators
+import LinearAlgebra.Endomorphisms.Commuting
 
 /-! # Intrinsic Summands -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.ModuleScalar
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModuleScalar
 
 /-! # Rigidified Iso -/
 

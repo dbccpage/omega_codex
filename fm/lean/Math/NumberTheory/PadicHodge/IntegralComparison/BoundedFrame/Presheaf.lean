@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Injective
-import number_theory.padic_hodge.integral_comparison.bounded_frame.DeRhamSections
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexComposition
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Injective
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.DeRhamSections
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexComposition
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexRestriction
 
 /-! # Presheaf -/
 

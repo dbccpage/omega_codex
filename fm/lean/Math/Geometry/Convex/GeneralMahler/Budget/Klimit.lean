@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.Extract
+import Geometry.Convex.GeneralMahler.Budget.Extract
 
 namespace OAI
 /-! Pointwise Young estimate assembled before integrating; common

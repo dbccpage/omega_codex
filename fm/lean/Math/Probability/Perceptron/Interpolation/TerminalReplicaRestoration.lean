@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.variational.GibbsRestoration
-import probability.perceptron.sphere.UnitSphereTangent
-import probability.perceptron.pressure.TerminalRestorationCoefficients
-import probability.perceptron.variational.LeafMarginalLaw
+import Probability.Perceptron.Variational.GibbsRestoration
+import Probability.Perceptron.Sphere.UnitSphereTangent
+import Probability.Perceptron.Pressure.TerminalRestorationCoefficients
+import Probability.Perceptron.Variational.LeafMarginalLaw
 
 namespace OAI
 

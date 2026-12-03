@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.HomogeneousClassification
+import Geometry.QuadricBundles.HomogeneousClassification
 
 namespace OAI
 

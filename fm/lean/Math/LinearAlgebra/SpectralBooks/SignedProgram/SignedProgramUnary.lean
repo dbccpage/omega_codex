@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SignedWitness
+import LinearAlgebra.SpectralBooks.SignedWitness
 
 /-! # Unique prefix witnesses for a padded sequence of unary fields
 

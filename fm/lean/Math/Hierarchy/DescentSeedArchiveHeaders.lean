@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedRegisteredLivePointers
-import hierarchy.DescentSeedRenamedPointers
-import hierarchy.DescentDatedSeedSlotGeometry
-import hierarchy.DescentDatedSeedOriginalNode
+import Hierarchy.DescentSeedRegisteredLivePointers
+import Hierarchy.DescentSeedRenamedPointers
+import Hierarchy.DescentDatedSeedSlotGeometry
+import Hierarchy.DescentDatedSeedOriginalNode
 
 namespace OAI
 /-! # Seed pointer pages for every actual slot of the first named archive -/

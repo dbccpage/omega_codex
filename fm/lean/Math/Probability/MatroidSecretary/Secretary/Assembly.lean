@@ -1,5 +1,5 @@
-import probability.matroid_secretary.secretary.LawTransfer
-import probability.matroid_secretary.secretary.ReplayTransport
+import Probability.MatroidSecretary.Secretary.LawTransfer
+import Probability.MatroidSecretary.Secretary.ReplayTransport
 
 namespace OAI
 

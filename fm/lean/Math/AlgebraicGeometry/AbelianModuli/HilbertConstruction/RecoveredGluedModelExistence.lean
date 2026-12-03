@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GluedIntersectionRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.LocallyDirected
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GluedIntersectionRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.LocallyDirected
 
 /-! # Recovered Glued Model Existence -/
 

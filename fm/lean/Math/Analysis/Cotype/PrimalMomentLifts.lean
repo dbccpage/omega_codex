@@ -1,6 +1,6 @@
-import analysis.cotype.DualMomentLifts
-import analysis.cotype.FiniteSupDual
-import analysis.cotype.QuotientLifts
+import Analysis.Cotype.DualMomentLifts
+import Analysis.Cotype.FiniteSupDual
+import Analysis.Cotype.QuotientLifts
 
 namespace OAI
 

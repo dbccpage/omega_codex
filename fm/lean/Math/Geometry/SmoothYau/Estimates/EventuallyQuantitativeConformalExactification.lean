@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.ProductFrequencyTop
-import geometry.smooth_yau.estimates.EventualProductScalarCorrectionRate
-import geometry.smooth_yau.smoothness.EventuallyPositiveFactorEventualJets
+import Geometry.SmoothYau.Spectrum.ProductFrequencyTop
+import Geometry.SmoothYau.Estimates.EventualProductScalarCorrectionRate
+import Geometry.SmoothYau.Smoothness.EventuallyPositiveFactorEventualJets
 
 namespace OAI
 

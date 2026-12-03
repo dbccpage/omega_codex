@@ -16,7 +16,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.inverse.KMSAnalyticHybridCoordinatesRankLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridCoordinatesRankLemmas
 
 namespace OAI
 

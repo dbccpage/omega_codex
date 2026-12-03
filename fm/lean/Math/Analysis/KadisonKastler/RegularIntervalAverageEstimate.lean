@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularIntervalCutoffs
+import Analysis.KadisonKastler.RegularIntervalCutoffs
 
 namespace OAI
 

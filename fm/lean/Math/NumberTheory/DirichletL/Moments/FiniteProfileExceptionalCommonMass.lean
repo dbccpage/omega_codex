@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalCommonAsymmetric
-import number_theory.dirichlet_l.moments.CommonExceptionalMass
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalCommonAsymmetric
+import NumberTheory.DirichletL.Moments.CommonExceptionalMass
 
 namespace OAI
 noncomputable section

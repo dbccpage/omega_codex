@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.PathData
-import analysis.pde.schauder.calculus.interior.MooreGlobalJet
+import Analysis.PDE.Schauder.Calculus.Interior.PathData
+import Analysis.PDE.Schauder.Calculus.Interior.MooreGlobalJet
 
 noncomputable section
 open Set Metric Module

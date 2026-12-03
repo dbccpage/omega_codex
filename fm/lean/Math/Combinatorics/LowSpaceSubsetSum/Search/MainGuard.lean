@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.Resources
-import combinatorics.low_space_subset_sum.counting.Magnitudes
+import Combinatorics.LowSpaceSubsetSum.Counting.Resources
+import Combinatorics.LowSpaceSubsetSum.Counting.Magnitudes
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

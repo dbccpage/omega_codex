@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianPatternOrbitLaw
+import Probability.InvariantIsing.Gaussian.GaussianPatternOrbitLaw
 
 namespace OAI
 

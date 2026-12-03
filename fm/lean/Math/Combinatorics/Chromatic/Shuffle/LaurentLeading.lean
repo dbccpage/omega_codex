@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Degree
-import combinatorics.chromatic.graded_algebra.LaurentFilteredMultiplication
-import combinatorics.chromatic.walls.LaurentScalarAction
+import Combinatorics.Chromatic.Shuffle.Degree
+import Combinatorics.Chromatic.GradedAlgebra.LaurentFilteredMultiplication
+import Combinatorics.Chromatic.Walls.LaurentScalarAction
 
 namespace OAI
 

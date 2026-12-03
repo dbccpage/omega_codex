@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.MulBounded
-import geometry.weak_hessian.local_bounds.GammaAddConstLeft
-import geometry.weak_hessian.measure.RadialCutoffLp
+import Geometry.WeakHessian.Sobolev.MulBounded
+import Geometry.WeakHessian.LocalBounds.GammaAddConstLeft
+import Geometry.WeakHessian.Measure.RadialCutoffLp
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.SharpBandRestrictedLog
-import analysis.lipschitz_hilbert.fourier.BandL2Pairing
-import analysis.lipschitz_hilbert.estimates.RestrictedLogDensity
+import Analysis.LipschitzHilbert.Fourier.SharpBandRestrictedLog
+import Analysis.LipschitzHilbert.Fourier.BandL2Pairing
+import Analysis.LipschitzHilbert.Estimates.RestrictedLogDensity
 
 namespace OAI
 

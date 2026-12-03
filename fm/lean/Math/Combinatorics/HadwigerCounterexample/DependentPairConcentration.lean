@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.QueryConcentration
+import Combinatorics.HadwigerCounterexample.QueryConcentration
 
 namespace OAI
 

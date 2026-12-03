@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.LocalSubgroup
-import number_theory.quaternion.arithmetic.LocalCompletion
+import NumberTheory.Quaternion.Arithmetic.LocalSubgroup
+import NumberTheory.Quaternion.Arithmetic.LocalCompletion
 
 /-! # Matrix Openness -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularSmallPartTransfer
+import NumberTheory.CubicMoment.Angular.AngularSmallPartTransfer
 
 namespace OAI
 

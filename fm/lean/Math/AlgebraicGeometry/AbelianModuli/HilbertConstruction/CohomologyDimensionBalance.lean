@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ExactPairDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.ExactFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ExactPairDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.ExactFiniteness
 
 /-! # Cohomology Dimension Balance -/
 

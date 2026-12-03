@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.CompactTorsionMassBound
-import geometry.rcd.sobolev.InteriorTorsionLayer
-import geometry.rcd.metric.EuclideanInteriorSmoothExtension
+import Geometry.RCD.Sobolev.CompactTorsionMassBound
+import Geometry.RCD.Sobolev.InteriorTorsionLayer
+import Geometry.RCD.Metric.EuclideanInteriorSmoothExtension
 
 namespace OAI
 

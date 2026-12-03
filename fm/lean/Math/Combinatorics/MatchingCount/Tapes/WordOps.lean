@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeTransfer
+import Combinatorics.MatchingCount.Machines.TreeTransfer
 
 namespace OAI
 

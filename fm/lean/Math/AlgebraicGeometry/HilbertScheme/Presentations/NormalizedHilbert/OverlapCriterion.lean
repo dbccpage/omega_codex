@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.ChartCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.ChartCriterion
 
 /-! # Overlap Criterion -/
 

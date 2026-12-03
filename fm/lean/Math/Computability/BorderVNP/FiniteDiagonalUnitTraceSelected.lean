@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteDiagonalUnitTraceSplit
+import Computability.BorderVNP.FiniteDiagonalUnitTraceSplit
 
 /-! # Reindexing positive-tag wide-boot native traces onto their evaluation-body returns
 

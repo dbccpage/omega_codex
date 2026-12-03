@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.GraphBallArea
-import analysis.affine_bernstein.AmbientStraightening
+import Analysis.AffineBernstein.GraphBallArea
+import Analysis.AffineBernstein.AmbientStraightening
 
 namespace OAI
 

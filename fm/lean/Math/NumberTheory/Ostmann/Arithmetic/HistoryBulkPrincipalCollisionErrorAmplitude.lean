@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedPrincipalAmplitudeProduct
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedPrincipalAmplitudeSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedPrincipalAmplitudeProduct
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedPrincipalAmplitudeSource
 
 namespace OAI
 

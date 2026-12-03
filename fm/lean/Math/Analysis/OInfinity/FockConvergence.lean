@@ -1,4 +1,4 @@
-import analysis.o_infinity.FockShift
+import Analysis.OInfinity.FockShift
 
 namespace OAI
 

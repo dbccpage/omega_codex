@@ -1,4 +1,4 @@
-import combinatorics.spherical_ramsey.Parameter
+import Combinatorics.SphericalRamsey.Parameter
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Linarith

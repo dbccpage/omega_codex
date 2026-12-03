@@ -1,5 +1,5 @@
-import combinatorics.ryser.probability.Exposure
-import combinatorics.ryser.probability.Exponential
+import Combinatorics.Ryser.Probability.Exposure
+import Combinatorics.Ryser.Probability.Exponential
 
 namespace OAI
 

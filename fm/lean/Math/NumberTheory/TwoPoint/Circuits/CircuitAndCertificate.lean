@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitCertificateBounds
+import NumberTheory.TwoPoint.Circuits.CircuitCertificateBounds
 
 namespace OAI
 

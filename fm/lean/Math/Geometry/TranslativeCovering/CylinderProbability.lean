@@ -1,4 +1,4 @@
-import geometry.translative_covering.CylinderAngle
+import Geometry.TranslativeCovering.CylinderAngle
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.MovingConfigurations
-import algebraic_geometry.plane_curves.NormalSpecialization
+import AlgebraicGeometry.PlaneCurves.MovingConfigurations
+import AlgebraicGeometry.PlaneCurves.NormalSpecialization
 
 namespace OAI
 

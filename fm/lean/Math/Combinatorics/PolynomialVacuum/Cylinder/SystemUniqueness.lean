@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.PolygonMinimality
+import Combinatorics.PolynomialVacuum.Cylinder.PolygonMinimality
 
 namespace OAI
 

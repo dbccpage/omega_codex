@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FixedVectorLieLogarithm
-import group_theory.polycyclic_recognition.geometry.CommutingLiePowerLogarithms
+import GroupTheory.PolycyclicRecognition.Geometry.FixedVectorLieLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.CommutingLiePowerLogarithms
 
 namespace OAI
 

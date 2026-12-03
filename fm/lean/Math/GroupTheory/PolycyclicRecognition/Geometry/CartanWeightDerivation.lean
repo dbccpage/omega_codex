@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanWeightDilation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeightDilation
 import Mathlib.Algebra.Lie.Derivation.Basic
 
 namespace OAI

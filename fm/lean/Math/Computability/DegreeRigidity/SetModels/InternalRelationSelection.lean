@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalCountableFiniteUnion
+import Computability.DegreeRigidity.SetModels.InternalCountableFiniteUnion
 
 namespace OAI
 

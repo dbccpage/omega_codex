@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointLength
-import computability.border_vnp.DiagonalSchedulePrivateBudget
+import Computability.BorderVNP.DiagonalJointLength
+import Computability.BorderVNP.DiagonalSchedulePrivateBudget
 
 /-! # The fixed cube, calibrated epochs and physical program on one stretch schedule -/
 

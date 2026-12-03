@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.PortGame
+import Combinatorics.VariableWL.PortGame
 
 namespace OAI
 

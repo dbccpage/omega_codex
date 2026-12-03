@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.ComplementaryGraphs
+import Algebra.FiniteTensor.ComplementaryGraphs
 
 namespace OAI
 

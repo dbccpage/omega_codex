@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramStorage
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramAddress
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramIntegerCache
-import algorithms.subexponential_sat.SubexpScopeCountSetup
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramStorage
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramAddress
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramIntegerCache
+import Algorithms.SubexponentialSAT.SubexpScopeCountSetup
 
 namespace OAI.Algorithms
 

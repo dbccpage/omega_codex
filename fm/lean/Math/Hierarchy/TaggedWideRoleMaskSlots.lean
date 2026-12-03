@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedRange
-import hierarchy.TaggedWideCalendarMiddle
+import Hierarchy.TaggedWideDatedRange
+import Hierarchy.TaggedWideCalendarMiddle
 
 namespace OAI
 /-! The dense site-local bitmap reads all the allocated native degree slots,

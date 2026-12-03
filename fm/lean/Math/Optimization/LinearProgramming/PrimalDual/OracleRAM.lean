@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.Finite
-import optimization.linear_programming.primal_dual.State
+import Optimization.LinearProgramming.PrimalDual.Finite
+import Optimization.LinearProgramming.PrimalDual.State
 import Mathlib.Tactic.NormNum
 
 /-! Calling a concrete, bounded RAM feasibility program from the two-query reduction.

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.relative.BaseChangeMap
-import algebraic_geometry.divisors.line_bundles.conormal.CompactificationNoetherian
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowDegreeIso
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.Relative.BaseChangeMap
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.CompactificationNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowDegreeIso
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackIso
 
 /-! # Degree Iso Base Change -/
 

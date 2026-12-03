@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.FamilyFrames
-import representation_theory.theta.geometric.period.PointsHolomorphicPresentedPeriods
+import RepresentationTheory.Theta.Geometric.Intrinsic.FamilyFrames
+import RepresentationTheory.Theta.Geometric.Period.PointsHolomorphicPresentedPeriods
 
 /-! # Matrices -/
 

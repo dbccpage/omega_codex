@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineBinaryParsing
-import computability.max_cut.games.Clone100Counting
-import computability.max_cut.machines.MachineClone100Triples
+import Computability.MaxCut.Machines.MachineBinaryParsing
+import Computability.MaxCut.Games.Clone100Counting
+import Computability.MaxCut.Machines.MachineClone100Triples
 
 namespace OAI
 

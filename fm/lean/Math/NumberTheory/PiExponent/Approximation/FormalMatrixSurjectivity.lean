@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.FormalMatrixBridge
-import number_theory.pi_exponent.jets.FormalJetIndices
+import NumberTheory.PiExponent.Approximation.FormalMatrixBridge
+import NumberTheory.PiExponent.Jets.FormalJetIndices
 
 namespace OAI
 

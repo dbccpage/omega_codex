@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.ConcreteEvaluatedBase
-import algebra.auslander_reiten.tensor.EnvelopingCoefficientComplex
-import algebra.auslander_reiten.tensor.ExternalTensorScalar
+import Algebra.AuslanderReiten.Evaluation.ConcreteEvaluatedBase
+import Algebra.AuslanderReiten.Tensor.EnvelopingCoefficientComplex
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalar
 
 namespace OAI
 

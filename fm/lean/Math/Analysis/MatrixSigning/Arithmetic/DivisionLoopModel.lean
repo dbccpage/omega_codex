@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.SubtractionBorrow
+import Analysis.MatrixSigning.Arithmetic.SubtractionBorrow
 
 namespace OAI
 

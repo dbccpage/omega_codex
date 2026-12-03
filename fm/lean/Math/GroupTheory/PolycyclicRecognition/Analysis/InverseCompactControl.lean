@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InverseSection
-import group_theory.polycyclic_recognition.algebra.FiberIncrementBound
+import GroupTheory.PolycyclicRecognition.Algebra.InverseSection
+import GroupTheory.PolycyclicRecognition.Algebra.FiberIncrementBound
 
 namespace OAI
 

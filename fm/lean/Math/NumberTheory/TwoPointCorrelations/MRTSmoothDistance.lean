@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTSmoothEuler
-import number_theory.two_point_correlations.PrimeReciprocalTheorem
+import NumberTheory.TwoPointCorrelations.MRTSmoothEuler
+import NumberTheory.TwoPointCorrelations.PrimeReciprocalTheorem
 import Mathlib.Analysis.PSeries
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.volume.RadialNull
-import analysis.biholder_transport.regularity.TrialBlowup
-import analysis.biholder_transport.linear_algebra.BranchHessian
+import Analysis.BiholderTransport.Volume.RadialNull
+import Analysis.BiholderTransport.Regularity.TrialBlowup
+import Analysis.BiholderTransport.LinearAlgebra.BranchHessian
 
 namespace OAI
 

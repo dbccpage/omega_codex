@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDyadicImprovementScale
+import NumberTheory.Ostmann.QuadraticSieveDyadicImprovementScale
 
 namespace OAI
 

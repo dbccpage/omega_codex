@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicQuadraticPotential
-import geometry.rcd.sobolev.WeakRadialCancellation
+import Geometry.RCD.Harmonic.HarmonicQuadraticPotential
+import Geometry.RCD.Sobolev.WeakRadialCancellation
 
 namespace OAI
 

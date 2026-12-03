@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PowerGauge
-import representation_theory.theta.geometric.complex.PointsDetectSections
+import RepresentationTheory.Theta.Geometric.PowerGauge
+import RepresentationTheory.Theta.Geometric.Complex.PointsDetectSections
 
 /-! # Power Gauge Cover -/
 

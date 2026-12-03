@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideFundedAlignment
-import hierarchy.ProtocolRAMBoughtCatalogueGeometry
+import Hierarchy.ProbeFixedWideFundedAlignment
+import Hierarchy.ProtocolRAMBoughtCatalogueGeometry
 
 namespace OAI
 /-! # Length codes of every emitted funded pruning row -/

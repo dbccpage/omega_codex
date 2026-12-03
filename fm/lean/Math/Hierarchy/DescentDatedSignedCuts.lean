@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedLocalRecords
-import hierarchy.DescentSignedBankRoom
+import Hierarchy.DescentDatedSignedLocalRecords
+import Hierarchy.DescentSignedBankRoom
 import Mathlib.Order.Fin.Basic
 
 namespace OAI

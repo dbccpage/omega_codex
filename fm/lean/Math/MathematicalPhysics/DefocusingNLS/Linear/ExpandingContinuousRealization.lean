@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingBlowupObservation
-import mathematical_physics.defocusing_nls.linear.ExpandingFilteredLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingBlowupObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFilteredLimit
 
 namespace OAI
 

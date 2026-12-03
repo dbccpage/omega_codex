@@ -1,4 +1,4 @@
-import hierarchy.Models
+import Hierarchy.Models
 
 namespace OAI
 /-! # Depth and gate count of binary arithmetic formulas -/

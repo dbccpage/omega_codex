@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryGroupReductionSpace
-import combinatorics.edit_approximation.binary.BinaryGroupMemberSource
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryGroupReductionSpace
+import Combinatorics.EditApproximation.Binary.BinaryGroupMemberSource
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

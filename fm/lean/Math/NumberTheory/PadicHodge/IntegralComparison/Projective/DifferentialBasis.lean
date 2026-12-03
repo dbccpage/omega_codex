@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.ChartAlgebra
-import number_theory.padic_hodge.integral_comparison.polynomial.CoordinateDifferentials
-import number_theory.padic_hodge.integral_comparison.TopExteriorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ChartAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.CoordinateDifferentials
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorCoordinates
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Differential Basis -/

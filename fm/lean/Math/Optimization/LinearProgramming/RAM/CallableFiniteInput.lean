@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableLocal
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallableLocal
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.RAM.CallableOddBase
 
 /-! Finite list encodings for the two logical register banks at a native RAM entry. -/
 namespace OAI

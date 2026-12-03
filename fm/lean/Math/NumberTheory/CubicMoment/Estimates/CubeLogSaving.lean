@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.CubeErrorPowers
-import number_theory.cubic_moment.estimates.PrimeCubeRoughness
-import number_theory.cubic_moment.estimates.LogPoissonEnvelope
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.CubeErrorPowers
+import NumberTheory.CubicMoment.Estimates.PrimeCubeRoughness
+import NumberTheory.CubicMoment.Estimates.LogPoissonEnvelope
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

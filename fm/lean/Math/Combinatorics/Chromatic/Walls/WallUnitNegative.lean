@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.QuantumTorusRaySeries
+import Combinatorics.Chromatic.Walls.QuantumTorusRaySeries
 
 namespace OAI
 

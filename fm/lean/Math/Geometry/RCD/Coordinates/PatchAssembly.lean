@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.MetricIteration
-import geometry.rcd.coordinates.PatchJetBounds
-import geometry.rcd.coordinates.PatchSecondDerivative
+import Geometry.RCD.Coordinates.MetricIteration
+import Geometry.RCD.Coordinates.PatchJetBounds
+import Geometry.RCD.Coordinates.PatchSecondDerivative
 
 namespace OAI
 

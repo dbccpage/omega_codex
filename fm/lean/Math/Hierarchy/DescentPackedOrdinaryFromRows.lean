@@ -1,10 +1,10 @@
-import hierarchy.DescentPackedChooserAny
-import hierarchy.DescentPackedMatchAny
-import hierarchy.DescentPackedCensusAny
-import hierarchy.DescentOrdinaryImageIssue
-import hierarchy.DescentPackedMatchPins
-import hierarchy.DescentPackedOrdinaryCPU
-import hierarchy.DescentPackedCensusReady
+import Hierarchy.DescentPackedChooserAny
+import Hierarchy.DescentPackedMatchAny
+import Hierarchy.DescentPackedCensusAny
+import Hierarchy.DescentOrdinaryImageIssue
+import Hierarchy.DescentPackedMatchPins
+import Hierarchy.DescentPackedOrdinaryCPU
+import Hierarchy.DescentPackedCensusReady
 
 namespace OAI
 /-! # Ordinary matching from the previous funded atoms, scalar host flags and signed cables -/

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.CanonicalSlotStars
-import group_theory.simple_amenable.polygon_geometry.RoutingIndependence
+import GroupTheory.SimpleAmenable.CentralCovers.CanonicalSlotStars
+import GroupTheory.SimpleAmenable.PolygonGeometry.RoutingIndependence
 
 namespace OAI
 

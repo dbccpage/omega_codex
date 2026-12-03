@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.paths.AcceptedIntegrand
+import Analysis.HardSphere.Paths.AcceptedIntegrand
 
 namespace OAI
 

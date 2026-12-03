@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianGramEdges
-import probability.invariant_ising.gaussian.MPMeasureSupport
-import probability.invariant_ising.pressure.InMeasurePerturbation
+import Probability.InvariantIsing.Gaussian.GaussianGramEdges
+import Probability.InvariantIsing.Gaussian.MPMeasureSupport
+import Probability.InvariantIsing.Pressure.InMeasurePerturbation
 
 namespace OAI
 

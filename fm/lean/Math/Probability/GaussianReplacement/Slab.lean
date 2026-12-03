@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.FiberGeometry
+import Probability.GaussianReplacement.FiberGeometry
 
 namespace OAI
 

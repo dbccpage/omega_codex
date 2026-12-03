@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.FrankWolfeRAM
-import optimization.linear_programming.ram.RAMFrame
-import optimization.linear_programming.games.RAMFrame
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAM
+import Optimization.LinearProgramming.RAM.RAMFrame
+import Optimization.LinearProgramming.Games.RAMFrame
 
 namespace OAI
 namespace Optimization

@@ -1,5 +1,5 @@
-import hierarchy.DescentSiteTape
-import hierarchy.DescentGroupStageData
+import Hierarchy.DescentSiteTape
+import Hierarchy.DescentGroupStageData
 
 namespace OAI
 /-! # The actual graph-site ordinal carried from its group, host row and block -/

@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.matrix.Hadamard
-import analysis.mutually_unbiased.matrix.OffDiagonal
+import Analysis.MutuallyUnbiased.Matrix.Hadamard
+import Analysis.MutuallyUnbiased.Matrix.OffDiagonal
 
 namespace OAI
 

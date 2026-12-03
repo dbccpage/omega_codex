@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.KaplanskyFull
-import analysis.commutator.KaplanskyRange
+import Analysis.Commutator.KaplanskyFull
+import Analysis.Commutator.KaplanskyRange
 
 namespace OAI
 

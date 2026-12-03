@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.section.FrameGluing
-import algebraic_geometry.pel_moduli.integral_model.section.HyperplaneFrameMatch
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.FrameGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.HyperplaneFrameMatch
 
 /-! # Hyperplane Pullback -/
 

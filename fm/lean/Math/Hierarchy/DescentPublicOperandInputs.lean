@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPublicOperandBook
-import hierarchy.DescentOperandPublicCasts
-import hierarchy.DescentOperandPreparedPacketPhase
-import hierarchy.DescentStemCoordinateBook
+import Hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentOperandPublicCasts
+import Hierarchy.DescentOperandPreparedPacketPhase
+import Hierarchy.DescentStemCoordinateBook
 
 namespace OAI
 /-! # Public operand inputs from the relocated packet, coordinate columns and reported host -/

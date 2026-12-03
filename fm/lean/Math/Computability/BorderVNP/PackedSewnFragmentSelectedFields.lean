@@ -1,9 +1,9 @@
-import computability.border_vnp.PackedSewnFragmentFields
-import computability.border_vnp.PackedSewnWirePrivatePorts
-import computability.border_vnp.PackedTerminalSignedRows
-import computability.border_vnp.DiagonalExternalSewGroupedBudget
-import computability.border_vnp.PackedBankPublicHistory
-import computability.border_vnp.PackedInheritedWorkSewnCapacity
+import Computability.BorderVNP.PackedSewnFragmentFields
+import Computability.BorderVNP.PackedSewnWirePrivatePorts
+import Computability.BorderVNP.PackedTerminalSignedRows
+import Computability.BorderVNP.DiagonalExternalSewGroupedBudget
+import Computability.BorderVNP.PackedBankPublicHistory
+import Computability.BorderVNP.PackedInheritedWorkSewnCapacity
 
 /-! # Native fields of both terminal fragment directories
 

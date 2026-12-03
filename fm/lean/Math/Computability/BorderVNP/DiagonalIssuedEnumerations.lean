@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedLookupSites
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # The inventory enumerations retained by an issued native site or lookup -/
 

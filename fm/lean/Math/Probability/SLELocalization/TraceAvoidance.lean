@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle_localization.TraceModel
+import Probability.SLELocalization.TraceModel
 
 namespace OAI
 

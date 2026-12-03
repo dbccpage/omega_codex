@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryCapturedRoleStock
-import hierarchy.DescentPhysicalRosterPrefix
+import Hierarchy.DescentOrdinaryCapturedRoleStock
+import Hierarchy.DescentPhysicalRosterPrefix
 
 namespace OAI
 /-! The public ordinary register retains the old four-hop ordinal unchanged at every

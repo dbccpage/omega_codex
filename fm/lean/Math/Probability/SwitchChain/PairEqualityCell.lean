@@ -1,6 +1,6 @@
-import probability.switch_chain.PairEqualityProjection
-import probability.switch_chain.DisjointProjectionCell
-import probability.switch_chain.DisjointCellGlobal
+import Probability.SwitchChain.PairEqualityProjection
+import Probability.SwitchChain.DisjointProjectionCell
+import Probability.SwitchChain.DisjointCellGlobal
 
 namespace OAI
 

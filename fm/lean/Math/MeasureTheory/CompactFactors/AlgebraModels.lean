@@ -1,4 +1,4 @@
-import measure_theory.compact_factors.Separability
+import MeasureTheory.CompactFactors.Separability
 
 namespace OAI
 

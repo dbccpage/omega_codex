@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveComplementCorrelations
-import number_theory.ostmann.QuadraticSieveComplementRangeBootstrap
-import number_theory.ostmann.QuadraticSieveComplementWindows
+import NumberTheory.Ostmann.QuadraticSieveComplementCorrelations
+import NumberTheory.Ostmann.QuadraticSieveComplementRangeBootstrap
+import NumberTheory.Ostmann.QuadraticSieveComplementWindows
 
 namespace OAI
 

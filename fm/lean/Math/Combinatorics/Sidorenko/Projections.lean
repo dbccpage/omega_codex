@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Signs
+import Combinatorics.Sidorenko.Signs
 
 namespace OAI
 

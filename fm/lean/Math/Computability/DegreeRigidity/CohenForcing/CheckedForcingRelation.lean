@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.CheckedMembershipSeparation
-import computability.degree_rigidity.syntax.SigmaDisjunction
+import Computability.DegreeRigidity.Syntax.CheckedMembershipSeparation
+import Computability.DegreeRigidity.Syntax.SigmaDisjunction
 
 namespace OAI
 

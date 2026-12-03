@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.RectangleSimilarity
-import geometry.cylinder_covering.ruled.Similarity
+import Geometry.CylinderCovering.Beams.RectangleSimilarity
+import Geometry.CylinderCovering.Ruled.Similarity
 
 namespace OAI
 

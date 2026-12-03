@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.ChartEndomorphismDerivative
+import ArithmeticGeometry.Descent.CMVariety.ChartEndomorphismDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import Mathlib.Analysis.Complex.Basic
 

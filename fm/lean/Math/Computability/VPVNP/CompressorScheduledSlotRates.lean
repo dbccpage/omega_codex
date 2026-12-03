@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorCatalogRates
-import computability.vpvnp.CompressorSlotBuild
-import computability.vpvnp.CompressorRecordsCopyIncidence
+import Computability.VPVNP.CompressorCatalogRates
+import Computability.VPVNP.CompressorSlotBuild
+import Computability.VPVNP.CompressorRecordsCopyIncidence
 
 /-!
 # Charged work of the complete shrinking slot program

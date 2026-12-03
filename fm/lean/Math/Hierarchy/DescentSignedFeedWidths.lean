@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedLayout
+import Hierarchy.DescentSignedLayout
 
 namespace OAI
 /-! # Widths per lane in the signed lookup and registry tables -/

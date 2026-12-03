@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BitEncoding
+import Computability.QuantumFactoring.BitEncoding
 
 namespace OAI
 

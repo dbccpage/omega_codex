@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotTemplates
-import combinatorics.uniform_k_server.PartitionMovement
-import combinatorics.uniform_k_server.PartitionLaw
-import combinatorics.uniform_k_server.FlowAuxiliary
+import Combinatorics.UniformKServer.PilotTemplates
+import Combinatorics.UniformKServer.PartitionMovement
+import Combinatorics.UniformKServer.PartitionLaw
+import Combinatorics.UniformKServer.FlowAuxiliary
 
 namespace OAI
 

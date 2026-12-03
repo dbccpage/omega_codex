@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedFrozenFront
-import computability.border_vnp.DiagonalWriterProfileClock
+import Computability.BorderVNP.DiagonalDeployedFrozenFront
+import Computability.BorderVNP.DiagonalWriterProfileClock
 
 /-! # The admitted profile clock on the deployed signed verifier -/
 

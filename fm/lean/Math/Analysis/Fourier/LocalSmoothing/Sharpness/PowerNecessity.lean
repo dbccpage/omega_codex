@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.sharpness.InputLp
-import analysis.fourier.local_smoothing.sharpness.FocalNorm
-import analysis.fourier.local_smoothing.sharpness.ModulationNecessity
+import Analysis.Fourier.LocalSmoothing.Sharpness.InputLp
+import Analysis.Fourier.LocalSmoothing.Sharpness.FocalNorm
+import Analysis.Fourier.LocalSmoothing.Sharpness.ModulationNecessity
 
 open OAI.Analysis.Fourier.Wave
 

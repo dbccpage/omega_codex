@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.allocation.Allocation
-import analysis.hard_sphere.bridges.ReferenceHit
-import analysis.hard_sphere.conditioning.PairFiber
+import Analysis.HardSphere.Allocation.Allocation
+import Analysis.HardSphere.Bridges.ReferenceHit
+import Analysis.HardSphere.Conditioning.PairFiber
 
 namespace OAI
 

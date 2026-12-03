@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.moments.GramNormalization
-import analysis.mutually_unbiased.certificate.CompareMerge
+import Analysis.MutuallyUnbiased.Moments.GramNormalization
+import Analysis.MutuallyUnbiased.Certificate.CompareMerge
 
 namespace OAI
 

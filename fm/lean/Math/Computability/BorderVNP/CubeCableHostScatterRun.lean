@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeCableHostScatter
+import Computability.BorderVNP.CubeCableHostScatter
 
 /-! # Executing the singleton and packet host scatters in finite native words -/
 

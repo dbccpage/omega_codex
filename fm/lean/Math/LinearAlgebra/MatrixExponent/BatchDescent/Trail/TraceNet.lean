@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.assembly.history.Length
-import linear_algebra.matrix_exponent.batch_descent.Observed
-import linear_algebra.matrix_exponent.batch_descent.Encoded
-import linear_algebra.matrix_exponent.assembly.template.Issue
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Assembly.History.Length
+import LinearAlgebra.MatrixExponent.BatchDescent.Observed
+import LinearAlgebra.MatrixExponent.BatchDescent.Encoded
+import LinearAlgebra.MatrixExponent.Assembly.Template.Issue
 
 /-!
 # Initial names of exterior stacks

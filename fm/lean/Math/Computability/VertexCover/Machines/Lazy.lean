@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.Overlay
+import Computability.VertexCover.Machines.Overlay
 
 namespace OAI
 

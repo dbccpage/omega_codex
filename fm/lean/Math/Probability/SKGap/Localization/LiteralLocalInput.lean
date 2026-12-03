@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.ClosedOrdinaryBridge
-import probability.sk_gap.localization.FiniteStartedControlGeneral
+import Probability.SKGap.Stability.ClosedOrdinaryBridge
+import Probability.SKGap.Localization.FiniteStartedControlGeneral
 
 namespace OAI
 

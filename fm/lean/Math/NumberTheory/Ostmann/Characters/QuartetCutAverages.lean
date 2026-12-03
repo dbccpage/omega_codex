@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetProjectedCut
-import number_theory.ostmann.characters.QuartetHorizontalMean
+import NumberTheory.Ostmann.Characters.QuartetProjectedCut
+import NumberTheory.Ostmann.Characters.QuartetHorizontalMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.PositiveFunctions
+import Geometry.TamingCompatibility.DifferentialForms.PositiveFunctions
 
 namespace OAI
 

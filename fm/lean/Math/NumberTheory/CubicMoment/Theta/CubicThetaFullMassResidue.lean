@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRegularHeatPole
+import NumberTheory.CubicMoment.Theta.CubicThetaRegularHeatPole
 import Mathlib.Analysis.SpecialFunctions.Gamma.Deriv
 
 namespace OAI

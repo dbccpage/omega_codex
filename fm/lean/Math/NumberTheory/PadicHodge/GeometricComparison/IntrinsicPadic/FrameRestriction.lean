@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameData
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameRestrictionData
-import number_theory.padic_hodge.geometric_comparison.section.GeometricRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameData
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameRestrictionData
+import NumberTheory.PadicHodge.GeometricComparison.Section.GeometricRestriction
 
 /-! # Frame Restriction -/
 

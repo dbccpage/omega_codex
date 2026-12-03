@@ -1,8 +1,8 @@
-import hierarchy.TaggedFinalScan
-import hierarchy.TaggedRadixRecords
-import hierarchy.TaggedRadixOrder
-import hierarchy.TaggedRadixPins
-import hierarchy.TaggedFinalCorrect
+import Hierarchy.TaggedFinalScan
+import Hierarchy.TaggedRadixRecords
+import Hierarchy.TaggedRadixOrder
+import Hierarchy.TaggedRadixPins
+import Hierarchy.TaggedFinalCorrect
 
 namespace OAI
 /-! # Reading the original tagged tensor from a physically sorted record array -/

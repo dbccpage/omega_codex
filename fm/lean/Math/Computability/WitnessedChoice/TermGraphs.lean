@@ -1,4 +1,4 @@
-import computability.witnessed_choice.ChoiceTrace
+import Computability.WitnessedChoice.ChoiceTrace
 
 namespace OAI
 

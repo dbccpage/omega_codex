@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.Haagerup
-import analysis.kadison_kastler.MatrixCorrection
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.Haagerup
+import Analysis.KadisonKastler.MatrixCorrection
 
 namespace OAI
 

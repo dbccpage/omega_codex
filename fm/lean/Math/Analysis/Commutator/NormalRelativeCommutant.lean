@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ConvexIsometryFix
-import analysis.commutator.NormalGNS
+import Analysis.Commutator.ConvexIsometryFix
+import Analysis.Commutator.NormalGNS
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomSupplementGeometry
-import computability.border_vnp.PackedBankInheritedSiteCharges
+import Computability.BorderVNP.PackedBottomSupplementGeometry
+import Computability.BorderVNP.PackedBankInheritedSiteCharges
 
 /-! # Charging the actual supplemental list to distinct retained birth boxes
 

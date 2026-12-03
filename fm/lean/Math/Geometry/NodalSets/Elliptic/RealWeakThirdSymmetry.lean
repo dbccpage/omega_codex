@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealWeakHessianSymmetry
+import Geometry.NodalSets.Elliptic.RealWeakHessianSymmetry
 
 namespace OAI
 

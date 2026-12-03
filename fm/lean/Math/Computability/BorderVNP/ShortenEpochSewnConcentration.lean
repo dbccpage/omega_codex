@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochProfileWidth
-import computability.border_vnp.ShortenEpochStep
+import Computability.BorderVNP.ShortenEpochProfileWidth
+import Computability.BorderVNP.ShortenEpochStep
 
 /-!
 # Concentration of the actual sewn profile

@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.TreeResponse
-import probability.free_ising.posterior.InfinitePosteriorField
+import Probability.FreeIsing.Gaussian.TreeResponse
+import Probability.FreeIsing.Posterior.InfinitePosteriorField
 
 namespace OAI
 

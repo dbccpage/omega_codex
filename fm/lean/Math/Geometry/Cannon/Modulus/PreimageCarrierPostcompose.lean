@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.TracePreconnected
-import geometry.cannon.topology.ThreeSeparation
+import Geometry.Cannon.Modulus.TracePreconnected
+import Geometry.Cannon.Topology.ThreeSeparation
 
 namespace OAI
 

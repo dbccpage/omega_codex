@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.Chart
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.Chart
 
 /-! # Overlap Functor -/
 

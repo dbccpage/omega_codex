@@ -1,4 +1,4 @@
-import representation_theory.weil.local.PlanarRadialCompact
+import RepresentationTheory.Weil.Local.PlanarRadialCompact
 import Mathlib.Analysis.SpecialFunctions.PolarCoord
 
 /-! # Planar Radial Integral -/

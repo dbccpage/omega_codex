@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.PotentialContinuity
+import Probability.GaussianInformation.Kernel.PotentialContinuity
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

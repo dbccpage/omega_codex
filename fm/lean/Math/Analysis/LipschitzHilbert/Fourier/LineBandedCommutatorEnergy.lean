@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SmoothedCommutatorEnergy
-import analysis.lipschitz_hilbert.fourier.LineCommutatorCoefficientLimit
+import Analysis.LipschitzHilbert.Estimates.SmoothedCommutatorEnergy
+import Analysis.LipschitzHilbert.Fourier.LineCommutatorCoefficientLimit
 
 namespace OAI
 

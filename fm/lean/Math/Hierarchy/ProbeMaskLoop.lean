@@ -1,5 +1,5 @@
-import three_flat.ram.OrdinalOpLoop
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.RAM.OrdinalOpLoop
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # An ordinal loop with its length in a runtime memory cell -/

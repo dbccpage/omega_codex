@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.quotient.Extraction
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Quotient.Extraction
 
 namespace OAI
 

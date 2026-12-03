@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FrameRigidity
-import algebraic_geometry.pel_moduli.integral_model.CharacteristicZeroPolarizedRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FrameRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.CharacteristicZeroPolarizedRigidity
 
 /-! # Frame Fine -/
 

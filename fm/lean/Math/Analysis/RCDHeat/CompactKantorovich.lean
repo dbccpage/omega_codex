@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.rcd_heat.CompactCostTransform
-import analysis.rcd_heat.EntropyWassersteinGeodesic
-import analysis.rcd_heat.SobolevTestPlan
+import Analysis.RCDHeat.CompactCostTransform
+import Analysis.RCDHeat.EntropyWassersteinGeodesic
+import Analysis.RCDHeat.SobolevTestPlan
 
 namespace OAI
 

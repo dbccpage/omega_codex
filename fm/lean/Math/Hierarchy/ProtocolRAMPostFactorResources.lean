@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarHardware
-import hierarchy.ProtocolRAMCalendarCost
-import hierarchy.ProtocolRAMPurchaseStageTime
+import Hierarchy.ProtocolRAMCalendarHardware
+import Hierarchy.ProtocolRAMCalendarCost
+import Hierarchy.ProtocolRAMPurchaseStageTime
 
 namespace OAI
 /-! # The post-purchase controller's clock and text for bounded local expressions -/

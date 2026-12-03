@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.optimization.ProjectedSubgradient
-import combinatorics.k_median.optimization.TruncatedObjective
-import combinatorics.k_median.optimization.SimplexListProgram
-import combinatorics.k_median.optimization.DualListOperations
+import Combinatorics.KMedian.Optimization.ProjectedSubgradient
+import Combinatorics.KMedian.Optimization.TruncatedObjective
+import Combinatorics.KMedian.Optimization.SimplexListProgram
+import Combinatorics.KMedian.Optimization.DualListOperations
 
 namespace OAI
 

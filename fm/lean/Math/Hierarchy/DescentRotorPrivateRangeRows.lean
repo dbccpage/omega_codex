@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorFlatPhysical
-import hierarchy.DescentEqualityRangeDigits
+import Hierarchy.DescentRotorFlatPhysical
+import Hierarchy.DescentEqualityRangeDigits
 
 namespace OAI
 /-! # The affine fields of the actual flattened private rotor prefix, including padding -/

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphCoordinateContinuity
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphSelection
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphCoordinateContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphSelection
 
 namespace OAI
 

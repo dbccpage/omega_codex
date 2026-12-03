@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.jacobsthal.primes.PrimeBinRationalList
-import number_theory.jacobsthal.primes.PrimeBinRepresentatives
+import NumberTheory.Jacobsthal.Primes.PrimeBinRationalList
+import NumberTheory.Jacobsthal.Primes.PrimeBinRepresentatives
 
 namespace OAI
 

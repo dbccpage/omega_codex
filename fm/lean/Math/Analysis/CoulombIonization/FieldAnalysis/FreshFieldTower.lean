@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.FineSmearingPotential
-import analysis.coulomb_ionization.localization.PatchCenterObservable
-import analysis.coulomb_ionization.variational.DeletedPotential
-import analysis.coulomb_ionization.fermionic.CorePotentialTower
+import Analysis.CoulombIonization.FieldAnalysis.FineSmearingPotential
+import Analysis.CoulombIonization.Localization.PatchCenterObservable
+import Analysis.CoulombIonization.Variational.DeletedPotential
+import Analysis.CoulombIonization.Fermionic.CorePotentialTower
 
 namespace OAI
 

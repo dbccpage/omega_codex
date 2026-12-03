@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedPhysicalCoarseWork
-import combinatorics.edit_approximation.refinement.ComputedExecutionLaw
-import combinatorics.edit_approximation.probability.FiniteProductWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedPhysicalCoarseWork
+import Combinatorics.EditApproximation.Refinement.ComputedExecutionLaw
+import Combinatorics.EditApproximation.Probability.FiniteProductWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

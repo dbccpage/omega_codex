@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ModulatedJetDataBounds
+import Geometry.SurfaceImmersion.Geometry.ModulatedJetDataBounds
 
 namespace OAI
 

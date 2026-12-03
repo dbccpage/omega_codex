@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import combinatorics.progressions.estimates.AllocatedRelativeChildSliceGeometry
-import combinatorics.progressions.estimates.OneCubePrincipalSliceRiemann
-import combinatorics.progressions.lattices.ContainedFullIntervalResidueIdentity
+import Combinatorics.Progressions.Estimates.AllocatedRelativeChildSliceGeometry
+import Combinatorics.Progressions.Estimates.OneCubePrincipalSliceRiemann
+import Combinatorics.Progressions.Lattices.ContainedFullIntervalResidueIdentity
 
 namespace OAI
 

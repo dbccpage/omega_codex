@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledCompensationBounds
-import number_theory.ostmann.construction.ScheduledPrimeRanges
+import NumberTheory.Ostmann.Construction.ScheduledCompensationBounds
+import NumberTheory.Ostmann.Construction.ScheduledPrimeRanges
 
 namespace OAI
 

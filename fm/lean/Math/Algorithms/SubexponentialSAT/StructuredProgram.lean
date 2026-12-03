@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ProgramLogic
-import algorithms.subexponential_sat.BitProgramCompile
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ProgramLogic
+import Algorithms.SubexponentialSAT.BitProgramCompile
 
 namespace OAI.Algorithms
 

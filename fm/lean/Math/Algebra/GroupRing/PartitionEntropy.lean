@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.RealizationTransport
+import Algebra.GroupRing.RealizationTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPaletteGather
+import Hierarchy.DescentOrdinaryPaletteGather
 
 namespace OAI
 /-! The old primitive, newborn, and origin repitches coexist with the real halo and literal gather tables. -/

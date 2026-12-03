@@ -1,5 +1,5 @@
-import geometry.rcd.metric.InnerConstantMeasure
-import geometry.rcd.metric.MetricLawCompactness
+import Geometry.RCD.Metric.InnerConstantMeasure
+import Geometry.RCD.Metric.MetricLawCompactness
 
 namespace OAI
 

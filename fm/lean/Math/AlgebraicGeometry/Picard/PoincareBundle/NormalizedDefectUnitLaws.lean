@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.DefectCocycle
-import algebraic_geometry.picard.poincare_bundle.subgroup.TransportUnit
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.DefectCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.TransportUnit
 
 /-! # Normalized Defect Unit Laws -/
 

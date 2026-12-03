@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.VelocityAverageDifference
-import mathematical_physics.boltzmann.compactness.KineticWindowL1
+import MathematicalPhysics.Boltzmann.Collision.VelocityAverageDifference
+import MathematicalPhysics.Boltzmann.Compactness.KineticWindowL1
 
 namespace OAI
 

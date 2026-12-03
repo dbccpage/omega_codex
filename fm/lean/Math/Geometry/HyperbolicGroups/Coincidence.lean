@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.TableSelection
+import Geometry.HyperbolicGroups.TableSelection
 
 namespace OAI
 

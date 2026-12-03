@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.FiniteSumStep
-import computability.degree_rigidity.ordinal_codes.OrdinalDecoderDomains
+import Computability.DegreeRigidity.Effective.FiniteSumStep
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalDecoderDomains
 
 namespace OAI
 

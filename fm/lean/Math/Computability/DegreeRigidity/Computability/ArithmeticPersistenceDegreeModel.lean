@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.PersistenceExtensionAbsoluteness
-import computability.degree_rigidity.representation.SourceTModelBridge
+import Computability.DegreeRigidity.Constructibility.PersistenceExtensionAbsoluteness
+import Computability.DegreeRigidity.Representation.SourceTModelBridge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.rotation_weights.BorelTransport
+import Analysis.RotationWeights.BorelTransport
 
 namespace OAI
 

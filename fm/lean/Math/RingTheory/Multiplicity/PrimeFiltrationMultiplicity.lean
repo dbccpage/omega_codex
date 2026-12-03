@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.PrimeFiltrationEuler
+import RingTheory.Multiplicity.PrimeFiltrationEuler
 
 namespace OAI
 

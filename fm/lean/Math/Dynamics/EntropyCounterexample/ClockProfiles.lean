@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.GainProfile
-import dynamics.entropy_counterexample.ClockPeriodization
+import Dynamics.EntropyCounterexample.GainProfile
+import Dynamics.EntropyCounterexample.ClockPeriodization
 
 namespace OAI
 

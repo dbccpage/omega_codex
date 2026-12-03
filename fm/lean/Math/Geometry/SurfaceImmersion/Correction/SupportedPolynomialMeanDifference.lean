@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SupportedPolynomialMean
+import Geometry.SurfaceImmersion.Correction.SupportedPolynomialMean
 
 namespace OAI
 

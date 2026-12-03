@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.GaussianCDF
+import Combinatorics.SparsestCut.GaussianCDF
 
 namespace OAI
 

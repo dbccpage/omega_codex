@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.CircuitBatchLemmas
-import computability.perfect_completeness.machines.MachineCircuit
-import computability.perfect_completeness.machines.WitnessCircuit
-import computability.perfect_completeness.machines.WitnessEncodingLemmas
+import Computability.PerfectCompleteness.Machines.CircuitBatchLemmas
+import Computability.PerfectCompleteness.Machines.MachineCircuit
+import Computability.PerfectCompleteness.Machines.WitnessCircuit
+import Computability.PerfectCompleteness.Machines.WitnessEncodingLemmas
 
 namespace OAI
 

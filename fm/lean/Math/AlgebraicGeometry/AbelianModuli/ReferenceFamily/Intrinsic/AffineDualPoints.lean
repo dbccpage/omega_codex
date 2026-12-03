@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.IntrinsicAffineTangent
-import algebraic_geometry.complex_points.analytic.SmoothAffineMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.IntrinsicAffineTangent
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothAffineMaps
 
 /-! # Affine Dual Points -/
 

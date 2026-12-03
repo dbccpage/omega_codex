@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorSamplingBounds
-import combinatorics.low_space_subset_sum.separators.SeparatorIncidence
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorSamplingBounds
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorIncidence
 
 namespace OAI
 

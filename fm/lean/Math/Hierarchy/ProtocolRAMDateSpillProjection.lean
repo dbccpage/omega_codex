@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMDateSpillOffsets
-import hierarchy.TaggedWideDateApertures
-import hierarchy.TaggedWideSpillDates
+import Hierarchy.ProtocolRAMDateSpillOffsets
+import Hierarchy.TaggedWideDateApertures
+import Hierarchy.TaggedWideSpillDates
 
 namespace OAI
 /-! # Ordered spill offsets and the complete spill segment at a full physical role -/

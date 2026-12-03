@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.ScalarSamplingSeparated
-import analysis.irrational_rotation.analysis.PeriodicIntervalDiscrepancy
-import analysis.irrational_rotation.sampling.ProductSamplingMoments
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingSeparated
+import Analysis.IrrationalRotation.Analysis.PeriodicIntervalDiscrepancy
+import Analysis.IrrationalRotation.Sampling.ProductSamplingMoments
 
 namespace OAI
 

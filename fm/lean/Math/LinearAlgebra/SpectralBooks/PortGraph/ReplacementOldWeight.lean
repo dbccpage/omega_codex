@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementExtraction
-import linear_algebra.spectral_books.port_graph.RecordReplacementOrder
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementExtraction
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementOrder
 
 /-! # Factoring the old contraction into its canonical record tensors -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.CovectorCoefficientComplex
-import algebraic_geometry.divisor_class.chern.CurvatureComplex
-import algebraic_geometry.divisor_class.chern.projective.ConnectionCoefficientComplex
-import algebraic_geometry.divisor_class.chern.projective_bochner.WeakMatrix
-import algebraic_geometry.divisor_class.chern.projective.WeightedSchwartzTests
+import AlgebraicGeometry.DivisorClass.Chern.CovectorCoefficientComplex
+import AlgebraicGeometry.DivisorClass.Chern.CurvatureComplex
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ConnectionCoefficientComplex
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.WeakMatrix
+import AlgebraicGeometry.DivisorClass.Chern.Projective.WeightedSchwartzTests
 
 /-! # Curvature Coefficient Complex -/
 

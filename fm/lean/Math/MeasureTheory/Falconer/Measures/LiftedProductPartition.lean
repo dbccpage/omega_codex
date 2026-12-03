@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.OriginalPairFilter
-import measure_theory.falconer.measures.ProductCellPartition
-import measure_theory.falconer.measures.BorelProductPartition
+import MeasureTheory.Falconer.Estimates.OriginalPairFilter
+import MeasureTheory.Falconer.Measures.ProductCellPartition
+import MeasureTheory.Falconer.Measures.BorelProductPartition
 
 namespace OAI
 

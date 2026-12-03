@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AmbientExternalSectionPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.AmbientOpenFactorSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.CosimplicialForget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AmbientExternalSectionPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AmbientOpenFactorSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.CosimplicialForget
 
 /-! # Ambient External Presheaf Map -/
 

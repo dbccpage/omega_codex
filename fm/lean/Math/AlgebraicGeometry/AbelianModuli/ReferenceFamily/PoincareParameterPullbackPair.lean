@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.KernelMorphism
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterLineKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.KernelMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterLineKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairClass
 
 /-! # Poincare Parameter Pullback Pair -/
 

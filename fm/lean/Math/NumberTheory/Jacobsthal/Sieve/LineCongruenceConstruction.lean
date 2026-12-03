@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.LineSubstitution
-import number_theory.jacobsthal.partitions.CoefficientBoxCollision
+import NumberTheory.Jacobsthal.Estimates.LineSubstitution
+import NumberTheory.Jacobsthal.Partitions.CoefficientBoxCollision
 
 namespace OAI
 

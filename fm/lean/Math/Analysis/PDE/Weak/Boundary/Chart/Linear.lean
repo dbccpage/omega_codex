@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.GradientPullback
+import Analysis.PDE.Weak.Boundary.GradientPullback
 
 noncomputable section
 open Set _root_.MeasureTheory InnerProductSpace

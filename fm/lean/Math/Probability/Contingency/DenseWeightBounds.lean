@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.AcceptedChain
+import Probability.Contingency.AcceptedChain
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationRunBuckets
-import three_flat.diagonal.NavigationSlotSchedule
-import three_flat.diagonal.CursorGroupMass
+import ThreeFlat.Diagonal.NavigationRunBuckets
+import ThreeFlat.Diagonal.NavigationSlotSchedule
+import ThreeFlat.Diagonal.CursorGroupMass
 
 namespace OAI
 /-! # Every typed cursor history fits both packed group halves in the physical auxiliary word bank -/

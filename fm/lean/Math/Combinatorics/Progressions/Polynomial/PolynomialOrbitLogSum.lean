@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeCoveredCommonFactorization
+import Combinatorics.Progressions.Estimates.NativeCoveredCommonFactorization
 
 namespace OAI
 

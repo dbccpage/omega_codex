@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.MetricAcceleration
-import geometry.surface_immersion.atlas.PhaseChartGeometry
+import Geometry.SurfaceImmersion.Geometry.MetricAcceleration
+import Geometry.SurfaceImmersion.Atlas.PhaseChartGeometry
 
 namespace OAI
 

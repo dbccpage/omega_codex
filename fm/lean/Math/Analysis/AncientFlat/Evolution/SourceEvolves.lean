@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.EvolutionUniqueness
-import analysis.ancient_flat.evolution.SourceClassical
+import Analysis.AncientFlat.Evolution.EvolutionUniqueness
+import Analysis.AncientFlat.Evolution.SourceClassical
 
 namespace OAI
 noncomputable section

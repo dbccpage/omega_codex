@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.Geometric
-import analysis.fourier.bochner_riesz.FiniteFourier
+import Analysis.Fourier.BochnerRiesz.Geometric
+import Analysis.Fourier.BochnerRiesz.FiniteFourier
 
 open _root_.MeasureTheory
 open scoped ENNReal

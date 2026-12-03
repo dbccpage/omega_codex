@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BochnerSourceUniqueness
+import Geometry.RCD.Sobolev.BochnerSourceUniqueness
 
 namespace OAI
 

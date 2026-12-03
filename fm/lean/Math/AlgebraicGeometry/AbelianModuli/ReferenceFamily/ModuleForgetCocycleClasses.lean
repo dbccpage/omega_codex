@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntegerSingularSheafComparison
-import algebraic_geometry.divisor_class.chern.RestrictionCochainEvaluation
-import algebraic_geometry.divisor_class.chern.ModuleGlobalSectionsForget
-import algebraic_geometry.sheaf_cohomology.cech.PositiveCycleHomology
-import algebraic_topology.cohomology.singular.LeftExactHomologyComposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegerSingularSheafComparison
+import AlgebraicGeometry.DivisorClass.Chern.RestrictionCochainEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.ModuleGlobalSectionsForget
+import AlgebraicGeometry.SheafCohomology.Cech.PositiveCycleHomology
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomologyComposition
 
 /-! # Module Forget Cocycle Classes -/
 

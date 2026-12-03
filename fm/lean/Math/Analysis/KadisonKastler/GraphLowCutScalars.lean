@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphCutScalarBounds
+import Analysis.KadisonKastler.GraphCutScalarBounds
 
 namespace OAI
 

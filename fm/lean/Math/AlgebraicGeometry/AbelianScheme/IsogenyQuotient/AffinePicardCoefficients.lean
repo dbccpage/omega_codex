@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.OpenSections
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.FrameCoordinateChange
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProjectionReducedCover
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.SectionPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.OpenSections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.FrameCoordinateChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProjectionReducedCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.SectionPullback
 
 /-! # Affine Picard Coefficients -/
 

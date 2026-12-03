@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic.QuadraticSplitSupply
-import number_theory.ostmann.quadratic.QuadraticKernelCollision
-import number_theory.ostmann.quadratic.QuadraticKernelSeparation
-import number_theory.ostmann.quadratic.RootPopulationBudget
+import NumberTheory.Ostmann.Quadratic.QuadraticSplitSupply
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelCollision
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelSeparation
+import NumberTheory.Ostmann.Quadratic.RootPopulationBudget
 
 namespace OAI
 

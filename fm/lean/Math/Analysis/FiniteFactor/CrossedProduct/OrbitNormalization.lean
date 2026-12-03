@@ -1,6 +1,6 @@
-import analysis.finite_factor.fiber.Shift
-import analysis.finite_factor.crossed_product.CappedPair
-import analysis.finite_factor.orbit_sampling.TorusSupport
+import Analysis.FiniteFactor.Fiber.Shift
+import Analysis.FiniteFactor.CrossedProduct.CappedPair
+import Analysis.FiniteFactor.OrbitSampling.TorusSupport
 
 namespace OAI
 

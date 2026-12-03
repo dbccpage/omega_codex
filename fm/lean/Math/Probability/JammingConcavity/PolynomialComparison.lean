@@ -1,6 +1,6 @@
 import Mathlib
-import probability.jamming_concavity.GaussianStepRight
-import probability.jamming_concavity.UniformPolynomialGrowth
+import Probability.JammingConcavity.GaussianStepRight
+import Probability.JammingConcavity.UniformPolynomialGrowth
 
 namespace OAI
 

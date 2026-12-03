@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.IntersectionSum
-import algebraic_geometry.cycle_class.thom.normalization_affine.DivisorCommonProjection
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.IntersectionSum
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.DivisorCommonProjection
 
 /-! # Intersection Projection Sum -/
 

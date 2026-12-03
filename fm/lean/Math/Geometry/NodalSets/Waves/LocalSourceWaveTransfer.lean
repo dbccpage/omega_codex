@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.CoefficientLocality
-import geometry.nodal_sets.waves.EuclideanSourceWaves
+import Geometry.NodalSets.Coefficients.CoefficientLocality
+import Geometry.NodalSets.Waves.EuclideanSourceWaves
 
 namespace OAI
 

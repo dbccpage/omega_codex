@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPublishedPostWriter
-import computability.border_vnp.DiagonalEmittedReportTransport
-import computability.border_vnp.DiagonalWriterPostLayout
+import Computability.BorderVNP.DiagonalPublishedPostWriter
+import Computability.BorderVNP.DiagonalEmittedReportTransport
+import Computability.BorderVNP.DiagonalWriterPostLayout
 
 /-! # The charged post-call return on the physically acquired report -/
 

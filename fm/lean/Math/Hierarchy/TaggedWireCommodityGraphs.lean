@@ -1,5 +1,5 @@
-import hierarchy.ProbeCoreWalkMount
-import hierarchy.TaggedWireGoodsDistinct
+import Hierarchy.ProbeCoreWalkMount
+import Hierarchy.TaggedWireGoodsDistinct
 
 namespace OAI
 /-! # The original endpoint pairs of every commodity and reserve row -/

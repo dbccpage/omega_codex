@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.VerticalSliceJets
-import geometry.isometric_immersion.darboux.ActualDriftEquation
+import Geometry.IsometricImmersion.Calculus.VerticalSliceJets
+import Geometry.IsometricImmersion.Darboux.ActualDriftEquation
 import Mathlib.Analysis.Calculus.Deriv.Pi
 
 namespace OAI

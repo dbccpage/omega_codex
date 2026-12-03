@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldEnergyCoordinates
-import probability.invariant_ising.fields.FieldSpinPairConditioning
+import Probability.InvariantIsing.Fields.FieldEnergyCoordinates
+import Probability.InvariantIsing.Fields.FieldSpinPairConditioning
 
 namespace OAI
 

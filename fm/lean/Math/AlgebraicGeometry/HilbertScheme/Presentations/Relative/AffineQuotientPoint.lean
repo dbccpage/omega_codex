@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.quotient.ClassifyingNaturality
-import algebraic_geometry.hilbert_scheme.presentations.affine.NormalizedChartPoint
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveAmbientNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.ClassifyingNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.NormalizedChartPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveAmbientNaturality
 
 /-! # Affine Quotient Point -/
 

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.InteriorHolder
-import analysis.pde.dirichlet.LogLipschitz
-import analysis.pde.elliptic.HessianNorm
+import Analysis.PDE.Dirichlet.InteriorHolder
+import Analysis.PDE.Dirichlet.LogLipschitz
+import Analysis.PDE.Elliptic.HessianNorm
 
 open Set Metric InnerProductSpace
 open scoped Matrix ComplexOrder

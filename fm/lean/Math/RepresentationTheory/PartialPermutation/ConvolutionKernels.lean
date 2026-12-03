@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.partial_permutation.FourierBessel
-import representation_theory.partial_permutation.Characters
-import representation_theory.partial_permutation.CosetCaps
+import RepresentationTheory.PartialPermutation.FourierBessel
+import RepresentationTheory.PartialPermutation.Characters
+import RepresentationTheory.PartialPermutation.CosetCaps
 
 namespace OAI
 

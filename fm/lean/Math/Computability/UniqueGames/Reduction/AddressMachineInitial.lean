@@ -1,5 +1,5 @@
-import computability.unique_games.reduction.AddressOdometerSchedule
-import computability.unique_games.reduction.AddressTuplePolynomialLemmas
+import Computability.UniqueGames.Reduction.AddressOdometerSchedule
+import Computability.UniqueGames.Reduction.AddressTuplePolynomialLemmas
 
 namespace OAI
 

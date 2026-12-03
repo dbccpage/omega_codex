@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceFrequencyFamilyRoots
-import number_theory.ostmann.arithmetic.HistoryGiantFrequencyCount
-import number_theory.ostmann.arithmetic.HistorySelectedRootFlagErrorRates
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceFrequencyFamilyRoots
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantFrequencyCount
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedRootFlagErrorRates
 
 namespace OAI
 

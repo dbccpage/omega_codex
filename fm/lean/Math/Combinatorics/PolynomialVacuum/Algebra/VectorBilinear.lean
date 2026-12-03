@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.BilinearChannels
-import combinatorics.polynomial_vacuum.algebra.BitRigidity
+import Combinatorics.PolynomialVacuum.Algebra.BilinearChannels
+import Combinatorics.PolynomialVacuum.Algebra.BitRigidity
 
 namespace OAI
 

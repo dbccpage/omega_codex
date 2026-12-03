@@ -1,4 +1,4 @@
-import analysis.henon_emden.RadialJoint
+import Analysis.HenonEmden.RadialJoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCompiledGuardedDirectory
-import computability.border_vnp.DiagonalSelectedPacketOwner
+import Computability.BorderVNP.DiagonalCompiledGuardedDirectory
+import Computability.BorderVNP.DiagonalSelectedPacketOwner
 
 /-! # The greedy packet owner on a selected signed history -/
 

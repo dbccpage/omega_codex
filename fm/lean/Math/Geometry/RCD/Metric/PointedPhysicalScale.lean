@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PointedScaleChange
+import Geometry.RCD.Metric.PointedScaleChange
 
 namespace OAI
 

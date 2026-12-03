@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NativeCorrelationCoordinates
-import combinatorics.progressions.lattices.QuadraticMarkedAffine
+import Combinatorics.Progressions.Geometry.NativeCorrelationCoordinates
+import Combinatorics.Progressions.Lattices.QuadraticMarkedAffine
 
 namespace OAI
 

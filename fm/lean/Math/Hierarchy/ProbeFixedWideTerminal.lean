@@ -1,10 +1,10 @@
-import hierarchy.ProbeFixedWideTerminalBoard
-import hierarchy.TaggedWidePrograms
-import hierarchy.ProbeFixedWideReplayedTurn
-import hierarchy.ProtocolRAMTurnStaticWords
-import hierarchy.ProtocolRAMTurnWindowRun
-import hierarchy.ProtocolRAMTurnSpace
-import hierarchy.TaggedWirePublicTurnSeats
+import Hierarchy.ProbeFixedWideTerminalBoard
+import Hierarchy.TaggedWidePrograms
+import Hierarchy.ProbeFixedWideReplayedTurn
+import Hierarchy.ProtocolRAMTurnStaticWords
+import Hierarchy.ProtocolRAMTurnWindowRun
+import Hierarchy.ProtocolRAMTurnSpace
+import Hierarchy.TaggedWirePublicTurnSeats
 
 namespace OAI
 /-! # The fixed calendar's literal terminal code and two forward allocation bounds -/

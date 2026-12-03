@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedWOrigin
-import hierarchy.DescentOrdinaryAfterSigned
-import hierarchy.DescentOrdinaryMouthMeasured
-import hierarchy.DescentFundedOriginReturn
+import Hierarchy.DescentDatedWOrigin
+import Hierarchy.DescentOrdinaryAfterSigned
+import Hierarchy.DescentOrdinaryMouthMeasured
+import Hierarchy.DescentFundedOriginReturn
 
 namespace OAI
 /-! The three actual newborn operand coordinates in the ordinary resolver's preparation. -/

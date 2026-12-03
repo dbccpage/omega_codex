@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairPolynomialKernel
+import NumberTheory.Ostmann.Arithmetic.HistoryPairPolynomialKernel
 
 namespace OAI
 

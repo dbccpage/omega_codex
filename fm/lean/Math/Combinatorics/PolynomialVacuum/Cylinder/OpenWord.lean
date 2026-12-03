@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.OpenNetwork
-import combinatorics.polynomial_vacuum.cylinder.WordArray
+import Combinatorics.PolynomialVacuum.Cylinder.OpenNetwork
+import Combinatorics.PolynomialVacuum.Cylinder.WordArray
 
 namespace OAI
 

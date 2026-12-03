@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalWiredReturnedReportRows
-import computability.border_vnp.PackedSeedUseBankPrefix
-import computability.border_vnp.CubePhysicalRetainedBottom
+import Computability.BorderVNP.DiagonalWiredReturnedReportRows
+import Computability.BorderVNP.PackedSeedUseBankPrefix
+import Computability.BorderVNP.CubePhysicalRetainedBottom
 
 /-! # Reading retained report bundles before and after a native return -/
 

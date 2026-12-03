@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.InputTorusEnergy
-import combinatorics.chromatic.graded_algebra.SupportedConvolution
+import Combinatorics.Chromatic.Shuffle.InputTorusEnergy
+import Combinatorics.Chromatic.GradedAlgebra.SupportedConvolution
 
 namespace OAI
 

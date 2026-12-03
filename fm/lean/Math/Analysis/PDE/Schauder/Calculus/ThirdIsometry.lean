@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.MooreEquation
-import analysis.pde.schauder.calculus.interior.ThirdJet
+import Analysis.PDE.Schauder.Calculus.Interior.MooreEquation
+import Analysis.PDE.Schauder.Calculus.Interior.ThirdJet
 
 noncomputable section
 open Set

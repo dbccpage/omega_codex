@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.FarRegionScales
-import measure_theory.falconer.fourier.JetStateFarBand
-import measure_theory.falconer.fourier.JetStateFarOriginal
-import measure_theory.falconer.estimates.NoncomparableCommonBound
+import MeasureTheory.Falconer.Estimates.FarRegionScales
+import MeasureTheory.Falconer.Fourier.JetStateFarBand
+import MeasureTheory.Falconer.Fourier.JetStateFarOriginal
+import MeasureTheory.Falconer.Estimates.NoncomparableCommonBound
 
 namespace OAI
 

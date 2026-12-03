@@ -1,4 +1,4 @@
-import probability.sat_computability.PressureSigns
+import Probability.SATComputability.PressureSigns
 
 namespace OAI
 

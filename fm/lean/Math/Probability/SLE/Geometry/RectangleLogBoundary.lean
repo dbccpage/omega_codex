@@ -1,4 +1,4 @@
-import probability.sle.stochastic.LogRatioPaths
+import Probability.SLE.Stochastic.LogRatioPaths
 
 namespace OAI
 

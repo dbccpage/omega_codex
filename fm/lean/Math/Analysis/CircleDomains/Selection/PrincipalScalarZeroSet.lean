@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PrincipalScalarWeakLimit
-import analysis.circle_domains.sobolev.SmallGradientNeighborhood
-import analysis.circle_domains.sobolev.ScalarWeakLimitZeroSet
+import Analysis.CircleDomains.Sobolev.PrincipalScalarWeakLimit
+import Analysis.CircleDomains.Sobolev.SmallGradientNeighborhood
+import Analysis.CircleDomains.Sobolev.ScalarWeakLimitZeroSet
 
 namespace OAI
 

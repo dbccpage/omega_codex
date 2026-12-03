@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.PoissonHolder
-import analysis.pde.schauder.calculus.schauder.Normalization
+import Analysis.PDE.Schauder.Calculus.Schauder.PoissonHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.Normalization
 
 /-! Classical whole-space solvability of constant uniformly elliptic equations with C^α data. -/
 

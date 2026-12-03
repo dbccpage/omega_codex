@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Gap
+import Combinatorics.IndependentSets.PCP.Gap
 
 namespace OAI
 

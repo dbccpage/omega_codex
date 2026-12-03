@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularDirichletContinuation
-import number_theory.cubic_moment.theta.CubicThetaAngularCompletedBounds
-import number_theory.cubic_moment.estimates.GammaInverseGrowth
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularDirichletContinuation
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularCompletedBounds
+import NumberTheory.CubicMoment.Estimates.GammaInverseGrowth
 
 namespace OAI
 

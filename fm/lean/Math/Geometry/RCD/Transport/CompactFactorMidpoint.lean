@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactFactorTimeRatio
-import geometry.rcd.coordinates.CompactFactorRegularity
-import geometry.rcd.heat.HeatHamiltonPositive
+import Geometry.RCD.Heat.CompactFactorTimeRatio
+import Geometry.RCD.Coordinates.CompactFactorRegularity
+import Geometry.RCD.Heat.HeatHamiltonPositive
 
 namespace OAI
 

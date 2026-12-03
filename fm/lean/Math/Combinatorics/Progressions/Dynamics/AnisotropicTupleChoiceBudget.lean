@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AnisotropicTupleErrorChoice
-import combinatorics.progressions.geometry.CoefficientSquareSpatialBudget
+import Combinatorics.Progressions.Estimates.AnisotropicTupleErrorChoice
+import Combinatorics.Progressions.Geometry.CoefficientSquareSpatialBudget
 
 namespace OAI
 

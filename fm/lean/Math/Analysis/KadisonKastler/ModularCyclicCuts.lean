@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ModularCyclicGroup
-import analysis.kadison_kastler.ResolventCyclicCuts
-import analysis.kadison_kastler.ResolventCutMeasurable
-import analysis.kadison_kastler.CharacterContinuity
+import Analysis.KadisonKastler.ModularCyclicGroup
+import Analysis.KadisonKastler.ResolventCyclicCuts
+import Analysis.KadisonKastler.ResolventCutMeasurable
+import Analysis.KadisonKastler.CharacterContinuity
 
 namespace OAI
 

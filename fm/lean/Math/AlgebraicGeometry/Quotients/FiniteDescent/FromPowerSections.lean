@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.TorsionSection
-import algebraic_geometry.quotients.finite_descent.LineTrivializationOf
+import AlgebraicGeometry.Quotients.FiniteDescent.TorsionSection
+import AlgebraicGeometry.Quotients.FiniteDescent.LineTrivializationOf
 
 /-! # From Power Sections -/
 

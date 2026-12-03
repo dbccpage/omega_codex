@@ -1,4 +1,4 @@
-import probability.ising.Basic
+import Probability.Ising.Basic
 
 namespace OAI
 

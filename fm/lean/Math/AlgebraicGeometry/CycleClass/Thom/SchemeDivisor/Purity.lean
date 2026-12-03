@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.RegularSupport
-import algebraic_geometry.cycle_class.thom.scheme.CodimensionTwoRemoval
-import algebraic_geometry.divisor_class.chern.SupportCodimension
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RegularSupport
+import AlgebraicGeometry.CycleClass.Thom.Scheme.CodimensionTwoRemoval
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
 
 /-! # Purity -/
 

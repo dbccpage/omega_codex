@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.CompatibilityBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.CompatibilityBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointFaithfulness
 
 /-! # Poincare Compatibility Composition -/
 

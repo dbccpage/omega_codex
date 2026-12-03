@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.MeshProjectionAlgebra
-import topology.artin_groups.parabolic_intersections.MeshPathSpaces
+import Topology.ArtinGroups.ParabolicIntersections.MeshProjectionAlgebra
+import Topology.ArtinGroups.ParabolicIntersections.MeshPathSpaces
 
 namespace OAI
 
